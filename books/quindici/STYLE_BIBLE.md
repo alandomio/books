@@ -31,7 +31,7 @@
 
 ## Voce e Registro
 
-- **Variazione della lunghezza delle frasi:** costruzioni lunghe e cadenzate per la scena e per la catena causale, seguite da frasi brevi che fissano il punto ("Non governò mai." / "Il brevetto era di Watt. Il carbone no.").
+- **Variazione della lunghezza delle frasi:** costruzioni lunghe e cadenzate per la scena e per la catena causale, seguite da frasi brevi che fissano il punto ("Bosch se n'era già andato." / "Il brevetto era di Watt. Il carbone no.").
 - **Registro:** italiano colto ma parlato, mai burocratico, mai accademico. Il lettore deve sentire una voce che racconta, non leggere una voce d'enciclopedia.
 - **Nomi:** grafie italiane correnti (Confucio, Maometto, Gengis Khan, Colombo); al primo uso, la forma originale fra parentesi quando serve (Kong Qiu, Muhammad ibn Abd Allah, Temüjin). Trascrizioni cinesi in pinyin, arabe in forma semplificata senza diacritici.
 - **Date:** "a.C." e "d.C." solo quando c'è ambiguità; secoli in numeri romani ("XIII secolo").

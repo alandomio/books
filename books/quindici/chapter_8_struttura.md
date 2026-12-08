@@ -2,7 +2,7 @@
 
 **Core question (da PRD.md § 4):** Che cosa c'è di Newton nella "rivoluzione scientifica" che porta il suo nome, e che cosa di Galileo, Keplero, Huygens, Hooke e Leibniz?
 **Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. L'Architect la rivede alla luce del dossier e di `chapter_index.md` (INSTRUCTION.md § Architect, "Strutture esistenti").
+**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. `ralph.sh` non la rivede da solo: se il file esiste, la fase Architect viene saltata e la struttura passa così com'è al Researcher e al Writer. Per rivederla alla luce di `chapter_index.md`, del notebook o del dossier si lancia a mano `./ralph.sh 8 architect --force` (INSTRUCTION.md § Architect, "Strutture esistenti").
 
 ## Pre-flight checks (Architect)
 
@@ -26,7 +26,7 @@ Newton ha lasciato milioni di parole manoscritte, gran parte delle quali su alch
 
 ## Scena d'apertura
 
-**Idea:** Cambridge, agosto 1684. Edmond Halley, astronomo di 28 anni, va a trovare Newton per una domanda su cui a Londra lui, Wren e Hooke non riescono a venire a capo: quale curva descrive un pianeta attratto dal Sole con una forza che diminuisce con il quadrato della distanza? Newton risponde subito: un'ellisse, l'ho calcolato. Cerca il foglio, non lo trova, promette di rifare il calcolo. **Grado di certezza:** la visita e la promessa sono documentate (il *De motu* arriva a novembre); il dialogo viene dal racconto che Abraham de Moivre fece a John Conduitt molti anni dopo: tradizione vicina, da dichiarare.
+**Idea:** Cambridge, agosto 1684. Edmond Halley, astronomo di 27 anni, va a trovare Newton per una domanda su cui a Londra lui, Wren e Hooke non riescono a venire a capo: quale curva descrive un pianeta attratto dal Sole con una forza che diminuisce con il quadrato della distanza? Newton risponde subito: un'ellisse, l'ho calcolato. Cerca il foglio, non lo trova, promette di rifare il calcolo. **Grado di certezza:** la visita e la promessa sono documentate (il *De motu* arriva a novembre); il dialogo viene dal racconto che Abraham de Moivre fece a John Conduitt molti anni dopo: tradizione vicina, da dichiarare.
 
 **Perché contiene il problema del capitolo:** la domanda nasce da altri (Halley, Wren, Hooke), la risposta è di Newton ma chiusa in un cassetto; senza la visita di Halley il *Principia* forse non sarebbe esistito, o non allora. Persona e seconda vita sono nella stessa stanza fin dall'inizio.
 
@@ -48,7 +48,7 @@ Newton ha lasciato milioni di parole manoscritte, gran parte delle quali su alch
   - Il newtonianesimo francese: Voltaire (*Lettres philosophiques*, 1734; *Éléments*, 1738), Maupertuis e la spedizione in Lapponia (1736-1737) sullo schiacciamento della Terra, Émilie du Châtelet e la traduzione del *Principia* (pubblicata nel 1759), Clairaut e il ritorno della cometa di Halley (1759).
   - La meccanica di Eulero, Lagrange e Laplace (*Mécanique céleste*, 1799-1825): il mondo-orologio che non ha bisogno di Dio, l'opposto della teologia di Newton.
   - Le carte segrete: l'asta Sotheby's del 1936, Keynes ("non il primo dell'età della ragione, ma l'ultimo dei maghi"), i manoscritti teologici a Gerusalemme (collezione Yahuda).
-- **La linea:** la linea cade vicino alla persona per la sintesi e lontano per la visione del mondo. La gravitazione universale e le tre leggi in un sistema dimostrato sono suoi, con debiti precisi che lui stesso cancellò dalle edizioni successive (i riferimenti a Hooke). Il calcolo no: Leibniz ci arrivò in modo indipendente, e il capitolo deve dirlo. E il "newtonianesimo", la fiducia illuministica in un universo meccanico, è opera di francesi del Settecento che lessero il *Principia* contro le intenzioni teologiche del suo autore. Rispetto a Gutenberg (linea corta per la tecnica) qui la linea è corta per l'idea, e la seconda vita la tradisce.
+- **La linea:** la linea cade vicino alla persona per la sintesi e lontano per la visione del mondo. La gravitazione universale e le tre leggi in un sistema dimostrato sono suoi, con debiti precisi che lui stesso cancellò dal manoscritto del 1686, prima della prima edizione (i riferimenti a Hooke). Il calcolo no: Leibniz ci arrivò in modo indipendente, e il capitolo deve dirlo. E il "newtonianesimo", la fiducia illuministica in un universo meccanico, è opera di francesi del Settecento che lessero il *Principia* contro le intenzioni teologiche del suo autore. Rispetto a Gutenberg (linea corta per la tecnica) qui la linea è corta per l'idea, e la seconda vita la tradisce.
 
 ## Punti contesi
 

@@ -2,7 +2,7 @@
 
 **Core question (da PRD.md § 4):** Quanto dell'Aristotele che ha governato le università per due millenni è Aristotele, e quanto è dei suoi editori, commentatori e traduttori?
 **Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. L'Architect la rivede alla luce del dossier e di `chapter_index.md` (INSTRUCTION.md § Architect, "Strutture esistenti").
+**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. `ralph.sh` non la rivede da solo: se il file esiste, la fase Architect viene saltata e la struttura passa così com'è al Researcher e al Writer. Per rivederla alla luce di `chapter_index.md`, del notebook o del dossier si lancia a mano `./ralph.sh 2 architect --force` (INSTRUCTION.md § Architect, "Strutture esistenti").
 
 ## Pre-flight checks (Architect)
 - **Continuity check:** non applicabile all'impianto (`chapter_index.md` non esiste ancora). Alla revisione: riprendere la formula "contenuto" e "costruzione" del capitolo 1 e mostrare che qui la proporzione è diversa.
@@ -20,7 +20,7 @@ La vita di Aristotele è meglio documentata di quella di Confucio ma resta in la
 - **Ricostruzione:** il ruolo preciso di precettore di Alessandro (343-340 a.C.) e la sua durata; la cronologia interna delle opere (Jaeger 1923 e la critica successiva); il grado in cui le opere conservate sono rielaborazioni di allievi.
 
 ## Scena d'apertura
-**Idea:** la laguna di Kalloni, a Lesbo, verso il 345-344 a.C.: Aristotele, ospite di Teofrasto, apre una seppia o osserva i pesci della laguna e ne descrive l'anatomia con una precisione che la zoologia confermerà solo nell'Ottocento (il "braccio" ectocotile del polpo, *Historia animalium*, riscoperto da Cuvier e Steenstrup). Il soggiorno a Lesbo è **ricostruzione** solida (toponimi lesbici nelle opere zoologiche); la scena puntuale è ricostruita e va dichiarata.
+**Idea:** la laguna di Kalloni, a Lesbo, verso il 345-344 a.C.: Aristotele, ospite di Teofrasto, apre una seppia o osserva i pesci della laguna e ne descrive l'anatomia con una precisione che la zoologia confermerà solo nell'Ottocento (il "braccio" ectocotile del polpo, *Historia animalium*, che Cuvier nel 1829 scambiò per un parassita e che fu riconosciuto come braccio riproduttivo fra il 1851 e il 1856, da Verany e Vogt, Heinrich Müller e Steenstrup. Il soggiorno a Lesbo è **ricostruzione** solida (toponimi lesbici nelle opere zoologiche); la scena puntuale è ricostruita e va dichiarata.
 **Perché contiene il problema:** l'Aristotele della laguna osserva, dubita, scrive "su questo non abbiamo ancora visto abbastanza"; l'Aristotele dell'università medievale è un'autorità che non si discute. La distanza fra i due è il capitolo.
 **Scena alternativa:** Parigi, 1255: la Facoltà delle Arti rende obbligatorie quasi tutte le opere di Aristotele. Documentata, ma è il punto d'arrivo: va al beat 6.
 
@@ -40,7 +40,7 @@ La vita di Aristotele è meglio documentata di quella di Confucio ma resta in la
   - Le traduzioni siriache e arabe: la Casa della Sapienza a Baghdad (IX secolo), Hunayn ibn Ishaq; al-Farabi, Avicenna (980-1037), Averroè (1126-1198), "il Commentatore".
   - Il Medioevo latino: Boezio (logica, VI secolo); traduzioni del XII-XIII secolo (Giacomo da Venezia, Gerardo da Cremona, Guglielmo di Moerbeke); divieti parigini (1210, 1215); il programma del 1255; Tommaso d'Aquino (1225-1274) e la sintesi con la teologia cristiana; condanne del 1277.
   - Il bersaglio della rivoluzione scientifica (rinvio al capitolo 8).
-- **La linea:** cade a metà strada, più vicina alla persona che nel capitolo 1. A differenza di Confucio, Aristotele scrisse (o dettò) i testi che furono letti per due millenni, e il loro contenuto è suo in un senso forte. Ma la forma (un corpus ordinato e chiuso), la funzione (testo obbligatorio, autorità da commentare, alleato della teologia) e perfino la sopravvivenza (passata per Baghdad e Cordova) appartengono ad altri. Per il confronto della conclusione: persona = contenuto e metodo; seconda vita = forma del testo, trasmissione e autorità.
+- **La linea:** cade a metà strada, più vicina alla persona che nel capitolo 1. A differenza di Confucio, Aristotele scrisse (o dettò) i testi che furono letti per due millenni, e il loro contenuto è suo in un senso forte. Ma la forma (un corpus ordinato e chiuso), la funzione (testo obbligatorio, autorità da commentare, alleato della teologia) e il commento che ne fece un'autorità (passato per Baghdad, per Averroè a Cordova e per i traduttori di Toledo) appartengono ad altri. La sopravvivenza dei testi greci, invece, non dipese dagli arabi: la tradizione manoscritta greca non si interruppe mai a Bisanzio, e Giacomo da Venezia e Guglielmo di Moerbeke tradussero in latino dal greco. Per il confronto della conclusione: persona = contenuto e metodo; seconda vita = forma del testo, commento e autorità.
 
 ## Punti contesi
 1. **Il corpus come "libri" di Aristotele.** Le opere conservate sono in gran parte appunti di lezione (*acroamatici*); quelle pubblicate per il pubblico (i dialoghi, lodati da Cicerone per lo stile) sono perdute. Ordinamento e titoli: Andronico di Rodi (I secolo a.C.). *Il capitolo* dice chiaramente che il lettore di oggi legge un'edizione, non un libro d'autore.
@@ -57,7 +57,7 @@ utility(reader): Il lettore può dire dove cade la linea in questo capitolo (a m
 
 utility(factual): L'attribuzione "Aristotele bloccò la scienza per duemila anni" è corretta con fonte, distinguendo il metodo osservativo (Historia animalium) dall'uso scolastico del testo come autorità (programma parigino del 1255) → score += 1
 
-utility(factual): La catena di trasmissione (Andronico, I secolo a.C.; Baghdad, IX secolo; Averroè; traduzioni latine del XII-XIII secolo; Tommaso d'Aquino) è citata con date e fonti → score += 1
+utility(factual): La catena di trasmissione (Andronico, I secolo a.C.; la tradizione manoscritta bizantina; Baghdad, IX secolo; Averroè; traduzioni latine del XII-XIII secolo dall'arabo a Toledo e dal greco; Tommaso d'Aquino) è citata con date e fonti → score += 1
 
 utility(emotional): Il lettore prova sorpresa e rispetto davanti a un uomo che descrisse il braccio riproduttivo del polpo con una precisione confermata solo duemila anni dopo → score += 1
 
@@ -73,7 +73,7 @@ utility(reader): Il lettore può spiegare perché un testo nato come appunti di 
 **Funzione:** Hook → Establish (la scena è ricostruzione: dirlo)
 **Key facts da cercare (Researcher):**
 - Il soggiorno a Lesbo (345-343 a.C. circa) e i toponimi lesbici nelle opere zoologiche (Leroi 2014; D'Arcy Thompson).
-- L'ectocotile del polpo in *Historia animalium* e la sua riscoperta nell'Ottocento (Cuvier, Steenstrup): date e fonti.
+- L'ectocotile del polpo in *Historia animalium* e la sua riscoperta nell'Ottocento (Cuvier che nel 1829 lo prese per un parassita; Verany e Vogt, Müller, Steenstrup 1851-1856): date e fonti.
 - Flora, fauna e clima della laguna di Kalloni.
 
 ### Beat 2 — "Vent'anni da allievo"
@@ -117,13 +117,13 @@ utility(reader): Il lettore può spiegare perché un testo nato come appunti di 
 - I commentatori greci (Alessandro di Afrodisia).
 
 ### Beat 6 — "Il Commentatore"
-**Core question:** Come Aristotele arrivò a Parigi passando per Baghdad e Cordova?
+**Core question:** Come l'Aristotele dei commentatori arrivò a Parigi passando per Baghdad, Cordova e Toledo, mentre i testi greci restavano a Bisanzio?
 **Tag:** [ALL] [SECONDA VITA]
 **Target:** 1.000-1.200 parole
 **Funzione:** Hook (una traduzione) → Establish → Resolve
 **Key facts da cercare (Researcher):**
 - Traduzioni siriache e arabe: Hunayn ibn Ishaq, la Casa della Sapienza; al-Farabi, Avicenna, Averroè con date.
-- Traduzioni latine del XII-XIII secolo: Giacomo da Venezia, Gerardo da Cremona, Guglielmo di Moerbeke.
+- Traduzioni latine del XII-XIII secolo: dall'arabo a Toledo (Gerardo da Cremona), dal greco (Giacomo da Venezia, Guglielmo di Moerbeke); la continuità della tradizione manoscritta greca a Bisanzio.
 - Parigi: divieti del 1210 e 1215, programma del 1255.
 
 ### Beat 7 — "Il Filosofo" (la linea)
@@ -137,7 +137,7 @@ utility(reader): Il lettore può spiegare perché un testo nato come appunti di 
 - Una frase di Aristotele in cui dichiara i limiti della propria osservazione (da *De partibus animalium* I.5 o *Historia animalium*), per chiudere sul contrasto.
 
 ## REVIEWER READINESS NOTES
-- **Tension points:** (1) l'osservatore che dubita contro l'autorità che non si discute; (2) la sopravvivenza appesa a un filo (una cantina, una traduzione, una biblioteca a Baghdad); (3) la fisica sbagliata accanto alla biologia esatta.
+- **Tension points:** (1) l'osservatore che dubita contro l'autorità che non si discute; (2) la sopravvivenza appesa a un filo (la cantina di Scepsi, se il racconto di Strabone è vero) e poi la doppia strada, Bisanzio per i testi, Baghdad e Toledo per il commento; (3) la fisica sbagliata accanto alla biologia esatta.
 - **Catene da rendere esplicite:** appunti di lezione → ordinamento di Andronico → commentatori greci → traduzioni siriache e arabe → commenti di Averroè → traduzioni latine → programma universitario → sintesi tomista → autorità che la rivoluzione scientifica dovrà abbattere.
 - **Guardie di proporzionalità:** né "Aristotele genio della scienza" né "Aristotele freno della scienza": il capitolo misura. La schiavitù "per natura" e l'inferiorità della donna nella *Politica* vanno nominate con la citazione, senza anacronismi e senza assoluzioni. Il ruolo dei traduttori arabi non va né esaltato né ridotto: è documentato e si racconta con i nomi.
 

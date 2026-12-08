@@ -2,7 +2,7 @@
 
 **Core question (da PRD.md § 4):** Perché un tecnico di laboratorio di Glasgow diventa il simbolo della rivoluzione industriale, e che cosa devono quel simbolo a Newcomen, Boulton e al carbone britannico?
 **Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. L'Architect la rivede alla luce del dossier e di `chapter_index.md` (INSTRUCTION.md § Architect, "Strutture esistenti").
+**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. `ralph.sh` non la rivede da solo: se il file esiste, la fase Architect viene saltata e la struttura passa così com'è al Researcher e al Writer. Per rivederla alla luce di `chapter_index.md`, del notebook o del dossier si lancia a mano `./ralph.sh 9 architect --force` (INSTRUCTION.md § Architect, "Strutture esistenti").
 
 ## Pre-flight checks (Architect)
 
@@ -20,7 +20,7 @@ Watt inventò una cosa precisa, il condensatore separato, che riduceva di due te
 Watt è uno dei personaggi meglio documentati del libro: lettere, quaderni di esperimenti, brevetti, contabilità della Boulton & Watt (Library of Birmingham). La parte tradizionale è piccola e riguarda il momento dell'idea.
 
 - **Documentato:** nascita a Greenock (19 gennaio 1736); apprendistato a Londra (1755-1756); costruttore di strumenti per l'Università di Glasgow (dal 1757); la riparazione del modello di macchina di Newcomen dell'università (1763-1764); il brevetto del 5 gennaio 1769; la società con Roebuck e poi con Boulton (dal 1775); la proroga del brevetto al 1800 per legge del Parlamento (1775); le prime macchine commerciali (1776); moto rotatorio, doppio effetto e parallelogramma (1781-1784); il ritiro (1800); la morte a Heathfield (25 agosto 1819).
-- **Tradizione:** l'idea del condensatore durante una passeggiata domenicale sul Glasgow Green nella primavera del 1765, raccontata da Watt da vecchio a Robert Hart e pubblicata decenni dopo; la teiera che fischia osservata da bambino (aneddoto ottocentesco, senza fonte coeva).
+- **Tradizione:** l'idea del condensatore durante una passeggiata domenicale sul Glasgow Green nella primavera del 1765, raccontata da Watt da vecchio a Robert Hart e pubblicata decenni dopo; la teiera osservata da bambino (dal memorandum della cugina Marion Campbell del 1798, scritto mentre Watt era vivo e stampato da Arago nel 1834: resta tradizione familiare).
 - **Ricostruzione:** quanto della crescita britannica prima del 1830 si debba al vapore (stime di contabilità della crescita, discusse); quanto il brevetto abbia frenato o accelerato l'alta pressione.
 
 ## Scena d'apertura

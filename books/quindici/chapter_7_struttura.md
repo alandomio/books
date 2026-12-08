@@ -2,7 +2,7 @@
 
 **Core question (da PRD.md § 4):** Come un calcolo sbagliato e una corona disposta a rischiare mettono in contatto due emisferi, e chi pagò il prezzo di quel contatto?
 **Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. L'Architect la rivede alla luce del dossier e di `chapter_index.md` (INSTRUCTION.md § Architect, "Strutture esistenti").
+**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. `ralph.sh` non la rivede da solo: se il file esiste, la fase Architect viene saltata e la struttura passa così com'è al Researcher e al Writer. Per rivederla alla luce di `chapter_index.md`, del notebook o del dossier si lancia a mano `./ralph.sh 7 architect --force` (INSTRUCTION.md § Architect, "Strutture esistenti").
 
 ## Pre-flight checks (Architect)
 
@@ -19,7 +19,7 @@ Colombo partì perché aveva sbagliato le misure del mondo e perché una corona 
 
 Colombo è uno dei personaggi meglio documentati del libro per gli anni dal 1492, e uno dei peggio documentati prima. Le carte sono molte, ma quasi tutte passate per mani interessate: il figlio, i frati, gli avvocati degli eredi.
 
-- **Documentato:** le *Capitulaciones* di Santa Fe (17 aprile 1492) e i privilegi; la partenza da Palos (3 agosto 1492); l'arrivo a Guanahaní (12 ottobre 1492); la lettera a Luis de Santángel (1493) e le sue edizioni a stampa; i quattro viaggi; l'inchiesta di Francisco de Bobadilla e l'arresto (1500), con l'atto ritrovato da Consuelo Varela (pubblicato nel 2006); la morte a Valladolid (20 maggio 1506). L'origine genovese è attestata da atti notarili genovesi e savonesi (documento Assereto, 1479).
+- **Documentato:** le *Capitulaciones* di Santa Fe (17 aprile 1492) e i privilegi; la partenza da Palos (3 agosto 1492); l'arrivo a Guanahaní (12 ottobre 1492); la lettera a Luis de Santángel (1493) e le sue edizioni a stampa; i quattro viaggi; l'inchiesta di Francisco de Bobadilla e l'arresto (1500), con l'atto ritrovato da Isabel Aguirre nell'archivio di Simancas e pubblicato con Consuelo Varela nel 2006; la morte a Valladolid (20 maggio 1506). L'origine genovese è attestata da atti notarili genovesi e savonesi (documento Assereto, 1479).
 - **Tradizione:** gran parte della giovinezza; la storia del pilota sconosciuto che gli avrebbe rivelato la rotta; le scene di ammutinamento drammatizzate; la versione della vita scritta dal figlio Hernando (pubblicata a Venezia nel 1571 in traduzione italiana), che difende il padre e i suoi diritti.
 - **Ricostruzione:** il testo del diario del primo viaggio (perduto; lo conosciamo dall'estratto di Las Casas); l'isola esatta dello sbarco; la popolazione taína di Hispaniola nel 1492; il calcolo esatto con cui Colombo ridusse la distanza fra Canarie e Asia.
 
@@ -48,7 +48,7 @@ Colombo è uno dei personaggi meglio documentati del libro per gli anni dal 1492
 
 ## Punti contesi
 
-1. **"Colombo dimostrò che la Terra era rotonda."** Falso: la sfericità era nota ai dotti da Eratostene in poi. La disputa del 1486-1491 riguardava la dimensione del globo e la distanza dell'Asia, e i critici di Colombo avevano ragione. **Il capitolo deve** correggerlo in un paragrafo, con l'origine ottocentesca del mito (Washington Irving, 1828).
+1. **"Colombo dimostrò che la Terra era rotonda."** Falso: la sfericità era nota ai dotti almeno da Aristotele, ed Eratostene ne aveva misurato la circonferenza. La disputa del 1486-1491 riguardava la dimensione del globo e la distanza dell'Asia, e i critici di Colombo avevano ragione. **Il capitolo deve** correggerlo in un paragrafo, con l'origine ottocentesca del mito (Washington Irving, 1828).
 2. **Il calcolo sbagliato.** Colombo usò il grado di al-Farghani in miglia romane più corte e allungò l'Asia di Marino di Tiro: stimò circa 2.400 miglia nautiche dalle Canarie al Giappone contro una distanza reale molto maggiore (ordine di grandezza da verificare). **Il capitolo deve** dare le cifre del dossier e far vedere che l'errore era una condizione del viaggio, non un incidente.
 3. **Controfattuale Cabral.** Cabral toccò il Brasile il 22 aprile 1500 seguendo la *volta do mar* verso l'India, indipendentemente da Colombo; con le altre navigazioni il contatto era inevitabile entro il 1500-1510. Replica: lo scambio colombiano è fra i tre o quattro effetti più grandi del libro chiunque l'avesse avviato, e la concatenazione specifica resta sua. **Il capitolo deve** mettere le due posizioni l'una accanto all'altra.
 4. **Quanti erano i taíno e come morirono.** Le stime per Hispaniola nel 1492 vanno da poche centinaia di migliaia a diversi milioni (Cook e Borah alti; Massimo Livi Bacci, "Return to Hispaniola", 2003, bassi); il vaiolo arriva nel 1518-1519, quindi il crollo precedente si deve a guerra, lavoro forzato, fame e disgregazione (Livi Bacci). **Il capitolo deve** dare la forbice e non attribuire tutto alle epidemie.
@@ -68,7 +68,7 @@ utility(reader): Il lettore può spiegare il controfattuale di Cabral (22 aprile
 
 utility(factual): La forbice delle stime sulla popolazione taína e la cronologia delle cause del crollo (prima del vaiolo del 1518-1519) sono date con fonte (Livi Bacci) → score += 1
 
-utility(emotional): Il lettore prova il disagio di un uomo che chiede di essere sepolto con le catene del suo arresto mentre ha appena aperto la strada a una catastrofe demografica che lui stesso contribuì ad avviare → score += 1
+utility(emotional): Il lettore prova il disagio di un uomo che, secondo la tradizione (il figlio Hernando e Las Casas), volle essere sepolto con le catene del suo arresto mentre ha appena aperto la strada a una catastrofe demografica che lui stesso contribuì ad avviare → score += 1
 ```
 
 ## BEAT LIST

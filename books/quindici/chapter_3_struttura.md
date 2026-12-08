@@ -2,7 +2,7 @@
 
 **Core question (da PRD.md § 4):** Che cosa si può dire con certezza di un predicatore ebreo giustiziato verso il 30, e chi ha costruito sul suo nome una religione universale?
 **Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. L'Architect la rivede alla luce del dossier e di `chapter_index.md` (INSTRUCTION.md § Architect, "Strutture esistenti").
+**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. `ralph.sh` non la rivede da solo: se il file esiste, la fase Architect viene saltata e la struttura passa così com'è al Researcher e al Writer. Per rivederla alla luce di `chapter_index.md`, del notebook o del dossier si lancia a mano `./ralph.sh 3 architect --force` (INSTRUCTION.md § Architect, "Strutture esistenti").
 
 ## Pre-flight checks (Architect)
 - **Continuity check:** non applicabile all'impianto (`chapter_index.md` non esiste ancora). Alla revisione: il metodo deve essere lo stesso del capitolo 1 (Confucio), dichiarato con le stesse parole ("vita breve e mal documentata, seconda vita lunga e ben documentata"); la differenza con Confucio è di grado, non di natura.

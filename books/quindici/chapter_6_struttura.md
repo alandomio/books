@@ -2,7 +2,7 @@
 
 **Core question (da PRD.md § 4):** Che cosa inventò davvero un orafo indebitato di Magonza, e perché la stampa cambiò l'Europa e non altri luoghi dove si stampava da secoli?
 **Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. L'Architect la rivede alla luce del dossier e di `chapter_index.md` (INSTRUCTION.md § Architect, "Strutture esistenti").
+**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. `ralph.sh` non la rivede da solo: se il file esiste, la fase Architect viene saltata e la struttura passa così com'è al Researcher e al Writer. Per rivederla alla luce di `chapter_index.md`, del notebook o del dossier si lancia a mano `./ralph.sh 6 architect --force` (INSTRUCTION.md § Architect, "Strutture esistenti").
 
 ## Pre-flight checks (Architect)
 
@@ -19,7 +19,7 @@ Gutenberg non inventò la stampa ma un sistema industriale per fondere lettere i
 
 Di Gutenberg non abbiamo un ritratto dal vero, una lettera, un libro firmato. Abbiamo una trentina di documenti d'archivio: processi, prestiti, rendite, un vitalizio. Quasi tutto ciò che sappiamo dell'invenzione viene dagli oggetti stampati, letti al microscopio.
 
-- **Documentato:** il processo di Strasburgo del 1439 intentato dagli eredi di Andreas Dritzehn (verbali con testimoni che parlano di un'"arte" segreta, di una pressa e di "forme"); i prestiti di Johann Fust (800 fiorini più altri 800, tre anni dopo); l'atto notarile di Ulrich Helmasperger del 6 novembre 1455 con il giuramento di Fust; la lettera di Enea Silvio Piccolomini al cardinale Carvajal (marzo 1455) che dice di aver visto a Francoforte fascicoli di una Bibbia leggibili senza occhiali; il vitalizio dell'arcivescovo Adolfo di Nassau (gennaio 1465); la morte nel febbraio 1468.
+- **Documentato:** il processo di Strasburgo del 1439 intentato dagli eredi di Andreas Dritzehn (verbali con testimoni che parlano di un'"arte" segreta, di una pressa e di "forme"); i prestiti di Johann Fust (800 fiorini nel 1450, altri 800 nel 1452); l'atto notarile di Ulrich Helmasperger del 6 novembre 1455 con il giuramento di Fust; la lettera di Enea Silvio Piccolomini al cardinale Carvajal (marzo 1455) che dice di aver visto a Francoforte, alla dieta imperiale (Reichstag) dell'ottobre 1454, fascicoli di una Bibbia leggibili senza occhiali; il vitalizio dell'arcivescovo Adolfo di Nassau (gennaio 1465); la morte nel febbraio 1468.
 - **Tradizione:** la data di nascita (intorno al 1400, fissata a posteriori; il 1900 di Magonza celebrò il cinquecentenario per convenzione); i ritratti con la barba lunga (tutti postumi, dal XVI secolo); l'idea che sia stata la Bibbia il suo progetto fin dall'inizio.
 - **Ricostruzione:** il funzionamento della forma a mano (*Handgießinstrument*) e della lega di piombo, stagno e antimonio, ricostruiti dall'analisi dei caratteri superstiti e delle loro varianti; l'attribuzione a Gutenberg (e non a Fust e Schöffer) di indulgenze, del Donato e della Bibbia di 36 righe; il numero di copie della Bibbia di 42 righe (stime correnti intorno a 160-180, di cui una parte su pergamena: da verificare).
 
@@ -29,7 +29,7 @@ Di Gutenberg non abbiamo un ritratto dal vero, una lettera, un libro firmato. Ab
 
 **Perché contiene il problema del capitolo:** nel momento in cui la Bibbia di 42 righe è appena uscita, l'uomo che l'ha resa possibile esce di scena e il socio finanziatore con il suo tecnico porta avanti l'impresa. La seconda vita della stampa comincia in vita, in un refettorio, per un debito.
 
-**Alternativa:** Francoforte, fiera dell'autunno 1454, vista con gli occhi di Piccolomini, il futuro Pio II: un prelato colto che sfoglia fascicoli stampati e scrive a un cardinale che le lettere sono "nitidissime". Documentato; ha il vantaggio di mostrare la prima reazione di un lettore.
+**Alternativa:** Francoforte, dieta imperiale (Reichstag) dell'ottobre 1454, vista con gli occhi di Piccolomini, il futuro Pio II: un prelato colto che sfoglia fascicoli stampati e scrive a un cardinale che le lettere sono "mundissime ac correctissime", nitidissime e correttissime. Documentato; ha il vantaggio di mostrare la prima reazione di un lettore.
 
 ## Persona e seconda vita
 
@@ -42,7 +42,7 @@ Di Gutenberg non abbiamo un ritratto dal vero, una lettera, un libro firmato. Ab
   - Causa persa con Fust (1455); attività minore negli anni successivi; sacco di Magonza (1462); vitalizio del 1465; morte il 3 febbraio 1468.
 - **Della seconda vita (imprese, città, chiese, Stati):**
   - Fust e Schöffer: il Salterio di Magonza (14 agosto 1457), primo libro con data e nome degli stampatori nel colophon.
-  - La dispersione dei tipografi dopo il 1462: Subiaco e Roma (Sweynheym e Pannartz, 1465), Venezia (Giovanni da Spira, 1469; Jenson; Aldo Manuzio dal 1494), Parigi (1470), Caxton in Inghilterra (1476).
+  - La dispersione dei tipografi dopo il 1462: Subiaco (Sweynheym e Pannartz, 1465) e poi Roma (dal 1467), Venezia (Giovanni da Spira, 1469; Jenson; Aldo Manuzio dal 1494), Parigi (1470), Caxton in Inghilterra (1476).
   - Gli incunaboli: circa 28.000-30.000 edizioni prima del 1501 (Incunabula Short Title Catalogue) e milioni di copie (stime da verificare: Buringh e van Zanden, 2009).
   - La Riforma: Lutero e i *Flugschriften* dal 1517; la stampa come mercato della controversia (Pettegree, *Brand Luther*, 2015).
   - L'Europa del libro: edizioni critiche, cartografia, tabelle, la scienza che si corregge per edizioni successive (Eisenstein, 1979), il libro come merce (Febvre e Martin, 1958).

@@ -2,7 +2,7 @@
 
 **Core question (da PRD.md § 4):** Che cosa resta di Napoleone quando si toglie la leggenda militare: lo Stato amministrativo, il Codice civile, i nazionalismi che le sue guerre risvegliarono?
 **Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. L'Architect la rivede alla luce del dossier e di `chapter_index.md` (INSTRUCTION.md § Architect, "Strutture esistenti").
+**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. `ralph.sh` non la rivede da solo: se il file esiste, la fase Architect viene saltata e la struttura passa così com'è al Researcher e al Writer. Per rivederla alla luce di `chapter_index.md`, del notebook o del dossier si lancia a mano `./ralph.sh 10 architect --force` (INSTRUCTION.md § Architect, "Strutture esistenti").
 
 ## Pre-flight checks (Architect)
 
@@ -37,12 +37,12 @@ Napoleone è il personaggio più documentato del libro fino a questo punto: oltr
   - Corsica appena ceduta alla Francia (1768); Brienne e la scuola militare; ufficiale d'artiglieria.
   - Tolone (1793), 13 vendemmiaio (1795), campagna d'Italia (1796-1797) e creazione delle repubbliche sorelle (Cisalpina, 1797); Egitto (1798-1799).
   - 18 brumaio (1799) e Consolato: prefetti (1800), Banca di Francia (1800), Concordato (1801), licei (1802), Legion d'onore (1802), Codice civile (1804).
-  - Il ripristino della schiavitù nelle colonie (legge del 20 maggio 1802) e la spedizione di Leclerc a Saint-Domingue; l'indipendenza di Haiti (1804).
+  - La schiavitù: la legge del 20 maggio 1802 la mantiene nelle colonie dove l'abolizione del 1794 non era mai stata applicata; il ripristino vero e proprio arriva con decreti consolari in Guadalupa (luglio 1802) e in Guyana (dicembre 1802); la spedizione di Leclerc a Saint-Domingue; l'indipendenza di Haiti (1804).
   - Impero (1804): Austerlitz (1805), fine del Sacro Romano Impero e Confederazione del Reno (1806), Blocco continentale (1806), Spagna (1808), Russia (1812), Lipsia (1813), Elba (1814), Waterloo (1815).
   - Sant'Elena: le dettature a Las Cases, Montholon, Gourgaud, Bertrand; la morte nel 1821.
 - **Della seconda vita (Rivoluzione, giuristi, Stati, nazioni, leggenda):**
   - Il contenuto del Codice: uguaglianza civile, fine dei privilegi feudali, proprietà, contratto, matrimonio civile, già nella legislazione rivoluzionaria 1789-1799; i progetti di Cambacérès (1793, 1794, 1796); la commissione Portalis, Tronchet, Bigot de Préameneu, Maleville (1800).
-  - La recezione: applicazione diretta in Francia, Belgio, Lussemburgo e nelle terre annesse; modello per i Paesi Bassi (1838), la Romania (1864), l'Italia (1865), il Portogallo (1867), la Spagna (1889), molti Stati dell'America latina, influenze su Egitto, Turchia e Giappone (Boissonade, codice del 1898).
+  - La recezione: applicazione diretta in Francia, Belgio, Lussemburgo e nelle terre annesse; modello per i Paesi Bassi (1838), la Romania (1864), l'Italia (1865), il Portogallo (1867), la Spagna (1889), molti Stati dell'America latina, influenze su Egitto, Turchia e Giappone (il codice preparato da Boissonade, del 1890, non entrò mai in vigore; quello del 1898 fu riscritto soprattutto sul modello tedesco).
   - I nazionalismi nati contro di lui: la guerra di Spagna dal 1808 (il Dos de Mayo, Goya), Fichte e i *Discorsi alla nazione tedesca* (1807-1808), la Prussia delle riforme (Stein, Hardenberg).
   - Le indipendenze dell'America spagnola innescate dal vuoto del 1808; la Louisiana che raddoppia gli Stati Uniti (1803).
   - Il Congresso di Vienna (1815) che restaura molto, ma non il Sacro Romano Impero né i diritti feudali in gran parte dei territori riformati.
@@ -54,7 +54,7 @@ Napoleone è il personaggio più documentato del libro fino a questo punto: oltr
 1. **"Napoleone scrisse il Codice civile."** Il contenuto viene dalla legislazione rivoluzionaria 1789-1799 e dai progetti di Cambacérès; la redazione è della commissione di quattro giuristi (Portalis, Tronchet, Bigot de Préameneu, Maleville). Napoleone presiedette molte sedute e intervenne su divorzio, adozione e famiglia. **Il capitolo deve** dare a ciascuno la sua parte, con i verbali.
 2. **In quanti Paesi vive il Codice.** Non esiste un conteggio condiviso della derivazione diretta. La Porta, Lopez-de-Silanes e Shleifer (*Journal of Economic Literature*, 2008) classificano 84 Paesi come di "origine giuridica francese" (contro 42 inglese, 19 tedesca, 5 scandinava, su circa 150), ma la categoria mescola trapianti coloniali, imitazioni volontarie e influenze parziali. JuriGlobe attribuisce alla *civil law* il 60,06% della popolazione mondiale, ma la *civil law* non è solo napoleonica. **Il capitolo non deve inventare un numero:** deve spiegare cosa misura l'84 e che cosa no, e distinguere le forme di recezione.
 3. **Morti delle guerre napoleoniche.** Forbice 3,5-6 milioni, militari e civili, contestata per definizioni e fonti. **Il capitolo deve** dare la forbice e dire perché è larga.
-4. **Napoleone liberatore o tiranno.** Il Codice abolì i privilegi feudali ma rafforzò l'autorità del marito (l'articolo che prescrive l'obbedienza della moglie) e del padre; il Consolato ripristinò la schiavitù nelle colonie (1802). **Il capitolo deve** mettere questi fatti accanto all'uguaglianza civile, senza trasformarli in una sentenza.
+4. **Napoleone liberatore o tiranno.** Il Codice abolì i privilegi feudali ma rafforzò l'autorità del marito (l'articolo che prescrive l'obbedienza della moglie) e del padre; il Consolato mantenne la schiavitù dove l'abolizione del 1794 non era stata applicata (legge del 20 maggio 1802) e la ripristinò per decreto in Guadalupa e in Guyana (1802). **Il capitolo deve** mettere questi fatti accanto all'uguaglianza civile, senza trasformarli in una sentenza.
 5. **Gli effetti di lungo periodo delle riforme.** Acemoglu, Cantoni, Johnson e Robinson (*American Economic Review*, 2011): le regioni tedesche occupate e riformate crebbero di più dopo il 1850; lo studio attribuisce l'effetto alla Rivoluzione esportata, non alla persona. **Il capitolo deve** usarlo come esempio di quanto sia difficile separare Napoleone dalla Rivoluzione.
 6. **"Ma vraie gloire..."** La frase sul Codice come sua vera gloria viene dai racconti di Montholon da Sant'Elena, pubblicati nel 1847. **Il capitolo deve** usarla come documento della leggenda costruita da Napoleone stesso, non come prova di ciò che pensava nel 1804.
 
@@ -104,7 +104,7 @@ utility(emotional): Il lettore prova la sorpresa di vedere che il conquistatore 
 **Key facts da cercare (Researcher):**
 - Legge del 28 piovoso anno VIII (17 febbraio 1800) sui prefetti; Banca di Francia; Concordato (1801); licei (1802).
 - I progetti di Codice di Cambacérès (1793, 1794, 1796); la legislazione rivoluzionaria su feudalità, matrimonio civile, divorzio (1792).
-- Il ripristino della schiavitù (20 maggio 1802) e Saint-Domingue.
+- La schiavitù: legge del 20 maggio 1802 (mantenimento), decreti consolari di Guadalupa (luglio 1802) e Guyana (dicembre 1802) (ripristino), e Saint-Domingue.
 
 ### Beat 4 — "L'Europa ridisegnata"
 **Core question:** Quali decisioni prese Napoleone che nessun altro avrebbe preso, e che cosa cambiarono?
@@ -123,7 +123,7 @@ utility(emotional): Il lettore prova la sorpresa di vedere che il conquistatore 
 **Target:** 1.000-1.200 parole
 **Funzione:** Establish → Complicate
 **Key facts da cercare (Researcher):**
-- Applicazione diretta, adozione volontaria, imitazione: Belgio, Lussemburgo, Paesi Bassi (1838), Romania (1864), Italia (1865), Portogallo (1867), Spagna (1889), America latina, Egitto, Giappone (Boissonade).
+- Applicazione diretta, adozione volontaria, imitazione: Belgio, Lussemburgo, Paesi Bassi (1838), Romania (1864), Italia (1865), Portogallo (1867), Spagna (1889), America latina, Egitto; Giappone solo come caso limite (progetto Boissonade del 1890 mai in vigore, codice del 1898 sul modello tedesco).
 - La Porta, Lopez-de-Silanes e Shleifer (2008) e le critiche alla categoria; JuriGlobe 60,06%.
 - Acemoglu, Cantoni, Johnson e Robinson (2011).
 
@@ -151,7 +151,7 @@ utility(emotional): Il lettore prova la sorpresa di vedere che il conquistatore 
 
 - **Tension points:**
   1. Il generale passa le notti a discutere di divorzio e adozioni (beat 1).
-  2. Lo stesso Consolato che sancisce l'uguaglianza civile ripristina la schiavitù (beat 3).
+  2. Lo stesso Consolato che sancisce l'uguaglianza civile mantiene e poi ripristina la schiavitù nelle colonie (beat 3).
   3. Le nazioni che lo sconfiggono si definiscono combattendo contro di lui (beat 6).
   4. L'uomo che scrive la propria seconda vita da un'isola dell'Atlantico (beat 7).
 - **Catene da rendere esplicite:**

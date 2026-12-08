@@ -2,7 +2,7 @@
 
 **Core question (da PRD.md § 4):** Messe in fila, dove cadono le quindici linee fra persona e seconda vita, e che cosa insegnano su come guardare i "grandi" di oggi?
 **Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. La conclusione si progetta di nuovo, e per ultima, quando tutti i capitoli 1-15 sono approvati: le posizioni delle linee qui sotto sono le **ipotesi d'impianto** delle strutture dei capitoli, non fatti stabiliti. A quel punto la fonte vincolante è `chapter_index.md` (INSTRUCTION.md § Architect, Continuity check).
+**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. `ralph.sh` non la rivede da solo (se il file esiste, la fase Architect viene saltata): la conclusione va riprogettata a mano, e per ultima, con `./ralph.sh 16 architect --force` quando tutti i capitoli 1-15 sono approvati: le posizioni delle linee qui sotto sono le **ipotesi d'impianto** delle strutture dei capitoli, non fatti stabiliti. A quel punto la fonte vincolante è `chapter_index.md` (INSTRUCTION.md § Architect, Continuity check).
 
 ## Pre-flight checks (Architect)
 - **Continuity check:** obbligatorio e più stretto che altrove. Per ciascuno dei quindici capitoli, la posizione della linea va copiata da `chapter_index.md` § Posizioni narrative prese, non riformulata. Se due capitoli hanno usato criteri incompatibili per dire dove cade la linea, segnalarlo prima di progettare la conclusione.

@@ -2,7 +2,7 @@
 
 **Core question (da PRD.md § 4):** Che cosa si deve all'articolo di Turing del 1936 e a Bletchley Park, e che cosa a Church, Post, von Neumann, ai crittografi polacchi e a Welchman?
 **Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. L'Architect la rivede alla luce del dossier e di `chapter_index.md` (INSTRUCTION.md § Architect, "Strutture esistenti").
+**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. `ralph.sh` non la rivede da solo: se il file esiste, la fase Architect viene saltata e la struttura passa così com'è al Researcher e al Writer. Per rivederla alla luce di `chapter_index.md`, del notebook o del dossier si lancia a mano `./ralph.sh 15 architect --force` (INSTRUCTION.md § Architect, "Strutture esistenti").
 
 ## Pre-flight checks (Architect)
 
@@ -25,13 +25,13 @@ Turing è ben documentato: articoli, rapporti tecnici, lettere, testimonianze di
 
 ## Scena d'apertura
 
-**Idea:** Cambridge, primavera 1936. Max Newman riceve dal suo studente di ventitré anni il manoscritto di "On Computable Numbers": una macchina immaginaria che legge e scrive simboli su un nastro, e la dimostrazione che nessuna procedura meccanica può decidere tutte le questioni della matematica. Nello stesso periodo arriva a Cambridge l'articolo di Alonzo Church, da Princeton, che risolve lo stesso problema con un altro metodo (pubblicato nell'aprile 1936). Turing è stato battuto sul tempo. Newman insiste perché l'articolo esca lo stesso, con un'appendice che dimostra l'equivalenza dei due approcci.
+**Idea:** Cambridge, primavera 1936. Max Newman, di cui Turing aveva seguito le lezioni nel 1935 senza esserne formalmente allievo, riceve dal giovane di ventitré anni il manoscritto di "On Computable Numbers": una macchina immaginaria che legge e scrive simboli su un nastro, e la dimostrazione che nessuna procedura meccanica può decidere tutte le questioni della matematica. Nello stesso periodo arriva a Cambridge il lavoro di Alonzo Church, da Princeton, che risolve lo stesso problema con un altro metodo: l'articolo dell'aprile 1936 sull'*American Journal of Mathematics* dà l'indecidibilità in teoria dei numeri, la nota "A Note on the Entscheidungsproblem" sul *Journal of Symbolic Logic* (vol. 1, n. 1, 1936) la estende al problema di Hilbert. Turing è stato battuto sul tempo. Newman insiste perché l'articolo esca lo stesso, con un'appendice che dimostra l'equivalenza dei due approcci.
 
 **Grado di certezza:** la successione degli articoli e il ruolo di Newman sono documentati (Hodges, lettere); la reazione di Turing va presa dalle sue lettere alla madre, citate come tali.
 
 **Perché contiene il problema:** l'idea più famosa di Turing nasce già in un'opera collettiva: un altro l'ha risolta prima, un terzo (Emil Post, ottobre 1936) arriva a una formulazione quasi identica, e serve un maestro perché il lavoro esca. Eppure la macchina sul nastro è sua e di nessun altro.
 
-**Alternativa:** foresta di Pyry, vicino a Varsavia, 25-26 luglio 1939: i crittografi polacchi Marian Rejewski, Jerzy Różycki e Henryk Zygalski consegnano a britannici e francesi le repliche di Enigma e i loro metodi. Turing non c'è. È la scena perfetta del debito, e apre il beat 5.
+**Alternativa:** foresta di Pyry, vicino a Varsavia, 25-26 luglio 1939 (alcune fonti danno 26-27): i crittografi polacchi Marian Rejewski, Jerzy Różycki e Henryk Zygalski mostrano a britannici e francesi i loro metodi e promettono le repliche di Enigma, consegnate in agosto. Turing non c'è. È la scena perfetta del debito, e apre il beat 5.
 
 ## Persona e seconda vita
 
@@ -54,7 +54,7 @@ Turing è ben documentato: articoli, rapporti tecnici, lettere, testimonianze di
 
 1. **"Turing inventò il computer."** Thomas Haigh ("Actually, Turing Did Not Invent the Computer", *Communications of the ACM*, 2014); Haigh, Mark Priestley e Crispin Rope ("Reconsidering the Stored-Program Concept", *IEEE Annals*, 2014): il termine "stored-program" non compare nel *First Draft* del 1945; Haigh e Priestley (CACM 2020) sulle lezioni *High Speed Computing* (1945): von Neumann trovava la macchina universale "semplice e pulita" ma inutile per progettare; Edgar Daylight: la centralità di Turing costruita fra anni Cinquanta e Sessanta. Contro: B. Jack Copeland e Zhao Fan (*Philosophies*, 2023), con le testimonianze di Stanley Frankel e Julian Bigelow sull'interesse di von Neumann per l'articolo del 1936; Martin Davis, *Engines of Logic* (2000-2001). Il capitolo presenta le due scuole e non chiude la questione.
 2. **Church prima di Turing.** Il risultato sull'Entscheidungsproblem è di Church (1936) prima che di Turing; Post (1936) arriva a una macchina quasi identica. Il capitolo lo dice nella scena d'apertura.
-3. **Enigma.** Il metodo parte dai polacchi (Rejewski, dal dicembre 1932; bomba crittologica, 1938; consegna di Pyry, luglio 1939). Il capitolo non attribuisce a Turing la "rottura di Enigma" in generale.
+3. **Enigma.** Il metodo parte dai polacchi (Rejewski, dal dicembre 1932; bomba crittologica, 1938; incontro di Pyry, luglio 1939, repliche consegnate in agosto). Il capitolo non attribuisce a Turing la "rottura di Enigma" in generale.
 4. **"Due anni di guerra in meno."** Stima di Harry Hinsley (1993), contestata e non verificabile come controfattuale. Il capitolo la dà come stima di un protagonista-storico, con le obiezioni.
 5. **Colossus.** Spesso attribuito a Turing: fu progettato e costruito da Tommy Flowers per il cifrario Lorenz, su basi di Tutte e Newman. Il capitolo corregge.
 6. **La morte.** Verdetto dell'inchiesta (1954): suicidio; Copeland (2012) propone un'inalazione accidentale di cianuro da esperimenti domestici; la mela non fu analizzata. Il capitolo dà i fatti, le due letture e la loro forza, senza scegliere per effetto narrativo.
@@ -126,7 +126,7 @@ utility(factual): La catena dal Biuro Szyfrów a Pyry (luglio 1939) a Bletchley 
 **Funzione:** Hook → Pivot → Establish
 **Key facts da cercare (Researcher):**
 - Rejewski (dicembre 1932), le permutazioni, il ciclometro, la *bomba kryptologiczna* (1938); i fogli di Zygalski.
-- Incontro di Pyry (25-26 luglio 1939): presenti e materiale consegnato.
+- Incontro di Pyry (25-26 luglio 1939, alcune fonti 26-27): presenti, metodi mostrati, repliche promesse e consegnate in agosto.
 - Welchman e il diagonal board (1940); Flowers, Tutte e Colossus (1943-1944) per Lorenz; Hinsley e la stima dei due anni con le obiezioni.
 
 ### Beat 6 — "Due macchine, molti padri"
@@ -151,7 +151,7 @@ utility(factual): La catena dal Biuro Szyfrów a Pyry (luglio 1939) a Bletchley 
 
 ## REVIEWER READINESS NOTES
 
-- **Tension points:** (1) battuto sul tempo da Church nel momento dell'idea più famosa; (2) il debito verso i polacchi, tenuto nascosto per trent'anni dal segreto; (3) il processo del 1952 e la statua del 2021: lo stesso Stato che condanna e che celebra.
+- **Tension points:** (1) battuto sul tempo da Church nel momento dell'idea più famosa; (2) il debito verso i polacchi, tenuto nascosto per trent'anni dal segreto; (3) il processo del 1952 e la banconota da 50 sterline del 2021: lo stesso Stato che condanna e che celebra.
 - **Catene da rendere esplicite:** Hilbert → Gödel → Church/Turing/Post → macchina universale → (contesa) progettisti del 1945; Rejewski → Pyry → bomba britannica → Hut 8 → Enigma navale → battaglia dell'Atlantico; morte → disciplina che cerca un fondatore → premio Turing → riscoperta pubblica.
 - **Guardie di proporzionalità:** la persecuzione del 1952 si racconta con i fatti e le leggi dell'epoca, senza fare di Turing un martire per costruzione narrativa; il ridimensionamento storiografico non diventa una demolizione (la macchina universale resta sua); la guerra non si misura con il controfattuale di Hinsley come se fosse un dato.
 

@@ -2,7 +2,7 @@
 
 **Core question (da PRD.md § 4):** Come un chimico che studiava i cristalli e il vino cambia la durata della vita umana, e che cosa della teoria dei germi appartiene a lui e che cosa a Koch, Lister e ai suoi collaboratori?
 **Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. L'Architect la rivede alla luce del dossier e di `chapter_index.md` (INSTRUCTION.md § Architect, "Strutture esistenti").
+**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. `ralph.sh` non la rivede da solo: se il file esiste, la fase Architect viene saltata e la struttura passa così com'è al Researcher e al Writer. Per rivederla alla luce di `chapter_index.md`, del notebook o del dossier si lancia a mano `./ralph.sh 12 architect --force` (INSTRUCTION.md § Architect, "Strutture esistenti").
 
 ## Pre-flight checks (Architect)
 
@@ -107,7 +107,7 @@ utility(factual): La scoperta dei quaderni privati e lo studio di Geison (1995) 
 **Key facts da cercare (Researcher):**
 - Controversia con Félix Pouchet; premio Alhumbert (1862); i palloni ancora sigillati conservati all'Istituto Pasteur.
 - Bachi da seta (1865-1870) e l'ictus del 1868.
-- La guerra del 1870 e il rifiuto del dottorato onorario di Bonn.
+- La guerra del 1870 e la restituzione (1871) del dottorato onorario ricevuto da Bonn nel 1868.
 
 ### Beat 4 — "Attenuare"
 **Core question:** Come nasce l'idea di indebolire un germe, e chi la mette in pratica?

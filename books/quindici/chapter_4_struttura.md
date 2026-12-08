@@ -2,7 +2,7 @@
 
 **Core question (da PRD.md § 4):** Come un mercante della Mecca diventa profeta, legislatore e capo di uno Stato, e quanto dell'espansione islamica appartiene a lui e quanto ai suoi successori?
 **Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. L'Architect la rivede alla luce del dossier e di `chapter_index.md` (INSTRUCTION.md § Architect, "Strutture esistenti").
+**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. `ralph.sh` non la rivede da solo: se il file esiste, la fase Architect viene saltata e la struttura passa così com'è al Researcher e al Writer. Per rivederla alla luce di `chapter_index.md`, del notebook o del dossier si lancia a mano `./ralph.sh 4 architect --force` (INSTRUCTION.md § Architect, "Strutture esistenti").
 
 ## Pre-flight checks (Architect)
 - **Continuity check:** non applicabile all'impianto (`chapter_index.md` non esiste ancora). Alla revisione: lo stesso metro dei capitoli 1 e 3 (distanza delle fonti, peso dei trasmettitori), con l'esito opposto sulla linea: fra i fondatori religiosi del libro, Maometto è quello con la quota personale più alta.
@@ -60,7 +60,7 @@ utility(factual): L'attribuzione "Maometto conquistò un impero dalla Spagna all
 
 utility(factual): La distanza delle fonti biografiche (Ibn Ishaq morto 767, Ibn Hisham morto 833) e la redazione del Corano sotto Uthman (circa 650) sono citate con fonte → score += 1
 
-utility(emotional): Il lettore prova la tensione di un uomo che in dieci anni passa da fuggiasco notturno a signore della città che lo aveva cacciato → score += 1
+utility(emotional): Il lettore prova la tensione di un uomo che in otto anni (622-630) passa da fuggiasco notturno a signore della città che lo aveva cacciato → score += 1
 
 utility(reader): Il lettore può spiegare perché, fra i fondatori religiosi del libro, Maometto ha la quota personale più alta, con il confronto esplicito con Gesù e Confucio → score += 1
 ```

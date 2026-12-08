@@ -2,7 +2,7 @@
 
 **Core question (da PRD.md § 4):** Come un ragazzo abbandonato della steppa costruisce l'impero contiguo più vasto della storia, e che cosa dei suoi effetti appartiene a lui e che cosa ai suoi successori?
 **Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. L'Architect la rivede alla luce del dossier e di `chapter_index.md` (INSTRUCTION.md § Architect, "Strutture esistenti").
+**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. `ralph.sh` non la rivede da solo: se il file esiste, la fase Architect viene saltata e la struttura passa così com'è al Researcher e al Writer. Per rivederla alla luce di `chapter_index.md`, del notebook o del dossier si lancia a mano `./ralph.sh 5 architect --force` (INSTRUCTION.md § Architect, "Strutture esistenti").
 
 ## Pre-flight checks (Architect)
 - **Continuity check:** non applicabile all'impianto (`chapter_index.md` non esiste ancora). Alla revisione: è il primo capitolo in cui la linea è vicina alla persona per la costruzione (l'impero lo fece lui) e lontana per gli effetti di lungo periodo (li produssero i nipoti); va detto in termini confrontabili con il capitolo 4 (Maometto), dove la linea cambia posizione a una data.
@@ -11,17 +11,17 @@
 - **Sovrapposizioni con altri capitoli:** Napoleone (capitolo 10) e Hitler (capitolo 14) hanno la stessa struttura dell'ascesa del conquistatore: questo capitolo non deve fare il modello generale del conquistatore, ma raccontare un sistema sociale e militare specifico della steppa. La presa di Baghdad (1258) chiude un'epoca anche per il mondo islamico del capitolo 4: qui si racconta come atto di Hülegü, una sola volta. La carta e la stampa sono del capitolo 6 (Gutenberg): qui solo la correzione.
 
 ## Tesi
-Temüjin costruì da sé, fra il 1180 e il 1227, un sistema politico e militare nuovo (unità decimali che spezzavano le tribù, lealtà personale al posto del clan, una legge e una posta a cavallo) e con esso un impero; ma le distruzioni più grandi, la rete che collegò l'Eurasia e i trasferimenti di tecniche attribuiti a lui appartengono in larga parte ai figli e ai nipoti, nei cinquant'anni dopo la sua morte.
+Temüjin costruì da sé, fra il 1180 e il 1227, un sistema politico e militare nuovo (unità decimali, pratica antica della steppa, usate per spezzare le tribù sotto comandanti scelti per lealtà, lealtà personale al posto del clan, una legge e una posta a cavallo) e con esso un impero; ma le distruzioni più grandi, la rete che collegò l'Eurasia e i trasferimenti di tecniche attribuiti a lui appartengono in larga parte ai figli e ai nipoti, nei cinquant'anni dopo la sua morte.
 
 ## Grado di certezza
-Gengis Khan è il primo dei quindici per cui esiste una fonte quasi coeva dall'interno del suo mondo, la *Storia segreta dei Mongoli*, ma è un testo epico, scritto per la famiglia regnante; le fonti persiane e cinesi sono di poco successive e spesso ostili. Le cifre (eserciti, vittime) sono il punto più debole.
-- **Documentato:** l'elezione a Gengis Khan nel kuriltai del 1206; le campagne contro gli Xi Xia (dal 1209), contro i Jin (dal 1211, presa di Zhongdu/Pechino nel 1215), contro la Corasmia (1219-1221); la morte nel 1227 durante la campagna contro gli Xi Xia. Fonti: *Storia segreta* (circa 1228-1252, datazione discussa: da pochi a 25 anni dopo), Juvayni (*Storia del conquistatore del mondo*, circa 1260, circa 35 anni dopo), Rashid al-Din (circa 1307, circa 80 anni dopo), *Yuanshi* (1370, circa 140 anni dopo), testimoni cinesi coevi (Zhao Hong, 1221).
-- **Tradizione:** l'infanzia narrata dalla *Storia segreta* (il padre avvelenato dai Tatari, la famiglia abbandonata dal clan, l'uccisione del fratellastro Begter, la prigionia con la gogna); la nascita con un grumo di sangue nel pugno; le frasi attribuite (il "flagello di Dio" a Bukhara, da Juvayni).
+Gengis Khan è il primo dei quindici di cui esiste una biografia narrativa quasi coeva scritta dall'interno del suo mondo, la *Storia segreta dei Mongoli*, ma è un testo epico, scritto per la famiglia regnante; le fonti persiane e cinesi sono di poco successive e spesso ostili. Le cifre (eserciti, vittime) sono il punto più debole.
+- **Documentato:** l'elezione a Gengis Khan nel kuriltai del 1206; le campagne contro gli Xi Xia (incursioni nel 1205 e 1207, campagna maggiore nel 1209), contro i Jin (dal 1211, presa di Zhongdu/Pechino nel 1215), contro la Corasmia (1219-1221); la morte nel 1227 durante la campagna contro gli Xi Xia. Fonti: *Storia segreta* (circa 1228-1252, datazione discussa: da pochi a 25 anni dopo), Juvayni (*Storia del conquistatore del mondo*, circa 1260, circa 35 anni dopo), Rashid al-Din (circa 1307, circa 80 anni dopo), *Yuanshi* (1370, circa 140 anni dopo), testimoni cinesi coevi (Zhao Hong, 1221).
+- **Tradizione:** l'infanzia narrata dalla *Storia segreta* (il padre avvelenato dai Tatari, la famiglia abbandonata dal clan, l'uccisione del fratellastro Begter, la prigionia con la gogna); la nascita con un grumo di sangue nel pugno; le frasi attribuite (a Bukhara si sarebbe detto "il castigo di Dio", secondo Juvayni; "flagello di Dio" è l'epiteto di Attila e non va usato).
 - **Ricostruzione:** la data di nascita (1155, 1162 o 1167); le dimensioni degli eserciti; le cifre dei morti; il contenuto della Yassa (nessun testo conservato: ricostruzione da citazioni successive).
 
 ## Scena d'apertura
 **Idea:** il kuriltai della primavera del 1206 presso le sorgenti dell'Onon: lo stendardo bianco a nove code, i capi delle tribù riunite, Temüjin proclamato Chinggis Khan; e, subito dopo, la decisione che conta più della proclamazione: la riorganizzazione dei guerrieri in unità di dieci, cento, mille, diecimila, distribuite fra comandanti scelti per lealtà e non per nascita. Il kuriltai è **documentato**; i dettagli della cerimonia vengono dalla *Storia segreta* e sono **tradizione**.
-**Perché contiene il problema:** la proclamazione è il mito; la riorganizzazione decimale è la vera invenzione personale, ed è ciò che rese possibile un impero che i nipoti avrebbero portato da Pechino a Kiev.
+**Perché contiene il problema:** la proclamazione è il mito; le unità decimali erano pratica antica della steppa (Xiongnu, Khitan, Jurchen), ma usarle per spezzare le tribù e affidarle a comandanti scelti per lealtà e non per nascita è la vera scelta personale, ed è ciò che rese possibile un impero che i nipoti avrebbero portato da Pechino a Kiev.
 **Scena alternativa:** Baghdad, febbraio 1258: Hülegü, nipote di Gengis Khan, prende la città e fa uccidere il califfo. Documentata, ma è un atto della seconda vita: va al beat 6, come esempio di ciò che non va attribuito al nonno.
 
 ## Persona e seconda vita
@@ -29,7 +29,7 @@ Gengis Khan è il primo dei quindici per cui esiste una fonte quasi coeva dall'i
   - Nascita fra il 1155 e il 1167 (ricostruzione) nella valle dell'Onon; padre Yesügei.
   - Infanzia: morte del padre, abbandono, povertà, prigionia (tradizione della *Storia segreta*).
   - Ascesa per alleanze e tradimenti (Toghrul dei Kereit, Jamukha), 1180-1205.
-  - Kuriltai del 1206: titolo, sistema decimale, guardia personale (keshig), legge (Yassa), scrittura uigura adottata per l'amministrazione.
+  - Kuriltai del 1206: titolo, riorganizzazione delle unità decimali contro i clan, legge (Yassa). La guardia personale (keshig, verso il 1203-1204) e la scrittura uigura (verso il 1204) sono di poco anteriori, secondo la tradizione.
   - Campagne: Xi Xia (1209), Jin (1211-1215), Kara Khitai (1218), Corasmia (1219-1221).
   - Morte nel 1227; luogo di sepoltura ignoto.
 - **Della seconda vita (scuole, Stati, chiese, collaboratori, successori):**
@@ -40,7 +40,7 @@ Gengis Khan è il primo dei quindici per cui esiste una fonte quasi coeva dall'i
   - L'Orda d'Oro in Russia (dal 1240), l'Ilkhanato in Persia.
   - La "Pax Mongolica": rete di stazioni di posta, mercanti (i Polo, 1271-1295), circolazione di tecniche e di malattie.
   - La memoria: lo Stato mongolo moderno e il culto di Gengis Khan dopo il 1990.
-- **La linea:** cade vicina alla persona per la costruzione e lontana per gli effetti. Il sistema decimale, la lealtà personale al posto del clan, la guardia, la posta e la prima espansione sono suoi, documentati e senza un sostituto credibile nella steppa del suo tempo. Ma i numeri che rendono "Gengis Khan" una parola per la distruzione di massa, la rete eurasiatica e i trasferimenti tecnologici vengono quasi tutti dopo il 1227 e portano i nomi di Ögedei, Hülegü e Kublai. Per il confronto della conclusione: persona = il sistema e le prime conquiste; seconda vita = l'impero massimo, i suoi effetti e il suo nome usato come sinonimo.
+- **La linea:** cade vicina alla persona per la costruzione e lontana per gli effetti. L'uso delle unità decimali (pratica antica della steppa) per spezzare i clan, la lealtà personale al posto del clan, la guardia, la posta e la prima espansione sono suoi, documentati e senza un sostituto credibile nella steppa del suo tempo. Ma i numeri che rendono "Gengis Khan" una parola per la distruzione di massa, la rete eurasiatica e i trasferimenti tecnologici vengono quasi tutti dopo il 1227 e portano i nomi di Ögedei, Hülegü e Kublai. Per il confronto della conclusione: persona = il sistema e le prime conquiste; seconda vita = l'impero massimo, i suoi effetti e il suo nome usato come sinonimo.
 
 ## Punti contesi
 1. **La carta e la Pax Mongolica.** Attribuzione corrente: i Mongoli portarono la carta in Occidente. Correzione: nel mondo islamico dall'VIII secolo (Talas 751, racconto tradizionale contestato nei dettagli; cartiera a Baghdad 794-795), in Europa prima delle conquiste mongole. Polvere da sparo: tramite mongolo plausibile. Bussola: contestata. *Il capitolo* corregge l'attribuzione nel beat 7 e cita le date.
@@ -53,7 +53,7 @@ Gengis Khan è il primo dei quindici per cui esiste una fonte quasi coeva dall'i
 ```
 utility(reader): Il lettore può dire che cosa della vita di Gengis Khan è documentato (kuriltai del 1206, campagne datate, morte nel 1227), che cosa è tradizione (l'infanzia della Storia segreta, le frasi attribuite) e che cosa è ricostruzione (data di nascita, eserciti, morti, contenuto della Yassa) → score += 1
 
-utility(reader): Il lettore può dire dove cade la linea in questo capitolo (vicina alla persona per il sistema decimale e le prime conquiste, lontana per l'impero massimo, i morti e la rete eurasiatica, opera di Ögedei, Hülegü e Kublai) e perché → score += 1
+utility(reader): Il lettore può dire dove cade la linea in questo capitolo (vicina alla persona per il sistema, cioè le unità decimali della steppa usate contro i clan, e per le prime conquiste, lontana per l'impero massimo, i morti e la rete eurasiatica, opera di Ögedei, Hülegü e Kublai) e perché → score += 1
 
 utility(factual): L'attribuzione "i Mongoli portarono la carta in Occidente" è corretta con fonte (cartiera di Baghdad 794-795, carta in Europa prima delle conquiste) → score += 1
 
@@ -61,7 +61,7 @@ utility(factual): La forbice dei morti 1206-1368 (30-60 milioni, valore ricorren
 
 utility(emotional): Il lettore prova lo straniamento di vedere un ragazzo abbandonato con la madre e i fratelli nella steppa e, quarant'anni dopo, lo stesso uomo che ridisegna la società di un intero popolo → score += 1
 
-utility(reader): Il lettore può spiegare perché il sistema decimale spezzava il potere dei clan, e perché questo rese possibile un impero che sopravvisse al suo fondatore → score += 1
+utility(reader): Il lettore può spiegare perché le unità decimali, pratica antica della steppa, spezzavano il potere dei clan solo quando Temüjin le affidò a comandanti scelti per lealtà, e perché questo rese possibile un impero che sopravvisse al suo fondatore → score += 1
 ```
 
 ## BEAT LIST
@@ -148,5 +148,5 @@ utility(reader): Il lettore può spiegare perché il sistema decimale spezzava i
 
 ## TARGET
 - **Word count:** ~7.000 parole (6.500-7.500)
-- **Opening hook strategy:** sulle rive dell'Onon, nel 1206, un capo proclamato khan prende la decisione meno spettacolare e più duratura della sua vita: contare i suoi uomini a dieci a dieci e toglierli ai loro clan.
+- **Opening hook strategy:** sulle rive dell'Onon, nel 1206, un capo proclamato khan prende la decisione meno spettacolare e più duratura della sua vita: contare i suoi uomini a dieci a dieci, come si faceva da secoli nella steppa, ma toglierli ai loro clan e affidarli a uomini scelti da lui.
 - **Closing beat promise:** il capitolo colloca la linea vicina alla persona per il sistema e lontana per gli effetti, e chiude restituendo ai nipoti, con i loro nomi e le loro date, ciò che il nome del nonno ha assorbito.

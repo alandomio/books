@@ -30,7 +30,7 @@ This is the actual creative brief for the AI-generated cover artwork.
 
 - **Visual style:** natura morta fotografica, luce radente da una sola finestra, grana leggera; oggetti veri su un tavolo di legno scuro, nessuna figura umana.
 - **Mood & palette:** ocra, inchiostro, ottone ossidato e carta antica su fondo quasi nero; calmo e serio, da archivio più che da museo.
-- **Key symbolic elements:** quindici oggetti piccoli disposti in fila, ciascuno legato a un capitolo e nessuno riconoscibile come ritratto: una tavoletta di bambù legata con lo spago, un carattere mobile di piombo, una bussola marina, un prisma di vetro, una valvola d'ottone, un sigillo di ceralacca, una provetta, una rotella di una macchina cifrante. La fila si interrompe a metà: alcuni oggetti sono nitidi, altri sono già fuori fuoco, come passati di mano.
+- **Key symbolic elements:** otto oggetti piccoli disposti in fila, ciascuno legato a un capitolo e nessuno riconoscibile come ritratto: una tavoletta di bambù legata con lo spago, un carattere mobile di piombo, una bussola marina, un prisma di vetro, una valvola d'ottone, un sigillo di ceralacca, una provetta, una rotella di una macchina cifrante. La fila si interrompe a metà: alcuni oggetti sono nitidi, altri sono già fuori fuoco, come passati di mano.
 - **What to avoid:** volti o ritratti dei quindici, statue, busti, allori, globi terrestri, collage di icone, simboli religiosi o politici in primo piano (croce, mezzaluna, svastica, falce e martello), testo o lettere visibili negli oggetti.
 - **Aspect ratio:** portrait ebook cover, 1600x2560 (1:1.6) — override in
   `generate_cover.sh` via `COVER_WIDTH`/`COVER_HEIGHT` env vars if targeting a

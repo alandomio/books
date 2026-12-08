@@ -2,7 +2,7 @@
 
 **Core question (da PRD.md § 4):** Perché per Hitler la linea fra persona e seguaci passa più vicina alla persona che in qualunque altro capitolo, e perché questo non è un omaggio?
 **Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. L'Architect la rivede alla luce del dossier e di `chapter_index.md` (INSTRUCTION.md § Architect, "Strutture esistenti").
+**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. `ralph.sh` non la rivede da solo: se il file esiste, la fase Architect viene saltata e la struttura passa così com'è al Researcher e al Writer. Per rivederla alla luce di `chapter_index.md`, del notebook o del dossier si lancia a mano `./ralph.sh 14 architect --force` (INSTRUCTION.md § Architect, "Strutture esistenti").
 
 ## Pre-flight checks (Architect)
 
@@ -26,7 +26,7 @@ Hitler è documentato da una massa di fonti: discorsi, scritti (*Mein Kampf*, 19
 
 ## Scena d'apertura
 
-**Idea:** Monaco, 12 settembre 1919, birreria Sterneckerbräu. Un caporale di trent'anni, senza mestiere né famiglia, è mandato dall'ufficio informazioni dell'esercito bavarese a osservare una riunione di un partitino, il Deutsche Arbeiterpartei: poche decine di presenti (numero da verificare) in una saletta sul retro. Interviene nella discussione, contro un oratore che vuole la secessione della Baviera. Anton Drexler gli mette in mano un opuscolo. Qualche giorno dopo riceve la tessera.
+**Idea:** Monaco, 12 settembre 1919, birreria Sterneckerbräu. Un caporale di trent'anni, senza mestiere né famiglia, è mandato dall'ufficio informazioni dell'esercito bavarese a osservare una riunione di un partitino, il Deutsche Arbeiterpartei: poche decine di presenti (numero da verificare) in una saletta sul retro. Interviene nella discussione, contro un oratore che vuole la secessione della Baviera. Anton Drexler gli mette in mano un opuscolo. Qualche giorno dopo riceve l'invito a una riunione del comitato; la tessera (numero 555, perché la numerazione partiva da 501) arriva più tardi.
 
 **Grado di certezza:** la data, il luogo e il mandato dell'esercito sono documentati; il dettaglio dell'opuscolo e dell'intervento viene in gran parte da *Mein Kampf* e da Drexler, ed è dichiarato come racconto dei protagonisti.
 
@@ -51,7 +51,7 @@ Hitler è documentato da una massa di fonti: discorsi, scritti (*Mein Kampf*, 19
 ## Punti contesi
 
 1. **Intenzionalisti contro funzionalisti.** Il dibattito degli anni Settanta-Ottanta: lo sterminio come esecuzione di un piano di Hitler (Lucy Dawidowicz, Eberhard Jäckel) o come radicalizzazione cumulativa di apparati in competizione (Mommsen, Broszat). La sintesi di Kershaw (*Hitler*, 1998-2000) e il "working towards the Führer" (1993) tengono insieme persona e sistema. Il capitolo presenta le due posizioni lealmente e poi la sintesi.
-2. **"Senza Hitler niente Olocausto."** Tesi di Kershaw, condivisa dalla storiografia prevalente; il capitolo la cita con la fonte e spiega su che cosa si regge (la "profezia", la decisione di dicembre 1941, il ruolo di autorizzazione).
+2. **"Senza Hitler niente Olocausto."** La formula è di Milton Himmelfarb (*Commentary*, 1984, "No Hitler, no Holocaust"); Kershaw la condivide nella sostanza, con la storiografia prevalente; il capitolo la cita con la fonte e spiega su che cosa si regge (la "profezia", la decisione di dicembre 1941, il ruolo di autorizzazione).
 3. **La data della decisione.** Estate 1941 (Browning, *The Origins of the Final Solution*, 2004) o dicembre 1941 (Gerlach, 1997): il capitolo dà le due ricostruzioni come tali.
 4. **Le cifre.** Circa 6 milioni di ebrei uccisi (le stime vanno da circa 5,1 a circa 6 milioni: Raul Hilberg e Wolfgang Benz, da verificare); decine di milioni di morti in Europa, con forbice per paese. Il capitolo usa le forbici con gli autori.
 5. **Le istituzioni del dopoguerra come "effetto Hitler".** La proposta iniziale attribuiva alla sua influenza anche la Dichiarazione dei diritti, l'integrazione europea e la decolonizzazione: il capitolo argomenta ciascun nesso separatamente e dice dove è forte (Convenzione sul genocidio, Norimberga) e dove è debole (decolonizzazione).

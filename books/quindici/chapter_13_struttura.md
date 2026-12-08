@@ -2,7 +2,7 @@
 
 **Core question (da PRD.md § 4):** Come lo stesso chimico rende possibile nutrire metà dell'umanità e inaugura la guerra chimica, e che cosa della sintesi dell'ammoniaca appartiene a Bosch e alla BASF?
 **Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. L'Architect la rivede alla luce del dossier e di `chapter_index.md` (INSTRUCTION.md § Architect, "Strutture esistenti").
+**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. `ralph.sh` non la rivede da solo: se il file esiste, la fase Architect viene saltata e la struttura passa così com'è al Researcher e al Writer. Per rivederla alla luce di `chapter_index.md`, del notebook o del dossier si lancia a mano `./ralph.sh 13 architect --force` (INSTRUCTION.md § Architect, "Strutture esistenti").
 
 ## Pre-flight checks (Architect)
 
@@ -19,15 +19,15 @@ Haber dimostrò in laboratorio che si poteva fissare l'azoto dell'aria, Bosch e 
 
 Haber è documentato da pubblicazioni, brevetti, archivi della BASF, archivi militari tedeschi, corrispondenza e testimonianze. Il punto fragile è la vita privata, in particolare le ragioni del suicidio della prima moglie, che la letteratura e il teatro hanno spesso romanzato.
 
-- **Documentato:** nascita a Breslavia (1868); conversione al cristianesimo (1892); Karlsruhe (dal 1894); dimostrazione della sintesi dell'ammoniaca al banco con circa 80-90 grammi l'ora (2 luglio 1909, cifra da verificare) davanti a Bosch e Mittasch della BASF; impianto di Oppau (1913); direzione del Kaiser-Wilhelm-Institut di chimica fisica (dal 1911); attacco al cloro a Ypres (22 aprile 1915); morte di Clara Immerwahr (2 maggio 1915) con la pistola di servizio del marito; Nobel per la chimica 1918 (assegnato nel 1919); dimissioni (aprile-maggio 1933) dopo le leggi razziali; morte a Basilea (29 gennaio 1934).
+- **Documentato:** nascita a Breslavia (1868); conversione al cristianesimo (1892); Karlsruhe (dal 1894); dimostrazione della sintesi dell'ammoniaca al banco con circa 80-90 grammi l'ora (2 luglio 1909, cifra da verificare) davanti a Mittasch e Kranz della BASF, dopo che Bosch era ripartito per il guasto di un bullone; impianto di Oppau (1913); direzione del Kaiser-Wilhelm-Institut di chimica fisica (dal 1911); attacco al cloro a Ypres (22 aprile 1915); morte di Clara Immerwahr (2 maggio 1915) con la pistola di servizio del marito; Nobel per la chimica 1918 (assegnato nel 1919); dimissioni (aprile-maggio 1933) dopo le leggi razziali; morte a Basilea (29 gennaio 1934).
 - **Tradizione:** che Clara Immerwahr si sia uccisa per protesta contro la guerra chimica (circola dalla biografia del 1993 di Gerit von Leitner e dal teatro; le fonti coeve non lo dicono esplicitamente); il progetto di estrarre oro dall'acqua di mare per pagare le riparazioni (documentato come progetto, 1920-1926; le motivazioni personali sono tradizione).
 - **Ricostruzione:** il peso relativo di Haber, Le Rossignol e degli altri assistenti nella dimostrazione del 1909; il numero delle vittime di Ypres (le cifre variano molto); la frase "in tempo di pace lo scienziato appartiene al mondo, in tempo di guerra alla patria", attribuita a Haber (fonte da verificare).
 
 ## Scena d'apertura
 
-**Idea:** Karlsruhe, laboratorio di chimica fisica, 2 luglio 1909 (data da verificare). Un apparato alto poco più di un metro, a pressione di circa 200 atmosfere e con un catalizzatore di osmio, fa gocciolare ammoniaca liquida. Ci sono Haber, il suo assistente britannico Robert Le Rossignol e due uomini della BASF, Carl Bosch e Alwin Mittasch. Secondo i racconti, una guarnizione cede durante la visita di Bosch e la dimostrazione si fa con ore di ritardo (dettaglio da verificare).
+**Idea:** Karlsruhe, laboratorio di chimica fisica, 2 luglio 1909 (data da verificare). Un apparato alto poco più di un metro, a pressione di circa 175 atmosfere e con un catalizzatore di osmio, fa gocciolare ammoniaca liquida. Ci sono Haber, il suo assistente britannico Robert Le Rossignol e gli uomini della BASF Alwin Mittasch e Julius Kranz. Carl Bosch era venuto anche lui, ma un bullone dell'apparato aveva ceduto, la prova era slittata di ore e Bosch se n'era andato prima che funzionasse: l'uomo che ne farà un'industria non vede il primo litro.
 
-**Grado di certezza:** la dimostrazione, i presenti e le condizioni tecniche sono documentati; il dettaglio della guarnizione è tradizione aneddotica e va confermato o tolto.
+**Grado di certezza:** documentato: la dimostrazione, il guasto del bullone e il ritardo sono nel racconto di Le Rossignol e nella lettera di Haber alla BASF del 3 luglio 1909; la partenza di Bosch prima della riuscita e la presenza di Mittasch e Kranz vanno confermate dal Researcher sulle stesse fonti.
 
 **Perché contiene il problema:** nella stanza ci sono già i due nomi del processo (Haber e Bosch), il collaboratore dimenticato (Le Rossignol), l'impresa che farà la scala (BASF) e l'alta pressione che servirà anche agli esplosivi. Il pane e il gas cominciano dallo stesso tubo.
 
@@ -79,12 +79,12 @@ utility(factual): La catena dal processo del 1909 agli esplosivi della prima gue
 ## BEAT LIST
 
 ### Beat 1 — "Il tubo che gocciola"
-**Core question:** Che cosa vedono Bosch e Mittasch nel laboratorio di Karlsruhe nel luglio 1909?
+**Core question:** Che cosa vedono Mittasch e Kranz nel laboratorio di Karlsruhe il 2 luglio 1909, e perché Bosch non c'è più?
 **Tag:** [ALL] [VITA]
 **Target:** 900-1.100 parole
 **Funzione:** Hook → Establish
 **Key facts da cercare (Researcher):**
-- Data, pressione, temperatura, catalizzatore e resa della dimostrazione; ruolo di Le Rossignol.
+- Data, pressione (circa 175 atmosfere), temperatura, catalizzatore e resa della dimostrazione; ruolo di Le Rossignol; il bullone ceduto e la partenza di Bosch (racconto di Le Rossignol, lettera di Haber del 3 luglio 1909).
 - Il contratto Haber-BASF (1908) e le royalties.
 - Il "problema dell'azoto": discorso di William Crookes alla British Association (1898) sul grano e il nitrato cileno.
 
@@ -150,7 +150,7 @@ utility(factual): La catena dal processo del 1909 agli esplosivi della prima gue
 
 ## REVIEWER READINESS NOTES
 
-- **Tension points:** (1) lo stesso tubo per il pane e per gli esplosivi; (2) Ypres e la morte di Clara Immerwahr a undici giorni di distanza; (3) il patriota respinto dalla patria nel 1933.
+- **Tension points:** (1) lo stesso tubo per il pane e per gli esplosivi; (2) Ypres (22 aprile 1915) e la morte di Clara Immerwahr (2 maggio 1915) a dieci giorni di distanza; (3) il patriota respinto dalla patria nel 1933.
 - **Catene da rendere esplicite:** problema dell'azoto → dimostrazione 1909 → BASF → Oppau → nitrati per la guerra → fertilizzanti nel mondo → circa metà dell'umanità; Haber → organizzazione della guerra chimica → Ypres; istituto → fumiganti → Degesch → Zyklon B (altri) → uso delle SS (altri).
 - **Guardie di proporzionalità:** la guerra chimica fu usata da tutte le parti dopo Ypres e causò una piccola quota dei morti della guerra (da dare con fonte): il capitolo dice entrambe le cose senza attenuare la scelta di Haber. La vita privata di Clara Immerwahr non si usa come strumento retorico: si dice quello che le fonti dicono.
 

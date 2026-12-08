@@ -1174,7 +1174,7 @@ run_review_all() {
   local chapters_found=()
   local rewrite_count=0 pass_count=0
 
-  for ch in $(seq 1 50); do
+  for ch in $(seq 0 50); do
     file_exists "${PROJECT_DIR}/chapter_${ch}.md" && chapters_found+=("$ch")
   done
 

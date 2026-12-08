@@ -2,7 +2,7 @@
 
 **Core question (da PRD.md § 4):** Quanto del "marxismo" che ha governato un terzo del mondo era in Marx, e quanto in Engels, Kautsky, Lenin, Stalin e Mao?
 **Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. L'Architect la rivede alla luce del dossier e di `chapter_index.md` (INSTRUCTION.md § Architect, "Strutture esistenti").
+**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. `ralph.sh` non la rivede da solo: se il file esiste, la fase Architect viene saltata e la struttura passa così com'è al Researcher e al Writer. Per rivederla alla luce di `chapter_index.md`, del notebook o del dossier si lancia a mano `./ralph.sh 11 architect --force` (INSTRUCTION.md § Architect, "Strutture esistenti").
 
 ## Pre-flight checks (Architect)
 
@@ -25,7 +25,7 @@ Marx è uno dei personaggi meglio documentati del libro: lettere, quaderni di es
 
 ## Scena d'apertura
 
-**Idea:** Londra, sala di lettura circolare del British Museum (aperta nel 1857), un giorno degli anni Sessanta dell'Ottocento. Un esule tedesco di quarant'anni, con i foruncoli che gli impediscono di sedersi (la carbuncolosi è documentata nelle lettere), copia a mano i rapporti degli ispettori di fabbrica britannici, i *Blue Books*: ore di lavoro dei bambini, incidenti, salari. A casa, a Soho e poi a Kentish Town, i mobili sono stati pignorati e le lettere a Engels chiedono soldi.
+**Idea:** Londra, sala di lettura circolare del British Museum (aperta nel 1857), un giorno degli anni Sessanta dell'Ottocento. Un esule tedesco fra i quarantacinque e i cinquant'anni, con i foruncoli che gli impediscono di sedersi (la carbuncolosi, documentata nelle lettere, comincia verso il 1863), copia a mano i rapporti degli ispettori di fabbrica britannici, i *Blue Books*: ore di lavoro dei bambini, incidenti, salari. A casa, a Kentish Town (Grafton Terrace, poi Modena Villas dal 1864; la famiglia ha lasciato Soho nel 1856), i debiti si accumulano e le lettere a Engels chiedono soldi.
 
 **Grado di certezza:** la sala di lettura e l'uso dei *Blue Books* sono documentati (il libro I del *Capitale* li cita in massa); la scena di un giorno preciso è ricostruzione e il testo lo dice.
 
@@ -43,8 +43,8 @@ Marx è uno dei personaggi meglio documentati del libro: lettere, quaderni di es
   - L'organizzazione: la Lega dei comunisti, la Prima Internazionale (1864-1876) e la rottura con Bakunin (1872).
   - La formula "dittatura del proletariato", usata da Marx poche volte e senza un modello istituzionale (*Critica del programma di Gotha*, 1875).
 - **Della seconda vita (scuole, partiti, Stati, collaboratori, successori):**
-  - **Engels (1820-1895):** il finanziamento per vent'anni dalla ditta Ermen & Engels di Manchester; la curatela dei libri II (1885) e III (1894); l'*Anti-Dühring* (1878) e *L'evoluzione del socialismo dall'utopia alla scienza* (1880), che fanno di Marx un sistema; espressioni come "socialismo scientifico" e la sistemazione del "materialismo dialettico" vengono da lui e dai suoi lettori, non da Marx.
-  - **Kautsky e la Seconda Internazionale (1889):** il programma di Erfurt della SPD (1891), il marxismo come ortodossia di partito; la "Bibbia della socialdemocrazia".
+  - **Engels (1820-1895):** il finanziamento per vent'anni dalla ditta Ermen & Engels di Manchester; la curatela dei libri II (1885) e III (1894); l'*Anti-Dühring* (1878) e *L'evoluzione del socialismo dall'utopia alla scienza* (1880), che fanno di Marx un sistema; l'espressione "socialismo scientifico" la rese corrente lui (Proudhon l'aveva già usata nel 1840 e Marx la usa nel 1874-75); "materialismo dialettico" invece non è né di Marx né di Engels: viene da Joseph Dietzgen (1887) e la rese corrente Plechanov (1891).
+  - **Kautsky e la Seconda Internazionale (1889):** il programma di Erfurt della SPD (1891), il marxismo come ortodossia di partito. (La formula nota è di Engels, nella prefazione inglese del 1886: il *Capitale* come "la Bibbia della classe operaia".)
   - **Bernstein e il revisionismo (1899):** prima grande eresia, e strada verso la socialdemocrazia riformista.
   - **Lenin:** il partito di rivoluzionari di professione (*Che fare?*, 1902), il colpo d'ottobre 1917, la dittatura del partito; l'idea che la rivoluzione possa partire dal paese più arretrato, contraria alle attese di Marx.
   - **Stalin:** il "marxismo-leninismo" codificato (*Breve corso*, 1938), il "socialismo in un solo paese", la collettivizzazione, il Gulag.
@@ -55,7 +55,7 @@ Marx è uno dei personaggi meglio documentati del libro: lettere, quaderni di es
 ## Punti contesi
 
 1. **"Religione oppio dei popoli".** Frase autentica (introduzione alla *Critica della filosofia del diritto di Hegel*, 1844), ma il contesto ("sospiro della creatura oppressa") ne cambia il senso. Il capitolo la cita intera.
-2. **"Materialismo dialettico" e "socialismo scientifico".** Formule di Engels e poi di Plechanov, non di Marx. Il capitolo le attribuisce con precisione.
+2. **"Materialismo dialettico" e "socialismo scientifico".** Nessuna delle due è una formula di Marx. "Materialismo dialettico" non compare neanche in Engels: è di Joseph Dietzgen (1887) e la rese corrente Plechanov (1891). "Socialismo scientifico" lo rese corrente Engels (*L'evoluzione del socialismo dall'utopia alla scienza*, 1880), ma lo avevano già usato Proudhon (1840) e Marx stesso (1874-75). Il capitolo le attribuisce con precisione, senza piantare un errore nuovo al posto di quello vecchio.
 3. **"Da ciascuno secondo le sue capacità, a ciascuno secondo i suoi bisogni".** È nella *Critica del programma di Gotha* (1875), ma la formula circolava già (Louis Blanc, prima ancora Étienne-Gabriel Morelly; da verificare). Il capitolo dice che Marx la riprende.
 4. **Il *Capitale* II e III.** Quanto è di Marx e quanto di Engels: l'edizione critica MEGA² ha pubblicato i manoscritti originali e mostrato interventi editoriali rilevanti (Michael Heinrich e altri; da verificare la misura). Il capitolo lo segnala come ricostruzione filologica in corso.
 5. **"Marx profeta dei regimi" contro "Marx tradito".** Due letture opposte: Leszek Kołakowski (*Main Currents of Marxism*, 1976-78) vede germi autoritari nel pensiero stesso; altri (Gareth Stedman Jones, *Karl Marx: Greatness and Illusion*, 2016; Jonathan Sperber, *Karl Marx: A Nineteenth-Century Life*, 2013) riportano Marx al suo secolo. Il capitolo presenta entrambe e misura la linea testo per testo, senza scegliere per tifo.
@@ -70,7 +70,7 @@ utility(reader): Il lettore può dire che cosa della vita di Marx è documentato
 
 utility(reader): Il lettore può dire dove cade la linea fra Marx e la sua seconda vita, distinguendo l'analisi del capitalismo (vicina alla persona) dai regimi del Novecento (lontanissimi), e perché → score += 1
 
-utility(factual): Almeno un'attribuzione corrente sbagliata o esagerata è corretta con fonte (es. "materialismo dialettico" è formula di Engels e Plechanov; il Capitale II e III sono curati da Engels, 1885 e 1894) → score += 1
+utility(factual): Almeno un'attribuzione corrente sbagliata o esagerata è corretta con fonte (es. "materialismo dialettico" non è né di Marx né di Engels ma di Dietzgen, resa corrente da Plechanov; il Capitale II e III sono curati da Engels, 1885 e 1894) → score += 1
 
 utility(reader): Il lettore può spiegare in due frasi che cosa sostiene il libro I del Capitale (plusvalore, accumulazione) senza gergo → score += 1
 
@@ -89,7 +89,7 @@ utility(factual): La catena da Engels a Kautsky, Lenin, Stalin e Mao è data con
 **Key facts da cercare (Researcher):**
 - Apertura della sala di lettura (1857), tessera di Marx (data), testimonianze del suo lavoro lì.
 - Quali *Blue Books* cita il libro I del *Capitale*; un caso preciso (es. le ore di lavoro nei laboratori di modiste, il caso Mary Anne Walkley, 1863; da verificare).
-- La carbuncolosi e la povertà a Soho, Dean Street (lettere a Engels).
+- La povertà a Soho, Dean Street (fino al 1856) e la carbuncolosi dal 1863 circa, a Kentish Town (lettere a Engels).
 
 ### Beat 2 — "Da Treviri a Parigi"
 **Core question:** Come un figlio della borghesia renana diventa un rivoluzionario senza patria?
@@ -129,7 +129,7 @@ utility(factual): La catena da Engels a Kautsky, Lenin, Stalin e Mao è data con
 **Key facts da cercare (Researcher):**
 - Curatela dei libri II (1885) e III (1894); risultati della MEGA² sui manoscritti originali.
 - *Anti-Dühring* (1878), *Utopia e scienza* (1880), il discorso di Highgate.
-- Origine di "materialismo dialettico" (Plechanov, 1891, da verificare) e di "socialismo scientifico".
+- Origine di "materialismo dialettico" (Dietzgen 1887, Plechanov 1891, da verificare) e di "socialismo scientifico" (Proudhon 1840, Marx 1874-75, Engels 1880).
 
 ### Beat 6 — "Il partito, la rivoluzione, lo Stato"
 **Core question:** Come il nome di Marx passa da un'ortodossia di partito tedesca a Stati che governano un terzo del mondo?
