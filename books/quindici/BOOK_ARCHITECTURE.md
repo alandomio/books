@@ -33,9 +33,11 @@ Totale indicativo: circa 109.500 parole.
 
 ## Varietà da proteggere
 
-- **Aperture:** non più di due capitoli consecutivi aperti con lo stesso tipo (scena datata, documento, istituzione, domanda, oggetto, lacuna delle fonti).
+Nessun divieto assoluto di ripetere: una ripetizione significativa di struttura, apertura o chiusura va **giustificata editorialmente** (un'eco voluta fra due capitoli è ammessa e può servire al libro). Il Book-level Reviewer blocca solo le ripetizioni non giustificate.
+
+- **Aperture:** se due capitoli consecutivi si aprono con lo stesso tipo (scena datata, documento, istituzione, domanda, oggetto, lacuna delle fonti), il secondo deve dire perché.
 - **Struttura temporale:** cronologica, retrospettiva, parallela, per conseguenze, per gruppi di persone: il libro deve usarle tutte.
-- **Chiusure:** nessuna chiusura sentenziosa ripetuta; un capitolo può finire su un documento, su una domanda aperta, su una data, su un'altra persona.
+- **Chiusure:** nessuna chiusura sentenziosa ripetuta per abitudine; un capitolo può finire su un documento, su una domanda aperta, su una data, su un'altra persona.
 - **Scala:** alcuni capitoli seguono un giorno, altri un secolo, altri due millenni.
 
 ## Ordine di scrittura

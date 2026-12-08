@@ -9,7 +9,8 @@
 ## Pre-flight checks (Architect)
 - **Continuity check:** la prefazione cita la selezione dei quindici e gli esclusi con le stesse ragioni di `PRD.md` § 8 e dell'introduzione (capitolo 0); se l'introduzione approvata le formula diversamente, vale l'introduzione e la prefazione si allinea.
 - **Glossary check:** nessun termine nuovo; usa "seconda vita", "linea" e il grado di certezza solo se servono a spiegare la pipeline.
-- **Voce:** è l'unica parte del libro in prima persona dell'autore (Alan Domio, come in `PUBLISH_CONFIG.md`). Le regole epistemiche di `STYLE_BIBLE.md` valgono anche qui; la persona "Lo storico narratore" no.
+- **Voce:** è l'unica parte del libro in prima persona dell'autore (Alan Domio, come in `PUBLISH_CONFIG.md`). Le regole epistemiche di `STYLE_BIBLE.md` valgono anche qui; la persona "Lo storico narratore" no: `ralph.sh` dà alla prefazione un prompt di voce proprio (`INSTRUCTION.md` § Writer fase 1, eccezione).
+- **Non celebra la tecnologia.** Dice chi è responsabile delle conclusioni (l'autore), come e da chi sono state controllate le fonti, quali limiti hanno gli strumenti e che cosa i controlli non garantiscono, che cosa ha deciso e fatto l'autore. Descrive ciò che è successo davvero, a libro finito.
 - **Sovrapposizioni:** il criterio di selezione e lo squilibrio della rosa sono argomenti dell'introduzione; la prefazione racconta **come** si è deciso, l'introduzione **perché** quel criterio. Nessun contenuto dei capitoli biografici.
 - **Repository pubblico:** nessun identificativo interno, percorso di file o nome di strumento oltre alle famiglie di modelli (Claude, GPT/ChatGPT, Gemini).
 

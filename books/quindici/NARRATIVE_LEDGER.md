@@ -1,6 +1,6 @@
 # NARRATIVE LEDGER: Quindici
 
-> **Che cos'è questo file.** Il registro di ciò che è stato **davvero scritto**, capitolo per capitolo: non di ciò che le strutture prevedevano. Lo aggiorna il Book-level Reviewer dopo l'approvazione di ogni capitolo (passaggio leggero) e lo rilegge, con il testo reale dei capitoli, nella revisione globale ogni 3-4 capitoli (`INSTRUCTION.md` § Book-level Reviewer). Serve a vedere le ripetizioni fra capitoli (aperture, strutture, chiusure, metafore, costruzioni abusate) e a non spiegare due volte la stessa cosa. Gli Architect lo leggono prima di progettare un capitolo.
+> **Che cos'è questo file.** Il registro di ciò che è stato **davvero scritto**, capitolo per capitolo: non di ciò che le strutture prevedevano. Lo aggiorna `ralph_state.py`, con i contributi del Book-level Reviewer, quando un capitolo è approvato (passaggio leggero; mai prima del verdetto) e lo rilegge, con il testo reale dei capitoli, nella revisione globale ogni 3-4 capitoli (`INSTRUCTION.md` § Book-level Reviewer). Serve a vedere le ripetizioni fra capitoli (aperture, strutture, chiusure, metafore, costruzioni abusate) e a non spiegare due volte la stessa cosa. Gli Architect lo leggono prima di progettare un capitolo.
 >
 > Non contiene giudizi di qualità: quelli stanno in `book_review.md`.
 

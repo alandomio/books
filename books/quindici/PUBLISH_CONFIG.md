@@ -19,9 +19,11 @@ Only fields that don't already live elsewhere go in this file.
 
 `publish.sh` does not read these fields yet: filling them in does not change
 the EPUB/PDF metadata. The subtitle is read from `INSTRUCTION.md` § METADATA
-(`**Subtitle:**`) by this book's copy of `publish.sh`, which also puts the
-preface (`chapter_prefazione.md`) before the introduction and adds
-`bibliografia.md` as back matter when it exists.
+(`**Subtitle:**`) by this book's copy of `publish.sh`, which also uses an explicit reading
+order (preface, introduction, the fifteen lives, conclusion), adds
+`bibliografia.md` as back matter, and has two modes: `--draft` (default,
+`dist/book-draft.*`) and `--release` (`dist/book.*`, only when every
+manuscript is approved and the global review is current).
 
 - **Publisher:** <opzionale — lascia la riga fuori se autopubblicato senza marchio editoriale>
 - **ISBN:** <opzionale — lascia la riga fuori finché non assegnato>

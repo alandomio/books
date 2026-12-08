@@ -5,9 +5,13 @@
 # ══════════════════════════════════════════════════════════════════════════════
 #
 # Usage:
-#   ./publish.sh              Build both dist/book.epub and dist/book.pdf
-#   ./publish.sh --epub-only  Build only the EPUB
-#   ./publish.sh --pdf-only   Build only the PDF
+#   ./publish.sh [--draft|--release] [--epub-only|--pdf-only]
+#   --draft (default)  Build dist/book-draft.epub/.pdf from the manuscripts that exist;
+#                      missing or unapproved manuscripts only produce warnings.
+#   --release          Build dist/book.epub/.pdf only if ralph_state.py release-check passes:
+#                      all 18 manuscripts present and APPROVED for their current text, no
+#                      unresolved [CONTINUE]/[BLOCKED], bibliografia.md present, a global
+#                      Book-level review covering all 18 current texts with verdict PASS.
 #
 # Requires: pandoc, and a PDF engine (default assumes `weasyprint`; see below).
 #
@@ -15,19 +19,17 @@
 # 1. PUBLISH_CONFIG.md — Author, Description, and any other pandoc metadata
 #    you want on the title page / ebook store listing. Title/Language are
 #    read from INSTRUCTION.md so they stay a single source of truth.
-# 2. CHAPTER_GLOB below — if chapters aren't named chapter_N.md, or if you
-#    need a different reading order (e.g. front matter before chapter_1.md),
-#    edit the file list assembly loop instead of relying on the glob+sort.
+# 2. MANUSCRIPTS below — the explicit reading order.
 # 3. PDF_ENGINE below — swap for `xelatex`/`pdflatex` if you want LaTeX-quality
 #    typography and have a LaTeX distribution installed; weasyprint (HTML-based)
 #    needs nothing extra beyond pandoc and is used here as the zero-setup default.
-# 4. Front/back matter — this script has no dedication page, acknowledgments,
-#    or author bio by default. Add markdown files to FRONT_MATTER/BACK_MATTER
-#    arrays below if the project needs them.
+# 4. Back matter — BACK_MATTER below.
 #
-# Book-local changes (Quindici): the preface chapter_prefazione.md is front
-# matter, before chapter_0.md; the subtitle is read from INSTRUCTION.md; an
-# optional bibliografia.md is back matter; metadata values are YAML-escaped.
+# Book-local changes (Quindici): an explicit reading order of 18 manuscripts
+# (preface, introduction chapter_0, the fifteen lives, conclusion chapter_16)
+# replaces the filename glob; the subtitle is read from INSTRUCTION.md;
+# bibliografia.md is back matter (required for --release); metadata values are
+# YAML-escaped; --draft / --release modes.
 # Footnotes in the chapters ([^1]) are rendered natively by pandoc.
 # ══════════════════════════════════════════════════════════════════════════════
 
@@ -41,21 +43,42 @@ INSTRUCTION="${PROJECT_DIR}/INSTRUCTION.md"
 COVER="${PROJECT_DIR}/cover.png"
 DIST_DIR="${PROJECT_DIR}/dist"
 
-# ─── CUSTOMIZE PER PROJECT: chapter files and PDF engine ─────────────────────
-CHAPTER_GLOB="chapter_[0-9]*.md"
+# ─── CUSTOMIZE PER PROJECT: manuscripts and PDF engine ───────────────────────
+# Reading order: preface, introduction, the fifteen lives, conclusion.
+MANUSCRIPTS=("chapter_prefazione.md")
+for n in $(seq 0 16); do MANUSCRIPTS+=("chapter_${n}.md"); done
 PDF_ENGINE="${PDF_ENGINE:-weasyprint}"
-FRONT_MATTER=("chapter_prefazione.md")   # the preface comes before the introduction (chapter_0.md)
-BACK_MATTER=("bibliografia.md")   # optional: included only if the file exists
+BACK_MATTER=("bibliografia.md")
 
+MODE="draft"
 DO_EPUB=true
 DO_PDF=true
-case "${1:-}" in
-  --epub-only) DO_PDF=false ;;
-  --pdf-only)  DO_EPUB=false ;;
-esac
+for arg in "$@"; do
+  case "$arg" in
+    --draft)     MODE="draft" ;;
+    --release)   MODE="release" ;;
+    --epub-only) DO_PDF=false ;;
+    --pdf-only)  DO_EPUB=false ;;
+    *) echo "[PUBLISH] ERROR: unknown argument $arg" >&2; exit 1 ;;
+  esac
+done
 
 log()  { echo "[PUBLISH] $*"; }
 err()  { echo "[PUBLISH] ERROR: $*" >&2; }
+state() { python3 "${PROJECT_DIR}/ralph_state.py" --root "$PROJECT_DIR" "$@"; }
+
+if [[ "$MODE" == "release" ]]; then
+  log "Release build: checking the manuscripts..."
+  if ! state release-check; then
+    err "Release blocked: fix the problems above, or build a draft with --draft."
+    exit 1
+  fi
+  log "Release check passed."
+  OUT_BASE="book"
+else
+  OUT_BASE="book-draft"
+  log "Draft build (not for release)."
+fi
 
 command -v pandoc >/dev/null || { err "pandoc not found."; exit 1; }
 [[ -f "$PUBLISH_CONFIG" ]] || { err "PUBLISH_CONFIG.md not found. Create it first (see SKILL.md Phase 2 Step 2.4)."; exit 1; }
@@ -109,38 +132,41 @@ append_with_pagebreak() {
   printf '\n\n<div style="page-break-after: always;"></div>\n\n' >> "$MANUSCRIPT"
 }
 
-for f in "${FRONT_MATTER[@]}"; do
-  [[ -f "$f" ]] && { log "  + (front matter) $f"; append_with_pagebreak "$f"; }
+included=0
+for f in "${MANUSCRIPTS[@]}"; do
+  if [[ ! -f "$f" ]]; then
+    log "  Warning: ${f} missing (draft only)"
+    continue
+  fi
+  if [[ "$MODE" == "draft" ]]; then
+    id="${f#chapter_}"; id="${id%.md}"
+    st_now="$(state state "$id" 2>/dev/null || echo UNKNOWN)"
+    [[ "$st_now" == "APPROVED" ]] || log "  Warning: ${f} is ${st_now}, not APPROVED (draft only)"
+  fi
+  log "  + $f"
+  append_with_pagebreak "$f"
+  included=$((included + 1))
 done
 
-shopt -s nullglob
-CHAPTER_FILES=$(ls $CHAPTER_GLOB 2>/dev/null | grep -vE '_(struttura|old)\.md$' | sort -t_ -k2 -n)
-shopt -u nullglob
-
-if [[ -z "$CHAPTER_FILES" ]]; then
-  err "No chapter files matched '${CHAPTER_GLOB}' (excluding *_struttura.md / *_old.md)."
+if [[ $included -eq 0 ]]; then
+  err "No manuscript found (${MANUSCRIPTS[0]} … ${MANUSCRIPTS[-1]})."
   exit 1
 fi
 
-for f in $CHAPTER_FILES; do
-  log "  + $f"
-  append_with_pagebreak "$f"
-done
-
 for f in "${BACK_MATTER[@]}"; do
-  [[ -f "$f" ]] && { log "  + (back matter) $f"; append_with_pagebreak "$f"; }
+  if [[ -f "$f" ]]; then log "  + (back matter) $f"; append_with_pagebreak "$f"; else log "  Warning: ${f} missing"; fi
 done
 
 if $DO_EPUB; then
   log "Building EPUB..."
-  pandoc "$METADATA" "$MANUSCRIPT" -o "${DIST_DIR}/book.epub" --toc --toc-depth=1
-  log "EPUB: ${DIST_DIR}/book.epub"
+  pandoc "$METADATA" "$MANUSCRIPT" -o "${DIST_DIR}/${OUT_BASE}.epub" --toc --toc-depth=1
+  log "EPUB: ${DIST_DIR}/${OUT_BASE}.epub"
 fi
 
 if $DO_PDF; then
   log "Building PDF (engine: ${PDF_ENGINE})..."
-  pandoc "$METADATA" "$MANUSCRIPT" -o "${DIST_DIR}/book.pdf" --pdf-engine="$PDF_ENGINE" --toc --toc-depth=1
-  log "PDF: ${DIST_DIR}/book.pdf"
+  pandoc "$METADATA" "$MANUSCRIPT" -o "${DIST_DIR}/${OUT_BASE}.pdf" --pdf-engine="$PDF_ENGINE" --toc --toc-depth=1
+  log "PDF: ${DIST_DIR}/${OUT_BASE}.pdf"
 fi
 
 log "Done. Output in ${DIST_DIR}/"

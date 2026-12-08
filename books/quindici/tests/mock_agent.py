@@ -1,0 +1,190 @@
+#!/usr/bin/env python3
+"""Mock agent for the ralph.sh tests: no model, no network.
+
+ralph.sh calls this instead of a model CLI when RALPH_AGENT_MOCK points here.
+By default it behaves like a well-behaved agent: it writes every artifact the
+phase needs and a valid JSON result. A scenario file (RALPH_MOCK_SCENARIO)
+overrides behaviour per phase, one step per call:
+
+    {"editor": [{"result": {"verdict": "PASS"}, "nuf_scores": [0.5]}, {}],
+     "1:reviewer": {"modify_chapter": "new text", "result": {...}}}
+
+Step keys:
+    exit            exit code of the agent (default 0)
+    files           {artifact_key: content or null}; null means "do not write it"
+    result          dict merged into the default result (one level deep); null = no result file
+    nuf_scores      scores given to the blocking NUFs, cycled (editor)
+    modify_chapter  new content written to chapter_<id>.md (reviewer)
+    sleep           seconds to wait before acting
+Every call is appended to <scenario>.calls.jsonl with the prompt text.
+"""
+import fcntl
+import json
+import os
+import sys
+import time
+from pathlib import Path
+
+BOOK = Path(os.environ["RALPH_BOOK_DIR"])
+sys.path.insert(0, str(BOOK))
+import ralph_state as rs  # noqa: E402
+
+PHASE = os.environ["RALPH_PHASE"]
+CH = os.environ["RALPH_CHAPTER"]
+RESULT = Path(os.environ["RALPH_RESULT_FILE"])
+INPUT_SHA = os.environ["RALPH_INPUT_SHA"]
+SCENARIO = os.environ.get("RALPH_MOCK_SCENARIO", "")
+
+EVIDENCE = """- claim_id: C01
+  claim: "Nel 1909 la pressione dell'apparato era di circa 175 atmosfere."
+  claim_type: numero
+  sources:
+    - ref: "Fonte primaria di prova, 1909"
+      type: primaria
+      temporal_proximity: coeva
+      independence: indipendente
+      locator: "p. 1"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "come fatto"
+  limitations: "nessuna"
+  supports_hypotheses: [H1]
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C02
+  claim: "La tradizione attribuisce la scelta alla persona."
+  claim_type: attribuzione
+  sources:
+    - ref: "Cronaca di prova, due secoli dopo"
+      type: secondaria
+      temporal_proximity: "200 anni dopo"
+      independence: indipendente
+      locator: "cap. 2"
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "solo come tradizione dichiarata"
+  limitations: "fonte tarda"
+  supports_hypotheses: []
+  challenges_hypotheses: [H1]
+  verification_status: da_verificare
+"""
+
+
+def next_step():
+    if not SCENARIO:
+        return {}, []
+    scen = json.loads(Path(SCENARIO).read_text(encoding="utf-8"))
+    key = f"{CH}:{PHASE}" if f"{CH}:{PHASE}" in scen else PHASE
+    with open(SCENARIO + ".lock", "w") as lk:
+        fcntl.flock(lk, fcntl.LOCK_EX)
+        log = Path(SCENARIO + ".calls.jsonl")
+        calls = [json.loads(l) for l in log.read_text().splitlines()] if log.is_file() else []
+        n = sum(1 for c in calls if c["key"] == key)
+        prompt = Path(os.environ["RALPH_PROMPT_FILE"]).read_text(encoding="utf-8")
+        with log.open("a") as f:
+            f.write(json.dumps({"key": key, "chapter": CH, "phase": PHASE, "prompt": prompt}) + "\n")
+    steps = scen.get(key, {})
+    if isinstance(steps, list):
+        step = steps[n] if n < len(steps) else (steps[-1] if steps else {})
+    else:
+        step = steps
+    return step, calls
+
+
+def merge(base, over):
+    for k, v in over.items():
+        if isinstance(v, dict) and isinstance(base.get(k), dict):
+            base[k] = dict(base[k], **v)
+        else:
+            base[k] = v
+    return base
+
+
+def main():
+    step, _ = next_step()
+    time.sleep(step.get("sleep", 0))
+    book = rs.Book(BOOK)
+    p = book.paths(CH)
+    files, result = {}, {"schema_version": 1, "chapter": CH, "phase": PHASE, "input_sha256": INPUT_SHA}
+
+    if PHASE == "architect":
+        files["struttura"] = (f"# Struttura {CH}\n\n**Stato struttura:** SCAFFOLDED\n\n"
+                              "utility(factual) [BLOCCANTE]: fatto\nutility(understanding) [BLOCCANTE]: capire\n"
+                              "utility(narrative) [QUALITATIVO, non bloccante]: tono\n")
+        result["verdict"] = "DONE"
+    elif PHASE == "researcher":
+        files["dossier"] = f"# Dossier {CH}\n\n[PUBLIC]\nC01, C02.\n"
+        files["evidence"] = EVIDENCE
+        result["verdict"] = "DONE"
+    elif PHASE == "architect2":
+        text = p["struttura"].read_text(encoding="utf-8").replace(
+            "**Stato struttura:** SCAFFOLDED", "**Stato struttura:** RESEARCH_VALIDATED")
+        files["validata"] = text + "\n## Revisione dopo la ricerca\n- H1 diventa FINDING (C01, C02).\n"
+        result["verdict"] = "DONE"
+    elif PHASE == "writer1":
+        dossier_line = p["dossier"].read_text(encoding="utf-8").splitlines()[-1]
+        files["draft"] = (f"Capitolo {CH}. Nel 1909 la variazione fu di -10 per cento rispetto all'anno prima.\n"
+                          f"Dal dossier: {dossier_line}\n")
+        result["verdict"] = "DONE"
+    elif PHASE == "writer2":
+        files["chapter"] = p["draft"].read_text(encoding="utf-8")
+        files["glossary_entry"] = f"**linea** — termine del capitolo {CH}."
+        result["verdict"] = "DONE"
+    elif PHASE == "adversarial":
+        files["adversarial"] = f"# Revisione avversaria {CH}\n\nNessun rilievo.\n"
+        result.update(verdict="PASS", blocking=0, advisory=0,
+                      findings_by_class={c: 0 for c in rs.ADVERSARIAL_CLASSES},
+                      sources_checked=["C01"], inaccessible_sources=[], invalidated_claims=[])
+    elif PHASE == "editor":
+        nufs = rs.parse_nufs(p["validata"])
+        scores = step.get("nuf_scores", [1])
+        out, k = [], 0
+        for n in nufs:
+            if n["blocking"]:
+                out.append({"id": n["id"], "category": n["category"], "score": scores[k % len(scores)], "note": "ok"})
+                k += 1
+            else:
+                out.append({"id": n["id"], "category": n["category"], "score": None, "note": "ok"})
+        result.update(verdict="PASS", factual_gates={g: 0 for g in rs.EDITOR_GATES}, nufs=out)
+    elif PHASE in ("reviewer", "reviewer_verify"):
+        files["review_verify" if PHASE == "reviewer_verify" else "review"] = f"# Review {CH}\n"
+        files["index_entry"] = f"### Capitolo {CH}\n- Claim centrali: C01\n"
+        result.update(mode="VERIFY" if PHASE == "reviewer_verify" else "EDIT", verdict="PASS",
+                      scores={"narrative_structure": 8, "language_voice": 8, "factual_accuracy": 9,
+                              "reader_alignment": 8, "concreteness_integrity": 8, "originality_contribution": 8})
+    elif PHASE == "book_light":
+        files["ledger_entry"] = (f"| {CH} | inchiesta | documento | cronologica | una vita | documento | APPROVATO |\n"
+                                 f"## Capitolo {CH}\n- **Architettura usata:** inchiesta\n")
+        files["book_note"] = f"Nota sul capitolo {CH}.\n"
+        result.update(verdict="PASS", repetitions=[])
+    elif PHASE == "book_review":
+        pending = json.loads(book.pending_path("book", "book_review").read_text(encoding="utf-8"))
+        files["global_note"] = "Revisione globale di prova.\n"
+        result["chapters"] = {c: "PASS" for c in pending["inputs"]}
+    write_result = not ("result" in step and step["result"] is None)
+    if write_result:
+        merge(result, step.get("result", {}))
+    if PHASE == "editor" and result.get("verdict") == "FAIL":
+        files["feedback"] = f"Feedback for chapter {CH}: fix the gates.\n"
+
+    files.update(step.get("files", {}))
+    if "modify_chapter" in step:
+        files["chapter"] = step["modify_chapter"]
+    for key, content in files.items():
+        if content is None:
+            continue
+        target = p[key] if key in p else BOOK / key
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(content, encoding="utf-8")
+
+    if write_result:
+        RESULT.parent.mkdir(parents=True, exist_ok=True)
+        RESULT.write_text(json.dumps(result, ensure_ascii=False), encoding="utf-8")
+    print(f"mock {PHASE} chapter {CH} done")
+    return step.get("exit", 0)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

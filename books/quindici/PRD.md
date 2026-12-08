@@ -1,6 +1,6 @@
 # Book PRD: Quindici
 
-> **Che cos'è questo file.** Il contratto fra l'autore e la pipeline Ralph Loop per il libro `books/quindici/`. La genesi (elenco dei quindici, filo conduttore, lettore, voce, nemico, struttura, titolo) è stata decisa dall'autore l'8 dicembre 2026 dopo due consigli di revisione sulla scelta dei personaggi; le decisioni sono riassunte nel § 8. L'8 dicembre 2026 una revisione editoriale ha separato il contratto epistemico (rigido, verificabile) dal contratto narrativo (adattivo): "standardizzare il rigore, non la narrazione". La genesi non è ancora verificata su un corpus: il notebook NotebookLM del libro è in costruzione (vedi `INSTRUCTION.md` § 1).
+> **Che cos'è questo file.** Il contratto fra l'autore e la pipeline Ralph Loop per il libro `books/quindici/`. La genesi (elenco dei quindici, filo conduttore, lettore, voce, nemico, struttura, titolo) è stata decisa dall'autore l'8 dicembre 2026 dopo due consigli di revisione sulla scelta dei personaggi; le decisioni sono riassunte nel § 8. L'8 dicembre 2026 una revisione editoriale ha separato il contratto epistemico (rigido, verificabile) dal contratto narrativo (adattivo): "standardizzare il rigore, non la narrazione". La genesi non è stata verificata su un corpus: il notebook NotebookLM del libro (141 fonti, `INSTRUCTION.md` § 1) è stato completato dopo.
 
 ## 1. Vision
 - **Title:** Quindici
@@ -100,4 +100,4 @@ Le parole "seconda vita" e "linea" possono comparire nella prosa, ma non devono 
 - **Nemico:** entrambi i miti (genio solitario e forze impersonali); la linea si sposta di capitolo in capitolo, e dove si sposta lo dice la ricerca.
 - **Incognite note:** (a) dove le fonti sono tarde (Gesù, Confucio, Maometto) la linea può non essere misurabile: il capitolo lo dichiara; (b) Hitler letto come omaggio: il principio del § 7 e l'introduzione separano influenza, merito e responsabilità.
 - **Pilota:** prima Confucio (prova epistemica), Gutenberg (prova tecnica ed economica) e Haber (prova morale e causale), come banco di prova editoriale prima di autorizzare gli altri dodici (`INSTRUCTION.md` § 0).
-- **Corpus:** il notebook NotebookLM con le fonti del libro è in costruzione; finché non c'è, il Researcher lavora dalle fonti 1, 2, 3 e 5 di `INSTRUCTION.md`.
+- **Corpus:** il notebook NotebookLM con le fonti del libro (141 fonti, `INSTRUCTION.md` § 1) è pronto; la copertura è debole per i capitoli 2, 4, 5 e 8, che il Researcher integra con fonti web.
