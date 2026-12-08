@@ -1,7 +1,10 @@
 #!/usr/bin/env bash
 # ══════════════════════════════════════════════════════════════════════════════
-# ralph.sh — Ralph Loop V5.1 — 5-Agent Stateless Writing Pipeline
-# Generic template: works for any book project with INSTRUCTION.md + PRD.md + STYLE_BIBLE.md
+# ralph.sh — Ralph Loop V6 — book-local copy for "Quindici"
+# Diverges from the canonical scripts/ralph.sh (V5.1): Architect phase 2 with SCAFFOLDED vs
+# RESEARCH_VALIDATED, evidence ledger, subtraction pass, Adversarial Reviewer, hard factual gates,
+# chapter states with revalidation after rewrites, Book-level Reviewer with NARRATIVE_LEDGER.md.
+# See INSTRUCTION.md sections 2-3. Chapter ids: 0-16 and "prefazione".
 # Requires bash 4.0+ (Linux ok; macOS: `brew install bash` and put it first in PATH).
 # Canonical runner: derived from books/la-geometria-del-pensiero/ralph.sh (newest agent
 # plumbing) plus the editing warning from books/storia_c/ralph.sh. The bilingual IT+SL
@@ -12,14 +15,18 @@
 #
 # Usage:
 #   ./ralph.sh <chapter>               Full pipeline (skips completed phases)
-#   ./ralph.sh <chapter> architect     Architect only
-#   ./ralph.sh <chapter> researcher    Researcher only
-#   ./ralph.sh <chapter> writer        Writer Stage 1 + 2
+#   ./ralph.sh <chapter> architect     Architect phase 1 (before research; skipped if struttura exists)
+#   ./ralph.sh <chapter> researcher    Researcher (dossier + evidence ledger)
+#   ./ralph.sh <chapter> architect2    Architect phase 2 (validates struttura on the research)
+#   ./ralph.sh <chapter> writer        Writer Stage 1 + subtraction pass
 #   ./ralph.sh <chapter> writer1       Writer Stage 1 only
-#   ./ralph.sh <chapter> writer2       Writer Stage 2 only
-#   ./ralph.sh <chapter> editor        Editor only (with retry loop)
-#   ./ralph.sh <chapter> reviewer      Reviewer only (editorial audit + corrections)
-#   ./ralph.sh review_all              Review all chapters with existing files
+#   ./ralph.sh <chapter> writer2       Subtraction pass only
+#   ./ralph.sh <chapter> adversarial   Adversarial Reviewer
+#   ./ralph.sh <chapter> editor        Editor: hard factual gates + NUFs (with retry loop)
+#   ./ralph.sh <chapter> reviewer      Reviewer, with revalidation if it changes the substance
+#   ./ralph.sh <chapter> book_light    Book-level Reviewer, light pass (APPROVED on pass)
+#   ./ralph.sh book_review             Book-level Reviewer, global pass
+#   ./ralph.sh review_all              Reviewer on every FACT_CHECKED chapter
 #   ./ralph.sh <chapter> status        Show pipeline state for chapter N
 #
 # Flags:
@@ -113,13 +120,14 @@ declare -A MODEL_TO_DISPLAY_NAME=(
 
 declare -A PHASE_MODEL_KEYS=()
 declare -A PHASE_REASONING_LEVELS=()
-PIPELINE_PHASES=(architect researcher writer1 writer2 editor reviewer)
+PIPELINE_PHASES=(architect researcher architect2 writer1 writer2 adversarial editor reviewer book_reviewer)
 
 # ─── ARGS ──────────────────────────────────────────────────────────────────
 if [[ $# -lt 1 ]]; then
   echo "Usage: ./ralph.sh <chapter_number|review_all> [phase] [--force] [--dry-run] [--model <model[:level]>] [--reasoning <level>] [--phase-model <phase=model[:level]>]"
-  echo "Phases: all | architect | researcher | writer | writer1 | writer2 | editor | reviewer | status"
-  echo "Special: ./ralph.sh review_all  — runs reviewer on every chapter with existing files"
+  echo "Phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | editor | reviewer | book_light | status"
+  echo "Special: ./ralph.sh review_all | ./ralph.sh book_review"
+  echo "Chapters: 0-16 and prefazione"
   exit 1
 fi
 
@@ -189,11 +197,17 @@ init_phase_model_defaults() {
   # Architect and Reviewer run once per chapter (no retry multiplier) and
   # carry the pipeline's structural/critical apex tasks — max effort.
   PHASE_REASONING_LEVELS["architect"]="xhigh"
+  PHASE_REASONING_LEVELS["architect2"]="xhigh"
   PHASE_REASONING_LEVELS["reviewer"]="xhigh"
+  PHASE_REASONING_LEVELS["book_reviewer"]="xhigh"
 
   # Cost/quality-tuned per-phase model assignment (aligned with storia_c).
   # Architect: structural/logical reasoning + strict constraint adherence.
   PHASE_MODEL_KEYS["architect"]="gpt-5.6-sol"
+  PHASE_MODEL_KEYS["architect2"]="gpt-5.6-sol"
+  # Adversarial Reviewer: a different provider from the Writer, to attack its inferences.
+  PHASE_MODEL_KEYS["adversarial"]="gpt-5.6-sol"
+  PHASE_MODEL_KEYS["book_reviewer"]="opus"
   # Researcher: native search grounding, low hallucination, low cost.
   PHASE_MODEL_KEYS["researcher"]="gemini-flash-3.8"
   # Writer Stage 1: strongest literary/prose fidelity.
@@ -264,20 +278,22 @@ describe_phase_model() {
 phase_selector_summary() {
   local selector="$1"
   case "$selector" in
-    all)
-      echo "architect=$(describe_phase_model architect), researcher=$(describe_phase_model researcher), writer1=$(describe_phase_model writer1), writer2=$(describe_phase_model writer2), editor=$(describe_phase_model editor), reviewer=$(describe_phase_model reviewer)"
+    all|status)
+      local p out=""
+      for p in "${PIPELINE_PHASES[@]}"; do out+="${p}=$(describe_phase_model "$p"), "; done
+      echo "${out%, }"
       ;;
     writer)
       echo "writer1=$(describe_phase_model writer1), writer2=$(describe_phase_model writer2)"
       ;;
     review_all|reviewer)
-      echo "reviewer=$(describe_phase_model reviewer)"
+      echo "reviewer=$(describe_phase_model reviewer), adversarial=$(describe_phase_model adversarial), editor=$(describe_phase_model editor)"
       ;;
-    architect|researcher|writer1|writer2|editor)
+    book_light|book_review)
+      echo "book_reviewer=$(describe_phase_model book_reviewer)"
+      ;;
+    architect|researcher|architect2|writer1|writer2|adversarial|editor)
       echo "${selector}=$(describe_phase_model "$selector")"
-      ;;
-    status)
-      echo "architect=$(describe_phase_model architect), researcher=$(describe_phase_model researcher), writer1=$(describe_phase_model writer1), writer2=$(describe_phase_model writer2), editor=$(describe_phase_model editor), reviewer=$(describe_phase_model reviewer)"
       ;;
     *)
       echo "custom phase selection"
@@ -294,14 +310,17 @@ print_phase_model_summary() {
 
 init_phase_model_defaults
 
-if [[ "${CHAPTER}" == "review_all" ]]; then
-  PHASE="review_all"
-fi
+case "${CHAPTER}" in
+  review_all)  PHASE="review_all" ;;
+  book_review) PHASE="book_review" ;;
+  prefazione|[0-9]|[0-9][0-9]) ;;
+  *) echo "Unknown chapter id: ${CHAPTER} (expected 0-50, prefazione, review_all or book_review)"; exit 1 ;;
+esac
 
 shift
 while [[ $# -gt 0 ]]; do
   case "$1" in
-    all|architect|researcher|writer|writer1|writer2|editor|reviewer|status)
+    all|architect|researcher|architect2|writer|writer1|writer2|adversarial|editor|reviewer|book_light|status)
       PHASE="$1"; shift ;;
     --force)    FORCE=true; shift ;;
     --dry-run)  DRY_RUN=true; shift ;;
@@ -323,19 +342,31 @@ while [[ $# -gt 0 ]]; do
 done
 
 # ─── FILE PATHS ────────────────────────────────────────────────────────────
-STRUTTURA="${PROJECT_DIR}/chapter_${CHAPTER}_struttura.md"
-DOSSIER="${PROJECT_DIR}/dossier_chapter_${CHAPTER}.md"
-DRAFT_PROSE="${PROJECT_DIR}/draft_prose_${CHAPTER}.md"
-CHAPTER_FILE="${PROJECT_DIR}/chapter_${CHAPTER}.md"
-FEEDBACK="${PROJECT_DIR}/feedback_loop.md"
-ACTIVITY="${PROJECT_DIR}/activity.md"
 INSTRUCTION="${PROJECT_DIR}/INSTRUCTION.md"
 STYLE_BIBLE="${PROJECT_DIR}/STYLE_BIBLE.md"
 PRD="${PROJECT_DIR}/PRD.md"
 ORACLE="${PROJECT_DIR}/oracle_questions.md"
-REVIEW="${PROJECT_DIR}/review_chapter_${CHAPTER}.md"
-REWRITE_PLAN="${PROJECT_DIR}/rewrite_plan_chapter_${CHAPTER}.md"
 BOOK_REWRITE_PLAN="${PROJECT_DIR}/BOOK_REWRITE_PLAN.md"
+BOOK_ARCH="${PROJECT_DIR}/BOOK_ARCHITECTURE.md"
+LEDGER="${PROJECT_DIR}/NARRATIVE_LEDGER.md"
+BOOK_REVIEW="${PROJECT_DIR}/book_review.md"
+GLOSSARY="${PROJECT_DIR}/NARRATIVE_GLOSSARY.md"
+CHAPTER_INDEX="${PROJECT_DIR}/chapter_index.md"
+FEEDBACK="${PROJECT_DIR}/feedback_loop.md"
+ACTIVITY="${PROJECT_DIR}/activity.md"
+
+set_chapter_paths() {
+  STRUTTURA="${PROJECT_DIR}/chapter_${CHAPTER}_struttura.md"
+  DOSSIER="${PROJECT_DIR}/dossier_chapter_${CHAPTER}.md"
+  EVIDENCE="${PROJECT_DIR}/evidence_chapter_${CHAPTER}.yaml"
+  DRAFT_PROSE="${PROJECT_DIR}/draft_prose_${CHAPTER}.md"
+  CHAPTER_FILE="${PROJECT_DIR}/chapter_${CHAPTER}.md"
+  STATE_FILE="${PROJECT_DIR}/chapter_${CHAPTER}.state"
+  ADVERSARIAL="${PROJECT_DIR}/adversarial_review_${CHAPTER}.md"
+  REVIEW="${PROJECT_DIR}/review_chapter_${CHAPTER}.md"
+  REWRITE_PLAN="${PROJECT_DIR}/rewrite_plan_chapter_${CHAPTER}.md"
+}
+set_chapter_paths
 
 # ─── COLORS ────────────────────────────────────────────────────────────────
 RED='\033[0;31m'; GREEN='\033[0;32m'; YELLOW='\033[1;33m'
@@ -418,7 +449,12 @@ The file must contain the exact terminal status you want Ralph to read, such as:
 - WRITER STAGE 2 DONE ✓ (...)
 - EDITOR PASS ✓ Score: X.X/10
 - EDITOR FAIL ✗ Score: X.X/10
+- ARCHITECT2 DONE ✓ (...)
+- ADVERSARIAL DONE ✓ (...)
+- EDITOR PASS ✓ Score: X.X/10 | GATES: PASS
 - REVIEWER PASS ✓ Score: X/60
+- BOOK LIGHT PASS ✓
+- BOOK REVIEW DONE ✓ (...)
 
 Do not only print the status to stdout. Persist it to '${OUTPUT_FILE}' before you stop.
 EOF
@@ -517,6 +553,66 @@ run_agent() {
   esac
 }
 
+# ─── STATES (book-local, Quindici) ─────────────────────────────────────────
+# Struttura state lives in the struttura file ("**Stato struttura:** X").
+# Chapter state lives in chapter_X.state (state=, fingerprint=, updated=).
+# Chapter states: DRAFT → EDITED → FACT_CHECKED → REVIEWED → APPROVED.
+CHAPTER_STATES=(NONE DRAFT EDITED FACT_CHECKED REVIEWED APPROVED)
+
+is_numeric_chapter() { [[ "$1" =~ ^[0-9]+$ ]]; }
+
+struttura_state() {
+  local f="${1:-$STRUTTURA}"
+  file_exists "$f" || { echo "MISSING"; return 0; }
+  local s
+  s=$(grep -m1 -oE '\*\*Stato struttura:\*\* *(SCAFFOLDED|RESEARCH_VALIDATED)' "$f" | grep -oE 'SCAFFOLDED|RESEARCH_VALIDATED' || true)
+  echo "${s:-UNKNOWN}"
+}
+
+# Fingerprint that ignores case, whitespace and punctuation: a change that
+# keeps it identical is typographic only and does not invalidate checks.
+text_fingerprint() {
+  local f="$1"
+  file_exists "$f" || { echo "none"; return 0; }
+  python3 -c 'import sys,hashlib
+t=open(sys.argv[1],encoding="utf-8").read().lower()
+print(hashlib.sha256("".join(c for c in t if c.isalnum()).encode()).hexdigest())' "$f"
+}
+
+get_state_field() {
+  local key="$1"
+  file_exists "$STATE_FILE" || { echo ""; return 0; }
+  grep -m1 "^${key}=" "$STATE_FILE" | cut -d= -f2- || true
+}
+
+chapter_state() { local s; s=$(get_state_field state); echo "${s:-NONE}"; }
+
+set_chapter_state() {
+  local new_state="$1" fp="${2:-}"
+  $DRY_RUN && { info "[DRY-RUN] Would set state ${new_state}"; return 0; }
+  {
+    echo "state=${new_state}"
+    echo "fingerprint=${fp:-$(get_state_field fingerprint)}"
+    echo "updated=$(timestamp)"
+  } > "$STATE_FILE"
+  ok "Chapter ${CHAPTER} state → ${new_state}"
+}
+
+state_rank() {
+  local i
+  for i in "${!CHAPTER_STATES[@]}"; do
+    [[ "${CHAPTER_STATES[$i]}" == "$1" ]] && { echo "$i"; return 0; }
+  done
+  echo 0
+}
+
+# True when the chapter text changed in substance since the Editor passed it.
+substance_changed_since_check() {
+  local saved; saved=$(get_state_field fingerprint)
+  [[ -z "$saved" ]] && return 0
+  [[ "$saved" != "$(text_fingerprint "$CHAPTER_FILE")" ]]
+}
+
 # ─── STATUS ────────────────────────────────────────────────────────────────
 show_status() {
   echo ""
@@ -537,27 +633,35 @@ show_status() {
   }
 
   check_file "Architect  (struttura)" "$STRUTTURA"
+  file_exists "$STRUTTURA" && info "Stato struttura: $(struttura_state)"
   check_file "Researcher (dossier)  " "$DOSSIER"
+  check_file "Researcher (evidence) " "$EVIDENCE"
   check_file "Writer S1  (draft)    " "$DRAFT_PROSE"
   check_file "Writer S2  (chapter)  " "$CHAPTER_FILE"
+  check_file "Adversarial review    " "$ADVERSARIAL"
 
   if file_exists "$FEEDBACK"; then
     warn "Editor     — feedback_loop.md exists (chapter needs revision)"
-    info "Run: ./ralph.sh ${CHAPTER} editor"
   else
     ok "Editor     — No feedback (clean state)"
   fi
 
   if file_exists "$ACTIVITY"; then
-    local entries; entries=$(grep -c "^## Circuit Breaker" "$ACTIVITY" 2>/dev/null || echo 0)
-    [[ $entries -gt 0 ]] && warn "Circuit Breaker — ${entries} event(s) logged in activity.md"
+    local entries; entries=$(grep -c "^## Circuit Breaker" "$ACTIVITY" 2>/dev/null || true)
+    [[ ${entries:-0} -gt 0 ]] && warn "Circuit Breaker — ${entries} event(s) logged in activity.md"
   fi
 
   if file_exists "$REVIEW"; then
-    ok "Reviewer   — review_chapter_${CHAPTER}.md exists"
-    file_exists "$REWRITE_PLAN" && warn "Reviewer   — rewrite_plan_chapter_${CHAPTER}.md exists (full rewrite needed)"
+    ok "Reviewer   — ${REVIEW##*/} exists"
+    file_exists "$REWRITE_PLAN" && warn "Reviewer   — ${REWRITE_PLAN##*/} exists (full rewrite needed)"
   else
-    warn "Reviewer   — No review (run: ./ralph.sh ${CHAPTER} reviewer)"
+    warn "Reviewer   — No review"
+  fi
+
+  local st; st=$(chapter_state)
+  info "Chapter state: ${st}"
+  if [[ "$(state_rank "$st")" -ge "$(state_rank FACT_CHECKED)" ]] && file_exists "$CHAPTER_FILE" && substance_changed_since_check; then
+    warn "Chapter text changed in substance after FACT_CHECKED: run ./ralph.sh ${CHAPTER} editor"
   fi
 
   echo ""
@@ -565,105 +669,85 @@ show_status() {
   echo ""
 }
 
-# ─── ARCHITECT ─────────────────────────────────────────────────────────────
+# Generic post-run check shared by most phases.
+finish_phase() {
+  local name="$1" exit_code="$2" log_file="$3" expect="$4" marker="$5" output="$6"
+  if [[ $exit_code -ne 0 ]]; then
+    err "${name}: ${RESOLVED_AGENT} exited with code ${exit_code}. Check log: ${log_file##*/}"
+    [[ -f "$log_file" && -s "$log_file" ]] && { warn "Log tail:"; tail -5 "$log_file" >&2; }
+    exit 1
+  fi
+  $DRY_RUN && { ok "[DRY-RUN] Would write: ${expect}"; return 0; }
+  if echo "$output" | grep -q "$marker" || file_exists "$expect"; then
+    ok "${name}: ${expect##*/}"
+    echo "$output" | grep "$marker" || true
+  else
+    err "${name}: ${RESOLVED_AGENT} ran but did not write ${expect##*/}. Check log: ${log_file##*/}"
+    [[ -f "$log_file" && -s "$log_file" ]] && { warn "Log tail:"; tail -5 "$log_file" >&2; }
+    exit 1
+  fi
+}
+
+# ─── ARCHITECT (phase 1: before research) ──────────────────────────────────
 run_architect() {
-  divider "🏛️  ARCHITECT — Chapter ${CHAPTER}"
+  divider "🏛️  ARCHITECT phase 1 — Chapter ${CHAPTER}"
 
   if ! should_run "$STRUTTURA"; then
-    ok "Struttura exists. Skipping (--force to override)."
+    ok "Struttura exists ($(struttura_state)). Skipping phase 1 (--force to redo)."
     info "$STRUTTURA"
     return 0
   fi
 
-  local prev=$((CHAPTER - 1))
   local prev_context=""
-  file_exists "${PROJECT_DIR}/chapter_${prev}.md" && \
-    prev_context="- Skim previous chapter for narrative continuity: ${PROJECT_DIR}/chapter_${prev}.md"
+  if is_numeric_chapter "$CHAPTER"; then
+    local prev=$((CHAPTER - 1))
+    file_exists "${PROJECT_DIR}/chapter_${prev}.md" && \
+      prev_context="- Skim the previous chapter for continuity: ${PROJECT_DIR}/chapter_${prev}.md"
+  fi
 
   local log_file; log_file=$(log_run "architect")
-  log "Running Architect... (log: ${log_file##*/})"
+  log "Running Architect phase 1... (log: ${log_file##*/})"
 
   local PROMPT
   PROMPT=$(cat <<ENDPROMPT
-You are THE ARCHITECT — System 2 strategist for this book project.
-You do not write prose. You write Specs, Beat Lists, and Narrative Utility Functions (NUFs).
+You are THE CHAPTER ARCHITECT, phase 1 (before research), for this book project.
+You do not write prose. You write a falsifiable plan: hypotheses, not theses.
 
 ## Read These Files First (in this order)
-1. Read ${INSTRUCTION} — your role definition, NUF format, and pipeline rules
-2. Read ${PRD} — the full book vision, chapter structure, and success criteria
-3. Read ${STYLE_BIBLE} — voice, tone, and the quality bar
+1. Read ${INSTRUCTION} — sections 2 and 3 (pipeline, states, Architect phase 1)
+2. Read ${PRD} — content contract (4.1), analysis tools (6), book principle (7)
+3. Read ${BOOK_ARCH} — this chapter's function, suggested architecture and indicative target
+4. Read ${LEDGER} — what earlier chapters actually wrote (do not repeat their openings, structures, endings)
+5. Read ${STYLE_BIBLE}
 ${prev_context}
-
-## Your Task
-Design Chapter ${CHAPTER} so it passes both quality gates:
-- EDITOR: NUF scoring ≥ 8.5/10
-- REVIEWER: editorial score ≥ 48/60 across 6 dimensions
 
 ## Output: Write EXACTLY This File Using the Write Tool
 ${STRUTTURA}
 
-CRITICAL: Use the Write tool to save to disk. Do NOT print to stdout.
+It must start with the line "**Stato struttura:** SCAFFOLDED" (after the title) and contain, in order:
+Pre-flight checks; "Ipotesi di lavoro [HYPOTHESIS]" (hypothesis, research question, what would falsify it);
+Grado di certezza; Aperture possibili; Persona e seconda vita (with "Ipotesi sulla linea [HYPOTHESIS]" and the six
+dimensions origine, realizzazione, diffusione, controllo, conseguenze, memoria, qualitative only); Punti contesi;
+NUF in three categories (factual [BLOCCANTE], understanding [BLOCCANTE], narrative [QUALITATIVO]) that do not
+presuppose the research result; BEAT LIST as a proposal fitting the suggested architecture (4-8 beats, indicative
+word targets summing to the chapter target); REVIEWER READINESS NOTES; RESEARCHER BRIEF; TARGET.
+No mandatory opening type, no mandatory closing, no obligation to debunk a popular myth.
 
-## Required Structure (derive specifics from INSTRUCTION.md NUF format)
-
-### NUFs (Goal Scoring)
-Define at least 3 NUFs from the INSTRUCTION.md NUF template.
-Each NUF states what the reader must be able to do, feel, or know after reading.
-Format per INSTRUCTION.md.
-
-### BEAT LIST
-5–8 beats. Each beat:
-- Title and core question
-- Audience tag (from INSTRUCTION.md beat tagging convention)
-- Word count target (800–1200 words per beat)
-- Key facts the Researcher must find (derive from PRD chapter goals)
-
-### REVIEWER READINESS NOTES
-- Tension points (≥2): where the narrative must create genuine stakes
-- Key chains to make explicit (e.g., cause → consequence → reader action)
-- Risk proportionality guards: if any risk or cost is mentioned, state the balancing context
-
-### RESEARCHER BRIEF
-Exact search queries for the Researcher.
-- Web search terms
-- Document types to prioritize
-- Specific facts, dates, names, or numbers to hunt for
-
-### TARGET
-Word count: per PRD.md chapter length preference
-Opening hook strategy: one sentence
-Closing beat promise: one sentence
-
-## After Writing
-Use the Write tool to save the file. Then print ONLY: "ARCHITECT DONE ✓"
+After writing, print ONLY: "ARCHITECT DONE ✓"
 ENDPROMPT
 )
 
   local output exit_code=0
   output=$(run_agent "architect" "$PROMPT" "$log_file") || exit_code=$?
-  if [[ $exit_code -ne 0 ]]; then
-    err "Architect: ${RESOLVED_AGENT} exited with code ${exit_code}. Check log: ${log_file##*/}"
-    [[ -f "$log_file" && -s "$log_file" ]] && { warn "Log tail:"; tail -5 "$log_file" >&2; }
-    exit 1
-  fi
-  $DRY_RUN && { ok "[DRY-RUN] Would write: $STRUTTURA"; return 0; }
-
-  if echo "$output" | grep -q "ARCHITECT DONE" || file_exists "$STRUTTURA"; then
-    ok "Struttura written: $STRUTTURA"
-  else
-    err "Architect: ${RESOLVED_AGENT} ran but did not write struttura. Check log: ${log_file##*/}"
-    [[ -f "$log_file" && -s "$log_file" ]] && { warn "Log tail:"; tail -5 "$log_file" >&2; }
-    exit 1
-  fi
+  finish_phase "Architect phase 1" "$exit_code" "$log_file" "$STRUTTURA" "ARCHITECT DONE" "$output"
 }
 
 # ─── RESEARCHER ────────────────────────────────────────────────────────────
 run_researcher() {
   divider "🕵️  RESEARCHER — Chapter ${CHAPTER}"
 
-  if ! should_run "$DOSSIER"; then
-    ok "Dossier exists. Skipping (--force to override)."
-    info "$DOSSIER"
+  if ! $FORCE && file_exists "$DOSSIER" && file_exists "$EVIDENCE"; then
+    ok "Dossier and evidence ledger exist. Skipping (--force to override)."
     return 0
   fi
 
@@ -676,107 +760,140 @@ run_researcher() {
   log "Running Researcher... (log: ${log_file##*/})"
 
   local oracle_line=""
-  file_exists "$ORACLE" && oracle_line="4. Read ${ORACLE} — check existing answers before searching"
+  file_exists "$ORACLE" && oracle_line="5. Read ${ORACLE} — check existing answers before searching"
 
   local PROMPT
   PROMPT=$(cat <<ENDPROMPT
-You are THE RESEARCHER — Forensic investigator for this book project.
-Prime directive: No invention. No narrative. Only sourced, triangulated facts.
-If you cannot find a fact, mark it [UNVERIFIED: description] — never guess.
+You are THE RESEARCHER — forensic investigator for this book project.
+Prime directive: no invention, no narrative. You may contradict the Architect's hypotheses, and you must say so.
 
 ## Read These Files First
-1. Read ${STRUTTURA} — focus on the RESEARCHER BRIEF section for exact queries
-2. Read ${INSTRUCTION} — your role definition and verification rules
-3. Read ${PRD} — understand the book's topic, angle, and audience
+1. Read ${STRUTTURA} — hypotheses, contested points and RESEARCHER BRIEF
+2. Read ${INSTRUCTION} — section 3, Researcher: sources, evidence ledger schema, triangulation by adequacy
+3. Read ${PRD} — sections 4.1, 6 and 7
+4. Read ${LEDGER} — facts already explained in earlier chapters
 ${oracle_line}
 
-## Fractal Search Protocol (execute all 4 loops)
+## Method
+- Loop 1 (Macro): dates, places and chronology; for each event the oldest source and its distance in years.
+- Loop 2 (People): predecessors, rivals, collaborators, editors, successors, institutions, with dates.
+- Loop 3 (Concrete detail): only details attested by a source (places, objects, documents, numbers, quotes).
+- Loop 4 (Triangulation by adequacy, not count): two modern books citing one chronicle are not independent;
+  one authentic primary document can suffice. Record type, temporal proximity and independence of each source.
+- For the six dimensions of the line (origine, realizzazione, diffusione, controllo, conseguenze, memoria),
+  collect evidence; do not decide the line.
 
-### Loop 1 — Macro (Baseline)
-Web search for the foundational context of each beat topic.
-Get dates, names, key events right. Wikipedia for the frame.
-Extract: exact quotes, dates, named people, institutions.
+## Output 1: Write ${DOSSIER}
+Sections [PUBLIC] (each fact with a reader label: documentato / tradizione / ricostruzione), [SHADOW]
+(attested concrete details), [CONFLICT] (contradictions between sources and schools), and a final section
+"Ipotesi della struttura" saying for each hypothesis whether the evidence supports, corrects or refutes it,
+citing claim ids. Facts that cannot be verified: [BLOCKED: needs human input — what is missing].
 
-### Loop 2 — Pivot (Specific)
-Web search for specific events, people, places, and institutions from the RESEARCHER BRIEF.
-Look for primary sources: interviews, official documents, archived journalism.
-Minimum 3 distinct searches. Aim for 5–6 for a thorough dossier.
+## Output 2: Write ${EVIDENCE}
+A YAML list, one item per material claim, with exactly the fields of the schema in INSTRUCTION.md section 3
+(claim_id, claim, claim_type, sources with ref/type/temporal_proximity/independence/locator, confidence,
+historiographical_status, narrative_label, narrative_usage, limitations, supports_hypotheses,
+challenges_hypotheses, verification_status).
 
-### Loop 3 — Sensory (Shadow Data)
-Hunt specifically for micro-details that make prose feel real:
-- Prices, costs, wages (exact figures with year)
-- Durations, distances, quantities
-- Physical descriptions: what things looked like, smelled like, sounded like
-- Direct quotes from real people
-- Weather, time of day, specific locations
-
-### Loop 4 — Triangulation
-Cross-reference every key claim across ≥2 independent sources.
-Flag conflicts as [CONFLICT: source A says X, source B says Y].
-Add any unanswerable questions to ${ORACLE}.
-
-## Output: Write EXACTLY This File Using the Write Tool
-${DOSSIER}
-
-CRITICAL: Use the Write tool to save to disk. Do NOT print to stdout.
-
-## Required Format (three sections ONLY — no narrative prose)
-
-### [PUBLIC]
-General facts: historical context, public records, published sources.
-Format: **Source:** [URL or publication] | **Fact:** [verbatim or precise paraphrase]
-
-### [SHADOW]
-Sensory micro-details: prices, smells, sounds, weather, direct quotes, physical descriptions.
-Format: **Source:** [URL or publication] | **Detail:** [exact sensory or numerical detail]
-
-### [CONFLICT]
-Contradictions between sources. Use tables when comparing.
-Format: | Claim | Source A | Source B | Resolution |
-
-## After Writing
-Use the Write tool to save the file. Then print ONLY: "RESEARCHER DONE ✓ ([N] facts collected)"
+After writing both files, print ONLY: "RESEARCHER DONE ✓ ([N] claims in the evidence ledger)"
 ENDPROMPT
 )
 
   local output exit_code=0
   output=$(run_agent "researcher" "$PROMPT" "$log_file") || exit_code=$?
-  if [[ $exit_code -ne 0 ]]; then
-    err "Researcher: ${RESOLVED_AGENT} exited with code ${exit_code}. Check log: ${log_file##*/}"
-    [[ -f "$log_file" && -s "$log_file" ]] && { warn "Log tail:"; tail -5 "$log_file" >&2; }
+  finish_phase "Researcher" "$exit_code" "$log_file" "$DOSSIER" "RESEARCHER DONE" "$output"
+  if ! $DRY_RUN && ! file_exists "$EVIDENCE"; then
+    err "Researcher did not write the evidence ledger ${EVIDENCE##*/}. Re-run: ./ralph.sh ${CHAPTER} researcher --force"
     exit 1
   fi
-  $DRY_RUN && { ok "[DRY-RUN] Would write: $DOSSIER"; return 0; }
+}
 
-  if echo "$output" | grep -q "RESEARCHER DONE" || file_exists "$DOSSIER"; then
-    ok "Dossier written: $DOSSIER"
-    echo "$output" | grep "RESEARCHER DONE" || true
-  else
-    err "Researcher: ${RESOLVED_AGENT} ran but did not write dossier. Check log: ${log_file##*/}"
-    [[ -f "$log_file" && -s "$log_file" ]] && { warn "Log tail:"; tail -5 "$log_file" >&2; }
+# ─── ARCHITECT (phase 2: after research) ───────────────────────────────────
+architect2_needed() {
+  [[ "$(struttura_state)" != "RESEARCH_VALIDATED" ]] && return 0
+  # Research redone after validation: the struttura must be validated again.
+  [[ "$DOSSIER" -nt "$STRUTTURA" || "$EVIDENCE" -nt "$STRUTTURA" ]] && return 0
+  return 1
+}
+
+run_architect2() {
+  divider "🏛️  ARCHITECT phase 2 — Chapter ${CHAPTER} (research validation)"
+
+  if ! $FORCE && ! $DRY_RUN && ! architect2_needed; then
+    ok "Struttura is RESEARCH_VALIDATED and newer than the research. Skipping (--force to redo)."
+    return 0
+  fi
+
+  if ! $DRY_RUN; then
+    for f in "$STRUTTURA" "$DOSSIER" "$EVIDENCE"; do
+      file_exists "$f" || { err "Missing ${f##*/}. Run the earlier phases first."; exit 1; }
+    done
+    [[ "$(struttura_state)" == "RESEARCH_VALIDATED" ]] && warn "Research is newer than the validated struttura: validating again."
+  fi
+
+  local log_file; log_file=$(log_run "architect2")
+  log "Running Architect phase 2... (log: ${log_file##*/})"
+
+  local PROMPT
+  PROMPT=$(cat <<ENDPROMPT
+You are THE CHAPTER ARCHITECT, phase 2 (after research), for this book project.
+You do not write prose. You revise the chapter plan in the light of the evidence.
+
+## Read These Files First
+1. Read ${INSTRUCTION} — section 2.1 (states) and section 3 (Architect phase 2)
+2. Read ${STRUTTURA} — the current plan (its hypotheses are HYPOTHESIS, not facts)
+3. Read ${DOSSIER} and ${EVIDENCE} — the evidence, including the section "Ipotesi della struttura"
+4. Read ${BOOK_ARCH} and ${LEDGER} — suggested architecture and what earlier chapters actually wrote
+5. Read ${PRD} — sections 4.1, 6 and 7
+
+## Task
+- Turn each hypothesis into a FINDING supported by claim ids, or abandon it and say why.
+- Place the line for each dimension (origine, realizzazione, diffusione, controllo, conseguenze, memoria)
+  on the evidence only. Qualitative, no scores.
+- Confirm or change the suggested architecture, with the reason; keep the chapter different from the ledger.
+- Redesign the beats on what the material really allows: no scene the dossier does not support.
+- Update the factual NUFs with verified claim ids; keep understanding NUFs neutral about the result.
+- Mark contested points the evidence did not confirm as not to be used.
+
+## Output
+Edit ${STRUTTURA} in place: set the line "**Stato struttura:** RESEARCH_VALIDATED" and add a section
+"## Revisione dopo la ricerca" listing what changed with respect to the hypotheses.
+
+After writing, print ONLY: "ARCHITECT2 DONE ✓ ([N] hypotheses confirmed, [M] corrected or abandoned)"
+ENDPROMPT
+)
+
+  local output exit_code=0
+  output=$(run_agent "architect2" "$PROMPT" "$log_file") || exit_code=$?
+  finish_phase "Architect phase 2" "$exit_code" "$log_file" "$STRUTTURA" "ARCHITECT2 DONE" "$output"
+  if ! $DRY_RUN && [[ "$(struttura_state)" != "RESEARCH_VALIDATED" ]]; then
+    err "Architect phase 2 did not set the struttura to RESEARCH_VALIDATED. Check log: ${log_file##*/}"
     exit 1
   fi
 }
 
 # ─── WRITER STAGE 1 ────────────────────────────────────────────────────────
 run_writer1() {
-  divider "✍️  WRITER Stage 1 — Chapter ${CHAPTER} (Prose Engine)"
+  divider "✍️  WRITER Stage 1 — Chapter ${CHAPTER} (prose)"
 
   if ! should_run "$DRAFT_PROSE"; then
     ok "Draft prose exists. Skipping (--force to override)."
-    info "$DRAFT_PROSE"
     return 0
   fi
 
-  if ! $DRY_RUN && ! file_exists "$DOSSIER"; then
-    err "Dossier not found. Run: ./ralph.sh ${CHAPTER} researcher"
-    exit 1
+  if ! $DRY_RUN; then
+    file_exists "$DOSSIER" || { err "Dossier not found. Run: ./ralph.sh ${CHAPTER} researcher"; exit 1; }
+    if [[ "$(struttura_state)" != "RESEARCH_VALIDATED" ]] || architect2_needed; then
+      err "Struttura state is $(struttura_state): the Writer needs RESEARCH_VALIDATED, newer than dossier and evidence ledger."
+      err "Run: ./ralph.sh ${CHAPTER} architect2"
+      exit 1
+    fi
   fi
 
   local feedback_directive=""
   if file_exists "$FEEDBACK"; then
     warn "feedback_loop.md found — Writer will address Editor feedback."
-    feedback_directive="CRITICAL FIRST STEP: Read ${FEEDBACK} before writing anything. Address every point listed."
+    feedback_directive="0. FIRST read ${FEEDBACK} and fix every violated gate and every missing NUF it lists."
   fi
 
   local log_file; log_file=$(log_run "writer1")
@@ -784,93 +901,44 @@ run_writer1() {
 
   local PROMPT
   PROMPT=$(cat <<ENDPROMPT
-You are THE WRITER — Stage 1 Prose Engine for this book project.
+You are THE WRITER, Stage 1 (prose), for this book project.
 
-## Read These Files (in order — stateless, read everything fresh)
-${feedback_directive:+0. ${feedback_directive}}
-1. Read ${STYLE_BIBLE} — your persona (§ Persona section), voice rules, forbidden patterns, and sensory mandate
-2. Read ${STRUTTURA} — NUFs, BEAT LIST, and REVIEWER READINESS NOTES (your full specification)
-3. Read ${DOSSIER} — ALL facts come exclusively from here. Invent nothing.
-4. Read ${INSTRUCTION} — anti-patterns and forbidden vocabulary for this project
+## Read These Files (stateless, read everything fresh)
+${feedback_directive}
+1. Read ${STYLE_BIBLE} — the persona "Lo storico narratore" and its activation phrase; documentary integrity
+2. Read ${STRUTTURA} — the RESEARCH_VALIDATED plan: findings, line by dimension, beats, NUFs
+3. Read ${EVIDENCE} and ${DOSSIER} — every material claim comes from the evidence ledger, with its reader label
+4. Read ${LEDGER} — what earlier chapters already explained and how they opened and closed
+5. Read ${INSTRUCTION} — section 3, Writer Stage 1
 
-## Activate Your Persona
-Before writing the first word, read the § Persona section of STYLE_BIBLE.md.
-Read the activation phrase. Inhabit it. Every sentence must come from that voice.
-
-## Stage 1 Task: Write the Raw Narrative
-Follow the BEAT LIST from struttura exactly. Cover every beat in sequence.
-Execute the REVIEWER READINESS NOTES: hit every tension point, every key chain.
-Output is raw narrative prose — no fenced formatting yet. Stage 2 handles structure.
-
-## Mandatory Rules
-
-### Sentence Rhythm (Non-Negotiable)
-Vary sentence length within every paragraph.
-Short sentences (≤8 words) must alternate with long ones (20–30 words).
-If all sentences in a paragraph are within 3 words of each other: rewrite it.
-
-### Sensory Grounding
-Every scene must contain ≥1 physical detail from the [SHADOW] section of the dossier.
-Prices, smells, sounds, temperatures, direct quotes — these are what make prose feel real.
-No abstract observation without a sensory anchor within 2 paragraphs.
-
-### Forbidden Patterns (Editor will reject on sight)
-- "As we know..." / "It's important to note..." / "Needless to say..."
-- Bullet-point prose in narrative sections
-- Any claim not present in the dossier
-- Generic observations without specific sourced detail
-- Persona-specific forbidden moves listed in STYLE_BIBLE.md § Persona
-
-### Paragraph Function Typing
-Every paragraph serves ONE function. Use this mix per scene:
-- Tension (1/scene, at open): create stakes
-- Explain (2–3/scene): teach how something works
-- Demonstrate (1–2/scene): evidence — quote, number, case detail
-- Concede (≥1/scene, MANDATORY): acknowledge a trade-off or limitation
-- Synthesize (1/scene, at close): connect the dots
-
-### Counter-Objections (Mandatory)
-≥2 counter-objections per chapter. State each objection in its strongest form.
-Respond with evidence from the dossier. Acknowledge residual uncertainty.
-
-### If You Hit the Token Limit
-Stop at a clean beat boundary. Write [CONTINUE: next beat is "Beat X: description"]
-Do NOT summarize remaining beats.
+## Rules
+- Follow the design of the struttura, not a mechanical order; the form fits this chapter's material.
+- Never invent a scene, dialogue, thought, feeling, gesture, weather or setting. General context does not
+  authorise a particular detail. When sources do not allow a scene, narrate the document, the tradition or the gap.
+- Make the certainty grade visible when it changes understanding, not at every sentence.
+- Keep influence, merit, causal contribution and responsibility distinct (PRD section 7).
+- No prescribed frequency of scenes, sensory details, breaks or short sentences; no memorable closing line for effect.
+- If you hit the token limit, stop at a clean boundary and write [CONTINUE: what comes next].
 
 ## Output: Write EXACTLY This File Using the Write Tool
 ${DRAFT_PROSE}
 
-CRITICAL: Use the Write tool to save to disk. Do NOT print to stdout.
-After writing, print ONLY: "WRITER STAGE 1 DONE ✓ (~[word count] words, beats covered: [X/Y])"
+After writing, print ONLY: "WRITER STAGE 1 DONE ✓ (~[word count] words)"
 ENDPROMPT
 )
 
   local output exit_code=0
   output=$(run_agent "writer1" "$PROMPT" "$log_file") || exit_code=$?
-  if [[ $exit_code -ne 0 ]]; then
-    err "Writer S1: ${RESOLVED_AGENT} exited with code ${exit_code}. Check log: ${log_file##*/}"
-    [[ -f "$log_file" && -s "$log_file" ]] && { warn "Log tail:"; tail -5 "$log_file" >&2; }
-    exit 1
-  fi
-  $DRY_RUN && { ok "[DRY-RUN] Would write: $DRAFT_PROSE"; return 0; }
-
-  if echo "$output" | grep -q "WRITER STAGE 1 DONE" || file_exists "$DRAFT_PROSE"; then
-    ok "Draft prose written: $DRAFT_PROSE"
-    echo "$output" | grep "WRITER STAGE 1 DONE" || true
-  else
-    err "Writer S1: ${RESOLVED_AGENT} ran but did not write draft prose. Check log: ${log_file##*/}"
-    [[ -f "$log_file" && -s "$log_file" ]] && { warn "Log tail:"; tail -5 "$log_file" >&2; }
-    exit 1
-  fi
+  finish_phase "Writer S1" "$exit_code" "$log_file" "$DRAFT_PROSE" "WRITER STAGE 1 DONE" "$output"
+  set_chapter_state DRAFT ""
 }
 
-# ─── WRITER STAGE 2 ────────────────────────────────────────────────────────
+# ─── WRITER STAGE 2 (subtraction pass) ─────────────────────────────────────
 run_writer2() {
-  divider "✍️  WRITER Stage 2 — Chapter ${CHAPTER} (Refinement Engine)"
+  divider "✂️  WRITER Stage 2 — Chapter ${CHAPTER} (subtraction pass)"
 
   if ! should_run "$CHAPTER_FILE"; then
     ok "Chapter file exists. Skipping (--force to override)."
-    info "$CHAPTER_FILE"
     return 0
   fi
 
@@ -880,80 +948,102 @@ run_writer2() {
   fi
 
   local log_file; log_file=$(log_run "writer2")
-  log "Running Writer Stage 2... (log: ${log_file##*/})"
+  log "Running Writer Stage 2 (subtraction)... (log: ${log_file##*/})"
 
   local PROMPT
   PROMPT=$(cat <<ENDPROMPT
-You are THE WRITER — Stage 2 Refinement Engine for this book project.
-Task: Transform raw prose into the final formatted chapter.
+You are THE WRITER, Stage 2: the subtraction pass, for this book project.
+Your job is to remove, not to add.
 
-## Read These Files (in order — stateless)
-1. Read ${STYLE_BIBLE} — all formatting rules, voice rules, Anti-AI checklist
-2. Read ${DRAFT_PROSE} — the narrative to refine (do not change the substance)
-3. Read ${STRUTTURA} — verify NUFs are satisfied and all beats are covered
+## Read These Files
+1. Read ${STYLE_BIBLE} — persona, closed list of banned phrases, patterns to avoid, editorial checklist
+2. Read ${DRAFT_PROSE} — the text to cut
+3. Read ${LEDGER} — what the reader already knows from earlier chapters
 
-## Your Task
-Apply the STYLE_BIBLE rules to the raw prose. Do not change the substance — only refine.
+## Remove
+Superfluous phrasing; showy voice; unnecessary transitions; sententious endings of paragraphs or sections;
+redundant demonstrations (one example where there are three); repeated explanations; antitheses, paradoxes
+and memorable lines made for effect; anything the ledger shows was already explained.
 
-Key checks:
-- Does the prose still sound like the persona (§ Persona) after refinement? If it drifted to generic AI voice, rewrite.
-- Are all sentences from the Anti-AI checklist clean?
-- Does every scene have a physical sensory detail?
-- Do all paragraph functions match the mix (Tension / Explain / Demonstrate / Concede / Synthesize)?
-- Are all forbidden patterns removed?
+## Preserve
+The natural variation of sentences; every fact and its certainty label; the order and form of the draft.
+Do not introduce new facts. Do not change what the evidence supports.
 
-## Footer Comment (add at end of file)
-\`\`\`
-<!-- WORD COUNT: ~X -->
-<!-- PERSONA CHECK: [does the chapter sound like the persona?] Pass/Fail — reason -->
-<!-- NUF CHECK: [list each NUF with ✅ or ⚠️] -->
-<!-- ANTI-AI CHECK: [any flags from the checklist?] -->
-\`\`\`
+## Glossary
+Append to ${GLOSSARY} one line per new central concept: **[term]** — [how this book uses it, in one sentence].
 
 ## Output: Write EXACTLY This File Using the Write Tool
 ${CHAPTER_FILE}
 
-CRITICAL: Use the Write tool to save to disk. Do NOT print to stdout.
-After writing, print ONLY: "WRITER STAGE 2 DONE ✓ (~[word count] words)"
+After writing, print ONLY: "WRITER STAGE 2 DONE ✓ (~[word count] words, ~[removed] words removed)"
 ENDPROMPT
 )
 
   local output exit_code=0
   output=$(run_agent "writer2" "$PROMPT" "$log_file") || exit_code=$?
-  if [[ $exit_code -ne 0 ]]; then
-    err "Writer S2: ${RESOLVED_AGENT} exited with code ${exit_code}. Check log: ${log_file##*/}"
-    [[ -f "$log_file" && -s "$log_file" ]] && { warn "Log tail:"; tail -5 "$log_file" >&2; }
-    exit 1
-  fi
-  $DRY_RUN && { ok "[DRY-RUN] Would write: $CHAPTER_FILE"; return 0; }
-
-  if echo "$output" | grep -q "WRITER STAGE 2 DONE" || file_exists "$CHAPTER_FILE"; then
-    ok "Chapter written: $CHAPTER_FILE"
-    echo "$output" | grep "WRITER STAGE 2 DONE" || true
-  else
-    err "Writer S2: ${RESOLVED_AGENT} ran but did not write chapter file. Check log: ${log_file##*/}"
-    [[ -f "$log_file" && -s "$log_file" ]] && { warn "Log tail:"; tail -5 "$log_file" >&2; }
-    exit 1
-  fi
+  finish_phase "Writer S2" "$exit_code" "$log_file" "$CHAPTER_FILE" "WRITER STAGE 2 DONE" "$output"
+  set_chapter_state EDITED ""
 }
 
-# ─── EDITOR ────────────────────────────────────────────────────────────────
-run_editor() {
-  divider "⚖️  EDITOR — Chapter ${CHAPTER} (NUF Audit + Stop-Hook)"
+# ─── ADVERSARIAL REVIEWER ──────────────────────────────────────────────────
+run_adversarial() {
+  divider "🗡️  ADVERSARIAL REVIEWER — Chapter ${CHAPTER}"
 
-  if ! $DRY_RUN && ! file_exists "$CHAPTER_FILE"; then
-    err "Chapter file not found. Run: ./ralph.sh ${CHAPTER} writer"
-    exit 1
+  if ! $FORCE && ! $DRY_RUN && file_exists "$ADVERSARIAL" && [[ "$ADVERSARIAL" -nt "$CHAPTER_FILE" ]]; then
+    ok "Adversarial review is newer than the chapter. Skipping (--force to redo)."
+    return 0
   fi
 
-  if ! $DRY_RUN && ! file_exists "$STRUTTURA"; then
-    err "Struttura not found. Cannot score without NUF definitions."
-    exit 1
+  if ! $DRY_RUN; then
+    for f in "$CHAPTER_FILE" "$DOSSIER" "$EVIDENCE"; do
+      file_exists "$f" || { err "Missing ${f##*/}."; exit 1; }
+    done
+  fi
+
+  local log_file; log_file=$(log_run "adversarial")
+  log "Running Adversarial Reviewer... (log: ${log_file##*/})"
+
+  local PROMPT
+  PROMPT=$(cat <<ENDPROMPT
+You are THE ADVERSARIAL REVIEWER for this book project. You do not judge or edit prose.
+You attack the chapter's causal inferences, its neglected competing interpretations and its attributions
+(to the person, to predecessors, collaborators, successors).
+
+## Read These Files
+1. Read ${CHAPTER_FILE}
+2. Read ${EVIDENCE} and ${DOSSIER}
+3. Read ${STRUTTURA} — the findings the chapter is supposed to rest on
+4. Read ${PRD} — section 7 (causal contribution, merit, influence, responsibility are distinct)
+
+## Output: Write ${ADVERSARIAL}
+One finding per item, quoting the exact sentence, with the claim ids involved, marked:
+- BLOCKING: unsupported material claim; fabricated quote; invented scene, dialogue, thought or detail;
+  material factual error; misleading attribution; causal conclusion not supported by the evidence.
+- ADVISORY: a competing interpretation or a counter-argument the chapter should consider.
+Do not modify ${CHAPTER_FILE}.
+
+After writing, print ONLY: "ADVERSARIAL DONE ✓ ([B] blocking, [A] advisory)"
+ENDPROMPT
+)
+
+  local output exit_code=0
+  output=$(run_agent "adversarial" "$PROMPT" "$log_file") || exit_code=$?
+  finish_phase "Adversarial Reviewer" "$exit_code" "$log_file" "$ADVERSARIAL" "ADVERSARIAL DONE" "$output"
+}
+
+# ─── EDITOR (hard factual gates + NUFs) ────────────────────────────────────
+run_editor() {
+  divider "⚖️  EDITOR — Chapter ${CHAPTER} (factual gates + NUF)"
+
+  if ! $DRY_RUN; then
+    for f in "$CHAPTER_FILE" "$STRUTTURA" "$EVIDENCE" "$ADVERSARIAL"; do
+      file_exists "$f" || { err "Missing ${f##*/}. Run the earlier phases first."; exit 1; }
+    done
   fi
 
   if $DRY_RUN; then
-    ok "[DRY-RUN] Would score: $CHAPTER_FILE against NUFs in struttura"
-    ok "[DRY-RUN] Would write: $FEEDBACK (on FAIL) or delete it (on PASS)"
+    ok "[DRY-RUN] Would check hard factual gates, score blocking NUFs (10 × sum / count, threshold 8.5)"
+    ok "[DRY-RUN] Would set state FACT_CHECKED on PASS, or write $FEEDBACK on FAIL"
     return 0
   fi
 
@@ -967,56 +1057,37 @@ run_editor() {
 
     local PROMPT
     PROMPT=$(cat <<ENDPROMPT
-You are THE EDITOR — Quality Gate for this book project.
-You do not write. You score, block, and generate repair instructions.
+You are THE EDITOR — factual and editorial gate for this book project.
+You do not write prose. You check, score and block.
 
-## Read These Files (stateless — read everything fresh)
-1. Read ${STRUTTURA} — NUF definitions (the contract the Writer must satisfy)
-2. Read ${STYLE_BIBLE} — the quality standard and Anti-AI checklist
-3. Read ${CHAPTER_FILE} — the chapter to audit
+## Read These Files (stateless)
+1. Read ${INSTRUCTION} — section 3, Editor: hard gates, NUF categories, normalisation, threshold
+2. Read ${STRUTTURA} — the NUFs (factual and understanding are BLOCCANTE, narrative is QUALITATIVO)
+3. Read ${CHAPTER_FILE}
+4. Read ${EVIDENCE} and ${DOSSIER}
+5. Read ${ADVERSARIAL} — every BLOCKING finding must be resolved in the text
+6. Read ${STYLE_BIBLE} — the 15-question editorial checklist
+7. Read ${LEDGER} — for the separate narrative-variety check
 
-## NUF Scoring
-Score each NUF from struttura: 0 (not achieved), 0.5 (partially achieved), 1 (fully achieved).
-Sum the scores. Pass threshold = 8.5/10. Adjust denominator to number of NUFs × 2.
+## Step 1 — Hard factual gates (independent of any score)
+FAIL if any of: unsupported material claim; fabricated quote; invented scene, dialogue, thought or detail;
+material factual error; misleading attribution; unsupported causal conclusion; unresolved BLOCKING
+adversarial finding. Quote each violation.
 
-## STYLE_BIBLE Audit (run every item from the checklist)
-Report style failures as warnings. The NUF score is the only pass/fail criterion.
-Style issues go into feedback_loop.md for the Writer to fix on retry.
+## Step 2 — NUFs
+Score each BLOCCANTE NUF 0, 0.5 or 1. Score = 10 × sum / number of BLOCCANTE NUFs.
+Any BLOCCANTE NUF at 0 fails the chapter. QUALITATIVO NUFs get a reasoned judgement, no score.
+The threshold is absolute and the same for every chapter: 8.5. Chapter 1 is not a baseline.
 
-Key checks (derive specifics from STYLE_BIBLE):
-□ Sentence rhythm: no paragraph with all sentences within 3 words of each other
-□ Sensory grounding: ≥1 physical detail from [SHADOW] dossier per scene
-□ Paragraph function mix: ≥1 Concede paragraph per scene (mandatory)
-□ Forbidden patterns: none of the banned phrases from STYLE_BIBLE
-□ Persona consistency: prose sounds like the persona (§ Persona), not generic AI
-□ Counter-objections: ≥2 per chapter, evidence-based, uncertainty acknowledged
-□ No invented facts: every claim traceable to dossier
+## Step 3 — Editorial checklist and variety (warnings only)
+Answer the 15 questions with reasoned judgement. Compare with the ledger for repeated openings,
+structures, endings, metaphors and devices.
 
 ## Verdict
-
-### If PASS (NUF score ≥ 8.5):
-Print: "EDITOR PASS ✓ Score: X.X/10"
-Print NUF breakdown.
-Delete feedback_loop.md if it exists: use Bash to run: rm -f ${FEEDBACK}
-
-### If FAIL (NUF score < 8.5):
-Print: "EDITOR FAIL ✗ Score: X.X/10"
-Print NUF breakdown with failure reasons.
-Use Write tool to write ${FEEDBACK} with:
-
-#### Missing NUFs
-[For each NUF < 1.0: what was expected, what was found, exact quote showing the gap]
-
-#### Aesthetic Violations
-[Exact quotes from the chapter that violate STYLE_BIBLE rules]
-
-#### Persona Drift
-[If the chapter sounds like generic AI rather than the persona: quote the passages and explain the drift]
-
-#### Repair Instructions
-[Numbered, specific, actionable changes for the Writer. Categorize: Content / Voice / Structure]
-
-Then print: "FAIL: <promise>BLOCKED: [top reason in one sentence]</promise>"
+PASS only if gates pass, no BLOCCANTE NUF is 0 and score ≥ 8.5. Then print exactly:
+"EDITOR PASS ✓ Score: X.X/10 | GATES: PASS" and delete ${FEEDBACK} if present (rm -f ${FEEDBACK}).
+Otherwise print "EDITOR FAIL ✗ Score: X.X/10 | GATES: PASS" or "... | GATES: FAIL" and write ${FEEDBACK} with:
+violated gates (quotes), missing NUFs, checklist warnings, variety warnings, numbered repair instructions.
 ENDPROMPT
 )
 
@@ -1024,37 +1095,38 @@ ENDPROMPT
     output=$(run_agent "editor" "$PROMPT" "$log_file" 2>&1 || true)
     echo "$output"
 
-    if echo "$output" | grep -q "EDITOR PASS"; then
-      ok "Chapter ${CHAPTER} PASSED ✓"
+    if echo "$output" | grep -q "EDITOR PASS" && echo "$output" | grep -q "GATES: PASS"; then
+      ok "Chapter ${CHAPTER} passed the factual gates and NUFs ✓"
       [[ -f "$FEEDBACK" ]] && rm -f "$FEEDBACK" && info "feedback_loop.md removed."
+      set_chapter_state FACT_CHECKED "$(text_fingerprint "$CHAPTER_FILE")"
       return 0
 
-    elif echo "$output" | grep -q "EDITOR FAIL"; then
+    elif echo "$output" | grep -q "EDITOR FAIL\|EDITOR PASS"; then
+      echo "$output" | grep -q "EDITOR PASS" && warn "Editor printed PASS without 'GATES: PASS': treated as FAIL."
       retry=$((retry + 1))
 
       if [ $retry -ge $MAX_RETRIES ]; then
-        err "Circuit Breaker: Chapter ${CHAPTER} failed ${MAX_RETRIES} consecutive Editor reviews."
+        err "Circuit Breaker: Chapter ${CHAPTER} failed ${MAX_RETRIES} consecutive Editor checks."
         {
           echo ""
           echo "## Circuit Breaker — Chapter ${CHAPTER} — $(timestamp)"
-          echo "Failed ${MAX_RETRIES} consecutive Editor reviews."
+          echo "Failed ${MAX_RETRIES} consecutive Editor checks."
           echo ""
           echo "### Last Editor Output"
           echo "$output"
           echo ""
           echo "### Action Required"
-          echo "Is this a structural problem (NUF definitions in struttura unachievable)?"
-          echo "Or a style problem (STYLE_BIBLE rule contradicting the persona)?"
-          echo "Review struttura NUFs and STYLE_BIBLE § Persona before continuing."
+          echo "SERENA: diagnose exactly one of Architect / Researcher / Persona / Threshold."
+          echo "Factual gates and the 8.5 threshold cannot be lowered."
         } >> "$ACTIVITY"
         warn "Circuit Breaker logged to: $ACTIVITY"
-        warn "Manual intervention required."
         exit 2
       fi
 
-      warn "Editor returned FAIL. Retrying Writer (attempt $retry of $((MAX_RETRIES - 1)))..."
+      warn "Editor returned FAIL. Rewriting (attempt $retry of $((MAX_RETRIES - 1)))..."
       FORCE=true run_writer1
       FORCE=true run_writer2
+      FORCE=true run_adversarial
       FORCE=false
 
     else
@@ -1066,86 +1138,79 @@ ENDPROMPT
 }
 
 # ─── REVIEWER ──────────────────────────────────────────────────────────────
+# mode EDIT: may correct the chapter; mode VERIFY: must not change the substance.
 run_reviewer() {
-  divider "📋  REVIEWER — Chapter ${CHAPTER} (Editorial Audit + Corrections)"
+  local mode="${1:-EDIT}"
+  divider "📋  REVIEWER — Chapter ${CHAPTER} (${mode})"
 
-  if ! should_run "$REVIEW"; then
+  if [[ "$mode" == "EDIT" ]] && ! should_run "$REVIEW"; then
     ok "Review exists. Skipping (--force to override)."
-    info "$REVIEW"
     return 0
   fi
 
-  if ! $DRY_RUN && ! file_exists "$CHAPTER_FILE"; then
-    err "Chapter file not found. Run: ./ralph.sh ${CHAPTER} writer"
-    exit 1
+  if ! $DRY_RUN; then
+    file_exists "$CHAPTER_FILE" || { err "Chapter file not found."; exit 1; }
+    local st; st=$(chapter_state)
+    if [[ "$(state_rank "$st")" -lt "$(state_rank FACT_CHECKED)" ]] || substance_changed_since_check; then
+      err "Chapter ${CHAPTER} is ${st} or changed in substance since the Editor passed it."
+      err "Run: ./ralph.sh ${CHAPTER} adversarial --force && ./ralph.sh ${CHAPTER} editor"
+      exit 1
+    fi
   fi
 
-  local log_file; log_file=$(log_run "reviewer")
-  log "Running Reviewer... (log: ${log_file##*/})"
+  local log_file; log_file=$(log_run "reviewer_${mode,,}")
+  log "Running Reviewer (${mode})... (log: ${log_file##*/})"
 
-  local struttura_line=""
-  file_exists "$STRUTTURA" && struttura_line="- Read ${STRUTTURA} — NUFs and BEAT LIST (original spec)"
+  local review_target="$REVIEW" mode_rules
+  if [[ "$mode" == "VERIFY" ]]; then
+    review_target="${REVIEW%.md}_verifica.md"
+    mode_rules="VERIFY MODE: this chapter was rewritten after your previous review and re-passed the Editor.
+Do NOT modify ${CHAPTER_FILE} at all, except purely typographic fixes (punctuation, spacing, capitals).
+Check that your previous review ${REVIEW} was addressed and that the scores still hold."
+  else
+    mode_rules="EDIT MODE: you may correct ${CHAPTER_FILE}. Any change in substance sends the chapter back to the
+Adversarial Reviewer and the Editor before a second review in verify mode: you never approve your own rewrites."
+  fi
 
   local PROMPT
   PROMPT=$(cat <<ENDPROMPT
-You are THE REVIEWER — Senior editor for this book project.
-You read like the skeptical target reader described in PRD.md.
-You test whether the text shows or merely tells.
+You are THE REVIEWER — senior editor for this book project. You read as the target reader of PRD.md.
 
-## Mandatory First Steps (stateless — read everything fresh)
-1. Read ${PRD} — target reader, tone, success criteria, enemy
-2. Read ${STYLE_BIBLE} — voice rules, persona, forbidden patterns
-${struttura_line}
-3. Read ${CHAPTER_FILE} — the chapter to review
+${mode_rules}
 
-## Score Across 6 Dimensions (/10 each = 60 total)
-1. Narrative & Structure — does the chapter build, turn, and land?
-2. Language, Style & Voice — does it sound like the persona from STYLE_BIBLE § Persona?
-3. Factual Accuracy — are all claims traceable? Any red flags?
-4. Audience Alignment — does the PRD target reader get what they need?
-5. Sensory & Emotional Engagement — does the reader feel it, or just read it?
-6. Originality & Angle — does this chapter earn its place? Does it surprise?
+## Read These Files (stateless)
+1. Read ${PRD} — reader, content contract (4.1), book principle (7)
+2. Read ${STYLE_BIBLE} — persona, documentary integrity, 15-question editorial checklist
+3. Read ${STRUTTURA} — the RESEARCH_VALIDATED plan
+4. Read ${CHAPTER_FILE}
+5. Read ${EVIDENCE} — to check accuracy
+6. Read ${LEDGER} — what earlier chapters did
 
-## Decision Thresholds
-- Score ≥ 48/60 → REVIEWER_PASS_MINOR: apply inline corrections to ${CHAPTER_FILE}
-- Score 36–47/60 → REVIEWER_CORRECTIONS: rewrite identified paragraphs in ${CHAPTER_FILE}
-- Score < 36/60 → REVIEWER_REWRITE: write ${REWRITE_PLAN}, do not touch ${CHAPTER_FILE}
+## Score 6 dimensions (/10 each, 60 total) with per-dimension minimums
+1. Narrative and structure (min 7): is the form right for this material?
+2. Language, style and voice (min 7): is it "Lo storico narratore", without effects?
+3. Factual accuracy (min 9): a high total never compensates for facts
+4. Reader alignment (min 7)
+5. Concreteness and documentary integrity (min 7): concrete people, objects, documents; no scene beyond the
+   sources; gaps narrated rather than filled
+6. Originality and contribution to the book (min 7)
 
-## Mandatory In Every Review (regardless of score)
-- ≥5 paragraph rewrites with: Original / Rewritten / Why format
-- Persona audit: does the chapter sound like the persona, or has it drifted?
-- Counter-objection check: ≥2 present? Strongest form? Evidence-based response?
-- Litmus test: "Would the reader finish thinking 'I lived this' or 'I was told this'?"
+## Decision
+- ≥ 48/60 and every minimum met → REVIEWER PASS: targeted corrections (EDIT mode only)
+- 36–47/60, or a minimum missed other than accuracy → REVIEWER CORRECTIONS: rewrite sections (EDIT mode only)
+- < 36/60 or accuracy < 9 → REVIEWER REWRITE: write ${REWRITE_PLAN}; do not touch the chapter
 
-## Output Files
+Rewrites are not mandatory: propose them only where the text needs them.
+Litmus test: does the reader understand the person, what belongs to the person and what to others, and how
+much we can know, without the chapter explaining it as a method?
 
-### Always write: ${REVIEW}
-Structure:
-  1. Executive Summary (max 10 lines — verdict immediately)
-  2. Score: X/60 → [decision code]
-  3. Detailed Findings by section (quote exact text, not paraphrases)
-  4. Persona Audit (does the chapter sound like the persona?)
-  5. Counter-Objection Check
-  6. Priority Improvements: Critical / Important / Optional
-  7. Rewritten Paragraphs (≥5, Original / Rewritten / Why)
-  8. Verdict: [decision code + one-line reason]
-
-### If REVIEWER_PASS_MINOR:
-Apply corrections directly to ${CHAPTER_FILE} using the Edit tool.
-Print: "REVIEWER PASS ✓ Score: X/60 — Minor corrections applied"
-
-### If REVIEWER_CORRECTIONS:
-Rewrite identified paragraphs in ${CHAPTER_FILE} using the Edit tool.
-Print: "REVIEWER CORRECTIONS ✓ Score: X/60 — [N] paragraphs rewritten"
-
-### If REVIEWER_REWRITE:
-Write ${REWRITE_PLAN} with:
-  ## Root Cause Analysis
-  ## New Beat List Recommendation
-  ## Researcher Gaps (specific missing facts)
-  ## Writer Anti-Patterns (exact failure modes from this draft)
-Do NOT modify ${CHAPTER_FILE}.
-Print: "REVIEWER REWRITE NEEDED ✗ Score: X/60 — rewrite plan written"
+## Output
+Write ${review_target}: executive summary, scores per dimension, findings with exact quotes, answers to the
+15-question checklist, priority improvements, verdict.
+On PASS also update ${CHAPTER_INDEX} for this chapter: Termini canonici, Claim centrali (with claim ids),
+Posizioni narrative prese (including the line by dimension).
+Print ONLY one of: "REVIEWER PASS ✓ Score: X/60", "REVIEWER CORRECTIONS ✓ Score: X/60",
+"REVIEWER REWRITE NEEDED ✗ Score: X/60".
 ENDPROMPT
 )
 
@@ -1153,91 +1218,171 @@ ENDPROMPT
   output=$(run_agent "reviewer" "$PROMPT" "$log_file") || exit_code=$?
   if [[ $exit_code -ne 0 ]]; then
     err "Reviewer: ${RESOLVED_AGENT} exited with code ${exit_code}. Check log: ${log_file##*/}"
-    [[ -f "$log_file" && -s "$log_file" ]] && { warn "Log tail:"; tail -5 "$log_file" >&2; }
     exit 1
   fi
-  $DRY_RUN && { ok "[DRY-RUN] Would write: $REVIEW"; return 0; }
+  $DRY_RUN && { ok "[DRY-RUN] Would write: ${review_target}"; ok "[DRY-RUN] Would compare text fingerprints for revalidation"; return 0; }
 
-  if file_exists "$REVIEW"; then
-    local verdict_line; verdict_line=$(grep -m1 "^REVIEWER " <<<"$output" || true)
-    [[ -n "$verdict_line" ]] && ok "$verdict_line" || ok "Review written: $REVIEW"
-  else
-    err "Reviewer failed to produce review file. Check log: $log_file"
+  file_exists "$review_target" || { err "Reviewer did not write ${review_target##*/}. Check log: ${log_file##*/}"; exit 1; }
+  grep -m1 "^REVIEWER " <<<"$output" || true
+
+  if grep -q "REVIEWER REWRITE NEEDED" <<<"$output"; then
+    warn "Rewrite plan written: escalate to the author."
+    return 3
+  fi
+
+  if substance_changed_since_check; then
+    if [[ "$mode" == "VERIFY" ]]; then
+      err "Reviewer changed the substance in VERIFY mode. Not approved; manual review required."
+      set_chapter_state EDITED ""
+      exit 1
+    fi
+    warn "Reviewer changed the substance: revalidation required (Adversarial Reviewer + Editor + verify pass)."
+    set_chapter_state EDITED ""
+    return 2
+  fi
+
+  set_chapter_state REVIEWED "$(text_fingerprint "$CHAPTER_FILE")"
+  return 0
+}
+
+# Reviewer with revalidation: the Reviewer never approves its own rewrites.
+run_reviewer_with_revalidation() {
+  local rc=0
+  run_reviewer EDIT || rc=$?
+  if [[ $rc -eq 2 ]]; then
+    FORCE=true run_adversarial
+    FORCE=false
+    run_editor
+    run_reviewer VERIFY
+  elif [[ $rc -eq 3 ]]; then
+    exit 3
+  fi
+}
+
+# ─── BOOK-LEVEL REVIEWER ───────────────────────────────────────────────────
+run_book_light() {
+  divider "📚  BOOK-LEVEL REVIEWER — light pass, Chapter ${CHAPTER}"
+
+  if ! $DRY_RUN; then
+    local st; st=$(chapter_state)
+    if [[ "$st" != "REVIEWED" && "$st" != "APPROVED" ]]; then
+      err "Chapter ${CHAPTER} is ${st}: the light pass runs on REVIEWED chapters."
+      exit 1
+    fi
+    if substance_changed_since_check; then
+      err "Chapter text changed after the review: run the Editor and Reviewer again."
+      exit 1
+    fi
+  fi
+
+  local log_file; log_file=$(log_run "book_light")
+  log "Running Book-level Reviewer (light)... (log: ${log_file##*/})"
+
+  local PROMPT
+  PROMPT=$(cat <<ENDPROMPT
+You are THE BOOK-LEVEL REVIEWER, light pass, for this book project.
+
+## Read These Files
+1. Read ${INSTRUCTION} — section 3, Book-level Reviewer
+2. Read ${LEDGER} — the record of what earlier chapters actually wrote
+3. Read ${BOOK_ARCH} — suggested architectures and the variety to protect
+4. Read ${CHAPTER_FILE} — the chapter just reviewed
+
+## Task
+1. Update ${LEDGER}: the summary table row and a full entry for this chapter, using the template in the file,
+   from what the chapter actually does (quote its first and last sentence).
+2. Append to ${BOOK_REVIEW} a dated note for this chapter: cross-chapter repetitions (openings, temporal
+   structures, endings, metaphors, devices, overused constructions), concepts explained twice, contribution.
+3. Decide: BLOCKING only if the chapter repeats an earlier chapter's architecture, opening or ending closely
+   enough that a reader would notice, or re-explains at length what an earlier chapter explained.
+
+Print ONLY "BOOK LIGHT PASS ✓" or "BOOK LIGHT BLOCKING ✗ ([reason])".
+ENDPROMPT
+)
+
+  local output exit_code=0
+  output=$(run_agent "book_reviewer" "$PROMPT" "$log_file") || exit_code=$?
+  if [[ $exit_code -ne 0 ]]; then
+    err "Book-level Reviewer: ${RESOLVED_AGENT} exited with code ${exit_code}."
     exit 1
   fi
+  $DRY_RUN && { ok "[DRY-RUN] Would update ${LEDGER##*/} and ${BOOK_REVIEW##*/}; APPROVED on pass"; return 0; }
+
+  if grep -q "BOOK LIGHT PASS" <<<"$output"; then
+    set_chapter_state APPROVED "$(get_state_field fingerprint)"
+  else
+    warn "Book-level Reviewer flagged cross-chapter problems; chapter stays REVIEWED. See ${BOOK_REVIEW##*/}."
+  fi
+
+  local approved=0 ch
+  for ch in prefazione $(seq 0 50); do
+    [[ -f "${PROJECT_DIR}/chapter_${ch}.state" ]] && grep -q '^state=APPROVED' "${PROJECT_DIR}/chapter_${ch}.state" && approved=$((approved + 1))
+  done
+  (( approved > 0 && approved % 3 == 0 )) && warn "${approved} chapters approved: time for a global pass (./ralph.sh book_review)."
+  return 0
+}
+
+run_book_review() {
+  divider "📚  BOOK-LEVEL REVIEWER — global pass"
+
+  local chapters=() ch
+  for ch in prefazione $(seq 0 50); do
+    file_exists "${PROJECT_DIR}/chapter_${ch}.md" && chapters+=("${PROJECT_DIR}/chapter_${ch}.md")
+  done
+  if [[ ${#chapters[@]} -eq 0 ]] && ! $DRY_RUN; then
+    warn "No chapter files yet: nothing to review."
+    return 0
+  fi
+
+  local log_file; log_file=$(log_run "book_review")
+  local list; list=$(printf -- '- %s\n' "${chapters[@]}")
+
+  local PROMPT
+  PROMPT=$(cat <<ENDPROMPT
+You are THE BOOK-LEVEL REVIEWER, global pass, for this book project.
+
+## Read These Files
+1. Read ${INSTRUCTION} — section 3, Book-level Reviewer
+2. Read ${LEDGER}, ${BOOK_ARCH} and ${PRD}
+3. Read the real text of these chapters (not only the ledger):
+${list}
+
+## Task
+Find cross-chapter repetition and overused devices: same openings, temporal structures, endings, metaphors,
+antitheses and paradoxes, recurring constructions, concepts explained twice, chapters that feel interchangeable.
+Check that the book applies its method instead of narrating it, and that the content contract (PRD 4.1) holds.
+
+## Output
+Append to ${BOOK_REVIEW} a dated section "Revisione globale" with findings (exact quotes, chapter numbers),
+proposed corrections by chapter, and anything the author must decide.
+Print ONLY: "BOOK REVIEW DONE ✓ ([N] findings)"
+ENDPROMPT
+)
+
+  local output exit_code=0
+  output=$(run_agent "book_reviewer" "$PROMPT" "$log_file") || exit_code=$?
+  finish_phase "Book-level Reviewer (global)" "$exit_code" "$log_file" "$BOOK_REVIEW" "BOOK REVIEW DONE" "$output"
 }
 
 # ─── REVIEW ALL ─────────────────────────────────────────────────────────────
 run_review_all() {
-  divider "📋  REVIEWER — All Chapters (Book-Wide Editorial Audit)"
+  divider "📋  REVIEWER — All FACT_CHECKED chapters"
 
-  local chapters_found=()
-  local rewrite_count=0 pass_count=0
-
-  for ch in $(seq 0 50); do
-    file_exists "${PROJECT_DIR}/chapter_${ch}.md" && chapters_found+=("$ch")
-  done
-
-  if [[ ${#chapters_found[@]} -eq 0 ]]; then
-    warn "No chapter files found in ${PROJECT_DIR}."
-    exit 0
-  fi
-
-  log "Found ${#chapters_found[@]} chapters to review: ${chapters_found[*]}"
-  echo ""
-
-  for ch in "${chapters_found[@]}"; do
+  local reviewed=0 skipped=0 ch
+  for ch in prefazione $(seq 0 50); do
+    file_exists "${PROJECT_DIR}/chapter_${ch}.md" || continue
     CHAPTER="$ch"
-    STRUTTURA="${PROJECT_DIR}/chapter_${CHAPTER}_struttura.md"
-    CHAPTER_FILE="${PROJECT_DIR}/chapter_${CHAPTER}.md"
-    REVIEW="${PROJECT_DIR}/review_chapter_${CHAPTER}.md"
-    REWRITE_PLAN="${PROJECT_DIR}/rewrite_plan_chapter_${CHAPTER}.md"
-    run_reviewer
-    file_exists "$REWRITE_PLAN" && rewrite_count=$((rewrite_count + 1)) || pass_count=$((pass_count + 1))
+    set_chapter_paths
+    if [[ "$(state_rank "$(chapter_state)")" -lt "$(state_rank FACT_CHECKED)" ]] && ! $DRY_RUN; then
+      warn "Chapter ${ch} is $(chapter_state): skipped (it has not passed the Editor)."
+      skipped=$((skipped + 1))
+      continue
+    fi
+    run_reviewer_with_revalidation
+    reviewed=$((reviewed + 1))
   done
 
-  echo ""
-  divider "📋  REVIEWER — Book-Wide Summary"
-  ok "Chapters reviewed: ${#chapters_found[@]}"
-  ok "  PASS / corrections: ${pass_count}"
-  [[ $rewrite_count -gt 0 ]] && err "  Full rewrites needed: ${rewrite_count}"
-
-  if [[ $rewrite_count -ge 3 ]]; then
-    warn "⚠️  ${rewrite_count} chapters need full rewrite. Generating ${BOOK_REWRITE_PLAN}..."
-    local log_file; log_file=$(log_run "book_rewrite_plan")
-
-    local rewrite_list=""
-    for ch in "${chapters_found[@]}"; do
-      local rp="${PROJECT_DIR}/rewrite_plan_chapter_${ch}.md"
-      file_exists "$rp" && rewrite_list+="- Chapter ${ch}: ${rp}\n"
-    done
-
-    local PROMPT
-    PROMPT=$(cat <<ENDPROMPT
-You are THE REVIEWER synthesizing a book-level rewrite plan.
-
-Read PRD.md for context.
-Read each rewrite plan listed below and synthesize cross-chapter patterns.
-
-Rewrite plans to read:
-$(printf '%b' "$rewrite_list")
-
-Write ${BOOK_REWRITE_PLAN} with:
-  # Book Rewrite Plan
-  ## Executive Summary
-  ## Cross-Chapter Failure Patterns (problems appearing in ≥2 chapters)
-  ## Recommended Structural Changes
-  ## Pipeline Diagnosis (Writer failure? Researcher gaps? Architect NUF errors? Persona mismatch?)
-  ## Suggested Action Plan (ordered: fix first → can wait → parallel)
-
-After writing, print: "BOOK_REWRITE_PLAN DONE ✓"
-ENDPROMPT
-)
-    run_agent "reviewer" "$PROMPT" "$log_file" || true
-    file_exists "$BOOK_REWRITE_PLAN" && ok "Book rewrite plan: $BOOK_REWRITE_PLAN"
-  fi
-
-  log "Review complete. Check review_chapter_X.md files for per-chapter findings."
+  ok "Chapters reviewed: ${reviewed}; skipped: ${skipped}"
 }
 
 # ─── FULL PIPELINE ─────────────────────────────────────────────────────────
@@ -1250,10 +1395,13 @@ run_full_pipeline() {
 
   run_architect
   run_researcher
+  run_architect2
   run_writer1
   run_writer2
+  run_adversarial
   run_editor
-  run_reviewer
+  run_reviewer_with_revalidation
+  run_book_light
 
   echo ""
   ok "Pipeline complete — Chapter ${CHAPTER}"
@@ -1268,7 +1416,7 @@ FORCE_STR=""; $FORCE && FORCE_STR=" | FORCE"
 DRYRUN_STR=""; $DRY_RUN && DRYRUN_STR=" | DRY-RUN"
 
 echo ""
-echo -e "${BOLD}Ralph Loop V5.1 — 5-Agent Stateless Writing Pipeline${NC}"
+echo -e "${BOLD}Ralph Loop V6 — Quindici (book-local pipeline)${NC}"
 echo -e "  Chapter: ${BOLD}${CHAPTER}${NC} | Phase: ${BOLD}${PHASE}${NC}${FORCE_STR}${DRYRUN_STR}"
 echo -e "  Models: ${DIM}$(phase_selector_summary "$PHASE")${NC}"
 echo ""
@@ -1277,16 +1425,20 @@ case "$PHASE" in
   all)         run_full_pipeline ;;
   architect)   run_architect ;;
   researcher)  run_researcher ;;
+  architect2)  run_architect2 ;;
   writer)      run_writer1; run_writer2 ;;
   writer1)     run_writer1 ;;
   writer2)     run_writer2 ;;
+  adversarial) run_adversarial ;;
   editor)      run_editor ;;
-  reviewer)    run_reviewer ;;
+  reviewer)    run_reviewer_with_revalidation ;;
+  book_light)  run_book_light ;;
+  book_review) run_book_review ;;
   review_all)  run_review_all ;;
   status)      show_status ;;
   *)
     err "Unknown phase: ${PHASE}"
-    echo "Valid phases: all | architect | researcher | writer | writer1 | writer2 | editor | reviewer | status"
+    echo "Valid phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | editor | reviewer | book_light | status"
     exit 1
     ;;
 esac

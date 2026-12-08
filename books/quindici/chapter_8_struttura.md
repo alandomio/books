@@ -2,7 +2,9 @@
 
 **Core question (da PRD.md § 4):** Che cosa c'è di Newton nella "rivoluzione scientifica" che porta il suo nome, e che cosa di Galileo, Keplero, Huygens, Hooke e Leibniz?
 **Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato:** struttura d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. `ralph.sh` non la rivede da solo: se il file esiste, la fase Architect viene saltata e la struttura passa così com'è al Researcher e al Writer. Per rivederla alla luce di `chapter_index.md`, del notebook o del dossier si lancia a mano `./ralph.sh 8 architect --force` (INSTRUCTION.md § Architect, "Strutture esistenti").
+**Stato struttura:** SCAFFOLDED — ipotesi d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. Diventa RESEARCH_VALIDATED solo dopo l'Architect fase 2 (INSTRUCTION.md § Architect). Tesi, linea e beat sono ipotesi: il Researcher può smentirle.
+**Architettura suggerita (BOOK_ARCHITECTURE.md, non vincolante):** storia intellettuale intrecciata: le idee di Newton si raccontano dentro una rete di domande, lettere e dispute con Galileo, Keplero, Huygens, Hooke, Halley, Leibniz e i newtoniani francesi, così che il lettore veda a ogni passo chi pose la domanda e chi diede la risposta.
+**Target indicativo:** circa 7000 parole
 
 ## Pre-flight checks (Architect)
 
@@ -12,9 +14,16 @@
 - **Sovrapposizioni con altri capitoli:** Aristotele (cap. 2) ha raccontato la fisica che Newton sostituisce: qui basta un richiamo, senza rifare la storia dell'aristotelismo. Watt (cap. 9) viene subito dopo: il capitolo non deve sostenere che la meccanica newtoniana abbia progettato la macchina a vapore (non lo fece), lasciando a Watt il rapporto fra scienza e tecnica. Gutenberg (cap. 6) ha raccontato la stampa: qui le edizioni del *Principia* entrano come seconda vita, non come storia del libro.
 - **Nota:** la revisione della scelta dei personaggi non ha discusso punti contesi su Newton (lo ha considerato l'unico capitolo di "scienza pura", con la domanda: come il moto diventa calcolabile). I punti contesi qui sotto vengono dalla storiografia corrente e vanno verificati dal Researcher.
 
-## Tesi
+## Ipotesi di lavoro [HYPOTHESIS]
 
-Newton trasformò in un unico sistema matematico le leggi di Galileo, le orbite di Keplero e le intuizioni di Hooke e Huygens, e lo fece da solo, in segreto e con rancore; ma l'immagine del mondo-orologio che porta il suo nome la costruirono dopo di lui un banchiere della scienza come Halley, una traduttrice come Émilie du Châtelet, un polemista come Voltaire e un matematico come Laplace, e Newton, alchimista e teologo, non l'avrebbe sottoscritta.
+Ipotesi: Newton trasformò in un unico sistema matematico le leggi di Galileo, le orbite di Keplero e le intuizioni di Hooke e Huygens, e lo fece in larga parte da solo, in segreto e con rancore; ma l'immagine del mondo-orologio che porta il suo nome la costruirono dopo di lui un banchiere della scienza come Halley, una traduttrice come Émilie du Châtelet, un polemista come Voltaire e un matematico come Laplace, e Newton, alchimista e teologo, forse non l'avrebbe sottoscritta.
+
+**Domanda di ricerca:** Quali elementi del *Principia* sono contributi originali di Newton e quali vengono da domande, risultati e proposte di altri, e in che misura il newtonianesimo del Settecento corrisponde o contraddice le idee di Newton stesso?
+
+**Che cosa la smentirebbe o la correggerebbe:**
+- Lettere o manoscritti che mostrino un debito di Newton verso Hooke, Huygens o altri più ampio della sola proposta dell'inverso del quadrato, o al contrario una dimostrazione già compiuta prima del 1684 che riduca il ruolo della domanda di Halley.
+- Studi che mostrino che le idee teologiche e alchemiche di Newton pesarono poco sul suo lavoro fisico, o che i newtoniani francesi ne conoscevano e accettavano l'impianto teologico, attenuando lo scarto fra autore e seconda vita.
+- Una ricostruzione della disputa sul calcolo che sposti la priorità o l'indipendenza di Leibniz rispetto alla lettura storiografica corrente.
 
 ## Grado di certezza
 
@@ -24,13 +33,13 @@ Newton ha lasciato milioni di parole manoscritte, gran parte delle quali su alch
 - **Tradizione:** la mela, nota dal racconto che William Stukeley mise per iscritto nelle sue memorie (1752) di una conversazione del 1726, e da altri racconti di familiari; l'*annus mirabilis* del 1665-1666 come esplosione unica, fissato dai promemoria scritti da Newton cinquant'anni dopo, nel pieno della disputa con Leibniz.
 - **Ricostruzione:** il percorso esatto dalla gravità terrestre alla legge dell'inverso del quadrato fra il 1666 e il 1684; il peso delle idee alchemiche nella sua concezione delle forze a distanza (tesi di Betty Jo Teeter Dobbs, discussa).
 
-## Scena d'apertura
+## Aperture possibili
 
-**Idea:** Cambridge, agosto 1684. Edmond Halley, astronomo di 27 anni, va a trovare Newton per una domanda su cui a Londra lui, Wren e Hooke non riescono a venire a capo: quale curva descrive un pianeta attratto dal Sole con una forza che diminuisce con il quadrato della distanza? Newton risponde subito: un'ellisse, l'ho calcolato. Cerca il foglio, non lo trova, promette di rifare il calcolo. **Grado di certezza:** la visita e la promessa sono documentate (il *De motu* arriva a novembre); il dialogo viene dal racconto che Abraham de Moivre fece a John Conduitt molti anni dopo: tradizione vicina, da dichiarare.
+Le aperture sono opzioni, non un obbligo. Se il dossier non permette una scena, si apre sul documento, sulla tradizione o sulla lacuna.
 
-**Perché contiene il problema del capitolo:** la domanda nasce da altri (Halley, Wren, Hooke), la risposta è di Newton ma chiusa in un cassetto; senza la visita di Halley il *Principia* forse non sarebbe esistito, o non allora. Persona e seconda vita sono nella stessa stanza fin dall'inizio.
-
-**Alternativa:** Kensington, 15 aprile 1726, Newton ottantatreenne racconta a Stukeley, sotto i meli del giardino dopo cena, l'origine dell'idea della gravità. Utile per aprire con il mito e smontarlo subito; rischio di partire dalla tradizione, quindi da dichiarare nella prima pagina.
+1. **La tradizione d'autore.** Kensington, 15 aprile 1726: Newton ottantatreenne racconta a Stukeley, sotto i meli del giardino dopo cena, l'origine dell'idea della gravità. Aprire sul racconto più famoso per mostrare subito chi lo ha messo in giro e quando: un vecchio che costruisce la propria storia. **Grado di certezza:** tradizione (Stukeley, scritto nel 1752); da dichiarare nella prima pagina. Rischio: partire dal mito; vantaggio: l'architettura intrecciata comincia dal modo in cui Newton stesso intrecciò la sua storia.
+2. **La domanda degli altri.** Cambridge, agosto 1684. Edmond Halley, astronomo di 27 anni, va a trovare Newton per una domanda su cui a Londra lui, Wren e Hooke non riescono a venire a capo: quale curva descrive un pianeta attratto dal Sole con una forza che diminuisce con il quadrato della distanza? Newton risponde subito: un'ellisse, l'ho calcolato. Cerca il foglio, non lo trova, promette di rifare il calcolo. **Grado di certezza:** la visita e la promessa sono documentate (il *De motu* arriva a novembre); il dialogo viene dal racconto che Abraham de Moivre fece a John Conduitt molti anni dopo: tradizione vicina, da dichiarare. Contiene il problema del capitolo: la domanda nasce da altri, la risposta è di Newton ma chiusa in un cassetto; senza la visita di Halley il *Principia* forse non sarebbe esistito, o non allora.
+3. **Il documento cancellato.** Il manoscritto del Libro III del 1686, da cui Newton tolse i riferimenti a Hooke prima della stampa: un'apertura sul testo e sulle sue correzioni, se il dossier permette di descriverle con precisione.
 
 ## Persona e seconda vita
 
@@ -48,12 +57,19 @@ Newton ha lasciato milioni di parole manoscritte, gran parte delle quali su alch
   - Il newtonianesimo francese: Voltaire (*Lettres philosophiques*, 1734; *Éléments*, 1738), Maupertuis e la spedizione in Lapponia (1736-1737) sullo schiacciamento della Terra, Émilie du Châtelet e la traduzione del *Principia* (pubblicata nel 1759), Clairaut e il ritorno della cometa di Halley (1759).
   - La meccanica di Eulero, Lagrange e Laplace (*Mécanique céleste*, 1799-1825): il mondo-orologio che non ha bisogno di Dio, l'opposto della teologia di Newton.
   - Le carte segrete: l'asta Sotheby's del 1936, Keynes ("non il primo dell'età della ragione, ma l'ultimo dei maghi"), i manoscritti teologici a Gerusalemme (collezione Yahuda).
-- **La linea:** la linea cade vicino alla persona per la sintesi e lontano per la visione del mondo. La gravitazione universale e le tre leggi in un sistema dimostrato sono suoi, con debiti precisi che lui stesso cancellò dal manoscritto del 1686, prima della prima edizione (i riferimenti a Hooke). Il calcolo no: Leibniz ci arrivò in modo indipendente, e il capitolo deve dirlo. E il "newtonianesimo", la fiducia illuministica in un universo meccanico, è opera di francesi del Settecento che lessero il *Principia* contro le intenzioni teologiche del suo autore. Rispetto a Gutenberg (linea corta per la tecnica) qui la linea è corta per l'idea, e la seconda vita la tradisce.
+- **Ipotesi sulla linea [HYPOTHESIS]:** l'ipotesi è che la linea cada vicino alla persona per la sintesi e lontano per la visione del mondo. La gravitazione universale e le tre leggi in un sistema dimostrato sembrano sue, con debiti precisi che lui stesso cancellò dal manoscritto del 1686, prima della prima edizione (i riferimenti a Hooke). Il calcolo no: Leibniz ci arrivò in modo indipendente, secondo la lettura corrente che il dossier deve confermare. E il "newtonianesimo", la fiducia illuministica in un universo meccanico, sarebbe opera di francesi del Settecento che lessero il *Principia* contro le intenzioni teologiche del suo autore. Rispetto a Gutenberg (linea forse corta per la tecnica) qui la linea sarebbe corta per l'idea, e la seconda vita la tradirebbe. La storia intrecciata serve a verificare questa ipotesi punto per punto, non a illustrarla.
+  Dimensioni da verificare nel dossier (categorie d'analisi per il dossier, non sezioni della prosa):
+  - **Origine:** ci aspettiamo domande nate in una comunità (Keplero, Hooke, Wren, Halley) e strumenti matematici in parte propri, in parte condivisi con Leibniz.
+  - **Realizzazione:** ci aspettiamo una dimostrazione sostanzialmente sua, ma resa pubblica da Halley (domanda, cura, spese di stampa).
+  - **Diffusione:** ci aspettiamo una diffusione lenta e mediata (il latino difficile, la divulgazione francese, le spedizioni di misura), non opera sua.
+  - **Controllo:** ci aspettiamo un controllo forte sulla propria immagine e sulle dispute (Royal Society, *Commercium epistolicum*, promemoria tardi) e nessun controllo sulla lettura illuminista.
+  - **Conseguenze:** ci aspettiamo una meccanica che diventa programma di ricerca con Eulero, Lagrange e Laplace; nessun legame diretto con la tecnica del vapore.
+  - **Memoria:** ci aspettiamo una memoria costruita in parte da Newton stesso (la mela, l'*annus mirabilis*) e poi rovesciata dalle carte vendute nel 1936.
 
 ## Punti contesi
 
-1. **La mela.** Racconto di Newton stesso, da vecchio, riportato da Stukeley (scritto 1752) e da Conduitt; Voltaire lo seppe dalla nipote Catherine Barton. **Il capitolo deve** presentarlo come tradizione d'autore: probabile nella sostanza (un'osservazione che avvia una domanda), inventato nella forma della mela sulla testa.
-2. **L'*annus mirabilis*.** I promemoria di Newton sul 1665-1666 furono scritti intorno al 1714-1718, quando gli servivano per la priorità contro Leibniz. Gli storici (Westfall, Whiteside) mostrano che la teoria della gravità del 1666 era incompleta. **Il capitolo deve** usare questo esempio per mostrare come la persona costruisce la propria seconda vita.
+1. **La mela.** Racconto di Newton stesso, da vecchio, riportato da Stukeley (scritto 1752) e da Conduitt; Voltaire lo seppe dalla nipote Catherine Barton. **Il capitolo deve** presentarlo come tradizione d'autore; se il dossier lo conferma, probabile nella sostanza (un'osservazione che avvia una domanda), inventato nella forma della mela sulla testa.
+2. **L'*annus mirabilis*.** I promemoria di Newton sul 1665-1666 furono scritti intorno al 1714-1718, quando gli servivano per la priorità contro Leibniz. Gli storici (Westfall, Whiteside) mostrano che la teoria della gravità del 1666 era incompleta. **Uso nel capitolo:** se il dossier lo conferma, è un esempio di come la persona costruisce la propria seconda vita.
 3. **Hooke e l'inverso del quadrato.** Hooke propose nel 1679-1680 l'idea dell'attrazione con l'inverso del quadrato e la scomposizione del moto orbitale; non aveva la dimostrazione. Newton tolse i riferimenti a Hooke dal Libro III. **Il capitolo deve** dare a Hooke ciò che è suo, senza farne la vittima che dimostrò tutto.
 4. **Leibniz e il calcolo.** Scoperta indipendente (Newton prima, Leibniz prima a pubblicare); il rapporto della Royal Society del 1712 fu scritto in larga parte da Newton, che ne recensì anche il riassunto in forma anonima (1715). **Il capitolo deve** raccontarlo con le date e chiamarlo per ciò che è.
 5. **"Newton padre della rivoluzione industriale."** Tesi debole: la macchina di Newcomen e il condensatore di Watt non derivano dalla meccanica newtoniana; il legame passa per la cultura della misura e della scienza pubblica (Joel Mokyr, l'"Illuminismo industriale"). **Il capitolo deve** lasciare il tema a Watt e fermarsi alla cultura.
@@ -62,76 +78,80 @@ Newton ha lasciato milioni di parole manoscritte, gran parte delle quali su alch
 ## NUF — Narrative Utility Functions
 
 ```
-utility(reader): Il lettore può dire che cosa della vita di Newton è documentato (Principia 1687, visita di Halley 1684, lettere con Hooke, Commercium epistolicum 1712), che cosa è tradizione (la mela, l'annus mirabilis raccontato da Newton anziano) e che cosa è ricostruzione (la strada dalla gravità del 1666 al 1684, il ruolo dell'alchimia) → score += 1
+utility(factual) [BLOCCANTE]: Le tappe documentate dal 1684 al 1687 sono presenti con fonte: visita di Halley (agosto 1684), De motu (novembre 1684), lettere con Hooke del 1679-1680, Principia (luglio 1687) stampato a spese di Halley → score += 1
 
-utility(reader): Il lettore può dire dove cade la linea per Newton (vicina per la sintesi delle leggi del moto e della gravitazione, lontana per il calcolo condiviso con Leibniz e per il newtonianesimo illuminista) e perché → score += 1
+utility(factual) [BLOCCANTE]: La disputa con Leibniz è data con date e fonte: Nova methodus (1684), Commercium epistolicum (1712), Account anonimo (1715), e ciò che il dossier stabilisce su chi scrisse il rapporto → score += 1
 
-utility(factual): L'attribuzione "Newton scoprì la gravità guardando cadere una mela nell'annus mirabilis" è corretta con fonte (Stukeley 1752, promemoria tardi di Newton, Westfall) → score += 1
+utility(factual) [BLOCCANTE]: Le date e le fonti della seconda vita francese sono presenti: Lettres philosophiques (1734), spedizione in Lapponia (1736-1737), traduzione di du Châtelet (pubblicata nel 1759), ritorno della cometa (1759), Mécanique céleste → score += 1
 
-utility(reader): Il lettore può spiegare in tre frasi che cosa aggiunse il Principia a Galileo e Keplero: lo stesso principio per la mela, la Luna, le maree e le comete → score += 1
+utility(understanding) [BLOCCANTE]: Il lettore può distinguere il contributo di Newton da quello di chi lo precedette (Galileo, Keplero, Descartes, Huygens), di chi gli pose le domande o le propose (Hooke, Wren, Halley), di chi arrivò allo stesso risultato (Leibniz) e di chi trasformò il suo lavoro in una visione del mondo (i newtoniani del Settecento) → score += 1
 
-utility(factual): Il ruolo di Halley (domanda del 1684, cura e spese della stampa del 1687) è documentato con fonte → score += 1
+utility(understanding) [BLOCCANTE]: Il lettore può distinguere che cosa sappiamo di Newton da manoscritti e lettere, che cosa da racconti tardi suoi o dei suoi ammiratori (la mela, l'annus mirabilis) e che cosa da ricostruzione (il percorso dal 1666 al 1684, il ruolo dell'alchimia) → score += 1
 
-utility(emotional): Il lettore prova la vertigine di scoprire che l'uomo simbolo dell'età della ragione passò più ore sull'alchimia e sulle profezie che sulla fisica, e che il suo universo-orologio è stato costruito da altri contro di lui → score += 1
+utility(narrative) [QUALITATIVO, non bloccante]: La matematica si racconta per immagini e senza formule; l'intreccio delle voci deve lasciare la sensazione di una conversazione lunga un secolo, non di un genio isolato né di un processo a Newton.
 ```
 
-## BEAT LIST
+## BEAT LIST (proposta per l'Architect fase 2, non vincolante)
 
-### Beat 1 — "La domanda di Halley"
-**Core question:** Che cosa succede quando, nell'agosto 1684, un astronomo chiede a Newton la forma di un'orbita?
-**Tag:** [ALL] [VITA]
-**Target:** 900-1.100 parole
-**Funzione:** Hook → Complicate
-**Key facts da cercare (Researcher):**
-- La scommessa fra Hooke, Wren e Halley nei primi mesi del 1684 (premio offerto da Wren).
-- Il racconto di de Moivre a Conduitt: testo e data di scrittura.
-- Il *De motu corporum in gyrum* (novembre 1684): che cosa contiene.
+Numero, ordine e proporzione dei beat sono una proposta coerente con l'architettura suggerita; l'Architect fase 2 li ridisegna dal dossier. I tag [VITA] e [SECONDA VITA] indicano la dimensione analitica prevalente, non un ordine: vita e seconda vita possono alternarsi, procedere in parallelo o all'indietro.
 
-### Beat 2 — "Il ragazzo di Woolsthorpe"
-**Core question:** Da dove viene Newton, e che cosa fece davvero negli anni della peste?
-**Tag:** [GENERAL] [VITA]
-**Target:** 900-1.100 parole
-**Funzione:** Establish → Complicate
+### Beat 1 — "Un racconto del 1726"
+**Core question:** Da dove viene la storia della mela e dell'*annus mirabilis*, e che cosa fece davvero Newton negli anni della peste?
+**Tag:** [GENERAL] [SECONDA VITA]
+**Target:** 900-1.000 parole
+**Funzione:** Partire dalla memoria che Newton costruì di sé e confrontarla con i quaderni: vita e seconda vita nello stesso beat.
 **Key facts da cercare (Researcher):**
+- La mela: Stukeley (1752), Conduitt, Voltaire; l'albero di Woolsthorpe.
 - Infanzia, madre, scuola di Grantham; *subsizar* a Trinity.
 - I quaderni del 1664-1666 (prismi, flussioni); il racconto tardo dell'*annus mirabilis* e la sua data.
-- La mela: Stukeley (1752), Conduitt, Voltaire; l'albero di Woolsthorpe.
 
-### Beat 3 — "Il silenzio e la rabbia"
-**Core question:** Perché Newton pubblica così poco, e che cosa fa nei vent'anni prima del Principia?
+### Beat 2 — "Il silenzio e la rabbia"
+**Core question:** Perché Newton pubblica così poco, e che cosa fa nei vent'anni prima del *Principia*?
 **Tag:** [ALL] [VITA]
-**Target:** 900-1.100 parole
-**Funzione:** Complicate → Establish
+**Target:** 950-1.050 parole
+**Funzione:** Mostrare il lavoro privato (colori, alchimia, teologia) e il primo scontro pubblico con Hooke; preparare le voci che torneranno.
 **Key facts da cercare (Researcher):**
 - 1672: la teoria dei colori e la critica di Hooke; il ritiro dalle polemiche.
 - Alchimia: laboratorio a Trinity, quantità di manoscritti, letture (Keynes, Dobbs).
 - Teologia antitrinitaria e la cattedra lucasiana senza ordinazione (dispensa reale, 1675).
 
-### Beat 4 — "Tre libri, un mondo"
-**Core question:** Che cosa dimostra il Principia, e chi lo fa arrivare in stampa?
+### Beat 3 — "La domanda di Halley"
+**Core question:** Chi pose la domanda sull'orbita, chi propose la risposta e chi la dimostrò, fra il 1679 e il 1684?
 **Tag:** [ALL] [VITA]
-**Target:** 1.000-1.200 parole
-**Funzione:** Resolve → Land
+**Target:** 950-1.050 parole
+**Funzione:** Intrecciare le voci di Keplero, Hooke, Wren e Halley attorno al problema; la risposta di Newton arriva dentro una rete.
+**Key facts da cercare (Researcher):**
+- Le lettere fra Hooke e Newton del 1679-1680.
+- La scommessa fra Hooke, Wren e Halley nei primi mesi del 1684 (premio offerto da Wren).
+- Il racconto di de Moivre a Conduitt: testo e data di scrittura.
+- Il *De motu corporum in gyrum* (novembre 1684): che cosa contiene.
+
+### Beat 4 — "Tre libri, un mondo"
+**Core question:** Che cosa dimostra il *Principia* che Galileo e Keplero non avevano dimostrato, e chi lo fa arrivare in stampa?
+**Tag:** [ALL] [VITA]
+**Target:** 1.050-1.150 parole
+**Funzione:** Spiegare la sintesi (lo stesso principio per la mela, la Luna, le maree e le comete) e i debiti che il testo stampato non dichiara.
 **Key facts da cercare (Researcher):**
 - Struttura del *Principia*, leggi del moto, gravitazione universale, maree, comete.
 - Le spese di Halley; la Royal Society senza fondi dopo la *Historia piscium* (1686); tiratura della prima edizione (stime) e prezzo.
 - La disputa con Hooke del 1686 e i riferimenti cancellati.
 
-### Beat 5 — "Il magistrato della moneta"
-**Core question:** Che cosa diventa Newton dopo il Principia, e come usa il suo potere contro Leibniz?
+### Beat 5 — "Due calcoli e una Zecca"
+**Core question:** Come Newton usa il potere acquisito dopo il *Principia*, e che cosa resta della disputa con Leibniz se si guardano le date?
 **Tag:** [ALL] [SECONDA VITA]
-**Target:** 900-1.100 parole
-**Funzione:** Pivot → Complicate
+**Target:** 1.050-1.150 parole
+**Funzione:** Alternare il percorso di Leibniz e quello di Newton fino al 1715; l'uomo pubblico che costruisce la propria priorità.
 **Key facts da cercare (Researcher):**
+- Le date di Leibniz: *Nova methodus* (1684), la notazione.
 - Zecca: rifusione della moneta (1696-1698), Chaloner (1699), il gold standard di fatto (1717).
 - Presidenza della Royal Society; il *Commercium epistolicum* (1712) e l'*Account* anonimo (1715).
-- Le date di Leibniz: *Nova methodus* (1684), la notazione.
+- La tesi dell'isolamento matematico inglese dopo la disputa (da verificare).
 
 ### Beat 6 — "I newtoniani di Parigi"
-**Core question:** Chi trasformò il Principia nella visione del mondo dell'Illuminismo?
+**Core question:** Chi trasformò il *Principia* nella visione del mondo dell'Illuminismo, e quanto quella visione somiglia a Newton?
 **Tag:** [ALL] [SECONDA VITA]
-**Target:** 1.000-1.200 parole
-**Funzione:** Establish → Resolve
+**Target:** 1.050-1.150 parole
+**Funzione:** Dare voce agli eredi (Voltaire, du Châtelet, Maupertuis, Clairaut, Laplace) e misurare la distanza dall'autore.
 **Key facts da cercare (Researcher):**
 - Voltaire a Londra al funerale (1727), *Lettres philosophiques* (1734), *Éléments* (1738).
 - Maupertuis in Lapponia (1736-1737); Clairaut e la cometa (1759).
@@ -139,10 +159,10 @@ utility(emotional): Il lettore prova la vertigine di scoprire che l'uomo simbolo
 - Laplace e la *Mécanique céleste*; l'aneddoto con Napoleone sull'"ipotesi" di Dio (tradizione, da dichiarare).
 
 ### Beat 7 — "L'ultimo dei maghi"
-**Core question:** Che cosa rivelano le carte vendute nel 1936, e dove cade la linea?
+**Core question:** Che cosa rivelano le carte vendute nel 1936, e come cambiano l'immagine di Newton?
 **Tag:** [ALL] [SECONDA VITA]
-**Target:** 900-1.100 parole
-**Funzione:** Complicate → Land (contiene **la linea**)
+**Target:** 700-800 parole
+**Funzione:** Riaprire la questione con i documenti emersi tardi; lasciare spazio a ciò che resta discusso (la tesi di Dobbs).
 **Key facts da cercare (Researcher):**
 - Asta Sotheby's 1936 (Portsmouth Papers), Keynes e Yahuda; il saggio di Keynes "Newton, the Man".
 - Le profezie e la data del 2060 nei manoscritti di Gerusalemme.
@@ -151,23 +171,24 @@ utility(emotional): Il lettore prova la vertigine di scoprire che l'uomo simbolo
 ## REVIEWER READINESS NOTES
 
 - **Tension points:**
-  1. La risposta c'è già, ma nel cassetto: senza Halley il *Principia* non nasce allora (beat 1 e 4).
+  1. La risposta c'è già, ma nel cassetto: senza Halley il *Principia* non nasce allora (beat 3 e 4).
   2. Il giudice di una disputa di priorità è una delle parti, e scrive la sentenza in forma anonima (beat 5).
-  3. Il simbolo della ragione illuminista era un alchimista antitrinitario (beat 3 e 7).
-- **Catene da rendere esplicite:**
+  3. Il simbolo della ragione illuminista era un alchimista antitrinitario (beat 2 e 7).
+- **Catene da rendere esplicite (se il dossier le conferma):**
   - Keplero descrive le orbite → Hooke propone la causa → Halley pone la domanda → Newton dimostra il sistema.
   - promemoria tardi di Newton → mito dell'*annus mirabilis* → priorità contro Leibniz.
   - *Principia* in latino, difficile → divulgazione francese (Voltaire, du Châtelet) → newtonianesimo come programma illuminista.
-- **Guardie di proporzionalità:** la matematica va spiegata con immagini, senza formule nel testo (lettore non specialista). Non fare di Newton un mostro per le dispute né di Hooke e Leibniz delle vittime perfette. Alchimia e teologia vanno raccontate come parte seria del suo lavoro, non come stranezza.
+- **Guardie di proporzionalità:** la matematica va spiegata con immagini, senza formule nel testo (lettore non specialista). Non fare di Newton un mostro per le dispute né di Hooke e Leibniz delle vittime perfette. Alchimia e teologia vanno raccontate come parte seria del suo lavoro, non come stranezza. La linea emerge dove il materiale lo consente, non in un paragrafo finale obbligato.
 
 ## RESEARCHER BRIEF
 
 - **Web search terms:** "Halley visit Newton August 1684 de Moivre Conduitt", "De motu corporum in gyrum 1684", "Principia 1687 Halley paid printing Historia Piscium", "Stukeley Memoirs of Sir Isaac Newton's Life apple 1752", "Newton annus mirabilis memorandum 1714 Westfall", "Hooke Newton correspondence 1679 inverse square", "Commercium epistolicum 1712 Newton Account 1715", "Emilie du Chatelet Principia translation 1759", "Maupertuis Lapland expedition 1736", "Keynes Newton the man last of the magicians", "Yahuda manuscripts Newton 2060", "Newton Project Iliffe".
 - **Documenti da privilegiare:** Richard S. Westfall, *Never at Rest* (1980); Rob Iliffe, *Priest of Nature* (2017); I. Bernard Cohen e Anne Whitman, traduzione e guida del *Principia* (1999); Betty Jo Teeter Dobbs, *The Janus Faces of Genius* (1991); A. Rupert Hall, *Philosophers at War* (1980) sulla disputa con Leibniz; Patricia Fara, *Newton: The Making of Genius* (2002) sulla costruzione del mito; il Newton Project online; Cambridge University Library (Portsmouth Papers).
 - **Fatti specifici da cercare:** tiratura e prezzo della prima edizione del *Principia*; numero di parole dei manoscritti alchemici e teologici; stipendio e guadagni alla Zecca; numero di falsari perseguiti; data del funerale e chi portò la bara.
+- Oltre al dossier, scrivere `evidence_chapter_8.yaml` (INSTRUCTION.md § Researcher): ogni claim materiale con fonti, prossimità temporale, indipendenza, confidenza, etichetta per il lettore (documentato/tradizione/ricostruzione) e quali ipotesi di questa struttura sostiene o smentisce.
 
 ## TARGET
 
-- **Word count:** ~7.000 parole (6.500-7.500)
-- **Opening hook strategy:** una domanda posta da altri a cui Newton ha già risposto in segreto, e un foglio che non si trova.
-- **Closing beat promise:** il capitolo chiude dicendo che la linea di Newton è corta per l'idea e lunga per la visione del mondo, e che la seconda vita costruita dagli illuministi fu più razionalista del suo autore.
+- **Word count:** circa 7000 parole (indicativo)
+- **Apertura:** un'opzione è aprire sulla tradizione d'autore, il racconto della mela fatto da Newton a Stukeley nel 1726, dichiarato come tale e messo subito accanto ai quaderni; la domanda di Halley del 1684 resta l'alternativa documentata.
+- **Chiusura:** naturale, decisa dall'Architect fase 2 e dal Writer; nessuna sintesi imposta, nessuna frase memorabile per effetto. La fine può lasciare aperta la distanza fra il Newton dei manoscritti e il Newton degli illuministi.

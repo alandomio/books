@@ -24,6 +24,11 @@
 # 4. Front/back matter — this script has no dedication page, acknowledgments,
 #    or author bio by default. Add markdown files to FRONT_MATTER/BACK_MATTER
 #    arrays below if the project needs them.
+#
+# Book-local changes (Quindici): the preface chapter_prefazione.md is front
+# matter, before chapter_0.md; the subtitle is read from INSTRUCTION.md; an
+# optional bibliografia.md is back matter; metadata values are YAML-escaped.
+# Footnotes in the chapters ([^1]) are rendered natively by pandoc.
 # ══════════════════════════════════════════════════════════════════════════════
 
 set -euo pipefail
@@ -39,8 +44,8 @@ DIST_DIR="${PROJECT_DIR}/dist"
 # ─── CUSTOMIZE PER PROJECT: chapter files and PDF engine ─────────────────────
 CHAPTER_GLOB="chapter_[0-9]*.md"
 PDF_ENGINE="${PDF_ENGINE:-weasyprint}"
-FRONT_MATTER=()   # e.g. FRONT_MATTER=("dedication.md")
-BACK_MATTER=()    # e.g. BACK_MATTER=("acknowledgments.md" "about_the_author.md")
+FRONT_MATTER=("chapter_prefazione.md")   # the preface comes before the introduction (chapter_0.md)
+BACK_MATTER=("bibliografia.md")   # optional: included only if the file exists
 
 DO_EPUB=true
 DO_PDF=true
@@ -56,9 +61,12 @@ command -v pandoc >/dev/null || { err "pandoc not found."; exit 1; }
 [[ -f "$PUBLISH_CONFIG" ]] || { err "PUBLISH_CONFIG.md not found. Create it first (see SKILL.md Phase 2 Step 2.4)."; exit 1; }
 [[ -f "$INSTRUCTION" ]] || { err "INSTRUCTION.md not found."; exit 1; }
 
+yaml_escape() { local v="${1//\\/\\\\}"; printf '%s' "${v//\"/\\\"}"; }
+
 field() { grep -m1 -- "\*\*$1:\*\*" "$2" 2>/dev/null | sed -E "s/^.*\*\*$1:\*\* *//"; }
 
 TITLE="$(field Title "$INSTRUCTION")"
+SUBTITLE="$(field Subtitle "$INSTRUCTION")"
 AUTHOR="$(field Author "$PUBLISH_CONFIG")"
 LANGUAGE="$(field Language "$INSTRUCTION")"
 DESCRIPTION="$(field Description "$PUBLISH_CONFIG")"
@@ -73,6 +81,7 @@ LANG_CODE="it"
 [[ "$LANGUAGE" =~ [Ee]nglish ]] && LANG_CODE="en"
 
 log "Title: ${TITLE}"
+[[ -n "$SUBTITLE" ]] && log "Subtitle: ${SUBTITLE}"
 log "Author: ${AUTHOR}"
 log "Language: ${LANG_CODE}"
 
@@ -82,10 +91,11 @@ METADATA="${DIST_DIR}/metadata.yaml"
 
 {
   echo "---"
-  echo "title: \"${TITLE}\""
-  echo "author: \"${AUTHOR}\""
+  echo "title: \"$(yaml_escape "$TITLE")\""
+  [[ -n "$SUBTITLE" ]] && echo "subtitle: \"$(yaml_escape "$SUBTITLE")\""
+  echo "author: \"$(yaml_escape "$AUTHOR")\""
   echo "lang: \"${LANG_CODE}\""
-  [[ -n "$DESCRIPTION" ]] && echo "description: \"${DESCRIPTION}\""
+  [[ -n "$DESCRIPTION" ]] && echo "description: \"$(yaml_escape "$DESCRIPTION")\""
   [[ -f "$COVER" ]] && echo "cover-image: \"${COVER}\""
   echo "---"
 } > "$METADATA"

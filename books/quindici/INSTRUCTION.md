@@ -1,178 +1,166 @@
-# PROJECT CONFIGURATION: Quindici (Ralph Loop V5.1)
+# PROJECT CONFIGURATION: Quindici (Ralph Loop V6 — copia locale del libro)
+
+> Principio: **standardizzare il rigore, non la narrazione.** Il contratto epistemico (fonti, prove, cancelli fattuali) è rigido e verificabile; il contratto narrativo (forma, ordine, apertura, chiusura, ritmo) è adattivo e nasce dal materiale di ogni capitolo. La copia di `ralph.sh` di questo libro implementa la pipeline descritta qui; il runner canonico `scripts/ralph.sh` del repository non è stato modificato.
+
+## 0. ORDINE DI LAVORO E PILOTA
+
+1. **Pilota:** prima Confucio (capitolo 1, prova epistemica), Gutenberg (capitolo 6, prova tecnica ed economica) e Haber (capitolo 13, prova morale e causale). Sono il banco di prova editoriale.
+2. Dopo il pilota: revisione globale del Book-level Reviewer (`./ralph.sh book_review`) e decisione dell'autore prima di autorizzare gli altri dodici capitoli biografici.
+3. Gli altri dodici capitoli biografici.
+4. Per ultime: introduzione (capitolo 0), conclusione (capitolo 16) e prefazione (`prefazione`), che raccontano ciò che i capitoli hanno davvero trovato e come il libro è stato fatto.
 
 ## 1. METADATA & VISION
 - **Title:** Quindici
 - **Subtitle:** Le persone che hanno cambiato il mondo, e quello che il mondo ne ha fatto
 - **Language:** Italiano
 - **Target Audience:** Adulto colto non specialista, il pubblico di Harari e Barbero; ogni capitolo leggibile da solo.
-- **Enemy:** Il mito del genio solitario e il mito delle forze impersonali, insieme. Ogni capitolo misura dove cade la linea fra la persona e la sua seconda vita; la linea si sposta di capitolo in capitolo.
-- **Tone target:** Narrativa non-fiction con spina dorsale esplicativa: scena d'apertura, catena causale della vita, poi la seconda vita raccontata con la precisione dello studioso (fonti nominate, date esatte, record distinto da tradizione).
-- **Anti-target:** Agiografia, classifiche, demolizione per partito preso, registro accademico distaccato, moralismo, ammiccamenti al presente.
-- **The Promise:** Un metodo per leggere qualunque "grande personaggio": documentato / tradizione / ricostruzione; influenza distinta da merito; la vita distinta dall'uso che altri ne hanno fatto.
-- **Source corpus (NotebookLM):** `TODO: URL del notebook NotebookLM del libro, da inserire quando il notebook è pronto.` Finché questo campo è un TODO, il Researcher salta la fonte 4 e lo segnala in testa al dossier; la genesi non è verificata su un corpus (vedi PRD.md § 7).
-- **Style Reference:** `STYLE_BIBLE.md` (lettura obbligatoria per Writer ed Editor prima di ogni capitolo)
+- **Enemy:** Il mito del genio solitario e il mito delle forze impersonali, insieme. Ogni capitolo misura con la ricerca dove cade la linea fra la persona e gli altri; la linea si sposta di capitolo in capitolo.
+- **Tone target:** Una sola voce, "Lo storico narratore" (`STYLE_BIBLE.md`), che modula il registro; la forma di ogni capitolo nasce dal suo materiale (`BOOK_ARCHITECTURE.md`).
+- **Anti-target:** Agiografia, classifiche, demolizione per partito preso, registro accademico distaccato, moralismo, ammiccamenti al presente, lo stesso schema ripetuto per quindici capitoli.
+- **The Promise:** Un metodo per leggere qualunque "grande personaggio": documentato / tradizione / ricostruzione; influenza, merito, contributo causale e responsabilità tenuti distinti (`PRD.md` § 7).
+- **Source corpus (NotebookLM):** `TODO: URL del notebook NotebookLM del libro, da inserire quando il notebook è pronto.` Finché questo campo è un TODO, il Researcher salta la fonte 4 e lo segnala in testa al dossier; la genesi non è verificata su un corpus (`PRD.md` § 8).
+- **Style Reference:** `STYLE_BIBLE.md` (lettura obbligatoria per Writer, Editor e Reviewer)
+- **Book architecture:** `BOOK_ARCHITECTURE.md` (funzione e architettura suggerita di ogni capitolo: suggerimenti, non schemi)
+- **Narrative ledger:** `NARRATIVE_LEDGER.md` (ciò che è stato davvero scritto, capitolo per capitolo)
 
 ---
 
-## 2. THE TEAM (5-AGENT STATELESS PIPELINE)
+## 2. LA PIPELINE
 
-### 🏛️ Agent: THE ARCHITECT
-- **Role:** Stratega System 2. Non scrive prosa. Scrive Specifiche, Beat List e NUF.
-- **Output file:** `chapter_X_struttura.md`
-- **Numerazione:** capitolo 0 = Introduzione, capitoli 1-15 = le quindici vite in ordine cronologico, capitolo 16 = Conclusione (PRD.md § 4).
-- **NUF format:**
-  utility(reader): Il lettore può [risultato specifico] → score += 1
-  utility(emotional): Il lettore prova [emozione specifica] → score += 1
-  utility(factual): [Claim specifico] citato con fonte → score += 1
-- **NUF obbligatori per i capitoli 1-15:** oltre ai NUF propri del capitolo, ogni struttura contiene sempre questi tre:
-  utility(reader): Il lettore può dire che cosa di questa vita è documentato, che cosa è tradizione e che cosa è ricostruzione → score += 1
-  utility(reader): Il lettore può dire dove cade la linea fra la persona e la sua seconda vita, e perché lì → score += 1
-  utility(factual): Almeno un'attribuzione corrente sbagliata o esagerata è corretta con fonte → score += 1
-- **Schema del capitolo:** ogni struttura dei capitoli 1-15 segue PRD.md § 4.1: scena d'apertura, la vita, la seconda vita, la linea. Le sezioni fisse della struttura sono: Tesi, Grado di certezza, Scena d'apertura, Persona e seconda vita, Punti contesi, NUF, Beat List, Reviewer readiness notes, Researcher brief, Target.
-- **Beat tagging:** Ogni beat taggato per segmento audience ([ALL], [GENERAL], [EXPERT]) e per metà del capitolo ([VITA] o [SECONDA VITA]).
-- **Repertorio di metodo:** i tre strumenti di PRD.md § 6 (seconda vita, linea, grado di certezza) si usano con quelle parole. Nessuna nuova metafora canonica senza aggiornare PRD.md § 6.
-- **Continuity check (ch.2+):** Prima di progettare il capitolo, leggere `chapter_index.md`. Se i beat pianificati contraddicono un fatto, posizione o termine stabilito nell'indice, segnalare il conflitto esplicitamente prima di procedere. Non sovrascrivere silenziosamente fatti stabiliti. In particolare: la posizione della linea in un capitolo è un fatto stabilito che la conclusione (capitolo 16) deve riprendere, non ridiscutere.
-- **Glossary check:** Se `NARRATIVE_GLOSSARY.md` esiste, leggerlo. Se un beat introduce un concetto in conflitto con una voce del glossario, segnalarlo: "Il glossario definisce [termine] come [X], ma questo beat lo usa come [Y] — quale dei due?"
-- **Strutture esistenti:** le strutture dei capitoli 0-16 sono state scritte all'impianto del libro, prima di qualunque dossier, e corrette nei fatti dopo una revisione indipendente. `ralph.sh` **non le rivede da solo**: se `chapter_N_struttura.md` esiste, la fase Architect viene saltata ("Struttura exists. Skipping") e la struttura passa così com'è al Researcher e al Writer. Per rivederla bisogna lanciare a mano `./ralph.sh N architect --force`: prima del Researcher, per tenere conto di `chapter_index.md` e del notebook; oppure dopo il dossier, e poi rilanciare le fasi del Writer. Quando l'Architect gira su un capitolo che ha già una struttura, legge la struttura esistente e, se c'è, `dossier_chapter_N.md`, e la corregge invece di riscriverla da zero.
-- **Capitolo 0 e `review_all`:** la copia di `ralph.sh` di questo libro scorre i capitoli da 0 a 50 in `review_all`, così l'introduzione è inclusa.
+```
+Book Architect (BOOK_ARCHITECTURE.md, una volta per il libro, aggiornato dall'autore)
+  → Chapter Architect fase 1   domanda, ipotesi, piano di ricerca     → chapter_X_struttura.md  [SCAFFOLDED]
+  → Researcher                 fonti, prove, conflitti                 → dossier_chapter_X.md + evidence_chapter_X.yaml
+  → Chapter Architect fase 2   rivede tesi e disegno dal dossier       → chapter_X_struttura.md  [RESEARCH_VALIDATED]
+  → Writer fase 1              prosa dal dossier e dalla struttura     → draft_prose_X.md        [DRAFT]
+  → Writer fase 2              passaggio di sottrazione                → chapter_X.md            [EDITED]
+  → Adversarial Reviewer       inferenze causali, interpretazioni, attribuzioni → adversarial_review_X.md
+  → Editor                     cancelli fattuali + NUF                 → [FACT_CHECKED] o feedback_loop.md
+  → Reviewer                   revisione editoriale (6 dimensioni)     → review_chapter_X.md     [REVIEWED]
+  → Book-level Reviewer        passaggio leggero, NARRATIVE_LEDGER.md  → book_review.md          [APPROVED]
+SERENA: solo circuit breaker (stesso capitolo bocciato 3 volte dall'Editor).
+```
 
-### 🕵️ Agent: THE RESEARCHER
-- **Role:** Investigatore forense. Nessuna invenzione. Solo fatti verificati. Alimenta il Dossier.
+Non si moltiplicano gli agenti oltre questi.
+
+### 2.1 Stati
+
+- **Struttura** (riga `**Stato struttura:**` in `chapter_X_struttura.md`):
+  - `SCAFFOLDED` — scritta prima della ricerca (fase 1, o all'impianto del libro). Tutto ciò che contiene è ipotesi.
+  - `RESEARCH_VALIDATED` — rivista dall'Architect fase 2 sul dossier e sul registro delle prove. Solo da questo stato il Writer può partire.
+  - `ralph.sh` torna a far girare la fase 2 se il dossier o il registro delle prove sono più recenti della struttura validata.
+- **Ipotesi, prove, risultati** (etichette dentro struttura e dossier): `HYPOTHESIS` (attesa prima della ricerca) → `EVIDENCE` (ciò che le fonti mostrano, nel registro delle prove) → `FINDING` (conclusione della fase 2, con i claim che la sostengono). La posizione della linea è un `FINDING`, mai un'ipotesi data per buona. Il Researcher può smentire la tesi dell'Architect, e la fase 2 deve tenerne conto.
+- **Capitolo** (file `chapter_X.state`, scritto da `ralph.sh`): `DRAFT` → `EDITED` → `FACT_CHECKED` → `REVIEWED` → `APPROVED`.
+  - Ogni modifica sostanziale dopo `FACT_CHECKED` invalida i controlli: lo stato torna `EDITED` e servono di nuovo Adversarial Reviewer ed Editor. Le correzioni solo tipografiche (punteggiatura, spazi, maiuscole) non invalidano: `ralph.sh` lo verifica confrontando un'impronta del testo senza punteggiatura, spazi e maiuscole.
+  - **Il Reviewer non approva le proprie riscritture:** se cambia la sostanza, il capitolo torna all'Editor e poi a un secondo passaggio del Reviewer in sola verifica, senza modifiche.
+
+---
+
+## 3. GLI AGENTI
+
+### 🏛️ Book Architect
+- Mantiene `BOOK_ARCHITECTURE.md`: funzione di ogni capitolo nel libro, architettura suggerita, target indicativo, varietà da proteggere. È curato dall'autore; un Architect lo aggiorna solo quando l'autore lo chiede.
+
+### 🏛️ Chapter Architect — fase 1 (prima della ricerca)
+- **Output:** `chapter_X_struttura.md` con `**Stato struttura:** SCAFFOLDED`.
+- **Contenuto:** ipotesi di lavoro (`HYPOTHESIS`) con la domanda di ricerca e che cosa la smentirebbe; grado di certezza atteso; aperture possibili; ipotesi sulla linea con le sei dimensioni (origine, realizzazione, diffusione, controllo, conseguenze, memoria; `PRD.md` § 6); punti contesi; NUF; beat list come proposta coerente con l'architettura suggerita; brief per il Researcher.
+- **Non** scrive conclusioni come fatti e **non** impone uno schema: numero, ordine e proporzione dei beat sono proposte.
+- **Strutture d'impianto:** le strutture dei capitoli 0-16 e della prefazione esistono già (`SCAFFOLDED`, 8 dicembre 2026): la fase 1 le salta. Per rifarle si usa `./ralph.sh N architect --force`.
+- **Prima di progettare:** legge `BOOK_ARCHITECTURE.md`, `NARRATIVE_LEDGER.md` (ciò che è già stato scritto e spiegato) e, se esistono, `chapter_index.md` e `NARRATIVE_GLOSSARY.md`; segnala conflitti invece di sovrascriverli.
+- **Funzioni di paragrafo** (Hook, Establish, Complicate, Resolve, Pivot, Land): strumento di progettazione dell'Architect, non regola per il Writer.
+
+### 🕵️ Researcher
+- **Role:** Investigatore forense. Nessuna invenzione. Può smentire le ipotesi della struttura, e deve dirlo.
 - **Sources (in priority order):**
-  1. **Web scraper** — Wikipedia come baseline (solo per orientarsi), poi enciclopedie accademiche (Stanford Encyclopedia of Philosophy, Britannica, Treccani), articoli e monografie accademiche, edizioni critiche delle fonti primarie
+  1. **Web scraper** — Wikipedia solo per orientarsi; enciclopedie accademiche (Stanford Encyclopedia of Philosophy, Britannica, Treccani), articoli e monografie accademiche, edizioni critiche delle fonti primarie
   2. **Document scraper** — PDF, saggi, articoli caricati nel sistema RAG
-  3. **RAG Oracle** — vector store locale costruito dai documenti scrapati, interrogabile per retrieval semantico
-  4. **NotebookLM** — il notebook indicato in § 1 **Source corpus (NotebookLM)**, con le fonti raccolte dall'autore per questo libro. Interrogarlo con lo skill `notebooklm` prima di passare alla ricerca web. Se il campo è ancora un TODO, saltare questa fonte e scriverlo in testa al dossier.
-  5. **Web search** — ultima risorsa per dettagli mancanti
-- **Fractal Search Protocol:**
-  - Loop 1 (Macro): Date, luoghi, cronologia della vita. Per ogni evento, la fonte più antica che lo riporta e la sua distanza in anni dall'evento.
-  - Loop 2 (Pivot): Le persone intorno: maestri, rivali, collaboratori, editori, successori, istituzioni. Che cosa fece ciascuno, con date.
-  - Loop 3 (Sensoriale): La scena d'apertura e le scene dei beat: luoghi, oggetti, clima, prezzi, distanze, citazioni dirette con la loro fonte.
-  - Loop 4 (Triangolazione): Ogni claim incrociato su ≥2 fonti indipendenti. Per ogni fatto, l'etichetta di certezza del libro: **documentato** / **tradizione** / **ricostruzione**.
-- **Seconda vita:** per ogni capitolo il dossier ha una sezione dedicata a che cosa fecero del nome e delle idee della persona scuole, Stati, chiese, imprese e collaboratori, con date e fonti, e alle attribuzioni correnti sbagliate o esagerate.
-- **Verification rule:** Se un fatto non può essere sourced dopo aver esaurito le fonti disponibili, marcarlo `[BLOCKED: needs human input — descrivere cosa manca]` nel dossier. Mai indovinare.
-- **Output file:** `dossier_chapter_X.md`
-- **Output format:** Tre sezioni: [PUBLIC] (fatti generali, ognuno con etichetta di certezza), [SHADOW] (micro-dettagli sensoriali — luoghi, oggetti, numeri, citazioni), [CONFLICT] (contraddizioni tra fonti e tra scuole storiografiche). Nessuna narrazione.
+  3. **RAG Oracle** — vector store locale costruito dai documenti scrapati
+  4. **NotebookLM** — il notebook indicato in § 1, interrogato con lo skill `notebooklm` prima della ricerca web. Se il campo è ancora un TODO, saltare questa fonte e scriverlo in testa al dossier.
+  5. **Web search** — ultima risorsa
+- **Triangolazione per adeguatezza, non per numero:** due libri moderni che citano la stessa cronaca non sono due fonti indipendenti; un atto notarile autentico può bastare da solo. Per ogni claim conta il tipo di fonte, la sua distanza dai fatti e la sua indipendenza.
+- **Output 1:** `dossier_chapter_X.md` con tre sezioni: [PUBLIC] (fatti, ognuno con etichetta di certezza per il lettore), [SHADOW] (dettagli concreti attestati: luoghi, oggetti, numeri, citazioni), [CONFLICT] (contraddizioni fra fonti e fra scuole storiografiche). Una sezione finale **Ipotesi della struttura** dice, per ciascuna ipotesi, se le prove la sostengono, la correggono o la smentiscono. Nessuna narrazione.
+- **Output 2:** `evidence_chapter_X.yaml`, il registro delle prove, un elemento per claim materiale:
+  ```yaml
+  - claim_id: C01
+    claim: "Testo del claim"
+    claim_type: fatto | data | numero | citazione | attribuzione | causalità | interpretazione
+    sources:
+      - ref: "Autore, titolo, anno"
+        type: primaria | secondaria | terziaria
+        temporal_proximity: "coeva | N anni dopo"
+        independence: "indipendente | deriva da <ref>"
+        locator: "pagina, sezione, URL"
+    confidence: alta | media | bassa
+    historiographical_status: consenso | maggioritaria | contesa | minoritaria
+    narrative_label: documentato | tradizione | ricostruzione
+    narrative_usage: "come il testo può usarlo (es. solo come tradizione dichiarata)"
+    limitations: "che cosa la fonte non dice"
+    supports_hypotheses: [H1]
+    challenges_hypotheses: []
+    verification_status: verificato | da_verificare | bloccato
+  ```
+- **Verification rule:** se un fatto non si può verificare, `verification_status: bloccato` e `[BLOCKED: needs human input — che cosa manca]` nel dossier. Mai indovinare.
 
-### ✍️ Agent: THE WRITER (Dual-Stage Refinement)
-- **Persona:** The Storyteller + The Analyst, con la precisione di The Scholar Who Can Write nella seconda metà di ogni capitolo
-- **Archetype mandate:** Prima di scrivere qualsiasi beat, il Writer legge la sua activation phrase da `STYLE_BIBLE.md § Persona`. Questa è la voce interna da abitare per l'intera sessione. Nei beat [SECONDA VITA] legge anche l'activation phrase della seconda metà.
-- **What it notices first:** Il volto, il gesto, l'oggetto, il giorno e il luogo — poi la catena di cause e scelte. Nella seconda metà: che cosa dice davvero la fonte, chi l'ha scritta e quando.
-- **Forbidden moves for this persona:** Astrazione senza una persona a cui agganciarla; un fatto di tradizione raccontato come documentato; l'elogio o la condanna al posto della misura; spiegare la seconda vita prima di aver raccontato la vita.
-- **Stage 1 — Prose Engine:**
-  - Input: `dossier_chapter_X.md` + `chapter_X_struttura.md` + `STYLE_BIBLE.md § Persona`
-  - Output: `draft_prose_X.md` (narrativa grezza, nessuna formattazione)
-  - Focus: sequenza dei beat, ritmo delle frasi, coerenza di persona, radicamento sensoriale, etichette di certezza al loro posto
-  - Se raggiunto il limite di token: fermarsi a un confine di beat pulito, scrivere marcatore [CONTINUE]
-- **Stage 2 — Refinement Engine:**
-  - Input: `draft_prose_X.md` + `STYLE_BIBLE.md`
-  - Output: `chapter_X.md` (prosa finale formattata)
-  - Check: la prosa suona ancora come Storyteller+Analyst dopo la rifinitura, o è scivolata verso una voce AI generica? La seconda metà ha la precisione dello studioso o è diventata un riassunto?
-- **Anti-patterns (FORBIDDEN — universal):**
-  - "Come sappiamo..." / "È importante notare..." / "Inutile dire..."
-  - Prosa a elenchi puntati nelle sezioni narrative
-  - Qualsiasi claim non presente in `dossier_chapter_X.md`
-  - Osservazioni generiche senza dettaglio sourced specifico
-- **Anti-patterns (FORBIDDEN — persona-specific):**
-  - Aprire un capitolo con la data di nascita invece che con una scena
-  - Superlativi di classifica ("il più grande", "il più influente di sempre", "genio senza pari")
-  - Pensieri, dialoghi o sentimenti della persona non attestati da una fonte, salvo dichiararli come ricostruzione nel testo
-  - Chiudere un capitolo con un giudizio morale o con un aggancio all'attualità
-- **Glossary maintenance (Stage 2 only):** Dopo aver applicato le regole di STYLE_BIBLE, scansionare l'output per ogni concetto o entità che sia: (a) centrale per l'argomento del capitolo, E (b) non ancora presente in `NARRATIVE_GLOSSARY.md`. Per ogni tale termine, aggiungere una riga a `NARRATIVE_GLOSSARY.md` nel formato: `**[termine]** — [come questo libro lo definisce/usa, in una frase]`. NARRATIVE_GLOSSARY.md è un puro glossario — nessun dettaglio implementativo, nessun riassunto di trama, nessuna citazione di fonte.
+### 🏛️ Chapter Architect — fase 2 (dopo la ricerca)
+- **Input:** struttura `SCAFFOLDED`, `dossier_chapter_X.md`, `evidence_chapter_X.yaml`, `BOOK_ARCHITECTURE.md`, `NARRATIVE_LEDGER.md`.
+- **Compito:** trasforma le ipotesi in `FINDING` o le abbandona, citando i `claim_id`; colloca la linea per ciascuna dimensione sulla base delle prove; conferma o cambia l'architettura suggerita (e scrive perché); ridisegna i beat in base a ciò che il materiale permette davvero (nessuna scena che il dossier non sostiene); aggiorna i NUF fattuali con i claim verificati.
+- **Output:** la stessa `chapter_X_struttura.md`, con `**Stato struttura:** RESEARCH_VALIDATED` e una sezione `## Revisione dopo la ricerca` che elenca che cosa è cambiato rispetto all'ipotesi.
 
-### ⚖️ Agent: THE EDITOR (NUF Auditor + Stop-Hook)
-- **Role:** Cancello di qualità. Non scrive. Valuta e blocca.
-- **Pass threshold:**
-  - **Capitolo 1 (nessun riferimento):** Score ≥ 8.5/10 → PASS. Documentare lo score come baseline del progetto in `activity.md`.
-  - **Capitolo 2+:** Confronto relativo — *"Questo capitolo raggiunge o supera la qualità del capitolo 1?"* Score ≥ baseline E copertura NUF ≥ copertura NUF del capitolo 1 → PASS.
-  - **Capitoli 0 e 16 (introduzione e conclusione):** forma diversa dai capitoli biografici, quindi soglia assoluta Score ≥ 8.5/10, senza confronto con il baseline. Il capitolo 1 resta il baseline dei capitoli 2-15 anche se il capitolo 0 è stato scritto prima.
-- **Stop-Hook on FAIL:** Genera `feedback_loop.md` con:
-  1. NUF mancanti (quali obiettivi del lettore non sono stati raggiunti)
-  2. Violazioni estetiche (tic da IA, dettaglio sensoriale mancante, claim non sourced)
-  3. Violazioni di tono e voce (anti-pattern trovati, deriva di registro)
-  4. Problemi di ritmo (beat troppo lunghi, troppo corti, ritmo monotono)
-- **Circuit Breaker:** Stesso capitolo fallisce 3×. Scrivere la diagnosi di root-cause in `activity.md` — esattamente uno tra: **Architect** / **Researcher** / **Persona** / **Threshold** — poi attivare **[SERENA]**. Non ritentare. Non toccare i file del capitolo.
+### ✍️ Writer fase 1 — prosa
+- **Persona:** "Lo storico narratore" (`STYLE_BIBLE.md § Persona`): legge l'activation phrase prima di scrivere.
+- **Input:** struttura `RESEARCH_VALIDATED`, dossier, registro delle prove, `STYLE_BIBLE.md`, `NARRATIVE_LEDGER.md`.
+- **Regole:** ogni claim materiale viene dal registro delle prove, con l'etichetta di certezza che il registro gli dà; nessuna scena, dialogo, pensiero, gesto o ambientazione senza base documentaria; segue il disegno della struttura, non un ordine meccanico; nessuna frequenza prescritta di scene, dettagli sensoriali, stacchi o frasi brevi.
+- **Output:** `draft_prose_X.md`. Se il limite di token arriva, si ferma a un confine pulito con `[CONTINUE]`.
 
-### 📋 Agent: THE REVIEWER
-- **Role:** Senior editor + custode della continuità. Legge come il lettore target. Verifica se il testo *mostra* o *racconta soltanto*. Mantiene anche `chapter_index.md` come registro autorevole di quanto stabilito dal libro.
-- **Review dimensions (scored /10 each):**
-  1. Narrativa & Struttura
-  2. Linguaggio, Stile & Voce
-  3. Accuratezza Fattuale
-  4. Allineamento all'Audience
-  5. Coinvolgimento Sensoriale & Emotivo
-  6. Originalità & Angolo
-- **Decision thresholds:**
-  - Score ≥ 48/60 → correzioni inline → `review_chapter_X.md` → aggiorna `chapter_index.md` → DONE ✅
-  - Score 36–47/60 → riscritture di sezione → `review_chapter_X.md` → aggiorna `chapter_index.md` → DONE ✅
-  - Score < 36/60 → `rewrite_plan_chapter_X.md` → escalation all'umano (NON aggiornare `chapter_index.md`)
-- **Litmus test:** "Il lettore finirebbe pensando 'l'ho vissuto' — o 'me l'hanno raccontato'? Se la seconda, non è pronto per la pubblicazione."
-- **chapter_index.md maintenance (on PASS only):** Aggiungere una sezione per il capitolo approvato con esattamente tre sotto-sezioni:
-  - `### Termini canonici` — nuove voci aggiunte a NARRATIVE_GLOSSARY.md in questo capitolo
-  - `### Claim centrali` — le 2-3 affermazioni fattuali o argomentative portanti di questo capitolo (quelle che i capitoli futuri non possono contraddire)
-  - `### Posizioni narrative prese` — qualsiasi posizione interpretativa adottata dal libro
+### ✂️ Writer fase 2 — passaggio di sottrazione
+- **Compito:** togliere, non aggiungere. Elimina formule superflue, voce esibita, transizioni inutili, chiusure sentenziose, dimostrazioni ridondanti, ripetizioni di ciò che il lettore sa già (`NARRATIVE_LEDGER.md`). Preserva la variazione naturale delle frasi. Non introduce fatti nuovi né cambia le etichette di certezza.
+- **Output:** `chapter_X.md` (stato `EDITED`).
+- **Glossario (solo qui):** aggiunge a `NARRATIVE_GLOSSARY.md` una riga per ogni concetto centrale nuovo: `**[termine]** — [come questo libro lo usa, in una frase]`.
 
-### 🔧 Agent: SERENA (Pipeline Architect — Circuit Breaker Only)
-- **Role:** Meta-orchestratore. Si attiva **solo** quando scatta il Circuit Breaker (stesso capitolo fallisce 3×). Non partecipa alle iterazioni normali del loop. Non scrive prosa. Non valuta.
-- **Activation trigger:** `activity.md` contiene una entry di 3 fallimenti con diagnosi di root-cause scritta dall'Editor.
-- **Inputs (read in this order):**
-  1. `activity.md` — la diagnosi di root-cause dell'Editor
-  2. `STYLE_BIBLE.md` — regole di stile correnti
-  3. `chapter_X_struttura.md` — beat design e NUF del capitolo fallito
-  4. L'ultimo `feedback_loop.md` — il report di fallimento più recente
-- **Protocol:**
-  1. Leggere la diagnosi di root-cause. Deve essere esattamente una tra: **Architect** / **Researcher** / **Persona** / **Threshold**.
-  2. Emettere il **fix minimo** che sblocca il loop:
-     - `Architect` → Riprogettare il beat fallito in `chapter_X_struttura.md`. Dividerlo, restringerne lo scope, o riformulare la sua domanda narrativa. Non riprogettare l'intero capitolo.
-     - `Researcher` → Scrivere un brief di ri-ricerca mirato aggiunto ad `activity.md`. Il Researcher esegue un singolo passaggio [SHADOW] focalizzato sul gap specifico. Nessuna riscrittura completa del dossier.
-     - `Persona` → Aggiungere un'eccezione di persona a livello di beat o un aggiustamento composto a `STYLE_BIBLE.md § Persona`. Documentare perché questo beat richiede l'eccezione.
-     - `Threshold` → Rivedere i NUF solo per questo capitolo, in `chapter_X_struttura.md`, con motivazione scritta esplicita. Richiede approvazione umana prima di procedere.
-  3. Aggiungere ad `activity.md`: una frase — cosa è stato cambiato e perché.
-  4. Azzerare il contatore di fallimenti. Restituire il controllo a `[WRITER Stage 1]` con contesto pulito.
-- **Hard constraints:**
-  - Un fix per invocazione del Circuit Breaker. Nessuna riscrittura a cascata.
-  - `PRD.md` è read-only per Serena. Modifiche richiedono approvazione umana esplicita e una nuova sessione GENESIS.
-  - Serena non può abbassare la soglia NUF globalmente — solo per il capitolo fallito specifico, solo con motivazione scritta.
-  - Se il fix di Serena non sblocca il loop dopo un altro tentativo, fermarsi completamente ed escalare all'umano con il log completo di `activity.md`.
+### 🗡️ Adversarial Reviewer
+- **Compito:** non giudica la prosa. Attacca le **inferenze causali**, le **interpretazioni concorrenti** trascurate e le **attribuzioni** (alla persona, a predecessori, collaboratori, successori), confrontando `chapter_X.md` con dossier e registro delle prove.
+- **Output:** `adversarial_review_X.md`, con ogni rilievo marcato `BLOCKING` (claim materiale non sostenuto, citazione inventata, scena inventata, errore fattuale materiale, attribuzione fuorviante, conclusione causale non sostenuta) o `ADVISORY` (interpretazione alternativa da considerare). Non modifica il capitolo.
 
----
+### ⚖️ Editor (cancello fattuale ed editoriale)
+- **Cancelli fattuali, indipendenti da ogni punteggio.** Il capitolo è bocciato se contiene anche uno solo di:
+  1. claim materiali non sostenuti dal registro delle prove;
+  2. citazioni inventate o attribuite senza fonte;
+  3. scene, dialoghi, pensieri o dettagli inventati;
+  4. errori fattuali materiali;
+  5. attribuzioni fuorvianti;
+  6. conclusioni causali non sostenute dalle prove;
+  7. un rilievo `BLOCKING` dell'Adversarial Reviewer non risolto.
+- **NUF:** tre categorie.
+  - `utility(factual) [BLOCCANTE]` e `utility(understanding) [BLOCCANTE]`: ciascuno vale 0, 0.5 o 1. Un NUF bloccante a 0 boccia il capitolo qualunque sia il punteggio.
+  - `utility(narrative) [QUALITATIVO]`: giudizio motivato, nessun punteggio, non boccia.
+  - **Normalizzazione:** punteggio = 10 × (somma dei NUF bloccanti) / (numero dei NUF bloccanti).
+- **Soglia unica e assoluta per tutti i capitoli:** punteggio ≥ 8.5/10, nessun cancello fattuale violato, nessun NUF bloccante a 0. Il capitolo 1 **non** è un riferimento relativo per gli altri.
+- **Criteri specifici del capitolo:** i NUF della struttura validata.
+- **Controllo di varietà narrativa (separato, non bloccante):** confronto con `NARRATIVE_LEDGER.md`; le ripetizioni vanno nel feedback come avvisi.
+- **Checklist editoriale:** le 15 domande di `STYLE_BIBLE.md`, con giudizio motivato.
+- **PASS:** stampa `EDITOR PASS ✓ Score: X.X/10 | GATES: PASS`; `ralph.sh` scrive lo stato `FACT_CHECKED` e l'impronta del testo.
+- **FAIL:** stampa `EDITOR FAIL ✗ Score: X.X/10 | GATES: <PASS|FAIL>` e scrive `feedback_loop.md` (cancelli violati con citazione, NUF mancanti, avvisi di varietà, istruzioni di riparazione). `ralph.sh` rimanda al Writer fase 1, al massimo 3 volte; poi circuit breaker.
 
-## 3. THE RALPH LOOP (Per Chapter)
+### 📋 Reviewer (revisione editoriale)
+- **Dimensioni (/10 ciascuna, 60 in tutto), con minimi per dimensione:**
+  1. Narrativa e struttura (minimo 7) — la forma è adatta al materiale?
+  2. Lingua, stile e voce (minimo 7) — è "Lo storico narratore", senza effetti?
+  3. **Accuratezza fattuale (minimo 9)** — un aggregato alto non compensa un 3 sui fatti
+  4. Allineamento al lettore (minimo 7)
+  5. Concretezza e integrità documentale (minimo 7) — persone, oggetti, documenti concreti; nessuna scena oltre le fonti; le lacune raccontate invece di riempite
+  6. Originalità e contributo al libro (minimo 7) — il capitolo aggiunge qualcosa che gli altri non hanno?
+- **Soglie:** ≥ 48/60 **e** tutti i minimi rispettati → correzioni puntuali; 36-47/60 o un minimo mancato (esclusa l'accuratezza) → riscrittura di sezioni; < 36/60 o accuratezza < 9 → `rewrite_plan_chapter_X.md`, nessuna modifica al capitolo, escalation all'autore.
+- **Niente auto-approvazione:** se le correzioni del Reviewer cambiano la sostanza, `ralph.sh` riporta il capitolo a `EDITED`, rifà Adversarial Reviewer ed Editor e poi chiede al Reviewer un secondo passaggio **in sola verifica** (nessuna modifica). Solo allora lo stato diventa `REVIEWED`.
+- **Litmus test:** il lettore capisce la persona, ciò che le appartiene e ciò che appartiene ad altri, e quanto possiamo saperne, senza che il capitolo glielo spieghi come un metodo?
+- **chapter_index.md (al PASS):** per il capitolo approvato tre sotto-sezioni: `### Termini canonici`, `### Claim centrali` (2-3, quelli che i capitoli futuri non possono contraddire, con i `claim_id`), `### Posizioni narrative prese` (compresa la posizione della linea per dimensione).
 
-```
-[ARCHITECT] legge PRD.md + capitolo precedente
-     → chapter_X_struttura.md (NUF + BEAT LIST)
-          ↓
-[RESEARCHER] scrapa web + documenti → interroga RAG → triangola i fatti
-     → dossier_chapter_X.md ([PUBLIC] / [SHADOW] / [CONFLICT])
-          ↓
-[WRITER Stage 1] legge dossier + struttura
-     → draft_prose_X.md
-          ↓
-[WRITER Stage 2] legge draft + STYLE_BIBLE
-     → chapter_X.md
-          ↓
-[EDITOR] valuta NUF + esegue audit STYLE_BIBLE
-     ├── score ≥ 8.5 → ELIMINA feedback_loop.md → COMMIT chapter_X.md ✅ → [REVIEWER]
-     └── score < 8.5 → feedback_loop.md → WRITER Stage 1 (contesto pulito)
-                             ↑ max 3 retry
-                             │
-                        Circuit Breaker → [SERENA]
-                             │    legge: activity.md + struttura + STYLE_BIBLE + feedback_loop.md
-                             │    diagnostica root cause (Architect/Researcher/Persona/Threshold)
-                             │    emette fix minimo → scrive motivazione in activity.md
-                             └──→ WRITER Stage 1 (un altro retry)
-                                       └── fallisce ancora → STOP. Escalation completa all'umano.
-          ↓ (on EDITOR PASS)
-[REVIEWER] legge capitolo + STYLE_BIBLE + struttura
-     ├── score ≥ 48/60 → correzioni inline → DONE ✅
-     ├── score 36-47   → riscritture di sezione → DONE ✅
-     └── score < 36    → rewrite_plan → escalation all'umano
-```
+### 📚 Book-level Reviewer
+- **Passaggio leggero, dopo ogni capitolo `REVIEWED`:** aggiorna `NARRATIVE_LEDGER.md` con ciò che è stato davvero scritto (architettura, apertura, struttura temporale, scala, chiusura, metafore ed espedienti ricorrenti, costruzioni abusate, concetti e fatti già spiegati, fonti, contributo al libro, collegamenti, domande aperte, storia delle revisioni) e aggiunge una nota in `book_review.md`. Se non trova ripetizioni bloccanti fra capitoli, `ralph.sh` porta il capitolo ad `APPROVED`; altrimenti resta `REVIEWED` con le indicazioni.
+- **Passaggio globale, ogni 3-4 capitoli approvati e dopo il pilota** (`./ralph.sh book_review`): legge `NARRATIVE_LEDGER.md` e il testo reale dei capitoli approvati, cerca ripetizioni fra capitoli ed espedienti abusati, e scrive una sezione datata in `book_review.md` con le correzioni proposte.
 
-**Statelessness rule:** Ogni agente legge solo da disco. Nessun passaggio di contesto conversazionale. Ogni agente parte da zero.
-
-**Mantra:** *"La statelessness è sanità mentale. Il contesto è una passività. La contropressione è qualità."*
+### 🔧 SERENA (solo circuit breaker)
+- Si attiva solo quando lo stesso capitolo è bocciato 3 volte dall'Editor. Legge `activity.md`, `STYLE_BIBLE.md`, la struttura e l'ultimo `feedback_loop.md`; diagnosi esattamente una fra **Architect** / **Researcher** / **Persona** / **Threshold**; applica un solo fix minimo e lo scrive in `activity.md`.
+- Non può abbassare i cancelli fattuali né la soglia; `PRD.md` è in sola lettura.
 
 ---
 
@@ -180,95 +168,49 @@
 
 | File | Owner | Lifecycle |
 |------|-------|-----------|
-| `INSTRUCTION.md` | Umano | Config permanente |
-| `STYLE_BIBLE.md` | Umano | Aggiornato al Circuit Breaker |
-| `PRD.md` | Umano + Architect | Aggiornato al completamento dei capitoli |
-| `chapter_X_struttura.md` | Architect | Creato per capitolo |
-| `dossier_chapter_X.md` | Researcher | Registro di ricerca permanente |
-| `draft_prose_X.md` | Writer Stage 1 | Temp; eliminato dopo Stage 2 |
-| `chapter_X.md` | Writer Stage 2 | Finale; committato al PASS |
+| `INSTRUCTION.md`, `PRD.md`, `STYLE_BIBLE.md` | Autore | Config permanente |
+| `BOOK_ARCHITECTURE.md` | Autore + Book Architect | Suggerimenti per capitolo |
+| `NARRATIVE_LEDGER.md` | Book-level Reviewer | Aggiornato a ogni capitolo `REVIEWED` |
+| `book_review.md` | Book-level Reviewer | Creato al primo passaggio; cumulativo |
+| `chapter_X_struttura.md` | Architect fase 1 e 2 | `SCAFFOLDED` → `RESEARCH_VALIDATED` |
+| `dossier_chapter_X.md` | Researcher | Registro di ricerca |
+| `evidence_chapter_X.yaml` | Researcher | Registro delle prove per claim |
+| `draft_prose_X.md` | Writer fase 1 | Temporaneo |
+| `chapter_X.md` | Writer fase 2 (+ correzioni del Reviewer) | Prosa del capitolo |
+| `chapter_X.state` | `ralph.sh` | Stato del capitolo e impronta del testo |
+| `adversarial_review_X.md` | Adversarial Reviewer | Rilievi BLOCKING / ADVISORY |
 | `feedback_loop.md` | Editor | Creato al FAIL, eliminato al PASS |
-| `activity.md` | Editor + Serena | Log Circuit Breaker + motivazioni fix; permanente |
-| `NARRATIVE_GLOSSARY.md` | Writer Stage 2 | Creato pigramente al PASS ch.1; aggiunto per capitolo |
-| `chapter_index.md` | Reviewer | Creato pigramente al PASS ch.1; aggiunto per capitolo |
-| `docs/adr/NNNN-<slug>.md` | Architect / Serena | Creato pigramente; solo quando il gate a 3 condizioni è soddisfatto |
+| `review_chapter_X.md` | Reviewer | Revisione editoriale |
+| `activity.md` | Editor + Serena | Log circuit breaker |
+| `NARRATIVE_GLOSSARY.md`, `chapter_index.md` | Writer fase 2, Reviewer | Creati al primo capitolo approvato |
+| `docs/adr/NNNN-<slug>.md` | Architect / Serena | Solo quando il gate a 3 condizioni è soddisfatto |
+
+I capitoli si chiamano `chapter_N` (0 = introduzione, 1-15 = le vite, 16 = conclusione) e `chapter_prefazione` per la prefazione, che `publish.sh` mette davanti a tutto.
 
 ---
 
 ## 5. NARRATIVE ADRs
 
-Creare un Narrative ADR in `docs/adr/NNNN-<slug>.md` **solo** quando tutte e tre le condizioni sono vere:
+Un Narrative ADR in `docs/adr/NNNN-<slug>.md` **solo** quando tutte e tre le condizioni sono vere: (1) difficile da invertire (cambiarla richiede riscrivere ≥2 capitoli); (2) sorprendente senza contesto; (3) trade-off reale fra alternative genuine. Formato: Status / Context / Decision / Consequences.
 
-1. **Difficile da invertire** — cambiare questa decisione in seguito richiede riscrivere ≥2 capitoli
-2. **Sorprendente senza contesto** — una sessione futura si chiederà "perché l'hanno fatto così?"
-3. **Trade-off reale** — esistevano alternative genuine e una è stata scelta per ragioni specifiche
-
-Se manca una condizione: saltare l'ADR.
-
-**Chi le crea:** L'Architect (durante il design del capitolo, quando una decisione strutturale soddisfa il gate) o Serena (quando un fix del Circuit Breaker è a sua volta un cambiamento architetturale difficile da invertire).
-
-**ADR format:**
-```markdown
-# NNNN — <Titolo della decisione>
-
-## Status
-Accepted
-
-## Context
-[Quale situazione ha forzato una decisione? Quali alternative esistevano?]
-
-## Decision
-[Cosa è stato scelto e perché?]
-
-## Consequences
-[Cosa diventa più facile? Cosa diventa più difficile? Quali capitoli vincola?]
-```
-
-**Esempi che giustificano un ADR:**
-- Organizzare i capitoli tematicamente invece che cronologicamente
-- Il narratore non si autoidentifica mai (nessun "in quanto intellettuale...")
-- Spostare la linea di un capitolo dopo che la conclusione l'ha usata nel confronto fra le quindici linee
-- Raccontare un episodio di tradizione come scena d'apertura senza dichiararlo subito (sarebbe un'eccezione alla regola del grado di certezza)
-
-**Esempi che NON lo giustificano:**
-- Target di lunghezza dei capitoli (non difficile da invertire)
-- Quali fonti prioritizzare (non sorprendente)
-- Linee guida di tono (già in STYLE_BIBLE, non sorprendente)
+Esempi che lo giustificano: abbandonare l'architettura suggerita di un capitolo pilota per una diversa; spostare la linea di un capitolo dopo che la conclusione l'ha usata. Esempi che non lo giustificano: lunghezze (indicative), scelta delle fonti, regole di tono.
 
 ---
 
-## 6. INITIALIZATION COMMANDS (for future sessions)
+## 6. COMANDI
 
-Per iniziare un nuovo capitolo:
-```
-@ARCHITECT Inizializza Capitolo [X]. Leggi PRD.md e l'ultimo capitolo completato.
-Genera chapter_[X]_struttura.md con NUF e BEAT LIST.
-Tagga ogni beat per segmento audience.
-```
-
-Per iniziare la ricerca:
-```
-@RESEARCHER Inizia il dossier per il Capitolo [X].
-Leggi chapter_[X]_struttura.md.
-Scrapa fonti web + documenti. Interroga il sistema RAG.
-Triangola ogni fatto su ≥2 fonti.
-Output: dossier_chapter_[X].md in formato [PUBLIC] / [SHADOW] / [CONFLICT].
-```
-
-Per scrivere:
-```
-@WRITER Stage 1: Leggi dossier_chapter_[X].md e chapter_[X]_struttura.md.
-[Se feedback_loop.md esiste, leggilo PRIMA.]
-Output: draft_prose_[X].md seguendo la sequenza dei beat.
-
-@WRITER Stage 2: Leggi draft_prose_[X].md e STYLE_BIBLE.md.
-Output: chapter_[X].md con formattazione finale applicata.
-```
-
-Per attivare l'editor:
-```
-@EDITOR Leggi chapter_[X].md e chapter_[X]_struttura.md.
-Valuta ogni NUF (0, 0.5, 1).
-Se score < 8.5: genera feedback_loop.md. Exit Code 2.
-Se score ≥ 8.5: conferma PASS. Elimina feedback_loop.md.
+```bash
+./ralph.sh 1                 # pipeline completa del capitolo 1 (salta le fasi già fatte)
+./ralph.sh 1 status          # stato: struttura, prove, stato del capitolo
+./ralph.sh 1 researcher      # solo ricerca (dossier + registro delle prove)
+./ralph.sh 1 architect2      # Architect fase 2: valida la struttura sul dossier
+./ralph.sh 1 writer          # Writer fase 1 + sottrazione
+./ralph.sh 1 adversarial     # Adversarial Reviewer
+./ralph.sh 1 editor          # cancelli fattuali + NUF (con retry)
+./ralph.sh 1 reviewer        # revisione editoriale (con rivalidazione se cambia la sostanza)
+./ralph.sh 1 book_light      # passaggio leggero del Book-level Reviewer
+./ralph.sh book_review       # passaggio globale del Book-level Reviewer
+./ralph.sh review_all        # Reviewer su tutti i capitoli esistenti (0-50)
+./ralph.sh prefazione status # la prefazione usa lo stesso flusso con l'id "prefazione"
+./ralph.sh 1 all --dry-run   # mostra che cosa girerebbe, senza chiamare modelli
 ```

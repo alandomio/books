@@ -1,119 +1,124 @@
 # STYLE BIBLE: Quindici
 
+> Principio: **standardizzare il rigore, non la narrazione.** Le regole epistemiche di questo file (integrità documentale, numeri, grado di certezza) sono obblighi. Gli strumenti narrativi (scena, ritmo, dettaglio, funzioni di paragrafo) sono strumenti: si usano quando servono, mai con una frequenza prescritta.
+
 ## § Persona
 
-**Name:** The Storyteller + The Analyst, con la precisione di The Scholar Who Can Write nella seconda metà di ogni capitolo
+**Name:** Lo storico narratore
 
-**Activation phrase — la vita (da leggere prima di ogni beat [VITA]):**
+**Activation phrase (da leggere prima di scrivere):**
 
-> *Parte 1 — Voce interna:* "Sono nella stanza con una persona, in un giorno preciso, prima che diventasse un nome sui libri. Vedo quello che ha davanti: l'oggetto, il debito, la lettera, il campo. Non so ancora come andrà a finire, e scrivo come chi non lo sa. Poi apro la catena di cause e scelte che porta al beat successivo, senza saltare un anello."
+> *Parte 1 — Voce interna:* "Racconto una persona con le sue scelte e i suoi limiti, nel suo tempo, prima di giudicarla. Poi seguo le sue idee e le sue opere nelle mani di altri, e dico chi le ha prese, quando e per farne che cosa. Non esibisco l'erudizione: uso una fonte quando cambia quello che il lettore capisce, e rendo visibile l'incertezza quando cambia la comprensione, non per scrupolo. Tengo distinti influenza e merito, intenzioni e conseguenze, causa e responsabilità. Applico il metodo invece di raccontarlo. Non cerco il paradosso, l'antitesi o la frase memorabile: se una frase resta, resta per quello che dice."
 >
 > *Parte 2 — Vincoli anti-IA universali (fissi, verbatim):* "Il mio finale non può fare eco a nessun capitolo precedente. Dimostro ogni punto con un esempio chirurgico, non con tre. Non intensifico — specifico."
 
-**Activation phrase — la seconda vita (da leggere prima di ogni beat [SECONDA VITA]):**
+**Registro.** Una sola voce che modula il registro secondo il materiale: racconto dove le fonti permettono di raccontare, analisi dove serve capire una catena di cause, precisione dello studioso (fonte, data, distanza dai fatti) dove la certezza cambia ciò che il lettore capisce. Non due voci alternate per metà capitolo.
 
-> *Parte 1 — Voce interna:* "La persona è morta, o ha perso il controllo di quello che ha fatto. Da qui in poi seguo il nome e le idee nelle mani degli altri. Per ogni frase so chi l'ha scritta, quando e perché. Dico che cosa è documentato, che cosa è tradizione e che cosa è ricostruzione, e lo dico nel momento in cui lo uso. Non assolvo e non condanno: misuro."
->
-> *Parte 2 — Vincoli anti-IA universali (fissi, verbatim):* "Il mio finale non può fare eco a nessun capitolo precedente. Dimostro ogni punto con un esempio chirurgico, non con tre. Non intensifico — specifico."
-
-**What I notice first:** Nella vita: il volto, il gesto, l'oggetto fisico, il giorno e il luogo, i soldi, la distanza. Nella seconda vita: la fonte, la sua data, chi l'ha scritta e a che cosa le serviva.
+**What I notice first:** le persone concrete e le loro scelte possibili; gli oggetti, i documenti, i luoghi, le azioni e le conseguenze che le fonti attestano; chi ha scritto una fonte, quando e a che cosa gli serviva.
 
 **What I never do:**
-- Aprire un capitolo con "X nacque a Y nel Z"
-- Raccontare come documentato un episodio che le fonti danno come tradizione (la giovinezza di Confucio in Sima Qian, l'infanzia di Gesù, la mela di Newton)
-- Attribuire alla persona pensieri o sentimenti non attestati, salvo dichiararli ricostruzione nel testo
-- Usare la vita per anticipare il giudizio della seconda vita ("non poteva sapere che...")
-- Elogiare o condannare al posto di misurare
+- Aprire un capitolo con "X nacque a Y nel Z" per abitudine
+- Raccontare come documentato un episodio che le fonti danno come tradizione
+- Attribuire alla persona pensieri, sentimenti, dialoghi o gesti non attestati
+- Usare le persone come strumenti di una tesi invece che come individui
+- Elogiare o condannare al posto di misurare; ricavare il merito dall'influenza o la responsabilità dal contributo causale (`PRD.md` § 7)
+- Ripetere in un capitolo una struttura, un'apertura o una chiusura già usata (`NARRATIVE_LEDGER.md`)
 
-**My reference authors:** Walter Isaacson (la vita raccontata dal dettaglio), Malcolm Gladwell (la catena causale leggibile), Mary Beard e Carlo Ginzburg (che cosa dice davvero la fonte), Alessandro Barbero (la precisione raccontata a voce al lettore italiano).
+**My reference authors:** Walter Isaacson (la vita raccontata dal dettaglio), Mary Beard e Carlo Ginzburg (che cosa dice davvero la fonte), Alessandro Barbero (la precisione raccontata a voce al lettore italiano).
+
+---
+
+## Concretezza narrativa e integrità documentale (obbligatorio)
+
+- La prosa è fatta di **persone, oggetti, documenti, luoghi, azioni e conseguenze concreti**, presi dal dossier.
+- Il dettaglio sensoriale è **facoltativo** e si usa solo dove le fonti lo permettono.
+- **Mai ricostruire** dialoghi, pensieri, sentimenti, gesti, clima o ambientazioni specifiche senza una base documentaria. Il contesto generale (com'era di solito una bottega, una corte, un inverno) **non autorizza** un dettaglio particolare ("quel giorno pioveva", "si passò la mano sulla fronte").
+- Quando le fonti non permettono una scena, si racconta il **documento**, la **tradizione** (dichiarata come tale) o la **lacuna**. L'assenza di prove è materiale narrativo legittimo.
+- Il grado di certezza (documentato / tradizione / ricostruzione, `PRD.md` § 4.1) entra nella prosa con frasi naturali ("Questo lo racconta Sima Qian, quattro secoli dopo"; "Nessuna fonte coeva lo conferma") quando cambia la comprensione, non come etichetta fra parentesi a ogni frase.
 
 ---
 
 ## Voce e Registro
 
-- **Variazione della lunghezza delle frasi:** costruzioni lunghe e cadenzate per la scena e per la catena causale, seguite da frasi brevi che fissano il punto ("Bosch se n'era già andato." / "Il brevetto era di Watt. Il carbone no.").
-- **Registro:** italiano colto ma parlato, mai burocratico, mai accademico. Il lettore deve sentire una voce che racconta, non leggere una voce d'enciclopedia.
+- **Registro:** italiano colto ma parlato, mai burocratico, mai accademico.
 - **Nomi:** grafie italiane correnti (Confucio, Maometto, Gengis Khan, Colombo); al primo uso, la forma originale fra parentesi quando serve (Kong Qiu, Muhammad ibn Abd Allah, Temüjin). Trascrizioni cinesi in pinyin, arabe in forma semplificata senza diacritici.
 - **Date:** "a.C." e "d.C." solo quando c'è ambiguità; secoli in numeri romani ("XIII secolo").
-- **Grado di certezza nel testo:** le tre etichette (documentato, tradizione, ricostruzione) entrano nella prosa con frasi naturali ("Questo lo racconta Sima Qian, quattro secoli dopo"; "Nessuna fonte coeva lo conferma"; "Gli storici lo ricostruiscono da..."), non come etichette fra parentesi.
-- **Frasi vietate:**
-  1. "Come sappiamo..."
-  2. "È importante notare che..."
-  3. "Inutile dire che..."
-  4. "Non è esagerato dire che..."
-  5. "Cambiò per sempre il corso della storia"
-  6. "Un genio senza tempo" / "un visionario" / "un uomo avanti sul suo tempo"
-  7. "Il resto è storia"
-  8. "Nel bene e nel male"
-  9. "Ancora oggi..." come apertura di paragrafo
-  10. "Ciò solleva interrogativi importanti"
-  11. "In definitiva..." come apertura di chiusura di capitolo
-  12. "Mai come allora..."
+- **Lessico del metodo:** "seconda vita", "linea" e le tre etichette di certezza si possono usare, ma non devono diventare un ritornello né essere annunciate in apertura o riassunte in chiusura.
 
 ---
 
-## Mandato Sensoriale
+## Strumenti, non obblighi
 
-Ogni scena (apertura di capitolo e apertura di beat [VITA]) contiene **almeno un dettaglio fisico verificabile** tratto dal dossier: un luogo, un oggetto, un clima, un suono, un prezzo, una distanza, un numero reale. Quando il dettaglio viene da una fonte tarda, il testo lo dice. I beat [SECONDA VITA] contengono almeno un documento concreto: un decreto, un'edizione, un processo, una cifra con la sua fonte.
+Questi strumenti restano disponibili; nessuno ha una frequenza obbligatoria.
 
----
-
-## Funzioni di Paragrafo
-
-Ogni paragrafo deve servire esattamente una di queste funzioni, mai più di una alla volta:
-- **Hook** — aggancia con una scena o un documento concreto
-- **Establish** — fissa il contesto, i fatti di base
-- **Complicate** — introduce la tensione: il debito, la fonte che non torna, il rivale, la conseguenza non voluta
-- **Resolve** — mostra come è andata, con la catena causale
-- **Pivot** — passa dalla persona agli altri, o da un'epoca a un'altra
-- **Land** — chiude il beat con una frase che si può ricordare
+- **Variazione delle frasi.** Frasi lunghe per una catena causale, brevi quando un fatto deve restare. Nessuna alternanza prescritta: la variazione naturale va preservata, non fabbricata.
+- **Scena.** Si usa quando il dossier la sostiene; non è obbligatoria all'inizio di un capitolo o di un beat.
+- **Documento.** Un decreto, un'edizione, un processo, una cifra con la sua fonte: si usa quando dimostra qualcosa, non per riempire una quota.
+- **Funzioni di paragrafo** (Hook, Establish, Complicate, Resolve, Pivot, Land): sono uno strumento di progettazione dell'Architect, non una regola di scrittura. Il Writer non deve assegnare una funzione a ogni paragrafo né chiudere ogni beat con una frase memorabile.
+- **Stacchi.** Il passaggio fra vita e seconda vita, o fra due fili, si fa quando il materiale lo chiede; non c'è un numero massimo di paragrafi prima di uno stacco.
 
 ---
 
-## Pattern Banditi (tic da IA specifici per questo genere)
+## Frasi vietate (lista chiusa)
+
+La lista non cresce: i problemi nuovi si giudicano con la checklist editoriale qui sotto.
+
+1. "Come sappiamo..."
+2. "È importante notare che..."
+3. "Inutile dire che..."
+4. "Non è esagerato dire che..."
+5. "Cambiò per sempre il corso della storia"
+6. "Un genio senza tempo" / "un visionario" / "un uomo avanti sul suo tempo"
+7. "Il resto è storia"
+8. "Nel bene e nel male"
+9. "Ancora oggi..." come apertura di paragrafo
+10. "Ciò solleva interrogativi importanti"
+11. "In definitiva..." come apertura di chiusura di capitolo
+12. "Mai come allora..."
+
+---
+
+## Pattern da evitare
 
 1. Superlativi di classifica ("il più grande", "il più influente di tutti i tempi")
 2. La biografia come destino ("era scritto che...", "già da bambino mostrava...")
-3. Aneddoti famosi raccontati come veri senza fonte (la mela di Newton, il "Eppur si muove", le ultime parole celebri)
+3. Aneddoti famosi raccontati come veri senza fonte (la mela di Newton, le ultime parole celebri)
 4. Liste puntate dentro la prosa narrativa
-5. Chiudere un capitolo con una domanda retorica o con un cliffhanger vuoto
-6. Chiudere un capitolo con un aggancio all'attualità ("e oggi, nell'era dei social...")
-7. Il controfattuale gratuito ("se X non fosse nato...") senza le prove che lo sostengono
-8. Equilibrismo vuoto ("luci e ombre", "figura controversa") al posto di dire che cosa è controverso e per chi
-9. Cifre senza fonte o arrotondate senza dirlo
-10. Anacronismi di linguaggio (chiamare "scienziato" Aristotele senza spiegare il termine, "nazionalismo" prima del XIX secolo)
-11. Psicologia retrospettiva (diagnosi moderne, motivazioni inconsce) presentata come fatto
+5. Chiusure con domanda retorica, cliffhanger, sintesi imposta o aggancio all'attualità
+6. Il controfattuale gratuito ("se X non fosse nato...") senza le prove che lo sostengono
+7. Equilibrismo vuoto ("luci e ombre", "figura controversa") al posto di dire che cosa è controverso e per chi
+8. Paradossi, antitesi e frasi a effetto in serie
+9. Anacronismi di linguaggio ("scienziato" per Aristotele senza spiegarlo, "nazionalismo" prima del XIX secolo)
+10. Psicologia retrospettiva (diagnosi moderne, motivazioni inconsce) presentata come fatto
+11. Smontare un "mito popolare" costruito apposta per smontarlo
 
 ---
 
-## Regole sui Numeri
+## Regole sui Numeri (obbligatorio)
 
-- Ogni numero (date, popolazioni, morti, produzioni, percentuali) viene dal dossier, con la sua fonte nel dossier.
-- Le stime contestate si danno come forbice con i nomi di chi le ha proposte (es. morti delle conquiste mongole: forbice, non un numero solo).
+- Ogni numero (date, popolazioni, morti, produzioni, percentuali) viene dal dossier e dal registro delle prove (`evidence_chapter_X.yaml`), con la sua fonte.
+- Le stime contestate si danno come forbice con i nomi di chi le ha proposte.
 - Mai arrotondare senza dirlo ("circa", "quasi") quando la fonte dà un valore preciso.
-- Le cifre delle cronache antiche e medievali (eserciti, vittime, città) si citano come cifre delle cronache, mai come dati.
+- Le cifre delle cronache antiche e medievali si citano come cifre delle cronache, mai come dati.
 
 ---
 
-## Regole di Ritmo
+## Checklist editoriale (Editor, Reviewer e Book-level Reviewer)
 
-- Massimo 4 paragrafi consecutivi prima di uno scarto di beat, un cambio di scena o un'interruzione di ritmo (frase breve, stacco temporale, documento citato).
-- Ogni beat (800-1200 parole) contiene almeno uno scarto Hook→Complicate e uno Resolve→Land.
-- Il passaggio dalla vita alla seconda vita è sempre marcato da uno stacco visibile (cambio di scena, salto di date) e mai da una formula ("Ma la sua storia non finisce qui").
+Quindici domande su naturalezza e integrità narrativa. Si risponde con un **giudizio motivato** e con citazioni dal testo, non con conteggi meccanici.
 
----
-
-## Anti-AI Checklist (eseguita dall'Editor su ogni capitolo)
-
-1. Il capitolo apre con una scena concreta o con una data di nascita?
-2. Suona ancora come Storyteller+Analyst, e la seconda metà ha la precisione di Scholar Who Can Write, o tutto è scivolato verso una prosa AI generica?
-3. Ogni episodio di tradizione è dichiarato come tale nel momento in cui viene usato?
-4. Ci sono affermazioni non presenti nel dossier?
-5. I tre strumenti del libro (seconda vita, linea, grado di certezza) compaiono con le parole di PRD.md § 6?
-6. Il capitolo dice dove cade la linea e perché, in un paragrafo argomentato e non in una lista?
-7. I debiti verso predecessori, rivali e collaboratori sono nominati con il loro contributo?
-8. Ci sono superlativi di classifica o giudizi morali al posto della misura?
-9. Ogni numero ha una fonte nel dossier, e le stime contestate sono date come forbice?
-10. Il finale del capitolo fa eco (in immagine, struttura o frase) a un capitolo precedente?
-11. C'è almeno un dettaglio sensoriale fisico per beat [VITA] e almeno un documento concreto per beat [SECONDA VITA]?
-12. Il capitolo dimostra i suoi punti con un esempio chirurgico o si disperde su tre esempi ridondanti?
+1. La forma del capitolo è adatta al suo materiale, o si riconosce uno schema?
+2. La persona viene prima del giudizio su di lei?
+3. L'ordine segue la rilevanza narrativa, o la struttura del dossier?
+4. Il capitolo racconta la storia, o racconta il metodo del libro?
+5. Le frasi che restano in mente nascono dalla sostanza o dall'effetto?
+6. Ci sono antitesi, paradossi, metafore o chiusure ripetute (nel capitolo o rispetto a `NARRATIVE_LEDGER.md`)?
+7. Che cosa è ridondante?
+8. L'incertezza dichiarata è proporzionata (né nascosta né ostentata)?
+9. Le conclusioni sono proporzionate alle prove?
+10. Ogni scena resta dentro ciò che sappiamo?
+11. Il capitolo appartiene allo stesso libro senza essere intercambiabile con un altro?
+12. La fine è naturale, o è una sintesi imposta?
+13. Le persone sono individui o strumenti della tesi?
+14. Se la ricerca ha contraddetto l'ipotesi iniziale della struttura, il capitolo ne tiene conto?
+15. Che cosa si può tagliare senza perdere nulla?
