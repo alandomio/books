@@ -207,13 +207,19 @@ init_phase_model_defaults() {
   PHASE_REASONING_LEVELS["architect2"]="xhigh"
   PHASE_REASONING_LEVELS["reviewer"]="xhigh"
   PHASE_REASONING_LEVELS["book_reviewer"]="xhigh"
+  # The Adversarial Reviewer runs at a different effort from the Writer (medium): see below.
+  PHASE_REASONING_LEVELS["adversarial"]="xhigh"
 
-  # Cost/quality-tuned per-phase model assignment (aligned with storia_c).
+  # Per-phase model assignment. Author's decision (9 December 2026): Anthropic models only.
+  # Architect phases 1 and 2 and the Adversarial Reviewer ran on GPT 5.6 Sol via codex until
+  # then. The Adversarial Reviewer now shares the Writer's provider, so its independence rests
+  # on a fresh session with its own prompt, a different effort level and the duty to check
+  # claims against the original sources: a weaker check than a second provider.
   # Architect: structural/logical reasoning + strict constraint adherence.
-  PHASE_MODEL_KEYS["architect"]="gpt-5.6-sol"
-  PHASE_MODEL_KEYS["architect2"]="gpt-5.6-sol"
-  # Adversarial Reviewer: a different provider from the Writer, to attack its inferences.
-  PHASE_MODEL_KEYS["adversarial"]="gpt-5.6-sol"
+  PHASE_MODEL_KEYS["architect"]="opus"
+  PHASE_MODEL_KEYS["architect2"]="opus"
+  # Adversarial Reviewer: attacks the Writer's inferences and attributions.
+  PHASE_MODEL_KEYS["adversarial"]="opus"
   PHASE_MODEL_KEYS["book_reviewer"]="opus"
   # Researcher: Claude Opus, which has web search and the notebooklm skill for the book's corpus.
   # (Gemini Flash 3.8 is no longer offered by agy: "agy models" lists no Flash model, so the
