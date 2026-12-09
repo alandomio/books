@@ -536,7 +536,13 @@ run_agent() {
         -c "model_reasoning_effort=\"${RESOLVED_REASONING}\"" \
         --dangerously-bypass-approvals-and-sandbox \
         --ephemeral \
-        - >/dev/null 2>&1 || return $?
+        - >/dev/null 2>"${log_file}.err" || {
+          local codex_status=$?
+          # e.g. a usage limit: say so instead of failing silently.
+          err "codex exited with code ${codex_status} — see ${log_file##*/}.err"
+          grep -m3 '^ERROR' "${log_file}.err" >&2 || tail -3 "${log_file}.err" >&2
+          return $codex_status
+        }
       wait_for_agent_output_file "$log_file" "$wait_timeout"
       ;;
     agy)
