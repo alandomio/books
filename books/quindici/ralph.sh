@@ -914,7 +914,8 @@ ${voice}
 
 ## Read These Files
 1. Read ${STYLE_BIBLE} — closed list of banned phrases, patterns to avoid, editorial checklist
-2. Read ${DRAFT_PROSE} — the text to cut
+2. Read ${DRAFT_PROSE} — the text to cut. It is your input: never edit it in place. Write the cut text only to
+   ${CHAPTER_FILE}; if ${DRAFT_PROSE} changes during this phase, the runner rejects the phase.
 3. Read ${LEDGER} — what the reader already knows from earlier chapters
 
 ## Remove
