@@ -215,8 +215,10 @@ init_phase_model_defaults() {
   # Adversarial Reviewer: a different provider from the Writer, to attack its inferences.
   PHASE_MODEL_KEYS["adversarial"]="gpt-5.6-sol"
   PHASE_MODEL_KEYS["book_reviewer"]="opus"
-  # Researcher: native search grounding, low hallucination, low cost.
-  PHASE_MODEL_KEYS["researcher"]="gemini-flash-3.8"
+  # Researcher: Claude Opus, which has web search and the notebooklm skill for the book's corpus.
+  # (Gemini Flash 3.8 is no longer offered by agy: "agy models" lists no Flash model, so the
+  # old default printed the model list and ran nothing.)
+  PHASE_MODEL_KEYS["researcher"]="opus"
   # Writer Stage 1: strongest literary/prose fidelity.
   PHASE_MODEL_KEYS["writer1"]="opus"
   # Writer Stage 2 and Editor keep the default (sonnet) — fine-grained style
