@@ -798,6 +798,10 @@ it silently with your own memory of the literature: a claim you could not check 
   one authentic primary document can suffice. Record type, temporal proximity and independence of each source.
 - For the six dimensions of the line (origine, realizzazione, diffusione, controllo, conseguenze, memoria),
   collect evidence; do not decide the line.
+- A statement that no source says something ("no earlier source gives the list", "none of the texts has him
+  say it", "neither source documents patrons") must name, in the claim, the sources you actually checked for it,
+  and say only that those sources are silent. If you cannot name them, cut the statement. This applies with
+  full force when you correct an invalidated claim.
 
 ## Output 1: Write ${DOSSIER}
 Sections [PUBLIC] (each fact with a reader label: documentato / tradizione / ricostruzione), [SHADOW]
@@ -902,6 +906,8 @@ ${feedback_directive}
   authorise a particular detail. When sources do not allow a scene, narrate the document, the tradition or the gap.
 - Make the certainty grade visible when it changes understanding, not at every sentence.
 - Keep influence, merit, causal contribution and responsibility distinct (PRD section 7).
+- A statement that no source says something ("nessuna fonte...", "nessuno dei testi...") must name the sources
+  actually checked, taken from the ledger claim it rests on; if the claim does not name them, cut the statement.
 - No prescribed frequency of scenes, sensory details, breaks or short sentences; no memorable closing line for effect.
 - If you hit the token limit, stop at a clean boundary and write [CONTINUE: what comes next]. The runner treats
   a draft with [CONTINUE as incomplete and does not let it go further.
