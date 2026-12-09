@@ -94,6 +94,15 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(len(self.calls("writer1")), 1, "a current phase must be skipped")
         self.assertEqual(len(self.calls("editor")), 1)
 
+    # ── model routing ───────────────────────────────────────────────────────
+    def test_researcher_routes_to_agy_gemini_4_hydrogen(self):
+        p = self.ralph("1", "researcher", "--dry-run")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertIn("Would invoke agy with Gemini 4 Hydrogen (medium) as gemini-4-hydrogen-medium", p.out)
+        p = self.ralph("1", "researcher", "--dry-run", "--phase-model", "researcher=gemini-4-hydrogen:xhigh")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertIn("as gemini-4-hydrogen-xhigh", p.out, "Gemini 4 has an xhigh tier: no fallback to high")
+
     # ── P0.3 / structure states ────────────────────────────────────────────
     def test_scaffolded_structure_blocks_writer(self):
         p = self.ralph("1", "writer1")

@@ -51,7 +51,7 @@
 #   ./ralph.sh review_all               # Review all existing chapters
 #   ./ralph.sh 1 status                 # Check what's done
 #   ./ralph.sh 1 --phase-model architect=gpt-5.5:xhigh
-#   ./ralph.sh 1 --phase-model researcher=gemini-flash-3.5:medium
+#   ./ralph.sh 1 --phase-model researcher=gemini-4-hydrogen:high
 # ══════════════════════════════════════════════════════════════════════════════
 
 # ⚠️  EDITING WARNING (from storia_c): every PROMPT below is an UNQUOTED heredoc so ${VAR}
@@ -99,6 +99,7 @@ declare -A MODEL_TO_AGENT=(
   [gemini-flash-3.6]="agy"
   [gemini-flash-3.7]="agy"
   [gemini-flash-3.8]="agy"
+  [gemini-4-hydrogen]="agy"
   [gpt-5.6]="codex"
   [gpt-5.6-sol]="codex"
   [gpt-5.5]="codex"
@@ -120,6 +121,7 @@ declare -A MODEL_TO_DISPLAY_NAME=(
   [gemini-flash-3.6]="Gemini Flash 3.6"
   [gemini-flash-3.7]="Gemini Flash 3.7"
   [gemini-flash-3.8]="Gemini Flash 3.8"
+  [gemini-4-hydrogen]="Gemini 4 Hydrogen"
   [gpt-5.6]="GPT 5.6"
   [gpt-5.6-sol]="GPT 5.6 Sol"
   [gpt-5.5]="GPT 5.5"
@@ -163,13 +165,14 @@ normalize_model_key() {
     gemini-flash-3.6|gemini3.6flash|gemini-3.6-flash|gemini_flash_3_6) echo "gemini-flash-3.6" ;;
     gemini-flash-3.7|gemini3.7flash|gemini-3.7-flash|gemini_flash_3_7) echo "gemini-flash-3.7" ;;
     gemini-flash-3.8|gemini3.8flash|gemini-3.8-flash|gemini_flash_3_8) echo "gemini-flash-3.8" ;;
+    gemini-4-hydrogen|gemini4hydrogen|gemini_4_hydrogen|hydrogen) echo "gemini-4-hydrogen" ;;
     gpt-5.4|gpt5.4|gpt54) echo "gpt-5.4" ;;
     gpt-5.5|gpt5.5|gpt55|gpt-5.3-codex) echo "gpt-5.5" ;;
     gpt-5.6|gpt5.6|gpt56) echo "gpt-5.6" ;;
     gpt-5.6-sol|gpt5.6sol|gpt56sol) echo "gpt-5.6-sol" ;;
     *)
       err "Unsupported model: $1"
-      err "Supported models: haiku | sonnet | opus | gemini-flash-3.5 | gemini-flash-3.6 | gemini-flash-3.7 | gemini-flash-3.8 | gpt-5.4 | gpt-5.5 | gpt-5.6 | gpt-5.6-sol"
+      err "Supported models: haiku | sonnet | opus | gemini-flash-3.5 | gemini-flash-3.6 | gemini-flash-3.7 | gemini-flash-3.8 | gemini-4-hydrogen | gpt-5.4 | gpt-5.5 | gpt-5.6 | gpt-5.6-sol"
       exit 1
       ;;
   esac
@@ -221,10 +224,11 @@ init_phase_model_defaults() {
   # Adversarial Reviewer: attacks the Writer's inferences and attributions.
   PHASE_MODEL_KEYS["adversarial"]="opus"
   PHASE_MODEL_KEYS["book_reviewer"]="opus"
-  # Researcher: Claude Opus, which has web search and the notebooklm skill for the book's corpus.
-  # (Gemini Flash 3.8 is no longer offered by agy: "agy models" lists no Flash model, so the
-  # old default printed the model list and ran nothing.)
-  PHASE_MODEL_KEYS["researcher"]="opus"
+  # Researcher: Gemini 4 Hydrogen via agy, author's decision (9 December 2026, afternoon), the
+  # one exception to Anthropic-only: research gets a second provider. It still queries the book's
+  # NotebookLM corpus first. (Gemini Flash 3.8, the old default, is no longer offered by agy.)
+  # If agy fails, the run stops with agy's error: there is no silent fallback to another model.
+  PHASE_MODEL_KEYS["researcher"]="gemini-4-hydrogen"
   # Writer Stage 1: strongest literary/prose fidelity.
   PHASE_MODEL_KEYS["writer1"]="opus"
   # Writer Stage 2 and Editor keep the default (sonnet) — fine-grained style
@@ -436,7 +440,10 @@ resolve_phase_runtime() {
     # Flash (High)". Built dynamically here (version extracted from the model
     # key) so a new Gemini point release only requires adding it to
     # normalize_model_key — not another hardcoded case arm here.
-    if [[ "$model_key" =~ ^gemini-flash-([0-9]+\.[0-9]+)$ ]]; then
+    if [[ "$model_key" =~ ^gemini-4-(hydrogen)$ ]]; then
+      # Gemini 4 slugs: gemini-4-<name>-<low|medium|high|xhigh>; every level exists.
+      RESOLVED_PROVIDER_MODEL="gemini-4-${BASH_REMATCH[1]}-${reasoning}"
+    elif [[ "$model_key" =~ ^gemini-flash-([0-9]+\.[0-9]+)$ ]]; then
       local gemini_version="${BASH_REMATCH[1]}"
       local gemini_level="$reasoning"
       if [[ "$reasoning" == "xhigh" ]]; then
@@ -446,7 +453,7 @@ resolve_phase_runtime() {
       fi
       RESOLVED_PROVIDER_MODEL="gemini-${gemini_version}-flash-${gemini_level}"
     else
-      err "Unsupported agy model key: ${model_key} (expected gemini-flash-<major.minor>)"
+      err "Unsupported agy model key: ${model_key} (expected gemini-flash-<major.minor> or gemini-4-hydrogen)"
       exit 1
     fi
   fi
@@ -506,7 +513,7 @@ run_agent() {
   trap 'rm -f "$OUTPUT_FILE"' EXIT
 
   if $DRY_RUN; then
-    echo -e "${DIM}[DRY-RUN] Would invoke ${RESOLVED_AGENT} with ${RESOLVED_DISPLAY_NAME} (${RESOLVED_REASONING})${NC}"
+    echo -e "${DIM}[DRY-RUN] Would invoke ${RESOLVED_AGENT} with ${RESOLVED_DISPLAY_NAME} (${RESOLVED_REASONING}) as ${RESOLVED_PROVIDER_MODEL}${NC}"
     echo -e "${DIM}          Prompt preview: $(echo "$prompt" | head -3 | tr '\n' ' ')...${NC}"
     return 0
   fi
