@@ -738,6 +738,12 @@ run_researcher() {
   local oracle_line="" invalid_line=""
   file_exists "$ORACLE" && oracle_line="5. Read ${ORACLE} — check existing answers before searching"
   file_exists "$INVALIDATED" && invalid_line="0. FIRST read ${INVALIDATED}: claims the Adversarial Reviewer found contradicted by their original sources. Correct each one, downgrade it, or remove it; never return it unchanged as verificato."
+  local adversarial_line=""
+  file_exists "$ADVERSARIAL" && adversarial_line="0b. Read ${ADVERSARIAL}, the last adversarial review of this chapter: its findings classed dossier_misreading,
+   inadequate_source and inaccessible_source are research problems. Fix the source or the claim in the ledger; do not
+   defend the old wording."
+  local notebook_url
+  notebook_url=$(grep -m1 -oE 'https://notebook[a-z]*\.google\.com/notebook/[A-Za-z0-9-]+' "$INSTRUCTION" || true)
 
   local PROMPT
   PROMPT=$(cat <<ENDPROMPT
@@ -746,11 +752,21 @@ Prime directive: no invention, no narrative. You may contradict the Architect's 
 
 ## Read These Files First
 ${invalid_line}
+${adversarial_line}
 1. Read ${STRUTTURA} — hypotheses, contested points and RESEARCHER BRIEF
 2. Read ${INSTRUCTION} — section 3, Researcher: sources, evidence ledger schema, triangulation by adequacy
 3. Read ${PRD} — sections 4.1, 6 and 7
 4. Read ${LEDGER} — facts already explained in earlier chapters
 ${oracle_line}
+
+## The book's source corpus comes first
+The NotebookLM notebook of this book is ${notebook_url:-named in INSTRUCTION.md section 1}. Query it with the notebooklm
+skill (ask_question with that notebook URL) BEFORE searching the web, starting from the sources whose title carries
+this chapter's prefix ("C${CHAPTER} - "). Each answer comes from documents: open or locate the document it cites and enter it in the
+ledger with its full bibliographic reference (author, title, year, edition, pages), never as "NotebookLM".
+At the top of the dossier, list the notebook sources you actually consulted, and the web sources added for gaps.
+If the notebook cannot be queried, say exactly why at the top of the dossier (the error you got); do not replace
+it silently with your own memory of the literature: a claim you could not check in a source is da_verificare.
 
 ## Method
 - Loop 1 (Macro): dates, places and chronology; for each event the oldest source and its distance in years.
