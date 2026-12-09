@@ -1066,7 +1066,8 @@ def contract(book: Book, ch: str, phase: str, input_sha: str) -> str:
         "\n## Result contract (read by the runner, not by people)\n"
         f"When you have finished, write exactly one JSON object to {rp}.\n"
         "The runner, not you, decides the state transition from it. Copy schema_version, chapter, phase and "
-        "input_sha256 exactly as below. Anything missing, invalid or contradictory is rejected.\n"
+        "input_sha256 exactly as below. input_sha256 identifies this run: copy it verbatim, it is not the hash of "
+        "any file and you must not compute it. Anything missing, invalid or contradictory is rejected.\n"
         f"{extra}Shape:\n{json.dumps(example, indent=2, ensure_ascii=False)}\n"
     )
 
