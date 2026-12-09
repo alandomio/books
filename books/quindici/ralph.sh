@@ -414,8 +414,11 @@ log_run() {
   echo "${LOG_DIR}/chapter_${CHAPTER}_${phase}_$(date +%Y%m%d_%H%M%S).log"
 }
 
-export CLAUDE_CODE_MAX_OUTPUT_TOKENS="32000"
-CLAUDE_SETTINGS='{"env":{"CLAUDE_CODE_MAX_OUTPUT_TOKENS":"32000"}}'
+# Per-response output cap for the claude CLI. Opus 5.5 and Sonnet 5 accept up to 128K. At 32000 the
+# Adversarial Reviewer (xhigh) failed on chapter 1 with "response exceeded the 32000 output token
+# maximum" while writing its source-by-source review; 64000 leaves it room.
+export CLAUDE_CODE_MAX_OUTPUT_TOKENS="64000"
+CLAUDE_SETTINGS='{"env":{"CLAUDE_CODE_MAX_OUTPUT_TOKENS":"64000"}}'
 
 resolve_phase_runtime() {
   local phase="$1"
