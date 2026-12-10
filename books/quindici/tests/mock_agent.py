@@ -158,6 +158,12 @@ def main():
         if over.get("blocking") and "findings" not in over:
             step.setdefault("result", {})["findings"] = step.get("findings") or default_findings(
                 p, over["blocking"], [i["claim_id"] for i in over.get("invalidated_claims", [])])
+        fs = (step.get("result") or {}).get("findings") or []
+        if fs:  # the prose review: one section per finding, with a detail the summary leaves out
+            files["adversarial"] = f"# Revisione avversaria {CH}\n\n## Rilievi BLOCKING\n\n" + "".join(
+                f"### {f['id']} · {', '.join(f['claim_ids'])} · {f['class']} · BLOCKING\n\n**Problema.** "
+                f"{f['problem']}. Dettaglio completo di {f['id']} che il sommario omette.\n\n" for f in fs) + \
+                "## Rilievi ADVISORY\n\nNessuno.\n"
     elif PHASE == "findings_extract":
         pending = json.loads(book.pending_path(CH, PHASE).read_text(encoding="utf-8"))
         files["findings"] = json.dumps({"findings": step.get("findings") or default_findings(
@@ -184,7 +190,9 @@ def main():
             out.append({"unit": u["unit"], "new_blocking": new,
                         "findings": {f["id"]: "open" if f["id"] in how.get("open", []) else "closed"
                                      for f in u["findings"]}})
-        files["ratchet_notes"] = f"Rilettura mirata del capitolo {CH}.\n"
+        files["ratchet_notes"] = f"Rilettura mirata del capitolo {CH}.\n" + "".join(
+            f"{u['unit']}: {fid} resta aperto, perché manca il punto preciso indicato dalla rilettura.\n"
+            for u in units for fid in plan.get(u["unit"], {}).get("open", []))
         result.update(verdict="DONE", units=out)
     elif PHASE == "editor":
         nufs = rs.parse_nufs(p["validata"])

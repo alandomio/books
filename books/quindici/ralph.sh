@@ -43,11 +43,14 @@
 #   --reasoning <level>      Override reasoning for all phases (medium|high|xhigh)
 #   --phase-model P=SPEC     Override one phase, e.g. architect=gpt-5.5:xhigh
 #   --dry-run                Show what would run without executing
+#   --resume                 With ratchet (or the full pipeline): reopen a ratchet that stopped on no progress.
+#                            Logged in ratchet_report_N.md; the next iteration must still close a finding.
 #
 # Examples:
 #   ./ralph.sh 1                        # Full pipeline, Chapter 1
 #   ./ralph.sh 1 researcher --force     # Re-research Chapter 1
 #   ./ralph.sh 1 editor                 # Run Editor + retry loop
+#   ./ralph.sh 6 ratchet --resume       # Reopen a stalled targeted revision, once, by explicit request
 #   ./ralph.sh 1 reviewer               # Editorial audit, Chapter 1
 #   ./ralph.sh review_all               # Review all existing chapters
 #   ./ralph.sh 1 status                 # Check what's done
@@ -138,7 +141,7 @@ PIPELINE_PHASES=(architect researcher architect2 writer1 writer2 adversarial fin
 
 # ─── ARGS ──────────────────────────────────────────────────────────────────
 if [[ $# -lt 1 ]]; then
-  echo "Usage: ./ralph.sh <chapter_number|review_all> [phase] [--force] [--dry-run] [--model <model[:level]>] [--reasoning <level>] [--phase-model <phase=model[:level]>]"
+  echo "Usage: ./ralph.sh <chapter_number|review_all> [phase] [--force] [--dry-run] [--resume] [--model <model[:level]>] [--reasoning <level>] [--phase-model <phase=model[:level]>]"
   echo "Phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | ratchet | editor | reviewer | book_light | status | adopt"
   echo "Special: ./ralph.sh review_all | ./ralph.sh book_review | ./ralph.sh pilot_status"
   echo "Chapters: 0-16 and prefazione"
@@ -149,6 +152,7 @@ CHAPTER="${1}"
 PHASE="all"
 FORCE=false
 DRY_RUN=false
+RESUME=false
 
 # Globals filled by parse_model_spec / resolve_phase_runtime.
 PARSED_MODEL_KEY=""
@@ -356,6 +360,7 @@ while [[ $# -gt 0 ]]; do
       PHASE="$1"; shift ;;
     --force)    FORCE=true; shift ;;
     --dry-run)  DRY_RUN=true; shift ;;
+    --resume)   RESUME=true; shift ;;
     --model)    apply_phase_model_spec "all" "${2:?--model requires a value}"; shift 2 ;;
     --reasoning) apply_global_reasoning "${2:?--reasoning requires a value}"; shift 2 ;;
     --phase-model)
@@ -372,6 +377,10 @@ while [[ $# -gt 0 ]]; do
     *)          echo "Unknown argument: $1"; exit 1 ;;
   esac
 done
+
+if $RESUME && [[ "$PHASE" != "ratchet" && "$PHASE" != "all" ]]; then
+  echo "--resume applies only to the ratchet phase (or the full pipeline)"; exit 1
+fi
 
 # ─── FILE PATHS ────────────────────────────────────────────────────────────
 INSTRUCTION="${PROJECT_DIR}/INSTRUCTION.md"
@@ -1097,6 +1106,8 @@ ${brief}
   (${notebook_url:-named in INSTRUCTION.md section 1}) with the notebooklm skill, then the web for gaps.
 - Correct the claim, downgrade it (da_verificare, lower confidence, contesa) or narrow it to what the source says.
   An invalidated claim never comes back unchanged as verificato.
+- Read each finding's full review section, not only its summary. Where the re-review notes above say a claim you may
+  change is still wrong in the ledger or the dossier, correct it there: the Writer can only write what the ledger says.
 - A statement that no source says something must name, in the claim, the sources you actually checked for it, and
   say only that those sources are silent. If you cannot name them, cut the statement.
 - Edit ${EVIDENCE} in place: change only the items of the claims you may change, keep every other item exactly as it
@@ -1115,7 +1126,10 @@ ${voice}
 
 ## Read These Files
 1. Read ${RATCHET_UNITS} — the units of this iteration: for each, the blocking findings to resolve, the paragraphs you
-   may rewrite (current text) and, for context only, the paragraph before and after
+   may rewrite (current text) and, for context only, the paragraph before and after. Each finding carries its full
+   section of the review (review_section): the summary fields may leave details out, so resolve everything the
+   section asks. rejected_before holds, for a unit whose earlier revision was rejected, the re-review notes that
+   rejected it: they say exactly what was still wrong, so resolve those points too
 2. Read ${STYLE_BIBLE} — voice and documentary integrity
 3. Read ${EVIDENCE} and ${DOSSIER} — the corrected ledger: every material claim comes from it
 4. Read ${CHAPTER_FILE} — the whole chapter, so that the revised paragraphs still fit; do not edit it
@@ -1138,8 +1152,9 @@ You do not judge or edit prose. Your earlier review raised blocking findings; th
 paragraphs tied to them. You judge only those proposed paragraphs: the rest of the chapter is locked.
 
 ## Read These Files
-1. Read ${RATCHET_UNITS} — for each unit: its blocking findings, the current and the proposed text of its paragraphs,
-   and the paragraph before and after for context
+1. Read ${RATCHET_UNITS} — for each unit: its blocking findings with their full review section, the current and the
+   proposed text of its paragraphs, the paragraph before and after for context, and your notes on any earlier
+   rejected revision of the unit
 2. Read ${EVIDENCE} and ${DOSSIER} — the ledger, possibly corrected since your review
 3. Read ${ADVERSARIAL} — your full review, for the findings' reasoning
 4. Read ${PRD} — section 7 (causal contribution, merit, influence, responsibility are distinct)
@@ -1165,10 +1180,18 @@ run_ratchet() {
       CURRENT_PHASE="ratchet_${step}"
       run_agent "$step" "ratchet step on ${step}" /dev/null
     done
+    $RESUME && ok "[DRY-RUN] Would first reopen a stalled ratchet (explicit --resume, logged in the report)"
     ok "[DRY-RUN] Would iterate until every blocking finding is closed, or stop when an iteration closes none"
     return 0
   fi
   local state rc
+  if $RESUME; then
+    # Explicit request only: reopen a ratchet that stopped on no progress. The report records it;
+    # the stop rule is unchanged, so an iteration that again closes nothing stops the runner again.
+    st ratchet-resume "$CHAPTER" >/dev/null || { err "Cannot resume the targeted revision for chapter ${CHAPTER}."; exit 1; }
+    RESUME=false
+    warn "Ratchet reopened by explicit --resume (logged in ${RATCHET_REPORT##*/})."
+  fi
   state=$(st ratchet-start "$CHAPTER") || { err "Cannot start the targeted revision for chapter ${CHAPTER}."; exit 1; }
   if [[ "$state" == "extract" ]]; then
     rc=0

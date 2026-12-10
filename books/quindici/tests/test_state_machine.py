@@ -375,7 +375,8 @@ class Pipeline(unittest.TestCase):
         self.assertEqual([x["unit"] for x in its[0]["rejected"]], ["U1"])
         self.assertTrue(its[0]["rejected"][0]["new_blocking"])
         self.assertEqual(len(self.calls("ratchet_revise")), 2)
-        self.assertEqual(len(self.calls("ratchet_research")), 1, "research only while a claim is still to correct")
+        self.assertEqual(len(self.calls("ratchet_research")), 2, "one more research pass for the finding left open")
+        self.assertEqual(self.ratchet()["extra_researched"], ["B-01"])
 
     def test_ratchet_stops_when_an_iteration_closes_nothing(self):
         self.blocking_review(ratchet_review={"review_units": {"U1": {"open": ["B-01"]}, "U2": {"open": ["B-02"]}}})
@@ -390,6 +391,82 @@ class Pipeline(unittest.TestCase):
         p = self.ralph("1")
         self.assertEqual(p.returncode, 6, "a stalled ratchet does not loop")
         self.assertEqual(len(self.calls("ratchet_revise")), 1)
+        self.assertEqual(self.calls("editor"), [])
+
+    def test_ratchet_revision_reads_the_full_review_section_and_the_rejecting_notes(self):
+        self.blocking_review(ratchet_review=[{"review_units": {"U1": {"open": ["B-01"]}}}, {}])
+        self.approve()
+        units = json.loads((self.dir / ".ralph" / "chapter_1" / "ratchet_units.json").read_text())["units"]
+        self.assertEqual(len(units), 1)
+        finding = units[0]["findings"][0]
+        self.assertEqual(finding["id"], "B-01")
+        self.assertTrue(finding["review_section"].startswith("### B-01 · C01"))
+        self.assertIn("Dettaglio completo di B-01 che il sommario omette", finding["review_section"])
+        self.assertNotIn("B-02", finding["review_section"], "the section ends at the next finding")
+        rej = units[0]["rejected_before"]
+        self.assertEqual([(x["iteration"], x["still_open"]) for x in rej], [(1, ["B-01"])])
+        self.assertIn("U1: B-01 resta aperto", rej[0]["notes"])
+        second = self.calls("ratchet_research")[1]["prompt"]
+        self.assertIn("Full review section of B-01", second)
+        self.assertIn("Dettaglio completo di B-01", second)
+        self.assertIn("Re-review notes of that iteration", second)
+        self.assertIn("U1: B-01 resta aperto", second)
+
+    def test_stalled_ratchet_resumes_only_on_explicit_request(self):
+        still_open = {"review_units": {"U1": {"open": ["B-01"]}}}
+        self.blocking_review(ratchet_review=[still_open, still_open, {}])
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 6, p.out)
+        r = self.ratchet()
+        self.assertEqual([(i["open_before"], i["open_after"]) for i in r["iterations"]], [(2, 1), (1, 1)])
+        self.assertEqual(len(self.calls("ratchet_research")), 2, "first pass, then one more for B-01 left open")
+        after_first = self.paragraphs()
+        # a round written before these fields existed: the resume recovers them from the recorded outputs
+        for f in r["findings"].values():
+            f.pop("review_section")
+        for it in r["iterations"]:
+            it.pop("notes")
+            for x in it["rejected"]:
+                x.pop("findings")
+        (self.dir / ".ralph" / "chapter_1" / "ratchet.json").write_text(json.dumps(r))
+        self.assertEqual(self.ralph("1").returncode, 6, "no resume without the explicit request")
+        self.assertEqual(self.ralph("1", "ratchet").returncode, 6)
+        p = self.ralph("1", "status", "--resume")
+        self.assertEqual(p.returncode, 1, p.out)
+        self.assertEqual(len(self.calls("ratchet_revise")), 2)
+        p = self.ralph("1", "ratchet", "--resume")
+        self.assertEqual(p.returncode, 0, p.out)
+        r = self.ratchet()
+        self.assertEqual(r["status"], "converged")
+        self.assertEqual([x["after_iteration"] for x in r["resumes"]], [2])
+        self.assertEqual(len(self.calls("ratchet_research")), 2, "the extra research pass is not repeated")
+        report = self.file("ratchet_report_1.md").read_text()
+        self.assertIn("Resumed", report)
+        self.assertIn("ratchet --resume after iteration 2", report)
+        self.assertIn("Recovered from the recorded outputs: review sections of 2 findings; re-review notes of "
+                      "iteration 2", report)
+        units = json.loads((self.dir / ".ralph" / "chapter_1" / "ratchet_units.json").read_text())["units"]
+        self.assertIn("Dettaglio completo di B-01", units[0]["findings"][0]["review_section"])
+        self.assertEqual([x["iteration"] for x in units[0]["rejected_before"]], [1, 2])
+        self.assertIn("U1: B-01 resta aperto", units[0]["rejected_before"][1]["notes"])
+        now = self.paragraphs()
+        self.assertEqual(now[1:], after_first[1:], "closed findings and their paragraphs stay locked")
+        p = self.ralph("1", "ratchet", "--resume")
+        self.assertEqual(p.returncode, 1, p.out)
+        self.assertIn("not stalled", p.out)
+        self.approve()
+
+    def test_resumed_ratchet_stops_again_on_no_progress(self):
+        still_open = {"review_units": {"U1": {"open": ["B-01"]}}}
+        self.blocking_review(ratchet_review=[still_open, still_open, still_open])
+        self.assertEqual(self.ralph("1").returncode, 6)
+        p = self.ralph("1", "ratchet", "--resume")
+        self.assertEqual(p.returncode, 6, p.out)
+        r = self.ratchet()
+        self.assertEqual(r["status"], "stalled")
+        self.assertEqual([(i["open_before"], i["open_after"]) for i in r["iterations"]], [(2, 1), (1, 1), (1, 1)])
+        self.assertEqual(self.ralph("1").returncode, 6, "stalled again: nothing runs until another explicit request")
+        self.assertEqual(len(self.calls("ratchet_revise")), 3)
         self.assertEqual(self.calls("editor"), [])
 
     def test_ratchet_revision_cannot_touch_a_locked_paragraph(self):

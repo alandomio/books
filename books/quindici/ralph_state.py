@@ -25,6 +25,9 @@ was met.
   all its findings without a new blocking problem; otherwise the previous text
   stays. The count of open blocking findings must fall at every iteration: when
   it does not, the ratchet stops with a report instead of trying again.
+  The Writer reads each finding's full review section and the re-review notes
+  that rejected its unit; a finding left open gets one more research pass.
+  Only an explicit, logged resume reopens a stalled ratchet, under the same rule.
 
 Requires Python 3.9+ and PyYAML. Standard library otherwise.
 """
@@ -794,12 +797,15 @@ class Book:
                 return "extract"
             findings = json.loads(self.paths(ch)["findings"].read_text(encoding="utf-8"))["findings"]
         blocks = split_blocks(self.paths(ch)["chapter"].read_text(encoding="utf-8"))
+        review = self.paths(ch)["adversarial"]
+        review_text = review.read_text(encoding="utf-8") if review.is_file() else ""
         touched = {pid for f in findings for pid in f["paragraphs"]}
         r = {"schema_version": SCHEMA_VERSION, "status": "open", "base_chapter": cur, "chapter_sha": cur,
              "review_at": e["at"], "started": now_iso(),
              "segments": [{"id": para_id(i), "text": b, "locked": para_id(i) not in touched}
                           for i, b in enumerate(blocks, start=1)],
-             "findings": {f["id"]: dict(f, status="open") for f in findings},
+             "findings": {f["id"]: dict(f, status="open", review_section=review_section(review_text, f["id"]))
+                          for f in findings},
              "invalidated_open": list(e["details"].get("invalidated", [])),
              "iterations": []}
         self.ratchet_save(ch, r)
@@ -812,6 +818,53 @@ class Book:
                            "must close at least one blocking finding; a revision that does not close its "
                            "findings, or adds a blocking problem, is discarded and the previous text kept.\n")
         return "open"
+
+    def ratchet_resume(self, ch: str) -> str:
+        """Reopen a stalled ratchet, by an explicit request that the report records. Nothing else
+        changes: closed findings and their paragraphs stay locked, and the next iteration must
+        again close at least one finding or the ratchet stalls again."""
+        m = self.load_manifest(ch)
+        r = self.ratchet_load(ch)
+        if not r or r["chapter_sha"] != self.artifact_hash(ch, "chapter"):
+            raise StateError("no ratchet for the current text: nothing to resume")
+        if r["status"] != "stalled":
+            raise StateError(f"the ratchet is {r['status']}, not stalled: nothing to resume")
+        filled = self._ratchet_backfill(ch, r, m)
+        n, k = len(r["iterations"]), len(self.open_findings(r))
+        r["status"] = "open"
+        r.setdefault("resumes", []).append({"at": now_iso(), "after_iteration": n, "open": k})
+        self.ratchet_save(ch, r)
+        due = self.research_due(r)
+        self.append_shared(self.paths(ch)["ratchet_report"],
+                           f"\n## Resumed {now_iso()}\n\nReopened by an explicit ./ralph.sh {ch} ratchet --resume "
+                           f"after iteration {n} stalled with {k} open blocking findings "
+                           f"({', '.join(f['id'] for f in self.open_findings(r))}). Closed findings and their "
+                           "paragraphs stay locked. The Writer now reads each finding's full review section and the "
+                           "re-review notes that rejected its unit"
+                           + (f"; one more research pass is due for {', '.join(due)}" if due else "")
+                           + ". The rule is unchanged: the next iteration must close at least one finding, "
+                           "otherwise the ratchet stops again."
+                           + (f" Recovered from the recorded outputs: {'; '.join(filled)}." if filled else "") + "\n")
+        return "open"
+
+    def _ratchet_backfill(self, ch: str, r: dict, m: dict) -> list[str]:
+        """Fill what rounds started before these fields existed lack, only from files whose hash
+        matches the recorded phase output (so the text is exactly what that phase wrote)."""
+        filled = []
+        review = self.paths(ch)["adversarial"]
+        missing = [f for f in r["findings"].values() if "review_section" not in f]
+        if missing and review.is_file() and \
+                sha_file(review) == m["phases"].get("adversarial", {}).get("outputs", {}).get("adversarial"):
+            text = review.read_text(encoding="utf-8")
+            for f in missing:
+                f["review_section"] = review_section(text, f["id"])
+            filled.append(f"review sections of {len(missing)} findings")
+        notes = self.paths(ch)["ratchet_notes"]
+        if r["iterations"] and r["iterations"][-1].get("notes") is None and notes.is_file() and \
+                sha_file(notes) == m["phases"].get("ratchet_review", {}).get("outputs", {}).get("ratchet_notes"):
+            r["iterations"][-1]["notes"] = notes.read_text(encoding="utf-8").strip()
+            filled.append(f"re-review notes of iteration {r['iterations'][-1]['n']}")
+        return filled
 
     def ratchet_route_ok(self, ch: str) -> bool:
         """True when the chapter is in (or must enter) the ratchet rather than the full writing chain."""
@@ -833,11 +886,42 @@ class Book:
 
     def ratchet_needs_research(self, ch: str) -> bool:
         r = self.ratchet_open(ch)
-        # One research pass per research-class finding: a finding still open after it is left to the
-        # text revisions, and if those cannot close it the ratchet stops and reports it.
-        done = set(r.get("researched", []))
-        return bool(r["invalidated_open"]) or any(f["class"] in RESEARCH_CLASSES and f["id"] not in done
-                                                  for f in self.open_findings(r))
+        return bool(r["invalidated_open"]) or bool(self.research_due(r))
+
+    @staticmethod
+    def rejected_findings(r: dict, it: dict, x: dict) -> list[str]:
+        """Findings of a rejected unit (older records list only paragraphs: the findings on them
+        that were still open after that iteration)."""
+        if "findings" in x:
+            return x["findings"]
+        return sorted(f["id"] for f in r["findings"].values() if set(f["paragraphs"]) & set(x["paragraphs"])
+                      and (f["status"] == "open" or f.get("closed_in", 0) > it["n"]))
+
+    def left_open(self, r: dict) -> set[str]:
+        """Findings whose revision was rejected at least once (left open by an iteration)."""
+        return {fid for it in r["iterations"] for x in it["rejected"] for fid in self.rejected_findings(r, it, x)}
+
+    def research_due(self, r: dict) -> list[str]:
+        """Open findings owed a research pass: one for a ledger-class finding, and one more for any
+        finding a rejected revision left open. Never more: what research cannot fix, the ratchet
+        stops on and reports."""
+        done, extra = set(r.get("researched", [])), set(r.get("extra_researched", []))
+        left = self.left_open(r)
+        return [f["id"] for f in self.open_findings(r)
+                if (f["class"] in RESEARCH_CLASSES and f["id"] not in done)
+                or (f["id"] in left and f["id"] not in extra)]
+
+    def rejections(self, r: dict, fids) -> list[dict]:
+        """The re-reviews that rejected a revision of any of these findings, oldest first."""
+        out = []
+        for it in r["iterations"]:
+            hits = [x for x in it["rejected"] if set(self.rejected_findings(r, it, x)) & set(fids)]
+            if hits:
+                out.append({"iteration": it["n"],
+                            "still_open": sorted({f for x in hits for f in x["still_open"]}),
+                            "new_blocking": [nb for x in hits for nb in x["new_blocking"]],
+                            "notes": it.get("notes")})
+        return out
 
     @staticmethod
     def ratchet_allowed_claims(r: dict) -> set[str]:
@@ -865,6 +949,16 @@ class Book:
             out.append(f"- {f['id']} [{f['class']}] claims {', '.join(f['claim_ids']) or 'none'}; "
                        f"paragraphs {', '.join(f['paragraphs'])}\n  Quote: {f['quote']}\n  Problem: {f['problem']}"
                        + (f"\n  Minimum correction: {f['fix']}" if f.get("fix") else ""))
+            if f.get("review_section"):
+                out.append(f"  Full review section of {f['id']} (the summary above may leave details out):\n"
+                           + "\n".join("    " + ln for ln in f["review_section"].splitlines()))
+        for rej in self.rejections(r, [f["id"] for f in self.open_findings(r)]):
+            out.append(f"A revision was rejected in iteration {rej['iteration']} (still open: "
+                       f"{', '.join(rej['still_open']) or 'none'}; new blocking problems: {len(rej['new_blocking'])}). "
+                       "Re-review notes of that iteration:\n"
+                       + "\n".join("    " + ln for ln in (rej["notes"] or (
+                           f"(not kept in the state: see Iteration {rej['iteration']} in "
+                           f"{self.paths(ch)['ratchet_report'].name})")).splitlines()))
         if r["invalidated_open"]:
             out.append("Claims invalidated against their original source, still to correct: "
                        + ", ".join(r["invalidated_open"]))
@@ -903,7 +997,9 @@ class Book:
                 ctx = lambda i: {"id": ids[i], "text": seg[ids[i]]["text"]} if 0 <= i < len(ids) else None  # noqa: E731
                 item = {"unit": u["unit"],
                         "findings": [{k: r["findings"][fid].get(k) for k in
-                                      ("id", "class", "claim_ids", "quote", "problem", "fix")} for fid in u["findings"]],
+                                      ("id", "class", "claim_ids", "quote", "problem", "fix", "review_section")}
+                                     for fid in u["findings"]],
+                        "rejected_before": self.rejections(r, u["findings"]),
                         "paragraphs": [{"id": pid, "current": seg[pid]["text"]} for pid in u["paragraphs"]],
                         "context_before": ctx(first - 1), "context_after": ctx(last + 1)}
                 if phase == "ratchet_review":
@@ -954,9 +1050,13 @@ class Book:
         # the open findings that cite the claim (the adversarial commit ties each one to a finding).
         r["invalidated_left"] = [c for c in r["invalidated_open"] if c not in changed]
         r["invalidated_open"] = []
-        r["researched"] = sorted(set(r.get("researched", [])) | {f["id"] for f in self.open_findings(r)})
+        opened = {f["id"] for f in self.open_findings(r)}
+        r["researched"] = sorted(set(r.get("researched", [])) | opened)
+        extra = opened & self.left_open(r)
+        r["extra_researched"] = sorted(set(r.get("extra_researched", [])) | extra)
         r.setdefault("research", []).append({"iteration": len(r["iterations"]) + 1, "at": now_iso(),
-                                             "changed": sorted(changed), "added": sorted(added)})
+                                             "changed": sorted(changed), "added": sorted(added),
+                                             "second_pass": sorted(extra)})
         self.ratchet_save(ch, r)
         for key in ("evidence", "dossier"):
             h = self.artifact_hash(ch, key)
@@ -1051,7 +1151,8 @@ class Book:
                     r["findings"][fid].update(status="closed", closed_in=n)
                 accepted.append({"unit": uid, "findings": exp["findings"], "paragraphs": exp["paragraphs"]})
             else:
-                rejected.append({"unit": uid, "still_open": sorted(k for k, v in fv.items() if v == "open"),
+                rejected.append({"unit": uid, "findings": exp["findings"],
+                                 "still_open": sorted(k for k, v in fv.items() if v == "open"),
                                  "new_blocking": new, "paragraphs": exp["paragraphs"]})
         open_after = len(self.open_findings(r))
         text = "\n\n".join(s["text"] for s in r["segments"] if s["text"].strip()) + "\n"
@@ -1064,8 +1165,10 @@ class Book:
             lin.append({"sha": cur, "by": "ratchet", "at": now_iso()})
         r["chapter_sha"] = cur
         r.pop("proposal", None)
+        notes = self.paths(ch)["ratchet_notes"]
         r["iterations"].append({"n": n, "open_before": open_before, "open_after": open_after,
-                                "accepted": accepted, "rejected": rejected, "at": now_iso()})
+                                "accepted": accepted, "rejected": rejected, "at": now_iso(),
+                                "notes": notes.read_text(encoding="utf-8").strip() if notes.is_file() else None})
         if open_after == 0:
             r["status"] = "converged"
             outcome = "CONVERGED"
@@ -1097,7 +1200,9 @@ class Book:
         research = [x for x in r.get("research", []) if x["iteration"] == n]
         if research:
             lines.append(f"Ledger: changed {', '.join(research[-1]['changed']) or 'none'}; "
-                         f"added {', '.join(research[-1]['added']) or 'none'}.")
+                         f"added {', '.join(research[-1]['added']) or 'none'}."
+                         + (f" Second research pass for {', '.join(research[-1]['second_pass'])}, left open by "
+                            "a rejected revision." if research[-1].get("second_pass") else ""))
         for a in it["accepted"]:
             lines.append(f"- {a['unit']} accepted: closes {', '.join(a['findings'])} "
                          f"(paragraphs {', '.join(a['paragraphs'])}, now locked).")
@@ -1114,7 +1219,8 @@ class Book:
             lines.append("\n### Re-review notes\n\n" + notes.read_text(encoding="utf-8").strip())
         if outcome == "STALLED":
             lines.append("\n**Stopped:** this iteration closed no blocking finding, so the count did not fall. "
-                         "The runner does not try again: the open findings below need the author's decision.")
+                         "The runner does not try again: the open findings below need the author's decision "
+                         "(an explicit ./ralph.sh N ratchet --resume reopens the round, under the same rule).")
             for f in self.open_findings(r):
                 lines.append(f"- {f['id']} [{f['class']}] {', '.join(f['paragraphs'])}: {f['problem']}")
         elif outcome == "CONVERGED":
@@ -1360,6 +1466,24 @@ def split_blocks(text: str) -> list[str]:
     if cur:
         blocks.append("\n".join(cur))
     return blocks
+
+
+def review_section(text: str, fid: str) -> str | None:
+    """The section of a review whose heading names the finding id (e.g. "### B-05 · C05 · ..."), up to
+    the next heading of the same or a higher level; None if no heading names it."""
+    head = re.compile(r"^(#{2,6})\s+(?:.*?\W)?" + re.escape(fid) + r"(?:\W.*)?$")
+    lines = text.splitlines()
+    for i, line in enumerate(lines):
+        mm = head.match(line)
+        if mm:
+            level, out = len(mm.group(1)), [line]
+            for nxt in lines[i + 1:]:
+                h = re.match(r"^(#{1,6})\s", nxt)
+                if h and len(h.group(1)) <= level:
+                    break
+                out.append(nxt)
+            return "\n".join(out).strip()
+    return None
 
 
 def para_id(i: int) -> str:
@@ -1692,7 +1816,7 @@ def main(argv=None) -> int:
     s.add_argument("path")
     s = sub.add_parser("append-shared")
     s.add_argument("path")
-    for name in ("route", "ratchet-start", "ratchet-needs-research", "ratchet-brief"):
+    for name in ("route", "ratchet-start", "ratchet-resume", "ratchet-needs-research", "ratchet-brief"):
         sub.add_parser(name).add_argument("chapter")
     sub.add_parser("release-check")
     sub.add_parser("pilot-status")
@@ -1759,6 +1883,8 @@ def main(argv=None) -> int:
                 print("full")
         elif a.cmd == "ratchet-start":
             print(book.ratchet_start(ch))
+        elif a.cmd == "ratchet-resume":
+            print(book.ratchet_resume(ch))
         elif a.cmd == "ratchet-needs-research":
             return 0 if book.ratchet_needs_research(ch) else 1
         elif a.cmd == "ratchet-brief":
