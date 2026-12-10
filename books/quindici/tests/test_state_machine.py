@@ -447,6 +447,10 @@ class Pipeline(unittest.TestCase):
         p = self.ralph("1", "adversarial", "--dry-run")
         self.assertEqual(p.returncode, 0, p.out)
         self.assertIn("Would invoke agy with Gemini 4 Neon (xhigh) as gemini-4-neon-xhigh", p.out)
+        p = self.ralph("1", "ratchet", "--dry-run")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertIn("as gemini-4-neon-xhigh", p.out, "the targeted re-review runs on the same adversary")
+        self.assertIn("as gemini-4-hydrogen-medium", p.out)
 
     # ── P1.11 preface voice, P1.12 pilot gate ──────────────────────────────
     def test_pilot_gate_and_preface_voice(self):

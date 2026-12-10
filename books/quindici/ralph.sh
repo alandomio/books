@@ -352,7 +352,7 @@ esac
 shift
 while [[ $# -gt 0 ]]; do
   case "$1" in
-    all|architect|researcher|architect2|writer|writer1|writer2|adversarial|editor|reviewer|book_light|status|adopt)
+    all|architect|researcher|architect2|writer|writer1|writer2|adversarial|ratchet|editor|reviewer|book_light|status|adopt)
       PHASE="$1"; shift ;;
     --force)    FORCE=true; shift ;;
     --dry-run)  DRY_RUN=true; shift ;;
