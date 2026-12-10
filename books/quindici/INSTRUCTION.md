@@ -35,6 +35,7 @@ Book Architect (BOOK_ARCHITECTURE.md, una volta per il libro, aggiornato dall'au
   → Writer fase 1              prosa dal dossier e dalla struttura     → draft_prose_X.md        [DRAFT]
   → Writer fase 2              passaggio di sottrazione                → chapter_X.md            [EDITED]
   → Adversarial Reviewer       inferenze causali, interpretazioni, attribuzioni → adversarial_review_X.md
+      se BLOCKING: revisione mirata a cricchetto (sotto) → ratchet_report_X.md
   → Editor                     cancelli fattuali + NUF                 → [FACT_CHECKED] o feedback_chapter_X.md
   → Reviewer                   revisione editoriale (6 dimensioni)     → review_chapter_X.md     [REVIEWED]
   → Book-level Reviewer        passaggio leggero, NARRATIVE_LEDGER.md  → book_review.md          [APPROVED o BOOK_REVIEW_BLOCKED]
@@ -130,8 +131,17 @@ Non si moltiplicano gli agenti oltre questi.
 - **Compito:** non giudica la prosa. Attacca le **inferenze causali**, le **interpretazioni concorrenti** trascurate e le **attribuzioni** (alla persona, a predecessori, collaboratori, successori), confrontando `chapter_X.md` con dossier e registro delle prove.
 - **Verifica indipendente delle prove.** La presenza nel registro delle prove non è una prova. Per i claim centrali l'Adversarial Reviewer apre, quando sono accessibili, le fonti originali citate nel registro e le controlla da sé: citazioni letterali decisive; claim da cui dipende l'interpretazione; attribuzioni di responsabilità individuale; conclusioni causali contese; dati quantitativi che sostengono un'interpretazione; claim in contrasto con la storiografia consolidata.
 - **Classi dei rilievi:** errore del manoscritto (il capitolo travisa il registro); errore di lettura del dossier (il registro travisa la fonte); fonte inadeguata (la fonte non regge il claim); fonte inaccessibile (dichiarata, mai contata come verificata); interpretazione legittimamente contesa.
-- **Fonte che smentisce il registro:** il claim è invalidato (`invalidated_claims` nel risultato). `ralph_state.py` lo registra, la ricerca e tutte le fasi successive diventano obsolete e il Researcher deve correggerlo o declassarlo: non può riproporlo identico come `verificato`.
+- **Fonte che smentisce il registro:** il claim è invalidato (`invalidated_claims` nel risultato) ed è sempre legato a un rilievo `BLOCKING`. Il Researcher deve correggerlo o declassarlo nella revisione mirata: non può riproporlo identico come `verificato`.
+- **Rilievi strutturati.** Nel risultato JSON ogni rilievo `BLOCKING` ha un id (B-01…), la classe, i claim, i paragrafi del capitolo che riguarda (numerati in `.ralph/chapter_X/paragraphs.md`: quello citato e ogni altro che afferma lo stesso fatto o poggia sul claim invalidato) e la frase citata alla lettera. `ralph_state.py` controlla che la citazione si trovi in quei paragrafi e che i rilievi siano tanti quanti i `BLOCKING`.
 - **Output:** `adversarial_review_X.md`, con ogni rilievo marcato `BLOCKING` (claim materiale non sostenuto, citazione inventata, scena inventata, errore fattuale materiale, attribuzione fuorviante, conclusione causale non sostenuta) o `ADVISORY` (interpretazione alternativa da considerare), con la sua classe. Non modifica il capitolo.
+
+### 🔩 Revisione mirata a cricchetto (dopo un esito BLOCKING)
+Decisione dell'autore (10 dicembre 2026): le correzioni devono far convergere la qualità del testo, non riscriverlo sperando che vada meglio. Un esito `BLOCKING` non fa più rifare ricerca, struttura e capitolo da capo.
+- **Blocco.** I paragrafi su cui la revisione avversaria non ha rilievi `BLOCKING` e i claim che nessun rilievo aperto cita sono bloccati: non cambiano più.
+- **Iterazione.** I rilievi aperti che condividono paragrafi formano un'unità. Se un rilievo riguarda il registro (claim invalidato, errore di lettura del dossier, fonte inadeguata o inaccessibile), il Researcher corregge solo quei claim, una volta per rilievo; poi il Writer propone il nuovo testo dei soli paragrafi delle unità (`revision_patch.json`), e l'Adversarial Reviewer rilegge solo quei paragrafi, dicendo per ogni rilievo se è chiuso e se il nuovo testo ha un nuovo problema `BLOCKING`.
+- **Nessuna regressione.** Un'unità è accettata solo se chiude tutti i suoi rilievi senza un nuovo problema `BLOCKING`: allora i suoi paragrafi entrano nel capitolo e si bloccano. Altrimenti resta il testo precedente.
+- **Convergenza.** `ralph_state.py` registra per ogni iterazione il numero di rilievi aperti, che deve scendere. Se un'iterazione non ne chiude nessuno, il runner si ferma con un rapporto (`ratchet_report_X.md`, codice 6) invece di riprovare: i rilievi rimasti vanno all'autore. A zero rilievi aperti il cricchetto vale come esito dell'Adversarial Reviewer sul testo risultante e il capitolo va all'Editor; un FAIL dell'Editor su quel testo si ferma senza riscrittura da capo.
+- Una revisione scritta in prosa prima dei rilievi strutturati viene prima ricopiata in rilievi strutturati da un agente che non giudica (`findings_extract`), con gli stessi controlli sulle citazioni.
 
 ### ⚖️ Editor (cancello fattuale ed editoriale)
 - **Cancelli fattuali, indipendenti da ogni punteggio.** Il capitolo è bocciato se contiene anche uno solo di:
@@ -195,6 +205,7 @@ Non si moltiplicano gli agenti oltre questi.
 | `draft_prose_X.md` | Writer fase 1 | Temporaneo |
 | `chapter_X.md` | Writer fase 2 (+ correzioni del Reviewer, o dell'autore con `adopt`) | Prosa del capitolo |
 | `adversarial_review_X.md` | Adversarial Reviewer | Rilievi BLOCKING / ADVISORY con classe |
+| `ratchet_report_X.md` | `ralph_state.py` | Revisione mirata: rilievi aperti per iterazione, unità accettate e respinte, note della rilettura |
 | `feedback_chapter_X.md` | Editor | Creato al FAIL, eliminato al PASS |
 | `review_chapter_X.md`, `review_chapter_X_verifica.md` | Reviewer | Revisione editoriale e passaggio in sola verifica |
 | `activity.md` | `ralph_state.py` (circuit breaker) + Serena | Log circuit breaker |
@@ -227,6 +238,7 @@ Esempi che lo giustificano: abbandonare l'architettura suggerita di un capitolo 
 ./ralph.sh 1 architect2      # Architect fase 2: valida la struttura sul dossier
 ./ralph.sh 1 writer          # Writer fase 1 + sottrazione
 ./ralph.sh 1 adversarial     # Adversarial Reviewer
+./ralph.sh 1 ratchet         # revisione mirata a cricchetto dopo un esito BLOCKING
 ./ralph.sh 1 editor          # cancelli fattuali + NUF (con retry)
 ./ralph.sh 1 reviewer        # revisione editoriale (con rivalidazione e verifica se cambia il testo)
 ./ralph.sh 1 adopt           # accetta le modifiche a mano dell'autore; le fasi successive diventano obsolete

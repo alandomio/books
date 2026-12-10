@@ -23,6 +23,7 @@
 #   ./ralph.sh <chapter> writer1       Writer Stage 1 only
 #   ./ralph.sh <chapter> writer2       Subtraction pass only
 #   ./ralph.sh <chapter> adversarial   Adversarial Reviewer
+#   ./ralph.sh <chapter> ratchet       Targeted revision after a BLOCKING review (convergence ratchet)
 #   ./ralph.sh <chapter> editor        Editor: hard factual gates + NUFs (with retry loop)
 #   ./ralph.sh <chapter> reviewer      Reviewer, with revalidation if it changes the substance
 #   ./ralph.sh <chapter> book_light    Book-level Reviewer, light pass (APPROVED on pass)
@@ -52,6 +53,7 @@
 #   ./ralph.sh 1 status                 # Check what's done
 #   ./ralph.sh 1 --phase-model architect=gpt-5.5:xhigh
 #   ./ralph.sh 1 --phase-model researcher=gemini-4-hydrogen:high
+#   ./ralph.sh 1 --phase-model adversarial=gemini-4-neon:high
 # ══════════════════════════════════════════════════════════════════════════════
 
 # ⚠️  EDITING WARNING (from storia_c): every PROMPT below is an UNQUOTED heredoc so ${VAR}
@@ -87,7 +89,8 @@ OUTPUT_FILE_BASE="${PROJECT_DIR}/.ralph_output"
 OUTPUT_FILE="${OUTPUT_FILE_BASE}"
 
 # How long to wait for an agent to persist its status line, per phase.
-# The researcher runs many grounded web searches and is the slowest phase.
+# The researcher runs many grounded web searches and is the slowest phase; the Adversarial
+# Reviewer, which opens the original sources, uses the same limit.
 AGENT_WAIT_TIMEOUT_DEFAULT=900
 AGENT_WAIT_TIMEOUT_RESEARCHER=2400
 
@@ -100,6 +103,7 @@ declare -A MODEL_TO_AGENT=(
   [gemini-flash-3.7]="agy"
   [gemini-flash-3.8]="agy"
   [gemini-4-hydrogen]="agy"
+  [gemini-4-neon]="agy"
   [gpt-5.6]="codex"
   [gpt-5.6-sol]="codex"
   [gpt-5.5]="codex"
@@ -122,6 +126,7 @@ declare -A MODEL_TO_DISPLAY_NAME=(
   [gemini-flash-3.7]="Gemini Flash 3.7"
   [gemini-flash-3.8]="Gemini Flash 3.8"
   [gemini-4-hydrogen]="Gemini 4 Hydrogen"
+  [gemini-4-neon]="Gemini 4 Neon"
   [gpt-5.6]="GPT 5.6"
   [gpt-5.6-sol]="GPT 5.6 Sol"
   [gpt-5.5]="GPT 5.5"
@@ -129,12 +134,12 @@ declare -A MODEL_TO_DISPLAY_NAME=(
 
 declare -A PHASE_MODEL_KEYS=()
 declare -A PHASE_REASONING_LEVELS=()
-PIPELINE_PHASES=(architect researcher architect2 writer1 writer2 adversarial editor reviewer book_reviewer)
+PIPELINE_PHASES=(architect researcher architect2 writer1 writer2 adversarial findings_extract editor reviewer book_reviewer)
 
 # ─── ARGS ──────────────────────────────────────────────────────────────────
 if [[ $# -lt 1 ]]; then
   echo "Usage: ./ralph.sh <chapter_number|review_all> [phase] [--force] [--dry-run] [--model <model[:level]>] [--reasoning <level>] [--phase-model <phase=model[:level]>]"
-  echo "Phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | editor | reviewer | book_light | status | adopt"
+  echo "Phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | ratchet | editor | reviewer | book_light | status | adopt"
   echo "Special: ./ralph.sh review_all | ./ralph.sh book_review | ./ralph.sh pilot_status"
   echo "Chapters: 0-16 and prefazione"
   exit 1
@@ -166,13 +171,14 @@ normalize_model_key() {
     gemini-flash-3.7|gemini3.7flash|gemini-3.7-flash|gemini_flash_3_7) echo "gemini-flash-3.7" ;;
     gemini-flash-3.8|gemini3.8flash|gemini-3.8-flash|gemini_flash_3_8) echo "gemini-flash-3.8" ;;
     gemini-4-hydrogen|gemini4hydrogen|gemini_4_hydrogen|hydrogen) echo "gemini-4-hydrogen" ;;
+    gemini-4-neon|gemini4neon|gemini_4_neon|neon) echo "gemini-4-neon" ;;
     gpt-5.4|gpt5.4|gpt54) echo "gpt-5.4" ;;
     gpt-5.5|gpt5.5|gpt55|gpt-5.3-codex) echo "gpt-5.5" ;;
     gpt-5.6|gpt5.6|gpt56) echo "gpt-5.6" ;;
     gpt-5.6-sol|gpt5.6sol|gpt56sol) echo "gpt-5.6-sol" ;;
     *)
       err "Unsupported model: $1"
-      err "Supported models: haiku | sonnet | opus | gemini-flash-3.5 | gemini-flash-3.6 | gemini-flash-3.7 | gemini-flash-3.8 | gemini-4-hydrogen | gpt-5.4 | gpt-5.5 | gpt-5.6 | gpt-5.6-sol"
+      err "Supported models: haiku | sonnet | opus | gemini-flash-3.5 | gemini-flash-3.6 | gemini-flash-3.7 | gemini-flash-3.8 | gemini-4-hydrogen | gemini-4-neon | gpt-5.4 | gpt-5.5 | gpt-5.6 | gpt-5.6-sol"
       exit 1
       ;;
   esac
@@ -213,16 +219,16 @@ init_phase_model_defaults() {
   # The Adversarial Reviewer runs at a different effort from the Writer (medium): see below.
   PHASE_REASONING_LEVELS["adversarial"]="xhigh"
 
-  # Per-phase model assignment. Author's decision (9 December 2026): Anthropic models only.
-  # Architect phases 1 and 2 and the Adversarial Reviewer ran on GPT 5.6 Sol via codex until
-  # then. The Adversarial Reviewer now shares the Writer's provider, so its independence rests
-  # on a fresh session with its own prompt, a different effort level and the duty to check
-  # claims against the original sources: a weaker check than a second provider.
+  # Per-phase model assignment. Author's decision (9 December 2026): Anthropic models, with two
+  # later exceptions on agy (Researcher and Adversarial Reviewer, below). Architect phases 1 and 2
+  # and the Adversarial Reviewer ran on GPT 5.6 Sol via codex until 9 December.
   # Architect: structural/logical reasoning + strict constraint adherence.
   PHASE_MODEL_KEYS["architect"]="opus"
   PHASE_MODEL_KEYS["architect2"]="opus"
-  # Adversarial Reviewer: attacks the Writer's inferences and attributions.
-  PHASE_MODEL_KEYS["adversarial"]="opus"
+  # Adversarial Reviewer: attacks the Writer's inferences and attributions. Gemini 4 Neon via agy,
+  # author's decision (10 December 2026): the adversary gets a provider different from the Writer's,
+  # so its independence no longer rests only on a fresh session. No silent fallback if agy fails.
+  PHASE_MODEL_KEYS["adversarial"]="gemini-4-neon"
   PHASE_MODEL_KEYS["book_reviewer"]="opus"
   # Researcher: Gemini 4 Hydrogen via agy, author's decision (9 December 2026, afternoon), the
   # one exception to Anthropic-only: research gets a second provider. It still queries the book's
@@ -231,6 +237,9 @@ init_phase_model_defaults() {
   PHASE_MODEL_KEYS["researcher"]="gemini-4-hydrogen"
   # Writer Stage 1: strongest literary/prose fidelity.
   PHASE_MODEL_KEYS["writer1"]="opus"
+  # Findings extraction (ratchet, only for a review written before structured findings): a clerical
+  # copy of the review's BLOCKING findings, checked quote by quote by the runner.
+  PHASE_REASONING_LEVELS["findings_extract"]="medium"
   # Writer Stage 2 and Editor keep the default (sonnet) — fine-grained style
   # editing and scoring against Claude-authored drafts, at retry-loop cost.
   # Reviewer: deep deductive critique plus creative rewriting.
@@ -314,6 +323,9 @@ phase_selector_summary() {
     architect|researcher|architect2|writer1|writer2|adversarial|editor)
       echo "${selector}=$(describe_phase_model "$selector")"
       ;;
+    ratchet)
+      echo "researcher=$(describe_phase_model researcher), writer1=$(describe_phase_model writer1), adversarial=$(describe_phase_model adversarial)"
+      ;;
     *)
       echo "custom phase selection"
       ;;
@@ -387,6 +399,12 @@ set_chapter_paths() {
   REVIEW="${PROJECT_DIR}/review_chapter_${CHAPTER}.md"
   REVIEW_VERIFY="${PROJECT_DIR}/review_chapter_${CHAPTER}_verifica.md"
   REWRITE_PLAN="${PROJECT_DIR}/rewrite_plan_chapter_${CHAPTER}.md"
+  PARAGRAPHS="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/paragraphs.md"
+  FINDINGS_FILE="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/findings.json"
+  RATCHET_UNITS="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/ratchet_units.json"
+  RATCHET_PATCH="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/revision_patch.json"
+  RATCHET_NOTES="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/ratchet_review_notes.md"
+  RATCHET_REPORT="${PROJECT_DIR}/ratchet_report_${CHAPTER}.md"
 }
 set_chapter_paths
 
@@ -443,7 +461,7 @@ resolve_phase_runtime() {
     # Flash (High)". Built dynamically here (version extracted from the model
     # key) so a new Gemini point release only requires adding it to
     # normalize_model_key — not another hardcoded case arm here.
-    if [[ "$model_key" =~ ^gemini-4-(hydrogen)$ ]]; then
+    if [[ "$model_key" =~ ^gemini-4-(hydrogen|neon)$ ]]; then
       # Gemini 4 slugs: gemini-4-<name>-<low|medium|high|xhigh>; every level exists.
       RESOLVED_PROVIDER_MODEL="gemini-4-${BASH_REMATCH[1]}-${reasoning}"
     elif [[ "$model_key" =~ ^gemini-flash-([0-9]+\.[0-9]+)$ ]]; then
@@ -456,7 +474,7 @@ resolve_phase_runtime() {
       fi
       RESOLVED_PROVIDER_MODEL="gemini-${gemini_version}-flash-${gemini_level}"
     else
-      err "Unsupported agy model key: ${model_key} (expected gemini-flash-<major.minor> or gemini-4-hydrogen)"
+      err "Unsupported agy model key: ${model_key} (expected gemini-flash-<major.minor>, gemini-4-hydrogen or gemini-4-neon)"
       exit 1
     fi
   fi
@@ -507,7 +525,8 @@ run_agent() {
   local full_prompt
   local wait_timeout="$AGENT_WAIT_TIMEOUT_DEFAULT"
   local agy_status=0
-  [[ "$phase" == "researcher" ]] && wait_timeout="$AGENT_WAIT_TIMEOUT_RESEARCHER"
+  # The Adversarial Reviewer opens the original sources too: it gets the researcher's time.
+  [[ "$phase" == "researcher" || "$phase" == "adversarial" ]] && wait_timeout="$AGENT_WAIT_TIMEOUT_RESEARCHER"
 
   resolve_phase_runtime "$phase"
 
@@ -973,6 +992,10 @@ run_adversarial() {
     ok "Adversarial review is current for this text. Skipping (--force to redo)."
     return 0
   fi
+  if ! $FORCE && ! $DRY_RUN && st fresh "$CHAPTER" ratchet 2>/dev/null; then
+    ok "The targeted revision closed every blocking finding on this text. Skipping (--force to redo)."
+    return 0
+  fi
   require_ready adversarial
 
   local PROMPT
@@ -982,7 +1005,7 @@ You attack the chapter's causal inferences, its neglected competing interpretati
 (to the person, to predecessors, collaborators, successors).
 
 ## Read These Files
-1. Read ${CHAPTER_FILE}
+1. Read ${CHAPTER_FILE}, and ${PARAGRAPHS}: the same text split into numbered paragraphs (P01, P02...)
 2. Read ${EVIDENCE} and ${DOSSIER}
 3. Read ${VALIDATA} — the findings the chapter is supposed to rest on
 4. Read ${PRD} — section 7 (causal contribution, merit, influence, responsibility are distinct)
@@ -996,11 +1019,12 @@ an interpretation; claims that contradict consolidated historiography.
 Classify every finding as one of: manuscript_error (the chapter misstates the ledger), dossier_misreading (the
 ledger misstates its source), inadequate_source (the source cannot carry the claim), inaccessible_source (you could
 not check it: declare it, never count it as verified), contested_interpretation (a legitimate scholarly dispute).
-A claim whose original source contradicts the ledger goes in invalidated_claims: the runner then sends the chapter
-back to research and every phase after it.
+A claim whose original source contradicts the ledger goes in invalidated_claims: the runner then has the ledger
+corrected and revises only the paragraphs your blocking findings name; every other paragraph stays as it is.
 
 ## Output: Write ${ADVERSARIAL}
-One finding per item, quoting the exact sentence, with the claim ids involved, its class, and marked:
+One finding per item, with an id (B-01, B-02... for BLOCKING; A-01... for ADVISORY), quoting the exact sentence,
+with the paragraph ids, the claim ids involved, its class, and marked:
 - BLOCKING: unsupported material claim; fabricated quote; invented scene, dialogue, thought or detail;
   material factual error; misleading attribution; causal conclusion not supported by the evidence.
 - ADVISORY: a competing interpretation or a counter-argument the chapter should consider.
@@ -1013,16 +1037,179 @@ ENDPROMPT
   case $rc in
     0) return 0 ;;
     5)
-      err "The Adversarial Reviewer found claims contradicted by their original sources."
-      err "Research and every later phase are now stale: run ./ralph.sh ${CHAPTER} to redo them."
+      if $RATCHET_FOLLOWS; then
+        warn "BLOCKING findings: targeted revision of the paragraphs they name (ratchet)."
+        run_ratchet
+        return 0
+      fi
+      err "The Adversarial Reviewer raised BLOCKING findings. Run ./ralph.sh ${CHAPTER} ratchet (or the full"
+      err "pipeline): only the paragraphs the findings name are revised, the rest of the chapter stays as it is."
       exit 5
       ;;
     *) expect_ok "$rc" "Adversarial Reviewer" ;;
   esac
 }
 
+# ─── CONVERGENCE RATCHET (targeted revision after a BLOCKING review) ───────
+# Author's decision (10 December 2026): corrections must make the text converge. Paragraphs and
+# claims without a blocking finding are locked; each iteration revises only the paragraphs of the
+# open findings, the Adversarial Reviewer re-reviews only those, and a revision is kept only if it
+# closes its findings without a new blocking problem. The open count must fall at every iteration:
+# when it does not, the runner stops with a report (ralph_state.py decides all of this).
+RATCHET_FOLLOWS=false
+
+findings_extract_prompt() {
+  cat <<ENDPROMPT
+You are a careful clerk for this book project. You do not judge, add, merge or drop findings.
+The Adversarial Reviewer's review of this chapter was written in prose: copy its BLOCKING findings
+into a structured list the runner can check.
+
+## Read These Files
+1. Read ${ADVERSARIAL} — the review; its BLOCKING findings are the ones to copy, in their order and with their ids
+2. Read ${PARAGRAPHS} — the chapter split into numbered paragraphs (P01, P02...)
+3. Read ${EVIDENCE} — only to confirm the claim ids the review names
+
+For each BLOCKING finding: its id as in the review, its class, the claim ids it names, the paragraphs it concerns
+(the paragraph holding the sentence it quotes and every other paragraph that states the same contested fact; for an
+invalidated claim, every paragraph that rests on that claim), the quoted sentence copied exactly from the chapter,
+the problem in one or two sentences taken from the review, and the review's minimum correction.
+ENDPROMPT
+}
+
+ratchet_research_prompt() {
+  local brief notebook_url
+  brief=$(st ratchet-brief "$CHAPTER")
+  notebook_url=$(grep -m1 -oE 'https://notebook[a-z]*\.google\.com/notebook/[A-Za-z0-9-]+' "$INSTRUCTION" || true)
+  cat <<ENDPROMPT
+You are THE RESEARCHER, correcting the evidence ledger in a targeted revision of this chapter.
+Prime directive: no invention, no narrative. You correct only what the Adversarial Reviewer's blocking findings
+put in doubt; everything else in the ledger has passed the review and is locked.
+
+${brief}
+
+## Read These Files
+1. Read ${ADVERSARIAL} — the full review, for the findings above
+2. Read ${EVIDENCE} and ${DOSSIER}
+3. Read ${INSTRUCTION} — section 3, Researcher: evidence ledger schema, triangulation by adequacy
+
+## Method
+- Check each open claim in its original source; query the book's NotebookLM notebook first
+  (${notebook_url:-named in INSTRUCTION.md section 1}) with the notebooklm skill, then the web for gaps.
+- Correct the claim, downgrade it (da_verificare, lower confidence, contesa) or narrow it to what the source says.
+  An invalidated claim never comes back unchanged as verificato.
+- A statement that no source says something must name, in the claim, the sources you actually checked for it, and
+  say only that those sources are silent. If you cannot name them, cut the statement.
+- Edit ${EVIDENCE} in place: change only the items of the claims you may change, keep every other item exactly as it
+  is, do not renumber. A new claim gets a new id after the highest one. Update in ${DOSSIER} only the passages about
+  the claims you changed. If you could not reach a source, say so in the claim's limitations.
+ENDPROMPT
+}
+
+ratchet_revise_prompt() {
+  local voice; voice=$(voice_rules)
+  cat <<ENDPROMPT
+You are THE WRITER, in a targeted revision of this chapter. The Adversarial Reviewer raised blocking findings;
+only the paragraphs tied to them may change. Every other paragraph has passed the review and is locked.
+
+${voice}
+
+## Read These Files
+1. Read ${RATCHET_UNITS} — the units of this iteration: for each, the blocking findings to resolve, the paragraphs you
+   may rewrite (current text) and, for context only, the paragraph before and after
+2. Read ${STYLE_BIBLE} — voice and documentary integrity
+3. Read ${EVIDENCE} and ${DOSSIER} — the corrected ledger: every material claim comes from it
+4. Read ${CHAPTER_FILE} — the whole chapter, so that the revised paragraphs still fit; do not edit it
+
+## Rules
+- Resolve every finding of a unit with the smallest change that makes the text true to the ledger and the sources:
+  follow the review's minimum correction where it is right; keep the voice and the rest of the paragraph.
+- A unit is kept only if the Adversarial Reviewer finds all its findings closed and no new blocking problem in it;
+  otherwise its paragraphs keep their current text. Do not add claims the ledger does not carry.
+- Never invent a scene, dialogue, thought, feeling, gesture, weather or setting. A statement that no source says
+  something must name the sources actually checked, taken from the ledger claim it rests on; otherwise cut it.
+- The revised paragraph must still join the paragraph before and after it.
+ENDPROMPT
+}
+
+ratchet_review_prompt() {
+  cat <<ENDPROMPT
+You are THE ADVERSARIAL REVIEWER for this book project, re-reviewing a targeted revision.
+You do not judge or edit prose. Your earlier review raised blocking findings; the Writer proposes new text for the
+paragraphs tied to them. You judge only those proposed paragraphs: the rest of the chapter is locked.
+
+## Read These Files
+1. Read ${RATCHET_UNITS} — for each unit: its blocking findings, the current and the proposed text of its paragraphs,
+   and the paragraph before and after for context
+2. Read ${EVIDENCE} and ${DOSSIER} — the ledger, possibly corrected since your review
+3. Read ${ADVERSARIAL} — your full review, for the findings' reasoning
+4. Read ${PRD} — section 7 (causal contribution, merit, influence, responsibility are distinct)
+5. Read ${INSTRUCTION} — section 3, Adversarial Reviewer (independent verification)
+
+## Independent verification
+Presence in the evidence ledger is not evidence. For each finding, open the original sources cited in the ledger when
+they are accessible to you and check the proposed text yourself. A finding is closed only if the proposed text
+resolves it; a source you could not check never counts as verified.
+Then look for new BLOCKING problems in the proposed text, with the same definitions as the full review: unsupported
+material claim; fabricated quote; invented scene, dialogue, thought or detail; material factual error; misleading
+attribution; causal conclusion not supported by the evidence. Classify each as manuscript_error, dossier_misreading,
+inadequate_source, inaccessible_source or contested_interpretation. Do not review the locked paragraphs.
+Do not modify ${CHAPTER_FILE}.
+ENDPROMPT
+}
+
+run_ratchet() {
+  divider "🔩  TARGETED REVISION (ratchet) — Chapter ${CHAPTER}"
+  if $DRY_RUN; then
+    local step
+    for step in researcher writer1 adversarial; do
+      CURRENT_PHASE="ratchet_${step}"
+      run_agent "$step" "ratchet step on ${step}" /dev/null
+    done
+    ok "[DRY-RUN] Would iterate until every blocking finding is closed, or stop when an iteration closes none"
+    return 0
+  fi
+  local state rc
+  state=$(st ratchet-start "$CHAPTER") || { err "Cannot start the targeted revision for chapter ${CHAPTER}."; exit 1; }
+  if [[ "$state" == "extract" ]]; then
+    rc=0
+    run_tracked "$CHAPTER" findings_extract findings_extract "$(findings_extract_prompt)" || rc=$?
+    expect_ok "$rc" "Findings extraction"
+    state=$(st ratchet-start "$CHAPTER") || exit 1
+  fi
+  while true; do
+    case "$state" in
+      converged) ok "Ratchet converged: every blocking finding is closed (${RATCHET_REPORT##*/})."; return 0 ;;
+      stalled)
+        err "Ratchet stopped: the last iteration closed no blocking finding. Nothing is retried."
+        err "Report: ${RATCHET_REPORT}. The open findings need the author's decision."
+        exit 6
+        ;;
+      open) ;;
+      *) err "Unknown ratchet state: ${state}"; exit 1 ;;
+    esac
+    if st ratchet-needs-research "$CHAPTER"; then
+      rc=0
+      run_tracked "$CHAPTER" ratchet_research researcher "$(ratchet_research_prompt)" || rc=$?
+      expect_ok "$rc" "Ratchet research"
+    fi
+    rc=0
+    run_tracked "$CHAPTER" ratchet_revise writer1 "$(ratchet_revise_prompt)" || rc=$?
+    expect_ok "$rc" "Ratchet revision"
+    rc=0
+    run_tracked "$CHAPTER" ratchet_review adversarial "$(ratchet_review_prompt)" || rc=$?
+    [[ $rc -eq 6 ]] && rc=0
+    expect_ok "$rc" "Ratchet re-review"
+    state=$(st ratchet-start "$CHAPTER") || exit 1
+  done
+}
+
 # ─── EDITOR (hard factual gates + NUFs) ────────────────────────────────────
 editor_prompt() {
+  local ratchet_line=""
+  if st fresh "$CHAPTER" ratchet 2>/dev/null; then
+    ratchet_line=", except those that
+   ${RATCHET_REPORT} records as closed: the targeted revision closed them and the Adversarial Reviewer re-checked them"
+  fi
   cat <<ENDPROMPT
 You are THE EDITOR — factual and editorial gate for this book project.
 You do not write prose. You check and score; the runner decides from your numbers.
@@ -1032,7 +1219,7 @@ You do not write prose. You check and score; the runner decides from your number
 2. Read ${VALIDATA} — the NUFs (factual and understanding are BLOCCANTE, narrative is QUALITATIVO)
 3. Read ${CHAPTER_FILE}
 4. Read ${EVIDENCE} and ${DOSSIER}
-5. Read ${ADVERSARIAL} — every BLOCKING finding on this text counts as unresolved
+5. Read ${ADVERSARIAL} — every BLOCKING finding on this text counts as unresolved${ratchet_line}
 6. Read ${STYLE_BIBLE} — the 15-question editorial checklist
 7. Read ${LEDGER} — for the separate narrative-variety check
 
@@ -1086,6 +1273,11 @@ run_editor() {
     case $rc in
       0) return 0 ;;
       2)
+        if st fresh "$CHAPTER" ratchet 2>/dev/null; then
+          err "Editor FAIL on a text the targeted revision cleared (${FEEDBACK##*/})."
+          err "No rewrite from scratch: the author decides how to proceed."
+          exit 2
+        fi
         attempt=$((attempt + 1))
         if [[ $attempt -ge $MAX_RETRIES ]]; then
           circuit_breaker "Editor FAIL (attempt ${attempt})"
@@ -1312,10 +1504,17 @@ run_full_pipeline() {
   echo ""
 
   run_architect
-  run_researcher
-  run_architect2
-  run_writer1
-  run_writer2
+  RATCHET_FOLLOWS=true
+  if ! $DRY_RUN && [[ "$(st route "$CHAPTER")" == "ratchet" ]]; then
+    # A BLOCKING review of this text, an open ratchet, or a text the ratchet produced: the
+    # writing chain is not run again; only the paragraphs of the blocking findings change.
+    run_ratchet
+  else
+    run_researcher
+    run_architect2
+    run_writer1
+    run_writer2
+  fi
   run_adversarial
   run_editor
   run_reviewer_flow
@@ -1348,6 +1547,7 @@ case "$PHASE" in
   writer1)     run_writer1 ;;
   writer2)     run_writer2 ;;
   adversarial) run_adversarial ;;
+  ratchet)     run_ratchet ;;
   editor)      run_editor ;;
   reviewer)    run_reviewer_flow ;;
   book_light)  run_book_light ;;
@@ -1358,7 +1558,7 @@ case "$PHASE" in
   pilot_status) st pilot-status ;;
   *)
     err "Unknown phase: ${PHASE}"
-    echo "Valid phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | editor | reviewer | book_light | status | adopt"
+    echo "Valid phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | ratchet | editor | reviewer | book_light | status | adopt"
     exit 1
     ;;
 esac

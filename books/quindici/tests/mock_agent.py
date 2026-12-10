@@ -15,6 +15,12 @@ Step keys:
     result          dict merged into the default result (one level deep); null = no result file
     nuf_scores      scores given to the blocking NUFs, cycled (editor)
     modify_chapter  new content written to chapter_<id>.md (reviewer)
+    findings        BLOCKING findings of the adversarial result (default: one per blocking count,
+                    on paragraphs P01, P02..., tying the invalidated claims to the first)
+    patch           ratchet_revise: {paragraph id: new text}; default appends " (rivisto)" to every
+                    paragraph of every unit
+    review_units    ratchet_review: {unit id: {"open": [finding ids], "new_blocking": true}};
+                    default closes every finding with no new blocking problem
     sleep           seconds to wait before acting
 Every call is appended to <scenario>.calls.jsonl with the prompt text.
 """
@@ -93,6 +99,17 @@ def next_step():
     return step, calls
 
 
+def default_findings(p, count, invalidated):
+    blocks = rs.split_blocks(p["chapter"].read_text(encoding="utf-8"))
+    out = []
+    for k in range(count):
+        pid = rs.para_id(k % len(blocks) + 1)
+        out.append({"id": f"B-{k + 1:02d}", "class": "manuscript_error",
+                    "claim_ids": list(invalidated) if k == 0 else [], "paragraphs": [pid],
+                    "quote": blocks[k % len(blocks)][:30], "problem": "rilievo di prova", "fix": "correzione minima"})
+    return out
+
+
 def merge(base, over):
     for k, v in over.items():
         if isinstance(v, dict) and isinstance(base.get(k), dict):
@@ -137,6 +154,38 @@ def main():
         result.update(verdict="PASS", blocking=0, advisory=0,
                       findings_by_class={c: 0 for c in rs.ADVERSARIAL_CLASSES},
                       sources_checked=["C01"], inaccessible_sources=[], invalidated_claims=[])
+        over = step.get("result") or {}
+        if over.get("blocking") and "findings" not in over:
+            step.setdefault("result", {})["findings"] = step.get("findings") or default_findings(
+                p, over["blocking"], [i["claim_id"] for i in over.get("invalidated_claims", [])])
+    elif PHASE == "findings_extract":
+        pending = json.loads(book.pending_path(CH, PHASE).read_text(encoding="utf-8"))
+        files["findings"] = json.dumps({"findings": step.get("findings") or default_findings(
+            p, pending["expect_findings"], pending["invalidated"])})
+        result["verdict"] = "DONE"
+    elif PHASE == "ratchet_research":
+        result["verdict"] = "DONE"
+    elif PHASE == "ratchet_revise":
+        units = json.loads(p["units"].read_text(encoding="utf-8"))["units"]
+        files["patch"] = json.dumps(step.get("patch") or {
+            para["id"]: para["current"] + " (rivisto)" for u in units for para in u["paragraphs"]})
+        result["verdict"] = "DONE"
+    elif PHASE == "ratchet_review":
+        units = json.loads(p["units"].read_text(encoding="utf-8"))["units"]
+        plan = step.get("review_units", {})
+        out = []
+        for u in units:
+            how = plan.get(u["unit"], {})
+            new = []
+            if how.get("new_blocking"):
+                para = u["paragraphs"][0]
+                new.append({"paragraphs": [para["id"]], "quote": para["proposed"][:30], "class": "manuscript_error",
+                            "claim_ids": [], "problem": "nuovo errore introdotto dalla revisione"})
+            out.append({"unit": u["unit"], "new_blocking": new,
+                        "findings": {f["id"]: "open" if f["id"] in how.get("open", []) else "closed"
+                                     for f in u["findings"]}})
+        files["ratchet_notes"] = f"Rilettura mirata del capitolo {CH}.\n"
+        result.update(verdict="DONE", units=out)
     elif PHASE == "editor":
         nufs = rs.parse_nufs(p["validata"])
         scores = step.get("nuf_scores", [1])
