@@ -469,6 +469,43 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(len(self.calls("ratchet_revise")), 3)
         self.assertEqual(self.calls("editor"), [])
 
+    def test_reviewer_only_verifies_a_text_the_ratchet_cleared(self):
+        self.blocking_review()
+        self.approve()
+        cleared = self.file("chapter_1.md").read_text()
+        self.assertEqual(self.calls("reviewer"), [], "no edit pass on a locked text")
+        self.assertEqual(len(self.calls("reviewer_verify")), 1)
+        self.assertIn("LOCKED TEXT", self.calls("reviewer_verify")[0]["prompt"])
+        self.assertIn("Proposte per l'autore", self.calls("reviewer_verify")[0]["prompt"])
+        self.assertEqual(len(self.calls("adversarial")), 1, "no new full review: the text did not change")
+        self.assertEqual(self.file("chapter_1.md").read_text(), cleared)
+        self.assertEqual(rs.Book(self.dir).review_mode("1"), "VERIFY")
+        ok, why = rs.Book(self.dir).ready("1", "reviewer")
+        self.assertFalse(ok)
+        self.assertIn("review mode is VERIFY", why)
+
+    def test_reviewer_cannot_rewrite_a_text_the_ratchet_cleared(self):
+        self.blocking_review(reviewer_verify={"modify_chapter": "Capitolo 1. Riscritto dal Reviewer.\n"})
+        p = self.ralph("1")
+        self.assertNotEqual(p.returncode, 0)
+        self.assertIn("modified in VERIFY mode", p.out)
+        self.assertNotIn(self.state("1"), ("REVIEWED", "APPROVED"))
+        self.assertEqual(self.calls("reviewer"), [])
+
+    def test_reviewer_corrections_on_a_locked_text_go_to_the_author(self):
+        self.blocking_review(reviewer_verify=[
+            {"result": {"verdict": "CORRECTIONS", "scores": GOOD_SCORES_44}, "proposals": False},
+            {"result": {"verdict": "CORRECTIONS", "scores": GOOD_SCORES_44}}])
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 1, p.out)
+        self.assertIn("needs the section 'Proposte per l'autore'", p.out)
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 2, p.out)
+        self.assertIn("the author decides", p.out)
+        self.assertEqual(self.state("1"), "FACT_CHECKED")
+        self.assertIn("Proposte per l'autore", self.file("review_chapter_1_verifica.md").read_text())
+        self.assertEqual(self.calls("book_light"), [])
+
     def test_ratchet_revision_cannot_touch_a_locked_paragraph(self):
         self.blocking_review(ratchet_revise={"patch": {"P01": "Nel 1909 la pressione era di circa 200 atmosfere.",
                                                        "P02": "Riscritto."}})

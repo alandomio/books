@@ -21,6 +21,7 @@ Step keys:
                     paragraph of every unit
     review_units    ratchet_review: {unit id: {"open": [finding ids], "new_blocking": true}};
                     default closes every finding with no new blocking problem
+    proposals       reviewer: false = no «Proposte per l'autore» section in the review (default: present)
     sleep           seconds to wait before acting
 Every call is appended to <scenario>.calls.jsonl with the prompt text.
 """
@@ -206,7 +207,9 @@ def main():
                 out.append({"id": n["id"], "category": n["category"], "score": None, "note": "ok"})
         result.update(verdict="PASS", factual_gates={g: 0 for g in rs.EDITOR_GATES}, nufs=out)
     elif PHASE in ("reviewer", "reviewer_verify"):
-        files["review_verify" if PHASE == "reviewer_verify" else "review"] = f"# Review {CH}\n"
+        files["review_verify" if PHASE == "reviewer_verify" else "review"] = f"# Review {CH}\n" + (
+            "\n## Proposte per l'autore\n\n- «una frase» -> «un'altra frase»: più chiara.\n"
+            if step.get("proposals", True) else "")
         files["index_entry"] = f"### Capitolo {CH}\n- Claim centrali: C01\n"
         result.update(mode="VERIFY" if PHASE == "reviewer_verify" else "EDIT", verdict="PASS",
                       scores={"narrative_structure": 8, "language_voice": 8, "factual_accuracy": 9,

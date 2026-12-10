@@ -414,6 +414,7 @@ set_chapter_paths() {
   RATCHET_PATCH="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/revision_patch.json"
   RATCHET_NOTES="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/ratchet_review_notes.md"
   RATCHET_REPORT="${PROJECT_DIR}/ratchet_report_${CHAPTER}.md"
+  AUTHOR_PROPOSALS_TITLE="«Proposte per l'autore»"
 }
 set_chapter_paths
 
@@ -1323,7 +1324,14 @@ run_editor() {
 reviewer_prompt() {
   local mode="$1" target mode_rules voice
   voice=$(voice_rules)
-  if [[ "$mode" == "VERIFY" ]]; then
+  if [[ "$mode" == "VERIFY" ]] && ! $DRY_RUN && st ratchet-cleared "$CHAPTER" 2>/dev/null; then
+    target="$REVIEW_VERIFY"
+    mode_rules="LOCKED TEXT: the targeted revision (ratchet) cleared this text and the Adversarial Reviewer re-checked
+every changed paragraph; the Editor passed it. Score and verify it, but do NOT modify ${CHAPTER_FILE} at all: any byte
+changed rejects the review. Put every edit you would suggest in a section titled ${AUTHOR_PROPOSALS_TITLE} in
+${REVIEW_VERIFY}: for each, the exact quote, the proposed wording and the reason. The author decides on them.
+PASS approves the text as it is; CORRECTIONS stops the chapter for the author with your proposals."
+  elif [[ "$mode" == "VERIFY" ]]; then
     target="$REVIEW_VERIFY"
     mode_rules="VERIFY MODE: the current text is your own earlier rewrite, already re-checked by the Adversarial
 Reviewer and the Editor. Do NOT modify ${CHAPTER_FILE} at all: any byte changed rejects the review.
@@ -1403,6 +1411,11 @@ run_reviewer_verify() {
   require_ready reviewer_verify
   local rc=0
   run_tracked "$CHAPTER" reviewer_verify reviewer "$(reviewer_prompt VERIFY)" || rc=$?
+  if [[ $rc -eq 2 ]]; then
+    err "The Reviewer scored the locked text below PASS. Its proposed edits are in ${REVIEW_VERIFY##*/}"
+    err "under ${AUTHOR_PROPOSALS_TITLE}: the author decides (edit by hand, then ./ralph.sh ${CHAPTER} adopt)."
+    exit 2
+  fi
   expect_ok "$rc" "Verify-only review"
   $DRY_RUN || ok "Chapter ${CHAPTER}: REVIEWED"
 }

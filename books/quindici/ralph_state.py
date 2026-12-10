@@ -28,6 +28,8 @@ was met.
   The Writer reads each finding's full review section and the re-review notes
   that rejected its unit; a finding left open gets one more research pass.
   Only an explicit, logged resume reopens a stalled ratchet, under the same rule.
+  A text the ratchet cleared is locked for the Reviewer too: it scores and
+  verifies it, and its suggested edits go to the author as notes.
 
 Requires Python 3.9+ and PyYAML. Standard library otherwise.
 """
@@ -104,6 +106,7 @@ EXIT_INVALID = 1     # failed run, invalid or contradictory result: nothing prom
 EXIT_FAIL = 2        # valid negative verdict (Editor FAIL, Book-level BLOCKING)
 EXIT_REVALIDATE = 3  # Reviewer changed the substance: factual validation again
 EXIT_REWRITE = 4     # Reviewer asks for a full rewrite plan
+AUTHOR_PROPOSALS = "Proposte per l'autore"
 EXIT_BLOCKING = 5    # Adversarial Reviewer BLOCKING: targeted revision (the ratchet) follows
 EXIT_STALLED = 6     # ratchet iteration closed no finding: stop with a report
 EXIT_CLAIMS = EXIT_BLOCKING
@@ -342,12 +345,21 @@ class Book:
         return True, "ready"
 
     def review_mode(self, ch: str) -> str:
-        """VERIFY when the current text is the Reviewer's own rewrite."""
-        lin = self.load_manifest(ch).get("lineage") or []
+        """VERIFY when the current text is the Reviewer's own rewrite, or a text the ratchet cleared
+        (author's decision, 10 December 2026: the Reviewer scores and verifies a locked text, and its
+        suggested edits go to the author as notes)."""
+        m = self.load_manifest(ch)
+        lin = m.get("lineage") or []
         cur = self.artifact_hash(ch, "chapter")
         if lin and lin[-1]["by"] == "reviewer" and lin[-1]["sha"] == cur:
             return "VERIFY"
+        if self.ratchet_cleared(ch, m):
+            return "VERIFY"
         return "EDIT"
+
+    def ratchet_cleared(self, ch: str, m: dict | None = None) -> bool:
+        """True when the current text is the one a converged ratchet produced: it is locked."""
+        return self.ratchet_produced(ch, m=m)[0]
 
     # ── derived state ──────────────────────────────────────────────────────
     def chapter_state(self, ch: str) -> str:
@@ -720,6 +732,15 @@ class Book:
         if mode == "VERIFY":
             if changed:
                 raise StateError("the chapter was modified in VERIFY mode")
+            if verdict != "PASS" and pending.get("locked"):
+                # A text the ratchet cleared is not rewritten: the Reviewer's edits are notes for the author.
+                review = self.paths(ch)["review_verify"]
+                if not review.is_file() or review.stat().st_mtime_ns < pending["start_ns"] or \
+                        AUTHOR_PROPOSALS not in review.read_text(encoding="utf-8"):
+                    raise StateError(f"{verdict} on a locked text needs the section '{AUTHOR_PROPOSALS}' in "
+                                     f"{review.name}: the proposed edits go to the author")
+                details["summary"] += " (locked text: proposals to the author)"
+                return EXIT_FAIL, verdict, details
             if verdict != "PASS":
                 raise StateError(f"VERIFY mode accepts only PASS, got {verdict}")
         if changed:
@@ -968,6 +989,8 @@ class Book:
 
     def _begin_hook(self, ch: str, phase: str) -> dict:
         p = self.paths(ch)
+        if phase == "reviewer_verify":
+            return {"locked": self.ratchet_cleared(ch)}
         if phase in ("adversarial", "findings_extract"):
             blocks = split_blocks(p["chapter"].read_text(encoding="utf-8")) if p["chapter"].is_file() else []
             p["paragraphs"].parent.mkdir(parents=True, exist_ok=True)
@@ -1816,7 +1839,8 @@ def main(argv=None) -> int:
     s.add_argument("path")
     s = sub.add_parser("append-shared")
     s.add_argument("path")
-    for name in ("route", "ratchet-start", "ratchet-resume", "ratchet-needs-research", "ratchet-brief"):
+    for name in ("route", "ratchet-start", "ratchet-resume", "ratchet-needs-research", "ratchet-brief",
+                 "ratchet-cleared"):
         sub.add_parser(name).add_argument("chapter")
     sub.add_parser("release-check")
     sub.add_parser("pilot-status")
@@ -1883,6 +1907,8 @@ def main(argv=None) -> int:
                 print("full")
         elif a.cmd == "ratchet-start":
             print(book.ratchet_start(ch))
+        elif a.cmd == "ratchet-cleared":
+            return 0 if book.ratchet_cleared(ch) else 1
         elif a.cmd == "ratchet-resume":
             print(book.ratchet_resume(ch))
         elif a.cmd == "ratchet-needs-research":
