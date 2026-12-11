@@ -95,8 +95,11 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(len(self.calls("editor")), 1)
 
     # ── model routing ───────────────────────────────────────────────────────
-    def test_researcher_routes_to_agy_gemini_4_hydrogen(self):
+    def test_researcher_routes_to_claude_during_the_quota_deviation_and_agy_on_request(self):
         p = self.ralph("1", "researcher", "--dry-run")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertIn("Would invoke claude with Opus 5.5 (high)", p.out)
+        p = self.ralph("1", "researcher", "--dry-run", "--phase-model", "researcher=gemini-4-hydrogen:medium")
         self.assertEqual(p.returncode, 0, p.out)
         self.assertIn("Would invoke agy with Gemini 4 Hydrogen (medium) as gemini-4-hydrogen-medium", p.out)
         p = self.ralph("1", "researcher", "--dry-run", "--phase-model", "researcher=gemini-4-hydrogen:xhigh")
@@ -835,11 +838,15 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(len(self.calls("findings_extract")), 1)
         self.assertEqual(len(self.calls("writer1")), 1)
 
-    def test_adversarial_routes_to_agy_gemini_4_neon(self):
+    def test_adversarial_routes_to_claude_during_the_quota_deviation_and_agy_on_request(self):
         p = self.ralph("1", "adversarial", "--dry-run")
         self.assertEqual(p.returncode, 0, p.out)
+        self.assertIn("Would invoke claude with Opus 5.5 (high)", p.out)
+        p = self.ralph("1", "adversarial", "--dry-run", "--phase-model", "adversarial=gemini-4-neon:xhigh")
+        self.assertEqual(p.returncode, 0, p.out)
         self.assertIn("Would invoke agy with Gemini 4 Neon (xhigh) as gemini-4-neon-xhigh", p.out)
-        p = self.ralph("1", "ratchet", "--dry-run")
+        p = self.ralph("1", "ratchet", "--dry-run", "--phase-model", "adversarial=gemini-4-neon:xhigh",
+                       "--phase-model", "researcher=gemini-4-hydrogen:medium")
         self.assertEqual(p.returncode, 0, p.out)
         self.assertIn("as gemini-4-neon-xhigh", p.out, "the targeted re-review runs on the same adversary")
         self.assertIn("as gemini-4-hydrogen-medium", p.out)

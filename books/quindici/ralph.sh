@@ -247,12 +247,20 @@ init_phase_model_defaults() {
   # author's decision (10 December 2026): the adversary gets a provider different from the Writer's,
   # so its independence no longer rests only on a fresh session. No silent fallback if agy fails.
   PHASE_MODEL_KEYS["adversarial"]="gemini-4-neon"
+  # Quota deviation (author's decision, 11 December 2026, "ricerca con Claude"): the agy Gemini quota
+  # ran out account-wide until about 15 December, so the Researcher and the Adversarial Reviewer (and
+  # the ratchet phases that use them) run on Claude Opus at high effort for the remaining chapters.
+  # Codex stays the independent reader. Restore the two Gemini lines below when the deviation ends.
+  PHASE_MODEL_KEYS["adversarial"]="opus"
+  PHASE_REASONING_LEVELS["adversarial"]="high"
   PHASE_MODEL_KEYS["book_reviewer"]="opus"
   # Researcher: Gemini 4 Hydrogen via agy, author's decision (9 December 2026, afternoon), the
   # one exception to Anthropic-only: research gets a second provider. It still queries the book's
   # NotebookLM corpus first. (Gemini Flash 3.8, the old default, is no longer offered by agy.)
   # If agy fails, the run stops with agy's error: there is no silent fallback to another model.
   PHASE_MODEL_KEYS["researcher"]="gemini-4-hydrogen"
+  PHASE_MODEL_KEYS["researcher"]="opus"   # quota deviation, see the Adversarial Reviewer above
+  PHASE_REASONING_LEVELS["researcher"]="high"
   # Writer Stage 1: strongest literary/prose fidelity.
   PHASE_MODEL_KEYS["writer1"]="opus"
   # Findings extraction (ratchet, only for a review written before structured findings): a clerical
@@ -296,7 +304,7 @@ apply_phase_model_spec() {
     all) target_phases=("${PIPELINE_PHASES[@]}") ;;
     writer) target_phases=(writer1 writer2) ;;
     review_all|reviewer) target_phases=(reviewer) ;;
-    architect|researcher|writer1|writer2|editor) target_phases=("$phase_selector") ;;
+    architect|researcher|writer1|writer2|editor|adversarial) target_phases=("$phase_selector") ;;
     *)
       err "Unsupported phase selector for --phase-model: $phase_selector"
       exit 1
