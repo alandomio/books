@@ -426,6 +426,7 @@ set_chapter_paths() {
   ADVERSARIAL="${PROJECT_DIR}/adversarial_review_${CHAPTER}.md"
   REVIEW="${PROJECT_DIR}/review_chapter_${CHAPTER}.md"
   REVIEW_VERIFY="${PROJECT_DIR}/review_chapter_${CHAPTER}_verifica.md"
+  BOOK_NOTE="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/book_note.md"
   REWRITE_PLAN="${PROJECT_DIR}/rewrite_plan_chapter_${CHAPTER}.md"
   PARAGRAPHS="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/paragraphs.md"
   FINDINGS_FILE="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/findings.json"
@@ -1187,6 +1188,8 @@ ${voice}
 2. Read ${STYLE_BIBLE} — voice, irony within its limits, sections and footnotes, documentary integrity
 3. Read ${EVIDENCE} and ${DOSSIER} — the ledger: every material claim comes from it, and it is locked
 4. Read ${CHAPTER_FILE} — the whole chapter, so that the revised paragraphs still fit; do not edit it
+5. Read ${LEDGER} — how earlier chapters opened, were built and closed: a revised opening, ending or transition
+   must not repeat the shape of an earlier chapter's opening or ending (the ledger records them)
 
 ## Rules
 - Do what the reader's finding asks (cut, move to a footnote, explain, reorder inside the unit, make the person
@@ -1655,6 +1658,11 @@ run_review_all() {
 # its closed findings and the ledger; regressions go through the ratchet. Then the usual gates approve it again.
 editorial_prompt() {
   local voice; voice=$(voice_rules)
+  local light_block=""
+  if ! $DRY_RUN && st light-blocked "$CHAPTER" 2>/dev/null; then
+    light_block="10. Read ${BOOK_NOTE} — the light pass judged the current text BLOCKING. Resolve first every repetition
+   it marks as not justified, following its way to unblock; keep every repetition it marks as justified"
+  fi
   cat <<ENDPROMPT
 You are THE WRITER, in an editorial pass on a chapter that has already passed every factual gate.
 The facts are settled. This pass changes how the chapter reads: selection, order, voice, rhythm, ending.
@@ -1673,7 +1681,9 @@ ${voice}
 6. Read ${PRD} — section 2 (the reader) and section 7 (causal contribution, merit, influence, responsibility)
 7. Read ${VALIDATA} — the chapter's NUFs and central question
 8. Read ${LEDGER} — what the other chapters already did (openings, structures, endings)
-
+9. Read ${BOOK_REVIEW} — the Book-level Reviewer's notes. A condition an earlier note puts on this chapter (an
+   opening, an ending, a device or a cadence to change) is part of your plan, as binding as the reader's review
+${light_block}
 ## What the pass does
 - Tell the reader early why the chapter matters, then give the data that serve it. Not every verified fact belongs
   in the text: keep what the reader needs to follow the story and the argument.
@@ -1695,6 +1705,7 @@ ${voice}
 - Write phrases about the research process ("questo capitolo", "le fonti di questo capitolo", "resta fuori",
   "conviene guardare", "ed è un'ipotesi"): the method is applied, not narrated.
 - Write claim ids (C01...) anywhere in the chapter.
+- Leave a condition of the Book-level Reviewer's notes unmet without saying why in your result.
 
 ## Footnotes
 Standard Markdown footnotes: a marker [^1] in the text, numbered 1, 2, 3... in order of first use; the definitions
@@ -1773,7 +1784,7 @@ run_editorial_check() {
 
 run_editorial_pass() {
   divider "✍️  EDITORIAL PASS — Chapter ${CHAPTER}"
-  if $DRY_RUN || $FORCE || ! st editorial-done "$CHAPTER"; then
+  if $DRY_RUN || $FORCE || ! st editorial-done "$CHAPTER" || st light-blocked "$CHAPTER"; then
     if ! $DRY_RUN && [[ "$(st reader-stage "$CHAPTER")" == "review" ]]; then
       # The pass starts from the independent reader's review of this very text.
       local rrc=0

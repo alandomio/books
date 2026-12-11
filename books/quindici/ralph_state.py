@@ -394,12 +394,13 @@ class Book:
                 return False, f"validated struttura is {st}"
         if phase == "editorial":
             state = self.chapter_state(ch)
-            if state != "APPROVED" and not self.ratchet_produced(ch, m=m)[0]:
-                return False, ("the editorial pass starts from an APPROVED text, or from one the ratchet cleared "
-                               f"(chapter is {state})")
+            if state != "APPROVED" and not self.ratchet_produced(ch, m=m)[0] and not self.light_blocked(ch, m):
+                return False, ("the editorial pass starts from an APPROVED text, from one the ratchet cleared, or "
+                               f"from one the light pass blocked (chapter is {state})")
         if phase in ("reader", "reader_rescore"):
             state = self.chapter_state(ch)
-            if state != "APPROVED" and not (phase == "reader" and self.ratchet_produced(ch, m=m)[0]):
+            if state != "APPROVED" and not (phase == "reader" and (self.ratchet_produced(ch, m=m)[0]
+                                                                   or self.light_blocked(ch, m))):
                 return False, f"the reader reads an APPROVED text (chapter is {state})"
             if phase == "reader_rescore" and self.reader_stage(ch) != "rescore":
                 return False, "nothing to score again: no reader round closed on this text"
@@ -408,6 +409,12 @@ class Book:
             if (phase == "reviewer_verify") != (want == "VERIFY"):
                 return False, f"review mode is {want}"
         return True, "ready"
+
+    def light_blocked(self, ch: str, m: dict | None = None) -> bool:
+        """The Book-level Reviewer's light pass judged this very text BLOCKING (unjustified repetitions
+        of earlier chapters): a new editorial pass, which reads the note, may revise it."""
+        m = m if m is not None else self.load_manifest(ch)
+        return self.phase_fresh(ch, "book_light", m)[0] and not self.phase_passed(ch, "book_light", m)[0]
 
     def review_mode(self, ch: str) -> str:
         """VERIFY when the current text is the Reviewer's own rewrite, or a text the ratchet cleared
@@ -1000,6 +1007,9 @@ class Book:
         if state != "APPROVED" and not reader_round and source is None and self.ratchet_produced(ch, m=m)[0] \
                 and not self.phase_fresh(ch, "reader", m)[0]:
             # A text the ratchet cleared, before the Editor: the reader may read it for an editorial pass.
+            return "review"
+        if self.light_blocked(ch, m) and not self.phase_fresh(ch, "reader", m)[0]:
+            # The light pass blocked this text: the new editorial pass starts from a reader's review of it.
             return "review"
         if state != "APPROVED":
             if reader_round and r["status"] == "converged":
@@ -2301,7 +2311,7 @@ def main(argv=None) -> int:
     s = sub.add_parser("append-shared")
     s.add_argument("path")
     for name in ("route", "ratchet-start", "ratchet-resume", "ratchet-needs-research", "ratchet-brief",
-                 "ratchet-cleared", "text-origin", "lint", "editorial-done", "ratchet-source", "reader-stage",
+                 "ratchet-cleared", "text-origin", "lint", "editorial-done", "light-blocked", "ratchet-source", "reader-stage",
                  "reader-finish", "reader-summary"):
         sub.add_parser(name).add_argument("chapter")
     sub.add_parser("release-check")
@@ -2373,6 +2383,8 @@ def main(argv=None) -> int:
             print(book.text_origin(ch))
         elif a.cmd == "editorial-done":
             return 0 if any(x["by"] == "editorial" for x in book.load_manifest(ch).get("lineage") or []) else 1
+        elif a.cmd == "light-blocked":
+            return 0 if book.light_blocked(ch) else 1
         elif a.cmd == "ratchet-source":
             print(book.ratchet_source(ch))
         elif a.cmd == "reader-stage":

@@ -698,6 +698,29 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(self.state("1"), "APPROVED")
         self.assertEqual(rs.Book(self.dir).reader_stage("1"), "review")
 
+    def test_light_pass_block_takes_a_new_editorial_pass_that_reads_the_note(self):
+        # Chapter 6 of the pilot: the editorial pass kept repetitions the light pass had made conditions.
+        rep = [{"kind": "opening", "other_chapter": "6", "justified": False}]
+        self.set_scenario({"book_light": [{"result": {"verdict": "BLOCKING", "repetitions": rep}}, {}]})
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 2, p.out)
+        self.assertEqual(self.state("1"), "BOOK_REVIEW_BLOCKED")
+        book = rs.Book(self.dir)
+        self.assertTrue(book.light_blocked("1"))
+        self.assertEqual(book.ready("1", "editorial"), (False, "missing input reader_review_1.md"))
+        p = self.ralph("1", "editorial")
+        self.assertEqual(p.returncode, 0, p.out)
+        prompt = self.calls("editorial")[0]["prompt"]
+        self.assertIn("book_note.md", prompt)
+        self.assertIn("book_review.md", prompt)
+        self.assertEqual(self.state("1"), "APPROVED")
+        self.assertFalse(rs.Book(self.dir).light_blocked("1"))
+        self.assertEqual(len(self.calls("book_light")), 2)
+        # An approved text needs no new pass: the editorial pass is not repeated.
+        p = self.ralph("1", "editorial")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertEqual(len(self.calls("editorial")), 1)
+
     def test_parse_reader_review(self):
         colon = ("## Punteggi qualitativi\n\n| Aspetto | Voto |\n|---|---|\n| Incipit e domanda centrale | 6/10 |\n"
                  "| Struttura e orientamento | 5,5/10 |\n| Densità e selezione | 5 / 10 |\n| Ritmo | 6/10 |\n"
