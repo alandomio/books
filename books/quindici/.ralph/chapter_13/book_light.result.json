@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "chapter": "13",
+  "phase": "book_light",
+  "input_sha256": "7bac1a319eb2c89f8054d765815ed68ad4a768f99665dabac9df36c16f67797c",
+  "verdict": "PASS",
+  "repetitions": [
+    {
+      "kind": "opening",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Examined upstream: the validated structure rejected opening on the 3 July letter so that the third pilot chapter would not also open on a dated written act. The first paragraph is unchanged; its first sentence carries people and an absence, and the date serves the parallel (2 July 1909 opens the bread thread, 22 April 1915 the gas thread). The letter is now read aloud with two short quotes, the voice STYLE_BIBLE prescribes. Chapter 14 must not anchor its first paragraph to a full date without saying why."
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Same reasoning as for chapter 1: the dated-document opening was examined and rejected at the structure stage, and chapter 6 now opens on a payment with the date in a subordinate clause. The scene built on an absence remains unique to chapter 13."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "The parallel is the architecture BOOK_ARCHITECTURE.md assigns to chapter 13 and carries the whole chapter; in chapter 6 it is a local stretch ('Due registri') that arises from the documents."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Deliberate echo with a different function, count unchanged at seven. In chapter 6 the name is missing from the documents (attribution); here people are missing at specific steps, and each thread begins with someone absent. Reviewer proposals 5 and 8 would cut two occurrences. No third chapter may use it."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "The scene in mid-life followed by a declared step back to birth ('Torniamo indietro') now comes after the industrial thread, is shorter, and closes on Dahlem, which prepares the gas thread (reader finding R-06). Warning kept: two pilot chapters out of three use this scheme."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Memory as the last section. The reader asked (R-02) to move the man's end before the two continuations and to keep the commemorative close, and the round did both. The kind of ending differs: in 6 memory is a contested attribution measured against documents; here it is an act by colleagues against a ban. The family paragraph now following Zyklon B at Auschwitz is a substance issue (Reviewer proposal 2), not a repetition."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "The last sentence moves from the protagonist to another person and juxtaposes two attested facts; chapter 1 ends on a list of transmitters, in a circle on its opening and title. Here it is one person present in both threads, answering the opening question (who was there), with no list, no recap, no return to the opening scene. Unchanged since the previous PASS, and the reader asked to keep it."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "The last paragraph breaks the direction of time (chapter 1 forward to 1905, chapter 13 back to 1935). Already recorded and accepted; it keeps the close on the most telling act, and the reader asked for the return to 1935 to be signalled openly (R-02). The form of the signal is the next entry."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "New in the reader round: 'per vederlo bisogna tornare al 29 gennaio 1935' has the shape of chapter 1's signposts ('Per vedere [...] bisogna risalire all'indietro'; 'Per leggerla bisogna fare due salti'). Justified because R-02 asked to signal the return to 1935 openly, chapter 13 already used 'Torniamo indietro' for its other step back, and the previous light pass asked that 'Torniamo' not become the only hinge. It is a single occurrence, not in the last sentence, and does not declare the chapter's architecture as chapter 1's three do. Correction recommended at no cost (proposal L1): 'già' and 'un anno dopo la morte' already signal the return."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "New in the reader round: 'Prima delle due eredità, la fine dell'uomo.' echoes chapter 1's deferring signposts ('Prima, però, guardiamolo all'opera'; 'Prima di arrivarci bisogna fermarsi'). The echo is weak ('prima' is a common adverb) and the sentence bridges 1926 to 1933 as R-02 asked. Its real problem is substance, not repetition: it copies the reader's own label into the prose and calls the Zyklon chain a legacy of Haber (Reviewer proposal 1, PRD section 7). Proposal 1 removes it and is recommended for the book as well."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "The 'lo stesso [...] che' callback in the last sentence ('lo stesso Hahn'), now one of sixteen forms of 'stesso'. Justified in substance: the 'same person' is the chapter's theme and the reader asked to keep the close. The form stays an underlining; Reviewer proposal 18 (keep the fact, drop 'lo stesso Hahn') is recommended again. No other chapter may close on this callback."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Same callback in chapter 6 ('lo stesso Adolfo II', 'la stessa comunità'). There the callbacks sit mid-text; only chapter 13 makes one a close, hence proposal 18."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Short sentence attributing a decision: 'La decisione non fu sua.' plus, new, 'L'uso per uccidere fu una decisione delle SS.'; chapter 1 has 'La decisione era della corte.' The new one answers R-01 (set the murderous use apart, keep the actors' decisions distinct) and PRD section 7 on responsibility; it opens its paragraph rather than closing it, as the previous warning asked, and 'La promessa del salnitro fu stretta da Bosch.' has gone. Warning: the pilot now has three such sentences, two in chapter 13; chapter 14 must not make it its cadence."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Short sentence attributing property or debt in chapter 6 ('I segreti erano di Gutenberg', 'Il denaro non è di Gelthus'); here process and fee ('a Haber spettava un compenso'). It is the move that answers the book's question, applied to different things."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "New in the reader round: two summing 'dunque', one an antithesis ('Non un colpo riuscito una volta, dunque, ma [...]') with the shape of chapter 1's 'I Tang, dunque, non cominciarono [...]: cominciarono'. Justified as a low count (two against eight), outside the first and last sentences, each answering a reader finding (R-03, R-07). In chapter 1 the antithesis concludes an argument; here it restates quotes just read. Reviewer proposals 10 and 9 remove both and are recommended."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Same summing antithesis with 'dunque' in chapter 6 ('[...], dunque, Magonza non porta l'idea di stampare [...]. Porta una combinazione'). Same judgment and same recommended cuts (proposals 9 and 10)."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Status of figures as 'X, non Y': 'Sono stime, non misure' plus, new, 'Non è il bilancio del processo Haber-Bosch: sono cifre europee, del 2011'; chapter 1 has 'non conteggi' in note 4. The previous light pass left this formula to chapter 13 as its pivot. The new sentence answers R-10 (the reader took the two EU figures as one Haber-Bosch balance) and PRD section 7 excludes a balance. The paragraph now has four caveats; Reviewer proposal 14 removes one."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Same formula in chapter 6 ('è la sua richiesta, non una somma fissata dalla sentenza'), which says whose figure it is; chapter 6 removed its antitheses on figures because chapter 13 keeps the formula."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Dislocated source gap ('X, [la fonte] non lo dice'), four times, count unchanged; chapter 1 has five in its text. Each carries a different gap, two of them the very claims the chapter dismantles (the 1909 yield, how many people eat). Proposal 9 would remove one."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Same construction: chapter 6 has none in the ledger version and one in its blocked text. Same judgment as for chapter 1."
+    },
+    {
+      "kind": "metaphor",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "The chain and its links, only in the section title 'Gli anelli'. The section now opens by saying what kind of link it is ('Il legame è istituzionale'), as R-01 asked, without re-explaining chapter 1's image; there it counters an inflated merit, here an inflated guilt. No third chapter may use it before the global review."
+    },
+    {
+      "kind": "metaphor",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "The 'mani' image, twice ('non sempre per le stesse mani', 'non passarono per le stesse mani'); chapter 1 has 'molte mani'. Unchanged and previously accepted; Reviewer proposals 4 and 8 remove both, proposal 4 also for accuracy."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "'conta chi c'era e chi no, a ogni passo' against chapter 6's 'conta chi parla'. Unchanged and accepted at 14:22: local in 6, a method statement here that Reviewer proposal 8 removes. If 13 keeps it, the global review keeps only one."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "The narrator's 'noi' as a hinge ('Torniamo indietro', 'Saltiamo allora', 'non proveremo') against chapter 6's 'Teniamo a mente', 'Fermiamoci', 'Seguiamolo'. It is the voice STYLE_BIBLE section Persona prescribes, with different verbs in each chapter."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "New in the reader round: an inventory of sources with anaphora ('Ci sono lettere di Clara [...]. Ci sono le lettere di altri [...]. E ci sono le carte che mancano'). The ledger forbids a third use of chapter 1's 'Dell'uomo restano [...]'; this is a different form and object (the papers on one event, including the missing ones), asked for in these terms by R-07, and it is the narrated gap STYLE_BIBLE requires."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Same family as chapter 6's 'Del suo lavoro resta [...]' in its blocked text. Same judgment: different form and object, requested by the reader."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Contracts as proof of control (BASF contracts, the 40% to Le Rossignol, pfennig per kilo, 1923 buy-out) against Fust's florins. Both chapters document the control dimension with contracts and neither re-explains the concept."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Estimates given with their range and authors ('Le stime vanno da alcune centinaia a circa 5.000 morti'; chapter 6 'le stime vanno da 4,88 milioni [...] a più di 12 milioni'). It is the plainest way to give a range."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Indirect question at the head of the sentence, four times here with different functions (a gap, a change of topic, an answer given at once, a limit of the evidence); chapter 6 has about eight. The closest pair (Ypres here) is addressed by proposal B7 on chapter 6."
+    }
+  ]
+}

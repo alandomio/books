@@ -1,0 +1,85 @@
+{
+  "approved_sha": "c958c19dc78d1db0132d98234ad0710d06222ec4ed1c603b1d31c1a0a21e100d",
+  "approved_words": 7777,
+  "findings": [
+    {
+      "id": "B-01",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C37"
+      ],
+      "quote": "L'editto non comincia dalla richiesta. Comincia con le ragioni della corte, dette nella sua voce.",
+      "problem": "L'editto comincia nominando la richiesta di Yuan Shikai e altri di fermare subito gli esami; solo dopo vengono le ragioni della corte. I governatori non entrano «in una riga»: l'editto accoglie anche le altre loro proposte, compresi gli sbocchi per chi aveva già i gradi.",
+      "fix": "L'editto comincia nominando la richiesta: Yuan Shikai e altri chiedono di fermare subito gli esami per estendere le scuole. Poi espone le ragioni della corte, dette nella sua voce: […]. Poi riprende l'argomento dei governatori […]. E accelera; delle altre proposte del memoriale, compresi gli sbocchi per chi aveva già i gradi, dice che si faccia \"come richiesto\".",
+      "accepted_text": [
+        "L'editto comincia nominando la richiesta: Yuan Shikai e altri chiedono di fermare subito gli esami per estendere le scuole, e propongono come provvedere. Poi espone le ragioni della corte, dette nella sua voce. Nell'antichità i funzionari si sceglievano tutti nelle scuole; la ricchezza e la forza degli Stati d'Oriente e d'Occidente vengono anch'esse dalle scuole; i tempi sono difficili, e formare uomini capaci è urgente; gli esami, negli ultimi tempi, «esercitano parole vuote». Poi l'editto ricorda una decisione già presa: su proposta dei ministri incaricati dell'istruzione, la corte aveva approvato di ridurre per gradi, nell'arco di tre sessioni, i posti degli esami provinciali e metropolitani. Poi riprende l'argomento dei governatori: «se gli esami non si fermano, la gente resta a guardare». La corte lo giudica con una formula prudente, che tradotta alla lettera dice: «quanto espongono non è privo di vedute». E accelera. A cominciare dalla sessione dell'anno *bingwu*, cioè dal 1906, tutti gli esami provinciali e metropolitani sono sospesi; le prove che i commissari agli studi tenevano nelle province cessano anch'esse, e subito. Delle altre proposte del memoriale, compresi gli sbocchi per chi aveva già i gradi, l'editto dispone che si faccia «come richiesto»."
+      ]
+    },
+    {
+      "id": "B-02",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C29"
+      ],
+      "quote": "Il discepolato poggia su quella sola fonte, e collega due ambienti senza farne uno.",
+      "problem": "Per Li Si ci sono almeno tre attestazioni oltre allo Shiji, una delle quali (Xunzi 15) non dipende dallo Shiji; per Han Fei c'è almeno Liu Xiang. «Su quella sola fonte» è quindi falso.",
+      "fix": "Secondo lo Shiji, e secondo altri testi, dal Xunzi stesso alla prefazione di Liu Xiang, Li Si fu allievo di Xunzi; per Han Fei le fonti sono lo Shiji e Liu Xiang. Il discepolato collega due ambienti senza farne uno.",
+      "accepted_text": [
+        "Un ponte fra la scuola e l'apparato c'è, ed è sottile. Li Si e Han Fei, che la tradizione conta fra i legisti, furono allievi di Xunzi, un maestro *ru* del III secolo a.C. Per Li Si lo dicono lo *Shiji* e altri testi, dal *Xunzi* stesso, che lo mostra mentre interroga il maestro, alla prefazione di Liu Xiang al *Xunzi*; per Han Fei, lo *Shiji* e la stessa prefazione. Il discepolato collega due ambienti senza farne uno."
+      ]
+    },
+    {
+      "id": "B-03",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C10"
+      ],
+      "quote": "Eno e Hunter avvertono che costruivano genealogie all'indietro; non raccontano come si formò la cerchia intorno all'uomo.",
+      "problem": "Eno parla di una sola corrente, quella di Qidiao, e la genealogia costruita è solo una delle due ipotesi; per Zizhang dice il contrario, che il discepolo fondò davvero un lignaggio rivale. Nel testo integrale non c'è un avvertimento generale sulle otto correnti, e Hunter non è verificato.",
+      "fix": "Le otto correnti vanno lette per quello che sono, lignaggi del tardo periodo degli Stati combattenti. Alcune possono risalire davvero a un discepolo: Eno pensa che Zizhang abbia fondato un lignaggio rivale. Altre possono aver preso il nome di un discepolo per richiamarsi al maestro: è una delle due ipotesi di Eno per Qidiao. Non raccontano come si formò la cerchia intorno all'uomo. Hunter va tolto o citato con una pagina verificata.",
+      "accepted_text": [
+        "Le otto correnti vanno lette per quello che sono, lignaggi del tardo periodo degli Stati combattenti. Alcune possono risalire davvero a un discepolo: per Eno, Zizhang sembra aver fondato un lignaggio rivale dopo la morte del maestro. Altre possono aver preso il nome di un discepolo per richiamarsi al maestro: è una delle due ipotesi di Eno per la corrente di Qidiao. Nessuna racconta come si formò la cerchia intorno all'uomo."
+      ]
+    },
+    {
+      "id": "B-04",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C36"
+      ],
+      "quote": "Ricordava che gli esami li avevano già ordinati quattro sovrani: più volte Qubilai e Zhenjin, poi Chengzong e Wuzong.",
+      "problem": "Zhenjin fu principe ereditario e morì prima di Qubilai; agì con un rescritto da principe ereditario, non con un editto imperiale, e ricevette il titolo di imperatore solo postumo, quando salì al trono suo figlio Chengzong.",
+      "fix": "Ricordava che gli esami li avevano già ordinati Qubilai, più volte, e il principe ereditario Zhenjin, onorato poi come imperatore con il nome di Yuzong; poi Chengzong e Wuzong.",
+      "accepted_text": [
+        "Il Segretariato non partiva da zero, e lo diceva. Ricordava che gli esami li avevano già ordinati Qubilai, più volte, e il principe ereditario Zhenjin, onorato poi come imperatore con il nome di Yuzong; poi Chengzong e Wuzong. Il *Yuanshi* aggiunge che sotto Qubilai Xu Heng aveva fissato un sistema per le scuole e gli esami, che abbandonava la poesia e dava peso ai Classici, e che quel sistema «non fu attuato»; sotto Renzong, dice il testo, si cominciò ad applicarlo «ponderando il vecchio sistema». E il Segretariato scrisse la sua ragione: lo studio dei Classici è davvero «la via per coltivare sé stessi e governare gli altri», mentre la poesia d'apparato è l'arte di disporre capitoli e dipingere frasi."
+      ]
+    },
+    {
+      "id": "B-05",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C55"
+      ],
+      "quote": "Seguivano una seconda sessione, con una dissertazione, cinque sentenze giudiziarie e la stesura di un editto o di un memoriale, e una terza, con cinque saggi politici sui Classici, sulla storia e sulle questioni del momento.",
+      "problem": "Il Mingshi distingue due fasi: quando si istituirono gli esami la seconda sessione era una dissertazione e la terza un saggio politico, con cinque prove pratiche dieci giorni dopo; il formato con cinque sentenze e cinque saggi appartiene al regolamento definitivo promulgato poi. Per il Liji il testo nomina Chen Hao, che il capitolo tace.",
+      "fix": "Nella prima sessione i temi si prendevano \"soltanto dai Quattro Libri e dai Cinque Classici\", e questo, aggiunge il testo con un \"probabilmente\", lo avevano stabilito Hongwu e Liu Ji. Quando gli esami furono istituiti seguivano una dissertazione e un saggio politico, e dieci giorni dopo cinque prove pratiche: equitazione, tiro con l'arco, calligrafia, aritmetica e diritto. Un regolamento definitivo, promulgato in seguito, fissò i commenti e portò le sessioni successive a una dissertazione, cinque sentenze e un editto o memoriale, e poi a cinque saggi politici. Per il Liji: più tardi si lasciò Zhang Qia per il Chunqiu, e per il Liji restò soltanto il commento di Chen Hao.",
+      "accepted_text": [
+        "Per i Ming la fonte è il trattato sugli esami del *Mingshi*, terminato sotto i Qing nel 1739. Comincia con una genealogia: il sistema «segue l'antico dei Tang e dei Song, cambiando un poco il modo di esaminare». Poi descrive le prove. Nella prima sessione i temi si prendevano «soltanto dai Quattro Libri e dai Cinque Classici», e questo, aggiunge il testo con un «probabilmente», lo avevano stabilito un sovrano, il fondatore Taizu, l'imperatore Hongwu, e un consigliere, Liu Ji. Il «soltanto» riguarda i temi della prima sessione. Quando gli esami furono istituiti, seguivano una seconda sessione, con una dissertazione, e una terza, con un saggio politico; dieci giorni dopo, chi aveva superato le prove ne affrontava altre cinque, pratiche: equitazione, tiro con l'arco, calligrafia, aritmetica e diritto.",
+        "I commenti con cui leggere i Classici arrivarono con un regolamento definitivo, promulgato in seguito. Erano quelli di Zhu Xi, di Cheng Yi e di Cai Shen; per i *Documenti* anche i commenti antichi; per il *Chunqiu* i tre commentari, Hu Anguo e Zhang Qia; per il *Liji* i commenti antichi. Lo stesso regolamento portò la seconda sessione a una dissertazione, cinque sentenze giudiziarie e la stesura di un editto o di un memoriale, e la terza a cinque saggi politici sui Classici, sulla storia e sulle questioni del momento. Sotto l'imperatore Yongle la corte diffuse i compendi ufficiali dei Quattro Libri e dei Cinque Classici, i *Daquan*, e smise di usare i commenti antichi; più tardi si lasciò anche Zhang Qia per il *Chunqiu*, e per il *Liji* restò soltanto il commento di Chen Hao.",
+        "Il programma dei candidati Ming ebbe dunque i suoi responsabili alla corte Ming: Hongwu e Liu Ji per la scelta dei testi, se si segue il «probabilmente» del *Mingshi*; un regolamento successivo per i commenti; la corte di Yongle per l'edizione di Stato. Sotto i Qing gli esami continuarono sulla stessa scala di livelli fino all'editto del 1905, e il programma dei loro candidati fu responsabilità della corte Qing; ciò che essa vi cambiò in due secoli e mezzo resta fuori da questo capitolo. Resta fuori anche la storia degli esami sotto i Tang e i Song, che il *Mingshi* indica come modello: qui se ne dice soltanto ciò che il *Mingshi* afferma."
+      ]
+    }
+  ],
+  "invalidated_claims": [
+    "C08",
+    "C09",
+    "C10",
+    "C27",
+    "C29",
+    "C33",
+    "C36",
+    "C37",
+    "C53",
+    "C55"
+  ]
+}

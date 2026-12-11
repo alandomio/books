@@ -94,6 +94,18 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(len(self.calls("writer1")), 1, "a current phase must be skipped")
         self.assertEqual(len(self.calls("editor")), 1)
 
+    # ── model routing ───────────────────────────────────────────────────────
+    def test_researcher_routes_to_claude_during_the_quota_deviation_and_agy_on_request(self):
+        p = self.ralph("1", "researcher", "--dry-run")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertIn("Would invoke claude with Opus 5.5 (high)", p.out)
+        p = self.ralph("1", "researcher", "--dry-run", "--phase-model", "researcher=gemini-4-hydrogen:medium")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertIn("Would invoke agy with Gemini 4 Hydrogen (medium) as gemini-4-hydrogen-medium", p.out)
+        p = self.ralph("1", "researcher", "--dry-run", "--phase-model", "researcher=gemini-4-hydrogen:xhigh")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertIn("as gemini-4-hydrogen-xhigh", p.out, "Gemini 4 has an xhigh tier: no fallback to high")
+
     # ── P0.3 / structure states ────────────────────────────────────────────
     def test_scaffolded_structure_blocks_writer(self):
         p = self.ralph("1", "writer1")
@@ -289,7 +301,7 @@ class Pipeline(unittest.TestCase):
         p = self.ralph("1")
         self.assertEqual(p.returncode, 2, p.out)
         self.assertEqual(self.state("1"), "BOOK_REVIEW_BLOCKED")
-        self.assertNotIn("ralph:ledger:chapter_1", self.file("NARRATIVE_LEDGER.md").read_text())
+        self.assertNotIn("<!-- ralph:ledger:chapter_1 -->", self.file("NARRATIVE_LEDGER.md").read_text())
         self.assertIn("BLOCKING", self.file("book_review.md").read_text())
         self.set_scenario({"book_light": {"result": {"verdict": "PASS", "repetitions": rep}}})
         p = self.ralph("1", "book_light", "--force")
@@ -308,23 +320,536 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(p.returncode, 2, p.out)
         self.assertEqual(self.state("1"), "BOOK_REVIEW_BLOCKED")
 
-    # ── P1.10 Adversarial invalidation ─────────────────────────────────────
-    def test_invalidated_claim_reruns_research(self):
+    # ── P1.10 Adversarial findings: the convergence ratchet ────────────────
+    DRAFT = ("Capitolo 1. Nel 1909 la pressione dell'apparato era di circa 175 atmosfere.\n\n"
+             "La tradizione attribuisce la scelta alla persona, e il capitolo lo dice.\n\n"
+             "Un paragrafo che la revisione avversaria non contesta e che resta com'è.\n\n"
+             "L'ultimo paragrafo parla della memoria, con un errore da correggere.\n")
+    FINDINGS = [
+        {"id": "B-01", "class": "dossier_misreading", "claim_ids": ["C01"], "paragraphs": ["P01"],
+         "quote": "la pressione dell'apparato era di circa 175 atmosfere", "problem": "la fonte dice 200",
+         "fix": "scrivere 200"},
+        {"id": "B-02", "class": "manuscript_error", "claim_ids": ["C02"], "paragraphs": ["P04"],
+         "quote": "L'ultimo paragrafo parla della memoria", "problem": "errore nel testo", "fix": "correggere"}]
+
+    def blocking_review(self, **over):
         corrected = MOCK.read_text().split('EVIDENCE = """')[1].split('"""')[0].replace(
             "circa 175 atmosfere", "circa 200 atmosfere")
-        self.set_scenario({
-            "adversarial": [{"result": {"verdict": "BLOCKING", "blocking": 1,
-                                        "invalidated_claims": [{"claim_id": "C01", "reason": "la fonte dice 200"}]}},
-                            {}],
-            "researcher": [{}, {}, {"files": {"evidence": corrected}}]})
+        scen = {"writer1": {"files": {"draft": self.DRAFT}},
+                "adversarial": [{"result": {"verdict": "BLOCKING", "blocking": 2,
+                                            "invalidated_claims": [{"claim_id": "C01", "reason": "la fonte dice 200"}]},
+                                 "findings": self.FINDINGS}, {}],
+                "ratchet_research": {"files": {"evidence": corrected}}}
+        scen.update(over)
+        self.set_scenario(scen)
+
+    def paragraphs(self):
+        return rs.split_blocks(self.file("chapter_1.md").read_text())
+
+    def ratchet(self):
+        return json.loads((self.dir / ".ralph" / "chapter_1" / "ratchet.json").read_text())
+
+    def test_ratchet_accepts_targeted_revision_and_keeps_the_rest_verbatim(self):
+        self.blocking_review()
+        self.approve()
+        base = rs.split_blocks(self.DRAFT)
+        now = self.paragraphs()
+        self.assertEqual(now[1:3], base[1:3], "paragraphs without a blocking finding are locked")
+        self.assertEqual(now[0], base[0] + " (rivisto)")
+        self.assertEqual(now[3], base[3] + " (rivisto)")
+        self.assertEqual(len(self.calls("writer1")), 1, "no rewrite of the whole chapter")
+        self.assertEqual(len(self.calls("researcher")), 1, "no full research again")
+        self.assertEqual(len(self.calls("ratchet_research")), 1)
+        self.assertEqual(len(self.calls("adversarial")), 1, "the converged ratchet clears the text")
+        its = self.ratchet()["iterations"]
+        self.assertEqual([(i["open_before"], i["open_after"]) for i in its], [(2, 0)])
+        self.assertIn("Converged", self.file("ratchet_report_1.md").read_text())
+        self.assertIn("200 atmosfere", self.file("evidence_chapter_1.yaml").read_text())
+
+    def test_ratchet_rejects_a_revision_that_adds_a_blocking_problem(self):
+        self.blocking_review(ratchet_review=[{"review_units": {"U1": {"new_blocking": True}}}, {}])
+        self.approve()
+        base = rs.split_blocks(self.DRAFT)
+        now = self.paragraphs()
+        self.assertEqual(now[0], base[0] + " (rivisto)", "the rejected text was discarded, not built upon")
+        self.assertEqual(now[3], base[3] + " (rivisto)", "an accepted paragraph is locked and not revised again")
+        its = self.ratchet()["iterations"]
+        self.assertEqual([(i["open_before"], i["open_after"]) for i in its], [(2, 1), (1, 0)])
+        self.assertEqual([x["unit"] for x in its[0]["rejected"]], ["U1"])
+        self.assertTrue(its[0]["rejected"][0]["new_blocking"])
+        self.assertEqual(len(self.calls("ratchet_revise")), 2)
+        self.assertEqual(len(self.calls("ratchet_research")), 2, "one more research pass for the finding left open")
+        self.assertEqual(self.ratchet()["extra_researched"], ["B-01"])
+
+    def test_ratchet_stops_when_an_iteration_closes_nothing(self):
+        self.blocking_review(ratchet_review={"review_units": {"U1": {"open": ["B-01"]}, "U2": {"open": ["B-02"]}}})
         p = self.ralph("1")
-        self.assertEqual(p.returncode, 5, p.out)
-        self.assertNotEqual(self.ralph("1", "editor").returncode, 0)
+        self.assertEqual(p.returncode, 6, p.out)
+        self.assertEqual(self.paragraphs(), rs.split_blocks(self.DRAFT), "no regression: the previous text stays")
+        self.assertEqual(self.ratchet()["status"], "stalled")
+        report = self.file("ratchet_report_1.md").read_text()
+        self.assertIn("Stopped", report)
+        self.assertIn("B-01", report)
+        self.assertNotIn(self.state("1"), ("FACT_CHECKED", "REVIEWED", "APPROVED"))
         p = self.ralph("1")
-        self.assertNotEqual(p.returncode, 0, "an invalidated claim must not come back unchanged")
+        self.assertEqual(p.returncode, 6, "a stalled ratchet does not loop")
+        self.assertEqual(len(self.calls("ratchet_revise")), 1)
+        self.assertEqual(self.calls("editor"), [])
+
+    def test_ratchet_revision_reads_the_full_review_section_and_the_rejecting_notes(self):
+        self.blocking_review(ratchet_review=[{"review_units": {"U1": {"open": ["B-01"]}}}, {}])
+        self.approve()
+        units = json.loads((self.dir / ".ralph" / "chapter_1" / "ratchet_units.json").read_text())["units"]
+        self.assertEqual(len(units), 1)
+        finding = units[0]["findings"][0]
+        self.assertEqual(finding["id"], "B-01")
+        self.assertTrue(finding["review_section"].startswith("### B-01 · C01"))
+        self.assertIn("Dettaglio completo di B-01 che il sommario omette", finding["review_section"])
+        self.assertNotIn("B-02", finding["review_section"], "the section ends at the next finding")
+        rej = units[0]["rejected_before"]
+        self.assertEqual([(x["iteration"], x["still_open"]) for x in rej], [(1, ["B-01"])])
+        self.assertIn("U1: B-01 resta aperto", rej[0]["notes"])
+        second = self.calls("ratchet_research")[1]["prompt"]
+        self.assertIn("Full review section of B-01", second)
+        self.assertIn("Dettaglio completo di B-01", second)
+        self.assertIn("Re-review notes of that iteration", second)
+        self.assertIn("U1: B-01 resta aperto", second)
+
+    def test_stalled_ratchet_resumes_only_on_explicit_request(self):
+        still_open = {"review_units": {"U1": {"open": ["B-01"]}}}
+        self.blocking_review(ratchet_review=[still_open, still_open, {}])
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 6, p.out)
+        r = self.ratchet()
+        self.assertEqual([(i["open_before"], i["open_after"]) for i in r["iterations"]], [(2, 1), (1, 1)])
+        self.assertEqual(len(self.calls("ratchet_research")), 2, "first pass, then one more for B-01 left open")
+        after_first = self.paragraphs()
+        # a round written before these fields existed: the resume recovers them from the recorded outputs
+        for f in r["findings"].values():
+            f.pop("review_section")
+        for it in r["iterations"]:
+            it.pop("notes")
+            for x in it["rejected"]:
+                x.pop("findings")
+        (self.dir / ".ralph" / "chapter_1" / "ratchet.json").write_text(json.dumps(r))
+        self.assertEqual(self.ralph("1").returncode, 6, "no resume without the explicit request")
+        self.assertEqual(self.ralph("1", "ratchet").returncode, 6)
+        p = self.ralph("1", "status", "--resume")
+        self.assertEqual(p.returncode, 1, p.out)
+        self.assertEqual(len(self.calls("ratchet_revise")), 2)
+        p = self.ralph("1", "ratchet", "--resume")
+        self.assertEqual(p.returncode, 0, p.out)
+        r = self.ratchet()
+        self.assertEqual(r["status"], "converged")
+        self.assertEqual([x["after_iteration"] for x in r["resumes"]], [2])
+        self.assertEqual(len(self.calls("ratchet_research")), 2, "the extra research pass is not repeated")
+        report = self.file("ratchet_report_1.md").read_text()
+        self.assertIn("Resumed", report)
+        self.assertIn("ratchet --resume after iteration 2", report)
+        self.assertIn("Recovered from the recorded outputs: review sections of 2 findings; re-review notes of "
+                      "iteration 2", report)
+        units = json.loads((self.dir / ".ralph" / "chapter_1" / "ratchet_units.json").read_text())["units"]
+        self.assertIn("Dettaglio completo di B-01", units[0]["findings"][0]["review_section"])
+        self.assertEqual([x["iteration"] for x in units[0]["rejected_before"]], [1, 2])
+        self.assertIn("U1: B-01 resta aperto", units[0]["rejected_before"][1]["notes"])
+        now = self.paragraphs()
+        self.assertEqual(now[1:], after_first[1:], "closed findings and their paragraphs stay locked")
+        p = self.ralph("1", "ratchet", "--resume")
+        self.assertEqual(p.returncode, 1, p.out)
+        self.assertIn("not stalled", p.out)
+        self.approve()
+
+    def test_resumed_ratchet_stops_again_on_no_progress(self):
+        still_open = {"review_units": {"U1": {"open": ["B-01"]}}}
+        self.blocking_review(ratchet_review=[still_open, still_open, still_open])
+        self.assertEqual(self.ralph("1").returncode, 6)
+        p = self.ralph("1", "ratchet", "--resume")
+        self.assertEqual(p.returncode, 6, p.out)
+        r = self.ratchet()
+        self.assertEqual(r["status"], "stalled")
+        self.assertEqual([(i["open_before"], i["open_after"]) for i in r["iterations"]], [(2, 1), (1, 1), (1, 1)])
+        self.assertEqual(self.ralph("1").returncode, 6, "stalled again: nothing runs until another explicit request")
+        self.assertEqual(len(self.calls("ratchet_revise")), 3)
+        self.assertEqual(self.calls("editor"), [])
+
+    def test_reviewer_only_verifies_a_text_the_ratchet_cleared(self):
+        self.blocking_review()
+        self.approve()
+        cleared = self.file("chapter_1.md").read_text()
+        self.assertEqual(self.calls("reviewer"), [], "no edit pass on a locked text")
+        self.assertEqual(len(self.calls("reviewer_verify")), 1)
+        self.assertIn("LOCKED TEXT", self.calls("reviewer_verify")[0]["prompt"])
+        self.assertIn("Proposte per l'autore", self.calls("reviewer_verify")[0]["prompt"])
+        self.assertEqual(len(self.calls("adversarial")), 1, "no new full review: the text did not change")
+        self.assertEqual(self.file("chapter_1.md").read_text(), cleared)
+        self.assertEqual(rs.Book(self.dir).review_mode("1"), "VERIFY")
+        ok, why = rs.Book(self.dir).ready("1", "reviewer")
+        self.assertFalse(ok)
+        self.assertIn("review mode is VERIFY", why)
+
+    def test_reviewer_cannot_rewrite_a_text_the_ratchet_cleared(self):
+        self.blocking_review(reviewer_verify={"modify_chapter": "Capitolo 1. Riscritto dal Reviewer.\n"})
+        p = self.ralph("1")
+        self.assertNotEqual(p.returncode, 0)
+        self.assertIn("modified in VERIFY mode", p.out)
+        self.assertNotIn(self.state("1"), ("REVIEWED", "APPROVED"))
+        self.assertEqual(self.calls("reviewer"), [])
+
+    def test_reviewer_corrections_on_a_locked_text_go_to_the_author(self):
+        self.blocking_review(reviewer_verify=[
+            {"result": {"verdict": "CORRECTIONS", "scores": GOOD_SCORES_44}, "proposals": False},
+            {"result": {"verdict": "CORRECTIONS", "scores": GOOD_SCORES_44}}])
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 1, p.out)
+        self.assertIn("needs the section 'Proposte per l'autore'", p.out)
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 2, p.out)
+        self.assertIn("the author decides", p.out)
+        self.assertEqual(self.state("1"), "FACT_CHECKED")
+        self.assertIn("Proposte per l'autore", self.file("review_chapter_1_verifica.md").read_text())
+        self.assertEqual(self.calls("book_light"), [])
+
+    # ── editorial pass on an approved chapter (author's decision, 11 December 2026) ──
+    READER_REVIEW = "# Revisione del lettore\n\n1. Troppi dati prima della posta in gioco: spostarli in nota.\n"
+
+    def editorial_ready(self, **over):
+        self.blocking_review(**over)
+        self.approve()
+        self.file("reader_review_1.md").write_text(self.READER_REVIEW)
+        return self.file("chapter_1.md").read_text()
+
+    def manifest(self, ch="1"):
+        return json.loads((self.dir / ".ralph" / f"chapter_{ch}" / "manifest.json").read_text())
+
+    def test_editorial_pass_rewrites_an_approved_chapter_and_approves_it_again(self):
+        approved = self.editorial_ready()
+        p = self.ralph("1", "editorial")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertEqual(self.state("1"), "APPROVED")
+        text = self.file("chapter_1.md").read_text()
+        self.assertNotEqual(text, approved)
+        self.assertIn("[^1]: ", text)
+        m = self.manifest()
+        self.assertEqual(m["lineage"][-1]["by"], "editorial")
+        self.assertEqual(m["phases"]["editorial"]["details"]["words_before"], rs.body_words(approved))
+        self.assertEqual(m["phases"]["editorial"]["details"]["notes"], 1)
+        locked = json.loads((self.dir / ".ralph" / "chapter_1" / "locked_findings.json").read_text())
+        self.assertEqual([f["id"] for f in locked["findings"]], ["B-01", "B-02"])
+        self.assertTrue(all(f["accepted_text"] for f in locked["findings"]))
+        self.assertIn("reader_review_1.md", self.calls("editorial")[0]["prompt"])
+        self.assertEqual(len(self.calls("editorial_check")), 1)
+        self.assertIn("approved_text.md", self.calls("editorial_check")[0]["prompt"])
+        self.assertEqual(len(self.calls("adversarial")), 1, "no new full review: only the regression check")
+        self.assertEqual(self.calls("reviewer"), [], "the Reviewer only verifies the checked text")
+        self.assertIn("LOCKED TEXT", self.calls("reviewer_verify")[-1]["prompt"])
+        self.assertEqual(len(self.calls("book_light")), 2)
+        p = self.ralph("1", "editorial")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertEqual(len(self.calls("editorial")), 1, "one pass: a rerun only resumes its checks")
+        self.assertEqual(len(self.calls("editorial_check")), 1)
+
+    def test_editorial_pass_needs_an_approved_chapter_and_a_reader_review(self):
+        self.blocking_review(reader={"exit": 3})
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 7, p.out)
+        self.assertEqual(self.state("1"), "APPROVED")
+        p = self.ralph("1", "editorial")
+        self.assertEqual(p.returncode, 7, p.out)
+        self.assertIn("no other reviewer stands in", p.out)
+        self.assertEqual(self.calls("editorial"), [])
+        self.file("reader_review_1.md").write_text(self.READER_REVIEW)
+        self.file("chapter_1.md").write_text(self.file("chapter_1.md").read_text() + "\nAggiunta a mano.\n")
+        ok, why = rs.Book(self.dir).ready("1", "editorial")
+        self.assertFalse(ok)
+        self.assertIn("starts from an APPROVED text", why)
+        self.assertEqual(self.calls("editorial"), [])
+
+    def test_editorial_output_with_research_process_phrases_or_broken_notes_is_rejected(self):
+        approved = self.editorial_ready(editorial=[
+            {"editorial": "Come vedremo, il capitolo racconta la pressione.\n"},
+            {"editorial": "La pressione era alta.[^2]\n\n[^2]: Nota numerata male.\n"},
+            {"editorial": "La pressione era alta.[^1]\n\n[^1]: Nota.\n\nUn paragrafo dopo le note.\n"}])
+        for needle in ("research process", "numbered 1, 2, 3", "only note definitions may follow"):
+            p = self.ralph("1", "editorial")
+            self.assertEqual(p.returncode, 1, p.out)
+            self.assertIn(needle, p.out)
+            self.assertIn("approved text restored", p.out)
+            self.assertEqual(self.file("chapter_1.md").read_text(), approved)
+            self.assertEqual(self.state("1"), "APPROVED", "a rejected pass leaves the approved chapter as it was")
+        self.assertEqual(self.calls("editorial_check"), [])
+
+    def test_editorial_regression_goes_through_the_ratchet(self):
+        self.editorial_ready(editorial_check={"result": {"verdict": "BLOCKING", "blocking": 1},
+                                              "locked": {"B-01": "regressed"}})
+        p = self.ralph("1", "editorial")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertEqual(self.state("1"), "APPROVED")
+        r = self.ratchet()
+        self.assertEqual(r["review"], "editorial_check")
+        self.assertEqual([(i["open_before"], i["open_after"]) for i in r["iterations"]], [(1, 0)])
+        self.assertEqual(r["findings"]["B-01"]["review_section"].splitlines()[0], "### B-01 · manuscript_error · BLOCKING")
+        self.assertIn("editorial_check_1.md", self.calls("ratchet_review")[-1]["prompt"])
+        self.assertIn("regression check after the editorial pass", self.file("ratchet_report_1.md").read_text())
+        self.assertEqual(self.manifest()["lineage"][-1]["by"], "ratchet")
+        self.assertEqual(len(self.calls("adversarial")), 1)
+
+    def test_editorial_check_must_judge_every_closed_finding(self):
+        self.editorial_ready(editorial_check=[{"locked": {"B-01": "forse"}},
+                                              {"locked": {"B-02": "regressed"}}])
+        p = self.ralph("1", "editorial")
+        self.assertEqual(p.returncode, 1, p.out)
+        self.assertIn("locked_findings must map exactly B-01, B-02", p.out)
+        p = self.ralph("1", "editorial")
+        self.assertEqual(p.returncode, 1, p.out)
+        self.assertIn("each one is a BLOCKING finding", p.out)
+        self.assertEqual(len(self.calls("editorial")), 1)
+        self.assertNotEqual(self.state("1"), "APPROVED")
+
+    def test_editor_fails_on_research_process_phrases(self):
+        self.set_scenario({"writer1": {"files": {"draft": self.DRAFT + "\nResta fuori da questo capitolo la guerra.\n"}}})
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 1, p.out)
+        self.assertIn("phrases about the research process (runner check)", p.out)
+        self.assertIn("«Resta fuori»", self.calls("editor")[0]["prompt"])
+        self.assertEqual(self.state("1"), "EDITED")
+
+    def test_ratchet_revision_cannot_add_research_process_phrases(self):
+        self.blocking_review(ratchet_revise={"patch": {
+            "P01": "Come vedremo, nel 1909 la pressione dell'apparato era di circa 200 atmosfere."}})
+        p = self.ralph("1")
+        self.assertNotEqual(p.returncode, 0)
+        self.assertIn("adds phrases about the research process", p.out)
+
+    # ── reader loop (author's decision, 11 December 2026) ─────────────────────────
+    def reader_manifest(self):
+        return self.manifest()["phases"]
+
+    def test_reader_findings_go_through_the_ratchet_then_the_reader_scores_again(self):
+        self.set_scenario({"writer1": {"files": {"draft": self.DRAFT}},
+                           "reader": {"gravity": ["alta", "media", "bassa"], "overall": 6}})
+        p = self.approve()
+        ph = self.reader_manifest()
+        self.assertEqual(ph["reader"]["verdict"], "BLOCKING")
+        self.assertEqual(ph["reader"]["details"]["blocking"], 2)
+        self.assertEqual(ph["reader"]["details"]["scores"]["complessivo"], 6)
+        self.assertEqual(ph["ratchet"]["details"]["review"], "reader")
+        self.assertEqual(ph["reader_rescore"]["details"]["scores"]["complessivo"], 8)
+        self.assertEqual(self.manifest()["lineage"][-1]["by"], "ratchet")
+        self.assertEqual(self.ratchet()["review"], "reader")
+        self.assertEqual(sorted(self.ratchet()["findings"]), ["R-01", "R-02"])
+        self.assertIn("**Gravità:** alta", self.ratchet()["findings"]["R-01"]["review_section"])
+        # The reader saw only the chapter and the reader profile, and its greeting is gone.
+        review = self.file("reader_check_1.md").read_text()
+        self.assertNotIn("Capitano", review)
+        self.assertIn("Il capitolo si legge.", review)
+        self.assertIn("Address no one", self.calls("reader")[0]["prompt"])
+        self.assertIn("reader_check_1.md", self.calls("findings_extract")[0]["prompt"])
+        self.assertIn("for its reader", self.calls("ratchet_revise")[0]["prompt"])
+        self.assertIn("revision made for the reader", self.calls("ratchet_review")[0]["prompt"])
+        self.assertEqual(self.calls("ratchet_research"), [], "reader findings get no research pass")
+        self.assertEqual(self.calls("reviewer_verify")[-1]["phase"], "reviewer_verify")
+        self.assertIn("Reader loop complete", p.out)
+        self.assertIn("reader 6 -> 8/10", p.out)
+        n = len(self.calls("reader")) + len(self.calls("reader_rescore"))
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertEqual(len(self.calls("reader")) + len(self.calls("reader_rescore")), n, "nothing reruns")
+
+    def test_reader_round_closes_with_residual_findings(self):
+        self.set_scenario({"writer1": {"files": {"draft": self.DRAFT}}, "reader": {"gravity": ["alta", "media"]},
+                           "ratchet_review": [{"review_units": {"U2": {"open": ["R-02"]}}},
+                                              {"review_units": {"U1": {"open": ["R-02"]}}}]})
+        self.approve()
+        ph = self.reader_manifest()
+        self.assertEqual(ph["ratchet"]["details"]["residual"], ["R-02"])
+        self.assertIn("Reader round closed", self.file("ratchet_report_1.md").read_text())
+        self.assertEqual(self.state("1"), "APPROVED")
+        self.assertEqual(ph["reader_rescore"]["verdict"], "DONE")
+
+    def test_reader_failure_stops_without_a_substitute_and_resumes_later(self):
+        self.set_scenario({"reader": [{"exit": 3}, {"gravity": ["bassa"]}]})
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 7, p.out)
+        self.assertIn("usage limit", p.out)
+        self.assertEqual(self.state("1"), "APPROVED")
+        self.assertEqual(self.reader_manifest()["reader"]["status"], "invalid")
+        p = self.ralph("1", "reader")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertEqual(self.reader_manifest()["reader"]["verdict"], "PASS")
+        self.assertNotIn("reader_rescore", self.reader_manifest())
+
+    def test_editorial_pass_on_a_cleared_text_the_editor_failed(self):
+        # Chapter 1 of the pilot: the ratchet cleared the facts, the Editor failed the reading.
+        self.blocking_review(editor=[{"nuf_scores": [0.5], "result": {"verdict": "FAIL"}}, {}],
+                             reader={"gravity": ["alta", "media"]})
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 2, p.out)
+        self.assertIn("the author decides", p.out)
+        p = self.ralph("1", "editorial")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertEqual(self.state("1"), "APPROVED")
+        self.assertEqual(len(self.calls("reader")), 1)
+        self.assertEqual(self.file("reader_review_1.md").read_text(), self.file("reader_check_1.md").read_text())
+        self.assertEqual(len(self.calls("editorial_check")), 1)
+
+    def test_editorial_pass_starts_from_the_readers_review(self):
+        self.blocking_review()
+        self.approve()
+        p = self.ralph("1", "editorial")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertEqual(self.file("reader_review_1.md").read_text(), self.file("reader_check_1.md").read_text())
+        self.assertEqual(self.state("1"), "APPROVED")
+        self.assertEqual(rs.Book(self.dir).reader_stage("1"), "review")
+
+    def test_light_pass_block_takes_one_repetition_fix(self):
+        # Chapter 6 of the pilot: a repetition of an earlier chapter blocks the text; one targeted fix.
+        rep = [{"kind": "opening", "other_chapter": "6", "justified": False}]
+        self.set_scenario({"book_light": [{"result": {"verdict": "BLOCKING", "repetitions": rep}}, {}]})
+        p = self.approve()
+        self.assertIn("REPETITION FIX", p.out)
+        fix = self.calls("editorial")
+        self.assertEqual(len(fix), 1)
+        self.assertIn("book_note.md", fix[0]["prompt"])
+        self.assertIn("byte for byte", fix[0]["prompt"])
+        self.assertEqual(len(self.calls("editorial_check")), 1)
+        self.assertEqual(len(self.calls("book_light")), 2)
+        lin = self.manifest()["lineage"]
+        self.assertEqual(lin[-1]["by"], "light_fix")
+        # The reader reads the fixed, approved text once.
+        self.assertEqual(len(self.calls("reader")), 1)
+        self.assertEqual(rs.Book(self.dir).reader_stage("1"), "done")
+
+    def test_a_second_light_pass_block_goes_to_the_author(self):
+        rep = [{"kind": "ending", "other_chapter": "6", "justified": False}]
+        block = {"result": {"verdict": "BLOCKING", "repetitions": rep}}
+        self.set_scenario({"book_light": [block, block]})
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 2, p.out)
+        self.assertIn("again after a repetition fix", p.out)
+        self.assertEqual(self.state("1"), "BOOK_REVIEW_BLOCKED")
+        self.assertEqual(len(self.calls("editorial")), 1)
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 2, p.out)
+        self.assertEqual(len(self.calls("editorial")), 1, "no second fix")
+
+    def test_a_repetition_fix_after_the_reader_round_keeps_the_round(self):
+        rep = [{"kind": "ending", "other_chapter": "6", "justified": False}]
+        self.set_scenario({"writer1": {"files": {"draft": self.DRAFT}},
+                           "reader": {"gravity": ["alta", "media", "bassa"], "overall": 6},
+                           "book_light": [{}, {"result": {"verdict": "BLOCKING", "repetitions": rep}}, {}]})
+        p = self.approve()
+        self.assertEqual(len(self.calls("reader")), 1, "no new reader review after the fix")
+        self.assertEqual(len(self.calls("reader_rescore")), 1)
+        self.assertEqual(len(self.calls("editorial")), 1)
+        self.assertEqual(len(self.calls("book_light")), 3)
+        self.assertEqual(self.manifest()["reader_round"]["sha"], self.manifest()["lineage"][-2]["sha"])
+        self.assertIn("reader 6 -> 8/10", p.out)
+        self.assertEqual(rs.Book(self.dir).reader_stage("1"), "done")
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertEqual(len(self.calls("reader")) + len(self.calls("reader_rescore")), 2, "nothing reruns")
+
+    def test_parse_reader_review(self):
+        colon = ("## Punteggi qualitativi\n\n| Aspetto | Voto |\n|---|---|\n| Incipit e domanda centrale | 6/10 |\n"
+                 "| Struttura e orientamento | 5,5/10 |\n| Densità e selezione | 5 / 10 |\n| Ritmo | 6/10 |\n"
+                 "| Chiarezza per il non specialista | 7/10 |\n| Voce e prosa | 8/10 |\n| Presenza della persona | 7/10 |\n"
+                 "| Conclusione | 6/10 |\n| Complessivo | 6,5/10 |\n\n## Rilievi strutturati\n\n"
+                 "1. **Dove** — Incipit, «Il quarto giorno».  \n   **Gravità** — alta.  \n\n"
+                 "2. **Dove:** «Altro».  \n   **Gravità:** bassa.\n\n## Da non toccare\n\n1. Gravità: alta\n")
+        d = rs.parse_reader_review(colon)
+        self.assertEqual(d["scores"]["struttura"], 5.5)
+        self.assertEqual(d["scores"]["complessivo"], 6.5)
+        self.assertEqual(len(d["scores"]), 9)
+        self.assertEqual(d["gravity"], {"alta": 1, "media": 0, "bassa": 1})
+        self.assertIn("Il quarto giorno", rs.reader_section(colon, "R-01"))
+        self.assertIsNone(rs.reader_section(colon, "R-03"))
+
+    def test_local_paths_are_removed_from_agent_outputs(self):
+        def dossier(root):
+            return f"# Dossier\n\nOgni affermazione rinvia a [`evidence`](file://{root}/evidence_chapter_1.yaml).\n\n[PUBLIC]\nC01, C02.\n"
+        self.set_scenario({"researcher": {"files": {"dossier": dossier(self.dir)}}})
+        self.approve()
+        text = self.file("dossier_chapter_1.md").read_text()
+        self.assertNotIn(str(self.dir), text)
+        self.assertIn("](evidence_chapter_1.yaml)", text)
+        self.assertEqual(self.manifest()["phases"]["researcher"]["details"]["local_paths_removed"],
+                         {"dossier_chapter_1.md": 1})
+
+    def test_notes_check(self):
+        self.assertEqual(rs.check_notes("Testo.[^1] Altro.[^2] Ancora.[^1]\n\n[^1]: Uno.\n\n[^2]: Due.\n"), [])
+        self.assertEqual(rs.check_notes("Nessuna nota.\n"), [])
+        self.assertTrue(rs.check_notes("Testo.[^1]\n"))
+        self.assertTrue(rs.check_notes("Testo.\n\n[^1]: Mai citata.\n"))
+        self.assertTrue(rs.check_notes("Testo.[^a]\n\n[^a]: Etichetta.\n"))
+        self.assertTrue(rs.check_notes("Testo.[^1]\n\n[^1]: Uno.\n\n[^1]: Di nuovo.\n"))
+        self.assertTrue(rs.check_notes("Testo.[^1]\n\n[^1]: Uno.[^2]\n"))
+        self.assertEqual(rs.body_words("Due parole.[^1]\n\n[^1]: Nota di quattro parole.\n"), 2)
+        self.assertEqual([x for _, x in rs.metadiscourse("Le fonti di questo capitolo. Restano fuori i Ming.")],
+                         ["questo capitolo", "Restano fuori"])
+
+    def test_ratchet_revision_cannot_touch_a_locked_paragraph(self):
+        self.blocking_review(ratchet_revise={"patch": {"P01": "Nel 1909 la pressione era di circa 200 atmosfere.",
+                                                       "P02": "Riscritto."}})
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 1, p.out)
+        self.assertIn("P02 is locked", p.out)
+        self.assertEqual(self.paragraphs(), rs.split_blocks(self.DRAFT))
+
+    def test_ratchet_research_cannot_change_a_locked_claim(self):
+        bad = MOCK.read_text().split('EVIDENCE = """')[1].split('"""')[0].replace(
+            "circa 175 atmosfere", "circa 200 atmosfere").replace("fonte tarda", "fonte tarda e incerta")
+        self.blocking_review(ratchet_research={"files": {"evidence": bad}},
+                             adversarial=[{"result": {"verdict": "BLOCKING", "blocking": 1, "invalidated_claims": [
+                                 {"claim_id": "C01", "reason": "la fonte dice 200"}]}, "findings": self.FINDINGS[:1]}])
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 1, p.out)
+        self.assertIn("locked claims were changed", p.out)
+        self.assertIn("C02", p.out)
+
+    def test_invalidated_claim_must_be_corrected_in_the_ratchet(self):
+        self.blocking_review(ratchet_research=[{}, {"files": {"evidence": MOCK.read_text().split(
+            'EVIDENCE = """')[1].split('"""')[0].replace("circa 175 atmosfere", "circa 200 atmosfere")}}])
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 1, p.out)
         self.assertIn("returned unchanged", p.out)
         self.approve()
-        self.assertEqual(len(self.calls("researcher")), 3)
+        self.assertEqual(len(self.calls("ratchet_research")), 2)
+
+    def test_findings_must_quote_the_chapter(self):
+        wrong = [dict(self.FINDINGS[0], quote="una frase che nel capitolo non esiste affatto"), self.FINDINGS[1]]
+        self.blocking_review(adversarial={"result": {"verdict": "BLOCKING", "blocking": 2, "invalidated_claims": [
+            {"claim_id": "C01", "reason": "la fonte dice 200"}]}, "findings": wrong})
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 1, p.out)
+        self.assertIn("quote is not in paragraphs P01", p.out)
+        self.assertEqual(self.calls("ratchet_revise"), [])
+
+    def test_prose_review_without_findings_is_extracted_first(self):
+        self.blocking_review()
+        for phase in ("researcher", "architect2", "writer"):
+            self.assertEqual(self.ralph("1", phase).returncode, 0)
+        p = self.ralph("1", "adversarial")
+        self.assertEqual(p.returncode, 5, p.out)
+        manifest = self.dir / ".ralph" / "chapter_1" / "manifest.json"
+        m = json.loads(manifest.read_text())
+        del m["phases"]["adversarial"]["details"]["findings"]  # a review written before structured findings
+        manifest.write_text(json.dumps(m))
+        self.approve()
+        self.assertEqual(len(self.calls("findings_extract")), 1)
+        self.assertEqual(len(self.calls("writer1")), 1)
+
+    def test_adversarial_routes_to_claude_during_the_quota_deviation_and_agy_on_request(self):
+        p = self.ralph("1", "adversarial", "--dry-run")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertIn("Would invoke claude with Opus 5.5 (high)", p.out)
+        p = self.ralph("1", "adversarial", "--dry-run", "--phase-model", "adversarial=gemini-4-neon:xhigh")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertIn("Would invoke agy with Gemini 4 Neon (xhigh) as gemini-4-neon-xhigh", p.out)
+        p = self.ralph("1", "ratchet", "--dry-run", "--phase-model", "adversarial=gemini-4-neon:xhigh",
+                       "--phase-model", "researcher=gemini-4-hydrogen:medium")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertIn("as gemini-4-neon-xhigh", p.out, "the targeted re-review runs on the same adversary")
+        self.assertIn("as gemini-4-hydrogen-medium", p.out)
 
     # ── P1.11 preface voice, P1.12 pilot gate ──────────────────────────────
     def test_pilot_gate_and_preface_voice(self):

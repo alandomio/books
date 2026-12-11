@@ -1,0 +1,205 @@
+{
+  "approved_sha": "4188158857237bbb70840055aaf4dc7ad424f9fd8aee1c1485da7bb586cab54c",
+  "approved_words": 3975,
+  "findings": [
+    {
+      "id": "R-01",
+      "class": "reader",
+      "claim_ids": [
+        "C06"
+      ],
+      "quote": "L'atto trascrive la sentenza sul primo articolo della pretesa di Fust",
+      "problem": "Nel passaggio decisivo si sovrappongono gli anticipi dichiarati, i 1.550 fiorini del giuramento e i circa 2.020 rivendicati. È facile ricordare la cifra maggiore come il debito stabilito dal tribunale e perdere la distinzione fra restituzione e interessi.",
+      "fix": "Dare per primo l'esito pratico della decisione sul punto registrato. Disporre poi le cifre secondo la loro funzione e trasferire in nota lo scarto di 50 fiorini. Preservare la distinzione fra spesa comune e spesa da restituire, la condizione posta agli interessi e il carattere parziale della sentenza.",
+      "accepted_text": [
+        "Sul primo articolo della pretesa di Fust l'atto trascrive la sentenza, e l'effetto pratico è questo: Gutenberg deve rendere conto del denaro ricevuto, a partire dai primi 800 fiorini, e restituire quello che non risulti speso per l'opera comune. Il tribunale distingue dunque il denaro speso per l'opera, a vantaggio di entrambi, da quello che non era andato a comune beneficio. Su quest'ultimo, e soltanto su questo, Gutenberg dovrà anche gli interessi del 6%, a una condizione: che Fust provi, con giuramento o con testimoni, di aver preso quel denaro a sua volta in prestito a interesse. La difesa di Gutenberg, che negava di dovere interesse e usura, non è accolta. È una sentenza parziale, e condizionata.",
+        "Fust giura subito dopo, e con il giuramento le cifre in gioco diventano tre. I due anticipi da 800 fiorini sono le somme che Fust sosteneva di avergli versato, e Gutenberg contestava di aver ricevuto subito e per intero i primi 800. I 1.550 fiorini sono quelli che Fust giura di aver preso lui stesso a prestito, andati a Gutenberg e in parte all'opera comune (con uno scarto di 50 fiorini che l'atto non spiega): su ciò che, dai conti, non era andato all'opera dei due, ne chiede gli interessi. I circa 2.020 fiorini, infine, sono il credito che rivendica in tutto: la sua richiesta, non una somma fissata dalla sentenza."
+      ]
+    },
+    {
+      "id": "R-02",
+      "class": "reader",
+      "claim_ids": [
+        "C27"
+      ],
+      "quote": "Altra cosa è chiedersi se la stampa abbia favorito la Riforma",
+      "problem": "Il risultato di 52,1 punti percentuali rischia di fissarsi come una misura certa di quanto la stampa abbia causato la Riforma. La precisione della cifra pesa più della cautela finale, mentre la spiegazione di ciò da cui dipende la stima è in nota.",
+      "fix": "Mettere nel corpo una breve indicazione del passaggio dal confronto fra città alla stima causale. Segnalare quale domanda cambia quando si passa dalla presenza del torchio alla concorrenza fra stampatori e arrotondare la cifra se il decimale resta in nota. Preservare la differenza fra le due domande di ricerca e la pluralità delle cause della Riforma.",
+      "accepted_text": [
+        "Altra cosa è chiedersi se la stampa abbia favorito la Riforma, e gli economisti hanno provato a stimarlo. Rubin confronta le città che avevano un torchio entro il 1500 con quelle che non l'avevano. Per passare dal confronto a una causa deve separare l'effetto della stampa da tutto ciò che distingueva una città con il torchio, e lo fa con un'ipotesi discutibile, legata alla distanza da Magonza; ne ricava che le prime erano di circa 52 punti percentuali più propense ad adottare la Riforma entro il 1530, e presenta la cifra come un effetto causale della presenza del torchio. Dittmar e Seabold pongono un'altra domanda: non se in città ci fosse un torchio, ma quanti stampatori vi si facessero concorrenza, e alla concorrenza collegano la diffusione dei contenuti protestanti.[^26] Nessuno di questi autori sostiene che la stampa, da sola, abbia fatto la Riforma."
+      ]
+    },
+    {
+      "id": "R-03",
+      "class": "reader",
+      "claim_ids": [
+        "C03"
+      ],
+      "quote": "Due soci di Strasburgo, Andreas Dritzehn e Andreas Heilmann",
+      "problem": "Il patto sui segreti incuriosisce subito. Prima di capire perché quel patto conta, il lettore deve orientarsi fra soci, testimoni, specchi e termini del verbale.",
+      "fix": "Alleggerire i capoversi che precedono il rovesciamento del conto. Tenere in primo piano la transazione e scegliere un solo dettaglio materiale delle deposizioni. Preservare i 410 fiorini, il valore commerciale del segreto e l'incertezza su che cosa si facesse con la pressa.",
+      "accepted_text": [
+        "Due soci di Strasburgo, Andreas Dritzehn e Andreas Heilmann, si erano impegnati a pagare a Johannes Gutenberg 410 fiorini perché insegnasse loro tutti i suoi segreti e le sue invenzioni.[^1] Lo raccontano le deposizioni di una causa nata dalla loro società e chiusa da una sentenza il 12 dicembre 1439. È il primo documento in cui si parli del lavoro di Gutenberg, e ne parla attraverso il denaro.",
+        "Il patto era nato da un affare rinviato. Gutenberg aveva formato con i due, e con un terzo socio, una società per produrre specchi per il pellegrinaggio di Aquisgrana; quando la fiera fu rinviata, Dritzehn e Heilmann gli chiesero di non nascondere loro alcun segreto e stipularono con lui il contratto di cinque anni. Dritzehn morì quando era ancora debitore di Gutenberg.",
+        "I testimoni parlano anche di una pressa e di certe forme. Anthony Heilmann depose che Gutenberg aveva mandato a ritirare tutte le forme, e che queste erano state fuse davanti agli occhi di Gutenberg stesso; o disfatte, perché il verbo del verbale si traduce nei due modi.[^2] Che cosa si facesse con la pressa e con le forme, i verbali non lo dicono: non descrivono le forme e non nominano caratteri di metallo.",
+        "Su un punto però sono chiari: chi pagava chi. I segreti erano di Gutenberg, e i soci si erano obbligati a pagare per impararli."
+      ]
+    },
+    {
+      "id": "R-04",
+      "class": "reader",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C04"
+      ],
+      "quote": "Veniva da Magonza.",
+      "problem": "Appena impostato il passaggio da creditore a debitore, il racconto torna alle origini e chiede di seguire una successione di date, garanzie e intermediari. A ogni atto il lettore deve ricostruire il ruolo di Gutenberg.",
+      "fix": "Ridurre le notizie anagrafiche e raggruppare gli atti secondo il ruolo di Gutenberg. Dare spazio alla rinuncia al credito del 1434 e far risaltare il salto di scala con Fust. Preservare la rara occasione in cui Gutenberg parla in prima persona e la differenza fra rispondere del debito altrui e contrarne uno proprio.",
+      "accepted_text": [
+        "Veniva da Magonza, dove era nato verso il 1398-1400, secondo la tradizione; il primo atto che le biografie moderne conoscono, del 1420, riguarda la lite per l'eredità del padre.[^3] A Strasburgo, il primo atto che ve lo trova lo mostra creditore.",
+        "È una lettera del 12 marzo 1434, fra gli atti che riferisce De Vinne. Su richiesta del borgomastro e del consiglio della città, Gutenberg rilasciava dalla prigionia il segretario di Magonza, M. Nicolaus, che aveva fatto arrestare per rendite arretrate in una data che non si conosce, e rinunciava ai 310 fiorini renani che Nicolaus aveva giurato di pagare. In questa lettera Gutenberg parla in prima persona, e parla per rinunciare a un credito.",
+        "Negli anni seguenti il segno comincia a cambiare, passando per un ruolo intermedio. Nel 1441, in un prestito del Capitolo di San Tommaso, Gutenberg risponde del debito di un altro, lo scudiero Johannes Karle: è soltanto garante. Nel 1442 il debito con il Capitolo è suo, e i libri contabili registrano i suoi pagamenti dal 1444-45 al 1457-58.[^4] L'ultimo atto che lo trova in città è del 12 marzo 1444.[^5]",
+        "Quando gli atti lo ritrovano, il 6 ottobre 1448, è di nuovo a Magonza, ed è di nuovo debitore. Un parente, Arnold Gelthus, prende in prestito per lui 150 fiorini e li garantisce con le rendite di alcune sue case; gli interessi, 8 fiorini e mezzo l'anno, sono a carico di Gutenberg. Il denaro non è di Gelthus, e l'atto non dice a che cosa servisse.[^6]",
+        "Due anni dopo cambia la scala. Non sono più 150 fiorini presi tramite un parente: nell'agosto 1450 Johann Fust si impegna ad anticipare a Gutenberg 800 fiorini d'oro, con un interesse pattuito del 6% l'anno, e nel 1452 ne versa altri 800."
+      ]
+    },
+    {
+      "id": "R-05",
+      "class": "reader",
+      "claim_ids": [
+        "C05"
+      ],
+      "quote": "Il contratto del 1450 non si è conservato.",
+      "problem": "La Bibbia è già stata annunciata quando compare «l'opera». Il lettore può quindi interpretare il termine come un'identificazione esplicita contenuta nell'atto e portare questa certezza fino alla sentenza.",
+      "fix": "Chiarire alla prima occorrenza che cosa designa «l'opera» nel racconto della lite e con quale grado di certezza la si può collegare alla Bibbia. Preservare le due versioni del finanziamento e la natura indiretta della conoscenza del contratto.",
+      "accepted_text": [
+        "Il contratto del 1450 non si è conservato. Lo conosciamo dall'atto notarile della lite del 1455, cioè per bocca di chi pretendeva e di chi si difendeva, e le due parti lo raccontano in modo diverso. Secondo Gutenberg, i primi 800 fiorini servivano a fabbricare i suoi strumenti, *sin geczuge*, che restavano in pegno a Fust finché il debito non fosse restituito; Fust avrebbe dovuto dargli inoltre 300 fiorini l'anno per le spese. Secondo Fust servivano a portare a termine l'opera, *das werck*, senza altri obblighi di spesa a suo carico, e i secondi 800 li aveva versati oltre il dovuto. L'opera è la parola dell'atto per l'impresa comune, e l'atto non nomina la Bibbia: che l'opera fosse quella lo ricostruiscono gli storici. Gutenberg sosterrà anche di non dovere a Fust né interesse né usura, *keins soltes noch wuchers*, perché Fust aveva promesso di non chiedere l'interesse fissato nel contratto.",
+        "Sul primo articolo della pretesa di Fust l'atto trascrive la sentenza, e l'effetto pratico è questo: Gutenberg deve rendere conto del denaro ricevuto, a partire dai primi 800 fiorini, e restituire quello che non risulti speso per l'opera comune. Il tribunale distingue dunque il denaro speso per l'opera, a vantaggio di entrambi, da quello che non era andato a comune beneficio. Su quest'ultimo, e soltanto su questo, Gutenberg dovrà anche gli interessi del 6%, a una condizione: che Fust provi, con giuramento o con testimoni, di aver preso quel denaro a sua volta in prestito a interesse. La difesa di Gutenberg, che negava di dovere interesse e usura, non è accolta. È una sentenza parziale, e condizionata."
+      ]
+    },
+    {
+      "id": "R-06",
+      "class": "reader",
+      "claim_ids": [
+        "C13"
+      ],
+      "quote": "Seguiamolo nell'ordine delle operazioni.",
+      "problem": "È facile capire perché la forma abbia una larghezza regolabile. È più difficile visualizzare che cosa faccia il contropunzone e cogliere, dentro lo stesso capoverso, quale passaggio renda possibile moltiplicare i caratteri.",
+      "fix": "Scandire la sequenza dal punzone alla pagina. Rendere visibile lo spazio interno di una lettera con un esempio e accorciare l'inciso sulla composizione dell'inchiostro. Preservare l'esempio della m e della i, le colate successive dalla stessa matrice e il funzionamento congiunto degli strumenti.",
+      "accepted_text": [
+        "Seguiamolo nell'ordine delle operazioni, dal metallo alla pagina. Si comincia da un punzone d'acciaio, che porta in rilievo la forma di una lettera; gli spazi interni, come il vuoto al centro di una *o*, li forma un contropunzone. Battuto nel rame, il punzone vi lascia un'impronta incavata: la matrice. La matrice va poi in una forma a mano, regolabile in larghezza perché una *m* e una *i* non occupano lo stesso spazio; nella forma si cola una lega di piombo, stagno e antimonio, e ne esce un carattere. È a questo punto che i caratteri si moltiplicano: dalla stessa matrice, una colata dopo l'altra, escono molti caratteri uguali. Con i caratteri si compone la pagina, la si inchiostra con un inchiostro oleoso di ricetta perduta, nel quale le analisi chimiche trovano piombo e rame, e infine la si stampa con un torchio a vite. Gli storici attribuiscono a Magonza il funzionare insieme di questi elementi, più che ciascuno di essi."
+      ]
+    },
+    {
+      "id": "R-07",
+      "class": "reader",
+      "claim_ids": [
+        "C14"
+      ],
+      "quote": "Le lettere stampate dicono almeno come si facevano le matrici?",
+      "problem": "Il passaggio da ventuno lettere ad almeno quattro matrici è comprensibile. Resta più difficile seguire il passaggio successivo, dalle differenze osservate alla ricostruzione del metodo con cui furono costruite le matrici.",
+      "fix": "Esplicitare il passaggio inferenziale oppure limitarne il peso nel corpo. Ridurre i particolari dell'esame ottico e mantenere vicino al risultato il limite del campione. Preservare la possibilità di ottenere molte lettere da ciascuna matrice e la cautela dovuta all'esame di un microfilm di una sola pagina.",
+      "accepted_text": [
+        "Le lettere stampate dicono almeno come si facevano le matrici? Dicono, prima di tutto, quante erano. Rangel e Alabert hanno misurato le lettere di una pagina del Vangelo di Matteo nell'esemplare di Siviglia della Bibbia di 42 righe, la Bibbia che gli storici attribuiscono all'officina di Gutenberg.[^8] Le 21 *a* di quella pagina vengono da almeno quattro matrici diverse. Quattro matrici, però, non vogliono dire ventuno *a* fatte una per una: ogni matrice poteva dare molte lettere. Dal numero delle matrici al modo di farle si passa solo con un giudizio, e i due studiosi lo danno: la costruzione delle matrici con punzoni e contropunzoni era già «piuttosto evoluta». Lo ricavano da una sola pagina e da due lettere, la *a* e la *i*, misurate su un microfilm e non sulla carta."
+      ]
+    },
+    {
+      "id": "R-08",
+      "class": "reader",
+      "claim_ids": [
+        "C20",
+        "C25"
+      ],
+      "quote": "La tecnica arrivò dall'Asia?",
+      "problem": "La domanda sulla trasmissione conduce a una risposta sulla convenienza di fondere caratteri. Il confronto fra alfabeto latino e scrittura cinese si estende poi a un generico «altrove», nel quale il lettore può includere anche il caso coreano appena incontrato.",
+      "fix": "Dare una risposta distinta alla domanda sul passaggio della tecnica. Circoscrivere il confronto fra sistemi di scrittura ai casi discussi e abbreviare la rassegna delle ipotesi sulla trasmissione. Preservare la prudenza sulle vie di trasmissione e la dimostrazione, attraverso il Jikji, che la scelta del materiale dipendeva anche dallo scopo dell'edizione.",
+      "accepted_text": [
+        "La tecnica arrivò dall'Asia? Il passaggio non è documentato: né De Vinne, nel 1876, né la scheda con cui nel 2001 la Repubblica di Corea propose il *Jikji* all'UNESCO mostrano che la forma a mano, il punzone o la lega siano venuti dall'Asia alla Renania. La scheda coreana ipotizza una via per Tabriz, senza prove; De Vinne respinge la trasmissione, e cita fra l'altro il silenzio di Marco Polo. Le due fonti concordano invece su un'altra cosa, che non riguarda il viaggio della tecnica ma la sua convenienza: l'alfabeto latino aveva poche decine di segni, la scrittura cinese ne richiedeva migliaia, e fondere pochi segni conveniva. Il confronto vale per queste due scritture e per la fatica di fondere i caratteri. Non decide da solo quale materiale si usasse: per diffondere il *Jikji*, nel 1378, si era tornati al legno."
+      ]
+    },
+    {
+      "id": "R-09",
+      "class": "reader",
+      "claim_ids": [
+        "C17"
+      ],
+      "quote": "La Bibbia non era l'unico stampato di Magonza in quegli anni.",
+      "problem": "Il Donatus e le lettere d'indulgenza entrano come voci di catalogo. Inoltre, l'alternativa fra una sola officina e due torchi lascia incerto se il dubbio riguardi le macchine, le officine o l'attribuzione dei lavori.",
+      "fix": "Spiegare in poche parole gli stampati che restano nel corpo e precisare quale questione sollevi ciascun esempio. Spostare in nota i particolari che servono soprattutto a distinguere le edizioni. Preservare la varietà della produzione di Magonza e il problema di assegnare gli stampati a una determinata officina.",
+      "accepted_text": [
+        "La Bibbia non era l'unico stampato di Magonza in quegli anni. Dalla stessa città vengono frammenti di un *Donatus*, una grammatica latina, cioè un libro di scuola, e due edizioni di lettere d'indulgenza datate 1454-1455, i fogli che certificavano un'indulgenza concessa. Su queste il dubbio riguarda chi le abbia stampate: sono composte con caratteri diversi, e i bibliografi discutono se vengano da una sola officina o da due stamperie distinte.[^15] Nessuno di questi lavori porta il nome di Gutenberg, e nemmeno la Bibbia: la sua attribuzione all'officina di Gutenberg è una ricostruzione degli storici."
+      ]
+    },
+    {
+      "id": "R-10",
+      "class": "reader",
+      "claim_ids": [
+        "C11"
+      ],
+      "quote": "Gutenberg muore nel febbraio 1468",
+      "problem": "Il ritorno ai francescani chiude la traiettoria dell'uomo con un richiamo preciso al refettorio. Nello stesso capoverso si apre subito una disputa sulla proprietà degli strumenti, che attenua quel richiamo.",
+      "fix": "Dare un capoverso distinto alla morte e alla sepoltura. Presentare poi la ricevuta per ciò che documenta e condensare in nota le due letture della provenienza degli strumenti. Preservare il ritorno ai francescani e la ricevuta come ultima traccia materiale del lavoro di Gutenberg.",
+      "accepted_text": [
+        "Gutenberg muore nel febbraio 1468; il giorno, il 3, lo dà la tradizione. Viene sepolto nella chiesa dei francescani di Magonza, la stessa comunità nel cui refettorio si era rogato l'atto del 1455: lo ricorda la lapide che vi pose poco dopo il parente Adam Gelthus. La chiesa fu demolita nel Settecento, e la lapide è nota da trascrizioni.\n\nDel suo lavoro resta, alla fine di quello stesso mese, una carta scritta da un altro. Il 26 febbraio 1468 Conrad Humery rilascia una ricevuta all'arcivescovo Adolfo per «forme, caratteri e strumenti» di stampa lasciati da Gutenberg e di proprietà di Humery. La ricevuta non spiega come fossero diventati suoi. De Vinne suppone che Humery avesse finanziato una nuova officina di Gutenberg dopo il 1455; de Ricci, nella voce dell'*Enciclopedia Italiana* del 1933, scrive invece, senza citare la ricevuta, che Humery acquistò i caratteri di Gutenberg dopo la sua morte."
+      ]
+    },
+    {
+      "id": "R-11",
+      "class": "reader",
+      "claim_ids": [
+        "C21"
+      ],
+      "quote": "La stampa, intanto, era già uscita da Magonza",
+      "problem": "Il ritorno di Keffer permette di seguire una persona conosciuta nel refettorio. La successione di altri tipografi, città, date e conteggi trasforma presto quell'itinerario in un elenco.",
+      "fix": "Usare Keffer come percorso principale, scegliere un secondo itinerario e chiudere con una misura della diffusione. Riunire in nota le cronologie e le stime concorrenti delle tirature complessive. Preservare la diffusione già in corso prima del sacco e il ruolo dei lavoranti nel portare altrove la pratica tipografica.",
+      "accepted_text": [
+        "La stampa, intanto, era già uscita da Magonza, e prima del sacco: a Strasburgo si stampava verso il 1459-1460.[^19] Il sacco del 1462 accelerò la diffusione, disperdendo i lavoranti, e la pratica viaggiò in larga misura con apprendisti, lavoranti e parenti legati a Gutenberg e a Schöffer. Uno di loro lo abbiamo già incontrato. Heinrich Keffer, uno dei due lavoranti mandati nel refettorio a sentire e a vedere, lavorerà come tipografo a Norimberga verso il 1469-1473, secondo De Vinne. Un'altra strada porta più lontano: da Magonza venivano anche Sweynheym e Pannartz, che stampano a Subiaco nel 1465 e a Roma nel 1467.[^20]"
+      ]
+    },
+    {
+      "id": "R-12",
+      "class": "reader",
+      "claim_ids": [
+        "C24",
+        "C26",
+        "C27"
+      ],
+      "quote": "Secondo Dittmar, le città che adottarono la stampa",
+      "problem": "«Crebbero almeno il 60% più in fretta» lascia implicito che cosa sia cresciuto. Subito dopo si passa al Virgilio portatile e alla circolazione di Lutero, con un nuovo oggetto di attenzione a ogni capoverso.",
+      "fix": "Nominare la grandezza misurata oppure spostare la stima in nota. Organizzare il passaggio attorno a due trasformazioni percepibili dal lettore, l'accesso ai libri e la circolazione dei testi, usando Manuzio e Lutero come esempi. Preservare il legame fra concorrenza e prezzi, la materialità del libro portatile e la scala raggiunta dagli scritti di Lutero.",
+      "accepted_text": [
+        "Cambiano anche le città. Secondo Dittmar, quelle che adottarono la stampa, che prima del 1500 non crescevano più delle altre, fra il 1500 e il 1600 crebbero di popolazione almeno il 60% più in fretta di città simili senza torchi.[^25] Sono studi sull'Europa. Non si chiedono che cosa la stampa abbia fatto in Cina e in Corea dopo il *Sutra* e il *Jikji*, e niente autorizza a dire che lì non abbia cambiato nulla.",
+        "Con i prezzi cambia anche l'oggetto. Nell'aprile 1501, a Venezia, Aldo Manuzio, che stampava dal 1494, pubblica un Virgilio in ottavo: un formato piccolo, da portare con sé, che chiama *libelli portatiles*, in un carattere corsivo inciso da Francesco Griffo. Né la forma del libro né il disegno della lettera hanno più a che fare con l'officina di Magonza. Sono scelte di un editore veneziano, mezzo secolo dopo.",
+        "E cambia la circolazione dei testi. Fra il 1517 e il 1520 i primi trenta scritti di Martin Lutero vendono più di 300.000 copie, secondo il conto che Jared Rubin riprende da Spitz. Negli anni 1520, secondo Dittmar, circa un quinto degli opuscoli a stampa tedeschi, i *Flugschriften*, porta il suo nome. È la misura di quanto, a più di sessant'anni dal refettorio, un testo potesse circolare."
+      ]
+    },
+    {
+      "id": "R-13",
+      "class": "reader",
+      "claim_ids": [
+        "C29"
+      ],
+      "quote": "Nella memoria dei contemporanei il nome compare presto.",
+      "problem": "Dopo le attestazioni, la contesa con Haarlem e i monumenti di Magonza, resta chiaro come si sia costruita la fama. La domanda che ha guidato la lettura, quanto si possa assegnare a Gutenberg dentro un'opera collettiva, resta affidata al ricordo delle sezioni precedenti.",
+      "fix": "Selezionare le testimonianze che mostrano meglio come il merito venga attribuito e diviso. Usare l'ultimo capoverso per ricongiungere il pegno, la produzione dell'officina e l'attribuzione della Bibbia. Preservare la distanza fra i libri anonimi e la comparsa precoce del nome, insieme agli interessi riconoscibili nelle testimonianze.",
+      "accepted_text": [
+        "Nei libri il nome manca; nella memoria dei contemporanei compare presto, e già con un titolo. Nel 1474, a Roma, Giovanni Filippo de Lignamine stampa una notizia su Gutenberg e su Fust, riferita all'anno 1458. Nello stesso 1474 Matthias Palmer scrive che Gutenberg aveva inventato l'arte di stampare libri, e la lapide di Adam Gelthus, posta poco dopo la morte e stampata nel 1499, lo dice inventore dell'arte di stampare.[^28]",
+        "Poi il merito comincia a dividersi, e conta chi parla. Nel 1499 la *Cronaca di Colonia* lo chiama il primo inventore della stampa, ma sulla parola di Ulrich Zell, lo stampatore di Colonia, cita anche prefigurazioni dell'arte nei *Donatus* olandesi: una testimonianza orale, posteriore di quasi mezzo secolo ai fatti di Magonza. Johannes Trithemius scrive su parola di Peter Schöffer, l'uomo che nel 1457 aveva firmato il Salterio con Fust.[^29] Dice Gutenberg inventore dell'arte, ma chiama Fust «primo inventore» e attribuisce a Schöffer il metodo di fusione che la perfezionò. De Vinne vi legge una versione interessata.",
+        "Poi venne la contesa. Nella *Batavia* di Junius, scritta nel 1568 e stampata vent'anni dopo, prese corpo la leggenda olandese che faceva di Coster, a Haarlem, l'inventore della stampa; van der Linde la smontò sugli archivi. Magonza, intanto, costruiva il proprio monumento: la statua di Thorvaldsen nel 1837, il Gutenberg-Museum nel 1900. La memoria successiva lo ha fatto inventore della stampa in assoluto, più di quanto permettano i precedenti asiatici e i documenti, che dicono qualcosa di più piccolo: strumenti che diceva suoi e che stavano in pegno a Fust, un'opera comune fatta con denaro prestato, una Bibbia senza firma che gli storici attribuiscono alla sua officina."
+      ]
+    }
+  ],
+  "invalidated_claims": [
+    "C02",
+    "C03",
+    "C06",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C22",
+    "C25",
+    "C29"
+  ]
+}

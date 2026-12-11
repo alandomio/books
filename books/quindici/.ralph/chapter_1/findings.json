@@ -1,0 +1,155 @@
+{
+  "findings": [
+    {
+      "id": "R-01",
+      "class": "reader",
+      "claim_ids": [
+        "C33"
+      ],
+      "paragraphs": [
+        "P62",
+        "P65"
+      ],
+      "quote": "Il primo ritratto sta ancora nel capitolo 121 dello *Shiji*, scritto dopo l'adozione imperiale.",
+      "problem": "«L'adozione imperiale» sembra un evento già accertato. Il lettore può così ridurre a una svolta unica ciò che la sezione su Wu gli aveva insegnato a distinguere: il favore per i letterati, il loro reclutamento e il funzionamento del governo.",
+      "fix": "Richiamare il cambiamento preciso al quale si riferisce la datazione del ritratto di Sima Qian. Riesaminare anche il richiamo all'ortodossia nell'apertura della sezione. Da preservare: la distanza fra gli eventi raccontati e il momento in cui lo storico Han ne organizzò il racconto."
+    },
+    {
+      "id": "R-02",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P10",
+        "P19"
+      ],
+      "quote": "Per sapere che cosa avessero studiato i candidati dei secoli precedenti",
+      "problem": "La scena degli allievi ha appena suscitato curiosità per il modo di insegnare di Confucio. Il passaggio ai regolamenti cambia subito oggetto, e per molte pagine il lettore incontra soprattutto persone che agiscono in suo nome. Si attenua la curiosità per l'uomo che ha avviato la lettura.",
+      "fix": "Usare le attribuzioni del *Lunyu* e del *Daxue*, già presenti nella sezione, per collegare più presto il programma d'esame alla domanda su quali parole del maestro si credeva di leggere. Da preservare: la cronologia a ritroso e la scelta di concentrare nell'ultima sezione i pochi dati biografici più solidi."
+    },
+    {
+      "id": "R-03",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P02",
+        "P03",
+        "P06",
+        "P07"
+      ],
+      "quote": "Il 2 settembre 1905, quarto giorno dell'ottavo mese del trentunesimo anno dell'era Guangxu",
+      "problem": "Il doppio calendario, il memoriale e la procedura di sospensione arrivano prima che si capisca perché l'editto apra una vita di Confucio. La prima ricompensa narrativa, la scoperta che i Classici restano, arriva dopo una pagina già impegnativa.",
+      "fix": "Tenere in primo piano la data, la fine degli esami e la decisione della corte. Comprimere i passaggi amministrativi e portare prima in vista il destino dei Classici. Da preservare: la distinzione fra chi propone l'accelerazione e chi la decide, insieme alla concretezza dell'ultima sessione già celebrata."
+    },
+    {
+      "id": "R-04",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P11",
+        "P16",
+        "P17"
+      ],
+      "quote": "Il programma che ne uscì è più largo della formula con cui di solito lo si riassume",
+      "problem": "Han e Nanren, le coppie di opere e commentatori e i nomi delle prove si accumulano proprio dove occorre capire la funzione di Zhu Xi. Il lettore arriva alla fine dell'elenco e deve tornare indietro per capire quanto del programma dipendesse dai suoi commenti.",
+      "fix": "Dare subito la funzione delle tre prove. Tenere un esempio di lettura prescritta e una prova legata al governo, trasferendo in nota le altre combinazioni e le denominazioni tecniche. Alleggerire con lo stesso criterio l'inventario Ming. Da preservare: la varietà delle prove e la distinzione fra il lavoro di Zhu Xi sui testi e la scelta politica di prescriverlo."
+    },
+    {
+      "id": "R-05",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P22",
+        "P25",
+        "P27",
+        "P29"
+      ],
+      "quote": "Le ragioni di quel legame, in Cina, sono scritte.",
+      "problem": "Dopo Vietnam e Corea, «quel legame» può indicare il tempio come sede di una prova, il rito per i promossi o la presenza dei Classici nel programma. Il ritorno ai Tang segnala bene il salto di luogo e tempo, mentre lascia in sospeso quale rapporto si stia seguendo.",
+      "fix": "Esplicitare nel raccordo che la contesa riguarda il rango di Confucio nel rito scolastico. Stringere l'escursione geografica attorno a un contributo preciso per ciascun caso. Da preservare: le tartarughe di pietra di Hanoi e l'esempio coreano, che mostra quanto poco si possa dedurre sul contenuto di un esame dalla sede in cui si svolgeva."
+    },
+    {
+      "id": "R-06",
+      "class": "reader",
+      "claim_ids": [
+        "C34"
+      ],
+      "paragraphs": [
+        "P39"
+      ],
+      "quote": "Sul terzo punto, l'apparato, Eno è netto",
+      "problem": "L'imposta per campo e la storia delle riforme Qin aprono una seconda discussione quando il lettore sta ancora cercando di capire quali conseguenze avesse avuto il favore accordato ai letterati. Il dettaglio fiscale prende più rilievo della risposta.",
+      "fix": "Mettere in evidenza la continuità delle strutture di governo e condensare il dissenso sulle modifiche amministrative. Spostare in nota lo sviluppo dell'esempio fiscale. Da preservare: la possibilità che una corte cambi chi ascolta e chi recluta mentre gran parte del suo apparato continua a funzionare come prima."
+    },
+    {
+      "id": "R-07",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P42"
+      ],
+      "quote": "Circa sessant'anni prima del 135 a.C., e tre generazioni prima di Wu",
+      "problem": "Per collocare la scena occorre ricordare quale evento cada nel 135 a.C., seguire una parentela e riconoscere un secondo Gaozu dopo quello dei Tang. Il lettore affronta tre operazioni prima di arrivare al sacrificio.",
+      "fix": "Presentare subito Liu Bang come fondatore degli Han e situare il viaggio con la data già disponibile. Lasciare in nota il computo del calendario di regno. Da preservare: il passaggio per Lu durante il ritorno dallo Huainan e la concretezza dell'offerta rituale."
+    },
+    {
+      "id": "R-08",
+      "class": "reader",
+      "claim_ids": [
+        "C13",
+        "C14",
+        "C15"
+      ],
+      "paragraphs": [
+        "P57",
+        "P58",
+        "P72"
+      ],
+      "quote": "Altre due tombe allargano il quadro senza fissarlo.",
+      "problem": "Dopo Dingzhou, i dati su Haihun e Lelang fanno sembrare che il punto sia identificare quale versione del libro sia stata sepolta in ogni tomba. Il filo da seguire è più accessibile: che cosa provano copie diverse e che cosa permettono di dire le raccolte più antiche. Queste ultime sono invocate qui e mostrate soltanto nella sezione successiva.",
+      "fix": "Usare Dingzhou come caso principale e condensare gli altri ritrovamenti. Far capire già qui la differenza fra una raccolta di detti attribuiti a Confucio e una copia del *Lunyu*, così che la successiva comparsa delle raccolte più antiche sviluppi un punto già chiaro. Da preservare: il fatto che copie diverse attestino la circolazione di varianti e lascino aperta la questione di come si sia formato il libro."
+    },
+    {
+      "id": "R-09",
+      "class": "reader",
+      "claim_ids": [
+        "C09"
+      ],
+      "paragraphs": [
+        "P48",
+        "P66",
+        "P71"
+      ],
+      "quote": "Anche i numeri dei seguaci mostrano come la figura del maestro crescesse, e dove.",
+      "problem": "Il riepilogo assegna i settanta ai testi della scuola subito dopo aver citato anche lo *Han Feizi*, presentato come avversario. Inoltre, il lettore incontra il 139 a.C. appena prima di una conclusione su ciò che circolava prima dell'impero. Deve recuperare da una sezione precedente la data dell'altro compendio.",
+      "fix": "Riprendere la provenienza delle testimonianze e riportare qui la datazione del *Lüshi chunqiu* già data nel capitolo. Chiarire quale testo sostiene la conclusione sulla circolazione preimperiale della cifra. Da preservare: l'idea che settanta e tremila possano designare gruppi diversi e che le cifre documentino la fortuna di un'immagine del maestro."
+    },
+    {
+      "id": "R-10",
+      "class": "reader",
+      "claim_ids": [
+        "C26"
+      ],
+      "paragraphs": [
+        "P08",
+        "P78"
+      ],
+      "quote": "Il resto sono parole, e la maggior parte viene dagli *Analecta*.",
+      "problem": "Nel punto in cui finalmente si arriva a ciò che il maestro insegnava, quattro termini si presentano in rapida successione. Benevolenza, rito e pietà filiale rischiano di restare voci di glossario. Il mutamento di significato di *junzi* è il passaggio in cui si riesce a vedere un'idea all'opera.",
+      "fix": "Dare spazio a quel mutamento e collegare il lessico indispensabile a un gesto o a una scena già narrata. Ridurre i termini che il paragrafo può soltanto elencare. Da preservare: il passaggio dal rango all'ideale morale e la cautela su quanto di quel lessico risalga al maestro."
+    },
+    {
+      "id": "R-11",
+      "class": "reader",
+      "claim_ids": [
+        "C02"
+      ],
+      "paragraphs": [
+        "P80",
+        "P81"
+      ],
+      "quote": "Sotto il sedicesimo anno del duca Ai, il 479 a.C.",
+      "problem": "Il paragrafo precedente ha già chiuso il percorso riportando la dichiarazione sul trasmettere fino alla corte del 1905. La morte apre una seconda chiusa, dedicata alla certezza documentaria, e lascia in secondo piano il legame appena ritrovato con il titolo.",
+      "fix": "Collocare la morte e il diverso statuto della data e dell'elogio poco prima del ritorno al tema della trasmissione. Da preservare: la data come punto fermo della biografia e la possibilità che l'elogio sia stato rielaborato."
+    }
+  ]
+}

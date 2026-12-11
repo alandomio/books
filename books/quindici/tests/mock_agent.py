@@ -15,6 +15,15 @@ Step keys:
     result          dict merged into the default result (one level deep); null = no result file
     nuf_scores      scores given to the blocking NUFs, cycled (editor)
     modify_chapter  new content written to chapter_<id>.md (reviewer)
+    findings        BLOCKING findings of the adversarial result (default: one per blocking count,
+                    on paragraphs P01, P02..., tying the invalidated claims to the first)
+    patch           ratchet_revise: {paragraph id: new text}; default appends " (rivisto)" to every
+                    paragraph of every unit
+    review_units    ratchet_review: {unit id: {"open": [finding ids], "new_blocking": true}};
+                    default closes every finding with no new blocking problem
+    proposals       reviewer: false = no «Proposte per l'autore» section in the review (default: present)
+    editorial       editorial: new chapter text (default: the approved text, shortened, with one footnote)
+    locked          editorial_check: {finding id: kept | cut | regressed} (default: every one kept)
     sleep           seconds to wait before acting
 Every call is appended to <scenario>.calls.jsonl with the prompt text.
 """
@@ -93,6 +102,36 @@ def next_step():
     return step, calls
 
 
+def default_findings(p, count, invalidated):
+    blocks = rs.split_blocks(p["chapter"].read_text(encoding="utf-8"))
+    out = []
+    for k in range(count):
+        pid = rs.para_id(k % len(blocks) + 1)
+        out.append({"id": f"B-{k + 1:02d}", "class": "manuscript_error",
+                    "claim_ids": list(invalidated) if k == 0 else [], "paragraphs": [pid],
+                    "quote": blocks[k % len(blocks)][:30], "problem": "rilievo di prova", "fix": "correzione minima"})
+    return out
+
+
+def reader_review(gravities, overall):
+    """A reader's review in the shape the independent reader writes (numbered findings)."""
+    text = Path(os.environ["RALPH_READER_DIR"], "capitolo.md").read_text(encoding="utf-8")
+    blocks = [b for b in rs.split_blocks(text) if not b.startswith("#") and not b.startswith("[^")]
+    names = ["Incipit e domanda centrale", "Struttura e orientamento", "Densità e selezione delle informazioni",
+             "Ritmo", "Chiarezza per il non specialista", "Voce e prosa", "Presenza della persona", "Conclusione",
+             "Complessivo"]
+    out = ["## Giudizio d'insieme", "", "Capitano, il capitolo si legge.", "", "## Punteggi qualitativi", ""]
+    out += [f"- **{n} — {overall}/10.** Motivo." for n in names]
+    out += ["", "## Rilievi strutturati", ""]
+    for k, g in enumerate(gravities, start=1):
+        b = blocks[(k - 1) % len(blocks)]
+        out += [f"{k}. **Dove:** sezione, «{b[:25]}».  ", f"   **Gravità:** {g}.  ",
+                "   **Problema per il lettore:** si perde.  ", "   **Azione proposta:** spostare in nota.  ",
+                "   **Da preservare:** il fatto.", ""]
+    out += ["## Da non toccare", "", "- «la prima frase».", "", "## Lunghezza", "", "Circa 100 parole."]
+    return "\n".join(out) + "\n"
+
+
 def merge(base, over):
     for k, v in over.items():
         if isinstance(v, dict) and isinstance(base.get(k), dict):
@@ -108,6 +147,17 @@ def main():
     book = rs.Book(BOOK)
     p = book.paths(CH)
     files, result = {}, {"schema_version": 1, "chapter": CH, "phase": PHASE, "input_sha256": INPUT_SHA}
+
+    if PHASE in ("reader", "reader_rescore"):
+        if step.get("exit"):
+            print("ERROR: You've hit your usage limit.")
+            return step["exit"]
+        default = ["bassa"]
+        Path(os.environ["RALPH_READER_OUT"]).write_text(
+            reader_review(step.get("gravity", default), step.get("overall", 7 if PHASE == "reader" else 8)),
+            encoding="utf-8")
+        print(f"mock {PHASE} chapter {CH} done")
+        return 0
 
     if PHASE == "architect":
         files["struttura"] = (f"# Struttura {CH}\n\n**Stato struttura:** SCAFFOLDED\n\n"
@@ -137,6 +187,69 @@ def main():
         result.update(verdict="PASS", blocking=0, advisory=0,
                       findings_by_class={c: 0 for c in rs.ADVERSARIAL_CLASSES},
                       sources_checked=["C01"], inaccessible_sources=[], invalidated_claims=[])
+        over = step.get("result") or {}
+        if over.get("blocking") and "findings" not in over:
+            step.setdefault("result", {})["findings"] = step.get("findings") or default_findings(
+                p, over["blocking"], [i["claim_id"] for i in over.get("invalidated_claims", [])])
+        fs = (step.get("result") or {}).get("findings") or []
+        if fs:  # the prose review: one section per finding, with a detail the summary leaves out
+            files["adversarial"] = f"# Revisione avversaria {CH}\n\n## Rilievi BLOCKING\n\n" + "".join(
+                f"### {f['id']} · {', '.join(f['claim_ids'])} · {f['class']} · BLOCKING\n\n**Problema.** "
+                f"{f['problem']}. Dettaglio completo di {f['id']} che il sommario omette.\n\n" for f in fs) + \
+                "## Rilievi ADVISORY\n\nNessuno.\n"
+    elif PHASE == "editorial":
+        blocks = rs.split_blocks(p["chapter"].read_text(encoding="utf-8"))
+        files["chapter"] = step.get("editorial") or (
+            "## Una sezione titolata\n\n" + "\n\n".join(b.split(". ")[0] + "." for b in blocks)
+            + "[^1]\n\n[^1]: Il dettaglio spostato in nota, dal registro.\n")
+        result["verdict"] = "DONE"
+    elif PHASE == "editorial_check":
+        locked = json.loads(p["locked_findings"].read_text(encoding="utf-8"))
+        judged = {f["id"]: (step.get("locked") or {}).get(f["id"], "kept") for f in locked["findings"]}
+        files["editorial_check"] = f"# Controllo delle regressioni {CH}\n\nNessuna regressione.\n"
+        result.update(verdict="PASS", blocking=0, advisory=0, locked_findings=judged,
+                      findings_by_class={c: 0 for c in rs.ADVERSARIAL_CLASSES},
+                      sources_checked=["C01"], inaccessible_sources=[], invalidated_claims=[])
+        over = step.get("result") or {}
+        if over.get("blocking") and "findings" not in over:
+            fs = step.get("findings") or default_findings(p, over["blocking"], [])
+            step.setdefault("result", {})["findings"] = fs
+            files["editorial_check"] = f"# Controllo delle regressioni {CH}\n\n" + "".join(
+                f"### {f['id']} · {f['class']} · BLOCKING\n\n**Problema.** {f['problem']}. Regressione di "
+                f"{f['id']} rispetto al testo approvato.\n\n" for f in fs)
+    elif PHASE == "findings_extract":
+        pending = json.loads(book.pending_path(CH, PHASE).read_text(encoding="utf-8"))
+        fs = step.get("findings") or default_findings(p, pending["expect_findings"], pending["invalidated"])
+        if pending.get("source") == "reader" and not step.get("findings"):
+            for k, f in enumerate(fs, start=1):
+                f.update(id=f"R-{k:02d}", **{"class": "reader"})
+        files["findings"] = json.dumps({"findings": fs})
+        result["verdict"] = "DONE"
+    elif PHASE == "ratchet_research":
+        result["verdict"] = "DONE"
+    elif PHASE == "ratchet_revise":
+        units = json.loads(p["units"].read_text(encoding="utf-8"))["units"]
+        files["patch"] = json.dumps(step.get("patch") or {
+            para["id"]: para["current"] + " (rivisto)" for u in units for para in u["paragraphs"]})
+        result["verdict"] = "DONE"
+    elif PHASE == "ratchet_review":
+        units = json.loads(p["units"].read_text(encoding="utf-8"))["units"]
+        plan = step.get("review_units", {})
+        out = []
+        for u in units:
+            how = plan.get(u["unit"], {})
+            new = []
+            if how.get("new_blocking"):
+                para = u["paragraphs"][0]
+                new.append({"paragraphs": [para["id"]], "quote": para["proposed"][:30], "class": "manuscript_error",
+                            "claim_ids": [], "problem": "nuovo errore introdotto dalla revisione"})
+            out.append({"unit": u["unit"], "new_blocking": new,
+                        "findings": {f["id"]: "open" if f["id"] in how.get("open", []) else "closed"
+                                     for f in u["findings"]}})
+        files["ratchet_notes"] = f"Rilettura mirata del capitolo {CH}.\n" + "".join(
+            f"{u['unit']}: {fid} resta aperto, perché manca il punto preciso indicato dalla rilettura.\n"
+            for u in units for fid in plan.get(u["unit"], {}).get("open", []))
+        result.update(verdict="DONE", units=out)
     elif PHASE == "editor":
         nufs = rs.parse_nufs(p["validata"])
         scores = step.get("nuf_scores", [1])
@@ -149,7 +262,9 @@ def main():
                 out.append({"id": n["id"], "category": n["category"], "score": None, "note": "ok"})
         result.update(verdict="PASS", factual_gates={g: 0 for g in rs.EDITOR_GATES}, nufs=out)
     elif PHASE in ("reviewer", "reviewer_verify"):
-        files["review_verify" if PHASE == "reviewer_verify" else "review"] = f"# Review {CH}\n"
+        files["review_verify" if PHASE == "reviewer_verify" else "review"] = f"# Review {CH}\n" + (
+            "\n## Proposte per l'autore\n\n- «una frase» -> «un'altra frase»: più chiara.\n"
+            if step.get("proposals", True) else "")
         files["index_entry"] = f"### Capitolo {CH}\n- Claim centrali: C01\n"
         result.update(mode="VERIFY" if PHASE == "reviewer_verify" else "EDIT", verdict="PASS",
                       scores={"narrative_structure": 8, "language_voice": 8, "factual_accuracy": 9,

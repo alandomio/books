@@ -23,9 +23,20 @@
 #   ./ralph.sh <chapter> writer1       Writer Stage 1 only
 #   ./ralph.sh <chapter> writer2       Subtraction pass only
 #   ./ralph.sh <chapter> adversarial   Adversarial Reviewer
+#   ./ralph.sh <chapter> ratchet       Targeted revision after a BLOCKING review (convergence ratchet)
 #   ./ralph.sh <chapter> editor        Editor: hard factual gates + NUFs (with retry loop)
 #   ./ralph.sh <chapter> reviewer      Reviewer, with revalidation if it changes the substance
 #   ./ralph.sh <chapter> book_light    Book-level Reviewer, light pass (APPROVED on pass)
+#   ./ralph.sh <chapter> editorial     Editorial pass on an APPROVED chapter, from reader_review_N.md: the Writer
+#                                      rewrites it in the book's voice (footnotes allowed), the Adversarial Reviewer
+#                                      checks it for regressions only (ratchet on regressions), then Editor,
+#                                      verify-only Reviewer and light pass approve it again
+#   ./ralph.sh <chapter> reader        Reader loop on an APPROVED chapter: an independent reader (Codex, with only
+#                                      the chapter and the reader profile) reviews it; its findings of high and
+#                                      medium gravity go through the ratchet (facts locked, Adversarial Reviewer
+#                                      re-checks every revised paragraph); Editor, verify-only Reviewer and light
+#                                      pass approve it again; the reader scores the new text
+#   ./ralph.sh <chapter> lint          Runner checks: phrases about the research process, footnote format, words
 #   ./ralph.sh book_review             Book-level Reviewer, global pass
 #   ./ralph.sh review_all              Reviewer on every FACT_CHECKED chapter
 #   ./ralph.sh <chapter> status        Show pipeline state for chapter N (from .ralph/ manifests)
@@ -42,16 +53,20 @@
 #   --reasoning <level>      Override reasoning for all phases (medium|high|xhigh)
 #   --phase-model P=SPEC     Override one phase, e.g. architect=gpt-5.5:xhigh
 #   --dry-run                Show what would run without executing
+#   --resume                 With ratchet (or the full pipeline): reopen a ratchet that stopped on no progress.
+#                            Logged in ratchet_report_N.md; the next iteration must still close a finding.
 #
 # Examples:
 #   ./ralph.sh 1                        # Full pipeline, Chapter 1
 #   ./ralph.sh 1 researcher --force     # Re-research Chapter 1
 #   ./ralph.sh 1 editor                 # Run Editor + retry loop
+#   ./ralph.sh 6 ratchet --resume       # Reopen a stalled targeted revision, once, by explicit request
 #   ./ralph.sh 1 reviewer               # Editorial audit, Chapter 1
 #   ./ralph.sh review_all               # Review all existing chapters
 #   ./ralph.sh 1 status                 # Check what's done
 #   ./ralph.sh 1 --phase-model architect=gpt-5.5:xhigh
-#   ./ralph.sh 1 --phase-model researcher=gemini-flash-3.5:medium
+#   ./ralph.sh 1 --phase-model researcher=gemini-4-hydrogen:high
+#   ./ralph.sh 1 --phase-model adversarial=gemini-4-neon:high
 # ══════════════════════════════════════════════════════════════════════════════
 
 # ⚠️  EDITING WARNING (from storia_c): every PROMPT below is an UNQUOTED heredoc so ${VAR}
@@ -87,7 +102,8 @@ OUTPUT_FILE_BASE="${PROJECT_DIR}/.ralph_output"
 OUTPUT_FILE="${OUTPUT_FILE_BASE}"
 
 # How long to wait for an agent to persist its status line, per phase.
-# The researcher runs many grounded web searches and is the slowest phase.
+# The researcher runs many grounded web searches and is the slowest phase; the Adversarial
+# Reviewer, which opens the original sources, uses the same limit.
 AGENT_WAIT_TIMEOUT_DEFAULT=900
 AGENT_WAIT_TIMEOUT_RESEARCHER=2400
 
@@ -99,9 +115,12 @@ declare -A MODEL_TO_AGENT=(
   [gemini-flash-3.6]="agy"
   [gemini-flash-3.7]="agy"
   [gemini-flash-3.8]="agy"
+  [gemini-4-hydrogen]="agy"
+  [gemini-4-neon]="agy"
   [gpt-5.6]="codex"
   [gpt-5.6-sol]="codex"
   [gpt-5.5]="codex"
+  [gpt-6.2-sol]="codex"
 )
 
 declare -A MODEL_TO_PROVIDER_MODEL=(
@@ -111,6 +130,7 @@ declare -A MODEL_TO_PROVIDER_MODEL=(
   [gpt-5.6]="gpt-5.6"
   [gpt-5.6-sol]="gpt-5.6-sol"
   [gpt-5.5]="gpt-5.5"
+  [gpt-6.2-sol]="gpt-6.2-sol"
 )
 
 declare -A MODEL_TO_DISPLAY_NAME=(
@@ -120,19 +140,22 @@ declare -A MODEL_TO_DISPLAY_NAME=(
   [gemini-flash-3.6]="Gemini Flash 3.6"
   [gemini-flash-3.7]="Gemini Flash 3.7"
   [gemini-flash-3.8]="Gemini Flash 3.8"
+  [gemini-4-hydrogen]="Gemini 4 Hydrogen"
+  [gemini-4-neon]="Gemini 4 Neon"
   [gpt-5.6]="GPT 5.6"
   [gpt-5.6-sol]="GPT 5.6 Sol"
   [gpt-5.5]="GPT 5.5"
+  [gpt-6.2-sol]="GPT 6.2 Sol"
 )
 
 declare -A PHASE_MODEL_KEYS=()
 declare -A PHASE_REASONING_LEVELS=()
-PIPELINE_PHASES=(architect researcher architect2 writer1 writer2 adversarial editor reviewer book_reviewer)
+PIPELINE_PHASES=(architect researcher architect2 writer1 writer2 adversarial findings_extract editor reviewer book_reviewer reader)
 
 # ─── ARGS ──────────────────────────────────────────────────────────────────
 if [[ $# -lt 1 ]]; then
-  echo "Usage: ./ralph.sh <chapter_number|review_all> [phase] [--force] [--dry-run] [--model <model[:level]>] [--reasoning <level>] [--phase-model <phase=model[:level]>]"
-  echo "Phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | editor | reviewer | book_light | status | adopt"
+  echo "Usage: ./ralph.sh <chapter_number|review_all> [phase] [--force] [--dry-run] [--resume] [--model <model[:level]>] [--reasoning <level>] [--phase-model <phase=model[:level]>]"
+  echo "Phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | ratchet | editorial | editor | reviewer | book_light | lint | status | adopt"
   echo "Special: ./ralph.sh review_all | ./ralph.sh book_review | ./ralph.sh pilot_status"
   echo "Chapters: 0-16 and prefazione"
   exit 1
@@ -142,6 +165,7 @@ CHAPTER="${1}"
 PHASE="all"
 FORCE=false
 DRY_RUN=false
+RESUME=false
 
 # Globals filled by parse_model_spec / resolve_phase_runtime.
 PARSED_MODEL_KEY=""
@@ -163,13 +187,16 @@ normalize_model_key() {
     gemini-flash-3.6|gemini3.6flash|gemini-3.6-flash|gemini_flash_3_6) echo "gemini-flash-3.6" ;;
     gemini-flash-3.7|gemini3.7flash|gemini-3.7-flash|gemini_flash_3_7) echo "gemini-flash-3.7" ;;
     gemini-flash-3.8|gemini3.8flash|gemini-3.8-flash|gemini_flash_3_8) echo "gemini-flash-3.8" ;;
+    gemini-4-hydrogen|gemini4hydrogen|gemini_4_hydrogen|hydrogen) echo "gemini-4-hydrogen" ;;
+    gemini-4-neon|gemini4neon|gemini_4_neon|neon) echo "gemini-4-neon" ;;
     gpt-5.4|gpt5.4|gpt54) echo "gpt-5.4" ;;
     gpt-5.5|gpt5.5|gpt55|gpt-5.3-codex) echo "gpt-5.5" ;;
     gpt-5.6|gpt5.6|gpt56) echo "gpt-5.6" ;;
     gpt-5.6-sol|gpt5.6sol|gpt56sol) echo "gpt-5.6-sol" ;;
+    gpt-6.2-sol|gpt6.2sol|gpt62sol) echo "gpt-6.2-sol" ;;
     *)
       err "Unsupported model: $1"
-      err "Supported models: haiku | sonnet | opus | gemini-flash-3.5 | gemini-flash-3.6 | gemini-flash-3.7 | gemini-flash-3.8 | gpt-5.4 | gpt-5.5 | gpt-5.6 | gpt-5.6-sol"
+      err "Supported models: haiku | sonnet | opus | gemini-flash-3.5 | gemini-flash-3.6 | gemini-flash-3.7 | gemini-flash-3.8 | gemini-4-hydrogen | gemini-4-neon | gpt-5.4 | gpt-5.5 | gpt-5.6 | gpt-5.6-sol"
       exit 1
       ;;
   esac
@@ -207,22 +234,47 @@ init_phase_model_defaults() {
   PHASE_REASONING_LEVELS["architect2"]="xhigh"
   PHASE_REASONING_LEVELS["reviewer"]="xhigh"
   PHASE_REASONING_LEVELS["book_reviewer"]="xhigh"
+  # The Adversarial Reviewer runs at a different effort from the Writer (medium): see below.
+  PHASE_REASONING_LEVELS["adversarial"]="xhigh"
 
-  # Cost/quality-tuned per-phase model assignment (aligned with storia_c).
+  # Per-phase model assignment. Author's decision (9 December 2026): Anthropic models, with two
+  # later exceptions on agy (Researcher and Adversarial Reviewer, below). Architect phases 1 and 2
+  # and the Adversarial Reviewer ran on GPT 5.6 Sol via codex until 9 December.
   # Architect: structural/logical reasoning + strict constraint adherence.
-  PHASE_MODEL_KEYS["architect"]="gpt-5.6-sol"
-  PHASE_MODEL_KEYS["architect2"]="gpt-5.6-sol"
-  # Adversarial Reviewer: a different provider from the Writer, to attack its inferences.
-  PHASE_MODEL_KEYS["adversarial"]="gpt-5.6-sol"
+  PHASE_MODEL_KEYS["architect"]="opus"
+  PHASE_MODEL_KEYS["architect2"]="opus"
+  # Adversarial Reviewer: attacks the Writer's inferences and attributions. Gemini 4 Neon via agy,
+  # author's decision (10 December 2026): the adversary gets a provider different from the Writer's,
+  # so its independence no longer rests only on a fresh session. No silent fallback if agy fails.
+  PHASE_MODEL_KEYS["adversarial"]="gemini-4-neon"
+  # Quota deviation (author's decision, 11 December 2026, "ricerca con Claude"): the agy Gemini quota
+  # ran out account-wide until about 15 December, so the Researcher and the Adversarial Reviewer (and
+  # the ratchet phases that use them) run on Claude Opus at high effort for the remaining chapters.
+  # Codex stays the independent reader. Restore the two Gemini lines below when the deviation ends.
+  PHASE_MODEL_KEYS["adversarial"]="opus"
+  PHASE_REASONING_LEVELS["adversarial"]="high"
   PHASE_MODEL_KEYS["book_reviewer"]="opus"
-  # Researcher: native search grounding, low hallucination, low cost.
-  PHASE_MODEL_KEYS["researcher"]="gemini-flash-3.8"
+  # Researcher: Gemini 4 Hydrogen via agy, author's decision (9 December 2026, afternoon), the
+  # one exception to Anthropic-only: research gets a second provider. It still queries the book's
+  # NotebookLM corpus first. (Gemini Flash 3.8, the old default, is no longer offered by agy.)
+  # If agy fails, the run stops with agy's error: there is no silent fallback to another model.
+  PHASE_MODEL_KEYS["researcher"]="gemini-4-hydrogen"
+  PHASE_MODEL_KEYS["researcher"]="opus"   # quota deviation, see the Adversarial Reviewer above
+  PHASE_REASONING_LEVELS["researcher"]="high"
   # Writer Stage 1: strongest literary/prose fidelity.
   PHASE_MODEL_KEYS["writer1"]="opus"
+  # Findings extraction (ratchet, only for a review written before structured findings): a clerical
+  # copy of the review's BLOCKING findings, checked quote by quote by the runner.
+  PHASE_REASONING_LEVELS["findings_extract"]="medium"
   # Writer Stage 2 and Editor keep the default (sonnet) — fine-grained style
   # editing and scoring against Claude-authored drafts, at retry-loop cost.
   # Reviewer: deep deductive critique plus creative rewriting.
   PHASE_MODEL_KEYS["reviewer"]="opus"
+  # Independent reader: GPT 6.2 Sol via codex, high effort, author's decision (11 December 2026). It
+  # runs outside the book with only the chapter and the reader profile. If codex fails (a usage
+  # limit, for instance) the runner says so and stops the reader loop: no other model stands in.
+  PHASE_MODEL_KEYS["reader"]="gpt-6.2-sol"
+  PHASE_REASONING_LEVELS["reader"]="high"
 }
 
 parse_model_spec() {
@@ -252,7 +304,7 @@ apply_phase_model_spec() {
     all) target_phases=("${PIPELINE_PHASES[@]}") ;;
     writer) target_phases=(writer1 writer2) ;;
     review_all|reviewer) target_phases=(reviewer) ;;
-    architect|researcher|writer1|writer2|editor) target_phases=("$phase_selector") ;;
+    architect|researcher|writer1|writer2|editor|adversarial) target_phases=("$phase_selector") ;;
     *)
       err "Unsupported phase selector for --phase-model: $phase_selector"
       exit 1
@@ -302,6 +354,9 @@ phase_selector_summary() {
     architect|researcher|architect2|writer1|writer2|adversarial|editor)
       echo "${selector}=$(describe_phase_model "$selector")"
       ;;
+    ratchet)
+      echo "researcher=$(describe_phase_model researcher), writer1=$(describe_phase_model writer1), adversarial=$(describe_phase_model adversarial)"
+      ;;
     *)
       echo "custom phase selection"
       ;;
@@ -328,10 +383,11 @@ esac
 shift
 while [[ $# -gt 0 ]]; do
   case "$1" in
-    all|architect|researcher|architect2|writer|writer1|writer2|adversarial|editor|reviewer|book_light|status|adopt)
+    all|architect|researcher|architect2|writer|writer1|writer2|adversarial|ratchet|editorial|editorial_check|editor|reviewer|book_light|reader|lint|status|adopt)
       PHASE="$1"; shift ;;
     --force)    FORCE=true; shift ;;
     --dry-run)  DRY_RUN=true; shift ;;
+    --resume)   RESUME=true; shift ;;
     --model)    apply_phase_model_spec "all" "${2:?--model requires a value}"; shift 2 ;;
     --reasoning) apply_global_reasoning "${2:?--reasoning requires a value}"; shift 2 ;;
     --phase-model)
@@ -348,6 +404,10 @@ while [[ $# -gt 0 ]]; do
     *)          echo "Unknown argument: $1"; exit 1 ;;
   esac
 done
+
+if $RESUME && [[ "$PHASE" != "ratchet" && "$PHASE" != "all" ]]; then
+  echo "--resume applies only to the ratchet phase (or the full pipeline)"; exit 1
+fi
 
 # ─── FILE PATHS ────────────────────────────────────────────────────────────
 INSTRUCTION="${PROJECT_DIR}/INSTRUCTION.md"
@@ -374,7 +434,23 @@ set_chapter_paths() {
   ADVERSARIAL="${PROJECT_DIR}/adversarial_review_${CHAPTER}.md"
   REVIEW="${PROJECT_DIR}/review_chapter_${CHAPTER}.md"
   REVIEW_VERIFY="${PROJECT_DIR}/review_chapter_${CHAPTER}_verifica.md"
+  BOOK_NOTE="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/book_note.md"
   REWRITE_PLAN="${PROJECT_DIR}/rewrite_plan_chapter_${CHAPTER}.md"
+  PARAGRAPHS="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/paragraphs.md"
+  FINDINGS_FILE="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/findings.json"
+  RATCHET_UNITS="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/ratchet_units.json"
+  RATCHET_PATCH="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/revision_patch.json"
+  RATCHET_NOTES="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/ratchet_review_notes.md"
+  RATCHET_REPORT="${PROJECT_DIR}/ratchet_report_${CHAPTER}.md"
+  READER_REVIEW="${PROJECT_DIR}/reader_review_${CHAPTER}.md"
+  EDITORIAL_CHECK="${PROJECT_DIR}/editorial_check_${CHAPTER}.md"
+  READER_CHECK="${PROJECT_DIR}/reader_check_${CHAPTER}.md"
+  READER_SCORE="${PROJECT_DIR}/reader_score_${CHAPTER}.md"
+  LOCKED_FINDINGS="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/locked_findings.json"
+  APPROVED_TEXT="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/approved_text.md"
+  RATCHET_SOURCE="${ADVERSARIAL}"
+  RATCHET_KIND="adversarial"
+  AUTHOR_PROPOSALS_TITLE="«Proposte per l'autore»"
 }
 set_chapter_paths
 
@@ -402,8 +478,11 @@ log_run() {
   echo "${LOG_DIR}/chapter_${CHAPTER}_${phase}_$(date +%Y%m%d_%H%M%S).log"
 }
 
-export CLAUDE_CODE_MAX_OUTPUT_TOKENS="32000"
-CLAUDE_SETTINGS='{"env":{"CLAUDE_CODE_MAX_OUTPUT_TOKENS":"32000"}}'
+# Per-response output cap for the claude CLI. Opus 5.5 and Sonnet 5 accept up to 128K. At 32000 the
+# Adversarial Reviewer (xhigh) failed on chapter 1 with "response exceeded the 32000 output token
+# maximum" while writing its source-by-source review; 64000 leaves it room.
+export CLAUDE_CODE_MAX_OUTPUT_TOKENS="64000"
+CLAUDE_SETTINGS='{"env":{"CLAUDE_CODE_MAX_OUTPUT_TOKENS":"64000"}}'
 
 resolve_phase_runtime() {
   local phase="$1"
@@ -428,7 +507,10 @@ resolve_phase_runtime() {
     # Flash (High)". Built dynamically here (version extracted from the model
     # key) so a new Gemini point release only requires adding it to
     # normalize_model_key — not another hardcoded case arm here.
-    if [[ "$model_key" =~ ^gemini-flash-([0-9]+\.[0-9]+)$ ]]; then
+    if [[ "$model_key" =~ ^gemini-4-(hydrogen|neon)$ ]]; then
+      # Gemini 4 slugs: gemini-4-<name>-<low|medium|high|xhigh>; every level exists.
+      RESOLVED_PROVIDER_MODEL="gemini-4-${BASH_REMATCH[1]}-${reasoning}"
+    elif [[ "$model_key" =~ ^gemini-flash-([0-9]+\.[0-9]+)$ ]]; then
       local gemini_version="${BASH_REMATCH[1]}"
       local gemini_level="$reasoning"
       if [[ "$reasoning" == "xhigh" ]]; then
@@ -438,7 +520,7 @@ resolve_phase_runtime() {
       fi
       RESOLVED_PROVIDER_MODEL="gemini-${gemini_version}-flash-${gemini_level}"
     else
-      err "Unsupported agy model key: ${model_key} (expected gemini-flash-<major.minor>)"
+      err "Unsupported agy model key: ${model_key} (expected gemini-flash-<major.minor>, gemini-4-hydrogen or gemini-4-neon)"
       exit 1
     fi
   fi
@@ -489,7 +571,8 @@ run_agent() {
   local full_prompt
   local wait_timeout="$AGENT_WAIT_TIMEOUT_DEFAULT"
   local agy_status=0
-  [[ "$phase" == "researcher" ]] && wait_timeout="$AGENT_WAIT_TIMEOUT_RESEARCHER"
+  # The Adversarial Reviewer opens the original sources too: it gets the researcher's time.
+  [[ "$phase" == "researcher" || "$phase" == "adversarial" ]] && wait_timeout="$AGENT_WAIT_TIMEOUT_RESEARCHER"
 
   resolve_phase_runtime "$phase"
 
@@ -498,7 +581,7 @@ run_agent() {
   trap 'rm -f "$OUTPUT_FILE"' EXIT
 
   if $DRY_RUN; then
-    echo -e "${DIM}[DRY-RUN] Would invoke ${RESOLVED_AGENT} with ${RESOLVED_DISPLAY_NAME} (${RESOLVED_REASONING})${NC}"
+    echo -e "${DIM}[DRY-RUN] Would invoke ${RESOLVED_AGENT} with ${RESOLVED_DISPLAY_NAME} (${RESOLVED_REASONING}) as ${RESOLVED_PROVIDER_MODEL}${NC}"
     echo -e "${DIM}          Prompt preview: $(echo "$prompt" | head -3 | tr '\n' ' ')...${NC}"
     return 0
   fi
@@ -534,7 +617,13 @@ run_agent() {
         -c "model_reasoning_effort=\"${RESOLVED_REASONING}\"" \
         --dangerously-bypass-approvals-and-sandbox \
         --ephemeral \
-        - >/dev/null 2>&1 || return $?
+        - >/dev/null 2>"${log_file}.err" || {
+          local codex_status=$?
+          # e.g. a usage limit: say so instead of failing silently.
+          err "codex exited with code ${codex_status} — see ${log_file##*/}.err"
+          grep -m3 '^ERROR' "${log_file}.err" >&2 || tail -3 "${log_file}.err" >&2
+          return $codex_status
+        }
       wait_for_agent_output_file "$log_file" "$wait_timeout"
       ;;
     agy)
@@ -736,6 +825,12 @@ run_researcher() {
   local oracle_line="" invalid_line=""
   file_exists "$ORACLE" && oracle_line="5. Read ${ORACLE} — check existing answers before searching"
   file_exists "$INVALIDATED" && invalid_line="0. FIRST read ${INVALIDATED}: claims the Adversarial Reviewer found contradicted by their original sources. Correct each one, downgrade it, or remove it; never return it unchanged as verificato."
+  local adversarial_line=""
+  file_exists "$ADVERSARIAL" && adversarial_line="0b. Read ${ADVERSARIAL}, the last adversarial review of this chapter: its findings classed dossier_misreading,
+   inadequate_source and inaccessible_source are research problems. Fix the source or the claim in the ledger; do not
+   defend the old wording."
+  local notebook_url
+  notebook_url=$(grep -m1 -oE 'https://notebook[a-z]*\.google\.com/notebook/[A-Za-z0-9-]+' "$INSTRUCTION" || true)
 
   local PROMPT
   PROMPT=$(cat <<ENDPROMPT
@@ -744,11 +839,21 @@ Prime directive: no invention, no narrative. You may contradict the Architect's 
 
 ## Read These Files First
 ${invalid_line}
+${adversarial_line}
 1. Read ${STRUTTURA} — hypotheses, contested points and RESEARCHER BRIEF
 2. Read ${INSTRUCTION} — section 3, Researcher: sources, evidence ledger schema, triangulation by adequacy
 3. Read ${PRD} — sections 4.1, 6 and 7
 4. Read ${LEDGER} — facts already explained in earlier chapters
 ${oracle_line}
+
+## The book's source corpus comes first
+The NotebookLM notebook of this book is ${notebook_url:-named in INSTRUCTION.md section 1}. Query it with the notebooklm
+skill (ask_question with that notebook URL) BEFORE searching the web, starting from the sources whose title carries
+this chapter's prefix ("C${CHAPTER} - "). Each answer comes from documents: open or locate the document it cites and enter it in the
+ledger with its full bibliographic reference (author, title, year, edition, pages), never as "NotebookLM".
+At the top of the dossier, list the notebook sources you actually consulted, and the web sources added for gaps.
+If the notebook cannot be queried, say exactly why at the top of the dossier (the error you got); do not replace
+it silently with your own memory of the literature: a claim you could not check in a source is da_verificare.
 
 ## Method
 - Loop 1 (Macro): dates, places and chronology; for each event the oldest source and its distance in years.
@@ -758,6 +863,10 @@ ${oracle_line}
   one authentic primary document can suffice. Record type, temporal proximity and independence of each source.
 - For the six dimensions of the line (origine, realizzazione, diffusione, controllo, conseguenze, memoria),
   collect evidence; do not decide the line.
+- A statement that no source says something ("no earlier source gives the list", "none of the texts has him
+  say it", "neither source documents patrons") must name, in the claim, the sources you actually checked for it,
+  and say only that those sources are silent. If you cannot name them, cut the statement. This applies with
+  full force when you correct an invalidated claim.
 
 ## Output 1: Write ${DOSSIER}
 Sections [PUBLIC] (each fact with a reader label: documentato / tradizione / ricostruzione), [SHADOW]
@@ -862,6 +971,8 @@ ${feedback_directive}
   authorise a particular detail. When sources do not allow a scene, narrate the document, the tradition or the gap.
 - Make the certainty grade visible when it changes understanding, not at every sentence.
 - Keep influence, merit, causal contribution and responsibility distinct (PRD section 7).
+- A statement that no source says something ("nessuna fonte...", "nessuno dei testi...") must name the sources
+  actually checked, taken from the ledger claim it rests on; if the claim does not name them, cut the statement.
 - No prescribed frequency of scenes, sensory details, breaks or short sentences; no memorable closing line for effect.
 - If you hit the token limit, stop at a clean boundary and write [CONTINUE: what comes next]. The runner treats
   a draft with [CONTINUE as incomplete and does not let it go further.
@@ -896,7 +1007,8 @@ ${voice}
 
 ## Read These Files
 1. Read ${STYLE_BIBLE} — closed list of banned phrases, patterns to avoid, editorial checklist
-2. Read ${DRAFT_PROSE} — the text to cut
+2. Read ${DRAFT_PROSE} — the text to cut. It is your input: never edit it in place. Write the cut text only to
+   ${CHAPTER_FILE}; if ${DRAFT_PROSE} changes during this phase, the runner rejects the phase.
 3. Read ${LEDGER} — what the reader already knows from earlier chapters
 
 ## Remove
@@ -926,6 +1038,15 @@ run_adversarial() {
     ok "Adversarial review is current for this text. Skipping (--force to redo)."
     return 0
   fi
+  if ! $FORCE && ! $DRY_RUN && st fresh "$CHAPTER" ratchet 2>/dev/null; then
+    ok "The targeted revision closed every blocking finding on this text. Skipping (--force to redo)."
+    return 0
+  fi
+  if ! $FORCE && ! $DRY_RUN && [[ "$(st text-origin "$CHAPTER")" == "editorial" ]]; then
+    # A text the editorial pass wrote is checked for regressions against the approved text, not reviewed anew.
+    run_editorial_check
+    return 0
+  fi
   require_ready adversarial
 
   local PROMPT
@@ -935,7 +1056,7 @@ You attack the chapter's causal inferences, its neglected competing interpretati
 (to the person, to predecessors, collaborators, successors).
 
 ## Read These Files
-1. Read ${CHAPTER_FILE}
+1. Read ${CHAPTER_FILE}, and ${PARAGRAPHS}: the same text split into numbered paragraphs (P01, P02...)
 2. Read ${EVIDENCE} and ${DOSSIER}
 3. Read ${VALIDATA} — the findings the chapter is supposed to rest on
 4. Read ${PRD} — section 7 (causal contribution, merit, influence, responsibility are distinct)
@@ -949,11 +1070,12 @@ an interpretation; claims that contradict consolidated historiography.
 Classify every finding as one of: manuscript_error (the chapter misstates the ledger), dossier_misreading (the
 ledger misstates its source), inadequate_source (the source cannot carry the claim), inaccessible_source (you could
 not check it: declare it, never count it as verified), contested_interpretation (a legitimate scholarly dispute).
-A claim whose original source contradicts the ledger goes in invalidated_claims: the runner then sends the chapter
-back to research and every phase after it.
+A claim whose original source contradicts the ledger goes in invalidated_claims: the runner then has the ledger
+corrected and revises only the paragraphs your blocking findings name; every other paragraph stays as it is.
 
 ## Output: Write ${ADVERSARIAL}
-One finding per item, quoting the exact sentence, with the claim ids involved, its class, and marked:
+One finding per item, with an id (B-01, B-02... for BLOCKING; A-01... for ADVISORY), quoting the exact sentence,
+with the paragraph ids, the claim ids involved, its class, and marked:
 - BLOCKING: unsupported material claim; fabricated quote; invented scene, dialogue, thought or detail;
   material factual error; misleading attribution; causal conclusion not supported by the evidence.
 - ADVISORY: a competing interpretation or a counter-argument the chapter should consider.
@@ -966,16 +1088,281 @@ ENDPROMPT
   case $rc in
     0) return 0 ;;
     5)
-      err "The Adversarial Reviewer found claims contradicted by their original sources."
-      err "Research and every later phase are now stale: run ./ralph.sh ${CHAPTER} to redo them."
+      if $RATCHET_FOLLOWS; then
+        warn "BLOCKING findings: targeted revision of the paragraphs they name (ratchet)."
+        run_ratchet
+        return 0
+      fi
+      err "The Adversarial Reviewer raised BLOCKING findings. Run ./ralph.sh ${CHAPTER} ratchet (or the full"
+      err "pipeline): only the paragraphs the findings name are revised, the rest of the chapter stays as it is."
       exit 5
       ;;
     *) expect_ok "$rc" "Adversarial Reviewer" ;;
   esac
 }
 
+# ─── CONVERGENCE RATCHET (targeted revision after a BLOCKING review) ───────
+# Author's decision (10 December 2026): corrections must make the text converge. Paragraphs and
+# claims without a blocking finding are locked; each iteration revises only the paragraphs of the
+# open findings, the Adversarial Reviewer re-reviews only those, and a revision is kept only if it
+# closes its findings without a new blocking problem. The open count must fall at every iteration:
+# when it does not, the runner stops with a report (ralph_state.py decides all of this).
+RATCHET_FOLLOWS=false
+
+findings_extract_prompt() {
+  if [[ "$RATCHET_KIND" == "reader" ]]; then
+    cat <<ENDPROMPT
+You are a careful clerk for this book project. You do not judge, add, merge or drop findings.
+An independent reader reviewed this chapter in prose: copy its findings of gravity alta and media into a
+structured list the runner can check. Findings of gravity bassa stay out.
+
+## Read These Files
+1. Read ${RATCHET_SOURCE} — the reader's review; its numbered findings are the ones to copy, in their order
+2. Read ${PARAGRAPHS} — the chapter split into numbered paragraphs (P01, P02...)
+3. Read ${EVIDENCE} — only to name the claim ids of a finding that is about a fact
+
+For each finding of gravity alta or media: the id R-NN from the reader's numbering (finding 3 is R-03), the class
+reader, the claim ids only if the finding concerns a fact, the paragraphs it concerns (the paragraph holding the
+passage it quotes and every other paragraph the proposed action must touch, for instance the paragraph a passage
+should move to), the quoted passage copied exactly from the chapter (the reader quotes only its first words: copy
+them as they are in the chapter, with the chapter's own apostrophes and quote marks), the problem for the reader in
+one or two sentences, and as fix the proposed action followed by what must be preserved.
+ENDPROMPT
+    return
+  fi
+  cat <<ENDPROMPT
+You are a careful clerk for this book project. You do not judge, add, merge or drop findings.
+The Adversarial Reviewer's review of this chapter was written in prose: copy its BLOCKING findings
+into a structured list the runner can check.
+
+## Read These Files
+1. Read ${ADVERSARIAL} — the review; its BLOCKING findings are the ones to copy, in their order and with their ids
+2. Read ${PARAGRAPHS} — the chapter split into numbered paragraphs (P01, P02...)
+3. Read ${EVIDENCE} — only to confirm the claim ids the review names
+
+For each BLOCKING finding: its id as in the review, its class, the claim ids it names, the paragraphs it concerns
+(the paragraph holding the sentence it quotes and every other paragraph that states the same contested fact; for an
+invalidated claim, every paragraph that rests on that claim), the quoted sentence copied exactly from the chapter,
+the problem in one or two sentences taken from the review, and the review's minimum correction.
+ENDPROMPT
+}
+
+ratchet_research_prompt() {
+  local brief notebook_url
+  brief=$(st ratchet-brief "$CHAPTER")
+  notebook_url=$(grep -m1 -oE 'https://notebook[a-z]*\.google\.com/notebook/[A-Za-z0-9-]+' "$INSTRUCTION" || true)
+  cat <<ENDPROMPT
+You are THE RESEARCHER, correcting the evidence ledger in a targeted revision of this chapter.
+Prime directive: no invention, no narrative. You correct only what the Adversarial Reviewer's blocking findings
+put in doubt; everything else in the ledger has passed the review and is locked.
+
+${brief}
+
+## Read These Files
+1. Read ${RATCHET_SOURCE} — the full review, for the findings above
+2. Read ${EVIDENCE} and ${DOSSIER}
+3. Read ${INSTRUCTION} — section 3, Researcher: evidence ledger schema, triangulation by adequacy
+
+## Method
+- Check each open claim in its original source; query the book's NotebookLM notebook first
+  (${notebook_url:-named in INSTRUCTION.md section 1}) with the notebooklm skill, then the web for gaps.
+- Correct the claim, downgrade it (da_verificare, lower confidence, contesa) or narrow it to what the source says.
+  An invalidated claim never comes back unchanged as verificato.
+- Read each finding's full review section, not only its summary. Where the re-review notes above say a claim you may
+  change is still wrong in the ledger or the dossier, correct it there: the Writer can only write what the ledger says.
+- A statement that no source says something must name, in the claim, the sources you actually checked for it, and
+  say only that those sources are silent. If you cannot name them, cut the statement.
+- Edit ${EVIDENCE} in place: change only the items of the claims you may change, keep every other item exactly as it
+  is, do not renumber. A new claim gets a new id after the highest one. Update in ${DOSSIER} only the passages about
+  the claims you changed. If you could not reach a source, say so in the claim's limitations.
+ENDPROMPT
+}
+
+ratchet_revise_prompt() {
+  local voice; voice=$(voice_rules)
+  if [[ "$RATCHET_KIND" == "reader" ]]; then
+    cat <<ENDPROMPT
+You are THE WRITER, revising this chapter for its reader. An independent reader, who had only the chapter and
+the reader profile, reported where the text loses or misleads them. Only the paragraphs tied to those findings
+may change; every other paragraph is locked.
+
+${voice}
+
+## Read These Files
+1. Read ${RATCHET_UNITS} — the units of this iteration: for each, the reader's findings (problem, proposed action
+   and what to preserve, with the reader's full text in review_section), the paragraphs you may rewrite and, for
+   context only, the paragraph before and after. rejected_before holds the re-review notes that rejected an earlier
+   revision of the unit: resolve those points too
+2. Read ${STYLE_BIBLE} — voice, irony within its limits, sections and footnotes, documentary integrity
+3. Read ${EVIDENCE} and ${DOSSIER} — the ledger: every material claim comes from it, and it is locked
+4. Read ${CHAPTER_FILE} — the whole chapter, so that the revised paragraphs still fit; do not edit it
+5. Read ${LEDGER} and ${BOOK_REVIEW} — how earlier chapters opened, were built and closed, and the conditions the
+   Book-level Reviewer's notes set on this chapter: a revised opening, ending or transition must not repeat the
+   shape of an earlier chapter's opening or ending, nor bring back a cadence a note asked to thin out
+
+## Rules
+- Do what the reader's finding asks (cut, move to a footnote, explain, reorder inside the unit, make the person
+  act) and keep what it says to preserve. Where the reader misreads a fact, make the text say the fact plainly:
+  never change the fact to fit the reading.
+- The facts are locked. Every material statement must stay true to the ledger with its degree of certainty, its
+  attribution and its source; a detail may move to a footnote, never disappear if a closed finding rests on it.
+  Do not add claims the ledger does not carry. No phrases about the research process.
+- Never invent a scene, dialogue, thought, feeling, gesture, weather or setting.
+- A unit is kept only if the re-review finds its findings resolved and no new factual problem in it; otherwise its
+  paragraphs keep their current text. The revised paragraph must still join the paragraph before and after it.
+ENDPROMPT
+    return
+  fi
+  cat <<ENDPROMPT
+You are THE WRITER, in a targeted revision of this chapter. The Adversarial Reviewer raised blocking findings;
+only the paragraphs tied to them may change. Every other paragraph has passed the review and is locked.
+
+${voice}
+
+## Read These Files
+1. Read ${RATCHET_UNITS} — the units of this iteration: for each, the blocking findings to resolve, the paragraphs you
+   may rewrite (current text) and, for context only, the paragraph before and after. Each finding carries its full
+   section of the review (review_section): the summary fields may leave details out, so resolve everything the
+   section asks. rejected_before holds, for a unit whose earlier revision was rejected, the re-review notes that
+   rejected it: they say exactly what was still wrong, so resolve those points too
+2. Read ${STYLE_BIBLE} — voice and documentary integrity
+3. Read ${EVIDENCE} and ${DOSSIER} — the corrected ledger: every material claim comes from it
+4. Read ${CHAPTER_FILE} — the whole chapter, so that the revised paragraphs still fit; do not edit it
+
+## Rules
+- Resolve every finding of a unit with the smallest change that makes the text true to the ledger and the sources:
+  follow the review's minimum correction where it is right; keep the voice and the rest of the paragraph.
+- A unit is kept only if the Adversarial Reviewer finds all its findings closed and no new blocking problem in it;
+  otherwise its paragraphs keep their current text. Do not add claims the ledger does not carry.
+- Never invent a scene, dialogue, thought, feeling, gesture, weather or setting. A statement that no source says
+  something must name the sources actually checked, taken from the ledger claim it rests on; otherwise cut it.
+- The revised paragraph must still join the paragraph before and after it.
+ENDPROMPT
+}
+
+ratchet_review_prompt() {
+  if [[ "$RATCHET_KIND" == "reader" ]]; then
+    cat <<ENDPROMPT
+You are THE ADVERSARIAL REVIEWER for this book project, re-reviewing a revision made for the reader.
+You do not edit prose. An independent reader raised findings about how the chapter reads; the Writer proposes new
+text for the paragraphs tied to them. You judge only those proposed paragraphs: the rest of the chapter is locked.
+
+## Read These Files
+1. Read ${RATCHET_UNITS} — for each unit: the reader's findings with the reader's full text, the current and the
+   proposed text of its paragraphs, the paragraph before and after for context, and your notes on any earlier
+   rejected revision of the unit
+2. Read ${EVIDENCE} and ${DOSSIER} — the ledger, which is locked
+3. Read ${RATCHET_SOURCE} — the reader's full review
+4. Read ${STYLE_BIBLE} — voice and documentary integrity; ${PRD} section 7
+
+## Your two judgements
+- A finding is closed when the proposed text does what the reader asked, or otherwise removes the problem the
+  reader describes, and keeps what the finding says to preserve. Judge as the reader would; say why in your notes.
+- The facts must not move. Compare the proposed text with the current text and the ledger, and open the original
+  sources when a sentence changed in substance. A new BLOCKING problem is: a fact lost or changed, certainty raised
+  or lowered beyond the ledger, an attribution or a responsibility moved, a claim the ledger does not carry, an
+  invented scene, thought or detail, a causal link the evidence does not support. Classify each as
+  manuscript_error, dossier_misreading, inadequate_source, inaccessible_source or contested_interpretation.
+  Do not review the locked paragraphs. Do not modify ${CHAPTER_FILE}.
+ENDPROMPT
+    return
+  fi
+  cat <<ENDPROMPT
+You are THE ADVERSARIAL REVIEWER for this book project, re-reviewing a targeted revision.
+You do not judge or edit prose. Your earlier review raised blocking findings; the Writer proposes new text for the
+paragraphs tied to them. You judge only those proposed paragraphs: the rest of the chapter is locked.
+
+## Read These Files
+1. Read ${RATCHET_UNITS} — for each unit: its blocking findings with their full review section, the current and the
+   proposed text of its paragraphs, the paragraph before and after for context, and your notes on any earlier
+   rejected revision of the unit
+2. Read ${EVIDENCE} and ${DOSSIER} — the ledger, possibly corrected since your review
+3. Read ${RATCHET_SOURCE} — your full review, for the findings' reasoning
+4. Read ${PRD} — section 7 (causal contribution, merit, influence, responsibility are distinct)
+5. Read ${INSTRUCTION} — section 3, Adversarial Reviewer (independent verification)
+
+## Independent verification
+Presence in the evidence ledger is not evidence. For each finding, open the original sources cited in the ledger when
+they are accessible to you and check the proposed text yourself. A finding is closed only if the proposed text
+resolves it; a source you could not check never counts as verified.
+Then look for new BLOCKING problems in the proposed text, with the same definitions as the full review: unsupported
+material claim; fabricated quote; invented scene, dialogue, thought or detail; material factual error; misleading
+attribution; causal conclusion not supported by the evidence. Classify each as manuscript_error, dossier_misreading,
+inadequate_source, inaccessible_source or contested_interpretation. Do not review the locked paragraphs.
+Do not modify ${CHAPTER_FILE}.
+ENDPROMPT
+}
+
+run_ratchet() {
+  divider "🔩  TARGETED REVISION (ratchet) — Chapter ${CHAPTER}"
+  if $DRY_RUN; then
+    local step
+    for step in researcher writer1 adversarial; do
+      CURRENT_PHASE="ratchet_${step}"
+      run_agent "$step" "ratchet step on ${step}" /dev/null
+    done
+    $RESUME && ok "[DRY-RUN] Would first reopen a stalled ratchet (explicit --resume, logged in the report)"
+    ok "[DRY-RUN] Would iterate until every blocking finding is closed, or stop when an iteration closes none"
+    return 0
+  fi
+  local state rc
+  if $RESUME; then
+    # Explicit request only: reopen a ratchet that stopped on no progress. The report records it;
+    # the stop rule is unchanged, so an iteration that again closes nothing stops the runner again.
+    st ratchet-resume "$CHAPTER" >/dev/null || { err "Cannot resume the targeted revision for chapter ${CHAPTER}."; exit 1; }
+    RESUME=false
+    warn "Ratchet reopened by explicit --resume (logged in ${RATCHET_REPORT##*/})."
+  fi
+  state=$(st ratchet-start "$CHAPTER") || { err "Cannot start the targeted revision for chapter ${CHAPTER}."; exit 1; }
+  RATCHET_KIND=$(st ratchet-source "$CHAPTER")
+  case "$RATCHET_KIND" in
+    editorial_check) RATCHET_SOURCE="$EDITORIAL_CHECK" ;;
+    reader) RATCHET_SOURCE="$READER_CHECK" ;;
+  esac
+  if [[ "$state" == "extract" ]]; then
+    rc=0
+    run_tracked "$CHAPTER" findings_extract findings_extract "$(findings_extract_prompt)" || rc=$?
+    expect_ok "$rc" "Findings extraction"
+    state=$(st ratchet-start "$CHAPTER") || exit 1
+  fi
+  while true; do
+    case "$state" in
+      converged) ok "Ratchet converged: every blocking finding is closed (${RATCHET_REPORT##*/})."; return 0 ;;
+      stalled)
+        err "Ratchet stopped: the last iteration closed no blocking finding. Nothing is retried."
+        err "Report: ${RATCHET_REPORT}. The open findings need the author's decision."
+        exit 6
+        ;;
+      open) ;;
+      *) err "Unknown ratchet state: ${state}"; exit 1 ;;
+    esac
+    if st ratchet-needs-research "$CHAPTER"; then
+      rc=0
+      run_tracked "$CHAPTER" ratchet_research researcher "$(ratchet_research_prompt)" || rc=$?
+      expect_ok "$rc" "Ratchet research"
+    fi
+    rc=0
+    run_tracked "$CHAPTER" ratchet_revise writer1 "$(ratchet_revise_prompt)" || rc=$?
+    expect_ok "$rc" "Ratchet revision"
+    rc=0
+    run_tracked "$CHAPTER" ratchet_review adversarial "$(ratchet_review_prompt)" || rc=$?
+    [[ $rc -eq 6 ]] && rc=0
+    expect_ok "$rc" "Ratchet re-review"
+    state=$(st ratchet-start "$CHAPTER") || exit 1
+  done
+}
+
 # ─── EDITOR (hard factual gates + NUFs) ────────────────────────────────────
 editor_prompt() {
+  local ratchet_line=""
+  if st fresh "$CHAPTER" ratchet 2>/dev/null; then
+    ratchet_line=", except those that
+   ${RATCHET_REPORT} records as closed: the targeted revision closed them and the Adversarial Reviewer re-checked them"
+  elif st fresh "$CHAPTER" editorial_check 2>/dev/null; then
+    ratchet_line=". The current text comes from an editorial pass: the review of it is
+   ${EDITORIAL_CHECK} (a regression check against the approved text); its BLOCKING findings count as unresolved and
+   ${ADVERSARIAL} is about the earlier text. Footnotes ([^1]...) are part of the chapter: check them like the text"
+  fi
   cat <<ENDPROMPT
 You are THE EDITOR — factual and editorial gate for this book project.
 You do not write prose. You check and score; the runner decides from your numbers.
@@ -985,7 +1372,7 @@ You do not write prose. You check and score; the runner decides from your number
 2. Read ${VALIDATA} — the NUFs (factual and understanding are BLOCCANTE, narrative is QUALITATIVO)
 3. Read ${CHAPTER_FILE}
 4. Read ${EVIDENCE} and ${DOSSIER}
-5. Read ${ADVERSARIAL} — every BLOCKING finding on this text counts as unresolved
+5. Read ${ADVERSARIAL} — every BLOCKING finding on this text counts as unresolved${ratchet_line}
 6. Read ${STYLE_BIBLE} — the 15-question editorial checklist
 7. Read ${LEDGER} — for the separate narrative-variety check
 
@@ -1039,6 +1426,11 @@ run_editor() {
     case $rc in
       0) return 0 ;;
       2)
+        if st ratchet-cleared "$CHAPTER" 2>/dev/null; then
+          err "Editor FAIL on a text the targeted revision or the editorial regression check cleared (${FEEDBACK##*/})."
+          err "No rewrite from scratch: the author decides how to proceed."
+          exit 2
+        fi
         attempt=$((attempt + 1))
         if [[ $attempt -ge $MAX_RETRIES ]]; then
           circuit_breaker "Editor FAIL (attempt ${attempt})"
@@ -1061,7 +1453,14 @@ run_editor() {
 reviewer_prompt() {
   local mode="$1" target mode_rules voice
   voice=$(voice_rules)
-  if [[ "$mode" == "VERIFY" ]]; then
+  if [[ "$mode" == "VERIFY" ]] && ! $DRY_RUN && st ratchet-cleared "$CHAPTER" 2>/dev/null; then
+    target="$REVIEW_VERIFY"
+    mode_rules="LOCKED TEXT: the targeted revision (ratchet), or the regression check after an editorial pass, cleared
+this text and the Adversarial Reviewer re-checked every changed paragraph; the Editor passed it. Score and verify it, but do NOT modify ${CHAPTER_FILE} at all: any byte
+changed rejects the review. Put every edit you would suggest in a section titled ${AUTHOR_PROPOSALS_TITLE} in
+${REVIEW_VERIFY}: for each, the exact quote, the proposed wording and the reason. The author decides on them.
+PASS approves the text as it is; CORRECTIONS stops the chapter for the author with your proposals."
+  elif [[ "$mode" == "VERIFY" ]]; then
     target="$REVIEW_VERIFY"
     mode_rules="VERIFY MODE: the current text is your own earlier rewrite, already re-checked by the Adversarial
 Reviewer and the Editor. Do NOT modify ${CHAPTER_FILE} at all: any byte changed rejects the review.
@@ -1141,6 +1540,11 @@ run_reviewer_verify() {
   require_ready reviewer_verify
   local rc=0
   run_tracked "$CHAPTER" reviewer_verify reviewer "$(reviewer_prompt VERIFY)" || rc=$?
+  if [[ $rc -eq 2 ]]; then
+    err "The Reviewer scored the locked text below PASS. Its proposed edits are in ${REVIEW_VERIFY##*/}"
+    err "under ${AUTHOR_PROPOSALS_TITLE}: the author decides (edit by hand, then ./ralph.sh ${CHAPTER} adopt)."
+    exit 2
+  fi
   expect_ok "$rc" "Verify-only review"
   $DRY_RUN || ok "Chapter ${CHAPTER}: REVIEWED"
 }
@@ -1154,8 +1558,8 @@ run_book_light() {
     return 0
   fi
   if ! $FORCE && ! $DRY_RUN && st fresh "$CHAPTER" book_light 2>/dev/null; then
-    err "Chapter ${CHAPTER} is BOOK_REVIEW_BLOCKED for this text. Revise it, or rerun the light pass with --force."
-    exit 2
+    light_blocked_next
+    return 0
   fi
   require_ready book_light
 
@@ -1183,8 +1587,9 @@ ENDPROMPT
   case $rc in
     0) $DRY_RUN || ok "Chapter ${CHAPTER}: APPROVED" ;;
     2)
-      err "Chapter ${CHAPTER}: BOOK_REVIEW_BLOCKED (unjustified repetitions). See ${BOOK_REVIEW##*/}."
-      exit 2
+      warn "Chapter ${CHAPTER}: BOOK_REVIEW_BLOCKED (unjustified repetitions). See ${BOOK_REVIEW##*/}."
+      light_blocked_next
+      return 0
       ;;
     *) expect_ok "$rc" "Book-level light pass" ;;
   esac
@@ -1194,6 +1599,16 @@ ENDPROMPT
   if (( approved > 0 && approved % 3 == 0 )); then
     warn "${approved} chapters approved: time for a global pass (./ralph.sh book_review)."
   fi
+}
+
+# A text the light pass blocked: one repetition fix; a block on the fixed text goes to the author.
+light_blocked_next() {
+  if st light-fix-chain "$CHAPTER" 2>/dev/null; then
+    err "Chapter ${CHAPTER}: BOOK_REVIEW_BLOCKED again after a repetition fix. See ${BOOK_REVIEW##*/}:"
+    err "the author decides (edit by hand, then ./ralph.sh ${CHAPTER} adopt)."
+    exit 2
+  fi
+  run_light_fix
 }
 
 run_book_review() {
@@ -1256,6 +1671,346 @@ run_review_all() {
   [[ $failed -eq 0 ]]
 }
 
+# ─── EDITORIAL PASS (on an APPROVED chapter) ───────────────────────────────
+# Author's decision (11 December 2026): one editorial pass rewrites an approved chapter in the book's voice,
+# guided by a reader's review (reader_review_N.md), and may move detail into footnotes. Accuracy is not
+# re-litigated: the Adversarial Reviewer checks the new text only for regressions against the approved text,
+# its closed findings and the ledger; regressions go through the ratchet. Then the usual gates approve it again.
+editorial_prompt() {
+  local voice; voice=$(voice_rules)
+  cat <<ENDPROMPT
+You are THE WRITER, in an editorial pass on a chapter that has already passed every factual gate.
+The facts are settled. This pass changes how the chapter reads: selection, order, voice, rhythm, ending.
+
+${voice}
+
+## Read These Files
+1. Read ${STYLE_BIBLE} — the persona, its activation phrase, the section on irony and the editorial principles
+2. Read ${READER_REVIEW} — an independent reader's review of this chapter: what weighs on the reader, what to cut,
+   move into a note or explain, and what must be preserved. It is your editorial plan; you may disagree with a
+   point only where following it would cost accuracy
+3. Read ${CHAPTER_FILE} — the approved text you are rewriting, in place
+4. Read ${LOCKED_FINDINGS} — the corrections the approved text was cleared on (the Adversarial Reviewer's findings
+   the targeted revision closed, with the accepted wording) and the claims corrected in the ledger
+5. Read ${EVIDENCE} and ${DOSSIER} — every material claim, number and quote comes from them
+6. Read ${PRD} — section 2 (the reader) and section 7 (causal contribution, merit, influence, responsibility)
+7. Read ${VALIDATA} — the chapter's NUFs and central question
+8. Read ${LEDGER} — what the other chapters already did (openings, structures, endings)
+9. Read ${BOOK_REVIEW} — the Book-level Reviewer's notes. A condition an earlier note puts on this chapter (an
+   opening, an ending, a device or a cadence to change) is part of your plan, as binding as the reader's review
+
+## What the pass does
+- Tell the reader early why the chapter matters, then give the data that serve it. Not every verified fact belongs
+  in the text: keep what the reader needs to follow the story and the argument.
+- Move secondary detail (series of figures, variant readings, secondary names, scholarly attributions repeated for
+  every sentence) into footnotes, or cut it. A footnote carries only what the ledger carries.
+- Keep the person on stage: what the sources make them do, say and decide.
+- Express uncertainty with verbs and grammar, not with repeated disclaimers; never raise the certainty of a claim.
+- The ending closes the arc the opening opened; it does not open a new subject.
+- Titled sections, short, where they help the reader find the way.
+- Irony only as STYLE_BIBLE.md allows it: from two attested facts set side by side; never at victims or the reader;
+  none in passages on death, violence or persecution; one sentence, not a register.
+
+## What the pass must not do
+- Change the substance, qualification, attribution or degree of certainty of any factual statement; add a fact, a
+  number or a quote the ledger does not carry; invent a scene, a dialogue, a thought, a feeling, a gesture.
+- Undo a correction listed in ${LOCKED_FINDINGS}: where you keep that statement, keep its corrected substance (you
+  may reword it or move it into a note); you may cut it only if you cut the whole statement.
+- Drop a passage the reader's review lists as one to preserve, unless you say why in your result.
+- Write phrases about the research process ("questo capitolo", "le fonti di questo capitolo", "resta fuori",
+  "conviene guardare", "ed è un'ipotesi"): the method is applied, not narrated.
+- Write claim ids (C01...) anywhere in the chapter.
+- Leave a condition of the Book-level Reviewer's notes unmet without saying why in your result.
+
+## Footnotes
+Standard Markdown footnotes: a marker [^1] in the text, numbered 1, 2, 3... in order of first use; the definitions
+after the running text, at the end of ${CHAPTER_FILE}, one paragraph each, starting with the marker ([^1]: ...).
+A note gives the detail or the source the text leaves out (author, work, date, page where the ledger has it).
+
+Do not edit ${EVIDENCE}, ${DOSSIER} or any other file than ${CHAPTER_FILE}.
+ENDPROMPT
+}
+
+editorial_check_prompt() {
+  cat <<ENDPROMPT
+You are THE ADVERSARIAL REVIEWER for this book project, checking an editorial pass for regressions.
+You do not judge or edit prose. The approved text passed your full review and the targeted revision; the Writer has
+now rewritten it for the reader (selection, order, voice, footnotes). You check that no fact got worse.
+
+## Read These Files
+1. Read ${APPROVED_TEXT} — the approved text, before the editorial pass
+2. Read ${CHAPTER_FILE}, and ${PARAGRAPHS}: the new text split into numbered paragraphs (P01, P02...; each
+   footnote definition is a paragraph too)
+3. Read ${LOCKED_FINDINGS} — the blocking findings the approved text was cleared on, with the accepted wording
+4. Read ${EVIDENCE} and ${DOSSIER}
+5. Read ${PRD} — section 7 (causal contribution, merit, influence, responsibility are distinct)
+6. Read ${INSTRUCTION} — section 3, Adversarial Reviewer
+
+## What counts as a regression (BLOCKING)
+Compare every factual statement of the new text, footnotes included, with the approved text and the ledger:
+- a finding of ${LOCKED_FINDINGS} whose problem is back (a correction undone or blurred);
+- a statement whose substance, qualification, attribution or degree of certainty changed (a tradition told as
+  documented, a "probably" lost, a contested figure given as settled, a reconstruction turned into a scene);
+- a fact, number, quote or attribution the ledger does not carry, or a number changed;
+- an invented scene, dialogue, thought, feeling, gesture, weather or setting;
+- a causal conclusion, or a judgement of merit or responsibility, stronger than the evidence;
+- irony aimed at victims, or in a passage on death, violence or persecution, or that misstates a fact.
+A cut is not a regression: a statement removed altogether is allowed, unless its removal makes what remains
+misleading. A statement moved into a footnote is judged in the footnote. Problems present word for word in the
+approved text were already cleared: do not raise them again. For a statement that changed, open the original source
+cited in the ledger when it is accessible to you; a source you could not check never counts as verified.
+Classify each finding as manuscript_error, dossier_misreading, inadequate_source, inaccessible_source or
+contested_interpretation.
+
+## Output: Write ${EDITORIAL_CHECK}
+For each locked finding: kept, cut or regressed, with the sentence of the new text that keeps it. Then one finding per
+regression, as a heading "### B-01 · claim ids · class · BLOCKING" followed by the exact quote, the paragraph ids,
+the problem and the minimum correction; ADVISORY notes after them (A-01...). Do not modify ${CHAPTER_FILE}.
+ENDPROMPT
+}
+
+run_editorial_check() {
+  divider "🗡️  EDITORIAL REGRESSION CHECK — Chapter ${CHAPTER}"
+  if ! $DRY_RUN && st fresh "$CHAPTER" ratchet 2>/dev/null; then
+    ok "The targeted revision closed every regression of the editorial pass. Skipping."
+    return 0
+  fi
+  if ! $FORCE && ! $DRY_RUN && st passed "$CHAPTER" editorial_check 2>/dev/null; then
+    ok "The regression check passed for this text. Skipping (--force to redo)."
+    return 0
+  fi
+  if ! $DRY_RUN && st fresh "$CHAPTER" editorial_check 2>/dev/null && ! $FORCE; then
+    warn "Regressions found on this text: targeted revision of the paragraphs they name (ratchet)."
+    run_ratchet
+    return 0
+  fi
+  require_ready editorial_check
+  local rc=0
+  run_tracked "$CHAPTER" editorial_check adversarial "$(editorial_check_prompt)" || rc=$?
+  case $rc in
+    0) return 0 ;;
+    5)
+      warn "The editorial pass regressed on some facts: targeted revision of the paragraphs they name (ratchet)."
+      run_ratchet
+      ;;
+    *) expect_ok "$rc" "Editorial regression check" ;;
+  esac
+}
+
+light_fix_prompt() {
+  local voice; voice=$(voice_rules)
+  cat <<ENDPROMPT
+You are THE WRITER, removing the repetitions of earlier chapters that the Book-level Reviewer's light pass found
+not justified. The chapter has passed every other gate and its facts are settled: change as little as you can.
+
+${voice}
+
+## Read These Files
+1. Read ${BOOK_NOTE} — the light pass on the current text: which repetitions are not justified, and how to unblock
+2. Read ${REVIEW_VERIFY} (or ${REVIEW} if that is the one that exists) — the Reviewer's proposals the note refers to
+3. Read ${LEDGER} and ${BOOK_REVIEW} — what the other chapters did, and the conditions earlier notes set
+4. Read ${CHAPTER_FILE} — the text you edit, in place
+5. Read ${LOCKED_FINDINGS} — the corrections the text was cleared on
+6. Read ${EVIDENCE} and ${DOSSIER} — every material claim comes from them
+7. Read ${STYLE_BIBLE}
+
+## Rules
+- Change only the sentences that carry a repetition the note marks as not justified, following its way to
+  unblock: where it prefers one of the Reviewer's proposals, apply that proposal. Every other paragraph stays
+  exactly as it is, byte for byte. The note's optional suggestions may be applied only inside the same paragraphs.
+- Do not create a new echo of another chapter: the ledger records their openings, structures and endings.
+- Change no fact, qualification, attribution or degree of certainty; add no fact, number or quote the ledger does
+  not carry; undo no correction listed in ${LOCKED_FINDINGS}; invent no scene, thought, feeling or gesture.
+- No phrases about the research process; no claim ids. Keep the footnotes numbered in order of first use.
+
+Do not edit any file other than ${CHAPTER_FILE}.
+ENDPROMPT
+}
+
+run_light_fix() {
+  divider "✍️  REPETITION FIX — Chapter ${CHAPTER}"
+  require_ready editorial
+  local rc=0
+  run_tracked "$CHAPTER" editorial writer1 "$(light_fix_prompt)" || rc=$?
+  expect_ok "$rc" "Repetition fix"
+  run_editorial_check
+  run_editor
+  run_reviewer_flow
+  run_book_light
+}
+
+run_editorial_pass() {
+  divider "✍️  EDITORIAL PASS — Chapter ${CHAPTER}"
+  if ! $DRY_RUN && st light-blocked "$CHAPTER" 2>/dev/null; then
+    run_light_fix
+    return 0
+  fi
+  if $DRY_RUN || $FORCE || ! st editorial-done "$CHAPTER"; then
+    if ! $DRY_RUN && [[ "$(st reader-stage "$CHAPTER")" == "review" ]]; then
+      # The pass starts from the independent reader's review of this very text.
+      local rrc=0
+      run_reader_phase reader || rrc=$?
+      case $rrc in
+        0|5) ;;
+        7) exit 7 ;;
+        *) expect_ok "$rrc" "Reader review" ;;
+      esac
+    fi
+    require_ready editorial
+    local rc=0
+    run_tracked "$CHAPTER" editorial writer1 "$(editorial_prompt)" || rc=$?
+    expect_ok "$rc" "Editorial pass"
+  else
+    ok "The editorial pass already rewrote this chapter: continuing with its checks (--force for a new pass)."
+  fi
+  run_editorial_check
+  run_editor
+  run_reviewer_flow
+  run_book_light
+  $DRY_RUN || st lint "$CHAPTER" || true
+  ok "Editorial pass complete — Chapter ${CHAPTER}: $($DRY_RUN && echo DRY-RUN || st state "$CHAPTER")"
+}
+
+# ─── READER LOOP ───────────────────────────────────────────────────────────
+reader_prompt() {
+  cat <<'ENDPROMPT'
+You are an independent editorial reviewer for an Italian non-fiction book: fifteen biographical chapters on people who changed history, each chapter readable on its own. You have exactly two files in the working directory: capitolo.md (one chapter, in Italian) and lettore.md (the target-reader profile). You have nothing else: no sources, no research notes, no earlier reviews, and you must not look for any. Read the whole chapter as that reader would.
+
+Your job is to say how the chapter works for that reader, not whether the facts are right. Do not fact-check and do not rewrite: never produce replacement prose longer than a short phrase used to illustrate an action.
+
+Write your review in Italian, in Markdown, with these parts:
+
+1. **Giudizio d'insieme** (one paragraph): what the chapter achieves for this reader and what most limits it.
+2. **Punteggi qualitativi** (0-10, one line of reason each): incipit e domanda centrale; struttura e orientamento; densità e selezione delle informazioni; ritmo; chiarezza per il non specialista; voce e prosa; presenza della persona; conclusione; complessivo.
+3. **Rilievi strutturati**: a numbered list. For each finding give exactly these fields:
+   - **Dove:** section or position, plus the first words of the passage quoted exactly;
+   - **Gravità:** alta / media / bassa (alta = it makes the reader stop reading or misunderstand the point);
+   - **Problema per il lettore:** what the reader experiences, concretely;
+   - **Azione proposta:** what the author should do (cut, move, compress into a note, explain, reorder...), without writing the new text;
+   - **Da preservare:** what must survive the change (an idea, a nuance of certainty, a detail that works).
+   Order the findings by gravity. Report what you actually find; 8 to 20 findings is typical, fewer is fine.
+4. **Da non toccare**: the passages and choices that work best and should be kept as they are, with the first words quoted.
+5. **Lunghezza**: the chapter's approximate length and, if you think it should change, a target in words with the reason.
+
+Use one Markdown heading (##) for each part. Address no one: write the review impersonally.
+Do not modify any file. Your final message is the review itself, nothing else.
+ENDPROMPT
+}
+
+reader_profile() {
+  echo "# Profilo del lettore"
+  echo ""
+  awk '/^## 2\./{f=1; next} /^## /{if (f) exit} f' "$PRD"
+}
+
+# The reader runs outside the book, read-only, with only the chapter and the reader profile. The
+# runner writes its result file; ralph_state.py reads the verdict from the review itself.
+run_reader_phase() {
+  local phase="$1" out
+  [[ "$phase" == "reader" ]] && out="$READER_CHECK" || out="$READER_SCORE"
+  local log_file; log_file=$(log_run "$phase")
+  log "Running ${phase}... (log: ${log_file##*/})"
+  if $DRY_RUN; then
+    CURRENT_PHASE="$phase"
+    run_agent reader "$(reader_prompt)" "$log_file"
+    ok "[DRY-RUN] Would run the reader on a copy of the chapter and the reader profile only"
+    return 0
+  fi
+  require_ready "$phase"
+  CURRENT_INPUT_SHA=$(st begin "$CHAPTER" "$phase") || { err "Cannot start ${phase} for ${CHAPTER}."; exit 1; }
+  CURRENT_CHAPTER="$CHAPTER"
+  CURRENT_PHASE="$phase"
+  CURRENT_RESULT=$(st result-path "$CHAPTER" "$phase")
+  local tmp rc=0
+  tmp=$(mktemp -d)
+  cp "$CHAPTER_FILE" "$tmp/capitolo.md"
+  reader_profile > "$tmp/lettore.md"
+  if [[ -n "${RALPH_AGENT_MOCK:-}" ]]; then
+    local prompt_file; prompt_file=$(mktemp)
+    reader_prompt > "$prompt_file"
+    RALPH_PHASE="$phase" RALPH_MODEL_PHASE=reader RALPH_CHAPTER="$CHAPTER" RALPH_RESULT_FILE="$CURRENT_RESULT" \
+      RALPH_INPUT_SHA="$CURRENT_INPUT_SHA" RALPH_PROMPT_FILE="$prompt_file" RALPH_BOOK_DIR="$PROJECT_DIR" \
+      RALPH_READER_DIR="$tmp" RALPH_READER_OUT="$tmp/review.md" \
+      "$RALPH_AGENT_MOCK" > "$log_file" 2>&1 || rc=$?
+    rm -f "$prompt_file"
+  else
+    resolve_phase_runtime reader
+    codex exec \
+      --model "$RESOLVED_PROVIDER_MODEL" \
+      -c "model_reasoning_effort=\"${RESOLVED_REASONING}\"" \
+      --sandbox read-only \
+      --ephemeral \
+      --skip-git-repo-check \
+      -C "$tmp" \
+      -o "$tmp/review.md" \
+      "$(reader_prompt)" < /dev/null > "$log_file" 2>&1 || rc=$?
+  fi
+  if [[ $rc -eq 0 && -s "$tmp/review.md" ]]; then
+    # A reader that greets someone at the start (global instructions of the CLI) loses the greeting.
+    python3 - "$tmp/review.md" "$out" <<'PYEOF'
+import re, sys
+text = open(sys.argv[1], encoding="utf-8").read().strip() + "\n"
+text = re.sub(r"^((?:#.*\n+)?)(?:Capitan[oa]|Comandante)\s*,\s*(\w)", lambda m: m.group(1) + m.group(2).upper(), text, count=1)
+open(sys.argv[2], "w", encoding="utf-8").write(text)
+PYEOF
+  else
+    [[ $rc -eq 0 ]] && rc=1
+    err "The reader (codex) failed with code ${rc}: no other reviewer stands in. See ${log_file##*/}."
+    grep -m3 -iE 'usage limit|quota|rate limit|ERROR' "$log_file" >&2 || tail -3 "$log_file" >&2
+  fi
+  rm -rf "$tmp"
+  st reader-finish "$CHAPTER" > /dev/null
+  local code=0 summary
+  summary=$(st commit "$CHAPTER" "$phase" "$rc") || code=$?
+  if [[ $code -eq 0 ]]; then ok "$summary"; else warn "$summary"; fi
+  if [[ $rc -ne 0 ]]; then
+    return 7
+  fi
+  return $code
+}
+
+run_reader_loop() {
+  divider "📖  INDEPENDENT READER — Chapter ${CHAPTER}"
+  if $DRY_RUN; then
+    run_reader_phase reader
+    ok "[DRY-RUN] Would run its findings of high and medium gravity through the ratchet, approve the text again and re-score it"
+    return 0
+  fi
+  local stage rc n=0
+  while (( n++ < 8 )); do
+    stage=$(st reader-stage "$CHAPTER") || exit 1
+    case "$stage" in
+      review)
+        rc=0
+        run_reader_phase reader || rc=$?
+        case $rc in
+          0|5) ;;
+          7) return 7 ;;
+          *) expect_ok "$rc" "Reader review" ;;
+        esac
+        ;;
+      ratchet) run_ratchet ;;
+      verify) run_editor; run_reviewer_flow; run_book_light ;;
+      rescore)
+        rc=0
+        run_reader_phase reader_rescore || rc=$?
+        [[ $rc -eq 7 ]] && return 7
+        expect_ok "$rc" "Reader re-score"
+        ;;
+      done)
+        ok "Reader loop complete — Chapter ${CHAPTER}: $(st reader-summary "$CHAPTER")"
+        return 0
+        ;;
+      *)
+        err "The reader reads an APPROVED chapter (chapter ${CHAPTER} is $(st state "$CHAPTER"))."
+        exit 1
+        ;;
+    esac
+  done
+  err "Reader loop did not settle for chapter ${CHAPTER} (stage ${stage})."
+  exit 1
+}
+
 # ─── FULL PIPELINE ─────────────────────────────────────────────────────────
 run_full_pipeline() {
   log "Starting full pipeline — Chapter ${CHAPTER}"
@@ -1265,14 +2020,22 @@ run_full_pipeline() {
   echo ""
 
   run_architect
-  run_researcher
-  run_architect2
-  run_writer1
-  run_writer2
+  RATCHET_FOLLOWS=true
+  if ! $DRY_RUN && [[ "$(st route "$CHAPTER")" == "ratchet" ]]; then
+    # A BLOCKING review of this text, an open ratchet, or a text the ratchet produced: the
+    # writing chain is not run again; only the paragraphs of the blocking findings change.
+    run_ratchet
+  else
+    run_researcher
+    run_architect2
+    run_writer1
+    run_writer2
+  fi
   run_adversarial
   run_editor
   run_reviewer_flow
   run_book_light
+  run_reader_loop || exit $?
 
   echo ""
   ok "Pipeline complete — Chapter ${CHAPTER}: $($DRY_RUN && echo DRY-RUN || st state "$CHAPTER")"
@@ -1301,9 +2064,14 @@ case "$PHASE" in
   writer1)     run_writer1 ;;
   writer2)     run_writer2 ;;
   adversarial) run_adversarial ;;
+  ratchet)     run_ratchet ;;
   editor)      run_editor ;;
   reviewer)    run_reviewer_flow ;;
   book_light)  run_book_light ;;
+  reader)      run_reader_loop || exit $? ;;
+  editorial)   run_editorial_pass ;;
+  editorial_check) run_editorial_check ;;
+  lint)        st lint "$CHAPTER" ;;
   book_review) run_book_review ;;
   review_all)  run_review_all ;;
   status)      show_status ;;
@@ -1311,7 +2079,7 @@ case "$PHASE" in
   pilot_status) st pilot-status ;;
   *)
     err "Unknown phase: ${PHASE}"
-    echo "Valid phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | editor | reviewer | book_light | status | adopt"
+    echo "Valid phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | ratchet | editorial | editor | reviewer | book_light | lint | status | adopt"
     exit 1
     ;;
 esac

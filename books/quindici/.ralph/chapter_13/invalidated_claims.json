@@ -1,0 +1,42 @@
+{
+  "C02": {
+    "reason": "Benjamin Johnson (2022, Ch. 10, pp. 93, 106) never states that Haber became full professor (ordinarius) 'intorno al 1905' (p. 93 reports extraordinarius in 1898 without giving 1905/1906 for ordinarius, and p. 106 slips by calling the 1898 appointment 'full professor five years earlier' relative to 1903); Nobel Foundation (1966) and Friedrich & Hoffmann (2017, p. 50) unanimously agree on 1906.",
+    "claim": "Nel 1892 Haber si convertì al cristianesimo a Jena; dal 1894 al 1911 lavorò alla Technische Hochschule di Karlsruhe (abilitazione 1896, extraordinarius 1898, ordinario entro il 1905-1906) e nel 1905 pubblicò Thermodynamik technischer Gasreaktionen.",
+    "at": "2026-12-10T18:47:42+0100"
+  },
+  "C17": {
+    "reason": "Benjamin Johnson (2022, Ch. 8) never mentions Max Bauer, Erich von Falkenhayn, the Sept 1914 committee, Neuve-Chapelle, Lodz, or Flanders and cites Friedrich & James (2017) itself rather than being an independent corroboration; moreover, Friedrich & James (2017, p. 26) attribute the shift to lethal chemicals ('incapacitate permanently') to Falkenhayn and specify that Falkenhayn's skepticism targeted cylinder-cloud delivery rather than lethal gas in general.",
+    "claim": "L'iniziativa iniziale della guerra chimica tedesca partì da Max Bauer ed Erich von Falkenhayn (OHL) nel settembre 1914 con un comitato che non includeva Haber; falliti gli irritanti non letali (dopo gli usi francesi dell'agosto 1914 e tedeschi a Neuve-Chapelle e Łódź), fu però Haber a proporre il cloro letale rilasciato da bombole e a convincere i generali nelle Fiandre contro lo scetticismo iniziale di Falkenhayn.",
+    "at": "2026-12-10T18:47:42+0100"
+  },
+  "C22": {
+    "reason": "Friedrich & James (2017, p. 30 and note 3, mislocated as p. 29 in C22) cite only Haber (1920) in note 3 (not Hoffmann 2014) and explicitly state that Haber 'followed his maxim ... personally' and 'applied it to his entire institute' (repeated in Friedrich & Hoffmann 2017, p. 54, n. 9), contradicting C22/P42's omission of his personal adoption of Archimedes as a normative wartime model.",
+    "claim": "La massima 'Im Frieden der Menschheit, im Kriege dem Vaterland' ('In pace all'umanità, in guerra alla patria') è citata dalla storiografia su Haber in riferimento all'atteggiamento di Archimede.",
+    "at": "2026-12-10T18:47:42+0100"
+  },
+  "C23": {
+    "reason": "Friedrich & Hoffmann (2017, pp. 54-63 & Table 1, reproducing ZAAC 2016) directly contradict C23 on four points: (1) Haber departed for the Eastern Front on the evening of May 2 (not May 3); (2) no primary farewell letters survive ('there are no primary sources available, such as farewell letters') and the shooting occurred the night of May 1-2; (3) no contemporary family letters about the suicide exist (the contemporary 1915 letters are by Edith Hahn and Lise Meitner, while family recollections date from 1957-1970); (4) the chemical-warfare motive was not invented in 1993 by von Leitner (it appears in Krassa 1957, Franck 1958, Goran 1967, Mendelssohn 1973), and Friedrich & Hoffmann's own conclusion (p. 63) includes chemical warfare as a contributing factor.",
+    "claim": "Il 1° maggio 1915 Clara Immerwahr scrisse lettere d'addio e il 2 maggio 1915 si sparò nel giardino di casa con la pistola di servizio di Haber (trovata dal figlio Hermann); il 3 maggio Haber partì per il fronte orientale. Che si sia uccisa per protesta contro la guerra chimica è tradizione tarda (von Leitner 1993) non provata dalle fonti coeve secondo Friedrich e Hoffmann (2016, 2017).",
+    "at": "2026-12-10T18:47:42+0100"
+  },
+  "C26": {
+    "reason": "USHMM Holocaust Encyclopedia articles do not name Walter Heerdt, Bruno Tesch, Gerhard Peters, the 1926 patent, or Zyklon A; Degesch was founded in March 1919 (not 1917, when TASCH operated); Gerhard Peters received his PhD in 1925 and joined Degesch only in 1928 (after patent DE 438818 was filed June 20, 1922 and granted Dec 27, 1926), so he was not a co-developer of Zyklon B; and standard scholarship documents both Haber's direct leadership of TASCH/founding of Degesch until 1920 and Bruno Tesch's 1915-1920 tenure as Haber's personal assistant at KWI.",
+    "claim": "Nel dopoguerra il KWI di Haber lavorò su fumiganti cianidrici (Zyklon A, 1917-1920) con la Degesch; per aggirare le restrizioni di Versailles, negli anni Venti i chimici della Degesch Walter Heerdt (brevetto 1926), Bruno Tesch e Gerhard Peters svilupparono il Zyklon B per la disinfestazione commerciale.",
+    "at": "2026-12-10T18:47:42+0100"
+  },
+  "C30": {
+    "reason": "Biographical records on Hermann Haber directly contradict C30's claim that he emigrated to the United States in 1935: he lived in France through the 1930s and fled occupied France via Marseille and the Caribbean to immigrate to the United States in 1941.",
+    "claim": "Membri della famiglia allargata di Haber (inclusi discendenti della sorellastra Frieda Glücksmann) morirono nella Shoah (Auschwitz, Dachau); il figlio Hermann Haber, emigrato negli USA nel 1935, si suicidò nel novembre 1946 a Watertown, New York.",
+    "at": "2026-12-10T18:47:42+0100"
+  },
+  "C31": {
+    "reason": "Liquid ammonia has a density of ~0.64-0.68 g/mL, so ~80 g/h and ~125 mL/h are equivalent mass/volume values rather than conflicting figures; furthermore, Fritz Haber's 1920 Nobel Lecture (p. 337) never mentions the July 2, 1909 demonstration (giving general 200-atm laboratory performance criteria), and Smil (1999) quotes only an excerpt with ellipsis of the July 3, 1909 letter.",
+    "claim": "Sulla resa oraria della dimostrazione del 2 luglio 1909 le fonti divergono: Haber (1920) indica ~5% di NH3 e 'several grams per hour per cm3' di camera riscaldata, Smil (1999) e Johnson (2022) attestano solo il gocciolamento continuo per ~5 ore, mentre fonti web secondarie riportano ~80 g/h oppure ~125 ml/h (500-600 g totali).",
+    "at": "2026-12-10T18:47:42+0100"
+  },
+  "C09": {
+    "reason": "Benjamin Johnson (2022, Ch. 12, pp. 150, 152-153) directly contradicts C09's locator (p. 150 records only the March 6, 1908 signing of the two contracts, whereas the late-1908 renegotiation, Le Rossignol's 40% share, the 1913 per-kilo conversion, and the 1923 settlement appear on pp. 152-153) and shows that Haber's 1913 royalty rate of 1-1.5 pfennig/kg was lowered to 0.8 pfennig/kg in 1919 (with deferred compensation) and eroded to virtually nothing by 1923 hyperinflation, refuting P17's new claim that he received 1-1.5 pfennig/kg until 1923.",
+    "claim": "Il 6 marzo 1908 Haber firmò due accordi con la BASF (rinegoziati a fine 1908 in 23.000 marchi/anno per 10 anni, 8.000 marchi forfait per la sintesi diretta e 10% dei profitti netti, poi convertiti in 1-1,5 pfennig/kg nel 1913 e liquidati nel 1923 con ingresso nel CdA) e riconobbe a Robert Le Rossignol il 40% dei profitti tecnici.",
+    "at": "2026-12-11T00:48:06+0100"
+  }
+}
