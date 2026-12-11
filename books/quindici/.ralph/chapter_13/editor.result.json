@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "chapter": "13",
+  "phase": "editor",
+  "input_sha256": "e235d97a2def666da432c49d7150e0ee74825e7d277448c17941b235e81f3f77",
+  "verdict": "PASS",
+  "factual_gates": {
+    "unsupported_claims": 0,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 0,
+    "misleading_attributions": 0,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 0
+  },
+  "nufs": [
+    {
+      "id": "N1",
+      "category": "factual",
+      "score": 1,
+      "note": "Il filo del pane è dato con date, cifre e fonti verificabili contro evidence_chapter_13.yaml: Crookes 1898 (C05); Le Chatelier 1901/brevetto 1903, con la ricostruzione di Johnson separata da ciò che Haber disse nella lezione Nobel (C06); la polemica con Nernst del 1907 e le misure del 1908 (C07); Frank-Caro e Birkeland-Eyde con le quote del 1913 (C08); i contratti del 6 marzo 1908 e la quota di Le Rossignol (C09); la prova del 2 luglio 1909 con presenti, assente, pressione, catalizzatore, durata e la lettera del 3 luglio citata alla lettera, senza resa oraria data come certa (C10, C31, nota 3); Bosch e Mittasch (C11); Oppau, 9 settembre 1913 (C12); blocco, Salpeterversprechen (1914-15) distinto dal secondo accordo del 1916 per Leuna, 105.000 tonnellate (C13); produzione con anni e unità, ammoniaca vs azoto contenuto tenuti distinti (C14); le quote di popolazione come stime con autore e anno (C15); i costi UE-27 con il perimetro esatto, aggregato vs sola agricoltura (C16). Nessuna delle correzioni chieste dalla revisione avversariale (B-05, B-06, B-08, B-09, B-11) è stata reintrodotta."
+    },
+    {
+      "id": "N2",
+      "category": "factual",
+      "score": 1,
+      "note": "Il filo del gas è dato con date, cifre e fonti verificate: l'avvio dell'OHL nel settembre 1914 senza Haber, gli irritanti francesi e tedeschi, la decisione di Falkenhayn di passare agli agenti letali e la proposta di Haber del cloro da bombole per risparmiare munizioni (C17, corretto per B-03: nessuna falsa corroborazione di Johnson); Ypres, 22 aprile 1915, con ora, luogo, bombole, tonnellate, fronte, divisioni colpite, direzione tecnica di Haber e promozione a capitano dopo l'attacco (C18); la forbice dei morti con le sue fonti nominate, senza cifra unica (C32); l'istituto militarizzato, il fosgene, l'iprite del 13 luglio 1917 contro il parere di Haber e i totali di guerra (C19); la difesa del 1920-1923 (C20); il Protocollo di Ginevra (C21); la massima con il suo contesto corretto, senza il rovesciamento interpretativo denunciato in B-06 (C22); il Nobel e le proteste (C24)."
+    },
+    {
+      "id": "N3",
+      "category": "factual",
+      "score": 1,
+      "note": "Il tronco comune e la catena del Zyklon sono dati con date, nomi e limiti corretti: origini, conversione, Karlsruhe (ordinariato 1906, senza la falsa divergenza con Johnson di B-05) e Dahlem (C01, C02, C04); il dottorato e il matrimonio di Clara Immerwahr (C03); i fatti della notte fra il 1° e il 2 maggio 1915, con la partenza di Haber la sera del 2 maggio e senza le lettere d'addio presentate come fatto certo (C23, corretto per B-01 e B-02); l'oro dal mare (C25); la catena TASCH (1917-1919) → Degesch (marzo 1919, Haber presidente fino al 1920) → Zyklon A → Heerdt/Zyklon B (brevetto 1922/1926, senza la falsa attribuzione a Peters e all'USHMM di B-04) → uso delle SS dal settembre 1941, Tesch giustiziato nel 1946 (C26, C27); dimissioni del 30 aprile 1933, Cambridge, Basilea (C28); commemorazione del 1935 e intitolazione dell'istituto (C29); la famiglia nei campi e la morte di Hermann nel 1946, con l'errore cronologico del 1935 eliminato (C30, corretto per B-10)."
+    },
+    {
+      "id": "N4",
+      "category": "understanding",
+      "score": 1,
+      "note": "Il lettore distingue, per ciascun filo, ciò che fu di Haber da ciò che fu di predecessori e rivali (Crookes, Le Chatelier, Nernst, Frank e Caro, Birkeland ed Eyde), di Le Rossignol (la prova e la quota economica, non un ruolo tecnico non attribuibile che il testo non inventa), di Bosch, Mittasch e della BASF, dello Stato e dei comandi (Bauer, Falkenhayn, Ludendorff), degli scienziati dei reparti, dei chimici della Degesch e delle SS. Il capitolo non suggerisce quanto del risultato finale spetti a Haber e non collassa gli anelli del Zyklon in una colpa."
+    },
+    {
+      "id": "N5",
+      "category": "understanding",
+      "score": 1,
+      "note": "Lungo le tre catene (dalla prova di laboratorio al 48%, dalla proposta del cloro ai totali di guerra, dal Zyklon A all'uso delle SS) il capitolo tiene separati contributo causale, merito, influenza e responsabilità senza spiegarli come categorie: il Nobel e le proteste restano giudizi dei contemporanei paralleli, non equivalenti; il primo anello del Zyklon (TASCH/Degesch) non diventa responsabilità per l'ultimo (le SS, dopo la morte di Haber); il peso proporzionale dei morti da gas (meno dell'1%) non attenua la scelta di Haber a Ypres."
+    },
+    {
+      "id": "N6",
+      "category": "understanding",
+      "score": 1,
+      "note": "Il testo marca con la grammatica, non con etichette, ciò che è documentato, tradizione o ricostruzione: la lettera del 1909 e le rese riportate dopo come ricostruzioni incerte (C31, corrette contro B-07: niente falsa contraddizione fisica fra 80 g/h e 125 mL/h); la forbice dei morti di Ypres con le fonti nominate; il movente di Clara Immerwahr dato come tradizione tarda rispetto ai fatti coevi, con la cronologia reale della sua emersione (1957-1973, poi von Leitner 1993); il 48% come stima di modelli, non misura; la massima con la sua occasione e il suo vero significato secondo le fonti. Il controfattuale su Haber resta esplicitamente non risolto."
+    },
+    {
+      "id": "N7",
+      "category": "understanding",
+      "score": 1,
+      "note": "Il capitolo spiega perché fissare l'azoto dell'aria contava e che cosa servì, con il registro: la scarsità di azoto fissato e il salnitro cileno (C05, C13); i limiti energetici dei processi concorrenti (C08); le rese minime a pressione ordinaria nella polemica Haber-Nernst (C07); pressione, catalizzatore e ciclo continuo in laboratorio (C07, C10); acciaio, idrogeno e catalizzatore al ferro in fabbrica (C11)."
+    },
+    {
+      "id": "N8",
+      "category": "narrative",
+      "score": null,
+      "note": "I due fili restano interi: il pane si restringe su Haber dopo il 1909 e il gas si allarga su di lui dopo il settembre 1914, mostrato dall'ordine dei fatti (il comitato senza Haber, Mittasch presente alla prova mentre Bosch è assente, Hahn nei reparti del gas e poi sul podio della commemorazione) senza che il testo lo dichiari. L'apertura sulla scena di Karlsruhe costruita su un'assenza, senza data e luogo come formula d'attacco, e la chiusura sulla memoria fatta da altri (Planck, Hahn, von Laue) rispettano l'architettura validata ed evitano l'eco dei capitoli 1 e 6 (nessuna frase sul grado di certezza, nessun dibattito aperto in chiusura). Clara Immerwahr ha un beat proprio, trattata come chimica e non come strumento retorico contro Haber. L'ironia (i contratti BASF già firmati prima della prova; il compenso al chilo dopo l'uscita dal controllo) nasce dall'accostamento di fatti attestati, non dall'aggettivo, e non tocca le vittime. Nessuna scena oltre Karlsruhe e Ypres, nessuna sintesi finale imposta, nessuna domanda retorica."
+    }
+  ]
+}

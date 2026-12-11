@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "chapter": "1",
+  "phase": "editor",
+  "input_sha256": "af1772d54a77d8a2334222fc8a6ab8cf82d294c41ce547dba7bfa9f44371e711",
+  "verdict": "FAIL",
+  "factual_gates": {
+    "unsupported_claims": 2,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 4,
+    "misleading_attributions": 2,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 8
+  },
+  "nufs": [
+    {
+      "id": "N1",
+      "category": "factual",
+      "score": 0.5,
+      "note": "L'apertura data correttamente editto Yuan 1313, sessione metropolitana 1904, esame di palazzo, editto Qing 2 settembre 1905 e sospensione dal 1906, senza aggiungere firmatari o scene; ma la descrizione del programma del 1313 introdotta nello stesso blocco e' incompleta (riduce il programma ai Quattro Libri, omettendo il Classico a scelta fra i Cinque previsto da Yuanshi 81 e confermato da Mingshi 70 per i Ming: rilievo bloccante 2 dell'adversarial review)."
+    },
+    {
+      "id": "N2",
+      "category": "factual",
+      "score": 0,
+      "note": "Quattro dei sei gruppi di claim coperti da questo NUF sono toccati da rilievi bloccanti non risolti: C36 (programma del 1313 ridotto e responsabilita' spostata su un editto Yuan, rilievi 2 e 3), C51 (motivazione del Xin Tangshu negata, rilievo 5), C52 (scala d'esame del Goryeo fusa erroneamente, rilievo 1), C41 (date vietnamite 1915/1918 senza fonte ammissibile, rilievo 7)."
+    },
+    {
+      "id": "N3",
+      "category": "factual",
+      "score": 0,
+      "note": "Il capitolo si contraddice sulle 'alte cariche' negando una conferma pre-Han del sikou che il registro (C04) riconosce e che il capitolo stesso usa altrove (rilievo 4); attribuisce ai compilatori del Lunyu un anonimato che lo Hanshu 30 smentisce (C11/C16/C17, rilievo 6); e aggiunge un comparativo di frequenza non sostenuto sul lessico attribuito a Confucio (C26, rilievo 8)."
+    },
+    {
+      "id": "N4",
+      "category": "understanding",
+      "score": 0.5,
+      "note": "La confusione fra l'editto Yuan del 1313 e la responsabilita' delle corti Ming e Qing per il programma dei secoli successivi (rilievo 3) rende meno netta, in quel punto, la distinzione fra chi controllo' che cosa e quando."
+    },
+    {
+      "id": "N5",
+      "category": "understanding",
+      "score": 0.5,
+      "note": "I rilievi su Corea (scala d'esame fusa, rilievo 1) e Vietnam (date di fine non sostenute, rilievo 7) intaccano la possibilita' di valutare con precisione le dimensioni diffusione e controllo per quelle aree, pur restando leggibile il quadro generale delle altre dimensioni."
+    },
+    {
+      "id": "N6",
+      "category": "understanding",
+      "score": 0.5,
+      "note": "In due punti il grado di certezza presentato al lettore e' piu' netto di quanto le fonti permettano: l'anonimato dei compilatori del Lunyu (rilievo 6, contraddetto dallo Hanshu) e il comparativo 'piu' spesso' sul lessico attribuito (rilievo 8, non sostenuto da alcuna fonte del registro)."
+    },
+    {
+      "id": "N7",
+      "category": "narrative",
+      "score": null,
+      "note": "Il percorso a ritroso resta percepibile e leggibile, senza scene inventate, simmetrie di trionfo/fallimento o morale conclusiva: la funzione narrativa qualitativa e' soddisfatta. I problemi del capitolo non sono di forma ma di precisione fattuale sui documenti istituzionali, segnalati nei cancelli e nei NUF fattuali e di comprensione."
+    }
+  ]
+}

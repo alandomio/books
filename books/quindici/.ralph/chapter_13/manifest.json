@@ -1,0 +1,826 @@
+{
+  "chapter": "13",
+  "history": [
+    {
+      "at": "2026-12-10T16:47:54+0100",
+      "phase": "researcher",
+      "status": "ok",
+      "summary": "RESEARCHER DONE (32 claims)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-10T17:10:57+0100",
+      "phase": "architect2",
+      "status": "ok",
+      "summary": "ARCHITECT2 DONE (32 claims cited)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-10T17:17:33+0100",
+      "phase": "writer1",
+      "status": "ok",
+      "summary": "WRITER1 DONE",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-10T17:21:09+0100",
+      "phase": "writer2",
+      "status": "ok",
+      "summary": "WRITER2 DONE",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-10T18:47:42+0100",
+      "phase": "adversarial",
+      "status": "ok",
+      "summary": "ADVERSARIAL BLOCKING (11 blocking, 6 advisory, 7 claims invalidated, 10 sources inaccessible)",
+      "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-10T18:54:50+0100",
+      "phase": "ratchet_research",
+      "status": "ok",
+      "summary": "RATCHET RESEARCH DONE (changed C02, C06, C13, C16, C17, C22, C23, C26, C30, C31; added none)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-10T18:57:25+0100",
+      "phase": "ratchet_revise",
+      "status": "ok",
+      "summary": "RATCHET REVISE DONE (11 units; paragraphs changed: P04, P08, P16, P26, P27, P31, P33, P34, P37, P41, P42, P50, P53, P57)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-10T19:23:49+0100",
+      "phase": "ratchet",
+      "status": "ok",
+      "summary": "RATCHET PASS: 11 blocking findings closed in 1 iterations",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-10T19:23:49+0100",
+      "phase": "ratchet_review",
+      "status": "ok",
+      "summary": "RATCHET ITERATION 1 CONVERGED: open blocking findings 11 -> 0 (accepted U1, U2, U3, U4, U5, U6, U7, U8, U9, U10, U11, rejected none)",
+      "verdict": "CONVERGED"
+    },
+    {
+      "at": "2026-12-10T19:28:50+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=10.0/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-10T19:40:56+0100",
+      "phase": "reviewer_verify",
+      "status": "ok",
+      "summary": "REVIEWER VERIFY PASS 49/60",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-10T19:48:01+0100",
+      "phase": "book_light",
+      "status": "ok",
+      "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-11T00:31:51+0100",
+      "phase": "editorial",
+      "status": "ok",
+      "summary": "EDITORIAL DONE (3823 -> 3300 words in the text, 32 notes)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T00:48:06+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK BLOCKING (9 blocking, 5 advisory, 1 claims invalidated, 5 sources inaccessible); closed findings kept 11, cut 0, regressed 0",
+      "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-11T00:50:22+0100",
+      "phase": "ratchet_research",
+      "status": "ok",
+      "summary": "RATCHET RESEARCH DONE (changed C08, C09, C10, C11, C13, C18, C19, C20; added none)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T00:51:52+0100",
+      "phase": "ratchet_revise",
+      "status": "ok",
+      "summary": "RATCHET REVISE DONE (9 units; paragraphs changed: P05, P17, P58, P61, P64, P66, P68, P75, P79, P80, P83)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T01:00:25+0100",
+      "phase": "ratchet_review",
+      "status": "ok",
+      "summary": "RATCHET ITERATION 1 PROGRESS: open blocking findings 9 -> 1 (accepted U1, U3, U4, U5, U6, U7, U8, U9, rejected U2)",
+      "verdict": "PROGRESS"
+    },
+    {
+      "at": "2026-12-11T01:00:52+0100",
+      "phase": "ratchet_research",
+      "status": "ok",
+      "summary": "RATCHET RESEARCH DONE (changed none; added none)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T01:01:37+0100",
+      "phase": "ratchet_revise",
+      "status": "ok",
+      "summary": "RATCHET REVISE DONE (1 units; paragraphs changed: P17, P61, P68)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T01:07:36+0100",
+      "phase": "ratchet",
+      "status": "ok",
+      "summary": "RATCHET PASS: 9 blocking findings closed in 2 iterations",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-11T01:07:36+0100",
+      "phase": "ratchet_review",
+      "status": "ok",
+      "summary": "RATCHET ITERATION 2 CONVERGED: open blocking findings 1 -> 0 (accepted U1, rejected none)",
+      "verdict": "CONVERGED"
+    },
+    {
+      "at": "2026-12-11T01:12:10+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=10.0/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-11T01:22:20+0100",
+      "phase": "reviewer_verify",
+      "status": "ok",
+      "summary": "REVIEWER VERIFY PASS 51/60",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-11T01:29:52+0100",
+      "phase": "book_light",
+      "status": "ok",
+      "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+      "verdict": "PASS"
+    }
+  ],
+  "lineage": [
+    {
+      "at": "2026-12-10T17:21:09+0100",
+      "by": "writer2",
+      "sha": "ab9c74ad0f39fa5a86e5133acb8bc80fd8218f48001433d6aa3a32ae91703b70"
+    },
+    {
+      "at": "2026-12-10T19:23:49+0100",
+      "by": "ratchet",
+      "sha": "1bab312a1a3f064e1d775628b1b631a09ae7c50aabd256e6cb348125b0679c6d"
+    },
+    {
+      "at": "2026-12-11T00:31:51+0100",
+      "by": "editorial",
+      "sha": "5ff44edcb80026144a7bfe8eee68761b6e3141a91eea76ce99b009e8ea46f21c"
+    },
+    {
+      "at": "2026-12-11T01:00:25+0100",
+      "by": "ratchet",
+      "sha": "028906376e9be9e165857ed1cde20ce0e623a3c63c3ac73ef7ff86e59080d061"
+    },
+    {
+      "at": "2026-12-11T01:07:36+0100",
+      "by": "ratchet",
+      "sha": "739f22a7b8850cbefd72844f75b9581960b5514f824a20a98b886336d6a173e2"
+    }
+  ],
+  "phases": {
+    "adversarial": {
+      "at": "2026-12-10T18:47:42+0100",
+      "details": {
+        "advisory": 6,
+        "blocking": 11,
+        "findings": [
+          {
+            "claim_ids": [
+              "C23"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C23 against Friedrich & Hoffmann (2017, pp. 54-55, 60) and revise P31 and P33: correct Haber's departure date to the evening of May 2 (updating P31's heading accordingly), place the shooting in the night between May 1 and May 2, and remove 'Il 1° maggio 1915 scrisse lettere d'addio' as an attested primary fact (or state that no farewell letters survive).",
+            "id": "B-01",
+            "paragraphs": [
+              "P31",
+              "P33"
+            ],
+            "problem": "Against Friedrich & Hoffmann (2017, pp. 54-55, 60, reproducing ZAAC 2016) and Science History Institute ('Casualty of War', Ryan Carty 2012): (1) Haber departed for the Eastern Front on the evening of May 2, 1915 ('the same day (May 2)', confirmed by Lise Meitner's May 6, 1915 letter), NOT on May 3, falsifying both P33 and the section heading P31 ('Dal 1° al 3 maggio 1915'); (2) presenting 'Il 1° maggio 1915 scrisse lettere d'addio' as an attested primary fact contradicts Friedrich & Hoffmann (p. 55: 'there are no primary sources available, such as farewell letters') and draws on a magazine intern's dramatic opening line (which itself notes 'The letters did not survive'); Friedrich & Hoffmann (p. 54) also place the shooting during the night of May 1-2 rather than 'La mattina del 2 maggio'.",
+            "quote": "Il 1° maggio 1915 scrisse lettere d'addio. La mattina del 2 maggio si sparò nel giardino di casa, a Dahlem, con la pistola di servizio del marito. La trovò il figlio, Hermann. Il 3 maggio Haber partì per il fronte orientale."
+          },
+          {
+            "claim_ids": [
+              "C23"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C23 and revise P34 to specify the actual contemporary letters examined (Edith Hahn and Lise Meitner in May 1915, plus Clara's earlier letters, not contemporary family letters about the suicide), clarify that von Leitner (1993) crystallized a monocausal pacifist narrative already voiced in earlier testimonies/books (1950s-1970s), and accurately reflect Friedrich & Hoffmann's conclusion that contemporary sources do not support a single-cause political-protest reading while leaving chemical warfare among possible contributing factors.",
+            "id": "B-02",
+            "paragraphs": [
+              "P34"
+            ],
+            "problem": "Against Friedrich & Hoffmann (2017, pp. 55-63 & Table 1 p. 56): (1) there are NO extant contemporary ('coeve') family letters about Clara's suicide (pp. 55, 63 explicitly note the absence of family diaries/correspondence; contemporary 1915 letters are by Edith Hahn and Lise Meitner, plus Clara's earlier 1909/Jan 1915 letters, while family recollections by Krassa, Noack, and Charlotte Haber date from 1957-1970); (2) the thesis linking Clara's suicide to chemical warfare did NOT originate 'almost eighty years later' in 1993 with von Leitner, as Friedrich & Hoffmann's Table 1 (p. 56) and pp. 55, 57 document it in Hans Krassa (1957), James Franck (1958), Morris Goran (1967), and Kurt Mendelssohn (1973); (3) Friedrich & Hoffmann's own conclusion (p. 63) does not exclude chemical warfare, attributing the suicide to a multi-causal 'catastrophic failure' including 'the death and destruction of the war itself, amplified by the perversions of chemical warfare'.",
+            "quote": "Bretislav Friedrich e Dieter Hoffmann, nel 2016 e nel 2017, sono tornati alle lettere coeve, di Lise Meitner, di Edith Hahn e dei familiari, e hanno concluso che quelle fonti non provano quel movente. È una tradizione tarda, di quasi ottant'anni dopo."
+          },
+          {
+            "claim_ids": [
+              "C17"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C17 (remove Johnson 2022 as independent corroboration for the Sept 1914 Bauer/Falkenhayn committee; reflect Friedrich & James p. 26 accurately on Falkenhayn's decision for lethal chemicals and skepticism toward cylinder-cloud release) and revise P26 (removing 'e Johnson concorda') and P27 (stating Falkenhayn's decision to move to lethal agents and clarifying what his skepticism concerned).",
+            "id": "B-03",
+            "paragraphs": [
+              "P26",
+              "P27"
+            ],
+            "problem": "Against Benjamin Johnson (2022, full text & Ch. 8, pp. 66-68) and Friedrich & James (2017, p. 26): (1) Benjamin Johnson never mentions Max Bauer, Erich von Falkenhayn, a Sept 1914 committee without Haber, Neuve-Chapelle, Lodz, or Flanders, and for his brief mention of Haber proposing chlorine he cites Friedrich & James (2017) itself — making 'e Johnson concorda' in P26 (and Johnson's 'indipendente' listing in C17) false; (2) in Friedrich & James (p. 26), it was Falkenhayn himself who decided after Lodz to move from irritants to lethal chemicals ('incapacitate permanently'), and Haber — having joined Falkenhayn's committee with Emil Fischer — proposed chlorine and (bowing to ammunition shortages, though preferring shells) cylinder-cloud release; Falkenhayn's skepticism targeted cylinder-cloud deployment specifically, not lethal gas in general.",
+            "quote": "L'iniziativa fu di Max Bauer, dell'Alto Comando, e di Erich von Falkenhayn, e prese la forma di un comitato di cui Haber non faceva parte. Lo ricostruiscono Bretislav Friedrich e Jeremiah James, e Johnson concorda."
+          },
+          {
+            "claim_ids": [
+              "C26"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C26 using proper scholarly/patent sources (removing false attribution to USHMM, fixing the 1917-1919 TASCH -> 1919 Degesch chronology, removing Gerhard Peters as a 1920s co-inventor of Zyklon B, and recording Haber's role in TASCH/Degesch up to 1920 and Bruno Tesch's 1915-1920 KWI tenure while maintaining PRD § 7's separation from the 1941 SS use) and revise P53 accordingly.",
+            "id": "B-04",
+            "paragraphs": [
+              "P53"
+            ],
+            "problem": "Against Benjamin Johnson (2022, p. 68), USHMM Holocaust Encyclopedia ('Gassing Operations', 'Auschwitz'), German Patent DE 438818, and historiography on TASCH/Degesch: (1) P53 falsely attributes the names of Heerdt, Tesch, and Peters to USHMM, which names Degesch but not those chemists, the 1926 patent, or Zyklon A; (2) Gerhard Peters (b. 1900) earned his PhD only in 1925 and joined Degesch in 1928 — six years after Walter Heerdt filed patent DE 438818 (June 20, 1922; granted Dec 27, 1926) — so Peters did not co-develop Zyklon B in the early 1920s; (3) Degesch was founded in March 1919 (out of the 1917 wartime TASCH), making 'Fra il 1917 e il 1920 ... lavorò con la Degesch' anachronistic; (4) claiming 'Né Johnson né le schede del museo dicono quale fosse la parte personale di Haber nei rapporti con la Degesch, né se Heerdt, Tesch o Peters fossero passati per il suo istituto' disguises a research gap as an archival unknown, concealing established facts (Haber chaired TASCH and initiated Degesch until 1920; Bruno Tesch worked at Haber's KWI from 1915 to March 1920 as Haber's personal assistant).",
+            "quote": "Negli anni Venti tre chimici della Degesch, Walter Heerdt, che nel 1926 ne ebbe il brevetto, Bruno Tesch e Gerhard Peters, svilupparono un prodotto successivo, lo Zyklon B, per la disinfestazione commerciale."
+          },
+          {
+            "claim_ids": [
+              "C02"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C02 to state Ordinarius in 1906 (removing the misread 'intorno al 1905' attribution to Johnson) and revise P16 to give 1906 cleanly.",
+            "id": "B-05",
+            "paragraphs": [
+              "P16"
+            ],
+            "problem": "Against Benjamin Johnson (2022, Ch. 10, pp. 93, 106), Nobel Foundation (1966), and Friedrich & Hoffmann (2017, p. 50): Johnson never states that Haber became full professor (ordinarius) 'intorno al 1905'. On p. 93 Johnson reports only the 1896 Habilitation and 1898 extraordinarius post, and on p. 106 (discussing 1903) slips by calling the 1898 post 'having been made a full professor five years earlier'. Nobel Foundation (1966), Friedrich & Hoffmann (2017, p. 50), and standard biographies unanimously agree Haber became Ordinarius at Karlsruhe in 1906. C02 and P16 manufacture a nonexistent '1905' claim and a false source conflict.",
+            "quote": "Fu abilitato nel 1896, divenne *extraordinarius* nel 1898 e professore ordinario intorno al 1905 secondo Johnson, nel 1906 secondo la Fondazione Nobel."
+          },
+          {
+            "claim_ids": [
+              "C22"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C22 (fix locator to p. 30 n. 3, remove Hoffmann 2014 from note 3's citation, preserve Haber's personal adoption of the maxim via Archimedes's example) and revise P42 to remove the erroneous Hoffmann attribution and state accurately that Haber invoked Archimedes as the model/justification for his own wartime commitment.",
+            "id": "B-06",
+            "paragraphs": [
+              "P42"
+            ],
+            "problem": "Against Friedrich & James (2017, p. 30 and note 3, mislocated as p. 29 in C22) and Friedrich & Hoffmann (2017, p. 54 and note 9): (1) the very sentence carrying note 3 on p. 30 states 'Haber not only followed his maxim \"In peace for mankind, in war for the fatherland\" personally, but applied it to his entire institute and promptly redirected its resources toward projects relevant to the war' — Haber invoked Archimedes in his 1920 text precisely as his own normative model to justify wartime mobilization; detaching note 3 to claim 'non è uno slogan: è il modo in cui Haber descriveva un atteggiamento che attribuiva a uno scienziato antico' inverts the source's meaning; (2) note 3 cites only Haber (1920), not Hoffmann (2014) (which is cited on p. 29 for war enthusiasm).",
+            "quote": "Letta con il suo riferimento, non è uno slogan: è il modo in cui Haber descriveva un atteggiamento che attribuiva a uno scienziato antico."
+          },
+          {
+            "claim_ids": [
+              "C31"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C31 (note that ~80 g/h and ~125 mL/h are mass/volume equivalents for liquid NH3; clarify Haber 1920 p. 337 gives general 200-atm criteria rather than a July 2, 1909 yield; restrict the silence claim to Smil's published excerpt of the July 3 letter) and revise P04 and P41 accordingly.",
+            "id": "B-07",
+            "paragraphs": [
+              "P04",
+              "P41"
+            ],
+            "problem": "Against Fritz Haber's Nobel Lecture (1920, p. 337), Vaclav Smil (Nature 400, 1999, p. 415), Benjamin Johnson (2022, pp. 151-152), and liquid NH3 density (~0.64-0.68 g/mL): (1) ~80 g/h and ~125 mL/h of liquid ammonia are physically equivalent (125 mL × ~0.64-0.68 g/mL ≈ 80-85 g), NOT conflicting figures that 'non concordano'; (2) Haber's 1920 Nobel Lecture (p. 337) never mentions the July 2, 1909 demonstration — its ~5% and 'several grams per hour per cm3' are general 200-atm laboratory benchmarks, contradicting both P04 and P41 ('diede la sua resa della prova del 1909'); (3) asserting categorically that none of these yields appear in the July 3 letter exceeds the evidence, since only Smil's excerpted translation with an ellipsis ('continuously … All parts') was consulted; also Smil gives 'five hours' without 'dripping', while Johnson gives 'drops' and 'several hours' without 'five hours'.",
+            "quote": "Nella lezione per il Nobel, nel 1920, Haber parlò di circa il 5% di ammoniaca e di «alcuni grammi» l'ora per ogni centimetro cubo di camera riscaldata. Sintesi più recenti scrivono circa 80 grammi l'ora, altre circa 125 millilitri. Smil e Johnson si fermano al gocciolamento continuo e alle cinque ore. Nessuna di queste rese viene dalla lettera del 3 luglio: sono ricostruzioni fatte a distanza, e quale sia quella giusta non si può decidere."
+          },
+          {
+            "claim_ids": [
+              "C16"
+            ],
+            "class": "manuscript_error",
+            "fix": "Revise P50 to state accurately that overall EU-27 Nr damage costs (€70-320B/yr) outweigh agricultural direct benefits (€10-100B/yr), while for agriculture alone estimated damages (€20-150B/yr) are compared with direct N-fertilizer benefits to farmers (€10-100B/yr) across wide overlapping ranges.",
+            "id": "B-08",
+            "paragraphs": [
+              "P50"
+            ],
+            "problem": "Against C16 ('contro', not 'superano') and Sutton & van Grinsven (2011, European Nitrogen Assessment, Summary for Policy Makers, Main messages & § 6 ¶¶ 51-52): (1) two overlapping uncertainty ranges [20, 150] and [10, 100] cannot mathematically support the flat claim that the first exceeds ('superano') the second; (2) in Sutton & van Grinsven (2011), 'outweigh' is used exclusively in the Main messages to compare OVERALL EU-27 Nr environmental costs across all sectors (€70-320B/yr) against agricultural direct benefits; for agriculture alone (§ 6 ¶ 52), the source explicitly writes only that agricultural Nr damage (€20-150B/yr) 'can be compared with a benefit of N-fertilizer for farmers of €10-€100 billion per year, with considerable uncertainty'.",
+            "quote": "Per la sola agricoltura i danni, fra 20 e 150 miliardi, superano i benefici diretti, fra 10 e 100 miliardi."
+          },
+          {
+            "claim_ids": [
+              "C06"
+            ],
+            "class": "manuscript_error",
+            "fix": "Revise P08 to separate Johnson's technical reconstruction from what Haber actually recalled in his 1920 Nobel Lecture (Le Chatelier's 1901 work, abandonment after failed attempts, and obscure French patent under a foreign name).",
+            "id": "B-09",
+            "paragraphs": [
+              "P08"
+            ],
+            "problem": "Against Fritz Haber's Nobel Lecture (June 2, 1920, p. 339) and Benjamin Johnson (2022, Ch. 9, p. 80): placing 'Lo ricordò Haber stesso, nella lezione per il Nobel' directly after those details falsely attributes to Haber specifics he never stated. In his 1920 Nobel Lecture (p. 339), Haber wrote only that by 1901 Le Chatelier had considered temperature and pressure, abandoned the matter after failure of first attempts, and published his deliberations in an obscure French patent under a foreign name. The 100 bar, 600 °C, iron catalyst, explosion, 1903 date, and 'erroneous' results come solely from Johnson (2022, p. 80).",
+            "quote": "Nel 1901 Henry Le Chatelier si spinse fino a 100 bar e 600 °C, su ferro; un'esplosione distrusse l'apparato. Il brevetto francese che ne ricavò nel 1903 poggiava su dati sbagliati. Lo ricordò Haber stesso, nella lezione per il Nobel."
+          },
+          {
+            "claim_ids": [
+              "C30"
+            ],
+            "class": "inadequate_source",
+            "fix": "Correct C30 against authoritative Haber biographies (replacing 1935 with Hermann Haber's stay in France and 1941 emigration to the United States) and revise P57 to remove 'Nello stesso 1935'.",
+            "id": "B-10",
+            "paragraphs": [
+              "P57"
+            ],
+            "problem": "Relying solely on unreferenced tertiary web summaries (Encyclopedia.pub / JewishGen), C30 and P57 introduce a six-year chronological error and build a spurious narrative link ('Nello stesso 1935...') to P56's Jan 1935 ceremony. Hermann Haber did NOT emigrate to the United States in 1935: he lived in France through the 1930s and only escaped occupied France via Marseille and the Caribbean to immigrate to the United States in 1941 (before his suicide in Watertown, NY, in Nov 1946).",
+            "quote": "Nello stesso 1935 Hermann Haber, il figlio, emigrò negli Stati Uniti."
+          },
+          {
+            "claim_ids": [
+              "C13"
+            ],
+            "class": "inadequate_source",
+            "fix": "Ground C13 in an adequate scholarly history of BASF/WWI nitrates and revise P37 to distinguish the 1914-1915 Salpeterversprechen (expanding Oppau for synthetic nitrates) from the subsequent 1916 decision to build the second plant at Leuna.",
+            "id": "B-11",
+            "paragraphs": [
+              "P37"
+            ],
+            "problem": "C13 relies on an unverified generic tertiary citation ('Archivi storici su Salpeterversprechen e Leunawerke', with no author, title, or URL) for the Salpeterversprechen and 35M-mark loan, neither of which appears in C13's two scholarly sources (Johnson 2022; Friedrich & James 2017). From this inadequate base, P37 conflates two separate wartime phases: the late-1914/early-1915 Salpeterversprechen (35M marks initial loan) financed the wartime conversion and expansion of the existing Oppau plant for synthetic nitrates, whereas the second plant at Leuna (construction May 1916, production April 1917) arose from a separate, larger 1916 agreement when Oppau proved insufficient and vulnerable to French air raids.",
+            "quote": "Lo Stato strinse allora con Bosch un accordo noto come *Salpeterversprechen*, la promessa del salnitro: prestiti statali per 35 milioni di marchi. Ne nacque un secondo impianto, a Leuna, presso Merseburg."
+          }
+        ],
+        "inaccessible_sources": [
+          "C01: Dietrich Stoltzenberg (1994/2004), Margit Szöllösi-Janze (1998), and primary civil/Leo Baeck archival files on Paula Haber and half-sisters not accessible in full text, so not verified directly",
+          "C10: Original German archival manuscript of Fritz Haber's July 3, 1909 letter to BASF (BASF Corporate Archive, Ludwigshafen) not accessible in full text (only Vaclav Smil's 1999 excerpted English translation was verified), so not verified in full",
+          "C15: Full paywalled PDF of Jan Willem Erisman et al. (Nature Geoscience 1(10), 2008, pp. 636-639) not accessible directly (verified via abstract and Hannah Ritchie's OWID article), so not verified in full",
+          "C20: Original German full text of Fritz Haber's Fünf Vorträge aus den Jahren 1920-1923 (Berlin: Springer, 1924) not accessible directly (verified only through quotations in Friedrich & James 2017), so not verified directly",
+          "C22: Original German full texts of Fritz Haber (Die chemische Industrie 43, 1920, pp. 350-352) and Dieter Hoffmann (2014) not accessible directly (verified only via Friedrich & James 2017), so not verified directly",
+          "C24: Full monographs of Stoltzenberg and Szöllösi-Janze and primary Allied protest petitions against the 1918 Nobel Prize not accessible directly, so not verified directly",
+          "C28: Original archival text of Haber's April 30, 1933 resignation letter in the Archiv der Max-Planck-Gesellschaft not accessible directly (verified via Nobel Foundation 1966 and secondary MPG summaries), so not verified directly",
+          "C29: Original archival text of Max Planck's Feb 6, 1935 memorandum on the Jan 29, 1935 Harnack-Haus memorial in the Archiv der Max-Planck-Gesellschaft not accessible directly (verified via secondary MPG summaries), so not verified directly",
+          "C30: Primary Yad Vashem victim files and Stoltzenberg/Szöllösi-Janze full biographical accounts on extended family victims and Hermann Haber not accessible directly, so not verified directly",
+          "C31: Full original archival text of Haber's July 3, 1909 letter and Royal Society Publishing full article not accessible directly, so not verified directly"
+        ],
+        "invalidated": [
+          "C02",
+          "C17",
+          "C22",
+          "C23",
+          "C26",
+          "C30",
+          "C31"
+        ],
+        "summary": "ADVERSARIAL BLOCKING (11 blocking, 6 advisory, 7 claims invalidated, 10 sources inaccessible)"
+      },
+      "inputs": {
+        "chapter": "ab9c74ad0f39fa5a86e5133acb8bc80fd8218f48001433d6aa3a32ae91703b70",
+        "dossier": "0aa76f3b77200f2aaec7a6d60bc045df2ce7d97bbe084d8be7bf83fc88d8f467",
+        "evidence": "befba20ffd4f42cd6359e99cf106698856d55a126ca4155b10d945a3a71979d7",
+        "validata": "ee6c35be67687e5ea763cbaaa3ddc33c786e2f4a2c1fb46252daeac7e9fdab18"
+      },
+      "outputs": {
+        "adversarial": "ed8c50199050a155a6152cc77805b3c0228626bfd381c3b229471ffa35ad32f6"
+      },
+      "status": "ok",
+      "verdict": "BLOCKING"
+    },
+    "architect2": {
+      "at": "2026-12-10T17:10:57+0100",
+      "details": {
+        "summary": "ARCHITECT2 DONE (32 claims cited)"
+      },
+      "inputs": {
+        "dossier": "0aa76f3b77200f2aaec7a6d60bc045df2ce7d97bbe084d8be7bf83fc88d8f467",
+        "evidence": "befba20ffd4f42cd6359e99cf106698856d55a126ca4155b10d945a3a71979d7",
+        "struttura": "fa68e8e95dbef5cc83f2cf5ab12636cac5ba336b88d3781e27779add457538e7"
+      },
+      "outputs": {
+        "validata": "ee6c35be67687e5ea763cbaaa3ddc33c786e2f4a2c1fb46252daeac7e9fdab18"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "book_light": {
+      "at": "2026-12-11T01:29:52+0100",
+      "details": {
+        "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+        "unjustified": []
+      },
+      "inputs": {
+        "chapter": "739f22a7b8850cbefd72844f75b9581960b5514f824a20a98b886336d6a173e2"
+      },
+      "outputs": {
+        "book_note": "80271547ca4db7b961ece8f8d7549f54687e4db3effc510798c2af6937ac1860",
+        "ledger_entry": "c2a5b1cc44843af4ed75c371dff29f421b99e8bf5327e20884222ff32e8cce9b"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "editor": {
+      "at": "2026-12-11T01:12:10+0100",
+      "details": {
+        "gates": {
+          "fabricated_quotes": 0,
+          "factual_errors": 0,
+          "invented_scenes": 0,
+          "misleading_attributions": 0,
+          "unresolved_adversarial_blocking": 0,
+          "unsupported_causal_conclusions": 0,
+          "unsupported_claims": 0
+        },
+        "reasons": [],
+        "score": 10.0,
+        "summary": "EDITOR PASS score=10.0/10 gates=0"
+      },
+      "inputs": {
+        "adversarial": "ed8c50199050a155a6152cc77805b3c0228626bfd381c3b229471ffa35ad32f6",
+        "chapter": "739f22a7b8850cbefd72844f75b9581960b5514f824a20a98b886336d6a173e2",
+        "dossier": "edaef3c15c1c462c1525686012af85bbb552445b7c8425960efa27e597456bb2",
+        "evidence": "ee2e8f1cc22cc288d3179096f73ed9d41caee3ea175732426f64824a5bf7c701",
+        "validata": "ee6c35be67687e5ea763cbaaa3ddc33c786e2f4a2c1fb46252daeac7e9fdab18"
+      },
+      "outputs": {},
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "editorial": {
+      "at": "2026-12-11T00:31:51+0100",
+      "details": {
+        "notes": 32,
+        "summary": "EDITORIAL DONE (3823 -> 3300 words in the text, 32 notes)",
+        "words_after": 3300,
+        "words_before": 3823
+      },
+      "inputs": {
+        "dossier": "ad1ad145b2c5805101c98384ff0871141fd33dd40db34363637a2af6f3afa420",
+        "evidence": "6fad2e7128aede81bc4273f167b938349390f648d619c306c44b81a7c629ec1d",
+        "reader_review": "89984cb0402e6750fb5fdf2aa7e9b8f916eb3c6b3c2f26f9d206c5615d63d05d",
+        "validata": "ee6c35be67687e5ea763cbaaa3ddc33c786e2f4a2c1fb46252daeac7e9fdab18"
+      },
+      "outputs": {
+        "chapter": "5ff44edcb80026144a7bfe8eee68761b6e3141a91eea76ce99b009e8ea46f21c"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "editorial_check": {
+      "at": "2026-12-11T00:48:06+0100",
+      "details": {
+        "advisory": 5,
+        "blocking": 9,
+        "findings": [
+          {
+            "claim_ids": [
+              "C09"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Update C09 against Johnson (2022, Ch. 12, pp. 150, 152-153) to include the 1919 reduction to 0.8 pfennig/kg and fix the locator to pp. 150, 152-153. Revise P17 so it does not claim 1-1.5 pfennig/kg lasted until 1923; update P61 ([^4]) to 'cap. 12, pp. 150, 152' and P68 ([^11]) to 'cap. 12, pp. 150, 152-153' (mentioning the 1919 reduction to 0.8 pfennig/kg).",
+            "id": "B-01",
+            "paragraphs": [
+              "P17",
+              "P61",
+              "P68"
+            ],
+            "problem": "Against approved_text.md and Benjamin Johnson (2022, Ch. 12, pp. 150, 152-153): (1) P17 newly adds an ironic closing sentence claiming Haber received 1-1.5 pfennig/kg until 1923, whereas Johnson (p. 152-153) states the rate was lowered to 0.8 pfennig/kg in 1919 (with deferred compensation) and rendered essentially worthless by 1923 hyperinflation; (2) P61 ([^4]) and P68 ([^11]) newly cite 'cap. 12, p. 150' (from C09's wrong locator) for Le Rossignol's 40% share, the late-1908 figures, the 1913 per-kilo rate, and the 1923 settlement, whereas p. 150 records only the March 6, 1908 signing and all those contract figures are on pp. 152-153.",
+            "quote": "In fabbrica il processo lo avevano portato Bosch e Mittasch; a Haber, fino al 1923, andavano da uno a un pfennig e mezzo per ogni chilo che ne usciva."
+          },
+          {
+            "claim_ids": [
+              "C10"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Refine C10's locator (Cap. 12, pp. 151-152) and limitations to distinguish Smil (1999, p. 415: sprung bolt and Bosch's departure) from Johnson (2022, Ch. 12, p. 151: bolt, Bosch's departure, and Kranz's presence), and revise P58 ([^1]) accordingly.",
+            "id": "B-02",
+            "paragraphs": [
+              "P58"
+            ],
+            "problem": "Unlike approved_text.md (where Smil and Johnson were cited before Kranz was named), newly added note [^1] (P58) falsely attributes Julius Kranz's presence to Vaclav Smil (Nature 400, 1999, p. 415), who never mentions Kranz, and cites Johnson's Ch. 11.1.6 alongside Ch. 12, whereas the bolt failure, Bosch's departure, and Kranz appear exclusively in Johnson Ch. 12, p. 151 (inherited from imprecise locator/limitations in C10).",
+            "quote": "La partenza di Bosch dopo il cedimento del bullone e la presenza di Kranz le riferiscono Vaclav Smil, «Detonator of the population explosion», *Nature* 400, 29 luglio 1999, p. 415, e Benjamin Johnson, *Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery*, Springer, 2022, capp. 11.1.6 e 12."
+          },
+          {
+            "claim_ids": [
+              "C08"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Add p. 89 to Johnson's locator in C08 (Cap. 4 e Cap. 9, pp. 77-80, 89) and revise P64 ([^7]) to cite Haber's Nobel Lecture (1920, p. 331) for the 16 g N/kWh ceiling and Johnson (cap. 9, pp. 77-80, 89) for the processes and 1913 production figures.",
+            "id": "B-03",
+            "paragraphs": [
+              "P64"
+            ],
+            "problem": "Unlike approved_text.md, newly added note [^7] (P64) drops Haber's 1920 Nobel Lecture from C08 and cites Johnson (2022, capp. 4 e 9, pp. 77-80) as the sole source for all details in the note. Full-text verification proves: (1) '16 grammi di azoto per ogni kilowattora' does NOT appear anywhere in Johnson (2022) and comes exclusively from Haber's 1920 Nobel Lecture, p. 331; (2) the 1913 totals (24,000 t / 3% and 15,000 t / 2%) appear on p. 89 of Johnson (Ch. 9), not pp. 77-80 (omitted in C08's locator).",
+            "quote": "Quello di Birkeland ed Eyde lavorava fra 2000 e 3000 °C, era in funzione dal 1904 e non andava oltre 16 grammi di azoto per ogni kilowattora; nel 1913 fissò 15.000 tonnellate di azoto. Johnson, *Making Ammonia*, capp. 4 e 9, pp. 77-80."
+          },
+          {
+            "claim_ids": [
+              "C09",
+              "C10"
+            ],
+            "class": "manuscript_error",
+            "fix": "Remove the unfounded claim 'resta da stabilire' in P05: either cut the clause (keeping that Le Rossignol did the 1908 measurements and 1909 test with Haber and received a 40% share by agreement) or state accurately what the dossier attests about his engineering role without calling it unestablished.",
+            "id": "B-04",
+            "paragraphs": [
+              "P05"
+            ],
+            "problem": "approved_text.md explicitly scoped its omission to the chapter ('è una distinzione che qui resta aperta'). Dropping 'qui' and rewriting it as 'resta da stabilire' (contrasted with 'la sua quota, invece, è scritta in un accordo') turns a textual cut into a false claim of historical unknowability, contradicting dossier_chapter_13.md ('Le Rossignol ha progettato e costruito le componenti critiche ad alta pressione incluse le valvole a spillo') and Benjamin Johnson (2022, Ch. 11.1.6, p. 137).",
+            "quote": "Quale parte dell'apparato si debba alle sue mani e quale a quelle di Haber resta da stabilire; la sua quota, invece, è scritta in un accordo."
+          },
+          {
+            "claim_ids": [
+              "C11"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Update C11's locators (Bosch 1932, pp. 198-200, 208-209 or pp. 198-209; Johnson Ch. 7, pp. 60-63) and revise P66 ([^9]) to give the accurate page range in Bosch's lecture and cite Johnson Ch. 7 for 'Bosch holes' as well as Mittasch's trials.",
+            "id": "B-05",
+            "paragraphs": [
+              "P66"
+            ],
+            "problem": "Newly added note [^9] (P66, attached to P14 on Bosch's double-walled reactor with 'Bosch holes' and water-gas hydrogen) prints 'pp. 199-201' from C11's locator. Direct check of Carl Bosch's 1932 Nobel Lecture proves pp. 199-201 contain neither water-gas hydrogen (p. 198) nor the double-walled converter with thin soft-steel liner and perforated outer steel jacket (pp. 208-209, figs. pp. 203, 205), and the term 'Bosch holes' comes from Johnson (2022, Ch. 7, p. 60).",
+            "quote": "Carl Bosch, lezione Nobel del 21 maggio 1932, pp. 199-201; sul lavoro di Mittasch anche Johnson, *Making Ammonia*, cap. 7. Le prove di Mittasch furono condotte su 20-24 forni."
+          },
+          {
+            "claim_ids": [
+              "C18"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Update C18's locator for Friedrich & James (2017) to pp. 27-32 (noting pp. 31-32 for the scientists) and revise P75 ([^18]) to cite 'Friedrich e James, pp. 31-32'.",
+            "id": "B-06",
+            "paragraphs": [
+              "P75"
+            ],
+            "problem": "Newly added note [^18] (P75) cites 'Friedrich e James, pp. 27-30' (inherited from C18's locator) specifically for James Franck, Gustav Hertz, and Hans Geiger (plus Otto Hahn in P27). Direct check of Friedrich & James (2017) proves none of those four scientists appears on pp. 27-30; they appear on pp. 31-32 (Fig. 4 p. 31 and text p. 32).",
+            "quote": "Fra gli scienziati di quei reparti c'erano anche James Franck, Gustav Hertz e Hans Geiger. Friedrich e James, pp. 27-30."
+          },
+          {
+            "claim_ids": [
+              "C13"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Update C13's locators to add Johnson Ch. 9 (p. 89) and correct Friedrich & James to pp. 29-30, and revise P79 ([^22]) accordingly.",
+            "id": "B-07",
+            "paragraphs": [
+              "P79"
+            ],
+            "problem": "Newly added note [^22] (P79, attached to P36 covering the 1914 saltpeter blockade, Oppau/Leuna, and the 1917-1918 output of 105,000 t N/yr = ~40% of German nitrogen) prints broken locators inherited from C13: in Johnson (2022), 105,000 t N (~40%) is in Ch. 9, p. 89 (not Chs. 7, 8, or 12); in Friedrich & James (2017), the British blockade of Chilean saltpeter is on pp. 29-30 (not pp. 28-29; p. 28 covers only the Ypres chlorine attack).",
+            "quote": "Werner Abelshauser e altri, *Die BASF: Eine Unternehmensgeschichte*, C.H. Beck, 2002; Johnson, *Making Ammonia*, capp. 7, 8 e 12; Friedrich e James, pp. 28-29."
+          },
+          {
+            "claim_ids": [
+              "C19"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Update C19's locator to pp. 33-42 (noting p. 40 and Table 2 on p. 41) and revise P80 ([^23]) to cite 'Friedrich e James, pp. 33-35, 40 e Tabella 2 a p. 41' (or 'pp. 31-41, Tabella 2 a p. 41').",
+            "id": "B-08",
+            "paragraphs": [
+              "P80"
+            ],
+            "problem": "Newly added note [^23] (P80, attached to P37 on KWI's 10 departments/1,500-2,000 staff, phosgene, July 13, 1917 mustard gas, and Ludendorff) cites 'Friedrich e James, pp. 31-38', dropping 'e Tabella 2' from C19's locator. Direct check of Friedrich & James (2017) proves the 18,100 t German phosgene production figure does NOT appear on pp. 31-38 — it appears solely in Table 2 on p. 41 (while mustard gas July 13, 1917 and Haber's opposition to Ludendorff appear on p. 40).",
+            "quote": "Di fosgene la Germania ne produsse 18.100 tonnellate. I numeri dell'istituto e della produzione sono di Friedrich e James, pp. 31-38."
+          },
+          {
+            "claim_ids": [
+              "C20"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Update C20's locator for Friedrich & James (2017) from pp. 34-37 to pp. 40-41 and revise P83 ([^26]) to cite 'Friedrich e James, pp. 40-41'.",
+            "id": "B-09",
+            "paragraphs": [
+              "P83"
+            ],
+            "problem": "Newly added note [^26] (P83, attached to P42 on Haber's 1920-1923 Reichstag inquiry testimony, lack of regret, shifting legal blame to Falkenhayn, and defending gas as humane) cites 'Friedrich e James, pp. 34-37' (from C20's wrong locator). Direct check of Friedrich & James (2017) proves pp. 34-37 contain none of those topics (they cover Allied gas programs and KWI departments A-E); Haber's postwar stance, Reichstag testimony, Falkenhayn legal blame, and humane-gas defense appear on pp. 40-41.",
+            "quote": "Fritz Haber, *Fünf Vorträge aus den Jahren 1920-1923*, Springer, 1924; Friedrich e James, pp. 34-37; Johnson, *Making Ammonia*, cap. 8, pp. 67-68."
+          }
+        ],
+        "inaccessible_sources": [
+          "C10, C31: Full German archival manuscript of Fritz Haber's July 3, 1909 letter to BASF (BASF Corporate Archive, Ludwigshafen) not accessible directly (only Smil's 1999 excerpted English translation was verified)",
+          "C13: Werner Abelshauser et al., Die BASF: Eine Unternehmensgeschichte (C.H. Beck, 2002) not accessible in full text, so not verified directly",
+          "C15: Full paywalled PDF of Jan Willem Erisman et al. (Nature Geoscience 1, 2008, pp. 636-639) not accessible directly",
+          "C20, C22: Full original German texts of Fritz Haber (Die chemische Industrie 43, 1920; Fünf Vorträge aus den Jahren 1920-1923, 1924) not accessible directly (verified via Friedrich & James 2017)",
+          "C26, C30: Full printed monographs of Dietrich Stoltzenberg (1994/2004), Margit Szöllösi-Janze (1998), and Peter Hayes (2004), plus primary Yad Vashem and MPG archival files, not accessible in full text"
+        ],
+        "invalidated": [
+          "C09"
+        ],
+        "locked_findings": {
+          "B-01": "kept",
+          "B-02": "kept",
+          "B-03": "kept",
+          "B-04": "kept",
+          "B-05": "kept",
+          "B-06": "kept",
+          "B-07": "kept",
+          "B-08": "kept",
+          "B-09": "kept",
+          "B-10": "kept",
+          "B-11": "kept"
+        },
+        "summary": "EDITORIAL CHECK BLOCKING (9 blocking, 5 advisory, 1 claims invalidated, 5 sources inaccessible); closed findings kept 11, cut 0, regressed 0"
+      },
+      "inputs": {
+        "approved_text": "1bab312a1a3f064e1d775628b1b631a09ae7c50aabd256e6cb348125b0679c6d",
+        "chapter": "5ff44edcb80026144a7bfe8eee68761b6e3141a91eea76ce99b009e8ea46f21c",
+        "dossier": "ad1ad145b2c5805101c98384ff0871141fd33dd40db34363637a2af6f3afa420",
+        "evidence": "6fad2e7128aede81bc4273f167b938349390f648d619c306c44b81a7c629ec1d",
+        "locked_findings": "2c5e4d402d38d8b85fdd544707a8fcc220892080958e48e64fa0cae6a30e6c0b",
+        "validata": "ee6c35be67687e5ea763cbaaa3ddc33c786e2f4a2c1fb46252daeac7e9fdab18"
+      },
+      "outputs": {
+        "editorial_check": "ea36d0c7b00c3de3a2cf3c18f9a7f19567cb98409de5cdca329c0a1e6c0bf5af"
+      },
+      "status": "ok",
+      "verdict": "BLOCKING"
+    },
+    "ratchet": {
+      "at": "2026-12-11T01:07:36+0100",
+      "details": {
+        "blocking": 0,
+        "iterations": 2,
+        "summary": "RATCHET PASS: 9 blocking findings closed in 2 iterations"
+      },
+      "inputs": {
+        "dossier": "edaef3c15c1c462c1525686012af85bbb552445b7c8425960efa27e597456bb2",
+        "evidence": "ee2e8f1cc22cc288d3179096f73ed9d41caee3ea175732426f64824a5bf7c701",
+        "validata": "ee6c35be67687e5ea763cbaaa3ddc33c786e2f4a2c1fb46252daeac7e9fdab18"
+      },
+      "outputs": {
+        "chapter": "739f22a7b8850cbefd72844f75b9581960b5514f824a20a98b886336d6a173e2"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "ratchet_research": {
+      "at": "2026-12-11T01:00:52+0100",
+      "details": {
+        "summary": "RATCHET RESEARCH DONE (changed none; added none)"
+      },
+      "inputs": {
+        "ratchet_state": "f33b788003a5e2a6d0708e6028a13281b1750cf4c646ff9b918ac1009615896b"
+      },
+      "outputs": {},
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "ratchet_review": {
+      "at": "2026-12-11T01:07:36+0100",
+      "details": {
+        "open_after": 0,
+        "open_before": 1,
+        "summary": "RATCHET ITERATION 2 CONVERGED: open blocking findings 1 -> 0 (accepted U1, rejected none)"
+      },
+      "inputs": {
+        "evidence": "ee2e8f1cc22cc288d3179096f73ed9d41caee3ea175732426f64824a5bf7c701",
+        "patch": "bbde193f14cb04a5ee20105047ae322c5513b1f62cab394a825bc5666081418e",
+        "ratchet_state": "c2113322dbf750352e44c970880914f388b20ca1aaf157a09294534804acf9f2",
+        "units": "875155590ca8a3fbed54b98e4514bd0b9c8b9f74ebfe3ddf16c7ffa92ab6219a"
+      },
+      "outputs": {
+        "ratchet_notes": "ebbfe2c8ae81eeb1472496eae0155e5afd9d3540ab69407a9523786f05354850"
+      },
+      "status": "ok",
+      "verdict": "CONVERGED"
+    },
+    "ratchet_revise": {
+      "at": "2026-12-11T01:01:37+0100",
+      "details": {
+        "summary": "RATCHET REVISE DONE (1 units; paragraphs changed: P17, P61, P68)"
+      },
+      "inputs": {
+        "dossier": "edaef3c15c1c462c1525686012af85bbb552445b7c8425960efa27e597456bb2",
+        "evidence": "ee2e8f1cc22cc288d3179096f73ed9d41caee3ea175732426f64824a5bf7c701",
+        "ratchet_state": "a72bd3ba3dbc7da60905d829d78b2dcc9244dc819d10d6335897f144d15a2a0b",
+        "units": "257af0a3d6dee0761fa4708da9ccbd84ca62834e2419e57f7e2825134dce792b"
+      },
+      "outputs": {
+        "patch": "bbde193f14cb04a5ee20105047ae322c5513b1f62cab394a825bc5666081418e"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "researcher": {
+      "at": "2026-12-10T16:47:54+0100",
+      "details": {
+        "claims": 32,
+        "summary": "RESEARCHER DONE (32 claims)"
+      },
+      "inputs": {
+        "invalidated": "absent",
+        "struttura": "fa68e8e95dbef5cc83f2cf5ab12636cac5ba336b88d3781e27779add457538e7"
+      },
+      "outputs": {
+        "dossier": "0aa76f3b77200f2aaec7a6d60bc045df2ce7d97bbe084d8be7bf83fc88d8f467",
+        "evidence": "befba20ffd4f42cd6359e99cf106698856d55a126ca4155b10d945a3a71979d7"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "reviewer_verify": {
+      "at": "2026-12-11T01:22:20+0100",
+      "details": {
+        "changed": false,
+        "scores": {
+          "concreteness_integrity": 9,
+          "factual_accuracy": 9,
+          "language_voice": 8,
+          "narrative_structure": 8,
+          "originality_contribution": 8,
+          "reader_alignment": 9
+        },
+        "summary": "REVIEWER VERIFY PASS 51/60",
+        "total": 51
+      },
+      "inputs": {
+        "chapter": "739f22a7b8850cbefd72844f75b9581960b5514f824a20a98b886336d6a173e2",
+        "evidence": "ee2e8f1cc22cc288d3179096f73ed9d41caee3ea175732426f64824a5bf7c701",
+        "validata": "ee6c35be67687e5ea763cbaaa3ddc33c786e2f4a2c1fb46252daeac7e9fdab18"
+      },
+      "outputs": {
+        "review_verify": "429261ac7717f5d16047516a3db5d158cbbad132ce98c8cefc44bb8111fe57f3"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "writer1": {
+      "at": "2026-12-10T17:17:33+0100",
+      "details": {
+        "summary": "WRITER1 DONE"
+      },
+      "inputs": {
+        "dossier": "0aa76f3b77200f2aaec7a6d60bc045df2ce7d97bbe084d8be7bf83fc88d8f467",
+        "evidence": "befba20ffd4f42cd6359e99cf106698856d55a126ca4155b10d945a3a71979d7",
+        "validata": "ee6c35be67687e5ea763cbaaa3ddc33c786e2f4a2c1fb46252daeac7e9fdab18"
+      },
+      "outputs": {
+        "draft": "50d01a357a99c5e9ccc4fa27a7daa0371839979b02684522fe2fecd52317c1d2"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "writer2": {
+      "at": "2026-12-10T17:21:09+0100",
+      "details": {
+        "summary": "WRITER2 DONE"
+      },
+      "inputs": {
+        "draft": "50d01a357a99c5e9ccc4fa27a7daa0371839979b02684522fe2fecd52317c1d2"
+      },
+      "outputs": {
+        "chapter": "ab9c74ad0f39fa5a86e5133acb8bc80fd8218f48001433d6aa3a32ae91703b70",
+        "glossary_entry": "absent"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    }
+  },
+  "produced": {
+    "adversarial": [
+      "ed8c50199050a155a6152cc77805b3c0228626bfd381c3b229471ffa35ad32f6"
+    ],
+    "book_note": [
+      "e026bd90b89f66686117e6ac0e76440fac00f1660146a76bd49e9e23c530214e",
+      "80271547ca4db7b961ece8f8d7549f54687e4db3effc510798c2af6937ac1860"
+    ],
+    "chapter": [
+      "ab9c74ad0f39fa5a86e5133acb8bc80fd8218f48001433d6aa3a32ae91703b70",
+      "5ff44edcb80026144a7bfe8eee68761b6e3141a91eea76ce99b009e8ea46f21c"
+    ],
+    "dossier": [
+      "0aa76f3b77200f2aaec7a6d60bc045df2ce7d97bbe084d8be7bf83fc88d8f467",
+      "ad1ad145b2c5805101c98384ff0871141fd33dd40db34363637a2af6f3afa420",
+      "edaef3c15c1c462c1525686012af85bbb552445b7c8425960efa27e597456bb2"
+    ],
+    "draft": [
+      "50d01a357a99c5e9ccc4fa27a7daa0371839979b02684522fe2fecd52317c1d2"
+    ],
+    "editorial_check": [
+      "ea36d0c7b00c3de3a2cf3c18f9a7f19567cb98409de5cdca329c0a1e6c0bf5af"
+    ],
+    "evidence": [
+      "befba20ffd4f42cd6359e99cf106698856d55a126ca4155b10d945a3a71979d7",
+      "6fad2e7128aede81bc4273f167b938349390f648d619c306c44b81a7c629ec1d",
+      "ee2e8f1cc22cc288d3179096f73ed9d41caee3ea175732426f64824a5bf7c701"
+    ],
+    "ledger_entry": [
+      "731925e0eeab98608eab0830bdf9b292fbda3c8fba8378cce9d2281ee8a4698f",
+      "c2a5b1cc44843af4ed75c371dff29f421b99e8bf5327e20884222ff32e8cce9b"
+    ],
+    "patch": [
+      "c432409a3f24b2fb1198916ca820f85557bdf169e8a1846cdc9e7bdfa5eb1b6d",
+      "4dcaeaa7bb4547d149be40aed5723330c36e64371645ce1eb55f401b2b8ba96e",
+      "bbde193f14cb04a5ee20105047ae322c5513b1f62cab394a825bc5666081418e"
+    ],
+    "ratchet_notes": [
+      "719560123d330168d973a60667f19da229d038d6dbd5ba998caf695335f9df01",
+      "73f81b20948596e41347909e980f962ea7e7617128679a767e96b22ce4b904a1",
+      "ebbfe2c8ae81eeb1472496eae0155e5afd9d3540ab69407a9523786f05354850"
+    ],
+    "review_verify": [
+      "496a9a69a98e4317611bb70eaeab6127b9da66bbd99b333a417adeb03d79d093",
+      "429261ac7717f5d16047516a3db5d158cbbad132ce98c8cefc44bb8111fe57f3"
+    ],
+    "validata": [
+      "ee6c35be67687e5ea763cbaaa3ddc33c786e2f4a2c1fb46252daeac7e9fdab18"
+    ]
+  },
+  "schema_version": 1
+}

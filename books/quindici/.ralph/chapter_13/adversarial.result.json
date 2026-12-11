@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "chapter": "13",
+  "phase": "adversarial",
+  "input_sha256": "3437f6706b13188c12acadbcf45520769e82c6bc8a9fe353520419a95264db4c",
+  "verdict": "BLOCKING",
+  "blocking": 11,
+  "advisory": 6,
+  "findings_by_class": {
+    "manuscript_error": 2,
+    "dossier_misreading": 7,
+    "inadequate_source": 2,
+    "inaccessible_source": 1,
+    "contested_interpretation": 5
+  },
+  "sources_checked": [
+    "C01: Checked Nobel Foundation (1966, nobelprize.org) and Benjamin Johnson (2022, Ch. 10, p. 91, full Open Access PDF) directly for Dec 9, 1868 Breslau birth, Siegfried Haber dye/chemical merchant, Jewish family; checked secondary biographical summaries for Paula Haber (d. Dec 31, 1868), Hedwig Hamburger, and half-sisters Else, Helene, Frieda",
+    "C02: Checked Benjamin Johnson (2022, Ch. 10, pp. 91-93, 106), Nobel Foundation (1966), and Friedrich & Hoffmann (2017, p. 50) directly; verified Johnson never gives 'intorno al 1905' for ordinarius (he writes 1898 extraordinarius on p. 93 and slips on p. 106 calling the 1898 post 'full professor five years earlier' relative to 1903), whereas Nobel Foundation and Friedrich & Hoffmann agree on 1906",
+    "C03: Checked Benjamin Johnson (2022, Ch. 10, p. 93) and Friedrich & Hoffmann (2017, pp. 48, 52-53, reproducing ZAAC 2016 §§ 2-7) directly for Clara Immerwahr's Dec 22, 1900 Breslau PhD under Richard Abegg (first woman at Breslau), Aug 3, 1901 marriage, and 1902 birth of Hermann",
+    "C04: Checked Friedrich & James (2017, p. 28, § 3), Friedrich & Hoffmann (2017, p. 50), Johnson (2022, Ch. 12, p. 155), and Nobel Foundation (1966) directly for Haber's 1911 founding directorship of KWI Berlin-Dahlem",
+    "C05: Checked William Crookes's 1898 Bristol BAAS Presidential Address quotes verbatim in Benjamin Johnson (2022, Ch. 4, p. 45, quoting Crookes 1917, pp. 2-3, 37-38)",
+    "C06: Checked Fritz Haber's Nobel Lecture (June 2, 1920, p. 339, full PDF) and Benjamin Johnson (2022, Ch. 9, p. 80, full PDF) directly; verified Haber (1920, p. 339) never mentions 100 bar, 600 °C, iron, explosion, 1903, or 'dati sbagliati', all of which come solely from Johnson (2022, p. 80)",
+    "C07: Checked Benjamin Johnson (2022, Ch. 6, pp. 56-57; Ch. 11.1.4-11.1.6, pp. 127-141) and Fritz Haber's Nobel Lecture (1920, pp. 334, 336) directly for the 1905-1908 Haber-Nernst equilibrium debate, 0.0031% vs 0.0048% at 1000 °C, Sept 1906 Griesheim-Elektron contract, and 1908 measurements at 22.35-30 atm",
+    "C08: Checked Benjamin Johnson (2022, Ch. 4, p. 44; Ch. 9, pp. 77-80, 89) and Fritz Haber's Nobel Lecture (1920, pp. 330-331) directly for Frank-Caro (~1100 °C, 1905, 24,000 t N / 3% in 1913) and Birkeland-Eyde (2000-3000 °C, 1904, max 16 g N/kWh, 15,000 t N / 2% in 1913)",
+    "C09: Checked Benjamin Johnson (2022, Ch. 12, pp. 150, 152-153) directly for the March 6, 1908 contracts, late-1908 renegotiation (23,000 M/yr for 10 yrs, 8,000 M flat, 10% net profits), 1913 conversion (1-1.5 pfennig/kg), 1923 settlement and board seat, and 40% technical profit agreement with Le Rossignol",
+    "C10: Checked Vaclav Smil (Nature 400, July 29, 1999, p. 415, full PDF), Benjamin Johnson (2022, Ch. 12, pp. 151-152), and Fritz Haber's Nobel Lecture (1920, pp. 337-338) directly for the July 2, 1909 Karlsruhe run, Bosch's departure after bolt failure, Mittasch and Kranz, ~175 atm, osmium, and Smil's verbatim English excerpt of Haber's July 3, 1909 letter",
+    "C11: Checked Carl Bosch's Nobel Lecture (May 21, 1932, pp. 198-201, 208-209, full PDF) and Benjamin Johnson (2022, Ch. 7, pp. 60-63) directly for hydrogen embrittlement, double-walled converter with drilled venting holes ('Bosch holes' in Johnson p. 60), water-gas hydrogen, and Mittasch's >20,000 trials on 20-24 ovens yielding promoted iron catalyst",
+    "C12: Checked Vaclav Smil (Nature 400, 1999, p. 415) and Benjamin Johnson (2022, Ch. 7, p. 63; Ch. 9, p. 89) directly for Oppau start date (Sept 9, 1913 in Smil) and 1914 output (36,000 t/yr ammonium sulfate, ~8,000 t fixed N in Johnson)",
+    "C13: Checked Benjamin Johnson (2022, Ch. 7 p. 63, Ch. 8 p. 66, Ch. 9 p. 89), Friedrich & James (2017, pp. 29-30, 42), and historical records on the Salpeterversprechen and Leunawerke; verified 105,000 t/yr N (~40% German total) in 1917/1918, and verified the late-1914 Salpeterversprechen (35M marks loan) initially funded Oppau nitrate conversion while Leuna (May 1916 / April 1917) stemmed from a subsequent 1916 agreement",
+    "C14: Checked Vaclav Smil (Nature 400, 1999, p. 415), FAOSTAT Analytical Brief 68 (2023, full PDF, pp. 1, 3, 9), and USGS Mineral Commodity Summaries: Nitrogen (Fixed)—Ammonia (2024, 2025, 2026 full PDFs) directly; verified ~130 Mt/yr NH3 (80% fertilizers), FAO 2021 119 Mt N produced (56% of 213 Mt) and 109 Mt N used, and USGS 152 Mt N (2023), 150 Mt N (2024e in MCS 2025), and 156 Mt N (2024 revised in MCS 2026)",
+    "C15: Checked Vaclav Smil (Nature 400, 1999, p. 415; Hignett Lecture, IFDC, 1999, full PDF) and Hannah Ritchie (Our World in Data, 2017/2023, full article) directly for ~40% (1999) and Erisman et al. (2008) 44% (2000) and 48% (2008) model estimates",
+    "C16: Checked Sutton & van Grinsven (2011, European Nitrogen Assessment, Summary for Policy Makers, Main messages & § 6 ¶¶ 51-52) verbatim via NotebookLM corpus; verified €70-320B/yr EU-27 overall Nr damage outweighs agricultural direct benefits, whereas § 6 ¶ 52 only states agricultural damage (€20-150B/yr) 'can be compared with' N-fertilizer benefits to farmers (€10-100B/yr) with considerable uncertainty (contradicting P50's 'superano')",
+    "C17: Checked Friedrich & James (2017, pp. 25-26, 34, 40) and Benjamin Johnson (2022, full book search & Ch. 8, pp. 66-68) directly; verified Johnson never mentions Max Bauer, Falkenhayn, the Sept 1914 committee, Neuve-Chapelle, Lodz, or Flanders and cites Friedrich & James (2017) itself; verified Friedrich & James p. 26 credit Falkenhayn with deciding to shift to lethal agents and specify his skepticism targeted cylinder-cloud deployment",
+    "C18: Checked Friedrich & James (2017, pp. 27-28, 32) directly for April 22, 1915, 17:00 GMT, Langemarck, 5,730 cylinders (1,600 big + 4,130 small), 150 t chlorine, ~6 km front, Col. Peterson's staff, Franck/Hahn/Hertz/Geiger, and Haber's post-Ypres promotion to captain; corroborated 45th Algerian, French territorials, 1st Canadian Division, and Pionierregiment 35 via military reference records",
+    "C19: Checked Friedrich & James (2017, pp. 33-38, 40-42 and rendered image of Table 2, p. 41) directly for KWI's 10 departments and 1,500-2,000 staff, 18,100 t German phosgene, July 13, 1917 first German mustard gas use, Haber's conditional/tactical 1917 objection to Ludendorff (p. 40), and Prentiss's (1937) ~90,000 killed / 1.3M injured out of >=10M military dead",
+    "C20: Checked Friedrich & James (2017, pp. 39-40) and Benjamin Johnson (2022, Ch. 8, p. 68) directly for Haber's 1920-1923 Reichstag testimony, quotations from Fünf Vorträge (1924), lack of regret, shifting legal blame to Falkenhayn, and psychological/'humane' defense",
+    "C21: Checked primary treaty text of the June 17, 1925 Geneva Protocol (entry into force Feb 8, 1928) directly via Yale Avalon Project; confirmed ban on use in war without prohibiting production or stockpiling",
+    "C22: Checked Friedrich & James (2017, p. 30 and note 3; References p. 43) and Friedrich & Hoffmann (2017, p. 54 and note 9) directly; verified locator is p. 30 (not p. 29), note 3 cites only Haber (1920) (not Hoffmann 2014), and the text states Haber 'followed his maxim ... personally' and 'applied it to his entire institute', contradicting P42's neutralizing reading",
+    "C23: Checked Friedrich & Hoffmann (2017, pp. 45-67, Table 1 p. 56, reproducing ZAAC 2016 §§ 2-7) and Science History Institute ('Fritz Haber' & Ryan Carty 2012 'Casualty of War') directly; verified Haber left for the Eastern Front the evening of May 2 (not May 3), no primary farewell letters survive, no contemporary family letters on the suicide exist, the chemical-warfare hypothesis dates to Krassa (1957), Franck (1958), Goran (1967), and Mendelssohn (1973) rather than 1993, and Friedrich & Hoffmann's own conclusion (p. 63) includes chemical warfare among contributing factors",
+    "C24: Checked Nobel Foundation (1966, nobelprize.org), Science History Institute (sciencehistory.org), and NobelPrize.org timeline records for Nov 13, 1919 award of the 1918 Chemistry Prize, June 1-2, 1920 ceremony/lecture, and 'great consternation' / Allied protests",
+    "C25: Checked Nobel Foundation (1966, nobelprize.org) directly for 1920-1926 seawater gold extraction project to pay war reparations and 'Greatly depressed by the failure of this project'",
+    "C26: Checked Benjamin Johnson (2022, Ch. 8, p. 68), USHMM Holocaust Encyclopedia ('Gassing Operations', 'Auschwitz', and site search), German Patent DE 438818 records, and historical records on TASCH/Degesch/Tesch/Peters; verified USHMM does not name Heerdt/Tesch/Peters/1926 patent/Zyklon A, Degesch was founded in March 1919 (not 1917), Gerhard Peters earned his PhD in 1925 and joined Degesch in 1928 (after DE 438818 was filed June 20, 1922 and granted Dec 27, 1926), Haber chaired TASCH and initiated Degesch until 1920, and Bruno Tesch was Haber's personal assistant at KWI from 1915 to March 1920",
+    "C27: Checked USHMM Holocaust Encyclopedia ('Gassing Operations', 'Auschwitz') and historical records on Sept 1941 Block 11 Auschwitz I test gassings and 1946 Hamburg British military tribunal trial/execution of Bruno Tesch",
+    "C28: Checked Nobel Foundation (1966), Science History Institute, and MPG historical summaries for Haber's April 30, 1933 resignation letters to Rust and Planck, exile in Cambridge, and Jan 29, 1934 death in Basel",
+    "C29: Checked Nobel Foundation (1966), Friedrich & Hoffmann (2017, p. 63), and MPG historical accounts for Max Planck's Jan 29, 1935 Harnack-Haus memorial defying Rust's ban (with speeches by Planck, Otto Hahn reading Bonhoeffer's manuscript as well as speaking, and Koeth) and postwar renaming of the Dahlem institute on Max von Laue's initiative",
+    "C30: Checked biographical records on Hermann Haber (1902-1946) and Frieda Glücksmann's descendants; verified Hermann Haber lived in France and escaped to the United States in 1941 (not 1935), dying by suicide in Watertown, NY in Nov 1946",
+    "C31: Checked Fritz Haber's Nobel Lecture (1920, p. 337), Vaclav Smil (Nature 400, 1999, p. 415), Benjamin Johnson (2022, pp. 151-152), and liquid ammonia density (~0.64-0.68 g/mL); verified ~80 g/h and ~125 mL/h are equivalent mass/volume values (not contradictory), Haber (1920, p. 337) never mentions July 2, 1909, and Smil (1999) only publishes an excerpted text with ellipsis of the July 3, 1909 letter",
+    "C32: Checked Friedrich & James (2017, p. 28: ~1,000 killed, ~5,000 injured), Benjamin Johnson (2022, Ch. 8, p. 67: 'hundreds' killed, thousands injured), and Encyclopaedia Britannica (5,000 killed) directly"
+  ],
+  "inaccessible_sources": [
+    "C01: Dietrich Stoltzenberg (1994/2004), Margit Szöllösi-Janze (1998), and primary civil/Leo Baeck archival files on Paula Haber and half-sisters not accessible in full text, so not verified directly",
+    "C10: Original German archival manuscript of Fritz Haber's July 3, 1909 letter to BASF (BASF Corporate Archive, Ludwigshafen) not accessible in full text (only Vaclav Smil's 1999 excerpted English translation was verified), so not verified in full",
+    "C15: Full paywalled PDF of Jan Willem Erisman et al. (Nature Geoscience 1(10), 2008, pp. 636-639) not accessible directly (verified via abstract and Hannah Ritchie's OWID article), so not verified in full",
+    "C20: Original German full text of Fritz Haber's Fünf Vorträge aus den Jahren 1920-1923 (Berlin: Springer, 1924) not accessible directly (verified only through quotations in Friedrich & James 2017), so not verified directly",
+    "C22: Original German full texts of Fritz Haber (Die chemische Industrie 43, 1920, pp. 350-352) and Dieter Hoffmann (2014) not accessible directly (verified only via Friedrich & James 2017), so not verified directly",
+    "C24: Full monographs of Stoltzenberg and Szöllösi-Janze and primary Allied protest petitions against the 1918 Nobel Prize not accessible directly, so not verified directly",
+    "C28: Original archival text of Haber's April 30, 1933 resignation letter in the Archiv der Max-Planck-Gesellschaft not accessible directly (verified via Nobel Foundation 1966 and secondary MPG summaries), so not verified directly",
+    "C29: Original archival text of Max Planck's Feb 6, 1935 memorandum on the Jan 29, 1935 Harnack-Haus memorial in the Archiv der Max-Planck-Gesellschaft not accessible directly (verified via secondary MPG summaries), so not verified directly",
+    "C30: Primary Yad Vashem victim files and Stoltzenberg/Szöllösi-Janze full biographical accounts on extended family victims and Hermann Haber not accessible directly, so not verified directly",
+    "C31: Full original archival text of Haber's July 3, 1909 letter and Royal Society Publishing full article not accessible directly, so not verified directly"
+  ],
+  "invalidated_claims": [
+    {
+      "claim_id": "C02",
+      "reason": "Benjamin Johnson (2022, Ch. 10, pp. 93, 106) never states that Haber became full professor (ordinarius) 'intorno al 1905' (p. 93 reports extraordinarius in 1898 without giving 1905/1906 for ordinarius, and p. 106 slips by calling the 1898 appointment 'full professor five years earlier' relative to 1903); Nobel Foundation (1966) and Friedrich & Hoffmann (2017, p. 50) unanimously agree on 1906."
+    },
+    {
+      "claim_id": "C17",
+      "reason": "Benjamin Johnson (2022, Ch. 8) never mentions Max Bauer, Erich von Falkenhayn, the Sept 1914 committee, Neuve-Chapelle, Lodz, or Flanders and cites Friedrich & James (2017) itself rather than being an independent corroboration; moreover, Friedrich & James (2017, p. 26) attribute the shift to lethal chemicals ('incapacitate permanently') to Falkenhayn and specify that Falkenhayn's skepticism targeted cylinder-cloud delivery rather than lethal gas in general."
+    },
+    {
+      "claim_id": "C22",
+      "reason": "Friedrich & James (2017, p. 30 and note 3, mislocated as p. 29 in C22) cite only Haber (1920) in note 3 (not Hoffmann 2014) and explicitly state that Haber 'followed his maxim ... personally' and 'applied it to his entire institute' (repeated in Friedrich & Hoffmann 2017, p. 54, n. 9), contradicting C22/P42's omission of his personal adoption of Archimedes as a normative wartime model."
+    },
+    {
+      "claim_id": "C23",
+      "reason": "Friedrich & Hoffmann (2017, pp. 54-63 & Table 1, reproducing ZAAC 2016) directly contradict C23 on four points: (1) Haber departed for the Eastern Front on the evening of May 2 (not May 3); (2) no primary farewell letters survive ('there are no primary sources available, such as farewell letters') and the shooting occurred the night of May 1-2; (3) no contemporary family letters about the suicide exist (the contemporary 1915 letters are by Edith Hahn and Lise Meitner, while family recollections date from 1957-1970); (4) the chemical-warfare motive was not invented in 1993 by von Leitner (it appears in Krassa 1957, Franck 1958, Goran 1967, Mendelssohn 1973), and Friedrich & Hoffmann's own conclusion (p. 63) includes chemical warfare as a contributing factor."
+    },
+    {
+      "claim_id": "C26",
+      "reason": "USHMM Holocaust Encyclopedia articles do not name Walter Heerdt, Bruno Tesch, Gerhard Peters, the 1926 patent, or Zyklon A; Degesch was founded in March 1919 (not 1917, when TASCH operated); Gerhard Peters received his PhD in 1925 and joined Degesch only in 1928 (after patent DE 438818 was filed June 20, 1922 and granted Dec 27, 1926), so he was not a co-developer of Zyklon B; and standard scholarship documents both Haber's direct leadership of TASCH/founding of Degesch until 1920 and Bruno Tesch's 1915-1920 tenure as Haber's personal assistant at KWI."
+    },
+    {
+      "claim_id": "C30",
+      "reason": "Biographical records on Hermann Haber directly contradict C30's claim that he emigrated to the United States in 1935: he lived in France through the 1930s and fled occupied France via Marseille and the Caribbean to immigrate to the United States in 1941."
+    },
+    {
+      "claim_id": "C31",
+      "reason": "Liquid ammonia has a density of ~0.64-0.68 g/mL, so ~80 g/h and ~125 mL/h are equivalent mass/volume values rather than conflicting figures; furthermore, Fritz Haber's 1920 Nobel Lecture (p. 337) never mentions the July 2, 1909 demonstration (giving general 200-atm laboratory performance criteria), and Smil (1999) quotes only an excerpt with ellipsis of the July 3, 1909 letter."
+    }
+  ],
+  "findings": [
+    {
+      "id": "B-01",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C23"
+      ],
+      "paragraphs": [
+        "P31",
+        "P33"
+      ],
+      "quote": "Il 1° maggio 1915 scrisse lettere d'addio. La mattina del 2 maggio si sparò nel giardino di casa, a Dahlem, con la pistola di servizio del marito. La trovò il figlio, Hermann. Il 3 maggio Haber partì per il fronte orientale.",
+      "problem": "Against Friedrich & Hoffmann (2017, pp. 54-55, 60, reproducing ZAAC 2016) and Science History Institute ('Casualty of War', Ryan Carty 2012): (1) Haber departed for the Eastern Front on the evening of May 2, 1915 ('the same day (May 2)', confirmed by Lise Meitner's May 6, 1915 letter), NOT on May 3, falsifying both P33 and the section heading P31 ('Dal 1° al 3 maggio 1915'); (2) presenting 'Il 1° maggio 1915 scrisse lettere d'addio' as an attested primary fact contradicts Friedrich & Hoffmann (p. 55: 'there are no primary sources available, such as farewell letters') and draws on a magazine intern's dramatic opening line (which itself notes 'The letters did not survive'); Friedrich & Hoffmann (p. 54) also place the shooting during the night of May 1-2 rather than 'La mattina del 2 maggio'.",
+      "fix": "Correct C23 against Friedrich & Hoffmann (2017, pp. 54-55, 60) and revise P31 and P33: correct Haber's departure date to the evening of May 2 (updating P31's heading accordingly), place the shooting in the night between May 1 and May 2, and remove 'Il 1° maggio 1915 scrisse lettere d'addio' as an attested primary fact (or state that no farewell letters survive)."
+    },
+    {
+      "id": "B-02",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C23"
+      ],
+      "paragraphs": [
+        "P34"
+      ],
+      "quote": "Bretislav Friedrich e Dieter Hoffmann, nel 2016 e nel 2017, sono tornati alle lettere coeve, di Lise Meitner, di Edith Hahn e dei familiari, e hanno concluso che quelle fonti non provano quel movente. È una tradizione tarda, di quasi ottant'anni dopo.",
+      "problem": "Against Friedrich & Hoffmann (2017, pp. 55-63 & Table 1 p. 56): (1) there are NO extant contemporary ('coeve') family letters about Clara's suicide (pp. 55, 63 explicitly note the absence of family diaries/correspondence; contemporary 1915 letters are by Edith Hahn and Lise Meitner, plus Clara's earlier 1909/Jan 1915 letters, while family recollections by Krassa, Noack, and Charlotte Haber date from 1957-1970); (2) the thesis linking Clara's suicide to chemical warfare did NOT originate 'almost eighty years later' in 1993 with von Leitner, as Friedrich & Hoffmann's Table 1 (p. 56) and pp. 55, 57 document it in Hans Krassa (1957), James Franck (1958), Morris Goran (1967), and Kurt Mendelssohn (1973); (3) Friedrich & Hoffmann's own conclusion (p. 63) does not exclude chemical warfare, attributing the suicide to a multi-causal 'catastrophic failure' including 'the death and destruction of the war itself, amplified by the perversions of chemical warfare'.",
+      "fix": "Correct C23 and revise P34 to specify the actual contemporary letters examined (Edith Hahn and Lise Meitner in May 1915, plus Clara's earlier letters, not contemporary family letters about the suicide), clarify that von Leitner (1993) crystallized a monocausal pacifist narrative already voiced in earlier testimonies/books (1950s-1970s), and accurately reflect Friedrich & Hoffmann's conclusion that contemporary sources do not support a single-cause political-protest reading while leaving chemical warfare among possible contributing factors."
+    },
+    {
+      "id": "B-03",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C17"
+      ],
+      "paragraphs": [
+        "P26",
+        "P27"
+      ],
+      "quote": "L'iniziativa fu di Max Bauer, dell'Alto Comando, e di Erich von Falkenhayn, e prese la forma di un comitato di cui Haber non faceva parte. Lo ricostruiscono Bretislav Friedrich e Jeremiah James, e Johnson concorda.",
+      "problem": "Against Benjamin Johnson (2022, full text & Ch. 8, pp. 66-68) and Friedrich & James (2017, p. 26): (1) Benjamin Johnson never mentions Max Bauer, Erich von Falkenhayn, a Sept 1914 committee without Haber, Neuve-Chapelle, Lodz, or Flanders, and for his brief mention of Haber proposing chlorine he cites Friedrich & James (2017) itself — making 'e Johnson concorda' in P26 (and Johnson's 'indipendente' listing in C17) false; (2) in Friedrich & James (p. 26), it was Falkenhayn himself who decided after Lodz to move from irritants to lethal chemicals ('incapacitate permanently'), and Haber — having joined Falkenhayn's committee with Emil Fischer — proposed chlorine and (bowing to ammunition shortages, though preferring shells) cylinder-cloud release; Falkenhayn's skepticism targeted cylinder-cloud deployment specifically, not lethal gas in general.",
+      "fix": "Correct C17 (remove Johnson 2022 as independent corroboration for the Sept 1914 Bauer/Falkenhayn committee; reflect Friedrich & James p. 26 accurately on Falkenhayn's decision for lethal chemicals and skepticism toward cylinder-cloud release) and revise P26 (removing 'e Johnson concorda') and P27 (stating Falkenhayn's decision to move to lethal agents and clarifying what his skepticism concerned)."
+    },
+    {
+      "id": "B-04",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C26"
+      ],
+      "paragraphs": [
+        "P53"
+      ],
+      "quote": "Negli anni Venti tre chimici della Degesch, Walter Heerdt, che nel 1926 ne ebbe il brevetto, Bruno Tesch e Gerhard Peters, svilupparono un prodotto successivo, lo Zyklon B, per la disinfestazione commerciale.",
+      "problem": "Against Benjamin Johnson (2022, p. 68), USHMM Holocaust Encyclopedia ('Gassing Operations', 'Auschwitz'), German Patent DE 438818, and historiography on TASCH/Degesch: (1) P53 falsely attributes the names of Heerdt, Tesch, and Peters to USHMM, which names Degesch but not those chemists, the 1926 patent, or Zyklon A; (2) Gerhard Peters (b. 1900) earned his PhD only in 1925 and joined Degesch in 1928 — six years after Walter Heerdt filed patent DE 438818 (June 20, 1922; granted Dec 27, 1926) — so Peters did not co-develop Zyklon B in the early 1920s; (3) Degesch was founded in March 1919 (out of the 1917 wartime TASCH), making 'Fra il 1917 e il 1920 ... lavorò con la Degesch' anachronistic; (4) claiming 'Né Johnson né le schede del museo dicono quale fosse la parte personale di Haber nei rapporti con la Degesch, né se Heerdt, Tesch o Peters fossero passati per il suo istituto' disguises a research gap as an archival unknown, concealing established facts (Haber chaired TASCH and initiated Degesch until 1920; Bruno Tesch worked at Haber's KWI from 1915 to March 1920 as Haber's personal assistant).",
+      "fix": "Correct C26 using proper scholarly/patent sources (removing false attribution to USHMM, fixing the 1917-1919 TASCH -> 1919 Degesch chronology, removing Gerhard Peters as a 1920s co-inventor of Zyklon B, and recording Haber's role in TASCH/Degesch up to 1920 and Bruno Tesch's 1915-1920 KWI tenure while maintaining PRD § 7's separation from the 1941 SS use) and revise P53 accordingly."
+    },
+    {
+      "id": "B-05",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C02"
+      ],
+      "paragraphs": [
+        "P16"
+      ],
+      "quote": "Fu abilitato nel 1896, divenne *extraordinarius* nel 1898 e professore ordinario intorno al 1905 secondo Johnson, nel 1906 secondo la Fondazione Nobel.",
+      "problem": "Against Benjamin Johnson (2022, Ch. 10, pp. 93, 106), Nobel Foundation (1966), and Friedrich & Hoffmann (2017, p. 50): Johnson never states that Haber became full professor (ordinarius) 'intorno al 1905'. On p. 93 Johnson reports only the 1896 Habilitation and 1898 extraordinarius post, and on p. 106 (discussing 1903) slips by calling the 1898 post 'having been made a full professor five years earlier'. Nobel Foundation (1966), Friedrich & Hoffmann (2017, p. 50), and standard biographies unanimously agree Haber became Ordinarius at Karlsruhe in 1906. C02 and P16 manufacture a nonexistent '1905' claim and a false source conflict.",
+      "fix": "Correct C02 to state Ordinarius in 1906 (removing the misread 'intorno al 1905' attribution to Johnson) and revise P16 to give 1906 cleanly."
+    },
+    {
+      "id": "B-06",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C22"
+      ],
+      "paragraphs": [
+        "P42"
+      ],
+      "quote": "Letta con il suo riferimento, non è uno slogan: è il modo in cui Haber descriveva un atteggiamento che attribuiva a uno scienziato antico.",
+      "problem": "Against Friedrich & James (2017, p. 30 and note 3, mislocated as p. 29 in C22) and Friedrich & Hoffmann (2017, p. 54 and note 9): (1) the very sentence carrying note 3 on p. 30 states 'Haber not only followed his maxim \"In peace for mankind, in war for the fatherland\" personally, but applied it to his entire institute and promptly redirected its resources toward projects relevant to the war' — Haber invoked Archimedes in his 1920 text precisely as his own normative model to justify wartime mobilization; detaching note 3 to claim 'non è uno slogan: è il modo in cui Haber descriveva un atteggiamento che attribuiva a uno scienziato antico' inverts the source's meaning; (2) note 3 cites only Haber (1920), not Hoffmann (2014) (which is cited on p. 29 for war enthusiasm).",
+      "fix": "Correct C22 (fix locator to p. 30 n. 3, remove Hoffmann 2014 from note 3's citation, preserve Haber's personal adoption of the maxim via Archimedes's example) and revise P42 to remove the erroneous Hoffmann attribution and state accurately that Haber invoked Archimedes as the model/justification for his own wartime commitment."
+    },
+    {
+      "id": "B-07",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C31"
+      ],
+      "paragraphs": [
+        "P04",
+        "P41"
+      ],
+      "quote": "Nella lezione per il Nobel, nel 1920, Haber parlò di circa il 5% di ammoniaca e di «alcuni grammi» l'ora per ogni centimetro cubo di camera riscaldata. Sintesi più recenti scrivono circa 80 grammi l'ora, altre circa 125 millilitri. Smil e Johnson si fermano al gocciolamento continuo e alle cinque ore. Nessuna di queste rese viene dalla lettera del 3 luglio: sono ricostruzioni fatte a distanza, e quale sia quella giusta non si può decidere.",
+      "problem": "Against Fritz Haber's Nobel Lecture (1920, p. 337), Vaclav Smil (Nature 400, 1999, p. 415), Benjamin Johnson (2022, pp. 151-152), and liquid NH3 density (~0.64-0.68 g/mL): (1) ~80 g/h and ~125 mL/h of liquid ammonia are physically equivalent (125 mL × ~0.64-0.68 g/mL ≈ 80-85 g), NOT conflicting figures that 'non concordano'; (2) Haber's 1920 Nobel Lecture (p. 337) never mentions the July 2, 1909 demonstration — its ~5% and 'several grams per hour per cm3' are general 200-atm laboratory benchmarks, contradicting both P04 and P41 ('diede la sua resa della prova del 1909'); (3) asserting categorically that none of these yields appear in the July 3 letter exceeds the evidence, since only Smil's excerpted translation with an ellipsis ('continuously … All parts') was consulted; also Smil gives 'five hours' without 'dripping', while Johnson gives 'drops' and 'several hours' without 'five hours'.",
+      "fix": "Correct C31 (note that ~80 g/h and ~125 mL/h are mass/volume equivalents for liquid NH3; clarify Haber 1920 p. 337 gives general 200-atm criteria rather than a July 2, 1909 yield; restrict the silence claim to Smil's published excerpt of the July 3 letter) and revise P04 and P41 accordingly."
+    },
+    {
+      "id": "B-08",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C16"
+      ],
+      "paragraphs": [
+        "P50"
+      ],
+      "quote": "Per la sola agricoltura i danni, fra 20 e 150 miliardi, superano i benefici diretti, fra 10 e 100 miliardi.",
+      "problem": "Against C16 ('contro', not 'superano') and Sutton & van Grinsven (2011, European Nitrogen Assessment, Summary for Policy Makers, Main messages & § 6 ¶¶ 51-52): (1) two overlapping uncertainty ranges [20, 150] and [10, 100] cannot mathematically support the flat claim that the first exceeds ('superano') the second; (2) in Sutton & van Grinsven (2011), 'outweigh' is used exclusively in the Main messages to compare OVERALL EU-27 Nr environmental costs across all sectors (€70-320B/yr) against agricultural direct benefits; for agriculture alone (§ 6 ¶ 52), the source explicitly writes only that agricultural Nr damage (€20-150B/yr) 'can be compared with a benefit of N-fertilizer for farmers of €10-€100 billion per year, with considerable uncertainty'.",
+      "fix": "Revise P50 to state accurately that overall EU-27 Nr damage costs (€70-320B/yr) outweigh agricultural direct benefits (€10-100B/yr), while for agriculture alone estimated damages (€20-150B/yr) are compared with direct N-fertilizer benefits to farmers (€10-100B/yr) across wide overlapping ranges."
+    },
+    {
+      "id": "B-09",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C06"
+      ],
+      "paragraphs": [
+        "P08"
+      ],
+      "quote": "Nel 1901 Henry Le Chatelier si spinse fino a 100 bar e 600 °C, su ferro; un'esplosione distrusse l'apparato. Il brevetto francese che ne ricavò nel 1903 poggiava su dati sbagliati. Lo ricordò Haber stesso, nella lezione per il Nobel.",
+      "problem": "Against Fritz Haber's Nobel Lecture (June 2, 1920, p. 339) and Benjamin Johnson (2022, Ch. 9, p. 80): placing 'Lo ricordò Haber stesso, nella lezione per il Nobel' directly after those details falsely attributes to Haber specifics he never stated. In his 1920 Nobel Lecture (p. 339), Haber wrote only that by 1901 Le Chatelier had considered temperature and pressure, abandoned the matter after failure of first attempts, and published his deliberations in an obscure French patent under a foreign name. The 100 bar, 600 °C, iron catalyst, explosion, 1903 date, and 'erroneous' results come solely from Johnson (2022, p. 80).",
+      "fix": "Revise P08 to separate Johnson's technical reconstruction from what Haber actually recalled in his 1920 Nobel Lecture (Le Chatelier's 1901 work, abandonment after failed attempts, and obscure French patent under a foreign name)."
+    },
+    {
+      "id": "B-10",
+      "class": "inadequate_source",
+      "claim_ids": [
+        "C30"
+      ],
+      "paragraphs": [
+        "P57"
+      ],
+      "quote": "Nello stesso 1935 Hermann Haber, il figlio, emigrò negli Stati Uniti.",
+      "problem": "Relying solely on unreferenced tertiary web summaries (Encyclopedia.pub / JewishGen), C30 and P57 introduce a six-year chronological error and build a spurious narrative link ('Nello stesso 1935...') to P56's Jan 1935 ceremony. Hermann Haber did NOT emigrate to the United States in 1935: he lived in France through the 1930s and only escaped occupied France via Marseille and the Caribbean to immigrate to the United States in 1941 (before his suicide in Watertown, NY, in Nov 1946).",
+      "fix": "Correct C30 against authoritative Haber biographies (replacing 1935 with Hermann Haber's stay in France and 1941 emigration to the United States) and revise P57 to remove 'Nello stesso 1935'."
+    },
+    {
+      "id": "B-11",
+      "class": "inadequate_source",
+      "claim_ids": [
+        "C13"
+      ],
+      "paragraphs": [
+        "P37"
+      ],
+      "quote": "Lo Stato strinse allora con Bosch un accordo noto come *Salpeterversprechen*, la promessa del salnitro: prestiti statali per 35 milioni di marchi. Ne nacque un secondo impianto, a Leuna, presso Merseburg.",
+      "problem": "C13 relies on an unverified generic tertiary citation ('Archivi storici su Salpeterversprechen e Leunawerke', with no author, title, or URL) for the Salpeterversprechen and 35M-mark loan, neither of which appears in C13's two scholarly sources (Johnson 2022; Friedrich & James 2017). From this inadequate base, P37 conflates two separate wartime phases: the late-1914/early-1915 Salpeterversprechen (35M marks initial loan) financed the wartime conversion and expansion of the existing Oppau plant for synthetic nitrates, whereas the second plant at Leuna (construction May 1916, production April 1917) arose from a separate, larger 1916 agreement when Oppau proved insufficient and vulnerable to French air raids.",
+      "fix": "Ground C13 in an adequate scholarly history of BASF/WWI nitrates and revise P37 to distinguish the 1914-1915 Salpeterversprechen (expanding Oppau for synthetic nitrates) from the subsequent 1916 decision to build the second plant at Leuna."
+    }
+  ]
+}

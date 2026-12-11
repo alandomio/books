@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "chapter": "6",
+  "phase": "editor",
+  "input_sha256": "b059ee26b401a9d0588a262045b22af5da97e845e8f62d9ecf41c30b8b2fd5d6",
+  "verdict": "PASS",
+  "factual_gates": {
+    "unsupported_claims": 0,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 0,
+    "misleading_attributions": 0,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 0
+  },
+  "nufs": [
+    {
+      "id": "N1",
+      "category": "factual",
+      "score": 1,
+      "note": "Tutti gli atti d'archivio della vita compaiono con data, importi e fonte, senza eccedere ciò che registrano: Strasburgo 1434 (lettera di rilascio di Nicolaus, non più 'creditore' per l'arresto, corretto per B-02/B-03), 1436, 1441-1442 (C02); il processo Dritzehn 1439 con i 410 fiorini e le forme fuse (C03); l'atto Gelthus/Bromser/Rodenstein del 6 ottobre 1448 separato dalla casa Zum Jungen attribuita a De Vinne (C04, B-04); i prestiti Fust 1450/1452 con scopo e pegno attribuiti correttamente alle rispettive parti (C05, B-05/B-06 chiusi in iterazione 3); l'atto Helmasperger del 6 novembre 1455 con sentenza, giuramento, i tre lavoranti con nome e il silenzio su scioglimento e strumenti, senza il primato indebito tagliato (C06, B-07); il vitalizio di gennaio 1465 (C10); la ricevuta Humery del 26 febbraio 1468 (C11). Nascita (~1398-1400) e 3 febbraio 1468 restano dichiarati come tradizione (C01, C11)."
+    },
+    {
+      "id": "N2",
+      "category": "factual",
+      "score": 1,
+      "note": "Il sistema tecnico è presentato come ricostruzione dagli oggetti e da descrizioni posteriori (C13); le misure di Rangel e Alabert sono riportate come conferma di un sistema evoluto, non come smentita (C14); C15 (matrici temporanee, da_verificare) non è usato, come la struttura permette. La Bibbia di 42 righe ha tiratura e copie come stime con intervallo, e il confronto di prezzo è dichiarato dato di un solo autore che mescola due monete, senza rapporto calcolato (C16). La lettera di Piccolomini è citata con le parole del registro (quinterniones, mundissime ac correctissime littere, sine labore et absque berillo, vir mirabilis) e con i 158/180 esemplari 'completati', non 'venduti' (C07, B-08 chiuso). Le opere minori e le attribuzioni contese di B36/Catholicon portano le riserve di De Vinne e de Ricci distinte (C17, B-10 chiuso). Il Salterio del 1457 ha data, stampatori e colophon senza Gutenberg (C08)."
+    },
+    {
+      "id": "N3",
+      "category": "factual",
+      "score": 1,
+      "note": "I precedenti asiatici sono dati con fonte e cronologia corretta: Sutra del Diamante 868, Bi Sheng 1041-1048 via Shen Kuo, Jikji 1377 con l'edizione in metallo sostenuta dalla monaca Myodeok e l'edizione xilografica del 1378 a Chwiam-sa pagata con donazioni laiche perché quella in metallo non bastava a diffondere il testo (C18, B-11 chiuso). I precedenti europei (San Cristoforo 1423, carte dal 1441, block-books come congettura di De Vinne poi datati dopo il 1450 dalle filigrane) sono dati con le stesse cautele (C19). La trasmissione dall'Asia è detta congettura non provata, nominando esplicitamente De Vinne 1876 e la scheda coreana 2001 come le fonti controllate, nel rispetto della regola sulle affermazioni negative (C20). L'argomento dell'alfabeto porta i nomi di De Vinne e della scheda coreana (C25)."
+    },
+    {
+      "id": "N4",
+      "category": "factual",
+      "score": 1,
+      "note": "La scala della seconda vita distingue correttamente censito e stimato: l'ISTC registra 27.873 edizioni in 196 o 197 città, e sono 205 le città nell'unione con Febvre-Martin e Clair (C22, B-13 chiuso: il capitolo corregge con precisione maggiore anche di quanto il NUF stesso sintetizzi). Le copie restano una forbice di tre stime con autore (Hain/De Vinne, Eisenstein/Rubin, Buringh e van Zanden). I prezzi sono dati con autore e, per Dittmar e Seabold, come associazione statistica esplicitamente non causale (C23). La crescita urbana e la produzione di titoli hanno fonte (C24). Le cifre di Lutero e l'effetto di Rubin e di Dittmar-Seabold sulla Riforma sono presentate come stime econometriche con ipotesi discutibili, senza l'affermazione indebita rimossa su 'un mercato che esisteva da sessant'anni' (C27, B-14 chiuso). Le attestazioni del nome dal 1474 al 1499 e i monumenti sono con fonte (C29)."
+    },
+    {
+      "id": "N5",
+      "category": "understanding",
+      "score": 1,
+      "note": "Il capitolo tiene distinti con precisione: i precedenti asiatici ed europei dal sistema di Magonza; i finanziatori e garanti (Gelthus come tramite e garante non finanziatore, Fust come creditore) da Gutenberg; i lavoranti con nome (Gunther, Keffer, Bertolf von Hanau) dall'officina; Fust e Schöffer che firmano il Salterio a proprio nome; gli stampatori, economisti e storici successivi (Manuzio, Dittmar, Rubin, Eisenstein, Johns). Dichiara esplicitamente ciò che le fonti non permettono di attribuire ('Chi facesse che cosa dentro l'officina... l'atto non lo dice'; 'L'atto tace sulla decisione finale'). Non impone un verdetto su quanto spetti a Gutenberg ('Se questo faccia di Gutenberg l'inventore di un sistema o il perfezionatore... dipende da quanto peso si dà a ciascuna delle due cose')."
+    },
+    {
+      "id": "N6",
+      "category": "understanding",
+      "score": 1,
+      "note": "Il lettore riconosce il tipo di prova a ogni passo: deposizione processuale (1439), atto di prestito (1448, 1450), atto notarile (1455), lettera di un testimone (Piccolomini), colophon (Salterio), oggetto misurato da studiosi moderni (Rangel e Alabert), catalogo (ISTC), stima econometrica (Dittmar, Rubin, Baten e van Zanden), cronaca (Colonia 1499), lapide (Gelthus), rivendicazione nazionale (scheda UNESCO del Jikji). Le lacune restano aperte e dichiarate: che cosa fossero le 'forme' del 1439, l'esito della causa oltre il primo punto, l'attività dopo il 1455, la forbice delle copie di incunaboli, il dibattito aperto sulla 'rivoluzione' della stampa in chiusura."
+    },
+    {
+      "id": "N7",
+      "category": "understanding",
+      "score": 1,
+      "note": "Per ciascuna dimensione il lettore può ricostruire da sé chi contribuì: il segreto a Strasburgo è di Gutenberg (origine); il capitale a Magonza è di Fust, gli strumenti e i lavoranti sono di Gutenberg (realizzazione); la prima diffusione passa per apprendisti e parenti di Gutenberg e Schöffer, poi per città senza legami personali (diffusione); il controllo è condiviso dal 1450 e gli strumenti finiscono a Humery (controllo); le conseguenze sono misurate da economisti distanti dalla persona (conseguenze); la memoria è dei contemporanei e dei posteri, contesa e monumentale (memoria). Il capitolo non annuncia questo schema né lo riassume: la lettura emerge dai fatti, non da una spiegazione del metodo."
+    },
+    {
+      "id": "N8",
+      "category": "narrative",
+      "score": null,
+      "note": "Il movimento dei conti funziona come disegnato: creditore a Strasburgo (i soci pagano Gutenberg 410 fiorini), debitore a Magonza (Gelthus, Fust), cortigiano pagato in grano e vino a Eltville, strumenti di Humery alla morte. Il tratto 1457-1468 rende visibile la forbice fra i due registri (la stampa con nomi altrui, l'uomo che si assottiglia nei documenti) senza ironia costruita; l'unica scena resta il refettorio del 6 novembre 1455, con i soli elementi che l'atto dà. La chiusura sul disaccordo storiografico Eisenstein/Johns/McKitterick evita sintesi, morale o aggancio al presente, coerente con la scelta 'A' della struttura validata."
+    }
+  ]
+}

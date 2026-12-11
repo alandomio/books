@@ -1,0 +1,716 @@
+- claim_id: C01
+  claim: "Johannes Gensfleisch zur Laden zum Gutenberg nacque a Magonza intorno al 1398-1400 da Friele Gensfleisch ed Else Wyrich (secondo le biografie moderne di Füssel e Kapr; De Vinne 1876 indica Else Gutenberg e avverte che il racconto dell'esilio del 1420 è la versione dei cronisti favorevoli ai patrizi, mentre gli storici moderni collocano gli esili nel 1411 e intorno al 1428). Il primo documento d'archivio noto alla storiografia moderna è un atto del 1420 sulla lite d'eredità dopo la morte del padre Friele (1419); nell'amnistia del 1430 di Corrado III è nominato Johan Gutenberg, attestato in visita a Magonza nel 1432 (che De Vinne 1876, p. 378, definiva 'the only known records of his early manhood')."
+  claim_type: fatto
+  sources:
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~450 anni dopo (su regesti d'archivio di Magonza)"
+      independence: "indipendente"
+      locator: "pp. 376-378, nota 227"
+    - ref: "Seymour de Ricci, 'Gutenberg, Johann', Enciclopedia Italiana, Roma, Istituto dell'Enciclopedia Italiana, 1933"
+      type: terziaria
+      temporal_proximity: "~530 anni dopo"
+      independence: "deriva dalla letteratura archivistica su Magonza"
+      locator: "voce Gutenberg, Johann"
+    - ref: "Stephan Füssel / Albert Kapr / Gutenberg-Gesellschaft (sintesi biografiche moderne su atto ereditario 1420, Else Wyrich ed esili 1411 e ~1428)"
+      type: secondaria
+      temporal_proximity: "~580-600 anni dopo"
+      independence: "indipendente"
+      locator: "ricerca web (gutenberg-gesellschaft.de, sintesi biografie moderne)"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "Data di nascita (~1400) come tradizione; dichiarare la parzialità delle cronache patrizie sul 1420 segnalata da De Vinne. Non definire il 1430 e il 1432 'i primi documenti in cui compare': erano solo i primi noti a De Vinne, mentre la storiografia moderna conosce l'atto ereditario del 1420."
+  limitations: "Nessun atto coevo registra l'anno di nascita; le biografie integrali di Füssel e Kapr non sono state consultate direttamente (l'atto del 1420 è verificato tramite sintesi online)."
+  supports_hypotheses: [H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C02
+  claim: "Gutenberg è documentato a Strasburgo almeno dal 12 marzo 1434 fino al 12 marzo 1444 (registro dell'Helbelingzoll, Schorbach 1900, Nr. XIV, pp. 241-243; De Vinne 1876, p. 402, registra al massimo la tassa del 1443 pagata da Ennel Gutenbergen e scrive che 'The period in his life between 1442 and 1448 is blank'). Il 12 marzo 1434 è la data della lettera con cui, su richiesta del borgomastro e del consiglio di Strasburgo, rilasciò dalla prigionia il segretario di Magonza M. Nicolaus (che aveva fatto arrestare in precedenza e senza data per rendite arretrate) e rinunciò ai 310 fiorini renani che Nicolaus aveva giurato di pagare; nel 1436 fu citato da Ennel zur Isernen Thur per promessa di matrimonio. Nei rapporti con il Capitolo di San Tommaso, Gutenberg compare in due atti di prestito/rendita: nel primo (Schorbach 1900, Nr. XII, pp. 228-235; comparizione di Johannes Karle e Gutenberg il 12 gennaio 1441, ij° ydus Januarij; del cavaliere Luthold von Ramstein il 18 febbraio 1441, xij kalend. Marcij; perfezionamento finale dell'atto il 25 marzo 1441, viij° kalend. Aprilis) Gutenberg intervenne solo come garante (condebitor / Bürge) per 100 libbre prese dallo scudiero Johannes Karle (non come mutuatario personale, e non il '2 gennaio 1441', errore di conversione di ij° ydus Januarij in De Vinne 1876, p. 402); Gutenberg contrasse un prestito proprio con San Tommaso in un solo atto, il 17 novembre 1442 (xv kalend. Decembris; 80 libbre, con Martin Brechter come condebitore/garante; datato erroneamente 15 dicembre in De Vinne, p. 402), mentre nei registri contabili del Capitolo (Schorbach 1900, Nr. XVII, pp. 246-247) il suo nome ricorre più volte fra il 1444/45 e il 1457/58 per i relativi pagamenti."
+  claim_type: data
+  sources:
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~440 anni dopo (su regesti fiscali e atti di Strasburgo)"
+      independence: "indipendente"
+      locator: "pp. 378-380, 402, nota 230"
+    - ref: "Karl Schorbach, 'Die urkundlichen Nachrichten über Johann Gutenberg', in Otto Hartwig (ed.), Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, Mainz/Leipzig, 1900"
+      type: secondaria
+      temporal_proximity: "~456 anni dopo (edizione critica dei documenti strasburghesi)"
+      independence: "indipendente (su archivi di Strasburgo)"
+      locator: "Nr. XII (pp. 228-235), Nr. XIII (pp. 235-241), Nr. XIV (pp. 241-243), Nr. XVII (pp. 246-247)"
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Distinguere i due atti di prestito/rendita con il Capitolo di San Tommaso (precisando che nei registri contabili il nome ricorre poi più volte): nell'atto perfezionato il 25 marzo 1441 (comparizione di Karle e Gutenberg il 12 gennaio 1441; di Ramstein il 18 febbraio 1441 — non '2 gennaio 1441') Gutenberg fu solo garante (Bürge) di Johannes Karle per 100 libbre; contrasse un prestito proprio una sola volta, il 17 novembre 1442 (80 libbre con Martin Brechter). Per il vuoto documentario: 1442-1448 in De Vinne 1876 (p. 402), 1444-1448 secondo la documentazione archivistica moderna fino al 12 marzo 1444. Il 12 marzo 1434 è la data della lettera di rilascio di M. Nicolaus, non dell'arresto."
+  limitations: "L'arresto di M. Nicolaus è anteriore al 12 marzo 1434 e privo di data; gli originali pergamenacei strasburghesi sono qui citati attraverso l'edizione critica di Schorbach (1900) e De Vinne (1876)."
+  supports_hypotheses: [H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C03
+  claim: "Nel processo Dritzehn di Strasburgo (sentenza del 12 dicembre 1439, giudice Cune Nope), Gutenberg — residente a Saint Arbogastus — aveva insegnato a lucidare pietre e formato una società con Hans Riffe, Andreas Dritzehn e Andreas Heilmann per produrre specchi per il pellegrinaggio di Aquisgrana; dopo il rinvio della fiera, Dritzehn e Heilmann stipularono un contratto quinquennale impegnandosi a pagargli in tutto 410 fiorini (160 + 250) perché insegnasse loro tutti i suoi segreti e invenzioni (Dritzehn morì ancora debitore di Gutenberg). I testimoni parlano di 'quattro pezzi' tenuti da 'due bottoni' che giacevano in una pressa (non parti della pressa stessa: De Vinne 1876, p. 384), di ~100 fiorini pagati all'orafo Hans Dünne 'per lavori connessi alla stampa' (dem Trucken), e della deposizione di Anthony Heilmann secondo cui Gutenberg fece ritirare 'tutte le forme' per farle fondere — o disfare/separare, secondo la disputa sulla traduzione di zurlossen — davanti agli occhi di Gutenberg stesso (De Vinne 1876, pp. 388, 397 e nota 242)."
+  claim_type: fatto
+  sources:
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~437 anni dopo (riporta i verbali del 1439)"
+      independence: "indipendente"
+      locator: "pp. 380-389, 394, 397-399, nota 242"
+    - ref: "Seymour de Ricci, 'Gutenberg, Johann', Enciclopedia Italiana, Roma, 1933"
+      type: terziaria
+      temporal_proximity: "~494 anni dopo"
+      independence: "deriva dai verbali del 1439"
+      locator: "voce Gutenberg, Johann"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Documenta Gutenberg come detentore del segreto tecnico e creditore verso i soci (410 fiorini come compenso per l'insegnamento). Precisare che Anthony Heilmann riferì che le forme furono fuse (o disfatte, zurlossen) davanti agli occhi di Gutenberg stesso (non del testimone) e che i 'quattro pezzi' giacevano in una pressa senza esserne parti costitutive."
+  limitations: "I verbali non descrivono in chiaro il funzionamento della forma a mano né nominano caratteri mobili metallici; la traduzione di 'zurlossen' ('fondere' vs 'sciogliere/separare') è discussa in De Vinne (p. 397, nota 242)."
+  supports_hypotheses: [H1, H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C04
+  claim: "Il ritorno di Gutenberg a Magonza è documentato dall'atto del 6 ottobre 1448, in cui il parente Arnold Gelthus prese a prestito 150 fiorini (interesse annuo 8,5 fiorini a carico di Gutenberg) da Rynhard Bromser e John Rodenstein con garanzia sulle rendite di alcune case di Gelthus (l'atto non specifica a che cosa servisse il denaro). Nella propria narrazione successiva, De Vinne (pp. 403-404) colloca inoltre Gutenberg nella casa Zum Jungen, presa in affitto con il permesso dello zio John Gensfleisch."
+  claim_type: data
+  sources:
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~428 anni dopo (su regesto d'archivio del 1448)"
+      independence: "indipendente"
+      locator: "pp. 403-404"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Primo atto certo del rientro a Magonza; Gelthus agì come tramite e garante di un prestito di terzi, non come finanziatore con denaro proprio. Non attribuire all'atto del 1448 la residenza nella casa Zum Jungen, che compare solo nella narrazione di De Vinne."
+  limitations: "L'atto del 6 ottobre 1448 non specifica a cosa fosse destinato il prestito di 150 fiorini né menziona la casa Zum Jungen."
+  supports_hypotheses: [H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C05
+  claim: "Nell'agosto 1450 Johann Fust stipulò un accordo per anticipare a Gutenberg 800 fiorini d'oro (con interesse pattuito del 6% annuo) e nel 1452 versò altri 800 fiorini. Nell'atto Helmasperger del 1455 lo scopo del prestito e gli obblighi di spesa sono contesi fra le parti: secondo la pretesa di Fust (Z. 23-28) i primi 800 fiorini servivano a portare a termine l'opera ('domit er das werck volnbrengen solt'), senza altri obblighi di spesa a suo carico, e i secondi 800 furono versati oltre il dovuto; secondo la risposta di Gutenberg (Z. 37-41), invece, i primi 800 fiorini servivano a fabbricare i suoi strumenti ('sin geczuge'), che restavano in pegno a garanzia di Fust finché il debito non fosse restituito, e Fust avrebbe dovuto inoltre versare 300 fiorini l'anno per le spese ('vor kosten': salari, affitto, pergamena, carta, inchiostro). Nella stessa difesa del 1455 (Z. 43-47) Gutenberg sostenne di non dovere a Fust né interesse né usura ('keins soltes noch wuchers'), perché Fust aveva promesso di non chiedere l'interesse fissato nel contratto; De Vinne (pp. 419, 431-432) ricostruisce che i 300 fiorini annui furono commutati nel 1452 nei secondi 800 fiorini e che il pegno non copriva i caratteri più grandi né punzoni e matrici."
+  claim_type: numero
+  sources:
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~421 anni dopo (sulla base dello strumento Helmasperger 1455)"
+      independence: "deriva da atto Helmasperger 1455"
+      locator: "pp. 418-419, 426-432, nota 262"
+    - ref: "Niedersächsische Staats- und Universitätsbibliothek Göttingen, Das Helmaspergersche Notariatsinstrument (2° Cod. Ms. hist. lit. 123 Cim.), 2000"
+      type: primaria
+      temporal_proximity: "coeva (atto del 6 novembre 1455)"
+      independence: "indipendente"
+      locator: "scheda critica digitale SUB Göttingen e trascrizione Z. 23-28, 37-50"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Non presentare i 300 fiorini l'anno per le spese come clausola neutra o versamento aggiuntivo pacifico: nell'atto del 1455 compaiono solo nella risposta di Gutenberg (Z. 39-40). Distinguere la pretesa di Fust (800 fiorini per portare a termine l'opera, senza ulteriori obblighi a suo carico) dalla risposta di Gutenberg (800 fiorini per fabbricare i suoi strumenti in pegno a Fust, più impegno di 300 fiorini l'anno per le spese) e presentare il rifiuto di 'keins soltes noch wuchers' come difesa di Gutenberg basata sulla promessa di Fust, non come accusa."
+  limitations: "Il contratto originario del 1450 non è conservato: il contenuto dei patti è noto solo attraverso le versioni contrapposte nell'atto Helmasperger del 1455 (i 300 fiorini annui non compaiono nella pretesa di Fust né nella sentenza); la commutazione dei 300 fiorini annui nei secondi 800 fiorini del 1452 e l'estensione del pegno a punzoni e matrici sono ricostruzioni di De Vinne."
+  supports_hypotheses: [H1, H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C06
+  claim: "Il 6 novembre 1455, tra le 11 e le 12 nel refettorio del convento dei francescani a Magonza, il notaio Ulrich Helmasperger rogò l'atto (SUB Göttingen, 2° Cod. Ms. hist. lit. 123 Cim., Z. 1-77) che trascrive la sentenza parziale e condizionata sul primo punto (Z. 48-54; Geldner Kommentar 4): il tribunale distinse fra le somme spese per l'opera a comune beneficio ('uff daz werck zu irer beider nocz') e quelle NON impiegate a comune beneficio ('die nit in ieren gemeinen nocze kummen wern', Z. 51-52), ordinando a Gutenberg di rendere conto e di restituire ciò che eccedeva le spese per l'opera comune (a partire dai primi 800 fiorini), pagando gli interessi del 6% solo su quel denaro qualora Fust provasse con giuramento o testimoni di averlo preso a sua volta a interesse. Nel successivo giuramento (Z. 59-64), Fust dichiarò di aver preso a prestito 1.550 fiorini andati a Gutenberg e in parte all'opera comune, ma chiese gli interessi espressamente sulla quota NON spesa per la loro opera comune risultata in rendiconto ('das nit uff vnser beder werck gangen ist', Z. 62-63; credito complessivo rivendicato ~2.020 fiorini; De Vinne 1876, p. 427, riprende la traduzione di Hessels che sopprime erroneamente 'nit'). Gutenberg non era presente e inviò tre uomini senza mandato, solo per sentire e vedere: il reverendo Heinrich Gunther, già parroco di San Cristoforo a Magonza ('der ersame her Henrich Guntherj, etwan pffarer zu sant Cristoforus czu Mencz'), e i due servitori e lavoranti ('diner vnd knecht') Heinrich Keffer (poi tipografo a Norimberga c. 1469-1473) e Bertolf von Hanau (Z. 14-15, 55); Peter Gernsheim (Schöffer) era tra i testimoni."
+  claim_type: fatto
+  sources:
+    - ref: "Niedersächsische Staats- und Universitätsbibliothek Göttingen, Das Helmaspergersche Notariatsinstrument (2° Cod. Ms. hist. lit. 123 Cim.), 2000 (con trascrizione Z. 1-77 e commentari di Ferdinand Geldner)"
+      type: primaria
+      temporal_proximity: "coeva (6 novembre 1455)"
+      independence: "indipendente"
+      locator: "gutenbergdigital.de, 2° Cod. Ms. hist. lit. 123 Cim., Z. 14-15, 48-64, Geldner Kommentar 4-5"
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~421 anni dopo (traduzione inglese di Hessels, con errore a p. 427)"
+      independence: "deriva da atto Helmasperger 1455"
+      locator: "pp. 425-430, 495, 497"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Distinguere chiaramente nella sentenza parziale condizionata e nel giuramento di Fust (1.550 fiorini) le somme spese per l'opera comune da quelle NON impiegate a comune beneficio: restituzione e interessi al 6% (previa prova) riguardavano solo le somme non usate per il beneficio comune. Distinguere il reverendo Heinrich Gunther (ex parroco di San Cristoforo) dai due servitori e lavoranti (diner vnd knecht) Heinrich Keffer e Bertolf von Hanau, senza definire tutti e tre 'lavoranti dell'officina'. L'atto tace sullo scioglimento della società e su chi tenne gli strumenti."
+  limitations: "Lo strumento notarile non documenta la decisione finale sullo scioglimento della società né l'assegnazione finale delle attrezzature; la traduzione di Hessels in De Vinne (p. 427) omette la negazione 'nit' a Z. 62."
+  supports_hypotheses: [H1, H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C07
+  claim: "Nella lettera del 12 marzo 1455 da Wiener Neustadt al cardinale Juan de Carvajal, Enea Silvio Piccolomini attestò di aver visto a Francoforte (autunno 1454) fascicoli (quinterniones) di una Bibbia 'mundissime ac correctissime littere' leggibili 'sine labore et absque berillo' (senza occhiali), aprendo la lettera su un 'vir mirabilis' visto a Francoforte che mostrava tali fascicoli, e riferendo di aver appreso da più testimoni che 158 volumi erano stati completati ('absoluta esse'), sebbene alcuni parlassero di 180 ('centum et octuaginta')."
+  claim_type: citazione
+  sources:
+    - ref: "Enea Silvio Piccolomini, Epistola a Juan de Carvajal (12 marzo 1455), estratto latino e descrizioni in Open University / OpenEdition / John Rylands Library / Princeton University Library"
+      type: primaria
+      temporal_proximity: "coeva (marzo 1455)"
+      independence: "indipendente"
+      locator: "lettera da Wiener Neustadt, 12 marzo 1455 (ricerca web)"
+    - ref: "Martin Davies, 'Juan de Carvajal and Early Printing: The 42-line Bible and the Sweynheym and Pannartz Aquinas', The Library, 6th ser., 18, 1996"
+      type: secondaria
+      temporal_proximity: "~541 anni dopo (edizione e analisi della lettera)"
+      independence: "deriva da epistola Piccolomini 1455"
+      locator: "pp. 193-215 (passo su 158/180 'absoluta esse' verificato via sintesi web Rylands/Bravi)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Prima testimonianza oculare coeva sui fascicoli della B42; il vir mirabilis è l'uomo visto a Francoforte che mostrava i fascicoli, senza che la lettera gli attribuisca esplicitamente la stampa né nomini Gutenberg o Fust. Su 158 o 180 volumi, la lettera parla di esemplari completati ('absoluta esse'), non di 'copie già vendute'."
+  limitations: "L'articolo integrale di Davies (1996) non è stato aperto direttamente; la citazione latina su 158/180 volumi è verificata tramite schede accademiche aperte (John Rylands Library / sintesi bibliografiche)."
+  supports_hypotheses: [H1, H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C08
+  claim: "Il 14 agosto 1457 Johann Fust e Peter Schöffer pubblicarono il Salterio di Magonza (in folio imperiale su pergamena, in due emissioni da 175 carte per la diocesi di Magonza e 143 carte per uso monastico, iniziali bicolori rosso-blu), primo libro a stampa con data e nomi degli stampatori nel colophon, senza menzionare Gutenberg."
+  claim_type: data
+  sources:
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~419 anni dopo (riporta il colophon del 1457)"
+      independence: "deriva dal colophon del Salterio 1457"
+      locator: "pp. 451-460"
+    - ref: "Princeton University Library / HistoryofInformation, schede bibliografiche sul Mainz Psalter (1457)"
+      type: terziaria
+      temporal_proximity: "~550 anni dopo"
+      independence: "deriva dagli esemplari superstiti del 1457"
+      locator: "ricerca web (175 / 143 carte, folio imperiale)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Segna il passaggio pubblico dell'impresa a Fust e Schöffer e l'assenza del nome di Gutenberg."
+  limitations: "L'ipotesi di De Vinne che Gutenberg avesse progettato il Salterio prima del 1455 resta una congettura."
+  supports_hypotheses: [H1, H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C09
+  claim: "Nella notte tra il 27 e il 28 ottobre 1462 le truppe di Adolfo II di Nassau saccheggiarono Magonza (~500 uccisi, incendio della casa di Fust), provocando la diaspora dei lavoranti tipografi in Europa; non è certo che l'officina di Gutenberg fosse a Magonza nel 1462."
+  claim_type: fatto
+  sources:
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~414 anni dopo"
+      independence: "indipendente"
+      locator: "pp. 438-440, 464-465"
+    - ref: "Jeremiah E. Dittmar, Ideas, Technology, and Economic Change: The Impact of the Printing Press (draft), 2009"
+      type: secondaria
+      temporal_proximity: "~547 anni dopo"
+      independence: "indipendente"
+      locator: "nota 22"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Evento scatenante della diaspora dei tipografi di Magonza."
+  limitations: "La collocazione esatta dell'eventuale officina di Gutenberg tra il 1456 e il 1465 non è documentata con certezza."
+  supports_hypotheses: [H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C10
+  claim: "Con atto datato Eltvill, giovedì dopo Sant'Antonio (gennaio 1465), l'arcivescovo Adolfo II di Nassau nominò Gutenberg cortigiano a vita concedendogli ogni anno l'abito di corte, 20 mout di grano e 2 voer di vino esenti da dazio."
+  claim_type: fatto
+  sources:
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~411 anni dopo (riporta l'atto del 1465)"
+      independence: "indipendente"
+      locator: "pp. 440-441"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Mostra la condizione finale di pensionato/cortigiano di Gutenberg."
+  limitations: "L'atto parla genericamente di 'servizi graditi e volontari' senza nominare esplicitamente la stampa."
+  supports_hypotheses: [H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C11
+  claim: "Gutenberg morì nel febbraio 1468 (il 3 febbraio appartiene alla tradizione; la sepoltura nella chiesa dei francescani a Magonza, poi demolita, è ricordata dalla lapide posta secondo De Vinne non molto dopo la morte dal parente Adam Gelthus e stampata nel 1499, che lo chiama 'inventor of the art of printing'); il 26 febbraio 1468 Conrad Humery rilasciò ricevuta all'arcivescovo Adolfo per 'forme, caratteri e strumenti' di stampa lasciati da Gutenberg ma di proprietà di Humery."
+  claim_type: data
+  sources:
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~408 anni dopo (riporta ricevuta Humery del 26 feb 1468 e lapide di Gelthus)"
+      independence: "indipendente"
+      locator: "pp. 431, 433, 442-443, 446-447, nota 288"
+    - ref: "Seymour de Ricci, 'Gutenberg, Johann', Enciclopedia Italiana, Roma, 1933"
+      type: terziaria
+      temporal_proximity: "~465 anni dopo"
+      independence: "deriva da ricevuta Humery 1468"
+      locator: "voce Gutenberg, Johann"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Distinguere la ricevuta Humery del 26 febbraio 1468 (documentato) dal 3 febbraio (tradizione) e dalla sepoltura francescana (attestata dalla lapide di Gelthus, che già lo chiama inventore dell'arte di stampare); De Vinne ipotizza che Humery avesse finanziato una nuova officina dopo il 1455, mentre de Ricci parla di acquisto dopo la morte."
+  limitations: "La ricevuta del 1468 non spiega come gli strumenti fossero divenuti di proprietà di Humery; la chiesa fu demolita nel XVIII secolo."
+  supports_hypotheses: [H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C12
+  claim: "Nessuna delle fonti C6 consultate (SUB Göttingen 2000, De Vinne 1876, de Ricci 1933) attesta lettere autografe, ritratti eseguiti dal vero o libri firmati da Gutenberg."
+  claim_type: fatto
+  sources:
+    - ref: "Niedersächsische Staats- und Universitätsbibliothek Göttingen, Das Helmaspergersche Notariatsinstrument, 2000"
+      type: primaria
+      temporal_proximity: "coeva (1455)"
+      independence: "indipendente"
+      locator: "2° Cod. Ms. hist. lit. 123 Cim."
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~408 anni dopo"
+      independence: "indipendente"
+      locator: "capp. XX-XXIII, pp. 375-445, nota 230"
+    - ref: "Seymour de Ricci, 'Gutenberg, Johann', Enciclopedia Italiana, Roma, 1933"
+      type: terziaria
+      temporal_proximity: "~465 anni dopo"
+      independence: "indipendente"
+      locator: "voce Gutenberg, Johann"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Base per aprire sull'archivio e sulla lacuna documentaria senza drammatizzare: specificare sempre 'lettere autografe', non 'lettere scritte da lui' né 'atti scritti da altri', perché De Vinne (p. 379, nota 230) riporta una lettera in prima persona emessa da Gutenberg il 12 marzo 1434 e una procura per la madre."
+  limitations: "Silenzio riferito specificamente alle fonti C6 controllate; De Vinne (p. 379) registra comunque una lettera in prima persona del 1434 (non autografa), e De Vinne e de Ricci gli attribuiscono opere anonime come il Catholicon del 1460 (C17)."
+  supports_hypotheses: [H1, H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C13
+  claim: "Il sistema tecnico di Magonza viene ricostruito dagli oggetti stampati e da descrizioni posteriori (metodo ben stabilito entro il 1470 secondo Rangel e Alabert 2010) come integrazione di contropunzone e punzone d'acciaio, matrice di rame, forma a mano regolabile in larghezza, lega metallica (piombo, stagno, antimonio), inchiostro oleoso la cui ricetta è perduta (le analisi trovano alto contenuto di piombo e rame) e torchio a vite."
+  claim_type: attribuzione
+  sources:
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~420 anni dopo"
+      independence: "indipendente"
+      locator: "pp. 54-67, 307, 514-534"
+    - ref: "Luz Ma. Rangel e Aureli Alabert, Classifying the typefaces of the Gutenberg 42-line bible, 2010 (ms. 2018)"
+      type: secondaria
+      temporal_proximity: "~555 anni dopo"
+      independence: "indipendente"
+      locator: "sez. 2.2-2.3"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "Presentare come ricostruzione tecnica dagli oggetti e dal metodo stabilito entro il 1470; precisare che la ricetta dell'inchiostro è perduta e piombo e rame derivano da analisi chimiche."
+  limitations: "Nessun manuale tecnico o strumento originale dell'officina di Gutenberg del 1450-1455 è sopravvissuto."
+  supports_hypotheses: [H1, H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C14
+  claim: "L'analisi ottica ad alta risoluzione (Mitutoyo QVA-200) di Rangel e Alabert (2010) sul microfilm (2004) di una pagina del Vangelo di Matteo nell'esemplare della B42 di Siviglia dimostra statisticamente l'uso di più matrici per lo stesso carattere (almeno 4 matrici per 'a' su 21 occorrenze e 3 cluster per 'i' su 10), confutando la matrice unica di Zedler (1929) ma concludendo che la costruzione delle matrici con punzoni e contropunzoni era 'quite evolved'."
+  claim_type: fatto
+  sources:
+    - ref: "Luz Ma. Rangel e Aureli Alabert, Classifying the typefaces of the Gutenberg 42-line bible, 2010 (ms. 2018)"
+      type: secondaria
+      temporal_proximity: "~555 anni dopo (misurazione su microfilm 2004 della B42)"
+      independence: "indipendente"
+      locator: "Abstract, sez. 1, sez. 8, rif. [1]"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "Corregge l'idea semplificata della matrice unica (Zedler), ma conferma — non smentisce — il sistema a punzone e matrice."
+  limitations: "Misure eseguite su microfilm (non sull'originale cartaceo) di una pagina del Vangelo di Matteo e limitate alle lettere 'i' e 'a'."
+  supports_hypotheses: [H1]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C15
+  claim: "Secondo gli abstract e le sintesi disponibili di Blaise Agüera y Arcas e Paul Needham (2001) sui caratteri della B42 e della Bulla Thurcorum (1456), centinaia di varianti morfologiche porterebbero a ipotizzare punzoni elementari e matrici temporanee in sabbia o argilla; tale ipotesi è contestata da Christoph Reske (2015, abstract), che difende la compatibilità con la forma a mano permanente."
+  claim_type: interpretazione
+  sources:
+    - ref: "Blaise Agüera y Arcas e Paul Needham, analisi computazionale sui tipi di Gutenberg (sintesi Princeton University / HistoryofInformation), 2001"
+      type: secondaria
+      temporal_proximity: "~546 anni dopo"
+      independence: "indipendente"
+      locator: "abstract e sintesi web"
+    - ref: "Christoph Reske, critica all'ipotesi delle matrici temporanee, Gutenberg-Jahrbuch 90 (2015), abstract"
+      type: secondaria
+      temporal_proximity: "~560 anni dopo"
+      independence: "indipendente"
+      locator: "abstract Gutenberg-Jahrbuch 90 / Universität Mainz"
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "Presentare come ipotesi contestata e dibattito aperto, basato su abstract e sintesi."
+  limitations: "Articoli integrali di Agüera y Arcas & Needham e di Reske (2015) non accessibili integralmente in questa ricerca."
+  supports_hypotheses: []
+  challenges_hypotheses: [H1]
+  verification_status: da_verificare
+
+- claim_id: C16
+  claim: "La Bibbia di 42 righe (1.282 pagine, terminata entro il 1455/agosto 1456 secondo le note del miniatore Heinrich Cremer) ebbe una tiratura stimata intorno a 180-200 copie (~145-150 su carta e ~30-35 su pergamena di vitello — calfskin vellum, ~170 pelli di vitello per esemplare secondo stime codicologiche moderne; la cifra di oltre 300 pelli di pecora appartiene al solo De Vinne 1876, p. 42); oggi sopravvivono 48-49 esemplari in forma di libro in vari stati di integrità (tra cui volumi singoli e copie incomplete), di cui soltanto 21 completi (e 3 completi su pergamena sui 12 superstiti). Copie slegate furono vendute fra 12 fiorini e 60 corone contro ~500 fiorini per una Bibbia manoscritta."
+  claim_type: numero
+  sources:
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~421 anni dopo"
+      independence: "indipendente"
+      locator: "pp. 42, 411, 418-425, nota 263"
+    - ref: "Luz Ma. Rangel e Aureli Alabert, Classifying the typefaces of the Gutenberg 42-line bible, 2010 (ms. 2018)"
+      type: secondaria
+      temporal_proximity: "~555 anni dopo"
+      independence: "indipendente"
+      locator: "sez. 2.3 (cita Schwenke 1923)"
+    - ref: "Library of Congress / Stadt Mainz / Gutenberg-Museum, censimenti B42"
+      type: secondaria
+      temporal_proximity: "~550 anni dopo"
+      independence: "indipendente"
+      locator: "loc.gov / mainz.de / gutenberg-mainz.de (ricerca web)"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "Usare i range (180-200 copie; 48-49 esemplari superstiti in vari stati di integrità, di cui solo 21 completi) dichiarando che tiratura e prezzi sono stime/ricostruzioni. Precisare che gli esemplari di lusso erano su pergamena di vitello (~170 pelli in stime moderne), oppure attribuire esplicitamente le 'oltre 300 pelli di pecora' al solo De Vinne (1876)."
+  limitations: "Nessun registro di stampa originale documenta la tiratura esatta o il numero preciso di torchi e lavoranti."
+  supports_hypotheses: [H1, H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C17
+  claim: "Intorno al 1445-1455 furono stampate a Magonza opere minori come frammenti del Donatus (27 righe) e due edizioni tipografiche principali di Lettere d'Indulgenza di Cipro datate 1454-1455 su pergamena: l'edizione a 31 righe (GW 6556, caratteri DK/B36) e l'edizione a 30 righe (GW 6555, caratteri B42); la presunta edizione a 32 righe riportata da De Vinne (1876, p. 405) non è riconosciuta dai repertori moderni (GW/ISTC), e la bibliografia moderna discute se le due serie (31 e 30 righe) provengano da una sola officina indivisa o da due torchi distinti. Sulla Bibbia di 36 righe (B36, 1.764 pagine) e sul Catholicon (1460) le attribuzioni e le datazioni divergono: De Vinne (1876) attribuisce interamente la B36 a Gutenberg ma la data prima della B42 (non oltre il 1459, con indizi per il 1450) e respinge l'attribuzione ad Albrecht Pfister; de Ricci (1933) ritiene invece la B36 iniziata da Gutenberg e terminata a Bamberga da Pfister verso il 1460. Entrambi gli autori attribuiscono a Gutenberg il Catholicon del 1460 (De Vinne senza riserve; de Ricci 'con maggiore probabilità' rispetto alle indulgenze)."
+  claim_type: attribuzione
+  sources:
+    - ref: "Gesamtkatalog der Wiegendrucke (GW 6555, GW 6556) / British Library ISTC / Scheide Library (Princeton)"
+      type: secondaria
+      temporal_proximity: "~550 anni dopo (repertori incunabolistici moderni)"
+      independence: "indipendente"
+      locator: "GW 6555 (30 righe) e GW 6556 (31 righe) (ricerca web)"
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~421 anni dopo"
+      independence: "indipendente"
+      locator: "pp. 254-259, 405-416, 432, 480-486"
+    - ref: "Seymour de Ricci, 'Gutenberg, Johann', Enciclopedia Italiana, Roma, 1933"
+      type: terziaria
+      temporal_proximity: "~478 anni dopo"
+      independence: "indipendente"
+      locator: "voce Gutenberg, Johann"
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "Indicare due edizioni principali di indulgenze del 1454-1455 (30 e 31 righe, eliminando la '32 righe' inesistente di De Vinne) senza affermare che tutte uscissero necessariamente da un'unica officina indivisa. Non presentare la B36 come prova di ciò che Gutenberg stampò dopo il 1455: per De Vinne è anteriore alla B42 (~1450) e non di Pfister, mentre la data ~1460 e il completamento di Pfister a Bamberga sono di de Ricci."
+  limitations: "Nessuna di queste edizioni reca il nome di Gutenberg; l'origine comune o distinta delle indulgenze a 30 e 31 righe è oggetto di dibattito bibliografico."
+  supports_hypotheses: [H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C18
+  claim: "La stampa nacque in Asia orientale secoli prima di Gutenberg: il Sutra del Diamante di Dunhuang (11 maggio 868, xilografia su rotolo commissionata da Wang Jie per distribuzione gratuita universale, British Library Or.8210/P.2) è il più antico libro stampato completo e datato; Bi Sheng realizzò caratteri mobili in argilla cotta nel 1041-1048 (descritti da Shen Kuo nel Mengxi bitan, ~1088); il Jikji coreano fu stampato con caratteri mobili metallici (ottone con zinco fusi a cera d'api) nel luglio 1377 al tempio Heungdeok-sa di Cheongju dai monaci Seokchan e Daldam con il sostegno della monaca Myodeok (vol. II alla BnF). Poiché l'edizione in metallo del 1377 era rozza ('a crude book') e in poche copie e non bastava a diffondere il testo, nel 1378 fu realizzata un'edizione xilografica al tempio Chwiam-sa pagata con donazioni laiche."
+  claim_type: fatto
+  sources:
+    - ref: "British Library, Diamond Sutra (Or.8210/P.2, 868 d.C.)"
+      type: primaria
+      temporal_proximity: "coeva (colophon dell'11 maggio 868)"
+      independence: "indipendente"
+      locator: "bl.uk / Or.8210/P.2 (ricerca web)"
+    - ref: "Shen Kuo, Mengxi bitan (~1088), tramite sintesi HistoryofInformation / Wikipedia"
+      type: secondaria
+      temporal_proximity: "~40 anni dopo i fatti del 1041-1048"
+      independence: "indipendente"
+      locator: "ricerca web (Mengxi bitan su Bi Sheng)"
+    - ref: "Republic of Korea, Buljo jikji simche yojeol (vol. II), UNESCO Memory of the World Nomination Form, 2001"
+      type: secondaria
+      temporal_proximity: "~624 anni dopo (su esemplare BnF del 1377)"
+      independence: "indipendente"
+      locator: "Part A, sez. 3.1-3.4, 5.1, 5.3"
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~835 anni dopo (su Bi Sheng / Davis)"
+      independence: "indipendente"
+      locator: "pp. 112-113"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Smentisce l'idea che Gutenberg abbia 'inventato la stampa', distinguendo però i due momenti del Jikji: l'edizione in metallo del 1377 (sostenuta dalla monaca Myodeok, tiratura limitata e rozza) e la successiva edizione xilografica del 1378 a Chwiam-sa (pagata con donazioni laiche proprio perché la stampa in metallo non bastava alla diffusione)."
+  limitations: "Il Sutra del Diamante e Shen Kuo sono verificati tramite schede e sintesi web aperte; l'opera integrale di Tsien (1985) non è stata consultata."
+  supports_hypotheses: []
+  challenges_hypotheses: [H_POPOLARE_STAMPA]
+  verification_status: verificato
+
+- claim_id: C19
+  claim: "In Europa, le carte da gioco sono note dal 1379 (e nel 1423 san Bernardino predicò contro il gioco), ma De Vinne (1876) dichiara di non avere prove che fossero stampate prima del decreto veneziano dell'11 ottobre 1441 (e delle carte francesi del 1442-1461 alla BnF); è documentata l'immagine sacra xilografica del San Cristoforo di Buxheim datata 1423, mentre la datazione dei libri xilografici (block-books) prima del 1450 è in De Vinne solo una congettura ('probably were made'). Le analisi sulle filigrane della carta (Allan H. Stevenson) datano la maggior parte delle impressioni superstiti dei block-books agli anni Sessanta del Quattrocento e oltre (con le prime eccezioni, come la prima edizione dell'Apocalisse, intorno al 1450-1452)."
+  claim_type: fatto
+  sources:
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~453 anni dopo"
+      independence: "indipendente"
+      locator: "pp. 87-97, 193-253"
+    - ref: "Allan H. Stevenson, 'The Problem of the Blockbooks' (1965-1966, pubbl. in Blockbücher des Mittelalters, Mainz, 1991, pp. 229-262) e 'The Quincentennial of Netherlandish Blockbooks', British Museum Quarterly, 31, 1967, pp. 83-87"
+      type: secondaria
+      temporal_proximity: "~515 anni dopo (analisi delle filigrane)"
+      independence: "indipendente"
+      locator: "sintesi bibliografiche su Stevenson 1965-1967 (ricerca web)"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "Distinguere il San Cristoforo del 1423 e le carte stampate attestate dal 1441 (documentato) dalla congettura di De Vinne sui block-books anteriori al 1450; precisare che l'analisi delle filigrane data la maggior parte degli esemplari superstiti agli anni 1460 e oltre (con le prime eccezioni intorno al 1450-1452) e data le impressioni su carta, non necessariamente l'intaglio originario delle matrici."
+  limitations: "Gli studi integrali di Allan Stevenson sulle filigrane dei block-books non sono stati aperti direttamente (verificati tramite sintesi bibliografiche)."
+  supports_hypotheses: [H_LINEA]
+  challenges_hypotheses: []
+  verification_status: da_verificare
+
+- claim_id: C20
+  claim: "Nessuna delle fonti C6 consultate (De Vinne 1876, Repubblica di Corea 2001) documenta una trasmissione dall'Asia della forma a mano regolabile, del punzone o della lega di Magonza: la scheda coreana (2001) ipotizza una diffusione via Tabriz fino alla Renania senza prove documentarie, mentre De Vinne (1876) respinge la trasmissione del principio tipografico citando tra l'altro il silenzio di Marco Polo."
+  claim_type: fatto
+  sources:
+    - ref: "Republic of Korea, Buljo jikji simche yojeol (vol. II), UNESCO Memory of the World Nomination Form, 2001"
+      type: secondaria
+      temporal_proximity: "~624 anni dopo"
+      independence: "indipendente"
+      locator: "sez. 5.1, Criterion 1"
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~426 anni dopo"
+      independence: "indipendente"
+      locator: "pp. 76-77, 99-100, 119-121"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "Separare i precedenti asiatici documentati dalla congettura non provata della trasmissione."
+  limitations: "Assenza di prove documentarie di contatto tecnico diretto nei testi consultati."
+  supports_hypotheses: [H1]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C21
+  claim: "La prima diffusione della stampa fuori Magonza passò attraverso apprendisti, lavoranti e parenti legati a Gutenberg e Schöffer: Strasburgo verso il 1459-1460 (Rubin 2012 su Febvre & Martin 1958 indica 1459; prima rubricazione certa 1460 sulla Bibbia di Mentelin; il 1458 proviene dalla tabella di De Vinne 1876, p. 493), Bamberga con Pfister, Colonia dalla metà degli anni Sessanta con Ulrich Zell allievo/seguace dello stile di Schöffer (il 1462 è congettura di Madden in De Vinne, mentre l'immatricolazione a Colonia è del 17 giugno 1464 e il primo libro datato del 1466), Eltville 1467 con i fratelli Bechtermuntz sui tipi del Catholicon, Norimberga c. 1469-1473 con Heinrich Keffer già servitore di Gutenberg nel 1455, Subiaco 1465 e Roma 1467 con Sweynheim e Pannartz venuti da Magonza (la supplica di Bussi a Sisto IV del marzo 1472 attesta 12.475 volumi di 28 opere, non 11.475 come in De Vinne p. 501), raggiungendo Venezia 1469 (~3.549 edizioni nell'ISTC entro il 1500), Parigi 1469/1470 (~2.764 edizioni nell'ISTC entro il 1500) e Westminster 1476/1477."
+  claim_type: data
+  sources:
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~410 anni dopo"
+      independence: "indipendente"
+      locator: "pp. 441, 490-508 (contiene refusi/stime superate per Strasburgo 1458, Sweynheym & Pannartz 11.475 e Hallam p. 511 nota 367)"
+    - ref: "Seymour de Ricci, 'Gutenberg, Johann', Enciclopedia Italiana, Roma, 1933"
+      type: terziaria
+      temporal_proximity: "~465 anni dopo"
+      independence: "indipendente"
+      locator: "voce Gutenberg, Johann"
+    - ref: "Jeremiah E. Dittmar, Ideas, Technology, and Economic Change: The Impact of the Printing Press (draft), 2009"
+      type: secondaria
+      temporal_proximity: "~540 anni dopo"
+      independence: "indipendente"
+      locator: "sez. 3 e nota sulla diffusione"
+    - ref: "Jared Rubin, Printing and Protestants: An Empirical Test of the Role of Printing in the Reformation, 2012"
+      type: secondaria
+      temporal_proximity: "~545 anni dopo"
+      independence: "deriva da Dittmar e letteratura storica"
+      locator: "sez. 2.1 (Strasburgo 1459 su Febvre & Martin 1958) e nota sullo strumento IV"
+    - ref: "British Library, Incunabula Short Title Catalogue (ISTC) e supplica di Giovanni Andrea Bussi per Sweynheym e Pannartz a papa Sisto IV (marzo 1472)"
+      type: primaria
+      temporal_proximity: "coeva (1472) / repertorio moderno (ISTC)"
+      independence: "indipendente"
+      locator: "ISTC (Venezia ~3.549, Parigi ~2.764); Bussi 1472 in calce al vol. V di Nicola di Lira (12.475 volumi) (ricerca web)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Mostra che la diffusione passò in larga misura per apprendisti, lavoranti e parenti di Gutenberg e Schöffer. Datare Strasburgo verso il 1459-1460 (non 'Nel 1458' come fatto nudo), usare 12.475 volumi per la supplica del 1472 di Sweynheym e Pannartz, e usare i dati ISTC (~3.549 Venezia, ~2.764 Parigi) oppure omettere i conteggi cittadini se non citati dall'ISTC. Per Colonia non presentare il 1462 come fatto: Zell stampa dalla metà degli anni Sessanta, con immatricolazione nel 1464 e primo libro datato nel 1466."
+  limitations: "De Vinne data Parigi al 1469 e Westminster al 1477, mentre la cronologia corrente indica spesso 1470 e 1476; per Zell il 1462 è congettura di Madden in De Vinne (p. 494); i conteggi di Hallam (2.835 Venezia, 751 Parigi) in De Vinne p. 511 e la cifra 11.475 a p. 501 sono obsoleti/errati."
+  supports_hypotheses: [H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C22
+  claim: "L'Incunabula Short Title Catalogue (ISTC 1998, analizzato da Dittmar 2009) registra 27.873 edizioni stampate prima del 1501 in 196 o 197 città (1.352 schede sono senza data o fuori dal 1450-1500 e 738 non danno una città precisa); unendo l'ISTC ad altri due repertori (Febvre e Martin 1958; Clair 1976), Dittmar conta 205 città europee che adottarono la stampa fra il 1450 e il 1500 (su 1.811 città storiche, inclusi 60 dei 100 maggiori centri urbani), oltre a ~40 sedi monastiche/non urbane. Le stime sul totale di copie prima del 1500 variano da 4,88 milioni (stima di De Vinne che moltiplica per 300 le 16.290 edizioni di Hain) a ~8 milioni (Eisenstein/Rubin) fino a oltre 12 milioni (Buringh e van Zanden 2009)."
+  claim_type: numero
+  sources:
+    - ref: "Jeremiah E. Dittmar, Ideas, Technology, and Economic Change: The Impact of the Printing Press (draft), 2009"
+      type: secondaria
+      temporal_proximity: "~509 anni dopo (su ISTC 1998, Febvre & Martin 1958, Clair 1976)"
+      independence: "indipendente"
+      locator: "sez. 3, Tabella 2, note 17 e 21"
+    - ref: "Jared Rubin, Printing and Protestants: An Empirical Test of the Role of Printing in the Reformation, 2012"
+      type: secondaria
+      temporal_proximity: "~512 anni dopo (su ISTC 2008 ed Eisenstein 1979)"
+      independence: "indipendente"
+      locator: "sez. 2.1, nota 17"
+    - ref: "Eltjo Buringh e Jan Luiten van Zanden, 'Charting the Rise of the West: Manuscripts and Printed Books in Europe', Journal of Economic History, 69(2), 2009"
+      type: secondaria
+      temporal_proximity: "~509 anni dopo"
+      independence: "indipendente"
+      locator: "sintesi LSE / Utrecht University (>12 milioni, ricerca web)"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: "Dare la scala degli incunaboli distinguendo le edizioni dell'ISTC (27.873 in poco meno di 200 città) dalle 205 città contate da Dittmar unendo ISTC, Febvre e Martin (1958) e Clair (1976), e distinguendo i repertori dalle stime di copie (ricostruzione)."
+  limitations: "Il numero di copie è una stima; nella nota 21 di Dittmar 2009 la somma 197+4+4+1 presenta una discrepanza di 1 unità rispetto al totale 205; l'articolo completo di Buringh e van Zanden (2009, a pagamento) non è stato aperto integralmente."
+  supports_hypotheses: [H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C23
+  claim: "Tra il 1450 e il 1500 il prezzo dei libri diminuì del 65% (Dittmar 2009) e quasi del 90% tra il 1460 e il 1800 (Baten e van Zanden 2007; Rubin 2012 riprende ~85% da Spitz 1985 e Buringh e van Zanden 2009 senza intervallo di date); secondo Dittmar e Seabold (2019), un ulteriore stampatore concorrente in una città è associato a un calo dei prezzi locali dei libri del ~25% nello stesso decennio."
+  claim_type: numero
+  sources:
+    - ref: "Jeremiah E. Dittmar, Ideas, Technology, and Economic Change: The Impact of the Printing Press (draft), 2009"
+      type: secondaria
+      temporal_proximity: "~509 anni dopo"
+      independence: "indipendente"
+      locator: "sez. 1-3"
+    - ref: "Jeremiah E. Dittmar e Skipper Seabold, New Media and Competition: Printing and Europe's Transformation after Gutenberg, 2019"
+      type: secondaria
+      temporal_proximity: "~519 anni dopo"
+      independence: "indipendente"
+      locator: "sez. principale e Appendice E.13"
+    - ref: "Joerg Baten e Jan Luiten van Zanden, Book Production and the Onset of Modern Economic Growth, 2007"
+      type: secondaria
+      temporal_proximity: "~507 anni dopo"
+      independence: "indipendente"
+      locator: "nota 2"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "Usare Baten e van Zanden 2007 per l'intervallo 1460-1800 (Rubin riprende altri senza date) e formulare Dittmar e Seabold 2019 come associazione statistica."
+  limitations: "Serie di prezzi ricostruite su campioni parziali di cataloghi e acquisti (es. Hernando Colón 1512-1536)."
+  supports_hypotheses: [H1, H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C24
+  claim: "Le città europee che adottarono la stampa tra il 1450 e il 1500 non avevano alcun vantaggio di crescita prima del 1500, ma tra il 1500 e il 1600 crebbero almeno il 60% più velocemente di città simili prive di torchi (Dittmar 2009); la produzione europea passò da <10 titoli per milione di abitanti negli anni 1470 a 130 negli anni 1790 (Baten e van Zanden 2007)."
+  claim_type: causalità
+  sources:
+    - ref: "Jeremiah E. Dittmar, Ideas, Technology, and Economic Change: The Impact of the Printing Press (draft), 2009"
+      type: secondaria
+      temporal_proximity: "~509 anni dopo"
+      independence: "indipendente"
+      locator: "testo principale e test placebo 1400-1500"
+    - ref: "Joerg Baten e Jan Luiten van Zanden, Book Production and the Onset of Modern Economic Growth, 2007"
+      type: secondaria
+      temporal_proximity: "~507 anni dopo"
+      independence: "indipendente"
+      locator: "serie 1454-1800"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "Presentare come stima econometrica dell'effetto urbano e umano della stampa."
+  limitations: "Modelli econometrici basati su dati storici urbani di Bairoch e cataloghi bibliografici."
+  supports_hypotheses: [H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C25
+  claim: "La facilità di fusione dei caratteri per l'alfabeto europeo di poche decine di segni rispetto alle migliaia di ideogrammi cinesi è richiamata sia da De Vinne (1876) sia dalla scheda UNESCO del Jikji (2001). Dentro l'Europa, Dittmar e Seabold (2019) studiano la concorrenza fra stampatori nelle singole città (trovando 'very limited evidence' di un'interazione con la decentralizzazione politica), e Dittmar (2011, riferito da Rubin 2012, nota 39) osserva che la localizzazione delle cartiere non determinò la geografia della diffusione."
+  claim_type: causalità
+  sources:
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~426 anni dopo"
+      independence: "indipendente"
+      locator: "pp. 116-118"
+    - ref: "Republic of Korea, Buljo jikji simche yojeol (vol. II), UNESCO Memory of the World Nomination Form, 2001"
+      type: secondaria
+      temporal_proximity: "~624 anni dopo"
+      independence: "indipendente"
+      locator: "sez. 5.1"
+    - ref: "Jeremiah E. Dittmar e Skipper Seabold, New Media and Competition: Printing and Europe's Transformation after Gutenberg, 2019"
+      type: secondaria
+      temporal_proximity: "~519 anni dopo"
+      independence: "indipendente"
+      locator: "sez. 6, nota 6, Appendice E.11"
+    - ref: "Jared Rubin, Printing and Protestants: An Empirical Test of the Role of Printing in the Reformation, 2012"
+      type: secondaria
+      temporal_proximity: "~512 anni dopo"
+      independence: "indipendente"
+      locator: "nota 39 (cita Dittmar 2011)"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "Non attribuire a Dittmar e Seabold né alle cartiere di Dittmar/Rubin il confronto Europa-Asia; gli economisti citati analizzano la concorrenza urbana dentro l'Europa."
+  limitations: "Dittmar e Seabold (2019) non confrontano Europa e Asia."
+  supports_hypotheses: [H1, H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C26
+  claim: "A Venezia, Aldo Manuzio (attivo dal 1494) pubblicò nell'aprile 1501 il Virgilio in formato in ottavo (libelli portatiles) utilizzando per la prima volta il carattere corsivo inciso da Francesco Griffo, inaugurando il libro tascabile."
+  claim_type: fatto
+  sources:
+    - ref: "HistoryofInformation / Aldine Press (Aldo Manuzio, Virgilio 1501)"
+      type: secondaria
+      temporal_proximity: "~500 anni dopo"
+      independence: "indipendente"
+      locator: "historyofinformation.com / edizione aldina aprile 1501 (ricerca web)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Esempio di innovazione editoriale veneziana nella seconda vita, fuori dal controllo di Gutenberg."
+  limitations: "Verificato tramite fonti secondarie web (assente nei dettagli nelle fonti C6)."
+  supports_hypotheses: [H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C27
+  claim: "Nella Riforma, i primi 30 scritti di Lutero vendettero oltre 300.000 copie tra il 1517 e il 1520 (Rubin 2012); negli anni 1520 Lutero firmò il 20% dei pamphlet tedeschi (Dittmar 2009). Secondo sintesi web di Andrew Pettegree (Brand Luther, 2015, volume non aperto), nel 1521-1525 la produzione complessiva di Lutero e dei suoi sostenitori superò quella degli oppositori cattolici di circa 9 a 1 (rapporto aggregato sull'intera pubblicistica evangelica, distinto dalla descrizione del formato tipico in quarto di 8 pagine e della grafica di Lucas Cranach a Wittenberg). Rubin stima un effetto causale esplicito della presenza di un torchio entro il 1500 sull'adozione della Riforma (nel working paper 2012: +52,1 punti percentuali al 1530, +43,6 al 1560, +28,7 al 1600; nell'articolo pubblicato 2014: almeno +29 punti percentuali entro il 1600, pur attribuendo ad altri fattori la persistenza), mentre Dittmar e Seabold (2019) collegano la diffusione dei contenuti protestanti e delle Kirchenordnungen alla concorrenza tra stampatori."
+  claim_type: causalità
+  sources:
+    - ref: "Jared Rubin, Printing and Protestants: An Empirical Test of the Role of Printing in the Reformation, 2012 (MPRA 34294; poi Review of Economics and Statistics, 96(2), 2014, pp. 270-286)"
+      type: secondaria
+      temporal_proximity: "~495 anni dopo (su Spitz 1985 e 756 città)"
+      independence: "indipendente"
+      locator: "testo principale MPRA 34294 (p. 30) e abstract REStat 2014"
+    - ref: "Jeremiah E. Dittmar, Ideas, Technology, and Economic Change, 2009"
+      type: secondaria
+      temporal_proximity: "~489 anni dopo"
+      independence: "indipendente"
+      locator: "nota 26"
+    - ref: "Jeremiah E. Dittmar e Skipper Seabold, New Media and Competition, 2019"
+      type: secondaria
+      temporal_proximity: "~500 anni dopo"
+      independence: "indipendente"
+      locator: "Tabella 13 (191 città tedesche 1518-1555)"
+    - ref: "Andrew Pettegree, Brand Luther: 1517, Printing, and the Making of the Reformation, New York, Penguin, 2015"
+      type: secondaria
+      temporal_proximity: "~498 anni dopo"
+      independence: "indipendente"
+      locator: "sintesi da Acton / Reformed Institute (ricerca web, volume integrale non aperto)"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "Riferire le tesi causali esplicite degli autori (Rubin sulla presenza del torchio; Dittmar e Seabold sulla concorrenza fra stampatori), segnalando che sono stime econometriche con ipotesi d'identificazione discutibili e che nessuno dei due sostiene che la stampa da sola bastò a fare la Riforma. Poiché Brand Luther (2015) non è stato aperto, si raccomanda di omettere la frase su Pettegree; se usata, non confondere il rapporto aggregato 9:1 della pubblicistica evangelica vs cattolica con il sottoinsieme degli opuscoli di 8 pagine illustrati da Cranach."
+  limitations: "Le stime econometriche poggiano su ipotesi d'identificazione (distanza da Magonza, morti degli stampatori); dell'articolo Rubin 2014 è stato consultato solo l'abstract (testo integrale letto nella versione MPRA 2012); il volume integrale di Pettegree (2015) non è stato aperto (solo sintesi web)."
+  supports_hypotheses: [H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C28
+  claim: "Secondo la sintesi del dibattito storiografico esposta da Adrian Johns (2006), Elizabeth Eisenstein (The Printing Press as an Agent of Change, 1979) trattò la stampa come un fattore elementare ('elemental power' / 'elemental starting-points') di uniformità, quantità e fissità dei testi capace di innescare trasformazioni radicali; contro tale impostazione, Adrian Johns (1998, 2006) e David McKitterick (2003 — che secondo Johns 2006 non polemizza direttamente contro Eisenstein ma contro gli assunti fondazionali degli studi ispirati dal suo lavoro) sostengono che i primi stampati presentavano continue varianti e instabilità e che la standardizzazione e la fissità testuale furono conquiste culturali collettive ('achievements')."
+  claim_type: interpretazione
+  sources:
+    - ref: "Adrian Johns, 'Review of David McKitterick, Print, Manuscript and the Search for Order, 1450-1830', History of Intellectual Culture, 6(1), 2006"
+      type: secondaria
+      temporal_proximity: "~550 anni dopo"
+      independence: "indipendente"
+      locator: "pp. 1-3 (cita Johns 1998, nota 2, ed Eisenstein 1979)"
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "Non attribuire a Eisenstein (1979) l'aggettivo 'immediato' ('agente immediato di fissità'): formulare la sua posizione secondo ciò che Johns (2006) effettivamente riferisce (la stampa come fattore elementare di uniformità e fissità), e distinguere Johns 1998 (contro Eisenstein) da McKitterick 2003 (contro gli assunti degli studi ispirati da Eisenstein, secondo Johns 2006)."
+  limitations: "Dibattito storiografico aperto tra scuola di Eisenstein e scuola di Johns/McKitterick; i volumi integrali di Eisenstein (1979), la replica di Eisenstein (AHR 2002) e McKitterick (2003) non sono stati consultati direttamente (sintesi tratta dalla recensione di Johns 2006)."
+  supports_hypotheses: [H_LINEA]
+  challenges_hypotheses: []
+  verification_status: da_verificare
+
+- claim_id: C29
+  claim: "Il nome di Gutenberg non sparì fino al 1499, ma già le prime attestazioni gli attribuiscono l'invenzione dell'arte di stampare: nel 1474 Giovanni Filippo de Lignamine a Roma dà a stampa sotto l'anno 1458 la notizia ('Jacob Gutenberg of Strasburg' e Fust che stampavano 300 fogli al giorno) e nello stesso 1474 Matthias Palmer scrive (non risulta a stampa nel 1474) che Gutenberg aveva inventato l'arte di stampare libri; la lapide di Adam Gelthus (posta secondo De Vinne non molto dopo la morte, stampata nel 1499) lo chiama 'inventor of the art of printing'; Johannes Trithemius negli Annales Hirsaugienses (~1514, anche se De Vinne a p. 445 cita uno scritto anteriore al 1490), su informazione di Peter Schöffer, dice Gutenberg inventore ma chiama Fust 'the first inventor' e attribuisce a Schöffer il metodo di fusione che perfezionò l'arte (versione giudicata interessata da De Vinne, pp. 474-477); seguono Heidelberg 1494, Wimpheling 1499 e la Cronaca di Colonia (1499, su testimonianza di Ulrich Zell sui Donati olandesi, che lo dice 'the first inventor of printing'). Seguirono la leggenda olandese di Coster (Junius, Batavia, scritta nel 1568 e pubblicata nel 1588, smontata da van der Linde) e la monumentalizzazione a Magonza con la statua di Thorvaldsen (1837) e il Gutenberg-Museum (1900)."
+  claim_type: fatto
+  sources:
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York, Francis Hart & Co., 1876"
+      type: secondaria
+      temporal_proximity: "~377 anni dopo (riporta Lignamine, Palmer, Trithemius, lapide Gelthus, Cronaca di Colonia 1499 e Batavia 1568/1588)"
+      independence: "indipendente"
+      locator: "pp. 250, 272, 315-316, 326-374, 432 nota 268, 445-448, 474-477, nota 288"
+    - ref: "Stadt Mainz / Johannes Gutenberg-Universität Mainz, storia della statua di Thorvaldsen (1837) e del Gutenberg-Museum (1900)"
+      type: terziaria
+      temporal_proximity: "coeva al 1900 / posteriore al 1837"
+      independence: "indipendente"
+      locator: "mainz.de / uni-mainz.de (ricerca web)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Già le prime attestazioni (Gelthus, Palmer, Trithemius, Cronaca di Colonia) dicevano Gutenberg inventore dell'arte di stampare, non di una modesta 'arte di Magonza'. Dichiarare la discordanza di De Vinne su Trithemius (<1490 vs ~1514), riferire per intero le rivendicazioni di Fust e Schöffer in Trithemius, e non attribuire a Palmer la stampa nel 1474."
+  limitations: "De Vinne si contraddice sulla data di Trithemius (p. 445 'before 1490' vs p. 474 'about 1514'); la testimonianza di Ulrich Zell del 1499 è orale e posteriore di quasi mezzo secolo ai fatti di Magonza."
+  supports_hypotheses: [H_LINEA]
+  challenges_hypotheses: []
+  verification_status: verificato

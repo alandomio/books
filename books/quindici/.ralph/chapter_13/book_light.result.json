@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "chapter": "13",
+  "phase": "book_light",
+  "input_sha256": "e614c37218fb53fbb81cab3fd3eca28d70c90e7113d2f8c73066e4808eb2b5fa",
+  "verdict": "PASS",
+  "repetitions": [
+    {
+      "kind": "opening",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Examined upstream: the validated structure ruled out opening on the 3 July letter so that the third pilot chapter would not also open on a dated written act. The first sentence carries people and an absence, not a date. The 2 July 1909 date opens the bread thread (22 April 1915 opens the gas thread). The editorial pass reduced the letter to a summary with the quoted passage in a footnote. Chapter 14 must not anchor its first paragraph to a full date without saying why."
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Same reasoning as for chapter 1: the dated-document opening was examined and rejected at the structure stage. The chapter opens on a scene built around an absence, and the date serves the parallel architecture."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Deliberate echo with a different function. In chapter 6 the name is missing from the documents, a problem of attribution. In chapter 13 people are missing at specific steps, which measures where the line between Haber and others falls: each thread begins with someone absent. The third paragraph declares the principle and the closing answers it with a person present in both threads. No third chapter may use it. Reviewer proposals 2 and 8 would cut two occurrences without touching the design."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "The parallel is the architecture BOOK_ARCHITECTURE.md assigns to chapter 13 and it carries the whole chapter. In chapter 6 it is a local stretch (the 'due registri' of 1457-1468). The sentence announcing the structure ('i due fili di questa storia') has been removed."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "The step back from mid-life to the birth now comes after the industrial thread and is signposted ('Torniamo indietro'), as reader review item 5 asked. It is short, closes on Dahlem as the hinge to the gas thread, and sets up the family names that return at the end. Warning: later chapters must not adopt the pattern by habit."
+    },
+    {
+      "kind": "metaphor",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Deliberate echo, already recorded in the ledger and left untouched by the editorial pass. It is the same tool against compressing many people into one name: in chapter 1 against inflated merit, here against inflated guilt. Here the image appears only as a section title and is not explained again. No third chapter may use it until the global review decides."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Memory is the last dimension of the line, and reader review item 10 asked for this ending: a gesture already told instead of an administrative naming. The kind of ending differs: chapter 6 ends on a historiographical dispute, chapter 13 on an act by colleagues against a ban, chapter 1 on the death date. Warning: two chapters out of three now end with a memory section."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "The juxtaposition with Hahn was in the plan, without comment or attributed motive, and the reader review asked to keep it because it links two moments through one person. It answers the opening (who was present in both threads), and 'the same person' is this chapter's subject. The emphatic form 'lo stesso Hahn' is the chapter's most frequent formula, so Reviewer proposal 18 is recommended: keep the fact, drop the emphasis. No other chapter may end on this callback."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Same reasoning as for chapter 1. In chapter 6 the callback ('la stessa comunità nel cui refettorio', 'lo stesso Adolfo II') sits mid-chapter; only chapter 13 ends on it, which is why proposal 18 matters."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "The short attributing sentence answers the book's central question, who did what. Here it separates Haber from Bosch and from Ludendorff, and the chapter no longer ends on one. Warning: 'La decisione non fu sua' and 'La decisione era della corte' are nearly the same sentence, and the construction must not become a fixed paragraph cadence."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "'Sono stime, non misure' carries the certainty of the very claim the chapter dismantles ('half of humanity'), and the chapter adds what the models compute. Decision: chapter 13 keeps the formula where it is the pivot; chapters 1 and 6, where the figures are secondary, vary it in their editorial passes."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Same as for chapter 1: the formula stays in chapter 13, and chapter 6 ('nessuna è un conteggio', 'Sono stime econometriche') varies it in its editorial pass."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Telling the gap instead of filling it is mandatory (STYLE_BIBLE.md, 'Concretezza narrativa'). In chapter 13 each occurrence carries a different gap, two of them the claims the chapter dismantles (the yield on 2 July, how many people eat), with varied verbs and subjects. Examined here for the first time. Warning: chapter 6 has the highest density and should vary the cadence in its editorial pass."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Same as for chapter 6: a required function, and each instance carries a distinct gap. Chapter 1 has two instances."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Declaring a jump is required so that a gap is not read as continuity. The form has changed: the narrator's 'noi' prescribed by STYLE_BIBLE.md § Persona replaces the 'qui' formulas, which the runner now rejects. It is chapters 1 and 6 that must change form. Warning: 'Torniamo' and 'Saltiamo' must not become the only hinge in later chapters."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Same as for chapter 6: a required function, and chapter 1's 'resta fuori' and 'qui se ne dice' must change form in its editorial pass."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Contracts document the 'control' dimension of the line in both chapters, and chapter 13 does not explain the concept again. The functions differ: in chapter 6 the debt reconstructs a workshop that has no technical documents; in chapter 13 the contracts show the process had a buyer before it worked, and that Haber's link to the bread thread became a royalty. Detailed figures moved to footnotes."
+    }
+  ]
+}
