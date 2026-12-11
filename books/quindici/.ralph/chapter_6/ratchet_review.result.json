@@ -2,27 +2,15 @@
   "schema_version": 1,
   "chapter": "6",
   "phase": "ratchet_review",
-  "input_sha256": "173216c7688d906690e4fc86ad0fee73b092929f2cb78a9cc87cdafbdad431ea",
+  "input_sha256": "5a3c4aa8ad9f40570109e16d0f7a656344caf493e1d7e248c2b69585ecb8fad8",
   "verdict": "DONE",
   "units": [
     {
       "unit": "U1",
       "findings": {
-        "B-04": "open"
+        "B-04": "closed"
       },
-      "new_blocking": [
-        {
-          "paragraphs": [
-            "P06"
-          ],
-          "quote": "L'edizione dei documenti strasburghesi curata da Karl Schorbach nel 1900 lo trova ancora in città il 12 marzo 1444, nel registro dell'Helbelingzoll; e nei libri contabili del Capitolo il suo nome ricorre più volte, dal 1444-45 al 1457-58, per i pagamenti relativi a quei prestiti.",
-          "class": "manuscript_error",
-          "claim_ids": [
-            "C02"
-          ],
-          "problem": "Against Karl Schorbach, Die urkundlichen Nachrichten über Johann Gutenberg (1900, Nr. XII, p. 234; Nr. XVII, pp. 246-247) and C02: writing 'per i pagamenti relativi a quei prestiti' (plural) falsely asserts that Gutenberg's repeated entries in the St. Thomas Chapter account books from 1444-45 to 1457-58 covered payments for both loans (including Johannes Karle's 1441 loan of 100 pounds). In reality, Schorbach Nr. XII (p. 234) explicitly proves from the Chapter accounts that Karle paid conscientiously and Gutenberg was never called upon as guarantor ('Gutenberg kam nicht in die Lage, als Bürge herangezogen zu werden, denn Joh. Karle war ein gewissenhafter Zahler, wie aus den Rechnungen des Thomas-Stiftes zu ersehen ist'), and Nr. XVII (pp. 246-247) explicitly states that all 1444/45-1457/58 entries ('Item Johannes Gütenberg dat iiij libras', and in 1456/57 with Martin Brechter) pertain exclusively to the 4-pound annual interest on Gutenberg's single 17 November 1442 loan of 80 pounds ('knüpfen direkt an die Urkunde vom 17. Nov. 1442 (vgl. Nr. XIII) an'). Conflating both loans into Gutenberg's payment records also undermines the guarantor-vs-debtor distinction required by B-04; revise 'quei prestiti' to refer solely to the 1442 loan (e.g., 'quel prestito' or 'quel prestito del 1442')."
-        }
-      ]
+      "new_blocking": []
     }
   ]
 }

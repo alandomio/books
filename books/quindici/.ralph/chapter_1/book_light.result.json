@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "chapter": "1",
+  "phase": "book_light",
+  "input_sha256": "ceed132ce3ba09ae534cdb18cfe092e21435035620ff69ee69833ef349faa66f",
+  "verdict": "PASS",
+  "repetitions": [
+    {
+      "kind": "opening",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Eco esaminata due volte nei passaggi leggeri e dal Reviewer in sola verifica: il capitolo 1 viene prima nell'ordine del libro, qui «chiuse» è il contenuto stesso dell'atto da cui parte la risalita e la data in testa è il punto da cui si contano i ventitré secoli; la frase risponde al rilievo 3 del lettore. Nel 6 chiudere la causa non è il punto del paragrafo, e la sua struttura validata ha già l'alternativa (aprire su chi pagava chi). Condizione, ora più stretta perché le due frasi hanno lo stesso verbo: nel passaggio editoriale del 6 la prima frase cambia forma, dà la data dopo e non usa «chiuse»; altrimenti si applica al capitolo 1 la proposta C6 del Reviewer. Condizione scritta anche nella voce di registro del capitolo 1."
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Tipo d'apertura diverso: qui un documento datato che è l'oggetto stesso dell'apertura, nel 13 una scena costruita su un'assenza con la data in fondo al paragrafo. Il capitolo 1 è il primo nell'ordine del libro. Avviso: i capitoli 2 e 14 non aprano su una data piena."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Paragrafi d'apertura senza titolo, sezioni titolate e note: è la forma che STYLE_BIBLE.md § Forma prescrive per tutto il libro per decisione dell'autore. I titoli seguono il materiale e la struttura temporale è opposta (qui all'indietro, nel 13 in avanti)."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "L'ultimo paragrafo rompe la direzione del tempo con funzioni diverse: qui l'ultima frase ripercorre in avanti la catena, nell'ordine inverso alla risalita, e chiude il cerchio sull'apertura; nel 13 il passo indietro al 1935 porta fuori ordine un atto di memoria. Il lettore incontra prima questa forma. Avviso: i prossimi capitoli non lo facciano per abitudine."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Tipo di chiusura diverso: qui in cerchio sulla scena d'apertura e sul titolo («Il trasmettitore»), unica nel pilota; nel 13 una sola persona e un atto di memoria contro un divieto. Lo spostamento dal protagonista ad altri è la tesi del libro e il titolo lo chiede a questo capitolo. Il difetto della frase è interno (terzo elenco delle mani, terza volta del paradosso: proposte C1 e C2 del Reviewer). Avviso: i prossimi capitoli non chiudano sull'elenco di chi altro lo fece."
+    },
+    {
+      "kind": "metaphor",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Eco voluta e già ammessa dal registro: la catena con i suoi anelli nasce ed è spiegata qui, contro un merito gonfiato; il 13 la usa nel titolo «Gli anelli» contro una colpa gonfiata, senza rispiegarla. Dopo il giro del lettore compare qui una volta sola. Nessun terzo capitolo la usi."
+    },
+    {
+      "kind": "metaphor",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Le «mani» e il passo per passo nel paragrafo che pone la posta: due risposte alla stessa istruzione del passaggio editoriale, nella famiglia della catena ammessa per 1 e 13. Qui sono gli anelli elencati con il loro soggetto e «un passaggio alla volta» annuncia la direzione della struttura; nel 13 la frase enuncia il criterio d'attribuzione e il suo Reviewer la propone da togliere (proposta 8). Restino a questi due capitoli."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "La lacuna dislocata (cinque nel testo, una in nota) è la materia della prova epistemica e un obbligo di STYLE_BIBLE.md (raccontare la lacuna); quattro occorrenze portano ciascuna una lacuna diversa su un punto di attribuzione. Il capitolo 1 viene prima nell'ordine del libro; a diradarla sono tenuti i successivi, a cominciare dal 6. La seconda frase e la nuova occorrenza su Eno e Lander hanno proposte di variazione all'autore (L1, L4)."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Come per il capitolo 6: stessa cadenza, ragione e ordine del libro; il 13 ne ha quattro."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Lo statuto di una cifra in nota 4 («non conteggi») sta accanto alle cifre e ai loro autori, fuori dalla cadenza del testo; le antitesi del testo separano ciò che una fonte contiene da ciò che prova, materia della prova epistemica. Proposta L2 all'autore."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Come per il capitolo 13; il 6 varia le sue antitesi nel passaggio editoriale già assegnato."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "La terna che divide proposta, ragioni e decisione applica la domanda del libro (chi fece che cosa) alla prima carta del capitolo e prepara l'elenco delle mani; il capitolo 1 viene prima, la variazione spetta al 13 (proposta 10 del suo Reviewer)."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Stessa mossa in forma diversa: nel 6 riguarda la proprietà (i segreti, il denaro), non la decisione."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "I richiami con «lo stesso» portano informazione (Zilu con tre profili in tre fonti, riportato al passo d'apertura; lo Shiji 121 che data il punto di vista del biografo) e non chiudono il capitolo; gli altri sono neutri."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Come per il capitolo 13: i richiami del 6 (Adolfo II, la comunità del refettorio) sono accostamenti informativi a metà testo."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Una struttura tutta all'indietro deve orientare il lettore a ogni strato; la forma (bisogna, risalendo, un solo noi) è diversa da «Torniamo» e «Saltiamo» del 13, e il giro del lettore ha tolto un cartello."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Qui due fonti sullo stesso oggetto, una di parte e una avversaria, chiuse su ciò in cui concordano; nel 6 un tratto parallelo nel tempo fra la stampa e l'uomo."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "L'inventario di ciò che resta della persona («Dell'uomo [...] restano» / «Della persona restano»), mai notato prima ed esaminato qui: in entrambi i capitoli dice il tipo di prova rimasto, che è la loro materia; contenuto, posizione e funzione diversi, e il capitolo 1 viene prima. Avviso: nessun terzo capitolo lo usi, in particolare 3, 4 e 5."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "L'accostamento senza commento è l'ironia che STYLE_BIBLE.md § Ironia prescrive per tutto il libro (anche il 6 la usa); ogni occorrenza accosta fatti del registro. Il suo uso in chiusa è esaminato alla voce sulla chiusura; il paradosso detto tre volte è una ridondanza interna (proposta C2)."
+    }
+  ]
+}

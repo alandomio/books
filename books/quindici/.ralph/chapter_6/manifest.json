@@ -203,6 +203,48 @@
       "status": "ok",
       "summary": "RATCHET ITERATION 2 STALLED: open blocking findings 1 -> 1 (accepted none, rejected U1)",
       "verdict": "STALLED"
+    },
+    {
+      "at": "2026-12-11T07:01:46+0100",
+      "phase": "ratchet_revise",
+      "status": "ok",
+      "summary": "RATCHET REVISE DONE (1 units; paragraphs changed: P06)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T07:06:08+0100",
+      "phase": "ratchet",
+      "status": "ok",
+      "summary": "RATCHET PASS: 10 blocking findings closed in 3 iterations",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-11T07:06:08+0100",
+      "phase": "ratchet_review",
+      "status": "ok",
+      "summary": "RATCHET ITERATION 3 CONVERGED: open blocking findings 1 -> 0 (accepted U1, rejected none)",
+      "verdict": "CONVERGED"
+    },
+    {
+      "at": "2026-12-11T07:15:00+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=10.0/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-11T07:28:55+0100",
+      "phase": "reviewer_verify",
+      "status": "ok",
+      "summary": "REVIEWER VERIFY PASS 48/60",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-11T08:35:46+0100",
+      "phase": "book_light",
+      "status": "ok",
+      "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+      "verdict": "PASS"
     }
   ],
   "lineage": [
@@ -230,6 +272,11 @@
       "at": "2026-12-10T13:39:04+0100",
       "by": "ratchet",
       "sha": "3223f2285ac093d22afb0a65d291a5d9637277f270f5e00d132a1b8b2702c23b"
+    },
+    {
+      "at": "2026-12-11T07:06:08+0100",
+      "by": "ratchet",
+      "sha": "4a8a783f7ede7f7b508d3e43e272fd0fb7e828841c7185e0653b2764dc90d2d0"
     }
   ],
   "phases": {
@@ -421,8 +468,24 @@
       "status": "ok",
       "verdict": "DONE"
     },
+    "book_light": {
+      "at": "2026-12-11T08:35:46+0100",
+      "details": {
+        "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+        "unjustified": []
+      },
+      "inputs": {
+        "chapter": "4a8a783f7ede7f7b508d3e43e272fd0fb7e828841c7185e0653b2764dc90d2d0"
+      },
+      "outputs": {
+        "book_note": "af4bbe15f7af5736435915064854ed982e909d309745e4aa393ab7474fcb92ed",
+        "ledger_entry": "d07269fcc74a1e5c8d3f42e99eb1188d0d9fdaf14dbd66628c55e239befa01ee"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
     "editor": {
-      "at": "2026-12-10T12:31:06+0100",
+      "at": "2026-12-11T07:15:00+0100",
       "details": {
         "gates": {
           "fabricated_quotes": 0,
@@ -438,10 +501,10 @@
         "summary": "EDITOR PASS score=10.0/10 gates=0"
       },
       "inputs": {
-        "adversarial": "24784618c799b2a056d5ab21a48c8ff8c633b3098be4b9c4ba3c978ab458e1b4",
-        "chapter": "d95bc0290116ed941c46f265388736666ff75835781c1bef264466a280ea785a",
-        "dossier": "f55ed160bfc587ead4b812d44497c8230b010c98898b43cdf0924fc3e61867db",
-        "evidence": "c5844df5ee13bbefc1510fa365973a279ead1e7c26f0e0585b9992471f3fbebf",
+        "adversarial": "34a1a1dc5c9578cfadb8776c1ac2c96090aba2a9842831908b5e3cebdab942c8",
+        "chapter": "4a8a783f7ede7f7b508d3e43e272fd0fb7e828841c7185e0653b2764dc90d2d0",
+        "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
+        "evidence": "f9ca63b6f8deee4ded0b421d4638a09ef508a23e699788412c5b709978aed7c3",
         "validata": "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce"
       },
       "outputs": {},
@@ -464,19 +527,19 @@
       "verdict": "DONE"
     },
     "ratchet": {
-      "at": "2026-12-10T12:25:29+0100",
+      "at": "2026-12-11T07:06:08+0100",
       "details": {
         "blocking": 0,
         "iterations": 3,
-        "summary": "RATCHET PASS: 17 blocking findings closed in 3 iterations"
+        "summary": "RATCHET PASS: 10 blocking findings closed in 3 iterations"
       },
       "inputs": {
-        "dossier": "f55ed160bfc587ead4b812d44497c8230b010c98898b43cdf0924fc3e61867db",
-        "evidence": "c5844df5ee13bbefc1510fa365973a279ead1e7c26f0e0585b9992471f3fbebf",
+        "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
+        "evidence": "f9ca63b6f8deee4ded0b421d4638a09ef508a23e699788412c5b709978aed7c3",
         "validata": "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce"
       },
       "outputs": {
-        "chapter": "d95bc0290116ed941c46f265388736666ff75835781c1bef264466a280ea785a"
+        "chapter": "4a8a783f7ede7f7b508d3e43e272fd0fb7e828841c7185e0653b2764dc90d2d0"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -494,37 +557,37 @@
       "verdict": "DONE"
     },
     "ratchet_review": {
-      "at": "2026-12-10T13:54:23+0100",
+      "at": "2026-12-11T07:06:08+0100",
       "details": {
-        "open_after": 1,
+        "open_after": 0,
         "open_before": 1,
-        "summary": "RATCHET ITERATION 2 STALLED: open blocking findings 1 -> 1 (accepted none, rejected U1)"
+        "summary": "RATCHET ITERATION 3 CONVERGED: open blocking findings 1 -> 0 (accepted U1, rejected none)"
       },
       "inputs": {
         "evidence": "f9ca63b6f8deee4ded0b421d4638a09ef508a23e699788412c5b709978aed7c3",
-        "patch": "c6a60700d0588865c69928d07f253d482d89b02a7473cd9efa72112dd93c7a21",
-        "ratchet_state": "f7f7d098ed9152ee5ea18260614026afdc22139521186b6e14b4c5e8628c3cc1",
-        "units": "4a6dca6c87655b3c2fbb7662ff4efaf6d90e54da6bf0ca219ace75743e411f04"
+        "patch": "325aa8dfec97d61dfdbf017ccf433b55316102ddd6deec15da3be23ed7fdb89a",
+        "ratchet_state": "ddb252f21e9d2735a94c4fc88642b87b558a2efa81ca4506aa9c30905d4bcb58",
+        "units": "7daa69c82e00ea70ccbfbc3ac261e36bb06fe51fdb0a8d8622560dc63b4d39c8"
       },
       "outputs": {
-        "ratchet_notes": "b3c1e80c8ea0dce4e888e33b16872df19df52431030ceb08562a617bacad7913"
+        "ratchet_notes": "7c7c8ec8d7534053e9e391dd88356260b794b332eb44078cc6f5acfeb8c32d7a"
       },
       "status": "ok",
-      "verdict": "STALLED"
+      "verdict": "CONVERGED"
     },
     "ratchet_revise": {
-      "at": "2026-12-10T13:45:30+0100",
+      "at": "2026-12-11T07:01:46+0100",
       "details": {
         "summary": "RATCHET REVISE DONE (1 units; paragraphs changed: P06)"
       },
       "inputs": {
         "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
         "evidence": "f9ca63b6f8deee4ded0b421d4638a09ef508a23e699788412c5b709978aed7c3",
-        "ratchet_state": "b5d5faf6efc9f1bdd98a1f6106d98ab3ac0256e93e28a7c9b8756fb648f034ae",
-        "units": "9b1a7a6beee2e87c9e081cb70fa30d228f7b502e83b5bbeabf4b8d79985add52"
+        "ratchet_state": "2f6fbd71c938efb730cf81e675e1d82dbc039cb880f0211c4fc0831160669edd",
+        "units": "96fa0f9fcac57b43e6d1fcc8b528a74e8e0d226a819530606213e6f3a1d3855c"
       },
       "outputs": {
-        "patch": "c6a60700d0588865c69928d07f253d482d89b02a7473cd9efa72112dd93c7a21"
+        "patch": "325aa8dfec97d61dfdbf017ccf433b55316102ddd6deec15da3be23ed7fdb89a"
       },
       "status": "ok",
       "verdict": "DONE"
@@ -572,6 +635,32 @@
       "status": "revalidate",
       "verdict": "PASS"
     },
+    "reviewer_verify": {
+      "at": "2026-12-11T07:28:55+0100",
+      "details": {
+        "changed": false,
+        "scores": {
+          "concreteness_integrity": 9,
+          "factual_accuracy": 9,
+          "language_voice": 7,
+          "narrative_structure": 8,
+          "originality_contribution": 8,
+          "reader_alignment": 7
+        },
+        "summary": "REVIEWER VERIFY PASS 48/60",
+        "total": 48
+      },
+      "inputs": {
+        "chapter": "4a8a783f7ede7f7b508d3e43e272fd0fb7e828841c7185e0653b2764dc90d2d0",
+        "evidence": "f9ca63b6f8deee4ded0b421d4638a09ef508a23e699788412c5b709978aed7c3",
+        "validata": "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce"
+      },
+      "outputs": {
+        "review_verify": "ec2085a876cec44313f4829d2f785f7fce6cd5f6eee0fbea95e3561e207a35a9"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
     "writer1": {
       "at": "2026-12-09T21:35:23+0100",
       "details": {
@@ -610,6 +699,9 @@
       "24784618c799b2a056d5ab21a48c8ff8c633b3098be4b9c4ba3c978ab458e1b4",
       "34a1a1dc5c9578cfadb8776c1ac2c96090aba2a9842831908b5e3cebdab942c8"
     ],
+    "book_note": [
+      "af4bbe15f7af5736435915064854ed982e909d309745e4aa393ab7474fcb92ed"
+    ],
     "chapter": [
       "42be92b7ed7c8529915da34859d311b1941e5b105da987117350f5a06f9a03a1",
       "088b876fdd1a24e6fe0dcad60c77421d816c4f9823cb438d7e8901ad41a432ae",
@@ -638,22 +730,30 @@
     "findings": [
       "563ecfc7ab02c976724d28814db618a170d0af7b8db28d36b9ed1e218a342e1d"
     ],
+    "ledger_entry": [
+      "d07269fcc74a1e5c8d3f42e99eb1188d0d9fdaf14dbd66628c55e239befa01ee"
+    ],
     "patch": [
       "a627b43ff6b50c5db901e98d9caa721787b2221aeeb00690bc0e6b03edcbb595",
       "a66148f5a0de84f3dade8990528452cc5a14426bdd1698ad5cacdbcf794eedb4",
       "7e3c3ad44ff939d6dbdf276507a96ea89151d37ab0e0f944e770918972031124",
       "ac1bdf692ea2652a0a23d2d6f46a8225832de8975ac4f45778a57bffa1a900f3",
-      "c6a60700d0588865c69928d07f253d482d89b02a7473cd9efa72112dd93c7a21"
+      "c6a60700d0588865c69928d07f253d482d89b02a7473cd9efa72112dd93c7a21",
+      "325aa8dfec97d61dfdbf017ccf433b55316102ddd6deec15da3be23ed7fdb89a"
     ],
     "ratchet_notes": [
       "5926ece212b0d7091bf206b9de991c4bd719edb56236e98d4aa3f77c5da0d79c",
       "d42e0e2b8df0138197c96741044da4510776460b0712341fe9b39961b3587e17",
       "d4ee21ab86668121363ebd51c280caae24b1b9b8908aed5c173de96bf0d1909d",
       "bddef6919d977593941c5798ea4c1fd1476ff0c902fc92e1ddc41b17cb33b4ce",
-      "b3c1e80c8ea0dce4e888e33b16872df19df52431030ceb08562a617bacad7913"
+      "b3c1e80c8ea0dce4e888e33b16872df19df52431030ceb08562a617bacad7913",
+      "7c7c8ec8d7534053e9e391dd88356260b794b332eb44078cc6f5acfeb8c32d7a"
     ],
     "review": [
       "a935afcd993780b7cdbc6b702d68c360c66cc59e1a5b4179a6702b5d2a0d1165"
+    ],
+    "review_verify": [
+      "ec2085a876cec44313f4829d2f785f7fce6cd5f6eee0fbea95e3561e207a35a9"
     ],
     "validata": [
       "db99b703bfd8c399dde04770f376e7b9a530f276399bd5db45862d0181003f8b",

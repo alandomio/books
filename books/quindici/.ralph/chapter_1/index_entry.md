@@ -1,0 +1,164 @@
+### Termini canonici
+
+- **Nomi del protagonista:**
+  - **Confucio**; al primo uso **Kong Qiu**, «il maestro Kong»;
+  - **Zhongni** solo dove lo usano le fonti («Zhongni disse», *Zhongni yue*);
+  - nel *Zuozhuan* è **Kong Qiu**.
+- **I testi:**
+  - il ***Lunyu***, «che in Occidente si chiama *Analecta*»: i due nomi si alternano. È «la raccolta dei detti a lui attribuiti», il più diretto dei libri del programma. Mai «il libro che gli attribuisce più parole» né «la maggior parte delle sue parole»: il registro non lo misura, e Hunter trova paralleli nel *Lunyu* per meno del 10% delle citazioni pre-Han (`review_chapter_1_verifica.md`, A2);
+  - **i Quattro Libri** (*Daxue*, *Lunyu*, *Mengzi*, *Zhongyong*) e **i Cinque Classici** (*Odi*, *Documenti*, *Mutamenti*, *Chunqiu*, *Liji*); il *Chunqiu* al primo uso è «gli *Annali delle primavere e degli autunni* dello Stato di Lu».
+- **I letterati:** ***ru*** in corsivo, «i letterati che si richiamavano a Confucio». «Confucianesimo» compare solo nelle letture degli storici moderni (Eno: «l'ideologia ortodossa dello Stato Han»). Nessuna definizione dei *ru* prima di Confucio.
+- **Gli esami:**
+  - **esami di Stato**, «la lunga scala di prove»;
+  - i gradi: **esami locali di licenza**, **esame provinciale**, **esame metropolitano**, **esame di palazzo**, che assegnava il grado di ***jinshi***;
+  - **commissari agli studi** per le prove provinciali minori;
+  - **sessione straordinaria del 1904** (*jiachen enke*, in nota), «the last of its kind» secondo il National Palace Museum di Taipei.
+- **Le cariche a Lu:**
+  - ***sikou***, il ministro della giustizia di Lu, è la carica meglio attestata;
+  - ***da sikou*** e ***sikong*** solo nello *Shiji*;
+  - «fare le veci del primo ministro» è la reggenza del 496 a.C. nello *Shiji*;
+  - a Jiagu (500 a.C.) Kong Qiu «assiste il duca nel cerimoniale», un ruolo da maestro di cerimonie, non da ministro.
+- **Il culto:**
+  - «**primo santo**» e «**associato**» (rito Tang); il «primo maestro» è Yan Hui;
+  - **re Wenxuan** (titolo del 739);
+  - «**sommo santo della grande perfezione, re Wenxuan**» (titolo accresciuto dagli Yuan nel 1307; il 1308 è in nota);
+  - «**i quattro associati**» (Yan Hui, Zengzi, Zisi, Mencio), mai «i quattro discepoli maggiori»;
+  - **Văn Miếu** di Hanoi e **steli dei dottori**;
+  - ***qilin***, «l'animale di buon augurio».
+- **Il sacrificio:** ***tailao***, l'offerta di buoi, montoni e maiali. Il testo approvato scrive per errore *taolao*, e lo stesso errore è in C56, nel dossier e nella struttura validata (`review_chapter_1_verifica.md`, A1): gli altri capitoli usino *tailao*.
+- **Le fonti cinesi, con l'anno di compilazione quando conta:**
+  - **storie ufficiali** («che una dinastia compilava sugli archivi di quella precedente»): *Xin Tangshu* (1060), *Song shi* (1345), *Yuanshi* (1370), *Mingshi* (1739); lo *Hanshu* di Ban Gu e il suo catalogo bibliografico;
+  - lo ***Shiji*** di Sima Qian («il biografo»; capitoli 47, 67, 74, 121);
+  - il ***Wenxian tongkao*** di Ma Duanlin, «una compilazione», non una storia ufficiale;
+  - il ***Zuozhuan***, «la cronaca», composto probabilmente nel IV secolo a.C. in ambienti vicini ai *ru*;
+  - fuori dalla Cina: la cronaca vietnamita del 1479 (*Đại Việt sử ký toàn thư*, in nota) e il resoconto di Xu Jing (1124).
+- **Tipi di testo, da non confondere:**
+  - **testi della scuola:** *Mengzi*, *Xunzi*, *Liji*;
+  - **avversari:** *Mozi* («il libro della scuola rivale dei moisti, ostile»), *Han Feizi* («il libro dell'avversario»);
+  - **compendi di corte:** *Lüshi chunqiu*, verso il 239 a.C.; *Huainanzi*, 139 a.C.
+- **I manoscritti:**
+  - verso il 300 a.C.: *Zhongni yue* (Università di Anhui), *Kongzi yue* (Wangjiazui), *Kongzi shilun* (Museo di Shanghai);
+  - copie Han: Dingzhou (tomba di Liu Xiu, 55 a.C.), Haihun (Liu He, sezione *Zhi dao*), Lelang presso Pyongyang (chiusa fra il 62 e il 45 a.C.).
+- **Grafie:**
+  - **i discepoli:** Zilu, Ran You e Ran Qiu (lo stesso allievo, ma il registro non lo dice ancora: vedi B2 della revisione), Gongxi Hua, Yan Hui, Zigong, Zixia, Zizhang, Zengzi, Zisi, Fan Chi, Qidiao;
+  - **i maestri:** Mencio (il libro: *Mengzi*), Xunzi, Mozi, Han Fei, Li Si, Dong Zhongshu;
+  - **i Song e gli Yuan:** Zhu Xi, Cheng Yi, Cheng Hao, Zhou Dunyi, Zhang Zai, Cai Shen, Xu Heng; Qubilai, il principe ereditario Zhenjin (poi Yuzong), Renzong, Chengzong, Wuzong;
+  - **i Ming e i Qing:** Hongwu (nome di regno di Taizu), Liu Ji, Yongle; Yuan Shikai;
+  - **gli Han:** Liu Bang, «anche lui ricordato come imperatore Gaozu», da non confondere con Gaozu dei Tang; l'imperatore Wu, «il terzo Wu» dopo il re Wu dei Zhou e Wu Zetian; l'imperatrice Dou, Zhao Wan, Wang Zang, Tian Fen, Gongsun Hong, Shusun Tong;
+  - **i Tang:** Fang Xuanling, Zhu Zishe, Zhangsun Wuji, Xu Jingzong;
+  - **Corea e Vietnam:** Xu Jing, Lê Thánh Tông;
+  - **gli studiosi:** Benjamin Elman, Ting Chen, James Kung e Chicheng Ma («economisti»), Liu Haifeng, Robert Eno, Michael Loewe, Michael Hunter, Brian Lander, Mark Csikszentmihalyi, Maddalena Poli e Yumeng Li (mai «due studiose»), E. Bruce e A. Taeko Brooks.
+- **Omonimie:**
+  - **due Stati di Wei:** lo Stato dove Zilu si stabilisce e muore (衛, *Shiji* 121 e *Zuozhuan*) non è quello del marchese Wen (魏); il «re Wei» è un re di Qi; «i Wei» del 246 sono una dinastia;
+  - **tre Song:** lo Stato di Song della genealogia di Confucio; la dinastia di Zhu Xi («dei Tang e dei Song», i «Song del Sud» del 1267); i Song nominati da Xu Jingzong (nota 18), una delle dinastie del Sud anteriori ai Tang.
+
+### Claim centrali
+
+1. **Il 1905 chiude gli esami e tiene i Classici (C37, C49, C38).**
+   - L'editto del 2 settembre 1905 risponde a un memoriale di «Yuan Shikai e altri». Prima dà le ragioni della corte (gli esami «esercitano parole vuote»), poi ricorda la riduzione già approvata in tre sessioni, poi accoglie l'argomento dei governatori («quanto espongono non è privo di vedute») e accelera.
+   - Dal 1906 sono sospesi gli esami provinciali e metropolitani; le prove dei commissari agli studi cessano subito.
+   - Le nuove scuole restano fondate su «la cura di sé e la lettura dei Classici».
+   - La proposta di accelerare era dei governatori, le ragioni di entrambi, la decisione della corte.
+   - L'ultima sessione fu la straordinaria del 1904.
+   - I candidati sotto i Qing sono 2-3 milioni, ma solo come stima di Elman.
+   - Nessun capitolo scriva che nel 1905 «finì il confucianesimo di Stato».
+2. **Il programma d'esame ha autori con nome, e non è «i Quattro Libri di Zhu Xi» (C36, C55, C07).**
+   - Zhu Xi (1130-1200) compilò e commentò i Quattro Libri dentro una sintesi dei maestri dell'XI secolo. L'adozione la organizzarono studiosi della sua scuola (SEP).
+   - Il regolamento Yuan del 1313 fu proposto dal Segretariato e assentito da Renzong. «Pondera» il sistema di Xu Heng, mai attuato, e dichiara la sua ragione: i Classici, «la via per coltivare sé stessi e governare gli altri».
+   - Il programma tiene i commenti antichi accanto a quelli di Zhu Xi; per *Documenti*, *Chunqiu* e *Liji* valgono altri commentatori o i soli commenti antichi.
+   - Il *Mingshi* attribuisce «probabilmente» a Hongwu e a Liu Ji i temi «soltanto dai Quattro Libri e dai Cinque Classici», per la prima sessione. Sotto Yongle i *Daquan* scartano i commenti antichi.
+   - Il nome di Confucio tocca il programma nel *Lunyu*, nel *Daxue*, nel *Chunqiu* e nei *Mutamenti*, per attribuzioni tradizionali che la critica moderna in gran parte respinge o mette in dubbio. Per il *Daxue* l'avvertenza di Zhu Xi («probabilmente parole di Confucio, riferite da Zengzi») segue il testo base, non apre il commento (revisione, A4).
+   - Nel sesto mese del 1313 Xu Heng e Zhu Xi entrano nel culto del tempio.
+3. **Il legame fra il nome e i luoghi del sapere si documenta per atti datati, a volte revocati (C56, C51, C52, C53, C40, C41).**
+   - A Lu un culto locale presso la tomba durava da più di duecento anni (*Shiji* 47). Gaozu degli Han vi sacrifica nell'inverno 196-195 a.C. (*Shiji* 47 e *Hanshu* 1b, che dà il mese). Le letture del gesto sono tre, e nessuna è legata a Shusun Tong.
+   - Poi le scuole delle commende nel 59 d.C. e il 246 sotto i Wei (dal *Wenxian tongkao*).
+   - La contesa Tang con il duca di Zhou: Confucio associato nel 624, primo santo nel 628, di nuovo abbassato fra il 650 e il 655, restituito nel 657 su proposta di Zhangsun Wuji, re Wenxuan nel 739.
+   - Sotto gli Yuan: il tempio della capitale (1306), il titolo accresciuto (1307), il rito dei nuovi *jinshi* e i loro nomi incisi nella scuola di Stato. Sotto Ming e Qing le steli dei *jinshi* nelle scuole di contea e nel tempio di Pechino, secondo Chen, Kung e Ma. Sulle pietre stanno i nomi dei promossi, non quello di Confucio.
+   - **Corea:** esami dal 958 al 1894 (Liu Haifeng). Nel 1124 Xu Jing descrive due prove: una annuale nel tempio del re Wenxuan, senza contenuto; una presieduta dal re, di poesia, *fu* e saggio, senza domande di governo e non collocata nel tempio.
+   - **Vietnam:** esami dal 1075 al 1919, ultimo paese a tenerli. Le 82 steli dei dottori nel Văn Miếu, erette fra il 1484 e il 1780. Il tempio del 1070 è descritto da una cronaca del 1479 con la formula dei quattro associati, attestata in Cina solo dal 1267.
+   - Nessun capitolo scriva che il legame scuola-tempio «risale ai Tang», né che gli esami coreani erano «esami sui Classici» in blocco.
+4. **Sotto Wu, agenti nominati, una ragione dichiarata e letture moderne divergenti (C33, C34, C29).**
+   - Lo *Shiji* 121 nomina Zhao Wan e Wang Zang, poi, morta nel 135 a.C. l'imperatrice Dou, Tian Fen e Gongsun Hong.
+   - L'editto del 124 a.C. dà la ragione di Wu: «i riti sono in rovina e la musica è crollata».
+   - Eno mette al centro Dong Zhongshu e ricostruisce un movente politico; il giudizio della «grande distorsione» è suo. Loewe ridimensiona Dong a favore di Gongsun Hong. Hunter giudica minima o nulla l'influenza di Confucio a corte fino alla seconda metà degli Han occidentali.
+   - L'apparato di governo resta quello di Qin: per Eno «legista», con le modifiche fiscali segnalate da Lander.
+   - Li Si e Han Fei furono allievi di Xunzi.
+   - Il 136 a.C. non si usa.
+5. **Lo *Shiji* ordina la vita, non la inventa (C08, C54, C06, C09, C27).**
+   - Il *sikou* è la carica meglio attestata, perché la confermano il *Mozi*, ostile, e il *Lüshi chunqiu* («arrivò soltanto a *sikou* di Lu»). La reggenza è nel *Xunzi*, Zhongdu forse nel *Liji*; la *sikong* non ha attestazioni pre-Han nei testi letti.
+   - Lo *Shiji* mette in sequenza le due versioni della partenza da Lu (*Mengzi* e *Analecta*); il motivo reale è ignoto.
+   - Per i 77 discepoli del capitolo 67 dichiara le sue fonti: il registro della famiglia Kong, perduto, e cinque caratteri (`論語弟子問`) che hanno tre letture. Il *Dizi wen* è un titolo moderno.
+   - Mette in scena la fine: il *qilin* catturato, poi il lamento sette giorni prima della morte, due momenti distinti nello *Shiji* (revisione, A3). Chiude con il proprio giudizio, «il santo supremo».
+6. **Il *Lunyu* fu fissato tardi; i materiali circolavano prima (C11, C13, C14, C15, C16, C17, C12).**
+   - Per lo *Hanshu* 30 i discepoli, senza nomi, raccolsero gli appunti. Poli e Li giudicano «nel complesso attendibili» le notizie sulle raccolte e sulle tradizioni di Qi e di Lu; che i raccoglitori fossero i discepoli resta non confermato.
+   - Detti attribuiti a Confucio circolano verso il 300 a.C. (*Zhongni yue*, *Kongzi yue*, *Kongzi shilun*).
+   - Copie Han con varianti: Dingzhou nel 55 a.C., Haihun, Lelang.
+   - Per Hunter il testo chiamato *Lunyu* è della seconda metà del II secolo a.C.; per Poli e Li le radici sono pre-imperiali.
+   - La regola di voce che ne viene: di nessuna frase si dice «Confucio disse», ma «il libro gli attribuisce».
+7. **Prima dell'impero, una scuola con rapporti personali con i sovrani, nessuna politica di Stato (C10, C09, C21, C29).**
+   - Il ritratto Han dice le arti dei *ru* messe da parte, salvo fra Qi e Lu; per lo *Han Feizi* sono la dottrina più in vista, onorata e ascoltata dai sovrani.
+   - Impieghi e onori presso singoli sovrani: Zixia maestro del marchese Wen di Wei, Mencio al servizio del re Xuan e ministro a Qi secondo il *Mengzi*, Xunzi maestro più anziano a Qi e poi magistrato di Lanling.
+   - Le otto correnti rivali.
+   - Settanta discepoli nel *Mengzi* e nello *Han Feizi*, tremila nei compendi di corte: un'immagine, non un conteggio.
+   - Il *Mozi* attacca un bersaglio chiamato *ru*.
+   - L'elenco dei discepoli dispersi dello *Shiji* 121 comprende Zilu, che secondo il *Zuozhuan* morì un anno prima del maestro: è una geografia della tradizione, non una cronologia (revisione, A5).
+8. **Dell'uomo restano una data di morte, pochi dati di una cronaca e parole attribuite (C02, C01, C03, C04, C05, C25, C22, C23, C26, C27).**
+   - La morte nel 479 a.C. (*Zuozhuan*, Ai 16) è il dato più solido. La nascita è nel 552 o nel 551, da fonti tarde.
+   - A Jiagu, nel 500, il ruolo è cerimoniale; *sikou* lo dice solo una nota retrospettiva.
+   - Allievi al lavoro mentre il maestro è vivo: Ran Qiu nel 484, Zilu nel 481; Zilu muore nel 480.
+   - I detti: «trasmetto e non creo» (7.1), «nell'insegnamento non ci sono categorie» (15.39). Lo spostamento di *junzi* dal principe all'agente morale è una lettura di Eno.
+   - Lamenti (9.9) e autoritratto sereno (2.4) sono tutti attribuiti. Nessun capitolo scriva che Confucio «morì considerandosi un fallito».
+
+### Posizioni narrative prese
+
+- **Architettura:**
+  - biografia retrospettiva dall'istituzione all'uomo: dal 1905 si risale strato per strato (Ming, Yuan, Tang, Han, scuola pre-imperiale, cronaca), e scendendo cambia il tipo di prova;
+  - sei paragrafi d'apertura senza titolo, poi nove sezioni titolate: «Chi scelse i libri», «Pietre e templi», «Il primo posto», «L'imperatore Wu e i letterati», «Gaozu a Lu», «Il primo biografo», «Il libro dei detti», «La scuola prima dell'impero», «L'uomo»;
+  - 41 note per fonti, varianti, omonimie e nomi secondari.
+- **Apertura:** documento di Stato datato, letto nel suo ordine; la posta arriva nel primo paragrafo («Ma nello stesso editto la corte tenne i libri da cui quegli esami avevano preso i temi: i Classici.»).
+  - Prima frase: «Il 2 settembre 1905 la corte Qing chiuse gli esami di Stato, la lunga scala di prove che sotto i Ming e i Qing portava fino al grado di *jinshi*.»
+  - Ha la data in testa, un'autorità per soggetto e lo stesso verbo della prima frase del capitolo 6 («il giudice Cune Nope chiuse con una sentenza una causa»). Il registro ha deciso che a cambiare sia il 6, nel suo passaggio editoriale (revisione, C6).
+  - Un terzo capitolo che apra su un documento datato con la data in testa deve dirne il perché.
+- **Una sola «scena», tutta testuale:** *Lunyu* 11.22 (Zilu, Ran You, Gongxi Hua), «come lo mostra il libro», ripresa nell'ultima sezione con lo stesso Zilu.
+- **Struttura temporale:**
+  - all'indietro, con una deviazione laterale su Vietnam e Corea e un doppio salto dichiarato per tornare ai Tang («bisogna fare due salti insieme»);
+  - dentro le sezioni il racconto va anche in avanti (il programma Yuan → Ming → Qing; la contesa Tang).
+- **Scala:** ventiquattro secoli (500 a.C.-1905), una data di morte, un inverno (196-195 a.C.), un editto.
+- **Chiusura:** l'uomo nei dati della cronaca, poi la registrazione della morte nel *Zuozhuan*, con l'elogio del duca come testo attribuito («La data della morte è il dato più solido che si abbia della sua vita.»). Dopo viene *Lunyu* 7.1, «trasmetto e non creo», con due letture.
+  - Ultima frase: «Dopo di lui, a trasmettere furono altri: i lignaggi che si contendevano il suo nome, chi raccolse i detti, il biografo, i commentatori, le corti che scelsero i testi e incisero i nomi dei promossi, fino alla corte che nel 1905 chiudeva gli esami e teneva i Classici.»
+  - Il Reviewer ha proposto all'autore di chiudere su «può essere la descrizione di un programma» (revisione, C1). Il gioco su «trasmettere» e il ritorno circolare al 1905 non vanno ripresi da altri capitoli.
+- **Voce:**
+  - la carta letta ad alta voce (l'editto, il regolamento del 1313, il *Xin Tangshu*);
+  - ironia da accostamento: il compendio degli «oltre ottanta sovrani» che dice «arrivò soltanto a *sikou*»; i Tang che «cominciarono con una retrocessione»; l'avversario Han Fei allievo di Xunzi;
+  - la frase breve che attribuisce («La decisione era della corte.»);
+  - il «noi» del narratore una volta sola («guardiamolo all'opera»).
+- **La linea, per dimensione:**
+  - **origine:** vicina alla persona per attribuzione, non separabile dalla scuola;
+  - **realizzazione:** una carica (*sikou*), un ruolo cerimoniale, una cerchia, nessuna istituzione;
+  - **diffusione:** prima degli Han agli allievi e ai loro rapporti personali con singoli sovrani, poi a corti con nome;
+  - **controllo:** perso con la morte; plurale (correnti rivali, commentatori, corti che decidono il rango nel culto);
+  - **conseguenze:** dall'incontro fra testi attribuiti, scelti e commentati da altri, e apparati di governo venuti da Qin;
+  - **memoria:** costruita dalla scuola, dai compendi, dal biografo, dalle corti e da una cronaca vietnamita, prima e dopo l'impero.
+- **Già spiegato, da non rispiegare:**
+  - che cos'è una storia ufficiale cinese e perché la si data alla compilazione (utile al capitolo 5, che userà lo *Yuanshi*);
+  - la regola «gli attribuiscono» per i detti;
+  - la conferma che viene da una fonte ostile (il *sikou* nel *Mozi*);
+  - la scala degli esami Ming-Qing;
+  - la differenza fra ragione dichiarata e movente ricostruito (Wu ed Eno).
+- **Costruzioni da non moltiplicare nei capitoli successivi:**
+  - la famiglia «X, non Y» per lo statuto di una fonte («Sono le cose che la biografia contiene, non eventi che essa provi»);
+  - la lacuna detta con la dislocazione («chi fossero gli altri, il testo non lo dice», «i manoscritti non lo dicono»), quattro volte nel testo e una in nota;
+  - «X e Y non dicono la stessa cosa» per due voci che divergono (due volte, in variante, nella sezione su Wu);
+  - gli elenchi delle «mani» e la catena con i suoi anelli (tre elenchi in questo capitolo; il 13 ha «Gli anelli» come titolo);
+  - il richiamo con «lo stesso» (Zilu), già nei capitoli 6 e 13.
+- **Non detto, e da non far dire ad altri capitoli in nome di questo:**
+  - che cosa fossero i *ru* prima di Confucio;
+  - il rogo dei libri del 213 a.C.;
+  - il 136 a.C.;
+  - l'origine Sui degli esami;
+  - il Giappone;
+  - perché gli esami finirono in Corea e in Vietnam;
+  - la memoria del Novecento (Quattro maggio, campagna del 1973-74, Istituti Confucio);
+  - il peso dei Ji rispetto al duca di Lu;
+  - che cosa provasse l'uomo;
+  - quanto del risultato «spetti» a Confucio.
