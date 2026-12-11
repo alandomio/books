@@ -36,6 +36,10 @@ class Pipeline(unittest.TestCase):
         self.dir = Path(tempfile.mkdtemp(prefix="quindici-test-"))
         for name in COPY:
             shutil.copy(BOOK_SRC / name, self.dir / name)
+        # The book's real ledger records the chapters approved so far: start from the template.
+        ledger = self.dir / "NARRATIVE_LEDGER.md"
+        ledger.write_text(re.sub(r"\n*<!-- ralph:ledger:(\S+) -->.*?<!-- /ralph:ledger:\1 -->", "",
+                                 ledger.read_text(encoding="utf-8"), flags=re.S), encoding="utf-8")
         for ch in STRUTTURE:
             shutil.copy(BOOK_SRC / f"chapter_{ch}_struttura.md", self.dir / f"chapter_{ch}_struttura.md")
         self.scenario = self.dir / "scenario.json"
