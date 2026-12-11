@@ -2,32 +2,32 @@
   "schema_version": 1,
   "chapter": "6",
   "phase": "book_light",
-  "input_sha256": "66290c2e3dbe917a8710de3b88112c2600755ea1b6bfdef9040ed51472eb467e",
-  "verdict": "BLOCKING",
+  "input_sha256": "798c24bd2a891d6bff923c87b865077e26284c96d1dc79eab87133ee3937ada4",
+  "verdict": "PASS",
   "repetitions": [
     {
       "kind": "opening",
       "other_chapter": "1",
       "justified": true,
-      "justification": "La prima frase resta sul pagamento (410 fiorini), senza data in testa né autorità come soggetto: la forma che la condizione vietava non c'è. «chiusa da una sentenza il 12 dicembre 1439», tornato nella seconda frase togliendo il giudice (R-03), è un participio in una subordinata che dice la fonte, e «chiudere una causa» è il verbo piano per una lite. Correzione consigliata a costo zero (L1: «decisa da una sentenza»), perché la condizione nominava proprio questo verbo."
+      "justification": "Invariata dalle 14:22: la prima frase è sul pagamento, senza data in testa né autorità come soggetto. «chiusa da una sentenza il 12 dicembre 1439», rientrato con il giro del lettore, è un participio in una subordinata che dice la fonte, e «chiudere una causa» è il verbo piano per una lite. La correzione delle ripetizioni, per regola, non poteva toccarlo. Resta consigliata L1 («decisa da una sentenza»)."
     },
     {
       "kind": "opening",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Data piena nel primo paragrafo in tre capitoli su tre: qui appartiene al documento e sta in fondo alla seconda frase, nel 13 chiude un paragrafo di scena. Come nella nota delle 13:15."
+      "justification": "Data piena nel primo paragrafo in tre capitoli su tre: qui appartiene al documento e sta in fondo alla seconda frase, nel 13 chiude un paragrafo di scena. Come nei passaggi precedenti."
     },
     {
       "kind": "structure",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Apertura a metà della vita e passo indietro non dichiarato fino alla nascita, ora in una sola frase: segue l'ordine della certezza (prima gli atti, poi l'anno di nascita, che è tradizione); nel 13 il passo indietro è dichiarato e viene dopo il filo industriale."
+      "justification": "Apertura a metà della vita e passo indietro non dichiarato, in una frase, fino alla nascita: segue l'ordine della certezza (prima gli atti, poi l'anno di nascita, che è tradizione); nel 13 il passo indietro è dichiarato e viene dopo il filo industriale."
     },
     {
       "kind": "structure",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Il tratto parallelo «Due registri» è locale e nasce dai documenti; nel 13 il parallelo regge tutto il capitolo."
+      "justification": "Il tratto parallelo «Due registri» è locale e nasce dai documenti (dopo il 1455 i libri portano nomi di altri, gli atti seguono l'uomo); nel 13 il parallelo regge tutto il capitolo."
     },
     {
       "kind": "structure",
@@ -39,67 +39,91 @@
       "kind": "structure",
       "other_chapter": "1",
       "justified": true,
-      "justification": "Il paragrafo della posta in gioco, presto, è invariato e senza frase di metodo: il filo del conto mostra il criterio senza enunciarlo, come chiede PRD.md § 4.1."
+      "justification": "Il paragrafo della posta in gioco, presto, è invariato e senza frase di metodo: il filo del conto mostra il criterio senza enunciarlo."
     },
     {
       "kind": "ending",
       "other_chapter": "1",
-      "justified": false,
-      "justification": "Non giustificata. L'ultima frase ora apre, dopo i due punti, un elenco di tre voci che ricopia quasi parola per parola la posta in gioco del quinto paragrafo (strumenti in pegno, denaro di un altro, Bibbia attribuita) e chiude in cerchio sul debitore del titolo: è la mossa della chiusa del capitolo 1 (in cerchio sull'apertura e sul titolo, con un elenco) nello stesso punto. Il PASS delle 13:15 reggeva sull'assenza di questi tratti (righe 9 e 16), e la nota delle 11:52 chiedeva di dire perché a ogni ritorno al conto. Il rilievo R-13 del lettore è una ragione per ricongiungere, non per questa forma: il ricongiungimento si fa con un solo dettaglio attribuito (A1-2). Nessuna fase ha confrontato la forma con il capitolo 1; il Reviewer, l'unico che l'ha fatto, la dà come sintesi e come eco. Per sbloccare: proposta A1 del Reviewer."
+      "justified": true,
+      "justification": "Eco voluta. La correzione ha applicato parola per parola la versione 2 di A1: misura della fama, poi un solo documento attribuito («per sua stessa dichiarazione», C05) che torna al debitore del titolo. Non c'è più l'elenco dopo i due punti, non ricopia il quinto paragrafo, non porta persone e non torna alla scena di Strasburgo: la forma non è quella del capitolo 1 (in cerchio sulla scena d'apertura, con un elenco di persone). Paga la domanda dell'apertura come vuole STYLE_BIBLE.md § Principi editoriali e tiene il ricongiungimento chiesto dal lettore (rilievo 11, R-13). La nota delle 14:22 l'aveva giudicata giustificata in anticipo, e il Reviewer (R2) concorda."
     },
     {
       "kind": "ending",
       "other_chapter": "13",
       "justified": true,
-      "justification": "La memoria come ultima sezione, con gli onori postumi nell'ultimo paragrafo: il nome manca dai libri e la memoria è il luogo dove l'attribuzione nasce. Che la chiusa paghi la domanda dell'apertura lo chiede STYLE_BIBLE.md § Forma a ogni capitolo; il 13 lo fa con un'altra persona e un accostamento, senza elenco."
+      "justification": "La memoria come ultima sezione, con gli onori postumi nell'ultimo paragrafo: il nome manca dai libri e la memoria è il luogo dove l'attribuzione nasce. Nel 13 la memoria è un atto di colleghi contro un divieto; qui un'attribuzione contesa di cui la chiusa misura la fama."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Tutte e tre le chiuse del pilota accostano ora due fatti attestati nell'ultima frase e toccano una parola del titolo. Qui l'accostamento realizza quasi alla lettera il modello di STYLE_BIBLE.md § Persona («il mito postumo accanto all'atto notarile») e porta un'informazione: il «suoi» degli strumenti viene dalla stessa dichiarazione che li dà in pegno. L'oggetto è diverso da quello del capitolo 1 (un'istituzione, dentro un elenco di persone), e la chiusa su un documento è fra quelle che BOOK_ARCHITECTURE.md elenca. Avviso per i capitoli 2, 5 e 7."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Lo stesso accostamento finale del 13 (Otto Hahn commemoratore e scienziato del gas) ha per oggetto una persona in due ruoli; qui una fama contro un documento, senza persone. Nell'ordine del libro il 6 viene prima. Avviso per la revisione globale: tre chiuse su tre nella memoria postuma, con un accostamento e una parola del titolo."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "L'ultima frase fa perno su «stessa» («per sua stessa dichiarazione»), quella del 13 su «lo stesso Hahn»: qui è un'attribuzione che riprende di proposito «nella sua stessa versione» e chiude il filo del pegno, là un richiamo di persona. Il 6 viene prima, e la proposta 18 del Reviewer del 13 toglie già quello del 13; la D1, facoltativa, lo toglie qui senza perdere l'attribuzione."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "La lacuna dislocata torna una sola volta («Che cosa si facesse con la pressa e con le forme, i verbali non lo dicono»), sul silenzio che conta di più nella prima sezione: è il caso che la condizione ammetteva (diradarla ai silenzi che cambiano la comprensione; la nota delle 11:52 accettava fino a quattro). La sagoma quasi uguale a quella del capitolo 1 sui manoscritti non serve: A2 del Reviewer, anche minima, dà la forma diretta a costo zero."
+      "justification": "La lacuna dislocata resta una sola volta («i verbali non lo dicono»), sul silenzio che conta di più nella prima sezione: è il caso che la condizione ammetteva. La sagoma vicina a quella del capitolo 1 non serve: resta consigliata A2."
     },
     {
       "kind": "device",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Stessa cadenza nel 13 («le tonnellate non lo dicono»): un'occorrenza sola nel 6, sul silenzio centrale della prima sezione, come per il capitolo 1."
+      "justification": "Stessa cadenza nel 13 («le tonnellate non lo dicono»): un'occorrenza sola nel 6, come per il capitolo 1."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "«Del suo lavoro resta [...] una carta scritta da un altro» ha la forma dell'inventario del capitolo 1, ma introduce un solo documento, la ricevuta di Humery, come ultima traccia materiale chiesta dal rilievo R-10; non fa l'inventario delle prove. Correzione consigliata (B4), perché dentro il capitolo ciò che resta di lui è ora detto tre volte."
+      "justification": "«Del suo lavoro resta [...] una carta scritta da un altro» introduce un solo documento, la ricevuta di Humery chiesta dal rilievo R-10, e non fa l'inventario delle prove. Con la chiusa nuova ciò che resta di lui è detto due volte e non tre. Resta consigliata B4."
     },
     {
       "kind": "device",
       "other_chapter": "13",
       "justified": true,
-      "justification": "«conta chi parla» è locale: annuncia che i testimoni che seguono hanno un interesse, e il paragrafo lo mostra subito (Zell, Schöffer, «una versione interessata»). Nel 13 «conta chi c'era e chi no» enuncia il metodo nella posta, e la sua proposta 8 la toglie; nell'ordine del libro viene prima il 6."
+      "justification": "«conta chi parla» è locale: annuncia che i testimoni che seguono hanno un interesse, e il paragrafo lo mostra subito. Nel 13 «conta chi c'era e chi no» enuncia il metodo, e la sua proposta 8 la toglie; nell'ordine del libro viene prima il 6."
     },
     {
       "kind": "device",
       "other_chapter": "13",
       "justified": true,
-      "justification": "L'assenza: il 6 ne è l'origine nell'ordine del libro, e qui è la condizione documentaria del protagonista. Il conto è salito da sei a otto, oltre il massimo del Reviewer: A1 e B12 lo riportano a sei. Non torni in un terzo capitolo."
+      "justification": "L'assenza: il 6 ne è l'origine nell'ordine del libro, e qui è la condizione documentaria del protagonista. La chiusa nuova ha portato il conto da otto a sette; B12 lo riporta a sei. Non torni in un terzo capitolo."
     },
     {
       "kind": "device",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Il «noi» del narratore è la voce che STYLE_BIBLE.md prescrive, con verbi diversi da «Torniamo» e «Saltiamo» del 13."
+      "justification": "Il «noi» del narratore è la voce che STYLE_BIBLE.md § Persona prescrive, con verbi diversi da «Torniamo» e «Saltiamo» del 13."
     },
     {
       "kind": "device",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Il richiamo con «lo stesso» porta un'informazione (chi saccheggiò è chi pagò; il refettorio e la sepoltura) e non chiude il capitolo; come nei passaggi precedenti."
+      "justification": "Il richiamo con «lo stesso» a metà del testo porta un'informazione (chi saccheggiò è chi pagò; il refettorio è il luogo della sepoltura) e non chiude il capitolo; il 13 ne fa una chiusa, il 6 no."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "La frase breve che attribuisce qui riguarda una proprietà o un debito, non una decisione, e nessuna chiude il capitolo; come nei passaggi precedenti."
+      "justification": "Il richiamo con «lo stesso» c'è anche nel capitolo 1 («lo stesso Zilu»): qui i richiami sono a metà del testo e portano un'informazione."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "La frase breve che attribuisce qui riguarda una proprietà o un debito, non una decisione, come nei passaggi precedenti."
     },
     {
       "kind": "device",
@@ -111,25 +135,25 @@
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "L'accostamento senza commento è l'ironia che STYLE_BIBLE.md prescrive, sempre fra fatti del registro."
+      "justification": "L'accostamento senza commento a metà del testo è l'ironia che STYLE_BIBLE.md prescrive, sempre fra fatti del registro, e non colpisce le vittime del sacco."
     },
     {
       "kind": "device",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Le stime date con il loro intervallo e i loro autori sono il metodo del libro e il modo più piano di dirle, senza figura retorica."
+      "justification": "Le stime date con il loro intervallo e i loro autori sono il modo più piano di dirle, senza figura retorica."
     },
     {
       "kind": "device",
       "other_chapter": "13",
       "justified": true,
-      "justification": "La domanda indiretta in testa alla frase ha funzioni diverse (lacuna, statuto di un'affermazione, domanda del capitolo); la più vicina al 13 («Quanto lavoro ci fosse [...]») la toglie la B7 del Reviewer. Avviso già dato alle 13:15."
+      "justification": "La domanda indiretta in testa alla frase ha funzioni diverse (lacuna, statuto di un'affermazione, domanda del capitolo); la più vicina al 13 la toglie la B7 del Reviewer."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "«Dunque» e «quindi» sono connettivi comuni, quattro in 3.975 parole, e nessuno chiude il capitolo."
+      "justification": "«Dunque» e «quindi» sono connettivi comuni, quattro in 3.958 parole, e nessuno sta nella chiusa."
     }
   ]
 }

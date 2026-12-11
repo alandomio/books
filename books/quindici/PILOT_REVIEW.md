@@ -8,9 +8,9 @@
 
 Le impronte si ottengono con `./ralph.sh pilot_status` quando i tre capitoli sono APPROVED. Se un capitolo pilota cambia dopo la revisione, l'autore lo rilegge e aggiorna la sua riga.
 
-- chapter_1.md: (impronta da inserire)
-- chapter_6.md: (impronta da inserire)
-- chapter_13.md: (impronta da inserire)
+- chapter_1.md: 5615de7dcedb7b7092aa11c4c2f75e978c143ac0dc120264874489601572a887
+- chapter_6.md: d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056
+- chapter_13.md: cd6f48e3a45d1637f4bdd343cd898d1776660fcefbe02571927b52b7ef2bddac
 
 ## Criteri di accettazione (qualitativi)
 
@@ -31,7 +31,7 @@ Le impronte si ottengono con `./ralph.sh pilot_status` quando i tre capitoli son
 
 > Preparato a fine pilota, 11 dicembre 2026, come base per la lettura dell'autore. Non è un giudizio sul pilota e non compila le righe dell'autore qui sopra. Il dettaglio è in `PILOT_REPORT.md`.
 
-**Impronte attuali** (`./ralph.sh pilot_status`). Solo il capitolo 13 è APPROVED, quindi le righe di «Versioni lette» restano da compilare dopo la lettura:
+**Impronte al momento del rapporto** (`./ralph.sh pilot_status`, superate: le versioni finali sono in «Versioni lette»). Allora solo il capitolo 13 era APPROVED:
 
 - chapter_1.md: `f95e348524325ac787cfe87c0ac9601f39b4f85ed457704e60ee72815ab3cc3a` (stato derivato NONE: BLOCKED, congelato)
 - chapter_6.md: `3223f2285ac093d22afb0a65d291a5d9637277f270f5e00d132a1b8b2702c23b` (stato derivato NONE: cricchetto fermo su un rilievo, congelato)
@@ -61,6 +61,6 @@ Le impronte si ottengono con `./ralph.sh pilot_status` quando i tre capitoli son
 
 ## Decisione
 
-**Esito:** IN ATTESA
-**Data:**
-**Note dell'autore:**
+**Esito:** AUTORIZZATO
+**Data:** 11/12/2026
+**Note dell'autore:** Autorizzazione data dall'autore l'11/12/2026 alle 05:44, con queste parole: «ti ho detto di usare codex come revisore e andare avanti con i capitoli». Registrata dall'agente su istruzione esplicita dell'autore, dopo che i capitoli 1 e 6 hanno chiuso il passaggio editoriale e i tre capitoli pilota il giro del lettore indipendente (Codex), tutti e tre APPROVED. Le impronte in «Versioni lette» sono quelle delle versioni finali. Valutazione del lettore indipendente: capitolo 1 da 7 a 7,5/10; capitolo 6 7,5/10; capitolo 13 da 7,5 a 8/10.

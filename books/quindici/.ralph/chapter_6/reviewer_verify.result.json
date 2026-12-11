@@ -2,11 +2,11 @@
   "schema_version": 1,
   "chapter": "6",
   "phase": "reviewer_verify",
-  "input_sha256": "697094ddaab6d1ebb38b0f29f3ea35b9bad7f2da4e77f098172781cf690583be",
+  "input_sha256": "80e200f77ef7ef0d17160cfd5eae63be25b2e44eb69095d66e6445997c3e5e33",
   "mode": "VERIFY",
   "verdict": "PASS",
   "scores": {
-    "narrative_structure": 7,
+    "narrative_structure": 8,
     "language_voice": 8,
     "factual_accuracy": 9,
     "reader_alignment": 8,

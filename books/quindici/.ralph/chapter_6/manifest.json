@@ -441,6 +441,48 @@
       "status": "ok",
       "summary": "BOOK LIGHT BLOCKING (1 unjustified repetitions)",
       "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-11T15:31:21+0100",
+      "phase": "editorial",
+      "status": "ok",
+      "summary": "REPETITION FIX DONE (3975 -> 3958 words in the text, 29 notes)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T15:36:15+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 0 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 13, cut 0, regressed 0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-11T15:42:48+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=10.0/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-11T15:51:15+0100",
+      "phase": "reviewer_verify",
+      "status": "ok",
+      "summary": "REVIEWER VERIFY PASS 50/60",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-11T15:57:49+0100",
+      "phase": "book_light",
+      "status": "ok",
+      "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-11T15:59:39+0100",
+      "phase": "reader_rescore",
+      "status": "ok",
+      "summary": "READER RE-SCORE overall 7,5/10 (was 7,5); 1 alta, 9 media, 1 bassa",
+      "verdict": "DONE"
     }
   ],
   "lineage": [
@@ -503,6 +545,11 @@
       "at": "2026-12-11T13:51:15+0100",
       "by": "ratchet",
       "sha": "4188158857237bbb70840055aaf4dc7ad424f9fd8aee1c1485da7bb586cab54c"
+    },
+    {
+      "at": "2026-12-11T15:31:21+0100",
+      "by": "light_fix",
+      "sha": "d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056"
     }
   ],
   "phases": {
@@ -695,30 +742,23 @@
       "verdict": "DONE"
     },
     "book_light": {
-      "at": "2026-12-11T14:22:22+0100",
+      "at": "2026-12-11T15:57:49+0100",
       "details": {
-        "summary": "BOOK LIGHT BLOCKING (1 unjustified repetitions)",
-        "unjustified": [
-          {
-            "justification": "Non giustificata. L'ultima frase ora apre, dopo i due punti, un elenco di tre voci che ricopia quasi parola per parola la posta in gioco del quinto paragrafo (strumenti in pegno, denaro di un altro, Bibbia attribuita) e chiude in cerchio sul debitore del titolo: è la mossa della chiusa del capitolo 1 (in cerchio sull'apertura e sul titolo, con un elenco) nello stesso punto. Il PASS delle 13:15 reggeva sull'assenza di questi tratti (righe 9 e 16), e la nota delle 11:52 chiedeva di dire perché a ogni ritorno al conto. Il rilievo R-13 del lettore è una ragione per ricongiungere, non per questa forma: il ricongiungimento si fa con un solo dettaglio attribuito (A1-2). Nessuna fase ha confrontato la forma con il capitolo 1; il Reviewer, l'unico che l'ha fatto, la dà come sintesi e come eco. Per sbloccare: proposta A1 del Reviewer.",
-            "justified": false,
-            "kind": "ending",
-            "other_chapter": "1"
-          }
-        ]
+        "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+        "unjustified": []
       },
       "inputs": {
-        "chapter": "4188158857237bbb70840055aaf4dc7ad424f9fd8aee1c1485da7bb586cab54c"
+        "chapter": "d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056"
       },
       "outputs": {
-        "book_note": "bbd641549ae780f0319bcd96aba7561d3d6f167c8af4ecc85f27234fa49c4153",
-        "ledger_entry": "c07ce389bce60c8ad71d46e6ce52cb620f35bf62bc4b431003b96c116e461536"
+        "book_note": "a30827a10a9b160d4a5557e3f61760f573a00a907433200c0395d14af3cfd0ca",
+        "ledger_entry": "14d9db0ac801b5c998b68854d638e4f9bdf4ee94fa35306c1b94f84329fd1112"
       },
       "status": "ok",
-      "verdict": "BLOCKING"
+      "verdict": "PASS"
     },
     "editor": {
-      "at": "2026-12-11T13:54:19+0100",
+      "at": "2026-12-11T15:42:48+0100",
       "details": {
         "gates": {
           "fabricated_quotes": 0,
@@ -735,7 +775,7 @@
       },
       "inputs": {
         "adversarial": "34a1a1dc5c9578cfadb8776c1ac2c96090aba2a9842831908b5e3cebdab942c8",
-        "chapter": "4188158857237bbb70840055aaf4dc7ad424f9fd8aee1c1485da7bb586cab54c",
+        "chapter": "d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056",
         "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
         "evidence": "f9ca63b6f8deee4ded0b421d4638a09ef508a23e699788412c5b709978aed7c3",
         "validata": "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce"
@@ -745,12 +785,13 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-11T12:21:43+0100",
+      "at": "2026-12-11T15:31:21+0100",
       "details": {
+        "mode": "light",
         "notes": 29,
-        "summary": "EDITORIAL DONE (4288 -> 3836 words in the text, 29 notes)",
-        "words_after": 3836,
-        "words_before": 4288
+        "summary": "REPETITION FIX DONE (3975 -> 3958 words in the text, 29 notes)",
+        "words_after": 3958,
+        "words_before": 3975
       },
       "inputs": {
         "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
@@ -759,94 +800,49 @@
         "validata": "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce"
       },
       "outputs": {
-        "chapter": "6bc2093ab622dfe84604cad87e32cc5b3a9a3ca04c0f124696a230c43c46fdab"
+        "chapter": "d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "editorial_check": {
-      "at": "2026-12-11T12:36:19+0100",
+      "at": "2026-12-11T15:36:15+0100",
       "details": {
-        "advisory": 3,
-        "blocking": 4,
-        "findings": [
-          {
-            "claim_ids": [
-              "C02"
-            ],
-            "class": "manuscript_error",
-            "fix": "Update the Schorbach citation in P62 to include both deeds: 'Nr. XII, pp. 228-235, e Nr. XIII, pp. 235-241' (and optionally restore 'l'altro garante,' before 'il cavaliere Luthold von Ramstein').",
-            "id": "B-01",
-            "paragraphs": [
-              "P62"
-            ],
-            "problem": "Moving the 17 November 1442 loan (80 pounds, with Martin Brechter) into footnote [^4] directly above 'Le date sono... Nr. XII, pp. 228-235' without adding Schorbach's locator for the 1442 deed makes the citation factually wrong: as confirmed both in C02 and in Schorbach (1900) directly, Nr. XII (pp. 228-235) contains only the 1441 Karle surety, whereas the 17 November 1442 loan is Nr. XIII (pp. 235-241). Dropping 'l'altro garante' before 'il cavaliere Luthold von Ramstein' in the same note also obscures Ramstein's role.",
-            "quote": "Il secondo, il solo prestito proprio di Gutenberg con il Capitolo, era di 80 libbre, del 17 novembre 1442, con Martin Brechter come condebitore. Le date sono nell'edizione dei documenti su Gutenberg curata da Karl Schorbach, «Die urkundlichen Nachrichten über Johann Gutenberg» (1900), Nr. XII, pp. 228-235; i pagamenti nei libri contabili del Capitolo sono al Nr. XVII, pp. 246-247."
-          },
-          {
-            "claim_ids": [
-              "C05",
-              "C06"
-            ],
-            "class": "manuscript_error",
-            "fix": "Attribute the two 800-florin sums to Fust's claim and leave the 50-florin gap unresolved as in the instrument — e.g.: 'I due anticipi da 800 fiorini sono le somme che Fust sosteneva di avergli versato (Gutenberg contestava di aver ricevuto subito e per intero i primi 800); i 1.550 sono ciò che Fust giura di aver preso a sua volta a prestito, con uno scarto di 50 fiorini che l'atto non spiega.'",
-            "id": "B-02",
-            "paragraphs": [
-              "P34"
-            ],
-            "problem": "Added in the editorial pass and absent from both approved_text.md and the ledger (C05, C06), this sentence asserts without attribution that Fust actually paid both 800-florin advances (1,600) while contrasting that asymmetrically with 'ciò che dice di aver preso a sua volta a prestito' (1,550), presenting one unverified hypothesis as the settled explanation for the 50-florin gap. Direct verification of SUB Göttingen 2° Cod. Ms. hist. lit. 123 Cim. (Z. 44-45) and Ferdinand Geldner's Kommentar 5 (cited in C06) shows Gutenberg formally disputed having received all of the first 800 florins ('nit alle vnd alßbalde'), and Geldner explicitly treats the 50-florin discrepancy between Fust's 1,600 complaint and his 1,550 oath as unresolved between two hypotheses (50 florins from Fust's own funds vs. incomplete disbursement of the first 800 florins as Gutenberg claimed).",
-            "quote": "I due anticipi da 800 fiorini sono ciò che Fust aveva dato; i 1.550 sono ciò che dice di aver preso a sua volta a prestito."
-          },
-          {
-            "claim_ids": [
-              "C11"
-            ],
-            "class": "manuscript_error",
-            "fix": "Break the ellipsis under 'ne ricava', restore the conjectural caveat for De Vinne, and separate de Ricci's 1933 statement from the 1468 receipt — e.g.: 'De Vinne ne ricava, per ipotesi, che Humery avesse finanziato una nuova officina di Gutenberg dopo il 1455; nella voce dell'Enciclopedia Italiana del 1933, invece, Seymour de Ricci scrive — senza citare la ricevuta — che dopo la morte di Gutenberg i suoi caratteri furono acquistati da Humery.'",
-            "id": "B-03",
-            "paragraphs": [
-              "P43"
-            ],
-            "problem": "Replacing '; è una sua interpretazione.' (approved_text.md) with the elliptical clause '; de Ricci, che li avesse acquistati dopo la morte.' under the governing verb 'ne ricava' (whose antecedent is 'La ricevuta' of 26 Feb 1468) falsely claims that Seymour de Ricci inferred a post-mortem purchase from the 1468 receipt and removes the explicit caveat that De Vinne's reading is an interpretation. Direct verification of de Ricci (1933, Enciclopedia Italiana, treccani.it) shows he never mentions the 1468 receipt, speaks only of 'i caratteri da lui adoperati', and states they were purchased after Gutenberg's death — a statement that conflicts with, rather than derives from, the 26 Feb 1468 receipt (which states the forms, types and tools 'belonged and still belong to me').",
-            "quote": "De Vinne ne ricava che Humery avesse finanziato una nuova officina di Gutenberg dopo il 1455; de Ricci, che li avesse acquistati dopo la morte."
-          },
-          {
-            "claim_ids": [
-              "C27"
-            ],
-            "class": "manuscript_error",
-            "fix": "Move [^26] in P53 after Dittmar & Seabold's sentence (and restore 'stima' for Rubin's 52.1 pp), and specify in P84 which author uses which identification assumption: 'La cifra del 52,1 proviene dal working paper di Rubin del 2012. Per separare l'effetto della stampa da tutto ciò che rendeva diversa una città che l'aveva, queste stime poggiano su ipotesi discutibili: la distanza da Magonza in Rubin, la morte degli stampatori in Dittmar e Seabold.'",
-            "id": "B-04",
-            "paragraphs": [
-              "P53",
-              "P84"
-            ],
-            "problem": "In approved_text.md the identification caveat stood after both Rubin and Dittmar & Seabold. Moving it into footnote [^26] (P84) while anchoring [^26] in P53 at the end of Rubin's sentence — before Dittmar & Seabold are even introduced — and opening P84 with 'La cifra è del working paper di Rubin del 2012.' without naming Dittmar & Seabold misattributes 'la morte degli stampatori' (verified directly in Dittmar & Seabold 2019, LSE CEP DP 1600, to be their exogenous variation, never used in Rubin 2012 MPRA 34294, which relies solely on distance from Mainz) to Rubin, and leaves Dittmar & Seabold's sentence unanchored to the caveat. In P53, replacing 'stima' with 'risulta' also slightly blurs that 52.1 pp is an IV econometric estimate.",
-            "quote": "La cifra è del working paper di Rubin del 2012. Per separare l'effetto della stampa da tutto ciò che rendeva diversa una città che l'aveva, queste stime poggiano su ipotesi discutibili, come la distanza da Magonza o la morte degli stampatori."
-          }
-        ],
-        "inaccessible_sources": [
-          "C19: Allan H. Stevenson's full watermark studies on block-books (1965-1967) were not accessible in full text, so not counted as verified"
-        ],
+        "advisory": 0,
+        "blocking": 0,
+        "findings": [],
+        "inaccessible_sources": [],
         "invalidated": [],
         "locked_findings": {
-          "B-01": "cut"
+          "R-01": "kept",
+          "R-02": "kept",
+          "R-03": "kept",
+          "R-04": "kept",
+          "R-05": "kept",
+          "R-06": "kept",
+          "R-07": "kept",
+          "R-08": "kept",
+          "R-09": "kept",
+          "R-10": "kept",
+          "R-11": "kept",
+          "R-12": "kept",
+          "R-13": "kept"
         },
-        "summary": "EDITORIAL CHECK BLOCKING (4 blocking, 3 advisory, 0 claims invalidated, 1 sources inaccessible); closed findings kept 0, cut 1, regressed 0"
+        "summary": "EDITORIAL CHECK PASS (0 blocking, 0 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 13, cut 0, regressed 0"
       },
       "inputs": {
-        "approved_text": "e3fc9a961e33bd6cea58713143556710d7409263bad51f36f736ed4964a37f37",
-        "chapter": "6bc2093ab622dfe84604cad87e32cc5b3a9a3ca04c0f124696a230c43c46fdab",
+        "approved_text": "4188158857237bbb70840055aaf4dc7ad424f9fd8aee1c1485da7bb586cab54c",
+        "chapter": "d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056",
         "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
         "evidence": "f9ca63b6f8deee4ded0b421d4638a09ef508a23e699788412c5b709978aed7c3",
-        "locked_findings": "a854be307655e1f29477e97a95c454dbaf99ebc7ebe88c4ecea8fc54a490885d",
+        "locked_findings": "6eb5bf2d859300a2ebee7ada5945fd9e1dc1dab02c7b07784492fbad190b0f70",
         "validata": "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce"
       },
       "outputs": {
-        "editorial_check": "849f4bba42b800b82da0033fb18c866524fc6fd0f64500928a54d13e9b3c394a"
+        "editorial_check": "209eae1261c441be21010a2ca27661eaea75587625b8f6638306a13e150e8904"
       },
       "status": "ok",
-      "verdict": "BLOCKING"
+      "verdict": "PASS"
     },
     "findings_extract": {
       "at": "2026-12-11T13:19:57+0100",
@@ -964,6 +960,47 @@
       "status": "ok",
       "verdict": "BLOCKING"
     },
+    "reader_rescore": {
+      "at": "2026-12-11T15:59:39+0100",
+      "details": {
+        "gravity": {
+          "alta": 1,
+          "bassa": 1,
+          "media": 9
+        },
+        "scores": {
+          "chiarezza": 7.0,
+          "complessivo": 7.5,
+          "conclusione": 8.0,
+          "densita": 6.0,
+          "incipit": 9.0,
+          "persona": 7.0,
+          "ritmo": 7.0,
+          "struttura": 7.0,
+          "voce": 8.0
+        },
+        "scores_before": {
+          "chiarezza": 7.0,
+          "complessivo": 7.5,
+          "conclusione": 6.0,
+          "densita": 6.0,
+          "incipit": 8.0,
+          "persona": 7.0,
+          "ritmo": 7.0,
+          "struttura": 7.0,
+          "voce": 8.0
+        },
+        "summary": "READER RE-SCORE overall 7,5/10 (was 7,5); 1 alta, 9 media, 1 bassa"
+      },
+      "inputs": {
+        "chapter": "d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056"
+      },
+      "outputs": {
+        "reader_score": "4bc2cf7ac1162c4aa9d9588c0ae6953f9d294e77df05c9acb4a2089ca49df450"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
     "researcher": {
       "at": "2026-12-09T21:09:32+0100",
       "details": {
@@ -1008,27 +1045,27 @@
       "verdict": "PASS"
     },
     "reviewer_verify": {
-      "at": "2026-12-11T14:08:14+0100",
+      "at": "2026-12-11T15:51:15+0100",
       "details": {
         "changed": false,
         "scores": {
           "concreteness_integrity": 9,
           "factual_accuracy": 9,
           "language_voice": 8,
-          "narrative_structure": 7,
+          "narrative_structure": 8,
           "originality_contribution": 8,
           "reader_alignment": 8
         },
-        "summary": "REVIEWER VERIFY PASS 49/60",
-        "total": 49
+        "summary": "REVIEWER VERIFY PASS 50/60",
+        "total": 50
       },
       "inputs": {
-        "chapter": "4188158857237bbb70840055aaf4dc7ad424f9fd8aee1c1485da7bb586cab54c",
+        "chapter": "d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056",
         "evidence": "f9ca63b6f8deee4ded0b421d4638a09ef508a23e699788412c5b709978aed7c3",
         "validata": "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce"
       },
       "outputs": {
-        "review_verify": "c111529bacc402562fd131bf7860c704e1a97367bd35745e019a37d6547464f2"
+        "review_verify": "7863e1647e20c121fb0b0cf48b0a9f010e2ba11d0e09674de135a9be2563c59b"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -1075,14 +1112,16 @@
       "af4bbe15f7af5736435915064854ed982e909d309745e4aa393ab7474fcb92ed",
       "36139667032a4d73ee0c3dad74952d70e17359685a6142468a2a7d294ff7c59a",
       "93cc528477307efe47fd91e480b9cde5594f6a37df8978c1d3bfe6daa3870274",
-      "bbd641549ae780f0319bcd96aba7561d3d6f167c8af4ecc85f27234fa49c4153"
+      "bbd641549ae780f0319bcd96aba7561d3d6f167c8af4ecc85f27234fa49c4153",
+      "a30827a10a9b160d4a5557e3f61760f573a00a907433200c0395d14af3cfd0ca"
     ],
     "chapter": [
       "42be92b7ed7c8529915da34859d311b1941e5b105da987117350f5a06f9a03a1",
       "088b876fdd1a24e6fe0dcad60c77421d816c4f9823cb438d7e8901ad41a432ae",
       "dc7d6d59c7677cb7e9e17e033c4d8d85c4d414f89b11dd9ddd47d5919bc432ca",
       "c9b30437dd3762953bb75c09e9a8f5db085747bd5c73fd410906421ecd760b69",
-      "6bc2093ab622dfe84604cad87e32cc5b3a9a3ca04c0f124696a230c43c46fdab"
+      "6bc2093ab622dfe84604cad87e32cc5b3a9a3ca04c0f124696a230c43c46fdab",
+      "d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056"
     ],
     "dossier": [
       "c1bb0bcdcfc37da7f52960d7c69d59b20ddcd99b6a804427b687472dbe82112b",
@@ -1098,7 +1137,8 @@
     ],
     "editorial_check": [
       "2f0afd9f99bc632bff455bc2495c1dd56fa7a4434fda80b6a5a2ea5da1f20601",
-      "849f4bba42b800b82da0033fb18c866524fc6fd0f64500928a54d13e9b3c394a"
+      "849f4bba42b800b82da0033fb18c866524fc6fd0f64500928a54d13e9b3c394a",
+      "209eae1261c441be21010a2ca27661eaea75587625b8f6638306a13e150e8904"
     ],
     "evidence": [
       "2052482e06429f0c63b4ba52793be82fc5fa966ed85adae6f781da9e92f883bd",
@@ -1116,7 +1156,8 @@
       "d07269fcc74a1e5c8d3f42e99eb1188d0d9fdaf14dbd66628c55e239befa01ee",
       "2e14913584ce6c15ef657373b4f8949c8435b9ef3832e39ef1100ed46ba5e02b",
       "38edf22d26b04751f883b1eb7c74c8df9ccf58eea0ebbfa5d14c199be96810ab",
-      "c07ce389bce60c8ad71d46e6ce52cb620f35bf62bc4b431003b96c116e461536"
+      "c07ce389bce60c8ad71d46e6ce52cb620f35bf62bc4b431003b96c116e461536",
+      "14d9db0ac801b5c998b68854d638e4f9bdf4ee94fa35306c1b94f84329fd1112"
     ],
     "patch": [
       "a627b43ff6b50c5db901e98d9caa721787b2221aeeb00690bc0e6b03edcbb595",
@@ -1147,6 +1188,9 @@
       "554dec17d6fc167524578463a9efdd4235ea3b68c51131e101741ace89c3f15c",
       "cff0a966750cda6b326273490589230d78ba228cbe2d6d03051704bcdc819b92"
     ],
+    "reader_score": [
+      "4bc2cf7ac1162c4aa9d9588c0ae6953f9d294e77df05c9acb4a2089ca49df450"
+    ],
     "review": [
       "a935afcd993780b7cdbc6b702d68c360c66cc59e1a5b4179a6702b5d2a0d1165"
     ],
@@ -1154,12 +1198,18 @@
       "ec2085a876cec44313f4829d2f785f7fce6cd5f6eee0fbea95e3561e207a35a9",
       "c867f9175d3ce0b25529db806fbc055f1876a3769a616f7cf201bdd34922d910",
       "9c0ed090bbff2a2ff37178df661bd3ab2a437f8ce1a44f858f725a4615ff4353",
-      "c111529bacc402562fd131bf7860c704e1a97367bd35745e019a37d6547464f2"
+      "c111529bacc402562fd131bf7860c704e1a97367bd35745e019a37d6547464f2",
+      "7863e1647e20c121fb0b0cf48b0a9f010e2ba11d0e09674de135a9be2563c59b"
     ],
     "validata": [
       "db99b703bfd8c399dde04770f376e7b9a530f276399bd5db45862d0181003f8b",
       "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce"
     ]
+  },
+  "reader_round": {
+    "at": "2026-12-11T15:30:43+0100",
+    "residual": [],
+    "sha": "4188158857237bbb70840055aaf4dc7ad424f9fd8aee1c1485da7bb586cab54c"
   },
   "schema_version": 1
 }
