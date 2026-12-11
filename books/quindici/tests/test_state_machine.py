@@ -698,28 +698,53 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(self.state("1"), "APPROVED")
         self.assertEqual(rs.Book(self.dir).reader_stage("1"), "review")
 
-    def test_light_pass_block_takes_a_new_editorial_pass_that_reads_the_note(self):
-        # Chapter 6 of the pilot: the editorial pass kept repetitions the light pass had made conditions.
+    def test_light_pass_block_takes_one_repetition_fix(self):
+        # Chapter 6 of the pilot: a repetition of an earlier chapter blocks the text; one targeted fix.
         rep = [{"kind": "opening", "other_chapter": "6", "justified": False}]
         self.set_scenario({"book_light": [{"result": {"verdict": "BLOCKING", "repetitions": rep}}, {}]})
+        p = self.approve()
+        self.assertIn("REPETITION FIX", p.out)
+        fix = self.calls("editorial")
+        self.assertEqual(len(fix), 1)
+        self.assertIn("book_note.md", fix[0]["prompt"])
+        self.assertIn("byte for byte", fix[0]["prompt"])
+        self.assertEqual(len(self.calls("editorial_check")), 1)
+        self.assertEqual(len(self.calls("book_light")), 2)
+        lin = self.manifest()["lineage"]
+        self.assertEqual(lin[-1]["by"], "light_fix")
+        # The reader reads the fixed, approved text once.
+        self.assertEqual(len(self.calls("reader")), 1)
+        self.assertEqual(rs.Book(self.dir).reader_stage("1"), "done")
+
+    def test_a_second_light_pass_block_goes_to_the_author(self):
+        rep = [{"kind": "ending", "other_chapter": "6", "justified": False}]
+        block = {"result": {"verdict": "BLOCKING", "repetitions": rep}}
+        self.set_scenario({"book_light": [block, block]})
         p = self.ralph("1")
         self.assertEqual(p.returncode, 2, p.out)
+        self.assertIn("again after a repetition fix", p.out)
         self.assertEqual(self.state("1"), "BOOK_REVIEW_BLOCKED")
-        book = rs.Book(self.dir)
-        self.assertTrue(book.light_blocked("1"))
-        self.assertEqual(book.ready("1", "editorial"), (False, "missing input reader_review_1.md"))
-        p = self.ralph("1", "editorial")
-        self.assertEqual(p.returncode, 0, p.out)
-        prompt = self.calls("editorial")[0]["prompt"]
-        self.assertIn("book_note.md", prompt)
-        self.assertIn("book_review.md", prompt)
-        self.assertEqual(self.state("1"), "APPROVED")
-        self.assertFalse(rs.Book(self.dir).light_blocked("1"))
-        self.assertEqual(len(self.calls("book_light")), 2)
-        # An approved text needs no new pass: the editorial pass is not repeated.
-        p = self.ralph("1", "editorial")
-        self.assertEqual(p.returncode, 0, p.out)
         self.assertEqual(len(self.calls("editorial")), 1)
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 2, p.out)
+        self.assertEqual(len(self.calls("editorial")), 1, "no second fix")
+
+    def test_a_repetition_fix_after_the_reader_round_keeps_the_round(self):
+        rep = [{"kind": "ending", "other_chapter": "6", "justified": False}]
+        self.set_scenario({"writer1": {"files": {"draft": self.DRAFT}},
+                           "reader": {"gravity": ["alta", "media", "bassa"], "overall": 6},
+                           "book_light": [{}, {"result": {"verdict": "BLOCKING", "repetitions": rep}}, {}]})
+        p = self.approve()
+        self.assertEqual(len(self.calls("reader")), 1, "no new reader review after the fix")
+        self.assertEqual(len(self.calls("reader_rescore")), 1)
+        self.assertEqual(len(self.calls("editorial")), 1)
+        self.assertEqual(len(self.calls("book_light")), 3)
+        self.assertEqual(self.manifest()["reader_round"]["sha"], self.manifest()["lineage"][-2]["sha"])
+        self.assertIn("reader 6 -> 8/10", p.out)
+        self.assertEqual(rs.Book(self.dir).reader_stage("1"), "done")
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertEqual(len(self.calls("reader")) + len(self.calls("reader_rescore")), 2, "nothing reruns")
 
     def test_parse_reader_review(self):
         colon = ("## Punteggi qualitativi\n\n| Aspetto | Voto |\n|---|---|\n| Incipit e domanda centrale | 6/10 |\n"

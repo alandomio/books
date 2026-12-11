@@ -2,13 +2,49 @@
   "schema_version": 1,
   "chapter": "13",
   "phase": "ratchet_review",
-  "input_sha256": "c7c535318f7fbca3b878fc4c30c983dfa30ba4d33f8f74abe851c8da4f6e0fac",
+  "input_sha256": "69517eeca7b6c8cd81549a50392f2add37e38b8c561265108585204741e8e9ef",
   "verdict": "DONE",
   "units": [
     {
       "unit": "U1",
       "findings": {
-        "B-01": "closed"
+        "R-05": "closed"
+      },
+      "new_blocking": []
+    },
+    {
+      "unit": "U2",
+      "findings": {
+        "R-03": "closed"
+      },
+      "new_blocking": []
+    },
+    {
+      "unit": "U3",
+      "findings": {
+        "R-04": "closed"
+      },
+      "new_blocking": []
+    },
+    {
+      "unit": "U4",
+      "findings": {
+        "R-06": "closed"
+      },
+      "new_blocking": []
+    },
+    {
+      "unit": "U5",
+      "findings": {
+        "R-07": "closed"
+      },
+      "new_blocking": []
+    },
+    {
+      "unit": "U6",
+      "findings": {
+        "R-01": "closed",
+        "R-02": "closed"
       },
       "new_blocking": []
     }

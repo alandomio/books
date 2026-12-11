@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": "13",
   "phase": "reviewer_verify",
-  "input_sha256": "1b6079baf5758c61f2a49466d28e7966b2a3664f88d6be4225e7ddafe544db44",
+  "input_sha256": "972fb8d7aef1dc7d435590e372880d86c51ceee9a38979bc90630d2c0149df49",
   "mode": "VERIFY",
   "verdict": "PASS",
   "scores": {
@@ -10,7 +10,7 @@
     "language_voice": 8,
     "factual_accuracy": 9,
     "reader_alignment": 9,
-    "concreteness_integrity": 9,
+    "concreteness_integrity": 8,
     "originality_contribution": 8
   }
 }

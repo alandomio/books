@@ -1,229 +1,191 @@
 {
   "findings": [
     {
-      "id": "B-01",
-      "class": "inadequate_source",
-      "claim_ids": [
-        "C01"
-      ],
-      "paragraphs": [
-        "P07"
-      ],
-      "quote": "Nel 1430 un'amnistia di Corrado III nomina «Johan Gutenberg», e nel 1432 egli è attestato in visita a Magonza. Sono i primi documenti in cui compare.",
-      "problem": "De Vinne (p. 378) dice solo che sono i primi documenti noti a lui («the only known records of his early manhood»); la storiografia moderna (Kapr, Füssel, citata via Wikipedia come indicatore) conosce un atto anteriore del 1420 sulla lite d'eredità dopo la morte del padre.",
-      "fix": "Togliere «Sono i primi documenti in cui compare», oppure scrivere che sono i primi documenti noti a De Vinne e segnalare l'atto del 1420 dopo averlo verificato."
-    },
-    {
-      "id": "B-02",
-      "class": "manuscript_error",
-      "claim_ids": [
-        "C02"
-      ],
-      "paragraphs": [
-        "P06"
-      ],
-      "quote": "Era a Strasburgo almeno dal 12 marzo 1434. Quel giorno, secondo gli atti riferiti da De Vinne e da de Ricci, fece arrestare il cancelliere di Magonza, M. Nicolaus, per 310 fiorini renani di rendite arretrate che gli spettavano: anche verso la sua città d'origine era creditore.",
-      "problem": "Il 12 marzo 1434 non è il giorno dell'arresto ma la data della lettera con cui Gutenberg rilascia Nicolaus dalla prigionia e rinuncia ai 310 fiorini; l'arresto è anteriore e senza data, e Nicolaus era segretario, non cancelliere, di Magonza. Il capitolo tace il rilascio e ne ricava la tesi opposta.",
-      "fix": "Datare al 12 marzo 1434 la lettera di rilascio. Dire che Gutenberg aveva fatto arrestare il segretario di Magonza per rendite arretrate e che quel giorno, su richiesta del consiglio di Strasburgo, lo liberò e rinunciò ai 310 fiorini."
-    },
-    {
-      "id": "B-03",
-      "class": "dossier_misreading",
-      "claim_ids": [
-        "C02"
-      ],
-      "paragraphs": [
-        "P06"
-      ],
-      "quote": "Quel giorno, secondo gli atti riferiti da De Vinne e da de Ricci, fece arrestare il cancelliere di Magonza, M. Nicolaus, per 310 fiorini renani di rendite arretrate che gli spettavano: anche verso la sua città d'origine era creditore.",
-      "problem": "La voce di de Ricci, letta per intero, comincia dal 1439 e non contiene nulla sul 1434, su Nicolaus, sui 310 fiorini né sulle altre vicende attribuite a lei: l'attribuzione del capitolo a de Ricci è falsa.",
-      "fix": "Togliere de Ricci da C02 e dalla frase. Lasciare solo De Vinne, pp. 378-380 e 402."
-    },
-    {
-      "id": "B-04",
-      "class": "manuscript_error",
-      "claim_ids": [
-        "C04"
-      ],
-      "paragraphs": [
-        "P09"
-      ],
-      "quote": "L'atto non dice a che cosa servissero quei 150 fiorini. Dice invece dove Gutenberg abitava: nella casa *Zum Jungen*, che gli aveva concesso lo zio John Gensfleisch.",
-      "problem": "De Vinne dice solo che l'atto del 1448 non specifica l'uso dei 150 fiorini; la casa Zum Jungen compare dopo, nella narrazione di De Vinne, non nell'atto, ma il capitolo lo fa dire all'atto stesso.",
-      "fix": "Scrivere che De Vinne colloca Gutenberg nella casa Zum Jungen, presa in affitto con il permesso dello zio, senza attribuire il dato all'atto del 1448."
-    },
-    {
-      "id": "B-05",
-      "class": "dossier_misreading",
-      "claim_ids": [
-        "C05"
-      ],
-      "paragraphs": [
-        "P10",
-        "P12"
-      ],
-      "quote": "Nell'agosto 1450 Johann Fust anticipa a Gutenberg 800 fiorini d'oro al 6% l'anno, per fabbricare quelli che il documento chiama i suoi strumenti, *sin geczuge*. Gli strumenti restano di Gutenberg, ma costituiti in pegno: garantiscono Fust finché il debito non sia restituito.",
-      "problem": "Nell'atto Helmasperger lo scopo del prestito e il pegno sugli strumenti stanno nella risposta di Gutenberg, non sono un fatto neutro; la pretesa di Fust e la sentenza danno al denaro un altro scopo, portare a termine l'opera comune. Il capitolo presenta come fatto la versione di una sola parte.",
-      "fix": "«Secondo la difesa di Gutenberg, gli 800 fiorini servivano a fabbricare i suoi strumenti, che restavano in pegno a Fust; secondo Fust servivano a portare a termine l'opera.» Va corretto anche C05 nel registro."
-    },
-    {
-      "id": "B-06",
-      "class": "manuscript_error",
-      "claim_ids": [
-        "C05"
-      ],
-      "paragraphs": [
-        "P12"
-      ],
-      "quote": "Sui termini di quel denaro le carte riferiscono un'accusa precisa, e l'accusa è di Gutenberg: nel 1455 ricuserà di dovere a Fust interesse e usura, *keins soltes noch wuchers*.",
-      "problem": "L'atto (Z. 46-47) mostra Gutenberg che rifiuta di dover interesse e usura, non un'accusa; la ragione è che Fust aveva promesso di non chiederlo. Il capitolo trasforma una difesa in un'accusa e attribuisce a Gutenberg un'iniziativa che l'atto non registra.",
-      "fix": "«Nel 1455 Gutenberg sosterrà di non dovere a Fust né interesse né usura (keins soltes noch wuchers), perché Fust aveva promesso di non chiedere l'interesse fissato nel contratto.»"
-    },
-    {
-      "id": "B-07",
-      "class": "manuscript_error",
+      "id": "R-01",
+      "class": "reader",
       "claim_ids": [
         "C06"
       ],
       "paragraphs": [
-        "P27"
+        "P33",
+        "P34"
       ],
-      "quote": "È l'unico giorno della vita di Gutenberg per cui si conoscano l'ora, il luogo e i nomi dei presenti.",
-      "problem": "È un'affermazione negativa universale senza fonti nominate, che generalizza dal registro a tutta la documentazione nota, violando la regola della struttura validata; inoltre quel giorno Gutenberg non era presente.",
-      "fix": "«È il solo giorno per cui il registro di questo capitolo dà l'ora, il luogo e i nomi dei presenti, e Gutenberg non c'era»; oppure tagliare la frase."
+      "quote": "L'atto trascrive la sentenza sul primo articolo della pretesa di Fust",
+      "problem": "Nel passaggio decisivo si sovrappongono gli anticipi dichiarati, i 1.550 fiorini del giuramento e i circa 2.020 rivendicati. È facile ricordare la cifra maggiore come il debito stabilito dal tribunale e perdere la distinzione fra restituzione e interessi.",
+      "fix": "Dare per primo l'esito pratico della decisione sul punto registrato. Disporre poi le cifre secondo la loro funzione e trasferire in nota lo scarto di 50 fiorini. Preservare la distinzione fra spesa comune e spesa da restituire, la condizione posta agli interessi e il carattere parziale della sentenza."
     },
     {
-      "id": "B-08",
-      "class": "inaccessible_source",
-      "claim_ids": [
-        "C07"
-      ],
-      "paragraphs": [
-        "P23"
-      ],
-      "quote": "Secondo le descrizioni bibliografiche della lettera, Piccolomini riferisce anche stime di 158 o di 180 copie già vendute.",
-      "problem": "Il registro ammette di non aver aperto l'edizione critica della lettera; gli indicatori disponibili parlano di copie complete (158 o 180) distinte dagli acquirenti pronti prima del completamento, non di «copie già vendute» come fonde il capitolo.",
-      "fix": "Verificare sul testo latino (Davies 1996, The Library, 6th ser., 18). Fino ad allora: «Piccolomini riferisce di aver sentito parlare di 158 o di 180 esemplari», con la fonte nominata."
-    },
-    {
-      "id": "B-09",
-      "class": "manuscript_error",
-      "claim_ids": [
-        "C12"
-      ],
-      "paragraphs": [
-        "P39"
-      ],
-      "quote": "Né la scheda della biblioteca di Gottinga sull'atto del 1455, né *The Invention of Printing* di De Vinne, né la voce di de Ricci per l'*Enciclopedia Italiana* registrano lettere scritte da lui, ritratti fatti dal vero o libri firmati con il suo nome. Della persona restano atti di denaro e di giustizia scritti da altri; dell'opera, oggetti senza firma.",
-      "problem": "Il registro e la struttura validata parlano di lettere autografe; togliendo l'aggettivo la frase diventa falsa, perché De Vinne riporta per intero una lettera in prima persona di Gutenberg del 1434, e anche «atti scritti da altri» è smentito dallo stesso documento.",
-      "fix": "«… registrano lettere autografe, ritratti fatti dal vero o libri firmati con il suo nome.» Togliere «scritti da altri», oppure dire che restano atti per lo più redatti da altri, con l'eccezione della lettera del 1434 riferita da De Vinne."
-    },
-    {
-      "id": "B-10",
-      "class": "dossier_misreading",
-      "claim_ids": [
-        "C17"
-      ],
-      "paragraphs": [
-        "P35"
-      ],
-      "quote": "Che cosa abbia stampato dopo il 1455 è incerto. Una seconda Bibbia, di 36 righe e 1.764 pagine, uscita verso il 1460, è tutta sua per De Vinne; per de Ricci fu iniziata da lui e terminata a Bamberga da Pfister.",
-      "problem": "De Vinne attribuisce la Bibbia di 36 righe a Gutenberg ma la data prima della B42 (non oltre il 1459, con indizi per il 1450) e respinge l'attribuzione a Pfister; la data «verso il 1460» è di de Ricci, non di De Vinne. Il capitolo usa la B36 come prova di ciò che De Vinne esclude.",
-      "fix": "Va rifatto C17 nel registro: per De Vinne la B36 è di Gutenberg, verso il 1450 e anteriore alla B42; per de Ricci fu iniziata da Gutenberg e terminata da Pfister a Bamberga verso il 1460. Nel capitolo va tolta dal «dopo il 1455», oppure presentata come attribuzione e datazione contese."
-    },
-    {
-      "id": "B-11",
-      "class": "dossier_misreading",
-      "claim_ids": [
-        "C18"
-      ],
-      "paragraphs": [
-        "P17"
-      ],
-      "quote": "La stampa fu pagata con donazioni di laici e della monaca Myodeok, per diffondere l'insegnamento buddhista; il secondo volume è alla Bibliothèque nationale de France. Nel caso del *Sutra* e del *Jikji* il documento nomina chi pagò e perché: committenti che facevano stampare per far circolare un testo.",
-      "problem": "La scheda UNESCO attribuisce l'edizione in metallo del 1377 ai monaci Seokchan e Daldam con la sola donazione della monaca Myodeok; le donazioni laiche pagarono invece l'edizione xilografica del 1378 a Chwiam-sa, fatta perché la stampa in metallo, «a crude book» e in poche copie, non bastava a diffondere il testo.",
-      "fix": "Va rifatto C18: edizione in metallo del 1377 sostenuta dalla monaca Myodeok; edizione xilografica del 1378 a Chwiam-sa pagata con donazioni laiche, perché la stampa in metallo non bastava alla diffusione. Riscrivere di conseguenza la frase sul «documento [che] nomina chi pagò e perché»."
-    },
-    {
-      "id": "B-12",
-      "class": "inadequate_source",
-      "claim_ids": [
-        "C21",
-        "C29"
-      ],
-      "paragraphs": [
-        "P34",
-        "P51"
-      ],
-      "quote": "Nel 1462 Ulrich Zell stampa a Colonia, nello stile di Schöffer.",
-      "problem": "La data 1462 per Zell viene da una tabella di De Vinne che nel testo stesso la tratta come congettura di Madden; il primo libro datato di Zell è del 1466 e le cronologie correnti danno l'immatricolazione a Colonia nel 1464. Il capitolo presenta come fatto una supposizione.",
-      "fix": "«A Colonia Ulrich Zell, allievo di Schöffer secondo De Vinne, stampa dalla metà degli anni Sessanta: il suo primo libro datato è del 1466.» Va corretto C21."
-    },
-    {
-      "id": "B-13",
-      "class": "dossier_misreading",
-      "claim_ids": [
-        "C22"
-      ],
-      "paragraphs": [
-        "P43"
-      ],
-      "quote": "Il catalogo internazionale degli incunaboli, l'*Incunabula Short Title Catalogue*, analizzato dall'economista Jeremiah Dittmar, registra 27.873 edizioni stampate prima del 1501 in 205 città europee.",
-      "problem": "Dittmar 2009 scrive che l'ISTC copre 196 o 197 città, non 205; le 205 città sono l'unione dell'ISTC con Febvre e Martin (1958) e Clair (1976), non un dato dell'ISTC.",
-      "fix": "«L'ISTC registra 27.873 edizioni in poco meno di 200 città; unendo l'ISTC ad altri due repertori, Dittmar conta 205 città che adottarono la stampa fra il 1450 e il 1500.» Va rifatto C22."
-    },
-    {
-      "id": "B-14",
-      "class": "manuscript_error",
+      "id": "R-02",
+      "class": "reader",
       "claim_ids": [
         "C27"
       ],
       "paragraphs": [
-        "P47"
+        "P53"
       ],
-      "quote": "Sono stime econometriche, con i loro modelli e i loro margini, e nessuna dice che la stampa abbia fatto la Riforma. Dicono che Lutero scrisse per un mercato che esisteva da sessant'anni.",
-      "problem": "Né Rubin né Dittmar e Seabold dicono che «Lutero scrisse per un mercato che esisteva da sessant'anni»: Rubin stima un effetto causale esplicito della presenza di un torchio sull'adozione della Riforma, e Dittmar e Seabold la collegano alla concorrenza fra stampatori. La frase neutralizza una tesi causale esplicita sostituendola con una lettura del narratore messa in bocca agli autori.",
-      "fix": "Riferire la tesi degli autori: Rubin stima un effetto causale della presenza di un torchio sull'adozione della Riforma; Dittmar e Seabold lo collegano alla concorrenza fra stampatori. Aggiungere che sono stime con ipotesi d'identificazione discutibili. Togliere «Dicono che Lutero scrisse per un mercato…», oppure presentarla come lettura del capitolo."
+      "quote": "Altra cosa è chiedersi se la stampa abbia favorito la Riforma",
+      "problem": "Il risultato di 52,1 punti percentuali rischia di fissarsi come una misura certa di quanto la stampa abbia causato la Riforma. La precisione della cifra pesa più della cautela finale, mentre la spiegazione di ciò da cui dipende la stima è in nota.",
+      "fix": "Mettere nel corpo una breve indicazione del passaggio dal confronto fra città alla stima causale. Segnalare quale domanda cambia quando si passa dalla presenza del torchio alla concorrenza fra stampatori e arrotondare la cifra se il decimale resta in nota. Preservare la differenza fra le due domande di ricerca e la pluralità delle cause della Riforma."
     },
     {
-      "id": "B-15",
-      "class": "inadequate_source",
+      "id": "R-03",
+      "class": "reader",
       "claim_ids": [
-        "C29"
+        "C03"
       ],
       "paragraphs": [
-        "P50"
+        "P03",
+        "P04",
+        "P05",
+        "P06"
       ],
-      "quote": "Nel 1474 Giovanni Filippo de Lignamine, a Roma, lo dà a stampa sotto l'anno 1458; nello stesso anno lo fa Matthias Palmer.",
-      "problem": "De Vinne si contraddice sulla data di Trithemius (p. 445 «before 1490», p. 474 «about 1514», cioè gli Annales Hirsaugienses); il registro prende solo la prima. Per Palmer, De Vinne dice solo che nel 1474 scrisse che Gutenberg aveva inventato l'arte, non che l'abbia dato a stampa: la stampa nel 1474 è attestata solo per Lignamine.",
-      "fix": "«Trithemius, negli Annales Hirsaugienses (verso il 1514), scrive su parola di Schöffer…», oppure dichiarare la discordanza di De Vinne. Per Palmer: «nel 1474 lo scrive anche Matthias Palmer», senza «a stampa»."
+      "quote": "Due soci di Strasburgo, Andreas Dritzehn e Andreas Heilmann",
+      "problem": "Il patto sui segreti incuriosisce subito. Prima di capire perché quel patto conta, il lettore deve orientarsi fra soci, testimoni, specchi e termini del verbale.",
+      "fix": "Alleggerire i capoversi che precedono il rovesciamento del conto. Tenere in primo piano la transazione e scegliere un solo dettaglio materiale delle deposizioni. Preservare i 410 fiorini, il valore commerciale del segreto e l'incertezza su che cosa si facesse con la pressa."
     },
     {
-      "id": "B-16",
-      "class": "dossier_misreading",
+      "id": "R-04",
+      "class": "reader",
       "claim_ids": [
-        "C29"
+        "C01",
+        "C02",
+        "C04"
       ],
       "paragraphs": [
-        "P50"
+        "P08",
+        "P09",
+        "P10",
+        "P12",
+        "P13"
       ],
-      "quote": "Prima del 1490 Johannes Trithemius scrive che l'arte fu inventata a Magonza da Gutenberg, e lo scrive su parola di Peter Schöffer, l'uomo che nel 1457 aveva firmato con Fust un colophon in cui Gutenberg non c'era.",
-      "problem": "Il passo intero di Trithemius (De Vinne pp. 474-475) attribuisce a Fust il titolo di «primo inventore» e a Schöffer il perfezionamento del metodo di fusione; De Vinne lo considera una versione interessata della famiglia Schöffer. Il capitolo lo usa come se riconoscesse semplicemente l'invenzione di Gutenberg, omettendo le rivendicazioni di Fust e Schöffer.",
-      "fix": "Riferire il passo per intero: Trithemius, su informazione di Schöffer, dice Gutenberg inventore, Fust «primo inventore» e Schöffer autore del metodo di fusione che perfezionò l'arte. Aggiungere che De Vinne lo considera una versione interessata della famiglia Schöffer."
+      "quote": "Veniva da Magonza.",
+      "problem": "Appena impostato il passaggio da creditore a debitore, il racconto torna alle origini e chiede di seguire una successione di date, garanzie e intermediari. A ogni atto il lettore deve ricostruire il ruolo di Gutenberg.",
+      "fix": "Ridurre le notizie anagrafiche e raggruppare gli atti secondo il ruolo di Gutenberg. Dare spazio alla rinuncia al credito del 1434 e far risaltare il salto di scala con Fust. Preservare la rara occasione in cui Gutenberg parla in prima persona e la differenza fra rispondere del debito altrui e contrarne uno proprio."
     },
     {
-      "id": "B-17",
-      "class": "manuscript_error",
+      "id": "R-05",
+      "class": "reader",
       "claim_ids": [
-        "C29",
+        "C05"
+      ],
+      "paragraphs": [
+        "P14",
+        "P33"
+      ],
+      "quote": "Il contratto del 1450 non si è conservato.",
+      "problem": "La Bibbia è già stata annunciata quando compare «l'opera». Il lettore può quindi interpretare il termine come un'identificazione esplicita contenuta nell'atto e portare questa certezza fino alla sentenza.",
+      "fix": "Chiarire alla prima occorrenza che cosa designa «l'opera» nel racconto della lite e con quale grado di certezza la si può collegare alla Bibbia. Preservare le due versioni del finanziamento e la natura indiretta della conoscenza del contratto."
+    },
+    {
+      "id": "R-06",
+      "class": "reader",
+      "claim_ids": [
+        "C13"
+      ],
+      "paragraphs": [
+        "P18"
+      ],
+      "quote": "Seguiamolo nell'ordine delle operazioni.",
+      "problem": "È facile capire perché la forma abbia una larghezza regolabile. È più difficile visualizzare che cosa faccia il contropunzone e cogliere, dentro lo stesso capoverso, quale passaggio renda possibile moltiplicare i caratteri.",
+      "fix": "Scandire la sequenza dal punzone alla pagina. Rendere visibile lo spazio interno di una lettera con un esempio e accorciare l'inciso sulla composizione dell'inchiostro. Preservare l'esempio della m e della i, le colate successive dalla stessa matrice e il funzionamento congiunto degli strumenti."
+    },
+    {
+      "id": "R-07",
+      "class": "reader",
+      "claim_ids": [
+        "C14"
+      ],
+      "paragraphs": [
+        "P19"
+      ],
+      "quote": "Le lettere stampate dicono almeno come si facevano le matrici?",
+      "problem": "Il passaggio da ventuno lettere ad almeno quattro matrici è comprensibile. Resta più difficile seguire il passaggio successivo, dalle differenze osservate alla ricostruzione del metodo con cui furono costruite le matrici.",
+      "fix": "Esplicitare il passaggio inferenziale oppure limitarne il peso nel corpo. Ridurre i particolari dell'esame ottico e mantenere vicino al risultato il limite del campione. Preservare la possibilità di ottenere molte lettere da ciascuna matrice e la cautela dovuta all'esame di un microfilm di una sola pagina."
+    },
+    {
+      "id": "R-08",
+      "class": "reader",
+      "claim_ids": [
+        "C20",
+        "C25"
+      ],
+      "paragraphs": [
+        "P25"
+      ],
+      "quote": "La tecnica arrivò dall'Asia?",
+      "problem": "La domanda sulla trasmissione conduce a una risposta sulla convenienza di fondere caratteri. Il confronto fra alfabeto latino e scrittura cinese si estende poi a un generico «altrove», nel quale il lettore può includere anche il caso coreano appena incontrato.",
+      "fix": "Dare una risposta distinta alla domanda sul passaggio della tecnica. Circoscrivere il confronto fra sistemi di scrittura ai casi discussi e abbreviare la rassegna delle ipotesi sulla trasmissione. Preservare la prudenza sulle vie di trasmissione e la dimostrazione, attraverso il Jikji, che la scelta del materiale dipendeva anche dallo scopo dell'edizione."
+    },
+    {
+      "id": "R-09",
+      "class": "reader",
+      "claim_ids": [
+        "C17"
+      ],
+      "paragraphs": [
+        "P30"
+      ],
+      "quote": "La Bibbia non era l'unico stampato di Magonza in quegli anni.",
+      "problem": "Il Donatus e le lettere d'indulgenza entrano come voci di catalogo. Inoltre, l'alternativa fra una sola officina e due torchi lascia incerto se il dubbio riguardi le macchine, le officine o l'attribuzione dei lavori.",
+      "fix": "Spiegare in poche parole gli stampati che restano nel corpo e precisare quale questione sollevi ciascun esempio. Spostare in nota i particolari che servono soprattutto a distinguere le edizioni. Preservare la varietà della produzione di Magonza e il problema di assegnare gli stampati a una determinata officina."
+    },
+    {
+      "id": "R-10",
+      "class": "reader",
+      "claim_ids": [
         "C11"
       ],
       "paragraphs": [
+        "P43"
+      ],
+      "quote": "Gutenberg muore nel febbraio 1468",
+      "problem": "Il ritorno ai francescani chiude la traiettoria dell'uomo con un richiamo preciso al refettorio. Nello stesso capoverso si apre subito una disputa sulla proprietà degli strumenti, che attenua quel richiamo.",
+      "fix": "Dare un capoverso distinto alla morte e alla sepoltura. Presentare poi la ricevuta per ciò che documenta e condensare in nota le due letture della provenienza degli strumenti. Preservare il ritorno ai francescani e la ricevuta come ultima traccia materiale del lavoro di Gutenberg."
+    },
+    {
+      "id": "R-11",
+      "class": "reader",
+      "claim_ids": [
+        "C21"
+      ],
+      "paragraphs": [
+        "P46"
+      ],
+      "quote": "La stampa, intanto, era già uscita da Magonza",
+      "problem": "Il ritorno di Keffer permette di seguire una persona conosciuta nel refettorio. La successione di altri tipografi, città, date e conteggi trasforma presto quell'itinerario in un elenco.",
+      "fix": "Usare Keffer come percorso principale, scegliere un secondo itinerario e chiudere con una misura della diffusione. Riunire in nota le cronologie e le stime concorrenti delle tirature complessive. Preservare la diffusione già in corso prima del sacco e il ruolo dei lavoranti nel portare altrove la pratica tipografica."
+    },
+    {
+      "id": "R-12",
+      "class": "reader",
+      "claim_ids": [
+        "C24",
+        "C26",
+        "C27"
+      ],
+      "paragraphs": [
+        "P50",
+        "P51",
         "P52"
       ],
-      "quote": "Le prime attestazioni attribuivano a Gutenberg l'arte di Magonza. La memoria successiva gli attribuì l'invenzione della stampa, più di quanto i documenti e i precedenti asiatici permettano.",
-      "problem": "Le prime attestazioni elencate dallo stesso capitolo (lapide di Gelthus, Palmer, Trithemius, Cronaca di Colonia) attribuiscono già a Gutenberg l'invenzione della stampa, non una modesta «arte di Magonza»: la distinzione fra attribuzione antica modesta e amplificazione successiva non è nelle fonti, è costruita dal capitolo.",
-      "fix": "«Già le prime attestazioni lo dicevano inventore dell'arte di stampare. È la memoria successiva ad averlo fatto inventore della stampa in assoluto, più di quanto i documenti e i precedenti asiatici permettano.» Oppure tagliare la contrapposizione."
+      "quote": "Secondo Dittmar, le città che adottarono la stampa",
+      "problem": "«Crebbero almeno il 60% più in fretta» lascia implicito che cosa sia cresciuto. Subito dopo si passa al Virgilio portatile e alla circolazione di Lutero, con un nuovo oggetto di attenzione a ogni capoverso.",
+      "fix": "Nominare la grandezza misurata oppure spostare la stima in nota. Organizzare il passaggio attorno a due trasformazioni percepibili dal lettore, l'accesso ai libri e la circolazione dei testi, usando Manuzio e Lutero come esempi. Preservare il legame fra concorrenza e prezzi, la materialità del libro portatile e la scala raggiunta dagli scritti di Lutero."
+    },
+    {
+      "id": "R-13",
+      "class": "reader",
+      "claim_ids": [
+        "C29"
+      ],
+      "paragraphs": [
+        "P56",
+        "P57",
+        "P58"
+      ],
+      "quote": "Nella memoria dei contemporanei il nome compare presto.",
+      "problem": "Dopo le attestazioni, la contesa con Haarlem e i monumenti di Magonza, resta chiaro come si sia costruita la fama. La domanda che ha guidato la lettura, quanto si possa assegnare a Gutenberg dentro un'opera collettiva, resta affidata al ricordo delle sezioni precedenti.",
+      "fix": "Selezionare le testimonianze che mostrano meglio come il merito venga attribuito e diviso. Usare l'ultimo capoverso per ricongiungere il pegno, la produzione dell'officina e l'attribuzione della Bibbia. Preservare la distanza fra i libri anonimi e la comparsa precoce del nome, insieme agli interessi riconoscibili nelle testimonianze."
     }
   ]
 }

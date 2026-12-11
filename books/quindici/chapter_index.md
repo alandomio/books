@@ -6,50 +6,77 @@ Generato da ralph.sh dai contributi del Reviewer.
 ### Termini canonici
 
 - **sintesi dell'ammoniaca** per l'oggetto di Haber; **processo Haber-Bosch** per il processo industriale e la sua produzione (Oppau, Leuna, cifre di guerra). Nessuno dei due nomi si usa per l'altro oggetto.
-- **la prova del 2 luglio 1909** (Karlsruhe, Technische Hochschule): **apparato a ciclo continuo**, circa 175 atmosfere, **catalizzatore di osmio**, circa cinque ore, ammoniaca liquida «di continuo». **La lettera del 3 luglio 1909** alla BASF: nel testo riassunta, in nota citata «resa in italiano» dalla versione inglese pubblicata da Smil (*Nature*, 1999), con il taglio visibile. Nessuna resa oraria come dato; il silenzio sulla quantità si riferisce al passo pubblicato, non alla lettera intera.
+- **la prova del 2 luglio 1909** (Karlsruhe, Technische Hochschule): **apparato a ciclo continuo**, circa 175 atmosfere, **catalizzatore di osmio**, circa cinque ore, ammoniaca liquida «di continuo». **circolazione del gas**: il gas non convertito torna sul catalizzatore dopo che l'ammoniaca liquida è stata separata. È spiegata qui e non va rispiegata.
+- **La lettera del 3 luglio 1909** alla BASF: nel testo riassunta e citata in due frasi; in nota 2 il passo «reso in italiano» dalla versione inglese che Smil ha pubblicato su *Nature* nel 1999, con il taglio visibile. Nessuna resa oraria come dato. Il silenzio sulla quantità vale per quel passo, non per la lettera intera: secondo la rilettura avversariale, Smil (2001) ne citerebbe una versione più lunga, con una resa (punto aperto per il Researcher).
 - **reattore a doppia parete**, ***Bosch holes***, **idrogeno dal gas d'acqua** (Bosch); **catalizzatore di ferro attivato con allumina e alcali** (Mittasch, oltre 20.000 prove su 20-24 forni).
-- **Oppau** (9 settembre 1913); ***Salpeterversprechen***, «la promessa del salnitro» (Stato e Bosch, fra la fine del 1914 e l'inizio del 1915); **Leuna**, presso Merseburg (cantiere maggio 1916, produzione aprile 1917).
-- **azoto fissato**, **azoto legato in composti**, **fissazione chimica dell'azoto dell'atmosfera**; **azoto reattivo** solo per le stime della European Nitrogen Assessment; i processi concorrenti **Frank e Caro** (calciocianammide) e **Birkeland ed Eyde** (arco elettrico).
-- **Kaiser-Wilhelm-Institut für physikalische Chemie und Elektrochemie**, poi «l'istituto di Dahlem»; nella prosa **Alto Comando**, mai «OHL».
-- **attacco a nube**, **bombole**, **reparti speciali di pionieri** (poi *Pionierregiment 35*, in nota); **cloro**, **fosgene**, **iprite**; **Zyklon A**, **Zyklon B**; **TASCH** («il comitato tecnico per la lotta ai parassiti»), **Degesch**.
+- **Oppau** (9 settembre 1913); ***Salpeterversprechen***, «la promessa del salnitro» (Bosch e lo Stato, fra la fine del 1914 e l'inizio del 1915); **Leuna**, presso Merseburg (cantiere maggio 1916, produzione aprile 1917).
+- **azoto fissato**, **azoto legato in composti**, **fissazione chimica dell'azoto dell'atmosfera**; **azoto reattivo** solo per le stime della European Nitrogen Assessment. I processi concorrenti già in fabbrica (**Frank e Caro**, calciocianammide; **Birkeland ed Eyde**, arco elettrico) sono nominati in nota; nel testo, «due processi diversi» che nel 1913 davano insieme circa il 5% del consumo mondiale di azoto.
+- **Kaiser-Wilhelm-Institut für physikalische Chemie und Elektrochemie**, poi «l'istituto di Dahlem» (diretto da Haber dal 1911 al 1933); nella prosa **Alto Comando**, mai «OHL».
+- **attacco a nube**, **bombole**, **reparti speciali di pionieri** (poi *Pionierregiment 35*, in nota); **cloro**, **fosgene**, **iprite**; **Zyklon A**, **Zyklon B**; **TASCH** («il comitato tecnico per la lotta ai parassiti»); **Degesch** («la Società tedesca per la lotta ai parassiti»).
 - La massima: «in pace all'umanità, in guerra alla patria» (in nota *Im Frieden der Menschheit, im Kriege dem Vaterland*), sempre con chi la riporta (Friedrich e James; Friedrich e Hoffmann) e con l'esempio di Archimede (testo di Haber del 1920).
 - ***Fünf Vorträge aus den Jahren 1920-1923*** (1924); **Protocollo di Ginevra** (17 giugno 1925; l'entrata in vigore, 8 febbraio 1928, è in nota).
-- Unità: **ammoniaca lorda** (Smil 1999, circa 130 milioni di tonnellate) e **azoto contenuto** (USGS 2023, 152 milioni di tonnellate; FAO) non si confrontano come crescita.
-- Grafie: Fritz Haber; **Clara Immerwahr** (mai «Clara Haber»); Robert Le Rossignol; Alwin Mittasch; Julius Kranz; Carl Bosch; Walther Nernst; Henry Le Chatelier; William Crookes; Max Bauer; Erich von Falkenhayn; Breslavia; Langemarck, Gravenstafel, Ypres; Łódź; Harnack-Haus; Bretislav Friedrich, Jeremiah James, Dieter Hoffmann, Benjamin Johnson, Vaclav Smil, Jan Willem Erisman, Hannah Ritchie, Mark Sutton, Hans van Grinsven; Dieter Freyhahn (grafia da verificare: *Freyhan*).
+- Unità: **ammoniaca lorda** (Smil 1999, circa 130 milioni di tonnellate, nel testo) e **azoto contenuto** (USGS 2024, FAO 2021, in nota 28) non si confrontano come crescita.
+- Grafie: Fritz Haber; **Clara Immerwahr** (mai «Clara Haber»); Robert Le Rossignol; Alwin Mittasch; Julius Kranz; Carl Bosch; Walther Nernst; Henry Le Chatelier; William Crookes; Max Bauer; Erich von Falkenhayn; Otto Sackur; Breslavia; Langemarck, Gravenstafel, Ypres; Łódź; Harnack-Haus; Bretislav Friedrich, Jeremiah James, Dieter Hoffmann, Benjamin Johnson, Vaclav Smil, Jan Willem Erisman, Hannah Ritchie, Mark Sutton, Hans van Grinsven; Walter Heerdt; Bruno Tesch; Dieter Freyhahn (grafia da verificare: *Freyhan*).
 
 ### Claim centrali
 
-1. **Il processo industriale non è l'apparato di Karlsruhe ingrandito, e «metà dell'umanità» non è un merito di Haber (C09, C10, C11, C12, C15).** La prova del 2 luglio 1909 è di Haber e Le Rossignol, davanti a Mittasch e Kranz della BASF, con Bosch già ripartito. La BASF aveva i contratti dal 6 marzo 1908. Reattore e idrogeno sono di Bosch, il catalizzatore di ferro di Mittasch, Oppau (1913) della BASF. Il legame di Haber passa per compensi a chilo (1-1,5 pfennig dal 1913, 0,8 differiti dal 1919), liquidati nel 1923 con un posto nel consiglio della BASF. Le quote di popolazione nutrita (circa 40% per Smil nel 1999; 44% nel 2000 e 48% nel 2008 per Erisman e colleghi) sono stime di modelli sui fertilizzanti azotati di sintesi, non misure. Nessun capitolo successivo scriva che Haber «nutrì metà dell'umanità».
-2. **Haber non avviò la guerra chimica; propose il cloro letale e diresse Ypres (C17, C18, C19, C32).** Nel settembre 1914 l'iniziativa è di Bauer e Falkenhayn, con un comitato senza Haber; francesi e tedeschi avevano già usato irritanti. Falkenhayn decise il passaggio agli agenti letali; Haber propose il cloro e, per risparmiare munizioni, il rilascio da bombole, e il 22 aprile 1915 ebbe sul campo la direzione tecnica. Fu promosso capitano dopo. I morti di Ypres si danno come forbice, da alcune centinaia a circa 5.000 (circa 1.000 per Friedrich e James, «centinaia» per Johnson, fino a circa 5.000 nei primi resoconti alleati). L'iprite fu impiegata nel luglio 1917 contro il suo parere. In tutta la guerra il gas fece meno dell'1% dei caduti militari. Nessun capitolo scriva che Haber «inventò» o «inaugurò» la guerra chimica senza questa distinzione.
-3. **La catena dello Zyklon si dà anello per anello (C26, C27, C28).** Haber presiedette il TASCH (1917-1919) e promosse la nascita della Degesch (marzo 1919), dalla cui gestione si ritirò nel 1920. Il suo istituto proseguì le ricerche sui cianuri (Zyklon A). Lo Zyklon B è di Walter Heerdt (brevetto depositato nel 1922, concesso nel 1926). Le SS lo usarono per uccidere dal settembre 1941 ad Auschwitz I, più di sette anni dopo la morte di Haber (Basilea, 29 gennaio 1934). Nessun capitolo scriva «Haber inventò il gas di Auschwitz», né che i suoi parenti morirono con quel gas.
+1. **Il processo industriale non è l'apparato di Karlsruhe ingrandito, e «metà dell'umanità» non è un merito di Haber (C09, C10, C11, C12, C15).**
+   - **La prova.** Il 2 luglio 1909 è di Haber e Le Rossignol, davanti a Mittasch e Kranz della BASF; Bosch era già ripartito. A Le Rossignol si devono le valvole a spillo (Johnson, p. 137) e il 40% dei profitti tecnici. La BASF aveva i contratti dal 6 marzo 1908.
+   - **La fabbrica.** Il reattore e l'idrogeno sono di Bosch, il catalizzatore di ferro di Mittasch, Oppau (1913) della BASF.
+   - **Il legame di Haber.** Passa per compensi a chilo: da 1 a 1,5 pfennig dal 1913, 0,8 differiti dal 1919. Furono liquidati nel 1923, con un posto nel consiglio della BASF.
+   - **Le quote di popolazione nutrita.** Circa il 40% per Smil nel 1999; il 44% nel 2000 e il 48% nel 2008 per Erisman e colleghi. Sono stime di modelli sui fertilizzanti azotati di sintesi, non misure.
+
+   Nessun capitolo successivo scriva che Haber «nutrì metà dell'umanità».
+2. **Haber non avviò la guerra chimica: propose il cloro letale e diresse Ypres (C17, C18, C19, C32).**
+   - **L'avvio.** Nel settembre 1914 l'iniziativa è di Bauer e Falkenhayn, con un comitato di cui Haber non faceva parte. Francesi e tedeschi avevano già usato irritanti.
+   - **Il cloro.** Falkenhayn decise il passaggio agli agenti letali. Haber propose il cloro e, per risparmiare munizioni, il rilascio da bombole; il 22 aprile 1915 ebbe sul campo la direzione tecnica, e dopo l'attacco fu promosso capitano.
+   - **I morti di Ypres** si danno come forbice: da alcune centinaia a circa 5.000 (circa 1.000 per Friedrich e James, «centinaia» per Johnson, fino a circa 5.000 nei primi resoconti alleati).
+   - **Il resto della guerra.** L'iprite fu impiegata nel luglio 1917 contro il suo parere. In tutta la guerra il gas fece meno dell'1% dei caduti militari.
+
+   Nessun capitolo scriva che Haber «inventò» o «inaugurò» la guerra chimica senza questa distinzione.
+3. **Fra il cloro di Ypres e lo Zyklon B il legame è istituzionale, e si dà anello per anello (C26, C27, C28).**
+   - **Haber.** Presiedette il TASCH (1917-1919) e promosse la nascita della Degesch (marzo 1919), dalla cui gestione si ritirò nel 1920.
+   - **L'istituto.** Proseguì le ricerche sui cianuri (Zyklon A), e Bruno Tesch vi lavorò dal 1915 al marzo 1920 prima di passare alla Degesch.
+   - **Lo Zyklon B** è di Walter Heerdt, per la disinfestazione: brevetto depositato nel 1922, dopo il ritiro di Haber, e concesso nel 1926.
+   - **L'uso per uccidere** fu una decisione delle SS, dal settembre 1941 ad Auschwitz I, più di sette anni dopo la morte di Haber (Basilea, 29 gennaio 1934).
+
+   Nessun capitolo scriva «Haber inventò il gas di Auschwitz», né che i suoi parenti morirono con quel gas.
 
 ### Posizioni narrative prese
 
-- **Architettura:** narrazione parallela del pane e del gas, asimmetrica. Haber c'è all'inizio del filo del pane e ne esce (contratti del 1908, prova del 1909, liquidazione del 1923); manca all'inizio del filo del gas e ne diventa il centro (comitato del 1914 senza di lui, Ypres 1915, istituto militarizzato, difesa del 1920-1923). Le parti comuni ai due fili (origini, Clara Immerwahr, 1933, memoria) entrano a tratti. Dieci sezioni titolate, in quest'ordine: «L'azoto», «Dall'osmio al ferro», «Breslavia, Karlsruhe, Dahlem», «Il comitato e le bombole», «1° e 2 maggio 1915», «Salnitro e cloro», «Il premio, la difesa, l'oro», «Il pane senza di lui», «Gli anelli», «La commemorazione». Il dettaglio secondario (rese, locatori, cifre, nomi minori) sta in 32 note. I capitoli 1 e 6 usano stacchi senza titolo: la scelta va decisa a livello di libro.
-- **Apertura:** scena datata costruita su un'assenza: «Carl Bosch non vide l'ammoniaca.» Data e luogo arrivano alla fine del primo paragrafo. Segue la lettera del 3 luglio, riassunta. Il terzo paragrafo mette la posta in gioco: dalle gocce all'industria dei fertilizzanti, e meno di sei anni dopo Ypres. L'attacco sull'assenza è un'eco del capitolo 6 («Gutenberg non c'è»), giustificabile perché lì manca il protagonista e qui il collaboratore: non va usato una terza volta.
-- **Struttura temporale:** in avanti nel filo del pane fino al 1923, poi un solo passo indietro sulla vita («Torniamo indietro», 1868-1911). Segue il gas dal 1914 al 1918, con la notte fra il 1° e il 2 maggio 1915 come sezione a sé, e il dopoguerra fino al 1926. Il pane salta al 1999-2023, e il salto è dichiarato («Saltiamo gli ottant'anni che separano Leuna dalla fine del Novecento»). Il gas torna agli anni Venti con la catena dello Zyklon fino al 1941 e al 1946. Il capitolo chiude sul 1933-1935 e sul dopoguerra.
+- **Architettura:** narrazione parallela del pane e del gas, asimmetrica. Haber c'è all'inizio del filo del pane e ne esce (contratti del 1908, prova del 1909, liquidazione del 1923); manca all'inizio del filo del gas e ne diventa il centro (comitato del 1914 senza di lui, Ypres 1915, istituto militarizzato, difesa del 1920-1923). Le parti comuni (origini, Dahlem, Clara Immerwahr, 1933-1934, memoria) entrano a tratti. Dieci sezioni titolate: «L'azoto», «Dall'osmio al ferro», «Breslavia, Karlsruhe, Dahlem», «Il comitato e le bombole», «1° e 2 maggio 1915», «Salnitro e cloro», «Il premio, la difesa, l'oro», «Il pane senza di lui», «Gli anelli», «La commemorazione». Il dettaglio secondario (rese, locatori, cifre, nomi minori) sta in 32 note.
+- **Apertura:** scena datata costruita su un'assenza. Prima frase: «Carl Bosch non vide l'ammoniaca.» Data e luogo arrivano alla fine del primo paragrafo. Seguono la lettera del 3 luglio, riassunta con due citazioni, e la posta in gioco: dalle gocce all'industria dei fertilizzanti, e meno di sei anni dopo Ypres. L'attacco sull'assenza è un'eco del capitolo 6 («Gutenberg non c'è»), giustificata perché lì manca il protagonista e qui il collaboratore. Non va usato una terza volta.
+- **Struttura temporale:**
+  - in avanti nel filo del pane fino al 1923, con la spiegazione del ciclo del gas in «L'azoto»;
+  - un solo passo indietro sulla vita, dichiarato («Torniamo indietro», 1868-1911), che chiude su Dahlem e sulla morte di Sackur (dicembre 1914);
+  - il gas dal 1914 al 1918, con la notte fra il 1° e il 2 maggio 1915 come sezione a sé, e il dopoguerra fino al 1926;
+  - le dimissioni del 1933 e la morte del 1934 aprono «Il pane senza di lui», prima del salto dichiarato al 1999 («Saltiamo allora gli ottant'anni»);
+  - il gas torna agli anni Venti con la catena dello Zyklon, fino al 1941 e al 1946;
+  - l'ultima sezione va da Hermann (1941-1946) all'intitolazione dell'istituto, poi risale al 1935 («bisogna tornare al 29 gennaio 1935»).
 - **Scala:** un giorno (2 luglio 1909), un pomeriggio (22 aprile 1915), una notte (1°-2 maggio 1915), una vita (1868-1934), un secolo d'industria dell'azoto in una sezione di numeri.
-- **Chiusura:** la memoria fatta da altri. L'istituto di Dahlem prende il nome di Haber per iniziativa di Max von Laue; poi il capitolo risale alla commemorazione del 29 gennaio 1935 alla Harnack-Haus, tenuta da Planck contro il divieto del ministero di Rust. Ultima frase: «Il discorso lo pronunciò Otto Hahn, lo stesso Hahn che era stato fra gli scienziati dei reparti speciali del gas.» Nessuna frase sul grado di certezza, nessun dibattito aperto. (Il Reviewer ha proposto all'autore di togliere «lo stesso Hahn».)
-- **Voce:** il «noi» del narratore che guida («Torniamo indietro», «Saltiamo»); ironia da accostamento di fatti, mai su morti e vittime («In fabbrica il processo lo avevano portato Bosch e Mittasch; a Haber spettava un compenso per ogni chilo che ne usciva»). Costruzioni da non ripetere nei capitoli successivi: l'attacco sull'assenza, il richiamo con «lo stesso», la formula delle «stesse mani».
+- **Chiusura:** la memoria fatta da altri. L'istituto di Dahlem prende il nome di Haber per iniziativa di Max von Laue. Poi il capitolo risale alla commemorazione del 29 gennaio 1935 alla Harnack-Haus, tenuta da Planck contro il divieto del ministero di Rust. Ultima frase: «Il discorso lo pronunciò Otto Hahn, lo stesso Hahn che era stato fra gli scienziati dei reparti speciali del gas.» Nessuna frase sul grado di certezza, nessun dibattito aperto. Il Reviewer ha proposto all'autore di togliere «lo stesso Hahn» e di separare la famiglia dalla catena dello Zyklon.
+- **Voce:** il «noi» del narratore che guida («Torniamo indietro», «Saltiamo»). Il «come funzionava» del ciclo del gas, alla maniera di Angela. L'ironia nasce dall'accostamento di fatti, mai su morti e vittime: «In fabbrica il processo lo avevano portato Bosch e Mittasch; a Haber spettava un compenso per ogni chilo che ne usciva.» Costruzioni da non ripetere nei capitoli successivi: l'attacco sull'assenza, il richiamo con «lo stesso» (sedici forme qui), la formula delle «stesse mani», l'antitesi che glossa una citazione («Non un colpo riuscito una volta, dunque, ma…»).
 - **La linea, per dimensione:**
-  - **origine:** pane, condivisa e competitiva (Crookes, Le Chatelier, Nernst, i processi concorrenti), con la prova di laboratorio a Haber e Le Rossignol; gas, sdoppiata (l'avvio è dell'Alto Comando, la forma letale a nube è di Haber); Zyklon, vicina (TASCH, Degesch, l'istituto, lo Zyklon A);
-  - **realizzazione:** pane, lontana (Bosch, Mittasch, BASF, Stato); gas, vicinissima (Ypres, istituto militarizzato); Zyklon B, lontana (Heerdt, Degesch);
-  - **diffusione:** pane, quasi tutta fuori dal registro, dagli impianti tedeschi ai numeri del 1999-2023; gas, non documentata oltre la Germania;
-  - **controllo:** pane, ceduto per contratto dal 1908; gas, condiviso con i comandi, con l'iprite impiegata contro il suo parere; Zyklon, nessuno (SS, 1941);
-  - **conseguenze:** pane, collettive (munizioni tedesche; 40-48% della popolazione secondo i modelli; costi dell'azoto reattivo nell'UE-27, che riguardano tutte le perdite e non il solo azoto di sintesi); gas, dirette a Ypres e inferiori all'1% dei caduti militari nella guerra intera; Zyklon, lo sterminio, materia del capitolo 14;
+  - **origine:** nel pane è condivisa e competitiva (Crookes, Le Chatelier, Nernst, i processi già in fabbrica), con la prova di laboratorio a Haber e Le Rossignol. Nel gas è sdoppiata: l'avvio è dell'Alto Comando, la forma letale a nube è di Haber. Nello Zyklon è vicina (TASCH, Degesch, l'istituto, lo Zyklon A);
+  - **realizzazione:** nel pane è lontana (Bosch, Mittasch, BASF, Stato), nel gas vicinissima (Ypres, istituto militarizzato), nello Zyklon B lontana (Heerdt, Degesch);
+  - **diffusione:** nel pane è quasi tutta fuori dal registro, dagli impianti tedeschi ai numeri del 1999-2024; nel gas non è documentata oltre la Germania;
+  - **controllo:** il pane è ceduto per contratto dal 1908; il gas è condiviso con i comandi, con l'iprite impiegata contro il suo parere; sullo Zyklon Haber non ne ha nessuno (le SS, 1941);
+  - **conseguenze:** nel pane sono collettive: azoto cresciuto per le munizioni tedesche; il 40-48% della popolazione secondo i modelli; i costi dell'azoto reattivo nell'UE-27, che riguardano tutte le perdite e non il solo processo. Nel gas sono dirette a Ypres e inferiori all'1% dei caduti militari nella guerra intera. Nello Zyklon c'è lo sterminio, materia del capitolo 14;
   - **memoria:** il Nobel per la sintesi e le proteste per il gas nello stesso premio; l'autodifesa; la commemorazione del 1935 e l'intitolazione dell'istituto.
 - **Già spiegato, da non rispiegare:**
-  - perché fissare l'azoto contava (l'azoto dell'aria non nutre i campi finché non è legato in composti; Crookes 1898) e perché i processi ad arco e alla calciocianammide restarono piccoli;
+  - perché fissare l'azoto contava: l'azoto dell'aria non nutre i campi finché non è legato in composti (Crookes, 1898);
+  - perché i processi già in fabbrica restarono piccoli: l'energia;
+  - come pressione, catalizzatore e ricircolo del gas danno una produzione continua in laboratorio;
   - le quote di popolazione nutrita come stime di modelli, con le loro differenze di anno e di unità;
   - la proporzione dei morti da gas nella prima guerra mondiale (Prentiss 1937, tramite Friedrich e James);
-  - il Protocollo di Ginevra e i suoi limiti (vieta l'uso, non la produzione né lo stoccaggio);
-  - la storia della tradizione sul suicidio di Clara Immerwahr e la conclusione di Friedrich e Hoffmann;
+  - il Protocollo di Ginevra e i suoi limiti: vieta l'uso, non la produzione né lo stoccaggio;
+  - la storia della tradizione sul suicidio di Clara Immerwahr e la conclusione di Friedrich e Hoffmann, con le carte che ci sono e quelle che mancano;
   - lo Zyklon B come anello tecnico e la data del suo primo uso omicida (settembre 1941, Auschwitz I, Blocco 11). Il capitolo 14 lo dà per noto e racconta lo sterminio.
 - **Non detto, e da non far dire ad altri capitoli in nome di questo:**
-  - che l'ammoniaca di sintesi abbia prolungato la guerra o evitato una resa tedesca;
-  - quale parte ebbe Haber nella questione dei nitrati nel 1914 (proposta aperta all'autore: il testo attuale la esclude, il registro no);
-  - la parte tecnica di Le Rossignol nell'apparato; il contributo di Ostwald; il peso positivo della polemica con Nernst (proposte all'autore, da registrare prima);
-  - i motivi di Clara Immerwahr, che le fonti coeve non permettono di ridurre a uno; chi fosse Otto Sackur;
+  - che l'ammoniaca di sintesi abbia prolungato la guerra o evitato una resa tedesca; quanta parte dell'azoto del 1917-1918 sia andata davvero alle munizioni;
+  - quale parte ebbe Haber nella questione dei nitrati nel 1914: il testo attuale la esclude, il registro no (proposta aperta all'autore);
+  - la divisione del lavoro fra Haber e Le Rossignol oltre alle valvole; il contributo di Ostwald; il peso positivo della polemica con Nernst (proposte all'autore, da registrare prima);
+  - i motivi di Clara Immerwahr, che le fonti coeve non permettono di ridurre a uno;
   - l'adozione del gas da parte degli Alleati; la diffusione del processo fra il 1918 e la fine degli anni Novanta; la «rivoluzione verde»;
   - come morirono i parenti di Haber nei campi;
   - un ruolo personale di Haber nella Degesch dopo il 1920.
@@ -58,73 +85,108 @@ Generato da ralph.sh dai contributi del Reviewer.
 <!-- ralph:index:chapter_6 -->
 ### Termini canonici
 
-- **Bibbia di 42 righe** (mai «B42» nella prosa); **Bibbia di 36 righe**; **Salterio di Magonza** (14 agosto 1457, Fust e Schöffer); **lettere d'indulgenza** (due edizioni, a 31 e a 30 righe, 1454-1455); *Catholicon* (1460); *Donatus*.
-- **processo Dritzehn** (Strasburgo, sentenza del 12 dicembre 1439, giudice Cune Nope); **l'atto del 1455** o **atto del notaio Ulrich Helmasperger** (6 novembre 1455, refettorio dei francescani di Magonza, oggi a Gottinga).
-- **officina** per la bottega di Gutenberg; **servitori e lavoranti** per i *diner vnd knecht* dell'atto del 1455 (Keffer e Bertolf von Hanau; Heinrich Gunther è un ex parroco, non un lavorante); **strumenti** per i *sin geczuge*; **opera comune** per l'oggetto del prestito di Fust.
-- **punzone, contropunzone, matrice, forma a mano** (regolabile in larghezza), **lega di piombo, stagno e antimonio**, **inchiostro oleoso**, **torchio a vite**: il sistema di Magonza, sempre come ricostruzione.
-- **«arte di stampare»** per ciò che le prime attestazioni attribuiscono a Gutenberg; **«rivoluzione della stampa»** tra caporali, come termine del dibattito Eisenstein-Johns.
+- **Bibbia di 42 righe** (mai «B42» nella prosa); **Bibbia di 36 righe** («un'altra Bibbia», mai «seconda Bibbia»: la data è contesa, e per De Vinne viene prima); **Salterio di Magonza** (14 agosto 1457, Fust e Schöffer, primo colophon con data e stampatori); **lettere d'indulgenza** («i fogli che certificavano un'indulgenza concessa»; due edizioni, a 31 e a 30 righe, 1454-1455; mai la terza «a 32 righe» di De Vinne); *Catholicon* (1460); *Donatus* («una grammatica latina, cioè un libro di scuola»).
+- **La causa del 1439**: le deposizioni di una causa nata dalla società di Gutenberg con Dritzehn e Heilmann, chiusa da una sentenza il 12 dicembre 1439 a Strasburgo. Il nome «processo Dritzehn» e il giudice Cune Nope non sono più nel testo; la nota 1 dice «le deposizioni del processo». **L'atto del 1455**, rogato dal notaio Ulrich Helmasperger (6 novembre 1455, fra le undici e mezzogiorno, refettorio dei francescani di Magonza, oggi a Gottinga).
+- **officina** per la bottega di Gutenberg; **servitori e lavoranti** per i *diner vnd knecht* dell'atto del 1455 (Heinrich Keffer e Bertolf von Hanau). Heinrich Gunther, già parroco di San Cristoforo, non è un lavorante (nel testo «che l'atto chiama *her*»; il Reviewer propone «il reverendo»). **Strumenti** per i *sin geczuge*; **l'opera** e **opera comune** per *das werck*, «la parola dell'atto per l'impresa comune»: l'atto non nomina la Bibbia, e l'identificazione è una ricostruzione degli storici. *keins soltes noch wuchers* per la difesa di Gutenberg su interesse e usura.
+- **punzone, contropunzone** (che forma gli spazi interni, «come il vuoto al centro di una *o*»), **matrice, forma a mano** (regolabile in larghezza), **lega di piombo, stagno e antimonio**, **inchiostro oleoso** (ricetta perduta), **torchio a vite**: il sistema di Magonza, sempre come ricostruzione dagli oggetti e da descrizioni posteriori. «**piuttosto evoluta**» nel testo, «quite evolved» in nota (Rangel e Alabert), solo per la costruzione delle matrici, e come giudizio degli autori, non come misura.
+- **«arte di stampare»** per ciò che le prime attestazioni attribuiscono a Gutenberg; «**primo inventore della stampa**» per la *Cronaca di Colonia* (1499); «**primo inventore**» per Fust in Trithemius; **«inventore della stampa in assoluto»** per ciò che ne ha fatto la memoria successiva. «Rivoluzione della stampa» non compare più nel testo.
 - **Unità:**
-  - monete in **fiorini**;
-  - i prestiti del Capitolo di San Tommaso in **libbre**, mai «sterline»;
-  - *mout* e *voer* per il vitalizio del 1465 (equivalenze da chiedere al Researcher).
+  - monete in **fiorini** (i 310 del 1434 sono «fiorini renani»; gli 800 del 1450 «fiorini d'oro»);
+  - i prestiti del Capitolo di San Tommaso in **libbre**, solo in nota, mai «sterline»;
+  - *mout* e *voer* per il vitalizio del 1465, solo in nota e senza equivalenze finché il Researcher non le porta in C10.
 - **Grafie:**
-  - Gutenberg (Johannes Gensfleisch zur Laden zum Gutenberg al primo uso), Johann Fust, Peter Schöffer (Peter Gernsheim nell'atto del 1455);
-  - Sweynheym e Pannartz, Bechtermuntz, Albrecht Pfister, Ulrich Zell, Heinrich Keffer, Conrad Humery, Arnold Gelthus e Adam Gelthus, Johannes Karle;
-  - Adolfo II di Nassau (arcivescovo), Enea Silvio Piccolomini;
-  - *Sutra del Diamante*, *Jikji*, Bi Sheng, Shen Kuo, *Incunabula Short Title Catalogue* (ISTC).
-  - «John Rodenstein» e «John Gensfleisch» sono rese inglesi di De Vinne, da sostituire con le forme tedesche verificate.
+  - Johannes Gutenberg (il nome completo non è più nel testo); Else Wyrich (nota 3, secondo Füssel e Kapr); Johann Fust; Peter Schöffer (Peter Gernsheim nell'atto del 1455);
+  - Andreas Dritzehn, Andreas e Anthony Heilmann, M. Nicolaus, Johannes Karle; in nota Luthold von Ramstein, Martin Brechter, Ennel zur Isernen Thur, Corrado III. Hans Riffe («un terzo socio»), Hans Dünne, Friele Gensfleisch, Rynhard Bromser e John Rodenstein non sono più nel testo;
+  - Arnold Gelthus (1448) e Adam Gelthus (la lapide); Conrad Humery; Heinrich Cremer;
+  - Sweynheym e Pannartz, i fratelli Bechtermuntz, Ulrich Zell, Mentelin (nota 19), Aldo Manuzio, Francesco Griffo, Martin Lutero;
+  - Adolfo II di Nassau (arcivescovo), Enea Silvio Piccolomini, Juan de Carvajal, Giovanni Filippo de Lignamine, Matthias Palmer, Johannes Trithemius, Wimpheling (nota 28), Junius, Coster, van der Linde, Thorvaldsen;
+  - *Sutra del Diamante*, Wang Jie, Bi Sheng, Shen Kuo, *Jikji*, Heungdeok-sa (Cheongju), Chwiam-sa, Myodeok; Seokchan e Daldam in nota;
+  - gli studiosi: Theodore Low De Vinne, Karl Schorbach, Seymour de Ricci, Luz Rangel e Aureli Alabert, Zedler, Allan Stevenson, Martin Davies, Jeremiah Dittmar, Skipper Seabold, Jared Rubin, Spitz, Eltjo Buringh, Jan Luiten van Zanden, Joerg Baten, Elizabeth Eisenstein, Adrian Johns, David McKitterick;
+  - *Incunabula Short Title Catalogue* («il catalogo internazionale degli incunaboli»); *Flugschriften*.
+  - «John Gensfleisch» (nota 6) è una resa inglese di De Vinne, da sostituire con la forma tedesca verificata.
 
 ### Claim centrali
 
-1. **Creditore e garante a Strasburgo, debitore a Magonza (C02, C03, C04, C05, C06).**
-   - Nel 1439 due soci si erano impegnati a pagare a Gutenberg 410 fiorini per imparare i suoi segreti.
-   - Con il Capitolo di San Tommaso fu garante dello scudiero Karle (1441) e debitore in proprio una volta sola (80 libbre, 17 novembre 1442).
-   - A Magonza prende in prestito dall'ottobre 1448 (150 fiorini tramite Gelthus, che garantisce) e, dal 1450, lavora con il denaro di Fust (800 più 800 fiorini). Lo scopo del prestito e il pegno sugli strumenti sono contesi: il pegno è solo nella versione di Gutenberg.
-   - L'atto del 6 novembre 1455 trascrive sul primo articolo una sentenza parziale e condizionata: restituzione e interessi del 6% solo sulle somme non spese per l'opera comune, e solo se Fust prova di averle prese a interesse. Segue il giuramento di Fust su 1.550 fiorini. L'atto tace sullo scioglimento della società e su chi tenne gli strumenti.
+1. **Creditore a Strasburgo, debitore a Magonza (C01, C02, C03, C04, C05, C06).**
+   - Nel 1439 Dritzehn e Heilmann si erano impegnati a pagare a Gutenberg 410 fiorini perché insegnasse loro tutti i suoi segreti e le sue invenzioni, dopo il rinvio della fiera di Aquisgrana per cui la società produceva specchi (C03; la richiesta di «non nascondere alcun segreto» è nel dossier su C03). Anthony Heilmann depose che le forme furono fuse, o disfatte, davanti agli occhi di Gutenberg. I verbali non descrivono le forme e non nominano caratteri di metallo.
+   - È nato a Magonza verso il 1398-1400 secondo la tradizione; il primo atto noto alle biografie moderne è del 1420 (C01).
+   - Nel 1434 una lettera in prima persona, non autografa, rinuncia a un credito di 310 fiorini renani (C02, C12).
+   - Con il Capitolo di San Tommaso fu «soltanto garante» dello scudiero Karle nel 1441, e debitore in proprio nel 1442. I libri del Capitolo registrano i suoi pagamenti fino al 1457-58. L'ultimo atto a Strasburgo è del 12 marzo 1444 (C02).
+   - A Magonza è di nuovo debitore dall'ottobre 1448: 150 fiorini presi per lui da Arnold Gelthus, che garantisce con le rendite di sue case e non presta denaro proprio (C04). Dal 1450 lavora con il denaro di Fust: 800 più 800 fiorini, al 6% (C05). Scopo del prestito e pegno sugli strumenti sono contesi: il pegno è nella versione di Gutenberg.
+   - L'atto del 6 novembre 1455 trascrive una sentenza parziale e condizionata sul primo articolo. Restituzione e interessi del 6% riguardano solo le somme non spese per l'opera comune, e gli interessi solo se Fust prova di aver preso quel denaro a interesse. Segue il giuramento di Fust su 1.550 fiorini, con uno scarto di 50 che l'atto non spiega. I due anticipi da 800 sono la sua pretesa, contestata da Gutenberg per i primi 800. I circa 2.020 fiorini sono una richiesta, non una somma della sentenza. L'atto tace sullo scioglimento della società e su chi tenne gli strumenti (C06).
    - Nessun capitolo successivo scriva che Gutenberg «perse l'officina» nel 1455, né che fu condannato all'usura.
-   - Il giorno del 1448 (6 o 17 ottobre) e quello del 1434 (12 o 14 marzo) sono da verificare: altri capitoli non li riprendano prima della correzione di C02 e C04.
-2. **La stampa non nasce a Magonza (C13, C14, C18, C19, C20, C25).**
-   - Il *Sutra del Diamante* (868), i caratteri d'argilla di Bi Sheng (1041-1048) e il *Jikji* in metallo (1377) vengono prima di Magonza.
-   - In De Vinne (1876) e nella scheda coreana all'UNESCO (2001) non c'è prova di una trasmissione dall'Asia.
-   - Ciò che si attribuisce a Magonza è un sistema integrato, ricostruito dagli oggetti, che le misure di Rangel e Alabert trovano già evoluto, con più matrici per la stessa lettera.
-   - Sul perché in Europa, il registro ha solo l'argomento dell'alfabeto, di De Vinne e della scheda coreana.
-3. **Il nome manca dai libri, non dalla memoria (C08, C12, C17, C29).**
-   - Nessuna edizione attribuita a Gutenberg porta il suo nome, né prima né dopo il 1455, e il Salterio del 1457 nomina solo Fust e Schöffer.
-   - Dal 1474 (Lignamine, Palmer), poi con la lapide di Adam Gelthus, con Trithemius su parola di Schöffer e con la *Cronaca di Colonia* (1499), i contemporanei lo dicono inventore dell'arte di stampare.
-   - La leggenda di Coster (Junius, 1568) e i monumenti di Magonza (1837, 1900) vengono dopo.
+   - Il giorno del 1448 (6 o 17 ottobre) e quello del 1434 (12 o 14 marzo) sono da verificare. Gli altri capitoli non li riprendano prima della correzione di C02 e C04.
+2. **La stampa non nasce a Magonza; a Magonza si attribuisce una combinazione (C13, C14, C18, C19, C20, C25).**
+   - Il *Sutra del Diamante* (868, tavole), i caratteri d'argilla di Bi Sheng (1041-1048) e il *Jikji* (1377, metallo) vengono prima. Il *Jikji* fu ristampato su legno nel 1378 per farlo circolare. L'868 è il più antico libro stampato completo e datato che si conosca, non l'inizio della stampa.
+   - In Europa c'è il *San Cristoforo* del 1423. I libri xilografici, datati da Stevenson con le filigrane per lo più dagli anni Sessanta del Quattrocento, non sono predecessori sicuri (C19 è `da_verificare` nel registro).
+   - Né De Vinne (1876) né la scheda coreana all'UNESCO (2001) mostrano una trasmissione dall'Asia della forma a mano, del punzone o della lega. La frase negativa vale per queste due fonti.
+   - Il sistema di Magonza è una ricostruzione dagli oggetti e da descrizioni posteriori (ben stabilito entro il 1470). Nessun manuale né attrezzo dell'officina del 1450-1455 è sopravvissuto. Le misure di Rangel e Alabert sulla pagina di Siviglia trovano almeno quattro matrici per le 21 *a*. Che la costruzione delle matrici fosse «piuttosto evoluta» è il loro giudizio, ricavato da una pagina, due lettere e un microfilm.
+   - Sul perché in Europa e non in Asia, il registro ha solo l'argomento dell'alfabeto, di De Vinne e della scheda coreana, e vale per l'alfabeto latino e la scrittura cinese. Gli studi economici sono sull'Europa e non dicono che cosa la stampa abbia fatto in Cina e in Corea. Il capitolo non pronuncia il verdetto «inventore» o «perfezionatore».
+3. **Il nome manca dai libri, non dalla memoria (C07, C08, C10, C11, C12, C16, C17, C29).**
+   - Piccolomini (12 marzo 1455), il primo che descrive per iscritto i fascicoli della Bibbia, non nomina né Gutenberg né Fust. Nessuna edizione attribuita a Gutenberg porta il suo nome, né prima né dopo il 1455, e l'attribuzione della Bibbia di 42 righe alla sua officina è una ricostruzione. Il Salterio del 1457 nomina solo Fust e Schöffer. Il vitalizio del 1465 parla di «servizi graditi e volontari», non della stampa. Il 26 febbraio 1468 gli strumenti che lascia risultano di Conrad Humery.
+   - Dal 1474 (Lignamine, a Roma, sotto l'anno 1458; Palmer) e con la lapide di Adam Gelthus i contemporanei lo dicono inventore dell'arte di stampare. Poi le versioni dividono il merito. La *Cronaca di Colonia* (1499) lo chiama primo inventore della stampa, ma cita su parola di Zell i *Donatus* olandesi. Trithemius, su parola di Schöffer, chiama Fust «primo inventore» e attribuisce a Schöffer il metodo di fusione.
+   - Seguono la leggenda di Coster (Junius, 1568, smontata da van der Linde) e i monumenti di Magonza (1837, 1900). È la memoria successiva ad averlo fatto inventore della stampa in assoluto.
+4. **La diffusione e le conseguenze sono di altri, e le cifre hanno un autore (C09, C21, C22, C23, C24, C26, C27, C28).**
+   - La diffusione comincia prima del sacco del 1462 (Strasburgo verso il 1459-1460), che la accelera disperdendo i lavoranti. La prima generazione passa in larga misura per apprendisti, lavoranti e parenti legati a Gutenberg e a Schöffer: Keffer, a Norimberga verso il 1469-1473 secondo De Vinne; i Bechtermuntz a Eltville nel 1467, con i tipi del *Catholicon*. Sweynheym e Pannartz vengono da Magonza (Subiaco 1465, Roma 1467).
+   - Poi viene la scala: 205 città entro il 1500 (Dittmar), 27.873 edizioni nell'ISTC del 1998 analizzato da Dittmar. Le copie sono stime, da 4,88 a più di 12 milioni.
+   - I prezzi calano del 65% fra il 1450 e il 1500 (Dittmar). Dittmar e Seabold trovano un'associazione fra concorrenza e prezzi locali, non una causa. Per Dittmar le città con un torchio crebbero di popolazione almeno il 60% più in fretta nel Cinquecento.
+   - Manuzio (1501) è una scelta di un editore veneziano, non di Magonza. Lutero ha più di 300.000 copie fra il 1517 e il 1520 (Rubin, su Spitz) e circa un quinto dei *Flugschriften* negli anni 1520 (Dittmar). Rubin stima circa 52 punti al 1530 (52,1 in nota), con un'ipotesi discutibile legata alla distanza da Magonza; Dittmar e Seabold legano la Riforma alla concorrenza fra stampatori. Nessuno di loro sostiene che la stampa da sola abbia fatto la Riforma.
+   - La fissità dei testi è contesa: Eisenstein da una parte, Johns e McKitterick dall'altra (C28 è `da_verificare` nel registro).
 
 ### Posizioni narrative prese
 
 - **Architettura:**
-  - inchiesta economica e tecnologica che segue il denaro (atti) e gli oggetti (libri misurati), con le conseguenze date come stime con il nome di chi le ha fatte;
-  - in avanti dal 1439, con un tratto a forbice (1457-1468, «due registri»: l'uomo si assottiglia nei documenti, la stampa vi entra con nomi altrui), poi il mercato fino al 1530 e la memoria fino al Novecento;
-  - otto sezioni separate da stacchi `---`, senza titoli né note. Il passaggio editoriale (titoli, note, apparato spostato) è ancora da fare.
-- **Apertura:** documento privato datato, le deposizioni del processo Dritzehn: «Il 12 dicembre 1439, a Strasburgo, il giudice Cune Nope chiuse con una sentenza una causa nata da una società d'affari.» È un'eco dichiarata del capitolo 1, che apre su un documento di Stato; il movimento è opposto.
-- **Unica scena:** il refettorio dei francescani, 6 novembre 1455, fra le undici e mezzogiorno. Gutenberg assente («Gutenberg non c'è»), tre uomini presenti senza mandato, Schöffer fra i testimoni. L'attacco sull'assenza è ripreso dal capitolo 13: non va usato una terza volta.
-- **Chiusura attuale:** il dibattito Eisenstein / Johns / McKitterick: «Il dibattito su che cosa sia stata la «rivoluzione della stampa» resta aperto.» Il Reviewer ha proposto all'autore di spostarlo fra le conseguenze e di chiudere sulla memoria (`review_chapter_6_verifica.md`, E1).
+  - inchiesta economica e tecnologica. La vita si segue negli atti di denaro e di giustizia, l'invenzione negli oggetti misurati, le conseguenze nelle stime con il nome di chi le ha fatte, la fama nelle attestazioni;
+  - dieci sezioni titolate, senza paragrafi fuori sezione: «Il prezzo di un segreto», «Il denaro di Fust», «Punzoni e matrici», «Prima di Magonza», «Fascicoli a Francoforte», «Il refettorio», «Due registri», «Fuori da Magonza», «Le città e i prezzi», «Il nome»;
+  - ventinove note; circa 3.900 parole di testo.
+- **Struttura temporale:**
+  - in avanti dal 1439, dopo un passo indietro breve sulle origini (1398-1420) e sul 1434, con gli atti raggruppati secondo il ruolo di Gutenberg (creditore, garante, debitore);
+  - un tratto a forbice (1457-1468, «due registri»: l'uomo si assottiglia nei documenti, la stampa vi entra con nomi altrui);
+  - la diffusione fino al 1477, il mercato e la Riforma fino al 1530, il dibattito degli storici (1979-2006) fra le conseguenze, la memoria dal 1474 al 1900.
+- **Apertura:** documento privato letto per chi pagava chi, con la data nella seconda frase. Prima frase: «Due soci di Strasburgo, Andreas Dritzehn e Andreas Heilmann, si erano impegnati a pagare a Johannes Gutenberg 410 fiorini perché insegnasse loro tutti i suoi segreti e le sue invenzioni.» Seconda: «Lo raccontano le deposizioni di una causa nata dalla loro società e chiusa da una sentenza il 12 dicembre 1439.» Non ha la forma della prima frase del capitolo 1 (data in testa, autorità soggetto, «chiuse»). Il quinto paragrafo annuncia il filo: «Teniamo a mente questo conto, perché cambierà segno.»
+- **Unica scena:** il refettorio dei francescani, 6 novembre 1455, fra le undici e mezzogiorno. Gutenberg è assente («Gutenberg non c'è»), tre uomini sono presenti senza mandato «per sentire e per vedere», Schöffer è fra i testimoni. L'attacco sull'assenza è condiviso con il capitolo 13 e non va usato una terza volta.
+- **Chiusura:** dentro la sezione «Il nome», sulla memoria misurata contro i precedenti e i documenti, seguita ora da un inventario di tre voci. Ultima frase: «La memoria successiva lo ha fatto inventore della stampa in assoluto, più di quanto permettano i precedenti asiatici e i documenti, che dicono qualcosa di più piccolo: strumenti che diceva suoi e che stavano in pegno a Fust, un'opera comune fatta con denaro prestato, una Bibbia senza firma che gli storici attribuiscono alla sua officina.»
+  - L'inventario ripete il quinto paragrafo e chiude in cerchio sulla posta in gioco, come il capitolo 1 chiude in cerchio sull'apertura. Il Reviewer propone all'autore di tornare alla frase approvata dal passaggio leggero, che finiva su «permettano» (`review_chapter_6_verifica.md`, A1).
+  - Finché la chiusa resta questa, nel pilota due chiuse su tre tornano in cerchio (1 e 6); il 13 chiude su un'altra persona.
+- **Voce:**
+  - il «noi» del narratore con verbi diversi da quelli del capitolo 13: «Teniamo a mente», «Fermiamoci», «Seguiamolo», «Lo conosciamo», «abbiamo già incontrato»;
+  - il documento letto ad alta voce («E che cosa dice Piccolomini di quelle pagine?»);
+  - la sequenza delle operazioni per la tecnica, dal metallo alla pagina (la *o*, la *m* e la *i*);
+  - l'ironia nasce dagli accostamenti: Adolfo II che saccheggia Magonza e poi nomina Gutenberg cortigiano; Trithemius su parola di Schöffer; «In questa lettera Gutenberg parla in prima persona, e parla per rinunciare a un credito»; «Poi il merito comincia a dividersi, e conta chi parla».
 - **La linea, per dimensione:**
-  - **origine:** vicina alla persona per il sistema di Magonza, lontana per l'idea di stampare;
-  - **realizzazione:** condivisa: tecnica di Gutenberg, capitale di Fust, lavoranti con un nome;
-  - **diffusione:** vicina nella prima generazione (Keffer, i Bechtermuntz, Pfister secondo de Ricci; Zell legato a Schöffer), lontana nella scala (205 città, 27.873 edizioni);
+  - **origine:** vicina alla persona per la combinazione di strumenti di Magonza, lontana per l'idea di stampare, i caratteri mobili e il metallo;
+  - **realizzazione:** condivisa: segreti e strumenti suoi, capitale di Fust, lavoranti con un nome;
+  - **diffusione:** vicina nella prima generazione, lontana nella scala;
   - **controllo:** condiviso con un creditore dal 1450, poi altrui (Salterio a nome di Fust e Schöffer; strumenti di Humery nel 1468);
-  - **conseguenze:** lontane, mediate da stampatori, editori, riformatori e lettori;
-  - **memoria:** vicina presto, poi contesa (Coster) e monumentale (1837, 1900).
+  - **conseguenze:** lontane, mediate da stampatori, editori (Manuzio con Griffo), riformatori e lettori;
+  - **memoria:** vicina presto, poi divisa (Fust e Schöffer in Trithemius, i *Donatus* olandesi nella *Cronaca*), contesa (Coster) e monumentale (1837, 1900).
 - **Già spiegato, da non rispiegare:**
   - i precedenti asiatici della stampa e la questione della trasmissione;
-  - le cifre della Riforma a stampa (Lutero, Rubin, Dittmar e Seabold), date solo come mercato;
-  - il dibattito sulla fissità dei testi (Eisenstein, Johns, McKitterick): il capitolo 8 lo richiama senza rispiegarlo;
-  - la distinzione fra associazione statistica ed effetto stimato.
+  - come funzionavano punzone, contropunzone, matrice e forma a mano;
+  - che cosa sia un'associazione statistica, e che cosa voglia dire separare l'effetto della stampa da ciò che rende diversa una città: spiegato qui per la prima volta nel libro, ora anche nel corpo per Rubin;
+  - le cifre della Riforma a stampa, date solo come mercato;
+  - il dibattito sulla fissità dei testi (Eisenstein, Johns, McKitterick): il capitolo 8 lo richiama senza rispiegarlo.
 - **Costruzioni da non moltiplicare nei capitoli successivi:**
-  - il ritornello della lacuna («X, il documento non lo dice»), qui ancora una dozzina di volte;
-  - le antitesi epistemiche («è un'interpretazione, non un fatto scritto»);
-  - il richiamo con «lo stesso»;
-  - la famiglia del «qui» («un'altra storia, che qui non si racconta»).
+  - la domanda indiretta in testa alla frase («Fin dove arrivasse non si sa», «Quanto lavoro ci fosse [...] si sa solo per stima»). La lacuna dislocata è tornata una volta, in «Che cosa si facesse con la pressa e con le forme, i verbali non lo dicono» (il Reviewer propone di toglierla: A2);
+  - il nome assente, ora otto occorrenze (il Reviewer propone di riportarle a sei: A1, B12), condiviso con il capitolo 13;
+  - il richiamo con «lo stesso» («lo stesso Adolfo II», «la stessa comunità nel cui refettorio»);
+  - «gli storici attribuiscono» e le sue varianti, sette volte;
+  - le antitesi sullo statuto di una stima («dice che le due cose vanno insieme e non quale causi l'altra»);
+  - la scansione per paragrafi sul «cambia» («Cambiano anche le città.», «Con i prezzi cambia anche l'oggetto.», «E cambia la circolazione dei testi.»);
+  - l'inventario di tre voci in chiusa.
 - **Non detto, e da non far dire ad altri capitoli in nome di questo:**
   - perché la stampa abbia cambiato l'Europa e non l'Asia orientale, oltre l'argomento dell'alfabeto con i suoi autori;
   - che cosa la stampa abbia fatto in Cina e in Corea;
+  - quando sia cominciata la stampa in Asia orientale (l'868 è il più antico libro datato che resti);
+  - che cosa fossero le forme di Strasburgo, e se avessero a che fare con caratteri di metallo;
   - un'intenzione di Gutenberg di diffondere o di trattenere l'arte;
   - chi facesse che cosa dentro l'officina prima del 1455;
-  - un ruolo di Schöffer nella Bibbia di 42 righe.
+  - un ruolo di Schöffer nella Bibbia di 42 righe, o la sua parentela con Fust;
+  - perché Gutenberg non andasse al refettorio;
+  - quando e perché Keffer lasciò Magonza;
+  - come gli strumenti fossero diventati di Humery (finanziamento per De Vinne, acquisto dopo la morte per de Ricci);
+  - che il calo dei prezzi abbia prodotto il formato di Manuzio;
+  - che la stampa, da sola, abbia fatto la Riforma.
 <!-- /ralph:index:chapter_6 -->
 
 <!-- ralph:index:chapter_1 -->

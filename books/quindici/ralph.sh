@@ -1188,8 +1188,9 @@ ${voice}
 2. Read ${STYLE_BIBLE} — voice, irony within its limits, sections and footnotes, documentary integrity
 3. Read ${EVIDENCE} and ${DOSSIER} — the ledger: every material claim comes from it, and it is locked
 4. Read ${CHAPTER_FILE} — the whole chapter, so that the revised paragraphs still fit; do not edit it
-5. Read ${LEDGER} — how earlier chapters opened, were built and closed: a revised opening, ending or transition
-   must not repeat the shape of an earlier chapter's opening or ending (the ledger records them)
+5. Read ${LEDGER} and ${BOOK_REVIEW} — how earlier chapters opened, were built and closed, and the conditions the
+   Book-level Reviewer's notes set on this chapter: a revised opening, ending or transition must not repeat the
+   shape of an earlier chapter's opening or ending, nor bring back a cadence a note asked to thin out
 
 ## Rules
 - Do what the reader's finding asks (cut, move to a footnote, explain, reorder inside the unit, make the person
@@ -1549,8 +1550,8 @@ run_book_light() {
     return 0
   fi
   if ! $FORCE && ! $DRY_RUN && st fresh "$CHAPTER" book_light 2>/dev/null; then
-    err "Chapter ${CHAPTER} is BOOK_REVIEW_BLOCKED for this text. Revise it, or rerun the light pass with --force."
-    exit 2
+    light_blocked_next
+    return 0
   fi
   require_ready book_light
 
@@ -1578,8 +1579,9 @@ ENDPROMPT
   case $rc in
     0) $DRY_RUN || ok "Chapter ${CHAPTER}: APPROVED" ;;
     2)
-      err "Chapter ${CHAPTER}: BOOK_REVIEW_BLOCKED (unjustified repetitions). See ${BOOK_REVIEW##*/}."
-      exit 2
+      warn "Chapter ${CHAPTER}: BOOK_REVIEW_BLOCKED (unjustified repetitions). See ${BOOK_REVIEW##*/}."
+      light_blocked_next
+      return 0
       ;;
     *) expect_ok "$rc" "Book-level light pass" ;;
   esac
@@ -1589,6 +1591,16 @@ ENDPROMPT
   if (( approved > 0 && approved % 3 == 0 )); then
     warn "${approved} chapters approved: time for a global pass (./ralph.sh book_review)."
   fi
+}
+
+# A text the light pass blocked: one repetition fix; a block on the fixed text goes to the author.
+light_blocked_next() {
+  if st light-fix-chain "$CHAPTER" 2>/dev/null; then
+    err "Chapter ${CHAPTER}: BOOK_REVIEW_BLOCKED again after a repetition fix. See ${BOOK_REVIEW##*/}:"
+    err "the author decides (edit by hand, then ./ralph.sh ${CHAPTER} adopt)."
+    exit 2
+  fi
+  run_light_fix
 }
 
 run_book_review() {
@@ -1658,11 +1670,6 @@ run_review_all() {
 # its closed findings and the ledger; regressions go through the ratchet. Then the usual gates approve it again.
 editorial_prompt() {
   local voice; voice=$(voice_rules)
-  local light_block=""
-  if ! $DRY_RUN && st light-blocked "$CHAPTER" 2>/dev/null; then
-    light_block="10. Read ${BOOK_NOTE} — the light pass judged the current text BLOCKING. Resolve first every repetition
-   it marks as not justified, following its way to unblock; keep every repetition it marks as justified"
-  fi
   cat <<ENDPROMPT
 You are THE WRITER, in an editorial pass on a chapter that has already passed every factual gate.
 The facts are settled. This pass changes how the chapter reads: selection, order, voice, rhythm, ending.
@@ -1683,7 +1690,7 @@ ${voice}
 8. Read ${LEDGER} — what the other chapters already did (openings, structures, endings)
 9. Read ${BOOK_REVIEW} — the Book-level Reviewer's notes. A condition an earlier note puts on this chapter (an
    opening, an ending, a device or a cadence to change) is part of your plan, as binding as the reader's review
-${light_block}
+
 ## What the pass does
 - Tell the reader early why the chapter matters, then give the data that serve it. Not every verified fact belongs
   in the text: keep what the reader needs to follow the story and the argument.
@@ -1782,9 +1789,55 @@ run_editorial_check() {
   esac
 }
 
+light_fix_prompt() {
+  local voice; voice=$(voice_rules)
+  cat <<ENDPROMPT
+You are THE WRITER, removing the repetitions of earlier chapters that the Book-level Reviewer's light pass found
+not justified. The chapter has passed every other gate and its facts are settled: change as little as you can.
+
+${voice}
+
+## Read These Files
+1. Read ${BOOK_NOTE} — the light pass on the current text: which repetitions are not justified, and how to unblock
+2. Read ${REVIEW_VERIFY} (or ${REVIEW} if that is the one that exists) — the Reviewer's proposals the note refers to
+3. Read ${LEDGER} and ${BOOK_REVIEW} — what the other chapters did, and the conditions earlier notes set
+4. Read ${CHAPTER_FILE} — the text you edit, in place
+5. Read ${LOCKED_FINDINGS} — the corrections the text was cleared on
+6. Read ${EVIDENCE} and ${DOSSIER} — every material claim comes from them
+7. Read ${STYLE_BIBLE}
+
+## Rules
+- Change only the sentences that carry a repetition the note marks as not justified, following its way to
+  unblock: where it prefers one of the Reviewer's proposals, apply that proposal. Every other paragraph stays
+  exactly as it is, byte for byte. The note's optional suggestions may be applied only inside the same paragraphs.
+- Do not create a new echo of another chapter: the ledger records their openings, structures and endings.
+- Change no fact, qualification, attribution or degree of certainty; add no fact, number or quote the ledger does
+  not carry; undo no correction listed in ${LOCKED_FINDINGS}; invent no scene, thought, feeling or gesture.
+- No phrases about the research process; no claim ids. Keep the footnotes numbered in order of first use.
+
+Do not edit any file other than ${CHAPTER_FILE}.
+ENDPROMPT
+}
+
+run_light_fix() {
+  divider "✍️  REPETITION FIX — Chapter ${CHAPTER}"
+  require_ready editorial
+  local rc=0
+  run_tracked "$CHAPTER" editorial writer1 "$(light_fix_prompt)" || rc=$?
+  expect_ok "$rc" "Repetition fix"
+  run_editorial_check
+  run_editor
+  run_reviewer_flow
+  run_book_light
+}
+
 run_editorial_pass() {
   divider "✍️  EDITORIAL PASS — Chapter ${CHAPTER}"
-  if $DRY_RUN || $FORCE || ! st editorial-done "$CHAPTER" || st light-blocked "$CHAPTER"; then
+  if ! $DRY_RUN && st light-blocked "$CHAPTER" 2>/dev/null; then
+    run_light_fix
+    return 0
+  fi
+  if $DRY_RUN || $FORCE || ! st editorial-done "$CHAPTER"; then
     if ! $DRY_RUN && [[ "$(st reader-stage "$CHAPTER")" == "review" ]]; then
       # The pass starts from the independent reader's review of this very text.
       local rrc=0

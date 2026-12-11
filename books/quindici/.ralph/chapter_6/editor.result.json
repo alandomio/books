@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": "6",
   "phase": "editor",
-  "input_sha256": "4276959924f3929154bdfc7c8a13da4410bf20d84bfaedcdbef79ed58de384cd",
+  "input_sha256": "2fb676441bcfdac0b83dda22af4924e527093773e9c383f81e68c65f0a6a6a47",
   "verdict": "PASS",
   "factual_gates": {
     "unsupported_claims": 0,
@@ -18,49 +18,49 @@
       "id": "N1",
       "category": "factual",
       "score": 1,
-      "note": "Every archival act of the life (Strasbourg 1434/1436/1441-1442 per Schorbach with correct 12 Jan/18 Feb/25 Mar 1441 and 17 Nov 1442 dates; the 1439 Dritzehn trial with the 410-florin fee and the melted forms before Gutenberg's own eyes; the 1448 Gelthus loan as intermediary/guarantor; the 1450/1452 Fust loans with pledged tools, with the 300-florin clause correctly confined to Gutenberg's own defence; the 1455 Helmasperger act with the partial sentence, Fust's oath, the three named servants, and the act's silence on dissolution/tools; the 1465 courtiership; the 1468 Humery receipt) carries date, amount and source, and the text adds nothing beyond what each act registers. Birth year and 3 Feb 1468 are explicitly given as tradition (C01, C11)."
+      "note": "Gli atti d'archivio compaiono con data, importi e fonte senza eccedere il registro: Strasburgo 1434-1444 (C02), il processo Dritzehn 1439 con i 410 fiorini e le deposizioni (C03), Magonza 1448 (C04), il pegno Fust 1450/1452 (C05), l'atto Helmasperger del 6 novembre 1455 con la sentenza parziale, il giuramento di Fust e il silenzio su scioglimento e strumenti (C06), il vitalizio del 1465 (C10) e la ricevuta Humery del 1468 (C11). Nascita e 3 febbraio 1468 sono dati esplicitamente come tradizione (C01, C11)."
     },
     {
       "id": "N2",
       "category": "factual",
       "score": 1,
-      "note": "The Mainz objects keep the register's degree of certainty throughout: the technique is presented as a reconstruction (C13); Rangel and Alabert's multiple-matrices finding is reported as confirming, not refuting, an evolved system (C14); the contested temporary-matrices hypothesis (C15) is left out, which the structure explicitly allows; the 42-line Bible's print run, surviving-copy count (48-49, of which 21 complete) and prices are given as estimates attributed to named authors (C16); Piccolomini's letter is quoted in the register's own words, with the 'vir mirabilis' left unidentified and the printer unnamed (C07); the minor works and post-1455 attributions carry their historiographical reservations (C17); the Psalter's colophon is reported exactly, naming Fust and Schöffer and omitting Gutenberg (C08)."
+      "note": "Il sistema tecnico è presentato come ricostruzione dagli oggetti (C13); le misure di Rangel e Alabert sono date come correzione della matrice unica di Zedler senza diventare smentita del sistema (C14); la lettera di Piccolomini riporta solo le parole del registro, senza nominare Gutenberg o Fust (C07); il Salterio ha data, stampatori e colophon senza Gutenberg (C08); le opere minori portano le loro riserve, con le due sole edizioni di indulgenze riconosciute dai repertori moderni (C17); la Bibbia di 42 righe è data con cifre come intervalli di stima, 48-49 esemplari di cui 21 completi, pelli di vitello nelle stime moderne e le 'oltre 300 pelli di pecora' attribuite esplicitamente a De Vinne (C16)."
     },
     {
       "id": "N3",
       "category": "factual",
       "score": 1,
-      "note": "East Asian precedents (Diamond Sutra 868; Bi Sheng 1041-1048 via Shen Kuo; Jikji 1377 with its monastic patrons) and the European ones (San Cristoforo 1423; cards attested in print only from 1441; pre-1450 blockbooks as De Vinne's conjecture, corrected against Stevenson's watermark dating) are all sourced (C18, C19). Transmission from Asia is explicitly given as an unproven conjecture, naming exactly the two controlled sources (De Vinne 1876, Korean UNESCO dossier 2001) that are silent on it (C20). The alphabet argument is attributed to De Vinne and the Korean dossier, not stated as a law (C25)."
+      "note": "I precedenti asiatici (Sutra del Diamante 868, Bi Sheng 1041-1048 via Shen Kuo, Jikji 1377 con i suoi committenti, C18) e quelli europei (San Cristoforo 1423, carte da gioco attestate dal 1441, block-books come congettura di De Vinne datata da Stevenson agli anni Sessanta e oltre, C19) sono dati con fonte. La trasmissione dall'Asia resta congettura non provata, nominando le due sole fonti controllate, De Vinne 1876 e la scheda coreana 2001 (C20). L'argomento dell'alfabeto porta i suoi autori e il suo limite esplicito (C25)."
     },
     {
       "id": "N4",
       "category": "factual",
       "score": 1,
-      "note": "The second life's scale is sourced and keeps censito/stimato distinct throughout: the first diffusion's dates and personal ties to Gutenberg and Schöffer (C21); ISTC's 27,873 editions in 205 cities, with the incunabula-copy count given as a three-author range that is never closed (C22); price declines given as Dittmar/Dittmar-Seabold associations, not causes (C23); urban growth and title production with their authors (C24); Luther's print figures and Rubin's/Dittmar-Seabold's Reformation estimates, each attributed and hedged as econometric, with the unverified Pettegree conflation correctly omitted (C27); the 1474-1499 attestations, the Coster legend and the 1837/1900 monuments, each named (C29)."
+      "note": "La diffusione è data con nomi e legami a Gutenberg e Schöffer (C21, con Strasburgo corretto a 'verso il 1459-1460' e Sweynheym e Pannartz a 12.475 volumi); la scala usa i dati ISTC (3.549 Venezia, 2.764 Parigi) distinti dalle stime di copie con autore (C22); i prezzi e la crescita urbana portano sempre l'autore e la natura della misura, stima o associazione (C23, C24); Lutero e la Riforma restano stime con autore, senza affermare che la stampa 'da sola' abbia fatto la Riforma (C27); le attestazioni del nome dal 1474 al 1499 e i monumenti sono dati con fonte (C29)."
     },
     {
       "id": "N5",
       "category": "understanding",
       "score": 1,
-      "note": "The reader can tell apart what belongs to Gutenberg from what existed before him in Asia and Europe, what partners/guarantors/financiers did (Dritzehn, the Heilmanns, Dünne, Gelthus, Fust, Humery), what his named workers did (Keffer, Bertolf von Hanau, with Gunther kept distinct as a former priest), what Fust and Schöffer did under their own names (the 1457 Psalter), and what printers, economists and historians did afterward. The chapter also marks what the sources do not allow attributing: who did what inside the workshop before 1455, and the fate of the tools after the suit."
+      "note": "Il filo del conto (creditore a Strasburgo, debitore a Magonza, cortigiano a Eltville, strumenti di Humery alla morte) separa con chiarezza ciò che fece Gutenberg da ciò che fecero soci, garanti e finanziatori (Dritzehn, Heilmann, Gelthus, Fust, Humery), lavoranti con nome (Gunther distinto da Keffer e Bertolf von Hanau), Fust e Schöffer a proprio nome, e stampatori, economisti e storici dopo di lui. Il capitolo non impone un giudizio di merito sul risultato."
     },
     {
       "id": "N6",
       "category": "understanding",
       "score": 1,
-      "note": "Each claim signals its own evidentiary type - trial deposition, loan act, notarial instrument, witness letter, colophon, object measured by modern scholars, catalogue, econometric estimate, chronicle, tombstone, national dossier - and the text explicitly marks what stays open: what the 1439 'forme' actually were, the suit's outcome beyond the first point, Gutenberg's activity after 1455, the true incunabula-copy count, and the unresolved 'revolution' debate that the chapter ends on without choosing a side."
+      "note": "Il testo rende visibile il tipo di prova dietro ogni claim: deposizione processuale (Strasburgo 1439), atto di prestito e atto notarile (Magonza 1448, 1455), lettera di un testimone (Piccolomini), colophon (Salterio), oggetto misurato da studiosi moderni (Rangel e Alabert), catalogo (ISTC), stima econometrica con autore (Dittmar, Rubin, Baten e van Zanden), cronaca (Cronaca di Colonia), lapide (Gelthus), rivendicazione nazionale (scheda coreana UNESCO)."
     },
     {
       "id": "N7",
       "category": "understanding",
       "score": 1,
-      "note": "Across the six dimensions the chapter lets the line fall differently without naming the method: origin close to the person for the technical combination but far for the idea of printing; realization shared between his tools and Fust's capital; diffusion personal in the first generation and impersonal at scale; control shared from 1450 and lost by inches rather than in a single 1455 verdict; consequences entirely mediated by economists; memory present early among contemporaries yet later overbuilt into monument. One sentence ('un'altra storia, che qui non si racconta', on what printing did in Asia afterward) briefly turns to the chapter's own scope rather than the subject - a research-process aside the Writer should cut - but it does not by itself explain the method or the line, so the substance of this NUF still holds."
+      "note": "Per ciascuna dimensione il lettore può collocare da sé il contributo della persona e degli altri: il segreto tecnico a Strasburgo, il capitale di Fust e le mani dell'officina a Magonza, la diffusione per apprendisti e parenti, il controllo conteso dal 1450 e gli strumenti finiti a Humery, le conseguenze misurate da economisti, la memoria divisa fra assenza nei libri e presenza nelle attestazioni. Il capitolo non lo spiega come un metodo."
     },
     {
       "id": "N8",
       "category": "narrative",
       "score": null,
-      "note": "The ledger of reversing accounts (creditor at Strasbourg, debtor at Mainz, courtier paid in grain and wine, tools belonging to another man at death) carries the gap between the work and the documented man without dramatizing it; the 1457-1468 forked stretch does the same for name and memory. The single scene (the 1455 refectory) stays inside what the act records, and the close rests on the historians' open disagreement rather than a summary or a moral. One caveat for the Reviewer: the sentence flagged under N7 ('che qui non si racconta') is exactly the kind of research-process aside STYLE_BIBLE's 'il metodo si applica, non si racconta' rules out, and INSTRUCTION.md's own lint treats any such phrase as an automatic, score-independent fail for this phase; it sits outside the quantitative NUFs but should not survive into the next pass."
+      "note": "Il movimento dei conti e il tratto a forbice 1457-1468 fanno sentire lo scarto fra opera e condizione documentata senza drammatizzarlo; il nome assente dai libri e presente nella memoria dei contemporanei è detto senza ironia costruita; l'unica scena resta il refettorio del 1455, entro ciò che l'atto registra. La chiusa su Trithemius e la parola di Schöffer risponde alla domanda di apertura (inventore o perfezionatore) senza sintesi né frase a effetto."
     }
   ]
 }

@@ -2,98 +2,134 @@
   "schema_version": 1,
   "chapter": "6",
   "phase": "book_light",
-  "input_sha256": "12eaf99306a6490813847cdf028a24ad9185cac7f1e88858ddc87aebf9d01941",
-  "verdict": "PASS",
+  "input_sha256": "66290c2e3dbe917a8710de3b88112c2600755ea1b6bfdef9040ed51472eb467e",
+  "verdict": "BLOCKING",
   "repetitions": [
     {
       "kind": "opening",
       "other_chapter": "1",
       "justified": true,
-      "justification": "Eco dichiarata ed esaminata nella struttura validata: là un atto di Stato che chiude un'istituzione nel 1905 e da cui si risale, qui un atto privato all'inizio della vita documentata da cui si va avanti; in un capitolo che segue il denaro il primo atto utile è un conto, e i due capitoli non sono consecutivi. La forma della prima frase (data in testa, autorità, atto) quasi coincide con quella del capitolo 1, non ancora approvato: condizione, nel passaggio editoriale del 6 (o del 1, se viene prima) una delle due prime frasi cambia forma."
+      "justification": "La prima frase resta sul pagamento (410 fiorini), senza data in testa né autorità come soggetto: la forma che la condizione vietava non c'è. «chiusa da una sentenza il 12 dicembre 1439», tornato nella seconda frase togliendo il giudice (R-03), è un participio in una subordinata che dice la fonte, e «chiudere una causa» è il verbo piano per una lite. Correzione consigliata a costo zero (L1: «decisa da una sentenza»), perché la condizione nominava proprio questo verbo."
     },
     {
       "kind": "opening",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Tipo diverso: il 13 apre su una scena costruita su un'assenza e dà la data in fondo al paragrafo; il 6 apre su un documento e la data appartiene al documento, unico punto d'appoggio di una vita nota solo da atti. Resta l'avviso per il capitolo 14 (tre capitoli su tre con una data piena nel primo paragrafo)."
+      "justification": "Data piena nel primo paragrafo in tre capitoli su tre: qui appartiene al documento e sta in fondo alla seconda frase, nel 13 chiude un paragrafo di scena. Come nella nota delle 13:15."
     },
     {
       "kind": "structure",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Apertura a metà vita, poi la nascita, poi avanti: nel 6 il passo indietro è un solo paragrafo e segue l'ordine della certezza (prima gli atti di Strasburgo, poi l'anno di nascita, che è tradizione); nell'ordine del libro il lettore lo incontra qui per primo. Avviso: due capitoli pilota su tre, i prossimi non lo prendano per abitudine."
+      "justification": "Apertura a metà della vita e passo indietro non dichiarato fino alla nascita, ora in una sola frase: segue l'ordine della certezza (prima gli atti, poi l'anno di nascita, che è tradizione); nel 13 il passo indietro è dichiarato e viene dopo il filo industriale."
     },
     {
       "kind": "structure",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Il parallelo dei «due registri» è locale (1457-1468, tre paragrafi) e nasce dai documenti: la stampa vi entra con nomi altrui mentre l'uomo si assottiglia. Non sono due conseguenze della stessa persona, che è la forma propria del 13; differenza esaminata nella struttura validata e nei due passaggi leggeri sul 13."
+      "justification": "Il tratto parallelo «Due registri» è locale e nasce dai documenti; nel 13 il parallelo regge tutto il capitolo."
     },
     {
-      "kind": "device",
-      "other_chapter": "13",
+      "kind": "structure",
+      "other_chapter": "1",
       "justified": true,
-      "justification": "L'assenza («Gutenberg non c'è», il nome che manca dai libri) è la condizione documentaria del protagonista e il problema dell'attribuzione; il 6 ne è l'origine e il registro del 13 chiama l'uso del 13 un'eco del 6. Nel 13 l'assenza misura invece chi c'era a ogni passo. Due capitoli la usano: non torni in un terzo."
+      "justification": "Sezioni titolate e note: è la forma che STYLE_BIBLE.md § Forma prescrive per tutto il libro; qui nessun paragrafo fuori sezione, contro i sei del capitolo 1 e i quattro del 13."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Il paragrafo della posta in gioco, presto, è invariato e senza frase di metodo: il filo del conto mostra il criterio senza enunciarlo, come chiede PRD.md § 4.1."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "1",
+      "justified": false,
+      "justification": "Non giustificata. L'ultima frase ora apre, dopo i due punti, un elenco di tre voci che ricopia quasi parola per parola la posta in gioco del quinto paragrafo (strumenti in pegno, denaro di un altro, Bibbia attribuita) e chiude in cerchio sul debitore del titolo: è la mossa della chiusa del capitolo 1 (in cerchio sull'apertura e sul titolo, con un elenco) nello stesso punto. Il PASS delle 13:15 reggeva sull'assenza di questi tratti (righe 9 e 16), e la nota delle 11:52 chiedeva di dire perché a ogni ritorno al conto. Il rilievo R-13 del lettore è una ragione per ricongiungere, non per questa forma: il ricongiungimento si fa con un solo dettaglio attribuito (A1-2). Nessuna fase ha confrontato la forma con il capitolo 1; il Reviewer, l'unico che l'ha fatto, la dà come sintesi e come eco. Per sbloccare: proposta A1 del Reviewer."
     },
     {
       "kind": "ending",
       "other_chapter": "13",
       "justified": true,
-      "justification": "La memoria come ultima sezione risponde alla domanda del capitolo (il nome manca dai libri e sta nella memoria) ed è un'attribuzione contesa (Trithemius su parola di Schöffer, Coster); nel 13 è un atto di colleghi contro un divieto. L'ultima frase è di altro tipo: un dibattito fra storici, non una persona."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "13",
-      "justified": true,
-      "justification": "Il silenzio della fonte («X, [la fonte] non lo dice»): obbligo di raccontare la lacuna (STYLE_BIBLE, Concretezza narrativa), e ogni frase porta un silenzio diverso su un punto da cui dipende l'attribuzione. Esaminato dai due passaggi sul 13 e dal Reviewer (R7), che ne assegnano il diradamento al passaggio editoriale del 6 (proposte D1-D4): condizione registrata."
+      "justification": "La memoria come ultima sezione, con gli onori postumi nell'ultimo paragrafo: il nome manca dai libri e la memoria è il luogo dove l'attribuzione nasce. Che la chiusa paghi la domanda dell'apertura lo chiede STYLE_BIBLE.md § Forma a ogni capitolo; il 13 lo fa con un'altra persona e un accostamento, senza elenco."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "Stesso silenzio della fonte nel capitolo 1 («da quando, non lo dicono»; «i manoscritti non lo dicono»): stessa giustificazione e stessa condizione della ripetizione con il 13."
+      "justification": "La lacuna dislocata torna una sola volta («Che cosa si facesse con la pressa e con le forme, i verbali non lo dicono»), sul silenzio che conta di più nella prima sezione: è il caso che la condizione ammetteva (diradarla ai silenzi che cambiano la comprensione; la nota delle 11:52 accettava fino a quattro). La sagoma quasi uguale a quella del capitolo 1 sui manoscritti non serve: A2 del Reviewer, anche minima, dà la forma diretta a costo zero."
     },
     {
       "kind": "device",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Le antitesi «X, non Y» sullo statuto di un'affermazione applicano le regole sui numeri e separano la lettura di uno studioso dal documento (De Vinne sul pegno, su Humery, l'argomento dell'alfabeto), che è la linea del capitolo. Il registro del 13 ha deciso che la formula la tiene il 13 e che il 6 la vari nel passaggio editoriale: condizione registrata, almeno per le antitesi sulle cifre."
+      "justification": "Stessa cadenza nel 13 («le tonnellate non lo dicono»): un'occorrenza sola nel 6, sul silenzio centrale della prima sezione, come per il capitolo 1."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "Stessa forma nel capitolo 1 («Sono ricostruzioni fatte su quote e registri, non conteggi»): stessa giustificazione e stessa condizione."
+      "justification": "«Del suo lavoro resta [...] una carta scritta da un altro» ha la forma dell'inventario del capitolo 1, ma introduce un solo documento, la ricevuta di Humery, come ultima traccia materiale chiesta dal rilievo R-10; non fa l'inventario delle prove. Correzione consigliata (B4), perché dentro il capitolo ciò che resta di lui è ora detto tre volte."
     },
     {
       "kind": "device",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Il richiamo «lo stesso [...] che»: i due più forti sono accostamenti che portano informazione (§ Ironia: Adolfo II saccheggia Magonza nel 1462 e nomina Gutenberg cortigiano nel 1465; i francescani ospitano la lite e poi la tomba), stanno a metà del testo e il 6 non chiude su un richiamo. Avviso: gli altri quattro si alleggeriscano nel passaggio editoriale."
+      "justification": "«conta chi parla» è locale: annuncia che i testimoni che seguono hanno un interesse, e il paragrafo lo mostra subito (Zell, Schöffer, «una versione interessata»). Nel 13 «conta chi c'era e chi no» enuncia il metodo nella posta, e la sua proposta 8 la toglie; nell'ordine del libro viene prima il 6."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "L'assenza: il 6 ne è l'origine nell'ordine del libro, e qui è la condizione documentaria del protagonista. Il conto è salito da sei a otto, oltre il massimo del Reviewer: A1 e B12 lo riportano a sei. Non torni in un terzo capitolo."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Il «noi» del narratore è la voce che STYLE_BIBLE.md prescrive, con verbi diversi da «Torniamo» e «Saltiamo» del 13."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Il richiamo con «lo stesso» porta un'informazione (chi saccheggiò è chi pagò; il refettorio e la sepoltura) e non chiude il capitolo; come nei passaggi precedenti."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "La dichiarazione di perimetro con il «qui» («che qui non si racconta») è giustificata per la funzione: impedisce di leggere il silenzio sull'Asia come «nulla cambiò» e dà la risposta onesta. La forma va cambiata nel passaggio editoriale, come ha deciso il registro del 13 (proposta D7): condizione registrata. Il lint del runner non copre questa forma."
+      "justification": "La frase breve che attribuisce qui riguarda una proprietà o un debito, non una decisione, e nessuna chiude il capitolo; come nei passaggi precedenti."
     },
     {
       "kind": "device",
       "other_chapter": "13",
       "justified": true,
-      "justification": "La frase breve che attribuisce un atto risponde alla domanda del libro, chi fece che cosa; nel 6 riguarda denaro e proprietà (i segreti, il denaro di Gelthus, le scelte di Manuzio), varia nella forma e non chiude il capitolo. Avviso: non diventi la cadenza fissa di fine paragrafo."
+      "justification": "Il contratto come prova del controllo è la funzione che BOOK_ARCHITECTURE.md assegna al capitolo (tecnica, debito e mercato); nessuno dei due capitoli rispiega il concetto."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "Stessa mossa del capitolo 1 («La decisione era della corte.»): stessa giustificazione; nessuna frase del 6 comincia con «La decisione»."
+      "justification": "L'accostamento senza commento è l'ironia che STYLE_BIBLE.md prescrive, sempre fra fatti del registro."
     },
     {
       "kind": "device",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Il contratto come prova del controllo è la funzione assegnata al capitolo 6 da BOOK_ARCHITECTURE.md (tecnica, debito e mercato): qui il debito è l'unica traccia di un'officina senza documenti tecnici, nel 13 i contratti mostrano un acquirente prima del processo. Nessuno dei due rispiega il concetto."
+      "justification": "Le stime date con il loro intervallo e i loro autori sono il metodo del libro e il modo più piano di dirle, senza figura retorica."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "La domanda indiretta in testa alla frase ha funzioni diverse (lacuna, statuto di un'affermazione, domanda del capitolo); la più vicina al 13 («Quanto lavoro ci fosse [...]») la toglie la B7 del Reviewer. Avviso già dato alle 13:15."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "«Dunque» e «quindi» sono connettivi comuni, quattro in 3.975 parole, e nessuno chiude il capitolo."
     }
   ]
 }

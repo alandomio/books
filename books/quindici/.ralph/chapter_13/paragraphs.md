@@ -13,7 +13,7 @@ Il giorno dopo Haber scrisse alla BASF. È una lettera di lavoro, scritta a chi 
 Da quelle gocce discende un'industria, quella dei fertilizzanti azotati, e con essa l'affermazione che Haber avrebbe reso possibile nutrire metà dell'umanità. Meno di sei anni dopo, a nord di Ypres, lo stesso Haber aveva sul campo la direzione tecnica di un attacco con il cloro. Il pane e il gas passano per la stessa persona, ma non sempre per le stesse mani, e per sapere che cosa fu suo conta chi c'era e chi no, a ogni passo. Il 2 luglio 1909 mancava l'uomo che avrebbe dato il secondo nome al processo. La BASF, invece, c'era già.
 
 [P05]
-Mittasch e Kranz non erano a Karlsruhe come ospiti. Il 6 marzo 1908 Haber aveva firmato con l'impresa di Ludwigshafen due contratti: la prova si fece su un processo che, prima ancora di funzionare, aveva già un acquirente. Haber, a sua volta, aveva riconosciuto a Le Rossignol il 40% dei profitti tecnici.[^4] Le Rossignol aveva fatto con lui le misure dell'anno prima e faceva con lui la prova di quel giorno. Quale parte dell'apparato si debba alle sue mani e quale a quelle di Haber resta da stabilire; la sua quota, invece, è scritta in un accordo.
+Mittasch e Kranz non erano a Karlsruhe come ospiti. Il 6 marzo 1908 Haber aveva firmato con l'impresa di Ludwigshafen due contratti: la prova si fece su un processo che, prima ancora di funzionare, aveva già un acquirente. Haber, a sua volta, aveva riconosciuto a Le Rossignol il 40% dei profitti tecnici.[^4] Le Rossignol aveva fatto con lui le misure dell'anno prima e faceva con lui la prova di quel giorno.
 
 [P06]
 ## L'azoto
@@ -49,7 +49,7 @@ Il terzo era il catalizzatore. L'osmio della prova di Karlsruhe non poteva alime
 Il 9 settembre 1913, a Oppau, entrò in funzione il primo impianto industriale di ammoniaca sintetica. Nel 1914 produceva circa 8.000 tonnellate l'anno di azoto fissato.[^10]
 
 [P17]
-Da quel momento il legame di Haber con il processo passò per i contratti. Dal 1913 gli spettava un compenso per ogni chilo di ammoniaca prodotta; nel 1923 i contratti furono liquidati, e Haber entrò nel consiglio della BASF.[^11] In fabbrica il processo lo avevano portato Bosch e Mittasch; a Haber, fino al 1923, andavano da uno a un pfennig e mezzo per ogni chilo che ne usciva.
+Da quel momento il legame di Haber con il processo passò per i contratti. Dal 1913 gli spettavano da uno a un pfennig e mezzo per ogni chilo di ammoniaca prodotta; nel 1919 la quota scese a 0,8 pfennig, con pagamento differito, e nel 1923, quando l'inflazione l'aveva ridotta quasi a nulla, i contratti furono liquidati e Haber entrò nel consiglio della BASF.[^11] In fabbrica il processo lo avevano portato Bosch e Mittasch; a Haber spettava un compenso per ogni chilo che ne usciva.
 
 [P18]
 ## Breslavia, Karlsruhe, Dahlem
@@ -172,7 +172,7 @@ Hermann Haber, il figlio, visse in Francia negli anni Trenta. Dopo l'occupazione
 Dopo la guerra l'istituto di Dahlem, che Haber aveva diretto dal 1911 al 1933, prese il suo nome, per iniziativa di Max von Laue.[^32] A Berlino, però, lo si era già ricordato una volta, contro un divieto. Il 29 gennaio 1935, un anno dopo la morte, Planck lo commemorò alla Harnack-Haus. Il ministero di Rust aveva vietato la cerimonia, e Planck la tenne lo stesso. Il discorso lo pronunciò Otto Hahn, lo stesso Hahn che era stato fra gli scienziati dei reparti speciali del gas.
 
 [P58]
-[^1]: La partenza di Bosch dopo il cedimento del bullone e la presenza di Kranz le riferiscono Vaclav Smil, «Detonator of the population explosion», *Nature* 400, 29 luglio 1999, p. 415, e Benjamin Johnson, *Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery*, Springer, 2022, capp. 11.1.6 e 12. La lettera del 3 luglio 1909 nomina espressamente Mittasch.
+[^1]: Il cedimento del bullone e la partenza di Bosch li riferiscono Vaclav Smil, «Detonator of the population explosion», *Nature* 400, 29 luglio 1999, p. 415, e Benjamin Johnson, *Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery*, Springer, 2022, cap. 12, p. 151; la presenza di Kranz la riferisce il solo Johnson, nella stessa pagina. La lettera del 3 luglio 1909 nomina espressamente Mittasch.
 
 [P59]
 [^2]: La lettera è conservata nell'archivio della BASF a Ludwigshafen; Smil ne ha pubblicato un passo, con un taglio, su *Nature* 400, 1999, p. 415. Resa in italiano da quella versione, dice: «Ieri abbiamo cominciato a far funzionare il grande apparato per l'ammoniaca con circolazione del gas, in presenza del dottor [Alwin] Mittasch, e siamo riusciti a tenerlo in funzione per circa cinque ore senza interruzione. Per tutto questo tempo ha funzionato correttamente e ha prodotto ammoniaca liquida di continuo […] Tutte le parti dell'apparato erano a tenuta e funzionavano bene, cosicché era facile concludere che l'esperimento poteva essere ripetuto».
@@ -181,7 +181,7 @@ Dopo la guerra l'istituto di Dahlem, che Haber aveva diretto dal 1911 al 1933, p
 [^3]: Nella lezione per il Nobel del 2 giugno 1920 (p. 337) Haber parlò di circa il 5% di ammoniaca e di «alcuni grammi» l'ora per ogni centimetro cubo di camera riscaldata, ma come risultati generali ottenuti a 200 atmosfere, non come resa della prova del 2 luglio. Alcune sintesi più recenti scrivono circa 80 grammi l'ora, altre circa 125 millilitri: per l'ammoniaca liquida sono la stessa quantità, data in peso o in volume. Smil riferisce le cinque ore di produzione continua, Johnson (pp. 151-152) le gocce di liquido per diverse ore; nessuno dei due dà per quel giorno una cifra oraria.
 
 [P61]
-[^4]: I contratti del 6 marzo 1908 e l'accordo separato con Le Rossignol sono ricostruiti da Johnson, *Making Ammonia*, cap. 12, p. 150.
+[^4]: I contratti del 6 marzo 1908 e l'accordo separato con Le Rossignol sono ricostruiti da Johnson, *Making Ammonia*, cap. 12, pp. 150 e 152.
 
 [P62]
 [^5]: Le due frasi di Crookes sono rese dall'inglese; le riporta Johnson, *Making Ammonia*, capp. 4 e 6, che cita il testo del discorso.
@@ -190,19 +190,19 @@ Dopo la guerra l'istituto di Dahlem, che Haber aveva diretto dal 1911 al 1933, p
 [^6]: Questi particolari li ricostruisce Johnson, *Making Ammonia*, cap. 9, p. 80. Haber, nella lezione per il Nobel del 1920 (p. 339), ne disse meno: che già nel 1901 Le Chatelier aveva considerato gli effetti della temperatura e della pressione, che dopo l'insuccesso dei primi tentativi aveva lasciato perdere, e che aveva affidato le sue considerazioni a un oscuro brevetto francese, preso sotto un nome straniero.
 
 [P64]
-[^7]: Il processo di Frank e Caro lavorava a circa 1100 °C ed era in produzione dal 1905; nel 1913 fissò 24.000 tonnellate di azoto. Quello di Birkeland ed Eyde lavorava fra 2000 e 3000 °C, era in funzione dal 1904 e non andava oltre 16 grammi di azoto per ogni kilowattora; nel 1913 fissò 15.000 tonnellate di azoto. Johnson, *Making Ammonia*, capp. 4 e 9, pp. 77-80.
+[^7]: Il processo di Frank e Caro lavorava a circa 1100 °C ed era in produzione dal 1905; nel 1913 fissò 24.000 tonnellate di azoto. Quello di Birkeland ed Eyde lavorava fra 2000 e 3000 °C, era in funzione dal 1904 e, come ricordò Haber nella lezione per il Nobel del 1920 (p. 331), non andava oltre 16 grammi di azoto per ogni kilowattora; nel 1913 fissò 15.000 tonnellate di azoto. Per i processi e le cifre del 1913, Johnson, *Making Ammonia*, capp. 4 e 9, pp. 77-80 e 89.
 
 [P65]
 [^8]: Nel 1905 Haber aveva pubblicato *Thermodynamik technischer Gasreaktionen*, sulla termodinamica delle reazioni fra gas nell'industria. A 1000 °C Nernst dava lo 0,0031% di ammoniaca, Haber lo 0,0048%. Le misure del 1908 di Haber e Le Rossignol furono fatte a pressioni fra 22,35 e 30 atmosfere. Johnson, *Making Ammonia*, capp. 6 e 11.1.1-11.1.6; Haber, lezione Nobel, p. 336.
 
 [P66]
-[^9]: Carl Bosch, lezione Nobel del 21 maggio 1932, pp. 199-201; sul lavoro di Mittasch anche Johnson, *Making Ammonia*, cap. 7. Le prove di Mittasch furono condotte su 20-24 forni.
+[^9]: Carl Bosch, lezione Nobel del 21 maggio 1932, pp. 198-209; il nome *Bosch holes* e il lavoro di Mittasch vengono da Johnson, *Making Ammonia*, cap. 7, pp. 60-63. Le prove di Mittasch furono condotte su 20-24 forni.
 
 [P67]
 [^10]: Le 8.000 tonnellate di azoto erano contenute in circa 36.000 tonnellate di solfato d'ammonio. Smil, *Nature* 400, 1999, p. 415; Johnson, *Making Ammonia*, capp. 7 e 9.
 
 [P68]
-[^11]: Le cifre vengono da Johnson, *Making Ammonia*, cap. 12, p. 150. I contratti del 6 marzo 1908 furono rinegoziati alla fine dello stesso anno: 23.000 marchi l'anno per dieci anni, 8.000 marchi in una volta per la sintesi diretta, il 10% dei profitti netti. Nel 1913 diventarono il compenso per chilo di ammoniaca.
+[^11]: Le cifre vengono da Johnson, *Making Ammonia*, cap. 12, pp. 150, 152-153. I contratti del 6 marzo 1908 furono rinegoziati alla fine dello stesso anno: 23.000 marchi l'anno per dieci anni, 8.000 marchi in una volta per la sintesi diretta, il 10% dei profitti netti. Nel 1913 diventarono un compenso da 1 a 1,5 pfennig per chilo di ammoniaca. Nel 1919 la quota fu ridotta a 0,8 pfennig al chilo, con pagamento differito: Haber temeva la confisca dei beni per le accuse di crimini di guerra. Nel 1923 l'iperinflazione l'aveva resa quasi priva di valore, e i contratti furono liquidati con un compenso una tantum, il cui ammontare, scrive Johnson a p. 153, non è noto, e con un posto remunerato nel consiglio della BASF.
 
 [P69]
 [^12]: Le sorellastre si chiamavano Else, Helene e Frieda. I loro nomi, come quelli di Paula Haber e di Hedwig Hamburger, vengono da schede biografiche e genealogiche (Leo Baeck Institute, Davidson Institute, Geni) più che dalle biografie scientifiche.
@@ -223,7 +223,7 @@ Dopo la guerra l'istituto di Dahlem, che Haber aveva diretto dal 1911 al 1933, p
 [^17]: Il rilascio cominciò alle 17 ora di Greenwich, presso Langemarck e Gravenstafel; le bombole aperte furono 5.730, su un fronte di circa sei chilometri. I reparti speciali sarebbero diventati il *Pionierregiment 35*. Friedrich e James, pp. 27-30; per il reggimento e le divisioni colpite, le schede del Canadian War Museum e di Visit Flanders Fields sulla seconda battaglia di Ypres.
 
 [P75]
-[^18]: Fra gli scienziati di quei reparti c'erano anche James Franck, Gustav Hertz e Hans Geiger. Friedrich e James, pp. 27-30.
+[^18]: Fra gli scienziati di quei reparti c'erano anche James Franck, Gustav Hertz e Hans Geiger. Friedrich e James, pp. 31-32.
 
 [P76]
 [^19]: Friedrich e James (p. 28) riferiscono circa 1.000 morti e circa 5.000 feriti; Johnson scrive di «centinaia» di morti e di migliaia di feriti; i primi resoconti alleati, che l'Encyclopædia Britannica riporta, arrivano fino a circa 5.000 morti.
@@ -235,10 +235,10 @@ Dopo la guerra l'istituto di Dahlem, che Haber aveva diretto dal 1911 al 1933, p
 [^21]: Bretislav Friedrich e Dieter Hoffmann, «Clara Haber, nee Immerwahr (1870–1915): Life, Work and Legacy», *Zeitschrift für Anorganische und Allgemeine Chemie*, 2016, e il saggio del 2017 in *One Hundred Years of Chemical Warfare*, pp. 54-63. Le lettere del 1915 sono quella di Edith Hahn del 5 maggio e quelle di Lise Meitner del 6 e del 9 maggio; le lettere precedenti di Clara sono indirizzate ad Abegg (1909) e a Tamaru (15 gennaio 1915).
 
 [P79]
-[^22]: Il cantiere di Leuna si aprì nel maggio 1916, la produzione cominciò nell'aprile 1917. Werner Abelshauser e altri, *Die BASF: Eine Unternehmensgeschichte*, C.H. Beck, 2002; Johnson, *Making Ammonia*, capp. 7, 8 e 12; Friedrich e James, pp. 28-29.
+[^22]: Il cantiere di Leuna si aprì nel maggio 1916, la produzione cominciò nell'aprile 1917. Werner Abelshauser e altri, *Die BASF: Eine Unternehmensgeschichte*, C.H. Beck, 2002; Johnson, *Making Ammonia*, capp. 7, 8, 9 (p. 89) e 12; Friedrich e James, pp. 29-30.
 
 [P80]
-[^23]: Di fosgene la Germania ne produsse 18.100 tonnellate. I numeri dell'istituto e della produzione sono di Friedrich e James, pp. 31-38.
+[^23]: Di fosgene la Germania ne produsse 18.100 tonnellate. I numeri dell'istituto e della produzione sono di Friedrich e James, pp. 33-35 e 40, e Tabella 2 a p. 41.
 
 [P81]
 [^24]: Friedrich e James riprendono i dati di Prentiss, del 1937.
@@ -247,7 +247,7 @@ Dopo la guerra l'istituto di Dahlem, che Haber aveva diretto dal 1911 al 1933, p
 [^25]: In tedesco *Im Frieden der Menschheit, im Kriege dem Vaterland*. Friedrich e James, p. 30 e nota 3, che rinvia a un testo di Haber del 1920 in *Die chemische Industrie*; Friedrich e Hoffmann, 2017, p. 54 e nota 9, richiamano la massima allo stesso modo.
 
 [P83]
-[^26]: Fritz Haber, *Fünf Vorträge aus den Jahren 1920-1923*, Springer, 1924; Friedrich e James, pp. 34-37; Johnson, *Making Ammonia*, cap. 8, pp. 67-68.
+[^26]: Fritz Haber, *Fünf Vorträge aus den Jahren 1920-1923*, Springer, 1924; Friedrich e James, pp. 40-41; Johnson, *Making Ammonia*, cap. 8, pp. 67-68.
 
 [P84]
 [^27]: Il Protocollo entrò in vigore l'8 febbraio 1928.

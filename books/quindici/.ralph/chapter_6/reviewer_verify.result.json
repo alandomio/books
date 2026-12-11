@@ -2,14 +2,14 @@
   "schema_version": 1,
   "chapter": "6",
   "phase": "reviewer_verify",
-  "input_sha256": "1f92560fde95e50bbde0f6560a4fd3b7f6c76e390af9d15eddae6aa5986ff191",
+  "input_sha256": "697094ddaab6d1ebb38b0f29f3ea35b9bad7f2da4e77f098172781cf690583be",
   "mode": "VERIFY",
   "verdict": "PASS",
   "scores": {
-    "narrative_structure": 8,
-    "language_voice": 7,
+    "narrative_structure": 7,
+    "language_voice": 8,
     "factual_accuracy": 9,
-    "reader_alignment": 7,
+    "reader_alignment": 8,
     "concreteness_integrity": 9,
     "originality_contribution": 8
   }

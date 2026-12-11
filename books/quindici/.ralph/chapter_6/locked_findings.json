@@ -1,0 +1,32 @@
+{
+  "approved_sha": "e3fc9a961e33bd6cea58713143556710d7409263bad51f36f736ed4964a37f37",
+  "approved_words": 4288,
+  "findings": [
+    {
+      "id": "B-01",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C13",
+        "C14"
+      ],
+      "quote": "Una combinazione di punzoni, matrici, forma a mano, lega e torchio che le misure trovano già evoluta, in una Bibbia che gli storici attribuiscono alla sua officina e che non porta il suo nome.",
+      "problem": "In the newly written closing paragraph P57, placed directly under the topic sentence 'I documenti permettono meno, e lo permettono con precisione.', this sentence introduces two regressions against approved_text.md, the ledger (C13, C14), and the verified original paper (Rangel & Alabert 2010, arXiv:1002.0140, § 6 & § 8): (1) it drops the 'ricostruita dagli oggetti' qualification required by C13 (narrative_label: ricostruzione; no 1450-1455 workshop manual or tool survives), presenting the five-element technical suite as established with precision by 'i documenti'; (2) by expanding the antecedent of 'che le misure trovano già evoluta' to the explicit five-item list 'punzoni, matrici, forma a mano, lega e torchio', it states that modern measurements found the hand mould, alloy, and screw press already evolved, whereas Rangel & Alabert (2010, § 8) measured only 21 'a's and 10 'i's on a 2004 microfilm of one page of the Seville B42 and concluded solely that 'matrix construction was quite evolved' (noting tools for outer contours are not so clear, and measuring neither hand mould, alloy, nor press).",
+      "fix": "In P57, distinguish documentary evidence from material reconstruction, restore the 'ricostruzione' qualification for the technical combination (C13), and limit 'che le misure trovano già evoluta' specifically to matrix construction (C14) — e.g.: 'I documenti e gli oggetti permettono meno, e lo permettono con precisione. ... Una combinazione di punzoni, matrici, forma a mano, lega e torchio ricostruita dagli oggetti, con una costruzione delle matrici che le misure trovano già evoluta, in una Bibbia che gli storici attribuiscono alla sua officina e che non porta il suo nome.'",
+      "accepted_text": [
+        "I documenti e gli oggetti permettono meno, e lo permettono con precisione. Un uomo che a Strasburgo si faceva pagare i suoi segreti e a Magonza lavorava con il denaro di Fust, dicendo suoi gli strumenti che a Fust stavano in pegno. Una combinazione di punzoni, matrici, forma a mano, lega e torchio ricostruita dagli oggetti, con una costruzione delle matrici che le misure trovano già evoluta, in una Bibbia che gli storici attribuiscono alla sua officina e che non porta il suo nome. Due lavoranti con un nome, mandati a sentire e a vedere il giorno in cui si facevano i conti. Alla fine, grano e vino da un arcivescovo, e forme, caratteri e strumenti che risultavano di un altro. Ciò che venne dopo, dalle 205 città di Dittmar ai *libelli portatiles* di Manuzio, lo fecero altri, con quella tecnica e con il proprio lavoro."
+      ]
+    }
+  ],
+  "invalidated_claims": [
+    "C02",
+    "C03",
+    "C06",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C22",
+    "C25",
+    "C29"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "chapter": "6",
+  "phase": "editorial_check",
+  "input_sha256": "524b0625aa00eb4d9655ec62525702c29816d3e19679b7ee10c8766d2a9e158f",
+  "verdict": "BLOCKING",
+  "blocking": 4,
+  "advisory": 3,
+  "findings_by_class": {
+    "manuscript_error": 6,
+    "dossier_misreading": 0,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 1
+  },
+  "sources_checked": [
+    "C02: Checked Karl Schorbach (1900, Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, Internet Archive festschriftzumfu00hart_0) directly: verified Nr. XII (pp. 228-235) contains only the 1441 Karle surety, Nr. XIII (pp. 235-241) contains the 17 Nov 1442 loan of 80 pounds with Martin Brechter, Nr. XIV (pp. 241-243) records the Helbelingzoll up to 12 Mar 1444, and Nr. XVII (pp. 246-247) records Gutenberg's interest payments from 1444/45 through 1457/58; also checked De Vinne (1876, Ch. 20, Wikisource) on the 12 Mar 1434 Nicolaus letter and 1441/1442 dates",
+    "C03: Checked De Vinne (1876, Ch. 20, Wikisource) directly on the 1439 Dritzehn trial testimony (160 + 250 = 410 florins and five-year contract)",
+    "C05, C06: Checked SUB Göttingen Helmasperger Notarial Instrument (2° Cod. Ms. hist. lit. 123 Cim., gutenbergdigital.de) directly: Middle High German transcription (Z. 17-69), English/German summaries (notar_1.htm), and Ferdinand Geldner's Kommentar 1-5 (geldnot1.htm-geldnot5.htm), verifying Fust's complaint on 800 + 800 florins (Z. 23-28), Gutenberg's recorded objection that he had not received all of the first 800 florins (Z. 44-45), Fust's oath on 1,550 florins (Z. 59-64), and Geldner's Kommentar 5 noting two competing explanations for the 50-florin discrepancy between 1,600 and 1,550",
+    "C09: Checked De Vinne (1876, Ch. 22, Wikisource) directly on the Oct 28, 1462 sack of Mainz (~500 killed) and rival Archbishop Adolf II of Nassau",
+    "C11: Checked De Vinne (1876, Ch. 22, Wikisource) directly on Conrad Humery's 26 Feb 1468 receipt ('which materials belonged and still belong to me') and De Vinne's financing hypothesis; checked Seymour de Ricci ('Gutenberg, Johann', Enciclopedia Italiana, 1933, treccani.it) verbatim, verifying de Ricci never mentions the 1468 receipt and states 'Dopo la sua morte i caratteri da lui adoperati furono acquistati da Konrad Humery'",
+    "C13, C14: Checked Luz Ma. Rangel & Aureli Alabert (2010, arXiv:1002.0140 full PDF) directly: § 1 (Zedler 1929), § 2.2 ('well established by 1470'), § 6 (2004 Seville microfilm), and § 8 ('matrix construction was quite evolved')",
+    "C16: Checked De Vinne (1876, Ch. 21, Wikisource) directly on unbound B42 sale prices (12 guilders to 60 crowns)",
+    "C17: Checked Seymour de Ricci ('Gutenberg, Johann', Enciclopedia Italiana, 1933, treccani.it) verbatim for 'parecchie \"lettere d'indulgenza\" degli anni 1454 e 1455 e, con maggiore probabilità, un grosso volume, il Catholicon, stampato nel 1460'",
+    "C21: Checked De Vinne (1876, Ch. 24-25, Wikisource) directly on Heinrich Keffer at Nuremberg ('is supposed to have established himself as a printer at Nuremberg about 1469', first imprint 1473), John de Spira, Ulrich Gering, and William Caxton",
+    "C25, C27: Checked Jared Rubin (May 2012, MPRA Paper 34294 full PDF) directly for the +52.1 percentage point IV estimate by 1530 using only distance from Mainz as instrument and Spitz (1985) 300,000 copies of Luther's first 30 publications; checked Jeremiah E. Dittmar & Skipper Seabold (2019, LSE CEP Discussion Paper 1600 full PDF) directly for 'very limited evidence' on political decentralization and the use of printer deaths as exogenous variation",
+    "C29: Checked De Vinne (1876, Ch. 22-23, Wikisource) directly on Lignamine (Rome 1474 under year 1458), Palmer (1474), Trithemius (<1490 in Ch. 22 vs ~1514 Annales Hirsaugienses in Ch. 23, calling Fust 'first inventor' and crediting Schöffer with type-founding), and Wimpheling (1499)"
+  ],
+  "inaccessible_sources": [
+    "C19: Allan H. Stevenson's full watermark studies on block-books (1965-1967) were not accessible in full text, so not counted as verified"
+  ],
+  "invalidated_claims": [],
+  "locked_findings": {
+    "B-01": "cut"
+  },
+  "findings": [
+    {
+      "id": "B-01",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C02"
+      ],
+      "paragraphs": [
+        "P62"
+      ],
+      "quote": "Il secondo, il solo prestito proprio di Gutenberg con il Capitolo, era di 80 libbre, del 17 novembre 1442, con Martin Brechter come condebitore. Le date sono nell'edizione dei documenti su Gutenberg curata da Karl Schorbach, «Die urkundlichen Nachrichten über Johann Gutenberg» (1900), Nr. XII, pp. 228-235; i pagamenti nei libri contabili del Capitolo sono al Nr. XVII, pp. 246-247.",
+      "problem": "Moving the 17 November 1442 loan (80 pounds, with Martin Brechter) into footnote [^4] directly above 'Le date sono... Nr. XII, pp. 228-235' without adding Schorbach's locator for the 1442 deed makes the citation factually wrong: as confirmed both in C02 and in Schorbach (1900) directly, Nr. XII (pp. 228-235) contains only the 1441 Karle surety, whereas the 17 November 1442 loan is Nr. XIII (pp. 235-241). Dropping 'l'altro garante' before 'il cavaliere Luthold von Ramstein' in the same note also obscures Ramstein's role.",
+      "fix": "Update the Schorbach citation in P62 to include both deeds: 'Nr. XII, pp. 228-235, e Nr. XIII, pp. 235-241' (and optionally restore 'l'altro garante,' before 'il cavaliere Luthold von Ramstein')."
+    },
+    {
+      "id": "B-02",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C05",
+        "C06"
+      ],
+      "paragraphs": [
+        "P34"
+      ],
+      "quote": "I due anticipi da 800 fiorini sono ciò che Fust aveva dato; i 1.550 sono ciò che dice di aver preso a sua volta a prestito.",
+      "problem": "Added in the editorial pass and absent from both approved_text.md and the ledger (C05, C06), this sentence asserts without attribution that Fust actually paid both 800-florin advances (1,600) while contrasting that asymmetrically with 'ciò che dice di aver preso a sua volta a prestito' (1,550), presenting one unverified hypothesis as the settled explanation for the 50-florin gap. Direct verification of SUB Göttingen 2° Cod. Ms. hist. lit. 123 Cim. (Z. 44-45) and Ferdinand Geldner's Kommentar 5 (cited in C06) shows Gutenberg formally disputed having received all of the first 800 florins ('nit alle vnd alßbalde'), and Geldner explicitly treats the 50-florin discrepancy between Fust's 1,600 complaint and his 1,550 oath as unresolved between two hypotheses (50 florins from Fust's own funds vs. incomplete disbursement of the first 800 florins as Gutenberg claimed).",
+      "fix": "Attribute the two 800-florin sums to Fust's claim and leave the 50-florin gap unresolved as in the instrument — e.g.: 'I due anticipi da 800 fiorini sono le somme che Fust sosteneva di avergli versato (Gutenberg contestava di aver ricevuto subito e per intero i primi 800); i 1.550 sono ciò che Fust giura di aver preso a sua volta a prestito, con uno scarto di 50 fiorini che l'atto non spiega.'"
+    },
+    {
+      "id": "B-03",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C11"
+      ],
+      "paragraphs": [
+        "P43"
+      ],
+      "quote": "De Vinne ne ricava che Humery avesse finanziato una nuova officina di Gutenberg dopo il 1455; de Ricci, che li avesse acquistati dopo la morte.",
+      "problem": "Replacing '; è una sua interpretazione.' (approved_text.md) with the elliptical clause '; de Ricci, che li avesse acquistati dopo la morte.' under the governing verb 'ne ricava' (whose antecedent is 'La ricevuta' of 26 Feb 1468) falsely claims that Seymour de Ricci inferred a post-mortem purchase from the 1468 receipt and removes the explicit caveat that De Vinne's reading is an interpretation. Direct verification of de Ricci (1933, Enciclopedia Italiana, treccani.it) shows he never mentions the 1468 receipt, speaks only of 'i caratteri da lui adoperati', and states they were purchased after Gutenberg's death — a statement that conflicts with, rather than derives from, the 26 Feb 1468 receipt (which states the forms, types and tools 'belonged and still belong to me').",
+      "fix": "Break the ellipsis under 'ne ricava', restore the conjectural caveat for De Vinne, and separate de Ricci's 1933 statement from the 1468 receipt — e.g.: 'De Vinne ne ricava, per ipotesi, che Humery avesse finanziato una nuova officina di Gutenberg dopo il 1455; nella voce dell'Enciclopedia Italiana del 1933, invece, Seymour de Ricci scrive — senza citare la ricevuta — che dopo la morte di Gutenberg i suoi caratteri furono acquistati da Humery.'"
+    },
+    {
+      "id": "B-04",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C27"
+      ],
+      "paragraphs": [
+        "P53",
+        "P84"
+      ],
+      "quote": "La cifra è del working paper di Rubin del 2012. Per separare l'effetto della stampa da tutto ciò che rendeva diversa una città che l'aveva, queste stime poggiano su ipotesi discutibili, come la distanza da Magonza o la morte degli stampatori.",
+      "problem": "In approved_text.md the identification caveat stood after both Rubin and Dittmar & Seabold. Moving it into footnote [^26] (P84) while anchoring [^26] in P53 at the end of Rubin's sentence — before Dittmar & Seabold are even introduced — and opening P84 with 'La cifra è del working paper di Rubin del 2012.' without naming Dittmar & Seabold misattributes 'la morte degli stampatori' (verified directly in Dittmar & Seabold 2019, LSE CEP DP 1600, to be their exogenous variation, never used in Rubin 2012 MPRA 34294, which relies solely on distance from Mainz) to Rubin, and leaves Dittmar & Seabold's sentence unanchored to the caveat. In P53, replacing 'stima' with 'risulta' also slightly blurs that 52.1 pp is an IV econometric estimate.",
+      "fix": "Move [^26] in P53 after Dittmar & Seabold's sentence (and restore 'stima' for Rubin's 52.1 pp), and specify in P84 which author uses which identification assumption: 'La cifra del 52,1 proviene dal working paper di Rubin del 2012. Per separare l'effetto della stampa da tutto ciò che rendeva diversa una città che l'aveva, queste stime poggiano su ipotesi discutibili: la distanza da Magonza in Rubin, la morte degli stampatori in Dittmar e Seabold.'"
+    }
+  ]
+}

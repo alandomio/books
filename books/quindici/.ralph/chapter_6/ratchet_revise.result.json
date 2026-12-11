@@ -1,7 +1,7 @@
 {
- "schema_version": 1,
- "chapter": "6",
- "phase": "ratchet_revise",
- "input_sha256": "74cd195b73a9a2780b679ad9b76b6b97e55d63b3431f096f38bb63169f730025",
- "verdict": "DONE"
+  "schema_version": 1,
+  "chapter": "6",
+  "phase": "ratchet_revise",
+  "input_sha256": "54f828ffe88e1e298d66257073dec1ff949d299d5e7089b5789f8f2d214b3c2a",
+  "verdict": "DONE"
 }

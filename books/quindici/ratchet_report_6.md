@@ -380,3 +380,361 @@ Il testo proposto di `P06` risolve integralmente tutti i profili di `B-04` nonch
 2. **Natura dei pagamenti 1444-45–1457-58:** i pagamenti registrati in `Schorbach Nr. XVII` riguardavano i censi/interessi annui di 4 libbre (5% sugli 80 di capitale, che non fu mai rimborsato); dal `1458/59` il nome continua a comparire nei registri del Capitolo per morosità (`Nr. XXII–XXIV`). La formulazione *«per i pagamenti di quel prestito del 1442»* è fedele e non bloccante.
 
 **Converged:** every blocking finding of the review is closed.
+
+## Round started 2026-12-11T11:21:11+0100
+
+From the regression check after the editorial pass (editorial_check_6.md). 1 open blocking findings (B-01); 85 of 86 paragraphs locked (no blocking finding).
+
+## Iteration 1 — 2026-12-11T11:26:16+0100 — CONVERGED
+
+Open blocking findings: 1 -> 0.
+- U1 accepted: closes B-01 (paragraphs P57, now locked).
+
+### Re-review notes
+
+# Note della rilettura mirata (cricchetto) — Capitolo 6 (Iterazione 1)
+
+## Unità `U1` (`P57`)
+
+### Stato dei rilievi
+- **`B-01` (`C13`, `C14` — `manuscript_error`): `closed`**
+- **Nuovi rilievi `BLOCKING`:** nessuno (`[]`)
+
+### Verifica indipendente delle fonti originali
+Per verificare il testo proposto di `P57` senza affidarsi al solo registro delle prove, sono state aperte e controllate direttamente le seguenti fonti originali accessibili:
+1. **Luz Ma. Rangel e Aureli Alabert**, *Classifying the typefaces of the Gutenberg 42-line bible* (`arXiv:1002.0140`, PDF integrale): verificati `§ 2.2–2.3` (ricostruzione del metodo ben stabilito entro il 1470 secondo Baines & Haslam 2002; analisi su microfilm 2004 della B42 di Siviglia) e `§ 8`, p. 20 (*«The fact that metal types built from multiple matrices were used concurrently, as we prove here, is a new aspect that indicates that matrix construction was quite evolved. The use of punches and counterpunches to sculpt the inner contours is agreed today; the tools used for the outer contours are not so clear»*).
+2. **SUB Göttingen**, *Das Helmaspergersche Notariatsinstrument* (`2° Cod. Ms. hist. lit. 123 Cim.`, trascrizione originale su `gutenbergdigital.de`, Z. 1–77): verificati `Z. 14–18` (i due *diner vnd knecht* Heinrich Keffer e Bechtolff von Hanauwe insieme all'ex parroco *her* Henrich Guntherj, mandati *zu horen vnd zu sehen*), `Z. 37–41` (difesa di Gutenberg sugli 800 fiorini per fabbricare *sin geczuge*, costituiti in pegno a Fust, *des egenanten Johann pffant*) e `Z. 48–64` (sentenza parziale condizionata e giuramento di Fust).
+3. **Theodore Low De Vinne**, *The Invention of Printing* (New York, Francis Hart & Co., 1876, testo su Internet Archive `inventionofprint00deviuoft`): verificati `pp. 54–67` e `p. 119` (ricostruzione tecnica: punzone, matrice di rame, forma a mano regolabile, lega di piombo, stagno e antimonio), `pp. 380–383` (processo Dritzehn 1439, contratto da 160 + 250 = 410 fiorini per l'insegnamento dei segreti di Gutenberg), `pp. 440–441` (atto di Eltville, gennaio 1465: 20 *mout* di grano e 2 *voer* di vino dall'arcivescovo Adolfo) e `pp. 442–443` (ricevuta di Conrad Humery del 26 febbraio 1468 per *formen*, caratteri e strumenti lasciati da Gutenberg ma di proprietà di Humery).
+4. **Fonti non accessibili in testo integrale (dichiarate, non contate come verificate):** il working paper integrale di Jeremiah Dittmar (2009) e l'articolo QJE (2011) per il conteggio delle 205 città (`C22`, già segnalato in `A-05` di `editorial_check_6.md`; la cifra in `P57` resta esplicitamente attribuita a Dittmar e coerente con il paragrafo bloccato `P47` e la nota `[^22]`).
+
+### Valutazione di `B-01`
+Il testo proposto modifica `P57` nei due punti contestati da `B-01`:
+1. **Separazione fra documenti e ricostruzione materiale (`C13`):** l'apertura passa da «I documenti permettono meno, e lo permettono con precisione.» a «I documenti e gli oggetti permettono meno, e lo permettono con precisione.», e la frase sulla tecnica diventa «Una combinazione di punzoni, matrici, forma a mano, lega e torchio ricostruita dagli oggetti...», ripristinando esplicitamente lo statuto di `ricostruzione` prescritto da `C13` e in linea con `Rangel & Alabert 2010` (`§ 2.2`).
+2. **Delimitazione delle misure ottiche alla costruzione delle matrici (`C14`):** la formula «...con una costruzione delle matrici che le misure trovano già evoluta...» restringe l'antecedente del riscontro delle misure alla sola costruzione delle matrici, eliminando l'estensione indebita a forma a mano, lega e torchio e rispecchiando fedelmente `Rangel & Alabert 2010` (`§ 8`, p. 20: *«matrix construction was quite evolved»*).
+
+Entrambi i profili di `B-01` sono risolti: il rilievo è **chiuso (`closed`)**.
+
+### Controllo di eventuali nuovi problemi `BLOCKING` in `P57`
+- Tutte le restanti proposizioni di `P57` sono state ricontrollate rispetto alle fonti verificate, al registro delle prove e al principio di `PRD.md` § 7 (distinzione fra contributo causale, merito, influenza e responsabilità):
+  - Strasburgo (segreti pagati) e Magonza (denaro di Fust, strumenti *detti* suoi da Gutenberg e in pegno a Fust): coerenti con `De Vinne 1876`, pp. 381–382 (`C03`), e `SUB Göttingen`, Z. 37–41 (`C05`), preservando l'attribuzione della proprietà alla difesa di Gutenberg («dicendo suoi»).
+  - Bibbia attribuita dagli storici alla sua officina e priva del suo nome: coerente con `C12` e `C16`.
+  - «Due lavoranti con un nome, mandati a sentire e a vedere il giorno in cui si facevano i conti.»: rispetta il rilievo bloccato `B-02` (due lavoranti, senza includere l'ex parroco Gunther fra i lavoranti); la lieve genericità di «il giorno in cui si facevano i conti» rispetto alla lettura della sentenza parziale e al giuramento di Fust resta una nota puramente consultiva (`A-04` di `editorial_check_6.md`), non un errore fattuale materiale né una regressione bloccante.
+  - Grano e vino dall'arcivescovo (1465) e forme, caratteri e strumenti che risultavano di un altro (Humery 1468): verificati in `De Vinne 1876`, pp. 440–443 (`C10`, `C11`).
+  - «Ciò che venne dopo, dalle 205 città di Dittmar ai *libelli portatiles* di Manuzio, lo fecero altri, con quella tecnica e con il proprio lavoro.»: coerente con `C22`, `C26` e `PRD.md` § 7; separa correttamente il contributo tecnico ricostruito a Magonza dal lavoro successivo di altri attori, senza indebite deduzioni di merito o responsabilità.
+- Nessuna citazione fabbricata, nessuna scena o dettaglio inventato, nessuna frase sul processo di ricerca, nessun id di claim, nessuna modifica alle note a piè di pagina.
+- **Esito per `U1`:** `B-01` `closed`, `new_blocking: []`.
+
+**Converged:** every blocking finding of the review is closed.
+
+## Round started 2026-12-11T12:36:19+0100
+
+From the regression check after the editorial pass (editorial_check_6.md). 4 open blocking findings (B-01, B-02, B-03, B-04); 82 of 87 paragraphs locked (no blocking finding).
+
+## Iteration 1 — 2026-12-11T12:45:12+0100 — CONVERGED
+
+Open blocking findings: 4 -> 0.
+- U1 accepted: closes B-02 (paragraphs P34, now locked).
+- U2 accepted: closes B-03 (paragraphs P43, now locked).
+- U3 accepted: closes B-04 (paragraphs P53, P84, now locked).
+- U4 accepted: closes B-01 (paragraphs P62, now locked).
+
+### Re-review notes
+
+# Rilettura mirata a cricchetto (iterazione 1) — Capitolo 6: «Gutenberg. Il debitore di Magonza»
+
+## Log di verifica indipendente delle fonti originali
+
+Tutte le fonti primarie e secondarie citate nel registro per le quattro unità (`C02`, `C05`, `C06`, `C11`, `C27`) sono state aperte e verificate direttamente:
+
+- **`C05`, `C06` (SUB Göttingen, *Helmaspergersches Notariatsinstrument*, 6 novembre 1455):** verificate direttamente su `gutenbergdigital.de` la trascrizione del testo medio alto tedesco (`Z. 17–69`) e i commentari di Ferdinand Geldner (`Kommentar 1–5`, `geldnot1.htm`, `geldnot2.htm`, `geldnot4.htm`, `geldnot5.htm`), oltre a `De Vinne 1876`, cap. XXI (Wikisource). Confermati: la pretesa di Fust di 800 + 800 fiorini e ~2.020 fiorini complessivi (`Z. 23–36`); la contestazione di Gutenberg di non aver ricevuto subito e per intero i primi 800 fiorini (`Z. 44–45`: *«nit alle vnd alßbalde»*); il giuramento di Fust su 1.550 fiorini (`Z. 59–64`: *«sechczendehalp hundert gulden»*) con richiesta di interessi sulla sola quota non spesa per l'opera comune (`Z. 62–63`: *«das nit uff vnser beder werck gangen ist»*); l'analisi di Geldner (`Kommentar 5`) che lascia aperto lo scarto di 50 fiorini fra le due ipotesi concorrenti (denaro proprio di Fust vs. versamento incompleto dei primi 800 fiorini).
+- **`C11` (Theodore Low De Vinne 1876; Seymour de Ricci 1933):** verificati direttamente `De Vinne 1876`, cap. XXII (pp. 431, 433, 442–443, 446–447 e nota sulla demolizione della chiesa francescana nel 1742, Wikisource), e l'intera voce `Seymour de Ricci`, «Gutenberg, Johann», *Enciclopedia Italiana* (1933, `treccani.it`). Confermato che la ricevuta di Conrad Humery del 26 febbraio 1468 dichiara che gli strumenti *«belonged and still belong to me»* e non spiega come fossero diventati suoi, mentre de Ricci (1933) non cita mai la ricevuta e scrive testualmente: *«Dopo la sua morte i caratteri da lui adoperati furono acquistati da Konrad Humery, e passarono poi nelle mani dei fratelli Bechtermuncze di Eltville, presso Magonza.»*
+- **`C27` (Jared Rubin 2012; Jeremiah E. Dittmar e Skipper Seabold 2019):** verificati integralmente entrambi i PDF originali: `Rubin (May 2012)`, MPRA Paper 34294 (stima IV +52,1 punti percentuali entro il 1530 con strumento della sola distanza da Magonza; nessuna occorrenza di *death*/*deaths* nel paper) e `Dittmar & Seabold (January 2019)`, LSE CEP Discussion Paper 1600 (concorrenza fra stampatori, diffusione di contenuti protestanti e riforme istituzionali confermate usando *printer deaths* come variazione esogena, in particolare Tabella 13).
+- **`C02` (Karl Schorbach 1900; Theodore Low De Vinne 1876):** verificati direttamente Karl Schorbach, «Die urkundlichen Nachrichten über Johann Gutenberg», in Otto Hartwig (ed.), *Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg* (Leipzig, Harrassowitz, 1900, *XXIII. Beiheft zum Centralblatt für Bibliothekswesen*, Internet Archive `festschriftzumfu00hart_0`), e `De Vinne 1876`, cap. XX, p. 402 (Wikisource). Confermati: `Nr. XII` (atto di fideiussione per Johannes Karle, 100 libbre, comparizione di Karle e Gutenberg il 12 gennaio 1441 `ij° ydus Januarij`, del cavaliere Luthold von Ramstein come altro garante/*condebitor* il 18 febbraio `xij kalend. Marcij`, perfezionamento il 25 marzo `viij° kalend. Aprilis`; errore di De Vinne p. 402 che lo data al 2 gennaio e lo fa un debito di Gutenberg); `Nr. XIII` (pp. 235–241: prestito proprio di 80 libbre del 17 novembre 1442 `xv kalend. Decembris` con Martin Brechter come condebitore/*Mitschuldner*); `Nr. XVII` (pp. 246–247 per gli estratti dei pagamenti nei libri contabili del Capitolo di San Tommaso 1444/45–1457/58).
+
+---
+
+## Valutazione unità per unità
+
+### U1 (`P34`) — `B-02`: `closed` · nuovi BLOCKING: nessuno
+
+- **Risoluzione di `B-02`:** Il testo proposto attribuisce correttamente i due anticipi da 800 fiorini alla pretesa di Fust (*«sono le somme che Fust sosteneva di avergli versato»*), affianca la contestazione documentata di Gutenberg sui primi 800 fiorini (*«e Gutenberg contestava di aver ricevuto subito e per intero i primi 800»*, confermata da `Z. 44–45`), distingue il giuramento di Fust sui 1.550 fiorini (*«i 1.550 sono ciò che Fust giura di aver preso a sua volta a prestito»*) e lascia esplicitamente aperto lo scarto di 50 fiorini (*«con uno scarto di 50 fiorini che l'atto non spiega»*, in linea con l'atto e con Geldner `Kommentar 5`).
+- **Controllo nuovi rilievi:** Nessun problema bloccante. Restano integre le qualificazioni sui 1.550 fiorini, sulla richiesta di interessi per la sola quota non spesa per l'opera comune e sui ~2.020 fiorini come richiesta di parte e non somma fissata dalla sentenza.
+
+### U2 (`P43`) — `B-03`: `closed` · nuovi BLOCKING: nessuno
+
+- **Risoluzione di `B-03`:** Il testo proposto spezza l'ellissi sul verbo *«ne ricava»*, ripristina la qualificazione congetturale della lettura di De Vinne (*«De Vinne ne ricava, per ipotesi, che Humery avesse finanziato una nuova officina di Gutenberg dopo il 1455.»*) e separa nettamente in una frase distinta l'affermazione di Seymour de Ricci nella voce dell'*Enciclopedia Italiana* del 1933 (*«Nella voce dell'*Enciclopedia Italiana* del 1933, invece, de Ricci scrive, senza citare la ricevuta, che dopo la morte di Gutenberg i suoi caratteri furono acquistati da Humery.»*), circoscrivendo esattamente l'oggetto ai soli *«caratteri»* e precisando che de Ricci non cita la ricevuta.
+- **Controllo nuovi rilievi:** Nessun problema bloccante. Tutte le altre affermazioni del paragrafo (morte nel febbraio 1468, 3 febbraio come tradizione, sepoltura francescana e lapide di Adam Gelthus nota da trascrizioni dopo la demolizione settecentesca della chiesa, ricevuta Humery del 26 febbraio 1468) risultano verificate e coerenti con `C11`.
+
+### U3 (`P53`, `P84`) — `B-04`: `closed` · nuovi BLOCKING: nessuno
+
+- **Risoluzione di `B-04`:** In `P53` il richiamo `[^26]` è spostato dopo la frase su Dittmar e Seabold, così da coprire entrambi gli studi e preservare la sequenza regolare delle note (`[^25]` → `[^26]` → `[^27]`); inoltre è ripristinato il verbo *«stima»* (*«e stima che le prime fossero di 52,1 punti percentuali più propense ad adottare la Riforma entro il 1530»*), che qualifica correttamente il 52,1 come stima econometrica strumentale. In `P84` (`[^26]`), la nota circoscrive la cifra del 52,1 al working paper di Rubin del 2012 e attribuisce correttamente ciascuna ipotesi di identificazione al rispettivo studio (*«la distanza da Magonza in Rubin, la morte degli stampatori in Dittmar e Seabold»*), in piena aderenza ai PDF originali (`Rubin 2012`, MPRA 34294; `Dittmar & Seabold 2019`, LSE CEP DP 1600) e al principio di `PRD.md` § 7.
+- **Controllo nuovi rilievi:** Nessun problema bloccante.
+
+### U4 (`P62`) — `B-01`: `closed` · nuovi BLOCKING: nessuno
+
+- **Risoluzione di `B-01`:** La nota `[^4]` in `P62` ora cita espressamente entrambi gli atti in Schorbach (1900) — `Nr. XII, pp. 228-235, e Nr. XIII, pp. 235-241` — coprendo correttamente sia la fideiussione del 1441 per Karle sia il prestito proprio di 80 libbre del 17 novembre 1442 con Martin Brechter, oltre al rinvio ai pagamenti nel `Nr. XVII, pp. 246-247`. È inoltre ripristinato l'inciso *«l'altro garante,»* davanti a *«il cavaliere Luthold von Ramstein»*, rendendone chiaro il ruolo nell'atto del 1441.
+- **Controllo nuovi rilievi:** Nessun problema bloccante. (Nota bibliografica non bloccante per trasparenza: nella verifica diretta dell'edizione `Beiheft 23` di Schorbach 1900 su Internet Archive, `Nr. XII` si conclude in calce a p. 234 e p. 235 apre direttamente con `Nr. XIII`; tuttavia il rinvio `Nr. XII, pp. 228-235` era già presente alla lettera nel testo approvato `approved_text.md`, nel registro `C02` e nella correzione minima di `B-01`, e tutte le date e i numeri dei documenti citati rientrano esattamente nei rispettivi testi, sicché lo scarto di una pagina sul confine fra `Nr. XII` e `Nr. XIII` non costituisce né una regressione nuova né un errore fattuale materiale.)
+
+**Converged:** every blocking finding of the review is closed.
+
+## Round started 2026-12-11T13:19:58+0100
+
+From the independent reader's review (reader_check_6.md): its findings of high and medium gravity, at most 3 iterations; the facts stay locked. 13 open blocking findings (R-01, R-02, R-03, R-04, R-05, R-06, R-07, R-08, R-09, R-10, R-11, R-12, R-13); 62 of 87 paragraphs locked (no blocking finding).
+
+## Iteration 1 — 2026-12-11T13:39:24+0100 — PROGRESS
+
+Open blocking findings: 13 -> 6.
+- U4 accepted: closes R-06 (paragraphs P18, now locked).
+- U5 accepted: closes R-07 (paragraphs P19, now locked).
+- U6 accepted: closes R-08 (paragraphs P25, now locked).
+- U8 accepted: closes R-10 (paragraphs P43, now locked).
+- U10 accepted: closes R-12 (paragraphs P50, P51, P52, now locked).
+- U11 accepted: closes R-02 (paragraphs P53, now locked).
+- U12 accepted: closes R-13 (paragraphs P56, P57, P58, now locked).
+- U1 rejected, previous text kept (not closed: R-03; new blocking [manuscript_error] in P05: «Altri parlano di una pressa, in cui giacevano quattro pezzi che della pressa non facevano parte, e di circa 100 fiorini pagati a un orafo, Hans Dünne, per lavori connessi allo stampare: le carte dicono *dem Trucken*.» — La frase sposta l'attribuzione della testimonianza: attribuisce ad «Altri» testimoni la notizia di circa 100 fiorini pagati all'orafo Hans Dünne, mentre nella fonte originale del processo di Strasburgo del 1439 (De Vinne 1876, p. 388, fonte di C03) è lo stesso Hans Dünne a deporre in prima persona di aver ricevuto circa 100 fiorini da Gutenberg per lavori connessi allo stampare (dem Trucken).).
+- U2 rejected, previous text kept (not closed: R-04).
+- U3 rejected, previous text kept (new blocking [manuscript_error] in P14: ««L'opera» è la parola dell'atto, che non dice in che cosa consistesse: chi la lega alla Bibbia lo fa per ricostruzione, non perché il documento la nomini.» — Affermare che l'atto del 1455 «non dice in che cosa consistesse» l'opera contraddice direttamente la fonte primaria citata in C05 (SUB Göttingen 2000, 2° Cod. Ms. hist. lit. 123 Cim., Z. 39-42): nella risposta di Gutenberg il documento elenca pergamena, carta e inchiostro («permet, papier, dinte etc.», già in C05) e chiama esplicitamente l'impresa «das werck der bucher» («l'opera dei libri», Z. 42). L'atto non nomina la Bibbia né descrive la stampa, ma indica che si trattava di un'opera di libri.).
+- U7 rejected, previous text kept (not closed: R-09).
+- U9 rejected, previous text kept (not closed: R-11; new blocking [manuscript_error] in P46: «Gli altri percorsi documentati partono anch'essi dalla cerchia di Gutenberg o da quella di Schöffer, come quello di Ulrich Zell, che De Vinne lega allo stile di Schöffer e il cui primo libro datato esce a Colonia nel 1466.» — Sostituire «Altri percorsi» con «Gli altri percorsi documentati partono anch'essi dalla cerchia di Gutenberg o da quella di Schöffer» generalizza e innalza la certezza oltre C21 (che indica una diffusione passata «in larga misura» per apprendisti, lavoranti e parenti di Gutenberg e Schöffer). La formulazione universale contraddice C21 e lo stesso capitolo (Strasburgo 1459-1460 con Mentelin, Sweynheym e Pannartz attestati da Magonza senza legame documentato con la cerchia di Gutenberg o Schöffer in C21, nonché le città di P47 prive di legami personali documentati) e presenta come «documentato» nella cerchia di Schöffer un legame di Ulrich Zell che De Vinne fonda sullo stile.).
+
+### Re-review notes
+
+# Ratchet Review Notes — Capitolo 6 (Iterazione 1)
+
+Revisione avversaria delle proposte del Writer sulle unità `U1`–`U12` di `.ralph/chapter_6/ratchet_units.json`, condotta rispetto a `reader_check_6.md`, `evidence_chapter_6.yaml`, `dossier_chapter_6.md`, `STYLE_BIBLE.md`, `PRD.md` § 7 e alle fonti originali verificate nei punti modificati nella sostanza (`SUB Göttingen 2000`, `2° Cod. Ms. hist. lit. 123 Cim.` Z. 17–69 e commento Geldner; `De Vinne 1876`; `Rangel & Alabert 2010`, arXiv:1002.0140; `Schorbach 1900` / Gutenberg-Gesellschaft; `GW 6555`/`GW 6556`; `Dittmar 2009`/`2011`; `Dittmar & Seabold 2019`). I capoversi bloccati e le note non rientrano nell'ambito modificabile delle unità.
+
+---
+
+## U1 (P03, P04, P05, P06) — R-03: **open** · `new_blocking`: 1
+
+### Giudizio come lettore (R-03: **open**)
+- Il lettore chiedeva di alleggerire i capoversi che precedono il rovesciamento del conto (P07), tenere in primo piano la transazione e **scegliere un solo dettaglio materiale delle deposizioni**, perché prima di capire perché il patto conti deve già orientarsi fra soci, testimoni, specchi e termini del verbale.
+- La proposta fa l'opposto sul piano della densità: i quattro capoversi passano da 255 a **281 parole (+26 parole)**. Restano quasi identici tutti i soci (`Andreas Dritzehn`, `Andreas Heilmann`, `Hans Riffe`), il giudice (`Cune Nope`, `12 dicembre 1439`), la sequenza su pietre, specchi e pellegrinaggio di Aquisgrana, i termini del verbale (`*zurlossen*`, `*dem Trucken*`) e **tutti e tre** i dettagli materiali delle deposizioni (le forme di Anthony Heilmann, la pressa con i quattro pezzi, i 100 fiorini all'orafo Hans Dünne). Cadono solo la residenza a Saint Arbogastus e i «due bottoni».
+- Sono preservati i 410 fiorini, il valore commerciale del segreto e l'incertezza sull'uso della pressa (esplicitata in P06), ma il sovraccarico in apertura lamentato dal lettore non è risolto.
+
+### Verifica fattuale (`new_blocking`: 1)
+- **BLOCKING (`manuscript_error`, P05, C03):**
+  - Citazione proposta: `Altri parlano di una pressa, in cui giacevano quattro pezzi che della pressa non facevano parte, e di circa 100 fiorini pagati a un orafo, Hans Dünne, per lavori connessi allo stampare: le carte dicono *dem Trucken*.`
+  - Problema: Spostamento di attribuzione della testimonianza rispetto alla fonte originale (`De Vinne 1876`, p. 388, fonte di `C03`). Nel verbale strasburghese del 1439 non sono «altri» testimoni a riferire di pagamenti a un orafo: è **lo stesso Hans Dünne** a deporre in prima persona di aver ricevuto circa 100 fiorini da Gutenberg per lavori connessi allo stampare (*dem Trucken*). Il testo corrente (`Un orafo, Hans Dünne, aveva ricevuto circa 100 fiorini...`) non attribuiva la notizia a terzi; la riscrittura (`Altri parlano di una pressa... e di circa 100 fiorini pagati a un orafo, Hans Dünne`) trasforma una deposizione diretta in una testimonianza de relato di altri.
+- Nota minore non bloccante (P06): «Su un punto solo sono chiari» è leggermente più categorico di «Su un punto però sono chiari», visto che i verbali documentano anche società, somme e sentenza; conviene restare alla formulazione più misurata.
+
+---
+
+## U2 (P08, P09, P10, P12, P13) — R-04: **open** · `new_blocking`: 0
+
+### Giudizio come lettore (R-04: **open**)
+- La proposta migliora nettamente la segnalazione del ruolo di Gutenberg nei singoli atti (`lo mostra creditore` in P09; `Poi il ruolo cambia... risponde del debito di un altro... il debito è suo` in P10; `e di nuovo debitore` in P12), preserva la prima persona del 1434 e la distinzione garante/debitore, e fa risaltare bene il salto di scala con Fust in P13 (`non più i 150 fiorini raccolti da un parente, ma 800 fiorini d'oro`).
+- Tuttavia il lettore segnalava che, appena impostato il rovesciamento di P07, il racconto torna alle origini con notizie anagrafiche e chiede di seguire una successione fitta di date, garanzie e intermediari, proponendo di **ridurre le notizie anagrafiche e raggruppare gli atti secondo il ruolo di Gutenberg**. In P08 non viene ridotta **nessuna** notizia anagrafica (66 -> 67 parole: restano Magonza, Friele Gensfleisch, 1398–1400, nome completo, anni lontano dalla città, versioni divergenti, atto del 1420, morte del padre l'anno prima), e nei capoversi P09–P12 resta intatta l'intera sfilata di intermediari, garanti, creditori e importi (`M. Nicolaus`, borgomastro e consiglio, `Johannes Karle`, `1444-45 al 1457-58`, `12 marzo 1444`, `6 ottobre 1448`, `Arnold Gelthus`, `Rynhard Bromser`, `John Rodenstein`, `8 fiorini e mezzo`, rendite delle case). L'intera unità si allunga da 315 a **350 parole (+35 parole)**. Il rilievo resta quindi aperto sulla parte di selezione e asciugatura.
+
+### Verifica fattuale (`new_blocking`: 0)
+- Verificato contro `C01`, `C02`, `C04`, `C05` e `Schorbach 1900` / Gutenberg-Gesellschaft: la lettera del marzo 1434 sul rilascio di M. Nicolaus è effettivamente il più antico atto noto che attesti Gutenberg a Strasburgo (`il primo atto che ve lo trova lo mostra creditore` è fondato); `alcune sue case` in P12 corrisponde a `C04` (le case di Gelthus); `Qui, per una volta` è coerente con il testo bloccato P44 e `C12`. Nessun nuovo problema fattuale bloccante.
+
+---
+
+## U3 (P14, P33, P34) — R-01: **closed**, R-05: **closed** · `new_blocking`: 1
+
+### Giudizio come lettore (R-01: **closed**; R-05: **closed**)
+- **R-01 (P33, P34 — closed):** P33 apre subito con l'effetto pratico della decisione sul primo articolo (`Gutenberg deve rendere conto del denaro ricevuto, a partire dai primi 800 fiorini, e restituire quello che non risulti speso per l'opera comune`), esplicita poi la separazione fra spesa comune e somma da restituire, mantiene la condizione sul 6% e il carattere parziale e condizionato della sentenza. P34 ordina con chiarezza le tre cifre secondo la loro funzione (`con il giuramento le cifre in gioco diventano tre`: i due anticipi da 800, i 1.550 giurati da Fust, i circa 2.020 rivendicati come pretesa di parte e non come condanna). Non potendo modificare le note in questa unità, il Writer subordina lo scarto di 50 fiorini in parentesi, rimuovendo la sovrapposizione segnalata dal lettore.
+- **R-05 (P14 — closed sul piano del lettore, ma vedi `new_blocking` sotto):** Alla prima occorrenza di «l'opera» (*das werck*) la proposta segnala subito al lettore che il collegamento con la Bibbia è una ricostruzione e non una menzione esplicita del documento, preservando le due versioni del finanziamento e la conoscenza indiretta del contratto. Sul piano della lettura il rischio descritto dal lettore è rimosso; resta però un errore fattuale grave sul contenuto dell'atto.
+
+### Verifica fattuale (`new_blocking`: 1)
+- **BLOCKING (`manuscript_error`, P14, C05):**
+  - Citazione proposta: `«L'opera» è la parola dell'atto, che non dice in che cosa consistesse: chi la lega alla Bibbia lo fa per ricostruzione, non perché il documento la nomini.`
+  - Problema: Verificando direttamente la fonte primaria citata in `C05` (`SUB Göttingen 2000`, `2° Cod. Ms. hist. lit. 123 Cim.`, trascrizione diplomatica su `gutenbergdigital.de`, Z. 39–42), l'affermazione «che non dice in che cosa consistesse» è **falsa**. Alla riga 39–40 la risposta di Gutenberg elenca espressamente pergamena, carta e inchiostro (`permet, papier, dinte etc.`, già presenti in `C05`), e alla riga 42 chiama esplicitamente l'impresa **`das werck der bucher`** («l'opera dei libri»). Ciò che l'atto non dice è *quale* libro si stesse facendo (non nomina la Bibbia, né descrive la stampa): non è vero che taccia in assoluto in che cosa consistesse l'opera.
+- P33 e P34: verificati direttamente contro `SUB Göttingen 2000`, Z. 48–64 e commentari Geldner 4–5 (`C06`). Nessun errore introdotto in P33 e P34.
+
+---
+
+## U4 (P18) — R-06: **closed** · `new_blocking`: 0
+
+### Giudizio come lettore (R-06: **closed**)
+- La sequenza dal metallo alla pagina è scandita con chiarezza. L'esempio del vuoto al centro di una *o* rende subito visibile che cosa faccia il contropunzone; la frase `È a questo punto che i caratteri si moltiplicano:` isola nettamente il passaggio chiave; l'inciso sull'inchiostro è accorciato e legato alla composizione e stampa. Preservati l'esempio di *m* e *i*, le colate successive dalla stessa matrice e il funzionamento congiunto degli strumenti.
+
+### Verifica fattuale (`new_blocking`: 0)
+- Verificato contro `C13` e `Rangel & Alabert 2010` (arXiv:1002.0140, sez. 2.2 e sez. 8): l'uso del contropunzone per ricavare gli spazi interni chiusi (come il vuoto di una *o*) è tecnicamente esatto; la formulazione abbreviata sull'inchiostro oleoso di ricetta perduta con piombo e rame resta pienamente fedele a `C13`.
+
+---
+
+## U5 (P19) — R-07: **closed** · `new_blocking`: 0
+
+### Giudizio come lettore (R-07: **closed**)
+- Ridotti i tecnicismi dell'esame ottico (`hanno misurato le lettere`); la risposta d'apertura (`Dicono, prima di tutto, quante erano`) ridimensiona subito che cosa provino le misure; la frase `Dal numero delle matrici al modo di farle si passa solo con un giudizio, e i due studiosi lo danno:` segnala con trasparenza il salto dal dato statistico alla valutazione tecnica; i limiti del campione (`una sola pagina`, `la a e la i`, `su un microfilm e non sulla carta`) restano immediatamente accanto alla conclusione. Preservata la possibilità di ricavare molte lettere da ogni matrice.
+
+### Verifica fattuale (`new_blocking`: 0)
+- Verificato contro `C14` e la sezione conclusiva di `Rangel & Alabert 2010` (arXiv:1002.0140, sez. 8): gli autori dimostrano statisticamente l'uso concorrente di più matrici (≥4 per `a`, 3 cluster per `i`) su microfilm di una pagina del Vangelo di Matteo e ne ricavano la valutazione che la costruzione delle matrici era *quite evolved* (`narrative_label: ricostruzione`). La proposta rispetta il registro delle prove senza alterare il grado di certezza.
+
+---
+
+## U6 (P25) — R-08: **closed** · `new_blocking`: 0
+
+### Giudizio come lettore (R-08: **closed**)
+- La domanda sulla trasmissione riceve subito una risposta distinta (`Il passaggio non è documentato: ...`) e l'argomento sulla convenienza viene separato esplicitamente (`Le due fonti concordano invece su un'altra cosa, che non riguarda il viaggio della tecnica ma la sua convenienza`). Scompare il generico «altrove», sostituito da un perimetro esplicito (`Il confronto vale per queste due scritture e per la fatica di fondere i caratteri`), e il richiamo finale al ritorno al legno per il *Jikji* nel 1378 preserva e rafforza la dimostrazione che il materiale dipendeva anche dallo scopo dell'edizione.
+
+### Verifica fattuale (`new_blocking`: 0)
+- Verificato contro `C18`, `C20` e `C25`. «Il passaggio non è documentato:» è immediatamente circostanziato dopo i due punti dal riferimento a De Vinne (1876) e alla scheda UNESCO della Repubblica di Corea (2001). Il richiamo finale al *Jikji* del 1378 è pienamente coerente con `C18` (stesso sistema di scrittura in caratteri cinesi, prima in metallo nel 1377 e poi in legno nel 1378 per diffondere il testo).
+
+---
+
+## U7 (P30) — R-09: **open** · `new_blocking`: 0
+
+### Giudizio come lettore (R-09: **open**)
+- La glossa sul *Donatus* (`una grammatica latina: accanto alla Bibbia, un libro di scuola`) funziona bene. Tuttavia il rilievo resta aperto per tre motivi:
+  1. Le lettere d'indulgenza non vengono spiegate, e anzi l'aggiunta `per Cipro` introduce un riferimento storico non chiarito che accentua l'effetto «voce di catalogo» per il lettore non specialista; inoltre restano nel corpo i particolari materiali che distinguono le edizioni (`su pergamena, composte con caratteri diversi`), portando il capoverso da 75 a 105 parole (+30 parole).
+  2. La frase di apertura promette che gli altri stampati «pongono domande diverse», ma per il *Donatus* non viene indicata alcuna questione specifica (solo la varietà di genere).
+  3. Pur aggiungendo opportunamente `Qui il dubbio non riguarda le macchine ma la paternità:`, il periodo ripete subito dopo la stessa alternativa criticata dal lettore (`da una sola officina o da due torchi distinti`), accostando «non riguarda le macchine» alla parola «torchi» due clausole dopo.
+
+### Verifica fattuale (`new_blocking`: 0)
+- Verificato contro `C17`, `De Vinne 1876` (pp. 254–259, 405–416) e i repertori `GW 6555` / `GW 6556`: il *Donatus* è la grammatica scolastica latina; le indulgenze del 1454–1455 sono effettivamente le lettere d'indulgenza per Cipro (papa Niccolò V / difesa di Cipro); la discussione bibliografica riguarda la paternità (unica officina vs due stamperie distinte). Nessun errore fattuale.
+
+---
+
+## U8 (P43) — R-10: **closed** · `new_blocking`: 0
+
+### Giudizio come lettore (R-10: **closed**)
+- La divisione in due capoversi distinti chiude la vita e la sepoltura di Gutenberg sul richiamo ai francescani senza più attenuarlo con la disputa sugli strumenti. Il nuovo capoverso apre con efficacia sulla ricevuta come ultima traccia materiale scritta da un altro (`Del suo lavoro resta, alla fine di quello stesso mese, una carta scritta da un altro.`) e, non potendo agire sulle note in questa unità, compatta in una sola frase finale le due letture di De Vinne e di de Ricci. Il problema descritto dal lettore è risolto e tutto ciò che era da preservare è mantenuto.
+
+### Verifica fattuale (`new_blocking`: 0)
+- Verificato contro `C11`: la morte nel febbraio 1468 (3 febbraio tradizione), la sepoltura francescana con lapide di Adam Gelthus, la ricevuta di Conrad Humery del 26 febbraio 1468 (fine dello stesso mese) e le letture di De Vinne e de Ricci restano invariati nella sostanza.
+
+---
+
+## U9 (P46) — R-11: **open** · `new_blocking`: 1
+
+### Giudizio come lettore (R-11: **open**)
+- Pur tenendo conto che P47 (con Venezia, Parigi, Westminster e le stime di incunaboli) e le note sono bloccati e non modificabili in `U9`, il Writer interviene in modo minimo su P46 (121 -> 118 parole): elimina solo il cenno ai Bechtermuntz (già comparsi in P42), ma mantiene **tutti gli altri itinerari** in sequenza — Strasburgo (1459–1460), Keffer a Norimberga (1469–1473), Ulrich Zell a Colonia (1466) e Sweynheym e Pannartz a Subiaco (1465) e Roma (1467). Il lettore chiedeva di usare Keffer come percorso principale e scegliere **un** secondo itinerario per sciogliere l'effetto elenco; il capoverso resta invece una sfilata di tipografi, città e date.
+
+### Verifica fattuale (`new_blocking`: 1)
+- **BLOCKING (`manuscript_error`, P46, C21):**
+  - Citazione proposta: `Gli altri percorsi documentati partono anch'essi dalla cerchia di Gutenberg o da quella di Schöffer, come quello di Ulrich Zell, che De Vinne lega allo stile di Schöffer e il cui primo libro datato esce a Colonia nel 1466.`
+  - Problema: Innalzamento indebito di certezza e generalizzazione oltre il registro delle prove (`C21`). Sostituendo `Altri percorsi` con `Gli altri percorsi documentati partono anch'essi dalla cerchia di Gutenberg o da quella di Schöffer`, la proposta trasforma un'affermazione parziale (`C21`, `narrative_usage`: la diffusione passò **«in larga misura»** per apprendisti, lavoranti e parenti) in una proposizione universale su *tutti* gli altri percorsi documentati. Ciò contraddice sia `C21` sia il capitolo stesso: la prima frase di P46 nomina Strasburgo (1459–1460, Mentelin, non documentato nella cerchia di Gutenberg o Schöffer), la frase successiva nomina Sweynheym e Pannartz (attestati come provenienti da Magonza, non documentati specificamente nella cerchia di Gutenberg o Schöffer in `C21`), il capoverso bloccato P47 registra città documentate prive di legami personali documentati con Magonza (Venezia, Parigi, Westminster), e lo stesso legame di Ulrich Zell con Schöffer è dichiarato nella medesima frase un'attribuzione stilistica di De Vinne, non un percorso «documentato» nella sua cerchia.
+
+---
+
+## U10 (P50, P51, P52) — R-12: **closed** · `new_blocking`: 0
+
+### Giudizio come lettore (R-12: **closed**)
+- In P50 viene finalmente nominata la grandezza misurata (`crebbero di popolazione almeno il 60% più in fretta`), eliminando l'implicito segnalato dal lettore. Inoltre i tre capoversi acquistano una traccia esplicita (`Cambiano anche le città.` -> `Con i prezzi cambia anche l'oggetto.` con glossa `da portare con sé` -> `E cambia la circolazione dei testi.`) che lega prezzi, materialità del libro portatile (Manuzio) e scala della circolazione dei testi (Lutero), superando l'effetto di salti bruschi da un oggetto all'altro. Preservati il legame concorrenza-prezzi (in P49 bloccato), la materialità del formato in ottavo e la scala di Lutero.
+
+### Verifica fattuale (`new_blocking`: 0)
+- Verificato contro `C24`, `C26`, `C27` e lo studio originale di `Dittmar 2009`/`2011`: la variabile dipendente di Dittmar sui dati storici urbani di Bairoch è effettivamente la crescita della **popolazione** cittadina (`di popolazione`). `da portare con sé` traduce fedelmente *libelli portatiles* (`C26`). Nessun nesso causale indebito.
+
+---
+
+## U11 (P53) — R-02: **closed** · `new_blocking`: 0
+
+### Giudizio come lettore (R-02: **closed**)
+- Il rilievo di gravità alta è risolto in tutti i suoi punti: entra nel corpo la spiegazione sintetica del passaggio dal confronto fra città alla stima causale (`Per passare dal confronto a una causa deve separare l'effetto della stampa da tutto ciò che distingueva una città con il torchio, e lo fa con un'ipotesi discutibile, legata alla distanza da Magonza`); la cifra è arrotondata correttamente nel corpo (`circa 52 punti percentuali`, con il decimale `52,1` lasciato nella nota bloccata `[^26]`); è resa esplicita la diversa domanda posta da Dittmar e Seabold (`non se in città ci fosse un torchio, ma quanti stampatori vi si facessero concorrenza`); resta intatta la pluralità delle cause della Riforma.
+
+### Verifica fattuale (`new_blocking`: 0)
+- Verificato contro `C27`, nota bloccata `[^26]`, `STYLE_BIBLE.md` (regola sull'arrotondamento esplicitato con `circa`) e lo studio di `Dittmar & Seabold 2019`: la caratterizzazione dell'ipotesi di identificazione di Rubin (`distanza da Magonza`, `ipotesi discutibile`) corrisponde esattamente a `C27`; Dittmar e Seabold misurano effettivamente il numero di tipografie concorrenti in città. Nessun problema fattuale.
+
+---
+
+## U12 (P56, P57, P58) — R-13: **closed** · `new_blocking`: 0
+
+### Giudizio come lettore (R-13: **closed**)
+- P56 apre mettendo subito a fuoco lo scarto fra i libri anonimi e la comparsa precoce del nome con un titolo (`Nei libri il nome manca; nella memoria dei contemporanei compare presto, e già con un titolo`), snellendo la ripetizione su Lignamine; P57 mette in rilievo gli interessi di chi testimonia (`Poi il merito comincia a dividersi, e conta chi parla`); e la chiusa di P58 ricongiunge esplicitamente la domanda d'apertura con la fine del capitolo richiamando il pegno a Fust, l'opera comune con denaro prestato e la Bibbia senza firma attribuita alla sua officina. Preservati la distanza fra libri anonimi e comparsa precoce del nome e gli interessi delle testimonianze.
+
+### Verifica fattuale (`new_blocking`: 0)
+- Verificato contro `C05`, `C06`, `C12`, `C16`, `C17`, `C18` e `C29`: ogni elemento aggiunto in P56–P58 (in particolare la distinzione tra data di stampa 1474 e anno 1458 per Lignamine, `scrive` per Palmer, e il triplice richiamo finale a strumenti in pegno a Fust, opera comune fatta con denaro prestato e Bibbia senza firma attribuita dagli storici alla sua officina) è pienamente sostenuto dal registro delle prove e coerente con i capoversi bloccati P07 e P36.
+
+## Iteration 2 — 2026-12-11T13:51:15+0100 — CONVERGED
+
+Open blocking findings: 6 -> 0.
+- U1 accepted: closes R-03 (paragraphs P03, P04, P05, P06, now locked).
+- U2 accepted: closes R-04 (paragraphs P08, P09, P10, P12, P13, now locked).
+- U3 accepted: closes R-01, R-05 (paragraphs P14, P33, P34, now locked).
+- U4 accepted: closes R-09 (paragraphs P30, now locked).
+- U5 accepted: closes R-11 (paragraphs P46, now locked).
+
+### Re-review notes
+
+# Ratchet Review Notes — Capitolo 6 (Iterazione 2)
+
+Revisione avversaria delle proposte del Writer sulle unità `U1`–`U5` di `.ralph/chapter_6/ratchet_units.json` (le cinque unità rimaste aperte o respinte dopo l'iterazione 1), condotta rispetto a `reader_check_6.md`, `evidence_chapter_6.yaml`, `dossier_chapter_6.md`, `STYLE_BIBLE.md`, `PRD.md` § 7, al contesto bloccato (incluso l'apparato di note di `chapter_6.md`) e alle fonti originali verificate nei punti modificati nella sostanza (`De Vinne 1876`, cap. XX e pp. 403–416, 490–508; `Schorbach 1900`, Nr. XII–XIV e XVII / `gutenberg-gesellschaft.de`; `SUB Göttingen 2000`, `2° Cod. Ms. hist. lit. 123 Cim.`, Z. 23–64 e commentari Geldner; `GW 6555`/`GW 6556`, British Library / Princeton). I capoversi bloccati e le note non sono stati toccati né rivalutati.
+
+---
+
+## U1 (P03, P04, P05, P06) — R-03: **closed** · `new_blocking`: 0
+
+### Giudizio come lettore (R-03: **closed**)
+- Nell'iterazione 1 `R-03` era rimasto aperto perché l'unità era cresciuta da 255 a 281 parole, conservando tutti i soci, il giudice, le pietre, i termini del verbale e tutti e tre i dettagli materiali delle deposizioni.
+- Nella proposta di iterazione 2 l'apertura è effettivamente alleggerita (da ~253 a ~212 parole, circa -41 parole) e tiene la transazione in primo piano fino al rovesciamento di `P07`:
+  - `P03` elimina il nome del giudice (`Cune Nope`) e l'etichetta storiografica (`Gli storici la chiamano processo Dritzehn`), andando dritto al contratto da 410 fiorini, alla sentenza del 12 dicembre 1439 e al fatto che il primo documento sul lavoro di Gutenberg ne parla attraverso il denaro.
+  - `P04` elimina `Saint Arbogastus`, la lucidatura delle pietre e il nome di `Hans Riffe` (reso con `un terzo socio`), e aggancia subito il patto alla transazione (`Il patto era nato da un affare rinviato... Dritzehn e Heilmann gli chiesero di non nascondere loro alcun segreto e stipularono con lui il contratto di cinque anni`).
+  - `P05` sceglie **un solo dettaglio materiale** delle deposizioni — il ritiro e la fusione/disfacimento di `tutte le forme` nella deposizione di Anthony Heilmann — eliminando i «quattro pezzi tenuti da due bottoni», l'orafo Hans Dünne con i 100 fiorini e tutti i termini tedeschi nel corpo (`*zurlossen*` resta nella nota `[^2]`, che continua a legarsi con naturalezza a `perché il verbo del verbale si traduce nei due modi.[^2]`; `*dem Trucken*` è rimosso).
+  - `P06` si concentra sul punto decisivo prima del rovesciamento (`Su un punto però sono chiari: chi pagava chi`), tornando alla formula misurata già apprezzata rispetto al testo bloccato `P07`.
+- Tutti gli elementi da preservare in `R-03` sono mantenuti: i **410 fiorini**, il **valore commerciale del segreto** e **l'incertezza su che cosa si facesse con la pressa** (`Che cosa si facesse con la pressa e con le forme, i verbali non lo dicono: non descrivono le forme e non nominano caratteri di metallo`).
+
+### Verifica fattuale (`new_blocking`: 0)
+- L'errore bloccante dell'iterazione 1 (spostamento di attribuzione della deposizione di Hans Dünne ad «Altri») è completamente rimosso con il taglio dell'episodio di Dünne.
+- Verificati contro `C03` e `De Vinne 1876` (cap. XX, pp. 380–399):
+  - `Il patto era nato da un affare rinviato... Dritzehn e Heilmann gli chiesero di non nascondere loro alcun segreto`: corrisponde fedelmente ai verbali del 1439 (rinvio della fiera/pellegrinaggio di Aquisgrana dal 1439 al 1440 e richiesta dei soci a Gutenberg di non celare loro alcun segreto o arte prima della stipula del contratto quinquennale).
+  - `I testimoni parlano anche di una pressa e di certe forme... Che cosa si facesse con la pressa e con le forme, i verbali non lo dicono: non descrivono le forme e non nominano caratteri di metallo`: accurato rispetto ai verbali del 1439 (`De Vinne 1876`, pp. 384–389, 397), nei quali nessun testimone esplicita a che cosa servissero la pressa e le forme (neppure Dünne, il cui cenno a *dem Trucken* non nomina pressa, forme né caratteri mobili).
+  - Nessun riferimento orfano nel resto del capitolo o nelle note `[^1]`–`[^2]`.
+
+---
+
+## U2 (P08, P09, P10, P12, P13) — R-04: **closed** · `new_blocking`: 0
+
+### Giudizio come lettore (R-04: **closed**)
+- Nell'iterazione 1 `R-04` era rimasto aperto perché `P08` non aveva ridotto alcuna notizia anagrafica e l'intera unità si era allungata da 315 a 350 parole conservando tutti gli intermediari.
+- Nella proposta di iterazione 2 il rilievo è pienamente risolto (l'unità scende da ~324 a ~289 parole, -35 parole rispetto al testo corrente e -61 rispetto all'iterazione 1):
+  - `P08` quasi dimezza le notizie anagrafiche (da 66 a 39 parole), eliminando il nome completo `Johannes Gensfleisch zur Laden zum Gutenberg`, il nome e l'anno di morte del padre (`Friele Gensfleisch, morì nel 1419`) e le versioni sugli esili (che restano nella nota `[^3]`), e chiude puntando subito al ruolo di Gutenberg: `A Strasburgo, il primo atto che ve lo trova lo mostra creditore.`
+  - Gli atti sono scanditi esplicitamente secondo il ruolo di Gutenberg: **creditore** (`P08`–`P09`, con spazio pieno alla rinuncia al credito del 1434 e alla rara prima persona), **ruolo intermedio di garante** nel 1441 e **debitore proprio** nel 1442 (`P10`, preservando nettamente la distinzione tra rispondere del debito altrui e contrarne uno proprio), **di nuovo debitore** a Magonza nel 1448 (`P12`, snellito eliminando i nomi secondari dei prestatori `Rynhard Bromser` e `John Rodenstein`), fino al **salto di scala** con Fust in `P13` (`Due anni dopo cambia la scala. Non sono più 150 fiorini presi tramite un parente: ... 800 fiorini d'oro... e nel 1452 ne versa altri 800`).
+  - Gli elementi residui in `P10` (`Johannes Karle`, pagamenti 1444-45/1457-58, `12 marzo 1444`) restano ancorati in modo coerente alle note bloccate `[^4]` e `[^5]`.
+
+### Verifica fattuale (`new_blocking`: 0)
+- Verificato contro `C01`, `C02`, `C04`, `C05`, `Schorbach 1900` (Nr. XII–XIV, XVII), `gutenberg-gesellschaft.de` e `De Vinne 1876` (pp. 376–380, 402–404):
+  - La lettera del marzo 1434 su M. Nicolaus (Nikolaus Wörstadt) è effettivamente il più antico atto archivistico noto che attesti Gutenberg a Strasburgo (`A Strasburgo, il primo atto che ve lo trova lo mostra creditore`).
+  - Nell'atto del 1441 (`Schorbach 1900`, Nr. XII), il mutuatario delle 100 libbre presso il Capitolo di San Tommaso era effettivamente Johannes Karle e Gutenberg intervenne soltanto come garante (`condebitor / Bürge`: `risponde del debito di un altro... è soltanto garante`), mentre nel 1442 il debito con il Capitolo era suo (`Nr. XIII`).
+  - Nell'atto del 1448 (`C04`, `De Vinne 1876`, pp. 403–404), Arnold Gelthus prese a prestito 150 fiorini per Gutenberg garantendoli con le rendite di alcune **sue** case (`di alcune sue case` è più esatto del precedente `di alcune case`), con interessi annui di 8,5 fiorini a carico di Gutenberg e denaro non appartenente a Gelthus.
+  - Le note bloccate `[^3]`–`[^6]` restano tutte perfettamente coerenti.
+
+---
+
+## U3 (P14, P33, P34) — R-01: **closed**, R-05: **closed** · `new_blocking`: 0
+
+### Giudizio come lettore (R-01: **closed**; R-05: **closed**)
+- **R-05 (`P14` — closed):** Alla prima occorrenza di «l'opera» (`*das werck*`), il testo chiarisce subito che cosa designi la parola nell'atto e con quale grado di certezza la si leghi alla Bibbia (`L'opera è la parola dell'atto per l'impresa comune, e l'atto non nomina la Bibbia: che l'opera fosse quella lo ricostruiscono gli storici`), preservando entrambe le versioni del finanziamento e la conoscenza indiretta del contratto del 1450.
+- **R-01 (`P33`, `P34` — closed):** Confermata la chiusura già riconosciuta nell'iterazione 1. `P33` apre sull'effetto pratico della decisione sul primo articolo, distingue spesa comune e somme da restituire, mantiene la condizione sul 6% e il carattere parziale e condizionato della sentenza; `P34` ordina chiaramente le tre cifre secondo la loro funzione (due anticipi da 800, 1.550 giurati da Fust con lo scarto di 50 subordinato tra parentesi stante il blocco delle note, circa 2.020 rivendicati come pretesa di parte e non come condanna).
+
+### Verifica fattuale (`new_blocking`: 0)
+- L'errore bloccante dell'iterazione 1 in `P14` (`che non dice in che cosa consistesse`, smentito da `permet, papier, dinte etc.` e `das werck der bucher` in `SUB Göttingen 2000`, Z. 39–42) è **completamente risolto**.
+- Verificando la nuova formulazione di `P14` (`L'opera è la parola dell'atto per l'impresa comune, e l'atto non nomina la Bibbia: che l'opera fosse quella lo ricostruiscono gli storici`) contro `C05`, `C06` e il testo originale dell'atto Helmasperger (`SUB Göttingen 2000`, `2° Cod. Ms. hist. lit. 123 Cim.`, Z. 25 `das werck`, Z. 42 `das werck der bucher`, Z. 49–50 `uff daz werck zu irer beider nocz`, Z. 60 `uf vnser gemein wergk`, Z. 62 `uff vnser beder werck`): l'atto impiega effettivamente `das werck` per l'impresa comune e non nomina mai la Bibbia, la cui identificazione è una ricostruzione storica.
+- `P33` e `P34` restano pienamente fedeli a `C06` e a `SUB Göttingen 2000`, Z. 48–64 (inclusa la distinzione tra denaro speso per l'opera comune e denaro *non* speso a comune beneficio, `nit in ieren gemeinen nocze` / `das nit uff vnser beder werck gangen ist`).
+
+---
+
+## U4 (P30) — R-09: **closed** · `new_blocking`: 0
+
+### Giudizio come lettore (R-09: **closed**)
+- Tutti e tre i motivi di rigetto dell'iterazione 1 sono stati corretti:
+  1. Entrambi gli stampati sono ora spiegati brevemente per il lettore non specialista senza introdurre nuovi riferimenti opachi: il `*Donatus*` è glossato come `una grammatica latina, cioè un libro di scuola`, e le lettere d'indulgenza come `i fogli che certificavano un'indulgenza concessa` (eliminati sia il non spiegato `per Cipro` dell'iterazione 1 sia il particolare materiale `su pergamena`, portando il capoverso da 105 a 91 parole).
+  2. Cade la promessa non mantenuta dell'iterazione 1 (`pongono domande diverse`), sostituita da una scansione chiara: prima la varietà degli stampati di Magonza (libro di scuola e fogli d'indulgenza accanto alla Bibbia), poi la questione specifica sulle indulgenze (`Su queste il dubbio riguarda chi le abbia stampate: sono composte con caratteri diversi, e i bibliografi discutono se vengano da una sola officina o da due stamperie distinte.[^15]`), infine la questione comune dell'assenza del nome di Gutenberg.
+  3. L'ambiguità lamentata dal lettore su `una sola officina o da due torchi distinti` è eliminata sostituendo `torchi` con `stamperie` (`una sola officina o da due stamperie distinte`) e dichiarando esplicitamente che `il dubbio riguarda chi le abbia stampate`. Il dettaglio `sono composte con caratteri diversi` resta funzionale a spiegare perché nasca il dubbio sull'attribuzione, mentre i conteggi di righe che distinguono le edizioni restano nella nota bloccata `[^15]`.
+- Preservati sia la varietà della produzione di Magonza sia il problema di assegnare gli stampati a una determinata officina.
+
+### Verifica fattuale (`new_blocking`: 0)
+- Verificato contro `C17`, `De Vinne 1876` (pp. 254–259, 405–416) e i repertori `GW 6555` / `GW 6556` (British Library / Princeton):
+  - Il *Donatus* è la grammatica scolastica latina; le lettere d'indulgenza del 1454–1455 (GW 6555 a 30 righe e GW 6556 a 31 righe) erano effettivamente fogli volanti stampati (su pergamena, con spazi da compilare) che certificavano un'indulgenza concessa; il dibattito bibliografico sulle due serie con caratteri diversi verte sull'attribuzione a una sola officina indivisa o a due stamperie distinte.
+  - Coerente con la nota bloccata `[^15]`. Nessun errore fattuale.
+
+---
+
+## U5 (P46) — R-11: **closed** · `new_blocking`: 0
+
+### Giudizio come lettore (R-11: **closed**)
+- Nell'iterazione 1 `R-11` era rimasto aperto perché il Writer aveva tolto soltanto i Bechtermuntz lasciando intatta la sequenza di itinerari (Strasburgo, Keffer, Ulrich Zell, Sweynheym e Pannartz).
+- Nella proposta di iterazione 2 (fermo restando che `P47` e le note sono bloccati e fuori ambito di `U5`), l'effetto elenco in `P46` è risolto (da 121 a 105 parole):
+  - Preserva la diffusione già avviata prima del sacco (`a Strasburgo si stampava verso il 1459-1460.[^19]`) e il ruolo dei lavoranti nel portare altrove la pratica (`Il sacco del 1462 accelerò la diffusione, disperdendo i lavoranti, e la pratica viaggiò in larga misura con apprendisti, lavoranti e parenti legati a Gutenberg e a Schöffer`).
+  - Elimina sia i Bechtermuntz (già presenti in `P42`) sia Ulrich Zell (reintrodotto con qualifica completa in `P57`), usando **Heinrich Keffer** come percorso principale (`Uno di loro lo abbiamo già incontrato...`) e scegliendo **un solo secondo itinerario** (`Un'altra strada porta più lontano: da Magonza venivano anche Sweynheym e Pannartz, che stampano a Subiaco nel 1465 e a Roma nel 1467.[^20]`), per poi immettersi direttamente sulla misura della diffusione del capoverso bloccato `P47`.
+
+### Verifica fattuale (`new_blocking`: 0)
+- L'errore bloccante dell'iterazione 1 (`Gli altri percorsi documentati partono anch'essi dalla cerchia di Gutenberg o da quella di Schöffer`, generalizzazione indebita oltre `C21`) è **completamente risolto**.
+- Verificando `P46` contro `C09`, `C21`, `De Vinne 1876` (pp. 490–508) e `Dittmar 2009`:
+  - `la pratica viaggiò in larga misura con apprendisti, lavoranti e parenti legati a Gutenberg e a Schöffer` riprende esattamente la calibrazione di `C21` (`narrative_usage`: «passò in larga misura per apprendisti, lavoranti e parenti di Gutenberg e Schöffer»), collocandosi dopo Strasburgo 1459–1460 e prima di `P47` (città senza legami personali documentati con Magonza).
+  - Keffer è correttamente collegato come uno di quei lavoranti (`Uno di loro lo abbiamo già incontrato`, confermato da `C06` e `C21`), mentre Sweynheym e Pannartz sono introdotti con `Un'altra strada porta più lontano: da Magonza venivano anche Sweynheym e Pannartz`, senza attribuire loro un legame personale non documentato con la cerchia di Gutenberg o di Schöffer.
+  - Le note bloccate `[^19]` e `[^20]` e il rimando a Ulrich Zell in `P57` restano pienamente coerenti. Nessun nuovo problema bloccante.
+
+**Converged:** every blocking finding of the review is closed.

@@ -9,8 +9,8 @@
 | # | Architettura usata | Apertura | Struttura temporale | Scala | Chiusura | Stato |
 |---|---|---|---|---|---|---|
 | 1 | Biografia retrospettiva, dall'istituzione all'uomo: sei paragrafi d'apertura senza titolo, poi nove sezioni titolate che risalgono uno strato di prove alla volta, con 41 note | Documento datato con la data in testa, un atto di Stato che chiude un'istituzione alla fine della seconda vita: «Il 2 settembre 1905 la corte Qing chiuse gli esami di Stato, la lunga scala di prove che sotto i Ming e i Qing portava fino al grado di *jinshi*.» | All'indietro, dal 1905 al 479 a.C., dichiarato in apertura («bisogna risalire all'indietro, un passaggio alla volta»); un'anticipazione dell'uomo nel sesto paragrafo (*Lunyu* 11.22); una deviazione laterale su Vietnam e Corea (958-1919) prima del salto ai Tang; l'ultima frase torna in avanti, dal 479 a.C. al 1905 | Un giorno (2 settembre 1905), circa ventiquattro secoli di seconda vita, quasi un millennio di esami in Corea e in Vietnam, una vita (552/551-479 a.C.) ridotta a pochi dati | In cerchio, sull'apertura e sul titolo: l'autoritratto attribuito («trasmetto e non creo»), poi chi trasmise dopo di lui fino alla corte del 1905: «Dopo di lui, a trasmettere furono altri: [...], fino alla corte che nel 1905 chiudeva gli esami e teneva i Classici.» | APPROVATO |
-| 6 | Inchiesta economica e tecnologica: la vita per atti di denaro e di giustizia, l'invenzione per oggetti, le conseguenze per stime; otto blocchi separati da stacchi, senza titoli né note (passaggio editoriale da fare) | Documento datato letto per chi pagava chi (le deposizioni del processo Dritzehn): «Il 12 dicembre 1439, a Strasburgo, il giudice Cune Nope chiuse con una sentenza una causa nata da una società d'affari.» | In avanti, dopo un passo indietro breve e non dichiarato fino alla nascita (1398-1432); una digressione di cinque secoli sui precedenti asiatici (868-1378); un tratto parallelo locale dal 1457 al 1468 («due registri»); poi le conseguenze fino al 1530 e la memoria dal 1474 al 2006 | Un'ora (6 novembre 1455, fra le undici e mezzogiorno), una vita documentata per atti (1434-1468), ottant'anni di mercato (1450-1530, con stime fino al 1800), cinque secoli di stampa in Asia orientale, cinque secoli di memoria | Su un dibattito aperto fra storici, senza scegliere: «Il dibattito su che cosa sia stata la «rivoluzione della stampa» resta aperto.» | APPROVATO |
-| 13 | Narrazione parallela asimmetrica (il pane e il gas), in dieci sezioni titolate, con note a piè di pagina | Scena datata costruita su un'assenza: «Carl Bosch non vide l'ammoniaca.» | In avanti. Il filo industriale arriva al 1923 prima del passo indietro dichiarato sulla vita (1868-1911); il pane salta, dichiaratamente, al 1999-2024; il gas va dagli anni Venti al 1941-1946; l'ultimo paragrafo risale dal dopoguerra al 1935 | Un giorno (2 luglio 1909), un pomeriggio (22 aprile 1915), una notte (1°-2 maggio 1915), una vita (1868-1934), un secolo d'industria | Su un'altra persona e su un atto di memoria contro un divieto: «Il discorso lo pronunciò Otto Hahn, lo stesso Hahn che era stato fra gli scienziati dei reparti speciali del gas.» | APPROVATO |
+| 6 | Inchiesta economica e tecnologica: la vita per atti di denaro e di giustizia, l'invenzione per oggetti, le conseguenze per stime, la fama per attestazioni posteriori; dieci sezioni titolate, nessun paragrafo d'apertura fuori sezione, 29 note | Il conto prima del documento: chi pagava chi, poi la fonte, il giudice e la data in subordinata nella seconda frase: «Due soci di Strasburgo, Andreas Dritzehn e Andreas Heilmann, si erano impegnati a pagare a Johannes Gutenberg 410 fiorini perché insegnasse loro tutti i suoi segreti e le sue invenzioni.» | In avanti dal 1439, dopo un solo passo indietro non dichiarato fino alla nascita (1398-1400 circa) e all'atto del 1420; una sezione all'indietro sui precedenti (868-1378, poi l'Europa dal 1423); un tratto parallelo locale dal 1457 al 1468 («due registri»); la diffusione (1459-1500), le conseguenze fino al 1530 e gli storici (1979-2006); la memoria dal 1474 al 1900 | Un'ora (6 novembre 1455, fra le undici e mezzogiorno), una vita per atti (1420-1468), cinque secoli di stampa in Asia orientale, ottant'anni di mercato (1450-1530, con stime fino al 1600 e, in nota, al 1800), quattro secoli di memoria | Su una misura della fama contro i documenti, dentro la sezione sulla memoria, senza riepilogo e senza passare ad altri: «La memoria successiva lo ha fatto inventore della stampa in assoluto, più di quanto i documenti e i precedenti asiatici permettano.» | APPROVATO |
+| 13 | Narrazione parallela asimmetrica (il pane e il gas): quattro paragrafi d'apertura senza titolo, poi dieci sezioni titolate, 32 note | Scena datata costruita su un'assenza, con data e luogo in fondo al paragrafo: «Carl Bosch non vide l'ammoniaca.» | In avanti, con due passi indietro dichiarati. Il filo industriale arriva al 1923 prima del passo indietro sulla vita (1868-1911); il gas va dal 1914 al 1926; la fine dell'uomo (1933-1934) viene prima delle due continuazioni; il pane salta, dichiaratamente, al 1999-2011; il gas torna dal 1917 al 1941-1946; l'ultimo paragrafo risale dal dopoguerra al 1935, con un cartello («bisogna tornare») | Un giorno (2 luglio 1909), un pomeriggio (22 aprile 1915), una notte (1°-2 maggio 1915), una vita (1868-1934), un secolo d'industria | Su un'altra persona e su un atto di memoria contro un divieto: «Il discorso lo pronunciò Otto Hahn, lo stesso Hahn che era stato fra gli scienziati dei reparti speciali del gas.» | APPROVATO |
 
 ## Voce per capitolo (modello)
 
@@ -41,25 +41,31 @@ Copiare questo blocco per ogni capitolo approvato.
   - **Il parallelo.** Narrazione parallela, come suggerisce `BOOK_ARCHITECTURE.md`, ma asimmetrica:
     - nel filo del pane Haber c'è all'inizio e poi ne esce: i contratti del 1908, la prova del 1909, i compensi per chilo dal 1913, la liquidazione del 1923;
     - nel filo del gas manca all'inizio e ne diventa il centro: il comitato del settembre 1914 senza di lui, la proposta del cloro, Ypres, l'istituto militarizzato, la difesa del 1920-1923.
-  - **La forma, dopo il passaggio editoriale dell'11 dicembre.** Quattro paragrafi d'apertura senza titolo, poi dieci sezioni titolate: «L'azoto», «Dall'osmio al ferro», «Breslavia, Karlsruhe, Dahlem», «Il comitato e le bombole», «1° e 2 maggio 1915», «Salnitro e cloro», «Il premio, la difesa, l'oro», «Il pane senza di lui», «Gli anelli», «La commemorazione». In 32 note a piè di pagina vanno fonti, pagine, serie di cifre, varianti e nomi secondari.
-  - **Titoli e note sono il nuovo default.** `STYLE_BIBLE.md` § Forma li prescrive per tutto il libro. I capitoli 1 e 6 hanno ancora gli stacchi `---` e nessuna nota, e li riceveranno nel loro passaggio editoriale.
-  - **Che cosa è cambiato dal 10 dicembre:**
-    - il filo industriale («Dall'osmio al ferro») viene prima della biografia;
-    - la memoria ha una sezione propria;
-    - la chiusa è passata da von Laue a Hahn.
+  - **La forma.** Quattro paragrafi d'apertura senza titolo, poi dieci sezioni titolate: «L'azoto», «Dall'osmio al ferro», «Breslavia, Karlsruhe, Dahlem», «Il comitato e le bombole», «1° e 2 maggio 1915», «Salnitro e cloro», «Il premio, la difesa, l'oro», «Il pane senza di lui», «Gli anelli», «La commemorazione». In 32 note vanno fonti, pagine, serie di cifre, varianti e nomi secondari; dopo il giro del lettore anche i nomi dei processi di Frank e Caro e di Birkeland ed Eyde e la seconda serie di tonnellate. 3.488 parole di testo, note escluse (`./ralph.sh 13 lint`).
+  - **Che cosa ha cambiato il giro del lettore (11 dicembre, pomeriggio):**
+    - la fine dell'uomo (dimissioni, esilio, morte) non sta più nell'ultima sezione. Apre «Il pane senza di lui», prima delle due continuazioni, con il cartello «Prima delle due eredità, la fine dell'uomo.»;
+    - «La commemorazione» si apre su Hermann e sui parenti morti nella Shoah. Il ritorno al 1935 è segnalato: «per vederlo bisogna tornare al 29 gennaio 1935»;
+    - «Gli anelli» si apre sul tipo di legame («Il legame è istituzionale.»), glossa la Degesch, mette il ritiro di Haber prima del brevetto e scandisce a parte l'uso omicida: «L'uso per uccidere fu una decisione delle SS.»;
+    - «L'azoto» mette in testa il limite dei processi già in fabbrica, con i nomi in nota, spiega come funzionava il ciclo e dà a Le Rossignol le valvole a spillo;
+    - la biografia è più leggera e si allunga su Dahlem: la direzione fino al 1933, Sackur, la casa;
+    - su Clara Immerwahr il testo distingue tre specie di carte e dà il «concorso di ragioni» di Friedrich e Hoffmann;
+    - «Salnitro e cloro» mette prima il nesso fra nitrati ed esplosivi e nomina subito Bosch;
+    - i due conti europei sui costi dell'azoto hanno ciascuno il suo perimetro.
 - **Tipo di apertura:** scena datata costruita su un'assenza.
   - **Primo paragrafo:** la scena; data e luogo arrivano solo alla fine («Era il 2 luglio 1909.»).
-  - **Secondo:** la lettera del 3 luglio alla BASF, riassunta dal narratore, con il passo che Smil ha pubblicato in inglese messo in nota.
-  - **Terzo:** la posta in gioco, prima dei dati. Ci sono le due affermazioni correnti, nutrire metà dell'umanità e Ypres, e l'assenza di Bosch ripresa.
+  - **Secondo:** la lettera del 3 luglio alla BASF, letta nel testo con due brevi citazioni («prodotto ammoniaca liquida di continuo»; «era facile concludere che l'esperimento poteva essere ripetuto»). Segue una glossa: «Non un colpo riuscito una volta, dunque, ma una produzione che non si interrompeva e una prova che si poteva rifare.» Poi la lacuna sulle rese. Il passo pubblicato da Smil, e come è stato pubblicato, sono in nota 2.
+  - **Terzo:** la posta in gioco, prima dei dati. Ci sono le due affermazioni correnti, nutrire metà dell'umanità e Ypres; la frase di metodo «conta chi c'era e chi no, a ogni passo»; l'assenza di Bosch ripresa; «La BASF, invece, c'era già.»
+  - **Quarto:** i contratti del 6 marzo 1908 e il 40% a Le Rossignol.
   - **Prima frase:** «Carl Bosch non vide l'ammoniaca.»
-- **Struttura temporale:** in avanti.
-  1. La scena del 1909, i contratti del 1908 e il problema: Crookes nel 1898, Le Chatelier nel 1901, Frank e Caro, Birkeland ed Eyde, Nernst fra il 1905 e il 1908.
-  2. Il filo industriale fino al 1923.
-  3. Solo dopo, un passo indietro dichiarato («Torniamo indietro») sulla vita dal 1868 al 1911. Si chiude su Dahlem, e da lì si passa al gas.
-  4. Il gas nel 1914-1915, Clara Immerwahr nel 1915, i due fili nella guerra (1914-1918), il dopoguerra (1919-1926).
-  5. Il pane salta al 1999-2024, e il salto è dichiarato («Saltiamo gli ottant'anni»).
-  6. Il gas torna al 1917-1926 (TASCH, Degesch, Zyklon) e arriva al 1941 e al 1946.
-  7. L'ultima sezione va dal 1933 al dopoguerra. L'ultimo paragrafo risale al 1935 per finire sulla commemorazione.
+- **Struttura temporale:** in avanti, con due passi indietro dichiarati.
+  1. La scena del 1909 e i contratti del 1908.
+  2. «L'azoto»: Crookes nel 1898; Le Chatelier nel 1901-1903; i processi già in fabbrica, con il 5% del 1913; Nernst fra il 1905 e il 1908; il ciclo del 1909, spiegato; il controfattuale delimitato.
+  3. «Dall'osmio al ferro»: Bosch, con la sua lezione del 1932; Mittasch; Oppau dal 9 settembre 1913; i compensi fino alla liquidazione del 1923.
+  4. Il primo passo indietro, dichiarato («Torniamo indietro»): la vita dal 1868 al 1911, chiusa su Dahlem (la direzione fino al 1933, Sackur nel dicembre 1914).
+  5. Il gas: dal settembre 1914 all'aprile 1915. Clara Immerwahr il 1°-2 maggio 1915, con la tradizione che arriva «più di quarant'anni dopo» e von Leitner nel 1993. I due fili nella guerra (1914-1918). Il dopoguerra (1919-1926).
+  6. «Il pane senza di lui»: prima la fine dell'uomo (30 aprile 1933, Cambridge, Basilea il 29 gennaio 1934), poi il salto dichiarato («Saltiamo allora gli ottant'anni») al 1999, al 2000-2008 e al 2011. In nota il 2021 e il 2024.
+  7. «Gli anelli»: dal 1917 al 1926, poi il 1941 e il 1946.
+  8. «La commemorazione»: Hermann dagli anni Trenta al 1946; l'intitolazione dopo la guerra. Poi il secondo passo indietro, segnalato da un cartello («per vederlo bisogna tornare al 29 gennaio 1935»), per finire sulla commemorazione.
 - **Scala:**
   - un giorno (2 luglio 1909);
   - un pomeriggio (22 aprile 1915);
@@ -67,47 +73,65 @@ Copiare questo blocco per ogni capitolo approvato.
   - una vita (1868-1934);
   - un secolo d'industria dell'azoto, in una sezione di numeri.
 - **Tipo di chiusura:** su un'altra persona e su un atto di memoria.
-  - **La sequenza:** le dimissioni del 1933, la morte a Basilea nel 1934, Hermann e i parenti morti nella Shoah, l'istituto che dopo la guerra prende il nome di Haber per iniziativa di Max von Laue. Poi il passo indietro al 29 gennaio 1935: Planck tiene la commemorazione vietata dal ministero di Rust, e il discorso lo pronuncia Otto Hahn.
-  - **Che cosa fa:** la chiusa accosta due fatti attestati senza commento e torna alla domanda dell'apertura, chi c'era a ogni passo dei due fili. Non contiene frasi sul grado di certezza e non lascia un dibattito aperto.
+  - **La sequenza:**
+    - Hermann fugge dalla Francia e nel 1941 arriva negli Stati Uniti;
+    - i parenti morti nella Shoah: Hildegard ad Auschwitz, Dieter Freyhahn a Dachau;
+    - il suicidio di Hermann nel 1946;
+    - l'istituto che dopo la guerra prende il nome di Haber, per iniziativa di Max von Laue;
+    - il ritorno al 29 gennaio 1935: Planck tiene la commemorazione vietata dal ministero di Rust, e il discorso lo pronuncia Otto Hahn.
+  - **Che cosa fa:** accosta due fatti attestati senza commento e torna alla domanda dell'apertura, chi c'era a ogni passo dei due fili. Non riepiloga e non torna alla scena iniziale. Le dimissioni e la morte non sono più nella sezione finale. Il ritorno al 1935 ha ora un cartello con «bisogna», nella forma del capitolo 1 (vedi i collegamenti).
   - **Ultima frase:** «Il discorso lo pronunciò Otto Hahn, lo stesso Hahn che era stato fra gli scienziati dei reparti speciali del gas.»
 - **Metafore e immagini ricorrenti:**
   - il pane e il gas, nel titolo, nel terzo paragrafo, in «Salnitro e cloro» e in «Il pane senza di lui»;
-  - la catena e gli anelli, ormai solo nel titolo di sezione «Gli anelli». È la stessa immagine del capitolo 1 («molti anelli, ciascuno con il suo soggetto»): qui serve per una catena di conseguenze e non viene spiegata di nuovo;
+  - «le due eredità», nata nel giro del lettore, nel cartello che apre «Il pane senza di lui». Viene dalla formulazione del rilievo R-02 del lettore («prima delle due eredità») e chiama eredità di Haber anche la catena dello Zyklon (proposta 1 del Reviewer);
+  - la catena e gli anelli, solo nel titolo «Gli anelli». La sezione si apre ora su «Il legame è istituzionale», che dice di che tipo è il legame e non spiega di nuovo l'immagine del capitolo 1;
   - le «mani», due volte: «non sempre per le stesse mani» al terzo paragrafo, «non passarono per le stesse mani» in «Salnitro e cloro»;
-  - per il resto, la prosa sta sugli oggetti: il bullone, le gocce, l'osmio, il ferro, i *Bosch holes*, le bombole.
+  - «filiera», una volta: «Il gas era un'altra filiera.»;
+  - per il resto, la prosa sta sugli oggetti: il bullone, le gocce, l'osmio, le valvole a spillo, il ferro, i *Bosch holes*, le bombole.
 - **Espedienti e costruzioni usati più di una volta:**
   - **L'assenza, come attacco e come principio.**
-    - Le occorrenze: «Carl Bosch non vide l'ammoniaca.»; «Il 2 luglio 1909 mancava l'uomo che avrebbe dato il secondo nome al processo.»; «conta chi c'era e chi no, a ogni passo»; «[...] Haber non c'era.»; il titolo «Il pane senza di lui»; «Haber era morto da più di sette anni.»
-    - È un'eco del capitolo 6 («Gutenberg non c'è»).
-    - Il passaggio editoriale ha tolto «Haber non vide la Germania di quegli anni.»
-    - Ora la usano due capitoli: non deve tornare una terza volta.
+    - Sette occorrenze: «Carl Bosch non vide l'ammoniaca.»; «conta chi c'era e chi no, a ogni passo»; «Il 2 luglio 1909 mancava l'uomo che avrebbe dato il secondo nome al processo.»; «[...] Haber non c'era.»; il titolo «Il pane senza di lui»; «la sintesi dell'ammoniaca non passava più per lui»; «Haber era morto da più di sette anni.»
+    - È un'eco del capitolo 6 («Gutenberg non c'è»). Due capitoli la usano: non torni in un terzo.
   - **«Lo stesso» come richiamo.**
-    - Le occorrenze: «lo stesso Haber» a Ypres; «Alwin Mittasch, lo stesso che il 2 luglio 1909 aveva assistito alla riuscita»; «Otto Hahn, lo stesso Hahn che [...]» nell'ultima frase. Intorno ci sono «la stessa persona», «le stesse mani» due volte, «gli stessi mesi e gli stessi bisogni» e «Negli stessi anni». Il Reviewer conta quattordici «stesso».
-    - Negli altri capitoli: il capitolo 1 ha «è lo stesso Zilu che il *Zuozhuan* fa rifiutare la richiesta dei Ji»; il capitolo 6 ha «la stessa comunità nel cui refettorio si era rogato l'atto del 1455» e «lo stesso Adolfo II».
-  - **La frase breve che attribuisce un atto a qualcuno, a fine paragrafo.** Qui: «La promessa del salnitro fu stretta da Bosch.»; «La decisione non fu sua.» Il capitolo 1 ha «La decisione era della corte.»
-  - **La lacuna della fonte, detta con una dislocazione («X, [la fonte] non lo dice»).**
-    - Le occorrenze: «Quanta ammoniaca, in quel passo, non lo dice.»; «Un processo economicamente praticabile per farlo, però, Crookes non lo indicava.»; «Un movente solo, quelle carte non lo danno»; «Quante persone mangino grazie a essa, le tonnellate non lo dicono.» Della stessa famiglia: «Che cosa sarebbe accaduto senza Haber è una domanda a cui questi fatti non rispondono.»
-    - Il capitolo 6 la usa almeno cinque volte: «i verbali non lo spiegano», «il documento non lo dice», «il documento non lo scrive», «l'atto non lo dice», «non lo spiegano».
-    - Il capitolo 1 la usa due volte: «da quando, non lo dicono»; «i manoscritti non lo dicono».
-  - **Lo statuto di una cifra nella forma «X, non Y».** Qui: «Sono stime, non misure». Il capitolo 1 ha «Sono ricostruzioni fatte su quote e registri, non conteggi»; il capitolo 6 ha «nessuna è un conteggio» e «Sono stime econometriche».
-  - **Il «noi» del narratore per i salti dichiarati.**
-    - Le occorrenze: «Torniamo indietro»; «Saltiamo gli ottant'anni»; «Sul perché, non proveremo a indovinare.»
-    - Prende il posto dei cinque «qui» della versione del 10 dicembre, che sono stati tutti tolti.
-    - I capitoli 1 e 6 hanno ancora la famiglia del «qui»: «resta fuori», «qui se ne dice soltanto», «un'altra storia, che qui non si racconta».
-  - **Il contratto come prova del controllo.** Qui: i contratti del 1908, il 40% a Le Rossignol, i pfennig per chilo, la liquidazione del 1923. Il capitolo 6 ha i fiorini di Fust.
+    - Le occorrenze: «lo stesso Haber» a Ypres; «Alwin Mittasch, lo stesso che il 2 luglio 1909 aveva assistito alla riuscita»; «Otto Hahn, lo stesso Hahn che [...]» nell'ultima frase, una frase dopo «Planck la tenne lo stesso». Il Reviewer conta sedici forme di «stesso» (erano quattordici).
+    - Negli altri capitoli: il capitolo 1 ha «lo stesso Zilu», il 6 «lo stesso Adolfo II» e «la stessa comunità nel cui refettorio [...]».
+  - **La frase breve che attribuisce.**
+    - Qui: «La decisione non fu sua.», dopo l'iprite; «L'uso per uccidere fu una decisione delle SS.», nuova, in testa al paragrafo dell'uso omicida; «In fabbrica il processo lo avevano portato Bosch e Mittasch; a Haber spettava un compenso per ogni chilo che ne usciva.»
+    - «La promessa del salnitro fu stretta da Bosch.» è diventata una frase scissa: «Fu Carl Bosch, [...] a stringere con lo Stato l'accordo».
+    - Il capitolo 1 ha «La decisione era della corte.»; il 6 «I segreti erano di Gutenberg [...]» e «Il denaro non è di Gelthus».
+  - **La lacuna della fonte con la dislocazione («X, [la fonte] non lo dice»).**
+    - Quattro: «Quanta ammoniaca, nel passo che se ne conosce, non lo dice»; «Un processo economicamente praticabile per farlo, però, Crookes non lo indicava.»; «Un movente solo, quelle carte non lo danno»; «Quante persone mangino grazie a essa, le tonnellate non lo dicono.» Della stessa famiglia: «Che cosa sarebbe accaduto senza Haber è una domanda a cui questi fatti non rispondono.»
+    - Il capitolo 1 ne ha cinque nel testo. Il 6 non ne ha nella versione del registro e una nel testo bloccato alle 14:22.
+  - **Lo statuto delle cifre («X, non Y»).**
+    - «Sono stime, non misure», che il passaggio leggero dell'11 dicembre ha lasciato al 13.
+    - Nuova: «Non è il bilancio del processo Haber-Bosch: sono cifre europee, del 2011». Intorno: «fanno due conti che non misurano la stessa cosa»; «le loro cifre non si mettono in fila con questa»; «Questa cifra misura l'arma nella guerra intera.»
+    - Il capitolo 1 ha «non conteggi» in nota 4; il 6 «è la sua richiesta, non una somma fissata dalla sentenza».
+  - **Le antitesi esplicative.** «Non un colpo riuscito una volta, dunque, ma una produzione che non si interrompeva e una prova che si poteva rifare.» (nuova); «Ne uscì, in laboratorio, una produzione continua. Non ne uscì ancora un'industria»; «È quello, e non l'osmio, il catalizzatore del processo industriale.»; «Il reattore, l'idrogeno e il ferro non sono l'apparato di Haber e Le Rossignol ingrandito: sono le risposte [...]»; «Fra il cloro di Ypres e lo Zyklon B non c'è una discendenza diretta: sono sostanze diverse» (nuova).
+  - **Il «dunque» che tira le somme**, due volte, entrambe nate nel giro del lettore: «Non un colpo riuscito una volta, dunque, ma [...]»; «La guerra, dunque, non la escludono.» Il capitolo 1 ne ha otto, il 6 tre. Nell'1 e nel 6 ce n'è uno che chiude un ragionamento con un'antitesi («I Tang, dunque, non cominciarono [...]: cominciarono con una retrocessione»; «[...], dunque, Magonza non porta l'idea di stampare [...]. Porta una combinazione»); qui la forma è la stessa, ma glossa due citazioni appena lette.
+  - **Il «noi» del narratore e i cartelli di percorso.**
+    - Con il «noi»: «Torniamo indietro»; «Sul perché, non proveremo a indovinare.»; «Saltiamo allora gli ottant'anni».
+    - Senza il «noi», nati nel giro del lettore: «Prima delle due eredità, la fine dell'uomo.» e «per vederlo bisogna tornare al 29 gennaio 1935». Il secondo ha la forma dei cartelli del capitolo 1: «Per vedere che cosa fece ciascuno [...] bisogna risalire all'indietro»; «Per leggerla bisogna fare due salti insieme».
+    - La coppia «L'azoto, prima di tutto.» / «Il gas, poi.» in «Salnitro e cloro».
+    - Il capitolo 6 usa «Teniamo a mente», «Fermiamoci», «Seguiamolo».
+  - **L'inventario delle carte, con l'anafora.** «Ci sono lettere di Clara [...]. Ci sono le lettere di altri [...]. E ci sono le carte che mancano [...]». È nato nel giro del lettore, che lo chiedeva (R-07). Non ha la forma «Del [...] restano» dei capitoli 1 e 6.
+  - **La domanda indiretta in testa alla frase.** «Quanti uomini morirono quel giorno non si sa con una cifra sola.»; «Perché si sia uccisa è un'altra questione.»; «Che cosa pensasse del gas dopo la guerra, Haber lo disse in pubblico.»; più quella del controfattuale.
+  - **Il contratto come prova del controllo.** I contratti del 1908, il 40% a Le Rossignol, i pfennig per chilo, la liquidazione del 1923. Il capitolo 6 ha i fiorini di Fust.
+  - **La stima data con il suo intervallo:** «Le stime vanno da alcune centinaia a circa 5.000 morti». Il 6 ha «le stime vanno da 4,88 milioni secondo De Vinne a più di 12 milioni [...]».
 - **Concetti e fatti già spiegati al lettore:**
   - **L'azoto e i processi prima di Haber.**
     - Che cosa vuol dire fissare l'azoto: l'azoto dell'aria non nutre i campi, serve azoto legato in composti, e l'ammoniaca è uno di quei composti (Crookes, 1898).
-    - Perché i processi di Frank e Caro e di Birkeland ed Eyde restarono piccoli: nel 1913 davano il 3% e il 2% del consumo mondiale.
+    - Nel 1909 l'azoto si fissava già in fabbrica, ma poco e a caro prezzo. I processi di Frank e Caro e di Birkeland ed Eyde (nomi e cifre in nota 7) davano insieme circa il 5% del consumo mondiale nel 1913 e dipendevano dall'energia idroelettrica.
+    - Il tentativo di Le Chatelier (1901-1903).
     - La disputa fra Haber e Nernst sulle rese all'equilibrio, e il contratto segreto di Nernst con la Griesheim-Elektron.
+  - **Come funzionava il ciclo di Karlsruhe**, spiegato qui per la prima volta fra i capitoli scritti. La pressione alta perché si forma più ammoniaca, il catalizzatore perché la reazione sia abbastanza rapida, il gas che non ha reagito rimandato sul catalizzatore. Le valvole a spillo di Le Rossignol.
   - **Dal laboratorio alla fabbrica.**
     - La differenza fra la prova di laboratorio del 1909 (osmio, circa 175 atmosfere, circa cinque ore) e il processo industriale: il reattore a doppia parete con i *Bosch holes*, l'idrogeno dal gas d'acqua, il catalizzatore di ferro di Mittasch (oltre 20.000 prove), Oppau dal 9 settembre 1913.
     - Il legame economico di Haber con il processo: i contratti del 1908, i pfennig per chilo dal 1913, la riduzione del 1919, la liquidazione del 1923.
-    - Il *Salpeterversprechen* e Leuna. Nel 1917-1918 il processo Haber-Bosch dava circa il 40% dell'azoto tedesco.
+    - Il *Salpeterversprechen* e Leuna. Dall'ammoniaca si ricavano i nitrati per gli esplosivi, e il blocco navale tagliava fuori il salnitro cileno. Nel 1917-1918 il processo Haber-Bosch dava circa il 40% dell'azoto tedesco.
   - **La guerra chimica.**
     - L'avvio, con Bauer, Falkenhayn e gli irritanti del 1914, distinto dalla proposta del cloro di Haber.
     - Ypres, 22 aprile 1915, con la forbice dei morti: da alcune centinaia a circa 5.000.
-    - L'istituto di Dahlem trasformato in centro militare (fosgene, iprite) e l'opposizione di Haber a Ludendorff sull'iprite nel 1917.
+    - L'istituto di Dahlem trasformato in centro militare (fosgene, iprite); la morte di Sackur nel dicembre 1914; l'opposizione di Haber a Ludendorff sull'iprite nel 1917.
     - Il peso del gas sui morti della prima guerra mondiale: circa 90.000, meno dell'1% dei caduti militari (Prentiss 1937, ripreso da Friedrich e James).
   - **Il dopoguerra.**
     - Il Nobel per il 1918, conferito nel 1919, e le proteste.
@@ -115,13 +139,20 @@ Copiare questo blocco per ogni capitolo approvato.
     - La difesa del 1920-1923: la responsabilità giuridica scaricata su Falkenhayn, il gas difeso come arma «più umana».
     - L'oro dal mare (1920-1926).
     - Il Protocollo di Ginevra (1925, in vigore dal 1928), che vieta l'uso, non la produzione né lo stoccaggio.
-  - **Clara Immerwahr.** La storia della tradizione sul suicidio (testimonianze del 1957-1973, von Leitner nel 1993) e la conclusione di Friedrich e Hoffmann: le fonti coeve non permettono di ridurlo a un solo movente.
+  - **Clara Immerwahr.**
+    - La storia della tradizione sul suicidio: le testimonianze dal 1957, «più di quarant'anni dopo»; von Leitner nel 1993.
+    - Tre specie di carte: le lettere di Clara, scritte prima; quelle di Edith Hahn e di Lise Meitner, scritte dopo; quelle che mancano.
+    - La conclusione di Friedrich e Hoffmann: un concorso di ragioni, la guerra compresa, non un solo movente.
+  - **La fine.** Le dimissioni del 30 aprile 1933, l'esilio, la morte a Basilea il 29 gennaio 1934. Hermann, la fuga e il suicidio nel 1946. I parenti morti nella Shoah.
   - **I numeri del pane.**
-    - Le quote di popolazione nutrita: circa il 40% per Smil; il 44% nel 2000 e il 48% nel 2008 per Erisman e colleghi. Sono stime di modelli, non misure.
-    - Le tonnellate di ammoniaca di Smil (1999) e quelle di azoto contenuto di USGS e FAO non si confrontano.
-    - L'azoto reattivo e i suoi costi nell'UE-27 (European Nitrogen Assessment, 2011).
-  - **La catena dello Zyklon.** Il TASCH, la Degesch, lo Zyklon A e lo Zyklon B (Heerdt; brevetto depositato nel 1922, concesso nel 1926). Tesch. Il primo uso omicida: settembre 1941, Auschwitz I, Blocco 11. Il processo e l'esecuzione di Tesch nel 1946. Il capitolo 14 la dà per nota.
-  - **La fine.** Le dimissioni del 30 aprile 1933, l'esilio, la morte a Basilea il 29 gennaio 1934, i parenti morti nella Shoah.
+    - Le quote di popolazione nutrita: circa il 40% per Smil; il 44% nel 2000 e il 48% nel 2008 per Erisman e colleghi. Sono stime di modelli, non misure, e il testo dice che cosa calcolano.
+    - Le tonnellate di ammoniaca di Smil (1999) e quelle di azoto contenuto di USGS e FAO (in nota) non si mettono in fila.
+  - **L'azoto reattivo e i suoi costi.** Che cos'è, e perché nutre i campi e danneggia quando si disperde. I due conti dell'UE-27 (European Nitrogen Assessment, 2011), ciascuno con il suo perimetro: il beneficio diretto in agricoltura (10-100 miliardi di euro l'anno) e il danno di tutte le perdite (70-320 miliardi). Non sono il bilancio del processo Haber-Bosch.
+  - **La catena dello Zyklon.**
+    - Il tipo di legame: istituzionale, non una discendenza chimica dal cloro.
+    - Il TASCH; la Degesch, glossata; il ritiro di Haber nel 1920; lo Zyklon A; lo Zyklon B (Heerdt; brevetto depositato nel 1922, concesso nel 1926); Tesch.
+    - L'uso omicida, decisione delle SS: settembre 1941, Auschwitz I, Blocco 11. Il processo e l'esecuzione di Tesch nel 1946.
+    - Il capitolo 14 la dà per nota.
 - **Fonti principali usate:**
   - Benjamin Johnson, *Making Ammonia* (2022);
   - Bretislav Friedrich e Jeremiah James, «From Berlin-Dahlem to the Fronts of World War I» (2017);
@@ -141,30 +172,41 @@ Copiare questo blocco per ogni capitolo approvato.
 - **Contributo al libro:**
   - **La prova morale e causale.** È il primo capitolo in cui la stessa persona sta all'origine di due conseguenze opposte. La sua parte si misura in direzioni contrarie negli stessi anni: nel pane si restringe dopo il 1909, nel gas si allarga dopo il settembre 1914.
   - **Le distinzioni del metodo.** Tiene distinti contributo causale, merito, influenza e responsabilità, senza fare un bilancio fra i due fili.
-  - **Due attribuzioni smontate.** «Haber nutrì metà dell'umanità», con le stime e con chi le ha fatte. «Haber inventò il gas di Auschwitz», con gli anelli e i loro nomi.
-  - **La forma.** È il solo capitolo pilota con un'architettura parallela per tutta la lunghezza. È anche il primo scritto nella forma nuova del libro (sezioni titolate, note, il «noi» del narratore) e la prova del passaggio editoriale (`INSTRUCTION.md` § 0).
+  - **Due attribuzioni smontate.** «Haber nutrì metà dell'umanità», con le stime e con chi le ha fatte. «Haber inventò il gas di Auschwitz», con gli anelli, i loro nomi e ora il tipo di legame detto in apertura di sezione.
+  - **La chimica resa leggibile.** Dopo il giro del lettore il capitolo spiega come funzionava il ciclo di Karlsruhe, e perché i processi già in fabbrica restavano piccoli. Il capitolo 6 fa lo stesso per la fusione dei caratteri; i due non si sovrappongono.
+  - **La forma.** È il solo capitolo pilota con un'architettura parallela per tutta la lunghezza.
 - **Collegamenti con altri capitoli:**
   - capitolo 6:
     - l'assenza come attacco («Gutenberg non c'è»);
     - il contratto come prova del controllo (i fiorini di Fust, i marchi e i pfennig della BASF);
-    - il tratto parallelo locale («due registri»);
+    - il tratto parallelo locale («Due registri»);
     - la memoria come ultima sezione;
+    - le stime con il loro intervallo;
+    - «conta chi»: nel 6 «conta chi parla», in «Il nome»; nel 13 «conta chi c'era e chi no, a ogni passo», nel paragrafo della posta. Se il 13 non accoglie la proposta 8 del suo Reviewer, la revisione globale ne lasci una;
   - capitolo 1:
     - la catena e i suoi anelli, ciascuno con il suo soggetto. Lì l'immagine serve contro un merito gonfiato (un programma d'esame chiamato «Confucio»), qui contro una colpa gonfiata;
-    - la frase che attribuisce la decisione («La decisione era della corte.»);
-  - capitolo 14 (Hitler): qui lo sterminio non è raccontato. Il capitolo 14 riceve lo Zyklon B come anello tecnico già dato, con la data del primo uso omicida;
+    - la frase che attribuisce la decisione: lì «La decisione era della corte.», qui «La decisione non fu sua.» e «L'uso per uccidere fu una decisione delle SS.»;
+    - l'ultima frase che passa dal protagonista ad altri e accosta due fatti: lì chi trasmise fino alla corte del 1905, qui Otto Hahn;
+    - l'ultimo paragrafo che rompe la direzione del tempo: lì in avanti fino al 1905, qui indietro al 1935. Ora con il cartello del capitolo 1 («bisogna tornare»), che la proposta L1 del passaggio leggero toglie;
+    - il «dunque» che conclude un'antitesi, ora in tutti e due;
+  - capitolo 14 (Hitler):
+    - qui lo sterminio non è raccontato. Il capitolo 14 riceve lo Zyklon B come anello tecnico già dato, con la data del primo uso omicida e la decisione delle SS;
+    - è un capitolo sulla responsabilità: la frase breve «La decisione fu di [...]» non vi diventi la cadenza fissa, dopo le tre del pilota;
+    - non ancori il primo paragrafo a una data piena senza dire perché, e non apra su un'assenza;
   - capitolo 16: tre catene da confrontare:
     - dalla prova del 1909 al 48%;
     - dalla proposta del cloro ai morti di tutta la guerra;
     - dallo Zyklon A all'uso delle SS.
 - **Domande aperte:**
-  - **Haber e i nitrati nel 1914.** «non passarono per le stesse mani» esclude un ruolo che il registro non esclude: Friedrich e James (pp. 29-30) lo danno come consulente su quella crisi. Sono la proposta 1 del Reviewer all'autore e la proposta 20 per il Researcher.
-  - **«Haber non c'era» nel settembre 1914.** Può essere inesatta se Haber era già consulente del ministero della Guerra (proposta 2). Toglierla eliminerebbe anche un'occorrenza dell'assenza.
-  - **La frase del terzo paragrafo che enuncia il metodo** («conta chi c'era e chi no, a ogni passo»): proposta 8.
-  - **«lo stesso Hahn» nell'ultima frase.** La proposta 18 tiene il fatto e toglie la sottolineatura. Toglierebbe anche il doppio «lo stesso» delle ultime due frasi («la tenne lo stesso»; «lo stesso Hahn»).
-  - **Le Rossignol, Nernst e Ostwald** (proposte 21-22, per il Researcher).
-  - **Due verifiche** (proposta 23): la cronologia di Tesch e la grafia di Dieter Freyhahn (forse *Freyhan*).
-  - **La lunghezza:** 3.290 parole di testo, note escluse, contro le circa 6.500 indicative.
+  - **Proposte del Reviewer da adottare prima della pubblicazione** (`review_chapter_13_verifica.md`):
+    - 1: «Prima delle due eredità, la fine dell'uomo.» chiama eredità di Haber anche la catena dello Zyklon, contro PRD § 7, e annuncia l'architettura. La proposta sposta la fine dell'uomo in coda a «Il premio, la difesa, l'oro»;
+    - 2: il paragrafo sulla famiglia segue ora lo Zyklon B ad Auschwitz;
+    - 3: «Era azoto per le munizioni» dice più del registro;
+    - 4 e 5: «non passarono per le stesse mani» e «Haber non c'era», due frasi che possono essere inesatte. Friedrich e James (pp. 29-30) danno Haber come consulente sulla crisi dei nitrati, e nel settembre 1914 poteva essere già consulente del ministero della Guerra;
+    - 6 [Researcher]: le rese del 2 luglio 1909, se Smil 2001 cita la lettera per esteso.
+  - **Per il Researcher:** Sackur nel registro (7); Haber e i nitrati nel 1914 (24); Le Rossignol, Nernst e Ostwald (25, 26); la cronologia di Tesch e la grafia di Dieter Freyhahn, forse *Freyhan* (27).
+  - **Formule:** la frase di metodo del terzo paragrafo (8); i due «dunque» che glossano (9, 10); le quattro avvertenze sui costi (14); «lo stesso Hahn» nell'ultima frase (18); il cartello «bisogna tornare» (L1 del passaggio leggero, in `book_review.md`).
+  - **La lunghezza:** 3.488 parole di testo, note escluse, contro le circa 6.500 indicative.
 - **Storia delle revisioni:**
   - 2026-12-10, Researcher e Architect fase 2. La struttura validata sceglie il parallelo asimmetrico e apre sulla scena di Karlsruhe invece che sulla lettera, per non avere tre capitoli pilota su tre aperti su un atto scritto datato. Poi Writer fase 1 e fase 2;
   - 2026-12-10, Adversarial Reviewer BLOCKING. La revisione mirata a cricchetto converge a zero rilievi;
@@ -175,141 +217,199 @@ Copiare questo blocco per ogni capitolo approvato.
     - nasce la sezione «La commemorazione», e la chiusa passa da von Laue a Hahn;
     - spariscono i cinque «qui», «i due fili di questa storia» e «Haber non vide la Germania di quegli anni»;
   - 2026-12-11, controllo delle regressioni: BLOCKING, con 9 rilievi, quasi tutti sui localizzatori delle note nuove; gli 11 rilievi chiusi il 10 dicembre restano tutti `kept`. Il cricchetto converge in due iterazioni;
-  - 2026-12-11, Editor PASS. Reviewer in sola verifica PASS (51/60: 8, 8, 9, 9, 9, 8), testo invariato, 24 proposte all'autore in `review_chapter_13_verifica.md`;
-  - 2026-12-11, Book-level Reviewer, passaggio leggero: PASS, con avvisi per la revisione globale (`book_review.md`).
+  - 2026-12-11, Editor PASS. Reviewer in sola verifica PASS (51/60: 8, 8, 9, 9, 9, 8), testo invariato, 24 proposte all'autore. Book-level Reviewer, passaggio leggero: PASS, con avvisi per la revisione globale;
+  - 2026-12-11, lettore indipendente sul testo approvato: BLOCKING (7,5/10; 2 rilievi di gravità alta, 8 media, 2 bassa), in `reader_check_13.md`. Il cricchetto per il lettore chiude i 10 rilievi bloccanti in due iterazioni (10 → 7 → 0):
+    - la fine dell'uomo prima delle due continuazioni, e il ritorno al 1935 segnalato (R-02);
+    - il tipo di legame in testa a «Gli anelli», e l'uso omicida scandito a parte (R-01);
+    - la lettera del 3 luglio stretta sulla continuità, con il percorso della pubblicazione in nota (R-03);
+    - il limite dei processi già in fabbrica in testa, con i nomi in nota (R-04);
+    - il ciclo del gas spiegato, e le valvole di Le Rossignol (R-05);
+    - la biografia alleggerita e Dahlem allungata (R-06);
+    - le tre specie di carte su Clara Immerwahr (R-07);
+    - i nitrati per gli esplosivi in testa a «Salnitro e cloro» (R-08);
+    - una sola serie di tonnellate nel testo (R-09);
+    - il perimetro dei due conti europei (R-10);
+    - il testo sale da circa 3.300 a 3.488 parole, con 32 note;
+  - 2026-12-11, Editor PASS (10/10, nessun cancello). Reviewer in sola verifica PASS (50/60: 8, 8, 9, 9, 8, 8), testo invariato, 27 proposte all'autore in `review_chapter_13_verifica.md`;
+  - 2026-12-11, Book-level Reviewer, passaggio leggero sul testo del giro del lettore: PASS. Due cartelli nuovi prendono forme del capitolo 1 («bisogna tornare», «Prima delle due eredità»), e il «dunque» che glossa compare per la prima volta nel 13. Sono giustificati dalle richieste del lettore. La proposta L1 e le proposte 1, 9 e 10 del Reviewer li tolgono senza toccare un fatto (`book_review.md`).
 <!-- /ralph:ledger:chapter_13 -->
 
 <!-- ralph:ledger:chapter_6 -->
 ## Capitolo 6 — Gutenberg. Il debitore di Magonza
 
 - **Architettura usata:**
-  - **L'inchiesta.** Inchiesta economica e tecnologica, come suggerisce `BOOK_ARCHITECTURE.md`. Ogni parte usa il tipo di prova che ha: la vita si conosce da atti di denaro e di giustizia scritti da altri, l'invenzione dagli oggetti, le conseguenze dalle stime degli economisti, la fama dalle attestazioni posteriori.
-  - **Otto blocchi, separati da stacchi `---`, senza titoli e senza note:**
-    1. Strasburgo: il prezzo di un segreto (le deposizioni del 1439, gli atti dal 1434 al 1444), poi in un paragrafo la nascita e la giovinezza;
-    2. il denaro di Magonza: Gelthus nel 1448, Fust nel 1450 e nel 1452, il contratto conosciuto solo attraverso la lite;
-    3. gli strumenti: il sistema ricostruito dagli oggetti, la pagina di Siviglia misurata da Rangel e Alabert, i precedenti asiatici ed europei, la trasmissione, l'argomento dell'alfabeto;
-    4. la Bibbia: la lettera di Piccolomini, le cifre come stime, gli altri stampati senza nome;
-    5. il refettorio, 6 novembre 1455: l'unica scena del capitolo, tenuta dentro l'atto Helmasperger;
-    6. dopo il 1455, «due registri»: la stampa con nomi altrui, l'uomo che si assottiglia nei documenti; il sacco del 1462, il vitalizio del 1465, la morte, la ricevuta di Humery, il nome assente;
-    7. il mercato: la prima generazione di stampatori, l'ISTC e Dittmar, le copie, i prezzi, le città, Manuzio, Lutero, «Perché l'Europa?»;
-    8. il nome nella memoria: le prime attestazioni, Trithemius, Coster, i monumenti, poi il dibattito fra Eisenstein e Johns.
-  - **Il movimento dei conti.** La linea si sposta dentro la stessa vita: a Strasburgo Gutenberg è creditore e vende i suoi segreti ai soci; a Magonza lavora con il capitale di Fust; finisce cortigiano pagato in grano e vino; alla morte i suoi strumenti risultano di un altro.
-  - **Rispetto alla struttura del 9 dicembre.** L'ipotesi apriva sulla lacuna. La struttura validata apre invece sulle deposizioni di Strasburgo e porta la lacuna al blocco 6, davanti ai libri senza nome.
-  - **La forma è ancora quella di prima del 10 dicembre.** `STYLE_BIBLE.md` § Forma prescrive titoli e note, e il capitolo li riceverà nel passaggio editoriale. Il Reviewer propone otto titoli (proposta E2): «Il prezzo di un segreto», «Il denaro di Fust», «Punzoni e precedenti», «Fascicoli a Francoforte», «Il refettorio», «Due registri», «Le città e i prezzi», «Il nome».
-- **Tipo di apertura:** documento datato, un atto privato all'inizio della vita documentata.
-  - **Primo paragrafo:** data, luogo, giudice e sentenza; poi la frase che dà la chiave del capitolo: le deposizioni parlano del lavoro di Gutenberg «attraverso il denaro».
-  - **Secondo e terzo:** il contratto dei 410 fiorini per «tutti i suoi segreti»; gli oggetti nominati dai testimoni (la pressa con quattro pezzi tenuti da due bottoni, le forme fuse o disfatte, *zurlossen*, i 100 fiorini a Dünne per *dem Trucken*).
-  - **Quarto:** ciò che i verbali non dicono (che cosa fossero le forme) e ciò che dicono chiaramente: chi pagava chi.
-  - **L'eco con il capitolo 1 è dichiarata.** La struttura validata la motiva: là un atto di Stato che chiude un'istituzione nel 1905 e da cui si risale all'indietro, qui un atto privato da cui si va in avanti. La prima frase ha però la stessa forma della prima frase del capitolo 1: la data in testa, poi un'autorità che emette un atto.
-  - **Prima frase:** «Il 12 dicembre 1439, a Strasburgo, il giudice Cune Nope chiuse con una sentenza una causa nata da una società d'affari.»
-- **Struttura temporale:** in avanti, con quattro deviazioni.
-  1. Dal 1439 al 1434-1444 di Strasburgo, poi un passo indietro non dichiarato («Il suo nome completo era…») fino alla nascita, verso il 1398-1400, e agli atti del 1420-1432.
-  2. Avanti dal 1448 al 1455: i prestiti, gli strumenti, la Bibbia, il refettorio.
-  3. Dentro il blocco 3, una digressione all'indietro: dall'868 al 1378 in Asia orientale, dal 1379 al 1450 circa in Europa.
-  4. Dal 1457 al 1468 un tratto parallelo locale, annunciato («Dopo il 1455 i documenti tengono due registri, che corrono paralleli e di rado si toccano»).
-  5. Le conseguenze, dalla prima generazione di stampatori alla Riforma (1530), con stime dal 1450 al 1800.
-  6. La memoria dal 1474 al 1900, poi gli storici dal 1979 al 2006.
+  - **L'inchiesta.** Inchiesta economica e tecnologica, come suggerisce `BOOK_ARCHITECTURE.md`. Ogni parte usa il tipo di prova che ha: la vita si conosce da atti di denaro e di giustizia scritti quasi sempre da altri, l'invenzione dagli oggetti, le conseguenze dalle stime degli economisti, la fama dalle attestazioni posteriori.
+  - **La forma, dopo il secondo passaggio editoriale dell'11 dicembre.** Nessun paragrafo d'apertura fuori sezione (il capitolo 1 ne ha sei, il 13 quattro). Dieci sezioni titolate: «Il prezzo di un segreto», «Il denaro di Fust», «Punzoni e matrici», «Prima di Magonza», «Fascicoli a Francoforte», «Il refettorio», «Due registri», «Fuori da Magonza», «Le città e i prezzi», «Il nome». In 29 note vanno fonti, pagine, le cifre secondarie, le date corrette e le letture alternative. 3.882 parole di testo, note escluse (`./ralph.sh 6 lint`).
+  - **Il filo del conto.** Il quinto paragrafo lo annuncia («Teniamo a mente questo conto, perché cambierà segno»), e ogni sezione lo sposta:
+    - a Strasburgo Gutenberg è creditore: vende i suoi segreti per 410 fiorini, nel 1434 rinuncia a un credito di 310;
+    - con il Capitolo di San Tommaso è prima garante (1441), poi debitore (1442);
+    - a Magonza prende denaro da Gelthus e da Fust, e nella sua stessa versione gli strumenti stanno in pegno al creditore;
+    - finisce cortigiano di Adolfo II, pagato in grano e vino, e alla morte i suoi strumenti risultano di Humery.
+  - **Che cosa è cambiato rispetto alla versione approvata l'11 dicembre mattina** (la voce precedente di questo registro):
+    - titoli e note;
+    - la prima frase apre sui 410 fiorini, e la data passa nella seconda (proposta E2-A del Reviewer);
+    - i precedenti hanno una sezione propria («Prima di Magonza»), e così la diffusione («Fuori da Magonza», con Keffer come percorso riconoscibile);
+    - il dibattito fra Eisenstein e Johns passa dalla chiusa alla fine di «Le città e i prezzi»;
+    - il paragrafo di riepilogo nato nel primo passaggio editoriale è tagliato intero, e con lui il secondo inventario: il capitolo finisce dentro «Il nome» (E1-A);
+    - la frase di metodo della posta in gioco è tolta (B2); l'inventario «Della persona restano [...]. Dell'opera restano [...]» è riscritto (B3);
+    - le lacune dislocate tornano alla forma diretta (B4-B9); le antitesi sulle cifre lasciano il posto all'intervallo delle stime (B15);
+    - le citazioni inglesi sono tradotte nel testo, con l'originale in nota.
+- **Tipo di apertura:** un obbligo di pagamento: il conto viene prima del documento che lo riferisce.
+  - **Primo paragrafo:** i 410 fiorini per «tutti i suoi segreti e le sue invenzioni». Poi la fonte, in una frase che comincia con «Lo»: «Lo raccontano le deposizioni di una causa nata dalla loro società, su cui il giudice Cune Nope pronunciò la sentenza il 12 dicembre 1439.» Poi la chiave del capitolo: il primo documento sul lavoro di Gutenberg «ne parla attraverso il denaro».
+  - **Secondo, terzo e quarto:** la società degli specchi per il pellegrinaggio di Aquisgrana, la fiera rinviata, Dritzehn morto debitore. Poi gli oggetti dei testimoni: la pressa con i due bottoni, le forme fuse o disfatte (*zurlossen*), i 100 fiorini a Dünne per *dem Trucken*. Infine ciò che i verbali non descrivono, e ciò che dicono chiaramente: chi pagava chi.
+  - **Quinto:** la posta in gioco, sul filo del conto e senza frase di metodo.
+  - **L'eco con il capitolo 1 è sciolta.** La data non è più in testa, il soggetto non è un'autorità, «chiuse» non c'è. La condizione scritta nella voce del capitolo 1 è soddisfatta, e la proposta C6 sul capitolo 1 non serve più. Resta un'eco minima: in entrambi la seconda frase comincia con «Lo» e nomina il documento («Lo fece con un editto» nel 1).
+  - **Prima frase:** «Due soci di Strasburgo, Andreas Dritzehn e Andreas Heilmann, si erano impegnati a pagare a Johannes Gutenberg 410 fiorini perché insegnasse loro tutti i suoi segreti e le sue invenzioni.»
+- **Struttura temporale:** in avanti, con un passo indietro e una sezione all'indietro.
+  1. Strasburgo nel 1439 (il contratto, la fiera rinviata, la morte di Dritzehn), e la posta in gioco che anticipa Magonza.
+  2. Un passo indietro non dichiarato («Veniva da Magonza»): la nascita verso il 1398-1400, che è tradizione; il padre morto nel 1419; l'atto del 1420. In nota gli esili, il 1430, il 1432 e il 1436.
+  3. Di nuovo avanti: la lettera del 1434, il 1441, il 1442, i pagamenti fino al 1457-58, l'ultimo atto a Strasburgo (12 marzo 1444).
+  4. Magonza: Gelthus (1448), Fust (1450, 1452), il contratto conosciuto solo dalla lite del 1455.
+  5. «Punzoni e matrici»: il sistema ricostruito a ritroso dagli oggetti (entro il 1470), la pagina di Siviglia.
+  6. «Prima di Magonza», all'indietro: l'868, il 1041-1048 (Shen Kuo verso il 1088), il 1377, il 1378; poi l'Europa (il 1423, le carte da gioco, i libri xilografici degli anni Sessanta del Quattrocento); la trasmissione, con De Vinne (1876) e la scheda coreana (2001).
+  7. «Fascicoli a Francoforte»: la lettera del 12 marzo 1455 sull'autunno 1454, la Bibbia finita entro l'agosto 1456, gli stampati del 1454-1455.
+  8. «Il refettorio»: il 6 novembre 1455, un'ora.
+  9. «Due registri», tratto parallelo locale e dichiarato (1457-1468): il Salterio, il *Catholicon*, il sacco del 1462, il vitalizio del 1465, i Bechtermuntz nel 1467, la morte, la ricevuta di Humery; poi de Ricci nel 1933.
+  10. «Fuori da Magonza»: un piccolo passo indietro (Strasburgo verso il 1459-1460, «prima del sacco»), poi la diffusione fino al 1500.
+  11. «Le città e i prezzi»: dal 1450 al 1600 (in nota fino al 1800), Manuzio nel 1501, Lutero dal 1517, la Riforma fino al 1530; poi gli storici, dal 1979 al 2006.
+  12. «Il nome»: la memoria dal 1474 al 1900 (de Lignamine, Palmer, la lapide, la *Cronaca di Colonia*, Trithemius, Junius, van der Linde, Thorvaldsen, il Gutenberg-Museum). L'ultima frase non ha data.
 - **Scala:**
   - un'ora (6 novembre 1455, fra le undici e mezzogiorno);
-  - una vita documentata per trentaquattro anni di atti (1434-1468);
-  - ottant'anni di mercato degli incunaboli e delle prime conseguenze (1450-1530);
-  - cinque secoli di stampa in Asia orientale (868-1378), in un solo paragrafo;
-  - cinque secoli di memoria (1474-2006).
-- **Tipo di chiusura:** su un dibattito aperto fra storici, senza scegliere.
-  - **La sequenza:** le prime attestazioni del nome (1474-1499), Trithemius su parola di Schöffer, la leggenda di Coster, i monumenti di Magonza. Il penultimo paragrafo chiude la domanda dell'apertura: «È la memoria successiva ad averlo fatto inventore della stampa in assoluto, più di quanto i documenti e i precedenti asiatici permettano.» L'ultimo apre una domanda nuova: Eisenstein (1979), Johns (1998, 2006), McKitterick (2003).
-  - **Che cosa fa:** non chiude sulla morte, che il capitolo 1 usa come chiusa e che qui cade nel blocco 6. Non chiude su una persona, come il 13.
-  - **Ultima frase:** «Il dibattito su che cosa sia stata la «rivoluzione della stampa» resta aperto.»
-  - **Può cambiare.** Il Reviewer (R10, proposta E1) giudica che la chiusa apra un tema nuovo, contro `STYLE_BIBLE.md` § Principi editoriali, e propone di spostare il dibattito fra le conseguenze e di finire sul paragrafo della memoria. Se l'autore l'accoglie, la riga di questo capitolo va riscritta alla nuova approvazione.
+  - una vita documentata per atti (1420-1468);
+  - cinque secoli di stampa in Asia orientale (868-1378), in una sezione propria;
+  - ottant'anni di mercato e di prime conseguenze (1450-1530), con stime sulle città fino al 1600 e, in nota, sui prezzi fino al 1800;
+  - quattro secoli di memoria (1474-1900), più la storiografia (1979-2006).
+- **Tipo di chiusura:** su una misura: la fama confrontata con i documenti.
+  - **La sequenza:** le prime attestazioni del nome (1474-1499); le versioni che dividono il merito (la *Cronaca di Colonia* sulla testimonianza di Zell, Trithemius su parola di Schöffer); la contesa di Coster e la sua smentita; i monumenti di Magonza (1837, 1900); poi l'ultima frase.
+  - **Che cosa fa:** risponde alla domanda di «Prima di Magonza» (inventore di un sistema o perfezionatore di una tecnica antica) e alla posta del quinto paragrafo. Non torna alla scena d'apertura, non riepiloga e non passa dal protagonista ad altri. Il pilota ha così tre chiuse di forma diversa: in cerchio sull'apertura (1), su un'altra persona (13), su una misura della fama (6). Tutte e tre, però, stanno nel territorio della memoria postuma (vedi i collegamenti).
+  - **Ultima frase:** «La memoria successiva lo ha fatto inventore della stampa in assoluto, più di quanto i documenti e i precedenti asiatici permettano.»
 - **Metafore e immagini ricorrenti:**
-  - quasi nessuna metafora. Le sole immagini sono i «due registri, che corrono paralleli e di rado si toccano», l'uomo che «si assottiglia» nei documenti, il conto («Ciò che l'atto registra è un conto: quanto denaro, a quale interesse, per quale opera.») e la vita «in bianco» di De Vinne;
+  - il conto, che fa da filo: «Teniamo a mente questo conto, perché cambierà segno»; «A Strasburgo il conto era in suo favore»; «Il segno comincia a cambiare»; «Ciò che l'atto registra è un conto (quanto denaro, a quale interesse, per quale opera) e una lista di nomi»;
+  - i «due registri, che corrono paralleli e di rado si toccano», e l'uomo che «si assottiglia»;
+  - la «forza elementare» di Eisenstein, attribuita a lei; la vita «in bianco» di De Vinne, ora solo in nota 5;
   - niente catena con gli anelli (capitoli 1 e 13) e niente «mani» (capitolo 13);
-  - la prosa sta sugli oggetti: la pressa e i due bottoni, le forme, il punzone e la matrice, la *m* e la *i*, le pelli di vitello, il refettorio, il grano e il vino del vitalizio, la lapide, la ricevuta di Humery.
+  - la prosa sta sugli oggetti: la pressa e i due bottoni, le forme, il punzone, il contropunzone e la matrice, la *m* e la *i*, le ventuno *a* di Siviglia, le pelli di vitello, il refettorio, il grano e il vino, la lapide, la ricevuta di Humery.
 - **Espedienti e costruzioni usati più di una volta:**
-  - **Il silenzio della fonte.** Circa dodici frasi. Cinque hanno la dislocazione «X, [la fonte] non lo dice»: «Che cosa fossero quelle forme, e che cosa si premesse con quella pressa, i verbali non lo spiegano.»; «Perché Gutenberg non andasse di persona, il documento non lo dice.»; «Che quel giorno Gutenberg perdesse l'officina, il documento non lo scrive.»; «Chi facesse che cosa dentro l'officina, prima di quel giorno, l'atto non lo dice.»; «come i due fatti si leghino, non lo spiegano.» Altre hanno la forma diretta: «L'atto non dice a che cosa servissero quei 150 fiorini.»; «La ricevuta non dice come fossero diventati suoi.» È la densità più alta del pilota; il capitolo 13 ne ha quattro, il capitolo 1 due.
-  - **Le antitesi sullo statuto di un'affermazione («X, non Y»).** Otto: «lo danno le biografie, non un atto del tempo»; «è una sua lettura, non un dato del documento»; «non una legge storica»; «Le filigrane datano la carta stampata, non il momento in cui fu intagliato il legno»; «è un'interpretazione, non un fatto scritto»; «Le edizioni sono censite; le copie, no.»; «nessuna è un conteggio»; «dice che le due cose vanno insieme, non dimostra quale causi l'altra». Il capitolo 13 ha «Sono stime, non misure», il capitolo 1 «Sono ricostruzioni fatte su quote e registri, non conteggi».
-  - **Il nome assente.** «Gutenberg non c'è.» nel refettorio; poi «I nomi sono i loro due; Gutenberg non è nominato.»; «Nessuno di questi stampati porta il nome di Gutenberg.»; «Nessuno dei due libri porta il suo nome.»; «L'assenza del nome dai libri non comincia nel 1455.»; «un colophon in cui Gutenberg non c'era»; «Il nome che manca dai libri non manca dalla memoria dei contemporanei.» Il capitolo 13 riprende l'attacco sull'assenza («Carl Bosch non vide l'ammoniaca»; «Haber non c'era»). Due capitoli la usano: non torni in un terzo.
-  - **«Lo stesso» come richiamo.** Sei richiami: «lo stesso Adolfo II»; «la stessa comunità nel cui refettorio si era rogato l'atto del 1455»; «lo stesso atto»; «Le stesse due fonti»; «Dalla stessa Magonza»; «nella stessa cittadina». Più gli usi neutri («lo stesso Dritzehn», «nello stesso anno», «nello stesso 1499»). Il capitolo 13 chiude su «lo stesso Hahn»; il capitolo 1 ha «lo stesso Zilu».
-  - **La frase breve che attribuisce.** «I segreti erano di Gutenberg, e i soci si erano obbligati a pagare per impararli.»; «Gelthus fa da tramite e da garante: il denaro non è suo.»; «I nomi sono i loro due; Gutenberg non è nominato.»; «Sono scelte di un editore veneziano, mezzo secolo dopo.» Il capitolo 1 ha «La decisione era della corte.», il 13 «La decisione non fu sua.»
-  - **La dichiarazione di perimetro con il «qui».** Una: «è un'altra storia, che qui non si racconta». `./ralph.sh 6 lint` non la trova, perché l'elenco del runner copre «qui se ne dice» ma non questa forma.
-  - **«Appartiene alla tradizione»**, due volte: l'anno di nascita e il giorno della morte.
-  - **Due domande esplicite in apertura di paragrafo:** «Resta la domanda della trasmissione: la tecnica arrivò dall'Asia?»; «Perché l'Europa?». È il primo capitolo del pilota a usarle.
-  - **L'accostamento senza commento** (§ Ironia): le truppe di Adolfo II saccheggiano Magonza nel 1462, e «lo stesso Adolfo II» nomina Gutenberg cortigiano nel 1465; Trithemius scrive su parola di Schöffer, «l'uomo che nel 1457 aveva firmato con Fust un colophon in cui Gutenberg non c'era».
-  - **La coppia parallela:** «Della persona restano atti di denaro e di giustizia [...]. Dell'opera restano oggetti senza firma.»
-  - **Tre citazioni inglesi non tradotte:** «quite evolved», «a crude book», «very limited evidence».
+  - **Il silenzio della fonte, ora nella forma diretta.**
+    - Nessuna lacuna resta nella dislocazione «X, [la fonte] non lo dice»: nella versione bloccata erano otto.
+    - Le forme dirette: «L'atto non dice a che cosa servisse.»; «La ricevuta non spiega come fossero diventati suoi.»; «uno scarto di 50 fiorini che l'atto non spiega»; «Non dice che cosa fu deciso sullo scioglimento della società [...]»; «Non sappiamo chi facesse che cosa dentro l'officina»; «ma non dicono che cosa leghi le due cose»; «i suoi dati non permettono di calcolare quanto».
+    - Restano due dislocazioni con il «lo» di ripresa, e nessuna è una lacuna: «il prestito lo prendeva lui»; «il giorno, il 3, lo dà la tradizione».
+  - **La domanda indiretta in testa alla frase.**
+    - Il Reviewer ne conta sette nel testo, più una in nota. Fra queste: «Fin dove arrivasse non si sa»; «Che parte di quel sistema stesse fra gli strumenti dati in pegno a Fust è, a sua volta, una ricostruzione.»; «Se questo faccia di Gutenberg l'inventore di un sistema o il perfezionatore di una tecnica antica dipende da [...]»; «Quanto lavoro ci fosse dietro quei fascicoli si sa solo per stima.»; «Dire quanto della Bibbia spetti a lui [...]»; «Su che cosa la stampa abbia fatto ai testi, gli storici discutono da tempo.»; in nota 25, «Che cosa decidesse dove la stampa arrivava è più difficile da dire.»
+    - Solo due sono lacune; le altre dicono lo statuto di un'affermazione o pongono la domanda del capitolo. Due sono nate in questo passaggio («Quanto lavoro [...]», «Che parte di quel sistema [...]»).
+    - Altrove: il capitolo 1 ha «Quanto ci sia dell'uno e quanto dell'altra è la domanda [...]», il 13 «Quanti uomini morirono quel giorno non si sa con una cifra sola». La proposta B7 del Reviewer toglie la più vicina al 13.
+  - **Le antitesi sullo statuto di un'affermazione («X, non Y»).**
+    - Quelle sulle cifre («Le copie, no»; «nessuna delle cifre è un conteggio») sono uscite.
+    - Restano quelle che portano un'informazione: «è la sua richiesta, non una somma fissata dalla sentenza» (di chi è la cifra, non di che tipo sia); «è una sua lettura, non un dato del documento» (nota 7); «un microfilm e non la carta»; «Quattro matrici, però, non vogliono dire ventuno *a* fatte una per una»; «dice che le due cose vanno insieme e non quale causi l'altra»; «ciò che misura non è la presenza di un torchio, ma la concorrenza»; per Johns la standardizzazione «non fu un effetto della macchina ma una conquista culturale collettiva»; «Magonza non porta l'idea di stampare, né i caratteri mobili, né il metallo. Porta una combinazione di strumenti».
+  - **Le stime date con il loro intervallo:** «Per le copie si va a stima, e le stime vanno da 4,88 milioni secondo De Vinne a più di 12 milioni secondo [...]»; «se ne stimano intorno alle 180-200 copie». Il 13 ha «Le stime vanno da alcune centinaia a circa 5.000».
+  - **Il nome assente.**
+    - Sei volte: la Bibbia «che non porta il suo nome», nella posta; Piccolomini, che «Non nomina Gutenberg, non nomina Fust»; «Nessuno di questi lavori porta il nome di Gutenberg, e nemmeno la Bibbia»; «Gutenberg non c'è.», nel refettorio; «Gutenberg non è nominato.», nel Salterio; «Il nome manca dunque dai libri prima e dopo il 1455».
+    - Il 13 riprende l'assenza come attacco. Due capitoli la usano: non torni in un terzo.
+  - **«Gli storici attribuiscono»**, cinque volte nella prima metà, come ritornello della ricostruzione. È un ritornello interno.
+  - **Il «noi» del narratore:** «Teniamo a mente», «Fermiamoci», «Seguiamolo», «Lo conosciamo», «Non sappiamo [...] Sappiamo», «un contratto che non abbiamo», «uno che abbiamo già incontrato». Il 13 usa «Torniamo indietro» e «Saltiamo», il 1 «guardiamolo all'opera».
+  - **Tre domande esplicite, a cui il testo risponde subito:** «Le lettere stampate dicono almeno come si facevano le matrici?»; «La tecnica arrivò dall'Asia?»; «E che cosa dice Piccolomini di quelle pagine?». Gli altri capitoli pilota non le usano come cerniera.
+  - **Il richiamo di ciò che il lettore ha già visto:** «lo stesso Adolfo II»; «la stessa comunità nel cui refettorio si era rogato l'atto del 1455»; «lo stesso atto chiama»; Keffer, «uno che abbiamo già incontrato [...], uno dei due lavoranti mandati nel refettorio a sentire e a vedere». Il 13 ha «lo stesso Haber», «Alwin Mittasch, lo stesso che [...]» e «lo stesso Hahn», il 1 «lo stesso Zilu».
+  - **La frase breve che attribuisce:** «I segreti erano di Gutenberg, e i soci si erano obbligati a pagare per impararli.»; «Gelthus fa da tramite e da garante: il denaro non è suo.»; «Sono scelte di un editore veneziano, mezzo secolo dopo.» Il 1 ha «La decisione era della corte.», il 13 «La decisione non fu sua.»
+  - **La terna annunciata e poi scandita:** «in tre passaggi: le tavole incise, i caratteri mobili, il metallo», poi «Le tavole: [...] I caratteri mobili: [...] Il metallo: [...]», e la terna torna alla fine della sezione.
+  - **L'accostamento senza commento** (§ Ironia):
+    - il sacco del 1462 e, nel 1465, «lo stesso Adolfo II» che nomina Gutenberg cortigiano;
+    - la sepoltura nella chiesa della comunità nel cui refettorio si era rogato l'atto del 1455;
+    - Trithemius che scrive su parola di Schöffer, «l'uomo che nel 1457 aveva firmato il Salterio con Fust».
+  - **«Dunque» e «quindi» che tirano le somme**, tre volte: «Ciò che a Magonza si ricostruisce, quindi,»; «Accanto al *Sutra* [...], dunque,»; «Il nome manca dunque dai libri». Il capitolo 1 ne ha otto.
 - **Concetti e fatti già spiegati al lettore:**
   - **Le carte della vita.**
-    - Il processo Dritzehn (1439): il contratto dei 410 fiorini per i segreti, le forme, la pressa, *dem Trucken*.
-    - Gli atti di Strasburgo e del Capitolo di San Tommaso, con le date di De Vinne corrette su Schorbach per il 1441 e il 1442.
+    - Il processo Dritzehn (1439): i 410 fiorini (160 e 250) per i segreti, la società degli specchi per Aquisgrana, le forme, la pressa, *zurlossen*, *dem Trucken*.
+    - La lettera del 1434 su Nicolaus, il solo testo in cui Gutenberg parli in prima persona.
+    - Gli atti con il Capitolo di San Tommaso: garante di Johannes Karle nel 1441, debitore nel 1442. Le date sono di Schorbach; l'errore di De Vinne è in nota.
     - L'anno di nascita come tradizione; gli esili; l'atto del 1420.
   - **Il denaro di Magonza.**
-    - Il prestito garantito da Gelthus (1448).
-    - Gli 800 + 800 fiorini di Fust al 6% (1450, 1452), con le due versioni della lite (*sin geczuge*, *das werck volnbrengen*, *keins soltes noch wuchers*) e il pegno sugli strumenti.
-    - L'atto Helmasperger del 6 novembre 1455: una sentenza parziale e condizionata sul primo articolo; il giuramento di Fust sui 1.550 fiorini; il credito di circa 2.020 fiorini; Gutenberg assente; Gunther, Keffer e Bertolf von Hanau «per sentire e per vedere»; Schöffer fra i testimoni. L'atto non dice che Gutenberg perse l'officina.
-  - **La tecnica.**
-    - Il sistema ricostruito a ritroso dagli oggetti, entro il 1470: contropunzone e punzone d'acciaio, matrice di rame, forma a mano regolabile, lega di piombo, stagno e antimonio, inchiostro oleoso, torchio a vite.
-    - La misura di Rangel e Alabert sulla pagina di Siviglia (più matrici per la stessa lettera), contro Zedler.
+    - Il prestito garantito da Gelthus (1448): 150 fiorini, 8 fiorini e mezzo d'interesse l'anno.
+    - Gli 800 + 800 fiorini di Fust al 6% (1450, 1452), con le due versioni della lite e il pegno sugli strumenti (*sin geczuge*, *keins soltes noch wuchers*).
+    - L'atto Helmasperger del 6 novembre 1455:
+      - la sentenza parziale e condizionata, che distingue il denaro speso per l'opera comune da quello che non lo era;
+      - il giuramento di Fust sui 1.550 fiorini, con lo scarto di 50 che l'atto non spiega, e il credito di circa 2.020 fiorini come richiesta, non come somma fissata;
+      - Gutenberg assente; Gunther, Keffer e Bertolf von Hanau venuti «per sentire e per vedere»; Schöffer fra i testimoni.
+      - L'atto non dice che Gutenberg perse l'officina.
+  - **La tecnica.** Il sistema ricostruito a ritroso: contropunzone e punzone d'acciaio, matrice di rame, forma a mano regolabile, lega di piombo, stagno e antimonio, inchiostro oleoso, torchio a vite. La misura di Rangel e Alabert sulla pagina di Siviglia, contro Zedler.
   - **I precedenti.**
-    - Il *Sutra del Diamante* (868, Wang Jie), i caratteri d'argilla di Bi Sheng (1041-1048, descritti da Shen Kuo), il *Jikji* (1377, metallo; 1378, legno).
-    - Il *San Cristoforo* di Buxheim (1423), le carte da gioco, i libri xilografici datati da Stevenson con le filigrane (le filigrane datano la carta, non il legno).
-    - Nessuna prova di una trasmissione dall'Asia; l'argomento dell'alfabeto, con il suo limite.
-  - **La Bibbia di 42 righe.** 1.282 pagine; finita entro l'agosto 1456; 180-200 copie stimate (145-150 su carta, 30-35 su pergamena); circa 170 pelli per esemplare; 48-49 superstiti, 21 completi. La lettera di Piccolomini del 12 marzo 1455. Gli stampati minori (*Donatus*, lettere d'indulgenza). L'attribuzione all'officina di Gutenberg è una ricostruzione.
-  - **Dopo il 1455.** Il Salterio di Fust e Schöffer (1457), primo colophon con data e stampatori; il *Catholicon* e la Bibbia di 36 righe, contesi; il sacco di Magonza (1462); il vitalizio di Adolfo II (1465); i Bechtermuntz a Eltville; la morte (febbraio 1468; il giorno 3 è tradizione); la ricevuta di Humery.
+    - Il *Sutra del Diamante* (868, Wang Jie); i caratteri d'argilla di Bi Sheng (1041-1048, descritti da Shen Kuo); il *Jikji* (1377 in metallo, 1378 in legno).
+    - Il *San Cristoforo* di Buxheim (1423), le carte da gioco, i libri xilografici datati da Stevenson con le filigrane.
+    - Nessuna trasmissione dall'Asia documentata; l'argomento dell'alfabeto, con il suo limite.
+  - **La Bibbia di 42 righe.** La lettera di Piccolomini del 12 marzo 1455. 1.282 pagine; 180-200 copie stimate; circa 170 pelli per esemplare su pergamena; finita entro l'agosto 1456 (Cremer); 48-49 esemplari superstiti, 21 completi (in nota). Gli stampati minori: il *Donatus*, due edizioni di lettere d'indulgenza. L'attribuzione all'officina di Gutenberg è una ricostruzione.
+  - **Dopo il 1455.** Il Salterio del 1457, primo colophon con data e stampatori; il *Catholicon* e la Bibbia di 36 righe, contesi; il sacco del 1462; il vitalizio del 1465; i Bechtermuntz a Eltville (1467); la morte (febbraio 1468; il giorno 3 è tradizione); la lapide di Adam Gelthus; la ricevuta di Humery, con le due letture di De Vinne e di de Ricci.
   - **La diffusione e il mercato.**
-    - La prima generazione di stampatori legata a Gutenberg (Keffer, i Bechtermuntz, Pfister) o a Schöffer (Zell); Sweynheym e Pannartz; poi Venezia, Parigi, Westminster.
-    - L'ISTC (27.873 edizioni in 196 o 197 città); le 205 città di Dittmar; le copie stimate (4,88, circa 8, più di 12 milioni), che nessuno ha contato.
-    - I prezzi (-65% per Dittmar; quasi -90% per Baten e van Zanden; circa -85% per Rubin); l'effetto della concorrenza fra stampatori (Dittmar e Seabold); la crescita delle città (almeno +60%); i titoli per milione di abitanti.
-    - Lutero (più di 300.000 copie; un quinto dei *Flugschriften*); la stima di Rubin sulla Riforma (+52,1 punti).
-  - **Due distinzioni di metodo, spiegate qui per la prima volta fra i capitoli scritti.** Un'associazione statistica non dice quale cosa causi l'altra. Una stima econometrica poggia su ipotesi d'identificazione (la distanza da Magonza, la morte degli stampatori). Gli altri capitoli non le rispieghino.
-  - **La memoria.** Le prime attestazioni del nome (de Lignamine e Palmer nel 1474, la lapide di Adam Gelthus, Trithemius, la *Cronaca di Colonia* del 1499 con la testimonianza di Zell); la leggenda di Coster (Junius) smontata da van der Linde; Thorvaldsen (1837) e il Gutenberg-Museum (1900).
-  - **La storiografia.** Eisenstein (1979) sulla stampa come agente di fissità; Johns (1998) e McKitterick (2003) sulla stabilità dei testi come conquista collettiva.
+    - Strasburgo verso il 1459-1460. Keffer a Norimberga, Zell a Colonia, Sweynheym e Pannartz a Subiaco e a Roma. Poi Venezia, Parigi, Westminster.
+    - Le 205 città di Dittmar; le 27.873 edizioni dell'ISTC; le copie stimate da 4,88 a più di 12 milioni.
+    - I prezzi (-65% per Dittmar; in nota quasi -90% e circa -85%); la concorrenza fra stampatori (Dittmar e Seabold); la crescita delle città (almeno +60%).
+    - Manuzio (1501). Lutero: più di 300.000 copie, un quinto dei *Flugschriften*. La Riforma: Rubin (+52,1 punti) e Dittmar e Seabold.
+  - **Due distinzioni di metodo, spiegate qui per la prima volta fra i capitoli scritti.** Un'associazione statistica non dice quale cosa causi l'altra. Una stima econometrica poggia su ipotesi d'identificazione (nota 26: la distanza da Magonza per Rubin, la morte degli stampatori per Dittmar e Seabold). Gli altri capitoli non le rispieghino.
+  - **La storiografia:** Eisenstein (1979), Johns (1998, 2006), McKitterick (2003). Moltiplicare le copie è una cosa, renderle stabili un'altra.
+  - **La memoria:** de Lignamine e Palmer (1474); la lapide; la *Cronaca di Colonia* (1499), con Zell; Trithemius su parola di Schöffer; Junius e Coster; van der Linde; Thorvaldsen (1837); il Gutenberg-Museum (1900).
 - **Fonti principali usate:**
   - Theodore Low De Vinne, *The Invention of Printing* (1876);
   - Karl Schorbach, «Die urkundlichen Nachrichten über Johann Gutenberg» (1900);
   - le biografie moderne di Stephan Füssel e Albert Kapr, nelle sintesi della Gutenberg-Gesellschaft;
   - Seymour de Ricci, voce «Gutenberg, Johann», *Enciclopedia Italiana* (1933);
   - l'atto Helmasperger (Niedersächsische Staats- und Universitätsbibliothek Göttingen) e la sua scheda;
-  - Luz Rangel e Aureli Alabert sulla pagina della Bibbia di 42 righe di Siviglia; Zedler (1929);
+  - Luz Rangel e Aureli Alabert (2010); Zedler (1929);
   - la British Library per il *Sutra del Diamante*; la scheda UNESCO della Repubblica di Corea per il *Jikji* (2001); Shen Kuo per Bi Sheng;
   - Allan Stevenson sulle filigrane (1965-1967);
-  - le descrizioni bibliografiche della lettera di Piccolomini a Carvajal (1455);
-  - l'*Incunabula Short Title Catalogue*; Jeremiah Dittmar; Dittmar e Seabold; Jared Rubin; Eltjo Buringh e Jan Luiten van Zanden; Joerg Baten e van Zanden;
+  - le descrizioni bibliografiche della lettera di Piccolomini a Carvajal (1455); Martin Davies (1996);
+  - l'*Incunabula Short Title Catalogue*; Jeremiah Dittmar (2009); Dittmar e Seabold (2019); Jared Rubin; Eltjo Buringh e Jan Luiten van Zanden; Joerg Baten e van Zanden;
   - la supplica di Bussi a Sisto IV (1472);
   - Trithemius, la *Cronaca di Colonia* (1499), Junius, van der Linde;
   - Elizabeth Eisenstein (1979), Adrian Johns (1998, 2006), David McKitterick (2003).
 - **Contributo al libro:**
-  - **La prova tecnica ed economica del pilota.** Una persona nota solo da atti di denaro e di giustizia redatti da altri, e un'opera nota solo da oggetti senza firma. Il capitolo fa della condizione documentaria il proprio metodo e lo applica senza dichiararlo.
-  - **La linea che si sposta dentro una sola vita.** Creditore che vende i suoi segreti, debitore che lavora con il capitale altrui, cortigiano pagato in natura, strumenti che alla morte sono di un altro.
-  - **L'invenzione scomposta.** Separa l'idea di stampare (Asia, dall'868), i caratteri mobili (Bi Sheng), il metallo (*Jikji*) e la combinazione di strumenti di Magonza. Lascia aperto, con le sue ragioni, se Gutenberg sia l'inventore di un sistema o il perfezionatore di una tecnica antica.
-  - **La diffusione separata dall'uomo.** Prima gli stampatori legati a lui per nome, poi quelli legati a Schöffer, poi le città senza legami documentati. La scala la misurano gli economisti, con stime che hanno autori e ipotesi; la Riforma resta una stima, non un effetto della stampa da sola.
-  - **Il nome assente dai libri e presente nella memoria.** La memoria è un'attribuzione contesa: Trithemius scrive su parola di Schöffer, la leggenda olandese fa di Coster l'inventore.
-  - **Un'officina con lavoranti che hanno un nome** (Keffer, Bertolf von Hanau): il lavoro collettivo documentato al minimo, senza inventarlo.
+  - **La prova tecnica ed economica del pilota.** Una persona nota solo da atti di denaro e di giustizia redatti da altri, un'opera nota solo da oggetti senza firma. Il capitolo fa della condizione documentaria il proprio metodo e lo applica senza dichiararlo.
+  - **La linea che si sposta dentro una sola vita,** sul denaro: creditore, garante, debitore, cortigiano pagato in natura, strumenti che alla morte sono di un altro. Il filo è detto al quinto paragrafo e ogni sezione lo sposta. Nessun altro capitolo pilota ha questo movimento.
+  - **L'invenzione scomposta.** Le tavole, i caratteri mobili e il metallo vengono da altri e da prima; a Magonza resta la combinazione di strumenti, seguita nell'ordine delle operazioni. Il lettore riceve le ragioni per decidere fra inventore e perfezionatore, non il verdetto.
+  - **La diffusione separata dall'uomo.** Prima chi era legato a lui per nome (Keffer, i Bechtermuntz), poi chi era legato a Schöffer, poi città senza legami documentati. La scala la misurano gli economisti, con stime che hanno autori e ipotesi; la Riforma resta una stima.
+  - **Il nome assente dai libri e presente nella memoria,** e la memoria come attribuzione contesa (Trithemius su parola di Schöffer, Coster). La chiusa misura la fama contro i documenti.
+  - **I precedenti asiatici:** fra i capitoli scritti, la cultura del libro cinese e coreano entra solo qui.
+  - **Un'officina con lavoranti che hanno un nome** (Keffer, Bertolf von Hanau): il lavoro collettivo documentato al minimo, senza inventarlo; Keffer torna come tipografo a Norimberga.
+  - **La forma.** È l'unica inchiesta del pilota, accanto a una retrospettiva (1) e a una narrazione parallela (13), e ha una chiusa di forma diversa da entrambe.
 - **Collegamenti con altri capitoli:**
   - capitolo 13:
-    - la formula dell'assenza («Gutenberg non c'è»), che il 13 riprende come attacco e come principio;
+    - l'assenza come attacco («Gutenberg non c'è»), che il 13 riprende;
     - il contratto come prova del controllo (i fiorini di Fust, i contratti della BASF);
-    - il tratto parallelo locale («due registri»), contro il parallelo per tutta la lunghezza del 13;
-    - la memoria come ultima sezione;
-    - le stime con i loro autori (le copie degli incunaboli; la popolazione nutrita dall'azoto);
+    - il tratto parallelo locale («Due registri»), contro il parallelo per tutta la lunghezza del 13;
+    - la memoria come ultima sezione, con gli onori postumi nell'ultimo paragrafo (qui la statua e il museo, là l'istituto che prende il nome di Haber);
+    - le stime con i loro autori e il loro intervallo («le stime vanno da [...] a [...]» in entrambi);
   - capitolo 1:
-    - l'apertura su un atto scritto datato, con la data in testa alla prima frase (eco dichiarata nella struttura validata);
-    - la cultura del libro cinese, che il capitolo 1 non racconta: fra i capitoli scritti, i precedenti asiatici entrano solo qui;
-  - capitolo 9 (Watt): la stessa domanda, inventore di un sistema o perfezionatore di una tecnica, in un'opera collettiva. Il capitolo 9 non la riponga con le stesse parole;
-  - capitolo 12 (Pasteur): qui l'immagine la costruiscono altri (Schöffer, Trithemius, Magonza), là la costruisce l'uomo stesso;
+    - due aperture su atti datati, ora di forma diversa. Là un atto di Stato con la data in testa; qui un pagamento fra privati, con la data in subordinata nella seconda frase. La proposta C6 sul capitolo 1 non serve più;
+    - la Corea in due modi che non si sovrappongono: là gli esami dei Goryeo e Xu Jing, qui il *Jikji*;
+    - la lacuna della fonte dislocata: il 6 non la usa più (il 1 cinque volte, il 13 quattro);
+    - l'inventario di ciò che resta della persona: il 6 l'ha riscritto, e la forma «Dell'uomo [...] restano» resta solo al capitolo 1;
+    - le chiuse: in cerchio sull'apertura nel 1, su una misura qui; entrambe parlano di ciò che venne dopo la persona;
+  - capitolo 9 (Watt): la stessa domanda, inventore di un sistema o perfezionatore di una tecnica, in un'opera collettiva. Il 9 non la ponga con le stesse parole;
+  - capitolo 12 (Pasteur) e capitolo 15 (Turing): qui l'immagine la costruiscono altri (Schöffer, Trithemius, Magonza). Il 12 e il 15 hanno anch'essi l'immagine come materia, e non chiudano sulla stessa misura della fama contro i documenti;
+  - capitoli 2, 5 e 7: tre capitoli pilota su tre chiudono nel territorio della memoria postuma, e tre su tre hanno una data piena nel primo paragrafo. I prossimi capitoli, nell'ordine di lettura, scelgano altro;
   - capitolo 0: Gutenberg è il caso estremo della visibilità storica, un nome che manca dalla propria opera;
-  - capitolo 16: la linea si sposta più volte dentro la stessa vita.
+  - capitolo 16: la linea si sposta più volte dentro la stessa vita. La conclusione riprenda la domanda «perché l'Europa?» e la frase che ne mette in dubbio la premessa: «niente autorizza a dire che lì non abbia cambiato nulla» (R12 del Reviewer).
 - **Domande aperte:**
-  - **Due date prese da De Vinne**, da controllare su Schorbach prima che altri capitoli le riprendano: il 6 ottobre 1448 (la Gutenberg-Gesellschaft dà il 17 ottobre) e il 12 marzo 1434 (la lettera è datata «la domenica dopo San Gregorio», cioè il 14 marzo). Sono le proposte A1 e A2 del Reviewer.
-  - **Tre affermazioni da rivedere:** «Un prestito proprio, Gutenberg lo prese una volta sola», che isolata dice il falso (A3); le indulgenze come «entrate minori», senza fonte nel registro (A4); i «circa 500 morti» del 1462, non dati come cifra di cronaca (A5).
-  - **«inventore della stampa in assoluto».** La *Cronaca di Colonia* del 1499 lo chiama già «primo inventore della stampa» (C29), e il capitolo non lo dice (proposta C8).
-  - **La chiusa** apre un tema nuovo (R10, proposta E1): decide l'autore.
-  - **Il passaggio editoriale** è da fare: titoli, note, il «noi» del narratore, il silenzio della fonte diradato, le antitesi e la dichiarazione col «qui» riviste, le citazioni inglesi tradotte, i primi stampatori raccontati una volta sola.
-  - **La lunghezza:** 4.720 parole contro le 5.500 indicative.
+  - **Proposte del Reviewer all'autore** (`review_chapter_6_verifica.md`):
+    - la lettera del 1434, che può sembrare autografa (R4);
+    - due frasi che dicono un poco più del registro (R5);
+    - «Prima di Magonza» si apre sulla propria conclusione, e il suo «non europea» urta con il *San Cristoforo* del 1423 (R9);
+    - le frasi goffe e una domanda indiretta di meno (R10, B4-B7);
+    - i Bechtermuntz e de Lignamine detti due volte (R11).
+  - **Due date prese da De Vinne,** da controllare su Schorbach (per il Researcher, R7): il 6 ottobre 1448 (la Gutenberg-Gesellschaft dà il 17) e il 12 marzo 1434 (la «domenica dopo San Gregorio» sarebbe il 14).
+  - **«La memoria successiva».** La sezione si apre su «Nella memoria dei contemporanei il nome compare presto», e Palmer (1474) e la lapide lo dicono già inventore. L'ultima frase regge su «in assoluto», cioè contro i precedenti asiatici e contro Fust e Schöffer. Il lettore indipendente dirà se la distinzione si legge.
+  - **Il rilievo 11 del lettore** chiedeva di tenere, alla fine, i beni materiali e il merito di chi continuò. Il passaggio editoriale li ha lasciati in «Due registri» e con Keffer, Manuzio e Johns, e ha scritto perché nel suo risultato. Il nuovo punteggio del lettore dirà se basta.
+  - **La lunghezza:** 3.882 parole di testo contro le 5.500 indicative.
 - **Storia delle revisioni:**
   - 2026-12-09, Researcher e Architect fase 2. La struttura validata apre sulle deposizioni di Strasburgo invece che sulla lacuna, sceglie un tratto parallelo locale (1457-1468) e chiude sul dibattito degli storici. Poi Writer fase 1 e fase 2. Adversarial Reviewer BLOCKING;
   - 2026-12-10, revisione mirata a cricchetto su 17 rilievi bloccanti: 17 → 2 → 2 (fermo), poi ripresa con `--resume` e 2 → 0;
-  - 2026-12-10, Editor PASS. Reviewer PASS (48/60) con 14 interventi sul testo; il testo cambiato torna all'Adversarial Reviewer, che dà BLOCKING (10 rilievi bloccanti, 6 consultivi, 4 claim invalidati). Secondo cricchetto: 10 → 1 → 1 (fermo);
-  - 2026-12-11, ripresa con `--resume`: chiuso l'ultimo rilievo (B-04 su P06). Editor PASS (10/10, nessun cancello violato). Reviewer in sola verifica PASS (48/60: 8, 7, 9, 7, 9, 8), testo invariato, 38 proposte all'autore in `review_chapter_6_verifica.md`;
-  - 2026-12-11, Book-level Reviewer, passaggio leggero: PASS, con condizioni per il passaggio editoriale (`book_review.md`).
+  - 2026-12-10, Editor PASS. Reviewer PASS (48/60) con 14 interventi sul testo; il testo cambiato torna all'Adversarial Reviewer, che dà BLOCKING (10 rilievi bloccanti, 4 claim invalidati). Secondo cricchetto: 10 → 1 → 1 (fermo);
+  - 2026-12-11, ripresa con `--resume`: chiuso l'ultimo rilievo. Editor PASS (10/10). Reviewer in sola verifica PASS (48/60). Book-level Reviewer, passaggio leggero: PASS, con condizioni per il passaggio editoriale. Il capitolo è `APPROVED`;
+  - 2026-12-11, lettore indipendente: BLOCKING (7/10; 2 rilievi di gravità alta, 11 media, 1 bassa). Primo passaggio editoriale: da 4.720 a 4.277 parole, 29 note, dieci sezioni titolate. Controllo delle regressioni: BLOCKING, con un rilievo (P57), chiuso dal cricchetto; i 10 rilievi chiusi prima restano `kept`. Editor PASS (10/10). Reviewer in sola verifica PASS (49/60);
+  - 2026-12-11, Book-level Reviewer, passaggio leggero: BLOCKING, con quattro ripetizioni non giustificate: la prima frase come quella del capitolo 1, la chiusa sugli «altri» come nei capitoli 1 e 13, la lacuna dislocata salita da cinque a otto, le antitesi sulle cifre. Lo stato è `BOOK_REVIEW_BLOCKED`;
+  - 2026-12-11, lettore indipendente sul testo bloccato: BLOCKING (7,5/10; 1 alta, 10 media, 1 bassa). Secondo passaggio editoriale, che legge la nota del passaggio leggero:
+    - da 4.288 a 3.836 parole, 29 note;
+    - applica E2-A, E1-A, B2, B3, B4-B9, B15 e C1-C5, e scrive nel risultato quali condizioni ha applicato e perché ha lasciato le altre (A1, A2, il rilievo 11 del lettore);
+  - 2026-12-11, controllo delle regressioni: BLOCKING, con 4 rilievi (il localizzatore di Schorbach per il 1442, lo scarto dei 50 fiorini, la ricevuta di Humery letta da de Ricci, la nota sulle ipotesi di Rubin e di Dittmar e Seabold). Il rilievo chiuso B-01 risulta `cut`. Il cricchetto chiude i 4 in un'iterazione (P34, P43, P53, P62, P84);
+  - 2026-12-11, Editor PASS (10/10, nessun cancello). Reviewer in sola verifica PASS (50/60: 8, 8, 9, 8, 9, 8), testo invariato, proposte all'autore in `review_chapter_6_verifica.md`;
+  - 2026-12-11, Book-level Reviewer, passaggio leggero: PASS. Le quattro ripetizioni che bloccavano sono uscite dal testo; avvisi per la revisione globale in `book_review.md`.
 <!-- /ralph:ledger:chapter_6 -->
 
 <!-- ralph:ledger:chapter_1 -->

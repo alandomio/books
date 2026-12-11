@@ -159,7 +159,7 @@ PHASES = {
                     "upstream": [(("writer2", "ratchet"), "produced")]},
     # Editorial pass on an APPROVED text (ready() checks the state: an upstream on book_light would
     # go stale the moment the pass changes the chapter). Its regression check clears the new text.
-    "editorial": {"inputs": ["validata", "dossier", "evidence", "reader_review"], "outputs": ["chapter"],
+    "editorial": {"inputs": ["validata", "dossier", "evidence", "reader_review?"], "outputs": ["chapter"],
                   "upstream": []},
     "editorial_check": {"inputs": ["chapter", "validata", "dossier", "evidence", "locked_findings",
                                    "approved_text"],
@@ -384,8 +384,11 @@ class Book:
             if not ok:
                 return False, why
         for spec in PHASES[phase]["inputs"]:
-            if phase == "editorial" and spec == "reader_review" and self.phase_fresh(ch, "reader", m)[0]:
-                continue  # the begin hook copies the reader's review of this text
+            if phase == "editorial" and spec == "reader_review?" and not self.light_blocked(ch, m) \
+                    and not self.phase_fresh(ch, "reader", m)[0] and self.artifact_hash(ch, "reader_review") == "absent":
+                # A full pass starts from a reader's review (the begin hook copies the one of this text);
+                # a repetition fix needs none.
+                return False, f"missing input {self.paths(ch)['reader_review'].name}"
             if not spec.endswith("?") and self.artifact_hash(ch, spec) == "absent":
                 return False, f"missing input {self.paths(ch)[spec].name}"
         if phase == "writer1":
@@ -415,6 +418,34 @@ class Book:
         of earlier chapters): a new editorial pass, which reads the note, may revise it."""
         m = m if m is not None else self.load_manifest(ch)
         return self.phase_fresh(ch, "book_light", m)[0] and not self.phase_passed(ch, "book_light", m)[0]
+
+    def _lineage_since(self, ch: str, m: dict, start: int) -> list[str]:
+        lin = m.get("lineage") or []
+        return [x["by"] for x in lin[start + 1:]]
+
+    def light_fix_chain(self, ch: str, m: dict | None = None) -> bool:
+        """The current text comes from a repetition fix (and the checks after it): a new light-pass
+        block on it goes to the author, not to a second fix."""
+        m = m if m is not None else self.load_manifest(ch)
+        lin = m.get("lineage") or []
+        idx = [i for i, x in enumerate(lin) if x["by"] == "light_fix"]
+        if not idx or lin[-1]["sha"] != self.artifact_hash(ch, "chapter"):
+            return False
+        return all(b in ("ratchet", "reviewer") for b in self._lineage_since(ch, m, idx[-1]))
+
+    def reader_carried(self, ch: str, m: dict | None = None) -> bool:
+        """A reader round closed on an earlier text, and since then only a repetition fix and its checks
+        changed the text: the round still counts (no new reader review for one sentence)."""
+        m = m if m is not None else self.load_manifest(ch)
+        rr = m.get("reader_round")
+        lin = m.get("lineage") or []
+        if not rr or not lin or lin[-1]["sha"] != self.artifact_hash(ch, "chapter"):
+            return False
+        idx = [i for i, x in enumerate(lin) if x["sha"] == rr["sha"]]
+        if not idx:
+            return False
+        later = self._lineage_since(ch, m, idx[-1])
+        return "light_fix" in later and all(b in ("light_fix", "ratchet", "reviewer") for b in later)
 
     def review_mode(self, ch: str) -> str:
         """VERIFY when the current text is the Reviewer's own rewrite, or a text the ratchet cleared
@@ -894,7 +925,16 @@ class Book:
         p = self.paths(ch)
         text = p["chapter"].read_text(encoding="utf-8")
         m = self.load_manifest(ch)
-        if self.phase_fresh(ch, "reader", m)[0] and p["reader_check"].is_file():
+        extra = {}
+        if self.light_blocked(ch, m):
+            # A repetition fix: only the sentences the light pass blocked change; no reader review.
+            extra["mode"] = "light"
+            r0 = self.ratchet_load(ch)
+            if r0 and r0.get("review") == "reader" and r0.get("status") == "converged" \
+                    and r0["chapter_sha"] == self.artifact_hash(ch, "chapter"):
+                resid = ((m["phases"].get("ratchet") or {}).get("details") or {}).get("residual") or []
+                extra["reader_round"] = {"sha": r0["chapter_sha"], "residual": resid, "at": now_iso()}
+        elif self.phase_fresh(ch, "reader", m)[0] and p["reader_check"].is_file():
             # The reader's review of this very text becomes the pass's input (a copy: a later
             # reader review must not make the pass stale).
             p["reader_review"].write_text(p["reader_check"].read_text(encoding="utf-8"), encoding="utf-8")
@@ -913,7 +953,7 @@ class Book:
         p["locked_findings"].parent.mkdir(parents=True, exist_ok=True)
         p["locked_findings"].write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         p["approved_text"].write_text(text, encoding="utf-8")
-        return {"approved_words": data["approved_words"]}
+        return {"approved_words": data["approved_words"]} | extra
 
     def _restore_approved(self, ch: str, pending: dict) -> str:
         """A rejected editorial pass leaves the approved text in place."""
@@ -939,8 +979,10 @@ class Book:
             raise StateError("notes: " + "; ".join(problems[:8]))
         words, notes = body_words(text), len(note_blocks(split_blocks(text)))
         before = pending["approved_words"]
-        return EXIT_OK, "DONE", {"summary": f"EDITORIAL DONE ({before} -> {words} words in the text, {notes} notes)",
-                                 "words_before": before, "words_after": words, "notes": notes}
+        what = "REPETITION FIX DONE" if pending.get("mode") == "light" else "EDITORIAL DONE"
+        return EXIT_OK, "DONE", {"summary": f"{what} ({before} -> {words} words in the text, {notes} notes)",
+                                 "words_before": before, "words_after": words, "notes": notes,
+                                 "mode": pending.get("mode", "full")}
 
     def _commit_editorial_check(self, ch, phase, res, pending, outputs, m):
         judged = res.get("locked_findings")
@@ -1002,15 +1044,17 @@ class Book:
         cur = self.artifact_hash(ch, "chapter")
         r = self.ratchet_load(ch)
         reader_round = bool(r) and r.get("review") == "reader" and r["chapter_sha"] == cur
+        carried = not reader_round and self.reader_carried(ch, m)
         source, _ = self._blocking_review(ch, m)
         state = self.chapter_state(ch)
-        if state != "APPROVED" and not reader_round and source is None and self.ratchet_produced(ch, m=m)[0] \
-                and not self.phase_fresh(ch, "reader", m)[0]:
+        if state != "APPROVED" and not reader_round and not carried and source is None \
+                and self.ratchet_produced(ch, m=m)[0] and not self.phase_fresh(ch, "reader", m)[0]:
             # A text the ratchet cleared, before the Editor: the reader may read it for an editorial pass.
             return "review"
-        if self.light_blocked(ch, m) and not self.phase_fresh(ch, "reader", m)[0]:
-            # The light pass blocked this text: the new editorial pass starts from a reader's review of it.
-            return "review"
+        if carried:
+            if state != "APPROVED":
+                return "verify"
+            return "done" if self.phase_fresh(ch, "reader_rescore", m)[0] else "rescore"
         if state != "APPROVED":
             if reader_round and r["status"] == "converged":
                 return "verify"
@@ -1036,6 +1080,8 @@ class Book:
         elif first is not None:
             out.append(f"reader {fmt_score(first)}/10")
         resid = (m["phases"].get("ratchet") or {}).get("details", {}).get("residual") or []
+        if self.reader_carried(ch, m):
+            resid = m["reader_round"].get("residual") or []
         if resid:
             out.append("residual reader findings " + ", ".join(resid))
         return "; ".join(out)
@@ -1587,7 +1633,11 @@ class Book:
                                  p["glossary_entry"].read_text(encoding="utf-8"),
                                  "# NARRATIVE GLOSSARY\n\nGenerato da ralph.sh dai contributi del Writer fase 2.\n")
         if phase == "editorial" and code == EXIT_OK:
-            m.setdefault("lineage", []).append({"sha": outputs["chapter"], "by": "editorial", "at": now_iso()})
+            light = pending.get("mode") == "light"
+            m.setdefault("lineage", []).append({"sha": outputs["chapter"], "by": "light_fix" if light else "editorial",
+                                                "at": now_iso()})
+            if light and pending.get("reader_round"):
+                m["reader_round"] = pending["reader_round"]
             self.save_manifest(ch, m)
         if phase == "reviewer" and code == EXIT_REVALIDATE:
             m.setdefault("lineage", []).append(
@@ -2311,7 +2361,7 @@ def main(argv=None) -> int:
     s = sub.add_parser("append-shared")
     s.add_argument("path")
     for name in ("route", "ratchet-start", "ratchet-resume", "ratchet-needs-research", "ratchet-brief",
-                 "ratchet-cleared", "text-origin", "lint", "editorial-done", "light-blocked", "ratchet-source", "reader-stage",
+                 "ratchet-cleared", "text-origin", "lint", "editorial-done", "light-blocked", "light-fix-chain", "ratchet-source", "reader-stage",
                  "reader-finish", "reader-summary"):
         sub.add_parser(name).add_argument("chapter")
     sub.add_parser("release-check")
@@ -2385,6 +2435,8 @@ def main(argv=None) -> int:
             return 0 if any(x["by"] == "editorial" for x in book.load_manifest(ch).get("lineage") or []) else 1
         elif a.cmd == "light-blocked":
             return 0 if book.light_blocked(ch) else 1
+        elif a.cmd == "light-fix-chain":
+            return 0 if book.light_fix_chain(ch) else 1
         elif a.cmd == "ratchet-source":
             print(book.ratchet_source(ch))
         elif a.cmd == "reader-stage":
