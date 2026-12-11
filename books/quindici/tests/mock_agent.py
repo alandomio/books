@@ -113,6 +113,25 @@ def default_findings(p, count, invalidated):
     return out
 
 
+def reader_review(gravities, overall):
+    """A reader's review in the shape the independent reader writes (numbered findings)."""
+    text = Path(os.environ["RALPH_READER_DIR"], "capitolo.md").read_text(encoding="utf-8")
+    blocks = [b for b in rs.split_blocks(text) if not b.startswith("#") and not b.startswith("[^")]
+    names = ["Incipit e domanda centrale", "Struttura e orientamento", "Densità e selezione delle informazioni",
+             "Ritmo", "Chiarezza per il non specialista", "Voce e prosa", "Presenza della persona", "Conclusione",
+             "Complessivo"]
+    out = ["## Giudizio d'insieme", "", "Capitano, il capitolo si legge.", "", "## Punteggi qualitativi", ""]
+    out += [f"- **{n} — {overall}/10.** Motivo." for n in names]
+    out += ["", "## Rilievi strutturati", ""]
+    for k, g in enumerate(gravities, start=1):
+        b = blocks[(k - 1) % len(blocks)]
+        out += [f"{k}. **Dove:** sezione, «{b[:25]}».  ", f"   **Gravità:** {g}.  ",
+                "   **Problema per il lettore:** si perde.  ", "   **Azione proposta:** spostare in nota.  ",
+                "   **Da preservare:** il fatto.", ""]
+    out += ["## Da non toccare", "", "- «la prima frase».", "", "## Lunghezza", "", "Circa 100 parole."]
+    return "\n".join(out) + "\n"
+
+
 def merge(base, over):
     for k, v in over.items():
         if isinstance(v, dict) and isinstance(base.get(k), dict):
@@ -128,6 +147,17 @@ def main():
     book = rs.Book(BOOK)
     p = book.paths(CH)
     files, result = {}, {"schema_version": 1, "chapter": CH, "phase": PHASE, "input_sha256": INPUT_SHA}
+
+    if PHASE in ("reader", "reader_rescore"):
+        if step.get("exit"):
+            print("ERROR: You've hit your usage limit.")
+            return step["exit"]
+        default = ["bassa"]
+        Path(os.environ["RALPH_READER_OUT"]).write_text(
+            reader_review(step.get("gravity", default), step.get("overall", 7 if PHASE == "reader" else 8)),
+            encoding="utf-8")
+        print(f"mock {PHASE} chapter {CH} done")
+        return 0
 
     if PHASE == "architect":
         files["struttura"] = (f"# Struttura {CH}\n\n**Stato struttura:** SCAFFOLDED\n\n"
@@ -189,8 +219,11 @@ def main():
                 f"{f['id']} rispetto al testo approvato.\n\n" for f in fs)
     elif PHASE == "findings_extract":
         pending = json.loads(book.pending_path(CH, PHASE).read_text(encoding="utf-8"))
-        files["findings"] = json.dumps({"findings": step.get("findings") or default_findings(
-            p, pending["expect_findings"], pending["invalidated"])})
+        fs = step.get("findings") or default_findings(p, pending["expect_findings"], pending["invalidated"])
+        if pending.get("source") == "reader" and not step.get("findings"):
+            for k, f in enumerate(fs, start=1):
+                f.update(id=f"R-{k:02d}", **{"class": "reader"})
+        files["findings"] = json.dumps({"findings": fs})
         result["verdict"] = "DONE"
     elif PHASE == "ratchet_research":
         result["verdict"] = "DONE"

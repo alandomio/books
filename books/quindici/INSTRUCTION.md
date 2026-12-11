@@ -39,6 +39,10 @@ Book Architect (BOOK_ARCHITECTURE.md, una volta per il libro, aggiornato dall'au
   → Editor                     cancelli fattuali + NUF                 → [FACT_CHECKED] o feedback_chapter_X.md
   → Reviewer                   revisione editoriale (6 dimensioni)     → review_chapter_X.md     [REVIEWED]
   → Book-level Reviewer        passaggio leggero, NARRATIVE_LEDGER.md  → book_review.md          [APPROVED o BOOK_REVIEW_BLOCKED]
+  → Lettore indipendente       Codex, solo capitolo e profilo del lettore → reader_check_X.md
+      se rilievi di gravità alta o media: cricchetto per il lettore (fatti bloccati)
+      → Editor → Reviewer in sola verifica → Book-level Reviewer, passaggio leggero [APPROVED]
+      → nuovo punteggio del lettore                                    → reader_score_X.md
 Passaggio editoriale (facoltativo, su un capitolo APPROVED, da reader_review_X.md):
   Writer (riscrittura per il lettore, note) → Adversarial Reviewer (solo regressioni) → editorial_check_X.md
       se BLOCKING: cricchetto sulle regressioni
@@ -149,11 +153,17 @@ Decisione dell'autore (10 dicembre 2026): le correzioni devono far convergere la
 
 ### ✍️ Passaggio editoriale (su un capitolo APPROVED)
 Decisione dell'autore (11 dicembre 2026): i tre capitoli pilota sono risultati rigorosi ma troppo densi per un lettore indipendente, e nessuna fase della pipeline misurava la lettura. Il passaggio editoriale cambia come il capitolo si legge senza rimettere in gioco i fatti.
-- **Ingresso.** Un capitolo `APPROVED` e `reader_review_X.md`, la revisione di un lettore indipendente (oggi scritta fuori dalla pipeline con solo il capitolo e il profilo del lettore del PRD; in seguito una fase Reader Advocate). Il runner registra in `.ralph/chapter_X/locked_findings.json` i rilievi bloccanti che il cricchetto ha chiuso sul testo approvato, con la formulazione accettata, e conserva il testo approvato (`approved_text.md`).
+- **Ingresso.** Un capitolo `APPROVED`, oppure un testo che il cricchetto ha chiuso e che l'Editor non ha ancora approvato (il caso del capitolo 1 del pilota: fatti chiusi, lettura bocciata), e la revisione del lettore indipendente su quel testo (`reader_check_X.md`, che il runner copia in `reader_review_X.md`; se manca, il lettore la scrive prima del passaggio). Il runner registra in `.ralph/chapter_X/locked_findings.json` i rilievi bloccanti che il cricchetto ha chiuso sul testo approvato, con la formulazione accettata, e conserva il testo approvato (`approved_text.md`).
 - **Writer** (`./ralph.sh X editorial`): riscrive il capitolo nella voce di `STYLE_BIBLE.md`, seguendo la revisione del lettore: prima la posta in gioco, il dettaglio secondario in nota o tagliato, la persona in scena, la chiusa che risponde all'apertura, sezioni titolate. Non cambia la sostanza, la qualificazione, l'attribuzione o il grado di certezza di nessuna affermazione e non aggiunge fatti che il registro non porta. Il runner respinge un testo con id di claim, con frasi sul processo di ricerca o con note malformate, e in quel caso rimette il testo approvato.
 - **Adversarial Reviewer, solo regressioni** (`editorial_check_X.md`): confronta il nuovo testo, note comprese, con il testo approvato e il registro. Dice per ogni rilievo chiuso se la correzione resta (`kept`), se l'affermazione è stata tagliata del tutto (`cut`, non è una regressione) o se il problema è tornato (`regressed`, che è anche un rilievo `BLOCKING`). È `BLOCKING` ogni affermazione peggiorata: sostanza, qualificazione, attribuzione o certezza cambiate, un fatto o un numero non nel registro, una scena inventata, un'ironia sulle vittime o che deforma un fatto. Ciò che il testo approvato diceva già parola per parola non si rimette in discussione.
 - **Regressioni.** Un esito `BLOCKING` apre il cricchetto sui soli paragrafi dei rilievi, con le stesse regole; il resto del testo editoriale è bloccato.
 - **Approvazione.** Poi Editor, Reviewer in sola verifica (il testo è bloccato come quello chiuso dal cricchetto) e passaggio leggero del Book-level Reviewer. Il passaggio si fa una volta: rilanciare il comando riprende i controlli, `--force` ne chiede uno nuovo.
+
+### 📖 Lettore indipendente (su ogni capitolo APPROVED)
+Decisione dell'autore (11 dicembre 2026): ogni capitolo passa per un lettore indipendente, che misura ciò che le altre fasi non misurano, cioè come il capitolo si legge.
+- **Lettore** (`./ralph.sh X reader`, e alla fine della pipeline completa): Codex (GPT 6.2 Sol, ragionamento high), in una cartella a parte, in sola lettura, con due soli file: il capitolo e il profilo del lettore del PRD (§ 2). Non vede fonti, registro, revisioni né la pipeline. Scrive `reader_check_X.md`: giudizio, nove punteggi da 0 a 10, rilievi numerati (dove, gravità, problema, azione proposta, cosa preservare), cose da non toccare, lunghezza. Il runner legge punteggi e gravità dal testo. Se Codex fallisce (per esempio per un limite d'uso), il runner lo dice ed esce con codice 7: nessun altro modello lo sostituisce, e il comando si rilancia quando Codex torna disponibile.
+- **Cricchetto per il lettore.** I rilievi di gravità alta e media sono i rilievi del giro (`R-01`, `R-02`… con la numerazione del lettore); quelli di gravità bassa restano nella revisione. Un copista li lega ai paragrafi con la citazione esatta. Il Writer riscrive solo quei paragrafi facendo ciò che il lettore chiede e preservando ciò che indica; il registro delle prove è bloccato e non c'è ricerca. L'Adversarial Reviewer rilegge i paragrafi proposti: chiude un rilievo quando il problema del lettore è risolto e respinge l'unità se un fatto, una certezza, un'attribuzione o una responsabilità si sono spostati. Il giro si chiude quando i rilievi sono chiusi, quando un'iterazione non ne chiude nessuno o dopo tre iterazioni: ciò che resta aperto va all'autore come residuo, nel rapporto del cricchetto.
+- **Approvazione e nuovo punteggio.** Poi Editor, Reviewer in sola verifica e passaggio leggero riapprovano il testo, e il lettore lo valuta di nuovo con lo stesso prompt (`reader_score_X.md`). Il giro si fa una volta per testo: il secondo punteggio è la misura, non l'inizio di un altro giro.
 
 ### 📝 Note e frasi sul processo di ricerca (controlli del runner)
 - **Note a piè di pagina** in Markdown dentro `chapter_X.md`: richiami `[^1]`, `[^2]`… numerati nell'ordine del primo uso, definizioni dopo il testo, una per paragrafo. `ralph_state.py` controlla numerazione, corrispondenza fra richiami e note e posizione delle definizioni nel passaggio editoriale e in ogni revisione del cricchetto; `publish.sh` (pandoc) le rende come note. Il conteggio delle parole del testo esclude le note.
@@ -224,7 +234,9 @@ Decisione dell'autore (11 dicembre 2026): i tre capitoli pilota sono risultati r
 | `chapter_X.md` | Writer fase 2 (+ correzioni del Reviewer, o dell'autore con `adopt`) | Prosa del capitolo |
 | `adversarial_review_X.md` | Adversarial Reviewer | Rilievi BLOCKING / ADVISORY con classe |
 | `ratchet_report_X.md` | `ralph_state.py` | Revisione mirata: rilievi aperti per iterazione, unità accettate e respinte, note della rilettura |
-| `reader_review_X.md` | Lettore indipendente (fuori dalla pipeline, per ora) | Ingresso del passaggio editoriale |
+| `reader_review_X.md` | Runner (copia di `reader_check_X.md`) | Ingresso del passaggio editoriale |
+| `reader_check_X.md` | Lettore indipendente (Codex) | Revisione del lettore sul testo APPROVED: punteggi e rilievi per il cricchetto |
+| `reader_score_X.md` | Lettore indipendente (Codex) | Nuovo punteggio dopo il cricchetto per il lettore |
 | `editorial_check_X.md` | Adversarial Reviewer | Controllo delle regressioni dopo il passaggio editoriale |
 | `feedback_chapter_X.md` | Editor | Creato al FAIL, eliminato al PASS |
 | `review_chapter_X.md`, `review_chapter_X_verifica.md` | Reviewer | Revisione editoriale e passaggio in sola verifica |
@@ -260,7 +272,8 @@ Esempi che lo giustificano: abbandonare l'architettura suggerita di un capitolo 
 ./ralph.sh 1 adversarial     # Adversarial Reviewer
 ./ralph.sh 1 ratchet         # revisione mirata a cricchetto dopo un esito BLOCKING
 ./ralph.sh 1 ratchet --resume  # riapre, per richiesta esplicita, un cricchetto fermo per mancanza di progressi
-./ralph.sh 13 editorial      # passaggio editoriale su un capitolo APPROVED, da reader_review_13.md
+./ralph.sh 13 editorial      # passaggio editoriale su un capitolo APPROVED, dalla revisione del lettore
+./ralph.sh 13 reader         # lettore indipendente, cricchetto per il lettore, riapprovazione, nuovo punteggio
 ./ralph.sh 13 lint           # frasi sul processo di ricerca, formato delle note, parole del testo
 ./ralph.sh 1 editor          # cancelli fattuali + NUF (con retry)
 ./ralph.sh 1 reviewer        # revisione editoriale (con rivalidazione e verifica se cambia il testo)
