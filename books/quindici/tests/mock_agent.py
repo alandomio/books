@@ -22,6 +22,8 @@ Step keys:
     review_units    ratchet_review: {unit id: {"open": [finding ids], "new_blocking": true}};
                     default closes every finding with no new blocking problem
     proposals       reviewer: false = no «Proposte per l'autore» section in the review (default: present)
+    editorial       editorial: new chapter text (default: the approved text, shortened, with one footnote)
+    locked          editorial_check: {finding id: kept | cut | regressed} (default: every one kept)
     sleep           seconds to wait before acting
 Every call is appended to <scenario>.calls.jsonl with the prompt text.
 """
@@ -165,6 +167,26 @@ def main():
                 f"### {f['id']} · {', '.join(f['claim_ids'])} · {f['class']} · BLOCKING\n\n**Problema.** "
                 f"{f['problem']}. Dettaglio completo di {f['id']} che il sommario omette.\n\n" for f in fs) + \
                 "## Rilievi ADVISORY\n\nNessuno.\n"
+    elif PHASE == "editorial":
+        blocks = rs.split_blocks(p["chapter"].read_text(encoding="utf-8"))
+        files["chapter"] = step.get("editorial") or (
+            "## Una sezione titolata\n\n" + "\n\n".join(b.split(". ")[0] + "." for b in blocks)
+            + "[^1]\n\n[^1]: Il dettaglio spostato in nota, dal registro.\n")
+        result["verdict"] = "DONE"
+    elif PHASE == "editorial_check":
+        locked = json.loads(p["locked_findings"].read_text(encoding="utf-8"))
+        judged = {f["id"]: (step.get("locked") or {}).get(f["id"], "kept") for f in locked["findings"]}
+        files["editorial_check"] = f"# Controllo delle regressioni {CH}\n\nNessuna regressione.\n"
+        result.update(verdict="PASS", blocking=0, advisory=0, locked_findings=judged,
+                      findings_by_class={c: 0 for c in rs.ADVERSARIAL_CLASSES},
+                      sources_checked=["C01"], inaccessible_sources=[], invalidated_claims=[])
+        over = step.get("result") or {}
+        if over.get("blocking") and "findings" not in over:
+            fs = step.get("findings") or default_findings(p, over["blocking"], [])
+            step.setdefault("result", {})["findings"] = fs
+            files["editorial_check"] = f"# Controllo delle regressioni {CH}\n\n" + "".join(
+                f"### {f['id']} · {f['class']} · BLOCKING\n\n**Problema.** {f['problem']}. Regressione di "
+                f"{f['id']} rispetto al testo approvato.\n\n" for f in fs)
     elif PHASE == "findings_extract":
         pending = json.loads(book.pending_path(CH, PHASE).read_text(encoding="utf-8"))
         files["findings"] = json.dumps({"findings": step.get("findings") or default_findings(

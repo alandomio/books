@@ -27,6 +27,11 @@
 #   ./ralph.sh <chapter> editor        Editor: hard factual gates + NUFs (with retry loop)
 #   ./ralph.sh <chapter> reviewer      Reviewer, with revalidation if it changes the substance
 #   ./ralph.sh <chapter> book_light    Book-level Reviewer, light pass (APPROVED on pass)
+#   ./ralph.sh <chapter> editorial     Editorial pass on an APPROVED chapter, from reader_review_N.md: the Writer
+#                                      rewrites it in the book's voice (footnotes allowed), the Adversarial Reviewer
+#                                      checks it for regressions only (ratchet on regressions), then Editor,
+#                                      verify-only Reviewer and light pass approve it again
+#   ./ralph.sh <chapter> lint          Runner checks: phrases about the research process, footnote format, words
 #   ./ralph.sh book_review             Book-level Reviewer, global pass
 #   ./ralph.sh review_all              Reviewer on every FACT_CHECKED chapter
 #   ./ralph.sh <chapter> status        Show pipeline state for chapter N (from .ralph/ manifests)
@@ -142,7 +147,7 @@ PIPELINE_PHASES=(architect researcher architect2 writer1 writer2 adversarial fin
 # ─── ARGS ──────────────────────────────────────────────────────────────────
 if [[ $# -lt 1 ]]; then
   echo "Usage: ./ralph.sh <chapter_number|review_all> [phase] [--force] [--dry-run] [--resume] [--model <model[:level]>] [--reasoning <level>] [--phase-model <phase=model[:level]>]"
-  echo "Phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | ratchet | editor | reviewer | book_light | status | adopt"
+  echo "Phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | ratchet | editorial | editor | reviewer | book_light | lint | status | adopt"
   echo "Special: ./ralph.sh review_all | ./ralph.sh book_review | ./ralph.sh pilot_status"
   echo "Chapters: 0-16 and prefazione"
   exit 1
@@ -356,7 +361,7 @@ esac
 shift
 while [[ $# -gt 0 ]]; do
   case "$1" in
-    all|architect|researcher|architect2|writer|writer1|writer2|adversarial|ratchet|editor|reviewer|book_light|status|adopt)
+    all|architect|researcher|architect2|writer|writer1|writer2|adversarial|ratchet|editorial|editorial_check|editor|reviewer|book_light|lint|status|adopt)
       PHASE="$1"; shift ;;
     --force)    FORCE=true; shift ;;
     --dry-run)  DRY_RUN=true; shift ;;
@@ -414,6 +419,11 @@ set_chapter_paths() {
   RATCHET_PATCH="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/revision_patch.json"
   RATCHET_NOTES="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/ratchet_review_notes.md"
   RATCHET_REPORT="${PROJECT_DIR}/ratchet_report_${CHAPTER}.md"
+  READER_REVIEW="${PROJECT_DIR}/reader_review_${CHAPTER}.md"
+  EDITORIAL_CHECK="${PROJECT_DIR}/editorial_check_${CHAPTER}.md"
+  LOCKED_FINDINGS="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/locked_findings.json"
+  APPROVED_TEXT="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/approved_text.md"
+  RATCHET_SOURCE="${ADVERSARIAL}"
   AUTHOR_PROPOSALS_TITLE="«Proposte per l'autore»"
 }
 set_chapter_paths
@@ -1006,6 +1016,11 @@ run_adversarial() {
     ok "The targeted revision closed every blocking finding on this text. Skipping (--force to redo)."
     return 0
   fi
+  if ! $FORCE && ! $DRY_RUN && [[ "$(st text-origin "$CHAPTER")" == "editorial" ]]; then
+    # A text the editorial pass wrote is checked for regressions against the approved text, not reviewed anew.
+    run_editorial_check
+    return 0
+  fi
   require_ready adversarial
 
   local PROMPT
@@ -1098,7 +1113,7 @@ put in doubt; everything else in the ledger has passed the review and is locked.
 ${brief}
 
 ## Read These Files
-1. Read ${ADVERSARIAL} — the full review, for the findings above
+1. Read ${RATCHET_SOURCE} — the full review, for the findings above
 2. Read ${EVIDENCE} and ${DOSSIER}
 3. Read ${INSTRUCTION} — section 3, Researcher: evidence ledger schema, triangulation by adequacy
 
@@ -1157,7 +1172,7 @@ paragraphs tied to them. You judge only those proposed paragraphs: the rest of t
    proposed text of its paragraphs, the paragraph before and after for context, and your notes on any earlier
    rejected revision of the unit
 2. Read ${EVIDENCE} and ${DOSSIER} — the ledger, possibly corrected since your review
-3. Read ${ADVERSARIAL} — your full review, for the findings' reasoning
+3. Read ${RATCHET_SOURCE} — your full review, for the findings' reasoning
 4. Read ${PRD} — section 7 (causal contribution, merit, influence, responsibility are distinct)
 5. Read ${INSTRUCTION} — section 3, Adversarial Reviewer (independent verification)
 
@@ -1194,6 +1209,7 @@ run_ratchet() {
     warn "Ratchet reopened by explicit --resume (logged in ${RATCHET_REPORT##*/})."
   fi
   state=$(st ratchet-start "$CHAPTER") || { err "Cannot start the targeted revision for chapter ${CHAPTER}."; exit 1; }
+  [[ "$(st ratchet-source "$CHAPTER")" == "editorial_check" ]] && RATCHET_SOURCE="$EDITORIAL_CHECK"
   if [[ "$state" == "extract" ]]; then
     rc=0
     run_tracked "$CHAPTER" findings_extract findings_extract "$(findings_extract_prompt)" || rc=$?
@@ -1233,6 +1249,10 @@ editor_prompt() {
   if st fresh "$CHAPTER" ratchet 2>/dev/null; then
     ratchet_line=", except those that
    ${RATCHET_REPORT} records as closed: the targeted revision closed them and the Adversarial Reviewer re-checked them"
+  elif st fresh "$CHAPTER" editorial_check 2>/dev/null; then
+    ratchet_line=". The current text comes from an editorial pass: the review of it is
+   ${EDITORIAL_CHECK} (a regression check against the approved text); its BLOCKING findings count as unresolved and
+   ${ADVERSARIAL} is about the earlier text. Footnotes ([^1]...) are part of the chapter: check them like the text"
   fi
   cat <<ENDPROMPT
 You are THE EDITOR — factual and editorial gate for this book project.
@@ -1297,8 +1317,8 @@ run_editor() {
     case $rc in
       0) return 0 ;;
       2)
-        if st fresh "$CHAPTER" ratchet 2>/dev/null; then
-          err "Editor FAIL on a text the targeted revision cleared (${FEEDBACK##*/})."
+        if st ratchet-cleared "$CHAPTER" 2>/dev/null; then
+          err "Editor FAIL on a text the targeted revision or the editorial regression check cleared (${FEEDBACK##*/})."
           err "No rewrite from scratch: the author decides how to proceed."
           exit 2
         fi
@@ -1326,8 +1346,8 @@ reviewer_prompt() {
   voice=$(voice_rules)
   if [[ "$mode" == "VERIFY" ]] && ! $DRY_RUN && st ratchet-cleared "$CHAPTER" 2>/dev/null; then
     target="$REVIEW_VERIFY"
-    mode_rules="LOCKED TEXT: the targeted revision (ratchet) cleared this text and the Adversarial Reviewer re-checked
-every changed paragraph; the Editor passed it. Score and verify it, but do NOT modify ${CHAPTER_FILE} at all: any byte
+    mode_rules="LOCKED TEXT: the targeted revision (ratchet), or the regression check after an editorial pass, cleared
+this text and the Adversarial Reviewer re-checked every changed paragraph; the Editor passed it. Score and verify it, but do NOT modify ${CHAPTER_FILE} at all: any byte
 changed rejects the review. Put every edit you would suggest in a section titled ${AUTHOR_PROPOSALS_TITLE} in
 ${REVIEW_VERIFY}: for each, the exact quote, the proposed wording and the reason. The author decides on them.
 PASS approves the text as it is; CORRECTIONS stops the chapter for the author with your proposals."
@@ -1531,6 +1551,151 @@ run_review_all() {
   [[ $failed -eq 0 ]]
 }
 
+# ─── EDITORIAL PASS (on an APPROVED chapter) ───────────────────────────────
+# Author's decision (11 December 2026): one editorial pass rewrites an approved chapter in the book's voice,
+# guided by a reader's review (reader_review_N.md), and may move detail into footnotes. Accuracy is not
+# re-litigated: the Adversarial Reviewer checks the new text only for regressions against the approved text,
+# its closed findings and the ledger; regressions go through the ratchet. Then the usual gates approve it again.
+editorial_prompt() {
+  local voice; voice=$(voice_rules)
+  cat <<ENDPROMPT
+You are THE WRITER, in an editorial pass on a chapter that has already passed every factual gate.
+The facts are settled. This pass changes how the chapter reads: selection, order, voice, rhythm, ending.
+
+${voice}
+
+## Read These Files
+1. Read ${STYLE_BIBLE} — the persona, its activation phrase, the section on irony and the editorial principles
+2. Read ${READER_REVIEW} — an independent reader's review of this chapter: what weighs on the reader, what to cut,
+   move into a note or explain, and what must be preserved. It is your editorial plan; you may disagree with a
+   point only where following it would cost accuracy
+3. Read ${CHAPTER_FILE} — the approved text you are rewriting, in place
+4. Read ${LOCKED_FINDINGS} — the corrections the approved text was cleared on (the Adversarial Reviewer's findings
+   the targeted revision closed, with the accepted wording) and the claims corrected in the ledger
+5. Read ${EVIDENCE} and ${DOSSIER} — every material claim, number and quote comes from them
+6. Read ${PRD} — section 2 (the reader) and section 7 (causal contribution, merit, influence, responsibility)
+7. Read ${VALIDATA} — the chapter's NUFs and central question
+8. Read ${LEDGER} — what the other chapters already did (openings, structures, endings)
+
+## What the pass does
+- Tell the reader early why the chapter matters, then give the data that serve it. Not every verified fact belongs
+  in the text: keep what the reader needs to follow the story and the argument.
+- Move secondary detail (series of figures, variant readings, secondary names, scholarly attributions repeated for
+  every sentence) into footnotes, or cut it. A footnote carries only what the ledger carries.
+- Keep the person on stage: what the sources make them do, say and decide.
+- Express uncertainty with verbs and grammar, not with repeated disclaimers; never raise the certainty of a claim.
+- The ending closes the arc the opening opened; it does not open a new subject.
+- Titled sections, short, where they help the reader find the way.
+- Irony only as STYLE_BIBLE.md allows it: from two attested facts set side by side; never at victims or the reader;
+  none in passages on death, violence or persecution; one sentence, not a register.
+
+## What the pass must not do
+- Change the substance, qualification, attribution or degree of certainty of any factual statement; add a fact, a
+  number or a quote the ledger does not carry; invent a scene, a dialogue, a thought, a feeling, a gesture.
+- Undo a correction listed in ${LOCKED_FINDINGS}: where you keep that statement, keep its corrected substance (you
+  may reword it or move it into a note); you may cut it only if you cut the whole statement.
+- Drop a passage the reader's review lists as one to preserve, unless you say why in your result.
+- Write phrases about the research process ("questo capitolo", "le fonti di questo capitolo", "resta fuori",
+  "conviene guardare", "ed è un'ipotesi"): the method is applied, not narrated.
+- Write claim ids (C01...) anywhere in the chapter.
+
+## Footnotes
+Standard Markdown footnotes: a marker [^1] in the text, numbered 1, 2, 3... in order of first use; the definitions
+after the running text, at the end of ${CHAPTER_FILE}, one paragraph each, starting with the marker ([^1]: ...).
+A note gives the detail or the source the text leaves out (author, work, date, page where the ledger has it).
+
+Do not edit ${EVIDENCE}, ${DOSSIER} or any other file than ${CHAPTER_FILE}.
+ENDPROMPT
+}
+
+editorial_check_prompt() {
+  cat <<ENDPROMPT
+You are THE ADVERSARIAL REVIEWER for this book project, checking an editorial pass for regressions.
+You do not judge or edit prose. The approved text passed your full review and the targeted revision; the Writer has
+now rewritten it for the reader (selection, order, voice, footnotes). You check that no fact got worse.
+
+## Read These Files
+1. Read ${APPROVED_TEXT} — the approved text, before the editorial pass
+2. Read ${CHAPTER_FILE}, and ${PARAGRAPHS}: the new text split into numbered paragraphs (P01, P02...; each
+   footnote definition is a paragraph too)
+3. Read ${LOCKED_FINDINGS} — the blocking findings the approved text was cleared on, with the accepted wording
+4. Read ${EVIDENCE} and ${DOSSIER}
+5. Read ${PRD} — section 7 (causal contribution, merit, influence, responsibility are distinct)
+6. Read ${INSTRUCTION} — section 3, Adversarial Reviewer
+
+## What counts as a regression (BLOCKING)
+Compare every factual statement of the new text, footnotes included, with the approved text and the ledger:
+- a finding of ${LOCKED_FINDINGS} whose problem is back (a correction undone or blurred);
+- a statement whose substance, qualification, attribution or degree of certainty changed (a tradition told as
+  documented, a "probably" lost, a contested figure given as settled, a reconstruction turned into a scene);
+- a fact, number, quote or attribution the ledger does not carry, or a number changed;
+- an invented scene, dialogue, thought, feeling, gesture, weather or setting;
+- a causal conclusion, or a judgement of merit or responsibility, stronger than the evidence;
+- irony aimed at victims, or in a passage on death, violence or persecution, or that misstates a fact.
+A cut is not a regression: a statement removed altogether is allowed, unless its removal makes what remains
+misleading. A statement moved into a footnote is judged in the footnote. Problems present word for word in the
+approved text were already cleared: do not raise them again. For a statement that changed, open the original source
+cited in the ledger when it is accessible to you; a source you could not check never counts as verified.
+Classify each finding as manuscript_error, dossier_misreading, inadequate_source, inaccessible_source or
+contested_interpretation.
+
+## Output: Write ${EDITORIAL_CHECK}
+For each locked finding: kept, cut or regressed, with the sentence of the new text that keeps it. Then one finding per
+regression, as a heading "### B-01 · claim ids · class · BLOCKING" followed by the exact quote, the paragraph ids,
+the problem and the minimum correction; ADVISORY notes after them (A-01...). Do not modify ${CHAPTER_FILE}.
+ENDPROMPT
+}
+
+run_editorial_check() {
+  divider "🗡️  EDITORIAL REGRESSION CHECK — Chapter ${CHAPTER}"
+  if ! $DRY_RUN && st fresh "$CHAPTER" ratchet 2>/dev/null; then
+    ok "The targeted revision closed every regression of the editorial pass. Skipping."
+    return 0
+  fi
+  if ! $FORCE && ! $DRY_RUN && st passed "$CHAPTER" editorial_check 2>/dev/null; then
+    ok "The regression check passed for this text. Skipping (--force to redo)."
+    return 0
+  fi
+  if ! $DRY_RUN && st fresh "$CHAPTER" editorial_check 2>/dev/null && ! $FORCE; then
+    warn "Regressions found on this text: targeted revision of the paragraphs they name (ratchet)."
+    run_ratchet
+    return 0
+  fi
+  require_ready editorial_check
+  local rc=0
+  run_tracked "$CHAPTER" editorial_check adversarial "$(editorial_check_prompt)" || rc=$?
+  case $rc in
+    0) return 0 ;;
+    5)
+      warn "The editorial pass regressed on some facts: targeted revision of the paragraphs they name (ratchet)."
+      run_ratchet
+      ;;
+    *) expect_ok "$rc" "Editorial regression check" ;;
+  esac
+}
+
+run_editorial_pass() {
+  divider "✍️  EDITORIAL PASS — Chapter ${CHAPTER}"
+  if $DRY_RUN || $FORCE || ! st editorial-done "$CHAPTER"; then
+    if ! $DRY_RUN && [[ ! -f "$READER_REVIEW" ]]; then
+      err "Missing ${READER_REVIEW##*/}: the editorial pass starts from a reader's review of the approved chapter."
+      exit 1
+    fi
+    require_ready editorial
+    local rc=0
+    run_tracked "$CHAPTER" editorial writer1 "$(editorial_prompt)" || rc=$?
+    expect_ok "$rc" "Editorial pass"
+  else
+    ok "The editorial pass already rewrote this chapter: continuing with its checks (--force for a new pass)."
+  fi
+  run_editorial_check
+  run_editor
+  run_reviewer_flow
+  run_book_light
+  $DRY_RUN || st lint "$CHAPTER" || true
+  ok "Editorial pass complete — Chapter ${CHAPTER}: $($DRY_RUN && echo DRY-RUN || st state "$CHAPTER")"
+}
+
 # ─── FULL PIPELINE ─────────────────────────────────────────────────────────
 run_full_pipeline() {
   log "Starting full pipeline — Chapter ${CHAPTER}"
@@ -1587,6 +1752,9 @@ case "$PHASE" in
   editor)      run_editor ;;
   reviewer)    run_reviewer_flow ;;
   book_light)  run_book_light ;;
+  editorial)   run_editorial_pass ;;
+  editorial_check) run_editorial_check ;;
+  lint)        st lint "$CHAPTER" ;;
   book_review) run_book_review ;;
   review_all)  run_review_all ;;
   status)      show_status ;;
@@ -1594,7 +1762,7 @@ case "$PHASE" in
   pilot_status) st pilot-status ;;
   *)
     err "Unknown phase: ${PHASE}"
-    echo "Valid phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | ratchet | editor | reviewer | book_light | status | adopt"
+    echo "Valid phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | ratchet | editorial | editor | reviewer | book_light | lint | status | adopt"
     exit 1
     ;;
 esac

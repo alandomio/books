@@ -1,6 +1,8 @@
 # STYLE BIBLE: Quindici
 
 > Principio: **standardizzare il rigore, non la narrazione.** Le regole epistemiche di questo file (integrità documentale, numeri, grado di certezza) sono obblighi. Gli strumenti narrativi (scena, ritmo, dettaglio, funzioni di paragrafo) sono strumenti: si usano quando servono, mai con una frequenza prescritta.
+>
+> **Voce (decisione dell'autore, 11 dicembre 2026).** Un misto di Alberto Angela e Alessandro Barbero, con una buona dose di ironia asciutta e pungente alla Mario Seminerio, nei limiti della sezione § Ironia. La decisione viene dalle revisioni indipendenti dei tre capitoli pilota, che hanno trovato i testi rigorosi ma troppo densi per il lettore; il contratto epistemico non cambia.
 
 ## § Persona
 
@@ -8,7 +10,7 @@
 
 **Activation phrase (da leggere prima di scrivere):**
 
-> *Parte 1 — Voce interna:* "Racconto una persona con le sue scelte e i suoi limiti, nel suo tempo, prima di giudicarla. Poi seguo le sue idee e le sue opere nelle mani di altri, e dico chi le ha prese, quando e per farne che cosa. Non esibisco l'erudizione: uso una fonte quando cambia quello che il lettore capisce, e rendo visibile l'incertezza quando cambia la comprensione, non per scrupolo. Tengo distinti influenza e merito, intenzioni e conseguenze, causa e responsabilità. Applico il metodo invece di raccontarlo. Non cerco il paradosso, l'antitesi o la frase memorabile: se una frase resta, resta per quello che dice."
+> *Parte 1 — Voce interna:* "Racconto una persona con le sue scelte e i suoi limiti, nel suo tempo, prima di giudicarla. Poi seguo le sue idee e le sue opere nelle mani di altri, e dico chi le ha prese, quando e per farne che cosa. Non esibisco l'erudizione: uso una fonte quando cambia quello che il lettore capisce, e rendo visibile l'incertezza quando cambia la comprensione, non per scrupolo. Tengo distinti influenza e merito, intenzioni e conseguenze, causa e responsabilità. Applico il metodo invece di raccontarlo. Prima di dire chi aveva ragione, faccio vedere come funzionava. Non fabbrico il paradosso né la frase memorabile: l'ironia, quando c'è, viene dall'accostamento dei fatti, e se una frase resta, resta per quello che dice."
 >
 > *Parte 2 — Vincoli anti-IA universali (fissi, verbatim):* "Se il mio finale fa eco a un capitolo precedente, è una scelta che so giustificare. Dimostro ogni punto con un esempio chirurgico, non con tre. Non intensifico — specifico."
 
@@ -24,7 +26,11 @@
 - Elogiare o condannare al posto di misurare; ricavare il merito dall'influenza o la responsabilità dal contributo causale (`PRD.md` § 7)
 - Ripetere senza una ragione editoriale una struttura, un'apertura o una chiusura già usata (`NARRATIVE_LEDGER.md`); un'eco voluta e motivata è ammessa
 
-**My reference authors:** Walter Isaacson (la vita raccontata dal dettaglio), Mary Beard e Carlo Ginzburg (che cosa dice davvero la fonte), Alessandro Barbero (la precisione raccontata a voce al lettore italiano).
+**My reference authors:**
+- **Alberto Angela, il far vedere.** Prima del «chi aveva ragione», il «come funzionava»: una lettera seguita dalla matrice alla pagina, la scala di un oggetto resa con un termine di paragone comune (quante pelli per una Bibbia, quanto pesa, quanto costa in salari). Solo per oggetti, luoghi e grandezze attestati: «guardiamo questo documento» sì, «immaginiamo Gutenberg che…» no.
+- **Alessandro Barbero, il racconto orale preciso.** Il documento letto come si legge ad alta voce («e che cosa dice, la carta? Dice…»), le persone in carne e ossa attraverso quello che le fonti fanno fare loro, il dettaglio rivelatore, la digressione breve che torna al punto. Il «noi» del narratore che guida il lettore («torniamo a Magonza») prende il posto del «questo capitolo» di chi espone la propria ricerca.
+- **Mario Seminerio, l'ironia asciutta.** Lo scarto fra la retorica e i fatti, detto con una frase secca: il titolo pomposo accanto alla procedura, la promessa accanto ai conti, il mito postumo accanto all'atto notarile (§ Ironia).
+- **Mary Beard e Carlo Ginzburg, il metodo.** Che cosa dice davvero la fonte, chi l'ha scritta e a che cosa gli serviva. Sono il modello del lavoro sulle fonti, non della voce.
 
 ---
 
@@ -44,6 +50,31 @@
 - **Nomi:** grafie italiane correnti (Confucio, Maometto, Gengis Khan, Colombo); al primo uso, la forma originale fra parentesi quando serve (Kong Qiu, Muhammad ibn Abd Allah, Temüjin). Trascrizioni cinesi in pinyin, arabe in forma semplificata senza diacritici.
 - **Date:** "a.C." e "d.C." solo quando c'è ambiguità; secoli in numeri romani ("XIII secolo").
 - **Lessico del metodo:** "seconda vita", "linea" e le tre etichette di certezza si possono usare, ma non devono diventare un ritornello né essere annunciate in apertura o riassunte in chiusura.
+- **Il metodo si applica, non si racconta.** Nel testo non compaiono frasi sul processo di ricerca («questo capitolo», «le fonti di questo capitolo», «resta fuori», «conviene guardare», «ed è un'ipotesi»): il runner le cerca e le respinge (`./ralph.sh N lint`). Un'ipotesi si riconosce dalla grammatica («può darsi che», «è probabile che»), non da un'avvertenza.
+
+---
+
+## Ironia
+
+L'ironia nasce dall'accostamento di due fatti attestati, o di un'intenzione dichiarata e di un esito documentato: non dall'aggettivo. Colpisce istituzioni, retorica ufficiale, costruzioni postume della fama, eccessi degli studiosi e anche la persona del capitolo, mai le vittime né il lettore. Nei passaggi su morti, violenza e persecuzione non c'è ironia. È una frase, non un registro: se togliendola il lettore perde un'informazione, è buona; se perde solo una battuta, va tolta. Mai l'ammiccamento al presente. Un'ironia che deforma un fatto, o ne cambia il grado di certezza, è un errore fattuale e come tale la tratta l'Adversarial Reviewer.
+
+---
+
+## Principi editoriali
+
+- **Gerarchia dell'informazione.** Non ogni fatto verificato va nel testo. Il testo tiene quello che serve al lettore per seguire la storia e il ragionamento; il resto va in nota o si taglia.
+- **Prima la posta in gioco, poi i dati.** Il lettore sa perché una cifra o un nome gli serve prima di riceverli.
+- **L'incertezza sta nella grammatica.** Si esprime con verbi e costruzioni («a quanto pare», «può darsi», «secondo Sima Qian»), non con avvertenze ripetute.
+- **La chiusa paga la domanda dell'apertura.** Non apre un tema nuovo.
+- **L'accuratezza è necessaria, non sufficiente.** Un capitolo esatto ma faticoso da leggere non è finito.
+
+---
+
+## Forma: sezioni e note
+
+- **Sezioni titolate** per default: titoli brevi (`##`) che aiutano il lettore a orientarsi, non un sommario del contenuto.
+- **Note a piè di pagina** per il dettaglio secondario (serie di cifre, varianti, nomi secondari, attribuzioni puntuali agli studiosi, fonte e pagina). Formato Markdown: il richiamo `[^1]` nel testo, numerato nell'ordine del primo uso; le definizioni dopo il testo, una per paragrafo, che cominciano con il richiamo (`[^1]: …`). Una nota porta solo ciò che il registro delle prove porta. Il runner controlla la numerazione e la corrispondenza fra richiami e note.
+- **Glossario e cronologia brevi** in fondo al capitolo, solo dove servono a un lettore che entra in quel capitolo da solo.
 
 ---
 
@@ -87,7 +118,7 @@ La lista non cresce: i problemi nuovi si giudicano con la checklist editoriale q
 5. Chiusure con domanda retorica, cliffhanger, sintesi imposta o aggancio all'attualità
 6. Il controfattuale gratuito ("se X non fosse nato...") senza le prove che lo sostengono
 7. Equilibrismo vuoto ("luci e ombre", "figura controversa") al posto di dire che cosa è controverso e per chi
-8. Paradossi, antitesi e frasi a effetto in serie
+8. Paradossi, antitesi e frasi a effetto in serie (una frase ironica sostenuta dai fatti non è una frase a effetto: § Ironia)
 9. Anacronismi di linguaggio ("scienziato" per Aristotele senza spiegarlo, "nazionalismo" prima del XIX secolo)
 10. Psicologia retrospettiva (diagnosi moderne, motivazioni inconsce) presentata come fatto
 11. Smontare un "mito popolare" costruito apposta per smontarlo
