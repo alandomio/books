@@ -179,7 +179,8 @@ PHASES = {
     # Convergence ratchet (see the module docstring). Its steps are not part of the freshness
     # graph: their progress lives in ratchet.json. "ratchet" is recorded by the runner when the
     # open blocking findings reach zero; it then stands for the adversarial clearance of the text.
-    "findings_extract": {"inputs": ["chapter", "adversarial?", "reader_check?"], "outputs": ["findings"],
+    "findings_extract": {"inputs": ["chapter", "adversarial?", "reader_check?", "review_verify?"],
+                         "outputs": ["findings"],
                          "upstream": []},
     "ratchet_research": {"inputs": ["ratchet_state"], "outputs": [], "upstream": []},
     "ratchet_revise": {"inputs": ["ratchet_state", "units", "evidence", "dossier"], "outputs": ["patch"],
@@ -189,6 +190,10 @@ PHASES = {
     "ratchet": {"inputs": ["validata", "dossier", "evidence"], "outputs": ["chapter"], "upstream": []},
 }
 RESEARCH_CLASSES = ("dossier_misreading", "inadequate_source", "inaccessible_source")
+# The automatic fix round after the Reviewer's final check (author's decision, 12 December 2026):
+# its findings are the Reviewer's proposals; missing_context is information the reader lacks (who a
+# person is, how a thread ends), which may need a new claim from a source the chapter already cites.
+VERIFY_FIX_CLASSES = ADVERSARIAL_CLASSES + ("missing_context",)
 PASS_VERDICTS = {"DONE", "PASS"}
 # Phases skipped by the full pipeline (architect phase 1 is the hand-curated
 # seed: it runs only when the struttura is missing or with --force).
@@ -241,6 +246,7 @@ class Book:
             "feedback": r / f"feedback_chapter_{ch}.md",
             "review": r / f"review_chapter_{ch}.md",
             "review_verify": r / f"review_chapter_{ch}_verifica.md",
+            "reviewer_verify": r / f"review_chapter_{ch}_verifica.md",
             "rewrite_plan": r / f"rewrite_plan_chapter_{ch}.md",
             "invalidated": d / "invalidated_claims.json",
             "glossary_entry": d / "glossary_entry.md",
@@ -445,7 +451,26 @@ class Book:
         if not idx:
             return False
         later = self._lineage_since(ch, m, idx[-1])
-        return "light_fix" in later and all(b in ("light_fix", "ratchet", "reviewer") for b in later)
+        fixed = "light_fix" in later or (rr.get("via") == "verify_fix" and bool(later))
+        return fixed and all(b in ("light_fix", "ratchet", "reviewer") for b in later)
+
+    def verify_fix_chain(self, ch: str, m: dict | None = None) -> bool:
+        """The current text is the one an automatic fix round started from, or descends from it only
+        through that round and the checks after it: a failed final check on it goes to the author."""
+        m = m if m is not None else self.load_manifest(ch)
+        vf = m.get("verify_fix")
+        lin = m.get("lineage") or []
+        if not vf or not lin or lin[-1]["sha"] != self.artifact_hash(ch, "chapter"):
+            return False
+        idx = [i for i, x in enumerate(lin) if x["sha"] == vf["base"]]
+        return bool(idx) and all(b in ("ratchet", "reviewer", "light_fix") for b in self._lineage_since(ch, m, idx[-1]))
+
+    def verify_fix_due(self, ch: str, m: dict | None = None) -> bool:
+        """The Reviewer's final check failed (CORRECTIONS or REWRITE) on a locked text, and no fix round
+        has run on it yet: its proposals go through one targeted revision (the ratchet)."""
+        m = m if m is not None else self.load_manifest(ch)
+        return self._review_of_current_text(ch, m, "reviewer_verify") is not None \
+            and self.ratchet_cleared(ch, m) and not self.verify_fix_chain(ch, m)
 
     def review_mode(self, ch: str) -> str:
         """VERIFY when the current text is the Reviewer's own rewrite, or a text the ratchet cleared
@@ -1044,6 +1069,8 @@ class Book:
         cur = self.artifact_hash(ch, "chapter")
         r = self.ratchet_load(ch)
         reader_round = bool(r) and r.get("review") == "reader" and r["chapter_sha"] == cur
+        if r and r.get("review") == "reviewer_verify" and r["chapter_sha"] == cur and r["status"] != "converged":
+            return "ratchet"
         carried = not reader_round and self.reader_carried(ch, m)
         source, _ = self._blocking_review(ch, m)
         state = self.chapter_state(ch)
@@ -1111,7 +1138,13 @@ class Book:
     def _review_of_current_text(self, ch: str, m: dict, phase: str = "adversarial") -> dict | None:
         """The adversarial entry, if it is a BLOCKING review of exactly the current files."""
         e = m["phases"].get(phase)
-        if not e or e.get("status") != "ok" or e.get("verdict") != "BLOCKING":
+        if not e:
+            return None
+        if phase == "reviewer_verify":
+            # The Reviewer's failed final check: CORRECTIONS (status ok) or REWRITE (status rewrite).
+            if e.get("status") not in ("ok", "rewrite") or e.get("verdict") not in ("CORRECTIONS", "REWRITE"):
+                return None
+        elif e.get("status") != "ok" or e.get("verdict") != "BLOCKING":
             return None
         if any(self.artifact_hash(ch, k) != h for k, h in e["inputs"].items()):
             return None
@@ -1119,11 +1152,14 @@ class Book:
 
     def _blocking_review(self, ch: str, m: dict) -> tuple[str, dict] | tuple[None, None]:
         """The BLOCKING review of the current text the ratchet starts from: the Adversarial Reviewer's,
-        or the regression check after an editorial pass."""
+        or the regression check after an editorial pass, the independent reader's, or the Reviewer's
+        failed final check on a locked text (once: a second failure goes to the author)."""
         for phase in ("adversarial", "editorial_check", "reader"):
             e = self._review_of_current_text(ch, m, phase)
             if e is not None:
                 return phase, e
+        if self.verify_fix_due(ch, m):
+            return "reviewer_verify", self._review_of_current_text(ch, m, "reviewer_verify")
         return None, None
 
     def ratchet_start(self, ch: str) -> str:
@@ -1149,7 +1185,14 @@ class Book:
         blocks = split_blocks(self.paths(ch)["chapter"].read_text(encoding="utf-8"))
         review = self.paths(ch)[source]
         review_text = review.read_text(encoding="utf-8") if review.is_file() else ""
-        section = reader_section if source == "reader" else review_section
+        section = {"reader": reader_section, "reviewer_verify": verify_section}.get(source, review_section)
+        if source == "reviewer_verify":
+            m["verify_fix"] = {"base": cur, "at": now_iso()}
+            if r and r.get("review") == "reader" and r.get("status") == "converged" and r["chapter_sha"] == cur:
+                # The reader round closed on this text: it still counts after the fix (no new reader review).
+                resid = ((m["phases"].get("ratchet") or {}).get("details") or {}).get("residual") or []
+                m["reader_round"] = {"sha": cur, "residual": resid, "at": now_iso(), "via": "verify_fix"}
+            self.save_manifest(ch, m)
         touched = {pid for f in findings for pid in f["paragraphs"]}
         r = {"schema_version": SCHEMA_VERSION, "status": "open", "base_chapter": cur, "chapter_sha": cur,
              "review_at": e["at"], "started": now_iso(), "review": source,
@@ -1169,6 +1212,10 @@ class Book:
                               f"({self.paths(ch)['reader_check'].name}): its findings of high and medium gravity, "
                               f"at most {READER_MAX_ITERATIONS} iterations; the facts stay locked. "
                               if source == "reader" else "")
+                           + ("Automatic fix round after the Reviewer's final check on the locked text "
+                              f"({self.paths(ch)['review_verify'].name}, {e['verdict']}): its proposals needed for "
+                              "approval; a second failure of the final check goes to the author. "
+                              if source == "reviewer_verify" else "")
                            + f"{len(findings)} open blocking findings ({', '.join(r['findings'])}); "
                            f"{locked} of {len(blocks)} paragraphs locked (no blocking finding).\n",
                            f"# Targeted revision (ratchet), chapter {ch}\n\nWritten by ralph.sh. Each iteration "
@@ -1265,7 +1312,8 @@ class Book:
         done, extra = set(r.get("researched", [])), set(r.get("extra_researched", []))
         left = self.left_open(r)
         return [f["id"] for f in self.open_findings(r)
-                if f["class"] != "reader" and ((f["class"] in RESEARCH_CLASSES and f["id"] not in done)
+                if f["class"] != "reader" and ((f["class"] in RESEARCH_CLASSES + ("missing_context",)
+                                                and f["id"] not in done)
                                                or (f["id"] in left and f["id"] not in extra))]
 
     def rejections(self, r: dict, fids) -> list[dict]:
@@ -1340,7 +1388,8 @@ class Book:
                 source, e = self._blocking_review(ch, self.load_manifest(ch))
                 if e is None:
                     raise StateError("findings_extract needs a BLOCKING review of the current text")
-                return {"expect_findings": e["details"]["blocking"], "source": source,
+                return {"expect_findings": None if source == "reviewer_verify" else e["details"]["blocking"],
+                        "source": source,
                         "invalidated": e["details"].get("invalidated", [])}
             return {}
         if phase == "ratchet_research":
@@ -1389,7 +1438,8 @@ class Book:
         findings = validate_findings(data.get("findings") if isinstance(data, dict) else None,
                                      split_blocks(self.paths(ch)["chapter"].read_text(encoding="utf-8")),
                                      set(ids), pending["expect_findings"], pending["invalidated"],
-                                     classes=("reader",) if reader else ADVERSARIAL_CLASSES)
+                                     classes=("reader",) if reader else VERIFY_FIX_CLASSES
+                                     if pending.get("source") == "reviewer_verify" else ADVERSARIAL_CLASSES)
         if reader:
             bad = [f["id"] for f in findings if not re.fullmatch(r"R-\d{2}", f["id"])]
             if bad:
@@ -1969,6 +2019,26 @@ def review_section(text: str, fid: str) -> str | None:
     return None
 
 
+VERIFY_ID_RE = re.compile(r"^(?:- )?\*\*([A-Z]{1,2}\d+)\b")
+
+
+def verify_section(text: str, fid: str) -> str | None:
+    """Every entry of the Reviewer's final check that names the finding id ("**A1.**" in the proposals,
+    "- **A1 [nuova].**" among the findings), each up to a blank line, a heading or the next id."""
+    out, cur = [], None
+    for line in text.splitlines():
+        mm = VERIFY_ID_RE.match(line)
+        if mm or not line.strip() or line.startswith("#"):
+            if cur:
+                out.append("\n".join(cur))
+            cur = [line] if mm and mm.group(1) == fid else None
+        elif cur is not None:
+            cur.append(line)
+    if cur:
+        out.append("\n".join(cur))
+    return "\n\n".join(out).strip() or None
+
+
 def fmt_score(x) -> str:
     return (f"{x:.1f}".rstrip("0").rstrip(".").replace(".", ",")) if isinstance(x, (int, float)) else "?"
 
@@ -2067,7 +2137,11 @@ def validate_findings(findings, blocks: list[str], ledger_ids: set, expect: int,
         if expect == 0:
             return []
         raise StateError("findings must list every BLOCKING finding with its paragraphs and quote")
-    if len(findings) != expect:
+    if expect is None:
+        # The Reviewer's proposals: no count in its result, but at least one.
+        if not findings:
+            raise StateError("findings must list the Reviewer's proposals needed for approval (at least one)")
+    elif len(findings) != expect:
         raise StateError(f"findings lists {len(findings)} items, but blocking is {expect}")
     valid = {para_id(i): b for i, b in enumerate(blocks, start=1)}
     out, seen = [], set()
@@ -2258,6 +2332,17 @@ def contract(book: Book, ch: str, phase: str, input_sha: str) -> str:
                      "(finding 5 is R-05). class is always reader; claim_ids lists ledger ids only when the finding "
                      "is about a fact, otherwise it is empty. Each quote must be found, after normalising spaces and "
                      "quote marks, in the paragraphs you name.\n")
+        elif pending.get("source") == "reviewer_verify":
+            shape = {"findings": [{"id": "A1", "class": "missing_context", "claim_ids": [], "paragraphs": ["P05"],
+                                   "quote": "the sentence the Reviewer quotes, copied exactly from the chapter",
+                                   "problem": "what the reader lacks or what is wrong, from the review",
+                                   "fix": "the Reviewer's proposed wording, then its reason"}]}
+            extra = (f"Write the findings to {p['findings']}, shaped as:\n{json.dumps(shape, indent=2, ensure_ascii=False)}\n"
+                     "One item per proposal needed for approval, with the Reviewer's id (A1, F2, L1...). class is "
+                     "missing_context when the proposal adds information the reader lacks, otherwise the class of the "
+                     "error: " + ", ".join(ADVERSARIAL_CLASSES) + ". claim_ids lists the ledger ids the proposal "
+                     "names or rests on (empty if the claim it needs is not in the ledger yet). Each quote must be "
+                     "found, after normalising spaces and quote marks, in the paragraphs you name.\n")
         else:
             shape = {"findings": [{"id": "B-01", "class": "manuscript_error", "claim_ids": ["C02"],
                                    "paragraphs": ["P05"],
@@ -2399,7 +2484,7 @@ def main(argv=None) -> int:
     s = sub.add_parser("append-shared")
     s.add_argument("path")
     for name in ("route", "ratchet-start", "ratchet-resume", "ratchet-needs-research", "ratchet-brief",
-                 "ratchet-cleared", "text-origin", "lint", "editorial-done", "light-blocked", "light-fix-chain", "ratchet-source", "reader-stage",
+                 "ratchet-cleared", "text-origin", "lint", "editorial-done", "light-blocked", "light-fix-chain", "verify-fix-due", "verify-fix-chain", "verify-failed", "ratchet-source", "reader-stage",
                  "reader-finish", "reader-summary"):
         sub.add_parser(name).add_argument("chapter")
     sub.add_parser("release-check")
@@ -2475,6 +2560,14 @@ def main(argv=None) -> int:
             return 0 if book.light_blocked(ch) else 1
         elif a.cmd == "light-fix-chain":
             return 0 if book.light_fix_chain(ch) else 1
+        elif a.cmd == "verify-fix-due":
+            return 0 if book.verify_fix_due(ch) else 1
+        elif a.cmd == "verify-fix-chain":
+            return 0 if book.verify_fix_chain(ch) else 1
+        elif a.cmd == "verify-failed":
+            m = book.load_manifest(ch)
+            return 0 if book._review_of_current_text(ch, m, "reviewer_verify") is not None \
+                and book.verify_fix_chain(ch, m) else 1
         elif a.cmd == "ratchet-source":
             print(book.ratchet_source(ch))
         elif a.cmd == "reader-stage":

@@ -219,10 +219,14 @@ def main():
                 f"{f['id']} rispetto al testo approvato.\n\n" for f in fs)
     elif PHASE == "findings_extract":
         pending = json.loads(book.pending_path(CH, PHASE).read_text(encoding="utf-8"))
-        fs = step.get("findings") or default_findings(p, pending["expect_findings"], pending["invalidated"])
+        count = pending["expect_findings"] if pending["expect_findings"] is not None else 2
+        fs = step.get("findings") or default_findings(p, count, pending["invalidated"])
         if pending.get("source") == "reader" and not step.get("findings"):
             for k, f in enumerate(fs, start=1):
                 f.update(id=f"R-{k:02d}", **{"class": "reader"})
+        if pending.get("source") == "reviewer_verify" and not step.get("findings"):
+            for f, (fid, cls) in zip(fs, [("A1", "missing_context"), ("F1", "manuscript_error")]):
+                f.update(id=fid, **{"class": cls})
         files["findings"] = json.dumps({"findings": fs})
         result["verdict"] = "DONE"
     elif PHASE == "ratchet_research":
@@ -263,7 +267,8 @@ def main():
         result.update(verdict="PASS", factual_gates={g: 0 for g in rs.EDITOR_GATES}, nufs=out)
     elif PHASE in ("reviewer", "reviewer_verify"):
         files["review_verify" if PHASE == "reviewer_verify" else "review"] = f"# Review {CH}\n" + (
-            "\n## Proposte per l'autore\n\n- «una frase» -> «un'altra frase»: più chiara.\n"
+            "\n## Proposte per l'autore\n\n- «una frase» -> «un'altra frase»: più chiara.\n\n"
+            "**A1.** (serve un claim)\n- **Testo:** «una frase»\n- **Proposta:** «chi era la persona»\n"
             if step.get("proposals", True) else "")
         files["index_entry"] = f"### Capitolo {CH}\n- Claim centrali: C01\n"
         result.update(mode="VERIFY" if PHASE == "reviewer_verify" else "EDIT", verdict="PASS",

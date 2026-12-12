@@ -450,6 +450,7 @@ set_chapter_paths() {
   APPROVED_TEXT="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/approved_text.md"
   RATCHET_SOURCE="${ADVERSARIAL}"
   RATCHET_KIND="adversarial"
+  RATCHET_WHO="Adversarial Reviewer's blocking"
   AUTHOR_PROPOSALS_TITLE="«Proposte per l'autore»"
 }
 set_chapter_paths
@@ -1123,6 +1124,30 @@ ENDPROMPT
 RATCHET_FOLLOWS=false
 
 findings_extract_prompt() {
+  if [[ "$RATCHET_KIND" == "reviewer_verify" ]]; then
+    cat <<ENDPROMPT
+You are a careful clerk for this book project. You do not judge, add, merge or drop findings.
+The Reviewer's final check scored the locked chapter below PASS and proposed edits for the author, in prose: copy
+the proposals needed for approval into a structured list the runner can check. They now go through one automatic
+fix round.
+
+## Read These Files
+1. Read ${RATCHET_SOURCE} — the Reviewer's final check: its summary says which proposals are needed to approve the
+   text (for the dimensions below their minimum and for every factual error); its section ${AUTHOR_PROPOSALS_TITLE}
+   gives each one with the exact quote, the proposed wording and the reason
+2. Read ${PARAGRAPHS} — the chapter split into numbered paragraphs (P01, P02...)
+3. Read ${EVIDENCE} — to name the claim ids a proposal rests on
+
+Copy every proposal the review names as needed for approval, and every correction of a factual error (a sentence
+the cited source contradicts, or one that says more or less than its source), with the Reviewer's id. If the review
+does not say which are needed, copy those tied to the dimensions below their minimum. Optional proposals (style,
+rhythm, recommended additions) stay out. For each: the paragraphs it touches (every paragraph whose text the proposal
+changes), the quoted sentence copied exactly from the chapter (the first one, if a proposal changes several), the
+problem in one or two sentences from the review, and as fix the Reviewer's proposed wording for every passage it
+changes, followed by its reason.
+ENDPROMPT
+    return
+  fi
   if [[ "$RATCHET_KIND" == "reader" ]]; then
     cat <<ENDPROMPT
 You are a careful clerk for this book project. You do not judge, add, merge or drop findings.
@@ -1166,8 +1191,11 @@ ratchet_research_prompt() {
   notebook_url=$(grep -m1 -oE 'https://notebook[a-z]*\.google\.com/notebook/[A-Za-z0-9-]+' "$INSTRUCTION" || true)
   cat <<ENDPROMPT
 You are THE RESEARCHER, correcting the evidence ledger in a targeted revision of this chapter.
-Prime directive: no invention, no narrative. You correct only what the Adversarial Reviewer's blocking findings
+Prime directive: no invention, no narrative. You correct only what the ${RATCHET_WHO} findings
 put in doubt; everything else in the ledger has passed the review and is locked.
+$(if [[ "$RATCHET_KIND" == "reviewer_verify" ]]; then echo "These findings are the Reviewer's proposals from its final check. For a missing_context finding the reader
+lacks a piece of information (who a person is, how a thread ends): if the ledger does not carry it, add it as a new
+claim, from the source the proposal names (usually one the chapter already cites), with its exact locator."; fi)
 
 ${brief}
 
@@ -1193,6 +1221,40 @@ ENDPROMPT
 
 ratchet_revise_prompt() {
   local voice; voice=$(voice_rules)
+  if [[ "$RATCHET_KIND" == "reviewer_verify" ]]; then
+    cat <<ENDPROMPT
+You are THE WRITER, in the automatic fix round after the Reviewer's final check. The Reviewer scored the locked
+chapter below PASS and proposed exact edits: what the reader lacks (who a person is, how a thread ends) and the
+sentences that say more or less than their source. Only the paragraphs tied to those proposals may change; every
+other paragraph is locked.
+
+${voice}
+
+## Read These Files
+1. Read ${RATCHET_UNITS} — the units of this iteration: for each, the Reviewer's findings (quote, problem, and as fix
+   its proposed wording and reason; review_section holds the Reviewer's full text), the paragraphs you may rewrite
+   and, for context only, the paragraph before and after. rejected_before holds the re-review notes that rejected an
+   earlier revision of the unit: resolve those points too
+2. Read ${STYLE_BIBLE} — voice, irony within its limits, sections and footnotes, documentary integrity
+3. Read ${EVIDENCE} and ${DOSSIER} — the ledger, corrected for these findings: every material claim comes from it
+4. Read ${CHAPTER_FILE} — the whole chapter, so that the revised paragraphs still fit; do not edit it
+
+## Rules
+- Apply the Reviewer's proposed wording where it is right and fits the paragraph; otherwise make the smallest change
+  that does what the proposal asks. Keep the voice and the rest of the paragraph.
+- Every fact you add must be in the ledger with its degree of certainty and its source; add the note marker of the
+  source the ledger gives only where the paragraph already has a note for that source, otherwise keep the existing
+  markers. Never invent a scene, dialogue, thought, feeling, gesture, weather or setting. No phrases about the
+  research process.
+- A unit is kept only if the re-review finds its findings resolved and no new blocking problem in it; otherwise its
+  paragraphs keep their current text. The revised paragraph must still join the paragraph before and after it.
+- Footnotes: the note definitions are locked. Keep the markers ([^n]) of the paragraphs you rewrite with their
+  numbers; never add or renumber one. If you cut the statement a note belongs to, cut its marker too: the runner
+  then drops that note and renumbers the others, and the re-review sees which notes go. Keep a marker whose
+  note still supports something the text says.
+ENDPROMPT
+    return
+  fi
   if [[ "$RATCHET_KIND" == "reader" ]]; then
     cat <<ENDPROMPT
 You are THE WRITER, revising this chapter for its reader. An independent reader, who had only the chapter and
@@ -1262,6 +1324,35 @@ ENDPROMPT
 }
 
 ratchet_review_prompt() {
+  if [[ "$RATCHET_KIND" == "reviewer_verify" ]]; then
+    cat <<ENDPROMPT
+You are THE ADVERSARIAL REVIEWER for this book project, re-reviewing the automatic fix round after the Reviewer's
+final check. You do not edit prose. The Reviewer proposed edits to the locked chapter; the Writer proposes new text
+for the paragraphs tied to them. You judge only those proposed paragraphs: the rest of the chapter is locked.
+
+## Read These Files
+1. Read ${RATCHET_UNITS} — for each unit: the Reviewer's findings with its full text, the current and the proposed
+   text of its paragraphs, the paragraph before and after for context, and your notes on any earlier rejected
+   revision of the unit
+2. Read ${EVIDENCE} and ${DOSSIER} — the ledger, possibly with new claims for these findings
+3. Read ${RATCHET_SOURCE} — the Reviewer's final check
+4. Read ${STYLE_BIBLE} — voice and documentary integrity; ${PRD} section 7
+
+## Independent verification
+- A finding is closed when the proposed text does what the Reviewer's proposal asks (the information the reader
+  lacked is there, the sentence now says what its source says), in its wording or in an equivalent one.
+- Presence in the evidence ledger is not evidence: for every fact the revision adds or changes, open the original
+  source the ledger cites when it is accessible to you, and check it. A new BLOCKING problem is: an unsupported
+  material claim, a fabricated quote, an invented scene, thought or detail, a material factual error, a misleading
+  attribution, a causal conclusion the evidence does not support, certainty raised or lowered beyond the ledger.
+  Classify each as manuscript_error, dossier_misreading, inadequate_source, inaccessible_source or
+  contested_interpretation. Do not review the locked paragraphs. Do not modify ${CHAPTER_FILE}.
+The units file lists notes_dropped: the notes the runner removes because the proposed text no longer refers to
+them. A dropped note must not take away a source or a qualification a remaining statement needs; if it does, that
+is a new blocking problem of the unit whose paragraphs lost the marker.
+ENDPROMPT
+    return
+  fi
   if [[ "$RATCHET_KIND" == "reader" ]]; then
     cat <<ENDPROMPT
 You are THE ADVERSARIAL REVIEWER for this book project, re-reviewing a revision made for the reader.
@@ -1345,6 +1436,12 @@ run_ratchet() {
   case "$RATCHET_KIND" in
     editorial_check) RATCHET_SOURCE="$EDITORIAL_CHECK" ;;
     reader) RATCHET_SOURCE="$READER_CHECK" ;;
+    reviewer_verify) RATCHET_SOURCE="$REVIEW_VERIFY" ;;
+  esac
+  case "$RATCHET_KIND" in
+    reviewer_verify) RATCHET_WHO="Reviewer's final-check" ;;
+    reader) RATCHET_WHO="independent reader's" ;;
+    *) RATCHET_WHO="Adversarial Reviewer's blocking" ;;
   esac
   if [[ "$state" == "extract" ]]; then
     rc=0
@@ -1566,11 +1663,39 @@ run_reviewer_flow() {
   esac
 }
 
+run_verify_fix() {
+  # Author's decision, 12 December 2026: one automatic fix round on the Reviewer's proposals, through the
+  # ratchet (claim check, Adversarial re-review), then the Editor and the final check again.
+  warn "The Reviewer's final check failed on the locked text: one automatic fix round on its proposals."
+  run_ratchet
+  run_editor
+  run_reviewer_verify
+}
+
 run_reviewer_verify() {
   divider "📋  REVIEWER — Chapter ${CHAPTER} (verify only)"
+  if ! $DRY_RUN && st verify-fix-due "$CHAPTER" 2>/dev/null; then
+    # The final check already failed on this very text: go straight to the fix round.
+    run_verify_fix
+    return 0
+  fi
+  if ! $FORCE && ! $DRY_RUN && st verify-failed "$CHAPTER" 2>/dev/null; then
+    err "The Reviewer's final check already failed on this text after the automatic fix round. See"
+    err "${REVIEW_VERIFY##*/}: the author decides (edit by hand, then ./ralph.sh ${CHAPTER} adopt)."
+    exit 2
+  fi
   require_ready reviewer_verify
   local rc=0
   run_tracked "$CHAPTER" reviewer_verify reviewer "$(reviewer_prompt VERIFY)" || rc=$?
+  if [[ $rc -eq 2 || $rc -eq 4 ]] && ! $DRY_RUN && st verify-fix-due "$CHAPTER" 2>/dev/null; then
+    run_verify_fix
+    return 0
+  fi
+  if [[ $rc -eq 2 || $rc -eq 4 ]] && ! $DRY_RUN && st verify-fix-chain "$CHAPTER" 2>/dev/null; then
+    err "The Reviewer's final check failed again after the automatic fix round. Its findings and proposed edits"
+    err "are in ${REVIEW_VERIFY##*/}: the author decides (edit by hand, then ./ralph.sh ${CHAPTER} adopt)."
+    exit 2
+  fi
   if [[ $rc -eq 2 ]]; then
     err "The Reviewer scored the locked text below PASS. Its proposed edits are in ${REVIEW_VERIFY##*/}"
     err "under ${AUTHOR_PROPOSALS_TITLE}: the author decides (edit by hand, then ./ralph.sh ${CHAPTER} adopt)."

@@ -699,15 +699,76 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(len(self.calls("editorial_check")), 1)
 
     def test_a_rewrite_verdict_on_a_cleared_text_goes_to_the_author(self):
-        # Chapter 3: the Reviewer found accuracy below 9 on a text the ratchet cleared.
+        # Chapter 3: the Reviewer found accuracy below 9 on a text the ratchet cleared; after the fix
+        # round it still does, so the author decides.
         low = {"narrative_structure": 8, "language_voice": 8, "factual_accuracy": 8,
                "reader_alignment": 7, "concreteness_integrity": 8, "originality_contribution": 9}
         self.blocking_review(reviewer_verify={"result": {"verdict": "REWRITE", "scores": low},
                                               "files": {"rewrite_plan_chapter_1.md": "# Piano\n- F1: cifra.\n"}})
         p = self.ralph("1")
         self.assertEqual(p.returncode, 2, p.out)
+        self.assertIn("one automatic fix round", p.out)
+        self.assertIn("failed again after the automatic fix round", p.out)
         self.assertIn("the author decides", p.out)
         self.assertNotEqual(self.state("1"), "APPROVED")
+
+    # ── automatic fix round after the final check (author's decision, 12 December 2026) ──
+    LOW_READER = {"narrative_structure": 8, "language_voice": 8, "factual_accuracy": 9,
+                  "reader_alignment": 6, "concreteness_integrity": 8, "originality_contribution": 8}
+
+    def test_a_failed_final_check_takes_one_automatic_fix_round(self):
+        # Chapters 4, 5, 7, 8: the final check found what the reader lacks on a locked text.
+        self.blocking_review(reviewer_verify=[{"result": {"verdict": "CORRECTIONS", "scores": self.LOW_READER}}, {}])
+        p = self.approve()
+        self.assertIn("one automatic fix round", p.out)
+        r = self.ratchet()
+        self.assertEqual(r["review"], "reviewer_verify")
+        self.assertEqual(sorted(r["findings"]), ["A1", "F1"])
+        self.assertEqual(r["findings"]["A1"]["class"], "missing_context")
+        self.assertIn("chi era la persona", r["findings"]["A1"]["review_section"])
+        extract = self.calls("findings_extract")[-1]["prompt"]
+        self.assertIn("review_chapter_1_verifica.md", extract)
+        self.assertIn("needed for approval", extract)
+        self.assertIn("missing_context", self.calls("ratchet_research")[-1]["prompt"])
+        self.assertIn("Reviewer's final-check findings", self.calls("ratchet_research")[-1]["prompt"])
+        self.assertIn("automatic fix round", self.calls("ratchet_revise")[-1]["prompt"])
+        self.assertIn("automatic fix round", self.calls("ratchet_review")[-1]["prompt"])
+        self.assertEqual(len(self.calls("reviewer_verify")), 2)
+        self.assertEqual(len(self.calls("editor")), 2, "the Editor checks the fixed text")
+        self.assertIn("Automatic fix round", self.file("ratchet_report_1.md").read_text())
+        self.assertEqual(self.manifest()["lineage"][-1]["by"], "ratchet")
+        n = len(self.calls("reviewer_verify"))
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertEqual(len(self.calls("reviewer_verify")), n, "nothing reruns")
+
+    def test_a_second_final_check_failure_goes_to_the_author(self):
+        fail = {"result": {"verdict": "CORRECTIONS", "scores": self.LOW_READER}}
+        self.blocking_review(reviewer_verify=[fail, fail])
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 2, p.out)
+        self.assertIn("failed again after the automatic fix round", p.out)
+        self.assertEqual(self.state("1"), "FACT_CHECKED")
+        self.assertTrue(rs.Book(self.dir).verify_fix_chain("1"))
+        self.assertFalse(rs.Book(self.dir).verify_fix_due("1"))
+        n = {ph: len(self.calls(ph)) for ph in ("findings_extract", "ratchet_revise", "reviewer_verify")}
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 2, p.out)
+        self.assertIn("the author decides", p.out)
+        self.assertEqual({ph: len(self.calls(ph)) for ph in n}, n, "no second fix round, no new check")
+
+    def test_a_fix_round_after_the_reader_round_keeps_the_round(self):
+        fail = {"result": {"verdict": "CORRECTIONS", "scores": self.LOW_READER}}
+        self.set_scenario({"writer1": {"files": {"draft": self.DRAFT}},
+                           "reader": {"gravity": ["alta", "media", "bassa"], "overall": 6},
+                           "reviewer_verify": [fail, {}]})
+        p = self.approve()
+        self.assertEqual(len(self.calls("reader")), 1, "no new reader review after the fix")
+        self.assertEqual(len(self.calls("reader_rescore")), 1)
+        self.assertEqual(self.ratchet()["review"], "reviewer_verify")
+        self.assertEqual(self.manifest()["reader_round"]["via"], "verify_fix")
+        self.assertIn("reader 6 -> 8/10", p.out)
+        self.assertEqual(rs.Book(self.dir).reader_stage("1"), "done")
 
     def test_editorial_pass_starts_from_the_readers_review(self):
         self.blocking_review()
