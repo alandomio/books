@@ -698,6 +698,17 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(self.file("reader_review_1.md").read_text(), self.file("reader_check_1.md").read_text())
         self.assertEqual(len(self.calls("editorial_check")), 1)
 
+    def test_a_rewrite_verdict_on_a_cleared_text_goes_to_the_author(self):
+        # Chapter 3: the Reviewer found accuracy below 9 on a text the ratchet cleared.
+        low = {"narrative_structure": 8, "language_voice": 8, "factual_accuracy": 8,
+               "reader_alignment": 7, "concreteness_integrity": 8, "originality_contribution": 9}
+        self.blocking_review(reviewer_verify={"result": {"verdict": "REWRITE", "scores": low},
+                                              "files": {"rewrite_plan_chapter_1.md": "# Piano\n- F1: cifra.\n"}})
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 2, p.out)
+        self.assertIn("the author decides", p.out)
+        self.assertNotEqual(self.state("1"), "APPROVED")
+
     def test_editorial_pass_starts_from_the_readers_review(self):
         self.blocking_review()
         self.approve()

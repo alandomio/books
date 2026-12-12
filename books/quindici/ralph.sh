@@ -1576,6 +1576,13 @@ run_reviewer_verify() {
     err "under ${AUTHOR_PROPOSALS_TITLE}: the author decides (edit by hand, then ./ralph.sh ${CHAPTER} adopt)."
     exit 2
   fi
+  if [[ $rc -eq 4 ]]; then
+    # REWRITE on a locked text (accuracy below 9, or a low total): the Reviewer does not rewrite it, and
+    # its findings go to the author, as for CORRECTIONS (author's decision, 10 December 2026).
+    err "The Reviewer gave the locked text REWRITE (accuracy below the minimum, or a low total). Its findings and"
+    err "proposed edits are in ${REVIEW_VERIFY##*/}: the author decides (edit by hand, then ./ralph.sh ${CHAPTER} adopt)."
+    exit 2
+  fi
   expect_ok "$rc" "Verify-only review"
   $DRY_RUN || ok "Chapter ${CHAPTER}: REVIEWED"
 }
