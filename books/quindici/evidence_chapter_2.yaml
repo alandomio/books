@@ -1,0 +1,961 @@
+- claim_id: C01
+  claim: Aristotele nacque nel 384 a.C. a Stagira; suo padre Nicomaco era medico e amico del re macedone Aminta III.
+  claim_type: data
+  sources:
+  - ref: Shields, Christopher, "Aristotle", Stanford Encyclopedia of Philosophy, rev. 2020
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: indipendente dalle fonti primarie citate
+    locator: Section 1 (Aristotle's Life)
+  - ref: Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro V
+    type: primaria
+    temporal_proximity: III secolo d.C., circa 500-550 anni dopo
+    independence: dipende da biografi ellenistici anteriori (es. Ermippo)
+    locator: V.1
+  - ref: Natali, Carlo, Aristotle. His Life and School, ed. D. Hutchinson, Princeton University Press, 2013
+    type: secondaria
+    temporal_proximity: monografia contemporanea
+    independence: analisi critica delle fonti antiche
+    locator: Cap. 1
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: data e luogo di nascita consolidati; il legame paterno con la corte macedone come dato attestato dalla tradizione biografica antica
+  limitations: Diogene Laerzio scrive secoli dopo, attingendo a biografie ellenistiche perdute; Shields 2020 nomina il padre Nicomaco senza precisarne la professione medica
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C02
+  claim: Intorno ai 17 anni (c. 367 a.C.) Aristotele entrò nell'Accademia di Platone ad Atene e vi rimase associato fino alla morte di Platone nel 347 a.C.
+  claim_type: data
+  sources:
+  - ref: Shields, Christopher, "Aristotle", Stanford Encyclopedia of Philosophy, rev. 2020
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: sintesi critica delle fonti antiche
+    locator: Section 1 (Aristotle's Life)
+  - ref: Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro V
+    type: primaria
+    temporal_proximity: III secolo d.C., circa 500-550 anni dopo
+    independence: dipende da cronologie ellenistiche (Apollodoro)
+    locator: V.9
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: ventennio formativo all'Accademia come base cronologica della vita intellettuale
+  limitations: i dettagli interni della vita accademica e dei rapporti personali con Platone sono in larga parte aneddotici
+  supports_hypotheses:
+  - H1
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C03
+  claim: Aristotele criticò la teoria platonica delle Idee contestandone l'univocità (il bene è multivoco/omonimo, EN 1096a28), l'incapacità delle Idee separate di spiegare la generazione, il mutamento e la causalità efficiente (Metafisica I.9, 991a8-19, 991b3-9), e il dualismo anima-corpo rispetto all'ilomorfismo (mentre in Fisica II.2, 193b35-194a12, critica i sostenitori delle Idee per aver separato nella definizione gli enti fisici, inseparabili da materia e movimento).
+  claim_type: fatto
+  sources:
+  - ref: Shields, Christopher, "Aristotle", Stanford Encyclopedia of Philosophy, rev. 2020
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: analisi diretta dei testi aristotelici
+    locator: Sections 5, 9, 11
+  - ref: Aristotele, Metafisica
+    type: primaria
+    temporal_proximity: coeva (IV secolo a.C., trasmessa in edizione postuma)
+    independence: fonte primaria diretta
+    locator: I.9, 991a8-19, 991b3-9
+  - ref: Aristotele, Physics, trad. R. P. Hardie e R. K. Gaye, 1930
+    type: primaria
+    temporal_proximity: coeva (IV secolo a.C., trasmessa in edizione postuma)
+    independence: fonte primaria diretta
+    locator: Book II, Part 2 (193b35-194a12)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: spiegare in una frase precisa in che cosa consiste la rottura con le Idee platoniche, distinguendo la critica sulla causalità efficiente/mutamento (Metafisica I.9) dalla critica sulla separabilità definitoria (Fisica II.2)
+  limitations: i trattati conservati appartengono al corpus scolastico ordinato successivamente; Fisica II.2 non tratta la causalità efficiente delle Idee ma la separabilità definitoria
+  supports_hypotheses:
+  - H1
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C04
+  claim: Dopo il 347 a.C. Aristotele soggiornò circa tre anni ad Asso (c. 347-345/4 a.C., presso Ermia) e circa due anni a Lesbo (Mitilene, c. 345-343 a.C.) insieme a Teofrasto, dove sposò Pizia e ampliò le ricerche di biologia marina.
+  claim_type: fatto
+  sources:
+  - ref: Shields, Christopher, "Aristotle", Stanford Encyclopedia of Philosophy, rev. 2020
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: sintesi critica delle fonti antiche e zoologiche
+    locator: Section 1 (Aristotle's Life)
+  - ref: Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro V
+    type: primaria
+    temporal_proximity: III secolo d.C., circa 500-550 anni dopo
+    independence: dipende dalla cronologia ellenistica di Apollodoro
+    locator: V.9-10 (arcontato di Teofilo 348/7, Eubulo 345/4, Pitodoto 343/2)
+  - ref: Leroi, Armand Marie, The Lagoon. How Aristotle Invented Science, Bloomsbury, 2014
+    type: secondaria
+    temporal_proximity: monografia contemporanea
+    independence: incrocia i toponimi di Historia Animalium con la biografia
+    locator: Capitoli iniziali (Pyrrha / Lesbos)
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: presentare il soggiorno ad Asso (c. 347-345/4 a.C.) e a Lesbo (c. 345-343 a.C.) con Teofrasto come ricostruzione coerente con Apollodoro in Diogene Laerzio V.9-10
+  limitations: nessuna cronaca coeva registra le date esatte di arrivo e partenza da Asso e Lesbo; Shields § 1 indica le durate approssimative (~3 anni ad Asso, ~2 a Lesbo) senza fissare l'intervallo 344-343
+  supports_hypotheses:
+  - H1
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C05
+  claim: Nel 343 a.C. Filippo II chiamò Aristotele a Pella come precettore di Alessandro; la durata effettiva dell'insegnamento è ricostruita in circa due o tre anni (dai 13 ai 15 anni di Alessandro), sebbene alcuni la estendano fino a otto anni.
+  claim_type: fatto
+  sources:
+  - ref: Shields, Christopher, "Aristotle", Stanford Encyclopedia of Philosophy, rev. 2020
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: valutazione critica delle fonti antiche
+    locator: Section 1 (Aristotle's Life)
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: dedicare al massimo mezzo paragrafo al precettorato presso Alessandro, dichiarando la scarsità di dettagli concreti e la durata incerta
+  limitations: le fonti antiche (come Plutarco) scrivono secoli dopo e idealizzano il rapporto fra filosofo e conquistatore
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C06
+  claim: Nel 335 a.C. Aristotele tornò ad Atene e fondò la scuola del Liceo presso il ginnasio di Apollo Licio; in quanto meteco (straniero residente) non poteva acquistare immobili in città e organizzò con i Peripatetici ricerche collettive e una biblioteca fino al 323 a.C.
+  claim_type: fatto
+  sources:
+  - ref: Shields, Christopher, "Aristotle", Stanford Encyclopedia of Philosophy, rev. 2020
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: sintesi critica
+    locator: Section 1 (Aristotle's Life)
+  - ref: Natali, Carlo, Aristotle. His Life and School, Princeton University Press, 2013
+    type: secondaria
+    temporal_proximity: monografia contemporanea
+    independence: analisi storico-giuridica dello status di meteco e della scuola
+    locator: Sezioni sul Liceo
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il Liceo come luogo di ricerca organizzata e la condizione giuridica di meteco come dato storico concreto
+  limitations: l'organizzazione esatta interna e l'ampiezza della biblioteca del Liceo si conoscono solo per testimonianze tarde
+  supports_hypotheses:
+  - H1
+  - H3
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C07
+  claim: La scuola del Liceo raccolse 158 costituzioni di città greche; l'unica superstite, la Costituzione degli Ateniesi, fu scoperta su un papiro egiziano acquisito dal British Museum nel 1890 (BM Papyrus 131) e pubblicata da Frederic G. Kenyon nel gennaio 1891.
+  claim_type: fatto
+  sources:
+  - ref: Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro V
+    type: primaria
+    temporal_proximity: III secolo d.C., circa 500-550 anni dopo
+    independence: catalogo ellenistico della biblioteca
+    locator: V.27
+  - ref: Kenyon, Frederic G., Aristotle on the Constitution of Athens, British Museum, gennaio 1891
+    type: primaria
+    temporal_proximity: edizione coeva alla scoperta del papiro (1891)
+    independence: testimone materiale diretto (BM Papyrus 131)
+    locator: Introduzione ed editio princeps
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: prova materiale della ricerca comparata del Liceo e della perdita quasi totale della raccolta
+  limitations: alcuni studiosi attribuiscono la stesura materiale della Costituzione degli Ateniesi a un allievo del Liceo sotto la supervisione di Aristotele
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C08
+  claim: Nel 323 a.C., dopo la morte di Alessandro e un'accusa di empietà (asebeia) attribuita in alternativa da Diogene Laerzio (V.5) a Eurimedonte lo ierofante o, secondo Favorino, a Demofilo (mentre Ateneo XV.696a-b riferisce di Demofilo istigato da Eurimedonte), Aristotele lasciò Atene per Calcide in Eubea, dove morì di cause naturali nel 322 a.C.
+  claim_type: data
+  sources:
+  - ref: Shields, Christopher, "Aristotle", Stanford Encyclopedia of Philosophy, rev. 2020
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: sintesi delle fonti antiche
+    locator: Section 1 (Aristotle's Life)
+  - ref: Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro V
+    type: primaria
+    temporal_proximity: III secolo d.C., circa 500-550 anni dopo
+    independence: tradizione biografica ellenistica
+    locator: V.5-10
+  - ref: Ateneo, Deipnosophistae
+    type: primaria
+    temporal_proximity: II-III secolo d.C. (~200 d.C.)
+    independence: testimone tardo che combina Demofilo ed Eurimedonte
+    locator: XV.696a-b
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: date e contesto politico della fuga e della morte, distinguendo l'attribuzione alternativa in Diogene Laerzio V.5 dalla combinazione tarda in Ateneo XV.696a-b
+  limitations: Shields 2020 (§ 1) non nomina né Eurimedonte né Demofilo; i dettagli dell'accusa provengono da fonti tarde e Diogene Laerzio V.6, V.10 indica l'età alla morte in circa 63 anni
+  supports_hypotheses:
+  - H1
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C09
+  claim: La frase attribuita ad Aristotele al momento della fuga del 323 ("non permettere agli Ateniesi di peccare due volte contro la filosofia") e gli aneddoti su balbuzie e abbigliamento ricercato appartengono alla tradizione biografica tarda.
+  claim_type: attribuzione
+  sources:
+  - ref: Shields, Christopher, "Aristotle", Stanford Encyclopedia of Philosophy, rev. 2020
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: giudizio critico ("per an ancient tale")
+    locator: Section 1 (Aristotle's Life)
+  - ref: Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro V
+    type: primaria
+    temporal_proximity: III secolo d.C., circa 500-550 anni dopo
+    independence: raccolta aneddotica tarda
+    locator: V.1, V.5
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: usare solo dichiarando che si tratta di un racconto tardo non verificabile in fonti coeve
+  limitations: nessuna fonte del IV secolo a.C. attesta la battuta o i tratti fisici
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C10
+  claim: Il testamento di Aristotele riportato da Diogene Laerzio (V.11-16) dispone di Erpillide, dei figli Pizia e Nicomaco, nomina Antipatro esecutore e Teofrasto tra i tutori, e libera alcuni schiavi; il testo riportato in V.11-16 non menziona la biblioteca né i libri.
+  claim_type: fatto
+  sources:
+  - ref: Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro V
+    type: primaria
+    temporal_proximity: III secolo d.C., testo ritenuto derivato da documento autentico di IV sec. a.C.
+    independence: documento testamentario trasmesso da biografi ellenistici
+    locator: V.11-16
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: mostrare ciò che Aristotele dispose davvero alla morte, segnalando l'assenza dei libri nel testamento di Diogene Laerzio V.11-16
+  limitations: trasmesso in copia tarda (III sec. d.C.) con possibili alterazioni minori; l'assenza di menzione dei libri riguarda specificamente il testo di Diogene Laerzio V.11-16
+  supports_hypotheses:
+  - H3
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C11
+  claim: "Le principali fonti biografiche antiche su Aristotele sono tarde rispetto ai fatti: Strabone (I sec. a.C.-I sec. d.C.) e Plutarco (I-II sec. d.C.) scrivono 300-400 anni dopo la morte, e Diogene Laerzio (III sec. d.C.) circa 500-550 anni dopo."
+  claim_type: data
+  sources:
+  - ref: Shields, Christopher, "Aristotle", Stanford Encyclopedia of Philosophy, rev. 2020
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: quadro cronologico generale
+    locator: Sections 1, 14
+  - ref: Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro V
+    type: primaria
+    temporal_proximity: III secolo d.C.
+    independence: compilazione dossografica tarda
+    locator: V.1-35
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: esplicitare al lettore la distanza temporale delle fonti biografiche
+  limitations: i biografi ellenistici perduti (Ermippo, Apollodoro) erano più vicini ma non ci sono pervenuti direttamente
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C12
+  claim: Le opere destinate al pubblico ampio (dialoghi "essoterici", lodati da Cicerone in Ac. Pr. 38.119 come "un fiume d'oro") sono perdute salvo frammenti, mentre le opere conservate sono appunti di lezione, bozze rielaborate e compilazioni interne alla scuola.
+  claim_type: fatto
+  sources:
+  - ref: Shields, Christopher, "Aristotle", Stanford Encyclopedia of Philosophy, rev. 2020
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: analisi stilistica e storica del corpus
+    locator: Section 2 (The Aristotelian Corpus)
+  - ref: Cicerone, Academica Priora (Lucullus)
+    type: primaria
+    temporal_proximity: I secolo a.C., circa 275 anni dopo
+    independence: testimone diretto della circolazione dei dialoghi in età tardorepubblicana
+    locator: "38.119"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "fondare il paradosso iniziale: leggiamo gli appunti interni, non i libri pubblicati"
+  limitations: alcuni trattati conservati mostrano parti più rifinite di altre
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C13
+  claim: Il catalogo di Diogene Laerzio (V.22-27) attribuisce ad Aristotele 146 titoli per un totale di 445.270 righe (stichoi); nel Corpus Aristotelicum moderno (numerazione standard di Immanuel Bekker, 1831) sopravvivono circa 31 trattati giudicati autentici (su circa 200 stimati complessivamente nell'antichità).
+  claim_type: numero
+  sources:
+  - ref: Shields, Christopher, "Aristotle", Stanford Encyclopedia of Philosophy, rev. 2020
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: stima complessiva del corpus
+    locator: Introduction; Section 2
+  - ref: Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro V
+    type: primaria
+    temporal_proximity: III secolo d.C., derivato da cataloghi ellenistici
+    independence: fonte primaria sul catalogo antico
+    locator: V.22-27
+  - ref: Bekker, Immanuel (ed.), Aristotelis Opera, Academia Regia Borussica, Berlino, 1831
+    type: primaria
+    temporal_proximity: edizione critica moderna di riferimento
+    independence: fonte della paginazione standard
+    locator: Voll. I-II
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dare le cifre esatte (146 titoli / 445.270 righe vs ~31 trattati autentici) per misurare la perdita
+  limitations: i cataloghi antichi variano leggermente nel conteggio dei titoli (141-146 in Diogene Laerzio; altre cifre in Esichio e Tolomeo al-Gharib)
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C14
+  claim: "Strabone (XIII.1.54) e Plutarco (Silla 26.1-2) narrano che la biblioteca di Aristotele passò a Teofrasto e poi a Neleo di Scepsi, i cui eredi la nascosero in una cantina sotterranea; danneggiata da umidità e tarme, fu comprata da Apellicone di Teo. Dopo la presa di Atene (marzo 86 a.C.), Silla al ritorno da Efeso ad Atene nell'84 a.C. sequestrò la biblioteca di Apellicone (Plutarco, Silla 26.1) e la portò a Roma (83-82 a.C.): Strabone XIII.1.54 riferisce che vi ebbero accesso Tirannione e librai anonimi (senza nominare Andronico), mentre Plutarco (Silla 26.1) aggiunge che Tirannione fornì copie ad Andronico di Rodi, il quale le pubblicò e compilò i cataloghi (pinakes)."
+  claim_type: fatto
+  sources:
+  - ref: Strabone, Geografia, Libro XIII
+    type: primaria
+    temporal_proximity: I secolo a.C.-I secolo d.C., circa 300-350 anni dopo Aristotele
+    independence: prima attestazione conservata del racconto di Scepsi
+    locator: XIII.1.54
+  - ref: Plutarco, Vite parallele, Silla
+    type: primaria
+    temporal_proximity: I-II secolo d.C., circa 400 anni dopo Aristotele
+    independence: integra il racconto con l'arrivo di Andronico di Rodi e la cronologia dell'84 a.C.
+    locator: Silla 26.1-2
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: raccontare l'episodio di Scepsi come tradizione antica discussa dalla critica moderna, distinguendo Strabone (Tirannione e librai anonimi, senza Andronico) da Plutarco (che introduce Andronico e data la confisca al ritorno dall'Asia nell'84 a.C.)
+  limitations: Strabone XIII.1.54 non nomina Andronico di Rodi né fornisce l'anno 86 a.C. per il sequestro della biblioteca; il racconto presenta tratti romanzati
+  supports_hypotheses:
+  - H2
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C15
+  claim: Secondo una ricostruzione tradizionale (sottoposta a critica scettica da Jonathan Barnes 1997 e discussa nella filologia moderna), nel I secolo a.C. Andronico di Rodi ordinò e catalogò i trattati del Corpus Aristotelicum (compilando i pinakes perduti) e diede loro forma, titoli e sequenza stabili; l'etichetta ta meta ta physika ("le cose dopo la fisica", da cui Metafisica) per gli scritti che Aristotele chiamava "filosofia prima" o "sapienza" è tradizionalmente ricondotta a quell'ordinamento editoriale ellenistico-romano, benché anche l'origine andronicea del titolo sia discussa.
+  claim_type: attribuzione
+  sources:
+  - ref: Cohen, S. Marc e Reeve, C. D. C., "Aristotle's Metaphysics", Stanford Encyclopedia of Philosophy, 2021
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: sintesi filologica sull'origine del titolo Metafisica e su Andronico di Rodi
+    locator: Introduction / Section 1
+  - ref: Silvestre, Coline, Les éditions d'Aristote à Lyon dans la seconde moitié du XVIe siècle, Enssib, 2014
+    type: secondaria
+    temporal_proximity: tesi di ricerca contemporanea
+    independence: breve sintesi introduttiva su Andronico ("la forme, les titres, et l'organisation")
+    locator: pp. 12-14 (non p. 72; non nomina ta meta ta physika)
+  - ref: Barnes, Jonathan, "Roman Aristotle", in Philosophia Togata II, Oxford University Press, 1997
+    type: secondaria
+    temporal_proximity: saggio specialistico contemporaneo
+    independence: esame critico scettico della narrazione tradizionale su Andronico
+    locator: pp. 1-69
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: spiegare che ordine e titolo della Metafisica non sono di Aristotele ma dell'organizzazione editoriale antica, precisando che il ruolo esatto di Andronico e la paternità del titolo sono discussi dagli studiosi (tra cui Barnes 1997)
+  limitations: il catalogo originale (pinakes) di Andronico non ci è pervenuto; Silvestre 2014 (pp. 12-14) non tratta ta meta ta physika e Barnes 1997 critica la ricostruzione tradizionale anziché confermarla
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C16
+  claim: "La storiografia moderna è divisa sul ruolo di Scepsi e di Andronico: Jonathan Barnes (1997) critica il mito dell'edizione unica salvifica a Roma, mentre Oliver Primavesi (2007) rivaluta su base filologica l'importanza del ritrovamento di Scepsi e dell'ordinamento androniceo per l'assetto del corpus."
+  claim_type: interpretazione
+  sources:
+  - ref: Barnes, Jonathan, "Roman Aristotle", in Philosophia Togata II, Oxford University Press, 1997
+    type: secondaria
+    temporal_proximity: saggio contemporaneo
+    independence: analisi critica delle testimonianze antiche
+    locator: pp. 1-69
+  - ref: Primavesi, Oliver, "Ein Blick in den Stollen von Skepsis", Philologus, 2007
+    type: secondaria
+    temporal_proximity: articolo specialistico contemporaneo
+    independence: risposta filologica a Barnes su numerazione dei libri e papiri
+    locator: Philologus 151 (2007)
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: mostrare il disaccordo degli studiosi moderni sul racconto di Strabone invece di darlo per certo o di liquidarlo del tutto
+  limitations: assenza di papiri o cataloghi coevi di Andronico per dirimere definitivamente la controversia
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C17
+  claim: I 31 trattati giudicati autentici del Corpus Aristotelicum non sono libri d'autore rifiniti per la pubblicazione, ma appunti di lezione, bozze rielaborate e compilazioni interne alla scuola con possibili cuciture editoriali posteriori (pur contenendo dottrina riconoscibilmente aristotelica), mentre il corpus più ampio tramandato sotto il nome di Aristotele comprende anche raccolte collettive del Liceo e scritti spurî della scuola peripatetica.
+  claim_type: attribuzione
+  sources:
+  - ref: Shields, Christopher, "Aristotle", Stanford Encyclopedia of Philosophy, rev. 2020
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: analisi del corpus
+    locator: Section 2 (The Aristotelian Corpus)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: ricostruzione
+  narrative_usage: descrivere i 31 trattati autentici come materiali interni di scuola con possibili cuciture editoriali successive, distinguendoli dalle raccolte collettive del Liceo e dagli scritti pseudo-aristotelici del corpus più ampio (senza attribuire a Teofrasto una co-autorialità dentro i trattati autentici)
+  limitations: Shields 2020 (§ 2) non nomina Teofrasto e afferma che le 31 opere autentiche contengono tutte dottrina riconoscibilmente aristotelica; è difficile isolare eventuali interventi editoriali successivi
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C18
+  claim: In Historia animalium (IV.1, 524a; V.6, 541b; V.12, 544a12-13) Aristotele descrisse il braccio specializzato (oggi ectocotile) del polpo maschio riferendo anche ciò che affermavano i pescatori sulla copula, ma in De generatione animalium (I.15, 720b32-36) respinse esplicitamente la funzione riproduttiva riferita dai pescatori su base anatomico-teorica. Nel 1829 (memoria letta all'Académie des sciences il 12 ottobre 1829) Georges Cuvier descrisse come verme parassita di un genere nuovo (Hectocotylus octopodis) l'organo staccato trovato nella femmina; per sua dichiarazione gli esemplari li aveva raccolti a Nizza M. Laurillard, «garde des galeries d'anatomie» del Muséum, inviato là a raccogliere e dipingere i pesci del Mediterraneo, e li aveva trovati solo nel «Poulpe granuleux» di Lamarck, non nel polpo comune né nell'Eledone né in altri cefalopodi esaminati. Cuvier ricondusse allo stesso genere il Trichocephalus acetabularis descritto da Stefano Delle Chiaje nell'Argonauta (Memorie, vol. II, p. 225). La funzione riproduttiva dell'organo fu dimostrata nel 1851-1856 (Vérany, Vogt, Müller e Japetus Steenstrup nel 1856).
+  claim_type: fatto
+  sources:
+  - ref: Aristotele, Historia animalium
+    type: primaria
+    temporal_proximity: coeva (IV secolo a.C.)
+    independence: fonte primaria diretta
+    locator: IV.1, 524a; V.6, 541b; V.12, 544a12-13
+  - ref: Aristotele, De generatione animalium
+    type: primaria
+    temporal_proximity: coeva (IV secolo a.C.)
+    independence: fonte primaria diretta (nega la funzione riproduttiva riferita dai pescatori)
+    locator: I.15, 720b32-36
+  - ref: Cuvier, Georges, "Mémoire sur un ver parasite d'un nouveau genre (Hectocotylus octopodis)", Annales des sciences naturelles, vol. 18, 1829
+    type: primaria
+    temporal_proximity: 1829 (coeva alla classificazione erronea)
+    independence: testimone diretto della zoologia ottocentesca; letto nel testo integrale (Internet Archive, annalesdesscienc18natr)
+    locator: pp. 147-156 (Laurillard, Nizza e Poulpe granuleux alle pp. 149-150; Delle Chiaje a p. 156)
+  - ref: Steenstrup, Japetus, Hectocotyldannelsen hos Octopod slægterne Argonauta og Tremoctopus, 1856
+    type: primaria
+    temporal_proximity: 1856 (coeva alla dimostrazione)
+    independence: conferma zoologica sperimentale indipendente
+    locator: "1856"
+  - ref: Leroi, Armand Marie, The Lagoon. How Aristotle Invented Science, Bloomsbury, 2014
+    type: secondaria
+    temporal_proximity: monografia contemporanea
+    independence: sintesi biologica e storica
+    locator: Capitolo sui cefalopodi
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: caso empirico verificabile che mostra l'osservazione zoologica aristotelica e il suo limite teorico (nel GA I.15 Aristotele respinge a torto i pescatori), distinguendo il braccio attaccato di Octopus vulgaris dall'organo staccato che Laurillard trovò a Nizza solo nel «Poulpe granuleux» (non nel polpo comune) e che Cuvier descrisse
+  limitations: in Historia animalium IV.1 e V.6 i pescatori non sono nominati (compaiono in HA V.12 e GA I.15); la memoria di Cuvier 1829 è riscontrata sul testo integrale del vol. 18 degli Annales (OCR Internet Archive), che dà il cognome «M. Laurillard» senza nomi di battesimo (Charles-Léopold è l'identificazione corrente del conservatore del Muséum, non scritta nella memoria); l'identificazione moderna dell'ospite «Poulpe granuleux» con un ottopode pelagico a braccio staccabile (Ocythoe tuberculata) non è riscontrata in questa revisione su un repertorio tassonomico (GBIF e la ricerca WoRMS non hanno restituito la sinonimia; Roper 1975 elenca Hectocotylus octopodis fra i record di O. tuberculata senza dichiararne la sinonimia) e va scritta senza nome di specie; Steenstrup 1856 non è stato letto direttamente
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C19
+  claim: Le opere zoologiche di Aristotele contengono numerosi toponimi dell'isola di Lesbo e in particolare della laguna di Pirra (oggi golfo di Kalloni), che indicano un lavoro di osservazione locale.
+  claim_type: fatto
+  sources:
+  - ref: Thompson, D'Arcy Wentworth, Historia Animalium (trad. e note), Oxford University Press, 1910
+    type: secondaria
+    temporal_proximity: commentario classico (1910)
+    independence: analisi filologica e zoologica diretta del testo greco
+    locator: Prefazione e note a Historia Animalium
+  - ref: Leroi, Armand Marie, The Lagoon. How Aristotle Invented Science, Bloomsbury, 2014
+    type: secondaria
+    temporal_proximity: monografia contemporanea
+    independence: verifica biologica sul campo a Kalloni
+    locator: Capitoli su Lesbo e Pyrrha
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: ricostruzione
+  narrative_usage: ancorare la scena della laguna ai toponimi attestati nel testo senza inventare dettagli atmosferici o gesti non documentati
+  limitations: i testi registrano i luoghi e gli animali ma non descrivono la scena quotidiana di Aristotele sulla riva
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C20
+  claim: In De generatione animalium III.10 (760b27-33), discutendo la riproduzione delle api, Aristotele dichiara i limiti dell'osservazione disponibile e afferma che bisogna dar credito all'osservazione più che alle teorie, e alle teorie solo se concordano con i fatti osservati.
+  claim_type: citazione
+  sources:
+  - ref: Aristotele, De generatione animalium
+    type: primaria
+    temporal_proximity: coeva (IV secolo a.C.)
+    independence: fonte primaria diretta
+    locator: III.10, 760b27-33
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: mostrare con le sue parole la distanza fra il metodo dubitativo e osservativo di Aristotele e l'uso dogmatico successivo del suo testo
+  limitations: la citazione riguarda il metodo dichiarato nelle ricerche biologiche, non sempre applicato con uguale rigore nella fisica o nella cosmologia
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C21
+  claim: Nella Fisica (IV.8, 214b12-216b21, in particolare 215a25-216b21; VIII.4, 254b10), Aristotele distingue moto naturale e moto violento, afferma che la velocità di caduta di un corpo che affonda è proporzionale al peso e inversamente proporzionale alla densità del mezzo (usando esempi di proporzioni numeriche come il doppio a 215b6-10, pur senza equazioni algebriche né misure sperimentali) e conclude a 216b20-21 che "non esiste un vuoto separato" (distinto dalla conclusione di IV.9, 217b20), perché il vuoto implicherebbe velocità infinita o uguale per tutti i corpi.
+  claim_type: fatto
+  sources:
+  - ref: Aristotele, Physics, trad. R. P. Hardie e R. K. Gaye, 1930
+    type: primaria
+    temporal_proximity: coeva (IV secolo a.C.)
+    independence: fonte primaria diretta
+    locator: Book IV, Part 8 (214b12-216b21; cit. finale 216b20-21); Book VIII, Part 4 (254b10)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: esporre con esattezza la fisica aristotelica (distinguendo Fisica IV.8, 214b12-216b21, da IV.9, 217b20, e precisando che Aristotele usa rapporti proporzionali come il doppio ma manca di equazioni e misure sperimentali)
+  limitations: il passo appartiene a un trattato di fisica privo di formalizzazione algebrica moderna e di misurazione sperimentale; i corpi leggeri come il legno risalgono in acqua anziché affondare
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C22
+  claim: Nei Discorsi e dimostrazioni matematiche intorno a due nuove scienze (1638, trad. Crew & de Salvio 1914), Galileo confuta Fisica IV.8 dimostrando con l'esperimento mentale dei due corpi e lo studio dell'accelerazione che i corpi dello stesso materiale cadono quasi simultaneamente e che il moto nel vuoto non è istantaneo.
+  claim_type: fatto
+  sources:
+  - ref: Galileo Galilei, Dialogues Concerning Two New Sciences, trad. H. Crew e A. de Salvio, Macmillan, 1914 (orig. 1638)
+    type: primaria
+    temporal_proximity: XVII secolo (1638)
+    independence: fonte primaria diretta della rivoluzione scientifica
+    locator: First Day (pp. 61-75 / Crew & de Salvio 1914); Third Day (De Motu Locali)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: documentare il superamento della fisica aristotelica senza assolverla (rinvio al capitolo 8 per lo sviluppo completo)
+  limitations: Galileo affronta la fisica del moto in forma dialogica polemica contro gli aristotelici del suo tempo
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C23
+  claim: Secondo il fisico Carlo Rovelli (2015), la legge aristotelica della caduta dei gravi è un'approssimazione valida della meccanica newtoniana nel dominio dei fluidi (regime stazionario a velocità terminale), mentre Galileo isolò la fase transitoria iniziale; i limiti di Aristotele sono l'assenza di matematica, del principio di Archimede e della legge dell'accelerazione.
+  claim_type: interpretazione
+  sources:
+  - ref: Rovelli, Carlo, "Aristotle's Physics. A Physicist's Look", CNRS / Aix-Marseille Université, 2015
+    type: secondaria
+    temporal_proximity: analisi fisica contemporanea (2014/2015)
+    independence: rilettura fisica moderna indipendente dalla storiografia classica
+    locator: Abstract; Sections I, III, IV, V
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: mostrare che la fisica aristotelica aveva un fondamento osservativo nei fluidi ma mancava di strumenti matematici, senza farne un precursore di Newton
+  limitations: interpretazione di un fisico teorico moderno, non consenso unanime degli storici della scienza
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C24
+  claim: Nel Libro I della Politica (1254b, 1260a), Aristotele teorizza lo "schiavo per natura" (privo di facoltà deliberativa autonoma) e afferma che la donna possiede la facoltà deliberativa ma "senza autorità" (akuron).
+  claim_type: citazione
+  sources:
+  - ref: Aristotele, Politica
+    type: primaria
+    temporal_proximity: coeva (IV secolo a.C.)
+    independence: fonte primaria diretta
+    locator: I.5, 1254b; I.13, 1260a12-14
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: nominare schiavitù naturale e inferiorità della donna con citazione precisa e senza anacronismi
+  limitations: testo legato al contesto sociale della polis greca del IV secolo a.C.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C25
+  claim: I commentatori greci tardoantichi, a partire da Alessandro di Afrodisia (c. 200 d.C., detto "il Commentatore" nell'antichità) e dai neoplatonici, trasformarono i trattati aristotelici nell'oggetto di un'esegesi sistematica.
+  claim_type: fatto
+  sources:
+  - ref: Lines, David A., "Aristotelianism in the Renaissance", Stanford Encyclopedia of Philosophy, 2024
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: sintesi storica
+    locator: Section 2 (riferimento ad Alessandro di Afrodisia)
+  - ref: Stanford Encyclopedia of Philosophy, voce "Alexander of Aphrodisias"
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: sintesi accademica indipendente
+    locator: Section 1 (Life and Works, c. 200 CE)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: collocare il primo anello sistematico di commento greco dopo Andronico
+  limitations: gran parte dei commentari tardoantichi è sopravvissuta solo parzialmente o in traduzione araba
+  supports_hypotheses:
+  - H1
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C26
+  claim: "A Bisanzio la tradizione manoscritta greca di Aristotele non si interruppe mai: dalla traslitterazione in minuscola del IX-X secolo sopravvivono codici fondamentali come il Vindobonensis phil. gr. 100 (metà IX secolo) e il Parisinus gr. 1853 (X secolo); la sopravvivenza dei testi greci non dipese dalle traduzioni arabe."
+  claim_type: fatto
+  sources:
+  - ref: Manoscritto Vindobonensis phil. gr. 100 (Österreichische Nationalbibliothek, Vienna, siglum J)
+    type: primaria
+    temporal_proximity: metà IX secolo d.C.
+    independence: testimone materiale diretto della tradizione bizantina
+    locator: foll. del Corpus Physicum e Metaphysica
+  - ref: Manoscritto Parisinus gr. 1853 (Bibliothèque nationale de France, Parigi, siglum E)
+    type: primaria
+    temporal_proximity: X secolo d.C.
+    independence: ramo distinto della tradizione manoscritta bizantina
+    locator: Corpus Aristotelicum
+  - ref: Fazzo, Silvia / CNR-CNRS CAGB, studi sulla tradizione manoscritta di Aristotele
+    type: secondaria
+    temporal_proximity: ricerca codicologica contemporanea
+    independence: analisi materiale dei codici J ed E
+    locator: schede codicologiche Vindobonensis phil. gr. 100 e Parisinus gr. 1853
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: smentire il luogo comune che i testi greci siano sopravvissuti solo grazie agli arabi, mostrando la continuità bizantina
+  limitations: i manoscritti bizantini anteriori al IX secolo in maiuscola sono andati perduti salvo rari frammenti
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C27
+  claim: Tra VIII e X secolo a Baghdad (nel movimento abbaside di traduzione avviato già sotto al-Mansur, 754-775, con committenza diffusa d'élite e proseguito sotto al-Ma'mun, 813-833; Dimitri Gutas 1998, pp. 53-60, respinge il mito della Bayt al-Hikma come accademia o centro delle traduzioni greco-arabe, mostrandola come biblioteca/archivio reale legato soprattutto a testi persiani), il medico cristiano nestoriano Hunayn ibn Ishaq (809-873, traduttore soprattutto di Galeno e di versioni siriache di Aristotele) e suo figlio Ishaq ibn Hunayn (m. 910, autore delle principali traduzioni arabe di Aristotele), insieme ad altri studiosi, tradussero il corpus dal greco in siriaco e in arabo.
+  claim_type: fatto
+  sources:
+  - ref: Gutas, Dimitri, Greek Thought, Arabic Culture. The Graeco-Arabic Translation Movement in Baghdad and Early Abbasid Society, Routledge, 1998
+    type: secondaria
+    temporal_proximity: monografia accademica di riferimento (1998)
+    independence: analisi storica delle fonti arabe e siriache
+    locator: Cap. 2, pp. 53-60 (Bayt al-Hikma, al-Mansur, al-Ma'mun); Hunayn ibn Ishaq e Ishaq ibn Hunayn
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: raccontare il canale siriaco-arabo di Baghdad seguendo fedelmente Gutas 1998 (avvio sotto al-Mansur, committenza diffusa, smentita del mito della Bayt al-Hikma come accademia greco-araba, distinzione tra Hunayn ibn Ishaq e il figlio Ishaq ibn Hunayn)
+  limitations: il PDF integrale di Gutas 1998 non è stato ispezionato direttamente, ma la tesi del cap. 2 (pp. 53-60) è verificata tramite sintesi accademiche
+  supports_hypotheses:
+  - H1
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C28
+  claim: Nel mondo islamico al-Farabi (c. 870-950), Avicenna (980-1037) e Averroè / Ibn Rushd (1126-1198, Cordova) commentarono e rielaborarono Aristotele; le traduzioni latine dei commenti di Averroè circolarono nelle università europee circa trent'anni dopo la sua morte, facendone "il Commentatore".
+  claim_type: fatto
+  sources:
+  - ref: Hasse, Dag Nikolaus, "Influence of Arabic and Islamic Philosophy on the Latin West", Stanford Encyclopedia of Philosophy, rev. 2025
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: sintesi della ricezione arabo-latina
+    locator: Sections 1, 3, 6
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: documentare il peso del commento arabo (Avicenna e Averroè) nella formazione dell'aristotelismo universitario europeo
+  limitations: Hasse 2025 tratta soprattutto l'impatto sul mondo latino e non approfondisce Hunayn ibn Ishaq
+  supports_hypotheses:
+  - H1
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C29
+  claim: Nell'Occidente latino altomedievale circolò quasi soltanto la logica vetus di Aristotele (Categorie e De interpretatione), tradotta e commentata da Boezio (c. 480-524).
+  claim_type: fatto
+  sources:
+  - ref: Lines, David A., "Aristotelianism in the Renaissance", Stanford Encyclopedia of Philosophy, 2024
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: sintesi storica
+    locator: Sections 1, 4.1
+  - ref: Silvestre, Coline, Les éditions d'Aristote à Lyon dans la seconde moitié du XVIe siècle, Enssib, 2014
+    type: secondaria
+    temporal_proximity: tesi di ricerca contemporanea
+    independence: storia delle traduzioni dell'Organon
+    locator: sezione sulle traduzioni boeziane
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: spiegare che cosa restò accessibile in latino prima del XII secolo
+  limitations: Boezio aveva progettato di tradurre tutto Aristotele e Platone, ma completò solo una parte dell'Organon
+  supports_hypotheses:
+  - H1
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C30
+  claim: Nel XII secolo Giacomo da Venezia (fl. c. 1125-1154) tradusse direttamente dal greco in latino opere centrali di Aristotele, tra cui Fisica, De anima, Analitici posteriori e i primi libri della Metafisica.
+  claim_type: fatto
+  sources:
+  - ref: Hasse, Dag Nikolaus, "Influence of Arabic and Islamic Philosophy on the Latin West", Stanford Encyclopedia of Philosophy, rev. 2025
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: nota sul movimento parallelo greco-latino
+    locator: Introduction / Section 1
+  - ref: Minio-Paluello, Lorenzo / ricerca storico-filologica su Giacomo da Venezia (sintesi accademica)
+    type: secondaria
+    temporal_proximity: studi moderni sulle traduzioni latine
+    independence: identificazione codicologica delle traduzioni
+    locator: traduzioni di Fisica, De anima, Analitici posteriori
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: provare che il ritorno di Aristotele in Occidente passò anche direttamente dal greco, in parallelo all'arabo
+  limitations: della biografia personale di Giacomo da Venezia si hanno pochissime notizie sicure
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C31
+  claim: A Toledo nella seconda metà del XII secolo il solo Gerardo da Cremona (m. 1187) tradusse dall'arabo in latino opere di Aristotele trasmesse in arabo (tra cui Fisica, De caelo e Analitici posteriori) oltre a testi di al-Farabi, mentre Domenico Gundisalvo (con collaboratori come Avendauth) tradusse trattati filosofici arabi di al-Farabi e Avicenna (nessuna opera di Aristotele); nel XIII secolo Michele Scoto ed Ermanno Alemanno tradussero i commenti di Averroè.
+  claim_type: fatto
+  sources:
+  - ref: Hasse, Dag Nikolaus, "Influence of Arabic and Islamic Philosophy on the Latin West", Stanford Encyclopedia of Philosophy, rev. 2025
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: sintesi accademica delle traduzioni arabo-latine
+    locator: Section 1 (Transmission)
+  - ref: Dod, Bernard G., "Aristoteles latinus", in The Cambridge History of Later Medieval Philosophy, a cura di N. Kretzmann et al., Cambridge University Press, 1982
+    type: secondaria
+    temporal_proximity: sintesi filologica di riferimento (1982)
+    independence: catalogo critico delle traduzioni latine medievali di Aristotele
+    locator: pp. 45-79 (elenco delle traduzioni arabo-latine di Gerardo da Cremona)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: documentare con nomi e date il canale toledano e siciliano dall'arabo al latino, distinguendo le traduzioni aristoteliche del solo Gerardo da Cremona da quelle filosofiche arabe di Gundisalvo
+  limitations: Hasse 2025 (§ 1) non elenca i singoli titoli aristotelici tradotti da Gerardo da Cremona e non attribuisce opere di Aristotele a Gundisalvo
+  supports_hypotheses:
+  - H1
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C32
+  claim: Guglielmo di Moerbeke (c. 1215-1286) tradusse o rivide direttamente dal greco quasi l'intero corpus aristotelico (servendosi anche delle versioni di Giacomo da Venezia e portando per la prima volta in latino la Politica) e tradusse nel 1268 gli Elementi di teologia di Proclo, permettendo a Tommaso d'Aquino di riconoscere che il Liber de causis non era di Aristotele.
+  claim_type: fatto
+  sources:
+  - ref: Dod, Bernard G., "Aristoteles latinus", in The Cambridge History of Later Medieval Philosophy, a cura di N. Kretzmann et al., Cambridge University Press, 1982
+    type: secondaria
+    temporal_proximity: sintesi filologica di riferimento (1982)
+    independence: catalogo critico delle traduzioni greco-latine di Guglielmo di Moerbeke
+    locator: pp. 45-79 (Guglielmo di Moerbeke, revisioni da Giacomo da Venezia, Politica)
+  - ref: Hasse, Dag Nikolaus, "Influence of Arabic and Islamic Philosophy on the Latin West", Stanford Encyclopedia of Philosophy, rev. 2025
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: analisi della traduzione di Proclo (1268) e del Liber de causis
+    locator: Section 6 (Metaphysics)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: mostrare il completamento delle traduzioni dirette dal greco (su Dod 1982 / Aristoteles Latinus) e la ripulitura filologica del corpus pseudo-aristotelico (Proclo 1268 in Hasse 2025 § 6)
+  limitations: Hasse 2025 (§ 6) cita Moerbeke solo per la traduzione di Proclo del 1268 (Liber de causis), mentre Pasnau 2022 non lo nomina
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C33
+  claim: Nel 1210 un sinodo provinciale riunito a Parigi sotto l'arcivescovo di Sens vietò la lettura pubblica o privata dei libri naturales di Aristotele e dei relativi commenti sotto pena di scomunica.
+  claim_type: data
+  sources:
+  - ref: Decreto del Sinodo provinciale di Sens a Parigi (1210), Chartularium Universitatis Parisiensis, vol. 1, n. 11
+    type: primaria
+    temporal_proximity: coeva (1210)
+    independence: fonte documentaria ufficiale diretta
+    locator: CUP I, n. 11 (1210)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: primo atto ufficiale di divieto parigino contro la filosofia naturale di Aristotele
+  limitations: il decreto riguardava Parigi e non impedì la circolazione dei testi in altre sedi come Tolosa
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C34
+  claim: Nell'agosto 1215 gli statuti del legato papale Roberto di Courçon per l'Università di Parigi prescrissero i trattati di logica vecchia e nuova di Aristotele nei corsi regolari e l'Etica nei giorni festivi, ma vietarono espressamente i libri di Metafisica e Filosofia naturale e i loro compendi.
+  claim_type: fatto
+  sources:
+  - ref: Robert de Courçon, Statuti dell'Università di Parigi (agosto 1215), Chartularium Universitatis Parisiensis, vol. 1, n. 20, p. 78; trad. Univ. of Pennsylvania (1897), Internet Medieval Sourcebook
+    type: primaria
+    temporal_proximity: coeva (1215)
+    independence: atto normativo ufficiale diretto
+    locator: CUP I, n. 20, p. 78
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: mostrare la distinzione istituzionale precisa tra logica permessa e fisica/metafisica proibite nel 1215
+  limitations: l'efficacia pratica del divieto negli anni successivi fu parziale
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C35
+  claim: Con la bolla Parens scientiarum del 13 aprile 1231, papa Gregorio IX mantenne la sospensione dei libri naturales a Parigi finché non fossero esaminati e "purgati da ogni sospetto di errore".
+  claim_type: data
+  sources:
+  - ref: Gregorio IX, Bolla Parens scientiarum (13 aprile 1231), Chartularium Universitatis Parisiensis, vol. 1, n. 79
+    type: primaria
+    temporal_proximity: coeva (1231)
+    independence: documento pontificio ufficiale diretto
+    locator: CUP I, n. 79 (13 aprile 1231)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: mostrare il passaggio intermedio dalla proibizione assoluta alla "quarantena" in attesa di esame
+  limitations: la commissione nominata per purgare i testi non portò a termine una revisione formale definitiva
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C36
+  claim: Nel 1255 gli statuti della Facoltà delle Arti di Parigi resero obbligatoria la lettura di quasi tutte le opere note di Aristotele (inclusi Fisica, Metafisica, De anima ed Etica), favorendo l'ascesa dei commenti di Averroè come principale letteratura secondaria universitaria.
+  claim_type: data
+  sources:
+  - ref: Statuti della Facoltà delle Arti di Parigi (19 marzo 1255), Chartularium Universitatis Parisiensis, vol. 1, n. 246
+    type: primaria
+    temporal_proximity: coeva (1255)
+    independence: atto statutario universitario diretto
+    locator: CUP I, n. 246 (19 marzo 1255)
+  - ref: Hasse, Dag Nikolaus, "Influence of Arabic and Islamic Philosophy on the Latin West", Stanford Encyclopedia of Philosophy, rev. 2025
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: analisi dell'impatto sugli statuti e su Averroè
+    locator: Section 1 (Transmission)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: punto di svolta istituzionale in cui Aristotele diventa programma obbligatorio d'insegnamento
+  limitations: riguarda la Facoltà delle Arti di Parigi, pur diventando modello per molte università europee
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C37
+  claim: Tommaso d'Aquino (1225-1274) compose dodici commenti alle opere principali di Aristotele (1267-1273), adottandolo nella scolastica come "il Filosofo" e sostenendo l'armonia fra ragione filosofica e fede cristiana (pur criticando l'intelletto unico di Averroè).
+  claim_type: fatto
+  sources:
+  - ref: Pasnau, Robert, "Thomas Aquinas", Stanford Encyclopedia of Philosophy, 2022
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: analisi dei commenti e della teologia di Tommaso
+    locator: Sections 1.1, 1.2, A4
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: documentare il ruolo di Tommaso nella sintesi scolastica, distinguendo la sua esposizione dal testo di Aristotele
+  limitations: Pasnau 2022 non usa l'appellativo "il Filosofo", che è attestato direttamente nella Summa Theologiae e negli scritti scolastici medievali
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C38
+  claim: Il 7 marzo 1277 il vescovo di Parigi Étienne Tempier condannò 219 proposizioni, un numero significativo delle quali, secondo Pasnau, sembra chiamare in causa tesi di Tommaso d'Aquino; secondo Pasnau sembra probabile («It seems likely») che a Parigi si preparasse anche una censura esplicita di tesi centrali di Tommaso, in particolare l'unità della forma sostanziale e la materia prima come pura potenza, finché autorità superiori non interruppero il procedimento (ricostruzione basata su Torrell 1993, cap. 16, non fatto documentato); più tardi nello stesso mese a Oxford l'arcivescovo di Canterbury Robert Kilwardby condannò tesi che includevano esplicitamente quelle due dottrine tomiste; nel 1325, due anni dopo la canonizzazione di Tommaso (1323), il vescovo di Parigi chiarì che le condanne del 1277 non si applicavano al suo insegnamento, precisando però che ciò non valeva come approvazione dottrinale.
+  claim_type: data
+  sources:
+  - ref: Pasnau, Robert, "Thomas Aquinas", Stanford Encyclopedia of Philosophy, 2022
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: sintesi storica basata su Hissette 1977, Wippel 1995 e Torrell 1993
+    locator: Section 9 (Influence)
+  - ref: Hasse, Dag Nikolaus, "Influence of Arabic and Islamic Philosophy on the Latin West", Stanford Encyclopedia of Philosophy, rev. 2025
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: conferma il nome di Étienne Tempier e le condanne del 1270 e 1277
+    locator: Section 4.1
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: smentire l'idea che la sintesi tomista fosse pacifica, distinguendo i 219 articoli di Parigi dalla condanna di Kilwardby (arcivescovo di Canterbury) a Oxford e precisando il chiarimento del 1325 (non un'approvazione); la censura parigina progettata e interrotta va scritta solo come probabile («sembra che a Parigi si preparasse…»), mai come fatto
+  limitations: l'elenco del 1277 colpiva anzitutto l'aristotelismo radicale ("averroismo latino"), coinvolgendo Tommaso solo in alcuni articoli; Pasnau § 9 non nomina Tempier direttamente (presente in Hasse § 4.1); la censura parigina progettata sulle tesi di Tommaso è data da Pasnau § 9 come probabile («It seems likely that the authorities in Paris were planning an explicit censure of certain of Aquinas's core theses … until higher authorities cut this process short», con rinvio a Torrell 1993, cap. 16), quindi è una ricostruzione storiografica e non un fatto documentato; Torrell 1993 non è stato letto direttamente
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C39
+  claim: Tra il 1500 e il 1650 furono composti più commenti latini ad Aristotele che nell'intero millennio precedente; l'editio princeps greca in cinque volumi di Aldo Manuzio (1495-1498) raccoglieva quasi tutto il corpus tranne la Retorica e la Poetica (stampate da Aldo solo nel 1508 nei Rhetores Graeci e incluse per la prima volta in un'edizione greca completa degli Opera omnia a Basilea nel 1531 da Johann Bebel, a cura di Erasmo e Simon Grynaeus), mentre l'insegnamento universitario continuò soprattutto attraverso le traduzioni latine e solo occasionalmente sul testo greco.
+  claim_type: fatto
+  sources:
+  - ref: Lines, David A., "Aristotelianism in the Renaissance", Stanford Encyclopedia of Philosophy, 2024
+    type: terziaria
+    temporal_proximity: sintesi accademica contemporanea
+    independence: cita Charles H. Lohr (1974) e gli inventari di Cranz & Schmitt
+    locator: Sections 1, 2, 4.1, 5
+  - ref: Aristoteles, Opera [editio princeps greca, 5 voll., senza Retorica e Poetica], Aldo Manuzio, Venezia, 1495-1498; Aristotelis Opera, Johann Bebel, Basilea, 1531 (a cura di Erasmo da Rotterdam e Simon Grynaeus)
+    type: primaria
+    temporal_proximity: edizioni cinquecentesche coeve
+    independence: testimonianza bibliografica primaria
+    locator: Venezia 1495-1498; Basilea 1531
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: correggere l'idea che l'autorità universitaria di Aristotele finisca con il XIII secolo, precisando che l'aldina 1495-1498 ometteva Retorica e Poetica (incluse nell'edizione di Basilea 1531) e che l'insegnamento universitario si basava soprattutto sulle traduzioni latine
+  limitations: Lines (§ 2) definisce imprecisamente "complete works" l'aldina e scrive 1516 per Erasmo/Grynaeus; Silvestre 2014 (p. 84) cita solo "Érasme (1531)" senza nominare Simon Grynaeus né l'uso universitario
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+
+- claim_id: C40
+  claim: Tra l'invenzione della stampa e il primo Seicento uscirono in Europa tra 3.000 e 4.000 pubblicazioni aristoteliche; a Lione la produzione crebbe del 42% fra il 1496-1549 (88 edizioni) e il 1550-1600 (125 edizioni), passando dai commentari con Averroè ai tascabili umanistici fino ai gesuiti Conimbricensi (1594-1600).
+  claim_type: numero
+  sources:
+  - ref: Silvestre, Coline, Les éditions d'Aristote à Lyon dans la seconde moitié du XVIe siècle, Enssib, 2014
+    type: secondaria
+    temporal_proximity: tesi di ricerca contemporanea (2014)
+    independence: analisi bibliometrica su cataloghi e inventari (cita Schmitt 1983, Cranz 1971)
+    locator: Introduzione e capitoli su Lione 1496-1600
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dare la misura materiale della longevità editoriale e scolastica del corpus aristotelico nell'età della stampa
+  limitations: i dati quantitativi di dettaglio riguardano il centro tipografico di Lione, pur confrontato con Venezia e Parigi
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato

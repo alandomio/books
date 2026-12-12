@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "chapter": "2",
+  "phase": "book_light",
+  "input_sha256": "288a959a462d8125033784c7731b2f4c8ff60654fbd8136b5b99128dc1393621",
+  "verdict": "PASS",
+  "repetitions": [
+    {
+      "kind": "opening",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "No paragraph outside a section and the stakes at the fifth paragraph: both follow STYLE_BIBLE rules for the whole book. The opening type differs (6: a payment; 2: an object in the present tense)."
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Changed in the reader round: the stakes now say where the chapter goes ('per diventare il programma di un'altra dovettero prima uscirne'). Asked by reader finding R-01 (high). It respects the limits set by the first light pass: no 'domanda', no 'quanto [...] e quanto [...]', no list of others, no 'mani'."
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "The reading obligation anticipated in the opening. It is the fact the chapter leads to, said in one sentence, with no list and no question; the form blocked on 11 December has not come back."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "The explicit question answered at once, now twice. The second one is the question that drives Aristotle's own argument on the void, and reader finding R-06 asked to make that step visible."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Local parallel stretch ('le due vie' / 'Due registri'): it lies in the documents, in the same centuries, and converges in its own section, now with the twice-translated Physics as its thread."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Scale of about two millennia in two consecutive chapters: deliberate echo, two texts that outlive their man. The direction is opposite and here the life keeps its space."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "The last paragraph steps back in time (here a half-sentence on 1210 and 1255; in 13 the return to 1935, signposted and a full scene). Here it carries new information: the refuted treatise is the one banned and then prescribed."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "New: the books that stay after the blow ('si insegnava e si commentava ancora' / 'teneva i Classici'), in two consecutive chapters. Echo of matter with a recorded reason: reader finding R-12 asked to link Galileo's target to the long presence of the text in the classrooms, and it is the function BOOK_ARCHITECTURE assigns to the chapter. The form differs from chapter 1: no list, no 'altri', no title word, no return to the opening object. Warning to chapters 3, 4, 5 and 11."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "New: the last sentence juxtaposes two attested facts, as in all the other chapters, although the structure and an earlier light pass advised against it. Examined and accepted by the Reviewer (B11) and traced by the Editor to R-12. The juxtaposition is explained by the sentence before it ('riguarda quel passo, non tutto Aristotele'), so it states a limit rather than an irony, and the close stays outside posthumous memory. Warning: four last sentences out of four."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "The timeline ends on Bekker 1831, the object of the opening: it is an apparatus in date order, not a close in a circle."
+    },
+    {
+      "kind": "metaphor",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "New: texts that 'viaggiavano' along two 'vie' (6: 'la pratica viaggiò', 'Un'altra strada porta più lontano'). Almost literal, since codices and translators did move, and it answers reader finding R-09 on what travelled along each way."
+    },
+    {
+      "kind": "explanation",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "An institution that makes books compulsory (Paris 1255, Yuan 1313): echo of matter; the text does not draw the parallel and tells a movement chapter 1 lacks, from ban to obligation in four acts."
+    },
+    {
+      "kind": "explanation",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "The distance of the sources ('nessuna delle tre è coeva' / 'Nessuna delle tre versioni è coeva'). Here the three are the sources for the whole life, there three versions of one episode; said once, in direct form. Reviewer proposal A11 removes the near-identical words."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Changed: the indirect question at the head of the sentence, from three to five. It is not the dislocated gap the structure forbids (no resumptive pronoun, the source is not the subject); one carries an answer, the others the status of information the story depends on. Variation recommended (L1)."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "New: what cannot be said, then what can ('non si può dire [...] Si può dire invece'). In chapter 1 it is the rule for reading a whole source; here it concerns a count, and its second half carries the fact on which the stakes rest (reader finding R-03)."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "New: the 'lo stesso [...] che' recall, once. It carries the information reader finding R-10 asked to keep (the author of the theses on slave and woman is the observer of animals), and it closes a section, not the chapter."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "New: recall of people and works already met (Teofrasto; the Politica). Two links asked by reader findings R-07 and R-10 in a chapter with many names; neither uses chapter 6's formula."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "New: the 'X, non Y' antithesis. None concerns the status of a figure, the formula left to chapter 13. 'Quel passo, non tutto Aristotele' gives the scope of the refutation, which the reader asked to preserve; Reviewer proposal A7 removes the most contrived one."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "New: the cleft sentence with an infinitive ('a isolare il primo [...] fu Galileo'), twice. It tells apart what belongs to Aristotle, Galileo and Rovelli and prepares the close; the one on the university obligation, closest to chapters 1 and 13, is gone."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Reduced: the announced enumeration. Plutarch's two additions are what separates the two sources on Scepsi, and the two Oxford theses are two in the source; 'I punti sono tre' is gone."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "The short attributing sentence ('Anche questa è una pagina sua'). It attributes texts, not decisions: the chapter's own question applied to a precise passage."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "The fronted complement with the source as subject, twice. Here the source speaks, and that is the information; it is not the dislocated gap."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "The silence of a source ('Dei libri, invece, nessuna parola'). It is not the absence of the protagonist; it concerns an object, and part of the history of the books depends on each silence."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Limited proof ('Il silenzio non prova [...] e non prova il contrario'): applies a tool of chapter 1 once without explaining it again, and rejects both conclusions. The reader lists it among the sentences not to touch."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "The narrator's 'noi', now with 'Torniamo al caso di prima'. It is the voice STYLE_BIBLE prescribes; here 'Torniamo' goes back to a physical case, not to an earlier time, and clarifies what Rovelli refers to (reader finding R-06)."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Section titles 'X e Y', the triad, 'Da X a Y': they name the objects of the section, as STYLE_BIBLE asks, and none repeats an earlier title."
+    }
+  ]
+}

@@ -1,0 +1,950 @@
+{
+  "chapter": "2",
+  "history": [
+    {
+      "at": "2026-12-11T16:11:18+0100",
+      "phase": "researcher",
+      "status": "ok",
+      "summary": "RESEARCHER DONE (40 claims)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T16:29:08+0100",
+      "phase": "architect2",
+      "status": "ok",
+      "summary": "ARCHITECT2 DONE (40 claims cited)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T16:37:19+0100",
+      "phase": "writer1",
+      "status": "ok",
+      "summary": "WRITER1 DONE",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T16:41:11+0100",
+      "phase": "writer2",
+      "status": "ok",
+      "summary": "WRITER2 DONE",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T17:06:59+0100",
+      "phase": "adversarial",
+      "status": "ok",
+      "summary": "ADVERSARIAL BLOCKING (13 blocking, 6 advisory, 12 claims invalidated, 8 sources inaccessible)",
+      "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-11T17:12:31+0100",
+      "phase": "ratchet_research",
+      "status": "ok",
+      "summary": "RATCHET RESEARCH DONE (changed C03, C04, C08, C14, C15, C17, C18, C21, C27, C31, C32, C38, C39; added none)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T17:15:09+0100",
+      "phase": "ratchet_revise",
+      "status": "ok",
+      "summary": "RATCHET REVISE DONE (13 units; paragraphs changed: P05, P12, P13, P16, P17, P19, P27, P29, P30, P31, P36, P41, P51, P53, P56, P61, P63, P65, P72, P76, P81)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T17:18:52+0100",
+      "phase": "ratchet_review",
+      "status": "invalid",
+      "summary": "agent exited with code 1",
+      "verdict": null
+    },
+    {
+      "at": "2026-12-11T17:21:33+0100",
+      "phase": "ratchet_revise",
+      "status": "ok",
+      "summary": "RATCHET REVISE DONE (13 units; paragraphs changed: P05, P12, P13, P16, P17, P19, P27, P29, P30, P31, P36, P41, P51, P53, P56, P61, P63, P65, P72, P76, P81)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T17:21:45+0100",
+      "phase": "ratchet_review",
+      "status": "invalid",
+      "summary": "agent exited with code 1",
+      "verdict": null
+    },
+    {
+      "at": "2026-12-11T18:01:45+0100",
+      "phase": "ratchet_revise",
+      "status": "ok",
+      "summary": "RATCHET REVISE DONE (13 units; paragraphs changed: P05, P12, P13, P16, P17, P19, P27, P29, P30, P31, P36, P41, P51, P53, P56, P61, P63, P65, P72, P76, P81)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T18:14:38+0100",
+      "phase": "ratchet_review",
+      "status": "ok",
+      "summary": "RATCHET ITERATION 1 PROGRESS: open blocking findings 13 -> 2 (accepted U1, U2, U3, U5, U6, U7, U8, U9, U10, U11, U13, rejected U4, U12)",
+      "verdict": "PROGRESS"
+    },
+    {
+      "at": "2026-12-11T18:17:53+0100",
+      "phase": "ratchet_research",
+      "status": "ok",
+      "summary": "RATCHET RESEARCH DONE (changed C18, C38; added none)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T18:19:15+0100",
+      "phase": "ratchet_revise",
+      "status": "ok",
+      "summary": "RATCHET REVISE DONE (2 units; paragraphs changed: P16, P17, P51, P63)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T18:21:32+0100",
+      "phase": "ratchet_review",
+      "status": "ok",
+      "summary": "RATCHET ITERATION 2 PROGRESS: open blocking findings 2 -> 1 (accepted U2, rejected U1)",
+      "verdict": "PROGRESS"
+    },
+    {
+      "at": "2026-12-11T18:22:30+0100",
+      "phase": "ratchet_revise",
+      "status": "ok",
+      "summary": "RATCHET REVISE DONE (1 units; paragraphs changed: P16, P17, P63)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T18:23:50+0100",
+      "phase": "ratchet",
+      "status": "ok",
+      "summary": "RATCHET PASS: 13 blocking findings closed in 3 iterations",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-11T18:23:50+0100",
+      "phase": "ratchet_review",
+      "status": "ok",
+      "summary": "RATCHET ITERATION 3 CONVERGED: open blocking findings 1 -> 0 (accepted U1, rejected none)",
+      "verdict": "CONVERGED"
+    },
+    {
+      "at": "2026-12-11T18:29:50+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=10.0/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-11T18:42:10+0100",
+      "phase": "reviewer_verify",
+      "status": "ok",
+      "summary": "REVIEWER VERIFY PASS 51/60",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-11T18:58:18+0100",
+      "phase": "book_light",
+      "status": "ok",
+      "summary": "BOOK LIGHT BLOCKING (2 unjustified repetitions)",
+      "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-11T18:58:48+0100",
+      "phase": "editorial",
+      "status": "ok",
+      "summary": "REPETITION FIX DONE (3844 -> 3812 words in the text, 27 notes)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-11T19:00:41+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 0 advisory, 0 claims invalidated, 1 sources inaccessible); closed findings kept 13, cut 0, regressed 0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-12T10:21:25+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=10.0/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-12T10:29:00+0100",
+      "phase": "reviewer_verify",
+      "status": "ok",
+      "summary": "REVIEWER VERIFY PASS 50/60",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-12T10:33:59+0100",
+      "phase": "book_light",
+      "status": "ok",
+      "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-12T10:35:59+0100",
+      "phase": "reader",
+      "status": "ok",
+      "summary": "READER BLOCKING (overall 7/10; 2 alta, 10 media, 1 bassa)",
+      "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-12T10:38:25+0100",
+      "phase": "findings_extract",
+      "status": "ok",
+      "summary": "FINDINGS EXTRACTED (12 blocking)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-12T10:42:37+0100",
+      "phase": "ratchet_revise",
+      "status": "ok",
+      "summary": "RATCHET REVISE DONE (11 units; paragraphs changed: P06, P07, P12, P17, P19, P20, P25, P28, P29, P31, P34, P36, P37, P40, P41, P43, P51, P53, P54)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-12T10:50:56+0100",
+      "phase": "ratchet_review",
+      "status": "ok",
+      "summary": "RATCHET ITERATION 1 PROGRESS: open blocking findings 12 -> 1 (accepted U1, U2, U3, U4, U5, U7, U8, U9, U10, U11, rejected U6)",
+      "verdict": "PROGRESS"
+    },
+    {
+      "at": "2026-12-12T10:52:06+0100",
+      "phase": "ratchet_revise",
+      "status": "ok",
+      "summary": "RATCHET REVISE DONE (1 units; paragraphs changed: P25, P43)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-12T10:53:33+0100",
+      "phase": "ratchet",
+      "status": "ok",
+      "summary": "RATCHET PASS (reader round): 12 of 12 reader findings resolved in 2 iterations",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-12T10:53:33+0100",
+      "phase": "ratchet_review",
+      "status": "ok",
+      "summary": "RATCHET ITERATION 2 CONVERGED: open blocking findings 1 -> 0 (accepted U1, rejected none)",
+      "verdict": "CONVERGED"
+    },
+    {
+      "at": "2026-12-12T11:00:44+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=8.75/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-12T11:10:05+0100",
+      "phase": "reviewer_verify",
+      "status": "ok",
+      "summary": "REVIEWER VERIFY PASS 50/60",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-12T11:16:22+0100",
+      "phase": "book_light",
+      "status": "ok",
+      "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-12T11:19:33+0100",
+      "phase": "reader_rescore",
+      "status": "ok",
+      "summary": "READER RE-SCORE overall 7/10 (was 7); 2 alta, 9 media, 2 bassa",
+      "verdict": "DONE"
+    }
+  ],
+  "lineage": [
+    {
+      "at": "2026-12-11T16:41:11+0100",
+      "by": "writer2",
+      "sha": "0d1bfc8a8a25a565377633784f6b9356cfec8b2ff54777c3b107f1fb20c38c22"
+    },
+    {
+      "at": "2026-12-11T18:14:38+0100",
+      "by": "ratchet",
+      "sha": "d55bad76c856d97bda63ac34e0a646778ea3fa7d471da9c8b8b6b6f18a013b3a"
+    },
+    {
+      "at": "2026-12-11T18:21:32+0100",
+      "by": "ratchet",
+      "sha": "879d6ca5cf2e754817515d7bba8a514dfb1e3b4b3dbf842c08bce43e9e92f0f8"
+    },
+    {
+      "at": "2026-12-11T18:23:50+0100",
+      "by": "ratchet",
+      "sha": "179ef35369f03da4c327fae85dd0bc2df805ffe5fa1eee6d8f4cb4d4febc0cb8"
+    },
+    {
+      "at": "2026-12-11T18:58:48+0100",
+      "by": "light_fix",
+      "sha": "a00f17ace7ac4fa31c0fccc70b6460a831dca3cf04bcb38dfa3ac637f7425125"
+    },
+    {
+      "at": "2026-12-12T10:50:56+0100",
+      "by": "ratchet",
+      "sha": "4d19e7a735eee42439e615ad7bc6b9777e07f212c25d9e01ce8d000a44b5d385"
+    },
+    {
+      "at": "2026-12-12T10:53:33+0100",
+      "by": "ratchet",
+      "sha": "6caff99f8588b8babe8ae7253541faf98572e7dafdac97a43f351d649b8d0e15"
+    }
+  ],
+  "phases": {
+    "adversarial": {
+      "at": "2026-12-11T17:06:59+0100",
+      "details": {
+        "advisory": 6,
+        "blocking": 13,
+        "findings": [
+          {
+            "claim_ids": [
+              "C14"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C14 to separate Strabo XIII.1.54 (Tyrannion and unnamed booksellers, no Andronicus) from Plutarch Sulla 26.1 (which adds Andronicus of Rhodes), and distinguish Sulla's capture of Athens (86 BCE) from his seizure of Apellicon's library on returning from Asia (84 BCE) and transfer to Rome (83-82 BCE); revise P29, P30, and P56 accordingly.",
+            "id": "B-01",
+            "paragraphs": [
+              "P29",
+              "P30",
+              "P56"
+            ],
+            "problem": "Against Strabo, Geography XIII.1.54, and Plutarch, Life of Sulla 26.1-2: (1) Strabo XIII.1.54 NEVER mentions Andronicus of Rhodes (only Tyrannion the grammarian and unnamed booksellers); it is Plutarch (Sulla 26.1) who introduces Andronicus of Rhodes getting copies from Tyrannion and drawing up the pinakes — making P29's attribution to Strabo false and P30's claim that Plutarch tells 'la stessa vicenda... le due voci sono quasi una sola' misleading; (2) neither Strabo nor Plutarch dates the seizure or transfer of Apellicon's library to Rome to 86 BCE — Sulla captured Athens in March 86 BCE, then campaigned in Boeotia and Asia, seized Apellicon's library on returning from Ephesus to Piraeus/Athens in 84 BCE (Plutarch Sulla 26.1), and crossed back to Italy in 83 BCE, falsifying C14, P29, and P56 ('86 a.C. Silla porta a Roma la biblioteca di Apellicone (secondo Strabone)').",
+            "quote": "Nell'86 a.C. il generale romano Silla prese Atene, si impadronì della biblioteca di Apellicone e la portò a Roma, dove ebbero accesso a quei libri il grammatico Tirannione e Andronico di Rodi."
+          },
+          {
+            "claim_ids": [
+              "C21"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C21 and P65 to cite Physics IV.8 as 215a25-216b21 (or 214b12-216b21) and locate the quoted closing sentence at 216b20-21; revise P19 to specify that Aristotle lacks modern equations/measurements (rather than proportional examples) and replace 'nell'acqua tutto scende' with a heavy body sinking in water.",
+            "id": "B-02",
+            "paragraphs": [
+              "P19",
+              "P65"
+            ],
+            "problem": "Against Aristotle, Physics IV.8-IV.9 (Bekker 1831; Hardie & Gaye 1930) and Rovelli (2014/2015, p. 3): (1) Physics IV.8 runs from 214b12 to 216b21, NOT 217b20, and the quoted closing sentence ('there is no separate void') stands at 216b20-21; 216b22-217b28 is Chapter 9 (IV.9), where 217b20 is IV.9's distinct closing summary (cited by Rovelli p. 3 and mistakenly grafted onto IV.8); (2) in P19, claiming Aristotle never puts the law in numbers ('Messa in cifre, che è proprio ciò che Aristotele non fa') overlooks 215b6-10 where he explicitly uses numerical proportions ('twice as thin... twice the time') with lettered magnitudes, and claiming 'nell'acqua tutto scende più adagio che nell'aria' is false because light bodies such as wood rise in water (a key point in both Aristotle De caelo IV and Galileo Two New Sciences p. 66).",
+            "quote": "*Fisica* IV.8, 215a25-217b20; la distinzione fra moto naturale e moto violento torna in VIII.4, 254b10. La frase finale, 217b20, è resa in italiano dalla traduzione inglese di R. P. Hardie e R. K. Gaye (1930)."
+          },
+          {
+            "claim_ids": [
+              "C03"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C03, P12, and P61 by attributing the change/efficient-cause critique of Plato's Forms to Metaphysics I.9 (991a8-19, 991b3-9) rather than Physics II.2 (or, if retaining Physics II.2 193b35-194a12, accurately state its definitional separability argument).",
+            "id": "B-03",
+            "paragraphs": [
+              "P12",
+              "P61"
+            ],
+            "problem": "Against Aristotle, Physics II.2 (193b35-194a12, Hardie & Gaye 1930) and Shields (SEP 2020, § 9): Physics II.2 (193b35-194a12) does NOT argue that Platonic Forms fail to explain how things change or what moves them (efficient causality). It compares the mathematician and physicist, arguing that Platonists mistakenly separate physical entities (flesh, bone, man) which—like 'snub nose'—cannot be defined without matter and motion. The critique that separate Forms fail to account for change, generation, and efficient causation belongs to Metaphysics I.9 (991a8-19, 991b3-9) / XIII.5 (1079b12-1080a8) and De generatione et corruptione II.9 (335b7-24); Shields § 9 never attributes it to Physics II.2.",
+            "quote": "Il secondo riguarda il cambiamento: le Idee, separate dalle cose, non spiegano come le cose mutino né che cosa le muova; lo argomenta nella *Fisica*."
+          },
+          {
+            "claim_ids": [
+              "C17"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C17 to reflect Shields § 2 accurately (school lecture notes, reworked drafts, in-house compilations, later editorial stitching, plus collective Lyceum compilations and pseudo-Aristotelian Peripatetic works in the wider corpus) or cite specialized philological scholarship for specific school strata; revise P05 to remove the unsupported claim that Theophrastus worked inside the surviving authentic treatises.",
+            "id": "B-04",
+            "paragraphs": [
+              "P05"
+            ],
+            "problem": "Against Christopher Shields (SEP 2020, § 2 and Note 4 — the sole source cited in C17): Shields § 2 and Note 4 NEVER mention Theophrastus (who appears only once in Shields, in § 1 on Lesbos) and never claim that Theophrastus and Lyceum students worked inside Aristotle's 31 surviving authentic treatises. Shields describes the extant works as lecture notes, reworked drafts, and in-house compilations, notes possible stitching by a later editor, and affirms that the 31 authentic works 'all contain recognizably Aristotelian doctrine'. Asserting as scholarly consensus that Theophrastus co-wrote inside Aristotle's authentic treatises conflates school redaction and pseudo-Aristotelian Peripatetic treatises in the wider Bekker corpus with co-authorship by Theophrastus.",
+            "quote": "Dentro ci hanno lavorato anche Teofrasto e gli allievi del Liceo, con un contributo che gli studiosi riconoscono ma non riescono a isolare caso per caso."
+          },
+          {
+            "claim_ids": [
+              "C18"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C18 to cite HA V.12 (544a) and GA I.15 (720b32-36, noting that Aristotle later rejected the fishermen's reproductive interpretation), fix Cuvier's Latin name to Hectocotylus octopodis, note Laurillard's collection from a pelagic octopus with a detachable arm (distinguishing it from Octopus vulgaris in HA), and revise P16, P17, and P63 accordingly.",
+            "id": "B-05",
+            "paragraphs": [
+              "P16",
+              "P17",
+              "P63"
+            ],
+            "problem": "Against Aristotle's Historia animalium IV.1 (524a), V.6 (541b), V.12 (544a), De generatione animalium I.15 (720b32-36), and Cuvier (Annales des sciences naturelles 18, 1829, pp. 147-156): (1) neither HA IV.1 nor V.6 mentions fishermen (fishermen appear in HA V.12 and GA I.15); (2) in GA I.15 (720b32-36), Aristotle is not merely 'cautious' — he explicitly REJECTS the fishermen's correct report on theoretical anatomical grounds ('is only for the sake of attachment, and it is not an organ useful for generation, for it is outside the passage in the male'); (3) Cuvier's 1829 Latin binomial is Hectocotylus octopodis (not Hectocotyle octopodis), Cuvier did not personally find it (Laurillard collected specimens at Nice from pelagic Ocythoe tuberculata / Octopus granulosus, after Delle Chiaje 1825 in Argonauta), and P17 conflates an attached Octopus vulgaris arm (HA) with an autotomized, independently moving pelagic hectocotylus (Cuvier).",
+            "quote": "Una parte di ciò che ne dice viene, per sua dichiarazione, dai pescatori, e sul modo esatto in cui il braccio agisca resta cauto."
+          },
+          {
+            "claim_ids": [
+              "C38"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C38 against Pasnau § 9 (Robert Kilwardby as Archbishop of Canterbury condemning Thomist theses including unicity of substantial form and prime matter at Oxford; separate planned Paris censure halted; bishop of Paris's 1325 clarification two years after the 1323 canonization explicitly stating it was not an endorsement) and revise P51 accordingly.",
+            "id": "B-06",
+            "paragraphs": [
+              "P51"
+            ],
+            "problem": "Against Robert Pasnau (SEP 2022, § 9): (1) C38 fabricates the non-existent title 'l'arcivescovo di Oxford' from Pasnau's 'in Oxford, Archbishop Robert Kilwardby' — Kilwardby was Archbishop of Canterbury acting at Oxford, and P51 strips his institutional office altogether; (2) C38 erroneously puts unicity of substantial form and prime matter into Tempier's 219 Parisian articles, whereas Pasnau § 9 states a separate planned Paris censure of those two doctrines was cut short by higher authorities and it was Kilwardby at Oxford who explicitly condemned them; (3) Pasnau § 9 specifies that the bishop of Paris issued his clarification two years after Aquinas's canonization (1325, not vaguely 1323) and 'made clear that this should not be taken as an endorsement', an essential qualification omitted in C38 and P51.",
+            "quote": "Nello stesso mese, a Oxford, Robert Kilwardby condannò tesi tomiste. Soltanto dopo la canonizzazione di Tommaso, nel 1323, Parigi chiarì che le condanne non riguardavano il suo insegnamento.[^24]"
+          },
+          {
+            "claim_ids": [
+              "C27"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C27 to state accurately that Gutas (1998, pp. 53-60) rejects the myth of the Bayt al-Hikma as a center of Graeco-Arabic translations (tracing the movement from al-Mansur via decentralized patronage) and include Hunayn's son Ishaq ibn Hunayn alongside Hunayn ibn Ishaq for the Arabic translations of Aristotle; revise P36 accordingly.",
+            "id": "B-07",
+            "paragraphs": [
+              "P36"
+            ],
+            "problem": "Against Dimitri Gutas, Greek Thought, Arabic Culture (1998, Ch. 2, pp. 53-60) and Graeco-Arabic translation scholarship: (1) C27 places the translation movement under 'al-Ma'mun, 813-833, e la Casa della Sapienza / Bayt al-Hikma' and P36 ambiguously writes that Gutas 'discute anche il ruolo della Casa della Sapienza... come centro di quel lavoro', inverting Gutas's famous thesis — Gutas (pp. 53-60) dismantles the myth that the Bayt al-Hikma was a Graeco-Arabic translation academy/center, showing it was a Sasanian-style royal archive/library for Persian materials and that the translation movement began earlier under al-Mansur via decentralized patronage; (2) singling out Hunayn ibn Ishaq alone omits his son Ishaq ibn Hunayn (d. 910), who produced the landmark Arabic translations of Aristotle's major works (whereas Hunayn mainly translated Galen and Syriac versions of Aristotle).",
+            "quote": "Fra l'VIII e il X secolo, a Baghdad, nel movimento di traduzione dell'età abbaside, anche sotto il califfo al-Ma'mun (813-833), studiosi come Hunayn ibn Ishaq (809-873), un medico cristiano nestoriano, tradussero Aristotele dal greco in siriaco e in arabo. È la ricostruzione di Dimitri Gutas, che discute anche il ruolo della Casa della Sapienza, la *Bayt al-Hikma*, come centro di quel lavoro.[^19]"
+          },
+          {
+            "claim_ids": [
+              "C31"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C31 (adding an adequate source for Gerard of Cremona's specific Aristotle translations) and revise P41 to attribute the Arabic-to-Latin translations of Aristotle's Physics, De caelo, and Posterior Analytics to Gerard of Cremona alone, and translations of al-Farabi and Avicenna to Gundisalvi (and Gerard for al-Farabi).",
+            "id": "B-08",
+            "paragraphs": [
+              "P41"
+            ],
+            "problem": "Against Dag Nikolaus Hasse (SEP 2025, § 1 — sole source of C31) and medieval translation history: Hasse § 1 never assigns Aristotle's Physics, De caelo, or Posterior Analytics to Dominicus Gundisalvi, and historically Gundisalvi translated NO works of Aristotle at all (translating Arabic philosophical works by Avicenna, al-Farabi, al-Ghazali, and Ibn Gabirol). Gerard of Cremona alone translated Aristotle's Physics, De caelo, and Posterior Analytics from Arabic at Toledo. Merging both under the plural 'Tradussero in latino opere di Aristotele... fra cui la Fisica, il De caelo e gli Analitici posteriori' is a misleading attribution (PRD § 7).",
+            "quote": "Dall'arabo, nella seconda metà del secolo, lavorarono a Toledo Gerardo da Cremona, morto nel 1187, e Domenico Gundisalvo. Tradussero in latino opere di Aristotele trasmesse in arabo, fra cui la *Fisica*, il *De caelo* e gli *Analitici posteriori*, e trattati di al-Farabi e di Avicenna."
+          },
+          {
+            "claim_ids": [
+              "C15"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C15 by removing the wrong locator 'Silvestre 2014, p. 72', distinguishing Barnes (1997)'s skeptical critique from the traditional reconstruction, and grounding the history of the title ta meta ta physika in specialized scholarship; revise P31 and P72 accordingly.",
+            "id": "B-09",
+            "paragraphs": [
+              "P31",
+              "P72"
+            ],
+            "problem": "Against direct verbatim verification of Coline Silvestre (2014) and against C16/P30 on Jonathan Barnes (1997): (1) Silvestre (2014) discusses Andronicus of Rhodes on pp. 12-13 — NOT p. 72 — and never mentions ta meta ta physika, 'filosofia prima', 'sapienza', or Andronicus coining the title Metaphysics; (2) citing Barnes (1997) in P72 as the authority where 'La ricostruzione si legge' directly contradicts P30/C16, since Barnes (1997) skeptically challenges the traditional reconstruction of Andronicus's canonical Roman edition and editorial role.",
+            "quote": "Il catalogo di Andronico, i *pinakes*, è perduto. La ricostruzione si legge, fra gli altri, in Barnes 1997 e in Coline Silvestre, *Les éditions d'Aristote à Lyon dans la seconde moitié du XVIe siècle*, Enssib 2014, p. 72."
+          },
+          {
+            "claim_ids": [
+              "C08"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C08 to align with its sources (stating the alternative attribution in Diogenes Laertius V.5, or adding Athenaeus XV.696a-b if reporting Demophilus acting at Eurymedon's instigation) and revise P27 accordingly.",
+            "id": "B-10",
+            "paragraphs": [
+              "P27"
+            ],
+            "problem": "Against Diogenes Laertius V.5-10 and Christopher Shields (SEP 2020, § 1 — the only sources cited in C08): Shields § 1 names neither Eurymedon nor Demophilus, and Diogenes Laertius V.5 does NOT report a joint charge by both, instead giving them as alternative attributions ('indicted for impiety by Eurymedon the hierophant, or, according to Favorinus in his Miscellaneous History, by Demophilus'). The combined version (Demophilus prosecuting at Eurymedon's instigation) comes from uncited Athenaeus, Deipnosophistae XV.696a-b.",
+            "quote": "Ad Atene Eurimedonte e Demofilo promossero contro Aristotele un'accusa di empietà, *asebeia*; i particolari dell'accusa vengono da fonti tarde."
+          },
+          {
+            "claim_ids": [
+              "C04"
+            ],
+            "class": "dossier_misreading",
+            "fix": "Correct C04 by replacing '(c. 344-343 a.C.)' with the coherent chronology c. 345-343 BCE for Lesbos (following Assos c. 347-345/4 per Apollodorus in DL V.9-10) and revise P13 accordingly.",
+            "id": "B-11",
+            "paragraphs": [
+              "P13"
+            ],
+            "problem": "Against Christopher Shields (SEP 2020, § 1) and Apollodorus's chronology in Diogenes Laertius V.9-10: C04 and P13 introduce an internal chronological contradiction — '344-343' is one year rather than 'circa due anni', and 3 years at Assos after Plato's death (347 BCE) plus 2 years on Lesbos reaches 342 BCE, conflicting with Philip's summons to Pella in 343 BCE (P22). Shields § 1 never writes '344-343', while Diogenes Laertius V.9-10 (citing Apollodorus) dates the move to Mytilene/Lesbos to the archonship of Eubulus (345/4 BCE) until Pythodotus (343/2 BCE), i.e., ~345-343 BCE.",
+            "quote": "Aristotele passò circa tre anni ad Asso, in Asia Minore, presso Ermia; poi circa due anni sull'isola di Lesbo, verso il 344-343, insieme a Teofrasto."
+          },
+          {
+            "claim_ids": [
+              "C32"
+            ],
+            "class": "inadequate_source",
+            "fix": "Add an adequate scholarly source to C32 for William of Moerbeke's biography and Greek-to-Latin translations of Aristotle and the Politics (e.g., Bernard G. Dod in CHLMP 1982, Jozef Brams, or Aristoteles Latinus), update P76 ([^20]) on P43 to cite it, and link Hasse 2025 § 6 to P50 where it actually applies.",
+            "id": "B-12",
+            "paragraphs": [
+              "P43",
+              "P76"
+            ],
+            "problem": "Against full-text verification of Dag Nikolaus Hasse (SEP 2025, §§ 1 and 6) and Robert Pasnau (SEP 2022, § A4): footnote [^20] (P76) cites only Hasse 2025 §§ 1 and 6 for P43 (and C32 cites only Hasse § 6 and Pasnau § A4), yet Hasse mentions William of Moerbeke only ONCE in the entire entry (§ 6, solely for translating Proclus's Elements of Theology in 1268 / Liber de causis, which appears in P50), and Pasnau never mentions Moerbeke at all. Neither source mentions Moerbeke's dates (1215-1286), his translation/revision of Aristotle's corpus, James of Venice, or the first Latin translation of the Politics.",
+            "quote": "Poi venne Guglielmo di Moerbeke (1215-1286 circa). Tradusse o rivide direttamente dal greco quasi l'intero corpus, servendosi anche delle versioni di Giacomo da Venezia, corrette sui manoscritti greci; e per la prima volta portò in latino la *Politica*.[^20]"
+          },
+          {
+            "claim_ids": [
+              "C39"
+            ],
+            "class": "inadequate_source",
+            "fix": "Correct C39 against primary Renaissance bibliography (stating that the 1495-1498 Aldine Greek edition excluded Rhetoric and Poetics, which entered a complete Greek Opera omnia with Erasmus and Simon Grynaeus's 1531 Basel edition; removing the false attribution of Grynaeus and university use to Silvestre p. 84; and noting with Lines § 4.1 that university instruction remained predominantly in Latin) and revise P53 and P81 accordingly.",
+            "id": "B-13",
+            "paragraphs": [
+              "P53",
+              "P81"
+            ],
+            "problem": "Against primary Renaissance bibliographical records, David A. Lines (SEP 2024, § 4.1), and verbatim inspection of Coline Silvestre (2014, p. 84): (1) Aldus Manutius's 1495-1498 five-volume Greek editio princeps was NOT complete — it famously omitted Aristotle's Rhetoric and Poetics (printed by Aldus only in 1508 in Rhetores Graeci, and first included in a complete Greek Opera omnia in Bebel's 1531 Basel edition by Erasmus and Simon Grynaeus); relying on Lines § 2's loose 'complete works' (the same paragraph where Lines misdates Erasmus/Grynaeus to 1516) introduces a material bibliographical error; (2) P81 ([^25]) attributes both Simon Grynaeus and university-teaching use of the 1531 edition to Silvestre (2014, p. 84), which mentions neither Grynaeus nor university teaching, while Lines § 4.1 explicitly notes that university teaching relied primarily on Latin translations and only 'occasionally through the original Greek'.",
+            "quote": "Fra il 1495 e il 1498 Aldo Manuzio pubblicò un'edizione greca completa delle opere di Aristotele.[^25]"
+          }
+        ],
+        "inaccessible_sources": [
+          "C01, C06: Carlo Natali, Aristotle: His Life and School (Princeton University Press, 2013) — paywalled monograph not accessible in full text, so not verified directly",
+          "C04, C18, C19: Armand Marie Leroi, The Lagoon: How Aristotle Invented Science (Bloomsbury, 2014) — paywalled monograph not accessible in full text, so not verified directly",
+          "C15, C16: Jonathan Barnes, 'Roman Aristotle' (Philosophia Togata II, Oxford University Press, 1997, pp. 1-69) and Oliver Primavesi, 'Ein Blick in den Stollen von Skepsis' (Philologus 151, 2007, pp. 51-77) — paywalled texts not accessible in full PDF (only abstracts, excerpts, and secondary citations checked), so not verified in full",
+          "C18: Original full PDFs of Georges Cuvier (Annales des sciences naturelles 18, 1829, pp. 147-156) and Japetus Steenstrup (Hectocotyldannelsen hos Octopodslægterne Argonauta og Tremoctopus, 1856) not downloaded in full (checked via WoRMS taxonomic records and historical zoology literature), so not verified in full",
+          "C19: Original Oxford 1910 prefatory note and footnote apparatus of D'Arcy Wentworth Thompson's Historia Animalium not inspected in full scan (translation text checked via MIT Classics, preface verified only via secondary summaries)",
+          "C26: Original manuscripts Vindobonensis phil. gr. 100 (J) and Parisinus gr. 1853 (E) and unspecified full articles by Silvia Fazzo (cited generically without title/year in C26) not accessible directly in full, so not verified directly",
+          "C27: Dimitri Gutas, Greek Thought, Arabic Culture (Routledge, 1998) — paywalled full monograph PDF not accessible in full text (Ch. 2 pp. 53-60 thesis verified via published chapter descriptions and academic summaries), so not verified in full",
+          "C30: Original philological articles of Lorenzo Minio-Paluello on James of Venice (cited generically without title, venue, or year in C30) not accessible directly, so not verified directly"
+        ],
+        "invalidated": [
+          "C03",
+          "C04",
+          "C08",
+          "C14",
+          "C15",
+          "C17",
+          "C18",
+          "C21",
+          "C27",
+          "C31",
+          "C38",
+          "C39"
+        ],
+        "summary": "ADVERSARIAL BLOCKING (13 blocking, 6 advisory, 12 claims invalidated, 8 sources inaccessible)"
+      },
+      "inputs": {
+        "chapter": "0d1bfc8a8a25a565377633784f6b9356cfec8b2ff54777c3b107f1fb20c38c22",
+        "dossier": "d94fcc2eebe9b67a5aa7498a49bf4755eeb9db950046605e518e21aa5a02db9c",
+        "evidence": "32d794674dc5551b10e45a2d75cb0e63ea27e225c16ac46a2656fc669833465a",
+        "validata": "a7d250a22f8e7c4f69804fee2b4edd2a6262ea3fe8bcdb023b82f3741df2e94d"
+      },
+      "outputs": {
+        "adversarial": "19c4406ed152e38d9fd8c92271660c53fdddb0e2437ff163861aa8d56ad3eec8"
+      },
+      "status": "ok",
+      "verdict": "BLOCKING"
+    },
+    "architect2": {
+      "at": "2026-12-11T16:29:08+0100",
+      "details": {
+        "summary": "ARCHITECT2 DONE (40 claims cited)"
+      },
+      "inputs": {
+        "dossier": "d94fcc2eebe9b67a5aa7498a49bf4755eeb9db950046605e518e21aa5a02db9c",
+        "evidence": "32d794674dc5551b10e45a2d75cb0e63ea27e225c16ac46a2656fc669833465a",
+        "struttura": "9fb6c040facda0d94e775d5cc3cfab2eb062c0a504ecafac235cf7902d384ced"
+      },
+      "outputs": {
+        "validata": "a7d250a22f8e7c4f69804fee2b4edd2a6262ea3fe8bcdb023b82f3741df2e94d"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "book_light": {
+      "at": "2026-12-12T11:16:22+0100",
+      "details": {
+        "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+        "unjustified": []
+      },
+      "inputs": {
+        "chapter": "6caff99f8588b8babe8ae7253541faf98572e7dafdac97a43f351d649b8d0e15"
+      },
+      "outputs": {
+        "book_note": "5f25c6f6b46fbdc0a596a8c7e3d9cbb5ef63eddef48bbacf43011807b4fc1aa5",
+        "ledger_entry": "30b98e2c7527dbe2580b38b32c1a2cb4542ed7532afdceb069cf35e52ae29e69"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "editor": {
+      "at": "2026-12-12T11:00:44+0100",
+      "details": {
+        "gates": {
+          "fabricated_quotes": 0,
+          "factual_errors": 0,
+          "invented_scenes": 0,
+          "misleading_attributions": 0,
+          "unresolved_adversarial_blocking": 0,
+          "unsupported_causal_conclusions": 0,
+          "unsupported_claims": 0
+        },
+        "reasons": [],
+        "score": 8.75,
+        "summary": "EDITOR PASS score=8.75/10 gates=0"
+      },
+      "inputs": {
+        "adversarial": "19c4406ed152e38d9fd8c92271660c53fdddb0e2437ff163861aa8d56ad3eec8",
+        "chapter": "6caff99f8588b8babe8ae7253541faf98572e7dafdac97a43f351d649b8d0e15",
+        "dossier": "d736976ba061855abc42392c093ff92f886d0ef9a2ff18e4e701b0ae49bd90db",
+        "evidence": "5fd43a90e19e34824be8cdac6228f16da3bc80b4822be2de2f64a10a12790a83",
+        "validata": "a7d250a22f8e7c4f69804fee2b4edd2a6262ea3fe8bcdb023b82f3741df2e94d"
+      },
+      "outputs": {},
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "editorial": {
+      "at": "2026-12-11T18:58:48+0100",
+      "details": {
+        "mode": "light",
+        "notes": 27,
+        "summary": "REPETITION FIX DONE (3844 -> 3812 words in the text, 27 notes)",
+        "words_after": 3812,
+        "words_before": 3844
+      },
+      "inputs": {
+        "dossier": "d736976ba061855abc42392c093ff92f886d0ef9a2ff18e4e701b0ae49bd90db",
+        "evidence": "5fd43a90e19e34824be8cdac6228f16da3bc80b4822be2de2f64a10a12790a83",
+        "reader_review": "absent",
+        "validata": "a7d250a22f8e7c4f69804fee2b4edd2a6262ea3fe8bcdb023b82f3741df2e94d"
+      },
+      "outputs": {
+        "chapter": "a00f17ace7ac4fa31c0fccc70b6460a831dca3cf04bcb38dfa3ac637f7425125"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "editorial_check": {
+      "at": "2026-12-11T19:00:41+0100",
+      "details": {
+        "advisory": 0,
+        "blocking": 0,
+        "findings": [],
+        "inaccessible_sources": [
+          "C08: Ateneo, Deipnosophistae XV.696a-b, no accessible online text; the clause is verbatim from the approved text and was not rechecked"
+        ],
+        "invalidated": [],
+        "locked_findings": {
+          "B-01": "kept",
+          "B-02": "kept",
+          "B-03": "kept",
+          "B-04": "kept",
+          "B-05": "kept",
+          "B-06": "kept",
+          "B-07": "kept",
+          "B-08": "kept",
+          "B-09": "kept",
+          "B-10": "kept",
+          "B-11": "kept",
+          "B-12": "kept",
+          "B-13": "kept"
+        },
+        "summary": "EDITORIAL CHECK PASS (0 blocking, 0 advisory, 0 claims invalidated, 1 sources inaccessible); closed findings kept 13, cut 0, regressed 0"
+      },
+      "inputs": {
+        "approved_text": "179ef35369f03da4c327fae85dd0bc2df805ffe5fa1eee6d8f4cb4d4febc0cb8",
+        "chapter": "a00f17ace7ac4fa31c0fccc70b6460a831dca3cf04bcb38dfa3ac637f7425125",
+        "dossier": "d736976ba061855abc42392c093ff92f886d0ef9a2ff18e4e701b0ae49bd90db",
+        "evidence": "5fd43a90e19e34824be8cdac6228f16da3bc80b4822be2de2f64a10a12790a83",
+        "locked_findings": "5d54bdc2b2134a8cfd2b9a3a57c115b2dacf55e29d4a1316e6a40a10d2e0f385",
+        "validata": "a7d250a22f8e7c4f69804fee2b4edd2a6262ea3fe8bcdb023b82f3741df2e94d"
+      },
+      "outputs": {
+        "editorial_check": "a37a6b6a03266f7f96c18499f7a4f35e1f9b9e5ff2534da66e285b4c35f7063e"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "findings_extract": {
+      "at": "2026-12-12T10:38:25+0100",
+      "details": {
+        "summary": "FINDINGS EXTRACTED (12 blocking)"
+      },
+      "inputs": {
+        "adversarial": "19c4406ed152e38d9fd8c92271660c53fdddb0e2437ff163861aa8d56ad3eec8",
+        "chapter": "a00f17ace7ac4fa31c0fccc70b6460a831dca3cf04bcb38dfa3ac637f7425125",
+        "reader_check": "895a304063b58d0ce856f7ae84336808964e066c29046967fe3b41f43a8794c4"
+      },
+      "outputs": {
+        "findings": "b496c0c4c9d7f4e380080062885b26fd673ade257a21a2ed11de4e36a99b1f28"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "ratchet": {
+      "at": "2026-12-12T10:53:33+0100",
+      "details": {
+        "blocking": 0,
+        "iterations": 2,
+        "residual": [],
+        "review": "reader",
+        "summary": "RATCHET PASS (reader round): 12 of 12 reader findings resolved in 2 iterations"
+      },
+      "inputs": {
+        "dossier": "d736976ba061855abc42392c093ff92f886d0ef9a2ff18e4e701b0ae49bd90db",
+        "evidence": "5fd43a90e19e34824be8cdac6228f16da3bc80b4822be2de2f64a10a12790a83",
+        "validata": "a7d250a22f8e7c4f69804fee2b4edd2a6262ea3fe8bcdb023b82f3741df2e94d"
+      },
+      "outputs": {
+        "chapter": "6caff99f8588b8babe8ae7253541faf98572e7dafdac97a43f351d649b8d0e15"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "ratchet_research": {
+      "at": "2026-12-11T18:17:53+0100",
+      "details": {
+        "summary": "RATCHET RESEARCH DONE (changed C18, C38; added none)"
+      },
+      "inputs": {
+        "ratchet_state": "e10875623667d5859e8b4eb1bd567946f049044e0d08f254742747778af9493f"
+      },
+      "outputs": {},
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "ratchet_review": {
+      "at": "2026-12-12T10:53:33+0100",
+      "details": {
+        "open_after": 0,
+        "open_before": 1,
+        "summary": "RATCHET ITERATION 2 CONVERGED: open blocking findings 1 -> 0 (accepted U1, rejected none)"
+      },
+      "inputs": {
+        "evidence": "5fd43a90e19e34824be8cdac6228f16da3bc80b4822be2de2f64a10a12790a83",
+        "patch": "6fa00e49a01d27cba80f44cb006a7b46a0b149e9d370d20840773db2ab6e1350",
+        "ratchet_state": "0108b5e4c584bc9949f3a39a2bafc5989a3c146717b24504fa4eb7fa1f6ff4c8",
+        "units": "ae40e7d9e450ffb37b8944c30e4b4243881cfa0cef32a5435206898920884a31"
+      },
+      "outputs": {
+        "ratchet_notes": "37a5aa982e3f392161dd52dbd3b328a5bc4519bc98e6bf3176e2935e980b2017"
+      },
+      "status": "ok",
+      "verdict": "CONVERGED"
+    },
+    "ratchet_revise": {
+      "at": "2026-12-12T10:52:06+0100",
+      "details": {
+        "summary": "RATCHET REVISE DONE (1 units; paragraphs changed: P25, P43)"
+      },
+      "inputs": {
+        "dossier": "d736976ba061855abc42392c093ff92f886d0ef9a2ff18e4e701b0ae49bd90db",
+        "evidence": "5fd43a90e19e34824be8cdac6228f16da3bc80b4822be2de2f64a10a12790a83",
+        "ratchet_state": "82435c3efe9b6e23f08f1e002638c436cff8330f2e6bc0278cf695dbd5fae84c",
+        "units": "b622808764a0d4a2d5f486e3cb2c5613734e2998f3d94b53b5a4289ca5ea92a6"
+      },
+      "outputs": {
+        "patch": "6fa00e49a01d27cba80f44cb006a7b46a0b149e9d370d20840773db2ab6e1350"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "reader": {
+      "at": "2026-12-12T10:35:59+0100",
+      "details": {
+        "blocking": 12,
+        "gravity": {
+          "alta": 2,
+          "bassa": 1,
+          "media": 10
+        },
+        "invalidated": [],
+        "scores": {
+          "chiarezza": 7.0,
+          "complessivo": 7.0,
+          "conclusione": 6.0,
+          "densita": 6.0,
+          "incipit": 8.0,
+          "persona": 6.0,
+          "ritmo": 6.0,
+          "struttura": 7.0,
+          "voce": 8.0
+        },
+        "summary": "READER BLOCKING (overall 7/10; 2 alta, 10 media, 1 bassa)"
+      },
+      "inputs": {
+        "chapter": "a00f17ace7ac4fa31c0fccc70b6460a831dca3cf04bcb38dfa3ac637f7425125"
+      },
+      "outputs": {
+        "reader_check": "895a304063b58d0ce856f7ae84336808964e066c29046967fe3b41f43a8794c4"
+      },
+      "status": "ok",
+      "verdict": "BLOCKING"
+    },
+    "reader_rescore": {
+      "at": "2026-12-12T11:19:33+0100",
+      "details": {
+        "gravity": {
+          "alta": 2,
+          "bassa": 2,
+          "media": 9
+        },
+        "scores": {
+          "chiarezza": 7.0,
+          "complessivo": 7.0,
+          "conclusione": 7.0,
+          "densita": 6.0,
+          "incipit": 8.0,
+          "persona": 7.0,
+          "ritmo": 7.0,
+          "struttura": 7.0,
+          "voce": 8.0
+        },
+        "scores_before": {
+          "chiarezza": 7.0,
+          "complessivo": 7.0,
+          "conclusione": 6.0,
+          "densita": 6.0,
+          "incipit": 8.0,
+          "persona": 6.0,
+          "ritmo": 6.0,
+          "struttura": 7.0,
+          "voce": 8.0
+        },
+        "summary": "READER RE-SCORE overall 7/10 (was 7); 2 alta, 9 media, 2 bassa"
+      },
+      "inputs": {
+        "chapter": "6caff99f8588b8babe8ae7253541faf98572e7dafdac97a43f351d649b8d0e15"
+      },
+      "outputs": {
+        "reader_score": "805517c9d54abc2b09127490615a6cb8077eee1600e77e34a6838e657d5f2dd3"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "researcher": {
+      "at": "2026-12-11T16:11:18+0100",
+      "details": {
+        "claims": 40,
+        "summary": "RESEARCHER DONE (40 claims)"
+      },
+      "inputs": {
+        "invalidated": "absent",
+        "struttura": "9fb6c040facda0d94e775d5cc3cfab2eb062c0a504ecafac235cf7902d384ced"
+      },
+      "outputs": {
+        "dossier": "d94fcc2eebe9b67a5aa7498a49bf4755eeb9db950046605e518e21aa5a02db9c",
+        "evidence": "32d794674dc5551b10e45a2d75cb0e63ea27e225c16ac46a2656fc669833465a"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "reviewer_verify": {
+      "at": "2026-12-12T11:10:05+0100",
+      "details": {
+        "changed": false,
+        "scores": {
+          "concreteness_integrity": 8,
+          "factual_accuracy": 9,
+          "language_voice": 8,
+          "narrative_structure": 8,
+          "originality_contribution": 9,
+          "reader_alignment": 8
+        },
+        "summary": "REVIEWER VERIFY PASS 50/60",
+        "total": 50
+      },
+      "inputs": {
+        "chapter": "6caff99f8588b8babe8ae7253541faf98572e7dafdac97a43f351d649b8d0e15",
+        "evidence": "5fd43a90e19e34824be8cdac6228f16da3bc80b4822be2de2f64a10a12790a83",
+        "validata": "a7d250a22f8e7c4f69804fee2b4edd2a6262ea3fe8bcdb023b82f3741df2e94d"
+      },
+      "outputs": {
+        "review_verify": "5465280fddaab91b38ab3e59d3ac6e47e00d9d1ee9cc1ccea82bfd14f3ea71cc"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "writer1": {
+      "at": "2026-12-11T16:37:19+0100",
+      "details": {
+        "summary": "WRITER1 DONE"
+      },
+      "inputs": {
+        "dossier": "d94fcc2eebe9b67a5aa7498a49bf4755eeb9db950046605e518e21aa5a02db9c",
+        "evidence": "32d794674dc5551b10e45a2d75cb0e63ea27e225c16ac46a2656fc669833465a",
+        "validata": "a7d250a22f8e7c4f69804fee2b4edd2a6262ea3fe8bcdb023b82f3741df2e94d"
+      },
+      "outputs": {
+        "draft": "b4907d1edb3f2824bd37ee6ad2c93384a636d444212a58c47707cb0f3b07b5b0"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "writer2": {
+      "at": "2026-12-11T16:41:11+0100",
+      "details": {
+        "summary": "WRITER2 DONE"
+      },
+      "inputs": {
+        "draft": "b4907d1edb3f2824bd37ee6ad2c93384a636d444212a58c47707cb0f3b07b5b0"
+      },
+      "outputs": {
+        "chapter": "0d1bfc8a8a25a565377633784f6b9356cfec8b2ff54777c3b107f1fb20c38c22",
+        "glossary_entry": "a9786c8911720be6f72b5ffdc2cb3ea0259c5422c7d3d7169992ee571eeb30f3"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    }
+  },
+  "produced": {
+    "adversarial": [
+      "19c4406ed152e38d9fd8c92271660c53fdddb0e2437ff163861aa8d56ad3eec8"
+    ],
+    "book_note": [
+      "8591a322a4138dc327adfce23227f04a5cc1cd67beeb6af97b56f559ba398a75",
+      "71074531e4456169e22df789d71697be6b10152900d0045d62942a0b41d50a6a",
+      "5f25c6f6b46fbdc0a596a8c7e3d9cbb5ef63eddef48bbacf43011807b4fc1aa5"
+    ],
+    "chapter": [
+      "0d1bfc8a8a25a565377633784f6b9356cfec8b2ff54777c3b107f1fb20c38c22",
+      "a00f17ace7ac4fa31c0fccc70b6460a831dca3cf04bcb38dfa3ac637f7425125"
+    ],
+    "dossier": [
+      "d94fcc2eebe9b67a5aa7498a49bf4755eeb9db950046605e518e21aa5a02db9c",
+      "871619e05ae80db2cc1c56076c3b9c91f6fc4887b50ff54f2d945c1a534d96f9",
+      "d736976ba061855abc42392c093ff92f886d0ef9a2ff18e4e701b0ae49bd90db"
+    ],
+    "draft": [
+      "b4907d1edb3f2824bd37ee6ad2c93384a636d444212a58c47707cb0f3b07b5b0"
+    ],
+    "editorial_check": [
+      "a37a6b6a03266f7f96c18499f7a4f35e1f9b9e5ff2534da66e285b4c35f7063e"
+    ],
+    "evidence": [
+      "32d794674dc5551b10e45a2d75cb0e63ea27e225c16ac46a2656fc669833465a",
+      "a4a753bfe1e05e93e418816cd1fa163a1c40abf624b37bc1bb9bd1a635bae722",
+      "5fd43a90e19e34824be8cdac6228f16da3bc80b4822be2de2f64a10a12790a83"
+    ],
+    "findings": [
+      "d81147876f548bceb24b811ac7faf8aa9f0bb623df884f4830706b989c1d288e"
+    ],
+    "glossary_entry": [
+      "a9786c8911720be6f72b5ffdc2cb3ea0259c5422c7d3d7169992ee571eeb30f3"
+    ],
+    "ledger_entry": [
+      "02fb10fbef88c7118eef5f352363d4da5c55d6c26f1d3eb5ddd1a3307be9dc5b",
+      "b334a0b5c43cbe0a5f914a33884684a3880bc9c0dc1bc83fe089472ea49319de",
+      "30b98e2c7527dbe2580b38b32c1a2cb4542ed7532afdceb069cf35e52ae29e69"
+    ],
+    "patch": [
+      "cd843122353a668dc4e87162dad8635eb23bde7699ab9c398f96117a78a43fc4",
+      "b3bde173e8456ad131b03d0e59a4527f6c40ddf2206436cf92ad2b05abb72327",
+      "6818c7d2623c3101601c86ffb5b291406f8eb14dbe81c02a8de1fa6b519eb225",
+      "6e531fc028a478fef67cfb6e88032dfcff067766e01308d19df9a3aef17050a5",
+      "c2f98c9ac3c314856f624375faf214fffac470a854813afa47a2f6ceedb90a96",
+      "03b5412bbdd2d64f4e6a9d24023b6f20b0d4f2585973544d9ebff0c1a0d0b72d",
+      "6fa00e49a01d27cba80f44cb006a7b46a0b149e9d370d20840773db2ab6e1350"
+    ],
+    "ratchet_notes": [
+      "3dfe408b53cc4ea4aad0c52cb318489a8703d3d81f0b43468d9e9f2f4e9bc650",
+      "867ff907ffc3171c3fb44fa81926c83f523173d1e70a1873dc43aaf1b5f6a8c6",
+      "d230669c34cfa71f9e801e957e92c5233cfbee68cf80eaabcaa21eb4d8b9b414",
+      "a206cae8ccbf5dcab9ff1f4e67010d13b6cfc5657f69ef15259ca7cbeeb9da79",
+      "37a5aa982e3f392161dd52dbd3b328a5bc4519bc98e6bf3176e2935e980b2017"
+    ],
+    "reader_check": [
+      "895a304063b58d0ce856f7ae84336808964e066c29046967fe3b41f43a8794c4"
+    ],
+    "reader_score": [
+      "805517c9d54abc2b09127490615a6cb8077eee1600e77e34a6838e657d5f2dd3"
+    ],
+    "review_verify": [
+      "cab91d2e6a75f0ebcbee070eeb834ff8d4f226ed50ea79cf45a64d0dbc6fdd20",
+      "6100a46ef77abd04c4046def2ba1137bdbfb6bf33db9ffe29a537a9bcd6105eb",
+      "5465280fddaab91b38ab3e59d3ac6e47e00d9d1ee9cc1ccea82bfd14f3ea71cc"
+    ],
+    "validata": [
+      "a7d250a22f8e7c4f69804fee2b4edd2a6262ea3fe8bcdb023b82f3741df2e94d"
+    ]
+  },
+  "schema_version": 1
+}

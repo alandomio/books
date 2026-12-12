@@ -1,0 +1,786 @@
+{
+  "schema_version": 1,
+  "status": "converged",
+  "base_chapter": "a00f17ace7ac4fa31c0fccc70b6460a831dca3cf04bcb38dfa3ac637f7425125",
+  "chapter_sha": "6caff99f8588b8babe8ae7253541faf98572e7dafdac97a43f351d649b8d0e15",
+  "review_at": "2026-12-12T10:35:59+0100",
+  "started": "2026-12-12T10:38:25+0100",
+  "review": "reader",
+  "segments": [
+    {
+      "id": "P01",
+      "text": "# Aristotele. Il catalogo del mondo",
+      "locked": true
+    },
+    {
+      "id": "P02",
+      "text": "## L'indirizzo",
+      "locked": true
+    },
+    {
+      "id": "P03",
+      "text": "Chi cita Aristotele scrive un indirizzo. L'indirizzo ha sempre la stessa forma: un titolo, un libro, un capitolo, poi un numero, una lettera e altri due numeri. Prendiamone uno: *De generatione animalium* III.10, 760b27-33. Il titolo indica l'opera, la *Generazione degli animali*; il III e il 10 indicano il libro e il capitolo, quello in cui si discute di come si riproducano le api. Il resto appartiene a un altro sistema: pagina 760, colonna b, righe dalla 27 alla 33.",
+      "locked": true
+    },
+    {
+      "id": "P04",
+      "text": "Quella pagina, quella colonna e quelle righe sono di un'edizione precisa, gli *Aristotelis Opera* che Immanuel Bekker curò per l'Accademia prussiana e che uscirono a Berlino nel 1831.[^1] Bekker non scrisse una riga di Aristotele: stabilì il testo greco e lo distribuì su pagine numerate, due colonne per pagina, righe contate. La sua numerazione è diventata quella standard, con cui Aristotele si cita.",
+      "locked": true
+    },
+    {
+      "id": "P05",
+      "text": "E che cosa si trova, a quell'indirizzo? Un testo che Aristotele non aveva preparato per i lettori. Le opere conservate sotto il suo nome sono testi interni alla scuola: appunti di lezione, bozze rielaborate, compilazioni di ricerca, con parti più rifinite e parti meno.[^2] Qua e là si sospettano le cuciture di un editore venuto dopo, difficili da isolare; la dottrina, però, nei trattati giudicati autentici è riconoscibilmente la sua. Il corpus più largo tramandato con il suo nome comprende anche raccolte collettive del Liceo e scritti spuri della scuola peripatetica. I libri che Aristotele pubblicò davvero, i dialoghi scritti per un pubblico più largo, sono perduti, salvo frammenti.",
+      "locked": true
+    },
+    {
+      "id": "P06",
+      "text": "Quanto sia andato perduto non si può dire con una percentuale, perché i conti antichi e quelli moderni contano cose diverse. Il catalogo trascritto da Diogene Laerzio elenca titoli, e ne dà la lunghezza complessiva in *stichoi*, le righe standard con cui gli antichi misuravano un libro. Gli studiosi moderni contano trattati, e quelli giudicati autentici che ci sono arrivati sono circa 31.[^3] Titoli e trattati non si sottraggono gli uni dagli altri. Si può dire invece di che genere sia ciò che è rimasto: dei libri scritti per il pubblico, frammenti; dei testi di scuola, i trattati che leggiamo.",
+      "locked": true
+    },
+    {
+      "id": "P07",
+      "text": "È su quei testi di scuola che si fondò l'autorità di Aristotele nelle università. Sono stati letti e commentati per quasi due millenni, e nel XIII secolo, a Parigi, gli statuti di una facoltà ne fecero una lettura obbligatoria. Erano nati per l'uso interno di una scuola: per diventare il programma di un'altra dovettero prima uscirne, e sopravvivere al loro autore.",
+      "locked": true
+    },
+    {
+      "id": "P08",
+      "text": "## Il figlio del medico",
+      "locked": true
+    },
+    {
+      "id": "P09",
+      "text": "Il padre, Nicomaco, era medico e amico del re di Macedonia Aminta III. Aristotele nacque nel 384 a.C. a Stagira, nella Grecia del nord, in una famiglia che aveva un piede alla corte macedone.",
+      "locked": true
+    },
+    {
+      "id": "P10",
+      "text": "Sono notizie che arrivano da lontano. Strabone e Plutarco scrivono tre o quattro secoli dopo la sua morte. Diogene Laerzio, l'autore delle *Vite e dottrine dei filosofi illustri* a cui si deve quasi tutto il resto, scrive nel III secolo d.C., fra cinquecento e cinquecentocinquant'anni dopo, e attinge a biografie ellenistiche che non ci sono arrivate.[^4] Le date della vita reggono perché queste fonti concordano e la critica moderna le accoglie; nessuna delle tre è coeva.",
+      "locked": true
+    },
+    {
+      "id": "P11",
+      "text": "Verso i diciassette anni, intorno al 367, Aristotele entrò ad Atene nell'Accademia di Platone, e vi rimase legato fino alla morte di Platone, nel 347: vent'anni. Della vita quotidiana dell'Accademia e dei suoi rapporti personali con il maestro si sa poco, e quel poco è in larga parte aneddoto. Dove Aristotele si staccò da Platone, invece, lo dicono con precisione i suoi trattati.",
+      "locked": true
+    },
+    {
+      "id": "P12",
+      "text": "Platone separava dalle cose le loro Idee: al di là delle molte cose buone, per esempio, un'unica Idea del Bene. Aristotele obietta, nella *Metafisica*, che Idee separate dalle cose non spiegano come le cose nascano e mutino, né che cosa le muova. Nei viventi la distanza si vede meglio. Per Aristotele la forma di un animale, ciò che lo fa essere quell'animale, non si separa dalla materia di cui è fatto, e l'anima non si separa dal corpo, come accade invece nel dualismo di Platone, che ne fa due realtà distinte. Se è così, dire che cos'è un vivente vuol dire anche descriverne il corpo, ed è quello che fanno le sue opere sugli animali, dove tornano tanti luoghi dell'isola di Lesbo. Quanto al bene, si legge nell'*Etica Nicomachea* che si dice in molti modi, e che un'unica Idea non li contiene tutti.[^5]",
+      "locked": true
+    },
+    {
+      "id": "P13",
+      "text": "Dopo la morte di Platone le tappe si ricostruiscono, in modo solido ma senza date esatte, dalla tradizione biografica e dai luoghi nominati nelle sue opere sugli animali. Aristotele passò circa tre anni ad Asso, in Asia Minore, presso Ermia; poi circa due anni sull'isola di Lesbo, a Mitilene, insieme a Teofrasto: fra il 345 e il 343, secondo la cronologia di Apollodoro che Diogene Laerzio riporta. In quegli anni sposò Pizia e ampliò le ricerche sugli animali marini.",
+      "locked": true
+    },
+    {
+      "id": "P14",
+      "text": "## Il polpo, le api, il vuoto",
+      "locked": true
+    },
+    {
+      "id": "P15",
+      "text": "Le opere zoologiche nominano molti luoghi di Lesbo, e in particolare la laguna di Pirra, l'attuale golfo di Kalloni. Da quei nomi D'Arcy Wentworth Thompson, che nel 1910 tradusse e annotò la *Historia animalium*, e Armand Marie Leroi, nel 2014, hanno ricostruito un lavoro di osservazione fatto sul posto.[^6] I testi registrano luoghi e animali; non descrivono le giornate di Aristotele sulla riva.",
+      "locked": true
+    },
+    {
+      "id": "P16",
+      "text": "Uno di quegli animali è il polpo. Nella *Historia animalium* Aristotele descrive un braccio del maschio diverso dagli altri, che il maschio usa nell'accoppiamento, e riferisce, con un «alcuni affermano», quello che ne dicono altri, fra cui i pescatori.[^7] Nel *De generatione animalium* torna su quel braccio e smentisce proprio i pescatori: secondo lui serve soltanto a tenere unita la coppia e non è un organo utile alla generazione, perché sta fuori dal condotto del maschio, anzi del tutto fuori dal suo corpo.",
+      "locked": true
+    },
+    {
+      "id": "P17",
+      "text": "A che cosa servisse davvero quel braccio si chiarì più di due millenni dopo, e passando per un altro errore. Nel 1829 Georges Cuvier descrisse come verme parassita di un genere nuovo, con il nome di *Hectocotylus octopodis*, un organo trovato su un polpo. Gli esemplari li aveva raccolti a Nizza Laurillard, conservatore al Muséum, e venivano dal polpo detto «granuleux», non da quello comune. La differenza spiega l'equivoco. Nel polpo comune il braccio resta attaccato al maschio; in quello di Nizza si stacca e rimane nella femmina, e un braccio trovato così, senza il suo proprietario, fu preso per un animale a sé. Fra il 1851 e il 1856 altri zoologi, da ultimo Japetus Steenstrup con una monografia, riconobbero nel presunto parassita il braccio riproduttivo del maschio. Serviva proprio alla generazione: la funzione che i pescatori gli attribuivano e che Aristotele aveva negato.",
+      "locked": true
+    },
+    {
+      "id": "P18",
+      "text": "Sulle api Aristotele fu ancora più prudente. Il passo è quello dell'indirizzo da cui siamo partiti. Dopo aver discusso come si riproducano, scrive: «i fatti però non sono ancora stati abbastanza accertati; se mai lo saranno, bisognerà dar credito all'osservazione più che alle teorie, e alle teorie solo se ciò che affermano concorda con i fatti osservati».[^8] È una regola di metodo, dichiarata a proposito degli animali.",
+      "locked": true
+    },
+    {
+      "id": "P19",
+      "text": "Accanto agli animali, il corpus contiene la fisica. Nel libro IV della *Fisica*, al capitolo 8, Aristotele distingue il moto naturale dal moto violento e stabilisce una legge della caduta: la velocità con cui un corpo affonda in un mezzo è proporzionale al suo peso e inversamente proporzionale alla densità del mezzo. Ragiona per rapporti, con grandezze indicate da lettere ed esempi come il doppio, ma senza equazioni e senza misure. Tradotta in quei rapporti, la legge vuol dire che un corpo due volte più pesante cade due volte più in fretta, e che un corpo che affonda scende nell'acqua più adagio che nell'aria.\n\nDa qui il ragionamento sul vuoto. Se nell'aria, meno densa dell'acqua, il corpo scende più in fretta, che cosa succede quando la densità del mezzo è nulla? O la velocità diventa infinita, e allora non sta più in nessun rapporto con quella nell'aria o nell'acqua; oppure tutti i corpi cadono alla stessa velocità, e allora il peso, che secondo la legge decide della caduta, non conta più. Per Aristotele né l'una né l'altra cosa è possibile. A portare fin lì è stata l'ipotesi del vuoto, e perciò è l'ipotesi che va respinta: il capitolo si chiude con la conclusione che «non esiste un vuoto separato».[^9] Anche questa è una pagina sua, come quella sul polpo.",
+      "locked": true
+    },
+    {
+      "id": "P20",
+      "text": "Torniamo al caso di prima, il corpo che affonda in un fluido come l'acqua o l'aria. È per quel caso che nel 2015 il fisico Carlo Rovelli ha riletto la legge con gli strumenti della meccanica moderna. All'inizio il corpo accelera; poi la sua velocità diventa costante. Per questo secondo tratto, sostiene Rovelli, la legge di Aristotele è un'approssimazione valida della meccanica newtoniana; a isolare il primo, quello dell'accelerazione, fu Galileo. Ciò che mancava ad Aristotele, nella sua lettura, erano la formulazione matematica, il principio di Archimede, cioè la spinta verso l'alto che un fluido esercita su ciò che vi è immerso, e la legge dell'accelerazione.[^10] È l'interpretazione di un fisico teorico, e fra gli storici della scienza non è un consenso.",
+      "locked": true
+    },
+    {
+      "id": "P21",
+      "text": "## Il meteco del Liceo",
+      "locked": true
+    },
+    {
+      "id": "P22",
+      "text": "Nel 343 Filippo II di Macedonia chiamò Aristotele a Pella, come precettore del figlio Alessandro, che aveva tredici anni. Di questo incarico le fonti antiche dicono poco e tardi: Plutarco scrive circa quattro secoli dopo e idealizza il rapporto fra il filosofo e il futuro conquistatore. La durata si ricostruisce in due o tre anni, fino ai quindici anni del ragazzo; alcuni la allungano fino a otto.",
+      "locked": true
+    },
+    {
+      "id": "P23",
+      "text": "Nel 335 Aristotele tornò ad Atene. Non vi era cittadino: era un meteco, uno straniero residente, e come tale non poteva acquistare immobili in città. La scuola nacque in uno spazio pubblico, presso il ginnasio dedicato ad Apollo Licio, da cui il nome di Liceo; i suoi membri furono chiamati Peripatetici. Lì, fino al 323, Aristotele organizzò con loro ricerche collettive e una biblioteca. Come fosse organizzata la scuola all'interno, e quanto fosse grande la biblioteca, si sa solo da testimonianze tarde.[^11]",
+      "locked": true
+    },
+    {
+      "id": "P24",
+      "text": "Una di quelle ricerche fu un catalogo nel senso più letterale: le costituzioni delle città greche. Diogene Laerzio ne conta 158. Ne resta una sola, la *Costituzione degli Ateniesi*, letta su un papiro egiziano che il British Museum acquisì nel 1890 e che Frederic G. Kenyon pubblicò nel gennaio del 1891.[^12] Alcuni studiosi attribuiscono la stesura materiale del testo a un allievo del Liceo, sotto la supervisione di Aristotele.",
+      "locked": true
+    },
+    {
+      "id": "P25",
+      "text": "Alla città greca è dedicato anche un trattato in cui il pensiero è suo nel senso pieno, la *Politica*. Il libro I parte dalla casa, di cui la città è composta, e chiede chi vi comanda, chi vi obbedisce e perché. È qui che Aristotele teorizza lo schiavo «per natura», privo di una facoltà deliberativa propria. Della donna scrive che quella facoltà la possiede, ma «senza autorità», *akuron*.[^13] Con quella distinzione spiega perché nella casa si comandi allo schiavo in un modo e alla donna in un altro. Sono tesi scritte dentro la polis del IV secolo a.C., e le scrive lo stesso Aristotele che osserva il polpo e vuole dati più sicuri sulle api.",
+      "locked": true
+    },
+    {
+      "id": "P26",
+      "text": "## Il testamento e la cantina",
+      "locked": true
+    },
+    {
+      "id": "P27",
+      "text": "Nel 323 Alessandro morì a Babilonia. Ad Atene Aristotele fu accusato di empietà, *asebeia*. Le fonti tarde non concordano sul nome: secondo Diogene Laerzio l'accusatore fu Eurimedonte, lo ierofante, oppure, secondo Favorino che lui stesso cita, Demofilo; Ateneo mette insieme i due nomi e fa di Demofilo l'accusatore, su istigazione di Eurimedonte. Aristotele lasciò la città per Calcide, nell'isola di Eubea, e lì morì di cause naturali l'anno dopo, nel 322. Aveva sessantadue anni, o sessantatré secondo Diogene Laerzio.",
+      "locked": true
+    },
+    {
+      "id": "P28",
+      "text": "Della sua fine abbiamo un documento: il testamento, che Diogene Laerzio trascrive e che la maggior parte degli studiosi ritiene autentico, anche se ci è arrivato in una copia di oltre cinque secoli dopo, con possibili alterazioni minori.[^14] È un testo che si occupa di persone. Dispone di Erpillide, la compagna di Aristotele, e dei due figli: Pizia, che ha il nome della donna sposata negli anni di Asso e di Lesbo, e Nicomaco, che ha quello del nonno medico. Esecutore è nominato Antipatro. Fra i tutori c'è Teofrasto: era stato con Aristotele a Mitilene, e qui non gli viene affidata una ricerca, ma una famiglia. Fra le persone di cui il testamento dispone ci sono anche gli schiavi, e alcuni vengono liberati.\n\nDei libri, invece, nessuna parola. Il testo che Diogene Laerzio riporta, lui che altrove trascrive il catalogo delle opere, non menziona né quelli né la biblioteca. Il silenzio non prova che i libri andassero a Teofrasto, e non prova il contrario.",
+      "locked": true
+    },
+    {
+      "id": "P29",
+      "text": "Eppure ai libri era affidato ciò che del lavoro del Liceo poteva durare: le lezioni, le bozze, le raccolte di ricerca che Aristotele non aveva preparato per i lettori, e che un giorno le università avrebbero letto come testi d'autorità. La loro sorte la racconta un geografo, circa tre secoli dopo. Nel libro XIII della *Geografia* Strabone scrive che la biblioteca di Aristotele passò a Teofrasto, e da Teofrasto a Neleo di Scepsi. Gli eredi di Neleo la nascosero in una cantina sotto terra, per sottrarla ai re di Pergamo, e lì i rotoli si guastarono per l'umidità e le tarme. Più tardi li comprò un bibliofilo, Apellicone di Teo. Il generale romano Silla, che nell'86 a.C. aveva preso Atene, si impadronì della biblioteca di Apellicone e la portò a Roma. Lì, scrive Strabone, ebbero accesso a quei libri il grammatico Tirannione e alcuni librai, di cui non fa il nome.",
+      "locked": true
+    },
+    {
+      "id": "P30",
+      "text": "Plutarco, nella *Vita di Silla*, racconta la stessa vicenda e aggiunge due cose. La prima è una data: Silla prese la biblioteca di Apellicone nell'84, al ritorno da Efeso, due anni dopo la presa di Atene, e la portò in Italia solo dopo. La seconda è un nome: Tirannione fornì copie ad Andronico di Rodi, che le pubblicò e compilò i cataloghi. In Strabone Andronico non compare. Il racconto ha tratti da romanzo, e sul suo peso gli studiosi moderni non sono d'accordo. Jonathan Barnes, nel 1997, ha criticato il mito di un'edizione romana unica, da cui il corpus sarebbe stato salvato. Oliver Primavesi, nel 2007, ha rivalutato su base filologica l'importanza del ritrovamento di Scepsi e dell'ordinamento di Andronico per la forma che il corpus ha preso.[^15]",
+      "locked": true
+    },
+    {
+      "id": "P31",
+      "text": "Ad Andronico la ricostruzione tradizionale, quella che Barnes mette in dubbio, attribuisce molto: nel I secolo a.C. avrebbe ordinato i trattati e dato loro una forma, dei titoli e una sequenza stabili. Fra quei trattati c'erano gli scritti che Aristotele chiamava «filosofia prima» o «sapienza». Nell'ordinamento stavano dopo i libri di fisica, e l'etichetta diceva dove: *ta meta ta physika*, «le cose dopo la fisica». Da quell'indicazione di posto viene il titolo *Metafisica*. Se a darla sia stato Andronico, però, è a sua volta discusso. Il suo catalogo non ci è arrivato, e fin dove arrivasse il suo intervento resta aperto.[^16]",
+      "locked": true
+    },
+    {
+      "id": "P32",
+      "text": "Nello stesso secolo i dialoghi che Aristotele aveva pubblicato circolavano ancora. Cicerone li lesse e ne lodò lo stile come un fiume d'oro, *flumen orationis aureum*.[^17] Si sono conservati invece gli appunti della scuola, nell'ordine che, secondo la ricostruzione più accolta, un editore diede loro più di due secoli dopo la morte dell'autore.",
+      "locked": true
+    },
+    {
+      "id": "P33",
+      "text": "## Da Afrodisia a Cordova",
+      "locked": true
+    },
+    {
+      "id": "P34",
+      "text": "Chiunque li avesse messi in ordine, verso il 200 d.C. i trattati erano un corpus da leggere e da spiegare. Alessandro di Afrodisia, che l'antichità chiamò «il Commentatore», e dopo di lui i commentatori neoplatonici ne fecero l'oggetto di un'esegesi sistematica. Un commento è un libro che accompagna un altro libro e lo spiega. Di molti di quei commenti rimane solo una parte, o una traduzione araba.",
+      "locked": true
+    },
+    {
+      "id": "P35",
+      "text": "Intanto il testo greco veniva copiato. A Bisanzio la tradizione manoscritta di Aristotele non si interruppe mai. Fra il IX e il X secolo i testi furono trascritti dalla vecchia scrittura maiuscola nella nuova minuscola, e da quella stagione vengono i codici fondamentali che possediamo: il *Vindobonensis phil. gr. 100*, della metà del IX secolo, oggi a Vienna, e il *Parisinus gr. 1853*, del X, a Parigi.[^18] Delle copie più antiche in maiuscola restano soltanto rari frammenti. La sopravvivenza del testo greco non dipese dalle traduzioni arabe.",
+      "locked": true
+    },
+    {
+      "id": "P36",
+      "text": "Le traduzioni arabe aprirono al testo una seconda via. Fra l'VIII e il X secolo, a Baghdad, un movimento di traduzione avviato già sotto il califfo al-Mansur, e sostenuto da committenti dell'élite, portò Aristotele dal greco in siriaco e in arabo. Hunayn ibn Ishaq, un medico cristiano nestoriano che tradusse soprattutto Galeno, ne fece versioni siriache; le principali traduzioni arabe sono di suo figlio, Ishaq ibn Hunayn. Fra le opere che passarono in arabo c'era la *Fisica*. L'accademia di traduttori dal greco che si è voluta vedere nella Casa della Sapienza di Baghdad, la *Bayt al-Hikma*, per Dimitri Gutas è un mito: era una biblioteca di corte, legata soprattutto ai testi persiani.[^19]",
+      "locked": true
+    },
+    {
+      "id": "P37",
+      "text": "Su quei testi lavorarono i filosofi del mondo islamico. Fra il X e il XII secolo al-Farabi, Avicenna e Averroè, Ibn Rushd, di Cordova (1126-1198), commentarono Aristotele e lo rielaborarono. Lungo la via siriaco-araba viaggiavano così il testo tradotto, i commenti che lo spiegavano e opere nuove, scritte a partire da lui. Lungo la via greca viaggiava il testo nella lingua in cui era stato scritto, con i commenti dei greci.",
+      "locked": true
+    },
+    {
+      "id": "P38",
+      "text": "In latino, nello stesso tempo, di Aristotele si leggeva quasi soltanto la *logica vetus*, la «logica vecchia»: le *Categorie* e il *De interpretatione*, tradotti e commentati da Boezio (480-524 circa). Boezio si era proposto di tradurre tutto Aristotele e tutto Platone, e ne portò a termine solo una parte.",
+      "locked": true
+    },
+    {
+      "id": "P39",
+      "text": "## Il ritorno in latino",
+      "locked": true
+    },
+    {
+      "id": "P40",
+      "text": "Nel XII secolo le due vie arrivano in latino, e la *Fisica* le percorre tutte e due. Dal greco la tradusse direttamente Giacomo da Venezia, attivo fra il 1125 e il 1154 circa, insieme ad altri trattati, fra cui i primi libri della *Metafisica*. Della sua vita si sa pochissimo.",
+      "locked": true
+    },
+    {
+      "id": "P41",
+      "text": "Dall'arabo la tradusse a Toledo, nella seconda metà del secolo, Gerardo da Cremona, morto nel 1187. Un lettore latino poteva così avere la *Fisica* in due versioni: quella di Giacomo, fatta sul greco, e quella di Gerardo, che del greco era già la traduzione di una traduzione. Da Toledo passarono in latino anche le opere dei filosofi che su Aristotele avevano lavorato. Gerardo tradusse testi di al-Farabi; Domenico Gundisalvo, con collaboratori come Avendauth, trattati di al-Farabi e di Avicenna, e nessuna opera di Aristotele. Mancavano ancora i commenti di Averroè.",
+      "locked": true
+    },
+    {
+      "id": "P42",
+      "text": "Nel XIII secolo Michele Scoto ed Ermanno Alemanno tradussero i commenti di Averroè. Circa trent'anni dopo la sua morte quei commenti circolavano nelle università, e Averroè divenne per i latini «il Commentatore»: il titolo che circa mille anni prima era stato di Alessandro di Afrodisia.",
+      "locked": true
+    },
+    {
+      "id": "P43",
+      "text": "Poi venne Guglielmo di Moerbeke (1215-1286 circa). Tradusse o rivide direttamente dal greco quasi l'intero corpus, servendosi anche delle versioni di Giacomo da Venezia, corrette sui manoscritti greci; e per la prima volta portò in latino la *Politica*.[^20] È il trattato che nel libro I parte dalla casa e da chi vi comanda: con il resto dell'opera diventavano leggibili in latino anche le pagine sullo schiavo «per natura» e sulla donna, con la sua facoltà deliberativa «senza autorità».",
+      "locked": true
+    },
+    {
+      "id": "P44",
+      "text": "## Vietato, poi obbligatorio",
+      "locked": true
+    },
+    {
+      "id": "P45",
+      "text": "Quei libri, appena arrivati, a Parigi furono proibiti. Il nome che ricorre nei documenti è *libri naturales*, i libri di filosofia naturale: la *Fisica* e le altre opere sulla natura, alcune delle quali le traduzioni del XII secolo avevano appena portato in latino. Nel 1210 un sinodo provinciale riunito a Parigi sotto l'arcivescovo di Sens vietò di leggere, in pubblico o in privato, i *libri naturales* di Aristotele e i loro commenti, sotto pena di scomunica. Il divieto valeva per Parigi: altrove, per esempio a Tolosa, i testi continuarono a circolare.",
+      "locked": true
+    },
+    {
+      "id": "P46",
+      "text": "Cinque anni dopo, nell'agosto del 1215, il legato papale Roberto di Courçon diede statuti all'università. Vi distingueva con precisione. I trattati di logica di Aristotele, vecchia e nuova, si leggevano nei corsi ordinari; l'*Etica* nei giorni festivi. La *Metafisica* e la filosofia naturale no: «I libri di Aristotele sulla Metafisica o sulla Filosofia naturale, o i compendi di queste opere, non siano letti».[^21] Negli anni seguenti il divieto fu rispettato solo in parte.",
+      "locked": true
+    },
+    {
+      "id": "P47",
+      "text": "Il 13 aprile 1231 papa Gregorio IX, con la bolla *Parens scientiarum*, mantenne la sospensione dei *libri naturales* finché non fossero stati esaminati e «purgati da ogni sospetto di errore». La commissione incaricata di purgarli non portò a termine una revisione formale.",
+      "locked": true
+    },
+    {
+      "id": "P48",
+      "text": "Ventiquattro anni dopo, quei libri erano obbligatori. Leggiamo l'atto. Gli statuti della Facoltà delle Arti di Parigi, del 19 marzo 1255, prescrissero la lettura di quasi tutte le opere note di Aristotele: la *Fisica* e la *Metafisica*, vietate quarant'anni prima, il *De anima*, l'*Etica*.[^22] Secondo lo storico Dag Nikolaus Hasse, da allora i commenti di Averroè diventarono la principale letteratura secondaria dell'università. Gli statuti valevano per la facoltà parigina, ma divennero un modello per molte università europee.",
+      "locked": true
+    },
+    {
+      "id": "P49",
+      "text": "Tommaso d'Aquino (1225-1274), fra il 1267 e il 1273, scrisse dodici commenti alle sue opere principali, e nella scolastica Aristotele divenne «il Filosofo». Tommaso sosteneva l'armonia fra la ragione filosofica e la fede, e combatteva la tesi di Averroè dell'intelletto unico per tutti gli uomini. In un commento a Boezio scrive che se nelle parole dei filosofi si trova qualcosa di contrario alla fede, «questa non è filosofia ma un abuso della filosofia, dovuto a un difetto della ragione».[^23]",
+      "locked": true
+    },
+    {
+      "id": "P50",
+      "text": "Per un libro, almeno, Tommaso arrivò a separare ciò che era di Aristotele da ciò che non lo era. Nel 1268 Moerbeke tradusse dal greco gli *Elementi di teologia* del filosofo neoplatonico Proclo, e grazie a quella traduzione Tommaso riconobbe che il *Liber de causis*, che circolava come opera di Aristotele, non era suo.",
+      "locked": true
+    },
+    {
+      "id": "P51",
+      "text": "La sintesi di Tommaso non fu accolta in pace. Il 7 marzo 1277, tre anni dopo la sua morte, il vescovo di Parigi Étienne Tempier condannò 219 proposizioni. L'elenco colpiva anzitutto l'aristotelismo radicale: non era una condanna dell'insegnamento di Tommaso, anche se alcune proposizioni sembrano toccare tesi sue. Sembra che a Parigi si preparasse anche una censura esplicita contro di lui, finché autorità superiori non la fermarono. A Oxford invece, più tardi nello stesso mese, l'arcivescovo di Canterbury Robert Kilwardby condannò una serie di tesi, e fra queste due che erano centrali in Tommaso, le stesse che la censura parigina avrebbe preso di mira. Una riguardava i viventi: in un uomo c'è una sola forma, l'anima, e non più forme sovrapposte. L'altra diceva che la materia, presa da sola, non è ancora nessuna cosa determinata, ma soltanto la possibilità di diventarlo.\n\nPer chi a Parigi insegnava Tommaso, il chiarimento arrivò nel 1325, due anni dopo la sua canonizzazione: le condanne del 1277, dichiarò il vescovo, non si applicavano al suo insegnamento. Precisò però che questo non valeva come approvazione.[^24]",
+      "locked": true
+    },
+    {
+      "id": "P52",
+      "text": "## Le stamperie e il bersaglio",
+      "locked": true
+    },
+    {
+      "id": "P53",
+      "text": "Nelle università, cattoliche e protestanti, Aristotele restò materia d'insegnamento ben oltre il Medioevo. Fra il 1500 e il 1650, secondo lo storico David Lines, furono scritti più commenti latini alle sue opere che nell'intero millennio precedente. A lezione lo si leggeva soprattutto in traduzione latina, e solo di rado in greco, benché il testo greco fosse ormai stampato: Aldo Manuzio lo aveva pubblicato in cinque volumi fra il 1495 e il 1498, senza la *Retorica* e la *Poetica*, e un'edizione greca completa uscì a Basilea nel 1531.[^25] Cambiavano intanto i libri in cui lo si trovava. A Lione, nel corso del Cinquecento, dai commentari accompagnati da Averroè si passò ai tascabili degli umanisti, e alla fine del secolo ai gesuiti di Coimbra, i Conimbricensi.[^26] Nel primo Seicento Aristotele era ancora un autore su cui si faceva lezione.",
+      "locked": true
+    },
+    {
+      "id": "P54",
+      "text": "Nel 1638 uscirono i *Discorsi e dimostrazioni matematiche intorno a due nuove scienze* di Galileo Galilei. Sono un dialogo, scritto in polemica con gli aristotelici del suo tempo, e il testo che vi viene confutato è un passo preciso: il capitolo 8 del libro IV della *Fisica*, con la velocità di caduta legata al peso e il vuoto negato.[^27] Con un esperimento mentale su due corpi e con lo studio del moto accelerato, Galileo mostra che corpi della medesima materia cadono quasi insieme, e che nel vuoto il moto non sarebbe istantaneo.\n\nLa confutazione riguarda quel passo, non tutto Aristotele. Il trattato che lo contiene era stato vietato a Parigi nel 1210 e prescritto nel 1255; quando uscirono i *Discorsi*, nelle università Aristotele si insegnava e si commentava ancora, per lo più in latino.",
+      "locked": true
+    },
+    {
+      "id": "P55",
+      "text": "## Cronologia",
+      "locked": true
+    },
+    {
+      "id": "P56",
+      "text": "- **384 a.C.** Nascita a Stagira.\n- **367-347 a.C. circa** Nell'Accademia di Platone, ad Atene.\n- **347-343 a.C. circa** Asso e Lesbo (ricostruzione).\n- **343 a.C.** Chiamata a Pella come precettore di Alessandro.\n- **335-323 a.C.** Il Liceo ad Atene.\n- **322 a.C.** Morte a Calcide.\n- **86 a.C.** Silla prende Atene.\n- **84 a.C.** Silla si impadronisce della biblioteca di Apellicone, poi portata a Roma (secondo Plutarco).\n- **I secolo a.C.** Andronico di Rodi ordina i trattati (ricostruzione).\n- **200 d.C. circa** Alessandro di Afrodisia.\n- **VIII-X secolo** Traduzioni dal greco in siriaco e in arabo a Baghdad.\n- **IX-X secolo** Codici bizantini in minuscola.\n- **XII secolo** Giacomo da Venezia; Gerardo da Cremona e Domenico Gundisalvo a Toledo.\n- **1210, 1215, 1231** Divieti e sospensione a Parigi.\n- **1255** Gli statuti della Facoltà delle Arti di Parigi rendono obbligatorio Aristotele.\n- **1267-1273** I dodici commenti di Tommaso d'Aquino.\n- **1268** Moerbeke traduce Proclo; il *Liber de causis* riconosciuto non aristotelico.\n- **1277** Condanne di Tempier a Parigi e di Kilwardby a Oxford.\n- **1495-1498** Edizione greca di Aldo Manuzio.\n- **1638** I *Discorsi* di Galileo.\n- **1831** Edizione di Immanuel Bekker per l'Accademia prussiana.",
+      "locked": true
+    },
+    {
+      "id": "P57",
+      "text": "[^1]: Immanuel Bekker (a cura di), *Aristotelis Opera edidit Academia Regia Borussica*, Berlino 1831, voll. I-II. La paginazione indica la pagina, la colonna (a o b) e la riga.",
+      "locked": true
+    },
+    {
+      "id": "P58",
+      "text": "[^2]: Christopher Shields, «Aristotle», *Stanford Encyclopedia of Philosophy*, rev. 2020, § 2.",
+      "locked": true
+    },
+    {
+      "id": "P59",
+      "text": "[^3]: Diogene Laerzio, *Vite e dottrine dei filosofi illustri*, V.22-27; Shields 2020. I cataloghi antichi non danno lo stesso conteggio: fra 141 e 146 titoli in Diogene Laerzio, altre cifre in Esichio e in Tolomeo al-Gharib.",
+      "locked": true
+    },
+    {
+      "id": "P60",
+      "text": "[^4]: Strabone scrive fra il I secolo a.C. e il I d.C., Plutarco fra il I e il II secolo d.C. Fra i biografi ellenistici perduti, più vicini ai fatti, ci sono Ermippo e Apollodoro.",
+      "locked": true
+    },
+    {
+      "id": "P61",
+      "text": "[^5]: *Etica Nicomachea* I.6, 1096a28; *Metafisica* I.9, 991a8-19 e 991b3-9; Shields 2020, §§ 5, 9 e 11. In *Fisica* II.2, 193b35-194a12, la critica è un'altra: chi sostiene le Idee separa nella definizione enti fisici, come la carne o l'osso, che non si definiscono senza materia e movimento.",
+      "locked": true
+    },
+    {
+      "id": "P62",
+      "text": "[^6]: D'Arcy Wentworth Thompson, *Historia Animalium*, Oxford 1910, prefazione e note; Armand Marie Leroi, *The Lagoon. How Aristotle Invented Science*, Londra 2014.",
+      "locked": true
+    },
+    {
+      "id": "P63",
+      "text": "[^7]: *Historia animalium* IV.1, 524a; V.6, 541b; V.12, 544a. *De generatione animalium* I.15, 720b32-36. Il braccio è oggi chiamato ectocotile. Per Cuvier: «Mémoire sur un ver parasite d'un nouveau genre (*Hectocotylus octopodis*)», *Annales des sciences naturelles* 18 (1829), pp. 147-156; Laurillard, Nizza e il polpo «granuleux» alle pp. 149-150, Delle Chiaje a p. 156.",
+      "locked": true
+    },
+    {
+      "id": "P64",
+      "text": "[^8]: *De generatione animalium* III.10, 760b27-33. La resa italiana è nostra.",
+      "locked": true
+    },
+    {
+      "id": "P65",
+      "text": "[^9]: *Fisica* IV.8, 214b12-216b21, in particolare 215a25-216b21; i rapporti con il doppio sono a 215b6-10; la distinzione fra moto naturale e moto violento torna in VIII.4, 254b10. La frase finale, 216b20-21, è resa in italiano dalla traduzione inglese di R. P. Hardie e R. K. Gaye (1930); non va confusa con la conclusione del capitolo 9, a 217b20.",
+      "locked": true
+    },
+    {
+      "id": "P66",
+      "text": "[^10]: Carlo Rovelli, «Aristotle's Physics: A Physicist's Look», Aix-Marseille Université e CNRS, 2014-2015.",
+      "locked": true
+    },
+    {
+      "id": "P67",
+      "text": "[^11]: Shields 2020, § 1; Carlo Natali, *Aristotle. His Life and School*, a cura di D. S. Hutchinson, Princeton 2013.",
+      "locked": true
+    },
+    {
+      "id": "P68",
+      "text": "[^12]: Diogene Laerzio V.27. Il papiro è il British Museum Papyrus 131; Frederic G. Kenyon, *Aristotle on the Constitution of Athens*, Londra 1891.",
+      "locked": true
+    },
+    {
+      "id": "P69",
+      "text": "[^13]: *Politica* I.5, 1254b, e I.13, 1260a12-14.",
+      "locked": true
+    },
+    {
+      "id": "P70",
+      "text": "[^14]: Diogene Laerzio V.11-16.",
+      "locked": true
+    },
+    {
+      "id": "P71",
+      "text": "[^15]: Strabone, *Geografia* XIII.1.54; Plutarco, *Silla* 26. Jonathan Barnes, «Roman Aristotle», in *Philosophia Togata II*, Oxford 1997, pp. 1-69; Oliver Primavesi, «Ein Blick in den Stollen von Skepsis», *Philologus* 151 (2007).",
+      "locked": true
+    },
+    {
+      "id": "P72",
+      "text": "[^16]: Il catalogo di Andronico, i *pinakes*, è perduto. Sull'ordinamento e sul titolo, S. Marc Cohen e C. D. C. Reeve, «Aristotle's Metaphysics», *Stanford Encyclopedia of Philosophy*, 2021, introduzione e § 1. La ricostruzione tradizionale è criticata in Barnes 1997; un riassunto del ruolo attribuito ad Andronico in Coline Silvestre, *Les éditions d'Aristote à Lyon dans la seconde moitié du XVIe siècle*, Enssib 2014, pp. 12-14.",
+      "locked": true
+    },
+    {
+      "id": "P73",
+      "text": "[^17]: Cicerone, *Academica Priora* (*Lucullus*) 38.119. Cicerone scrive circa 275 anni dopo la morte di Aristotele.",
+      "locked": true
+    },
+    {
+      "id": "P74",
+      "text": "[^18]: Nelle edizioni critiche i due codici sono indicati con le sigle *J* (Vienna, Österreichische Nationalbibliothek) ed *E* (Parigi, Bibliothèque nationale de France).",
+      "locked": true
+    },
+    {
+      "id": "P75",
+      "text": "[^19]: Dimitri Gutas, *Greek Thought, Arabic Culture. The Graeco-Arabic Translation Movement in Baghdad and Early Abbasid Society*, Londra 1998.",
+      "locked": true
+    },
+    {
+      "id": "P76",
+      "text": "[^20]: Bernard G. Dod, «Aristoteles latinus», in *The Cambridge History of Later Medieval Philosophy*, a cura di N. Kretzmann et al., Cambridge 1982, pp. 45-79. Per la traduzione di Proclo del 1268, Dag Nikolaus Hasse, «Influence of Arabic and Islamic Philosophy on the Latin West», *Stanford Encyclopedia of Philosophy*, rev. 2025, § 6.",
+      "locked": true
+    },
+    {
+      "id": "P77",
+      "text": "[^21]: *Chartularium Universitatis Parisiensis*, vol. 1, n. 20, p. 78. La resa italiana è condotta sulla traduzione inglese della University of Pennsylvania, *Translations and Reprints*, vol. 2, n. 3 (1897). Il divieto del 1210 è nel *Chartularium*, vol. 1, n. 11; la bolla del 1231, ivi, n. 79.",
+      "locked": true
+    },
+    {
+      "id": "P78",
+      "text": "[^22]: *Chartularium Universitatis Parisiensis*, vol. 1, n. 246; Hasse 2025, § 1.",
+      "locked": true
+    },
+    {
+      "id": "P79",
+      "text": "[^23]: Tommaso d'Aquino, commento al *De trinitate* di Boezio, 2.3c, citato da Robert Pasnau, «Thomas Aquinas», *Stanford Encyclopedia of Philosophy*, 2022, § 1.2. La resa italiana è dalla traduzione inglese di Pasnau.",
+      "locked": true
+    },
+    {
+      "id": "P80",
+      "text": "[^24]: Pasnau 2022, § 9; Hasse 2025, § 4.1.",
+      "locked": true
+    },
+    {
+      "id": "P81",
+      "text": "[^25]: Aldo stampò in greco la *Retorica* e la *Poetica* nel 1508, nei *Rhetores Graeci*. L'edizione di Basilea del 1531, stampata da Johann Bebel, fu curata da Erasmo da Rotterdam e Simon Grynaeus; Silvestre 2014, p. 84, la registra come edizione di Erasmo.",
+      "locked": true
+    },
+    {
+      "id": "P82",
+      "text": "[^26]: David A. Lines, «Aristotelianism in the Renaissance», *Stanford Encyclopedia of Philosophy*, 2024; Silvestre 2014. A Lione le edizioni aristoteliche sono 88 nel 1496-1549 e 125 nel 1550-1600; i dati di dettaglio riguardano Lione, confrontata con Venezia e Parigi.",
+      "locked": true
+    },
+    {
+      "id": "P83",
+      "text": "[^27]: Galileo Galilei, *Discorsi e dimostrazioni matematiche intorno a due nuove scienze*, Leida 1638, giornata prima e giornata terza; trad. inglese di Henry Crew e Alfonso de Salvio, New York 1914, pp. 61-75.",
+      "locked": true
+    }
+  ],
+  "findings": {
+    "R-01": {
+      "id": "R-01",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P07",
+        "P28",
+        "P29"
+      ],
+      "quote": "Aristotele è stato letto e commentato per quasi due millenni.",
+      "problem": "La chiusa annuncia la svolta universitaria prima che si capisca come questa dipenda dal tipo di testi appena descritto. Alla morte di Aristotele, il passaggio a biblioteche, copie e traduzioni può sembrare l'inizio di un secondo saggio.",
+      "fix": "Rendere riconoscibile già qui la domanda che lega il destino degli scritti alla loro autorità, e riprenderla al passaggio dal testamento alla sorte dei libri indicando che cosa del lavoro del Liceo viene trasmesso. Preservare la sorpresa che gli scritti sopravvissuti provengano soprattutto dalla scuola e l'anticipazione degli statuti.",
+      "status": "closed",
+      "review_section": "1. **Dove:** «L’indirizzo», ultimo paragrafo, «Aristotele è stato letto e commentato per quasi due millenni.»  \n   **Gravità:** alta  \n   **Problema per il lettore:** La chiusa annuncia la svolta universitaria prima che si capisca come questa dipenda dal tipo di testi appena descritto. Alla morte di Aristotele, il passaggio a biblioteche, copie e traduzioni può sembrare l’inizio di un secondo saggio.  \n   **Azione proposta:** Rendere riconoscibile già qui la domanda che lega il destino degli scritti alla loro autorità. Riprenderla al passaggio dal testamento alla sorte dei libri, indicando che cosa del lavoro del Liceo viene trasmesso.  \n   **Da preservare:** La sorpresa che gli scritti sopravvissuti provengano soprattutto dalla scuola e l’anticipazione degli statuti.",
+      "closed_in": 1
+    },
+    "R-02": {
+      "id": "R-02",
+      "class": "reader",
+      "claim_ids": [
+        "C38"
+      ],
+      "paragraphs": [
+        "P51"
+      ],
+      "quote": "La sintesi di Tommaso non fu accolta in pace.",
+      "problem": "«Unità della forma sostanziale» e «materia prima come pura potenza» arrivano senza una funzione comprensibile nel racconto. Fra Parigi, Oxford e il chiarimento del 1325, si rischia di leggere la condanna di singole proposizioni come una condanna generale dell'insegnamento di Tommaso.",
+      "fix": "Tenere nel corpo la portata dei diversi interventi e il loro effetto sull'insegnamento, spostando in nota i nomi delle tesi e spiegando in termini concreti l'eventuale tesi necessaria per capire la controversia. Preservare il carattere ancora controverso della ricezione di Aristotele dopo il 1255 e la cautela sull'ipotesi di una censura esplicita di Tommaso.",
+      "status": "closed",
+      "review_section": "2. **Dove:** «Vietato, poi obbligatorio», ultimo paragrafo, «La sintesi di Tommaso non fu accolta in pace.»  \n   **Gravità:** alta  \n   **Problema per il lettore:** «Unità della forma sostanziale» e «materia prima come pura potenza» arrivano senza una funzione comprensibile nel racconto. Fra Parigi, Oxford e il chiarimento del 1325, si rischia di leggere la condanna di singole proposizioni come una condanna generale dell’insegnamento di Tommaso.  \n   **Azione proposta:** Tenere nel corpo la portata dei diversi interventi e il loro effetto sull’insegnamento. Spostare in nota i nomi delle tesi e spiegare in termini concreti l’eventuale tesi necessaria per capire la controversia.  \n   **Da preservare:** Il carattere ancora controverso della ricezione di Aristotele dopo il 1255 e la cautela sull’ipotesi di una censura esplicita di Tommaso.",
+      "closed_in": 1
+    },
+    "R-03": {
+      "id": "R-03",
+      "class": "reader",
+      "claim_ids": [
+        "C13"
+      ],
+      "paragraphs": [
+        "P06"
+      ],
+      "quote": "Anche la perdita ha le sue cifre",
+      "problem": "I 146 titoli, le 445.270 righe, i circa 31 trattati e la stima di duecento opere invitano a fare un calcolo che il paragrafo stesso dichiara impossibile. La distinzione fra opere pubblicate e materiali di scuola si allontana proprio quando comincia a incuriosire.",
+      "fix": "Tenere nel corpo la differenza fra le unità dei conteggi e trasferire in nota le cifre necessarie a documentarla. Preservare l'impossibilità di ricavare una percentuale delle opere perdute.",
+      "status": "closed",
+      "review_section": "3. **Dove:** «L’indirizzo», quarto paragrafo, «Anche la perdita ha le sue cifre».  \n   **Gravità:** media  \n   **Problema per il lettore:** I 146 titoli, le 445.270 righe, i circa 31 trattati e la stima di duecento opere invitano a fare un calcolo che il paragrafo stesso dichiara impossibile. La distinzione fra opere pubblicate e materiali di scuola si allontana proprio quando comincia a incuriosire.  \n   **Azione proposta:** Tenere nel corpo la differenza fra le unità dei conteggi e trasferire in nota le cifre necessarie a documentarla.  \n   **Da preservare:** L’impossibilità di ricavare una percentuale delle opere perdute.",
+      "closed_in": 1
+    },
+    "R-04": {
+      "id": "R-04",
+      "class": "reader",
+      "claim_ids": [
+        "C03"
+      ],
+      "paragraphs": [
+        "P12"
+      ],
+      "quote": "I punti sono tre.",
+      "problem": "«Forma del Bene», «Idee» e «dualismo platonico» entrano quasi insieme. Chi incontra Platone per la prima volta in questo capitolo fatica a capire a quale problema risponda Aristotele, anche se riesce a seguire l'elenco.",
+      "fix": "Dare il maggior rilievo alla questione del cambiamento o a quella dei viventi, collegandola alle osservazioni di Lesbo, e ridurre le altre divergenze a quanto serve per orientarsi. Preservare il fatto che la distanza intellettuale emerga dai trattati, mentre il rapporto personale con Platone resta poco documentato.",
+      "status": "closed",
+      "review_section": "4. **Dove:** «Il figlio del medico», quarto paragrafo, «I punti sono tre.»  \n   **Gravità:** media  \n   **Problema per il lettore:** «Forma del Bene», «Idee» e «dualismo platonico» entrano quasi insieme. Chi incontra Platone per la prima volta in questo capitolo fatica a capire a quale problema risponda Aristotele, anche se riesce a seguire l’elenco.  \n   **Azione proposta:** Dare il maggior rilievo alla questione del cambiamento o a quella dei viventi, collegandola alle osservazioni di Lesbo. Ridurre le altre divergenze a quanto serve per orientarsi.  \n   **Da preservare:** Il fatto che la distanza intellettuale emerga dai trattati, mentre il rapporto personale con Platone resta poco documentato.",
+      "closed_in": 1
+    },
+    "R-05": {
+      "id": "R-05",
+      "class": "reader",
+      "claim_ids": [
+        "C18"
+      ],
+      "paragraphs": [
+        "P17"
+      ],
+      "quote": "Quella pagina ebbe un seguito più di due millenni dopo.",
+      "problem": "Fra Laurillard, il polpo «granuleux», l'Argonauta e i quattro studiosi dell'Ottocento, è facile perdere di vista la domanda che rende vivo l'episodio: a che cosa serve quel braccio?",
+      "fix": "Accorciare la ricostruzione ottocentesca attorno allo scambio dell'organo per un parassita e al riconoscimento della sua funzione, conservando la differenza fra braccio attaccato e braccio staccato nel punto in cui spiega l'equivoco, e spostare in nota il resto della catena di attribuzioni. Preservare il rovesciamento finale a favore dei pescatori e il fatto che l'errore abbia avuto una storia lunga.",
+      "status": "closed",
+      "review_section": "5. **Dove:** «Il polpo, le api, il vuoto», terzo paragrafo, «Quella pagina ebbe un seguito più di due millenni dopo.»  \n   **Gravità:** media  \n   **Problema per il lettore:** Fra Laurillard, il polpo «granuleux», l’*Argonauta* e i quattro studiosi dell’Ottocento, è facile perdere di vista la domanda che rende vivo l’episodio: a che cosa serve quel braccio?  \n   **Azione proposta:** Accorciare la ricostruzione ottocentesca attorno allo scambio dell’organo per un parassita e al riconoscimento della sua funzione. Conservare la differenza fra braccio attaccato e braccio staccato nel punto in cui spiega l’equivoco. Spostare in nota il resto della catena di attribuzioni.  \n   **Da preservare:** Il rovesciamento finale a favore dei pescatori e il fatto che l’errore abbia avuto una storia lunga.",
+      "closed_in": 1
+    },
+    "R-06": {
+      "id": "R-06",
+      "class": "reader",
+      "claim_ids": [
+        "C21",
+        "C23"
+      ],
+      "paragraphs": [
+        "P19",
+        "P20"
+      ],
+      "quote": "Accanto agli animali, il corpus contiene la fisica.",
+      "problem": "In poche righe si passa dalla caduta nell'acqua e nell'aria a due esiti possibili nel vuoto, poi alla negazione del vuoto stesso. L'esempio quotidiano è chiaro, ma il lettore deve ricostruire da sé perché i due esiti portino a quella conclusione.",
+      "fix": "Esplicitare il passaggio inferenziale dopo l'esempio di acqua e aria e chiarire a quale caso si riferisce la rilettura di Rovelli prima di introdurre le nozioni di meccanica moderna. Preservare l'esempio dei due mezzi e il carattere circoscritto e discusso della lettura moderna.",
+      "status": "closed",
+      "review_section": "6. **Dove:** «Il polpo, le api, il vuoto», quinto paragrafo, «Accanto agli animali, il corpus contiene la fisica.»  \n   **Gravità:** media  \n   **Problema per il lettore:** In poche righe si passa dalla caduta nell’acqua e nell’aria a due esiti possibili nel vuoto, poi alla negazione del vuoto stesso. L’esempio quotidiano è chiaro, ma il lettore deve ricostruire da sé perché i due esiti portino a quella conclusione.  \n   **Azione proposta:** Esplicitare il passaggio inferenziale dopo l’esempio di acqua e aria. Chiarire a quale caso si riferisce la rilettura di Rovelli prima di introdurre le nozioni di meccanica moderna.  \n   **Da preservare:** L’esempio dei due mezzi e il carattere circoscritto e discusso della lettura moderna.",
+      "closed_in": 1
+    },
+    "R-07": {
+      "id": "R-07",
+      "class": "reader",
+      "claim_ids": [
+        "C10"
+      ],
+      "paragraphs": [
+        "P28"
+      ],
+      "quote": "Della sua fine abbiamo un documento",
+      "problem": "Dopo una biografia avara di scene, il testamento offre accesso alle responsabilità domestiche e ai legami di Aristotele. Il rapido elenco di nomi e il passaggio immediato alla biblioteca fanno durare poco questo contatto con la persona.",
+      "fix": "Dare più spazio a una o due disposizioni già riportate e rendere riconoscibili i legami familiari o di tutela attestati dal testo, prima di passare alla sorte dei libri. Preservare la concretezza del documento, le cautele sulla copia pervenuta e la presenza degli schiavi fra le persone di cui il testamento dispone.",
+      "status": "closed",
+      "review_section": "7. **Dove:** «Il testamento e la cantina», secondo paragrafo, «Della sua fine abbiamo un documento».  \n   **Gravità:** media  \n   **Problema per il lettore:** Dopo una biografia avara di scene, il testamento offre accesso alle responsabilità domestiche e ai legami di Aristotele. Il rapido elenco di nomi e il passaggio immediato alla biblioteca fanno durare poco questo contatto con la persona.  \n   **Azione proposta:** Dare più spazio a una o due disposizioni già riportate e rendere riconoscibili i legami familiari o di tutela attestati dal testo, prima di passare alla sorte dei libri.  \n   **Da preservare:** La concretezza del documento, le cautele sulla copia pervenuta e la presenza degli schiavi fra le persone di cui il testamento dispone.",
+      "closed_in": 1
+    },
+    "R-08": {
+      "id": "R-08",
+      "class": "reader",
+      "claim_ids": [
+        "C15"
+      ],
+      "paragraphs": [
+        "P31",
+        "P34"
+      ],
+      "quote": "Con Andronico il corpus ha una forma.",
+      "problem": "Dopo aver seguito le ragioni del dubbio sul ruolo di Andronico, il lettore incontra una frase di raccordo che suona come una certezza. Diventa difficile capire quanto dell'ordinamento gli si possa attribuire.",
+      "fix": "Mantenere lo stesso grado di certezza nei due passaggi e far poggiare il cambio di sezione sul corpus che i commentatori si trovano a leggere. Preservare l'etimologia di Metafisica come indicazione di posto e il dubbio su chi abbia dato quel titolo.",
+      "status": "closed",
+      "review_section": "8. **Dove:** «Il testamento e la cantina» e «Da Afrodisia a Cordova», fra «Andronico è l'ultimo nome del racconto» e «Con Andronico il corpus ha una forma.»  \n   **Gravità:** media  \n   **Problema per il lettore:** Dopo aver seguito le ragioni del dubbio sul ruolo di Andronico, il lettore incontra una frase di raccordo che suona come una certezza. Diventa difficile capire quanto dell’ordinamento gli si possa attribuire.  \n   **Azione proposta:** Mantenere lo stesso grado di certezza nei due passaggi e far poggiare il cambio di sezione sul corpus che i commentatori si trovano a leggere.  \n   **Da preservare:** L’etimologia di *Metafisica* come indicazione di posto e il dubbio su chi abbia dato quel titolo.",
+      "closed_in": 1
+    },
+    "R-09": {
+      "id": "R-09",
+      "class": "reader",
+      "claim_ids": [
+        "C27",
+        "C28"
+      ],
+      "paragraphs": [
+        "P36",
+        "P37",
+        "P40",
+        "P41"
+      ],
+      "quote": "Le traduzioni arabe fecero un'altra cosa.",
+      "problem": "La distinzione fra la via greca e quella siriaco-araba è chiara finché resta in primo piano. Con le date dei califfi, le biografie dei traduttori e gli elenchi di opere si perde facilmente di vista che cosa viaggi lungo ciascuna via: il testo, il commento o una rielaborazione.",
+      "fix": "Usare la doppia traduzione della Fisica come esempio portante, ridurre le liste di opere e spostare in nota le date e la digressione sulla Casa della Sapienza. Preservare la continuità della copiatura greca e il contributo dei filosofi del mondo islamico alla lettura e alla rielaborazione di Aristotele.",
+      "status": "closed",
+      "review_section": "9. **Dove:** «Da Afrodisia a Cordova» e «Il ritorno in latino», da «Le traduzioni arabe fecero un'altra cosa.» a «Nel XII secolo le due vie arrivano in latino.»  \n   **Gravità:** media  \n   **Problema per il lettore:** La distinzione fra la via greca e quella siriaco-araba è chiara finché resta in primo piano. Con le date dei califfi, le biografie dei traduttori e gli elenchi di opere si perde facilmente di vista che cosa viaggi lungo ciascuna via: il testo, il commento o una rielaborazione.  \n   **Azione proposta:** Usare la doppia traduzione della *Fisica* come esempio portante. Ridurre le liste di opere e spostare in nota le date e la digressione sulla Casa della Sapienza.  \n   **Da preservare:** La continuità della copiatura greca e il contributo dei filosofi del mondo islamico alla lettura e alla rielaborazione di Aristotele.",
+      "closed_in": 1
+    },
+    "R-10": {
+      "id": "R-10",
+      "class": "reader",
+      "claim_ids": [
+        "C24",
+        "C32"
+      ],
+      "paragraphs": [
+        "P25",
+        "P43"
+      ],
+      "quote": "Ci sono poi pagine in cui il pensiero è suo nel senso pieno.",
+      "problem": "Le tesi sulla schiavitù e sulle donne ampliano il ritratto, ma la loro posizione in chiusura le lascia sospese. Quando la Politica ricompare con Moerbeke, il lettore trova il titolo senza un richiamo a ciò che ha letto del trattato.",
+      "fix": "Chiarire nel paragrafo quale posto abbiano queste tesi nell'indagine sulla polis e richiamare quel passaggio all'arrivo della Politica in latino, così che il titolo designi un'opera già riconoscibile. Preservare la precisione della distinzione sulla facoltà deliberativa e la scelta di includere queste tesi nello stesso ritratto dell'osservatore degli animali.",
+      "status": "closed",
+      "review_section": "10. **Dove:** «Il meteco del Liceo», ultimo paragrafo, «Ci sono poi pagine in cui il pensiero è suo nel senso pieno.»  \n    **Gravità:** media  \n    **Problema per il lettore:** Le tesi sulla schiavitù e sulle donne ampliano il ritratto, ma la loro posizione in chiusura le lascia sospese. Quando la *Politica* ricompare con Moerbeke, il lettore trova il titolo senza un richiamo a ciò che ha letto del trattato.  \n    **Azione proposta:** Chiarire nel paragrafo quale posto abbiano queste tesi nell’indagine sulla polis. Richiamare quel passaggio all’arrivo della *Politica* in latino, così che il titolo designi un’opera già riconoscibile.  \n    **Da preservare:** La precisione della distinzione sulla facoltà deliberativa e la scelta di includere queste tesi nello stesso ritratto dell’osservatore degli animali.",
+      "closed_in": 2
+    },
+    "R-11": {
+      "id": "R-11",
+      "class": "reader",
+      "claim_ids": [
+        "C39",
+        "C40"
+      ],
+      "paragraphs": [
+        "P53"
+      ],
+      "quote": "Fra il 1495 e il 1498 Aldo Manuzio pubblicò in cinque volumi",
+      "problem": "L'edizione greca, il numero dei commenti, le migliaia di pubblicazioni, il dato di Lione e la varietà dei formati competono nello stesso paragrafo. Si arriva a Galileo con molti indizi di diffusione e poca percezione di quanto Aristotele pesasse ancora nell'insegnamento.",
+      "fix": "Mettere in primo piano la persistenza universitaria e scegliere un dato editoriale o un cambiamento di formato che la renda tangibile, spostando in nota le altre cifre. Preservare la diffusione nelle università cattoliche e protestanti e la distanza fra disponibilità del testo greco e uso delle traduzioni latine.",
+      "status": "closed",
+      "review_section": "11. **Dove:** «Le stamperie e il bersaglio», primo paragrafo, «Fra il 1495 e il 1498 Aldo Manuzio pubblicò in cinque volumi».  \n    **Gravità:** media  \n    **Problema per il lettore:** L’edizione greca, il numero dei commenti, le migliaia di pubblicazioni, il dato di Lione e la varietà dei formati competono nello stesso paragrafo. Si arriva a Galileo con molti indizi di diffusione e poca percezione di quanto Aristotele pesasse ancora nell’insegnamento.  \n    **Azione proposta:** Mettere in primo piano la persistenza universitaria e scegliere un dato editoriale o un cambiamento di formato che la renda tangibile. Spostare in nota le altre cifre.  \n    **Da preservare:** La diffusione nelle università cattoliche e protestanti e la distanza fra disponibilità del testo greco e uso delle traduzioni latine.",
+      "closed_in": 1
+    },
+    "R-12": {
+      "id": "R-12",
+      "class": "reader",
+      "claim_ids": [
+        "C22"
+      ],
+      "paragraphs": [
+        "P54"
+      ],
+      "quote": "Nel 1638 uscirono i Discorsi e dimostrazioni matematiche intorno a due nuove scienze",
+      "problem": "Il ritorno al capitolo della Fisica premia chi ricorda la prima lettura. Il passaggio immediato alla cronologia lascia però come ultima impressione la smentita della caduta, mentre il fatto che Galileo polemizzi ancora con gli aristotelici potrebbe chiudere la storia dell'autorità di quei testi.",
+      "fix": "Dare al racconto una breve chiusa che colleghi il bersaglio preciso di Galileo alla lunga presenza di quel testo nelle aule e nei commenti. Preservare il rinvio allo stesso passo già incontrato e il carattere circoscritto della confutazione.",
+      "status": "closed",
+      "review_section": "12. **Dove:** «Le stamperie e il bersaglio», ultimo paragrafo, «Nel 1638 uscirono i *Discorsi e dimostrazioni matematiche intorno a due nuove scienze*».  \n    **Gravità:** media  \n    **Problema per il lettore:** Il ritorno al capitolo della *Fisica* premia chi ricorda la prima lettura. Il passaggio immediato alla cronologia lascia però come ultima impressione la smentita della caduta, mentre il fatto che Galileo polemizzi ancora con gli aristotelici potrebbe chiudere la storia dell’autorità di quei testi.  \n    **Azione proposta:** Dare al racconto una breve chiusa che colleghi il bersaglio preciso di Galileo alla lunga presenza di quel testo nelle aule e nei commenti.  \n    **Da preservare:** Il rinvio allo stesso passo già incontrato e il carattere circoscritto della confutazione.",
+      "closed_in": 1
+    }
+  },
+  "invalidated_open": [],
+  "iterations": [
+    {
+      "n": 1,
+      "open_before": 12,
+      "open_after": 1,
+      "accepted": [
+        {
+          "unit": "U1",
+          "findings": [
+            "R-03"
+          ],
+          "paragraphs": [
+            "P06"
+          ]
+        },
+        {
+          "unit": "U2",
+          "findings": [
+            "R-01",
+            "R-07"
+          ],
+          "paragraphs": [
+            "P07",
+            "P28",
+            "P29"
+          ]
+        },
+        {
+          "unit": "U3",
+          "findings": [
+            "R-04"
+          ],
+          "paragraphs": [
+            "P12"
+          ]
+        },
+        {
+          "unit": "U4",
+          "findings": [
+            "R-05"
+          ],
+          "paragraphs": [
+            "P17"
+          ]
+        },
+        {
+          "unit": "U5",
+          "findings": [
+            "R-06"
+          ],
+          "paragraphs": [
+            "P19",
+            "P20"
+          ]
+        },
+        {
+          "unit": "U7",
+          "findings": [
+            "R-08"
+          ],
+          "paragraphs": [
+            "P31",
+            "P34"
+          ]
+        },
+        {
+          "unit": "U8",
+          "findings": [
+            "R-09"
+          ],
+          "paragraphs": [
+            "P36",
+            "P37",
+            "P40",
+            "P41"
+          ]
+        },
+        {
+          "unit": "U9",
+          "findings": [
+            "R-02"
+          ],
+          "paragraphs": [
+            "P51"
+          ]
+        },
+        {
+          "unit": "U10",
+          "findings": [
+            "R-11"
+          ],
+          "paragraphs": [
+            "P53"
+          ]
+        },
+        {
+          "unit": "U11",
+          "findings": [
+            "R-12"
+          ],
+          "paragraphs": [
+            "P54"
+          ]
+        }
+      ],
+      "rejected": [
+        {
+          "unit": "U6",
+          "findings": [
+            "R-10"
+          ],
+          "still_open": [],
+          "new_blocking": [
+            {
+              "paragraphs": [
+                "P25"
+              ],
+              "quote": "Nel libro I si tratta di stabilire chi, dentro la polis, è in grado di deliberare e con quale autorità.",
+              "class": "manuscript_error",
+              "claim_ids": [
+                "C24"
+              ],
+              "problem": "Against Aristotle, Politics I: this is not what Book I sets out to establish, and C24 does not carry the description. Book I treats the origin of the city and then the household of which it is composed (master and slave, husband and wife, father and children, acquisition of property): 'Seeing then that the state is made up of households, before speaking of the state we must speak of the management of the household' (I.3). The deliberative faculty appears only at I.13, 1260a12-14, as the reason why rule within the household differs over slave, woman and child; it is not the question of the book. The reader would take Book I for an inquiry into who may deliberate in the polis. Minimum correction: replace this sentence only, giving the theses their real place, e.g. «Il libro I parte dalla casa, di cui la città è composta, e chiede chi vi comanda, chi vi obbedisce e perché.» The rest of P25 and P43 can stand."
+            }
+          ],
+          "paragraphs": [
+            "P25",
+            "P43"
+          ]
+        }
+      ],
+      "at": "2026-12-12T10:50:56+0100",
+      "notes": "# Ratchet Review Notes — Capitolo 2 (Aristotele. Il catalogo del mondo) — Iterazione 1\n\nRilettura avversaria della proposta del Writer sulle undici unità di `ratchet_units.json`. Giudicati solo i paragrafi proposti; `chapter_2.md`, le note a piè di pagina e il registro non sono stati toccati.\n\n## Esito\n\n| Unità | Paragrafi | Rilievo | Esito | Nuovi bloccanti |\n|---|---|---|---|---|\n| U1 | P06 | R-03 | closed | 0 |\n| U2 | P07, P28, P29 | R-01, R-07 | closed, closed | 0 |\n| U3 | P12 | R-04 | closed | 0 |\n| U4 | P17 | R-05 | closed | 0 |\n| U5 | P19, P20 | R-06 | closed | 0 |\n| U6 | P25, P43 | R-10 | closed | **1** (P25, `manuscript_error`, C24) |\n| U7 | P31, P34 | R-08 | closed | 0 |\n| U8 | P36, P37, P40, P41 | R-09 | closed | 0 |\n| U9 | P51 | R-02 | closed | 0 |\n| U10 | P53 | R-11 | closed | 0 |\n| U11 | P54 | R-12 | closed | 0 |\n\n## Fonti aperte per questa rilettura\n- Aristotele, *Physics* IV.8 (Hardie e Gaye) e *Politics* I, per intero (trad. inglese, Internet Classics Archive).\n- Diogene Laerzio V.1 e V.11-16 (trad. inglese, Wikisource).\n- Cuvier 1829, *Annales des sciences naturelles* 18, pp. 149-151 e 156 (OCR del volume).\n- Rovelli, «Aristotle's Physics» (arXiv 1312.4057), §§ II-V.\n- SEP: Shields, «Aristotle», introduzione e § 1; Pasnau, «Thomas Aquinas», §§ 4, 5 e 9; Hasse, § 1; Lines, §§ 1-3.\n\nNon aperte, e quindi giudicate solo sul registro: Gutas 1998, Dod 1982, Barnes 1997, Primavesi 2007, Silvestre 2014, Steenstrup 1856, Galileo, *Discorsi*.\n\n---\n\n## U1 — P06 — R-03: closed\n**Lettore.** Il paragrafo parte dall'impossibilità della percentuale e ne dà la ragione (titoli contro trattati). Resta una sola cifra, 31, e nessun calcolo da tentare. La chiusa riporta in primo piano la distinzione fra libri per il pubblico e testi di scuola, che il lettore vedeva allontanarsi.\n**Fatti.** Conforme a C12, C13 e C17. Nessun bloccante.\n**Da segnalare.** Le 445.270 righe e la stima di circa duecento opere escono del tutto dal capitolo: la nota `[^3]`, che non è in questa unità, conserva solo il conteggio 141-146 e il rinvio a V.22-27. Vedi «Per l'Editor e l'autore».\n\n## U2 — P07, P28, P29 — R-01: closed; R-07: closed\n**Lettore, R-01.** P07 lega l'autorità universitaria ai testi di scuola e pone il problema (nati per una scuola, dovettero uscirne per diventare il programma di un'altra). P29 lo riprende nel punto giusto e dice che cosa passa di mano: lezioni, bozze, raccolte. Restano la sorpresa sugli scritti di scuola e l'anticipazione degli statuti.\n**Lettore, R-07.** Ogni nome ha ora un legame: la compagna, la figlia con il nome di Pizia, il figlio con quello del nonno, Teofrasto già visto a Mitilene. Il silenzio sui libri ha un paragrafo suo. Restano le cautele sulla copia e gli schiavi.\n**Fatti.**\n- I nomi dei figli reggono: Shields § 1 (la figlia «also named Pythias»; Nicomaco «named for Aristotle's father»). «Negli anni di Asso e di Lesbo» colloca il matrimonio nel tempo e non nel luogo, come P13.\n- «Compagna» è il termine del dossier. Shields ricorda che il rapporto esatto è discusso; la parola è abbastanza larga.\n- «Gli viene affidata [...] una famiglia» regge perché la frase comincia con «Fra i tutori». In Diogene Laerzio V.12 l'incarico è condiviso con altri quattro, condizionato al consenso di Teofrasto e valido fino all'arrivo di Nicanore. Facoltativo: «insieme ad altri».\n- P29: la prima frase regge come affermazione generale su ciò che gli scritti conservano. Non va letta come se tutto il corpus fosse passato per la biblioteca di Scepsi, che è il punto criticato da Barnes; P30 lo dice subito dopo. Non bloccante.\n\n## U3 — P12 — R-04: closed\n**Lettore.** Cade l'elenco in tre punti. Le Idee sono spiegate con un esempio, il «dualismo» con una glossa, e il rilievo va ai viventi, collegati alle opere sugli animali e a Lesbo. Il bene è ridotto a una frase. La distanza da Platone continua a venire dai trattati (P11, bloccato).\n**Fatti.** Le attribuzioni a *Metafisica* ed *Etica Nicomachea* sono quelle di C03. «Se è così, dire che cos'è un vivente vuol dire anche descriverne il corpo» è un'inferenza del narratore, sostenuta da C03 (*Fisica* II.2: gli enti fisici non si definiscono senza la materia). Il testo non dice che le osservazioni di Lesbo abbiano causato la critica a Platone, né il contrario. Nessun bloccante.\n\n## U4 — P17 — R-05: closed\n**Lettore.** La domanda «a che cosa serve quel braccio» apre il paragrafo e la risposta lo chiude a favore dei pescatori. La differenza fra braccio attaccato e braccio staccato sta dove spiega l'equivoco. La catena dei nomi è ridotta a Cuvier, Laurillard e Steenstrup.\n**Fatti.** Cuvier (pp. 149-150) conferma Laurillard, Nizza, il «Poulpe granuleux» e l'esclusione del polpo comune. La somiglianza con un braccio di polpo è notata da Cuvier stesso, che pure lo classifica come verme. Il 1851-1856, con Steenstrup da ultimo, è in C18. Nessun bloccante.\n**Da segnalare.** Vérany, Vogt e Müller escono dal capitolo. In `[^7]` il rinvio «Delle Chiaje a p. 156» resta senza un riscontro nel testo.\n\n## U5 — P19, P20 — R-06: closed\n**Lettore.** Il passaggio che mancava ora c'è: acqua, aria, densità nulla, i due esiti, perché ciascuno è inaccettabile, e quindi il rifiuto dell'ipotesi. P20 dice di quale caso parla Rovelli prima di nominare la meccanica moderna, e conserva «non è un consenso».\n**Fatti.** *Fisica* IV.8 dà entrambi gli esiti e li respinge: nel vuoto il moto avrebbe «a speed beyond any ratio»; i corpi avrebbero «equal velocity. But this is impossible». La fase iniziale, quella a velocità costante e il ruolo di Galileo sono in Rovelli §§ III-IV e in C23. La glossa su Archimede è corretta. Nessun bloccante.\n\n## U6 — P25, P43 — R-10: closed; 1 nuovo bloccante\n**Lettore.** Le tesi non restano più sospese, e in P43 la *Politica* torna come opera riconoscibile. Restano la distinzione sulla facoltà deliberativa e l'accostamento con l'osservatore degli animali.\n**Bloccante, P25 (`manuscript_error`, C24):** «Nel libro I si tratta di stabilire chi, dentro la polis, è in grado di deliberare e con quale autorità.»\n- Non è l'argomento del libro I. *Politica* I tratta l'origine della città e le comunità che la compongono, poi l'amministrazione della casa: padrone e schiavo, marito e moglie, padre e figli, l'acquisizione dei beni. Parte III: «Seeing then that the state is made up of households, before speaking of the state we must speak of the management of the household».\n- La facoltà deliberativa compare in un solo passo, I.13, 1260a12-14, come ragione per cui nella casa il libero comanda allo schiavo, l'uomo alla donna e il padre al figlio in modi diversi. Non è la domanda del libro.\n- C24 porta le due tesi e i loro luoghi, non questa descrizione del libro. Il lettore ne ricaverebbe un'indagine sulla partecipazione alla deliberazione politica.\n\n**Correzione minima.** Sostituire solo quella frase con il posto vero delle tesi, che sta nei luoghi già citati da C24 (1254b e 1260a) e risponde ancora al lettore. Per esempio: «Il libro I parte dalla casa, di cui la città è composta, e chiede chi vi comanda, chi vi obbedisce e perché.» Poi «Con quella distinzione» regge così com'è. Il resto di P25 e tutto P43 vanno bene e si possono tenere.\n**Non bloccante, P43.** «della facoltà «senza autorità» della donna»: meglio «facoltà deliberativa», perché il lettore è lontano da P25.\n\n## U7 — P31, P34 — R-08: closed\n**Lettore.** Il condizionale («avrebbe ordinato») e «Chiunque li avesse messi in ordine» tengono lo stesso grado di certezza nei due passaggi. Il cambio di sezione poggia sul corpus che i commentatori leggono. Restano l'etimologia di *Metafisica* e il dubbio su chi abbia dato il titolo.\n**Fatti.** Conforme a C15, C16 e C25, e compatibile con P32 (bloccato). Nessun bloccante.\n\n## U8 — P36, P37, P40, P41 — R-09: closed\n**Lettore.** La *Fisica* fa da filo: passa in arabo, arriva in latino due volte, dal greco e dall'arabo. P37 dice che cosa viaggia lungo ciascuna via. Le date dei califfi e gli elenchi di opere sono usciti. La Casa della Sapienza resta nel corpo, ridotta a una frase in fondo a P36: non è in nota come chiedeva il lettore, ma non copre più il filo.\n**Fatti.** Conforme a C25, C27, C28, C30 e C31. Le traduzioni di Aristotele restano del solo Gerardo, e Gundisalvo ne è escluso in modo esplicito. «Traduzione di una traduzione» è esatto. I commenti di Averroè arrivano in latino nel XIII secolo (Hasse § 1). Nessun bloccante.\n**Non bloccante, P36.** In «che tradusse soprattutto Galeno, ne fece versioni siriache» il «ne» può sembrare riferito a Galeno, e «le principali traduzioni arabe» perde «di Aristotele». Meglio: «di Aristotele fece versioni siriache; le principali traduzioni arabe di Aristotele sono di suo figlio».\n\n## U9 — P51 — R-02: closed\n**Lettore.** Le due formule scolastiche sono sostituite da due spiegazioni concrete. I tre interventi hanno portata distinta: l'elenco di Parigi, la censura preparata e fermata, Oxford. Il chiarimento del 1325 è legato a chi insegnava. Restano la ricezione controversa e il «sembra» sulla censura.\n**Fatti.** Pasnau § 9 conferma la sequenza. «Sembrano toccare» è più vicino a «seem to implicate» del testo corrente. Le due glosse corrispondono a Pasnau §§ 4-5. «Non era una condanna dell'insegnamento di Tommaso» regge con la concessiva che segue e con il limite scritto in C38 (Tommaso «solo in alcuni articoli»). Nessun bloccante.\n**Non bloccanti.**\n- «Contro di lui»: la fonte parla di alcune sue tesi centrali. Il paragrafo lo precisa due frasi dopo, ma «contro alcune sue tesi» sarebbe esatto subito.\n- «Dell'insegnamento di Tommaso»: con «nel suo insieme» sarebbe più preciso.\n- «Per chi a Parigi insegnava Tommaso» si può leggere con Tommaso come soggetto. «Dichiarò il vescovo», senza altro, può far pensare a Tempier: meglio «il vescovo di allora».\n- I nomi tecnici delle due tesi escono dal capitolo: `[^24]` non li riporta.\n\n## U10 — P53 — R-11: closed\n**Lettore.** Apre sull'insegnamento, usa un dato forte (i commenti) e un cambiamento di formato (Lione), e arriva a Galileo con Aristotele ancora in aula. Restano le università cattoliche e protestanti e la distanza fra greco stampato e latino letto.\n**Fatti.** Conforme a C39 e C40; Lines § 2 conferma che le università protestanti tennero la filosofia aristotelica al centro del programma. L'aldina resta senza *Retorica* e *Poetica*, e la prima edizione completa è Basilea 1531. Nessun bloccante.\n**Non bloccante.** Il confronto fra i commenti è di Charles Lohr (1974), citato da Lines. «Secondo lo storico David Lines» resta vero, ma Lohr esce dal capitolo. Meglio: «secondo i repertori di Charles Lohr, ripresi da David Lines».\n**Da segnalare.** Le 3.000-4.000 pubblicazioni escono del tutto dal capitolo.\n\n## U11 — P54 — R-12: closed\n**Lettore.** La chiusa lega il passo confutato alla sua storia (vietato, prescritto, ancora insegnato) senza aprire un tema nuovo. Il rinvio a *Fisica* IV.8 e il limite della confutazione sono espliciti.\n**Fatti.** Il 1210 e il 1255 per la *Fisica* sono in C33, C36 e nei paragrafi bloccati. L'insegnamento e i commenti, per lo più latini, sono in C39; Lines § 2 li dice vivi ben oltre Bacone e Cartesio. Nessun bloccante.\n**Non bloccante.** Se entra anche U10, la sua ultima frase e quella di P54 dicono quasi la stessa cosa a un paragrafo di distanza.\n\n---\n\n## Per l'Editor e l'autore\nIl lettore chiedeva di spostare in nota le cifre e i nomi secondari. Le definizioni delle note non sono in nessuna unità, quindi il Writer ha potuto solo tagliarli. Non sono errori del testo proposto e non li conto come bloccanti, ma alcuni sono nominati nei NUF BLOCCANTI della struttura validata:\n- le 445.270 righe, e i 146 titoli nel corpo (C13, `[^3]`);\n- al-Ma'mun (C27, `[^19]`);\n- le 3.000-4.000 pubblicazioni (C40, `[^26]`).\n\nConviene rimetterli in quelle tre note prima del controllo dell'Editor. Nello stesso passaggio si possono aggiungere i nomi delle due tesi in `[^24]`, Vérany, Vogt e Müller in `[^7]`, e Lohr in `[^26]`."
+    },
+    {
+      "n": 2,
+      "open_before": 1,
+      "open_after": 0,
+      "accepted": [
+        {
+          "unit": "U1",
+          "findings": [
+            "R-10"
+          ],
+          "paragraphs": [
+            "P25",
+            "P43"
+          ]
+        }
+      ],
+      "rejected": [],
+      "at": "2026-12-12T10:53:33+0100",
+      "notes": "# Ratchet Review Notes — Capitolo 2 (Aristotele. Il catalogo del mondo) — Iterazione 2\n\nRilettura avversaria della sola unità rimasta, U1 (P25 e P43, rilievo R-10). Nell'iterazione 1 era l'unità U6. Gli altri paragrafi sono bloccati e non sono stati giudicati. `chapter_2.md`, le note a piè di pagina e il registro non sono stati toccati.\n\n## Esito\n\n| Unità | Paragrafi | Rilievo | Esito | Nuovi bloccanti |\n|---|---|---|---|---|\n| U1 | P25, P43 | R-10 | closed | 0 |\n\n## Fonti usate\n- Aperta di nuovo: Aristotele, *Politica* I (trad. inglese, Internet Classics Archive), parti I, III, XII e XIII.\n- Registro: C24 e C32, più C18 e C20 per l'ultima frase di P25.\n- Non aperto: Dod 1982. P43 è giudicato su C32; la sua parte su Moerbeke è identica al testo corrente.\n\n## U1 — P25, P43 — R-10: closed\n\n**Lettore.** Il rilievo chiedeva due cose, e ci sono entrambe.\n- P25 dice quale posto hanno le tesi nell'indagine sulla polis: la città è composta di case, il libro I chiede chi vi comanda e chi vi obbedisce, e le tesi sullo schiavo e sulla donna rispondono a questa domanda. L'apertura si aggancia alle costituzioni di P24, quindi le tesi non restano più sospese in fondo alla sezione.\n- P43 richiama il trattato con lo stesso appiglio (la casa, chi vi comanda) e con le due tesi. Il titolo indica un'opera che il lettore riconosce.\n- Da preservare: la distinzione sulla facoltà deliberativa è intatta (lo schiavo ne è privo, la donna la possiede ma «senza autorità»). L'accostamento con l'osservatore degli animali resta in chiusura di P25.\n\n**Il bloccante dell'iterazione 1 è risolto.** La frase sul libro I come indagine su chi può deliberare nella polis non c'è più. La sostituisce quella sulla casa.\n\n**Fatti, P25.**\n- «Il libro I parte dalla casa, di cui la città è composta, e chiede chi vi comanda, chi vi obbedisce e perché»: regge. I.3: «Seeing then that the state is made up of households, before speaking of the state we must speak of the management of the household», e subito dopo le coppie padrone e schiavo, marito e moglie, padre e figli. I.12-13 trattano le forme di comando e la loro ragione.\n- «Con quella distinzione spiega perché nella casa si comandi allo schiavo in un modo e alla donna in un altro»: regge, ed è il passo citato da C24. I.13, 1260a9-14: «the kind of rule differs; the freeman rules over the slave after another manner from that in which the male rules over the female [...] For the slave has no deliberative faculty at all; the woman has, but it is without authority». Il nesso causale è di Aristotele, non del narratore.\n- «Vuole dati più sicuri sulle api»: conforme a C20 e al passo già citato nel capitolo («i fatti però non sono ancora stati abbastanza accertati»).\n- Le tesi restano attribuite ad Aristotele, senza attenuanti e senza anacronismi.\n\n**Fatti, P43.** Le prime due frasi sono immutate. L'aggiunta dice che con la traduzione diventavano leggibili in latino anche quelle pagine: segue da C32 (prima versione latina della *Politica*) e da C24 (dove stanno le tesi). Non attribuisce a Moerbeke intenzioni né alla traduzione effetti. Nessun bloccante.\n\n**Non bloccanti.**\n- P25, «parte dalla casa»: alla lettera il libro si apre con la città e la sua origine (I.1-2), e passa alla casa in I.3. La frase descrive bene l'ordine dell'indagine; chi vuole l'esattezza piena può scrivere «Il libro I comincia dalle parti della città, cioè dalle case». Non è necessario.\n- P25, «che osserva il polpo»: il capitolo dice che Aristotele «descrive» il braccio e riferisce quello che ne dicono altri. «Che descrive il polpo» sarebbe più vicino a C18.\n- P25, «Sono tesi scritte [...] e le scrive»: ripetizione voluta, un po' pesante.\n- P43: la facoltà «deliberativa» è ora nominata per intero, come suggerito nell'iterazione 1.\n\n---\n\n## Per l'Editor e l'autore\nResta valida la segnalazione dell'iterazione 1 sulle cifre e sui nomi usciti dal corpo e non ripresi nelle note (`[^3]`, `[^7]`, `[^19]`, `[^24]`, `[^26]`). Riguarda paragrafi bloccati e non incide su questo esito."
+    }
+  ]
+}

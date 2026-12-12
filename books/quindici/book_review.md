@@ -1013,3 +1013,358 @@ Ce n'è una nuova, voluta, e il Reviewer la segnala (R2). Il pegno torna ora cin
    - «Del [...] resta», che con la B4 resterebbe solo al capitolo 1.
 5. **Lunghezze.** Il 6 ha 3.958 parole di testo, contro le 5.500 indicative.
 
+
+## Passaggio leggero — capitolo 2 — 2026-12-11T18:58:18+0100 — BLOCKING
+
+**Capitolo 2 — Aristotele. Il catalogo del mondo.** Primo passaggio leggero sul capitolo.
+
+Il testo è quello chiuso dal cricchetto: 13 rilievi bloccanti, chiusi in tre iterazioni. Poi l'Editor ha dato PASS (10/10, nessun cancello) e il Reviewer in sola verifica PASS (51/60: 8, 8, 9, 8, 9, 9), con il testo invariato. È il primo capitolo dopo il pilota nell'ordine di lettura, e viene subito dopo il capitolo 1.
+
+**Verdetto: BLOCKING.** Due ripetizioni del capitolo 1 non sono giustificate:
+
+- **la posta in gioco** (P07), enunciata con la cornice e l'elenco con cui il capitolo 1 chiude il suo blocco d'apertura;
+- **una lacuna della fonte dislocata** (P27), con le stesse parole di una frase del capitolo 1.
+
+Le altre diciassette ripetizioni hanno una ragione editoriale. Per il resto il capitolo rispetta le condizioni che i passaggi leggeri del pilota gli avevano lasciato:
+
+- un tipo d'apertura nuovo, senza data nel primo paragrafo;
+- una chiusa su una conseguenza, fuori dalla memoria postuma e senza le parole del titolo;
+- niente catena né «mani», niente «conta chi», «dunque» o «bisogna», niente «stesso» nell'ultima frase.
+
+Le due correzioni toccano una frase ciascuna, e nessuna cambia un fatto.
+
+**Base del confronto.**
+
+- `NARRATIVE_LEDGER.md` registra i capitoli 1, 6 e 13 nelle versioni approvate dopo il giro del lettore; il 6 dopo la correzione delle ripetizioni.
+- Ho letto per intero `chapter_2.md` (sha256 `179ef353…4febc0cb8`). `./ralph.sh 2 lint` dà 3.844 parole, titoli e cronologia compresi, 27 note e nessuna frase sul processo di ricerca.
+- Nel testo reale dei capitoli 1, 6 e 13 ho cercato le costruzioni che il registro conta. Sono le prime e le ultime frasi, le lacune dislocate, «stesso», «dunque», il «noi», le enumerazioni annunciate, le domande come cerniera e «Del [...] resta». Ho riletto per intero il blocco d'apertura del capitolo 1.
+- Ho letto anche:
+  - `chapter_2_struttura_validata.md`: Pre-flight checks, Apertura, Chiusura;
+  - `review_chapter_2_verifica.md`: § 3 F e le proposte;
+  - le note precedenti in `book_review.md`, in particolare quella delle 11:52 (riga 7 e punto 6, sulla frase di metodo nella posta in gioco) e quella delle 15:57 (punto 2, sulle chiuse).
+
+### Che cosa fa il capitolo
+
+Racconta la biografia di un corpus. A metà strada il soggetto delle frasi passa dall'uomo a chi ha in mano i testi.
+
+- **L'indirizzo.** Il capitolo si apre al presente, su una citazione: *De generatione animalium* III.10, 760b27-33. Il titolo, il libro e il capitolo sono una cosa; pagina, colonna e riga sono di Bekker (Berlino, 1831). A quell'indirizzo c'è un testo di scuola, con le cuciture di un editore, mentre i dialoghi pubblicati sono perduti. La perdita ha cifre in unità diverse, e il capitolo non ne fa una percentuale.
+- **La vita, con le sue fonti lontane.** Il figlio di un medico della corte macedone, vent'anni nell'Accademia, tre punti in cui si staccò da Platone, Asso e Lesbo come ricostruzione.
+- **I testi suoi, errori compresi.** Il braccio del polpo, su cui i pescatori avevano ragione e Aristotele torto, fino a Cuvier e a Steenstrup. La regola sulle api. La legge della caduta e il vuoto di *Fisica* IV.8, con la lettura di Rovelli attribuita. Lo schiavo «per natura» e la donna *akuron*.
+- **Il meteco del Liceo.** Pella, la scuola in un ginnasio pubblico, le 158 costituzioni e il papiro del 1890-1891.
+- **La perdita di controllo.** L'accusa e la morte. Un testamento che «si occupa di persone» e non nomina i libri. Scepsi e Roma secondo Strabone e secondo Plutarco, Andronico come ricostruzione contesa, Cicerone che legge ancora i dialoghi.
+- **Le due vie.** La greca (Alessandro di Afrodisia, Bisanzio, i codici *J* ed *E*) e la siriaco-araba (Baghdad secondo Gutas, al-Farabi, Avicenna, Averroè). Arrivano nel latino del XII e del XIII secolo, fino a Moerbeke.
+- **Vietato, poi obbligatorio.** Quattro atti di Parigi, dal 1210 al 1255. Poi Tommaso e il *Liber de causis*, il solo momento in cui la seconda vita pone la domanda del libro e risponde, e infine le condanne del 1277.
+- **Le stamperie e il bersaglio.** L'aldina, i commenti del 1500-1650, Lione e la confutazione di IV.8 nei *Discorsi* del 1638.
+- **La cronologia**, di 21 voci, chiude il testo prima delle note.
+
+**Prima frase:** «Chi cita Aristotele scrive un indirizzo.»
+**Ultima frase:** «Con l'esperimento mentale dei due corpi e con lo studio del moto accelerato, Galileo mostra che corpi della medesima materia cadono quasi insieme, e che nel vuoto il moto non sarebbe istantaneo.» Dopo viene la «Cronologia», che per ordine di date finisce su «**1831** Edizione di Immanuel Bekker per l'Accademia prussiana.»
+
+### Ripetizioni significative di capitoli precedenti
+
+| # | Tipo | Con | Ripetizione | Giustificata? |
+|---|---|---|---|---|
+| 1 | apertura | 1 | **La posta in gioco enunciata, con la cornice e l'elenco del capitolo 1.** Il quinto paragrafo (P07), l'ultimo della sezione d'apertura, si apre così: «La domanda è quanto, di ciò che si legge a 760b, sia di Aristotele, e quanto sia di chi lo ha ordinato, copiato, tradotto, commentato e infine prescritto.» Il capitolo 1 chiude il suo blocco d'apertura con «Fra lui e i regolamenti del 1905 c'erano molte mani: chi scelse i libri da studiare, chi li commentò, chi ne fece una materia d'esame, [...]» e, al sesto paragrafo, con «Quanto ci sia dell'uno e quanto dell'altra è la domanda che aspetta in fondo alla risalita.» | **No.** <br>1. È la stessa mossa, nello stesso punto e nel capitolo che segue. In entrambi l'ultimo paragrafo d'apertura, subito prima della prima sezione, dà la domanda con «quanto [...] e quanto [...]» e la parola «domanda», ed elenca ciò che fecero altri. Due voci dell'elenco coincidono: il commento e l'obbligo d'esame o di lettura. <br>2. È il «paragrafo sulla linea» che `BOOK_ARCHITECTURE.md` mette fra gli elementi dello schema che rende il libro prevedibile. Per `PRD.md` § 4.1 la distinzione fra persona e collettivo «non deve essere annunciata». <br>3. Nessuno l'ha esaminata. La struttura validata prescrive il contenuto della posta («quanto di ciò che sta a quell'indirizzo è suo, e chi ha fatto il resto») senza confrontarlo con il capitolo 1. I suoi pre-flight checks non riprendono l'avviso delle 11:52 (punto 6): la frase di metodo nella posta era già in tre capitoli su tre, e il 6 l'ha tolta (B2). Il Reviewer non la segnala. <br>4. Il capitolo non ne ha bisogno. L'indirizzo mostra già la posta: «Bekker non scrisse una riga di Aristotele», i testi interni alla scuola, «le cuciture di un editore», la dottrina «riconoscibilmente la sua». La chiusa la paga con una pagina detta «sua». <br>Nel pilota la frase di metodo era stata ammessa con un avviso, in attesa della revisione globale. Il capitolo 2 è il primo scritto dopo quell'avviso, e lo riprende nella forma più vicina al capitolo che lo precede. Via per sbloccare: sotto. |
+| 2 | apertura | 6 | Nessun paragrafo fuori sezione, e la posta in gioco al quinto paragrafo, come nel 6. Anche il capitolo 1 la mette fra il quinto e il sesto. | Sì, per il paragrafo e per la forma. Le sezioni titolate sono la forma che `STYLE_BIBLE.md` § Forma prescrive per tutto il libro. Che la posta venga presto lo chiede § Principi editoriali («Prima la posta in gioco, poi i dati»). Il quinto paragrafo resta anche dopo la correzione della riga 1, con i «quasi due millenni» e la facoltà del XIII secolo. Il problema è la frase, non il posto. |
+| 3 | apertura | 6 | Una domanda esplicita come cerniera, a cui il testo risponde subito: «E che cosa si trova, a quell'indirizzo?» Nel 6: «E che cosa dice Piccolomini di quelle pagine?», più altre due. | Sì. Qui è una sola. Porta il lettore dal sistema delle cifre al contenuto, e la risposta dà subito un'informazione: «Un testo che Aristotele non aveva preparato per i lettori». Non è una domanda retorica. **Avviso:** il «E che cosa» in testa non diventi la cerniera del libro. |
+| 4 | struttura | 6 | Il tratto parallelo locale: la via greca e quella siriaco-araba, «le due vie», dal 200 circa al 1198, che «arrivano in latino». Nel 6: «Due registri». | Sì. La struttura validata l'ha esaminato: il parallelo è nella materia, due vie di trasmissione documentate negli stessi secoli, e converge in una sezione propria. Non è un titolo né un'etichetta del racconto («i due fili di questa storia», tolta dal 13): «vie» nomina strade per cui i testi passarono davvero. Il titolo «Due strade» dell'ipotesi è caduto. |
+| 5 | struttura | 1 | La scala: circa due millenni, in due capitoli di seguito. | Sì, eco voluta e motivata dalla struttura validata: entrambi raccontano un testo che sopravvive al suo uomo, ed è la funzione che `BOOK_ARCHITECTURE.md` assegna a tutti e due. La direzione è opposta: lì si risale lungo un'istituzione e la vita si riduce a pochi dati, qui si scende lungo l'oggetto e la vita ha il suo spazio. La scala minima è diversa: lì un giorno (2 settembre 1905), qui una riga di citazione. |
+| 6 | spiegazione | 1 | Un'istituzione che rende obbligatori dei libri: gli statuti di Parigi del 1255, accanto al regolamento Yuan del 1313 e ai Ming del capitolo 1. Il rovesciamento, «Vietato, poi obbligatorio», accanto a «Gli esami finivano; i Classici restavano.» | Sì. La struttura validata l'ha giudicata un'eco di materia, non di forma, e il testo lo rispetta. Non disegna il parallelo, non ha una sezione come «Chi scelse i libri» e non rispiega che un programma è scelto da qualcuno con un nome: racconta quattro atti datati, un movimento che il capitolo 1 non ha. |
+| 7 | chiusura | 13 | L'ultima frase ha per soggetto un'altra persona: Galileo. Nel 13 è Otto Hahn, nel capitolo 1 sono gli «altri». | Sì. È il tipo di chiusa che il passaggio delle 15:57 suggeriva per i capitoli 2, 5 e 7: una conseguenza con una data, fuori dalla memoria postuma. Non accosta due fatti nell'ultima frase e non tocca le parole del titolo («catalogo», «mondo»). Non torna all'apertura, non elenca e non fa perno su «stesso». L'accostamento con le due alternative di IV.8 corre fra la terza e la nona sezione, e il testo non lo sottolinea. In un capitolo in cui, dalla morte in poi, i soggetti sono quelli che hanno in mano i testi, che l'ultimo soggetto sia un altro discende dall'architettura. **Avviso** per la revisione globale: tre ultime frasi su quattro hanno ora per soggetto qualcuno che non è il protagonista. |
+| 8 | chiusura | 1 | La «Cronologia» chiude il testo, e per ordine di date la sua ultima voce è il 1831 di Bekker, l'oggetto dell'apertura. La struttura validata escludeva una chiusa su Bekker, perché sarebbe stata in cerchio come quella del capitolo 1. | Sì. La cronologia è un apparato, non una chiusa. `STYLE_BIBLE.md` § Forma la ammette in fondo al capitolo, e la struttura validata la dava come facoltativa. Il suo ordine è quello delle date, non una scelta di racconto, e la voce non ha frase né commento. La chiusa del capitolo è l'ultima frase della prosa, su Galileo. **Avviso:** è la prima cronologia del libro (riga 4 sotto). La riga del 1268 va corretta come propone A6e. |
+| 9 | espediente | 1 | **La lacuna della fonte dislocata, con le parole del capitolo 1.** In P27: «Da chi, le fonti tarde non lo dicono allo stesso modo: secondo Diogene Laerzio [...]». Nel capitolo 1: «quanto, Eno, che insiste sulla continuità, e lo storico Brian Lander, che segnala le modifiche fiscali, non lo dicono allo stesso modo.» La forma «X, [la fonte] non lo dice» ha cinque occorrenze nel capitolo 1, quattro nel 13 e una nel 6. | **No.** <br>1. Non è solo la stessa costruzione: sono le stesse parole, e il lettore le ritrova nel capitolo che segue. I passaggi leggeri hanno già messo quella frase del capitolo 1 fra le formule da variare (registro, capitolo 1, «Domande aperte»). <br>2. Per questo capitolo la struttura validata chiedeva la forma diretta, senza eccezioni: «qui si usa la forma diretta». Nel 6 l'unica occorrenza era stata ammessa perché portava il silenzio che contava di più nella sua sezione, e la condizione lo consentiva. Qui la condizione non lo consente, e la frase non porta un silenzio: il nome le fonti lo danno, e non concordano. <br>3. La forma diretta dice la stessa cosa: proposta B2 del Reviewer, o la versione più piccola qui sotto. <br>Le altre lacune del capitolo sono già dirette: «si sa poco», «dicono poco e tardi», «si sa pochissimo». Le due domande indirette in testa alla frase («Come fosse organizzata la scuola [...] si sa solo da testimonianze tarde»; «che l'etichetta risalga ad Andronico [...] è a sua volta discusso») sono giustificate: sono due in tutto il capitolo, contro le circa otto del 6, e dicono lo statuto di un'informazione. |
+| 10 | espediente | 1 | La frase che attribuisce. «Bekker non scrisse una riga di Aristotele»; «Anche questa è una pagina sua, come quella sul polpo.»; «Ci sono poi pagine in cui il pensiero è suo nel senso pieno.»; il *Liber de causis* che «non era suo». In fondo alla sezione d'apertura c'è una frase scissa: «A farne una lettura obbligatoria nelle università fu, nel XIII secolo, una facoltà con i suoi statuti.» Nel capitolo 1: «La decisione era della corte.»; nel 13: «La decisione non fu sua.» e «Fu Carl Bosch, [...] a stringere [...]»; nel 6: «I segreti erano di Gutenberg». | Sì. Qui si attribuiscono testi, non decisioni, ed è la domanda stessa del capitolo; nessuna frase ha la forma «La decisione fu di [...]». Le frasi sono brevi e legate a un passo preciso: applicano la domanda, non la spiegano. Per la frase scissa resta consigliata la proposta A6d del Reviewer («Nel XIII secolo gli statuti di una facoltà ne fecero una lettura obbligatoria»). Toglie la scissione, che è della famiglia del 13, e il plurale «nelle università», che il registro non sostiene. |
+| 11 | espediente | 6 | L'enumerazione annunciata e poi scandita, due volte: «I punti sono tre. Il primo riguarda [...] Il secondo [...] Il terzo [...]»; Plutarco che «aggiunge due cose. La prima è una data [...] La seconda è un nome [...]». Nel 6: «in tre passaggi: le tavole incise, i caratteri mobili, il metallo», poi «Le tavole: [...]». | Sì. Le enumerazioni ricalcano unità documentate. I tre punti sono tre luoghi di tre opere (C03). Le due aggiunte di Plutarco sono ciò che separa le due fonti su Scepsi, la distinzione che il cricchetto ha ristabilito (B-01). **Avviso:** ora la forma è in due capitoli, e due volte in questo. I prossimi non la usino come cerniera. |
+| 12 | espediente | 6 | «Della sua fine abbiamo un documento: il testamento, [...]». Nel 6: «Del suo lavoro resta, alla fine di quello stesso mese, una carta scritta da un altro.»; nel capitolo 1: «Dell'uomo, dietro la scuola, restano [...]». | Sì. Il verbo è «abbiamo» e non «resta»; non c'è l'inventario di ciò che resta dell'uomo; la frase introduce l'unico documento della sua vita che il capitolo abbia. Sul testamento poggia anche il miglior uso documentario del capitolo, il silenzio sui libri accanto ai 146 titoli. **Avviso:** è la terza frase della famiglia «Del [...] resta / abbiamo»; il capitolo 3, che il registro mette in guardia proprio da questa forma, non la usi. |
+| 13 | espediente | 13 | Lo statuto delle cifre: «Anche la perdita ha le sue cifre, ma in unità che non si possono confrontare», ridetto in fondo al paragrafo («non si sottraggono gli uni dagli altri, e una percentuale della perdita non si può calcolare»). Nel 13: «fanno due conti che non misurano la stessa cosa»; «le loro cifre non si mettono in fila con questa». | Sì per la prima frase. La ricerca ha fatto cadere il «circa un terzo» dell'ipotesi, e senza l'avvertenza il lettore sottrarrebbe una cifra dall'altra. Non è un'antitesi «X, non Y» (la famiglia bloccata nel 6 alle 11:52). La seconda ridice la prima dentro lo stesso paragrafo, ed è anche la più vicina al 13. Resta consigliata la proposta C4 del Reviewer, che la toglie. |
+| 14 | espediente | 13 | Lo statuto di un'interpretazione: «È l'interpretazione di un fisico teorico, e fra gli storici della scienza non è un consenso.»; «È la ricostruzione di Dimitri Gutas». Nel 13: «Sono stime, non misure»; nel capitolo 1: «Sono ricostruzioni [...] non conteggi». | Sì. È la regola d'attribuzione della struttura validata: un'interpretazione contesa si attribuisce a chi la sostiene. Riguarda letture con un autore, non cifre. Resta consigliata la proposta C5, che toglie l'avvertenza doppia su Rovelli. |
+| 15 | espediente | 6 | Il silenzio della fonte e il nome che non c'è: il testamento «non menziona né la biblioteca né i libri»; «In Strabone Andronico non compare.» Nel 6: il nome assente sette volte («Gutenberg non c'è»); nel 13: «Carl Bosch non vide l'ammoniaca.» | Sì. Non è l'assenza del protagonista, né un attacco: il registro chiede che quell'espediente non torni in un terzo capitolo, e non torna. Sono silenzi di una fonte su un oggetto, la materia stessa di un capitolo sulla trasmissione dei testi, e portano un'informazione: il passaggio dei libri a Teofrasto viene da altri, e Andronico viene solo da Plutarco. |
+| 16 | espediente | 1 | La fonte che prova solo ciò che dice: «Il silenzio non prova che i libri andassero a Teofrasto, e non prova il contrario.» Nel capitolo 1: «provano gli atti; non provano che fossero eseguiti in ogni contea». | Sì. Applica uno strumento del capitolo 1 senza rispiegarlo, una volta sola, sul punto da cui dipende la storia della biblioteca. Non è un'antitesi: rifiuta tutte e due le conclusioni. |
+| 17 | espediente | 6 | Il «noi» del narratore: «Prendiamone uno»; «l'indirizzo da cui siamo partiti»; «Della sua fine abbiamo»; «che possediamo»; «Leggiamo l'atto». Nel 6: «Teniamo a mente», «Fermiamoci», «Seguiamolo»; nel 13: «Torniamo indietro», «Saltiamo»; nel capitolo 1: «guardiamolo all'opera». | Sì. È la voce che `STYLE_BIBLE.md` § Persona prescrive, con verbi nuovi per il libro, e nessun cartello con «bisogna». Resta consigliata la proposta C3: «Leggiamo l'atto» promette una citazione degli statuti del 1255 che il registro non ha. |
+| 18 | espediente | 1 | L'accostamento senza commento, a metà del testo: il testamento muto sui libri, trascritto da chi «altrove trascrive il catalogo dei 146 titoli»; «il Commentatore» che passa da Alessandro ad Averroè; «Ventiquattro anni dopo, quei libri erano obbligatori». | Sì. È l'ironia che `STYLE_BIBLE.md` § Ironia prescrive, sempre fra fatti del registro, e nessuna sta nell'ultima frase. |
+| 19 | espediente | 13 | I titoli di sezione. Due «X e Y» («Il testamento e la cantina», «Le stamperie e il bersaglio»); una terna («Il polpo, le api, il vuoto»); un «Da X a Y» («Da Afrodisia a Cordova»). Nel 13: «Salnitro e cloro», «Il comitato e le bombole», «Breslavia, Karlsruhe, Dahlem», «Il premio, la difesa, l'oro», «Dall'osmio al ferro». Nel 6: «Punzoni e matrici», «Le città e i prezzi». Nel capitolo 1: «Pietre e templi». | Sì. I titoli nominano gli oggetti della sezione, come chiede § Forma, e nessuno riprende un titolo dei pilota. **Avviso:** il titolo «X e Y» è ora in tutti e quattro i capitoli, la terna e il «Da X a Y» in due. |
+
+**Concetti spiegati due volte:** nessuno.
+
+- Gli strumenti del capitolo 1 sono applicati senza rispiegarli: attribuire non è dire, una copia datata non data il testo, una raccolta di detti non è una copia del libro. Valgono per il papiro e per i codici.
+- Manuzio è nominato senza presentarlo, e la stampa entra senza che se ne rispieghino gli effetti sul mercato del libro (capitolo 6).
+- I numeri del 1500-1650 non portano una conclusione causale, e la distinzione fra associazione e causa non è rispiegata.
+- «Che cos'è un commento» è spiegato qui per la prima volta fra i capitoli scritti.
+
+**Condizioni dei passaggi precedenti, verificate sul testo:**
+
+| Condizione | Esito |
+|---|---|
+| Non aprire su un atto datato con la data in testa (registro, capitolo 1) | Rispettata: il capitolo apre su un oggetto, al presente |
+| Niente data piena nel primo paragrafo (pilota: tre su tre) | Rispettata: nessuna data nel primo paragrafo; nel secondo c'è il 1831, solo l'anno |
+| Nessun attacco sull'assenza (6, 13) | Rispettata |
+| Nessuna scena a metà della vita seguita dalla nascita (6, 13) | Rispettata |
+| Chiusa fuori dalla memoria postuma, senza un accostamento ironico nell'ultima frase né la parola del titolo (15:57, punto 2) | Rispettata (riga 7) |
+| Chiusa non in cerchio, senza elenco, che non torni indietro nel tempo | Rispettata nella prosa; la cronologia finisce sul 1831 per ordine di date (riga 8) |
+| Niente catena, «mani», «conta chi», «bisogna», «La decisione fu di [...]», né «lo stesso» nell'ultima frase | Rispettata |
+| L'inventario «Dell'uomo restano [...]» non torni in un terzo capitolo | Rispettata; «Della sua fine abbiamo un documento» è della famiglia larga (riga 12) |
+| La lacuna della fonte solo nella forma diretta (struttura validata) | **Non rispettata:** una occorrenza (riga 9) |
+| Il «dunque» che chiude un'antitesi al massimo una volta | Rispettata: nessun «dunque» |
+| La frase di metodo nella posta (11:52, punto 6) | **Non rispettata** (riga 1) |
+| Non rispiegare gli strumenti del capitolo 1 | Rispettata |
+| Manuzio senza presentazione e la stampa senza i suoi effetti (6) | Rispettata |
+| Il parallelo non chiamato «due registri», «due fili» o «due strade» | Rispettata: «le due vie» (riga 4) |
+| Nessuna frase sul processo di ricerca | Rispettata (`lint`) |
+
+**Ripetizioni interne**, che non riguardano altri capitoli e sono già all'autore in `review_chapter_2_verifica.md`:
+
+- la perdita incommensurabile detta due volte nello stesso paragrafo (C4);
+- l'avvertenza doppia su Rovelli (C5);
+- «nel senso» tre volte («nel senso più letterale», «nel senso pieno», «in questo senso»); C1 ne toglie una;
+- il chiasmo «Andronico è l'ultimo nome del racconto e il primo dell'oggetto» (C2).
+
+### Contributo al libro
+
+- **Una citazione come manufatto.** Il lettore impara a leggere un indirizzo di Aristotele e scopre che pagina, colonna e riga sono di un filologo del 1831. Nessun altro capitolo apre su un oggetto.
+- **La biografia di un oggetto in cui la persona conserva il suo spazio**, a differenza del capitolo 1: il meteco, l'accusato, il testatore che si occupa di persone.
+- **Il contenuto suo, errori compresi.** I pescatori avevano ragione sul polpo; la legge della caduta è sua anche dove ha torto; la *Politica* è citata con i luoghi, senza assolvere né condannare. Il capitolo non ne fa né un genio né un freno della scienza.
+- **La perdita di controllo raccontata con un testamento** che tace sui libri, accanto al catalogo di 146 titoli trascritto dallo stesso autore.
+- **Due vie di trasmissione con i loro nomi**, nessuna delle quali salva l'altra, e la Casa della Sapienza ridimensionata.
+- **Un'istituzione che passa dal divieto all'obbligo** in quattro atti datati, dal 1210 al 1255.
+- **Il solo momento in cui la seconda vita pone la domanda del libro e risponde**, per un libro solo: Tommaso e il *Liber de causis*.
+- **La forma.** È il primo capitolo che va in avanti mentre il soggetto cambia natura. Ha la prima apertura su un oggetto e la prima chiusa su una conseguenza fuori dalla memoria postuma: con questa il libro ha quattro aperture e quattro chiuse di tipo diverso.
+
+### Per sbloccare il capitolo
+
+La correzione delle ripetizioni (`./ralph.sh 2 editorial`, che `ralph.sh` avvia da sé) cambi soltanto queste due frasi e lasci identico il resto del testo, note e cronologia comprese.
+
+1. **La lacuna dislocata, in P27** (riga 9). P27 è un paragrafo chiuso dal cricchetto (B-10): il controllo delle regressioni verifichi che la correzione resti `kept`.
+   - **Versione 1, preferibile perché è la più piccola.** Si cambia solo l'attacco della frase; i nomi, le fonti e il loro ordine restano quelli di C08. Testo: «Le fonti tarde non concordano sul nome: secondo Diogene Laerzio l'accusatore fu Eurimedonte, lo ierofante, oppure, secondo Favorino che lui stesso cita, Demofilo; Ateneo mette insieme i due nomi e fa di Demofilo l'accusatore, su istigazione di Eurimedonte.»
+   - **Versione 2:** la proposta B2 del Reviewer, parola per parola. Dà anche una data ad Ateneo, che è in C08 («~200 d.C.»).
+   - **Da non usare:** la dislocazione con il «lo» di ripresa, «allo stesso modo», «la stessa cosa».
+2. **La posta enunciata, in P07** (riga 1).
+   - **Versione 1, preferibile.** Si toglie la frase «La domanda è quanto, di ciò che si legge a 760b, sia di Aristotele, e quanto sia di chi lo ha ordinato, copiato, tradotto, commentato e infine prescritto.» Il paragrafo resta di due frasi: «Aristotele è stato letto e commentato per quasi due millenni. A farne una lettura obbligatoria nelle università fu, nel XIII secolo, una facoltà con i suoi statuti.» Nessun fatto cambia. La posta resta mostrata dal secondo e dal terzo paragrafo, e la chiusa la paga con una pagina detta «sua».
+   - **Versione 2,** solo se il Writer giudica che il paragrafo abbia bisogno di una frase che lo leghi all'indirizzo. La frase non usi «domanda», la cornice «quanto [...] e quanto [...]», un elenco di ciò che fecero altri né le «mani», e non annunci la distinzione fra la persona e gli altri. Non aggiunga un fatto e non sposti una certezza: Andronico resta una ricostruzione contesa.
+   - La correzione non applica A6d (la frase scissa e «nelle università»): è una proposta d'accuratezza del Reviewer, e resta all'autore.
+
+Le proposte A1-A4 del Reviewer non sono ripetizioni e non entrano nella correzione, ma vanno adottate prima della pubblicazione. Se l'autore le adotta, conviene farlo prima del giro del lettore, perché il punteggio va dato sul testo che il libro terrà.
+
+### Per la revisione globale e per i prossimi capitoli
+
+1. **La posta in gioco.** Con la correzione, la frase che enuncia il criterio d'attribuzione resta nei capitoli 1 («Quanto ci sia dell'uno e quanto dell'altra è la domanda [...]») e 13 («conta chi c'era e chi no, a ogni passo», proposta 8). Il 6 e il 2 la tolgono. La revisione globale decida per l'1 e per il 13 (punto 6 delle 11:52). I prossimi capitoli mostrino la posta senza enunciarla, come fa il 6 con il filo del conto. Se il lettore indipendente chiederà al capitolo 2 una posta più esplicita, il suo cricchetto non riprenda la forma del capitolo 1.
+2. **La lacuna dislocata.** Dopo la correzione resta nei capitoli 1, 6 e 13. Il capitolo 3 usi la forma diretta.
+3. **Il capitolo 3 (Gesù), il prossimo nell'ordine di lettura:**
+   - apra su un tipo che il libro non ha ancora, non su un atto datato (1), un conto (6), un'assenza (13) o un oggetto descritto al presente (2);
+   - usi la conferma della fonte ostile senza rispiegarla (registro, capitolo 1);
+   - non usi l'inventario «Del [...] resta / abbiamo» né l'enumerazione annunciata («I punti sono tre»).
+4. **La cronologia.** È la prima del libro, e `STYLE_BIBLE.md` la ammette dove serve. La revisione globale decida se i capitoli che coprono molti secoli ne avranno una nella stessa forma, sempre in fondo e prima delle note.
+5. **Le chiuse.** Il 2 chiude fuori dalla memoria postuma, ma ora tre ultime frasi su quattro hanno per soggetto qualcuno che non è il protagonista (Galileo, Otto Hahn, gli «altri» del capitolo 1). In un libro sulla linea fra la persona e gli altri è naturale. I capitoli 3, 4 e 5 provino comunque una chiusa con il protagonista, o con un documento. L'avviso delle 15:57 per i capitoli 5 e 7 resta valido.
+6. **I titoli di sezione.** Il titolo «X e Y» è in tutti e quattro i capitoli scritti; la terna e il «Da X a Y» in due.
+7. **La lunghezza.** Il 2 ha 3.844 parole, titoli e cronologia compresi, contro le 6.500 indicative.
+
+
+## Passaggio leggero — capitolo 2 — 2026-12-12T10:33:59+0100 — PASS
+
+**Capitolo 2 — Aristotele. Il catalogo del mondo.** Secondo passaggio leggero, sul testo uscito dalla correzione delle ripetizioni. La nota dell'11 dicembre (18:58) aveva bloccato il capitolo per due ripetizioni del capitolo 1.
+
+**Verdetto: PASS.** Le due ripetizioni sono uscite, e le correzioni non ne hanno portate di nuove. Le ventuno ripetizioni che restano hanno una ragione editoriale. Quattro sono nuove in questa nota, perché la precedente non le aveva viste, e una correzione riguarda la nota precedente: l'enumerazione annunciata è in quattro capitoli, non in due (riga 11).
+
+**Base del confronto.**
+
+- Ho letto per intero `chapter_2.md` (sha256 `a00f17ac…f7425125`) e l'ho confrontato con `approved_text.md`: sono cambiate due frasi, il resto è identico, note e cronologia comprese. `./ralph.sh 2 lint` dà 3.812 parole, titoli e cronologia compresi, 27 note e nessuna frase sul processo di ricerca.
+- Ho riletto la prosa dei capitoli 1, 6 e 13, senza le note, e le loro voci in `NARRATIVE_LEDGER.md`.
+- Ho cercato nei quattro testi le sequenze di quattro o più parole in comune e le costruzioni che il registro conta. Fra il 2 e gli altri non c'è nessuna formula identica, salvo date, nessi comuni e gli attacchi delle righe 3 e 18 («E che cosa», «e non prova»).
+- Ho letto anche `review_chapter_2_verifica.md`, `editorial_check_2.md` e la sezione «Chiusura» della struttura validata.
+
+### Che cosa fa il capitolo
+
+Racconta la biografia di un corpus. Si apre su un oggetto, il modo in cui si cita Aristotele, e mostra che i numeri della citazione sono di un filologo del 1831. Poi dà la vita, con la distanza delle sue fonti; i testi che sono suoi, errori compresi (il polpo, le api, la caduta dei corpi, lo schiavo e la donna nella *Politica*); la scuola. Dal testamento in poi il soggetto delle frasi è chi ha in mano i testi: Scepsi, Silla, Andronico, le due vie greca e siriaco-araba, le traduzioni latine. Parigi vieta quei libri e quarantacinque anni dopo li prescrive. Tommaso riconosce che uno non è di Aristotele. Nel 1638 Galileo confuta una pagina che il lettore ha già letto.
+
+**Prima frase:** «Chi cita Aristotele scrive un indirizzo.»
+**Ultima frase:** «Con l'esperimento mentale dei due corpi e con lo studio del moto accelerato, Galileo mostra che corpi della medesima materia cadono quasi insieme, e che nel vuoto il moto non sarebbe istantaneo.» La segue una cronologia di 21 voci.
+
+### Le due ripetizioni che bloccavano
+
+| Ripetizione | Esito |
+|---|---|
+| **La posta enunciata** con la cornice «quanto [...] e quanto [...]», la parola «domanda» e un elenco di ciò che fecero altri (capitolo 1, sesto paragrafo) | **Uscita.** È la versione 1 proposta dalla nota: la frase è tolta. Il quinto paragrafo resta di due frasi e non enuncia il criterio. La posta la mostrano il secondo e il terzo paragrafo. |
+| **La lacuna dislocata** con le parole del capitolo 1 («non lo dicono allo stesso modo») | **Uscita.** È la versione 1: «Le fonti tarde non concordano sul nome». È la forma diretta che la struttura validata chiedeva. |
+
+La prima correzione ha un costo che il Reviewer segnala (B9): il quinto paragrafo non si aggancia più a quello sulla perdita. È un difetto di raccordo, non una ripetizione. La sua proposta («Quello che è rimasto è stato letto e commentato per quasi due millenni, e nel XIII secolo gli statuti di una facoltà ne fecero una lettura obbligatoria.») non riporta la forma del capitolo 1 e si può adottare.
+
+### Ripetizioni significative di capitoli precedenti
+
+Le righe segnate **[nuova]** non erano nella nota dell'11 dicembre.
+
+| # | Tipo | Con | Ripetizione | Giustificata? |
+|---|---|---|---|---|
+| 1 | apertura | 6 | Nessun paragrafo fuori sezione, e la posta al quinto paragrafo. | Sì. Le sezioni titolate e la posta data presto sono regole di `STYLE_BIBLE.md` per tutto il libro. Il tipo d'apertura è diverso: lì un pagamento, qui un oggetto al presente. |
+| 2 | apertura | 1 | L'obbligo di lettura anticipato nell'apertura: «una facoltà con i suoi statuti»; nel capitolo 1, «chi ne fece una materia d'esame». | Sì. È il fatto a cui arriva il capitolo, detto in una frase, senza elenco e senza domanda. Dopo il taglio non ha più la forma del capitolo 1. |
+| 3 | apertura | 6 | La domanda come cerniera, con risposta immediata: «E che cosa si trova, a quell'indirizzo?» Nel 6: «E che cosa dice Piccolomini di quelle pagine?» | Sì. È una sola, dà subito un'informazione, ed è la lettura ad alta voce del documento che `STYLE_BIBLE.md` prende da Barbero. Resta l'avviso: «E che cosa» non diventi la cerniera del libro. |
+| 4 | struttura | 6 | Il tratto parallelo locale: «le due vie»; nel 6 «Due registri». | Sì. Il parallelo è nei documenti, negli stessi secoli, e converge in una sezione propria. La struttura validata l'ha esaminato. |
+| 5 | struttura | 1 | La scala: circa due millenni, in due capitoli di seguito. | Sì, eco voluta: sono due testi che sopravvivono al loro uomo. La direzione è opposta, e qui la vita conserva il suo spazio. |
+| 6 | spiegazione | 1 | Un'istituzione che rende obbligatori dei libri: Parigi nel 1255, gli Yuan nel 1313. | Sì, eco di materia. Il testo non disegna il parallelo e racconta un movimento che l'1 non ha: dal divieto all'obbligo, in quattro atti. |
+| 7 | spiegazione | 1 | **[nuova]** La distanza delle fonti sulla vita: un paragrafo («Sono notizie che arrivano da lontano»), che finisce su «nessuna delle tre è coeva». Nel capitolo 1: «Nessuna delle tre versioni è coeva, e il motivo reale della partenza non si conosce.» | Sì. Qui le tre sono le fonti di tutta la vita; là tre versioni di un solo episodio. L'avvertenza è detta una volta, come chiedeva la struttura validata, e nella forma diretta. Le parole però sono quasi le stesse, in due capitoli di seguito, e la frase ripete ciò che il paragrafo ha già detto in secoli. **L1, consigliata:** sotto. |
+| 8 | chiusura | 13 | L'ultima frase ha per soggetto un'altra persona: Galileo; nel 13 Otto Hahn, nell'1 gli «altri». | Sì. Discende dall'architettura: dalla morte in poi i soggetti sono altri. La chiusa è una conseguenza e non memoria, non accosta due fatti e non fa perno su «stesso». **Avviso:** sono tre ultime frasi su quattro. |
+| 9 | chiusura | 1 | La cronologia finisce sul 1831 di Bekker, l'oggetto dell'apertura; l'1 chiude in cerchio. | Sì. È un apparato in ordine di date, non una chiusa. |
+| 10 | espediente | 1 | La frase che attribuisce: «Anche questa è una pagina sua»; «il pensiero è suo nel senso pieno»; il *Liber de causis* che «non era suo». Nell'1: «La decisione era della corte.»; nel 13: «La decisione non fu sua.» | Sì. Attribuisce testi, non decisioni, ed è la domanda del capitolo applicata a un passo preciso. |
+| 11 | espediente | 13 | **[corretta]** L'enumerazione annunciata e scandita: «I punti sono tre. Il primo [...]»; «aggiunge due cose. La prima è [...] La seconda è [...]». Nel 13: «fanno due conti [...] Il primo è [...] Il secondo è [...]», e i tre ostacoli di Bosch. Nell'1: i «due ritratti», «Il primo ritratto [...] Il secondo ritratto [...]». Nel 6: «in tre passaggi». | Sì. I tre punti sono tre luoghi di tre opere, e le due aggiunte di Plutarco sono ciò che separa le due fonti su Scepsi. **La nota precedente diceva che la forma era in due capitoli: è in tutti e quattro.** Per questo l'avviso ai prossimi è più forte. |
+| 12 | espediente | 1 | **[nuova]** Il complemento anticipato, con la fonte come soggetto: «Dove Aristotele si staccò da Platone, invece, lo dicono con precisione i suoi trattati.»; «La sorte dei libri la racconta un geografo». Nell'1: «Chi mise quei libri nel programma, e con quali commenti, lo dicono le storie ufficiali»; «La morte lo *Shiji* la mette in scena.» | Sì. Non è la lacuna dislocata: qui la fonte parla, ed è l'informazione. La prima frase oppone i trattati all'aneddoto del periodo prima; la seconda tiene in fondo la sorpresa, un geografo. Sono due in tutto il capitolo, nel parlato colto che la voce richiede. **Avviso:** il capitolo 3 non la usi per presentare le sue fonti. |
+| 13 | espediente | 6 | **[nuova]** «Un'altra cosa» come perno: «Le traduzioni arabe fecero un'altra cosa.» Nel 6: «concordano invece su un'altra cosa»; nel 13: «Ripeterlo in un impianto era un'altra cosa»; nell'1: «ma di un'altra cosa». | Sì. È una sola, e separa due fatti che spesso si confondono: la sopravvivenza del testo greco e le traduzioni arabe. La frase dopo dice subito che cosa fecero. **Avviso:** la formula è in quattro capitoli su quattro. |
+| 14 | espediente | 6 | **[nuova]** L'attacco con l'intervallo di anni: «Ventiquattro anni dopo, quei libri erano obbligatori.» Nel 6: «Due anni dopo cambia la scala.» | Sì. Gli intervalli fra quattro atti datati sono il racconto della sezione: quanto ci mise un divieto a diventare un obbligo. |
+| 15 | espediente | 6 | «Della sua fine abbiamo un documento: il testamento». Nel 6: «Del suo lavoro resta [...] una carta scritta da un altro.»; nell'1: «Dell'uomo, dietro la scuola, restano [...]». | Sì. Introduce un documento solo, non fa l'inventario di ciò che resta. **Avviso** confermato: il capitolo 3 non usi questa famiglia. |
+| 16 | espediente | 13 | Lo statuto delle cifre e delle interpretazioni: la perdita «in unità che non si possono confrontare»; Rovelli, che «non è un consenso». Nel 13: «fanno due conti che non misurano la stessa cosa»; «Sono stime, non misure». | Sì. Senza la prima avvertenza il lettore sottrarrebbe una cifra dall'altra; la seconda attribuisce una lettura contesa. Le due ridette nello stesso paragrafo (C4, C5) conviene toglierle. |
+| 17 | espediente | 6 | Il silenzio della fonte: il testamento «non menziona né la biblioteca né i libri»; «In Strabone Andronico non compare.» Nel 6: «Non nomina Gutenberg, non nomina Fust». | Sì. Non è l'assenza del protagonista, che non deve tornare in un terzo capitolo. Sono silenzi su un oggetto, e da ciascuno dipende una parte della storia dei libri. |
+| 18 | espediente | 1 | La prova limitata: «Il silenzio non prova che i libri andassero a Teofrasto, e non prova il contrario.» Nell'1: «provano gli atti; non provano che fossero eseguiti in ogni contea». | Sì. Applica una volta uno strumento dell'1 senza rispiegarlo, e rifiuta tutte e due le conclusioni. |
+| 19 | espediente | 1 | Le fonti che «non concordano», nata con la correzione: «Le fonti tarde non concordano sul nome». Nell'1: «i primi due non concordano neppure sul mese. Sono tutte fonti tarde.» | Sì. È il verbo piano per un disaccordo, in una costruzione diversa, ed è la forma diretta richiesta. |
+| 20 | espediente | 6 | Il «noi» del narratore, cinque volte: «Prendiamone uno», «Leggiamo l'atto». Nel 6: «Teniamo a mente», «Fermiamoci»; nel 13: «Torniamo indietro». | Sì. È la voce di `STYLE_BIBLE.md`, con verbi nuovi. Resta consigliata la C3: «Leggiamo l'atto» promette una citazione che non arriva. |
+| 21 | espediente | 13 | I titoli «X e Y» («Il testamento e la cantina»), la terna («Il polpo, le api, il vuoto»), il «Da X a Y» («Da Afrodisia a Cordova»). Nel 13: «Salnitro e cloro», «Dall'osmio al ferro». | Sì. Nominano gli oggetti della sezione. **Avviso** confermato: «X e Y» è in tutti e quattro i capitoli. |
+
+L'accostamento senza commento a metà del testo (il testamento trascritto da chi trascrive il catalogo; «il Commentatore» che cambia persona) è l'ironia che `STYLE_BIBLE.md` prescrive e non è una ripetizione.
+
+**Concetti spiegati due volte:** nessuno. Gli strumenti dell'1 sono applicati senza rispiegarli, e gli effetti della stampa restano al 6.
+
+**Condizioni dei passaggi precedenti:** le due che l'11 dicembre non erano rispettate (la frase di metodo nella posta, la lacuna solo in forma diretta) ora lo sono. Le altre lo erano già, e il testo su cui poggiano non è cambiato.
+
+### Contributo al libro
+
+- **Che cosa vuol dire che un testo sopravvive e diventa autorità.** È la funzione che `BOOK_ARCHITECTURE.md` gli assegna. Ogni passaggio ha un nome e quasi sempre un atto, e nessuno da solo salva il testo.
+- **La prima apertura su un oggetto:** una citazione, smontata fino a scoprire chi ne ha scritto i numeri.
+- **Il contenuto suo, errori compresi**, separato dall'ordine, dalle vie e dall'obbligo, che sono di altri. Dopo la correzione il testo lo mostra senza dirlo.
+- **Un testamento che tace sui libri**, accanto al catalogo trascritto dallo stesso autore.
+- **Dal divieto all'obbligo** in quattro atti, dal 1210 al 1255.
+- **Il *Liber de causis*:** il solo momento in cui qualcuno, nella seconda vita, pone la domanda del libro e risponde, per un libro solo.
+- **La forma.** Il libro ha ora quattro architetture, quattro aperture e quattro chiuse di tipo diverso, e questa è la prima chiusa fuori dalla memoria postuma.
+
+### Proposte all'autore dal passaggio leggero
+
+- **L1, facoltativa** (riga 7).
+  - **Testo:** «Le date della vita reggono perché queste fonti concordano e la critica moderna le accoglie; nessuna delle tre è coeva.»
+  - **Proposta:** «Le date della vita vengono soprattutto dalla cronologia di Apollodoro, che Diogene Laerzio riporta, e la critica moderna le accoglie.»
+  - **Ragione:** è la A11 del Reviewer senza l'ultima proposizione. Toglie le parole del capitolo 1, e non perde nulla: il paragrafo ha già detto che le tre fonti scrivono da tre a cinque secoli dopo.
+- **Le proposte del Reviewer** non riportano nessuna ripetizione. A1-A4, A7, A8, B7, B8 e B9 conviene adottarle prima del giro del lettore, perché il punteggio va dato sul testo che il libro terrà. Se si adotta la B8, l'ultima frase cambia e resta nei vincoli della chiusa.
+
+### Per la revisione globale e per i prossimi capitoli
+
+1. **Quattro formule sono ora in tutti i capitoli scritti:** l'enumerazione annunciata e scandita, «un'altra cosa» come perno, la frase breve che attribuisce, il titolo «X e Y». In ciascun capitolo reggono; insieme cominciano a sentirsi. Il capitolo 3 ne usi il meno possibile.
+2. **La posta enunciata** resta nei capitoli 1 e 13. La revisione globale decida per tutti e due. I prossimi la mostrino, come fanno il 2 e il 6.
+3. **Il capitolo 3 (Gesù)** avrà fonti tarde e discordi come l'1 e il 2, e sarà il terzo di seguito.
+   - Non apra la vita con un paragrafo sulla distanza delle fonti contata in secoli: faccia parlare una fonte per volta, dove serve.
+   - Non usi «nessuna è coeva», la famiglia «Del [...] resta / abbiamo», né il complemento anticipato per presentare una fonte.
+   - Apra su un tipo nuovo, non su un atto datato (1), un conto (6), un'assenza (13) o un oggetto al presente (2).
+4. **Le chiuse.** Tre ultime frasi su quattro hanno per soggetto qualcuno che non è il protagonista. I capitoli 3, 4 e 5 provino una chiusa con il protagonista o con un documento.
+5. **Il capitolo 8 (Newton)** riceve già spiegata la legge di *Fisica* IV.8, con il rifiuto del vuoto, e nominata la confutazione del 1638.
+6. **La cronologia** è la prima del libro: la revisione globale decida se i capitoli che coprono molti secoli ne avranno una nella stessa forma.
+7. **La lunghezza.** 3.812 parole contro le 6.500 indicative. Finora solo l'1 supera la lunghezza indicativa.
+
+
+## Passaggio leggero — capitolo 2 — 2026-12-12T11:16:22+0100 — PASS
+
+**Capitolo 2 — Aristotele. Il catalogo del mondo.** Terzo passaggio leggero, sul testo uscito dal giro del lettore indipendente. Il lettore aveva dato 7/10, con 13 rilievi; il cricchetto ne ha chiusi dodici in due iterazioni. Poi Editor PASS e Reviewer in sola verifica PASS (50/60), testo invariato.
+
+**Verdetto: PASS.** Le ventisei ripetizioni elencate sotto hanno una ragione editoriale. Quindici vengono dal giro del lettore: nove sono nuove, sei hanno cambiato forma o peso. La più delicata è la chiusa, riscritta: si scosta dalla struttura validata e ha un'eco con l'ultima frase del capitolo 1. La giudico giustificata perché il lettore l'ha chiesta, il Reviewer l'ha esaminata e la forma non è quella dell'1 (righe 8 e 9).
+
+Due formule che nel passaggio precedente erano in tutti e quattro i capitoli sono uscite o si sono ridotte: «un'altra cosa» come perno non c'è più, l'enumerazione annunciata è scesa da due a una.
+
+**Base del confronto.**
+
+- Ho letto per intero `chapter_2.md` (sha256 `6caff99f…49b8d0e15`) e l'ho confrontato con `approved_text.md`, il testo prima della correzione delle ripetizioni. `./ralph.sh 2 lint` dà 4.279 parole, titoli e cronologia compresi, 27 note e nessuna frase sul processo di ricerca.
+- Ho riletto la prosa dei capitoli 1, 6 e 13 e le loro voci in `NARRATIVE_LEDGER.md`.
+- Ho cercato nei quattro testi le sequenze di quattro o più parole in comune e le costruzioni che il registro conta. Fra il 2 e gli altri non c'è nessuna frase identica, solo date e nessi comuni.
+- Ho letto anche `reader_check_2.md`, `ratchet_report_2.md`, `review_chapter_2_verifica.md` e le condizioni sulla chiusa nella struttura validata.
+
+### Che cosa fa il capitolo
+
+Racconta la biografia di un corpus. Si apre su un oggetto, il modo in cui si cita Aristotele, e mostra che i numeri della citazione sono di un filologo del 1831. Ora dice subito perché conta: l'autorità di Aristotele nelle università si fondò su testi nati per l'uso interno di una scuola. Poi dà la vita, con la distanza delle sue fonti; i testi che sono suoi, errori compresi (il polpo, le api, la caduta e il vuoto, la casa e chi vi comanda); il Liceo.
+
+Dal testamento, che si occupa di persone e tace sui libri, il soggetto delle frasi diventa chi ha in mano i testi: Scepsi, Silla, Andronico, la via greca e quella siriaco-araba, le due traduzioni latine della *Fisica*. Parigi vieta quei libri e quarantacinque anni dopo li prescrive. Tommaso riconosce che uno non è di Aristotele. Nel 1638 Galileo confuta una pagina che il lettore ha già letto, e nelle università Aristotele si insegna ancora.
+
+**Prima frase:** «Chi cita Aristotele scrive un indirizzo.»
+**Ultima frase:** «Il trattato che lo contiene era stato vietato a Parigi nel 1210 e prescritto nel 1255; quando uscirono i *Discorsi*, nelle università Aristotele si insegnava e si commentava ancora, per lo più in latino.» La segue una cronologia di 21 voci.
+
+### Ripetizioni significative di capitoli precedenti
+
+Le righe segnate **[nuova]** vengono dal giro del lettore; **[cambiata]** indica una ripetizione già registrata che ha preso un'altra forma o un altro peso.
+
+| # | Tipo | Con | Ripetizione | Giustificata? |
+|---|---|---|---|---|
+| 1 | apertura | 6 | Nessun paragrafo fuori sezione, e la posta al quinto paragrafo. | Sì. Le sezioni titolate e la posta data presto sono regole di `STYLE_BIBLE.md` per tutto il libro. Il tipo d'apertura è diverso: lì un pagamento, qui un oggetto al presente. |
+| 2 | apertura | 6 | **[cambiata]** La posta dice dove va il capitolo: «Erano nati per l'uso interno di una scuola: per diventare il programma di un'altra dovettero prima uscirne, e sopravvivere al loro autore.» Nel 6: «Teniamo a mente questo conto, perché cambierà segno. [...] A Magonza lavorerà con il denaro di un altro». | Sì. L'ha chiesto il lettore (rilievo 1, gravità alta): il nesso fra il tipo di testi e la loro autorità restava implicito. La frase rispetta i limiti che il primo passaggio leggero aveva posto a una posta più esplicita: niente «domanda», niente «quanto [...] e quanto [...]», niente elenco di altri, niente «mani». Parla di testi e non annuncia la linea fra la persona e gli altri. |
+| 3 | apertura | 1 | **[cambiata]** L'obbligo di lettura anticipato nell'apertura: «gli statuti di una facoltà ne fecero una lettura obbligatoria». Nell'1: «chi ne fece una materia d'esame». | Sì. È il fatto a cui arriva il capitolo, detto in una frase, senza elenco e senza domanda. La forma bloccata l'11 dicembre non è tornata. |
+| 4 | apertura | 6 | **[cambiata]** La domanda con risposta immediata, ora due volte: «E che cosa si trova, a quell'indirizzo?»; «che cosa succede quando la densità del mezzo è nulla?» Nel 6 sono tre. | Sì. La seconda è la domanda che pone il ragionamento di Aristotele, e il lettore chiedeva di rendere visibile quel passaggio (rilievo 6). Resta l'avviso: «che cosa» non diventi la cerniera del libro. |
+| 5 | struttura | 6 | Il tratto parallelo locale: «le due vie»; nel 6 «Due registri». | Sì. Il parallelo è nei documenti, negli stessi secoli, e converge in una sezione propria. Con la *Fisica* tradotta due volte ora ha anche un filo suo. |
+| 6 | struttura | 1 | La scala: circa due millenni, in due capitoli di seguito. | Sì, eco voluta: sono due testi che sopravvivono al loro uomo. La direzione è opposta, e qui la vita conserva il suo spazio. |
+| 7 | struttura | 13 | **[nuova]** L'ultimo paragrafo torna indietro nel tempo: qui un inciso sul 1210 e sul 1255, nel 13 il ritorno al 1935. | Sì. Nel 13 il ritorno è la scena finale, con un cartello. Qui è mezza frase, e dice una cosa che il lettore non aveva ancora collegato: il trattato confutato è quello vietato e poi prescritto. |
+| 8 | chiusura | 1 | **[nuova]** I libri che restano dopo il colpo. Qui Galileo confuta, e Aristotele «si insegnava e si commentava ancora». L'1 finisce sulla corte che «chiudeva gli esami e teneva i Classici». Sono due ultime frasi in due capitoli di seguito. Qui inoltre la chiusa riprende parole della posta («letti e commentati», Parigi, le università). | Sì, eco di materia, con una ragione scritta. 1. Il lettore chiedeva di collegare «il bersaglio preciso di Galileo alla lunga presenza di quel testo nelle aule» (rilievo 12). 2. È la funzione che `BOOK_ARCHITECTURE.md` assegna al capitolo: un testo che diventa autorità. 3. La forma non è quella dell'1: nessun elenco, nessun passaggio agli «altri», nessuna parola del titolo, nessun ritorno all'oggetto dell'apertura. Nell'1 cade l'istituzione e i libri restano; qui resta l'istituzione, e cade un passo. 4. Non è il caso del 6 bloccato alle 14:22, dove un elenco finale ricopiava la posta quasi parola per parola. **Avviso** sotto, punto 1. |
+| 9 | chiusura | 6 | **[nuova]** L'ultima frase accosta due fatti attestati, come nel 6 (la fama e il pegno), nell'1 e nel 13. La nota delle 15:57 chiedeva al capitolo 2 di non chiudere su un accostamento ironico, e la struttura validata escludeva i commenti del 1500-1650 dopo Galileo. | Sì, ma è uno scarto da una condizione, e va detto. L'accostamento qui non è lasciato muto: la frase prima lo spiega («La confutazione riguarda quel passo, non tutto Aristotele») e ne fa un limite, non una battuta. Il Reviewer ha visto lo scarto e l'ha accettato (B11); l'Editor lo riconduce al rilievo del lettore. La chiusa resta fuori dalla memoria postuma, a differenza delle altre tre. **Avviso:** il tratto è ora in quattro ultime frasi su quattro. |
+| 10 | chiusura | 1 | La cronologia finisce sul 1831 di Bekker, l'oggetto dell'apertura; l'1 chiude in cerchio. | Sì. È un apparato in ordine di date, non una chiusa. |
+| 11 | metafora | 6 | **[nuova]** Il viaggio: «Lungo la via siriaco-araba viaggiavano così il testo tradotto, i commenti [...]»; «Lungo la via greca viaggiava il testo». Nel 6: «la pratica viaggiò in larga misura con apprendisti, lavoranti e parenti»; «Un'altra strada porta più lontano». | Sì. L'immagine è quasi letterale: i codici e i traduttori si spostarono davvero. Risponde al rilievo 9, che chiedeva che cosa passasse lungo ciascuna via, ed è l'immagine già scelta dalla struttura. **Avviso:** i capitoli 7 e 9 avranno viaggi veri e diffusioni, e la metafora si consumerebbe. |
+| 12 | spiegazione | 1 | Un'istituzione che rende obbligatori dei libri: Parigi nel 1255, gli Yuan nel 1313. | Sì, eco di materia. Il testo non disegna il parallelo e racconta un movimento che l'1 non ha: dal divieto all'obbligo, in quattro atti. |
+| 13 | spiegazione | 1 | La distanza delle fonti sulla vita, fino a «nessuna delle tre è coeva». Nell'1: «Nessuna delle tre versioni è coeva». | Sì. Qui le tre sono le fonti di tutta la vita, là tre versioni di un episodio. L'avvertenza è detta una volta, in forma diretta. Le parole però sono quasi le stesse: la A11 del Reviewer, che comprende la mia proposta precedente, le toglie e corregge anche un'imprecisione. |
+| 14 | espediente | 6 | **[cambiata]** La domanda indiretta in testa alla frase, da tre a cinque volte. Tre sono quasi gemelle del 6: «si sa solo da testimonianze tarde» e «si sa solo per stima»; «è a sua volta discusso» e «è, a sua volta, una ricostruzione»; «fin dove arrivasse il suo intervento resta aperto» e «Fin dove arrivasse non si sa». | Sì. Non è la lacuna dislocata che la struttura validata vieta: manca il «lo» di ripresa, e nessuna ha la fonte come soggetto. Una porta una risposta («A che cosa servisse davvero quel braccio si chiarì»), le altre dicono lo statuto di un'informazione da cui dipende il racconto. La crescita però è un'abitudine che comincia. **L1, consigliata:** sotto. |
+| 15 | espediente | 1 | **[nuova]** Ciò che non si può dire, poi ciò che si può: «non si può dire con una percentuale [...] Si può dire invece di che genere sia ciò che è rimasto». Nell'1: «Di nessuna frase del *Lunyu* si può dire «Confucio disse» [...] Si può dire che il libro [...] gli attribuiscono una frase». | Sì. Nell'1 è la regola per leggere tutta una fonte; qui serve a un conteggio, e la seconda metà porta l'informazione su cui poggia la posta. Il lettore chiedeva di tenere l'impossibilità del calcolo e di rimettere in primo piano il genere dei testi (rilievo 3). **Avviso** al capitolo 3, dove la mossa verrebbe da sé. |
+| 16 | espediente | 13 | **[nuova]** Il richiamo «lo stesso [...] che»: «le scrive lo stesso Aristotele che osserva il polpo e vuole dati più sicuri sulle api». Nel 13: «lo stesso Hahn che era stato fra gli scienziati dei reparti speciali del gas», nell'ultima frase; nell'1 «lo stesso Zilu»; nel 6 «lo stesso Adolfo II». | Sì. Porta un'informazione, ed è quella che il lettore chiedeva di tenere (rilievo 10): l'autore delle tesi sullo schiavo e sulla donna e l'osservatore degli animali sono una persona sola. È uno solo, e chiude una sezione, non il capitolo. **Avviso:** con questo il richiamo è in quattro capitoli su quattro. Per il verbo vale la C8 («descrive»). |
+| 17 | espediente | 6 | **[nuova]** Il richiamo di ciò che il lettore ha già incontrato: Teofrasto, «era stato con Aristotele a Mitilene»; la *Politica*, «È il trattato che nel libro I parte dalla casa». Nel 6: «Uno di loro lo abbiamo già incontrato. Heinrich Keffer [...]». | Sì. Sono due raccordi chiesti dal lettore (rilievi 7 e 10), in un capitolo con molti nomi, e nessuno usa la formula del 6. |
+| 18 | espediente | 13 | **[nuova]** L'antitesi «X, non Y»: «La confutazione riguarda quel passo, non tutto Aristotele.»; «non gli viene affidata una ricerca, ma una famiglia». Nel 13: «Sono stime, non misure»; nell'1: «un materiale discorde, non un vuoto»; nel 6: «non è la presenza di un torchio, ma la concorrenza». | Sì. Nessuna riguarda lo statuto di una cifra, che è la formula lasciata al 13. La prima dà la portata della confutazione, e il lettore chiedeva di conservarla. La seconda è la più costruita, e dice più del documento: la A7 del Reviewer la toglie. |
+| 19 | espediente | 1 | **[nuova]** La frase scissa con l'infinito: «a isolare il primo, quello dell'accelerazione, fu Galileo»; «A portare fin lì è stata l'ipotesi del vuoto». Nell'1: «a trasmettere furono altri», nell'ultima frase. | Sì. La prima dà a ciascuno il suo fra Aristotele, Galileo e Rovelli, e prepara la chiusa; la seconda dice quale premessa cade. Sono due in tutto il capitolo. Quella dell'obbligo universitario, la più vicina alle attribuzioni dell'1 e del 13, è uscita. |
+| 20 | espediente | 13 | **[cambiata]** L'enumerazione annunciata e scandita: Plutarco «aggiunge due cose. La prima è [...] La seconda è [...]»; le due tesi di Oxford, «Una riguardava [...] L'altra diceva [...]». Nel 13: «fanno due conti [...] Il primo è [...] Il secondo è [...]»; è anche nell'1 e nel 6. | Sì. Le due aggiunte di Plutarco sono ciò che separa le due fonti su Scepsi, e le tesi sono due nella fonte. «I punti sono tre» è uscita. |
+| 21 | espediente | 1 | La frase che attribuisce: «Anche questa è una pagina sua»; «il pensiero è suo nel senso pieno»; il *Liber de causis* che «non era suo». Nell'1: «La decisione era della corte.»; nel 13: «La decisione non fu sua.» | Sì. Attribuisce testi, non decisioni, ed è la domanda del capitolo applicata a un passo preciso. |
+| 22 | espediente | 1 | Il complemento anticipato, con la fonte come soggetto: «lo dicono con precisione i suoi trattati»; «La loro sorte la racconta un geografo». Nell'1: «lo dicono le storie ufficiali»; «La morte lo *Shiji* la mette in scena.» | Sì. Qui la fonte parla, ed è l'informazione. Sono due in tutto il capitolo. **Avviso** confermato al capitolo 3. |
+| 23 | espediente | 6 | Il silenzio della fonte: «Dei libri, invece, nessuna parola.»; «In Strabone Andronico non compare.» Nel 6: «Non nomina Gutenberg, non nomina Fust»; «la stampa non è nominata». | Sì. Non è l'assenza del protagonista, che non deve tornare in un terzo capitolo. Sono silenzi su un oggetto, e da ciascuno dipende una parte della storia dei libri. |
+| 24 | espediente | 1 | La prova limitata: «Il silenzio non prova che i libri andassero a Teofrasto, e non prova il contrario.» Nell'1: «provano gli atti; non provano che fossero eseguiti in ogni contea». | Sì. Applica una volta uno strumento dell'1 senza rispiegarlo, e rifiuta tutte e due le conclusioni. Il lettore la mette fra le frasi da non toccare. |
+| 25 | espediente | 13 | **[cambiata]** Il «noi» del narratore, con «Torniamo al caso di prima». Nel 13: «Torniamo indietro, all'uomo»; nel 6: «Teniamo a mente», «Fermiamoci». | Sì. È la voce di `STYLE_BIBLE.md`. Qui «Torniamo» riporta a un caso fisico, non a un'epoca, e chiarisce a che cosa si riferisca Rovelli, come chiedeva il lettore (rilievo 6). Resta consigliata la C3: «Leggiamo l'atto» promette una citazione che non arriva. |
+| 26 | espediente | 13 | I titoli «X e Y» («Il testamento e la cantina»), la terna («Il polpo, le api, il vuoto»), il «Da X a Y» («Da Afrodisia a Cordova»). Nel 13: «Salnitro e cloro», «Dall'osmio al ferro». | Sì. Nominano gli oggetti della sezione. **Avviso** confermato: «X e Y» è in tutti e quattro i capitoli. |
+
+Restano giustificate, come nel passaggio precedente e senza novità, tre famiglie minori: «Della sua fine abbiamo un documento» (6 e 1), l'attacco con l'intervallo di anni (6), lo statuto di un'interpretazione contesa (13).
+
+**Concetti spiegati due volte:** nessuno. Le Idee di Platone, il ragionamento sul vuoto, l'accelerazione e le due tesi del 1277 sono spiegati qui per la prima volta. Gli strumenti dell'1 sono applicati senza rispiegarli, e gli effetti della stampa restano al 6.
+
+**Condizioni dei passaggi precedenti, verificate sul testo:**
+
+| Condizione | Esito |
+|---|---|
+| Se il lettore chiede una posta più esplicita, il cricchetto non riprenda la forma del capitolo 1 | Rispettata (riga 2) |
+| La lacuna della fonte solo in forma diretta, senza il «lo» di ripresa | Rispettata; cresce la domanda indiretta (riga 14) |
+| Chiusa fuori dalla memoria postuma, senza le parole del titolo e senza «stesso» | Rispettata |
+| Chiusa senza un accostamento ironico | Rispettata a metà: l'accostamento c'è, ma è spiegato (riga 9) |
+| Chiusa senza ritorno indietro nel tempo | Non rispettata alla lettera: un inciso (riga 7) |
+| Niente catena, «mani», «conta chi», «bisogna», «La decisione fu di [...]» | Rispettata |
+| Nessun attacco sull'assenza | Rispettata |
+| Nessuna frase sul processo di ricerca | Rispettata (`lint`) |
+
+**Ripetizioni interne**, già all'autore in `review_chapter_2_verifica.md`: Aristotele ancora insegnato, detto tre volte nell'ultima sezione (B11); i luoghi di Lesbo, tre volte (B14); «nel senso» due volte (C1 ne toglie una).
+
+### Contributo al libro
+
+- **Che cosa vuol dire che un testo sopravvive e diventa autorità.** È la funzione che `BOOK_ARCHITECTURE.md` gli assegna, e ora il capitolo la porta dal quinto paragrafo all'ultimo: appunti di una scuola diventano il programma di un'altra, e una confutazione non basta a toglierli dall'aula.
+- **La prima apertura su un oggetto:** una citazione, smontata fino a scoprire chi ne ha scritto i numeri.
+- **Il contenuto suo, errori compresi**, separato dall'ordine, dalle vie e dall'obbligo, che sono di altri. Il testo lo mostra senza dirlo.
+- **Un testamento che tace sui libri** e si occupa di persone: il punto del capitolo in cui Aristotele è più vicino.
+- **Dal divieto all'obbligo** in quattro atti, dal 1210 al 1255.
+- **Il *Liber de causis*:** il solo momento in cui qualcuno, nella seconda vita, pone la domanda del libro e risponde, per un libro solo.
+- **La forma.** Quattro architetture e quattro aperture di tipo diverso. Con la chiusa nuova le ultime frasi che hanno per soggetto un'altra persona scendono da tre a due (1 e 13).
+
+### Proposte all'autore dal passaggio leggero
+
+Nessuna è necessaria per il verdetto.
+
+- **L1** (riga 14), per togliere la frase più vicina al 6.
+  - **Testo:** «Se a darla sia stato Andronico, però, è a sua volta discusso. Il suo catalogo non ci è arrivato, e fin dove arrivasse il suo intervento resta aperto.»
+  - **Proposta:** «Gli studiosi discutono anche se a darla sia stato Andronico: il suo catalogo non ci è arrivato, e fin dove arrivasse il suo intervento resta aperto.»
+  - **Ragione:** toglie una domanda indiretta in testa alla frase e «a sua volta». I fatti e il grado di certezza restano quelli.
+- **L2** (righe 8 e 9): sostengo i due tagli della B11.
+  - **Testo 1, da togliere:** «Nel primo Seicento Aristotele era ancora un autore su cui si faceva lezione.»
+  - **Testo 2:** «si insegnava e si commentava ancora, per lo più in latino» → «si insegnava e si commentava ancora».
+  - **Ragione:** la notizia arriva una volta sola, dove serve. Con il taglio l'accostamento si sente di più: regge finché resta la frase che lo spiega, «La confutazione riguarda quel passo, non tutto Aristotele», che quindi va tenuta.
+- **L3** (riga 13): la A11 del Reviewer, al posto della mia proposta precedente.
+- **Le altre proposte del Reviewer** non riportano ripetizioni. La R2 (il *Liber de causis* reso obbligatorio nel 1255) darebbe al capitolo un fatto che nessun altro ha. Le A e la B4 conviene adottarle prima della nuova valutazione del lettore, perché il punteggio va dato sul testo che il libro terrà.
+
+### Per la revisione globale e per i prossimi capitoli
+
+1. **Le chiuse.** Quattro ultime frasi su quattro accostano due fatti attestati. L'1 e il 2, di seguito nell'ordine di lettura, finiscono tutti e due su libri che restano. Il capitolo 3 non chiuda su un testo che sopravvive, né su un accostamento: una domanda aperta o un documento letto, per esempio. Lo stesso vale per il 4, il 5 e l'11, dove la tentazione sarà forte.
+2. **Formule ora in tutti i capitoli scritti:** l'enumerazione annunciata, la frase breve che attribuisce, il titolo «X e Y», il richiamo «lo stesso [...] che», la domanda indiretta in testa alla frase. «Un'altra cosa» come perno scende a tre capitoli su quattro.
+3. **Il giro del lettore tende a riportare raccordi, richiami e antitesi.** È successo nel 6 e ora qui, in misura più piccola. Il passaggio leggero dopo quel giro va fatto sempre sul testo intero, non sulle sole frasi cambiate.
+4. **Il capitolo 3 (Gesù)** avrà fonti tarde e discordi come l'1 e il 2, e sarà il terzo di seguito.
+   - Non apra la vita con un paragrafo sulla distanza delle fonti contata in secoli: faccia parlare una fonte per volta, dove serve.
+   - Non usi «nessuna è coeva», «non si può dire [...] si può dire», la famiglia «Del [...] resta / abbiamo», né il complemento anticipato per presentare una fonte.
+   - Apra su un tipo nuovo, non su un atto datato (1), un conto (6), un'assenza (13) o un oggetto al presente (2).
+5. **La posta enunciata** resta nei capitoli 1 e 13. La revisione globale decida per tutti e due.
+6. **Il capitolo 8 (Newton)** riceve già spiegati la legge di *Fisica* IV.8, il rifiuto del vuoto, il tratto accelerato e il principio di Archimede, e nominata la confutazione del 1638.
+7. **La cronologia** è la prima del libro: la revisione globale decida se i capitoli che coprono molti secoli ne avranno una nella stessa forma.
+8. **La lunghezza.** 4.279 parole contro le 6.500 indicative.
+
