@@ -1223,10 +1223,10 @@ ${voice}
 - Never invent a scene, dialogue, thought, feeling, gesture, weather or setting.
 - A unit is kept only if the re-review finds its findings resolved and no new factual problem in it; otherwise its
   paragraphs keep their current text. The revised paragraph must still join the paragraph before and after it.
-- Footnotes: the note definitions are locked. Keep every marker ([^n]) of the paragraphs you rewrite, with
-  the same number, in the order it had; you may move a marker to another sentence of the same paragraph, never
-  drop it, add a new one or renumber it. If you cut the sentence a note belongs to, keep its marker on the
-  sentence that now carries that content.
+- Footnotes: the note definitions are locked. Keep the markers ([^n]) of the paragraphs you rewrite with their
+  numbers; never add or renumber one. If you cut the statement a note belongs to, cut its marker too: the runner
+  then drops that note and renumbers the others, and the re-review sees which notes go. Keep a marker whose
+  note still supports something the text says.
 ENDPROMPT
     return
   fi
@@ -1254,10 +1254,10 @@ ${voice}
 - Never invent a scene, dialogue, thought, feeling, gesture, weather or setting. A statement that no source says
   something must name the sources actually checked, taken from the ledger claim it rests on; otherwise cut it.
 - The revised paragraph must still join the paragraph before and after it.
-- Footnotes: the note definitions are locked. Keep every marker ([^n]) of the paragraphs you rewrite, with
-  the same number, in the order it had; you may move a marker to another sentence of the same paragraph, never
-  drop it, add a new one or renumber it. If you cut the sentence a note belongs to, keep its marker on the
-  sentence that now carries that content.
+- Footnotes: the note definitions are locked. Keep the markers ([^n]) of the paragraphs you rewrite with their
+  numbers; never add or renumber one. If you cut the statement a note belongs to, cut its marker too: the runner
+  then drops that note and renumbers the others, and the re-review sees which notes go. Keep a marker whose
+  note still supports something the text says.
 ENDPROMPT
 }
 
@@ -1285,6 +1285,9 @@ text for the paragraphs tied to them. You judge only those proposed paragraphs: 
   invented scene, thought or detail, a causal link the evidence does not support. Classify each as
   manuscript_error, dossier_misreading, inadequate_source, inaccessible_source or contested_interpretation.
   Do not review the locked paragraphs. Do not modify ${CHAPTER_FILE}.
+The units file lists notes_dropped: the notes the runner removes because the proposed text no longer refers to
+them. A dropped note must not take away a source or a qualification a remaining statement needs; if it does, that
+is a new blocking problem of the unit whose paragraphs lost the marker.
 ENDPROMPT
     return
   fi
@@ -1311,6 +1314,9 @@ material claim; fabricated quote; invented scene, dialogue, thought or detail; m
 attribution; causal conclusion not supported by the evidence. Classify each as manuscript_error, dossier_misreading,
 inadequate_source, inaccessible_source or contested_interpretation. Do not review the locked paragraphs.
 Do not modify ${CHAPTER_FILE}.
+The units file lists notes_dropped: the notes the runner removes because the proposed text no longer refers to
+them. A dropped note must not take away a source or a qualification a remaining statement needs; if it does, that
+is a new blocking problem of the unit whose paragraphs lost the marker.
 ENDPROMPT
 }
 

@@ -781,6 +781,18 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(self.manifest()["phases"]["researcher"]["details"]["local_paths_removed"],
                          {"dossier_chapter_1.md": 1})
 
+    def test_a_dropped_note_marker_drops_the_note_and_renumbers(self):
+        blocks = ["Uno.[^1] Due.[^2]", "Tre.[^3] Uno ancora.[^1]", "", "[^1]: Nota uno.", "[^2]: Nota due.",
+                  "[^3]: Nota tre."]
+        blocks[0] = "Uno.[^1] Due, senza nota."
+        out, dropped = rs.normalize_notes(blocks)
+        self.assertEqual(dropped, ["[^2]: Nota due."])
+        self.assertEqual(out[:2], ["Uno.[^1] Due, senza nota.", "Tre.[^2] Uno ancora.[^1]"])
+        self.assertEqual(out[3:], ["[^1]: Nota uno.", "", "[^2]: Nota tre."])
+        self.assertEqual(rs.check_notes("\n\n".join(b for b in out if b)), [])
+        same, none = rs.normalize_notes(["A.[^1]", "[^1]: Nota."])
+        self.assertEqual((same, none), (["A.[^1]", "[^1]: Nota."], []))
+
     def test_notes_check(self):
         self.assertEqual(rs.check_notes("Testo.[^1] Altro.[^2] Ancora.[^1]\n\n[^1]: Uno.\n\n[^2]: Due.\n"), [])
         self.assertEqual(rs.check_notes("Nessuna nota.\n"), [])

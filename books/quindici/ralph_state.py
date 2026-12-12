@@ -1370,8 +1370,10 @@ class Book:
                     for para in item["paragraphs"]:
                         para["proposed"] = patch.get(para["id"], para["current"])
                 units.append(item)
-            p["units"].write_text(json.dumps({"iteration": len(r["iterations"]) + 1, "units": units},
-                                             indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            doc = {"iteration": len(r["iterations"]) + 1, "units": units}
+            if phase == "ratchet_review":
+                doc["notes_dropped"] = r["proposal"].get("notes_dropped", [])
+            p["units"].write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             return {"units": [{"unit": u["unit"], "findings": [f["id"] for f in u["findings"]],
                                "paragraphs": [x["id"] for x in u["paragraphs"]]} for u in units]}
         return {}
@@ -1464,11 +1466,13 @@ class Book:
                 raise StateError(f"paragraph {pid}: the revision adds phrases about the research process ("
                                  + "; ".join(f"«{x}»" for _, x in metadiscourse(text)) + ")")
         patch = {pid: "\n\n".join(split_blocks(text)) for pid, text in patch.items()}
-        problems = check_notes("\n\n".join(patch.get(s["id"], s["text"]) for s in r["segments"]))
+        # A cut statement may take its note marker with it: the runner drops the note and renumbers.
+        blocks, dropped = normalize_notes([patch.get(s["id"], s["text"]) for s in r["segments"]])
+        problems = check_notes("\n\n".join(b for b in blocks if b.strip()))
         if problems:
             raise StateError("the revised text breaks the notes: " + "; ".join(problems[:5]))
         r["proposal"] = {"chapter_sha": r["chapter_sha"], "units": pending["units"], "patch": patch,
-                         "at": now_iso()}
+                         "notes_dropped": dropped, "at": now_iso()}
         self.ratchet_save(ch, r)
         changed = sorted(pid for pid, text in patch.items() if text != seg[pid]["text"])
         return EXIT_OK, "DONE", {"summary": f"RATCHET REVISE DONE ({len(pending['units'])} units; "
@@ -1532,6 +1536,9 @@ class Book:
                                  "still_open": sorted(k for k, v in fv.items() if v == "open"),
                                  "new_blocking": new, "paragraphs": exp["paragraphs"]})
         open_after = len(self.open_findings(r))
+        blocks, dropped = normalize_notes([s["text"] for s in r["segments"]])
+        for s, b in zip(r["segments"], blocks):
+            s["text"] = b
         text = "\n\n".join(s["text"] for s in r["segments"] if s["text"].strip()) + "\n"
         chapter = self.paths(ch)["chapter"]
         if text != chapter.read_text(encoding="utf-8"):
@@ -1545,6 +1552,7 @@ class Book:
         notes = self.paths(ch)["ratchet_notes"]
         r["iterations"].append({"n": n, "open_before": open_before, "open_after": open_after,
                                 "accepted": accepted, "rejected": rejected, "at": now_iso(),
+                                "notes_dropped": dropped,
                                 "notes": notes.read_text(encoding="utf-8").strip() if notes.is_file() else None})
         reader = r.get("review") == "reader"
         if open_after == 0:
@@ -1883,6 +1891,36 @@ def metadiscourse(text: str) -> list[tuple[str, str]]:
     """Phrases about the research process, with the paragraph (P01...) they are in."""
     return [(para_id(i), mm.group(0)) for i, b in enumerate(split_blocks(text), start=1)
             for mm in METADISCOURSE_RE.finditer(b)]
+
+
+def normalize_notes(blocks: list[str]) -> tuple[list[str], list[str]]:
+    """The chapter's blocks in order (a removed block is ""): drop the note definitions no marker refers
+    to any more and renumber markers and definitions 1, 2, 3... in order of first use. A mechanical step
+    after a targeted revision that cut a statement with its marker (the definitions are locked). Returns
+    the new blocks and the dropped definitions. Non-numeric labels leave everything unchanged."""
+    first_def = next((i for i, b in enumerate(blocks) if NOTE_DEF_RE.match(b)), len(blocks))
+    refs = []
+    for b in blocks[:first_def]:
+        for x in NOTE_REF_RE.findall(b):
+            if x not in refs:
+                refs.append(x)
+    if not all(x.isdigit() for x in refs):
+        return list(blocks), []
+    new = {old: str(i) for i, old in enumerate(refs, start=1)}
+    out, dropped = [], []
+    for i, b in enumerate(blocks):
+        if i < first_def:
+            out.append(NOTE_REF_RE.sub(lambda mm: f"[^{new.get(mm.group(1), mm.group(1))}]", b))
+            continue
+        mm = NOTE_DEF_RE.match(b)
+        if mm and mm.group(1) not in new:
+            dropped.append(b)
+            out.append("")
+        elif mm:
+            out.append(f"[^{new[mm.group(1)]}]" + b[len(f"[^{mm.group(1)}]"):])
+        else:
+            out.append(b)
+    return out, dropped
 
 
 def check_notes(text: str) -> list[str]:
