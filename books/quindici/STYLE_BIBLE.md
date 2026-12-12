@@ -58,6 +58,8 @@
 
 L'ironia nasce dall'accostamento di due fatti attestati, o di un'intenzione dichiarata e di un esito documentato: non dall'aggettivo. Colpisce istituzioni, retorica ufficiale, costruzioni postume della fama, eccessi degli studiosi e anche la persona del capitolo, mai le vittime né il lettore. Nei passaggi su morti, violenza e persecuzione non c'è ironia. È una frase, non un registro: se togliendola il lettore perde un'informazione, è buona; se perde solo una battuta, va tolta. Mai l'ammiccamento al presente. Un'ironia che deforma un fatto, o ne cambia il grado di certezza, è un errore fattuale e come tale la tratta l'Adversarial Reviewer.
 
+**L'ironia che il lettore potrebbe non cogliere** (regola dell'autore per tutti i suoi libri, 12 dicembre 2026: «quando scrivi i libri devi considerare che il lettore potrebbe non cogliere l'ironia più sottile. A volte sottolineare con una battuta fa sempre bene...»). Quando un fatto è ironico solo per un lettore informato, una battuta breve e asciutta che rende esplicita l'ironia è benvenuta. Per il lettore che non l'avrebbe colta, quella battuta è un'informazione, quindi non ricade nel «va tolta» qui sopra. Il limite resta lo stesso: una frase, non un registro, e gli stessi divieti (vittime, morte, violenza, persecuzione, fatti deformati). Nessun passaggio della pipeline toglie una battuta esistente perché il fatto «è già ironico da solo»: se la ritiene superflua, la segnala all'autore con la citazione esatta. Vale dal capitolo 2 in poi; i capitoli 1, 6 e 13, già approvati, non vengono riaperti per questo.
+
 ---
 
 ## Principi editoriali

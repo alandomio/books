@@ -91,6 +91,8 @@ class Pipeline(unittest.TestCase):
     # ── happy path and idempotence ─────────────────────────────────────────
     def test_full_pipeline_approves_and_reruns_nothing(self):
         self.approve()
+        for phase in ("writer1", "writer2", "editor", "reviewer"):
+            self.assertIn("IRONY THE READER MAY MISS", self.calls(phase)[0]["prompt"], phase)
         self.assertIn("<!-- ralph:ledger:chapter_1 -->", self.file("NARRATIVE_LEDGER.md").read_text())
         self.assertIn("<!-- ralph:index:chapter_1 -->", self.file("chapter_index.md").read_text())
         p = self.ralph("1")

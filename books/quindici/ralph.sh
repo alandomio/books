@@ -667,6 +667,17 @@ CURRENT_INPUT_SHA=""
 
 is_numeric_chapter() { [[ "$1" =~ ^[0-9]+$ ]]; }
 
+# Author's rule for all his books (12 December 2026), from chapter 2 on: see STYLE_BIBLE.md § Ironia.
+irony_rule() {
+  cat <<'ENDIRONY'
+IRONY THE READER MAY MISS (author's rule, STYLE_BIBLE.md § Ironia): when a fact is ironic only for an informed
+reader, one short, dry quip that makes the irony explicit is welcome, within the usual limit (one sentence, not a
+register; never at victims, never in passages on death, violence or persecution, never bending a fact). No pass
+removes an existing quip on the ground that the fact is ironic by itself: list it for the author instead, with
+the exact quote.
+ENDIRONY
+}
+
 voice_rules() {
   if [[ "$CHAPTER" == "prefazione" ]]; then
     cat <<ENDVOICE
@@ -679,6 +690,8 @@ the struttura, never what was only planned. Documentary integrity rules of STYLE
 ENDVOICE
   else
     echo "VOICE: the persona \"Lo storico narratore\" of ${STYLE_BIBLE} (read its activation phrase first)."
+    echo ""
+    irony_rule
   fi
 }
 
@@ -1388,6 +1401,8 @@ Score each BLOCCANTE NUF 0, 0.5 or 1. QUALITATIVO NUFs get a reasoned judgement 
 Answer the 15 questions with reasoned judgement. Compare with the ledger for repeated openings, structures,
 endings, metaphors and devices; a significant repetition needs an editorial justification, a deliberate echo is allowed.
 
+$(irony_rule)
+
 ## On FAIL
 Write ${FEEDBACK} with: violated gates (quotes), missing NUFs, checklist warnings, variety warnings,
 numbered repair instructions.
@@ -1494,6 +1509,8 @@ originality_contribution (does the chapter add something the others do not?).
 Rewrites are not mandatory: propose them only where the text needs them.
 Litmus test: does the reader understand the person, what belongs to the person and what to others, and how
 much we can know, without the chapter explaining it as a method?
+
+The irony rule in the voice above binds your rewrites and your proposals too.
 
 ## Output
 Write ${target}: executive summary, scores per dimension, findings with exact quotes, answers to the
