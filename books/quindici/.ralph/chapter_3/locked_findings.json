@@ -1,0 +1,108 @@
+{
+  "approved_sha": "e37553201bbf491d236385a7fb1d90e1e43a00b1c36b4999c91a6dcc675d8afb",
+  "approved_words": 4872,
+  "findings": [
+    {
+      "id": "B-01",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C78"
+      ],
+      "quote": "Per quelli ci vollero altri undici anni.",
+      "problem": "Codex Theodosianus XVI.10 contradicts the sequence: sacrifices were already banned in 341 (XVI.10.2), temples closed and access forbidden in 346/354 (XVI.10.4), death penalty in 356 (XVI.10.6), and a 381 law signed by Theodosius speaks of 'vetitis sacrificiis' (XVI.10.7). 391-392 renews and extends the ban; it does not begin it.",
+      "fix": "Say that laws against sacrifice existed from the mid-fourth century and that 391 and 392 renewed and extended them (392 to domestic rites); correct the chronology entry and add XVI.10.2, 10.4, 10.6 to the note; correct C78.",
+      "accepted_text": [
+        "Contro quelli c'erano già altre leggi. Nel 341 una ordinava di abolire «la follia dei sacrifici», ed entro il 356 altre due avevano chiuso i templi, vietato di entrarvi e stabilito la pena di morte per chi sacrificava. Il divieto non fu continuo: fra il 361 e il 363 l'imperatore Giuliano ristabilì i culti antichi. Teodosio lo rinnovò e lo estese. Il 24 febbraio 391 una legge vietò di nuovo i sacrifici e l'ingresso nei templi. L'8 novembre 392 un'altra entrò nelle case: vietò l'incenso, i lumi e le ghirlande offerti ai Lari e ai Penati, le divinità domestiche, e trattò il sacrificio come lesa maestà.[^56] Sono testi che dicono che cosa voleva l'imperatore; quanto fossero obbediti, famiglia per famiglia, è difficile saperlo.",
+        "- **6-4 a.C. circa** Nascita di Gesù (stima).\n- **26-36 o inizio 37** Ponzio Pilato governa la Giudea.\n- **30 o 33** Crocifissione a Gerusalemme.\n- **Fine degli anni 40** Accordo di Gerusalemme fra Paolo e «le colonne» (ricostruzione).\n- **50-58 circa** Lettere di Paolo, dalla prima ai Tessalonicesi a Romani.\n- **62** Lapidazione di Giacomo, fratello di Gesù.\n- **70** I Romani distruggono il Tempio. Intorno a questa data, il Vangelo di Marco.\n- **80-100 circa** Vangeli di Matteo, di Luca e di Giovanni.\n- **93-94 circa** *Antichità giudaiche* di Flavio Giuseppe.\n- **112 circa** Lettera di Plinio a Traiano sui cristiani.\n- **116 circa** *Annali* di Tacito.\n- **311** Galerio concede la tolleranza ai cristiani.\n- **313** Lettera di Licinio sull'accordo di Milano.\n- **325** Concilio di Nicea.\n- **367** Elenco dei ventisette libri del Nuovo Testamento in Atanasio.\n- **380** Legge di Graziano, Valentiniano II e Teodosio sulla fede trinitaria.\n- **391-392** Teodosio rinnova ed estende il divieto dei culti pagani.\n- **1965** Dichiarazione *Nostra aetate*.",
+        "[^56]: *Codex Theodosianus* XVI.10.2 (341), XVI.10.4 (346 nei manoscritti, 354 o 356 circa per gli studiosi), XVI.10.6 (356), XVI.10.10 (391) e XVI.10.12 (392). Nel 381 una legge firmata anche da Teodosio, XVI.10.7, parla di «vetitis sacrificiis», sacrifici già vietati. La portata delle leggi anteriori al 391 è discussa: per Juan Antonio Jiménez Sánchez, «Constancio II y los cultos tradicionales romanos» (2020), quella del 341 colpiva soltanto i sacrifici notturni o divinatori."
+      ]
+    },
+    {
+      "id": "B-02",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C72"
+      ],
+      "quote": "Il primo atto di tolleranza non è di Costantino.",
+      "problem": "Lactantius, the cited source, says in De mortibus persecutorum 24 that Constantine's first care on taking power (306) was to restore the Christians to their worship, before Galerius in 311. Gallienus had also ended persecution and returned places of worship about 260 (Eusebius, Hist. eccl. VII.13).",
+      "fix": "Remove the primacy: Lactantius credits Constantine with a first measure in 306 in his own territories, then Galerius grants toleration in April 311; Gallienus may go in the note. Remove 'Prima di Costantino' from C72.",
+      "accepted_text": [
+        "La tolleranza non aspettò l'accordo di Milano. Secondo Lattanzio, autore cristiano vicino alla corte imperiale, Costantino appena preso il potere, nel 306, per prima cosa restituì i cristiani al loro culto; è probabile che la misura valesse soltanto nei territori che allora governava. Nell'aprile del 311 un altro imperatore, Galerio, che i cristiani li aveva perseguitati, concesse loro di esistere di nuovo e di ricostruire i luoghi di riunione.[^50]",
+        "[^50]: Lattanzio, *De mortibus persecutorum* 24 per Costantino, 34-35 per Galerio, il cui testo fu affisso a Nicomedia il 30 aprile. Già verso il 260 l'imperatore Gallieno aveva fatto cessare una persecuzione precedente e liberare i luoghi di culto (Eusebio, *Storia ecclesiastica* VII.13)."
+      ]
+    },
+    {
+      "id": "B-03",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C07"
+      ],
+      "quote": "Traiano rispose che i cristiani non andavano ricercati.",
+      "problem": "The rescript is cut mid-sentence. Pliny X.97: 'Conquirendi non sunt; si deferantur et arguantur, puniendi sunt'. Pliny had already executed those who persisted (X.96.3). The omission turns a rule for punishment into tolerance.",
+      "fix": "Complete the reply: not to be sought out, but to be punished if denounced and convicted, unless they recant; complete the Latin in the note and in C07.",
+      "accepted_text": [
+        "Verso il 112 Plinio il Giovane, governatore della Bitinia, sulla costa del Mar Nero, scrisse all'imperatore Traiano per sapere come comportarsi con i cristiani. Quelli che, interrogati più volte, insistevano nel dirsi tali li aveva già mandati a morte. Riferì quello che aveva saputo dagli interrogatori: si riunivano prima dell'alba, in un giorno fisso, e cantavano un inno a Cristo «come a un dio». Per verificarlo aveva fatto torturare due schiave, che la comunità chiamava *ministrae*, addette al servizio. Traiano approvò. I cristiani, rispose, non andavano ricercati; ma se erano denunciati e riconosciuti colpevoli andavano puniti, salvo chi negava di essere cristiano e lo dimostrava rendendo culto agli dèi.[^48]",
+        "[^48]: Plinio il Giovane, *Epistole* X.96 («perseverantes duci iussi»; «carmenque Christo quasi deo») e X.97 («conquirendi non sunt; si deferantur et arguantur, puniendi sunt»). Le denunce anonime, aggiunge Traiano, non valgono."
+      ]
+    },
+    {
+      "id": "B-04",
+      "class": "inadequate_source",
+      "claim_ids": [
+        "C33"
+      ],
+      "quote": "È una delle ragioni per cui la maggior parte degli studiosi la fa risalire a Gesù: una comunità che l'avesse composta più tardi avrebbe scelto parole meno difficili da spiegare.",
+      "problem": "No cited source supports a majority for the authenticity of Mark 9:1; Martin's lecture 14 does not discuss it. Meier, A Marginal Jew II, pp. 341-348, rejects it, reports Bultmann's rejection and says 'many exegetes today' assign it to an early Christian prophet. The embarrassment argument does not exclude an origin in the first Christian generation.",
+      "fix": "Drop the majority claim; give the argument as that of those who hold the saying authentic and set the opposite reading (Meier, Bultmann) beside it; rest the near expectation on 1 Thessalonians; correct the limitation in C33.",
+      "accepted_text": [
+        "Che una fine vicina l'aspettassero i primi cristiani è sicuro: Paolo, nella più antica delle sue lettere conservate, conta se stesso e i cristiani di Tessalonica fra quelli che saranno ancora in vita alla venuta del Signore. A Gesù quell'attesa la attribuisce Marco, in una frase: alcuni dei presenti non moriranno prima di aver visto il regno di Dio «venuto con potenza».[^29] Se le parole siano sue è discusso. Chi le ritiene di Gesù può far valere che una profezia non compiuta era imbarazzante, e che una comunità più tarda avrebbe scelto parole meno difficili da spiegare. Per il biblista John P. Meier è invece più probabile che vengano da un profeta cristiano della prima generazione: dire «alcuni» presuppone che altri, nel frattempo, saranno già morti.",
+        "[^29]: 1 Tessalonicesi 4,13-18; Marco 9,1, e anche 13,30; Dale B. Martin, «Paul as Missionary», Open Yale Courses, 2009, lezione 14; John P. Meier, *A Marginal Jew*, vol. II (1994), pp. 341-347. Meier riferisce che anche Rudolf Bultmann giudicava la frase una formulazione della comunità, e che per Merklein l'argomento dell'imbarazzo vale contro un'origine tarda, non contro una della prima generazione."
+      ]
+    },
+    {
+      "id": "B-05",
+      "class": "inadequate_source",
+      "claim_ids": [
+        "C36"
+      ],
+      "quote": "Che la prima istruzione risalga al predicatore è il giudizio dei critici; la seconda è il Vangelo stesso a collocarla dopo la sua morte.",
+      "problem": "It declares a consensus that does not exist. Wrede p. 64, the only critic in C36, speaks of the mission, not of the authenticity of Matthew 10:5-6. Meier, A Marginal Jew III, pp. 542-544, judges the saying more likely a product of a first-generation Christian group.",
+      "fix": "Say that the origin of the saying is disputed, and that even Meier, who denies it to Jesus, thinks it reflects his actual activity among Jews; add the source to the note and to C36.",
+      "accepted_text": [
+        "I destinatari dell'annuncio sono detti con chiarezza. «Non andate fra i pagani», ordina Gesù ai Dodici nel Vangelo di Matteo: li manda a Israele. Nello stesso Vangelo c'è anche l'ordine contrario, quello di andare a «tutte le genti», ma a darlo è il Gesù risorto, nelle ultime righe del libro: è il Vangelo stesso a collocarlo dopo la sua morte. L'origine della prima istruzione è discussa. Per John P. Meier è più probabile che venga da un gruppo di cristiani della prima generazione, contrari ad annunciare il vangelo ai non ebrei. Lo stesso Meier ritiene però che descriva bene l'attività di Gesù, che si rivolse a Israele e non intraprese una missione programmatica fra gli altri popoli.[^30]",
+        "[^30]: Matteo 10,5-6, e anche 15,24; l'ordine del risorto è in 28,19. John P. Meier, *A Marginal Jew*, vol. III (2001), pp. 251 e 542-544; vol. II (1994), p. 315. Meier non esclude del tutto che la frase sia di Gesù, ma mette l'onere della prova su chi lo sostiene."
+      ]
+    },
+    {
+      "id": "B-06",
+      "class": "inadequate_source",
+      "claim_ids": [
+        "C71"
+      ],
+      "quote": "La crescita era già in corso, e al suo ritmo i cristiani sarebbero arrivati a circa metà dell'impero nel 400 anche senza di lui.",
+      "problem": "Circular counterfactual: in Lucero (section 2) 30 million Christians in 400 is an input to which the curve is fitted, not a result. The rate of about 25% is Ehrman's fourth-century rate (26%, against 34% before), so it is not the pace already under way. Lucero also reports that the conversion 'may have contributed to the growth', which the chapter omits.",
+      "fix": "Attribute the thesis to Ehrman as reported by Lucero, include that the conversion may have contributed, say that the figure for 400 is assumed, and drop 'anche senza di lui' as a result; correct C71 and the note.",
+      "accepted_text": [
+        "Quanto contò Costantino per il numero dei cristiani? Secondo lo storico Bart Ehrman la sua conversione può avere contribuito, ma nella curva della crescita non si vede uno scatto. Un modello matematico costruito sulle stime di Ehrman disegna una crescita compatibile con questa idea. I dati da cui parte sono però quattro, tutti approssimativi, e uno è proprio il punto d'arrivo: trenta milioni di cristiani nel 400, circa metà dell'impero.[^54] Che cosa sarebbe accaduto senza Costantino, il modello non può dirlo. E riguarda soltanto il numero dei cristiani: che cosa potessero fare loro e gli altri per legge lo stabilirono gli imperatori.",
+        "[^54]: La tesi di Ehrman 2018 è riferita da Lucero 2021, che è anche l'autore del modello; i quattro dati riguardano gli anni 30, 60, 300 e 400. Nelle stime di Ehrman la crescita è del 34% per decennio nel II e nel III secolo e del 26% nel IV."
+      ]
+    },
+    {
+      "id": "B-07",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C52"
+      ],
+      "quote": "Fra l'arresto e la condanna nessun discepolo era presente, e nessuno di loro poteva riferire domande e risposte.",
+      "problem": "Martin's inference about the trial is stated as fact and widened to the whole interval. Mark 14:54 puts Peter inside the high priest's courtyard, John 18:15-16 has another disciple enter with Jesus, and Martin himself concedes Peter in the courtyard.",
+      "fix": "Attribute and narrow it: the Gospels bring Peter as far as the courtyard and John adds another disciple; for Martin none of them would have been admitted to the hearings.",
+      "accepted_text": [
+        "Del processo si sa molto meno di quanto i Vangeli raccontino. In Marco i discepoli fuggono all'arresto, ma Pietro segue Gesù fin dentro il cortile del sommo sacerdote; il Vangelo di Giovanni vi fa entrare anche un altro discepolo. Per Martin nessuno di loro sarebbe stato ammesso agli interrogatori, e chi scrisse non aveva testimoni da cui sapere che cosa vi fu detto. Per White la maggior parte degli episodi fra l'arresto e la condanna sembra opera di immaginazione letteraria; per Martin probabilmente nulla di ciò che se ne racconta raggiunge il livello della storia. White attribuisce la sentenza al solo Pilato. I capi del Tempio possono avere avuto una parte, e quanto grande è materia di discussione.[^10]"
+      ]
+    }
+  ],
+  "invalidated_claims": [
+    "C72",
+    "C78"
+  ]
+}

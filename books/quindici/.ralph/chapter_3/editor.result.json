@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "chapter": "3",
+  "phase": "editor",
+  "input_sha256": "862a6235e4afb7312ce1f312c013b9229498ab5fe6411422988a1ea50e77b608",
+  "verdict": "PASS",
+  "factual_gates": {
+    "unsupported_claims": 0,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 0,
+    "misleading_attributions": 0,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 0
+  },
+  "nufs": [
+    {
+      "id": "N1",
+      "category": "factual",
+      "score": 1,
+      "note": "Beat 1 dà Tacito (C01, C02) con autore, data (~116), interesse e ciò che la riga non contiene; la pietra di Cesarea e gli anni di Pilato (C08, C09); Giuseppe su Giacomo (C05) e il Testimonium con lo stato del testo, ritoccato secondo i più (C03, C04). I beat 6-7 danno le sette lettere di Paolo degli anni 50 (C11, C12) e, in beat 3, Marco ~70, Matteo/Luca ~80-90, Giovanni ~90-100 con la dipendenza da Marco (C16, C18)."
+    },
+    {
+      "id": "N2",
+      "category": "factual",
+      "score": 1,
+      "note": "Beat 4 dà il battesimo (C22), Nazareth/famiglia/seguito senza cifra secca di abitanti (C24, C27, C28, C34) e la nascita come tradizione/stima (C25, C26); beat 5 il regno di Dio e l'attesa vicina (C31, C33); beat 3 le quattro versioni del Tempio con la tesi prevalente e il dissenso di Fredriksen (C44, C45, C46); beat 2 la crocifissione, il cartello e i limiti sul processo (C48, C49, C51, C52); la data come forbice 30/33 (C54, corretta dal ratchet su Humphreys-Waddington)."
+    },
+    {
+      "id": "N3",
+      "category": "factual",
+      "score": 1,
+      "note": "Beat 6-7 danno Paolo da ciò che scrive di sé (C58, C59), i quindici giorni con Cefa (C15), l'accordo di Gerusalemme con il disaccordo Galati2/Atti15 (C60, C61, C62), Antiochia (C63), chi aprì ai non ebrei prima e accanto a Paolo (C64), il greco e la Settanta (C67), la distruzione del Tempio nel 70 e la separazione senza data (C68, C69)."
+    },
+    {
+      "id": "N4",
+      "category": "factual",
+      "score": 1,
+      "note": "Beat 8-9 danno la forbice 2-10% e il modello su Costantino senza scatto (C70, C71), Galerio 311 (C72), il segno come tradizione (C73), la lettera di Licinio del 313 'e a tutti gli altri' (C74), Nicea 325 senza elenco e Atanasio 367 (C75, C76), la legge del 380 e i divieti 391/392 (C77, C78), i 2,27 miliardi/28,8% (C79), e Matteo 27,24-25, Melitone e Nostra aetate n.4 con le sue parole (C55, C56, C57)."
+    },
+    {
+      "id": "N5",
+      "category": "understanding",
+      "score": 1,
+      "note": "La struttura a inchiesta (esecuzione -> motivo -> chi era -> cosa annunciava -> chi decise dopo -> a chi fu imputata) mostra al lettore, senza dirglielo, cosa viene dalle fonti su Gesù, cosa dal giudaismo/Giovanni Battista, e cosa decisero i seguaci, Paolo, gli anonimi, gli evangelisti, i vescovi e gli imperatori (beat 6-8), senza quantificare 'quanto spetti a ciascuno'."
+    },
+    {
+      "id": "N6",
+      "category": "understanding",
+      "score": 1,
+      "note": "Il battesimo scomodo mostra il criterio dell'imbarazzo al lavoro (beat 4); l'episodio del Tempio mostra la dipendenza di Matteo/Luca da Marco e il limite dell'attestazione multipla, con Sanders/Fredriksen in disaccordo esplicito (beat 3). La citazione di Martin ('non è qualcosa su cui gli storici possano pronunciarsi') dice perché il metodo registra la fede senza giudicarla (beat 6)."
+    },
+    {
+      "id": "N7",
+      "category": "understanding",
+      "score": 1,
+      "note": "Ogni fonte è introdotta con chi è, quando scrive, quale interesse ha e da chi dipende (Tacito senatore ostile ~116; Giuseppe storico ebreo non cristiano; Paolo che non conobbe Gesù in vita ma parlò con Cefa; i Vangeli datati e la dipendenza di Matteo/Luca da Marco). Nessun confronto con Confucio/capitolo 1 è imposto nel testo, in linea con la struttura validata (C81: 'al massimo una frase, niente parallelo sviluppato'); gli elementi per il confronto ci sono comunque."
+    },
+    {
+      "id": "N8",
+      "category": "understanding",
+      "score": 1,
+      "note": "'L'imputazione' separa con chiarezza la decisione storica (Pilato, con un ruolo possibile e discusso dei capi del Tempio), l'accusa dei testi cristiani successivi (Matteo, poi Melitone) e la dichiarazione del 1965, senza attribuire la morte a 'gli ebrei' e senza presentare Nostra aetate come una revoca o una riparazione ('non può essere imputato... indistintamente')."
+    },
+    {
+      "id": "N9",
+      "category": "narrative",
+      "score": null,
+      "note": "L'inchiesta tiene la tensione di una domanda che ne apre un'altra, con le fonti che entrano una alla volta con il loro carattere (Tacito, la pietra, Giuseppe, Paolo, i Vangeli, gli imperatori). La distanza fra un condannato di provincia e una religione imperiale si sente dai documenti (il 28,8% accanto alla riga di Tacito; la legge del 380 e i suoi divieti) senza enfasi. Nessuna scena inventata; l'ironia è limitata a tre battute asciutte su titoli e cifre (il 'procurator' di Tacito corretto dalla pietra; il conto di Giuseppe che non torna; l'editto di Milano che non fu un editto né a Milano), assenti nei beat 2 e 9 e in ogni passaggio su morte, fede o persecuzione. La chiusa resta sulle sole parole di Nostra aetate, senza commento né ritorno all'apertura."
+    }
+  ]
+}

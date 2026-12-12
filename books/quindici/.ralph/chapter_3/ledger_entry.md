@@ -1,0 +1,149 @@
+| 3 | Inchiesta documentaria in cui una domanda ne apre un'altra: chi fu ucciso, perché, chi era, che cosa annunciava, chi decise dopo di lui, a chi fu imputata la morte; nove sezioni titolate, nessun paragrafo d'apertura fuori sezione, una cronologia in fondo, 59 note | Una testimonianza involontaria: un autore ostile che parla d'altro e si ferma a spiegare una parola; nessuna data piena, l'anno dell'incendio a metà della frase; al terzo paragrafo l'itinerario («Cominciamo da lui»): «Tacito sta raccontando l'incendio di Roma del 64 e i cristiani che Nerone fece punire, quando si ferma a spiegare una parola.» | Prima la morte (30 o 33) e il Tempio, poi un passo indietro dichiarato in Galilea («occorre lasciare Gerusalemme»), con la nascita in fondo alla sezione; poi in avanti da Paolo al 392; l'ultima sezione riparte dal Vangelo di Matteo (80-90) e arriva al 1965, per tre momenti dichiarati lontani fra loro | Una riga di Tacito, un'esecuzione, una vita quasi senza date, quasi quattro secoli di seconda vita (fino al 392), un'accusa seguita dall'80-90 al 1965 | Su un documento letto con le sue parole, senza commento e senza accostamento; il penultimo paragrafo risponde alla domanda della prima sezione, l'ultimo no: «Dice che quanto fu commesso nella passione «non può essere imputato né indistintamente a tutti gli Ebrei allora viventi, né agli Ebrei del nostro tempo».» | APPROVATO |
+
+## Capitolo 3 — Gesù. Il predicatore di Galilea
+
+- **Architettura usata:**
+  - **L'inchiesta.** Inchiesta documentaria, come suggerisce `BOOK_ARCHITECTURE.md`, ma con un altro ordine. Non va dalla fonte più lontana alla più vicina, che sarebbe la risalita del capitolo 1. Parte dal fatto più sicuro, l'esecuzione, e ogni risposta apre la domanda seguente. Le stesse poche fonti (Tacito, Giuseppe, Marco, Paolo) tornano più volte, interrogate su cose diverse.
+  - **La forma.** Nessun paragrafo fuori sezione, come nel 2 e nel 6. Nove sezioni titolate: «Una riga di Tacito», «Il cartello», «I tavoli dei cambiavalute», «Un battesimo scomodo», «Il regno», «La tavola di Antiochia», «In greco», «Un accordo a Milano», «L'imputazione». Poi una «Cronologia» di 18 voci, la seconda del libro, e 59 note. 5.340 parole, titoli e cronologia compresi, note escluse (`./ralph.sh 3 lint`); 61 paragrafi di racconto. La sezione più lunga è «Un accordo a Milano».
+  - **La linea.** Vicina alla persona per l'annuncio del regno e per la morte che gli fu inflitta. Si allontana appena muore: la prima decisione documentata su chi possa entrare nel gruppo è di altri. Il testo lo mostra con chi agisce in ogni paragrafo; dopo il giro del lettore il terzo paragrafo lo accenna, come itinerario e non come criterio.
+  - **Che cosa ha cambiato il giro del lettore (12 dicembre):** dodici rilievi chiusi, circa venticinque paragrafi riscritti. Note e cronologia quasi identiche.
+    - **L'itinerario:** dopo i 2,27 miliardi, da dove si comincia e che cosa viene dopo.
+    - **La pietra:** prima la correzione del titolo di Pilato, poi il blocco, senza misure né nome dello scopritore.
+    - **Il cartello:** la scritta di Marco arriva prima della pena; i giudizi di Crossan e di Dunn sono in nota.
+    - **Il Tempio:** Marco è la scena principale, Giovanni il confronto; Matteo e Luca in funzione della dipendenza da Marco. Da «messia» a re a possibile rivolta il passaggio è detto.
+    - **La Galilea:** Nazareth, il mestiere, i villaggi e il seguito di fila; la nascita in fondo alla sezione.
+    - **Il regno:** la frase di Marco 9,1 prima degli studiosi.
+    - **Antiochia:** perché la tavola metteva alla prova l'accordo.
+    - **La separazione** su tre piani: le comunità, i Romani, i nomi di Ignazio.
+    - **Gli imperatori:** un filo dichiarato, il potere romano che cambia posizione; il canone e il modello ridotti.
+    - **L'imputazione:** un paragrafo che presenta i tre momenti, e uno che separa la decisione di Pilato dalla responsabilità attribuita dopo.
+- **Tipo di apertura:** una testimonianza involontaria, tipo nuovo nel libro.
+  - **Primo paragrafo:** Tacito si ferma su «Chrestiani» e spiega «Christus» con una proposizione, poi torna alla «superstizione funesta».
+  - **Secondo:** che cosa c'è nella riga e che cosa manca, e il dubbio sulla provenienza della notizia.
+  - **Terzo:** la posta, con una cifra (2,27 miliardi di cristiani nel 2020) e con un itinerario: «Cominciamo da lui: dalla condanna, da chi era, da quello che annunciava. Solo dopo ci si può chiedere che cosa fecero del suo annuncio quelli che lo seguirono [...]».
+  - **Quarto:** la pietra di Cesarea, trovata nel 1961, corregge il titolo di Pilato e conferma che governava la Giudea.
+  - **Quinto e sesto:** Giuseppe nomina Gesù per identificare Giacomo; il raccordo con il cartello della croce.
+  - **Prima frase:** «Tacito sta raccontando l'incendio di Roma del 64 e i cristiani che Nerone fece punire, quando si ferma a spiegare una parola.»
+- **Struttura temporale:** prima la fine, poi la vita, poi gli altri.
+  1. Il 116 circa di Tacito, il 2020, il 1961, il 93-94 di Giuseppe.
+  2. La croce, l'accusa e il processo; Pilato (26-36 o inizio 37); il 30 o il 33.
+  3. Il Tempio, con il cantiere di Erode dal 20 a.C. circa e un episodio raccontato quattro volte.
+  4. Il passo indietro, dichiarato: il battesimo, Giovanni il battista, Nazareth, il lago e i villaggi, i Dodici; in fondo la nascita come tradizione (6-4 a.C., stima).
+  5. Il regno di Dio, fuori dalla cronologia; gli altri predicatori del secolo.
+  6. Paolo: i quindici giorni con Cefa, l'accordo di Gerusalemme verso la fine degli anni 40, Antiochia.
+  7. Il movimento in greco, il 70, Plinio verso il 112, con un salto al 1904 e al 2015 per la disputa su Paolo.
+  8. Gli imperatori: in testa i due poli, Traiano e la legge contro i sacrifici; poi atto per atto, 306, 311, 312, 313, 325 (con il 367 in un inciso), 380; poi un passo indietro al 341 e al 356, e il 391-392.
+  9. «L'imputazione»: riparte dall'80-90, poi il 160-170, poi il 1965.
+  10. La cronologia, in ordine di date, dal 6-4 a.C. al 1965.
+- **Scala:**
+  - una riga di testo;
+  - un'esecuzione, con due anni possibili;
+  - una vita quasi senza date;
+  - quasi quattro secoli di seconda vita raccontati con continuità (dal 30 o 33 al 392);
+  - un filo solo, l'accusa, fino al 1965. È il terzo capitolo di seguito che copre circa due millenni.
+- **Tipo di chiusura:** un documento letto.
+  - **La sequenza:** la presentazione dei tre momenti; i due particolari del solo Matteo (le mani lavate, la risposta della folla); Melitone di Sardi e l'accusa di deicidio; chi mandò a morte Gesù («A mandare a morte Gesù era stato Pilato»); la dichiarazione *Nostra aetate*, n. 4, con il suo perimetro («È un testo della Chiesa cattolica, e vale per la Chiesa cattolica»).
+  - **Che cosa fa:** segue nelle mani di altri la domanda della prima sezione, chi mise a morte quell'uomo, e nel penultimo paragrafo le risponde. L'ultimo paragrafo non richiama l'apertura, non commenta, non accosta due fatti, non usa parole del titolo. È la sola ultima frase del libro che non accosta due fatti attestati.
+  - **Ultima frase:** «Dice che quanto fu commesso nella passione «non può essere imputato né indistintamente a tutti gli Ebrei allora viventi, né agli Ebrei del nostro tempo».»
+  - **L'apparato dopo la chiusa:** la cronologia finisce sulla stessa voce, il 1965.
+- **Metafore e immagini ricorrenti:**
+  - la riga di Tacito, con la «proposizione» ripresa nel terzo paragrafo. È l'immagine propria dell'apertura;
+  - il cartello della croce, che dà il titolo a una sezione e torna all'inizio dell'ultima;
+  - le voci e i testimoni, per le fonti: «quattro racconti non sono quattro testimoni»; «Le voci indipendenti sono quindi al massimo due»;
+  - la tavola di Antiochia, letterale: «si ritrovava escluso dalla sua tavola»;
+  - «le strade non si divisero mai», formula di Cohen attribuita a lui;
+  - niente catena né anelli, niente conto come filo. Le «mani» non sono mai quelle di chi trasmette: Pilato che se le lava e la sua «mano pesante», la mano destra data in segno di comunione, la «mano cristiana» che ritoccò Giuseppe, la «mano destra israelita» di Melitone;
+  - la prosa sta sugli oggetti: il blocco di calcare, il calcagno con il chiodo, la balaustra e i suoi avvisi, i tavoli dei cambiavalute, la barca di Ginosar, l'incenso e le ghirlande ai Lari.
+- **Espedienti e costruzioni usati più di una volta:**
+  - **La domanda esplicita con risposta immediata**, due volte: «E che cosa dice, la pietra? Dice [...]»; «Che cosa aveva fatto, a Gerusalemme, per finire davanti a un prefetto?» Quella su Costantino è uscita. Nel 6 sono tre, nel 2 due. L'attacco «E che cosa» è nel 2, nel 3 e nel 6.
+  - **La domanda indiretta che regge una frase**, due volte: in testa «Quanto di quel passo spetti a Paolo è materia di una disputa lunga più di un secolo.»; dentro il periodo «e quanto grande è materia di discussione». La costruzione è in tutti e cinque i capitoli scritti.
+  - **L'enumerazione annunciata**, una, a metà: «leggiamo tre momenti, lontani fra loro [...] Il primo è nel racconto di Matteo»; gli altri due arrivano con la loro data. «Il primo è» è anche nell'1 e nel 13, «La prima è» nel 2.
+  - **La frase scissa con l'infinito:** «A mandare a morte Gesù era stato Pilato»; «A stabilire che cosa fosse permesso [...] erano comunque gli imperatori»; «a governare la Giudea c'era davvero Ponzio Pilato»; «a decidere Pilato fu la folla». Nell'1 «a stabilirlo erano stati [...]» e «a trasmettere furono altri», nel 2 due.
+  - **Il prima e il dopo accostati**, tre volte in «Un accordo a Milano»: Traiano e la legge contro i sacrifici, con «In mezzo»; «Due secoli prima un governatore interrogava i cristiani [...]; ora un imperatore ne riuniva i capi.»; il 313 «per tutti gli altri» e il 380 «che prescrive una fede». «In mezzo» fra due poli è anche nel 6.
+  - **Le versioni contate e confrontate:** «Le due cronologie non coincidono»; «i racconti sono due e non si accordano»; «ci sono due racconti, tutti e due di autori cristiani»; «le due versioni non stanno insieme». Nell'1: «due ritratti, e non coincidono».
+  - **Il disaccordo degli studiosi come formula:** «gli studiosi non lo raccontano allo stesso modo»; nell'1 «non lo dicono allo stesso modo».
+  - **Il nome che non c'è**, due volte: Sefforis «non è nominata mai»; i culti antichi che nella legge del 380 «non sono nominati». In forma diversa, Giuseppe che «ha la croce e Pilato, ma non la città» e il racconto su Giovanni che «non lo collega a Gesù». Nel 6 è un ritornello.
+  - **L'attacco con l'argomento e la fonte in coda:** «Di Pilato parlano altri due autori»; «Di Giovanni parla anche Giuseppe». Non è negli altri capitoli.
+  - **Il limite della prova**, nove volte: «prova che è antica; non prova che sia vera»; «Non prova che Gesù non ci sia stato»; «senza la scritta non direbbe quale fosse l'accusa»; «la lettera non dice come si chiuse la lite»; «Questo dice come li classificava chi governava, e non come vivessero fra loro»; «una lettera sola non dice che lo fosse per tutti»; «Non può dire come sarebbe andata senza Costantino»; «è difficile sapere quanto fossero obbediti»; «non dicono come si passò dall'uno all'altro». Le lacune sono tutte in forma diretta. «Non prova» è anche nell'1 e nel 2; «dice [...] e non» nel 6.
+  - **Lo statuto detto con una coppia:** «quattro racconti non sono quattro testimoni»; «La vittoria è un fatto; il segno è tradizione». Nessuna riguarda una cifra.
+  - **Gli studiosi contrapposti con «Per»**, nove volte: Martin è nominato dieci volte, sempre dalle sue due lezioni; poi White, Sanders, Fredriksen, Cohen, Meier (due frasi quasi identiche), Crossan. Gli studiosi e gli storici senza nome sono dodici.
+  - **«Che» con il congiuntivo in testa alla frase**, sei volte («Che Gesù sia stato crocifisso [...] lo dicono i quattro Vangeli»).
+  - **L'attacco con l'intervallo di anni o con la data:** «Meno di tre secoli dopo», «L'anno dopo», «L'anno seguente», «Due secoli prima», «Nel 325», «Il 27 febbraio 380», quasi tutti in «Un accordo a Milano».
+  - **«Può darsi che»**, tre volte; nell'1 una.
+  - **Il «noi» del narratore:** «Cominciamo da lui»; «Ora leggiamo l'episodio»; «leggiamo tre momenti»; «ci resta il racconto di un protagonista»; «Verrebbe da mettere qui la separazione [...], ma una data non c'è».
+  - **I raccordi di percorso**, tre: «Cominciamo da lui»; «prima di leggerla serve un'idea del luogo»; «Per capire da dove quel seguito venisse, occorre lasciare Gerusalemme.»
+  - **Il richiamo di ciò che il lettore ha già visto:** «Giacomo è quello che Anano farà lapidare»; «Maria di Magdala, il paese della sinagoga». Nessuno con «lo stesso [...] che».
+  - **L'ironia**, quattro volte: il grado sbagliato da Tacito («il blocco di calcare no»); il prodotto di Giuseppe («O sbagliò il conto lui, o si guastò il testo che lo riporta.»); «Cristo nacque qualche anno avanti Cristo»; «due errori in tre parole». Nessuna su morte, persecuzione e fede. Il giro del lettore non ne ha toccata nessuna.
+- **Concetti e fatti già spiegati al lettore:**
+  - **Gli strumenti sulle fonti.**
+    - La dipendenza fra testi: Matteo e Luca usano Marco, quindi il loro accordo non è una conferma. Che cosa sono i Vangeli sinottici. Q è in nota.
+    - L'attestazione multipla prova che una notizia è antica, non che sia vera (Fredriksen).
+    - L'imbarazzo: una comunità difficilmente inventa ciò che poi deve giustificare, con i limiti dell'argomento (il battesimo, Marco 9,1). **Il capitolo 4 non rispieghi questi tre strumenti.**
+    - La conferma che viene da una fonte ostile è applicata in mezza frase: l'aveva spiegata il capitolo 1.
+  - **La morte.** L'accusa politica del cartello; la croce come pena romana; il poco che si sa del processo; Pilato prefetto, in Filone e in Giuseppe; il 30 o il 33. Che cosa attesta ciascun testimone: i Vangeli la croce, la città e Pilato; il testo tramandato di Giuseppe la croce e Pilato; Tacito soltanto la condanna a morte sotto Pilato.
+  - **Il Tempio.** Il cantiere di Erode, la balaustra, il mezzo siclo e i cambiavalute. Le cifre di Giuseppe: 255.600 animali, dieci persone ciascuno, 2.700.000 persone, contro un prodotto di 2.556.000. Le tesi di Sanders e di Fredriksen; «messia» come possibile re, e perché un prefetto poteva temerlo.
+  - **L'uomo.** Giovanni il battista e Antipa; Nazareth secondo gli scavi; *tekton*; i fratelli e le sorelle; i villaggi; i Dodici e le donne; la nascita come tradizione e stima.
+  - **L'annuncio.** Il regno di Dio, con gli storici divisi; che cos'è un profeta apocalittico; l'attesa di una fine vicina; Israele come destinatario; Hillel; nessuno scritto, e il confronto di Martin con Socrate.
+  - **Paolo.** Le sette lettere sicure, la formula ricevuta, «le colonne», l'accordo di Gerusalemme con le due versioni, la lite di Antiochia e la sua posta, la tesi di Wrede e quella di Fredriksen.
+  - **Il movimento.** La *koinè* e la Settanta; il 70 e la tassa a Roma; una separazione dal giudaismo senza una data, letta su tre piani; Plinio e Traiano.
+  - **Gli imperatori.** Le stime dei cristiani prima di Costantino; il 306 e il 311; i due racconti del segno; l'accordo di Milano, che non è un editto né di Milano; Nicea, che non fissa il canone; Atanasio nel 367; il 380; i divieti dal 341 al 392, con l'interruzione di Giuliano. Che cosa sostenesse Ario non è detto.
+  - **L'accusa di deicidio**, da Matteo a Melitone, e il documento del 1965. **Il capitolo 14 la riceve già raccontata fin qui; i secoli in mezzo non lo sono, e il testo lo dichiara.**
+- **Fonti principali usate:**
+  - Tacito, *Annali* XV.44; l'iscrizione di Pilato da Cesarea; Flavio Giuseppe, *Antichità giudaiche* e *Guerra giudaica* (con l'edizione di Thackeray); Filone, *Legatio ad Gaium*; Plinio il Giovane, *Epistole* X.96-97;
+  - i quattro Vangeli, gli Atti e le lettere di Paolo (*SBL Edition*); la Mishnah e il Talmud babilonese;
+  - Dale B. Martin, Open Yale Courses (2009), lezioni 13 e 14; L. Michael White, John Dominic Crossan, Paula Fredriksen e Shaye J. D. Cohen nelle interviste di PBS Frontline (1998);
+  - E. P. Sanders (1985, in estratti) e Helen K. Bond (2024); Paula Fredriksen (2015, due articoli); John P. Meier, *A Marginal Jew*, II e III; William Wrede, *Paul*; Shaye J. D. Cohen (2013);
+  - Ken Dark (2020) su Nazareth; Humphreys e Waddington (1985) sulle date;
+  - Lattanzio, *De mortibus persecutorum*; Eusebio, *Vita di Costantino* e *Storia ecclesiastica*; Atanasio, *Lettera festale* 39; il *Codex Theodosianus* XVI; Jiménez Sánchez (2020);
+  - Bart Ehrman (2018), attraverso Lucero (2021) e O'Neill; Pew Research Center (2025);
+  - Melitone, *Peri Pascha*, attraverso Cohick; *Nostra aetate* (1965).
+- **Contributo al libro:**
+  - **Che cosa si può sapere quando le fonti sono di fede e posteriori**, la funzione che `BOOK_ARCHITECTURE.md` gli assegna, mostrata su un caso: un episodio raccontato quattro volte, pesato fino a contare le voci.
+  - **La testimonianza involontaria** come apertura e come tipo di prova.
+  - **Una conseguenza che gli altri capitoli non hanno:** un'accusa contro un popolo, nata sulla morte del protagonista, tenuta distinta dalla decisione di chi lo mandò a morte.
+  - **Una separazione vista da tre punti d'osservazione**, ciascuno con ciò che lascia vedere.
+  - **La fede registrata e non giudicata**, in una frase: «Su ciò di cui erano convinti lo storico si ferma.»
+  - **Molti costruttori, alcuni senza nome:** gli esuli di Cipro e di Cirene, la comunità di Roma, poi Paolo, i vescovi, gli imperatori.
+  - **La forma.** La quinta architettura e la quinta apertura diversa in cinque capitoli; la prima chiusa su un documento letto senza accostamento.
+- **Collegamenti con altri capitoli:**
+  - capitolo 1 (Confucio):
+    - un maestro senza scritti, conosciuto da chi lo seguì. Il testo non disegna il confronto;
+    - l'itinerario detto al lettore, lì «un passaggio alla volta», qui «Cominciamo da lui»;
+    - le leggi che dicono che cosa si voleva e non che cosa si fece: lì gli atti Yuan e Tang, qui il Codice Teodosiano;
+    - chi scelse i libri: lì il programma degli esami, qui l'elenco di Atanasio;
+    - l'istituzione con la data piena e l'atto: lì apre il capitolo, qui apre l'ultimo paragrafo;
+  - capitolo 2 (Aristotele):
+    - le due aperture di seguito su una riga di testo letta da vicino;
+    - a metà capitolo il soggetto delle frasi passa dall'uomo ad altri;
+    - un rovesciamento per atti datati: lì dei libri, dal divieto all'obbligo; qui i cristiani, dalla pena alla fede prescritta;
+    - la cronologia in fondo, nella stessa forma;
+    - la lingua e la traduzione: qui la Settanta e la *koinè* in un paragrafo;
+  - capitolo 6 (Gutenberg):
+    - le due inchieste del libro;
+    - le due chiuse su un documento, lì accostato alla fama, qui letto da solo;
+    - due somme che non tornano in una fonte: lo scarto di 50 fiorini dell'atto Helmasperger, il conto di Giuseppe;
+  - capitolo 13 (Haber):
+    - prima un momento alto, poi il passo indietro verso la vita;
+    - l'ultima sezione che riparte da una data anteriore;
+    - il controfattuale sul protagonista, lì senza Haber, qui senza Costantino;
+  - capitolo 4 (Maometto): riceve come dati l'impero cristiano del 380-392 e gli strumenti sulle fonti di fede. Nessun confronto fra fondatori;
+  - capitolo 14 (Hitler): riceve la storia dell'accusa fino a Melitone e il documento del 1965. Qui la Shoah non è nominata;
+  - capitolo 16: la linea vicina per l'annuncio e per la morte, lontana per tutto il resto; una separazione che non ha una data né un autore.
+- **Domande aperte:**
+  - **Proposte del Reviewer da decidere prima della pubblicazione** (`review_chapter_3_verifica.md`, quarta lettura): T1 (l'ordine degli atti all'inizio di «Un accordo a Milano», la più urgente), N1 (dove fosse la scritta), F3 (Gesù era già entrato nel Tempio), F4 (il segno di Costantino), F5 (la formula e l'apparizione a Paolo), D1 (la nota che manca su Fredriksen), A4 (la fonte per il regno «già cominciato» di Crossan).
+  - **Aggiunte possibili:** R1 (il granello di senape), R2 (la lettera di Costantino sulla Pasqua, che accorcia il salto dal 170 al 1965), B1 (la paura di Cefa), B2 (la dottrina di Ario).
+  - **Formule, solo consigliate:** L1-L7 dei passaggi leggeri, in `book_review.md` (prima L4, L5 e L7: l'itinerario, i «tre momenti», «non lo raccontano allo stesso modo»); T4, C2, C3, C5.2 e N5 del Reviewer.
+  - **I due rilievi del lettore di gravità bassa** non sono stati toccati: il conteggio di Giuseppe, che il Reviewer consiglia di lasciare nel testo, e le voci mancanti della cronologia (D5: il battesimo, Melitone, le leggi del 341-356).
+  - **Il nuovo punteggio del lettore** non c'è ancora.
+  - **La lunghezza:** 5.340 parole, contro le circa 8.000 indicative e il tetto di 7.000 della struttura validata. Il lettore consigliava per il racconto 4.050-4.250 parole; ora sono circa 5.130.
+- **Storia delle revisioni:**
+  - 2026-12-12, Researcher e Architect fase 2. La struttura validata conferma l'inchiesta, parte dall'esecuzione invece che dalla fonte più lontana, apre su Tacito e chiude su *Nostra aetate*. Poi Writer fase 1 e fase 2;
+  - 2026-12-12, Adversarial Reviewer BLOCKING, con 7 rilievi. La revisione mirata a cricchetto li chiude in un'iterazione (il processo, Marco 9,1, Matteo 10,5-6, Traiano, la tolleranza prima di Milano, il modello di crescita, i divieti dal 341);
+  - 2026-12-12, Editor PASS (10/10). Reviewer in sola verifica PASS (49/60). Book-level Reviewer, passaggio leggero: BLOCKING, per sei frasi in quattro costruzioni dei capitoli 1, 2, 6 e 13;
+  - 2026-12-12, correzione delle ripetizioni (Writer): le sei frasi, il resto identico. Controllo delle regressioni PASS, i 7 rilievi restano `kept`;
+  - 2026-12-12, Editor PASS (10/10). Reviewer in sola verifica REWRITE (48/60), per la cifra di Giuseppe e altre imprecisioni. Adversarial Reviewer BLOCKING, con 4 rilievi. Secondo giro del cricchetto, chiuso in un'iterazione: la cifra è 2.700.000 e non 2.700.200, che cosa attesta ciascun testimone, Socrate, il metodo di Humphreys e Waddington;
+  - 2026-12-12, Editor PASS (10/10, nessun cancello). Reviewer in sola verifica PASS (49/60: 8, 8, 9, 7, 8, 9), testo invariato;
+  - 2026-12-12, Book-level Reviewer, secondo passaggio leggero: PASS;
+  - 2026-12-12, lettore indipendente: 7/10, 14 rilievi (2 di gravità alta, 10 media, 2 bassa). Il cricchetto per il lettore chiude i dodici di gravità alta e media in due iterazioni (12 → 1 → 0); la prima versione della chiusa era stata respinta perché dava per certa la parte dei capi del Tempio;
+  - 2026-12-12, Editor PASS (10/10, nessun cancello). Reviewer in sola verifica PASS (50/60: 8, 8, 9, 8, 8, 9), testo invariato;
+  - 2026-12-12, Book-level Reviewer, terzo passaggio leggero, sul testo del giro del lettore: PASS. Le nove ripetizioni nuove e le altre sono giustificate; quattro proposte all'autore, L4-L7 (`book_review.md`).
