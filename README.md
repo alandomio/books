@@ -16,7 +16,8 @@ books/<libro>/        un libro per cartella
 packages/book-tools/  utility condivise (release su GitHub)
 scripts/ralph.sh      runner canonico della pipeline Ralph
 ralph/prompts/        prompt dei ruoli
-.claude/skills/       skill (new-book crea un libro nuovo con la pipeline Ralph)
+.agents/skills/       skill (new-book crea un libro nuovo con la pipeline Ralph; .claude/skills/new-book è un link)
+AGENTS.md             guida per gli agenti (CLAUDE.md e GEMINI.md la importano)
 ```
 
 I libri più recenti (`la-geometria-del-pensiero`, `storia_c`) usano i nomi in inglese; i libri più vecchi
@@ -37,10 +38,10 @@ make ralph BOOK=la-geometria-del-pensiero CH=3 PHASE=status    # cosa è già fa
 BOOK_DIR=books/la-geometria-del-pensiero scripts/ralph.sh 3 editor --dry-run
 ```
 
-Per iniziare un libro nuovo usa la skill `new-book` (`.claude/skills/new-book/SKILL.md`), che genera
+Per iniziare un libro nuovo usa la skill `new-book` (`.agents/skills/new-book/SKILL.md`), che genera
 `PRD.md`, `INSTRUCTION.md` e `STYLE_BIBLE.md` e usa lo stesso `scripts/ralph.sh`.
 Metodo e ruoli in dettaglio: [AI Writing Guru Guide](./ai_writing_guru_guide.md), [Ralph Wiggum methodology](./ralph-wiggum-methodology-complete-guide.md)
-e la wiki del repository su GitHub.
+e la wiki in `wiki/` (in preparazione).
 
 ## 🤖 Framework di Scrittura AI
 Abbiamo standardizzato il nostro approccio alla scrittura con agenti nel file:
