@@ -91,10 +91,10 @@ books/<book-slug>/
 ├── PRD.md
 ├── INSTRUCTION.md
 ├── STYLE_BIBLE.md
-├── PUBLISH_CONFIG.md  ← copied from .claude/skills/new-book/PUBLISH_CONFIG.template.md, then filled in (Step 2.5)
-├── ralph.sh           ← copied from .claude/skills/new-book/ralph.sh
-├── generate_cover.sh  ← copied from .claude/skills/new-book/scripts/generate_cover.sh
-├── publish.sh         ← copied from .claude/skills/new-book/scripts/publish.sh
+├── PUBLISH_CONFIG.md  ← copied from .agents/skills/new-book/PUBLISH_CONFIG.template.md, then filled in (Step 2.5)
+├── ralph.sh           ← copy of scripts/ralph.sh
+├── generate_cover.sh  ← copied from .agents/skills/new-book/scripts/generate_cover.sh
+├── publish.sh         ← copied from .agents/skills/new-book/scripts/publish.sh
 ├── drafts/
 ├── docs/
 │   └── adr/           ← created lazily; only when a Narrative ADR is warranted
@@ -105,9 +105,10 @@ books/<book-slug>/
 
 Copy the pipeline runner and publishing scripts into the project:
 ```bash
-cp .claude/skills/new-book/ralph.sh books/<book-slug>/ralph.sh
-cp .claude/skills/new-book/scripts/generate_cover.sh books/<book-slug>/generate_cover.sh
-cp .claude/skills/new-book/scripts/publish.sh books/<book-slug>/publish.sh
+# canonical runner: scripts/ralph.sh (the skill keeps an identical copy)
+cp scripts/ralph.sh books/<book-slug>/ralph.sh
+cp .agents/skills/new-book/scripts/generate_cover.sh books/<book-slug>/generate_cover.sh
+cp .agents/skills/new-book/scripts/publish.sh books/<book-slug>/publish.sh
 chmod +x books/<book-slug>/ralph.sh books/<book-slug>/generate_cover.sh books/<book-slug>/publish.sh
 ```
 
@@ -440,7 +441,7 @@ Generate a Style Bible adapted to the book's tone, format, and chosen persona. I
 
 ### Step 2.5 — Write `PUBLISH_CONFIG.md`
 
-Copy `.claude/skills/new-book/PUBLISH_CONFIG.template.md` to `books/<book-slug>/PUBLISH_CONFIG.md` and fill it in. This file feeds `generate_cover.sh` and `publish.sh` (Phase 4) — it is where Author, back-cover description, and the cover art creative brief live. `Title` and `Language` are deliberately not duplicated here; both scripts read them from `INSTRUCTION.md` § METADATA.
+Copy `.agents/skills/new-book/PUBLISH_CONFIG.template.md` to `books/<book-slug>/PUBLISH_CONFIG.md` and fill it in. This file feeds `generate_cover.sh` and `publish.sh` (Phase 4) — it is where Author, back-cover description, and the cover art creative brief live. `Title` and `Language` are deliberately not duplicated here; both scripts read them from `INSTRUCTION.md` § METADATA.
 
 The **Cover Brief** section is the part most worth writing carefully: name concrete visual motifs tied to the book's actual content (not generic genre iconography), a specific mood/palette, and what clichés to avoid. A vague brief produces a generic stock-photo-style cover regardless of which image model runs it.
 
