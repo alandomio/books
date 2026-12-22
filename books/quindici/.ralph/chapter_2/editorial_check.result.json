@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "chapter": "2",
+  "phase": "editorial_check",
+  "input_sha256": "d7b2bab47538e88d1c44e74c2ff57098e1a2dfcbf071f1d887e79c0ee90c3e4a",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 0,
+  "findings_by_class": {
+    "manuscript_error": 0,
+    "dossier_misreading": 0,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C08: Diogene Laerzio V.5 (Hicks translation, Wikisource) gives Eurymedon or, per Favorinus, Demophilus as alternative accusers, so the reworded clause in P27 ('Le fonti tarde non concordano sul nome') is supported",
+    "Whole chapter: line and word diff against approved_text.md; the only changes are the cut framing sentence in P07 and the reworded C08 clause in P27; all footnotes and the timeline are verbatim",
+    "B-01..B-13: the accepted wordings from locked_findings.json are present verbatim in chapter_2.md, except B-10, which is reworded with the same substance"
+  ],
+  "inaccessible_sources": [
+    "C08: Ateneo, Deipnosophistae XV.696a-b, no accessible online text; the clause is verbatim from the approved text and was not rechecked"
+  ],
+  "invalidated_claims": [],
+  "locked_findings": {
+    "B-01": "kept",
+    "B-02": "kept",
+    "B-03": "kept",
+    "B-04": "kept",
+    "B-05": "kept",
+    "B-06": "kept",
+    "B-07": "kept",
+    "B-08": "kept",
+    "B-09": "kept",
+    "B-10": "kept",
+    "B-11": "kept",
+    "B-12": "kept",
+    "B-13": "kept"
+  },
+  "findings": []
+}

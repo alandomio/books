@@ -1,0 +1,2261 @@
+- claim_id: C01
+  claim: 'La data di nascita è tramandata in due versioni: 552 a.C. (Gongyang zhuan e Guliang zhuan, anno
+    21 del duca Xiang di Lu) e 551 a.C. (Shiji 47, anno 22 del duca Xiang).'
+  claim_type: data
+  sources:
+  - ref: Chunqiu Gongyang zhuan, Xiang gong 21
+    type: primaria
+    temporal_proximity: testo fissato per iscritto in epoca Han, circa 350-400 anni dopo
+    independence: tradizione esegetica autonoma, ma vicina al Guliang
+    locator: Xiang 21, undicesimo mese, giorno gengzi
+  - ref: Chunqiu Guliang zhuan, Xiang gong 21
+    type: primaria
+    temporal_proximity: testo fissato in epoca Han, circa 350-400 anni dopo
+    independence: deriva probabilmente da una scuola esegetica affine al Gongyang
+    locator: Xiang 21, decimo mese, giorno gengzi
+  - ref: Sima Qian, Shiji, cap. 47 (Kongzi shijia)
+    type: primaria
+    temporal_proximity: circa 450 anni dopo la nascita
+    independence: indipendente nella data, non nel materiale di fondo
+    locator: 'Shiji 47, incipit: Lu Xiang gong ershier nian'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: dare la forbice 552-551 dichiarando che entrambe le date sono tarde; nessuna fonte
+    coeva fissa la nascita
+  limitations: Gongyang e Guliang divergono anche sul mese (undicesimo contro decimo); nessuna delle tre
+    fonti è vicina all'evento
+  supports_hypotheses:
+  - H9
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C02
+  claim: La morte di Kong Qiu è registrata nel Zuozhuan sotto il sedicesimo anno del duca Ai di Lu (479
+    a.C.), con l'elogio funebre del duca Ai.
+  claim_type: data
+  sources:
+  - ref: Zuozhuan, Ai gong 16; trad. Durrant, Li, Schaberg, Zuo Tradition / Zuozhuan, University of Washington
+      Press, 2016
+    type: primaria
+    temporal_proximity: testo composto probabilmente nel IV secolo a.C., circa 100-150 anni dopo
+    independence: indipendente da Mengzi e Shiji; vicino agli ambienti ru
+    locator: Ai 16.3 (numerazione Durrant et al. da controllare)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: data di morte come il dato più solido della vita; l'elogio del duca come testo attribuito,
+    non verbale
+  limitations: 'la datazione del Zuozhuan è a sua volta discussa (IV secolo a.C. è la posizione maggioritaria);
+    l''elogio può essere rielaborato Nel Zuozhuan intero Confucio compare circa 55 volte, con una ventina
+    di giudizi introdotti da 仲尼曰: non è menzionato ''poche volte'' e anche la cronaca gli attribuisce
+    parole.'
+  supports_hypotheses:
+  - H9
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C03
+  claim: Il Zuozhuan nomina Kong Qiu come assistente rituale (xiang) del duca Ding all'incontro con Qi
+    a Jiagu, decimo anno del duca Ding (500 a.C.).
+  claim_type: fatto
+  sources:
+  - ref: Zuozhuan, Ding gong 10; trad. Durrant, Li, Schaberg 2016
+    type: primaria
+    temporal_proximity: circa 100-150 anni dopo
+    independence: indipendente da Mengzi; Shiji 47 deriva da qui
+    locator: Ding 10.2 (numerazione da controllare)
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: l'episodio dell'incontro di Jiagu come la carica meglio attestata; dire che il testo
+    lo mostra come maestro di cerimonie, non come ministro
+  limitations: il ruolo di xiang è di assistente nel cerimoniale, non di primo ministro; il racconto drammatizzato
+    può essere elaborazione di scuola Nel Zuozhuan intero Confucio compare circa 55 volte con una ventina
+    di giudizi 仲尼曰 (non va descritto come menzionato 'poche volte').
+  supports_hypotheses:
+  - H9
+  - H11
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C04
+  claim: 'Il Zuozhuan cita la carica di sikou di Confucio sotto il primo anno del duca Ding (509 a.C.)
+    solo come nota retrospettiva (''quando Confucio fu sikou''), a proposito della tomba del duca Zhao:
+    non attesta che fosse sikou nel 509.'
+  claim_type: fatto
+  sources:
+  - ref: Zuozhuan, Ding gong 1; trad. Durrant, Li, Schaberg 2016
+    type: primaria
+    temporal_proximity: circa 100-150 anni dopo
+    independence: indipendente da Mengzi
+    locator: 'Ding 1, passo sulla sepoltura del duca Zhao: Kongzi zhi wei sikou ye'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: la carica di sikou si dice attestata dal Zuozhuan e dal Mengzi, senza datarla al 509
+  limitations: 'la frase è un''anticipazione del redattore; la data d''inizio della carica non è nel testo.
+    Testo letto: Zuozhuan, Ding 1, 孔子之為司寇也．溝而合諸墓'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H11
+  verification_status: verificato
+- claim_id: C05
+  claim: Mengzi attribuisce a Confucio incarichi minori come weili (sorvegliante dei magazzini) e chengtian
+    (addetto ai pascoli).
+  claim_type: attribuzione
+  sources:
+  - ref: Mengzi 5B5; trad. D.C. Lau, Mencius, Penguin 1970
+    type: primaria
+    temporal_proximity: circa 150-200 anni dopo
+    independence: indipendente dal Zuozhuan; tradizione di scuola ru
+    locator: Mengzi 5B5 (Wan Zhang xia)
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: come ciò che la scuola raccontava due secoli dopo, prima di Sima Qian
+  limitations: Mencio usa l'aneddoto per un argomento morale sull'accettare cariche basse
+  supports_hypotheses:
+  - H6
+  - H9
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C06
+  claim: Mengzi 6B6 dice che Confucio, sikou di Lu, lasciò lo Stato quando non gli fu inviata la carne
+    del sacrificio; Analecta 18.4 lega invece la partenza al dono di musiciste da parte di Qi accettato
+    da Ji Huanzi; lo Shiji 47 combina le due versioni.
+  claim_type: attribuzione
+  sources:
+  - ref: Mengzi 6B6; trad. Lau 1970
+    type: primaria
+    temporal_proximity: circa 150-200 anni dopo
+    independence: indipendente dagli Analecta
+    locator: Mengzi 6B6 (Gaozi xia)
+  - ref: Lunyu 18.4; trad. Slingerland, Confucius. Analects, Hackett 2003
+    type: primaria
+    temporal_proximity: strato tardo, probabilmente III secolo a.C.
+    independence: indipendente da Mengzi
+    locator: Lunyu 18.4
+  - ref: Shiji 47
+    type: primaria
+    temporal_proximity: circa 385-390 anni dopo
+    independence: deriva da Mengzi e Lunyu
+    locator: Shiji 47, sezione sul quattordicesimo anno del duca Ding
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: marcare nel testo la differenza fra Mengzi e Analecta e la fusione di Sima Qian
+  limitations: nessuna delle tre versioni è coeva; il motivo reale delle dimissioni è ignoto
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C07
+  claim: Mengzi 3B9 attribuisce a Confucio la composizione degli Annali delle primavere e degli autunni
+    (Chunqiu).
+  claim_type: attribuzione
+  sources:
+  - ref: Mengzi 3B9; trad. Lau 1970
+    type: primaria
+    temporal_proximity: circa 150-200 anni dopo
+    independence: prima attestazione nota dell'attribuzione
+    locator: Mengzi 3B9 (Teng Wen gong xia)
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: 'l''attribuzione è antica ma la paternità è respinta o dubitata da gran parte degli
+    studiosi moderni: dirlo'
+  limitations: il Chunqiu è una cronaca di corte di Lu; la paternità confuciana non è dimostrabile
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C08
+  claim: 'Lo Shiji 47 (Kongzi shijia), scritto circa 100-90 a.C., è la prima biografia continua: genealogia
+    da Song, nascita da un''unione definita yehe, padre Shuliang He morto presto, il bambino che gioca
+    disponendo vasi rituali, la sequenza di cariche governatore di Zhongdu, sikong, da sikou (大司寇) e reggente
+    del primo ministro (攝相事, posta al 496 a.C., quattordicesimo anno del duca Ding), i viaggi, la revisione
+    dei Classici. Lo Shiji non inventa le cariche alte: reggenza, Zhongdu e sikou circolano già in testi
+    anteriori agli Han, che però si contraddicono fra loro (vedi C54). A Jiagu (500 a.C.), dove il Zuozhuan
+    (Ding 10) ha 孔丘相, lo Shiji 47 scrive 孔子攝相事 in un racconto tutto cerimoniale (e lo Shiji 33 ha 孔子行相事),
+    prima della promozione a reggente del 496 a.C. (由大司寇行攝相事).'
+  claim_type: fatto
+  sources:
+  - ref: Sima Qian, Shiji, cap. 47 (Kongzi shijia); trad. parziale in Nienhauser (ed.), The Grand Scribe's
+      Records
+    type: primaria
+    temporal_proximity: circa 385-390 anni dopo la morte
+    independence: compila Zuozhuan, Mengzi, Lunyu, testi di scuola come Xunzi e tradizioni Han
+    locator: 'zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷047 (testo letto in questa esecuzione): 其後定公以孔子為中都宰……由中都宰為司空，由司空為大司寇;
+      a Jiagu 孔子攝相事; 定公十四年，孔子年五十六，由大司寇行攝相事'
+  - ref: Zuozhuan, Ding gong 10
+    type: primaria
+    temporal_proximity: circa 100-150 anni dopo
+    independence: indipendente dallo Shiji, che ne deriva
+    locator: 'Ding 10, incontro di Jiagu: 孔丘相 (testo letto dalla revisione avversariale; confronto con
+      Shiji 47 fatto in questa esecuzione)'
+  - ref: Mark Csikszentmihalyi, "Confucius", Stanford Encyclopedia of Philosophy, prima ed. 2020, revisione
+      sostanziale 2 maggio 2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'https://plato.stanford.edu/entries/confucius/, sezione 2: Sima Qian ''adds a second set
+      of more powerful positions in Lu including Steward (Zai) ... Zhongdu, Minister of Works (Sikong),
+      and even acting Chancellor (Xiang)''; e ''the inconsistent accounts of the offices in which he served'';
+      notebook del libro (fonte C1)'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: ricostruzione
+  narrative_usage: 'usare lo Shiji come documento di ciò che gli Han volevano che Confucio fosse: una
+    carriera ordinata e ascendente. Non scrivere che le cariche alte ''non trovano conferma in nessuna
+    fonte anteriore agli Han'' né che lo Shiji le ''aggiunge'': le trova nella tradizione (C54) e le ordina.
+    Non usare Jiagu come esempio principale di fusione in ''primo ministro'': nel contesto dello Shiji
+    47 孔子攝相事 a Jiagu si legge naturalmente come esercizio del ruolo cerimoniale di xiang (la reggenza
+    vera è datata quattro anni dopo, al 496 a.C., già attestata in Xunzi 28; esiste una tradizione critica
+    che accusa Sima Qian di aver frainteso il xiang di Jiagu, ma il testo stesso è ambiguo). L''esempio
+    documentato di fusione di fonti è sulle dimissioni (C06).'
+  limitations: 'le attestazioni pre-Han delle cariche sono in conflitto, non assenti (C54): Xunzi 28 gli
+    dà la reggenza, Lüshi chunqiu 14 dice che arrivò soltanto a sikou. La SEP di Csikszentmihalyi dice
+    che Sima Qian ''aggiunge'' le cariche alte: sul punto è contraddetta dai testi pre-Han e non va seguita.
+    La sikong non ha attestazione pre-Han nelle fonti lette. Nota di registro: la versione precedente
+    è stata corretta dopo l''invalidazione e il rilievo su Jiagu nella quarta revisione avversariale.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C09
+  claim: 'Le cifre sui seguaci di Confucio, compresi i tremila, sono già pre-Han o anteriori allo Shiji:
+    Mengzi 2A3 parla dei ''settanta discepoli'' (七十子) che si sottomisero a Confucio; Han Feizi 49 di settanta
+    persone che lo servivano; il Lüshi chunqiu (libro 14, ''Yuhe'', compilato verso il 239 a.C.) dà ''tremila
+    che si fecero suoi discepoli e settanta che arrivarono in fondo'' (委質為弟子者三千人，達徒七十人); il Huainanzi
+    (cap. 20, ''Taizu'', presentato nel 139 a.C.) ''settanta discepoli, tremila allievi mantenuti'' (孔子弟子七十，養徒三千人).
+    Lo Shiji 47 riprende la coppia (弟子蓋三千焉，身通六藝者七十有二人) e precisa il gruppo ristretto in 72 ''che padroneggiavano
+    le sei arti''; lo Shiji 67 mette in bocca a Confucio 77 ''che ricevettero l''insegnamento e lo padroneggiarono''
+    e ne dà il primo elenco nominativo conservato, dichiarando nel giudizio finale del Taishigong di aver
+    tratto i nomi dal ''registro dei discepoli'' (弟子籍) nei testi in scrittura antica della famiglia Kong
+    e di aver ordinato nomi e parole dei discepoli da 論語弟子問 (frase ambigua senza punteggiatura: ''le domande
+    dei discepoli nel Lunyu'' secondo l''edizione Wikisource citata e quella dei tre commentari, oppure
+    ''il Lunyu e un testo detto Dizi wen'' — un manoscritto del Museo di Shanghai è stato pubblicato nel
+    2005 con il titolo provvisorio moderno Dizi wen ricavato dal contenuto, ma sulle listelle non compare
+    un titolo antico — oppure un perduto testo intitolato Lunyu dizi wen).'
+  claim_type: numero
+  sources:
+  - ref: Mengzi 2A3 (Gongsun Chou shang)
+    type: primaria
+    temporal_proximity: circa 150-200 anni dopo la morte
+    independence: indipendente dallo Shiji e dallo Han Feizi
+    locator: 'zh.wikisource.org/wiki/孟子/公孫丑上, passo 3: 如七十子之服孔子也'
+  - ref: Han Feizi, cap. 49 (Wudu)
+    type: primaria
+    temporal_proximity: circa 230-250 anni dopo
+    independence: fonte ostile ai ru, indipendente da Mengzi
+    locator: 'zh.wikisource.org/wiki/韓非子/五蠹: 海内說其仁、美其義而爲服役者七十人'
+  - ref: Lü Buwei (promotore), Lüshi chunqiu, libro 14 (Xiaoxing lan), sezione 'Yuhe'
+    type: primaria
+    temporal_proximity: compilato verso il 239 a.C., circa 240 anni dopo la morte, prima degli Han
+    independence: indipendente da Mengzi; la fonte comune dei 'tremila' non è nota
+    locator: 'zh.wikisource.org/wiki/呂氏春秋/卷十四 (verificato via ricerca nel testo in questa esecuzione):
+      孔子周流海內，再干世主，如齊至衛，所見八十餘君，委質為弟子者三千人，達徒七十人'
+  - ref: Liu An (promotore), Huainanzi, cap. 20 (Taizu xun)
+    type: primaria
+    temporal_proximity: presentato a corte nel 139 a.C., circa 340 anni dopo; anteriore allo Shiji
+    independence: indipendente dallo Shiji; può dipendere dal Lüshi chunqiu o da tradizione comune
+    locator: 'zh.wikisource.org/wiki/淮南子/泰族訓 (testo letto): 孔子弟子七十，養徒三千人'
+  - ref: Sima Qian, Shiji, cap. 47 (Kongzi shijia)
+    type: primaria
+    temporal_proximity: circa 385 anni dopo
+    independence: riprende la coppia 3.000/70 della tradizione anteriore
+    locator: 'zh.wikisource.org/wiki/史記/卷047: 弟子蓋三千焉，身通六藝者七十有二人'
+  - ref: Sima Qian, Shiji, cap. 67 (Zhongni dizi liezhuan)
+    type: primaria
+    temporal_proximity: circa 385 anni dopo
+    independence: stesso autore del cap. 47, cita un detto attribuito
+    locator: 'zh.wikisource.org/wiki/史記/卷067 (testo letto): 孔子曰「受業身通者七十有七人」; giudizio del Taishigong:
+      則論言弟子籍，出孔氏古文近是。余以弟子名姓文字悉取論語弟子問并次爲篇，疑者闕焉'
+  - ref: Fukuda Tetsuyuki, "上博楚簡『弟子問』考釈（上）", Chūgoku kenkyū shūkan 43 (2007)
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'citato dalla revisione avversariale e verificato su abstract/bibliografia: 「残簡中に篇題はみえず、『弟子問』という書名は整理者による内容からの仮称である」
+      (nessun titolo sulle listelle; Dizi wen è un titolo provvisorio moderno del 2005 dato dagli editori
+      in base al contenuto)'
+  - ref: 'Robert Eno, The Analects of Confucius: An Online Teaching Translation, versione 2.21, 2015 (Indiana
+      University, accesso aperto)'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'Appendix 4 ("How Did the Analects Come to Be? – Manuscript Evidence"): "The two texts were
+      published under the names ''The Junzi Practices Ritual'' (Junzi wei li) and ''The Disciples Asked''
+      (Dizi wen)"; notebook del libro (fonte C1)'
+  - ref: Mark Csikszentmihalyi, "Confucius", Stanford Encyclopedia of Philosophy, prima ed. 2020, revisione
+      sostanziale 2 maggio 2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'https://plato.stanford.edu/entries/confucius/, sezione 2: ''the prodigious numbers of direct
+      disciples and students ... may also be due to a proliferation of texts''; notebook del libro (fonte
+      C1)'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'i tremila e i settanta sono una coppia già pre-Han (Lüshi chunqiu 14, verso il 239
+    a.C.) e anteriore allo Shiji (Huainanzi 20): nei testi della scuola letti la cifra è settanta (Mengzi
+    2A3), mentre i tremila compaiono nei compendi eclettici di corte (attestano la figura/immagine del
+    maestro con migliaia di allievi prima dell''impero, non il fatto documentato di tremila allievi). Lo
+    Shiji 47 precisa i 72 ''che padroneggiavano le sei arti''; lo Shiji 67 è il primo elenco nominativo
+    conservato dei 77, ma Sima Qian dichiara di non averlo inventato e di averlo tratto dal registro dei
+    discepoli della famiglia Kong (弟子籍, oggi perduto) e da 論語弟子問. Non presentare l''elenco dei 77 come
+    aggiunta inventata da Sima Qian, né scrivere che ''nessuna fonte anteriore ne aveva dato uno'', né scrivere
+    che un manoscritto di Shanghai è ''intitolato Dizi wen'' (il titolo è un nome provvisorio moderno del
+    2005, non un titolo antico).'
+  limitations: 'le cifre sono tonde e retoriche (il Lüshi chunqiu esagera anche gli ''oltre ottanta sovrani''
+    incontrati, come nota Hunter 2017); lo Shiji 67 è il primo elenco conservato, non necessariamente
+    il primo esistito, giacché Sima Qian stesso cita le proprie fonti (弟子籍 e 論語弟子問). La frase 余以弟子名姓文字悉取論語弟子問并次爲篇
+    ammette almeno tre letture: (1) ''ho preso nomi e parole dei discepoli tutti dalle domande dei discepoli
+    nel Lunyu'' (punteggiatura dell''edizione Wikisource citata e di quella con i tre commentari: 悉取《論語》弟子問);
+    (2) ''dal Lunyu e da un testo detto Dizi wen'' (fra i manoscritti del Museo di Shanghai ce n''è uno che
+    gli editori moderni nel 2005 hanno chiamato provvisoriamente Dizi wen in base al contenuto, ma le listelle
+    non portano titolo: Fukuda 2007, Eno 2015 App. 4; il titolo moderno non prova quindi che Sima Qian
+    leggesse un testo chiamato così); (3) da un testo perduto intitolato Lunyu dizi wen. Inoltre 名姓文字 vale
+    ''nomi e parole'', non soltanto ''nomi''. Nota di registro: C09 è stato corretto dopo l''invalidazione
+    nella sesta revisione avversariale (rimosso ''intitolato 弟子問'' per il manoscritto di Shanghai).'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C10
+  claim: 'Fonti pre-Han trasmettono tradizioni su una comunità di discepoli dopo la morte: Mengzi 3A4
+    racconta tre anni di lutto dei discepoli, dopo i quali Zigong tornò, costruì una capanna presso la
+    tomba e vi rimase da solo altri tre anni; Han Feizi 50 (Xianxue) dice che dopo Confucio i ru si divisero
+    in otto correnti, ciascuna delle quali si diceva il vero Confucio. Le otto correnti vanno lette per
+    quello che sono, lignaggi del tardo periodo degli Stati combattenti, e non raccontano come si formò
+    la cerchia intorno all''uomo: alcune possono risalire davvero a un discepolo (Eno 2015, Appendix 1,
+    pp. 112-115, ritiene che Zizhang sembri aver fondato un lignaggio rivale dopo la morte del maestro),
+    mentre altre possono aver preso il nome di un discepolo per richiamarsi al maestro (una delle due
+    ipotesi di Eno per Qidiao Kai, accanto a quella di un discepolo influente i cui seguaci non parteciparono
+    alla compilazione dei Detti). Lo stesso capitolo dello Han Feizi si apre con ''le dottrine più in vista
+    del mondo sono quella dei ru e quella dei moisti'' (世之顯學，儒、墨也) e insieme ad Han Feizi 49 attesta
+    che i sovrani li onoravano e li ascoltavano (世主以爲孝而禮之, 而人主俱聽之, 儒以文亂法……而人主兼禮之). Secondo lo Shiji
+    121 (Rulin liezhuan), nella prima generazione dopo la morte di Confucio i discepoli si dispersero presso
+    i signori come precettori e ministri (大者為師傅卿相; Zixia fu maestro del marchese Wen di Wei, 為魏文侯師 nello
+    Shiji 67, unico principe nominato nello Shiji 121 come amante dello studio: 是時獨魏文侯好學, e gli allievi
+    della cerchia di Zixia furono ''maestri di re'', 為王者師), ma poi seguì un declino e negli Stati combattenti
+    le arti dei ru furono messe da parte, salvo fra Qi e Lu (后陵遲以至于始皇，天下并爭於戰國，儒術既絀焉，然齊魯之閒，學者獨不廢也);
+    all''epoca dei re Wei e Xuan di Qi, ''uomini come Mencio e Xunzi'' seguirono e abbellirono (潤色) l''opera
+    del maestro e si resero illustri nel loro tempo con il sapere (以學顯於當世). Lo stesso Sima Qian nello
+    Shiji 74 precisa: Mencio andò a servire il re Xuan di Qi (游事齊宣王), che non poté impiegarlo (宣王不能用),
+    e Mengzi 2B6 lo dice ministro a Qi (孟子為卿於齊); Xunzi arrivò a Qi a cinquant''anni (年五十始來游學於齊,
+    senza data di regno), sotto il re Xiang (齊襄王時, 283-265 a.C.), morti Tian Pian e i suoi, era ''il maestro
+    più anziano'' (最為老師), fu tre volte jijiu (三為祭酒) e poi a Chu il signore di Chunshen lo fece magistrato
+    di Lanling (春申君以為蘭陵令).'
+  claim_type: fatto
+  sources:
+  - ref: Mengzi 3A4 (Teng Wen gong shang) e 2B6 (Gongsun Chou xia)
+    type: primaria
+    temporal_proximity: circa 150-200 anni dopo
+    independence: indipendente da Han Feizi
+    locator: 'zh.wikisource.org/wiki/孟子/滕文公上: 昔者孔子沒，三年之外...子貢反，筑室於場，獨居三年，然後歸; zh.wikisource.org/wiki/孟子/公孫丑下:
+      孟子為卿於齊'
+  - ref: Han Feizi, cap. 49 (Wudu) e cap. 50 (Xianxue)
+    type: primaria
+    temporal_proximity: circa 230-250 anni dopo
+    independence: fonte ostile ai ru, indipendente da Mengzi
+    locator: 'zh.wikisource.org/wiki/韓非子/顯學 (testo letto): 世之顯學，儒、墨也; 故孔、墨之後，儒分爲八 (elenca 子張、子思、顔氏、孟氏、漆雕氏、仲良氏、孫氏、樂正氏);
+      儒者破家而葬，服喪三年，大毁扶杖，世主以爲孝而禮之; 而人主俱聽之; zh.wikisource.org/wiki/韓非子/五蠹 (testo letto): 儒以文亂法，俠以武犯禁，而人主兼禮之'
+  - ref: 'Robert Eno, The Analects of Confucius: An Online Teaching Translation, versione 2.21, 2015 (Indiana
+      University, accesso aperto)'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'Appendix 1, Major Disciples, pp. 112-115 (indice del volume; voci Zizhang: ''Zizhang seems
+      to have founded a competing teaching lineage after Confucius''s death''; Qidiao Kai: ''Qidiao Kai
+      may have been an influential disciple whose followers took little or no part in compiling the Analects.
+      It may also be, however, that a later group borrowed the unusual surname of an obscure disciple
+      to cloak themselves in the authority of a direct link to the Master''); notebook del libro (fonte
+      C1)'
+  - ref: 'Maddalena Poli e Yumeng Li, "New Manuscript Evidence on the Formation of the Analects: The Warring
+      States Anhui University Zhongni Said and the Wangjiazui Kongzi Said", Early China 47 (2024), pp.
+      53-93, doi:10.1017/eac.2024.9'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'p. 91 (conclusioni): ''By mid-Warring States, Confucius was already the master to cite''
+      (secondo la revisione avversariale, che ha letto il PDF integrale; non ricontrollato in questa esecuzione)'
+  - ref: Sima Qian, Shiji, cap. 121 (Rulin liezhuan)
+    type: primaria
+    temporal_proximity: circa 385 anni dopo la morte
+    independence: fonte Han, posteriore a Mengzi e Han Feizi
+    locator: 'zh.wikisource.org/wiki/史記/卷121 (testo letto per intero): 自孔子卒後，七十子之徒散游諸侯，大者為師傅卿相……故子路居衛，子張居陳，澹臺子羽居楚，子夏居西河，子貢終於齊。如田子方、段干木、吳起、禽滑釐之屬，皆受業於子夏之倫，為王者師。是時獨魏文侯好學。后陵遲以至于始皇，天下并爭於戰國，儒術既絀焉，然齊魯之閒，學者獨不廢也。於威、宣之際，孟子、荀卿之列，咸遵夫子之業而潤色之，以學顯於當世'
+  - ref: Sima Qian, Shiji, cap. 74 (Mengzi Xunqing liezhuan)
+    type: primaria
+    temporal_proximity: circa 385 anni dopo la morte
+    independence: stesso autore del cap. 121
+    locator: 'zh.wikisource.org/wiki/史記/卷074 (testo letto): 孟軻……道既通，游事齊宣王，宣王不能用……是以所如者不合; 荀卿，趙人。年五十始來游學於齊……田駢之屬皆已死齊襄王時，而荀卿最為老師。齊尚修列大夫之缺，而荀卿三為祭酒焉。齊人或讒荀卿，荀卿乃適楚，而春申君以為蘭陵令'
+  - ref: Sima Qian, Shiji, cap. 67 (Zhongni dizi liezhuan)
+    type: primaria
+    temporal_proximity: circa 385 anni dopo la morte
+    independence: stesso autore
+    locator: 'zh.wikisource.org/wiki/史記/卷067: 子夏居西河教授，爲魏文侯師'
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: 'documentato che nel IV-III secolo a.C. circolavano tradizioni sul lutto dei discepoli
+    e su otto correnti ru rivali; presentare come tradizione dichiarata il racconto del lutto, e non usarle
+    come prova diretta di come la comunità si formò intorno all''uomo; distinguere con Eno (2015) che alcune
+    correnti possono risalire davvero a un discepolo (Zizhang) e altre possono averne preso in prestito
+    il nome (una delle due ipotesi per Qidiao Kai). Non scrivere che ''nessuna delle due fonti documenta
+    protettori'' né che il Shiji 74 ''corregge'' il 121 su Mencio o fa arrivare Xunzi sotto il re Xiang:
+    le fonti documentano singoli impieghi e onori presso i sovrani (Zixia maestro del marchese Wen, Mencio
+    ministro a Qi e al servizio del re Xuan che non lo impiegò, Xunzi tre volte jijiu a Qi e magistrato
+    di Lanling, sovrani che ''onorano'' i ru secondo Han Fei), mentre Sima Qian dice insieme che negli Stati
+    combattenti le loro arti furono messe da parte; nessuna fonte letta documenta una politica di Stato
+    a favore della scuola.'
+  limitations: 'le fonti sono posteriori alla morte di 150-250 anni; Eno (2015, Appendix 1, pp. 112-115)
+    non formula un avvertimento generale sulle otto correnti (per Zizhang ritiene che abbia fondato un
+    lignaggio rivale; la genealogia costruita è una delle due ipotesi per la sola corrente di Qidiao Kai);
+    Hunter (2017) è stato rimosso da questo claim perché privo di numeri di pagina nell''estratto del notebook
+    e perché non tratta genealogie retrospettive dei discepoli. Eno (Appendix 1) riassume il lutto di Zigong
+    come tre anni, il testo di Mengzi dà tre anni più altri tre da solo; la formula di Shiji 121 su Mencio
+    e Xunzi ''all''epoca di Wei e Xuan'' è una generalizzazione cronologica per Xunzi, che secondo lo Shiji
+    74 era il maestro più anziano sotto il re Xiang. Nota di registro: C10 è stato riscritto dopo le
+    invalidazioni nelle revisioni avversariali (rimosse le ellissi su Shiji 74 e 121, corretto il dato
+    su Xunzi e Mencio, aggiunto Han Feizi 49 e Mengzi 2B6, precisata la posizione di Eno su Zizhang e Qidiao
+    Kai e rimosso Hunter 2017).'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C11
+  claim: 'Manoscritti su bambù del periodo degli Stati Combattenti (circa 300 a.C.) contengono detti attribuiti
+    a Confucio con paralleli agli Analecta ma con varianti: lo Zhongni yue dell''Università di Anhui (25
+    brevi passi) e il Kongzi yue di Wangjiazui (Jingzhou).'
+  claim_type: fatto
+  sources:
+  - ref: Anhui daxue cang Zhanguo zhujian, vol. 2, Zhongxi shuju, 2022
+    type: primaria
+    temporal_proximity: manoscritto di circa 180 anni dopo la morte
+    independence: indipendente da Wangjiazui; acquistato sul mercato nel 2015, provenienza non scavata
+    locator: vol. 2, Zhongni yue
+  - ref: 'Maddalena Poli e Yumeng Li, "New Manuscript Evidence on the Formation of the Analects: The Warring
+      States Anhui University Zhongni Said and the Wangjiazui Kongzi Said", Early China 47 (2024), pp.
+      53-93, doi:10.1017/eac.2024.9'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'Abstract, Introduzione e p. 55: ''Neither manuscript analyzed here confirms that his followers
+      were behind the compilation''; p. 90: ''these early bibliographical accounts are overall reliable.
+      What remains unconfirmed (and possibly unknowable) is whether those who collected and/or wrote these
+      sayings were indeed Confucius'' disciples'' (pp. 55 e 90 secondo la revisione avversariale, PDF
+      integrale); notebook del libro (fonte C1)'
+  - ref: Ban Gu, Hanshu, cap. 30 (Yiwen zhi), voce Lunyu
+    type: primaria
+    temporal_proximity: circa 560 anni dopo la morte; riprende il catalogo di Liu Xiang e Liu Xin (fine
+      I secolo a.C.)
+    independence: tradizione bibliografica Han, indipendente dai manoscritti
+    locator: 'zh.wikisource.org/wiki/漢書/卷030 (testo letto): 當時弟子各有所記。夫子既卒，門人相與輯而論篹，故謂之論語'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'il manoscritto più vicino a lui: liste di detti, poco contesto, parole diverse dagli
+    Analecta per lo stesso contenuto (es. Analecta 14.24). Sulla compilazione: lo Hanshu 30 dice che già
+    in vita ciascuno prendeva appunti e i discepoli (in generale, senza nomi) li raccolsero dopo la morte;
+    Poli e Li (2024, p. 90) giudicano ''nel complesso attendibili'' questi racconti bibliografici riguardo
+    all''esistenza di raccolte diverse e più tradizioni (Qi e Lu), ma sospendono esplicitamente il giudizio
+    sull''identità dei raccoglitori (''What remains unconfirmed, and possibly unknowable, is whether those
+    who collected and/or wrote these sayings were indeed Confucius'' disciples''). Non scrivere che Poli
+    e Li giudicano attendibile che i discepoli raccolsero i detti, né che lo Hanshu 30 ''nomina i compilatori'',
+    né chiamare Poli e Li ''due studiose'' (nessuna fonte indica il genere di Yumeng Li). Scrivere ''nessuno
+    dei due manoscritti lo conferma'', non ''nessun manoscritto''.'
+  limitations: 'il pezzo di Anhui non viene da scavo regolare; di Wangjiazui è pubblicato circa un quarto
+    del materiale (Poli e Li 2024); il numero di 25 passi dello Zhongni yue non è stato ricontrollato
+    in questa esecuzione; Poli e Li: ''nessuno dei due manoscritti conferma che dietro la raccolta ci
+    fossero i suoi seguaci'''
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C12
+  claim: Il Kongzi shilun dei manoscritti Chu del Museo di Shanghai, datati intorno al 300 a.C., attribuisce
+    a Confucio giudizi sul Libro delle Odi.
+  claim_type: fatto
+  sources:
+  - ref: Ma Chengyuan (ed.), Shanghai bowuguan cang Zhanguo Chu zhushu, vol. 1, 2001
+    type: primaria
+    temporal_proximity: circa 180 anni dopo
+    independence: indipendente dagli Analecta; acquistato sul mercato di Hong Kong nel 1994
+    locator: vol. 1, Kongzi shilun
+  - ref: Martin Kern, saggio sul Kongzi shilun (pagina personale Princeton)
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: https://mkern.scholar.princeton.edu/document/63
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: come prova che entro il 300 a.C. circolavano testi che facevano parlare Confucio, oltre
+    agli Analecta
+  limitations: provenienza da mercato antiquario; l'attribuzione delle parole a Confucio dice della scuola,
+    non della persona
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C13
+  claim: Il manoscritto del Lunyu della tomba di Liu Xiu, re di Zhongshan, a Dingzhou (Hebei), chiusa
+    nel 55 a.C. e scavata nel 1973, conserva frammenti corrispondenti a tutti e venti i capitoli del Lunyu
+    di Lu, senza titoli di sezione, con passi che in alcuni punti differiscono considerevolmente dal testo
+    ricevuto e in altri (16.12) coincidono esattamente.
+  claim_type: fatto
+  sources:
+  - ref: Hebei sheng wenwu yanjiusuo, Dingzhou Han mu zhujian Lunyu, Wenwu chubanshe, 1997
+    type: primaria
+    temporal_proximity: manoscritto di circa 425 anni dopo la morte
+    independence: indipendente dalla tradizione ricevuta
+    locator: edizione 1997 (non consultata direttamente in questa esecuzione)
+  - ref: 'Maddalena Poli e Yumeng Li, "New Manuscript Evidence on the Formation of the Analects: The Warring
+      States Anhui University Zhongni Said and the Wangjiazui Kongzi Said", Early China 47 (2024), pp.
+      53-93, doi:10.1017/eac.2024.9'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: sezione Contextualizing the Anda and Wangjiazui Manuscripts among Previous Manuscript Evidence;
+      n. 106 su 16.12; notebook del libro (fonte C1)
+  - ref: Mark Csikszentmihalyi, "Confucius", Stanford Encyclopedia of Philosophy, prima ed. 2020, revisione
+      sostanziale 2 maggio 2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: https://plato.stanford.edu/entries/confucius/, sezione 2 (Sources for Confucius's Life and
+      Thought); notebook del libro (fonte C1)
+  - ref: 'Paul van Els, "Confucius'' Sayings Entombed: On Two Han Dynasty Bamboo Lunyu Manuscripts", in
+      Michael Hunter e Martin Kern (eds.), Confucius and the Analects Revisited, Brill, 2018'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: pp. 154-161 e 174 secondo la revisione avversariale e Poli e Li 2024 (n. 38-39, 145); testo
+      non letto direttamente in questa esecuzione
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il primo Lunyu fisicamente datato; prova che esistevano versioni con lezioni diverse,
+    non da sola che il libro fosse ancora incompleto: distinguere la variabilità delle lezioni dall''assenza
+    di una forma stabile, che resta interpretazione contesa'
+  limitations: tomba danneggiata più volte, il che rende difficile stabilire lo stato originale (Poli
+    e Li); la frazione del testo conservata non è stata verificata; van Els, secondo la revisione avversariale,
+    ritiene che alla deposizione il manoscritto fosse completo
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C14
+  claim: 'La tomba di Liu He (imperatore Han deposto nel 74 a.C. e poi marchese di Haihun, morto nel 59
+    a.C.), scoperta nel 2011, ha restituito circa 500 listelle mal conservate di testi tipo Lunyu, fra
+    cui una sezione intitolata Zhi dao (''Conoscere la Via''): per questo il manoscritto fu identificato
+    con la recensione di Qi (Qi Lunyu), che secondo lo Hanshu 30 aveva 22 capitoli, due più del Lunyu
+    di Lu. Se a Haihun ci sia anche l''altro capitolo proprio di Qi è conteso: Poli e Li (2024) dicono
+    che non c''è; la SEP di Csikszentmihalyi (2024) dice che il manoscritto ''si ritiene contenga'' i due
+    capitoli perduti. Il titolo di quel capitolo è a sua volta incerto: il testo ricevuto dello Hanshu
+    legge 問王 (''Chiedere del re''), la lezione 問玉 (''Chiedere della giada'') è un emendamento. Secondo
+    interpretazioni recenti riferite da Poli e Li (2024), il manoscritto sarebbe una copia personale di
+    passi scelti di Liu He, non la copia di un''edizione.'
+  claim_type: fatto
+  sources:
+  - ref: Mark Csikszentmihalyi, "Confucius", Stanford Encyclopedia of Philosophy, prima ed. 2020, revisione
+      sostanziale 2 maggio 2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'https://plato.stanford.edu/entries/confucius/, sezione 2: Haihun ''is thought to contain
+      the two lost chapters ..., the titles of which appear to be "Understanding the Way" (Zhi dao) and
+      "Questions about Jade" (Wen yu)'' (citazione della revisione avversariale); notebook del libro (fonte
+      C1)'
+  - ref: 'Maddalena Poli e Yumeng Li, "New Manuscript Evidence on the Formation of the Analects: The Warring
+      States Anhui University Zhongni Said and the Wangjiazui Kongzi Said", Early China 47 (2024), pp.
+      53-93, doi:10.1017/eac.2024.9'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: pp. 60-61, elenco delle quattro fonti manoscritte Han, voce 3 (Haihun), testo pieno letto
+      dal PDF Cambridge; nota 40 rinvia a Sanft 2018 e Csikszentmihalyi 2022; notebook del libro (fonte
+      C1)
+  - ref: Haihunhou capsule biographies of Kongzi and his disciples, Early China (Cambridge)
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: https://resolve.cambridge.org/core/journals/early-china/article/haihunhou-capsule-biographies-of-kongzi-and-his-disciples/CF149D9243112BFB748632DF752FE0E0
+  - ref: Ban Gu, Hanshu, cap. 30 (Yiwen zhi)
+    type: primaria
+    temporal_proximity: circa 560 anni dopo; catalogo di fine I secolo a.C.
+    independence: tradizione bibliografica Han
+    locator: 'zh.wikisource.org/wiki/漢書/卷030 (testo letto): 論語古二十一篇，齊二十二篇，魯二十篇; per il titolo dei due
+      capitoli di Qi la tradizione testuale citata dalla revisione (Ru Chun in Wenxian tongkao, Lu Deming,
+      Jingyi kao) legge 問王、知道; 問玉 è congettura di Zhu Yizun (Zhao Jiancheng 2017, non letto)'
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: 'esistenza di Zhi dao documentata. Presentare come punto conteso la presenza dell''altro
+    capitolo di Qi (Poli e Li contro SEP) e dire che lo Hanshu ricevuto scrive 問王, emendato da alcuni
+    in 問玉. Non attribuire la lettura ''copia personale'' a Poli e Li come tesi propria: la riferiscono
+    da studi recenti (''more recent interpretations have suggested''). L''identificazione con il Qi Lunyu
+    è discussa; la pubblicazione integrale manca.'
+  limitations: pubblicazione integrale non disponibile; Poli e Li e la SEP si contraddicono sul contenuto;
+    la lettura 問王 e la tradizione testuale relativa sono riprese dalla revisione avversariale e non ricontrollate
+    su Wenxian tongkao e Jingyi kao in questa esecuzione; il numero di listelle viene dalle pubblicazioni
+    iniziali
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C15
+  claim: Nella tomba di Jeongbaek-dong presso Pyongyang (commenda di Lelang), scavata negli anni Novanta,
+    è stata trovata una versione parziale del Lunyu; Csikszentmihalyi data la tomba al 62-45 a.C., Hunter
+    ne colloca la chiusura verso il 45 a.C.
+  claim_type: fatto
+  sources:
+  - ref: Mark Csikszentmihalyi, "Confucius", Stanford Encyclopedia of Philosophy, prima ed. 2020, revisione
+      sostanziale 2 maggio 2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: https://plato.stanford.edu/entries/confucius/, sezione 2 (Sources for Confucius's Life and
+      Thought); notebook del libro (fonte C1)
+  - ref: Michael Hunter, "Early Sources for Confucius", in Paul R. Goldin (ed.), A Concise Companion to
+      Confucius, Wiley-Blackwell, 2017, cap. 1
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: sezione Early Manuscript Finds; numeri di pagina non conservati nel testo del notebook; notebook
+      del libro (fonte C1)
+  - ref: 'Maddalena Poli e Yumeng Li, "New Manuscript Evidence on the Formation of the Analects: The Warring
+      States Anhui University Zhongni Said and the Wangjiazui Kongzi Said", Early China 47 (2024), pp.
+      53-93, doi:10.1017/eac.2024.9'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'sezione sui manoscritti Han: ''potrebbe essere stata una copia completa del Lunyu di Lu,
+      ma non ne esiste una pubblicazione completa''; notebook del libro (fonte C1)'
+  - ref: Articolo su Muse (Johns Hopkins) sul Lunyu di Pyongyang e Dingzhou
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: https://muse.jhu.edu/article/739803
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: terzo testimone Han, con datazione 62-45 a.C. come forbice; non dare l'anno di scoperta
+  limitations: nessuna pubblicazione completa; l'anno esatto dello scavo e della prima notizia (anni Novanta
+    o 2009) non è stabilito; i capitoli conservati (11 e 12) vengono dal registro precedente e non sono
+    stati ricontrollati
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C16
+  claim: Secondo Hunter (2017) la maggior parte degli studiosi considera il Lunyu un testo composito e
+    stratificato, con parti degli Stati combattenti e aggiunte fino agli Han; dentro questo quadro Brooks
+    e Brooks (1998) propongono la datazione più spinta, strati fra il 479 e il 249 a.C. con un nucleo
+    nel cap. 4, che resta minoritaria nel dettaglio.
+  claim_type: interpretazione
+  sources:
+  - ref: Michael Hunter, "Early Sources for Confucius", in Paul R. Goldin (ed.), A Concise Companion to
+      Confucius, Wiley-Blackwell, 2017, cap. 1
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'sezione The Lunyu: ''Most scholars agree that the Lunyu''s conspicuous heterogeneity is
+      indicative of a composite, multilayered text''; poi ''Still other scholars (myself included)...''
+      (si colloca fra i critici della datazione precoce e dell''autorità unica del Lunyu, pur ammettendo
+      possibili materiali degli Stati combattenti); numeri di pagina non conservati nel testo del notebook;
+      notebook del libro (fonte C1)'
+  - ref: 'Robert Eno, The Analects of Confucius: An Online Teaching Translation, versione 2.21, 2015 (Indiana
+      University, accesso aperto)'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'Introduzione, pp. i, iv-vi; Appendix 3 pp. 122-130: assemblato in due-tre secoli; ''more
+      disagreement than agreement'' sulla datazione delle parti; notebook del libro (fonte C1)'
+  - ref: E. Bruce Brooks e A. Taeko Brooks, The Original Analects, Columbia University Press, 1998
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: non accessibile integralmente; tesi riassunta da Eno 2015, p. iv n. e pp. 122-128
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: si può dire che molti studiosi, secondo uno dei critici di questa posizione (Hunter),
+    vedono il Lunyu come testo composito; non dire che il modello di crescita per aggiunte capitolo per
+    capitolo è condiviso dalla maggioranza; la datazione Brooks è minoritaria
+  limitations: la valutazione di maggioranza è di Hunter, che sostiene la posizione opposta; Poli e Li
+    (2024) descrivono il dibattito come due posizioni (tradizionale e revisionista) senza indicare un
+    consenso; composito non equivale a cresciuto per strati datati
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C17
+  claim: Hunter (2017) sostiene che le prime prove di un testo chiamato Lunyu risalgono alla seconda metà
+    del II secolo a.C. (regno di Wu) e che meno del 10% delle citazioni pre-Han di Confucio ha paralleli
+    nel Lunyu, per lo più con varianti forti; Poli e Li (2024), sui manoscritti del 300 a.C., accettano
+    una redazione Han ma ritengono che i nuovi testi 'spostino la bilancia' verso radici pre-imperiali
+    delle raccolte di detti.
+  claim_type: interpretazione
+  sources:
+  - ref: Michael Hunter, "Early Sources for Confucius", in Paul R. Goldin (ed.), A Concise Companion to
+      Confucius, Wiley-Blackwell, 2017, cap. 1
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'sezione The Lunyu: ''Still other scholars (myself included)...'', ''fewer than 10 percent
+      of Kongzi quotations in pre-Han sources''; numeri di pagina non conservati nel testo del notebook;
+      notebook del libro (fonte C1)'
+  - ref: 'Maddalena Poli e Yumeng Li, "New Manuscript Evidence on the Formation of the Analects: The Warring
+      States Anhui University Zhongni Said and the Wangjiazui Kongzi Said", Early China 47 (2024), pp.
+      53-93, doi:10.1017/eac.2024.9'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'Introduzione: ''The manuscripts now available to us tip the balance in favor of the traditional
+      view''; notebook del libro (fonte C1)'
+  - ref: Mark Csikszentmihalyi, "Confucius", Stanford Encyclopedia of Philosophy, prima ed. 2020, revisione
+      sostanziale 2 maggio 2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: https://plato.stanford.edu/entries/confucius/, sezione 2 (Sources for Confucius's Life and
+      Thought); notebook del libro (fonte C1)
+  - ref: Michael Hunter, Confucius Beyond the Analects, Brill, 2017
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; sviluppa Zhu Weizheng 1986
+    locator: capp. 1 e 5 (non letto direttamente; posizione riassunta da Hunter 2017 e Poli e Li 2024)
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: 'presentare il dibattito come aperto: testo fissato in epoca Han, materiali di detti
+    che circolavano già verso il 300 a.C.'
+  limitations: 'la recensione di Slingerland (Early China 41, 2018) citata nel registro precedente non
+    è nel notebook e non è stata riletta: non usarla'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C18
+  claim: 'Il Kongzi jiayu nella forma ricevuta è legato a Wang Su (III secolo d.C.), ma le tavolette della
+    tomba di Shuanggudui (Fuyang, 165 a.C.) contengono materiale parallelo: non è una pura falsificazione
+    tarda.'
+  claim_type: interpretazione
+  sources:
+  - ref: Rapporti sui manoscritti di Shuanggudui, Fuyang (tomba chiusa nel 165 a.C.)
+    type: primaria
+    temporal_proximity: manoscritto di circa 315 anni dopo
+    independence: indipendente dal Jiayu ricevuto
+    locator: tavolette Rujiazheyan (riferimento di edizione da controllare)
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'solo se serve: il Jiayu come raccolta tarda con nucleo Han'
+  limitations: riferimento editoriale non controllato in questa esecuzione
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C19
+  claim: 'Che la parola ru preceda Confucio come nome di specialisti di rito e musica è affermato da studi
+    moderni (Csikszentmihalyi 2024, che rinvia a Yan Buke 2001), ma nessuna fonte consultata cita un testo
+    anteriore a Confucio che usi la parola. Lunyu 6.13, l''unica occorrenza nel testo, distingue un ru
+    da junzi e un ru da xiaoren: secondo Eno attesta una divisione già presente nella scuola al momento
+    della compilazione, non l''uso pre-confuciano del termine.'
+  claim_type: interpretazione
+  sources:
+  - ref: Lunyu 6.13
+    type: primaria
+    temporal_proximity: strato non datato con precisione, V-III secolo a.C.
+    independence: testo interno alla scuola
+    locator: Lunyu 6.13; https://www.analects.net/analects/6/13/
+  - ref: 'Robert Eno, The Analects of Confucius: An Online Teaching Translation, versione 2.21, 2015 (Indiana
+      University, accesso aperto)'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'Book VI, nota a 6.13 (da p. 24): ''suggests a split already existing in the school at the
+      time the Analects was compiled''; il significato originario di ru è ''disputed''; notebook del libro
+      (fonte C1)'
+  - ref: Mark Csikszentmihalyi, "Confucius", Stanford Encyclopedia of Philosophy, prima ed. 2020, revisione
+      sostanziale 2 maggio 2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: https://plato.stanford.edu/entries/confucius/, introduzione ('The Chinese term Ru predates
+      Confucius') e sezione 3 (Yan Buke 2001); notebook del libro (fonte C1)
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: dire che molti studiosi ritengono la categoria anteriore a Confucio ma che non c'è
+    un testo pre-confuciano che lo mostri; non usare 6.13 come prova che la parola si applicasse a persone
+    prima di lui
+  limitations: affermazione di un'opera di consultazione senza citazione testuale; Zufferey 2003 e Hu
+    Shi 1934 non sono nel notebook e non sono stati riletti
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C20
+  claim: 'Le tesi su che cosa fossero i ru prima di Confucio divergono: Hu Shi (Shuo ru, 1934) li vedeva
+    come ritualisti eredi della cultura Shang; Eno (1990) come una comunità di maestri di rito che costruì
+    il concetto di Tian; Jensen (1997) sostiene che ''Confucius'' e ''Confucianism'' come unità sono in
+    larga parte una fabbricazione dei gesuiti del XVII secolo.'
+  claim_type: interpretazione
+  sources:
+  - ref: Robert Eno, The Confucian Creation of Heaven, SUNY Press, 1990
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: capp. 1-2
+  - ref: Lionel M. Jensen, Manufacturing Confucianism, Duke University Press, 1997
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: introduzione e parte I
+  - ref: Hu Shi, Shuo ru, 1934
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: saggio intero
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: non scegliere una scuola; Jensen va citato per la tesi sui gesuiti, non come prova
+    di un programma politico dei ru pre-confuciani
+  limitations: nessuna delle tre tesi mostra un programma di governo dei ru prima di Confucio; Jensen
+    riguarda soprattutto la ricezione europea; Hu Shi (Shuo ru), Eno 1990 e Jensen 1997 non sono nel notebook
+    e non sono stati riletti in questa esecuzione
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C21
+  claim: 'Mozi (circa 470-390 a.C.) e la sua scuola polemizzano con i ru (capitolo Fei ru): amore indiscriminato
+    contro amore graduato, critica dei funerali e della musica rituale costosi.'
+  claim_type: fatto
+  sources:
+  - ref: Mozi, capp. Fei ru, Jie zang, Fei yue; trad. Ian Johnston, The Mozi, 2010
+    type: primaria
+    temporal_proximity: V-III secolo a.C., da poche decine a circa 200 anni dopo
+    independence: fonte ostile, indipendente dalla scuola
+    locator: Mozi 39 (Fei ru), 25 (Jie zang), 32 (Fei yue)
+  - ref: 'Chris Fraser, "Mohism: Texts and Authorship", supplemento alla voce "Mohism", Stanford Encyclopedia
+      of Philosophy, copyright 2024'
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'https://plato.stanford.edu/entries/mohism/texts.html: il nucleo del Mozi comprende dieci
+      triadi "plus two further books containing criticisms of the Ru (Confucians), some of them perhaps
+      stock rebuttals used in debates (and all of them hostile, descending at times to petty slander)";
+      i saggi dottrinali raccolgono testi "by an unknown number of anonymous Mohist writers"'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'fonte esterna e ostile ai ru (non un testo della scuola). Documenta un bersaglio polemico
+    riconoscibile, chiamato ru, al tempo in cui i libri anti-ru furono composti, e conferma la carica
+    di sikou (vedi C54). Non prova da solo che esistesse una comunità post-confuciana unitaria: una polemica
+    può omogeneizzare o caricare il proprio bersaglio, e i libri possono raccogliere confutazioni standard
+    da dibattito. Dirlo come lettura concorrente.'
+  limitations: 'libri anonimi, ostili, a tratti calunniosi; la loro data non è fissata: il supplemento
+    SEP data il nucleo del corpus forse alla vita di Mozi o poco dopo, ma non dà una data specifica per
+    i due libri anti-ru (la ''prima metà del III secolo a.C.'' che compare nella pagina riguarda i testi
+    del moismo tardo, non i libri anti-ru, contrariamente a quanto riporta la revisione avversariale);
+    le date di Mozi sono approssimative'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C22
+  claim: 'Lunyu 7.1: shu er bu zuo, xin er hao gu (''trasmetto e non creo, ho fiducia nell''antico e lo
+    amo''), con il paragone con il vecchio Peng.'
+  claim_type: citazione
+  sources:
+  - ref: Lunyu 7.1; trad. Slingerland 2003; trad. it. Tiziana Lippiello, Dialoghi, Einaudi 2003
+    type: primaria
+    temporal_proximity: strato non datato, V-III secolo a.C.
+    independence: testo della scuola
+    locator: Lunyu 7.1
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: sempre come 'gli Analecta gli attribuiscono'; usabile come autorappresentazione, non
+    come dato biografico
+  limitations: l'identità del vecchio Peng è discussa; la frase può essere modestia retorica
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C23
+  claim: 'Lunyu 7.7: chi portava almeno un fascio di carne secca (shuxiu) riceveva insegnamento; Lunyu
+    15.39: you jiao wu lei (''nell''insegnamento non ci sono categorie'').'
+  claim_type: citazione
+  sources:
+  - ref: Lunyu 7.7 e 15.39; trad. Slingerland 2003; trad. it. Lippiello 2003
+    type: primaria
+    temporal_proximity: strato non datato, V-III secolo a.C.
+    independence: testo della scuola
+    locator: Lunyu 7.7; 15.39 (15.38 in alcune numerazioni)
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: la scena del compenso minimo solo come tradizione dichiarata; segnalare l'interpretazione
+    alternativa di shuxiu
+  limitations: una lettura antica intende shuxiu come la maggiore età (quindici anni) anziché carne secca;
+    15.39 può voler dire 'senza distinzione di classe' o altro
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C24
+  claim: 'Lunyu 11.22: a Zilu e a Ran You che chiedono se mettere subito in pratica ciò che hanno sentito,
+    il maestro dà risposte opposte e spiega a Gongxi Hua che uno va trattenuto e l''altro spinto.'
+  claim_type: citazione
+  sources:
+  - ref: Lunyu 11.22; trad. Slingerland 2003
+    type: primaria
+    temporal_proximity: strato non datato, V-III secolo a.C.
+    independence: testo della scuola
+    locator: Lunyu 11.22 (11.20 o 11.21 in alcune numerazioni)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: solo come ciò che il testo racconta; la numerazione del passo varia fra edizioni, il
+    Writer citi l'edizione usata
+  limitations: la numerazione dei paragrafi nel cap. 11 non è uniforme
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C25
+  claim: 'Gli allievi più citati hanno estrazioni diverse secondo le fonti: Yan Hui povero (Lunyu 6.11,
+    una ciotola di riso e una zucca d''acqua in un vicolo), morto prima del maestro (Lunyu 11.8-11.11);
+    Zigong dedito al commercio (Lunyu 11.19; Shiji 129); Zilu descritto come rozzo e impetuoso (Shiji
+    67), morto a Wei nel 480 a.C. (Zuozhuan, Ai 15). Una cronaca, il Zuozhuan, mostra inoltre uomini della
+    sua cerchia in ruoli pubblici mentre il maestro era vivo: nel 484 a.C. Ran Qiu, intendente (宰) della
+    famiglia Ji, comandò l''armata di sinistra di Lu con Fan Chi accanto (Ai 11); nel 481 a.C. Ji Kangzi
+    mandò Ran You a pregare Zilu di garantire un accordo con un transfuga di Xiao Zhu, e Zilu rifiutò
+    (Ai 14).'
+  claim_type: fatto
+  sources:
+  - ref: Lunyu 6.11, 11.8-11.11, 11.19; trad. Slingerland 2003
+    type: primaria
+    temporal_proximity: V-III secolo a.C.
+    independence: testo della scuola
+    locator: passi indicati
+  - ref: Zuozhuan, Ai gong 15
+    type: primaria
+    temporal_proximity: circa 100-150 anni dopo
+    independence: indipendente dal Lunyu
+    locator: Ai 15, morte di Zhong You a Wei
+  - ref: Shiji 67 e 129
+    type: primaria
+    temporal_proximity: circa 385 anni dopo
+    independence: deriva in parte dal Lunyu
+    locator: Shiji 67 voci Zhong You e Duanmu Ci; Shiji 129 Huozhi liezhuan
+  - ref: Zuozhuan, Ai gong 11 e 14
+    type: primaria
+    temporal_proximity: circa 100-150 anni dopo
+    independence: indipendente dal Lunyu
+    locator: 'zh.wikisource.org/wiki/春秋左氏傳/哀公 (testo letto): Ai 11 季孫謂其宰冉求……冉求帥左師……樊遲為右; Ai 14 小邾射以句繹來奔．曰使季路要我……使子路．子路辭．季康子使冉有謂之曰'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: 'la varietà sociale degli allievi è ciò che i testi raccontano; la morte di Zilu nel
+    480 è il dato meglio attestato. Il Zuozhuan documenta in vita del maestro discepoli con incarichi
+    presso i Ji (Ran Qiu, Fan Chi, Zilu): non scrivere che la cerchia è nota solo da fonti di scuola o
+    posteriori.'
+  limitations: l'estrazione sociale precisa degli allievi non è documentata in modo indipendente
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C26
+  claim: Il lessico di ren, li, junzi e xiao è centrale negli Analecta; junzi, che in origine indicava
+    'un principe', cioè un detentore di potere, vi diventa il nome dell'agente morale ideale.
+  claim_type: interpretazione
+  sources:
+  - ref: 'Robert Eno, The Analects of Confucius: An Online Teaching Translation, versione 2.21, 2015 (Indiana
+      University, accesso aperto)'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'nota a 1.1: ''Junzi: Originally "a prince"; used by the Analects to denote an ideal moral
+      actor''; glossario: ''sometimes simply meaning a power holder, which is its original sense'' (citazioni
+      della revisione avversariale, che ha letto il PDF IU); notebook del libro (fonte C1)'
+  - ref: Slingerland, Confucius. Analects, Hackett 2003, glossario
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: Appendix 1, Traditional Commentators and Terms (non riletto in questa esecuzione)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: ricostruzione
+  narrative_usage: il passaggio di junzi dal principe all'agente morale come contenuto attribuito al maestro,
+    con la riserva che il testo è stratificato; scrivere 'principe' o 'detentore di potere', non 'figlio
+    del signore'
+  limitations: quanto di questa svolta sia dell'uomo e quanto dei suoi allievi non si può separare; conteggi
+    di occorrenze non verificati e da non usare. La SEP di Riegel, citata prima, non contiene questo spostamento
+    (revisione avversariale, versioni 2002, 2006, 2013) ed è tolta.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C27
+  claim: 'La tradizione del maestro che lamenta che la propria Via non si attua: Lunyu 9.9 (''la fenice
+    non viene... per me è finita''), Lunyu 5.7 (''la Via non si attua, salirò su una zattera e prenderò
+    il mare'') e Lunyu 14.35 (''nessuno mi conosce!''); nello Shiji 47, davanti al qilin catturato, gli
+    si fa dire ''la mia Via è giunta alla fine!'' (吾道窮矣！), ''nessuno mi conosce!'' (莫知我夫！) e ''la mia
+    Via non si attua, come potrò mostrarmi alle generazioni future?'' (吾道不行矣，吾何以自見於後世哉？, anche in Shiji
+    121: 吾道窮矣); sette giorni prima di morire lamenta che nel mondo da tempo manca la Via e nessuno sa
+    prenderlo a guida, e altrove riporta l''episodio del ''cane senza casa'' a Zheng. Di segno opposto,
+    Lunyu 2.4 gli attribuisce un autoritratto per età fino ai settant''anni, sereno (吾十有五而志于學……七十而從心所欲，不踰矩),
+    e lo Shiji 47 chiude con il bilancio del biografo: ''Confucio era un uomo comune (布衣, contrapposto
+    a 天下君王, non ''senza cariche''), tramandato per più di dieci generazioni, gli studiosi lo prendono a
+    maestro (學者宗之)... si può ben dire il santo supremo''.'
+  claim_type: citazione
+  sources:
+  - ref: Lunyu 9.9, 5.7, 14.35; trad. Slingerland 2003
+    type: primaria
+    temporal_proximity: V-III secolo a.C.
+    independence: testo della scuola
+    locator: 'zh.wikisource.org/wiki/論語/公冶長第五 (5.7: 道不行，乘桴浮於海); zh.wikisource.org/wiki/論語/憲問第十四 (14.35:
+      莫我知也夫！); Lunyu 9.9'
+  - ref: Lunyu 2.4
+    type: primaria
+    temporal_proximity: V-III secolo a.C.
+    independence: testo della scuola
+    locator: 'zh.wikisource.org/wiki/論語/爲政第二 (testo letto): 吾十有五而志于學；三十而立；四十而不惑；五十而知天命；六十而耳順；七十而從心所欲，不踰矩'
+  - ref: Shiji 47 e Shiji 121
+    type: primaria
+    temporal_proximity: circa 385 anni dopo
+    independence: rielabora Liji (Tangong) e tradizioni Han
+    locator: 'zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷047 (testo letto): 吾道窮矣！ 喟然嘆曰：「莫知我夫！」; 吾道不行矣，吾何以自見於後世哉？;
+      giudizio finale del Taishigong: 天下君王至於賢人衆矣，當時則榮，沒則已焉。孔子布衣，傳十餘世，學者宗之……可謂至聖矣; zh.wikisource.org/wiki/史記/卷121:
+      西狩獲麟，曰「吾道窮矣」'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'accanto all''autoritratto sereno di Lunyu 2.4 e al giudizio finale dello Shiji 47, i
+    testi gli fanno pronunciare giudizi di fallimento o mancata attuazione della Via: negli Analecta che
+    la Via non si attua (5.7) e che nessuno lo conosce (14.35), oltre al lamento di 9.9; nello Shiji 47
+    (e 121), davanti al qilin catturato, ''la mia Via è giunta alla fine'' e ''la mia Via non si attua''.
+    Non scrivere che ''nessuno dei testi gli fa pronunciare un giudizio di fallimento''. Non tradurre 布衣
+    con ''senza cariche'' (è contrapposto a 君王 e vale ''uomo comune, senza rango'', mentre lo stesso Shiji
+    47 gli dà cariche); in 傳十餘世 il soggetto non è espresso (lignaggio o nome).'
+  limitations: 'Lunyu 9.9, 5.7 e 14.35 sono lamenti o constatazioni sulla Via e sul riconoscimento; la
+    scena della morte è solo in fonti Han; Lunyu 2.4, come ogni detto, è attribuito e non databile con
+    precisione. Nota di registro: C27 è stato corretto dopo l''invalidazione nella sesta revisione avversariale.'
+  supports_hypotheses:
+  - H10
+  challenges_hypotheses:
+  - H10
+  verification_status: verificato
+- claim_id: C28
+  claim: L'incontro di Confucio con Laozi è raccontato nello Shiji (capp. 47 e 63), nello Zhuangzi e nel
+    Liji (Zengzi wen, Confucio assiste Lao Dan a un funerale).
+  claim_type: attribuzione
+  sources:
+  - ref: Shiji 47 e 63
+    type: primaria
+    temporal_proximity: circa 385 anni dopo
+    independence: deriva da tradizioni anteriori
+    locator: Shiji 63 (Laozi Han Fei liezhuan), incipit
+  - ref: Zhuangzi, capp. 13-14 e 21
+    type: primaria
+    temporal_proximity: IV-II secolo a.C.
+    independence: tradizione daoista, di parte
+    locator: Tiandao, Tianyun, Tian Zifang
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: solo come leggenda dichiarata; probabilmente non serve al capitolo
+  limitations: storicità di Laozi stessa incerta
+  supports_hypotheses:
+  - H9
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C29
+  claim: 'Mencio (circa 372-289 a.C.) e Xunzi (circa 310-235 a.C.) sistematizzano la dottrina in direzioni
+    opposte: natura umana buona da coltivare contro natura cattiva da correggere con rito e istruzione;
+    secondo lo Shiji (63, 74, 87) e altri testi — per Li Si anche Xunzi 15 (Yibing), Yantie lun 18 (Huixue)
+    e la prefazione di Liu Xiang al Xunzi; per Han Fei anche la prefazione di Liu Xiang — Li Si e Han
+    Fei, contati dalla tradizione fra i legisti, furono allievi di Xunzi.'
+  claim_type: fatto
+  sources:
+  - ref: Mengzi 6A; Xunzi cap. 23 (Xing e)
+    type: primaria
+    temporal_proximity: circa 150-250 anni dopo
+    independence: testi autonomi
+    locator: Mengzi 6A2, 6A6; Xunzi 23
+  - ref: Shiji 63, 74 e 87 (allievi di Xunzi)
+    type: primaria
+    temporal_proximity: circa 150 anni dopo Xunzi
+    independence: indipendente dai testi di Xunzi
+    locator: Shiji 63 (Han Fei), 74 (Xun Qing), 87 (Li Si)
+  - ref: Xunzi, cap. 15 (Yibing)
+    type: primaria
+    temporal_proximity: testo della scuola di Xunzi, anteriore allo Shiji
+    independence: indipendente dallo Shiji
+    locator: 'zh.wikisource.org/wiki/荀子/議兵篇 (testo letto): 李斯問孫卿子曰：秦四世有勝……孫卿子曰：非汝所知也'
+  - ref: Huan Kuan, Yantie lun, cap. 18 (Huixue)
+    type: primaria
+    temporal_proximity: epoca Han (dibattiti dell'81 a.C.)
+    independence: posteriore allo Shiji, può dipenderne
+    locator: 'Yantie lun 18 (citato dalla revisione avversariale su zh.wikisource; HTTP 429 alla rilettura):
+      昔李斯與包丘子俱事荀卿，既而李斯入秦，遂取三公; 方李斯之相秦也……然而荀卿謂之不食'
+  - ref: Liu Xiang, prefazione al Xunzi (荀卿新書十二卷三十二篇)
+    type: primaria
+    temporal_proximity: epoca Han (I secolo a.C.)
+    independence: posteriore allo Shiji, può dipenderne
+    locator: 'zh.wikisource.org/wiki/荀卿新書十二卷三十二篇 (testo letto): 李斯嘗爲弟子，已而相秦。及韓非號韓子，又浮丘伯，皆受業，爲名儒'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'le date di vita sono approssimative; il legame Xunzi-legisti è un ponte utile fra contenuto
+    ru e apparato Qin, attestato per Li Si anche fuori dallo Shiji (Xunzi 15) e in altri testi Han (Yantie
+    lun 18, Liu Xiang), per Han Fei nello Shiji e in Liu Xiang'
+  limitations: 'date di nascita e morte ricostruite; per Li Si il discepolato è attestato oltre che dallo
+    Shiji (63, 74, 87) anche da Xunzi 15 (che non dipende dallo Shiji), Yantie lun 18 e dalla prefazione
+    di Liu Xiang; per Han Fei dallo Shiji e da Liu Xiang (le fonti Han possono dipendere dallo Shiji)'
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C30
+  claim: Lo Shiji racconta che nel 213 a.C., su proposta di Li Si, il Primo Imperatore ordinò di bruciare
+    le Odi, i Documenti e i discorsi delle scuole detenuti da privati, con eccezioni per le copie degli
+    eruditi di corte e per i libri di medicina, divinazione e agricoltura, e che nel 212 a.C. furono uccisi
+    oltre 460 'letterati' (zhusheng). La portata e l'oggetto del provvedimento sono discussi.
+  claim_type: fatto
+  sources:
+  - ref: Shiji 6 (Qin Shihuang benji) e 87 (Li Si liezhuan)
+    type: primaria
+    temporal_proximity: circa 110-120 anni dopo
+    independence: fonte Han, interessata a screditare i Qin
+    locator: Shiji 6, anno 34 e 35 di Shihuang
+  - ref: Robert Eno, "4.9 The Fortunes of Confucianism during the Early Han", testo del corso History
+      G380, Indiana University, primavera 2010
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'pp. 1, 7-10: il divieto di insegnamento privato e di possesso dei testi antichi restò fino
+      al 191 a.C.; ''the burying of the scholars, if it occurred, makes better sense as a punishment for
+      charlatan fangshi practitioners''; notebook del libro (fonte C1)'
+  - ref: Jens Østergaard Petersen, "Which Books Did the First Emperor of Ch'in Burn? On the Meaning of
+      Pai Chia in Early Chinese Sources", Monumenta Serica 43 (1995), pp. 1-52
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: scheda bibliografica https://researchprofiles.ku.dk/en/publications/which-books-did-the-first-emperor-of-chin-burn-on-the-meaning-of-
+      (senza abstract); testo integrale non accessibile in questa esecuzione
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: 'dire che il provvedimento è raccontato dallo Shiji, fonte Han di circa un secolo dopo;
+    è aperta sia la lettura di un provvedimento storico di portata più limitata o diversa, sia quella
+    di una memoria polemica Han: non chiudere a favore della seconda; la tesi di Petersen non va attribuita
+    finché il saggio non è letto'
+  limitations: nessuna fonte Qin conferma; le eccezioni dell'editto limitano la portata; Petersen non
+    letto; le vittime del 212 secondo Eno erano forse fangshi, non ru
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C31
+  claim: Lo Hanshu (cap. 6) registra sotto il quinto anno Jianyuan (136 a.C.) l'istituzione degli eruditi
+    (boshi) dei Cinque Classici da parte dell'imperatore Wu.
+  claim_type: data
+  sources:
+  - ref: Ban Gu, Hanshu, cap. 6 (Wudi ji)
+    type: primaria
+    temporal_proximity: circa 200 anni dopo
+    independence: fonte ufficiale Han orientale
+    locator: Hanshu 6, Jianyuan 5, primavera
+  - ref: 'Fukui Shigemasa, studio sui dubbi circa l''istituzione degli eruditi dei Cinque Classici nel
+      136 a.C. (titolo inglese citato dalla revisione avversariale: "Doubts about the Establishment of
+      the Five Classics Doctors in 136 B.C.")'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'https://cir.nii.ac.jp/crid/1390572174787705728 (scheda non caricata in questa esecuzione:
+      rivista, anno e pagine non verificati)'
+  - ref: Robert Eno, "4.9 The Fortunes of Confucianism during the Early Han", testo del corso History
+      G380, Indiana University, primavera 2010
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'pp. 8, 16-18: le misure di Wu seguono la morte dell''imperatrice Dou nel 135 a.C.; l''erudito
+      riservato ai maestri dei Cinque Classici su proposta successiva; notebook del libro (fonte C1)'
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: '''documentato'' solo nel senso di ''registrato dallo Hanshu'', fonte di circa due
+    secoli dopo; tenere aperta l''ipotesi che il 136 sia una datazione retrospettiva della storiografia
+    Han; Eno colloca le misure dopo il 135'
+  limitations: dice di cattedre, non di esclusione delle altre scuole; la tesi di Fukui è nota solo dalla
+    scheda citata dalla revisione e non è stata letta
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C32
+  claim: Nel 124 a.C., su proposta di Gongsun Hong, furono assegnati 50 allievi (dizi) agli eruditi, nucleo
+    della Taixue; la proposta cita un editto dell'imperatore Wu che motiva l'iniziativa con la decadenza
+    dei riti e della musica ('今禮廢樂崩，朕甚愍焉……與博士弟子，崇鄉里之化，以廣賢材焉', Shiji 121; '今禮壞樂崩，朕甚閔焉', Hanshu 6). Lo Hou
+    Hanshu riferisce oltre 30.000 studenti nel II secolo d.C.
+  claim_type: numero
+  sources:
+  - ref: Shiji 121 e Hanshu 6 e 88 (Rulin zhuan)
+    type: primaria
+    temporal_proximity: Shiji quasi coevo (circa 30 anni dopo), Hanshu circa 200 anni dopo
+    independence: Hanshu deriva in parte da Shiji
+    locator: 'zh.wikisource.org/wiki/史記/卷121 (testo letto): 公孫弘為學官，悼道之郁滯，乃請曰：「丞相御史言：制曰『蓋聞導民以禮，風之以樂……今禮廢樂崩，朕甚愍焉……太常議，與博士弟子，崇鄉里之化，以廣賢材焉』」……為博士官置弟子五十人;
+      zh.wikisource.org/wiki/漢書/卷006 (testo letto): 今禮壞樂崩，朕甚閔焉……太常其議予博士弟子……丞相弘請為博士置弟子員，學者益廣'
+  - ref: Fan Ye, Hou Hanshu, cap. 79 (Rulin liezhuan)
+    type: primaria
+    temporal_proximity: V secolo d.C., circa 300 anni dopo
+    independence: indipendente dalle fonti di epoca Wu
+    locator: 'Hou Hanshu 79A, introduzione: oltre trentamila studenti'
+  - ref: Robert Eno, "4.9 The Fortunes of Confucianism during the Early Han", testo del corso History
+      G380, Indiana University, primavera 2010
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'p. 17: sotto Wu gli studenti dell''Accademia ''probably did not exceed one or two hundred'';
+      p. 16 n.: esami sporadici e informali solo dopo alcuni decenni; notebook del libro (fonte C1)'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 50 nel 124 a.C. è documentato; 30.000 è una cifra di storiografia tarda, da usare come
+    'secondo lo Hou Hanshu'
+  limitations: le fonti secondarie consultate collocano i 30.000 sotto regni diversi (Shundi, Zhidi o
+    Huandi); la data e il locator del passo vanno controllati
+  supports_hypotheses:
+  - H1
+  - H4
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C33
+  claim: 'Sugli agenti e le ragioni della svolta sotto l''imperatore Wu le fonti primarie e la storiografia
+    divergono. La fonte primaria quasi coeva (Shiji 121) nomina Zhao Wan (趙綰) e Wang Zang (王臧) all''inizio
+    del regno, poi dopo la morte dell''imperatrice Dou il cancelliere Tian Fen (武安侯田蚡) che respinse
+    Huang-Lao e le cento scuole e chiamò letterati ru, e Gongsun Hong (公孫弘), maestro del Chunqiu salito
+    a sangong e proponente nel 124 a.C. dei 50 allievi degli eruditi (l''editto di Wu riportato nello Shiji
+    121 e nello Hanshu 6 dà una ragione dichiarata: ''ora riti e musica sono in rovina, io me ne addoloro'',
+    今禮廢樂崩，朕甚愍焉); nello Shiji 121 Dong Zhongshu è un maestro del Chunqiu allontanato da Gongsun Hong,
+    senza le memorie di riforma. Secondo Eno (2010), invece, l''ortodossia confuciana di Stato fu fondata
+    sotto Wu attuando subito dopo il 135 a.C. gran parte delle proposte di Dong Zhongshu, con istituzione
+    dell''Accademia ed epurazione della corte, ''molto probabilmente'' perché Wu desiderava reclutare un
+    proprio corpo di uomini per sostituire quelli legati alla nonna (l''imperatrice Dou); Eno ritiene Dong
+    ''in gran parte responsabile'' di averne fatto un''ideologia centrata sull''autocrate (''una grande distorsione
+    del messaggio originale di Confucio''), pur distinguendo l''ortodossia proclamata dalla macchina di
+    governo rimasta legista. Michael Loewe (2009, 2011) ridimensiona il ruolo di Dong Zhongshu (''has been
+    over emphasised'') e attribuisce i passi per il reclutamento piuttosto a Gongsun Hong. Michael Hunter
+    (2017) ritiene che prima della seconda metà degli Han occidentali l''influenza di Confucio alla corte
+    fosse minima o nulla.'
+  claim_type: interpretazione
+  sources:
+  - ref: Sima Qian, Shiji, cap. 121 (Rulin liezhuan) e Ban Gu, Hanshu, cap. 6
+    type: primaria
+    temporal_proximity: Shiji quasi coevo (circa 30 anni dopo il 124 a.C.), Hanshu circa 200 anni dopo
+    independence: fonte primaria indipendente da Eno (Eno si basa soprattutto su Hanshu 56 per Dong)
+    locator: 'zh.wikisource.org/wiki/史記/卷121 (testo letto): 及今上即位，趙綰、王臧之屬明儒學，而上亦鄉之; 及竇太后崩，武安侯田蚡為丞相，絀黃老、刑名百家之言，延文學儒者數百人，而公孫弘以春秋白衣為天子三公;
+      editto del 124 a.C. in Shiji 121 (今禮廢樂崩，朕甚愍焉) e Hanshu 6 (今禮壞樂崩，朕甚閔焉)'
+  - ref: Robert Eno, "4.9 The Fortunes of Confucianism during the Early Han", testo del corso History
+      G380, Indiana University, primavera 2010
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; si fonda su Shiji e Hanshu (cita Hanshu 56 per le memorie di Dong)
+    locator: 'https://scholarworks.iu.edu/iuswrrest/api/core/bitstreams/54237323-a6a5-4506-87d6-1b730cf974d2/content
+      (testo pieno letto in questa esecuzione): p. 8 "did not progress rapidly" (periodo Gaozu-Jing);
+      p. 11 "the office of erudite became the foundation upon which was built Confucian state orthodoxy
+      during the reign of Wu-di"; p. 17 attuazione delle proposte di Dong "almost immediately after his
+      grandmother''s death in 135" e "Confucianism ... was established as the orthodox ideology of the
+      Han state"; p. 18 "probably did not exceed one or two hundred", strutture di governo come quelle
+      di Qin, "''Legalist'' would be the proper one to use", "The proclaimed ideology of the state from
+      the time of Wu-di on was Confucianism"; notebook del libro (fonte C1); motivazioni di Wu e responsabilità
+      di Dong: pp. 16-17 nel testo del notebook (''surely fit well with his wish to recruit his own corps
+      of men to replace those beholden to his grandmother''; ''It was most likely considerations such
+      as these''; ''Dong Zhongshu, whose genius brought Confucianism to power, was also largely responsible
+      for this result''; ''a great distortion of Confucius''s original message''), pp. 17-18 secondo la
+      revisione avversariale, che usa la numerazione stampata; ''pragmatic compromise'' poco oltre'
+  - ref: Michael Loewe, "Dong Zhongshu, a 'Confucian' Heritage and the Chunqiu fanlu" (abstract 2009; Brill,
+      2011)
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente da Eno
+    locator: 'abstract 2009 / scheda Brill 2011 citati dalla revisione avversariale (rilievo 8): il merito
+      dato a Dong ''has been over emphasised''; i passi per il reclutamento ''probably owed more to Gongsun
+      Hong (公孫弘) than to Dong Zhongshu''; ''it is difficult to show that Dong Zhongshu enjoyed a high
+      reputation in his own time'' (libro completo non letto)'
+  - ref: Michael Hunter, "Early Sources for Confucius", in Paul R. Goldin (ed.), A Concise Companion to
+      Confucius, Wiley-Blackwell, 2017, cap. 1
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente da Eno
+    locator: 'sezione sulla canonizzazione, nel testo del notebook: prima della seconda metà degli Han
+      occidentali l''influenza di Kongzi sulla scena imperiale fu "minimal to non-existent"; numeri di
+      pagina non conservati; il passo non è stato controllato sul libro a stampa; notebook del libro (fonte
+      C1)'
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: 'distinguere le ragioni dichiarate (l''editto del 124 a.C. nello Shiji 121 e nello Hanshu
+    6 motiva gli allievi degli eruditi con la decadenza dei riti e della musica) e gli agenti nominati dallo
+    Shiji 121 (Zhao Wan, Wang Zang, Tian Fen, Gongsun Hong) dalle interpretazioni moderne: Eno (2010) mette
+    al centro Dong Zhongshu e il movente politico di Wu (sostituire gli uomini dell''imperatrice Dou), pur
+    dicendo che la macchina di governo restò legista; Loewe (2009/2011) ridimensiona Dong a favore di Gongsun
+    Hong; Hunter (2017) ridimensiona l''influenza di Confucio alla corte fino alla seconda metà degli Han
+    occidentali. Non scrivere che ''nessuna fonte letta fa dire a Wu perché lo fece'' (l''editto del 124
+    a.C. nello Shiji 121 glielo fa dire).'
+  limitations: 'Eno non discute Ban Gu né un ingrandimento di Dong Zhongshu nello Hanshu e cita lo Hanshu
+    senza riserve; dice solo (p. 11) che studi recenti dubitano della paternità di alcuni testi attribuiti
+    a Dong. Loewe 2011 e Nylan 2001, citati nella prima versione, non sono stati letti e sono tolti dalle
+    fonti: la tesi che lo Hanshu abbia ingrandito Dong resta [BLOCKED] finché un testo non è disponibile.
+    Le pagine di Eno sono quelle stampate a piè di pagina del PDF IU. Nota di registro: la versione precedente
+    del claim è stata invalidata dalla revisione avversariale. Questa esecuzione: il claim non è stato
+    invalidato di nuovo dalla revisione più recente, che lo ha riletto su Eno 2010 e chiede solo di aggiungere
+    motivazioni e responsabilità; la formulazione invalidata (''compiuta solo sotto gli Han orientali'',
+    ''Dong ingrandito da Ban Gu'') non è ripresa. Wu è pronipote di Gaozu (tre generazioni dinastiche
+    / circa 60 anni fra 195 e 135 a.C., non due generazioni). Il giudizio di Eno (''great distortion of
+    Confucius''s original message'') presuppone l''immagine del messaggio etico data da testi come gli
+    Analecta, ma Eno in quel passo non dichiara da quale fonte ricavi il ''messaggio originale'' (non
+    attribuire a Eno l''affermazione di metodo).'
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C34
+  claim: Le riforme che crearono amministrazioni burocratiche (registrazione delle famiglie, tasse e lavoro
+    dovuti direttamente allo Stato) avvennero in tutti gli Stati combattenti nel IV e III secolo a.C.,
+    ma solo quelle di Qin sono ben documentate; la tradizione le concentra su Shang Yang, benché il processo
+    fosse cominciato prima di lui e sia continuato dopo la sua esecuzione nel 338 a.C. Con l'unificazione
+    del 221 a.C. il modello si estese all'impero; gli Han lo ripresero rapidamente ma lo modificarono
+    (per esempio un'imposta fissa per campo, meno costosa da amministrare).
+  claim_type: interpretazione
+  sources:
+  - ref: 'Brian Lander, "Making Use of the Land: The Political Ecology of China''s First Empire", Journal
+      of Chinese History 7 (2023), pp. 1-19, doi:10.1017/jch.2022.19'
+    type: secondaria
+    temporal_proximity: studio moderno, su documenti amministrativi Qin scavati
+    independence: indipendente
+    locator: p. 4 (sistema Qin 'quickly revived by the Han'); p. 5 ('These state-strengthening reforms
+      occurred in all of the competing states, but only those in Qin are well recorded'; Shang Yang);
+      p. 11 (imposta fissa Han)
+  - ref: Robert Eno, "4.9 The Fortunes of Confucianism during the Early Han", testo del corso History
+      G380, Indiana University, primavera 2010
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'pp. 17-18: le strutture del governo cinese non cambiarono nella forma di base da quelle
+      stabilite dai Qin; ''Legalist'' è l''etichetta più appropriata; notebook del libro (fonte C1)'
+  - ref: Shiji 68 (Shang jun liezhuan) e Shiji 6
+    type: primaria
+    temporal_proximity: circa 110-230 anni dopo
+    independence: fonte Han
+    locator: Shiji 68; Shiji 6, anno 26 di Shihuang (221 a.C.)
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: non dire che lo Stato burocratico 'nacque a Qin' né che lo creò Shang Yang; dire che
+    Qin è il caso meglio documentato di un processo comune agli Stati combattenti, e che gli Han ripresero
+    e modificarono l'apparato, non solo la giustificazione
+  limitations: 'la revisione avversariale attribuisce il saggio a ''J. Arnhold'': l''autore è Brian Lander;
+    Lewis 2007 non riletto; quanto gli Han abbiano cambiato è valutato in modo diverso da Eno (continuità)
+    e Lander (modifiche fiscali); le etichette ''legista'' e ''confuciano'' sono categorie Han'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C35
+  claim: Gli esami di Stato nascono sotto i Sui; il 605 (primo anno Daye, Yangdi) è la data tradizionale
+    del jinshi, ma alcune fonti fanno risalire gli esami al 587 sotto Wendi; sotto i Tang reclutarono
+    una piccola parte dei funzionari, sotto i Song diventarono la via principale.
+  claim_type: data
+  sources:
+  - ref: Benjamin A. Elman, A Cultural History of Civil Examinations in Late Imperial China, University
+      of California Press, 2000
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: introduzione e cap. 1
+  - ref: John W. Chaffee, The Thorny Gates of Learning in Sung China, Cambridge University Press, 1985
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: capp. 1-2
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: dire 'fine VI - inizio VII secolo' o il 605 come data tradizionale; i programmi Tang
+    includevano poesia e composizione, non solo i Classici
+  limitations: la data esatta d'istituzione è incerta nelle fonti Sui; locator di pagina da controllare
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C36
+  claim: 'Zhu Xi (1130-1200) compilò, curò e commentò come Quattro Libri il Daxue, il Lunyu, il Mengzi
+    e il Zhongyong, dentro una sintesi delle idee dei maestri Song del Nord (Zhou Dunyi, Zhang Zai, Cheng
+    Yi e Cheng Hao). Nel decimo mese di Huangqing 2 (1313) il Segretariato propose e l''imperatore Renzong
+    degli Yuan assentì; nell''undicesimo mese fu promulgato l''editto con il regolamento (primi esami
+    1314-1315). Il programma per Han e Nanren comprendeva: due domande sui Quattro Libri ''con i commenti
+    di Zhu Xi'' (並用朱氏章句集註); un saggio su un Classico a scelta, letto con i commenti principali (為主) di
+    Zhu Xi per le Odi, Cai Shen per i Documenti, Cheng Yi e Zhu Xi per i Mutamenti, insieme però ai commenti
+    antichi (已上三經，兼用古註疏), mentre per il Chunqiu valevano i tre commentari e Hu Anguo e per il Liji soltanto
+    i commenti antichi (禮記用古註疏); seguivano una prova di composizione (fu, editti, memoriali) e un saggio
+    di politica (ce). Per Mongoli e Semu: domande sui Quattro Libri con i commenti di Zhu Xi e un ce.
+    Il programma tocca il nome di Confucio in più punti: oltre al Lunyu, nel Daxue (il commento prescritto
+    di Zhu Xi, Daxue zhangju, presenta il testo base come ''probabilmente parole di Confucio, riferite
+    da Zengzi'': 右經一章，蓋孔子之言，而曾子述之), nel Chunqiu (attribuito a Confucio da Mengzi 3B9 e Shiji
+    47) e nei Mutamenti (commenti attribuiti a Confucio dallo Shiji 47). Secondo la SEP l''adozione fu
+    organizzata da studiosi formati nella scuola di Zhu Xi; il Yuanshi 81 nomina Xu Heng non solo per
+    una proposta non attuata sotto Qubilai (事雖未及行，而選舉之制已立; 事未果行), ma precisa che il regolamento del
+    1313 ''ponderò il vecchio sistema'' fissato da Xu Heng (至仁宗延祐間，始斟酌舊制而行之), richiama gli ordini già
+    dati da Qubilai (più volte), dal principe ereditario Zhenjin (che nel 1274 agì dal Palazzo orientale
+    con un rescritto di principe ereditario, 令旨, morì prima di Qubilai e fu onorato postumo come imperatore
+    con il nome di tempio Yuzong quando salì al trono suo figlio Chengzong, Yuanshi 81 e 115), poi da
+    Chengzong e Wuzong, e motiva la scelta dei Classici (''via per coltivare sé e governare gli altri'',
+    contro l''ornamento poetico: 經學實修己治人之道，詞賦乃摛章繪句之學). Nel sesto mese del 1313 sia Xu Heng sia Zhu
+    Xi entrarono nel culto del tempio (Yuanshi 76).'
+  claim_type: fatto
+  sources:
+  - ref: Song Lian et al., Yuanshi, cap. 81 (Xuanju zhi 1), cap. 76 (Jisi zhi 5) e cap. 115 (Yuzong); Zhu
+      Xi, Daxue zhangju
+    type: primaria
+    temporal_proximity: storia ufficiale Ming (1370), circa 55 anni dopo; Daxue zhangju XII sec.
+    independence: compilata su documenti Yuan
+    locator: 'zh.wikisource.org/wiki/元史/卷081 (testo letto): 至仁宗皇慶二年十月，中書省臣奏……帝然之。十一月，乃下詔; 世祖、裕宗累嘗命行，成宗、武宗尋亦有旨;
+      十一年十一月，裕宗在東宮時，省臣復啟……奉令旨，准蒙古進士科及漢人進士科，參酌時宜，以立制度。事未施行; 考試程式：蒙古、色目人，第一場經問五條……用朱氏章句集註;
+      漢人、南人，第一場明經經疑二問……並用朱氏章句集註……經義一道，各治一經，詩以朱氏為主，尚書以蔡氏為主，周易以程氏、朱氏為主，已上三經，兼用古註疏，春秋許用三傳及胡氏傳，禮記用古註疏; 繼而許衡亦議學校科舉之法，罷詩賦，重經學，定為新制。事雖未及行，而選舉之制已立;
+      世祖既定天下，王鶚獻計，許衡立法，事未果行。至仁宗延祐間，始斟酌舊制而行之; 經學實修己治人之道，詞賦乃摛章繪句之學; zh.wikisource.org/wiki/元史/卷115
+      (testo letto): 裕宗文惠明孝皇帝，諱真金，世祖嫡子也……未幾，遂薨……成宗即位，追諡曰文惠明孝皇帝，廟號裕宗; zh.wikisource.org/wiki/四書章句集注/大學章句
+      (testo letto): 右經一章，蓋孔子之言，而曾子述之; Yuanshi 76 (1313, sesto mese): 以許衡從祀……朱熹……從祀'
+  - ref: Stanford Encyclopedia of Philosophy, "Zhu Xi", prima pubblicazione 3 settembre 2015, revisione
+      sostanziale 25 gennaio 2025
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente dal Yuanshi
+    locator: 'https://plato.stanford.edu/entries/zhu-xi/, introduzione: ''compiled, edited, and commented
+      on ... the Four Books''; sintesi dei maestri Song del Nord; ''his edition of the Four Books was
+      adopted as the basis of the imperial examination system arranged by scholars trained in his approach''
+      (formulazione citata dalla revisione avversariale sulla revisione 2025)'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'tenere distinti i contributi: i precedenti intellettuali (Zhou Dunyi, Zhang Zai, i
+    Cheng), la compilazione e il commento di Zhu Xi, la scuola che ne organizzò l''adozione, il regolamento
+    della corte Yuan (proposta nel decimo mese, editto nell''undicesimo del 1313). Non chiamare Zhenjin
+    «sovrano»: fu principe ereditario, agì nel 1274 con un rescritto di principe ereditario (令旨) e ricevette
+    il titolo imperiale e il nome di tempio Yuzong solo postumi sotto Chengzong. Il programma del 1313
+    non è ''i Quattro Libri'' soltanto, e Zhu Xi non ''ritorna dappertutto'': manca per Documenti, Chunqiu
+    e Liji, e nemmeno per Odi e Mutamenti è esclusivo, perché gli Yuan tennero i commenti antichi (兼用古註疏),
+    scartati poi sotto i Ming di Yongle (C55). Scrivere ''il nome che ritorna più spesso''.'
+  limitations: 'il programma cambiò nel dettaglio sotto Ming e Qing (C55); le riforme del 1787 e del 1901
+    non hanno fonte verificata in questo registro; Xu Heng morì nel 1281 e la sua proposta ''non fu attuata''
+    (事未果行): non attribuirgli il regolamento del 1313; la SEP dà il 1908 come fine degli esami, contro
+    l''editto del 1905 (C37): prevale l''editto. Nota di registro: corretto dopo la nuova invalidazione
+    su Zhenjin (principe ereditario onorato postumo come Yuzong, non sovrano).'
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C37
+  claim: Un editto del quarto giorno dell'ottavo mese di Guangxu 31 (2 settembre 1905), emanato dalla
+    corte Qing, si apre nominando la richiesta del memoriale di 'Yuan Shikai e altri', che chiedono di
+    fermare subito gli esami per estendere le scuole e propongono come provvedere (袁世凱等奏請立停科舉以廣學校，並妥籌辦法一摺).
+    Solo dopo espone le ragioni della corte nella sua voce (nell'antichità i funzionari si sceglievano
+    nelle scuole; la forza degli Stati d'Oriente e d'Occidente viene dalle scuole; la situazione è difficile
+    e servono uomini capaci; gli esami 'esercitano parole vuote', 每習空文), ricorda che su proposta dei ministri
+    dell'istruzione (管學大臣等議奏) era già stata approvata una riduzione graduale dei posti in tre sessioni,
+    poi riprende e accoglie l'argomento dei governatori per accelerare ('se gli esami non si fermano, la
+    gente resta a guardare', 所陳不為無見), e accelera; ordina che a partire dalla sessione bingwu (1906) siano
+    sospesi tutti gli esami provinciali e metropolitani, che 'anch'esse subito' cessino le prove suiko
+    e keko dei commissari agli studi nelle province, e delle altre proposte del memoriale — compresi gli
+    sbocchi per chi aveva già i gradi (其以前之舉貢生員，分別量予出路) e 'gli altri articoli' (及其餘各條) — dispone
+    che si faccia 'come richiesto' (均著照所請辦理). Affida infine le nuove scuole a programmi 'fondati
+    sulla cura di sé e sulla lettura dei Classici'. L'ultima sessione metropolitana, seguita dall'esame
+    di palazzo, fu quella straordinaria del 1904 (jiachen enke).
+  claim_type: data
+  sources:
+  - ref: Editto imperiale Qing Ting ba keju zhao, Guangxu 31, ottavo mese, quarto giorno (1905)
+    type: primaria
+    temporal_proximity: coeva
+    independence: atto ufficiale
+    locator: 'zh.wikisource.org/zh/停罷科舉詔 (testo integrale letto): 光緒三十一年八月初四日內閣奉上諭：袁世凱等奏請立停科舉以廣學校，並妥籌辦法一摺，三代以前，選士皆由學校……即東西洋各國富强之效，亦無不本於學堂。方今時局多艱，儲才為急，朝廷以近日科舉每習空文，屢降明詔，飭令各省督撫廣設學堂……前因管學大臣等議奏，已准將鄉會試中額分三科遞減。茲據該督等奏稱，科舉不停，民間相率觀望……所陳不為無見。著即自丙午科為始，所有鄉會試一律停止，各省嵗科考試亦即停止，其以前之舉貢生員，分別量予出路，及其餘各條，均著照所請辦理……歷次定章，原以修身讀經為本'
+  - ref: National Palace Museum (Taipei), pagina sull'esame jiachen enke del 1904
+    type: secondaria
+    temporal_proximity: scheda museale moderna su documenti d'archivio
+    independence: indipendente dall'editto
+    locator: 'https://theme.npm.edu.tw/selection/Article.aspx?lang=2&sNo=04009322: esame metropolitano
+      a fine aprile 1904, seguito dall''esame di corte; ''the last of its kind'''
+  - ref: Benjamin A. Elman, "The Civil Examination System in Late Imperial China, 1400-1900", Frontiers
+      of History in China 8.1 (2013), pp. 32-50
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'testo del notebook: sezione iniziale ''When modern reformers summarily eliminated the civil
+      examinations in 1904''; sezione Reform and Revolution ''Chinese officials convinced the Manchu imperial
+      court to eliminate the entire institution in 1904'' e ''by 1905 ... Court and provincial officials
+      submitted a common memorial calling for the immediate abolition of the civil examinations at all
+      levels''; altrove ''until 1905'' e ''1370 to 1905''; pagine non stampate nel testo estratto; notebook
+      del libro (fonte C1)'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la proposta di accelerare e di provvedere alle misure conseguenti è dei governatori,
+    le ragioni contro gli esami sono di entrambi (corte e governatori), la decisione è della corte (editto).
+    L''editto si apre nominando la richiesta di Yuan Shikai e altri, poi espone le ragioni della corte
+    (scuole nell''antichità e in Oriente/Occidente, parole vuote degli esami), poi la riduzione graduale
+    già approvata su proposta dei ministri dell''istruzione (管學大臣等), poi l''argomento dei governatori
+    per accelerare, e infine accoglie "come richiesto" le altre proposte del memoriale (compresi gli sbocchi
+    per chi aveva già i gradi); le prove provinciali minori (歲考 e 科考) cessano ''anch''esse subito'',
+    non dal 1906, e non sono ''esami annuali''. Le nuove scuole restano fondate sulla lettura dei Classici:
+    il legame fra Stato e testi attribuiti a Confucio non finisce nel 1905. Non chiamare l''esame metropolitano
+    ''il grado più alto''. Il nome di Zhang Zhidong fra i proponenti non è nell''editto.'
+  limitations: 'l''editto nomina solo ''Yuan Shikai e altri''; l''elenco dei firmatari non è verificato;
+    la lettura di 亦即 come ''anch''esse subito'' è la più naturale ma non è attestata da una fonte secondaria
+    letta; Elman 2013 dà il 1904 in due passi e il 1905 in altri tre (verificato sul testo del notebook
+    in questa esecuzione); il saggio non è raggiungibile dal sito dell''editore (revisione avversariale)
+    e le pagine non sono note: l''attribuzione a Elman di un ''errore di data'' va formulata come ''Elman
+    dà in due passi il 1904'', con la sezione'
+  supports_hypotheses:
+  - H9
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C38
+  claim: Secondo Elman (2013) i candidati agli esami locali di licenza erano 1-2 milioni sotto i Ming
+    e 2-3 milioni sotto i Qing, quasi tutti respinti; Chen, Kung e Ma (2016) stimano tassi di promozione
+    dell'1,5% al livello di contea, del 2% al livello provinciale e del 3,5-5,4% all'esame nazionale.
+  claim_type: numero
+  sources:
+  - ref: Benjamin A. Elman, "The Civil Examination System in Late Imperial China, 1400-1900", Frontiers
+      of History in China 8.1 (2013), pp. 32-50
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: passi su 'the 2-3 million who regularly failed local biennial licensing tests' e 'from 1-2
+      million during the Ming to 2-3 million under the Qing'; notebook del libro (fonte C1)
+  - ref: Ting Chen, James Kai-sing Kung e Chicheng Ma, Long Live Keju! The Persistent Effects of China's
+      Imperial Examination System, presentazione, Summer School on Socioeconomic Inequality, Jinan University,
+      2016
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente da Elman nei calcoli
+    locator: Figure 4B (tassi di promozione); notebook del libro (fonte C1)
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: '''due-tre milioni di candidati'' sotto i Qing con la fonte (Elman); i tassi solo come
+    stima di Chen, Kung e Ma'
+  limitations: le stime sono ricostruzioni da quote e registri; le cifre 4,5 milioni e 150.000 del registro
+    precedente vengono da un estratto rovinato e sono eliminate
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C39
+  claim: Lo Jiangnan Gongyuan di Nanchino contava 20.644 celle d'esame nell'era Tongzhi (1862-1874); una
+    scheda dell'archivio fotografico dell'Università di Bristol dà 20.446.
+  claim_type: numero
+  sources:
+  - ref: Historical Photographs of China, University of Bristol, scheda OH03-033
+    type: secondaria
+    temporal_proximity: scheda moderna su foto di primo Novecento
+    independence: indipendente
+    locator: https://www.hpcbristol.sjtu.edu.cn/visual/OH03-033
+  - ref: Pagine del Museo degli esami imperiali di Nanchino riprese da China Daily (2021)
+    type: terziaria
+    temporal_proximity: moderna
+    independence: deriva dal museo
+    locator: https://govt.chinadaily.com.cn/s/202104/21/WS607ff472498e7a02c6f6af93/nanjing-imperial-examination-museum-of-china.html
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: '''oltre ventimila celle'' è sicuro; la cifra esatta va data con la fonte o evitata'
+  limitations: dimensioni della cella e durata delle prove non trovate in fonte verificata
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C40
+  claim: Gli esami di Stato in Corea furono istituiti nel 958 sotto il re Gwangjong di Goryeo e aboliti
+    nel 1894, nella prima fase delle riforme Gabo; durarono 936 anni.
+  claim_type: data
+  sources:
+  - ref: Liu Haifeng, "Influence of China's imperial examinations on Japan, Korea and Vietnam", trad.
+      Yang Chunyan, Frontiers of History in China 2.4 (2007), pp. 493-512 (orig. Xueshu yuekan, 2006)
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente dalle fonti coreane e vietnamite citate nel registro
+    locator: 'sezione 3 (Corea): 958-1894, 936 anni; notebook del libro (fonte C1)'
+  - ref: Goryeosa, Seongeo ji (trattato sugli esami)
+    type: primaria
+    temporal_proximity: fonte compilata nel 1451, circa 490 anni dopo il 958
+    independence: fonte ufficiale Joseon
+    locator: Goryeosa 73 (non consultato direttamente in questa esecuzione)
+  - ref: The Academy of Korean Studies, Korea through the Ages, vol. 2, Seoul, 2005
+    type: secondaria
+    temporal_proximity: opera moderna
+    independence: indipendente da Liu Haifeng
+    locator: pp. 40-43, citato dalla voce Kabo Reform di en.wikipedia.org (non letto direttamente)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'date usabili; il ruolo di Shuang Ji, funzionario di origine cinese, va usato solo
+    dopo controllo sul Goryeosa; ''confuciano'' o ''fondato sui classici'' non equivale a ''associato
+    al nome di Confucio'': per il culto di Confucio negli esami coreani vedi C52'
+  limitations: Goryeosa e Deuchler non consultati direttamente; Shuang Ji non verificato in questa esecuzione
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C41
+  claim: In Vietnam gli esami confuciani cominciarono nel 1075 sotto Lý Nhân Tông e finirono nel 1919
+    sotto Khải Định; gli esami regionali cessarono nel nord nel 1915 e nel centro nel 1918.
+  claim_type: data
+  sources:
+  - ref: Liu Haifeng, "Influence of China's imperial examinations on Japan, Korea and Vietnam", trad.
+      Yang Chunyan, Frontiers of History in China 2.4 (2007), pp. 493-512 (orig. Xueshu yuekan, 2006)
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente dalle fonti coreane e vietnamite citate nel registro
+    locator: 'p. 493 e sezione 4: 1075-1919, il Vietnam ultimo paese ad abolirli; notebook del libro (fonte
+      C1)'
+  - ref: Khoa cử Việt Nam, vi.wikipedia.org (per orientamento)
+    type: terziaria
+    temporal_proximity: moderna
+    independence: rinvia a Đào Duy Anh, Việt Nam văn hóa sử cương (1938) e Lê Thái Dũng, Giở trang sử
+      Việt (2008)
+    locator: 'https://vi.wikipedia.org/wiki/Khoa_c%E1%BB%AD_Vi%E1%BB%87t_Nam, introduzione: ''năm 1915
+      và năm 1918 kết thúc'''
+  - ref: Đại Việt sử ký toàn thư, anno 1075
+    type: primaria
+    temporal_proximity: compilazione del XV secolo, circa 400 anni dopo
+    independence: cronaca ufficiale
+    locator: Bản kỷ, Lý Nhân Tông, anno 1075 (non consultato direttamente)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: date usabili; il Vietnam fu l'ultimo a tenerli; per il legame istituzionale con il
+    nome di Confucio (Văn Miếu, steli dei dottori) vedi C53
+  limitations: la fine fu graduale per regione; la fonte vietnamita è terziaria; chi decise l'abolizione
+    non è verificato (vedi C50)
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C42
+  claim: 'Nel Giappone Tokugawa non esisteva un esame di reclutamento dei funzionari; la tesi del neoconfucianesimo
+    come dottrina ufficiale fin dal 1603 è contestata (Ooms, Watanabe): il passo più vicino è il divieto
+    delle dottrine eterodosse all''accademia Shōheikō del 1790 (Kansei igaku no kin), seguito da esami
+    di profitto (gakumon ginmi) per i vassalli dello shogun dal 1792.'
+  claim_type: interpretazione
+  sources:
+  - ref: 'Herman Ooms, Tokugawa Ideology: Early Constructs, 1570-1680, Princeton University Press, 1985'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: introduzione e capitolo su Hayashi Razan
+  - ref: Watanabe Hiroshi, A History of Japanese Political Thought 1600-1901, International House of Japan,
+      2012
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente da Ooms
+    locator: capp. 1-2
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: non dire 'dottrina ufficiale' per l'intero periodo; dire influenza crescente, ortodossia
+    di scuola dal 1790, nessun esame di reclutamento
+  limitations: i locator non sono stati verificati in questa esecuzione
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H8
+  verification_status: da_verificare
+- claim_id: C43
+  claim: Lo slogan 'abbattere la bottega di Confucio' (dadao Kongjiadian) è associato al Movimento del
+    Quattro maggio, ma l'espressione documentata è di Hu Shi, nella prefazione del 1921 alla raccolta
+    di saggi di Wu Yu, dove lo loda come 'il vecchio eroe che da solo colpisce la bottega di Confucio'
+    (da Kongjiadian); la forma 'dadao' è posteriore.
+  claim_type: citazione
+  sources:
+  - ref: Hu Shi, prefazione a Wu Yu wenlu, 1921
+    type: primaria
+    temporal_proximity: coeva al movimento (due anni dopo il 1919)
+    independence: indipendente
+    locator: prefazione, frase finale (da controllare sul testo)
+  - ref: Chow Tse-tsung, The May Fourth Movement, Harvard University Press, 1960
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: capitolo sulla critica del confucianesimo (pagine da controllare)
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: citare la formula di Hu Shi del 1921, non lo slogan come grido del 1919
+  limitations: la storia della forma 'dadao' non è stata verificata in fonte in questa esecuzione
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H11
+  verification_status: da_verificare
+- claim_id: C44
+  claim: La campagna 'critica Lin Biao, critica Confucio' (pi Lin pi Kong) fu avviata nel 1973 con articoli
+    contro Confucio (fra cui quelli di Yang Rongguo nell'agosto 1973) e lanciata come campagna nazionale
+    con il documento n. 1 del Comitato centrale del gennaio 1974.
+  claim_type: data
+  sources:
+  - ref: Renmin ribao, 7 agosto 1973, articolo di Yang Rongguo
+    type: primaria
+    temporal_proximity: coeva
+    independence: stampa di partito
+    locator: Renmin ribao, 7 agosto 1973 (da controllare)
+  - ref: Roderick MacFarquhar e Michael Schoenhals, Mao's Last Revolution, Harvard University Press, 2006
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: cap. 20 (da controllare)
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: '''1973-74'' è sicuro; i dettagli con la fonte'
+  limitations: date puntuali e locator da controllare
+  supports_hypotheses:
+  - H9
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C45
+  claim: Il primo Istituto Confucio aprì a Seul nel novembre 2004 sotto lo Hanban; dal 2020 il marchio
+    è gestito dalla Chinese International Education Foundation. Negli Stati Uniti gli istituti scesero
+    da circa 100 nel 2019 a meno di cinque secondo il GAO (ottobre 2023).
+  claim_type: numero
+  sources:
+  - ref: US Government Accountability Office, GAO-24-105981, 2023
+    type: primaria
+    temporal_proximity: coeva
+    independence: indipendente dall'ente cinese
+    locator: https://www.gao.gov/products/gao-24-105981
+  - ref: Pagine ufficiali Hanban / Chinese International Education Foundation
+    type: primaria
+    temporal_proximity: coeva
+    independence: fonte di parte (ente promotore)
+    locator: sito ci.cn (non consultato in questa esecuzione)
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: fonte ufficiale cinese per l'apertura, fonte critica statunitense per le chiusure
+  limitations: il numero mondiale attuale non è stato trovato in fonte verificata; Seul 2004 e il passaggio
+    del 2020 vanno confermati sulla fonte ufficiale
+  supports_hypotheses:
+  - H9
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C46
+  claim: Secondo il dataset di Maddison (versione 2010), la Cina aveva 59,6 milioni di abitanti su 225,8
+    nell'anno 1 (circa 26,4%), 59 su 267,3 nel 1000 (circa 22,1%), 103 su 438,4 nel 1500 (circa 23,5%)
+    e 381 su 1.041,7 nel 1820 (circa 36,6%); per Corea e Vietnam le stime cominciano nel 1820.
+  claim_type: numero
+  sources:
+  - ref: Angus Maddison, Statistics on World Population, GDP and Per Capita GDP, 1-2008 AD, Groningen
+      Growth and Development Centre, marzo 2010
+    type: secondaria
+    temporal_proximity: stima moderna
+    independence: indipendente
+    locator: foglio Population, righe China e World Total, anni 1, 1000, 1500, 1820; notebook del libro
+      (fonte C1)
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: una volta sola, arrotondata, come stima di Maddison
+  limitations: le stime antiche di popolazione sono ricostruzioni con larghi margini; le percentuali sono
+    calcolate dal Researcher sulle cifre del dataset
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C47
+  claim: Il racconto dello Shiji 47 e del Xunzi (cap. 28) secondo cui Confucio, appena al governo di Lu,
+    fece giustiziare Shaozheng Mao è respinto come aneddoto tardo da gran parte della tradizione critica,
+    a partire da Zhu Xi.
+  claim_type: attribuzione
+  sources:
+  - ref: Xunzi, cap. 28 (Youzuo); Shiji 47
+    type: primaria
+    temporal_proximity: circa 230 e 385 anni dopo
+    independence: lo Shiji deriva dal Xunzi o da fonte comune
+    locator: Xunzi 28, incipit; Shiji 47, quattordicesimo anno del duca Ding
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: esempio di una tradizione di scuola, già pre-Han nel suo nucleo, che lo Shiji riprende;
+    non presentarla come invenzione dello Shiji (vedi C54)
+  limitations: 'la posizione di Zhu Xi va controllata sulla fonte; i capitoli 27-32 del Xunzi sono considerati
+    raccolte della scuola (lo dice anche la nota di Yang Liang nel titolo del capitolo: 以下皆荀卿及弟子所引記傳襍事),
+    forse ritoccate in età Han: la datazione ''circa 230 anni dopo'' è quella di Xunzi, non necessariamente
+    del capitolo'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C48
+  claim: 'La linea fra persona e seconda vita: le fonti datate attribuiscono all''uomo un insegnamento
+    e una comunità di allievi; nessuna fonte gli attribuisce istituzioni di governo durature, il canone
+    dei Cinque Classici, gli esami o lo Stato che li usò. Questo claim non prova che il suo nome fosse
+    associato a quelle istituzioni: l''associazione istituzionale (templi, riti, steli nelle scuole e
+    negli esami) è documentata solo in momenti precisi, in C51-C53.'
+  claim_type: interpretazione
+  sources:
+  - ref: Sintesi dei claim C03-C10, C30-C37 e C51-C53 di questo registro
+    type: secondaria
+    temporal_proximity: sintesi del Researcher
+    independence: deriva dalle fonti citate nei claim indicati
+    locator: evidence_chapter_1.yaml, claim indicati
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'materia per il FINDING della fase 2; non va scritto come tesi nel testo. Non usarlo
+    per dire che ''il nome di Confucio era associato a tutte queste istituzioni'': per quella premessa
+    servono C51-C53, e solo nei momenti che documentano.'
+  limitations: il controfattuale (un altro canone senza Confucio) non è valutabile con le fonti
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C49
+  claim: 'La sequenza degli esami Ming-Qing era a più livelli: esami locali di licenza, esame provinciale,
+    esame metropolitano nella capitale e poi esame di palazzo, che assegnava e ordinava il grado di jinshi.'
+  claim_type: fatto
+  sources:
+  - ref: Benjamin A. Elman, "The Civil Examination System in Late Imperial China, 1400-1900", Frontiers
+      of History in China 8.1 (2013), pp. 32-50
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: descrizione dei livelli e dei 'palace graduate degree-holders'; notebook del libro (fonte
+      C1)
+  - ref: Liu Haifeng, "Influence of China's imperial examinations on Japan, Korea and Vietnam", trad.
+      Yang Chunyan, Frontiers of History in China 2.4 (2007), pp. 493-512 (orig. Xueshu yuekan, 2006)
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente dalle fonti coreane e vietnamite citate nel registro
+    locator: 'passo sul sistema cinese a tre gradi: provinciale, metropolitano, di palazzo; notebook del
+      libro (fonte C1)'
+  - ref: National Palace Museum (Taipei), pagina sull'esame jiachen enke del 1904
+    type: secondaria
+    temporal_proximity: scheda museale moderna
+    independence: indipendente
+    locator: 'https://theme.npm.edu.tw/selection/Article.aspx?lang=2&sNo=04009322: esame metropolitano
+      seguito dall''esame di corte'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'l''esame metropolitano non è l''ultimo gradino: dopo c''è l''esame di palazzo'
+  limitations: la pagina del museo non nomina il jinshi; la funzione del dianshi di ordinare i jinshi
+    viene da Elman e da opere generali
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C50
+  claim: Liu Haifeng (2007) attribuisce la fine degli esami coreani nel 1894 alla pressione giapponese
+    ('senza pressione dal Giappone il sistema coreano sarebbe continuato'), dopo secoli di critiche interne
+    senza abolizione; per il Vietnam le fonti consultate datano la fine (1915-1919) nel quadro dell'istruzione
+    voluta dal governo coloniale francese, ma non dicono chi decise l'abolizione né perché.
+  claim_type: causalità
+  sources:
+  - ref: Liu Haifeng, "Influence of China's imperial examinations on Japan, Korea and Vietnam", trad.
+      Yang Chunyan, Frontiers of History in China 2.4 (2007), pp. 493-512 (orig. Xueshu yuekan, 2006)
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente dalle fonti coreane e vietnamite citate nel registro
+    locator: sezione 3 (Corea), frase sulla pressione giapponese; sezione 4 (Vietnam); notebook del libro
+      (fonte C1)
+  - ref: Kabo Reform, en.wikipedia.org (per orientamento)
+    type: terziaria
+    temporal_proximity: moderna
+    independence: rinvia a Korea through the Ages vol. 2 (2005), pp. 40-43, e alla Doosan Encyclopedia
+    locator: 'https://en.wikipedia.org/wiki/Kabo_Reform, sezione First reforms: ''The gwageo system was
+      abolished and replaced by a Japanese bureaucratic system'''
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: 'non dire che in Corea e Vietnam gli esami finirono ''per ragioni locali'': per la
+    Corea la fonte del notebook indica una pressione esterna (Giappone, 1894), per il Vietnam il contesto
+    è coloniale francese ma la decisione non è documentata; le date diverse non provano cause diverse'
+  limitations: un solo studio secondario per la Corea, fonti terziarie per il contesto; manca una fonte
+    su chi decise l'abolizione in Vietnam (amministrazione francese o corte Nguyễn) e con quale atto
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H8
+  verification_status: bloccato
+- claim_id: C51
+  claim: 'Il legame fra Confucio e le scuole pubbliche non nasce con i Tang: ha precedenti Han e delle
+    dinastie del Nord e del Sud, e la sequenza Tang è una contesa su un culto già esistente. Secondo il
+    Wenxian tongkao 43 (che riprende il trattato sui riti dello Hou Hanshu), nel 59 d.C. (Yongping 2)
+    le scuole di commende e contee sacrificavano già al duca di Zhou e a Confucio, e nel 246 (Zhengshi
+    7) il Taichang sacrificò a Confucio nel Biyong con Yan Yuan associato. Nello Xin Tangshu 15, Xu Jingzong
+    ricorda i riti scolastici sotto Wei, Jin e Song (mentre per Qin e Han dice che non ne restano testi),
+    e Fang Xuanling e Zhu Zishe nel 628 citano il precedente pre-605 (''prima dell''era Daye, Confucio
+    era sempre il primo santo e Yan Hui il primo maestro''). Sequenza Tang (Xin Tangshu 15): nel 619 decreto
+    per templi del duca di Zhou e di Confucio nella scuola di Stato; nel 624 Gaozu sacrifica con il duca
+    di Zhou come primo santo e Confucio subordinato/associato (孔子配); nel 628 Confucio restituito a primo
+    santo; nel 630 templi di Confucio in prefetture e contee; sotto Yonghui (650-655) di nuovo retrocesso
+    dietro il duca di Zhou; nel 657 (Xianqing 2), su proposta di Zhangsun Wuji (太尉長孫无忌等) perché ''il
+    duca di Zhou fece riti e musica e va sacrificato come un re'' (accanto al re Wu), Confucio fu restituito
+    a primo santo; nel 670 ordine ripetuto; nel 690 (Wu Zetian, Tianshou 1) il duca di Zhou fu fatto
+    re Baode e Confucio duca Longdao; nel 739 (Kaiyuan 27) titolo postumo di re Wenxuan (文宣王) e collocazione
+    rivolta a sud. Yuan: tempio della capitale finito nel 1306; nel 1307 titolo accresciuto in 大成至聖文宣王;
+    dal 1315 rito dei nuovi jinshi al tempio e nomi incisi su pietra nella scuola di Stato. Ming e Qing:
+    secondo Chen, Kung e Ma, nome del jinshi inciso su steli nella scuola di contea e nel tempio di Confucio
+    di Pechino.'
+  claim_type: fatto
+  sources:
+  - ref: Ma Duanlin, Wenxian tongkao, cap. 43 (Xuexiao kao 4)
+    type: primaria
+    temporal_proximity: compilazione XIII-XIV sec., riprende il trattato sui riti dello Hou Hanshu
+    independence: indipendente dal Xin Tangshu
+    locator: 'zh.wikisource.org/wiki/文獻通考/卷四十三 (testo letto): 明帝永平二年……郡縣行鄉飲酒禮於學校，皆祀聖師周公、孔子; 齊王正始七年，令太常釋奠，以太牢祀孔子於辟雍，以顏淵配'
+  - ref: Ouyang Xiu, Song Qi et al., Xin Tangshu, cap. 15 (Liyue zhi 5)
+    type: primaria
+    temporal_proximity: storia ufficiale del 1060, circa 430 anni dopo
+    independence: compilata su documenti Tang
+    locator: 'zh.wikisource.org/wiki/新唐書/卷015 (testo letto): 武德二年，始詔國子學立周公、孔子廟; 七年，高祖釋奠焉，以周公為先聖，孔子配; 貞觀二年，房玄齡、朱子奢建言……大業以前，皆孔丘為先聖，顏回為先師;
+      魏則以太常行事，晉、宋以學官主祭; 四年，詔州、縣學皆作孔子廟; 永徽中，復以周公為先聖、孔子為先師; 顯慶二年，太尉長孫无忌等言……且周公作禮樂，當同王者之祀。」乃以周公配武王，而孔子為先聖;
+      咸亨元年，詔州、縣皆營孔子廟; 武后天授元年，封周公為褒德王，孔子為隆道公; 開元二十七年，詔夫子既稱先聖，可謚曰文宣王'
+  - ref: Song Lian et al., Yuanshi, cap. 22 (Wuzong ben ji 1)
+    type: primaria
+    temporal_proximity: storia ufficiale Ming del 1370, circa 60 anni dopo
+    independence: fonte ufficiale
+    locator: 'zh.wikisource.org/wiki/元史/卷022 (testo letto): Dade 11 (1307), settimo mese, giorno xinsi:
+      加封至聖文宣王為大成至聖文宣王'
+  - ref: Song Lian et al., Yuanshi, cap. 76 (Jisi zhi 5), con il commento critico dell'edizione Zhonghua
+    type: primaria
+    temporal_proximity: storia ufficiale Ming del 1370
+    independence: fonte ufficiale; diverge dal cap. 22 sull'anno del titolo
+    locator: 'zh.wikisource.org/wiki/元史/卷076 (testo letto): 大德十年秋，廟成; 詔加號先聖曰大成至聖文宣王 (datato 至大元年, 1308;
+      la nota critica lo riporta al 1307 secondo il cap. 22)'
+  - ref: Song Lian et al., Yuanshi, cap. 81 (Xuanju zhi 1)
+    type: primaria
+    temporal_proximity: storia ufficiale Ming del 1370
+    independence: fonte ufficiale
+    locator: 'zh.wikisource.org/wiki/元史/卷081 (testo letto): 諸進士詣先聖廟行舍菜禮，第一人具祝文行事，刻石題名於國子監'
+  - ref: Ting Chen, James Kai-sing Kung e Chicheng Ma, Long Live Keju! The Persistent Effects of China's
+      Imperial Examination System, presentazione, Jinan University, 2016
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'diapositiva sui benefici non monetari del jinshi: ''Name carved on monument of local county
+      school and Confucian Temple in Beijing''; notebook del libro (fonte C1)'
+  - ref: Mark Csikszentmihalyi, "Confucius", Stanford Encyclopedia of Philosophy, prima ed. 2020, revisione
+      sostanziale 2 maggio 2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'https://plato.stanford.edu/entries/confucius/, sezione 1: Confucio ''received ritual offerings
+      in temples found in all major cities''; notebook del libro (fonte C1)'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'non scrivere che il legame fra Confucio e le scuole pubbliche ''risale ai Tang'':
+    ha almeno sei secoli di precedenti (59 d.C., 246 d.C., prima del 605), e i Tang cominciano nel 624
+    con una retrocessione di Confucio ad associato (孔子配) sotto il duca di Zhou. La sequenza Tang (619,
+    624, 628, 630, Yonghui, 657, 670, 739) documenta una contesa su un culto già esistente. Nel 739 nasce
+    in Cina il titolo di re Wenxuan, poi accresciuto dagli Yuan nel 1307. Le steli dei jinshi nella scuola
+    di Stato hanno un precedente Yuan (Yuanshi 81).'
+  limitations: il Xin Tangshu è dell'XI secolo; per il titolo il Yuanshi 22 dà il 1307 e il Yuanshi 76
+    il 1308 (la nota critica segue il 22); la diapositiva di Chen, Kung e Ma non è stata ricontrollata
+    dalla revisione e non dà il periodo iniziale delle steli di Pechino; la data 1315 per il rito dei
+    jinshi è dedotta dal primo esame metropolitano del regolamento, non è scritta nel passo
+  supports_hypotheses:
+  - H1
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C52
+  claim: 'In Corea, sotto i Goryeo, gli esami erano legati al culto di Confucio: secondo l''inviato Song
+    Xu Jing (Gaoli tujing, 1124, cap. 40, citato da Liu Haifeng) gli studenti sostenevano ogni anno gli
+    esami preliminari ''nel tempio del re Wenxuan'' (titolo di Confucio); Liu elenca fra le pratiche Goryeo
+    prese dai Song la ''visita formale al tempio di Confucio'' e una prova speciale di venerazione di
+    Confucio derivata dal rito Tang. Sotto i Joseon l''accademia di Stato (Seonggyungwan) aveva un santuario
+    per i riti di primavera e d''autunno.'
+  claim_type: fatto
+  sources:
+  - ref: Liu Haifeng, "Influence of China's imperial examinations on Japan, Korea and Vietnam", trad.
+      Yang Chunyan, Frontiers of History in China 2.4 (2007), pp. 493-512 (orig. Xueshu yuekan, 2006)
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; per il Goryeo cita Xu Jing e Kao Mingshih 1999, pp. 361, 370
+    locator: 'sezione 3 (Imitation and innovation of Korean imperial examinations): "the students take
+      primary exams in the temple of King Wenxuan every year"; "rituals of potation at juren''s hometown
+      and formal visit to Confucius Temple"; "Another special test of worshiping Confucius in the Korean
+      examination system is derived from the ritual of worshiping Confucius of the Tang Dynasty"; pagine
+      non stampate nel testo del notebook; notebook del libro (fonte C1)'
+  - ref: Xu Jing, Xuanhe fengshi Gaoli tujing, cap. 40
+    type: primaria
+    temporal_proximity: coeva (resoconto di un inviato Song a Goryeo, 1123-1124)
+    independence: testimone esterno, cinese
+    locator: 'zh.wikisource.org/wiki/宣和奉使高麗圖經/卷四十 (testo letto): 毎歲試于文宣王廟，合格者，視貢士……至王親試官之，乃用詩賦論三題，而不䇿問時政'
+  - ref: Encyclopaedia Britannica, voce "Sŏnggyun'gwan"
+    type: terziaria
+    temporal_proximity: opera moderna
+    independence: indipendente da Liu Haifeng
+    locator: 'https://www.britannica.com/topic/Songgyunguan: accademia di Stato Joseon con aule, sala
+      delle lezioni e santuario per i riti di primavera e d''autunno (dal sommario di ricerca, voce non
+      letta per intero)'
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'per il Goryeo: esami preliminari nel tempio di Confucio, secondo un testimone cinese
+    del 1124 riferito da Liu Haifeng. Per i Joseon solo il santuario nell''accademia di Stato, senza dettagli.
+    Non estendere a tutto l''arco 958-1894 senza dirlo. Attenzione: secondo Xu Jing (cap. 40), l''esame
+    presieduto dal re verteva su poesia, fu e saggio (詩賦論三題) senza domande di governo: non qualificare
+    gli esami coreani in blocco come ''esami sui Classici''. Per l''origine del titolo di re Wenxuan (739)
+    citare Xin Tangshu 15 (C51), non i Goryeo.'
+  limitations: Xu Jing e il Goryeosa non sono stati letti direttamente; il legame fra il santuario della
+    Seonggyungwan e gli esami Joseon (per esempio esami tenuti in occasione delle visite del re al santuario)
+    è noto solo da fonti terziarie non verificate
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C53
+  claim: 'In Vietnam gli esami e la scuola di Stato erano legati al tempio di Confucio di Hanoi (Văn Miếu):
+    la cronaca Đại Việt sử ký toàn thư (compilata nel 1479, Bản kỷ 3) registra sotto il 1070 (Thần Vũ
+    2, Lý Thánh Tông) la costruzione o il restauro (脩) del tempio con statue di Confucio, del duca di
+    Zhou e dei ''quattro associati'' (四配: Yan Hui, Zengzi, Zisi e Mencio) e pitture dei settantadue savi;
+    l''Accademia di Stato (Quốc Tử Giám) vi fu aperta nel 1076; dal 1484, per ordine di Lê Thánh Tông,
+    i nomi dei dottori (tiến sĩ) furono incisi su steli nel tempio: ne restano 82, per esami tenuti fra
+    il 1442 e il 1779 ed erette fra il 1484 e il 1780. Nel 1825, secondo Liu Haifeng (che cita il Đại
+    Nam thực lục), un regolamento della dinastia Nguyễn ordinò di porre le tavolette con i nomi dei jinshi
+    ai lati della porta del tempio di Confucio; Liu parla solo della ''capitale'', senza nominarla.'
+  claim_type: fatto
+  sources:
+  - ref: Hanoi Department of Culture, Sport and Tourism, candidatura "Stone Stele Records of Royal Examinations
+      of the Le and Mac Dynasties (1442-1779)" al registro Memory of the World dell'UNESCO, 2010-2011
+    type: secondaria
+    temporal_proximity: documento moderno che descrive un corpus epigrafico del 1484-1780
+    independence: indipendente da Liu Haifeng; si basa sulle steli stesse e sulle edizioni del centro
+      Văn Miếu-Quốc Tử Giám
+    locator: 'https://media.unesco.org/sites/default/files/webform/mow001/vietnam_stone_stele_records_royal_examinations_le_mac_dynasties.pdf,
+      parte A, 1 e 3: 82 steli ''erected between 1484 and 1780'', esami 1442-1779, basi a forma di tartaruga,
+      prima stele del 1484 per ordine di Lê Thánh Tông (letto nella terza esecuzione e confermato dalla
+      revisione)'
+  - ref: Khu di tích Văn Miếu, steli dei dottori
+    type: primaria
+    temporal_proximity: coeve o di pochi anni o decenni posteriori agli esami che registrano
+    independence: documenti epigrafici di Stato
+    locator: descritte nella candidatura UNESCO; non lette direttamente
+  - ref: Liu Haifeng, "Influence of China's imperial examinations on Japan, Korea and Vietnam", trad.
+      Yang Chunyan, Frontiers of History in China 2.4 (2007), pp. 493-512 (orig. Xueshu yuekan, 2006)
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; cita Da Nan shilu zhengbian, seconda serie, cap. 14
+    locator: 'sezione 4 (Imitation and adjustment of Vietnamese imperial examinations), regolamenti del
+      1825, con rinvio a Da Nan shilu zhengbian, seconda serie, cap. 14: ''It was ordered that the tablets
+      with inscription of jinshi''s names should be set up on both sides of the gate of Confucian Temple'';
+      la sala d''esame è ''in the south of the capital city''; Huế e Hanoi non sono mai nominate (verificato
+      sul testo del notebook in questa esecuzione); notebook del libro (fonte C1)'
+  - ref: Temple of Literature, Hanoi, en.wikipedia.org (per orientamento)
+    type: terziaria
+    temporal_proximity: moderna
+    independence: cita il Đại Việt sử ký toàn thư, Canh Tuất, Thần Vũ 2 (1070), ottavo mese
+    locator: https://en.wikipedia.org/wiki/Temple_of_Literature,_Hanoi, sezione History
+  - ref: Ngô Sĩ Liên et al., Đại Việt sử ký toàn thư, Bản kỷ 3 e 13
+    type: primaria
+    temporal_proximity: compilazione del 1479, con aggiunte successive; circa 400 anni dopo il 1070
+    independence: cronaca ufficiale
+    locator: 'zh.wikisource.org/wiki/大越史記全書/本紀卷之三 (testo letto): 秋八月，脩文廟，塑孔子、周公及四配像，畫七十二賢像，四時享祀 (1070);
+      乙卯四年……詔選明經博學及試儒學三場 (1075)'
+  - ref: Song Lian et al., Yuanshi, cap. 76 (Jisi zhi 5) e Tuotuo et al., Song shi, cap. 105 (Li zhi
+      8)
+    type: primaria
+    temporal_proximity: Song shi 1345 (circa 78 anni dopo il 1267); Yuanshi 1370
+    independence: indipendenti dalla cronaca vietnamita
+    locator: 'zh.wikisource.org/wiki/宋史/卷105 (testo letto): 咸淳三年 (1267) 詔封曾參郕國公，孔伋沂國公，配享先聖……其序：兗國公、郕國公、沂國公、鄒國公……為配位;
+      zh.wikisource.org/wiki/元史/卷076 (testo letto): nel 1316 以顏子、曾子、子思、孟子配享 (i quattro associati)'
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'le steli dei dottori di Hanoi dal 1484 sono il legame più solido fra esami e nome
+    di Confucio in Vietnam. Per il 1070 non tradurre 四配 con ''quattro discepoli maggiori'': sono i ''quattro
+    associati'' del culto (Yan Hui, Zengzi, Zisi e Mencio; Zisi era il nipote di Confucio e Mencio visse
+    oltre un secolo dopo la morte del maestro). Inoltre nel 1070 in Cina l''unico associato era Yan Hui
+    (Mencio fu aggiunto nel 1084, Zengzi e Zisi nel 1267): la cronaca compilata nel 1479 proietta sul
+    1070 una formula di culto posteriore di due secoli (anacronismo da dichiarare). Il regolamento del
+    1825 riguarda il tempio della corte Nguyễn (capitale indeterminata nei testi letti, [BLOCKED]).'
+  limitations: 'la cronaca del 1479 è posteriore di quattro secoli al 1070 e usa la formula anacronistica
+    dei 四配 (e dei 72 savi); il Đại Nam thực lục non è stato letto: il tempio del 1825 resta indeterminato
+    [BLOCKED]; la data 1076 per l''Accademia viene da fonti terziarie. Nota di registro: C53 è stato corretto
+    dopo l''invalidazione nella quarta revisione avversariale.'
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C54
+  claim: 'Le cariche di Confucio a Lu sono attestate prima dello Shiji in testi di natura diversa e in
+    conflitto fra loro: da un lato testi della scuola ru (Xunzi 28 ''Youzuo'' dà la reggenza: 孔子爲魯攝相，朝七日而誅少正卯;
+    Liji ''Tangong shang'' cita Zhongdu in un detto di Youzi sulle bare, 夫子制於中都, e lo chiama sikou, 昔者夫子失魯司寇;
+    Mengzi 6B6 lo dice sikou); dall''altro testimonianze esterne, non di scuola: il Mozi 39 ''Fei ru xia'',
+    fonte ostile ai ru, lo dice sikou (孔丘爲魯司寇), il Zuozhuan (Ding 1, nota retrospettiva) lo dice sikou,
+    e il compendio eclettico di corte Lüshi chunqiu 14 (''Yuhe'') afferma che con tutto ciò ''arrivò soltanto
+    a sikou di Lu'' (以此游僅至於魯司寇), escludendo una carica più alta. La sikong non compare nei testi pre-Han
+    letti.'
+  claim_type: fatto
+  sources:
+  - ref: Xunzi, cap. 28 (Youzuo)
+    type: primaria
+    temporal_proximity: circa 230-250 anni dopo, se del tempo di Xunzi; capitolo di raccolta della scuola,
+      forse ritoccato in età Han
+    independence: testo della scuola ru di Xunzi, indipendente dallo Shiji
+    locator: 'zh.wikisource.org/wiki/荀子/宥坐篇 (testo letto): 孔子爲魯攝相，朝七日而誅少正卯'
+  - ref: Liji, 'Tangong shang'
+    type: primaria
+    temporal_proximity: compilazione Han di materiali in gran parte degli Stati combattenti; datazione
+      del capitolo discussa
+    independence: tradizione di scuola, indipendente dallo Shiji
+    locator: 'zh.wikisource.org/wiki/禮記/檀弓上 (testo letto): 夫子制於中都，四寸之棺，五寸之椁; 昔者夫子失魯司寇，將之荆'
+  - ref: Mozi, cap. 39 (Fei ru xia)
+    type: primaria
+    temporal_proximity: V-III secolo a.C.
+    independence: fonte ostile ai ru, indipendente
+    locator: 'zh.wikisource.org/wiki/墨子/非儒下 (testo letto): 孔丘爲魯司寇，舍公家而於季孫'
+  - ref: Lüshi chunqiu, libro 14, sezione 'Yuhe'
+    type: primaria
+    temporal_proximity: verso il 239 a.C., circa 240 anni dopo
+    independence: indipendente da Xunzi
+    locator: 'zh.wikisource.org/wiki/呂氏春秋/卷十四 (verificato via ricerca nel testo): 以此游僅至於魯司寇'
+  - ref: Zuozhuan, Ding 1; Mengzi 6B6
+    type: primaria
+    temporal_proximity: circa 100-200 anni dopo
+    independence: indipendenti fra loro
+    locator: vedi C04 e C06
+  - ref: Mark Csikszentmihalyi, "Confucius", Stanford Encyclopedia of Philosophy, prima ed. 2020, revisione
+      sostanziale 2 maggio 2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'sezione 2: ''the inconsistent accounts of the offices in which he served''; la stessa voce
+      però attribuisce a Sima Qian l''aggiunta delle cariche alte; notebook del libro (fonte C1)'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'distinguere con cura i testi della scuola (Xunzi 28, Liji ''Tangong'', Mengzi) dalle
+    testimonianze esterne (Mozi ostile, Lüshi chunqiu compendio eclettico di corte, Zuozhuan cronaca):
+    non chiamare il Mozi e il Lüshi chunqiu ''testi della scuola''. Il sikou è la carica meglio attestata
+    proprio perché lo conferma anche un nemico (Mozi) e un compendio che ne ridimensiona la carriera (Lüshi
+    chunqiu): non è un ingrandimento. L''ingrandimento è documentato nei testi letti per la reggenza (Xunzi
+    28) e forse per Zhongdu (Liji). Considerare anche l''ipotesi di Csikszentmihalyi (SEP 2024): le cariche
+    discordi possono derivare da una proliferazione di testi di tradizioni regionali o interpretative
+    diverse.'
+  limitations: le datazioni di Xunzi 28 e del 'Tangong' sono discusse; il passo del 'Tangong' su Zhongdu
+    è un detto di Youzi su una norma funeraria, non una notizia di carriera; nessun testo pre-Han dà la
+    sequenza delle cariche; l'aneddoto di Shaozheng Mao (Xunzi 28) è respinto da gran parte della critica
+    (C47)
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses:
+  - H11
+  verification_status: verificato
+- claim_id: C55
+  claim: 'Secondo il Mingshi 70, il sistema d''esame Ming ''segue l''antico dei Tang e dei Song, cambiando
+    un poco il modo di esaminare'' (沿唐、宋之舊，而稍變其試士之法), e prende i temi ''soltanto dai Quattro Libri e dai Cinque
+    Classici'' (專取四子書及五經命題試士), attribuito cautelativamente (''蓋'') a un sovrano (Taizu/Hongwu) e a un consigliere
+    (Liu Ji) (蓋太祖與劉基所定). Quando gli esami furono istituiti (初設科舉時), la prima sessione aveva due
+    saggi sui Classici e uno sui Quattro Libri, la seconda una dissertazione (論一道), la terza un saggio
+    politico (策一道), e dieci giorni dopo il successo seguivano cinque prove pratiche: equitazione, tiro
+    con l''arco, calligrafia, aritmetica e diritto (中式後十日，復以騎、射、書、算、律五事試之). Con il regolamento definitivo
+    promulgato poi (後頒科舉定式), la prima sessione passò a tre saggi sui Quattro Libri e quattro sui Classici
+    e furono prescritti i commenti (Zhu Xi, Cheng Yi, Cai Shen e i commenti antichi per i Documenti, i
+    tre commentari e Hu Anguo e Zhang Qia per il Chunqiu, i commenti antichi per il Liji); la seconda sessione
+    fu portata a una dissertazione, cinque sentenze giudiziarie e un editto, proclama, memoriale o documento
+    interno (論一道，判五道，詔、誥、表、內科一道), e la terza a cinque saggi politici su Classici, storia e questioni
+    del momento (經史時務策五道). Sotto Yongle la corte diffuse i compendi ufficiali (四書五經大全) e abbandonò
+    i commenti antichi (廢註疏不用); in seguito (其後) per il Chunqiu non si usò più Zhang Qia e per il Liji
+    restò soltanto il commento Jishuo di Chen Hao (禮記止用陳澔《集說》).'
+  claim_type: fatto
+  sources:
+  - ref: Zhang Tingyu et al., Mingshi, cap. 70 (Xuanju zhi 2)
+    type: primaria
+    temporal_proximity: storia ufficiale Qing (1739), circa 370 anni dopo l'inizio dei Ming
+    independence: fonte ufficiale
+    locator: 'zh.wikisource.org/wiki/明史/卷70 (testo letto): 科目者，沿唐、宋之舊，而稍變其試士之法，專取四子書及《易》、《書》、《詩》、《春秋》、《禮記》五經命題試士。蓋太祖與劉基所定……初設科舉時，初場試經義二道，《四書》義一道；二場論一道；三場策一道。中式後十日，復以騎、射、書、算、律五事試之。後頒科舉定式，初場試《四書》義三道，經義四道……《書》主蔡氏傳及古註疏……《春秋》主左氏、公羊、穀梁三傳及胡安國、張洽傳，《禮記》主古註疏。永樂間，頒《四書五經大全》，廢註疏不用。其後，《春秋》亦不用張洽傳，禮記止用陳澔《集說》。二場試論一道，判五道，詔、誥、表、內科一道。三場試經史時務策五道'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'i Ming ripresero l''impianto Tang-Song e la base Yuan: ''soltanto dai Quattro Libri
+    e dai Cinque Classici'' (專取) regge nel testo il modo di esaminare (試士之法); il Mingshi nomina un
+    sovrano e un consigliere (Taizu e Liu Ji), con cautela (蓋), mentre Yongle non fissò il programma
+    ma diffuse i Daquan. Distinguere le due fasi del Mingshi: all''istituzione (初設科舉時) la seconda sessione
+    era una dissertazione, la terza un saggio politico e dieci giorni dopo seguivano cinque prove pratiche
+    (equitazione, tiro con l''arco, calligrafia, aritmetica, diritto); con il regolamento definitivo promulgato
+    poi (後頒科舉定式) arrivarono i commenti prescritti e le prove successive divennero una dissertazione,
+    cinque sentenze, un editto/memoriale e cinque saggi politici. Sotto Yongle furono abbandonati i commenti
+    antichi (che gli Yuan avevano mantenuto, C36), e poi per il Liji restò soltanto il Jishuo di Chen
+    Hao.'
+  limitations: la storia ufficiale è Qing e tarda; i nomi dei compilatori dei Daquan (Hu Guang e altri)
+    non sono nel passo letto; per i Qing, le riforme del 1787 e il rescritto del 1901 (Dezong shilu 485,
+    che secondo la revisione conferma i Quattro Libri e i Cinque Classici come 根柢) non sono stati letti
+    in questa esecuzione
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C56
+  claim: 'Il primo atto di Stato datato che lega un imperatore al culto di Confucio è degli Han: secondo
+    lo Shiji 47 il fondatore Gaozu, passando per Lu (inverno 196-195 a.C.), gli offrì un sacrificio con
+    il taolao (buoi, montoni e maiali), inserendosi in un culto locale che secondo lo Shiji 47 esisteva
+    già da generazioni presso la tomba di Confucio (魯世世相傳以歲時奉祠孔子冢……至于漢二百餘年不絕); lo Shiji aggiunge
+    che i signori e i ministri (諸侯卿相, non ''governatori'') che arrivavano a Lu ''andavano sempre prima
+    a rendergli omaggio, e poi assumevano il governo''. Sima Qian racconta di aver visto a Lu la sala-tempio
+    di Confucio con carri, vesti e vasi rituali, e gli allievi che vi praticavano i riti. Lo Hanshu 1b
+    data il sacrificio a Lu al dodicesimo anno di Gaozu, undicesimo mese (inverno 196-195 a.C.), e nel
+    mese successivo (dodicesimo mese) registra un editto che assegna custodi (守冢) alle tombe del Primo
+    Imperatore di Qin e dei sovrani estinti degli Stati combattenti (Chu, Wei, Qi, Zhao e il principe
+    Wuji di Wei), suggerendo una terza lettura (onori ai grandi morti del passato pre-Han per legittimazione).
+    Accanto alla ''declared hatred'' verso i ru, Eno (2010, pp. 3-7) documenta l''uso strumentale che
+    Gaozu fece dell''erudito Shusun Tong, al quale affidò (con trenta letterati di Lu) il disegno del cerimoniale
+    di corte.'
+  claim_type: fatto
+  sources:
+  - ref: Sima Qian, Shiji, cap. 47 (Kongzi shijia)
+    type: primaria
+    temporal_proximity: circa 95-100 anni dopo il 195 a.C.; testimone diretto per la visita di Sima Qian
+      a Lu
+    independence: fonte Han, interessata al culto di Confucio
+    locator: 'zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷047 (testo letto): 魯世世相傳以歲時奉祠孔子冢……至于漢二百餘年不絕。高皇帝過魯，以太牢祠焉。諸侯卿相至，常先謁然後從政;
+      giudizio finale: 適魯，觀仲尼廟堂車服禮器，諸生以時習禮其家'
+  - ref: Ban Gu, Hanshu, cap. 1b (Gaodi ji xia)
+    type: primaria
+    temporal_proximity: circa 280 anni dopo il 195 a.C.
+    independence: riprende gli annali imperiali Han
+    locator: 'zh.wikisource.org/wiki/漢書/卷001下 (testo letto): 十二年……十一月，行自淮南還。過魯，以大牢祠孔子; 十二月，詔曰：「秦皇帝、楚隱王、魏安釐王、齊愍王、趙悼襄王皆絕亡後。其與秦始皇帝守冢二十家……」'
+  - ref: Robert Eno, "4.9 The Fortunes of Confucianism during the Early Han", testo del corso History
+      G380, Indiana University, primavera 2010
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'pp. 3-7 nel testo del notebook (e p. 6 nota per il calendario Qin con inizio dell''anno
+      al decimo mese): Gaozu e il suo ''declared hatred of Confucians''; ''completely shut out of the government'';
+      ''never permitted the lifting of the laws that prohibited them from teaching or possessing their sacred
+      texts'' (tolti nel 191 a.C. sotto Hui-di); Lu ultima a sottomettersi; non menziona il sacrificio
+      a Lu; notebook del libro (fonte C1)'
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: 'il legame Han più antico è datato al dodicesimo anno di Gaozu, undicesimo mese, cioè
+    nell''inverno del 196-195 a.C. (Hanshu 1 e Shiji 47; calendario Qin con anno al decimo mese). Il culto
+    locale a Lu c''era già da generazioni; scrivere ''i signori e i ministri'' (諸侯卿相), non ''governatori'',
+    e non scrivere che Sima Qian fu ''il primo a dire di essere andato a vedere''. Accanto al contrasto
+    con la politica anti-ru di Gaozu (Eno 2010, pp. 3-7; nessuna fonte collega il sacrificio a Shusun Tong),
+    considerare la terza lettura offerta dallo stesso Hanshu 1b nel mese successivo: onori alle tombe
+    dei grandi del passato pre-Han (compreso il Primo Imperatore) come gesto di legittimazione.'
+  limitations: 'il passo di Hanshu 1 dà mese e anno di regno (dodicesimo anno, undicesimo mese: inverno
+    196-195 a.C. secondo il calendario Qin mantenuto da Liu Bang, Eno 2010 p. 6 n.); il culto era locale,
+    a Lu, non un culto di Stato nelle scuole; lo Shiji è fonte interessata; nessuna fonte collega il
+    sacrificio a Shusun Tong; Eno 2010 non menziona il sacrificio di Lu'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato

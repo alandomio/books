@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "chapter": "1",
+  "phase": "editorial_check",
+  "input_sha256": "d00ba8be52e31b9b3a88abc9eecf1cada48db64c3069e0c0e4620499dd2b7db2",
+  "verdict": "BLOCKING",
+  "blocking": 7,
+  "advisory": 6,
+  "findings_by_class": {
+    "manuscript_error": 13,
+    "dossier_misreading": 0,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C37: editto del 2 settembre 1905 su zh.wikisource (停罷科舉詔) controllato su apertura, formula 科舉不停，民間相率觀望 e 所陳不為無見, sospensione 丙午科 e 嵗科考試, 均著照所請辦理",
+    "C55: Mingshi cap. 70 su zh.wikisource (明史/卷70) controllato su 永樂間，頒《四書五經大全》，廢註疏不用。其後，《春秋》亦不用張洽傳，禮記止用陳澔《集說》 e sulle due fasi dell'esame",
+    "C36: Yuanshi cap. 81 su zh.wikisource (元史/卷081) controllato sul programma Han/Nanren e Mongoli/Semu; voce SEP 'Zhu Xi' controllata sia nell'archivio Winter 2015 sia nella revisione sostanziale del 25 gennaio 2025 ('arranged by scholars trained in his approach' presente in entrambe)",
+    "C33: Robert Eno, '4.9 The Fortunes of Confucianism during the Early Han' (PDF Indiana University, 2010) scaricato e controllato su pp. 7-8 e 15-18 (Dong Zhongshu, movente di Wu e 'great distortion' a pp. 16-17 del PDF; p. 8 tratta i Cinque Classici)",
+    "C08, C54: Shiji cap. 47 su zh.wikisource (史記 維基文庫點校本/卷047) controllato su 由中都宰為司空，由司空為大司寇; Liji 'Tangong shang' su zh.wikisource controllato su 夫子制於中都 e 失魯司寇",
+    "C09: Shiji cap. 67 su zh.wikisource (史記 維基文庫點校本/卷067) controllato sul giudizio del Taishigong (悉取《論語》弟子問并次爲篇)",
+    "C10: Shiji cap. 74 su zh.wikisource (史記 維基文庫點校本/卷074) controllato su Xunzi (最為老師, 三為祭酒, 蘭陵令)",
+    "C21: Chris Fraser, 'Mohism: Texts and Authorship' (SEP, plato.stanford.edu/entries/mohism/texts.html) controllato direttamente: distinzione fra le dieci triadi dottrinali (fra cui capp. 25 e 32) e i due libri anti-Ru (di cui resta solo il cap. 39, ai quali si riferisce 'stock rebuttals used in debates')",
+    "C38, C51: verificata via ricerca bibliografica la qualifica di economisti/storici economici di Ting Chen, James Kai-sing Kung e Chicheng Ma ('The Economic Journal', 2020) e la sede dello Henan (Kaifeng) per l'esame metropolitano del 1904"
+  ],
+  "inaccessible_sources": [
+    "C37, C49: scheda National Palace Museum sul jiachen enke (https://theme.npm.edu.tw/selection/Article.aspx?lang=2&sNo=04009322) non raggiungibile direttamente per timeout in questa esecuzione; il dato della sede dello Henan nel 1904 è comunque nel dossier [SHADOW] e confermato da fonti secondarie"
+  ],
+  "invalidated_claims": [],
+  "locked_findings": {
+    "B-01": "kept",
+    "B-02": "kept",
+    "B-03": "kept",
+    "B-04": "kept",
+    "B-05": "kept"
+  },
+  "findings": [
+    {
+      "id": "B-01",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C37",
+        "C49"
+      ],
+      "paragraphs": [
+        "P05"
+      ],
+      "quote": "Era stata una sessione straordinaria, nel 1904: l'esame metropolitano nella capitale a fine aprile, poi l'esame di palazzo, che assegnava il grado di *jinshi*.",
+      "problem": "Fondendo due frasi del testo approvato, 'nella capitale' (che nel testo approvato e in C49 descriveva lo schema generale Ming-Qing) è stato spostato sulla sessione straordinaria del 1904 (jiachen enke). Come registra il dossier (SHADOW, C37/C49), nel 1904 l'esame metropolitano si tenne nella sala d'esame dello Henan (Kaifeng), non nella capitale Pechino, distrutta nel 1900; solo l'esame di palazzo si tenne nella capitale.",
+      "fix": "Togliere 'nella capitale' dalla frase sul 1904 (o indicare 'nello Henan' secondo il dossier): 'Era stata una sessione straordinaria, nel 1904: l'esame metropolitano a fine aprile, poi l'esame di palazzo, che assegnava il grado di *jinshi*.'"
+    },
+    {
+      "id": "B-02",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C48",
+        "C51",
+        "C52",
+        "C53"
+      ],
+      "paragraphs": [
+        "P07"
+      ],
+      "quote": "Per vedere che cosa fece ciascuno, e che cosa resta dell'uomo da cui tutto prende il nome, bisogna risalire all'indietro, un passaggio alla volta.",
+      "problem": "Il nuovo paragrafo P07 afferma che dagli esami del 1905 ai Classici e alle mani intermedie 'tutto prende il nome' da Confucio, contraddicendo C48: né gli esami (keju), né i Classici, né i ru portavano il nome di Confucio in Asia orientale, e C48 vieta di affermare che il suo nome fosse associato a tutte queste istituzioni (l'associazione del nome è documentata solo in momenti precisi in C51-C53).",
+      "fix": "Sostituire 'da cui tutto prende il nome' con una formulazione fedele al registro, ad esempio: 'Per vedere che cosa fece ciascuno, e che cosa resta dell'uomo al cui nome tanta parte di questa tradizione è stata legata, bisogna risalire all'indietro, un passaggio alla volta.'"
+    },
+    {
+      "id": "B-03",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C55"
+      ],
+      "paragraphs": [
+        "P88"
+      ],
+      "quote": "Dopo Yongle si lasciò anche Zhang Qia per il *Chunqiu*, e per il *Liji* restò soltanto il commento di Chen Hao.",
+      "problem": "Sostituisce 'più tardi' del testo approvato ('in seguito' in C55) con 'Dopo Yongle'. Nel Mingshi cap. 70 (verificato su zh.wikisource) il testo dice 其後 ('in seguito / dopo di ciò', dopo la promulgazione dei Daquan sotto Yongle), non che il cambiamento sia avvenuto dopo la fine del regno di Yongle.",
+      "fix": "Ripristinare 'Più tardi' (o 'In seguito') al posto di 'Dopo Yongle': 'Più tardi si lasciò anche Zhang Qia per il *Chunqiu*, e per il *Liji* restò soltanto il commento di Chen Hao.'"
+    },
+    {
+      "id": "B-04",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C08",
+        "C54"
+      ],
+      "paragraphs": [
+        "P48"
+      ],
+      "quote": "Le cariche più alte compaiono invece in testi della scuola: la reggenza nel *Xunzi*, forse Zhongdu nel *Liji*.",
+      "problem": "Subito dopo 'arrivò soltanto a sikou di Lu', classifica Zhongdu tra 'Le cariche più alte' rispetto al sikou. Nello Shiji 47 (verificato su zh.wikisource: 由中都宰為司空，由司空為大司寇) e nello stesso P47, il governo della città di Zhongdu è invece il gradino iniziale, inferiore sia a sikong sia a da sikou. Il testo approvato e C54 parlavano dell'ingrandimento della carriera ('Dove la carriera cresce'), non di Zhongdu come carica superiore al sikou.",
+      "fix": "Sostituire 'Le cariche più alte' con 'Le altre cariche della carriera': 'Le altre cariche della carriera compaiono invece in testi della scuola: la reggenza nel *Xunzi*, forse Zhongdu nel *Liji*.'"
+    },
+    {
+      "id": "B-05",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C09"
+      ],
+      "paragraphs": [
+        "P51"
+      ],
+      "quote": "Nomi e parole, scrive poi, li ha presi tutti da un testo che indica con cinque caratteri, `論語弟子問`, e li ha messi in ordine.",
+      "problem": "L'aggiunta di 'un testo' rispetto al testo approvato ('li ha presi tutti da 論語弟子問') pregiudica come opera unica la sequenza non punteggiata dello Shiji 67 (verificato su zh.wikisource), contraddicendo la seconda lettura tenuta aperta in C09 e nella stessa nota 27 (P108: due testi, il Lunyu e un testo detto Dizi wen).",
+      "fix": "Eliminare 'un testo': 'Nomi e parole, scrive poi, li ha presi tutti da ciò che indica con cinque caratteri, `論語弟子問`, e li ha messi in ordine.'"
+    },
+    {
+      "id": "B-06",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C21"
+      ],
+      "paragraphs": [
+        "P69"
+      ],
+      "quote": "I loro libri contro i *ru*, anonimi, ostili e a tratti calunniosi, documentano che esisteva un bersaglio polemico riconoscibile chiamato con quel nome; una polemica, però, può caricare o rendere uniforme il proprio bersaglio, e non prova da sola che i *ru* fossero una comunità unitaria.[^36]",
+      "problem": "Taglia la qualificazione temporale 'quando furono scritti' presente nel testo approvato e richiesta da C21 ('al tempo in cui i libri anti-ru furono composti'; datazione non fissata secondo Chris Fraser, SEP). Subito dopo le date di Mozi (470-390 a.C.), l'omissione lascia intendere che l'attestazione del bersaglio polemico valga per l'epoca stessa di Mozi.",
+      "fix": "Ripristinare ', quando furono scritti,': 'I loro libri contro i *ru*, anonimi, ostili e a tratti calunniosi, documentano che, quando furono scritti, esisteva un bersaglio polemico riconoscibile chiamato con quel nome; una polemica, però, può caricare o rendere uniforme il proprio bersaglio, e non prova da sola che i *ru* fossero una comunità unitaria.[^36]'"
+    },
+    {
+      "id": "B-07",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C21"
+      ],
+      "paragraphs": [
+        "P117"
+      ],
+      "quote": "I capitoli del *Mozi* sono il 39 (*Fei ru*), il 25 (*Jie zang*) e il 32 (*Fei yue*). Possono raccogliere confutazioni standard da dibattito.",
+      "problem": "La nota 36, agganciata ai 'libri contro i ru' di P69, accorpa il cap. 39 (Fei ru) ai capp. 25 (Jie zang) e 32 (Fei yue) ed estende a tutti l'osservazione sulle confutazioni standard da dibattito. Nella fonte originale (Chris Fraser, SEP, 'Mohism: Texts and Authorship') e in C21, i capp. 25 e 32 appartengono alle dieci triadi dottrinali (funerali e musica), mentre i libri anti-Ru sono due libri distinti (di cui sopravvive solo il cap. 39) ai quali soltanto Fraser riferisce 'stock rebuttals used in debates'.",
+      "fix": "Distinguere i due gruppi nella nota: '[^36]: Nel *Mozi*, contro i *ru* è il capitolo 39 (*Fei ru*), l'unico conservato di due libri che possono raccogliere confutazioni standard da dibattito; i capitoli 25 (*Jie zang*) e 32 (*Fei yue*) trattano rispettivamente funerali e musica.'"
+    }
+  ]
+}

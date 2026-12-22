@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "chapter": "3",
+  "phase": "editorial_check",
+  "input_sha256": "ca7a9614c5f3429096a238935ab39d907f0af02296f295527e24949b5b1cbb14",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 0,
+  "findings_by_class": {
+    "manuscript_error": 0,
+    "dossier_misreading": 0,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C33: Mark 9:1 and 1 Thessalonians 4:15-17 (English translation, not the SBL Greek text) against the reworded sentences of P36; Meier not reopened in this run",
+    "C67: Mark 15:34, 5:41, 7:34, 14:36 (English translation) and Martin, lecture 13 transcript, against P52",
+    "C70: Lucero, arXiv:2111.08833v1, for the Stark and Ehrman estimates, against P57; O'Neill's review (Harnack, MacMullen) not reopened in this run",
+    "C71: Lucero, arXiv:2111.08833v1, sections 1, 2 and 4, against P62",
+    "C78: Codex Theodosianus XVI.10.10 and XVI.10.12 (Latin text, The Latin Library) against P64"
+  ],
+  "inaccessible_sources": [],
+  "invalidated_claims": [],
+  "locked_findings": {
+    "B-01": "kept",
+    "B-02": "kept",
+    "B-03": "kept",
+    "B-04": "kept",
+    "B-05": "kept",
+    "B-06": "kept",
+    "B-07": "kept"
+  },
+  "findings": []
+}

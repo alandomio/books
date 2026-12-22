@@ -128,7 +128,10 @@ METADATA="${DIST_DIR}/metadata.yaml"
 : > "$MANUSCRIPT"
 
 append_with_pagebreak() {
-  cat "$1" >> "$MANUSCRIPT"
+  # Every chapter numbers its notes from [^1]: prefix the labels with the chapter id so that the
+  # concatenated manuscript has no duplicate note labels (pandoc would keep only the first one).
+  local tag="${1#chapter_}"; tag="${tag%.md}"
+  sed -E "s/\[\^([0-9]+)\]/[^${tag}-\1]/g" "$1" >> "$MANUSCRIPT"
   printf '\n\n<div style="page-break-after: always;"></div>\n\n' >> "$MANUSCRIPT"
 }
 

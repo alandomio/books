@@ -1,0 +1,155 @@
+{
+  "findings": [
+    {
+      "id": "R-01",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P05"
+      ],
+      "quote": "Fra quell'esecuzione e l'incendio erano passati poco più di trent'anni.",
+      "problem": "Il salto ai 2,27 miliardi di cristiani fa leggere il capitolo come la promessa di spiegare una crescita. Quando il racconto torna a Pilato e alla condanna, il lettore può scambiare l'indagine su Gesù per un lungo antefatto, benché occupi il centro del capitolo.",
+      "fix": "Rendere esplicito, vicino al dato moderno, il rapporto fra la domanda sull'uomo condannato e quella su ciò che i suoi seguaci fecero del suo annuncio. Preservare lo scarto fra lo spazio minimo che Tacito gli concede e la portata storica del movimento che ne prese il nome."
+    },
+    {
+      "id": "R-02",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P66",
+        "P67",
+        "P68"
+      ],
+      "quote": "Nel racconto di Matteo, scritto verso l'80-90",
+      "problem": "La successione di Matteo, Melitone e del concilio del 1965 può essere letta come una catena diretta e continua. Dopo aver seguito un'indagine sulla responsabilità della condanna, il lettore deve inoltre capire da sé che ora si sta seguendo la storia di un'accusa collettiva.",
+      "fix": "Presentare i tre testi come passaggi scelti nella storia dell'accusa e riallacciare la chiusa alla distinzione fra la decisione di Pilato e le responsabilità attribuite in seguito. Preservare la forza delle citazioni, la provenienza del passo da un solo Vangelo e la portata specificamente cattolica della dichiarazione del 1965."
+    },
+    {
+      "id": "R-03",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P57",
+        "P58",
+        "P59",
+        "P60",
+        "P61",
+        "P62",
+        "P63",
+        "P64"
+      ],
+      "quote": "Due secoli dopo, i cristiani erano ancora una minoranza.",
+      "problem": "Dopo Plinio cambiano insieme il periodo, i protagonisti e la domanda. Per alcune pagine il lettore segue imperatori, concili e leggi prima di capire quale conseguenza della vicenda di Gesù stia osservando.",
+      "fix": "Orientare il passaggio già all'inizio della sezione attraverso il mutamento del rapporto fra le comunità cristiane e il potere romano, usando quel rapporto per selezionare gli episodi della sezione. Preservare la distinzione fra la crescita numerica delle comunità e il cambiamento della loro posizione giuridica."
+    },
+    {
+      "id": "R-04",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P34",
+        "P35",
+        "P36"
+      ],
+      "quote": "Per Sanders e per Martin, Gesù è un profeta ebreo",
+      "problem": "Si capisce che gli studiosi dissentono, ma si incontrano le loro interpretazioni prima di avere un'immagine concreta di ciò che un ascoltatore di Gesù poteva intendere per «regno». Il centro della sua predicazione prende così la forma di una disputa fra specialisti.",
+      "fix": "Anticipare il detto di Marco già citato nel paragrafo seguente e usarlo per introdurre le letture del regno imminente e del regno già cominciato, tenendo visibile il dubbio sull'attribuzione del detto. Preservare le due letture del regno e il contrasto fra la relativa certezza del tema e l'incertezza del suo significato."
+    },
+    {
+      "id": "R-05",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P29",
+        "P31",
+        "P32"
+      ],
+      "quote": "Gesù veniva da Nazareth.",
+      "problem": "Proprio quando Gesù diventa riconoscibile come abitante di un villaggio, artigiano e membro di una famiglia, il testo passa presto alle cronologie della nascita e all'inventario dei reperti. Il seguito, comprese le donne, arriva in fondo alla sezione e resta appena intravisto.",
+      "fix": "Dare continuità al ritratto di Nazareth e dei villaggi fino alla formazione del seguito, comprimendo in nota le misure e le date di ritrovamento che interrompono questo percorso. Preservare il mestiere con la sfumatura di tekton, il richiamo a Giacomo e la presenza di Maria di Magdala e delle altre donne."
+    },
+    {
+      "id": "R-06",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P06"
+      ],
+      "quote": "In quella riga c'è anche un errore, e riguarda un titolo.",
+      "problem": "Le misure del blocco, il nome del direttore della missione, la trascrizione e gli estremi del governatorato si accumulano prima che emerga il valore della pietra per l'indagine. La domanda sulla condanna perde slancio.",
+      "fix": "Portare subito in primo piano la correzione del titolo di Pilato e trasferire in nota i dettagli del ritrovamento che servono a identificare il reperto. Preservare la fisicità della pietra e la possibilità di confrontare una testimonianza letteraria con un'iscrizione risalente al governatorato."
+    },
+    {
+      "id": "R-07",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P10",
+        "P11",
+        "P12"
+      ],
+      "quote": "Che Gesù sia stato crocifisso a Gerusalemme per ordine di Ponzio Pilato",
+      "problem": "Il paragrafo riprende Tacito e Giuseppe e introduce due giudizi di studiosi prima di arrivare alla scritta promessa dalla sezione precedente. Nel frattempo il consenso sull'esecuzione, l'identificazione del supplizio e la questione dell'accusa rischiano di fondersi.",
+      "fix": "Comprimere il riepilogo delle fonti, conservando ciò che ciascuna attesta, e raggiungere prima la scritta di Marco, lasciando in nota i giudizi degli studiosi che ribadiscono il consenso. Preservare la convergenza di testimonianze con interessi diversi e i limiti di ciò che ciascuna permette di concludere."
+    },
+    {
+      "id": "R-08",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P21",
+        "P22"
+      ],
+      "quote": "Ora leggiamo l'episodio, che esiste in quattro versioni.",
+      "problem": "Dopo aver seguito il gesto in Marco, il lettore deve tenere a mente quattro combinazioni di tempi, oggetti e parole. La differenza decisiva, cioè che Giovanni colloca l'episodio all'inizio dell'attività di Gesù, arriva in coda alla rassegna.",
+      "fix": "Tenere Marco come scena principale e mettere Giovanni a confronto diretto con lui, abbreviando le varianti di Matteo e Luca in funzione del ragionamento sulla dipendenza da Marco. Preservare i tavoli rovesciati, le parole «per tutte le nazioni» e la distanza fra le due collocazioni dell'episodio."
+    },
+    {
+      "id": "R-09",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P12",
+        "P24"
+      ],
+      "quote": "Paula Fredriksen riconosce che questa è l'opinione dei più",
+      "problem": "La distinzione fra il pericolo di un gesto e quello di un seguito è nitida. Rimane implicito il passaggio dall'acclamazione di un «messia» alla ragione per cui un prefetto romano poteva temere quella folla.",
+      "fix": "Chiarire la possibile lettura politica dell'acclamazione in quella circostanza e richiamare la scritta sulla croce, mantenendo il carattere ipotetico del collegamento. Preservare le due ricostruzioni della condanna e la prudenza sul valore di una notizia antica attestata da più fonti."
+    },
+    {
+      "id": "R-10",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P45",
+        "P47"
+      ],
+      "quote": "Nella lettera ai Galati Paolo racconta un secondo viaggio a Gerusalemme",
+      "problem": "Dopo l'ingresso di Tito, «a lui e a Barnaba» richiede di tornare indietro per identificare Paolo. È anche facile leggere l'accordo come una divisione dei compiti e arrivare ad Antiochia senza aver chiaro perché sedersi allo stesso tavolo lo metta alla prova.",
+      "fix": "Esplicitare i soggetti dell'accordo e chiarire, prima della scena di Antiochia, che l'ammissione dei non ebrei lasciava aperta la convivenza quotidiana nelle comunità miste. Preservare la stretta di mano, il caso concreto di Tito e la differenza fra il racconto di Paolo e quello degli Atti."
+    },
+    {
+      "id": "R-11",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P54"
+      ],
+      "quote": "Nel 70 i Romani distrussero il Tempio di Gerusalemme.",
+      "problem": "Nello stesso paragrafo si passa da una tassa romana ai rapporti fra gruppi, poi alle parole di un vescovo. Il lettore fatica a capire come possano coesistere distinzioni già riconoscibili e una separazione priva di una data.",
+      "fix": "Distinguere il piano delle relazioni fra le comunità, quello delle categorie usate dai Romani e quello dei nomi usati da Ignazio, presentando ciascun indizio per ciò che consente di osservare. Preservare la varietà dei percorsi e l'assenza di una data unica da memorizzare come spartiacque."
+    },
+    {
+      "id": "R-12",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P61",
+        "P62"
+      ],
+      "quote": "Nel 325 Costantino convocò a Nicea i vescovi",
+      "problem": "Il passaggio da Nicea all'elenco dei libri biblici, poi al modello matematico di crescita, apre due questioni laterali di seguito. Si perde il filo che portava dalla libertà di culto a una legge che imponeva una specifica fede cristiana.",
+      "fix": "Tenere di Nicea ciò che mostra il nuovo ruolo dell'imperatore nelle questioni interne alla Chiesa, spostando in nota la precisazione sul canone e i dettagli del modello, lasciando nel racconto il limite delle stime demografiche. Preservare la differenza fra il ruolo pubblico di Costantino e l'effetto che gli si può attribuire sul numero dei cristiani."
+    }
+  ]
+}

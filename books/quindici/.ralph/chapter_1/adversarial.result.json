@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "chapter": "1",
+  "phase": "adversarial",
+  "input_sha256": "c0e2a9a3636132139c7cdce6a6e202e081d6937fef099612e326e5c574ee2642",
+  "verdict": "BLOCKING",
+  "blocking": 5,
+  "advisory": 14,
+  "findings_by_class": {
+    "manuscript_error": 5,
+    "dossier_misreading": 8,
+    "inadequate_source": 0,
+    "inaccessible_source": 2,
+    "contested_interpretation": 4
+  },
+  "sources_checked": [
+    "C37: editto del 2 settembre 1905 (zh.wikisource 停罷科舉詔), testo integrale: comincia con 袁世凱等奏請立停科舉以廣學校 e approva 其餘各條，均著照所請辦理; date, 所陳不為無見, 丙午科, 嵗科考試亦即停止, 修身讀經 confermati",
+    "C37, C49: scheda National Palace Museum sul jiachen enke (fine aprile 1904, esame di corte, 'the last of its kind')",
+    "C55: Mingshi 70 (初設科舉時 con 論一道, 策一道 e cinque prove pratiche; 後頒科舉定式 con 判五道 e 策五道; 禮記止用陳澔《集說》; 蓋太祖與劉基所定; 大全 e 廢註疏)",
+    "C36: Yuanshi 81 (1237 sotto Ögödei e Yelü Chucai, Wang E 1267, 裕宗在東宮時…奉令旨 1274, Horqosun e Liu Mengyan 1284, memoriale e regolamento del 1313, 內科一道, 經學實修己治人之道)",
+    "C36: Yuanshi 115 (Zhenjin morto erede; 成宗即位，追諡…廟號裕宗)",
+    "C36, C51, C53: Yuanshi 76 (1306, 1307 con nota critica, 1313 con dieci ammessi al culto, 1316)",
+    "C51: Xin Tangshu 15 (619, 624, 628 con 釋奠於學，以夫子也, 630, Yonghui, 657, 670, 690, 739, Xu Jingzong)",
+    "C51: Wenxian tongkao 43 (59 d.C. e 246 confermati; anche 1 d.C., 29, 72, 85, 221, 267 e 271)",
+    "C53: Dai Viet su ky toan thu, Ban ky 3 (1070 脩文廟…四配; 1075 sotto Ly Nhan Tong)",
+    "C53: candidatura UNESCO delle steli di Hanoi (82 steli, 1484-1780, esami 1442-1779)",
+    "C52: Xu Jing, Gaoli tujing 40 (prova nel tempio di Wenxuan, prova regia su poesia, fu e saggio)",
+    "C27, C08, C56: Shiji 47 (biografia, qilin con 知我者其天乎, Zheng con 欣然笑曰, culto di Lu e 二百餘年不絕 riferito al tempio, giudizio finale con 自天子王侯…折中於夫子)",
+    "C09: Shiji 67 (77 discepoli; Taishigong: 弟子籍，出孔氏古文近是 e 悉取論語弟子問)",
+    "C10: Shiji 74 (Mencio e il re Xuan; Xunzi a cinquant'anni, 最為老師 sotto Xiang, 三為祭酒, Lanling)",
+    "C10, C32, C33, C56: Shiji 121 (dispersione dei discepoli, Zilu a Wei, Wei e Xuan, Shusun Tong 太常, Zhao Wan, Tian Fen, Gongsun Hong, editto del 124)",
+    "C29: Xunzi 15 Yibing (李斯問孫卿子), Yantie lun 18 Huixue (李斯與包丘子俱事荀卿), prefazione di Liu Xiang al Xunzi (李斯嘗爲弟子…韓非…皆受業; arrivo a cinquant'anni 方齊宣王、威王之時)",
+    "C56: Hanshu 1 (dodicesimo anno, undicesimo mese, 大牢 a Lu; editto dei custodi delle tombe nel mese seguente)",
+    "C32: Hanshu 6 (editto del 124 a.C., proposta di Gongsun Hong)",
+    "C11, C14: Hanshu 30 (Qi e Lu, 門人相與輯)",
+    "C10: Han Feizi 50 (incipit, otto correnti, 世主以爲孝而禮之, 人主俱聽之)",
+    "C02, C03, C04, C25: Zuozhuan integrale (Ding 1, Ding 10, Ai 11, 14, 15, 16; Confucio nominato 55 volte, 仲尼曰 17 e 孔子曰 5)",
+    "C33, C56: Eno 2010, testo integrale (declared hatred, completely shut out e single inroad, 135, most likely, largely responsible, great distortion, Legalist, 191)",
+    "C10, C26: Eno 2015, testo integrale (junzi; Appendix 1, voci Qidiao Kai e Zizhang)",
+    "C11, C13, C14, C17: Poli e Li 2024, testo integrale (overall reliable, unconfirmed and possibly unknowable, master to cite, Dingzhou, Haihun, Wangjiazui, Anhui)",
+    "C34: Lander 2023, testo integrale (solo Qin ben documentato, Shang Yang 338, imposta fissa per campo degli Han)",
+    "C36: SEP Zhu Xi (sintesi dei Song del Nord, compiled edited and commented on, arranged by scholars trained in his approach)",
+    "C08, C09, C14, C15: SEP Confucius (moltiplicazione dei testi, Pyongyang 62-45 a.C., Haihun is thought to contain)"
+  ],
+  "inaccessible_sources": [
+    "C37, C38, C49: Elman 2013 non accessibile; 'funzionari della corte e delle province' non verificato",
+    "C38, C51: Chen, Kung e Ma 2016 non accessibile",
+    "C40, C41, C52, C53: Liu Haifeng 2007 non accessibile",
+    "C40: Goryeosa non consultato",
+    "C53: Dai Nam thuc luc non consultato",
+    "C10, C15, C16, C17, C33: Hunter 2017 e Confucius Beyond the Analects non accessibili",
+    "C16: Brooks 1998 non accessibile",
+    "C33: Loewe 2009 e 2011, il giudizio su Dong Zhongshu e Gongsun Hong non si trova nelle pagine aperte (scheda dell'editore senza abstract, documento del Collège de France su altro tema)",
+    "C13: edizione di Dingzhou 1997 non accessibile",
+    "C11, C12: edizioni di Anhui e Wangjiazui e Kongzi shilun verificati solo tramite Poli e Li 2024",
+    "C29: Fengsu tongyi, variante 'quindici' per l'età di Xunzi, non trovata"
+  ],
+  "invalidated_claims": [
+    {
+      "claim_id": "C37",
+      "reason": "Il registro dice che l'editto si apre con le ragioni della corte e il locator elide l'apertura; l'editto comincia invece con 袁世凱等奏請立停科舉以廣學校，並妥籌辦法一摺, e approva anche le altre proposte del memoriale (其餘各條，均著照所請辦理)."
+    },
+    {
+      "claim_id": "C29",
+      "reason": "Il registro dice che il discepolato di Li Si e Han Fei poggia sullo Shiji; lo attestano anche Xunzi 15 (李斯問孫卿子), Yantie lun 18 (李斯與包丘子俱事荀卿) e la prefazione di Liu Xiang (李斯嘗爲弟子……及韓非……皆受業)."
+    },
+    {
+      "claim_id": "C10",
+      "reason": "Il registro attribuisce a Eno 2015 l'avvertimento che le otto correnti costruivano genealogie retrospettive; Eno, Appendix 1, lo propone solo come seconda ipotesi per la corrente di Qidiao e dice che Zizhang fondò davvero un lignaggio rivale. Hunter non è verificato."
+    },
+    {
+      "claim_id": "C36",
+      "reason": "Il registro conta Zhenjin fra 'quattro sovrani'; il Yuanshi 81 registra il suo ordine del 1274 come 令旨 di principe ereditario (裕宗在東宮時), e il Yuanshi 115 dice che morì erede e fu fatto imperatore solo postumo (追諡……廟號裕宗)."
+    },
+    {
+      "claim_id": "C55",
+      "reason": "Il Mingshi 70 dà all'impianto iniziale 論一道, 策一道 e cinque prove pratiche, e assegna il formato con 判五道 e 策五道 al regolamento successivo (後頒科舉定式); per il Liji dice 止用陳澔《集說》, dopo che sotto Yongle i commenti antichi erano già stati abbandonati. Il registro mette le sessioni con l'impianto iniziale e fa lasciare i commenti antichi del Liji più tardi."
+    }
+  ]
+}

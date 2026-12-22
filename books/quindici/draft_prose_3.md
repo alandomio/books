@@ -1,0 +1,276 @@
+# Gesù. Il predicatore di Galilea
+
+## Una riga di Tacito
+
+Tacito sta raccontando l'incendio di Roma del 64 e i cristiani che Nerone fece punire, quando si ferma a spiegare una parola. I «Chrestiani», scrive, prendono il nome da «Christus», «messo a morte sotto l'impero di Tiberio dal procuratore Ponzio Pilato».[^1] Gli basta una proposizione. Poi torna a ciò che gli interessa: una «superstizione funesta», che aveva ripreso forza in Giudea, dove il male era nato, e anche a Roma.
+
+Tacito era un senatore e scriveva verso il 116. Dei cristiani non aveva alcuna stima, e di quel Christus gli importava solo in quanto spiegava loro. Nella sua riga ci sono un'esecuzione, un governatore, un imperatore e una provincia. Mancano il genere di supplizio, l'anno e il motivo della condanna. Manca anche la provenienza della notizia: può darsi che Tacito ripeta ciò che dicevano i cristiani stessi.
+
+Fra quell'esecuzione e l'incendio erano passati poco più di trent'anni. Nel 2020 si dichiaravano cristiane circa 2,27 miliardi di persone, il 28,8% della popolazione mondiale.[^2]
+
+In quella riga c'è anche un errore, e riguarda un titolo. Nel 1961 una missione archeologica italiana diretta da Antonio Frova trovò a Cesarea Marittima, sulla costa della Giudea, un blocco di calcare di 82 centimetri per 65, con un'iscrizione mutila. E che cosa dice, la pietra? Dice «[Po]ntius Pilatus», e sotto «[praef]ectus Iudae[a]e»: prefetto della Giudea.[^3] Il governatore che Tacito chiama procuratore, sulla pietra incisa quando era in carica, è un prefetto. Il grande storico di Roma ha sbagliato il grado di un funzionario romano; il blocco di calcare no. Pilato governò la provincia per circa dieci anni, dal 26 al 36 o all'inizio del 37, e l'esecuzione cade in quell'intervallo.
+
+Anche uno storico ebreo, e non cristiano, conosceva quell'uomo. Nelle *Antichità giudaiche*, verso il 93-94, Flavio Giuseppe racconta che nel 62 il sommo sacerdote Anano approfittò dell'intervallo fra un governatore romano e il successivo per far lapidare «il fratello di Gesù detto Cristo, di nome Giacomo».[^4] Giuseppe nomina Gesù per far capire al lettore di quale Giacomo si tratti. Nella stessa opera c'è anche un passo più lungo, dedicato proprio a Gesù, condannato alla croce da Pilato su indicazione dei capi ebrei. Nei manoscritti, però, quel passo dice anche che Gesù «era il Cristo» e che apparve vivo il terzo giorno: parole da credente, in bocca a un autore che credente non era. La maggioranza degli studiosi pensa a un testo di Giuseppe ritoccato da una mano cristiana, e la discussione è ancora aperta.[^5] Le poche parole su Giacomo, che non hanno niente da proclamare, sono più solide.
+
+Tacito dice chi fece uccidere quell'uomo. Il motivo, secondo il Vangelo più antico, stava scritto sulla croce.
+
+## Il cartello
+
+Che Gesù sia stato crocifisso a Gerusalemme per ordine di Ponzio Pilato lo dicono i quattro Vangeli, e con loro Tacito e il testo tramandato di Giuseppe. La croce era già al centro delle lettere di Paolo, negli anni 50. Sono autori con interessi opposti: chi in quel morto vedeva il Cristo e chi una superstizione. Per lo storico John Dominic Crossan la notizia è sicura quanto può esserlo un fatto storico. Dell'esistenza di Gesù quasi nessuno specialista dubita, e sulla crocifissione e sul battesimo, scrive James Dunn, il consenso è quasi universale.[^6]
+
+La croce era una pena dell'autorità romana. In Giudea era servita contro i ribelli: dopo la morte di re Erode, nel 4 a.C., il governatore Varo fece crocifiggere, secondo Giuseppe, circa duemila persone.[^7] Toccava anche a schiavi e a banditi comuni, e da sola non dice quale fosse l'accusa. Il resto più noto di un crocifisso della Giudea di quel secolo è un calcagno, trovato nel 1968 in un ossario di Gerusalemme. È di un uomo che si chiamava Yehohanan, e il chiodo di ferro lo attraversa ancora.[^8]
+
+Per l'accusa c'è il Vangelo di Marco, il più antico dei quattro, scritto verso il 70. Secondo Marco la scritta con il motivo della condanna diceva «Il re dei Giudei», e ai due lati di Gesù furono crocifissi due *lestai*, due banditi. Dale Martin, che a Yale insegnava storia del Nuovo Testamento, considera certa quella scritta, e anche L. Michael White la giudica storica.[^9] È un'accusa politica, quella che poteva interessare a un prefetto: un re, in una provincia governata da Roma. Che fosse in tre lingue, ebraico, latino e greco, lo aggiunge soltanto il Vangelo di Giovanni.
+
+Del processo si sa molto meno di quanto i Vangeli raccontino. Fra l'arresto e la condanna nessun discepolo era presente, e nessuno di loro poteva riferire domande e risposte. Per White la maggior parte di quegli episodi sembra opera di immaginazione letteraria; per Martin probabilmente nulla di ciò che se ne racconta raggiunge il livello della storia. White attribuisce la sentenza al solo Pilato. I capi del Tempio possono avere avuto una parte, e quanto grande è materia di discussione.[^10]
+
+Di Pilato parlano altri due autori, entrambi ebrei e critici. Filone d'Alessandria, suo contemporaneo, scrive verso il 40 un testo polemico e gli rimprovera, fra l'altro, uccisioni di persone «senza processo né condanna». Giuseppe racconta le insegne imperiali portate a Gerusalemme, il denaro sacro speso per un acquedotto, i soldati travestiti mescolati alla folla.[^11] È un governatore dalla mano pesante, lontano da quello esitante dei Vangeli.
+
+Era Pasqua, e anche qui i racconti divergono. Marco, Matteo e Luca, che si somigliano tanto da poter essere letti in colonne affiancate e per questo si chiamano sinottici, fanno dell'ultima cena il pasto di Pasqua. Nel Vangelo di Giovanni Gesù muore alla vigilia, prima di quel pasto. Le due cronologie non coincidono. Combinando gli anni di Pilato, il venerdì e le Pasque ebraiche calcolate con l'astronomia, gli studiosi arrivano a due anni possibili: il 30 o il 33.[^12]
+
+## I tavoli dei cambiavalute
+
+Che cosa aveva fatto, a Gerusalemme, per finire davanti a un prefetto? La risposta più seguita porta nel Tempio, e prima di leggerla serve un'idea del luogo.
+
+Il Tempio che Gesù vide era un cantiere. Erode lo aveva aperto intorno al 20 a.C., e i lavori durarono più di ottant'anni. Lo storico Shaye Cohen paragona la spianata a una decina di campi da football.[^13] Nel cortile esterno potevano entrare tutti. Poi una balaustra alta tre cubiti segnava il punto oltre il quale passavano soltanto gli ebrei, e iscrizioni in greco e in latino avvertivano gli stranieri di fermarsi. Due di quegli avvisi, in greco, esistono ancora: uno è a Istanbul, uno a Gerusalemme.[^14]
+
+In quel luogo i cambiavalute avevano un compito. Ogni anno si versava al Tempio mezzo siclo, e le somme del santuario si calcolavano in argento di Tiro. La Mishnah, la raccolta di tradizioni rabbiniche messa per iscritto verso il 200, ricorda persino il calendario dei tavoli, aperti prima nelle province e poi nel Tempio.[^15] A stare a questa tradizione, erano un servizio del culto.
+
+A Pasqua il luogo si riempiva. Giuseppe riferisce un conteggio di 2.700.200 persone.[^16] La cifra è ritenuta gonfiata, e quei duecento in coda le danno l'aria di un conto fatto bene.
+
+Ora leggiamo l'episodio, che esiste in quattro versioni. In Marco Gesù arriva in città, e il giorno dopo entra nel Tempio. Scaccia chi vende e chi compra, rovescia i tavoli dei cambiavalute e i seggi dei venditori di colombe, non lascia passare nessuno con degli oggetti. Poi cita il profeta Isaia, sulla casa di Dio che sarà casa di preghiera «per tutte le nazioni». In Matteo tutto accade il giorno stesso dell'arrivo, e le parole «per tutte le nazioni» sono cadute. A Luca bastano due versetti: niente tavoli, niente compratori, soltanto i venditori messi fuori. In Giovanni ci sono buoi, pecore, una frusta di corde, le monete sparse a terra, e un rimprovero diverso, quello di aver fatto del Tempio una «casa di commercio». E l'episodio non sta nell'ultima settimana di vita: sta all'inizio, quando Gesù ha appena cominciato.[^17]
+
+Quattro racconti non sono quattro testimoni. Matteo e Luca, che di solito si datano fra l'80 e il 90, hanno usato Marco come fonte.[^18] Quando ripetono ciò che trovano in Marco, il loro accordo mostra che lo avevano letto. Giovanni, verso il 90-100, può avere avuto un'informazione sua. Le voci indipendenti sono quindi al massimo due, e mettono l'episodio ai due capi opposti della storia.
+
+Per la maggioranza degli storici, un gesto di Gesù nel Tempio ci fu. Lo pensano sia Martin sia Crossan, che sul senso della sua predicazione non concordano. Per E. P. Sanders fu l'atto decisivo, quello che portò all'esecuzione. Sanders, come spiega la studiosa Helen Bond, non ci vedeva una protesta contro un commercio disonesto: per lui quel gesto annunciava la distruzione del Tempio stesso.[^19]
+
+Paula Fredriksen riconosce che questa è l'opinione dei più, e non la condivide. Che una notizia compaia in più fonti, osserva, prova che è antica; non prova che sia vera. Giovanni la colloca in un altro momento. Paolo, il più antico degli autori cristiani, di una profezia sulla distruzione del Tempio non parla. Secondo Fredriksen a decidere Pilato fu la folla della festa, che acclamava Gesù come messia.[^20] In una ricostruzione il pericolo è un gesto, nell'altra è un seguito. Per capire da dove quel seguito venisse, occorre lasciare Gerusalemme.
+
+## Un battesimo scomodo
+
+Prima di Gerusalemme c'è la Galilea, e il primo fatto della vita di Gesù su cui gli storici convergono non è la nascita. È un battesimo: lo ricevette da un predicatore di nome Giovanni.
+
+Marco lo racconta in poche righe e senza spiegazioni. In Matteo, che pure ha Marco davanti, Giovanni protesta: dovrebbe essere lui a farsi battezzare. La protesta risponde a un imbarazzo. Per chi venerava Gesù era scomodo che avesse ricevuto il battesimo da un altro maestro, e una comunità difficilmente inventa una notizia che poi le tocca giustificare.[^21] Per questo il battesimo regge. Ragionamenti di questo tipo hanno i loro critici; su questo caso, però, il consenso è quasi completo. Il Vangelo di Giovanni conserva una traccia in più: dice che anche Gesù battezzava, e poco dopo si corregge, non lui, i suoi discepoli.[^22]
+
+Di Giovanni parla anche Giuseppe, che lo chiama «il battista». Ne fa un uomo buono, che invitava alla virtù e al battesimo. Erode Antipa, il figlio di Erode che governava la Galilea, temette una rivolta e lo fece uccidere nella fortezza di Macheronte.[^23] In quelle pagine Giovanni è un maestro per conto suo, con un seguito suo, e il racconto non lo collega a Gesù.
+
+Gesù veniva da Nazareth. Gli scavi mostrano un villaggio agricolo ebraico, con case, silos e cisterne tagliati nella roccia e cave di pietra. Secondo le stime recenti, incerte, gli abitanti erano poche centinaia. L'archeologo Ken Dark, che vi ha scavato, non trova oggetti di produzione non ebraica, e ne deduce un'osservanza religiosa più stretta che nella vicina città di Sefforis.[^24] Marco chiama Gesù *tekton*, un artigiano del costruire, che di solito si traduce «falegname», e gli dà quattro fratelli con un nome, Giacomo, Ioses, Giuda e Simone, e delle sorelle senza nome. Giacomo è quello che Anano farà lapidare.
+
+Sulla nascita i racconti sono due e non si accordano. Matteo la pone sotto Erode, che morì nel 4 a.C. Luca la lega al censimento di Quirinio, che Giuseppe data al 6-7 d.C., una decina d'anni dopo quella morte. Per Martin dei fatti della nascita non sappiamo nulla, e Betlemme è probabilmente una tradizione posteriore.[^25] La data che si legge di solito, fra il 6 e il 4 a.C., è una stima, e si appoggia in parte proprio al racconto di Matteo. Ne risulta che Cristo nacque qualche anno avanti Cristo.
+
+Il paese in cui predicò si può ancora in parte vedere. Intorno al lago di Galilea sono tornate alla luce le case di basalto di Cafarnao, una sinagoga di quel secolo a Magdala, e vicino a Ginosar una barca da pesca lunga poco più di otto metri, riemersa nel 1986. Nessuno di questi oggetti ha un legame dimostrato con Gesù.[^26] Sefforis invece, la città che stava a circa tre miglia da Nazareth, nei quattro Vangeli non è nominata mai. Tiberiade, sul lago, compare nel solo Giovanni, e mai come luogo di predicazione. Non prova che Gesù non ci sia stato, ma la sua attività, per come è raccontata, è di villaggi.
+
+In quei villaggi raccolse un seguito. Al centro c'era un gruppo detto i Dodici, che già Paolo conosce con questo nome. Il numero era più saldo dei componenti, perché gli elenchi dei Vangeli non coincidono: dove Marco mette un Taddeo, Luca mette un Giuda di Giacomo.[^27] Con loro c'erano delle donne, fra cui Maria di Magdala.
+
+## Il regno
+
+Quello che diceva a chi lo seguiva ha un tema sicuro: il regno di Dio. È il centro della predicazione nei tre Vangeli sinottici, e secondo il biblista Mark Allan Powell è l'argomento di cui Gesù parla più di ogni altro.[^28] Sul significato di quelle parole, invece, gli storici si dividono.
+
+Per Sanders e per Martin, Gesù è un profeta ebreo che attende un intervento di Dio ormai vicino, e con quello la restaurazione di Israele. Gli studiosi lo chiamano, per questa attesa, un profeta apocalittico. Per Crossan il regno che Gesù annuncia è già cominciato, e ha un lato politico insieme a quello religioso: annunciarlo voleva dire anche criticare, e duramente, l'impero romano.[^29] Nel primo caso il regno si aspetta, nel secondo c'è già.
+
+A favore dell'attesa c'è una frase di Marco. Gesù dice che alcuni dei presenti non moriranno prima di aver visto il regno di Dio «venuto con potenza». Paolo e i cristiani di Tessalonica aspettavano quel compimento durante la loro vita.[^30] Quando Marco scriveva erano passati circa quarant'anni, e l'attesa non si era compiuta come era stata annunciata. La frase non fu tolta. È una delle ragioni per cui la maggior parte degli studiosi la fa risalire a Gesù: una comunità che l'avesse composta più tardi avrebbe scelto parole meno difficili da spiegare.
+
+Anche i destinatari dell'annuncio sono detti con chiarezza. «Non andate fra i pagani», ordina Gesù ai Dodici nel Vangelo di Matteo: li manda a Israele. Nello stesso Vangelo c'è anche l'ordine contrario, quello di andare a «tutte le genti», ma a darlo è il Gesù risorto, nelle ultime righe del libro.[^31] Che la prima istruzione risalga al predicatore è il giudizio dei critici; la seconda è il Vangelo stesso a collocarla dopo la sua morte.
+
+Il suo mondo era quello del giudaismo, e ci stava dentro come uno fra altri maestri. Di Hillel, vissuto poco prima di lui, il Talmud babilonese racconta che un uomo gli chiese di insegnargli tutta la Legge mentre lui stava su un piede solo. Hillel rispose: «Ciò che è odioso a te, non farlo a un altro. Questa è tutta la Torah; il resto è interpretazione». La regola che Matteo attribuisce a Gesù, fare agli altri ciò che si vorrebbe ricevere, le somiglia molto, al positivo. La storia di Hillel è messa per iscritto circa cinque secoli dopo, ed è tradizione.[^32]
+
+Gesù non lasciò testi. Nei quattro Vangeli nessuno scritto gli è attribuito, e Martin lo accosta per questo a Socrate, che conosciamo soltanto attraverso i discepoli.[^33] Non insegnò, sempre secondo Martin, la fine della Legge ebraica, e non si vide mai come il fondatore del cristianesimo. Anche per Sanders non intendeva fondare una chiesa separata.[^34] Sono ricostruzioni di intenzioni, e poggiano su libri scritti da chi alla chiesa apparteneva già.
+
+Uomini con un seguito, in quel secolo, ce ne furono diversi. Giovanni fu ucciso. Un certo Teuda portò la sua gente al Giordano, e un predicatore che Giuseppe chiama soltanto «l'Egiziano» raccolse la sua sul Monte degli Ulivi: furono uccisi o dispersi. Di Giovanni gli Atti degli Apostoli ricordano battezzati ancora a Efeso, anni dopo. In questi passi nessuno di quei movimenti è descritto come aperto ai non ebrei.[^35] Fra chi si richiamava a Gesù la questione si pose nel giro di una ventina d'anni, e su quella ci resta il racconto di un protagonista.
+
+## La tavola di Antiochia
+
+Paolo scrive lettere. Le più sicure sono sette, e sono gli scritti cristiani più antichi che si siano conservati: la prima, ai cristiani di Tessalonica, è del 50-51, una ventina d'anni dopo la morte di Gesù.[^36] Di sé dice di essere ebreo, della tribù di Beniamino, fariseo, e di aver perseguitato la chiesa prima di entrarvi. Non risulta che abbia mai incontrato Gesù da vivo. Rivendica soltanto un'apparizione, dopo.
+
+Aveva parlato, però, con chi lo aveva conosciuto, e lo racconta. Tre anni dopo la sua chiamata salì a Gerusalemme e restò quindici giorni con Cefa, che è il nome aramaico di Pietro. Vide anche Giacomo, «il fratello del Signore». Dalle sue lettere si ricava un profilo breve: un ebreo nato sotto la Legge, della stirpe di Davide, con dei fratelli; una parola contro il divorzio; una cena, la notte in cui fu consegnato; la croce.[^37]
+
+Paolo riporta anche una formula, e dice di averla ricevuta a sua volta. Cristo morì, fu sepolto, è risuscitato il terzo giorno, apparve a Cefa, poi ai Dodici, poi a più di cinquecento persone, a Giacomo, a tutti gli apostoli e infine a lui.[^38] Che i discepoli ne fossero convinti, e molto presto, è documentato. Su ciò di cui erano convinti lo storico si ferma. Martin lo dice così ai suoi studenti: si può studiare che cosa fece Gesù e che cosa credettero i discepoli; se Dio fosse in Gesù «non è qualcosa su cui gli storici possano pronunciarsi, in un senso o nell'altro».
+
+Nella lettera ai Galati Paolo racconta un secondo viaggio a Gerusalemme, quattordici anni dopo, verso la fine degli anni 40.[^39] Porta con sé Barnaba e un greco, Tito. In discussione c'è che cosa chiedere a chi crede in Gesù e non è ebreo, a cominciare dalla circoncisione. Tito, scrive Paolo, non fu obbligato a circoncidersi. Giacomo, Cefa e Giovanni, che passavano per «le colonne», diedero la mano destra a lui e a Barnaba in segno di comunione. Paolo e Barnaba sarebbero andati ai non ebrei, loro ai circoncisi. Chiesero soltanto di ricordarsi dei poveri.
+
+Gli Atti degli Apostoli, scritti qualche decennio dopo dall'autore del Vangelo di Luca, raccontano la stessa questione in un altro modo. Lì l'assemblea emana un decreto: i non ebrei si astengano dalle carni offerte agli idoli, dal sangue, dagli animali soffocati e dalle unioni illecite. Paolo scrive invece che quegli uomini autorevoli non gli imposero nulla di più. Può darsi che i due testi parlino di incontri diversi, come pensano alcuni; se l'incontro è uno solo, le due versioni non stanno insieme.[^40]
+
+L'accordo fu messo alla prova a tavola. Ad Antiochia, in Siria, Cefa mangiava con i non ebrei. Poi arrivarono degli uomini da parte di Giacomo, e Cefa smise. Paolo lo affrontò.[^41] Da una parte c'era un uomo che aveva seguito Gesù in Galilea, dall'altra uno che non lo aveva conosciuto, e discutevano di chi potesse sedersi accanto a chi. Il racconto è di Paolo, che era parte in causa, e la lettera non dice come si chiuse la lite.
+
+## In greco
+
+Paolo non era il solo, e non era stato il primo. Secondo gli Atti, Pietro fece battezzare un non ebreo, Cornelio, con la sua casa; e ad Antiochia furono esuli di Cipro e di Cirene, di cui il testo non dà i nomi, a portare per primi l'annuncio ai greci. Proprio ad Antiochia i discepoli furono chiamati per la prima volta cristiani.[^42] Gli Atti scrivono a distanza di decenni e tendono a mettere Pietro all'origine di tutto. Su Roma, però, c'è la parola di Paolo: quando scrive ai cristiani della capitale, si rivolge a una comunità che non ha fondato lui.
+
+Nemmeno l'idea era nuova. I profeti ebraici avevano atteso il giorno in cui le nazioni si sarebbero volte al Dio di Israele, e fra i testi di quell'attesa c'è il passo di Isaia che in Marco Gesù cita nel Tempio, quello della casa «per tutte le nazioni».[^43] I profeti aspettavano che a compiere l'opera fosse Dio, alla fine dei tempi. Andare a cercare le nazioni città per città era un passo ulteriore.
+
+Quanto di quel passo spetti a Paolo è materia di una disputa lunga più di un secolo. Nel 1904 il teologo tedesco William Wrede lo definì il «secondo fondatore del cristianesimo», con un'influenza più forte di quella di Gesù, «non migliore». Nel 2015 Fredriksen lo ha riportato dentro l'attesa ebraica delle nazioni che si volgono al Dio di Israele, quella dei profeti.[^44] Martin riassume lo spostamento in due frasi: Gesù predicava il regno di Dio, Paolo predica Gesù come re. Lo faceva davanti a gruppi piccoli, riuniti in case di città lungo le strade principali.
+
+Intanto il movimento cambiava lingua. Gesù parlava soprattutto aramaico; il Nuovo Testamento è tutto in greco, nella varietà comune che si usava in gran parte del Mediterraneo orientale, la *koinè*. In greco era anche la Bibbia che i primi cristiani leggevano, la Settanta, una traduzione cominciata ad Alessandria nel III secolo a.C. Della lingua di Gesù sono rimaste nel greco di Marco poche parole. Le più note sono quelle della croce, «eloi eloi lema sabachthani», «mio Dio, mio Dio, perché mi hai abbandonato».[^45]
+
+Anche i Vangeli nascono in questo ambiente, e sono scritti da credenti per credenti. White avverte che non sono biografie nel senso moderno; Fredriksen li chiama «pubblicità religiosa».[^46] Gli storici li leggono sapendolo. È il motivo per cui danno tanto peso a ciò che quei libri avrebbero avuto interesse a tacere.
+
+Nel 70 i Romani distrussero il Tempio di Gerusalemme. Da allora gli ebrei dell'impero pagarono a Roma la tassa che prima andava al santuario.[^47] Verrebbe da mettere qui la separazione fra cristiani ed ebrei, ma una data non c'è. Per Shaye Cohen fra gli ebrei e i cristiani venuti dagli altri popoli le strade non si divisero mai, perché non erano mai state unite, e all'inizio del II secolo i Romani distinguevano ormai i due gruppi. Altri studiosi, da cui Cohen dissente, sfumano la separazione fino a negarla. In quegli stessi anni un vescovo, Ignazio di Antiochia, usava già «cristianesimo» e «giudaismo» come parole opposte.[^48] Il processo fu graduale e disuguale da un luogo all'altro.
+
+Verso il 112 Plinio il Giovane, governatore della Bitinia, sulla costa del Mar Nero, scrisse all'imperatore Traiano per sapere come comportarsi con i cristiani. Riferì quello che aveva saputo interrogandoli: si riunivano prima dell'alba, in un giorno fisso, e cantavano un inno a Cristo «come a un dio». Per verificarlo aveva fatto torturare due schiave, che la comunità chiamava *ministrae*, addette al servizio. Traiano rispose che i cristiani non andavano ricercati.[^49]
+
+## Un accordo a Milano
+
+Due secoli dopo, i cristiani erano ancora una minoranza. Quanto grande, gli studiosi lo stimano da pochissimi dati: alla vigilia di Costantino fra il 2 e il 10% della popolazione dell'impero, secondo gli autori.[^50]
+
+Il primo atto di tolleranza non è di Costantino. Nell'aprile del 311 un altro imperatore, Galerio, concesse ai cristiani di esistere di nuovo e di ricostruire i loro luoghi di riunione.[^51]
+
+L'anno dopo, il 28 ottobre 312, Costantino vinse a Ponte Milvio, alle porte di Roma. Del segno divino che avrebbe preceduto la battaglia ci sono due racconti, tutti e due di autori cristiani. Lattanzio scrive pochissimi anni dopo: un sogno, la notte prima, con l'ordine di segnare gli scudi dei soldati. Eusebio di Cesarea scrive dopo la morte dell'imperatore: una croce di luce nel cielo, a mezzogiorno, con una scritta che diceva di vincere con quella. Glielo aveva raccontato Costantino in persona, assicura, e sotto giuramento.[^52] La vittoria è un fatto; il segno è tradizione, e nelle due versioni non è nemmeno lo stesso segno.
+
+L'anno seguente è quello dell'atto noto come editto di Milano. Il documento è una lettera di Licinio, l'imperatore che governava l'Oriente, affissa a Nicomedia il 13 giugno 313. Riferisce ciò che lui e Costantino avevano concordato incontrandosi a Milano. Non era un editto, dunque, e non fu emesso a Milano: due errori in tre parole.[^53] Quello che dice è più largo del nome che porta. Concede libertà di culto ai cristiani «e a tutti gli altri», e ordina di restituire ai cristiani i luoghi confiscati.
+
+Nel 325 Costantino convocò a Nicea i vescovi, più di 250 secondo Eusebio. Condannarono Ario e le sue dottrine, e fissarono una data comune per la Pasqua. I libri della Bibbia non erano fra le decisioni: nei canoni e nella lettera del concilio non ce n'è un elenco. I ventisette libri del Nuovo Testamento, gli stessi di oggi, sono elencati in una lettera che Atanasio, vescovo di Alessandria, scrisse nel 367, più di tre secoli dopo la morte di Gesù.[^54] Anche quello era l'elenco di un vescovo, non una legge per tutti.
+
+Quanto contò Costantino per il numero dei cristiani? Meno di quanto si direbbe, secondo lo storico Bart Ehrman e secondo un modello matematico che ne riprende le stime. La crescita era già in corso, e al suo ritmo i cristiani sarebbero arrivati a circa metà dell'impero nel 400 anche senza di lui.[^55] È un calcolo costruito su pochi punti, e riguarda il numero dei cristiani. Che cosa potessero fare loro e gli altri per legge lo stabilirono gli imperatori.
+
+Il 27 febbraio 380 Graziano, Valentiniano II e Teodosio firmarono una legge rivolta al popolo di Costantinopoli. Vuole che tutti i popoli seguano la fede nella Trinità, quella professata da Damaso, vescovo di Roma, e da Pietro, vescovo di Alessandria. Chi non la segue è «demente e insensato», ed eretico.[^56] La legge sceglie un cristianesimo fra gli altri. I culti antichi, in quel testo, non sono nominati.
+
+Per quelli ci vollero altri undici anni. Il 24 febbraio 391 una legge proibì i sacrifici e le visite ai templi. L'8 novembre 392 un'altra entrò nelle case: vietò l'incenso, i lumi e le ghirlande offerti ai Lari e ai Penati, le divinità domestiche, e trattò il sacrificio come lesa maestà.[^57] Sono testi che dicono che cosa voleva l'imperatore; quanto fossero obbediti, famiglia per famiglia, è difficile saperlo.
+
+## L'imputazione
+
+Nel racconto di Matteo, scritto verso l'80-90, ci sono due particolari che gli altri tre Vangeli non hanno. Pilato si lava le mani davanti alla folla. E la folla risponde: «Il suo sangue ricada su di noi e sui nostri figli».[^58] È il testo di un solo evangelista, su un processo a cui nessun discepolo aveva assistito.
+
+Verso il 160-170 un autore cristiano, Melitone di Sardi, scrisse un testo sulla Pasqua, il *Peri Pascha*. Vi si legge: «Dio è stato assassinato; il re d'Israele è stato messo a morte da una mano destra israelita». È fra le prime formulazioni dell'accusa di deicidio, l'accusa agli ebrei di avere ucciso Dio.[^59]
+
+Il 28 ottobre 1965 il Concilio Vaticano II promulgò una dichiarazione che comincia con le parole *Nostra aetate*. È un testo della Chiesa cattolica, e vale per la Chiesa cattolica. Al numero 4 parla degli ebrei e della morte di Gesù. Dice che quanto fu commesso nella passione «non può essere imputato né indistintamente a tutti gli Ebrei allora viventi, né agli Ebrei del nostro tempo».[^60]
+
+## Cronologia
+
+- **6-4 a.C. circa** Nascita di Gesù (stima).
+- **26-36 o inizio 37** Ponzio Pilato governa la Giudea.
+- **30 o 33** Crocifissione a Gerusalemme.
+- **Fine degli anni 40** Accordo di Gerusalemme fra Paolo e «le colonne» (ricostruzione).
+- **50-58 circa** Lettere di Paolo, dalla prima ai Tessalonicesi a Romani.
+- **62** Lapidazione di Giacomo, fratello di Gesù.
+- **70** I Romani distruggono il Tempio. Intorno a questa data, il Vangelo di Marco.
+- **80-100 circa** Vangeli di Matteo, di Luca e di Giovanni.
+- **93-94 circa** *Antichità giudaiche* di Flavio Giuseppe.
+- **112 circa** Lettera di Plinio a Traiano sui cristiani.
+- **116 circa** *Annali* di Tacito.
+- **311** Galerio concede la tolleranza ai cristiani.
+- **313** Lettera di Licinio sull'accordo di Milano.
+- **325** Concilio di Nicea.
+- **367** Elenco dei ventisette libri del Nuovo Testamento in Atanasio.
+- **380** Legge di Graziano, Valentiniano II e Teodosio sulla fede trinitaria.
+- **391-392** Divieto dei culti pagani.
+- **1965** Dichiarazione *Nostra aetate*.
+
+[^1]: Tacito, *Annali* XV.44: «Tiberio imperitante per procuratorem Pontium Pilatum supplicio adfectus»; «exitiabilis superstitio». Le rese italiane dei testi antichi e degli studiosi stranieri sono nostre, salvo indicazione diversa. Per gli *Annali* si trova anche la data del 109.
+
+[^2]: Pew Research Center, *How the Global Religious Landscape Changed from 2010 to 2020*, 9 giugno 2025. Le cifre sono stime di chi si dichiara cristiano. Nel 2010 erano 2,15 miliardi, il 30,6%.
+
+[^3]: *L'Année épigraphique* 1963, 104; *Epigraphische Datenbank Heidelberg*, HD004074. Le parentesi quadre indicano le lettere perdute e integrate dagli studiosi. La prima riga, mutila, nomina un *Tiberieum*. La pietra è oggi all'Israel Museum. Le date del governo di Pilato si calcolano da Giuseppe, *Antichità giudaiche* XVIII.88-89, e dalla morte di Tiberio, il 16 marzo 37.
+
+[^4]: Giuseppe, *Antichità giudaiche* XX.200. I due governatori sono Festo e Albino. Pochi studiosi contestano l'autenticità del passo.
+
+[^5]: Giuseppe, *Antichità giudaiche* XVIII.63-64, il cosiddetto *Testimonium Flavianum*. Ken Olson, «A Eusebian Reading of the *Testimonium Flavianum*» (2013), lo attribuisce per intero a Eusebio di Cesarea, e ammette di andare contro la maggioranza; T. C. Schmidt, *Josephus and Jesus* (Oxford 2025), ne difende l'autenticità.
+
+[^6]: Crossan («as sure as anything historical can ever be») e James D. G. Dunn, *Jesus Remembered* (2003), p. 339, sono citati nella voce «Historical Jesus» di Wikipedia in inglese. Sull'esistenza di Gesù, Dale B. Martin, «The Historical Jesus», Open Yale Courses, 2009, lezione 13. Per la croce in Paolo: 1 Corinzi 1,23 e 2,2; Galati 3,1.
+
+[^7]: Giuseppe, *Antichità giudaiche* XVII.295; *Guerra giudaica* II.75.
+
+[^8]: Giv'at ha-Mivtar, Gerusalemme. Il reperto fu riesaminato da Zias e Sekeles nel 1985.
+
+[^9]: Marco 15,26-27; Giovanni 19,19-22. Martin 2009, lezione 13; L. Michael White, intervista in *From Jesus to Christ. The First Christians*, PBS Frontline, 1998. Le date dei Vangeli si ricavano da indizi interni e dai rapporti fra i testi: nessuno dei quattro ne porta una.
+
+[^10]: Martin 2009, lezione 13 («probably none of it rises to the level of history»); White, PBS Frontline 1998; sui poteri dei sommi sacerdoti, Paula Fredriksen, «Arms and The Man», *Journal for the Study of the New Testament* 37.3 (2015), pp. 317-319.
+
+[^11]: Filone, *Legatio ad Gaium* 299-305; Giuseppe, *Antichità giudaiche* XVIII.55-62.
+
+[^12]: Marco 14,12; Giovanni 18,28 e 19,14. I giorni più plausibili sono il 7 aprile 30 e il 3 aprile 33. Colin J. Humphreys e W. G. Waddington, «The Date of the Crucifixion» (1985), preferiscono il secondo; il loro calcolo assume la cronologia di Giovanni.
+
+[^13]: Giuseppe, *Antichità giudaiche* XV.380; Shaye J. D. Cohen, PBS Frontline 1998.
+
+[^14]: Giuseppe, *Guerra giudaica* V.193-194.
+
+[^15]: Mishnah, *Shekalim* 1,3 e *Bekhorot* 8,7. Le date, il 15 e il 25 del mese di Adar, riguardano la raccolta annuale e precedono la Pasqua, che cade a metà del mese di Nisan.
+
+[^16]: Giuseppe, *Guerra giudaica* VI.420-427, con 256.500 animali sacrificati. In II.280 le persone sono tre milioni.
+
+[^17]: Marco 11,11 e 11,15-18; Matteo 21,12-13; Luca 19,45-46; Giovanni 2,13-20. Il passo di Isaia è 56,7.
+
+[^18]: Secondo l'ipotesi più diffusa, Matteo e Luca usarono anche una raccolta di detti oggi perduta, che gli studiosi chiamano Q, dal tedesco *Quelle*, «fonte». Non ne è mai stata trovata una copia, e alcuni studiosi ne fanno a meno. Per la datazione di Matteo e Luca la forbice più larga va dal 75 al 95.
+
+[^19]: E. P. Sanders, *Jesus and Judaism* (1985), letto in estratti («the crucial act which led to his execution»); Helen K. Bond, «E. P. Sanders and the Historical Jesus», *Ancient Jew Review*, 13 marzo 2024; Martin 2009, lezione 13; Crossan, PBS Frontline 1998.
+
+[^20]: Fredriksen 2015, «Arms and The Man», pp. 317-319; la tesi sulla folla è in *Jesus of Nazareth, King of the Jews* (1999), letto in riassunto.
+
+[^21]: Marco 1,9-11; Matteo 3,13-15; Martin 2009, lezione 13.
+
+[^22]: Giovanni 3,22 e 4,1-2. La notizia è soltanto in questo Vangelo.
+
+[^23]: Giuseppe, *Antichità giudaiche* XVIII.116-119. Marco, nel capitolo 6, dà dell'uccisione un motivo diverso.
+
+[^24]: Ken Dark, «The Archaeology of Nazareth in the Early First Century», *Bible and Interpretation*, luglio 2020. L'abitato antico è sotto la città moderna, e se ne conosce una piccola parte. Per Marco su Gesù e la sua famiglia: 1,9 e 6,3.
+
+[^25]: Matteo 2,1; Luca 2,1-2; Giuseppe, *Antichità giudaiche* XVIII.1-4; Martin 2009, lezione 13. Anche Luca, in 1,5, pone sotto Erode l'annuncio della nascita di Giovanni; alcuni studiosi tentano ancora di armonizzare il censimento. La stima della nascita si appoggia anche a Luca 3,1 e 3,23, dove Gesù ha «circa trent'anni» intorno al quindicesimo anno di Tiberio.
+
+[^26]: La sinagoga di Magdala è stata scavata dal 2009, e conserva una pietra scolpita con una menorah. La barca misura circa 8,2 metri per 2,3 ed è datata fra il I secolo a.C. e il I d.C. Tiberiade è in Giovanni 6,1, 6,23 e 21,1.
+
+[^27]: 1 Corinzi 15,5; Marco 3,16-19 e 15,40-41; Luca 6,13-16 e 8,1-3. Crossan nega che sia stato Gesù a istituire i Dodici.
+
+[^28]: Marco 1,14-15; Luca 11,2; Mark Allan Powell, «Jesus», *Bible Odyssey*, Society of Biblical Literature, 2016.
+
+[^29]: Bond 2024; Martin 2009, lezione 13; Crossan, PBS Frontline 1998 («a very caustic criticism of the Roman Empire»).
+
+[^30]: Marco 9,1, e anche 13,30; 1 Tessalonicesi 4,13-18; Dale B. Martin, «Paul as Missionary», Open Yale Courses, 2009, lezione 14.
+
+[^31]: Matteo 10,5-6, e anche 15,24; l'ordine del risorto è in 28,19.
+
+[^32]: Talmud babilonese, *Shabbat* 31a; Matteo 7,12.
+
+[^33]: Martin 2009, lezione 13. Il gesto di scrivere per terra, in Giovanni 8,6-8, è in un brano che l'edizione critica qui seguita, *The Greek New Testament: SBL Edition* (2010), non stampa nel testo principale.
+
+[^34]: Martin 2009, lezione 13 («never saw himself as the founder of Christianity»); per Sanders, William Horbury, «Ed Sanders», *Biographical Memoirs of Fellows of the British Academy* 23, pp. 398 e 425. Matteo, in 16,18 e 18,17, mette in bocca a Gesù la parola «chiesa».
+
+[^35]: Giuseppe, *Antichità giudaiche* XVIII.116-119, XX.97-98 e XX.169-172; Atti 19,1-7.
+
+[^36]: Romani, 1 e 2 Corinzi, Galati, Filippesi, 1 Tessalonicesi e Filemone. Galati si colloca fra il 48 e il 55, la prima ai Corinzi intorno al 56, Romani fra il 56 e il 58. Per la vita di Paolo: Filippesi 3,5-6; Galati 1,13-16; 1 Corinzi 15,8. Il nome Saulo, il maestro Gamaliele e la cittadinanza romana vengono soltanto dagli Atti degli Apostoli.
+
+[^37]: Galati 1,18-19 e 4,4; Romani 1,3; 1 Corinzi 7,10, 9,5 e 11,23-25.
+
+[^38]: 1 Corinzi 15,3-8. La frase di Martin è nella lezione 13.
+
+[^39]: Galati 2,1-10. La data, di solito fra il 48 e il 50, si calcola a ritroso dal soggiorno di Paolo a Corinto, ancorato al proconsole Gallione (Atti 18,12), che un'iscrizione di Delfi del 52 nomina.
+
+[^40]: Atti 15,1-29; Galati 2,6. William Wrede, *Paul* (trad. ingl. 1908), pp. 67-68, parla di «contraddizioni inconciliabili».
+
+[^41]: Galati 2,11-14.
+
+[^42]: Atti 10,44-48 e 11,19-26; Romani 15,20-24.
+
+[^43]: Isaia 2,2-4 e 56,6-7; Zaccaria 8,20-23; Marco 11,17.
+
+[^44]: Wrede, *Paul*, pp. 179-180; Paula Fredriksen, «Why Should a "Law-Free" Mission Mean a "Law-Free" Apostle?», *Journal of Biblical Literature* 134 (2015), pp. 637-650; Martin 2009, lezione 14.
+
+[^45]: Marco 15,34. La Settanta cominciò dal Pentateuco, e la traduzione attraversò più generazioni.
+
+[^46]: PBS Frontline 1998 («religious advertisements»). Molti studiosi accostano comunque i Vangeli alle biografie antiche.
+
+[^47]: Giuseppe, *Guerra giudaica* VI.249-266. La tassa è il *fiscus judaicus*.
+
+[^48]: Shaye J. D. Cohen, «The Ways that Parted» (2013), che discute la raccolta *The Ways that Never Parted* di Becker e Reed e i lavori di Daniel Boyarin; Ignazio, *Lettera ai Magnesii* 10.
+
+[^49]: Plinio il Giovane, *Epistole* X.96 («carmenque Christo quasi deo») e X.97 («conquirendi non sunt»).
+
+[^50]: Le stime, riportate da Jorge C. Lucero, «Subexponential Growth of Early Christianity» (arXiv, 2021), e da Tim O'Neill nella recensione a Bart D. Ehrman, *The Triumph of Christianity* (2018): Stark circa il 10% nel 300, Ehrman fra il 3,5 e il 5%, Harnack fra il 7 e il 10%, MacMullen fra il 2 e il 5%.
+
+[^51]: Lattanzio, *De mortibus persecutorum* 34-35. Il testo fu affisso a Nicomedia il 30 aprile.
+
+[^52]: Lattanzio, *De mortibus persecutorum* 44, del 313-315 circa; Eusebio, *Vita di Costantino* I.28-31, del 337-339 circa.
+
+[^53]: Lattanzio, *De mortibus persecutorum* 48. La correzione è di T. D. Barnes, riferita da Peter J. Leithart, «Turning Point», *First Things*, 3 aprile 2013. Per David Potter, citato nello stesso articolo, il documento segna comunque l'inizio ufficiale di una nuova epoca nei rapporti fra Chiesa e Stato.
+
+[^54]: Eusebio, *Vita di Costantino* III.6-9 e 18; canoni e lettera sinodale di Nicea; Atanasio, *Lettera festale* 39. Il numero dei vescovi varia nelle fonti.
+
+[^55]: Lucero 2021, che riprende Ehrman 2018; il ritmo è di circa il 25% per decennio.
+
+[^56]: *Codex Theodosianus* XVI.1.2, il cosiddetto editto di Tessalonica: «dementes vesanosque».
+
+[^57]: *Codex Theodosianus* XVI.10.10 e XVI.10.12.
+
+[^58]: Matteo 27,24-25. Le scene parallele, senza i due particolari, sono in Marco 15,6-15, Luca 23,13-25 e Giovanni 18,38-19,16.
+
+[^59]: *Peri Pascha* 96, citato da Lynn Cohick, «Melito of Sardis's *Peri Pascha* and Its "Israel"», *Harvard Theological Review*. La studiosa discute a chi si rivolga, nel testo, la parola «Israele».
+
+[^60]: Concilio Vaticano II, dichiarazione *Nostra aetate*, 28 ottobre 1965, n. 4, testo italiano ufficiale.

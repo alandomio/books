@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "chapter": "1",
+  "phase": "editor",
+  "input_sha256": "100771eb680192eb690547c7e4eb78ee933f7de15d2c7999b95033156c7b5163",
+  "verdict": "PASS",
+  "factual_gates": {
+    "unsupported_claims": 0,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 0,
+    "misleading_attributions": 0,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 0
+  },
+  "nufs": [
+    {
+      "id": "N1",
+      "category": "factual",
+      "score": 1,
+      "note": "L'editto del 1905 è reso nel suo ordine (richiesta di Yuan Shikai e altri, ragioni della corte, riduzione già approvata, argomento dei governatori accolto con 'quanto espongono non è privo di vedute', sospensione dal 1906, 'come richiesto' per le altre proposte), fedele a C37/C49 e alla correzione del rilievo B-01. Il regolamento Yuan del 1313 ha i suoi soggetti esatti (Segretariato, Renzong, Xu Heng 'non attuato', Zhenjin correttamente qualificato come principe ereditario in nota [^8], non 'sovrano'). Il programma tocca il nome di Confucio in Lunyu, Daxue, Chunqiu e Mutamenti, tutti dichiarati come attribuzioni. Il Mingshi è citato con le sue cautele (Taizu e Liu Ji 'probabilmente', le cinque prove pratiche dieci giorni dopo, il regolamento definitivo distinto dall'impianto iniziale, i Daquan di Yongle). Zhu Xi resta distinto dagli studiosi della sua scuola ('Zhu Xi era il nome che ritornava più spesso, non l'intero programma')."
+    },
+    {
+      "id": "N2",
+      "category": "factual",
+      "score": 1,
+      "note": "Gli atti sul legame fra Confucio, templi, scuole ed esami sono datati e attribuiti correttamente: il 59 d.C. e il 246 alle rispettive sezioni del Wenxian tongkao (nota [^18]); la sequenza Tang (619-739) con i soggetti e le ragioni del 628 e del 657, senza trasformare gli ordini ripetuti del 670 in prova di esecuzione mancata; gli Yuan con rito e steli dei jinshi attribuiti alla procedura/1315 e non al regolamento del 1313; le steli di Pechino a Chen, Kung e Ma; il Goryeo del 1124 con le due prove di Xu Jing correttamente distinte (sede senza contenuto, contenuto senza sede), risolvendo l'errore del rilievo R-05/B-della seconda rilettura; il Vietnam con il Văn Miếu del 1070 descritto nel 1479 e la riserva sulla formula dei quattro associati anacronistica; Corea e Vietnam datati senza cause della fine."
+    },
+    {
+      "id": "N3",
+      "category": "factual",
+      "score": 1,
+      "note": "La sezione sull'imperatore Wu distingue la ragione dichiarata dell'editto del 124 a.C. dal movente ricostruito di Eno, con Loewe e Hunter citati per nome e posizione propria ('Il giudizio è di Eno'). Gaozu a Lu ha tre letture del sacrificio, tutte dichiarate e nessuna scelta come certa. L'apparato Qin-Han è attribuito a Eno e a Brian Lander, con il dissenso storiografico tenuto neutro (chiusura dell'unità R-06 del cricchetto)."
+    },
+    {
+      "id": "N4",
+      "category": "factual",
+      "score": 1,
+      "note": "I dati sulla vita (nascita come forbice, morte nel 479, Jiagu, sikou senza data d'inizio), sulla scuola (settanta/tremila come gruppi distinti, non fatto; impieghi individuali distinti da una politica di Stato) e sui testi (Hanshu 30, Dingzhou, Haihun con 'identificazione discussa', Lelang) portano sempre la fonte e, dove conta, la distanza dai fatti, restando dentro ciò che il registro autorizza; nessuna delle formulazioni invalidate elencate nella struttura validata (Shiji 74 che 'corregge' il 121, Dizi wen come titolo antico, 'due studiose', 'governatori' per 諸侯卿相, ecc.) compare nel testo."
+    },
+    {
+      "id": "N5",
+      "category": "understanding",
+      "score": 1,
+      "note": "La struttura retrospettiva per strati attribuisce ogni passaggio a un soggetto con nome (la corte Qing nel 1905, il Segretariato e Renzong nel 1313, Hongwu e Liu Ji per il Mingshi, le corti Tang, Wu e i suoi funzionari, Gaozu, Sima Qian, la scuola e i suoi lignaggi), senza imporre un giudizio su quanto del risultato spetti a Confucio: il capitolo chiude lasciando esplicitamente non isolabile il contributo causale della persona."
+    },
+    {
+      "id": "N6",
+      "category": "understanding",
+      "score": 1,
+      "note": "Il lettore riconosce costantemente il tipo di fonte (editto coevo, storia ufficiale compilata secoli dopo, cronaca, biografia Han, testo di scuola, testimonianza ostile, compendio di corte, manoscritto, studio moderno) grazie a una grammatica di attribuzione sistematica ('secondo Eno', 'lo Shiji dice', 'l'editto dice'); la distinzione fra ragione dichiarata (l'editto di Wu, le ragioni Tang e Yuan) e movente ricostruito (Eno su Dong) è esplicita in più punti."
+    },
+    {
+      "id": "N7",
+      "category": "understanding",
+      "score": 1,
+      "note": "Il movimento all'indietro rende visibile, dimensione per dimensione, chi ebbe l'idea (attribuzione agli Analecta), chi diffuse (gli allievi e i loro lignaggi, poi le corti), chi controllò (i raccoglitori senza nome, le corti che decisero il rango nel culto), chi trasse le conseguenze (gli apparati statali) e chi ne costruì la memoria (il biografo, le storie ufficiali), senza che il capitolo lo spieghi come metodo: non compaiono frasi sul processo di ricerca né etichette di certezza annunciate o riassunte."
+    },
+    {
+      "id": "N8",
+      "category": "narrative",
+      "score": null,
+      "note": "Il percorso all'indietro fa sentire il cambiamento del tipo di prova e di voce man mano che ci si avvicina all'uomo: dall'editto in prima persona della corte, alle storie ufficiali compilate su archivi, alla cronaca Tang contesa, allo Shiji che costruisce e giudica, alla scuola che si contende il nome, fino ai detti attribuiti e alla registrazione scarna della morte. Le contese (Tang, Han, Stati combattenti) danno al movimento delle svolte, non una discesa uniforme. Nessuna scena inventata, nessuna morale in chiusura; la chiusa su 'trasmetto e non creo' e sulla catena di chi trasmise dopo di lui paga la domanda posta in apertura ('molte mani') senza annunciare il metodo."
+    }
+  ]
+}

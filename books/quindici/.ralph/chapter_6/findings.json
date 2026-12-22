@@ -1,0 +1,191 @@
+{
+  "findings": [
+    {
+      "id": "R-01",
+      "class": "reader",
+      "claim_ids": [
+        "C06"
+      ],
+      "paragraphs": [
+        "P33",
+        "P34"
+      ],
+      "quote": "L'atto trascrive la sentenza sul primo articolo della pretesa di Fust",
+      "problem": "Nel passaggio decisivo si sovrappongono gli anticipi dichiarati, i 1.550 fiorini del giuramento e i circa 2.020 rivendicati. È facile ricordare la cifra maggiore come il debito stabilito dal tribunale e perdere la distinzione fra restituzione e interessi.",
+      "fix": "Dare per primo l'esito pratico della decisione sul punto registrato. Disporre poi le cifre secondo la loro funzione e trasferire in nota lo scarto di 50 fiorini. Preservare la distinzione fra spesa comune e spesa da restituire, la condizione posta agli interessi e il carattere parziale della sentenza."
+    },
+    {
+      "id": "R-02",
+      "class": "reader",
+      "claim_ids": [
+        "C27"
+      ],
+      "paragraphs": [
+        "P53"
+      ],
+      "quote": "Altra cosa è chiedersi se la stampa abbia favorito la Riforma",
+      "problem": "Il risultato di 52,1 punti percentuali rischia di fissarsi come una misura certa di quanto la stampa abbia causato la Riforma. La precisione della cifra pesa più della cautela finale, mentre la spiegazione di ciò da cui dipende la stima è in nota.",
+      "fix": "Mettere nel corpo una breve indicazione del passaggio dal confronto fra città alla stima causale. Segnalare quale domanda cambia quando si passa dalla presenza del torchio alla concorrenza fra stampatori e arrotondare la cifra se il decimale resta in nota. Preservare la differenza fra le due domande di ricerca e la pluralità delle cause della Riforma."
+    },
+    {
+      "id": "R-03",
+      "class": "reader",
+      "claim_ids": [
+        "C03"
+      ],
+      "paragraphs": [
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "quote": "Due soci di Strasburgo, Andreas Dritzehn e Andreas Heilmann",
+      "problem": "Il patto sui segreti incuriosisce subito. Prima di capire perché quel patto conta, il lettore deve orientarsi fra soci, testimoni, specchi e termini del verbale.",
+      "fix": "Alleggerire i capoversi che precedono il rovesciamento del conto. Tenere in primo piano la transazione e scegliere un solo dettaglio materiale delle deposizioni. Preservare i 410 fiorini, il valore commerciale del segreto e l'incertezza su che cosa si facesse con la pressa."
+    },
+    {
+      "id": "R-04",
+      "class": "reader",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C04"
+      ],
+      "paragraphs": [
+        "P08",
+        "P09",
+        "P10",
+        "P12",
+        "P13"
+      ],
+      "quote": "Veniva da Magonza.",
+      "problem": "Appena impostato il passaggio da creditore a debitore, il racconto torna alle origini e chiede di seguire una successione di date, garanzie e intermediari. A ogni atto il lettore deve ricostruire il ruolo di Gutenberg.",
+      "fix": "Ridurre le notizie anagrafiche e raggruppare gli atti secondo il ruolo di Gutenberg. Dare spazio alla rinuncia al credito del 1434 e far risaltare il salto di scala con Fust. Preservare la rara occasione in cui Gutenberg parla in prima persona e la differenza fra rispondere del debito altrui e contrarne uno proprio."
+    },
+    {
+      "id": "R-05",
+      "class": "reader",
+      "claim_ids": [
+        "C05"
+      ],
+      "paragraphs": [
+        "P14",
+        "P33"
+      ],
+      "quote": "Il contratto del 1450 non si è conservato.",
+      "problem": "La Bibbia è già stata annunciata quando compare «l'opera». Il lettore può quindi interpretare il termine come un'identificazione esplicita contenuta nell'atto e portare questa certezza fino alla sentenza.",
+      "fix": "Chiarire alla prima occorrenza che cosa designa «l'opera» nel racconto della lite e con quale grado di certezza la si può collegare alla Bibbia. Preservare le due versioni del finanziamento e la natura indiretta della conoscenza del contratto."
+    },
+    {
+      "id": "R-06",
+      "class": "reader",
+      "claim_ids": [
+        "C13"
+      ],
+      "paragraphs": [
+        "P18"
+      ],
+      "quote": "Seguiamolo nell'ordine delle operazioni.",
+      "problem": "È facile capire perché la forma abbia una larghezza regolabile. È più difficile visualizzare che cosa faccia il contropunzone e cogliere, dentro lo stesso capoverso, quale passaggio renda possibile moltiplicare i caratteri.",
+      "fix": "Scandire la sequenza dal punzone alla pagina. Rendere visibile lo spazio interno di una lettera con un esempio e accorciare l'inciso sulla composizione dell'inchiostro. Preservare l'esempio della m e della i, le colate successive dalla stessa matrice e il funzionamento congiunto degli strumenti."
+    },
+    {
+      "id": "R-07",
+      "class": "reader",
+      "claim_ids": [
+        "C14"
+      ],
+      "paragraphs": [
+        "P19"
+      ],
+      "quote": "Le lettere stampate dicono almeno come si facevano le matrici?",
+      "problem": "Il passaggio da ventuno lettere ad almeno quattro matrici è comprensibile. Resta più difficile seguire il passaggio successivo, dalle differenze osservate alla ricostruzione del metodo con cui furono costruite le matrici.",
+      "fix": "Esplicitare il passaggio inferenziale oppure limitarne il peso nel corpo. Ridurre i particolari dell'esame ottico e mantenere vicino al risultato il limite del campione. Preservare la possibilità di ottenere molte lettere da ciascuna matrice e la cautela dovuta all'esame di un microfilm di una sola pagina."
+    },
+    {
+      "id": "R-08",
+      "class": "reader",
+      "claim_ids": [
+        "C20",
+        "C25"
+      ],
+      "paragraphs": [
+        "P25"
+      ],
+      "quote": "La tecnica arrivò dall'Asia?",
+      "problem": "La domanda sulla trasmissione conduce a una risposta sulla convenienza di fondere caratteri. Il confronto fra alfabeto latino e scrittura cinese si estende poi a un generico «altrove», nel quale il lettore può includere anche il caso coreano appena incontrato.",
+      "fix": "Dare una risposta distinta alla domanda sul passaggio della tecnica. Circoscrivere il confronto fra sistemi di scrittura ai casi discussi e abbreviare la rassegna delle ipotesi sulla trasmissione. Preservare la prudenza sulle vie di trasmissione e la dimostrazione, attraverso il Jikji, che la scelta del materiale dipendeva anche dallo scopo dell'edizione."
+    },
+    {
+      "id": "R-09",
+      "class": "reader",
+      "claim_ids": [
+        "C17"
+      ],
+      "paragraphs": [
+        "P30"
+      ],
+      "quote": "La Bibbia non era l'unico stampato di Magonza in quegli anni.",
+      "problem": "Il Donatus e le lettere d'indulgenza entrano come voci di catalogo. Inoltre, l'alternativa fra una sola officina e due torchi lascia incerto se il dubbio riguardi le macchine, le officine o l'attribuzione dei lavori.",
+      "fix": "Spiegare in poche parole gli stampati che restano nel corpo e precisare quale questione sollevi ciascun esempio. Spostare in nota i particolari che servono soprattutto a distinguere le edizioni. Preservare la varietà della produzione di Magonza e il problema di assegnare gli stampati a una determinata officina."
+    },
+    {
+      "id": "R-10",
+      "class": "reader",
+      "claim_ids": [
+        "C11"
+      ],
+      "paragraphs": [
+        "P43"
+      ],
+      "quote": "Gutenberg muore nel febbraio 1468",
+      "problem": "Il ritorno ai francescani chiude la traiettoria dell'uomo con un richiamo preciso al refettorio. Nello stesso capoverso si apre subito una disputa sulla proprietà degli strumenti, che attenua quel richiamo.",
+      "fix": "Dare un capoverso distinto alla morte e alla sepoltura. Presentare poi la ricevuta per ciò che documenta e condensare in nota le due letture della provenienza degli strumenti. Preservare il ritorno ai francescani e la ricevuta come ultima traccia materiale del lavoro di Gutenberg."
+    },
+    {
+      "id": "R-11",
+      "class": "reader",
+      "claim_ids": [
+        "C21"
+      ],
+      "paragraphs": [
+        "P46"
+      ],
+      "quote": "La stampa, intanto, era già uscita da Magonza",
+      "problem": "Il ritorno di Keffer permette di seguire una persona conosciuta nel refettorio. La successione di altri tipografi, città, date e conteggi trasforma presto quell'itinerario in un elenco.",
+      "fix": "Usare Keffer come percorso principale, scegliere un secondo itinerario e chiudere con una misura della diffusione. Riunire in nota le cronologie e le stime concorrenti delle tirature complessive. Preservare la diffusione già in corso prima del sacco e il ruolo dei lavoranti nel portare altrove la pratica tipografica."
+    },
+    {
+      "id": "R-12",
+      "class": "reader",
+      "claim_ids": [
+        "C24",
+        "C26",
+        "C27"
+      ],
+      "paragraphs": [
+        "P50",
+        "P51",
+        "P52"
+      ],
+      "quote": "Secondo Dittmar, le città che adottarono la stampa",
+      "problem": "«Crebbero almeno il 60% più in fretta» lascia implicito che cosa sia cresciuto. Subito dopo si passa al Virgilio portatile e alla circolazione di Lutero, con un nuovo oggetto di attenzione a ogni capoverso.",
+      "fix": "Nominare la grandezza misurata oppure spostare la stima in nota. Organizzare il passaggio attorno a due trasformazioni percepibili dal lettore, l'accesso ai libri e la circolazione dei testi, usando Manuzio e Lutero come esempi. Preservare il legame fra concorrenza e prezzi, la materialità del libro portatile e la scala raggiunta dagli scritti di Lutero."
+    },
+    {
+      "id": "R-13",
+      "class": "reader",
+      "claim_ids": [
+        "C29"
+      ],
+      "paragraphs": [
+        "P56",
+        "P57",
+        "P58"
+      ],
+      "quote": "Nella memoria dei contemporanei il nome compare presto.",
+      "problem": "Dopo le attestazioni, la contesa con Haarlem e i monumenti di Magonza, resta chiaro come si sia costruita la fama. La domanda che ha guidato la lettura, quanto si possa assegnare a Gutenberg dentro un'opera collettiva, resta affidata al ricordo delle sezioni precedenti.",
+      "fix": "Selezionare le testimonianze che mostrano meglio come il merito venga attribuito e diviso. Usare l'ultimo capoverso per ricongiungere il pegno, la produzione dell'officina e l'attribuzione della Bibbia. Preservare la distanza fra i libri anonimi e la comparsa precoce del nome, insieme agli interessi riconoscibili nelle testimonianze."
+    }
+  ]
+}

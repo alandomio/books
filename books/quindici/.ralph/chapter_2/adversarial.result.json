@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "chapter": "2",
+  "phase": "adversarial",
+  "input_sha256": "d4f1a5b9ca062c81dc99182255005e9f83622b4998d2015fd0254bd23c0f93c8",
+  "verdict": "BLOCKING",
+  "blocking": 13,
+  "advisory": 6,
+  "findings_by_class": {
+    "manuscript_error": 0,
+    "dossier_misreading": 11,
+    "inadequate_source": 2,
+    "inaccessible_source": 1,
+    "contested_interpretation": 5
+  },
+  "sources_checked": [
+    "C01: Checked Diogenes Laertius V.1 (Loeb/Hicks 1925) and Christopher Shields (SEP, rev. Aug 25, 2020, § 1) directly for 384 BCE birth at Stagira and father Nicomachus as physician and friend of Amyntas III (also noted minor metadata slip in C01 limitations: Shields § 1 names only Aristotle's son Nicomachus 'named for Aristotle's father')",
+    "C02: Checked Christopher Shields (SEP 2020, § 1) and Diogenes Laertius V.9 (citing Apollodorus) directly for entry into Plato's Academy at ~17 (~367 BCE) and 20-year association until Plato's death in 347 BCE",
+    "C03: Checked Aristotle's Nicomachean Ethics I.6 (1096a11-30), Physics II.2 (193b22-194b15, Hardie & Gaye 1930), and Christopher Shields (SEP 2020, §§ 5, 9, 11) directly; verified Physics II.2 (193b35-194a12) makes a definitional/separability argument (flesh/bone/man vs mathematical abstractions), NOT the critique that Forms fail to explain change and efficient causality (which belongs to Metaphysics I.9 / XIII.5 and De generatione et corruptione II.9)",
+    "C04: Checked Christopher Shields (SEP 2020, § 1) and Diogenes Laertius V.9-10 (citing Apollodorus) directly; verified Shields never gives '344-343' for the two years on Lesbos and Apollodorus places arrival at Mytilene/Lesbos in the archonship of Eubulus (345/4 BCE) until Pythodotus (343/2 BCE), exposing C04/P13's internal chronological contradiction ('circa due anni ... verso il 344-343' after 3 years at Assos from 347 BCE and before Pella in 343 BCE)",
+    "C05: Checked Christopher Shields (SEP 2020, § 1) and Diogenes Laertius V.10 directly for Philip II summoning Aristotle in 343 BCE to tutor Alexander and the contested 2-3 vs up to 8 year duration",
+    "C06: Checked Christopher Shields (SEP 2020, § 1) directly for 335 BCE return to Athens, Lyceum at the public exercise area of Apollo Lykeios, Peripatetics, collective research and library until 323 BCE (metic legal status comes from Natali 2013, declared inaccessible in full)",
+    "C07: Checked Diogenes Laertius V.27 ('Constitutions of 158 Cities') and Frederic G. Kenyon, Aristotle on the Constitution of Athens (2nd ed., 1891, Cornell/Internet Archive, preface by Edward Scott dated Dec 31, 1890, BM Papyrus CXXXI) directly",
+    "C08: Checked Diogenes Laertius V.5-10, Christopher Shields (SEP 2020, § 1), and Athenaeus Deipnosophistae XV.696a-b (Loeb/Olson) directly; verified Shields names neither Eurymedon nor Demophilus and Diogenes Laertius V.5 gives them as mutually alternative accusers ('by Eurymedon the hierophant, or, according to Favorinus... by Demophilus'), contradicting C08/P27's joint 'Eurimedonte e Demofilo' (combined only in uncited Athenaeus XV.696a-b)",
+    "C09: Checked Christopher Shields (SEP 2020, § 1) and Diogenes Laertius V.1, V.5 directly for late biographical anecdotes ('sin twice against philosophy', lisp, attire)",
+    "C10: Checked Diogenes Laertius V.11-16 directly for the full text of Aristotle's will (Antipater general executor, Nicanor main guardian, Theophrastus conditional interim guardian, provisions for Herpyllis, daughter and Nicomachus, manumission of slaves, silence on library and books)",
+    "C11: Checked temporal distance of Strabo (1st c. BCE-1st c. CE), Plutarch (1st-2nd c. CE), and Diogenes Laertius (3rd c. CE) relative to Aristotle's death in 322 BCE",
+    "C12: Checked Christopher Shields (SEP 2020, § 2) and Cicero's Academica Priora (Lucullus 38.119: 'veniet flumen orationis aureum fundens Aristoteles') directly",
+    "C13: Checked Diogenes Laertius V.22-27 (445,270 lines/stichoi, ~146 titles), Christopher Shields (SEP 2020, Intro & § 2: ~200 treatises estimated in antiquity, ~31 surviving authentic works), and Immanuel Bekker's 1831 Berlin edition (vols. I-II) directly",
+    "C14: Checked Strabo's Geography XIII.1.54 (Loeb/Jones) and Plutarch's Life of Sulla 26.1-2 (Loeb/Perrin) directly; verified Strabo NEVER mentions Andronicus of Rhodes (only Tyrannion and unnamed booksellers), whereas Plutarch Sulla 26.1 introduces Andronicus and places Sulla's seizure of Apellicon's library on his return from Ephesus to Piraeus/Athens in 84 BCE (not 86 BCE, which neither source gives)",
+    "C15: Checked Coline Silvestre (Enssib 2014) verbatim via NotebookLM corpus and scholarly records on Jonathan Barnes (1997); verified Silvestre discusses Andronicus on pp. 12-13 (not p. 72) and never mentions ta meta ta physika, 'filosofia prima', or 'sapienza', while Barnes (1997) skeptically critiques the traditional Andronicus-edition thesis attributed to him in P72",
+    "C16: Checked published abstracts/summaries of Jonathan Barnes ('Roman Aristotle', 1997, pp. 1-69) and Oliver Primavesi ('Ein Blick in den Stollen von Skepsis', Philologus 151, 2007, pp. 51-77) (full paywalled texts declared inaccessible)",
+    "C17: Checked Christopher Shields (SEP 2020, § 2 and Note 4, sole source of C17) word-for-word; verified Shields § 2 and Note 4 NEVER mention Theophrastus (who appears only once in Shields, in § 1 on Lesbos) and never attribute co-writing/reworking inside the 31 authentic treatises to Lyceum students",
+    "C18: Checked Aristotle's Historia animalium IV.1 (524a), V.6 (541b), V.12 (544a, Thompson 1910), De generatione animalium I.15 (720b32-36, Platt), and taxonomic/bibliographical records for Georges Cuvier (Annales des sciences naturelles 18, 1829, pp. 147-156); verified HA IV.1 & V.6 do not name fishermen, GA I.15 explicitly REJECTS the fishermen's reproductive claim ('only for the sake of attachment, not an organ useful for generation'), Cuvier's 1829 Latin binomial is Hectocotylus octopodis (not Hectocotyle octopodis), and specimens were collected at Nice by Laurillard from pelagic Ocythoe tuberculata (after Delle Chiaje 1825)",
+    "C19: Checked Aristotle's Historia animalium V.12 (Pyrrhaean Straits) and scholarly records on D'Arcy Wentworth Thompson (1910 preface) and Armand Marie Leroi (2014)",
+    "C20: Checked Greek text and English translation of Aristotle's De generatione animalium III.10, 760b27-33 directly; confirmed literal accuracy of the observation-over-theories quote on bees",
+    "C21: Checked Aristotle's Physics IV.8 (214b12-216b21), IV.9 (216b22-217b28), and VIII.4 (254b10) in Hardie & Gaye (1930) and Bekker (1831), plus Rovelli (2014/2015, p. 3); verified IV.8 ends at 216b20-21 with 'there is no separate void' (NOT 217b20, which is the end of IV.9), and verified IV.8 215b6-10 uses explicit numerical ratios ('twice as thin... twice the time')",
+    "C22: Checked Galileo Galilei's Dialogues Concerning Two New Sciences (Crew & de Salvio 1914, Cornell/Internet Archive, First Day pp. 60-75) directly for his refutation of Physics IV.8, two-body thought experiment, buoyancy counterexample (p. 66), and finite equal fall in a vacuum (pp. 72-74)",
+    "C23: Checked Carlo Rovelli's 'Aristotle's Physics: a Physicist's Look' (arXiv:1312.4057v2, Aug 2014, full PDF) directly across Abstract and §§ I-V",
+    "C24: Checked Aristotle's Politics I.5 (1254b) and I.13 (1260a12-14, Jowett/Greek) directly for the natural slave lacking deliberative faculty and woman's deliberative faculty 'without authority' (akuron)",
+    "C25: Checked SEP entries 'Alexander of Aphrodisias' (§ 1) and David A. Lines 'Aristotelianism in the Renaissance' (2024, § 2) directly",
+    "C26: Checked CAGB / Silvia Fazzo / Marwan Rashed / Dieter Harlfinger codicological records on Vindobonensis phil. gr. 100 (J, ÖNB Vienna, mid-9th c.) and Parisinus gr. 1853 (E, BnF Paris, 10th c.)",
+    "C27: Checked scholarly records and chapter summaries of Dimitri Gutas, Greek Thought, Arabic Culture (1998, Ch. 2, pp. 53-60, 'The Translation Movement and the Question of the Bayt al-Hikma') and Graeco-Arabic translation scholarship on Hunayn ibn Ishaq vs Ishaq ibn Hunayn; verified Gutas debunks the Bayt al-Hikma translation-center myth and Ishaq ibn Hunayn (not Hunayn alone) produced the landmark Arabic Aristotle translations",
+    "C28: Checked Dag Nikolaus Hasse (SEP, rev. Dec 3, 2025, §§ 1, 3, 5.4, 6) directly for al-Farabi, Avicenna, Averroes, and circulation of Averroes Latin commentaries ~30 years after his 1198 death",
+    "C29: Checked David A. Lines (SEP 2024, §§ 2, 4.1) and Coline Silvestre (2014, pp. 12-13, 68, verbatim via NotebookLM) directly for Boethius and the logica vetus",
+    "C30: Checked Dag Nikolaus Hasse (SEP 2025, Intro & § 1) directly; verified Hasse never mentions James of Venice (only mentions the parallel Greek-Latin translation movement in the Introduction), while historical reference works confirm James of Venice's translations (Minio-Paluello studies cited generically without bibliographic details)",
+    "C31: Checked Dag Nikolaus Hasse (SEP 2025, § 1) and medieval Arabic-Latin translation scholarship directly; verified Hasse § 1 does NOT assign Aristotle's Physics, De caelo, or Posterior Analytics to Dominicus Gundisalvi, who translated no works of Aristotle (only Arabic philosophical works such as Avicenna, al-Farabi, al-Ghazali, Ibn Gabirol), whereas Gerard of Cremona alone translated those Aristotelian treatises from Arabic",
+    "C32: Checked Dag Nikolaus Hasse (SEP 2025, §§ 1 and 6) and Robert Pasnau (SEP 2022, full entry and § A4) word-for-word; verified Hasse mentions William of Moerbeke only once (§ 6, for translating Proclus in 1268 / Liber de causis) and Pasnau never mentions Moerbeke at all — neither source contains Moerbeke's dates (1215-1286), his Aristotle translations/revisions of James of Venice, or his first Latin translation of the Politics",
+    "C33: Checked primary Latin text of the 1210 Paris provincial synod in Denifle & Chatelain, Chartularium Universitatis Parisiensis, Vol. 1, no. 11, p. 70 (Internet Archive) directly",
+    "C34: Checked primary Latin text of Robert de Courçon's August 1215 statutes in Chartularium Universitatis Parisiensis, Vol. 1, no. 20, pp. 78-79, and the Univ. of Pennsylvania (1897) English translation on Fordham Internet Medieval Sourcebook directly",
+    "C35: Checked primary Latin text of Pope Gregory IX's bull Parens scientiarum (April 13, 1231) in Chartularium Universitatis Parisiensis, Vol. 1, no. 79, pp. 136-139 (specifically p. 138) directly",
+    "C36: Checked primary Latin text of the March 19, 1255 Paris Arts Faculty statutes in Chartularium Universitatis Parisiensis, Vol. 1, no. 246, pp. 277-279, and Dag Nikolaus Hasse (SEP 2025, § 1) directly",
+    "C37: Checked Robert Pasnau (SEP 2022, §§ 1.1, 1.2, A4) and Thomas Aquinas's Latin Super Boetium De Trinitate q. 2 a. 3 co. 2 (corpusthomisticum.org) directly; confirmed exact quote and 1267-1273 dating (noting Pasnau § A4 lists 11 Aristotelian entries combining De sensu and De memoria, several unfinished)",
+    "C38: Checked Robert Pasnau (SEP 2022, § 9) and Dag Nikolaus Hasse (SEP 2025, § 4.1) directly; verified Pasnau § 9 contradicts C38 on Kilwardby's title ('in Oxford, Archbishop Robert Kilwardby' — Archbishop of Canterbury, NOT 'arcivescovo di Oxford'), on unicity of substantial form and prime matter (explicitly condemned by Kilwardby at Oxford after a separate planned Paris censure was cut short, not part of Tempier's 219 articles), and on the bishop of Paris's 1325 clarification ('Two years after his canonization... though the bishop made clear that this should not be taken as an endorsement')",
+    "C39: Checked David A. Lines (SEP 2024, §§ 1, 2, 4.1, 5), Coline Silvestre (2014, p. 80 & p. 84 verbatim via NotebookLM), and primary Renaissance bibliographical records on Aldus Manutius (1495-1498) and Johann Bebel's Basel edition (1531, Erasmus & Simon Grynaeus); verified the 1495-1498 Aldine Greek edition was NOT complete (it omitted Rhetoric and Poetics, first included in a complete Greek Opera omnia in 1531), Silvestre p. 84 mentions neither Simon Grynaeus nor university teaching, and Lines § 4.1 states university teaching used original Greek only 'occasionally'",
+    "C40: Checked Coline Silvestre (Enssib 2014, pp. 10, 36-38, 66-67, 86-90) verbatim via NotebookLM corpus; confirmed Schmitt's 3,000-4,000 European Aristotelian printed publications, Lyon's 88 (1496-1549/1550) vs 125 (1550-1600) (+42%), and evolution from Averroes commentaries to humanist octavos to the 6 Lyon Conimbricenses editions (1594-1600)"
+  ],
+  "inaccessible_sources": [
+    "C01, C06: Carlo Natali, Aristotle: His Life and School (Princeton University Press, 2013) — paywalled monograph not accessible in full text, so not verified directly",
+    "C04, C18, C19: Armand Marie Leroi, The Lagoon: How Aristotle Invented Science (Bloomsbury, 2014) — paywalled monograph not accessible in full text, so not verified directly",
+    "C15, C16: Jonathan Barnes, 'Roman Aristotle' (Philosophia Togata II, Oxford University Press, 1997, pp. 1-69) and Oliver Primavesi, 'Ein Blick in den Stollen von Skepsis' (Philologus 151, 2007, pp. 51-77) — paywalled texts not accessible in full PDF (only abstracts, excerpts, and secondary citations checked), so not verified in full",
+    "C18: Original full PDFs of Georges Cuvier (Annales des sciences naturelles 18, 1829, pp. 147-156) and Japetus Steenstrup (Hectocotyldannelsen hos Octopodslægterne Argonauta og Tremoctopus, 1856) not downloaded in full (checked via WoRMS taxonomic records and historical zoology literature), so not verified in full",
+    "C19: Original Oxford 1910 prefatory note and footnote apparatus of D'Arcy Wentworth Thompson's Historia Animalium not inspected in full scan (translation text checked via MIT Classics, preface verified only via secondary summaries)",
+    "C26: Original manuscripts Vindobonensis phil. gr. 100 (J) and Parisinus gr. 1853 (E) and unspecified full articles by Silvia Fazzo (cited generically without title/year in C26) not accessible directly in full, so not verified directly",
+    "C27: Dimitri Gutas, Greek Thought, Arabic Culture (Routledge, 1998) — paywalled full monograph PDF not accessible in full text (Ch. 2 pp. 53-60 thesis verified via published chapter descriptions and academic summaries), so not verified in full",
+    "C30: Original philological articles of Lorenzo Minio-Paluello on James of Venice (cited generically without title, venue, or year in C30) not accessible directly, so not verified directly"
+  ],
+  "invalidated_claims": [
+    {
+      "claim_id": "C03",
+      "reason": "Aristotle's Physics II.2 (193b35-194a12) does not argue that Platonic Forms fail to explain change and efficient causality ('come le cose mutino né che cosa le muova'); it argues a definitional/separability point contrasting mathematical abstractions with physical entities like flesh, bone, and man (like 'snub nose'). The critique on change and efficient causality belongs to Metaphysics I.9 (991a8-19, 991b3-9) / XIII.5 and De generatione et corruptione II.9."
+    },
+    {
+      "claim_id": "C04",
+      "reason": "C04's date '(c. 344-343 a.C.)' for ~2 years on Lesbos contradicts itself (344-343 is one year, and 3 years at Assos from 347 plus 2 years at Lesbos yields 342, conflicting with Pella in 343), is absent from Shields (SEP 2020, § 1), and contradicts Apollodorus's chronology in Diogenes Laertius V.9-10 (arrival at Mytilene/Lesbos in the archonship of Eubulus, 345/4 BCE, until Pythodotus, 343/2 BCE)."
+    },
+    {
+      "claim_id": "C08",
+      "reason": "Diogenes Laertius V.5 (the sole primary source cited in C08, as Shields § 1 names neither accuser) does not report a joint prosecution by Eurymedon and Demophilus, but mutually alternative attributions ('indicted for impiety by Eurymedon the hierophant, or, according to Favorinus... by Demophilus'); the combined account (Demophilus suborned by Eurymedon) comes from uncited Athenaeus XV.696a-b."
+    },
+    {
+      "claim_id": "C14",
+      "reason": "Direct inspection of Strabo XIII.1.54 and Plutarch Sulla 26.1-2 contradicts C14 on two points: (1) Strabo XIII.1.54 never mentions Andronicus of Rhodes (only Tyrannion and unnamed booksellers), whereas Plutarch Sulla 26.1 introduces Andronicus; (2) neither source dates the seizure/transport of Apellicon's library to Rome to 86 BCE — Sulla captured Athens in March 86 BCE, seized Apellicon's library on returning from Ephesus in 84 BCE (Plutarch Sulla 26.1), and returned to Italy in 83 BCE."
+    },
+    {
+      "claim_id": "C15",
+      "reason": "Direct verbatim inspection of Coline Silvestre (2014) proves Andronicus is treated on pp. 12-13 (not p. 72) with zero mention of ta meta ta physika, 'filosofia prima', or 'sapienza'; furthermore, citing Jonathan Barnes (1997) as supporting the traditional Andronicus-edition reconstruction contradicts Barnes's own skeptical critique of that thesis (noted in C16/P30)."
+    },
+    {
+      "claim_id": "C17",
+      "reason": "Christopher Shields (SEP 2020, § 2 and Note 4 — the sole source cited in C17) never mentions Theophrastus (who appears only once in the entire article, in § 1 on Lesbos) and never claims that Theophrastus and Lyceum students reworked or co-authored inside Aristotle's 31 surviving authentic treatises."
+    },
+    {
+      "claim_id": "C18",
+      "reason": "Direct inspection of Aristotle's zoological texts and Cuvier's 1829 bibliography contradicts C18 on three points: (1) neither Historia animalium IV.1 (524a) nor V.6 (541b) names fishermen (fishermen appear in HA V.12 and GA I.15); (2) in De generatione animalium I.15 (720b32-36), Aristotle is not merely cautious — he explicitly REJECTS the fishermen's claim that the arm serves reproduction ('only for the sake of attachment, and not an organ useful for generation'); (3) Cuvier's 1829 Latin binomial is Hectocotylus octopodis (not Hectocotyle octopodis), and the detached specimens were collected at Nice by Laurillard from pelagic Ocythoe tuberculata (after Delle Chiaje 1825), biologically distinct from the attached arm of Octopus vulgaris in HA."
+    },
+    {
+      "claim_id": "C21",
+      "reason": "Direct inspection of Aristotle's Physics IV.8-IV.9 (Bekker 1831; Hardie & Gaye 1930) proves IV.8 ends at 216b21 (NOT 217b20) and the quoted closing sentence ('there is no separate void') stands at 216b20-21; 216b22-217b28 is Chapter 9 (IV.9), where 217b20 is IV.9's separate closing summary."
+    },
+    {
+      "claim_id": "C27",
+      "reason": "Dimitri Gutas (Greek Thought, Arabic Culture, 1998, Ch. 2, pp. 53-60 — the sole source of C27) explicitly refutes the myth that the Bayt al-Hikma was a Graeco-Arabic translation center (showing it was a Sasanian-style royal archive/library for Persian materials and the translation movement started under al-Mansur via decentralized elite patronage); C27 also omits Hunayn's son Ishaq ibn Hunayn (d. 910), principal Arabic translator of Aristotle's major works."
+    },
+    {
+      "claim_id": "C31",
+      "reason": "Dag Nikolaus Hasse (SEP 2025, § 1 — sole source of C31) does not attribute translations of Aristotle's Physics, De caelo, or Posterior Analytics to Dominicus Gundisalvi, and historically Gundisalvi translated no works of Aristotle at all (translating Avicenna, al-Farabi, al-Ghazali, and Ibn Gabirol), whereas Gerard of Cremona alone translated those Aristotelian treatises from Arabic."
+    },
+    {
+      "claim_id": "C38",
+      "reason": "Robert Pasnau (SEP 2022, § 9) directly contradicts C38 on two factual points: (1) Robert Kilwardby was Archbishop of Canterbury acting at Oxford ('in Oxford, Archbishop Robert Kilwardby'), NOT 'l'arcivescovo di Oxford' (a non-existent see); (2) Aquinas's unitarian theory of substantial form and conception of prime matter were NOT in Tempier's 219 Parisian articles (a separate planned Paris censure was cut short by higher authorities; it was Kilwardby at Oxford who explicitly condemned those two theses); moreover, the bishop of Paris's clarification occurred two years after canonization (1325) with the explicit caveat that it was not an endorsement."
+    },
+    {
+      "claim_id": "C39",
+      "reason": "Primary Renaissance bibliographical records contradict C39's claim that Aldus Manutius's 1495-1498 Greek edition was 'completa' (it famously omitted the Rhetoric and Poetics, printed by Aldus only in 1508 and first included in a complete Greek Opera omnia in Bebel's 1531 Basel edition by Erasmus and Simon Grynaeus); furthermore, Silvestre (2014, p. 84) mentions neither Simon Grynaeus nor university teaching, and Lines (SEP 2024, § 4.1) explicitly notes university courses used original Greek only 'occasionally'."
+    }
+  ],
+  "findings": [
+    {
+      "id": "B-01",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C14"
+      ],
+      "paragraphs": [
+        "P29",
+        "P30",
+        "P56"
+      ],
+      "quote": "Nell'86 a.C. il generale romano Silla prese Atene, si impadronì della biblioteca di Apellicone e la portò a Roma, dove ebbero accesso a quei libri il grammatico Tirannione e Andronico di Rodi.",
+      "problem": "Against Strabo, Geography XIII.1.54, and Plutarch, Life of Sulla 26.1-2: (1) Strabo XIII.1.54 NEVER mentions Andronicus of Rhodes (only Tyrannion the grammarian and unnamed booksellers); it is Plutarch (Sulla 26.1) who introduces Andronicus of Rhodes getting copies from Tyrannion and drawing up the pinakes — making P29's attribution to Strabo false and P30's claim that Plutarch tells 'la stessa vicenda... le due voci sono quasi una sola' misleading; (2) neither Strabo nor Plutarch dates the seizure or transfer of Apellicon's library to Rome to 86 BCE — Sulla captured Athens in March 86 BCE, then campaigned in Boeotia and Asia, seized Apellicon's library on returning from Ephesus to Piraeus/Athens in 84 BCE (Plutarch Sulla 26.1), and crossed back to Italy in 83 BCE, falsifying C14, P29, and P56 ('86 a.C. Silla porta a Roma la biblioteca di Apellicone (secondo Strabone)').",
+      "fix": "Correct C14 to separate Strabo XIII.1.54 (Tyrannion and unnamed booksellers, no Andronicus) from Plutarch Sulla 26.1 (which adds Andronicus of Rhodes), and distinguish Sulla's capture of Athens (86 BCE) from his seizure of Apellicon's library on returning from Asia (84 BCE) and transfer to Rome (83-82 BCE); revise P29, P30, and P56 accordingly."
+    },
+    {
+      "id": "B-02",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C21"
+      ],
+      "paragraphs": [
+        "P19",
+        "P65"
+      ],
+      "quote": "*Fisica* IV.8, 215a25-217b20; la distinzione fra moto naturale e moto violento torna in VIII.4, 254b10. La frase finale, 217b20, è resa in italiano dalla traduzione inglese di R. P. Hardie e R. K. Gaye (1930).",
+      "problem": "Against Aristotle, Physics IV.8-IV.9 (Bekker 1831; Hardie & Gaye 1930) and Rovelli (2014/2015, p. 3): (1) Physics IV.8 runs from 214b12 to 216b21, NOT 217b20, and the quoted closing sentence ('there is no separate void') stands at 216b20-21; 216b22-217b28 is Chapter 9 (IV.9), where 217b20 is IV.9's distinct closing summary (cited by Rovelli p. 3 and mistakenly grafted onto IV.8); (2) in P19, claiming Aristotle never puts the law in numbers ('Messa in cifre, che è proprio ciò che Aristotele non fa') overlooks 215b6-10 where he explicitly uses numerical proportions ('twice as thin... twice the time') with lettered magnitudes, and claiming 'nell'acqua tutto scende più adagio che nell'aria' is false because light bodies such as wood rise in water (a key point in both Aristotle De caelo IV and Galileo Two New Sciences p. 66).",
+      "fix": "Correct C21 and P65 to cite Physics IV.8 as 215a25-216b21 (or 214b12-216b21) and locate the quoted closing sentence at 216b20-21; revise P19 to specify that Aristotle lacks modern equations/measurements (rather than proportional examples) and replace 'nell'acqua tutto scende' with a heavy body sinking in water."
+    },
+    {
+      "id": "B-03",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C03"
+      ],
+      "paragraphs": [
+        "P12",
+        "P61"
+      ],
+      "quote": "Il secondo riguarda il cambiamento: le Idee, separate dalle cose, non spiegano come le cose mutino né che cosa le muova; lo argomenta nella *Fisica*.",
+      "problem": "Against Aristotle, Physics II.2 (193b35-194a12, Hardie & Gaye 1930) and Shields (SEP 2020, § 9): Physics II.2 (193b35-194a12) does NOT argue that Platonic Forms fail to explain how things change or what moves them (efficient causality). It compares the mathematician and physicist, arguing that Platonists mistakenly separate physical entities (flesh, bone, man) which—like 'snub nose'—cannot be defined without matter and motion. The critique that separate Forms fail to account for change, generation, and efficient causation belongs to Metaphysics I.9 (991a8-19, 991b3-9) / XIII.5 (1079b12-1080a8) and De generatione et corruptione II.9 (335b7-24); Shields § 9 never attributes it to Physics II.2.",
+      "fix": "Correct C03, P12, and P61 by attributing the change/efficient-cause critique of Plato's Forms to Metaphysics I.9 (991a8-19, 991b3-9) rather than Physics II.2 (or, if retaining Physics II.2 193b35-194a12, accurately state its definitional separability argument)."
+    },
+    {
+      "id": "B-04",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C17"
+      ],
+      "paragraphs": [
+        "P05"
+      ],
+      "quote": "Dentro ci hanno lavorato anche Teofrasto e gli allievi del Liceo, con un contributo che gli studiosi riconoscono ma non riescono a isolare caso per caso.",
+      "problem": "Against Christopher Shields (SEP 2020, § 2 and Note 4 — the sole source cited in C17): Shields § 2 and Note 4 NEVER mention Theophrastus (who appears only once in Shields, in § 1 on Lesbos) and never claim that Theophrastus and Lyceum students worked inside Aristotle's 31 surviving authentic treatises. Shields describes the extant works as lecture notes, reworked drafts, and in-house compilations, notes possible stitching by a later editor, and affirms that the 31 authentic works 'all contain recognizably Aristotelian doctrine'. Asserting as scholarly consensus that Theophrastus co-wrote inside Aristotle's authentic treatises conflates school redaction and pseudo-Aristotelian Peripatetic treatises in the wider Bekker corpus with co-authorship by Theophrastus.",
+      "fix": "Correct C17 to reflect Shields § 2 accurately (school lecture notes, reworked drafts, in-house compilations, later editorial stitching, plus collective Lyceum compilations and pseudo-Aristotelian Peripatetic works in the wider corpus) or cite specialized philological scholarship for specific school strata; revise P05 to remove the unsupported claim that Theophrastus worked inside the surviving authentic treatises."
+    },
+    {
+      "id": "B-05",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C18"
+      ],
+      "paragraphs": [
+        "P16",
+        "P17",
+        "P63"
+      ],
+      "quote": "Una parte di ciò che ne dice viene, per sua dichiarazione, dai pescatori, e sul modo esatto in cui il braccio agisca resta cauto.",
+      "problem": "Against Aristotle's Historia animalium IV.1 (524a), V.6 (541b), V.12 (544a), De generatione animalium I.15 (720b32-36), and Cuvier (Annales des sciences naturelles 18, 1829, pp. 147-156): (1) neither HA IV.1 nor V.6 mentions fishermen (fishermen appear in HA V.12 and GA I.15); (2) in GA I.15 (720b32-36), Aristotle is not merely 'cautious' — he explicitly REJECTS the fishermen's correct report on theoretical anatomical grounds ('is only for the sake of attachment, and it is not an organ useful for generation, for it is outside the passage in the male'); (3) Cuvier's 1829 Latin binomial is Hectocotylus octopodis (not Hectocotyle octopodis), Cuvier did not personally find it (Laurillard collected specimens at Nice from pelagic Ocythoe tuberculata / Octopus granulosus, after Delle Chiaje 1825 in Argonauta), and P17 conflates an attached Octopus vulgaris arm (HA) with an autotomized, independently moving pelagic hectocotylus (Cuvier).",
+      "fix": "Correct C18 to cite HA V.12 (544a) and GA I.15 (720b32-36, noting that Aristotle later rejected the fishermen's reproductive interpretation), fix Cuvier's Latin name to Hectocotylus octopodis, note Laurillard's collection from a pelagic octopus with a detachable arm (distinguishing it from Octopus vulgaris in HA), and revise P16, P17, and P63 accordingly."
+    },
+    {
+      "id": "B-06",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C38"
+      ],
+      "paragraphs": [
+        "P51"
+      ],
+      "quote": "Nello stesso mese, a Oxford, Robert Kilwardby condannò tesi tomiste. Soltanto dopo la canonizzazione di Tommaso, nel 1323, Parigi chiarì che le condanne non riguardavano il suo insegnamento.[^24]",
+      "problem": "Against Robert Pasnau (SEP 2022, § 9): (1) C38 fabricates the non-existent title 'l'arcivescovo di Oxford' from Pasnau's 'in Oxford, Archbishop Robert Kilwardby' — Kilwardby was Archbishop of Canterbury acting at Oxford, and P51 strips his institutional office altogether; (2) C38 erroneously puts unicity of substantial form and prime matter into Tempier's 219 Parisian articles, whereas Pasnau § 9 states a separate planned Paris censure of those two doctrines was cut short by higher authorities and it was Kilwardby at Oxford who explicitly condemned them; (3) Pasnau § 9 specifies that the bishop of Paris issued his clarification two years after Aquinas's canonization (1325, not vaguely 1323) and 'made clear that this should not be taken as an endorsement', an essential qualification omitted in C38 and P51.",
+      "fix": "Correct C38 against Pasnau § 9 (Robert Kilwardby as Archbishop of Canterbury condemning Thomist theses including unicity of substantial form and prime matter at Oxford; separate planned Paris censure halted; bishop of Paris's 1325 clarification two years after the 1323 canonization explicitly stating it was not an endorsement) and revise P51 accordingly."
+    },
+    {
+      "id": "B-07",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C27"
+      ],
+      "paragraphs": [
+        "P36"
+      ],
+      "quote": "Fra l'VIII e il X secolo, a Baghdad, nel movimento di traduzione dell'età abbaside, anche sotto il califfo al-Ma'mun (813-833), studiosi come Hunayn ibn Ishaq (809-873), un medico cristiano nestoriano, tradussero Aristotele dal greco in siriaco e in arabo. È la ricostruzione di Dimitri Gutas, che discute anche il ruolo della Casa della Sapienza, la *Bayt al-Hikma*, come centro di quel lavoro.[^19]",
+      "problem": "Against Dimitri Gutas, Greek Thought, Arabic Culture (1998, Ch. 2, pp. 53-60) and Graeco-Arabic translation scholarship: (1) C27 places the translation movement under 'al-Ma'mun, 813-833, e la Casa della Sapienza / Bayt al-Hikma' and P36 ambiguously writes that Gutas 'discute anche il ruolo della Casa della Sapienza... come centro di quel lavoro', inverting Gutas's famous thesis — Gutas (pp. 53-60) dismantles the myth that the Bayt al-Hikma was a Graeco-Arabic translation academy/center, showing it was a Sasanian-style royal archive/library for Persian materials and that the translation movement began earlier under al-Mansur via decentralized patronage; (2) singling out Hunayn ibn Ishaq alone omits his son Ishaq ibn Hunayn (d. 910), who produced the landmark Arabic translations of Aristotle's major works (whereas Hunayn mainly translated Galen and Syriac versions of Aristotle).",
+      "fix": "Correct C27 to state accurately that Gutas (1998, pp. 53-60) rejects the myth of the Bayt al-Hikma as a center of Graeco-Arabic translations (tracing the movement from al-Mansur via decentralized patronage) and include Hunayn's son Ishaq ibn Hunayn alongside Hunayn ibn Ishaq for the Arabic translations of Aristotle; revise P36 accordingly."
+    },
+    {
+      "id": "B-08",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C31"
+      ],
+      "paragraphs": [
+        "P41"
+      ],
+      "quote": "Dall'arabo, nella seconda metà del secolo, lavorarono a Toledo Gerardo da Cremona, morto nel 1187, e Domenico Gundisalvo. Tradussero in latino opere di Aristotele trasmesse in arabo, fra cui la *Fisica*, il *De caelo* e gli *Analitici posteriori*, e trattati di al-Farabi e di Avicenna.",
+      "problem": "Against Dag Nikolaus Hasse (SEP 2025, § 1 — sole source of C31) and medieval translation history: Hasse § 1 never assigns Aristotle's Physics, De caelo, or Posterior Analytics to Dominicus Gundisalvi, and historically Gundisalvi translated NO works of Aristotle at all (translating Arabic philosophical works by Avicenna, al-Farabi, al-Ghazali, and Ibn Gabirol). Gerard of Cremona alone translated Aristotle's Physics, De caelo, and Posterior Analytics from Arabic at Toledo. Merging both under the plural 'Tradussero in latino opere di Aristotele... fra cui la Fisica, il De caelo e gli Analitici posteriori' is a misleading attribution (PRD § 7).",
+      "fix": "Correct C31 (adding an adequate source for Gerard of Cremona's specific Aristotle translations) and revise P41 to attribute the Arabic-to-Latin translations of Aristotle's Physics, De caelo, and Posterior Analytics to Gerard of Cremona alone, and translations of al-Farabi and Avicenna to Gundisalvi (and Gerard for al-Farabi)."
+    },
+    {
+      "id": "B-09",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C15"
+      ],
+      "paragraphs": [
+        "P31",
+        "P72"
+      ],
+      "quote": "Il catalogo di Andronico, i *pinakes*, è perduto. La ricostruzione si legge, fra gli altri, in Barnes 1997 e in Coline Silvestre, *Les éditions d'Aristote à Lyon dans la seconde moitié du XVIe siècle*, Enssib 2014, p. 72.",
+      "problem": "Against direct verbatim verification of Coline Silvestre (2014) and against C16/P30 on Jonathan Barnes (1997): (1) Silvestre (2014) discusses Andronicus of Rhodes on pp. 12-13 — NOT p. 72 — and never mentions ta meta ta physika, 'filosofia prima', 'sapienza', or Andronicus coining the title Metaphysics; (2) citing Barnes (1997) in P72 as the authority where 'La ricostruzione si legge' directly contradicts P30/C16, since Barnes (1997) skeptically challenges the traditional reconstruction of Andronicus's canonical Roman edition and editorial role.",
+      "fix": "Correct C15 by removing the wrong locator 'Silvestre 2014, p. 72', distinguishing Barnes (1997)'s skeptical critique from the traditional reconstruction, and grounding the history of the title ta meta ta physika in specialized scholarship; revise P31 and P72 accordingly."
+    },
+    {
+      "id": "B-10",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C08"
+      ],
+      "paragraphs": [
+        "P27"
+      ],
+      "quote": "Ad Atene Eurimedonte e Demofilo promossero contro Aristotele un'accusa di empietà, *asebeia*; i particolari dell'accusa vengono da fonti tarde.",
+      "problem": "Against Diogenes Laertius V.5-10 and Christopher Shields (SEP 2020, § 1 — the only sources cited in C08): Shields § 1 names neither Eurymedon nor Demophilus, and Diogenes Laertius V.5 does NOT report a joint charge by both, instead giving them as alternative attributions ('indicted for impiety by Eurymedon the hierophant, or, according to Favorinus in his Miscellaneous History, by Demophilus'). The combined version (Demophilus prosecuting at Eurymedon's instigation) comes from uncited Athenaeus, Deipnosophistae XV.696a-b.",
+      "fix": "Correct C08 to align with its sources (stating the alternative attribution in Diogenes Laertius V.5, or adding Athenaeus XV.696a-b if reporting Demophilus acting at Eurymedon's instigation) and revise P27 accordingly."
+    },
+    {
+      "id": "B-11",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C04"
+      ],
+      "paragraphs": [
+        "P13"
+      ],
+      "quote": "Aristotele passò circa tre anni ad Asso, in Asia Minore, presso Ermia; poi circa due anni sull'isola di Lesbo, verso il 344-343, insieme a Teofrasto.",
+      "problem": "Against Christopher Shields (SEP 2020, § 1) and Apollodorus's chronology in Diogenes Laertius V.9-10: C04 and P13 introduce an internal chronological contradiction — '344-343' is one year rather than 'circa due anni', and 3 years at Assos after Plato's death (347 BCE) plus 2 years on Lesbos reaches 342 BCE, conflicting with Philip's summons to Pella in 343 BCE (P22). Shields § 1 never writes '344-343', while Diogenes Laertius V.9-10 (citing Apollodorus) dates the move to Mytilene/Lesbos to the archonship of Eubulus (345/4 BCE) until Pythodotus (343/2 BCE), i.e., ~345-343 BCE.",
+      "fix": "Correct C04 by replacing '(c. 344-343 a.C.)' with the coherent chronology c. 345-343 BCE for Lesbos (following Assos c. 347-345/4 per Apollodorus in DL V.9-10) and revise P13 accordingly."
+    },
+    {
+      "id": "B-12",
+      "class": "inadequate_source",
+      "claim_ids": [
+        "C32"
+      ],
+      "paragraphs": [
+        "P43",
+        "P76"
+      ],
+      "quote": "Poi venne Guglielmo di Moerbeke (1215-1286 circa). Tradusse o rivide direttamente dal greco quasi l'intero corpus, servendosi anche delle versioni di Giacomo da Venezia, corrette sui manoscritti greci; e per la prima volta portò in latino la *Politica*.[^20]",
+      "problem": "Against full-text verification of Dag Nikolaus Hasse (SEP 2025, §§ 1 and 6) and Robert Pasnau (SEP 2022, § A4): footnote [^20] (P76) cites only Hasse 2025 §§ 1 and 6 for P43 (and C32 cites only Hasse § 6 and Pasnau § A4), yet Hasse mentions William of Moerbeke only ONCE in the entire entry (§ 6, solely for translating Proclus's Elements of Theology in 1268 / Liber de causis, which appears in P50), and Pasnau never mentions Moerbeke at all. Neither source mentions Moerbeke's dates (1215-1286), his translation/revision of Aristotle's corpus, James of Venice, or the first Latin translation of the Politics.",
+      "fix": "Add an adequate scholarly source to C32 for William of Moerbeke's biography and Greek-to-Latin translations of Aristotle and the Politics (e.g., Bernard G. Dod in CHLMP 1982, Jozef Brams, or Aristoteles Latinus), update P76 ([^20]) on P43 to cite it, and link Hasse 2025 § 6 to P50 where it actually applies."
+    },
+    {
+      "id": "B-13",
+      "class": "inadequate_source",
+      "claim_ids": [
+        "C39"
+      ],
+      "paragraphs": [
+        "P53",
+        "P81"
+      ],
+      "quote": "Fra il 1495 e il 1498 Aldo Manuzio pubblicò un'edizione greca completa delle opere di Aristotele.[^25]",
+      "problem": "Against primary Renaissance bibliographical records, David A. Lines (SEP 2024, § 4.1), and verbatim inspection of Coline Silvestre (2014, p. 84): (1) Aldus Manutius's 1495-1498 five-volume Greek editio princeps was NOT complete — it famously omitted Aristotle's Rhetoric and Poetics (printed by Aldus only in 1508 in Rhetores Graeci, and first included in a complete Greek Opera omnia in Bebel's 1531 Basel edition by Erasmus and Simon Grynaeus); relying on Lines § 2's loose 'complete works' (the same paragraph where Lines misdates Erasmus/Grynaeus to 1516) introduces a material bibliographical error; (2) P81 ([^25]) attributes both Simon Grynaeus and university-teaching use of the 1531 edition to Silvestre (2014, p. 84), which mentions neither Grynaeus nor university teaching, while Lines § 4.1 explicitly notes that university teaching relied primarily on Latin translations and only 'occasionally through the original Greek'.",
+      "fix": "Correct C39 against primary Renaissance bibliography (stating that the 1495-1498 Aldine Greek edition excluded Rhetoric and Poetics, which entered a complete Greek Opera omnia with Erasmus and Simon Grynaeus's 1531 Basel edition; removing the false attribution of Grynaeus and university use to Silvestre p. 84; and noting with Lines § 4.1 that university instruction remained predominantly in Latin) and revise P53 and P81 accordingly."
+    }
+  ]
+}

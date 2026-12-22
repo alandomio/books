@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "chapter": "2",
+  "phase": "findings_extract",
+  "input_sha256": "45a0e1c81617d26cbc0bbe0eb07e383e7b303a2d966073ff6fce19e435ffa9ef",
+  "verdict": "DONE"
+}

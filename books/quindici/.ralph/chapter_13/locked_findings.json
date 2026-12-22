@@ -1,0 +1,161 @@
+{
+  "approved_sha": "1bab312a1a3f064e1d775628b1b631a09ae7c50aabd256e6cb348125b0679c6d",
+  "approved_words": 3823,
+  "findings": [
+    {
+      "id": "B-01",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C23"
+      ],
+      "quote": "Il 1° maggio 1915 scrisse lettere d'addio. La mattina del 2 maggio si sparò nel giardino di casa, a Dahlem, con la pistola di servizio del marito. La trovò il figlio, Hermann. Il 3 maggio Haber partì per il fronte orientale.",
+      "problem": "Against Friedrich & Hoffmann (2017, pp. 54-55, 60, reproducing ZAAC 2016) and Science History Institute ('Casualty of War', Ryan Carty 2012): (1) Haber departed for the Eastern Front on the evening of May 2, 1915 ('the same day (May 2)', confirmed by Lise Meitner's May 6, 1915 letter), NOT on May 3, falsifying both P33 and the section heading P31 ('Dal 1° al 3 maggio 1915'); (2) presenting 'Il 1° maggio 1915 scrisse lettere d'addio' as an attested primary fact contradicts Friedrich & Hoffmann (p. 55: 'there are no primary sources available, such as farewell letters') and draws on a magazine intern's dramatic opening line (which itself notes 'The letters did not survive'); Friedrich & Hoffmann (p. 54) also place the shooting during the night of May 1-2 rather than 'La mattina del 2 maggio'.",
+      "fix": "Correct C23 against Friedrich & Hoffmann (2017, pp. 54-55, 60) and revise P31 and P33: correct Haber's departure date to the evening of May 2 (updating P31's heading accordingly), place the shooting in the night between May 1 and May 2, and remove 'Il 1° maggio 1915 scrisse lettere d'addio' as an attested primary fact (or state that no farewell letters survive).",
+      "accepted_text": [
+        "## 1° e 2 maggio 1915",
+        "I fatti che le fonti attestano sono pochi e precisi. Nella notte fra il 1° e il 2 maggio si sparò nel giardino di casa, a Dahlem, con la pistola di servizio del marito. La trovò il figlio, Hermann. La sera stessa del 2 maggio Haber partì per il fronte orientale."
+      ]
+    },
+    {
+      "id": "B-02",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C23"
+      ],
+      "quote": "Bretislav Friedrich e Dieter Hoffmann, nel 2016 e nel 2017, sono tornati alle lettere coeve, di Lise Meitner, di Edith Hahn e dei familiari, e hanno concluso che quelle fonti non provano quel movente. È una tradizione tarda, di quasi ottant'anni dopo.",
+      "problem": "Against Friedrich & Hoffmann (2017, pp. 55-63 & Table 1 p. 56): (1) there are NO extant contemporary ('coeve') family letters about Clara's suicide (pp. 55, 63 explicitly note the absence of family diaries/correspondence; contemporary 1915 letters are by Edith Hahn and Lise Meitner, plus Clara's earlier 1909/Jan 1915 letters, while family recollections by Krassa, Noack, and Charlotte Haber date from 1957-1970); (2) the thesis linking Clara's suicide to chemical warfare did NOT originate 'almost eighty years later' in 1993 with von Leitner, as Friedrich & Hoffmann's Table 1 (p. 56) and pp. 55, 57 document it in Hans Krassa (1957), James Franck (1958), Morris Goran (1967), and Kurt Mendelssohn (1973); (3) Friedrich & Hoffmann's own conclusion (p. 63) does not exclude chemical warfare, attributing the suicide to a multi-causal 'catastrophic failure' including 'the death and destruction of the war itself, amplified by the perversions of chemical warfare'.",
+      "fix": "Correct C23 and revise P34 to specify the actual contemporary letters examined (Edith Hahn and Lise Meitner in May 1915, plus Clara's earlier letters, not contemporary family letters about the suicide), clarify that von Leitner (1993) crystallized a monocausal pacifist narrative already voiced in earlier testimonies/books (1950s-1970s), and accurately reflect Friedrich & Hoffmann's conclusion that contemporary sources do not support a single-cause political-protest reading while leaving chemical warfare among possible contributing factors.",
+      "accepted_text": [
+        "Perché si sia uccisa è un'altra questione, e ha una storia propria. Il legame fra il suicidio e la guerra chimica affiorò fra il 1957 e il 1973 in testimonianze e libri: quelli di Hans Krassa, James Franck, Morris Goran e Kurt Mendelssohn. Nel 1993 la biografia che le dedicò Gerit von Leitner, e poi il teatro, ne fecero una lettura compiuta: il suicidio come protesta contro la guerra chimica. Bretislav Friedrich e Dieter Hoffmann, nel 2016 e nel 2017, sono tornati alle fonti: le lettere scritte nel maggio 1915 da Edith Hahn e da Lise Meitner, e quelle che Clara aveva scritto prima, nel 1909 e nel gennaio 1915. Notano che non sono sopravvissute lettere d'addio, né diari o corrispondenze dei familiari di quei giorni, e concludono che le fonti coeve non permettono di ridurre il suicidio a quel solo movente. La guerra non la escludono. La mettono, con le perversioni della guerra chimica, accanto a una vita insoddisfacente, alle infedeltà di Haber e ai lutti per Abegg e per Sackur. Con queste fonti i motivi di Clara Immerwahr non si possono ridurre a uno, e qui non se ne propone un altro."
+      ]
+    },
+    {
+      "id": "B-03",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C17"
+      ],
+      "quote": "L'iniziativa fu di Max Bauer, dell'Alto Comando, e di Erich von Falkenhayn, e prese la forma di un comitato di cui Haber non faceva parte. Lo ricostruiscono Bretislav Friedrich e Jeremiah James, e Johnson concorda.",
+      "problem": "Against Benjamin Johnson (2022, full text & Ch. 8, pp. 66-68) and Friedrich & James (2017, p. 26): (1) Benjamin Johnson never mentions Max Bauer, Erich von Falkenhayn, a Sept 1914 committee without Haber, Neuve-Chapelle, Lodz, or Flanders, and for his brief mention of Haber proposing chlorine he cites Friedrich & James (2017) itself — making 'e Johnson concorda' in P26 (and Johnson's 'indipendente' listing in C17) false; (2) in Friedrich & James (p. 26), it was Falkenhayn himself who decided after Lodz to move from irritants to lethal chemicals ('incapacitate permanently'), and Haber — having joined Falkenhayn's committee with Emil Fischer — proposed chlorine and (bowing to ammunition shortages, though preferring shells) cylinder-cloud release; Falkenhayn's skepticism targeted cylinder-cloud deployment specifically, not lethal gas in general.",
+      "fix": "Correct C17 (remove Johnson 2022 as independent corroboration for the Sept 1914 Bauer/Falkenhayn committee; reflect Friedrich & James p. 26 accurately on Falkenhayn's decision for lethal chemicals and skepticism toward cylinder-cloud release) and revise P26 (removing 'e Johnson concorda') and P27 (stating Falkenhayn's decision to move to lethal agents and clarifying what his skepticism concerned).",
+      "accepted_text": [
+        "Nel settembre 1914, quando l'Alto Comando tedesco cominciò a cercare negli agenti chimici un'arma per la guerra di trincea, Haber non c'era. L'iniziativa fu di Max Bauer, dell'Alto Comando, e di Erich von Falkenhayn, e prese la forma di un comitato di cui Haber non faceva parte. Lo ricostruiscono Bretislav Friedrich e Jeremiah James. Gli agenti chimici, in quei mesi, non erano una novità: nell'agosto 1914 i francesi avevano usato granate con sostanze irritanti, e irritanti avevano usato i tedeschi a Neuve-Chapelle e sul fronte orientale, presso Łódź. Non erano letali, e come arma fallirono.",
+        "Dopo quel fallimento fu Falkenhayn a decidere di passare agli agenti letali, a sostanze che, con le sue parole, mettessero fuori combattimento in modo permanente. A quel fine Haber, entrato nel frattempo con Emil Fischer nel comitato di Falkenhayn, propose il cloro. Avrebbe preferito spararlo con l'artiglieria; per risparmiare munizioni propose di liberarlo aprendo bombole lungo la linea del fronte. Di quell'attacco a nube Falkenhayn, secondo Friedrich e James, era scettico. La proposta trovò sostegno nelle Fiandre, nei generali von Deimling e Ilse."
+      ]
+    },
+    {
+      "id": "B-04",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C26"
+      ],
+      "quote": "Negli anni Venti tre chimici della Degesch, Walter Heerdt, che nel 1926 ne ebbe il brevetto, Bruno Tesch e Gerhard Peters, svilupparono un prodotto successivo, lo Zyklon B, per la disinfestazione commerciale.",
+      "problem": "Against Benjamin Johnson (2022, p. 68), USHMM Holocaust Encyclopedia ('Gassing Operations', 'Auschwitz'), German Patent DE 438818, and historiography on TASCH/Degesch: (1) P53 falsely attributes the names of Heerdt, Tesch, and Peters to USHMM, which names Degesch but not those chemists, the 1926 patent, or Zyklon A; (2) Gerhard Peters (b. 1900) earned his PhD only in 1925 and joined Degesch in 1928 — six years after Walter Heerdt filed patent DE 438818 (June 20, 1922; granted Dec 27, 1926) — so Peters did not co-develop Zyklon B in the early 1920s; (3) Degesch was founded in March 1919 (out of the 1917 wartime TASCH), making 'Fra il 1917 e il 1920 ... lavorò con la Degesch' anachronistic; (4) claiming 'Né Johnson né le schede del museo dicono quale fosse la parte personale di Haber nei rapporti con la Degesch, né se Heerdt, Tesch o Peters fossero passati per il suo istituto' disguises a research gap as an archival unknown, concealing established facts (Haber chaired TASCH and initiated Degesch until 1920; Bruno Tesch worked at Haber's KWI from 1915 to March 1920 as Haber's personal assistant).",
+      "fix": "Correct C26 using proper scholarly/patent sources (removing false attribution to USHMM, fixing the 1917-1919 TASCH -> 1919 Degesch chronology, removing Gerhard Peters as a 1920s co-inventor of Zyklon B, and recording Haber's role in TASCH/Degesch up to 1920 and Bruno Tesch's 1915-1920 KWI tenure while maintaining PRD § 7's separation from the 1941 SS use) and revise P53 accordingly.",
+      "accepted_text": [
+        "Durante la guerra Haber presiedette il TASCH, il comitato tecnico per la lotta ai parassiti, attivo dal 1917 al 1919; nel marzo 1919 promosse la nascita della Degesch, e nel 1920 si ritirò dalla sua gestione. Nel dopoguerra il Kaiser-Wilhelm-Institut di Dahlem proseguì le ricerche sui cianuri, e ne venne un fumigante, lo Zyklon A. Bruno Tesch lavorò nell'istituto di Haber dal 1915 al marzo 1920, come suo assistente personale, e poi passò alla Degesch. Il prodotto successivo, lo Zyklon B, acido cianidrico liquido stabilizzato su un supporto poroso, lo sviluppò per la disinfestazione commerciale Walter Heerdt: il brevetto, assegnato alla Degesch, fu depositato nel 1922 e concesso nel 1926. Le ricerche dell'istituto e lo Zyklon A li attesta Johnson; il resto viene dal brevetto, dalle biografie di Haber scritte da Dietrich Stoltzenberg e da Margit Szöllösi-Janze e dallo studio di Peter Hayes sulla Degussa."
+      ]
+    },
+    {
+      "id": "B-05",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C02"
+      ],
+      "quote": "Fu abilitato nel 1896, divenne *extraordinarius* nel 1898 e professore ordinario intorno al 1905 secondo Johnson, nel 1906 secondo la Fondazione Nobel.",
+      "problem": "Against Benjamin Johnson (2022, Ch. 10, pp. 93, 106), Nobel Foundation (1966), and Friedrich & Hoffmann (2017, p. 50): Johnson never states that Haber became full professor (ordinarius) 'intorno al 1905'. On p. 93 Johnson reports only the 1896 Habilitation and 1898 extraordinarius post, and on p. 106 (discussing 1903) slips by calling the 1898 post 'having been made a full professor five years earlier'. Nobel Foundation (1966), Friedrich & Hoffmann (2017, p. 50), and standard biographies unanimously agree Haber became Ordinarius at Karlsruhe in 1906. C02 and P16 manufacture a nonexistent '1905' claim and a false source conflict.",
+      "fix": "Correct C02 to state Ordinarius in 1906 (removing the misread 'intorno al 1905' attribution to Johnson) and revise P16 to give 1906 cleanly.",
+      "accepted_text": [
+        "Nel 1894 arrivò alla Technische Hochschule di Karlsruhe, e vi rimase fino al 1911. Fu abilitato nel 1896, divenne *extraordinarius* nel 1898 e professore ordinario nel 1906. Il libro sulle reazioni fra gas è del 1905: gli anni di Karlsruhe sono quelli della polemica con Nernst, dei contratti con la BASF e della prova del 1909."
+      ]
+    },
+    {
+      "id": "B-06",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C22"
+      ],
+      "quote": "Letta con il suo riferimento, non è uno slogan: è il modo in cui Haber descriveva un atteggiamento che attribuiva a uno scienziato antico.",
+      "problem": "Against Friedrich & James (2017, p. 30 and note 3, mislocated as p. 29 in C22) and Friedrich & Hoffmann (2017, p. 54 and note 9): (1) the very sentence carrying note 3 on p. 30 states 'Haber not only followed his maxim \"In peace for mankind, in war for the fatherland\" personally, but applied it to his entire institute and promptly redirected its resources toward projects relevant to the war' — Haber invoked Archimedes in his 1920 text precisely as his own normative model to justify wartime mobilization; detaching note 3 to claim 'non è uno slogan: è il modo in cui Haber descriveva un atteggiamento che attribuiva a uno scienziato antico' inverts the source's meaning; (2) note 3 cites only Haber (1920), not Hoffmann (2014) (which is cited on p. 29 for war enthusiasm).",
+      "fix": "Correct C22 (fix locator to p. 30 n. 3, remove Hoffmann 2014 from note 3's citation, preserve Haber's personal adoption of the maxim via Archimedes's example) and revise P42 to remove the erroneous Hoffmann attribution and state accurately that Haber invoked Archimedes as the model/justification for his own wartime commitment.",
+      "accepted_text": [
+        "A Haber si fa risalire una massima, *Im Frieden der Menschheit, im Kriege dem Vaterland*, «in pace all'umanità, in guerra alla patria». Friedrich e James scrivono che Haber la seguì in prima persona e la applicò a tutto il suo istituto, che mobilitò per la guerra; Friedrich e Hoffmann la richiamano allo stesso modo. Friedrich e James rinviano a un testo di Haber del 1920, in cui la massima si appoggia all'esempio di Archimede. Haber lo indicava come modello dello scienziato in pace e in guerra, e con quell'esempio giustificava il dovere dello scienziato di servire la patria quando c'è la guerra."
+      ]
+    },
+    {
+      "id": "B-07",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C31"
+      ],
+      "quote": "Nella lezione per il Nobel, nel 1920, Haber parlò di circa il 5% di ammoniaca e di «alcuni grammi» l'ora per ogni centimetro cubo di camera riscaldata. Sintesi più recenti scrivono circa 80 grammi l'ora, altre circa 125 millilitri. Smil e Johnson si fermano al gocciolamento continuo e alle cinque ore. Nessuna di queste rese viene dalla lettera del 3 luglio: sono ricostruzioni fatte a distanza, e quale sia quella giusta non si può decidere.",
+      "problem": "Against Fritz Haber's Nobel Lecture (1920, p. 337), Vaclav Smil (Nature 400, 1999, p. 415), Benjamin Johnson (2022, pp. 151-152), and liquid NH3 density (~0.64-0.68 g/mL): (1) ~80 g/h and ~125 mL/h of liquid ammonia are physically equivalent (125 mL × ~0.64-0.68 g/mL ≈ 80-85 g), NOT conflicting figures that 'non concordano'; (2) Haber's 1920 Nobel Lecture (p. 337) never mentions the July 2, 1909 demonstration — its ~5% and 'several grams per hour per cm3' are general 200-atm laboratory benchmarks, contradicting both P04 and P41 ('diede la sua resa della prova del 1909'); (3) asserting categorically that none of these yields appear in the July 3 letter exceeds the evidence, since only Smil's excerpted translation with an ellipsis ('continuously … All parts') was consulted; also Smil gives 'five hours' without 'dripping', while Johnson gives 'drops' and 'several hours' without 'five hours'.",
+      "fix": "Correct C31 (note that ~80 g/h and ~125 mL/h are mass/volume equivalents for liquid NH3; clarify Haber 1920 p. 337 gives general 200-atm criteria rather than a July 2, 1909 yield; restrict the silence claim to Smil's published excerpt of the July 3 letter) and revise P04 and P41 accordingly.",
+      "accepted_text": [
+        "È una lettera di lavoro, scritta a chi aveva un interesse a saperlo. Dice chi era presente per l'impresa, quanto è durata la prova, che l'apparato ha tenuto e che si può rifare. Nel passo pubblicato da Smil dice «di continuo», non quanto; della lettera, però, qui si conosce solo quel passo, e il passo ha un taglio. Le cifre di resa che circolano vengono da altrove. Nella lezione per il Nobel, nel 1920, Haber parlò di circa il 5% di ammoniaca e di «alcuni grammi» l'ora per ogni centimetro cubo di camera riscaldata, ma come risultati generali ottenuti a 200 atmosfere, non come resa della prova del 2 luglio. Alcune sintesi più recenti scrivono circa 80 grammi l'ora, altre circa 125 millilitri: per l'ammoniaca liquida sono la stessa quantità, data in peso o in volume. Smil riferisce le cinque ore di produzione continua, Johnson le gocce di liquido per diverse ore; nessuno dei due dà per quel giorno una cifra oraria.",
+        "Nel novembre 1919 Haber ricevette il Nobel per la chimica del 1918, per la sintesi dell'ammoniaca. La scelta suscitò costernazione e le proteste di scienziati francesi e britannici, e ne seguì un isolamento accademico all'estero che durò a lungo. Haber tenne la sua lezione Nobel il 2 giugno 1920: è quella in cui ricordò il tentativo di Le Chatelier."
+      ]
+    },
+    {
+      "id": "B-08",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C16"
+      ],
+      "quote": "Per la sola agricoltura i danni, fra 20 e 150 miliardi, superano i benefici diretti, fra 10 e 100 miliardi.",
+      "problem": "Against C16 ('contro', not 'superano') and Sutton & van Grinsven (2011, European Nitrogen Assessment, Summary for Policy Makers, Main messages & § 6 ¶¶ 51-52): (1) two overlapping uncertainty ranges [20, 150] and [10, 100] cannot mathematically support the flat claim that the first exceeds ('superano') the second; (2) in Sutton & van Grinsven (2011), 'outweigh' is used exclusively in the Main messages to compare OVERALL EU-27 Nr environmental costs across all sectors (€70-320B/yr) against agricultural direct benefits; for agriculture alone (§ 6 ¶ 52), the source explicitly writes only that agricultural Nr damage (€20-150B/yr) 'can be compared with a benefit of N-fertilizer for farmers of €10-€100 billion per year, with considerable uncertainty'.",
+      "fix": "Revise P50 to state accurately that overall EU-27 Nr damage costs (€70-320B/yr) outweigh agricultural direct benefits (€10-100B/yr), while for agriculture alone estimated damages (€20-150B/yr) are compared with direct N-fertilizer benefits to farmers (€10-100B/yr) across wide overlapping ranges.",
+      "accepted_text": [
+        "L'azoto di sintesi ha anche un costo, e c'è chi l'ha stimato. Mark Sutton e Hans van Grinsven, nella sintesi per i decisori dell'European Nitrogen Assessment del 2011, scrivono che l'attività umana nel suo insieme ha più che raddoppiato la fissazione globale di azoto reattivo. Per l'Unione europea a 27 stimano i danni ambientali e sanitari di tutte le perdite di azoto reattivo, in ogni settore, fra 70 e 320 miliardi di euro l'anno, e scrivono che superano i benefici economici diretti dell'azoto in agricoltura, fra 10 e 100 miliardi. Per la sola agricoltura stimano i danni fra 20 e 150 miliardi l'anno e li mettono a confronto con quei benefici, con margini d'incertezza ampi e in buona parte sovrapposti. Sono cifre europee e del 2011, e il raddoppio della fissazione non è opera di un solo processo."
+      ]
+    },
+    {
+      "id": "B-09",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C06"
+      ],
+      "quote": "Nel 1901 Henry Le Chatelier si spinse fino a 100 bar e 600 °C, su ferro; un'esplosione distrusse l'apparato. Il brevetto francese che ne ricavò nel 1903 poggiava su dati sbagliati. Lo ricordò Haber stesso, nella lezione per il Nobel.",
+      "problem": "Against Fritz Haber's Nobel Lecture (June 2, 1920, p. 339) and Benjamin Johnson (2022, Ch. 9, p. 80): placing 'Lo ricordò Haber stesso, nella lezione per il Nobel' directly after those details falsely attributes to Haber specifics he never stated. In his 1920 Nobel Lecture (p. 339), Haber wrote only that by 1901 Le Chatelier had considered temperature and pressure, abandoned the matter after failure of first attempts, and published his deliberations in an obscure French patent under a foreign name. The 100 bar, 600 °C, iron catalyst, explosion, 1903 date, and 'erroneous' results come solely from Johnson (2022, p. 80).",
+      "fix": "Revise P08 to separate Johnson's technical reconstruction from what Haber actually recalled in his 1920 Nobel Lecture (Le Chatelier's 1901 work, abandonment after failed attempts, and obscure French patent under a foreign name).",
+      "accepted_text": [
+        "Altri ci avevano già provato per la strada che poi fu quella di Haber, la sintesi diretta dell'ammoniaca. Nel 1901 Henry Le Chatelier si spinse fino a 100 bar e 600 °C, su ferro; un'esplosione distrusse l'apparato, e il brevetto francese che ne ricavò nel 1903 poggiava su dati sbagliati. Questi particolari li ricostruisce Johnson. Haber, nella lezione per il Nobel, ne disse meno: che già nel 1901 Le Chatelier aveva considerato gli effetti della temperatura e della pressione, che dopo l'insuccesso dei primi tentativi aveva lasciato perdere, e che aveva affidato le sue considerazioni a un oscuro brevetto francese, preso sotto un nome straniero."
+      ]
+    },
+    {
+      "id": "B-10",
+      "class": "inadequate_source",
+      "claim_ids": [
+        "C30"
+      ],
+      "quote": "Nello stesso 1935 Hermann Haber, il figlio, emigrò negli Stati Uniti.",
+      "problem": "Relying solely on unreferenced tertiary web summaries (Encyclopedia.pub / JewishGen), C30 and P57 introduce a six-year chronological error and build a spurious narrative link ('Nello stesso 1935...') to P56's Jan 1935 ceremony. Hermann Haber did NOT emigrate to the United States in 1935: he lived in France through the 1930s and only escaped occupied France via Marseille and the Caribbean to immigrate to the United States in 1941 (before his suicide in Watertown, NY, in Nov 1946).",
+      "fix": "Correct C30 against authoritative Haber biographies (replacing 1935 with Hermann Haber's stay in France and 1941 emigration to the United States) and revise P57 to remove 'Nello stesso 1935'.",
+      "accepted_text": [
+        "Hermann Haber, il figlio, visse in Francia negli anni Trenta. Dopo l'occupazione tedesca fuggì, passando per Marsiglia e per i Caraibi, e nel 1941 arrivò negli Stati Uniti. Secondo le schede di Yad Vashem e quelle genealogiche, discendenti della famiglia allargata di Haber morirono nella Shoah: fra loro Hildegard, figlia della sorellastra Frieda Glücksmann, ad Auschwitz, e Dieter Freyhahn, figlio della sorellastra Else, a Dachau. Hermann si tolse la vita nel novembre 1946, a Watertown, nello Stato di New York."
+      ]
+    },
+    {
+      "id": "B-11",
+      "class": "inadequate_source",
+      "claim_ids": [
+        "C13"
+      ],
+      "quote": "Lo Stato strinse allora con Bosch un accordo noto come *Salpeterversprechen*, la promessa del salnitro: prestiti statali per 35 milioni di marchi. Ne nacque un secondo impianto, a Leuna, presso Merseburg.",
+      "problem": "C13 relies on an unverified generic tertiary citation ('Archivi storici su Salpeterversprechen e Leunawerke', with no author, title, or URL) for the Salpeterversprechen and 35M-mark loan, neither of which appears in C13's two scholarly sources (Johnson 2022; Friedrich & James 2017). From this inadequate base, P37 conflates two separate wartime phases: the late-1914/early-1915 Salpeterversprechen (35M marks initial loan) financed the wartime conversion and expansion of the existing Oppau plant for synthetic nitrates, whereas the second plant at Leuna (construction May 1916, production April 1917) arose from a separate, larger 1916 agreement when Oppau proved insufficient and vulnerable to French air raids.",
+      "fix": "Ground C13 in an adequate scholarly history of BASF/WWI nitrates and revise P37 to distinguish the 1914-1915 Salpeterversprechen (expanding Oppau for synthetic nitrates) from the subsequent 1916 decision to build the second plant at Leuna.",
+      "accepted_text": [
+        "L'azoto, prima di tutto. Nel 1914 il blocco navale britannico tagliò fuori la Germania dal salnitro cileno. Fra la fine del 1914 e l'inizio del 1915 lo Stato strinse con Bosch un accordo noto come *Salpeterversprechen*, la promessa del salnitro: prestiti statali iniziali per 35 milioni di marchi e garanzie d'acquisto, perché l'impianto di Oppau fosse convertito e ingrandito per produrre nitrati. Oppau non bastava, ed era esposto ai bombardamenti aerei francesi. Con un nuovo accordo, nel 1916, lo Stato finanziò un secondo impianto, a Leuna, presso Merseburg: il cantiere si aprì nel maggio 1916, la produzione cominciò nell'aprile 1917. Nel 1917 e nel 1918 il processo Haber-Bosch dava 105.000 tonnellate di azoto l'anno, circa il 40% di tutto l'azoto tedesco. L'ammoniaca di sintesi serviva ai nitrati, e i nitrati agli esplosivi. La promessa del salnitro fu stretta da Bosch."
+      ]
+    }
+  ],
+  "invalidated_claims": [
+    "C02",
+    "C17",
+    "C22",
+    "C23",
+    "C26",
+    "C30",
+    "C31"
+  ]
+}

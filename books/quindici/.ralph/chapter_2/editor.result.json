@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "chapter": "2",
+  "phase": "editor",
+  "input_sha256": "c37c70ec625bd6cbdcb1284ca5e4e8da1b20d3bf572b6335599564537d473196",
+  "verdict": "PASS",
+  "factual_gates": {
+    "unsupported_claims": 0,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 0,
+    "misleading_attributions": 0,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 0
+  },
+  "nufs": [
+    {
+      "id": "N1",
+      "category": "factual",
+      "score": 1,
+      "note": "La vita è data con date, luoghi, nomi e fonti, con la distanza temporale resa visibile: Nicomaco e Aminta III; l'Accademia 367-347; Asso e Lesbo come ricostruzione (345-343, coerente con Diogene Laerzio V.9-10 dopo la correzione del cricchetto su B-11); Pella dal 343 con la durata contesa; il ritorno del 335, il meteco, il Liceo nel ginnasio di Apollo Licio; l'accusa di Eurimedonte o, secondo Favorino, di Demofilo (corretta su B-10); Calcide e la morte nel 322; il testamento di Diogene Laerzio V.11-16; Strabone, Plutarco e Diogene Laerzio con i secoli che li separano dai fatti. Tutti i punti controllati dall'Adversarial Reviewer su questo materiale sono chiusi nel ratchet."
+    },
+    {
+      "id": "N2",
+      "category": "factual",
+      "score": 0.5,
+      "note": "Il corpus come oggetto è dato con buona parte delle cifre e dei nomi richiesti: i dialoghi perduti e il «fiume d'oro» di Cicerone (C12); circa 31 trattati e la numerazione di Bekker 1831, senza frazione della perdita (C13, in parte); le 158 costituzioni e il papiro Kenyon 1891 (C07); Scepsi come racconto di Strabone e Plutarco con le date corrette 86/84 a.C. (C14, dopo la chiusura di B-01); Andronico come ricostruzione discussa (C15, dopo B-09); il disaccordo Barnes/Primavesi (C16); le cuciture editoriali e il corpus più largo (C17, dopo B-04). Manca però un elemento che la struttura validata elenca esplicitamente per questo NUF e che `ratchet_report_2.md` (sezione «Per l'Editor e l'autore») segnala come da ripristinare prima di questo controllo: i 146 titoli e le 445.270 righe del catalogo di Diogene Laerzio non compaiono né nel corpo né nella nota [^3], che dà solo l'intervallo «fra 141 e 146 titoli» senza il conteggio di Diogene Laerzio né le righe. Non è un errore fattuale (nulla di scorretto è affermato), ma un'omissione di un dato richiesto e non facoltativo secondo il beat 1 della struttura validata."
+    },
+    {
+      "id": "N3",
+      "category": "factual",
+      "score": 1,
+      "note": "Il contenuto attribuibile ad Aristotele è dato con i luoghi del testo e corretto su tutti i punti aperti dall'Adversarial Reviewer: la critica alle Idee ora riferita a Metafisica I.9 (dopo B-03); l'ectocotile con i pescatori e Cuvier/Laurillard/Delle Chiaje/Steenstrup (dopo B-05, chiuso in tre iterazioni); la regola sulle api di GA III.10; la caduta dei gravi e il vuoto di Fisica IV.8 con le coordinate Bekker corrette (dopo B-02); la lettura di Rovelli attribuita; lo schiavo per natura e la donna «senza autorità» della Politica I, con la cornice del libro corretta sul rilievo del lettore R-10."
+    },
+    {
+      "id": "N4",
+      "category": "factual",
+      "score": 0.5,
+      "note": "La trasmissione e le istituzioni sono date con grande cura e tutti i rilievi aperti dall'Adversarial Reviewer su questo materiale sono chiusi: Alessandro di Afrodisia, i codici bizantini J ed E, Baghdad con Hunayn e Ishaq ibn Hunayn (dopo B-07), al-Farabi/Avicenna/Averroè, Boezio, Giacomo da Venezia, il solo Gerardo da Cremona per le opere di Aristotele a Toledo (dopo B-08), Moerbeke con la fonte corretta (dopo B-12), i quattro atti di Parigi 1210-1255, Tommaso e i dodici commenti, Kilwardby arcivescovo di Canterbury e il chiarimento del 1325 (dopo B-06), Manuzio e Basilea 1531 (dopo B-13), Galileo 1638. Mancano però due elementi che il NUF elenca esplicitamente e che non sono facoltativi nella struttura validata (beat 6 e beat 9): al-Ma'mun, che il claim C27 corretto include ancora come chi prosegue il movimento di traduzione dopo al-Mansur e che è assente sia dal corpo sia dalla nota [^19]; e le 3.000-4.000 pubblicazioni aristoteliche del beat 9 (C40), assenti ovunque nel testo pubblicato. Il `ratchet_report_2.md` stesso, nella sezione «Per l'Editor e l'autore», segnalava entrambe le lacune come da correggere prima di questo controllo."
+    },
+    {
+      "id": "N5",
+      "category": "understanding",
+      "score": 1,
+      "note": "Il lettore può separare ciò che viene dalle lezioni e ricerche di Aristotele, dalla formazione nell'Accademia, dalla scuola e dai pescatori, da editori/copisti/commentatori/traduttori con nome, e da sinodi/legati/papi/facoltà/vescovi; riconosce anche gli strati di scuola non isolabili (C17, corretto). Il capitolo non quantifica quanto spetti ad Aristotele."
+    },
+    {
+      "id": "N6",
+      "category": "understanding",
+      "score": 1,
+      "note": "Il lettore distingue documentato, tradizione e ricostruzione per le date, Lesbo e Pella, gli aneddoti (omessi, essendo facoltativi), Scepsi, Andronico e il titolo Metafisica, la Costituzione degli Ateniesi e la lettura di Rovelli; distingue il corpus numerato da Bekker dai libri pubblicati e perduti."
+    },
+    {
+      "id": "N7",
+      "category": "understanding",
+      "score": 1,
+      "note": "Il lettore può tenere separati il valore delle osservazioni, il peso degli errori e l'autorità ricevuta da istituzioni e commentatori, e giudicare da sé quanto l'una sia dipesa dalle altre: il capitolo, seguendo la struttura (n. 26), non conclude se l'autorità del testo abbia frenato la scienza né viceversa, e non ricava il merito dall'influenza."
+    },
+    {
+      "id": "N8",
+      "category": "understanding",
+      "score": 1,
+      "note": "Le due vie, greca e siriaco-araba, sono seguibili con i loro nomi fino alla convergenza nel latino del XII-XIII secolo; nessuna delle due è presentata come salvezza dell'altra, in linea con la correzione del mito della Bayt al-Hikma (B-07) e con l'attribuzione corretta delle traduzioni di Toledo (B-08)."
+    },
+    {
+      "id": "N9",
+      "category": "narrative",
+      "score": null,
+      "note": "Il corpus ha una sua avventura coerente con la struttura validata: appunti di scuola, un testamento muto sui libri, una cantina raccontata da altri, un ordine dato a Roma, due vie che convergono, un divieto che diventa obbligo, le stamperie, una confutazione. Il soggetto delle frasi passa dall'uomo a chi ha in mano i testi, come previsto. Nessuna scena inventata, nessuna morale in chiusura, nessuna delle cadenze dei capitoli pilota (verificato: niente catena/anelli, niente 'mani', niente attacco sull'assenza, 'lo stesso' assente dall'ultima frase, 'dunque' assente, lacuna della fonte in forma diretta come richiesto). La chiusura aggiunge, dopo la confutazione di Galileo, una frase sul limite della confutazione e sulla continuità dell'insegnamento: resta sul contenuto e sulla storia del passo confutato, senza aprire un tema nuovo né usare parole del titolo, coerente con la revisione richiesta dal lettore indipendente (R-12)."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "chapter": "3",
+  "phase": "reviewer_verify",
+  "input_sha256": "872b488418e619d1c48f440248f2d6fbcd21fcf5fd15f75de1511b0346f8ff74",
+  "mode": "VERIFY",
+  "verdict": "PASS",
+  "scores": {
+    "narrative_structure": 8,
+    "language_voice": 8,
+    "factual_accuracy": 9,
+    "reader_alignment": 8,
+    "concreteness_integrity": 8,
+    "originality_contribution": 9
+  }
+}

@@ -1,0 +1,2613 @@
+- claim_id: C01
+  claim: Tacito (Annales XV.44), raccontando l'incendio di Roma del 64 d.C., scrive che i "Chrestiani"
+    prendono nome da "Christus", "Tiberio imperitante per procuratorem Pontium Pilatum supplicio adfectus",
+    e che la "exitiabilis superstitio" riprese in Giudea, "originem eius mali", e a Roma.
+  claim_type: citazione
+  sources:
+  - ref: Tacito, Annales, libro XV, testo latino (The Latin Library); trad. Alfred John Church e William
+      Jackson Brodribb, Annals, 1876 (Internet Classics Archive)
+    type: primaria
+    temporal_proximity: circa 116 d.C., circa 85 anni dopo la morte di Gesù e circa 50 dopo il 64
+    independence: senatore romano, ostile ai cristiani; la sua fonte non è dichiarata
+    locator: XV.44
+  - ref: Wikipedia (en), "Historical Jesus", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: sezione "Josephus and Tacitus" (data circa 116; passo accettato come conferma indipendente)
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'prova più asciutta e ostile: esecuzione, prefetto, imperatore, provincia'
+  limitations: 'Tacito non dichiara da chi ha la notizia: può dipendere da ciò che dicevano i cristiani;
+    l''edizione del notebook indica come data degli Annali il 109, la sintesi consultata circa il 116.'
+  supports_hypotheses:
+  - H1
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C02
+  claim: Il passo di Tacito non contiene il nome Gesù, né la parola croce (dice "supplicio"), né l'anno,
+    né il motivo della condanna; chiama Pilato "procurator", mentre la pietra di Cesarea lo dice "[praef]ectus
+    Iudaeae".
+  claim_type: fatto
+  sources:
+  - ref: Tacito, Annales, libro XV, testo latino (The Latin Library); trad. Alfred John Church e William
+      Jackson Brodribb, Annals, 1876 (Internet Classics Archive)
+    type: primaria
+    temporal_proximity: circa 116 d.C., circa 85 anni dopo la morte di Gesù e circa 50 dopo il 64
+    independence: senatore romano, ostile ai cristiani; la sua fonte non è dichiarata
+    locator: XV.44
+  - ref: Iscrizione di Ponzio Pilato, L'Année épigraphique 1963, 104; Epigraphische Datenbank Heidelberg
+      HD004074
+    type: primaria
+    temporal_proximity: 26-36 d.C., coeva
+    independence: documento ufficiale, indipendente dalle fonti letterarie
+    locator: testo dell'iscrizione
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: misurare quanto poco dice la fonte e mostrare un titolo sbagliato corretto da una pietra
+  limitations: Il silenzio riguarda solo Annales XV.44; nel contesto il capitolo nomina le croci, ma per
+    i cristiani puniti da Nerone.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C03
+  claim: Nei manoscritti di Antichità giudaiche XVIII.63-64 (Testimonium Flavianum) Flavio Giuseppe presenta
+    Gesù come uomo saggio, condannato alla croce da Pilato su indicazione dei capi ebrei, e il testo aggiunge
+    "He was [the] Christ" e l'apparizione da vivo al terzo giorno.
+  claim_type: citazione
+  sources:
+  - ref: Flavio Giuseppe, Antiquities of the Jews, libro XVIII, trad. William Whiston, 1737 (Project Gutenberg
+      n. 2848; testo numerato su penelope.uchicago.edu)
+    type: primaria
+    temporal_proximity: circa 93-94 d.C.
+    independence: storico ebreo non cristiano, ma testo trasmesso da copisti cristiani
+    locator: XVIII.3.3 (§§ 63-64)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: seconda fonte non cristiana, da citare solo con lo stato del testo
+  limitations: È documentato che i manoscritti riportano questo testo, non che Giuseppe l'abbia scritto
+    così.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C04
+  claim: La maggioranza degli studiosi ritiene il Testimonium Flavianum autentico nel nucleo e ritoccato
+    da mano cristiana; Ken Olson (2013) lo attribuisce per intero a Eusebio, ammettendo di andare contro
+    la maggioranza; T. C. Schmidt (2025) ne difende invece l'autenticità.
+  claim_type: interpretazione
+  sources:
+  - ref: Wikipedia (en), "Josephus on Jesus", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: sezioni "Three perspectives on authenticity" e "Arguments for presence of Christian interpolations"
+  - ref: 'Ken Olson, "A Eusebian Reading of the Testimonium Flavianum", in Eusebius of Caesarea: Tradition
+      and Innovations, Center for Hellenic Studies, Harvard, 2013'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: tesi minoritaria dichiarata
+    locator: conclusione ("I do not expect to be able to overturn the majority opinion of modern scholarship")
+  - ref: 'T. C. Schmidt, Josephus and Jesus: New Evidence for the One Called Christ, Oxford University
+      Press, 2025 (pagina di presentazione, josephusandjesus.com)'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: tesi dell'autenticità; letta solo la presentazione
+    locator: presentazione del volume
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'dire lo stato del testo: "in parte ritoccato secondo i più", con la discussione ancora
+    viva nel 2025'
+  limitations: Il volume di Schmidt e quello di Meier non sono stati letti; la posizione maggioritaria
+    è ripresa da una sintesi enciclopedica.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C05
+  claim: In Antichità giudaiche XX.200 Giuseppe racconta che il sommo sacerdote Anano, nell'intervallo
+    fra i procuratori Festo e Albino (62 d.C.), fece lapidare "the brother of Jesus, who was called Christ,
+    whose name was James".
+  claim_type: citazione
+  sources:
+  - ref: Flavio Giuseppe, Antiquities of the Jews, libro XX, trad. William Whiston, 1737 (Project Gutenberg
+      n. 2848; testo numerato su penelope.uchicago.edu)
+    type: primaria
+    temporal_proximity: circa 93-94 d.C.
+    independence: storico ebreo, non cristiano; indipendente dai Vangeli per i fatti di Giudea
+    locator: XX.9.1 (§ 200)
+  - ref: Wikipedia (en), "Historical Jesus", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: sezione "Josephus and Tacitus"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: la menzione più breve e meno contestata di Gesù fuori dalle fonti cristiane
+  limitations: Pochi studiosi ne contestano l'autenticità; il passo parla di Giacomo, non della vita di
+    Gesù.
+  supports_hypotheses:
+  - H1
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C06
+  claim: Giuseppe (Antichità XVIII.116-119) descrive Giovanni "called the baptist" come un uomo buono
+    che invitava a virtù e battesimo, messo a morte a Macheronte da Erode Antipa per timore di una rivolta;
+    in quel passo Giuseppe non collega Giovanni a Gesù.
+  claim_type: fatto
+  sources:
+  - ref: Flavio Giuseppe, Antiquities of the Jews, libro XVIII, trad. William Whiston, 1737 (Project Gutenberg
+      n. 2848; testo numerato su penelope.uchicago.edu)
+    type: primaria
+    temporal_proximity: circa 93-94 d.C.
+    independence: storico ebreo, non cristiano; indipendente dai Vangeli per i fatti di Giudea
+    locator: XVIII.5.2 (§§ 116-119)
+  - ref: Wikipedia (en), "Josephus on Jesus", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: 'introduzione: il passo su Giovanni è ritenuto autentico da quasi tutti gli studiosi'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'Giovanni attestato da fonte esterna: predicatore autonomo, con un seguito proprio'
+  limitations: Marco 6 dà un motivo diverso per l'uccisione; il silenzio sul legame riguarda solo XVIII.116-119.
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C07
+  claim: 'Plinio il Giovane, governatore di Bitinia, scrive a Traiano intorno al 112 che i cristiani si
+    riuniscono prima dell''alba in un giorno fisso e cantano "carmenque Christo quasi deo"; ha mandato
+    a morte chi, interrogato più volte, insisteva nel dirsi cristiano ("perseverantes duci iussi") e ha
+    fatto torturare due schiave dette "ministrae". Traiano approva e risponde: "Conquirendi non sunt;
+    si deferantur et arguantur, puniendi sunt": non vanno ricercati, ma se denunciati e riconosciuti colpevoli
+    vanno puniti, salvo il perdono per chi nega di essere cristiano e lo dimostra sacrificando agli dèi;
+    le denunce anonime non valgono.'
+  claim_type: citazione
+  sources:
+  - ref: Plinio il Giovane, Epistulae, libro X, testo latino (The Latin Library)
+    type: primaria
+    temporal_proximity: circa 112 d.C., circa 80 anni dopo
+    independence: governatore romano, testimone diretto degli interrogatori; parla dei cristiani, non
+      di Gesù
+    locator: X.96.3 (condanne a morte), X.96.7-8 (il canto, le due schiave); X.97.1-2 (risposta di Traiano)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'un culto di Cristo "come a un dio" attestato da un funzionario ostile entro ottant''anni;
+    essere cristiani era punibile con la morte: la risposta di Traiano limita la ricerca, non la pena,
+    e non va citata a metà'
+  limitations: Nulla sulla persona di Gesù; la data 112 è quella corrente del governatorato. Traiano risponde
+    a un governatore su un caso concreto e scrive che non si può fissare una regola generale ("neque enim
+    in universum aliquid... constitui potest").
+  supports_hypotheses:
+  - H1
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C08
+  claim: Un blocco di calcare di 82 x 65 cm, trovato nel 1961 a Cesarea Marittima dalla missione italiana
+    diretta da Antonio Frova e oggi all'Israel Museum, porta il testo "[---]s Tiberieum / [--- Po]ntius
+    Pilatus / [praef]ectus Iudae[a]e / [ref]e[cit]".
+  claim_type: fatto
+  sources:
+  - ref: Iscrizione di Ponzio Pilato, L'Année épigraphique 1963, 104 (Université Grenoble Alpes); Epigraphische
+      Datenbank Heidelberg HD004074
+    type: primaria
+    temporal_proximity: 26-36 d.C., coeva a Pilato
+    independence: documento ufficiale, indipendente da ogni testo letterario
+    locator: testo e scheda
+  - ref: Wikipedia (en), "Pilate stone", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: introduzione e sezione sul ritrovamento
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'unico oggetto del capitolo contemporaneo ai fatti e legato a un protagonista del
+    processo
+  limitations: L'inizio della prima riga è perduto e integrato in modi diversi; l'iscrizione non parla
+    di Gesù.
+  supports_hypotheses:
+  - H1
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C09
+  claim: 'Pilato governò la Giudea per circa dieci anni, dal 26 al 36 o inizio 37 d.C.: secondo Giuseppe,
+    Vitellio lo mandò a Roma quando "had tarried ten years in Judea", e Tiberio (morto il 16 marzo 37)
+    morì prima del suo arrivo.'
+  claim_type: data
+  sources:
+  - ref: Flavio Giuseppe, Antiquities of the Jews, libro XVIII, trad. William Whiston, 1737 (Project Gutenberg
+      n. 2848; testo numerato su penelope.uchicago.edu)
+    type: primaria
+    temporal_proximity: circa 93-94 d.C.
+    independence: storico ebreo, non cristiano; indipendente dai Vangeli per i fatti di Giudea
+    locator: XVIII.4.2 (§§ 88-89), con nota di datazione del traduttore
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la finestra entro cui cade la crocifissione
+  limitations: Le date assolute sono calcolate dai moderni a partire dalla durata e dalla morte di Tiberio.
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C10
+  claim: 'Filone d''Alessandria (Legatio ad Gaium 299-305, circa 40 d.C.) e Giuseppe (Antichità XVIII.55-62,
+    85-89) descrivono Pilato come governatore duro: insegne imperiali a Gerusalemme, denaro sacro usato
+    per un acquedotto, soldati travestiti fra la folla, la strage dei samaritani; Filone parla di uccisioni
+    di persone "untried and uncondemned".'
+  claim_type: fatto
+  sources:
+  - ref: Filone d'Alessandria, De legatione ad Gaium, trad. C. D. Yonge (earlychristianwritings.com)
+    type: primaria
+    temporal_proximity: circa 40 d.C., contemporaneo di Pilato
+    independence: ebreo di Alessandria, autore di un testo polemico
+    locator: §§ 299-305
+  - ref: Flavio Giuseppe, Antiquities of the Jews, libro XVIII, trad. William Whiston, 1737 (Project Gutenberg
+      n. 2848; testo numerato su penelope.uchicago.edu)
+    type: primaria
+    temporal_proximity: circa 93-94 d.C.
+    independence: storico ebreo, non cristiano; indipendente dai Vangeli per i fatti di Giudea
+    locator: XVIII.3.1-2 (§§ 55-62) e XVIII.4.1-2 (§§ 85-89)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: contrasto con il Pilato esitante dei Vangeli
+  limitations: Entrambe le fonti sono ebraiche e critiche; Filone scrive per difendere una causa.
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C11
+  claim: 'Le lettere di Paolo sono gli scritti cristiani più antichi conservati: la prima ai Tessalonicesi
+    è posta intorno al 50-51, Galati fra il 48 e il 55, la prima ai Corinzi intorno al 56, Romani fra
+    il 56 e il 58; circa 20-28 anni dopo la morte di Gesù.'
+  claim_type: data
+  sources:
+  - ref: New American Bible Revised Edition, introduzioni ai singoli libri, United States Conference of
+      Catholic Bishops (bible.usccb.org)
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: edizione cattolica con introduzioni storico-critiche
+    locator: introduzioni a 1 Tessalonicesi, Galati, 1 Corinzi, Romani
+  - ref: Dale B. Martin, "Paul as Missionary", RLST 152, Introduction to New Testament History and Literature,
+      lezione 14, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 14, trascrizione
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la fonte più vicina: una generazione, non quattro'
+  limitations: La data di Galati dipende dal luogo dei destinatari (Galazia del nord o del sud).
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C12
+  claim: 'Sette lettere sono attribuite a Paolo senza contestazione: Romani, 1 e 2 Corinzi, Galati, Filippesi,
+    1 Tessalonicesi, Filemone; le Pastorali gli sono negate, altre sono discusse.'
+  claim_type: attribuzione
+  sources:
+  - ref: Dale B. Martin, "Paul as Missionary", RLST 152, Introduction to New Testament History and Literature,
+      lezione 14, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 14, trascrizione
+  - ref: William Wrede, Paul, trad. Edward Lummis, prefazione di J. Estlin Carpenter, Philip Green, Londra
+      / American Unitarian Association, Boston, 1908
+    type: secondaria
+    temporal_proximity: studio del 1904-1908
+    independence: critica storica protestante tedesca; tesi dichiaratamente forte
+    locator: p. xiii (Wrede ne accettava otto, con Colossesi)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dire quali lettere contano come prova diretta
+  limitations: 'Già nel 1904 l''elenco di Wrede era diverso di una lettera: il confine è un giudizio degli
+    studiosi.'
+  supports_hypotheses:
+  - H2
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C13
+  claim: 'Nelle lettere sicure Paolo dice di Gesù: nato da donna, sotto la Legge (Gal 4,4), della stirpe
+    di Davide (Rm 1,3), ministro dei circoncisi (Rm 15,8), con fratelli, fra cui Giacomo (Gal 1,19; 1
+    Cor 9,5), una parola sul divorzio (1 Cor 7,10), una cena la notte in cui fu consegnato (1 Cor 11,23-25),
+    la croce e la sepoltura.'
+  claim_type: fatto
+  sources:
+  - ref: 'Paolo, Galati, Romani, 1 Corinzi, in The Greek New Testament: SBL Edition, a cura di Michael
+      W. Holmes, Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: anni 50 d.C., circa 20-28 anni dopo la morte di Gesù
+    independence: testimone diretto della propria vicenda; per Gesù riferisce notizie ricevute
+    locator: Gal 1,19; 4,4; Rm 1,3; 15,8; 1 Cor 7,10-12; 9,5; 9,14; 11,23-25; 15,3-4
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: quanto si sa di Gesù già negli anni 50, prima di ogni Vangelo
+  limitations: Paolo non conobbe Gesù in vita, per quanto risulta; le notizie sono ricevute da altri.
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C14
+  claim: 'Paolo trasmette una formula che dice di avere a sua volta ricevuto: Cristo morto, sepolto, risuscitato
+    il terzo giorno, apparso a Cefa, ai Dodici, a più di cinquecento, a Giacomo, agli apostoli e infine
+    a lui (1 Cor 15,3-8).'
+  claim_type: citazione
+  sources:
+  - ref: 'Paolo, Prima lettera ai Corinzi, in The Greek New Testament: SBL Edition, a cura di Michael
+      W. Holmes, Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: anni 50 d.C., circa 20-28 anni dopo la morte di Gesù
+    independence: testimone diretto della propria vicenda; per Gesù riferisce notizie ricevute
+    locator: 15,3-8
+  - ref: Dale B. Martin, "Paul as Missionary", RLST 152, Introduction to New Testament History and Literature,
+      lezione 14, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 14, trascrizione
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la convinzione dei discepoli è documentata; l'evento resta fuori dal metodo storico
+  limitations: È documentata la credenza e la sua antichità, non ciò che essa afferma.
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C15
+  claim: Paolo afferma di essere stato quindici giorni con Cefa a Gerusalemme tre anni dopo la sua chiamata,
+    e di avervi visto Giacomo, "il fratello del Signore" (Gal 1,18-19).
+  claim_type: fatto
+  sources:
+  - ref: 'Paolo, Lettera ai Galati, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes,
+      Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: anni 50 d.C., circa 20-28 anni dopo la morte di Gesù
+    independence: testimone diretto della propria vicenda; per Gesù riferisce notizie ricevute
+    locator: 1,18-19
+  - ref: Dale B. Martin, "Paul as Missionary", RLST 152, Introduction to New Testament History and Literature,
+      lezione 14, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 14, trascrizione
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un contatto personale datato fra l'autore più antico e chi aveva conosciuto Gesù
+  limitations: 'Paolo scrive per difendere la propria indipendenza: riduce, se mai, il debito verso Gerusalemme.'
+  supports_hypotheses:
+  - H2
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C16
+  claim: 'Le datazioni correnti dei Vangeli sono: Marco poco prima o poco dopo il 70, Matteo e Luca fra
+    il 75 e il 95 (di solito 80-90), Giovanni intorno al 90-100; cioè circa 40-70 anni dopo la morte di
+    Gesù.'
+  claim_type: data
+  sources:
+  - ref: '"What are the Gospels? / The Gospel of Mark, Matthew, Luke, John", in From Jesus to Christ:
+      The First Christians, PBS Frontline, 1998 (interviste a storici)'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: specialisti intervistati separatamente
+    locator: interventi di L. Michael White
+  - ref: New American Bible Revised Edition, introduzioni ai singoli libri, United States Conference of
+      Catholic Bishops (bible.usccb.org)
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: edizione cattolica con introduzioni storico-critiche
+    locator: introduzioni a Marco e Matteo
+  - ref: Dale B. Martin, "The Historical Jesus", RLST 152, Introduction to New Testament History and Literature,
+      lezione 13, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 13, trascrizione
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: la distanza delle fonti narrative, con lo stesso metro del capitolo 1
+  limitations: Sono date ricavate da indizi interni (la distruzione del Tempio) e dai rapporti fra i testi;
+    nessun Vangelo porta una data.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C17
+  claim: 'I Vangeli sono testi di credenti per credenti: L. Michael White avverte che non sono biografie
+    in senso moderno, Paula Fredriksen li chiama "religious advertisements".'
+  claim_type: interpretazione
+  sources:
+  - ref: '"What are the Gospels?", in From Jesus to Christ: The First Christians, PBS Frontline, 1998
+      (interviste a storici)'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: specialisti intervistati separatamente
+    locator: interventi di L. Michael White e Paula Fredriksen
+  - ref: Dale B. Martin, "The Historical Jesus", RLST 152, Introduction to New Testament History and Literature,
+      lezione 13, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 13, trascrizione
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le fonti come prove e insieme come prodotti di comunità
+  limitations: Giudizio moderno sul genere; molti studiosi li accostano comunque alle biografie antiche.
+  supports_hypotheses:
+  - H2
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C18
+  claim: Matteo e Luca hanno usato Marco e, secondo l'ipotesi più diffusa, una raccolta perduta di detti
+    chiamata Q (da Quelle, "fonte"), di cui non è mai stata trovata alcuna copia.
+  claim_type: interpretazione
+  sources:
+  - ref: New American Bible Revised Edition, introduzioni ai singoli libri, United States Conference of
+      Catholic Bishops (bible.usccb.org)
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: edizione cattolica con introduzioni storico-critiche
+    locator: introduzione a Matteo (Two-Source Theory)
+  - ref: '"More About Q and the Gospel of Thomas", in From Jesus to Christ: The First Christians, PBS
+      Frontline, 1998 (interviste a storici)'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: specialisti intervistati separatamente
+    locator: testo introduttivo
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: spiegare perché tre Vangeli concordi non valgono come tre testimoni
+  limitations: Q è un'ipotesi; alcuni studiosi spiegano gli accordi senza di essa.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C19
+  claim: 'Gli storici vagliano i Vangeli con alcuni criteri: più fonti indipendenti per lo stesso dato;
+    ciò che imbarazzava la comunità o va contro i suoi interessi; la coerenza con l''ambiente ebraico
+    del tempo.'
+  claim_type: interpretazione
+  sources:
+  - ref: Dale B. Martin, "The Historical Jesus", RLST 152, Introduction to New Testament History and Literature,
+      lezione 13, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 13, trascrizione
+  - ref: Wikipedia (en), "Historical Jesus", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: sezioni "Methods" e "Criticism"
+  - ref: Wikipedia (en), "Criterion of embarrassment", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: sezione "Limitations"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: il metodo dichiarato al lettore senza tecnicismi
+  limitations: 'I criteri sono essi stessi criticati: l''attestazione multipla prova che una notizia è
+    antica, non che è vera (Fredriksen 2015, pp. 317-319).'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C20
+  claim: Dale Martin dichiara agli studenti che lo storico può studiare che cosa Gesù fece e che cosa
+    i discepoli credettero, ma che se Dio fosse in Gesù è "not something that historians can pronounce
+    about one way or another".
+  claim_type: citazione
+  sources:
+  - ref: Dale B. Martin, "The Historical Jesus", RLST 152, Introduction to New Testament History and Literature,
+      lezione 13, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 13, trascrizione
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: perché il metodo registra la fede senza giudicarla
+  limitations: Formulazione di un singolo storico, scelta perché chiara.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C21
+  claim: 'L''esistenza storica di Gesù è data per certa dalla quasi totalità degli specialisti: per Martin
+    "just not controvertible"; James Dunn scrive che battesimo e crocifissione "command almost universal
+    assent".'
+  claim_type: interpretazione
+  sources:
+  - ref: Dale B. Martin, "The Historical Jesus", RLST 152, Introduction to New Testament History and Literature,
+      lezione 13, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 13, trascrizione
+  - ref: Wikipedia (en), "Historical Jesus", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: sezione introduttiva e "Historical existence" (cita Dunn, Jesus Remembered, 2003, p. 339)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il nucleo solido, detto una volta
+  limitations: La frase di Dunn è letta in una sintesi, non sul volume.
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C22
+  claim: 'Gesù fu battezzato da Giovanni: Marco lo racconta senza spiegazioni (1,9), Matteo fa protestare
+    Giovanni (3,14), il che mostra un dato scomodo per la comunità.'
+  claim_type: fatto
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; usata da Matteo e da Luca, quindi non indipendente da loro
+    locator: 1,9-11
+  - ref: 'Vangelo di Matteo, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 80-90 d.C., 50-60 anni dopo
+    independence: fonte cristiana; dipende da Marco nei passi comuni
+    locator: 3,13-15
+  - ref: Dale B. Martin, "The Historical Jesus", RLST 152, Introduction to New Testament History and Literature,
+      lezione 13, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 13, trascrizione
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: esempio concreto del criterio di imbarazzo
+  limitations: Giuseppe, nel passo su Giovanni (XVIII.116-119), non menziona il battesimo di Gesù.
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C23
+  claim: Secondo il Vangelo di Giovanni anche Gesù, o i suoi discepoli, battezzavano, in parallelo a Giovanni
+    (3,22; 4,1-2, dove il testo si corregge da solo).
+  claim_type: fatto
+  sources:
+  - ref: 'Vangelo di Giovanni, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 90-100 d.C., 60-70 anni dopo
+    independence: fonte cristiana; il rapporto con i sinottici è discusso
+    locator: 3,22; 4,1-2
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: indizio che Gesù comincia dentro il movimento di Giovanni
+  limitations: Attestato solo dal quarto Vangelo.
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C24
+  claim: Le fonti più antiche lo legano a Nazareth di Galilea; Marco 6,3 lo chiama "tekton" (artigiano
+    del costruire, di solito "falegname") e nomina quattro fratelli, Giacomo, Ioses, Giuda e Simone, e
+    delle sorelle.
+  claim_type: fatto
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; usata da Matteo e da Luca, quindi non indipendente da loro
+    locator: 1,9; 6,3
+  - ref: Dale B. Martin, "The Historical Jesus", RLST 152, Introduction to New Testament History and Literature,
+      lezione 13, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 13, trascrizione
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: origine sociale e familiare senza leggenda
+  limitations: Il significato di "tekton" va dal falegname al carpentiere-muratore; Martin lo definisce
+    un contadino ebreo di classe bassa.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C25
+  claim: 'I racconti della nascita di Matteo e Luca non si accordano: Matteo la pone sotto Erode (morto
+    nel 4 a.C.), Luca la lega al censimento di Quirinio, che Giuseppe data dopo la deposizione di Archelao
+    (6-7 d.C.); per Martin dei fatti della nascita non sappiamo nulla e Betlemme è probabilmente tradizione
+    posteriore.'
+  claim_type: interpretazione
+  sources:
+  - ref: 'Vangelo di Matteo, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 80-90 d.C., 50-60 anni dopo
+    independence: fonte cristiana; dipende da Marco nei passi comuni
+    locator: 2,1
+  - ref: 'Vangelo di Luca, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 80-90 d.C., 50-60 anni dopo
+    independence: fonte cristiana; dipende da Marco nei passi comuni
+    locator: 1,5; 2,1-2
+  - ref: Flavio Giuseppe, Antiquities of the Jews, libro XVIII, trad. William Whiston, 1737 (Project Gutenberg
+      n. 2848; testo numerato su penelope.uchicago.edu)
+    type: primaria
+    temporal_proximity: circa 93-94 d.C.
+    independence: storico ebreo, non cristiano; indipendente dai Vangeli per i fatti di Giudea
+    locator: XVIII.1.1 (§§ 1-4)
+  - ref: Dale B. Martin, "The Historical Jesus", RLST 152, Introduction to New Testament History and Literature,
+      lezione 13, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 13, trascrizione
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: caso chiaro di tradizione tarda in conflitto con una fonte esterna
+  limitations: Alcuni studiosi tentano ancora di armonizzare il censimento.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C26
+  claim: 'La data di nascita circa 6-4 a.C. è una stima: si fonda sul regno di Erode in Matteo e sui "circa
+    trent''anni" di Luca 3,23 intorno al quindicesimo anno di Tiberio (Luca 3,1).'
+  claim_type: data
+  sources:
+  - ref: 'Vangelo di Matteo, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 80-90 d.C., 50-60 anni dopo
+    independence: fonte cristiana; dipende da Marco nei passi comuni
+    locator: 2,1
+  - ref: 'Vangelo di Luca, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 80-90 d.C., 50-60 anni dopo
+    independence: fonte cristiana; dipende da Marco nei passi comuni
+    locator: 3,1; 3,23
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: la forbice, detta come stima
+  limitations: Poggia in parte su un racconto di infanzia giudicato tradizione (C25).
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C27
+  claim: 'Nazareth era abitata all''inizio del I secolo: un villaggio agricolo ebraico con case, silos
+    e cisterne scavate nella roccia e cave di pietra; l''assenza di oggetti di produzione non ebraica
+    fa pensare a un''osservanza più stretta che a Sefforis.'
+  claim_type: fatto
+  sources:
+  - ref: Ken Dark, "The Archaeology of Nazareth in the Early First Century", Bible and Interpretation,
+      luglio 2020
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: archeologo, direttore di scavi a Nazareth
+    locator: testo intero
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: il mondo materiale dell'infanzia, dagli scavi
+  limitations: La lettura sull'osservanza religiosa è di Ken Dark; l'abitato antico è sotto la città moderna
+    e se ne conosce una piccola parte.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C28
+  claim: 'Il numero di abitanti di Nazareth al tempo di Gesù è una stima incerta: James Strange passò
+    da 1.600-2.000 a "a maximum of about 480", altri danno circa 400.'
+  claim_type: numero
+  sources:
+  - ref: Wikipedia (en), "Nazareth", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: sezione storica (riferisce le due stime di James F. Strange)
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: '"un villaggio di poche centinaia di abitanti, secondo le stime recenti"; mai una cifra
+    secca'
+  limitations: Stime lette in una sintesi enciclopedica, non negli studi originali; la stessa persona
+    le ha ridotte di tre quarti.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C29
+  claim: Sefforis, la città galilaica di Erode Antipa, era a circa tre miglia da Nazareth; nel testo greco
+    dei quattro Vangeli il nome Sefforis non compare mai e Tiberiade compare solo in Giovanni (6,1; 6,23;
+    21,1), mai come luogo di predicazione.
+  claim_type: fatto
+  sources:
+  - ref: '"Sepphoris", in From Jesus to Christ: The First Christians, PBS Frontline, 1998 (interviste
+      a storici)'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: specialisti intervistati separatamente
+    locator: interventi degli storici sulla vicinanza a Nazareth
+  - ref: 'Vangeli di Matteo, Marco, Luca e Giovanni, in The Greek New Testament: SBL Edition, a cura di
+      Michael W. Holmes, Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70-100 d.C.
+    independence: fonti cristiane
+    locator: ricerca dei due toponimi sul testo greco integrale dei quattro Vangeli
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: una predicazione di villaggi, non di città
+  limitations: Il silenzio vale per i quattro Vangeli canonici; non prova che Gesù non ci sia mai stato.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C30
+  claim: Cafarnao, sul lago, aveva case di basalto; a Magdala è stata scavata dal 2009 una sinagoga del
+    I secolo con una pietra scolpita che porta una menorah; vicino a Ginosar nel 1986 è riemersa una barca
+    da pesca di circa 8,2 x 2,3 metri, datata fra il I secolo a.C. e il I d.C.
+  claim_type: fatto
+  sources:
+  - ref: Wikipedia (en), "Capernaum", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: sezione archeologica
+  - ref: Wikipedia (en), "Magdala", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: sezione sulla sinagoga
+  - ref: Wikipedia (en), "Sea of Galilee Boat", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: dimensioni e datazione
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'oggetti del mondo in cui Gesù predicò: la barca, la pietra, le case'
+  limitations: Nessuno di questi oggetti ha un legame dimostrato con Gesù; dati letti in sintesi enciclopediche.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C31
+  claim: 'Il centro della predicazione è il regno di Dio: è il tema dominante dei sinottici (Marco 1,15;
+    Luca 11,2) e, secondo Mark Allan Powell, quello di cui Gesù parla più di ogni altro.'
+  claim_type: fatto
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; usata da Matteo e da Luca, quindi non indipendente da loro
+    locator: 1,14-15; 9,1
+  - ref: 'Vangelo di Luca, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 80-90 d.C., 50-60 anni dopo
+    independence: fonte cristiana; dipende da Marco nei passi comuni
+    locator: 11,2; 17,20-21
+  - ref: Mark Allan Powell, "Jesus", Bible Odyssey, Society of Biblical Literature, 18 maggio 2016
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: sintesi accademica, letta nel corpus del notebook
+    locator: testo intero
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il contenuto minimo su cui concordano ricostruzioni opposte
+  limitations: Che cosa intendesse per regno è il punto più conteso (C32).
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C32
+  claim: 'Sul senso del regno gli storici si dividono: per Sanders e per Martin Gesù è un profeta apocalittico
+    ebreo che attende l''intervento prossimo di Dio e la restaurazione di Israele; per Crossan annuncia
+    un regno già presente, politico e religioso insieme, "a very caustic criticism of the Roman Empire".'
+  claim_type: interpretazione
+  sources:
+  - ref: Helen K. Bond, "E. P. Sanders and the Historical Jesus", Ancient Jew Review, 13 marzo 2024
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: valutazione di una specialista; riferisce il libro di Sanders
+    locator: testo intero
+  - ref: E. P. Sanders, Jesus and Judaism, 1985, estratti trascritti su earlychristianwritings.com (pagina
+      "E. P. Sanders")
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: studio critico; letto in estratti trascritti, non sul volume
+    locator: pp. 326-327, 334
+  - ref: Dale B. Martin, "The Historical Jesus", RLST 152, Introduction to New Testament History and Literature,
+      lezione 13, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 13, trascrizione
+  - ref: '"Jesus'' Ministry and Teaching", in From Jesus to Christ: The First Christians, PBS Frontline,
+      1998 (interviste a storici)'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: specialisti intervistati separatamente
+    locator: intervento di John Dominic Crossan
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: mettere a confronto le ricostruzioni senza sceglierne una
+  limitations: Ehrman e Meier non sono stati letti direttamente; non esiste una quota misurata di consenso.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C33
+  claim: 'Marco attribuisce a Gesù l''attesa di una fine vicina: alcuni dei presenti non moriranno prima
+    di vedere il regno di Dio "venuto con potenza" (9,1). Paolo, nella più antica lettera conservata,
+    conta se stesso e i destinatari fra "i viventi, i rimasti fino alla venuta del Signore" (1 Tessalonicesi
+    4,15). Se la frase di Marco risalga a Gesù è discusso: chi la ritiene sua può far valere che una profezia
+    non compiuta era imbarazzante; per Meier è invece più probabile che venga da un profeta cristiano
+    della prima generazione, e anche Bultmann, riferito da Meier, la giudicava una formulazione della
+    comunità.'
+  claim_type: citazione
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; usata da Matteo e da Luca, quindi non indipendente da loro
+    locator: 9,1; 13,30
+  - ref: 'Paolo, Prima lettera ai Tessalonicesi, in The Greek New Testament: SBL Edition, a cura di Michael
+      W. Holmes, Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: anni 50 d.C., circa 20-28 anni dopo la morte di Gesù
+    independence: testimone diretto della propria vicenda; per Gesù riferisce notizie ricevute
+    locator: 4,13-18
+  - ref: Dale B. Martin, "Paul as Missionary", RLST 152, Introduction to New Testament History and Literature,
+      lezione 14, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 14, trascrizione
+  - ref: 'John P. Meier, A Marginal Jew: Rethinking the Historical Jesus, vol. II, Mentor, Message, and
+      Miracles, Doubleday, New York, 1994'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: esegeta cattolico, metodo storico-critico; discute e cita gli studi precedenti
+    locator: pp. 341-344 (Marco 9,1), 344-347 (Marco 13,30), 347 (Bultmann); note 203 (Merklein; Giesen
+      per l'autenticità), 205 (Schlosser per l'autenticità), 229 e 232
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: l'attesa vicina si appoggia a 1 Tessalonicesi, che è sicura per i primi cristiani;
+    la frase di Marco si usa come testo, con le due letture affiancate (di Gesù, oppure di un profeta
+    della prima generazione). Mai scrivere che la maggioranza la fa risalire a Gesù
+  limitations: 'È documentato il testo, non che la frase sia di Gesù. Nessuna delle fonti aperte misura
+    una maggioranza: Meier scrive che "many exegetes today" la attribuiscono a un profeta cristiano della
+    prima generazione e rinvia a Künzi per l''elenco dei critici favorevoli e contrari. L''argomento dell''imbarazzo
+    non decide: secondo Merklein, citato da Meier, vale contro un''origine tarda, non contro una della
+    prima generazione; e "alcuni dei presenti" presuppone che altri saranno già morti. Per Meier Marco
+    colloca la frase subito prima della trasfigurazione per presentarla come compiuta, almeno in parte.
+    Anche Marco 13,30 per Meier non è di Gesù. 1 Tessalonicesi attesta l''attesa di Paolo e dei suoi,
+    non le parole di Gesù; per Meier non affronta esattamente lo stesso problema di Marco 9,1. Martin,
+    lezione 14, non discute l''autenticità di Marco 9,1. Bultmann, Merklein, Künzi, Giesen e Schlosser
+    sono letti solo attraverso Meier.'
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C34
+  claim: Gesù ebbe un gruppo di seguaci, con un nucleo detto i Dodici già noto a Paolo (1 Cor 15,5); gli
+    elenchi dei nomi però non coincidono (Taddeo in Marco 3,18, Giuda di Giacomo in Luca 6,16), e nei
+    Vangeli compaiono donne al seguito, fra cui Maria di Magdala.
+  claim_type: fatto
+  sources:
+  - ref: 'Paolo, Prima lettera ai Corinzi, in The Greek New Testament: SBL Edition, a cura di Michael
+      W. Holmes, Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: anni 50 d.C., circa 20-28 anni dopo la morte di Gesù
+    independence: testimone diretto della propria vicenda; per Gesù riferisce notizie ricevute
+    locator: 15,5
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; usata da Matteo e da Luca, quindi non indipendente da loro
+    locator: 3,16-19; 15,40-41
+  - ref: 'Vangelo di Luca, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 80-90 d.C., 50-60 anni dopo
+    independence: fonte cristiana; dipende da Marco nei passi comuni
+    locator: 6,13-16; 8,1-3
+  - ref: Dale B. Martin, "The Historical Jesus", RLST 152, Introduction to New Testament History and Literature,
+      lezione 13, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 13, trascrizione
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'dodici come le tribù: un segno rivolto a Israele'
+  limitations: Crossan nega che Gesù abbia istituito i Dodici (citato in Wikipedia, "Historical Jesus").
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C35
+  claim: Secondo Martin, Gesù non insegnò mai la fine della Legge e "never saw himself as the founder
+    of Christianity"; secondo Horbury, per Sanders non intendeva fondare una chiesa separata.
+  claim_type: interpretazione
+  sources:
+  - ref: Dale B. Martin, "The Historical Jesus", RLST 152, Introduction to New Testament History and Literature,
+      lezione 13, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 13, trascrizione
+  - ref: William Horbury, "Ed Sanders", Biographical Memoirs of Fellows of the British Academy 23, pp.
+      398, 425 (cita E. P. Sanders, Jesus and Judaism, 1985, p. 11)
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: profilo accademico; riferisce il libro di Sanders, non letto direttamente
+    locator: pp. 398 e 425
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'la realizzazione in vita: un gruppo, nessuna istituzione'
+  limitations: Le intenzioni si ricostruiscono dalle fonti scritte dai seguaci; Matteo 16,18 e 18,17 gli
+    mettono in bocca la parola "chiesa".
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C36
+  claim: 'Matteo conserva due frasi che limitano la missione a Israele ("non andate fra i pagani", 10,5-6;
+    "non sono stato mandato che alle pecore perdute della casa d''Israele", 15,24), e in Marco la donna
+    siro-fenicia è accolta solo dopo un rifiuto (7,26-29); l''ordine di andare a "tutte le genti" (Matteo
+    28,19) è attribuito a Gesù dopo la resurrezione. Se Matteo 10,5-6 risalga a Gesù è discusso: per Meier
+    è più probabile che venga da un gruppo cristiano della prima generazione contrario ad annunciare il
+    vangelo ai non ebrei. Lo stesso Meier ritiene però che descriva bene l''attività di Gesù, che intese
+    la propria missione come rivolta al solo Israele e non ne intraprese una programmatica verso i non
+    ebrei; anche per Wrede "Jesus had not contemplated a Gentile mission".'
+  claim_type: citazione
+  sources:
+  - ref: 'Vangelo di Matteo, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 80-90 d.C., 50-60 anni dopo
+    independence: fonte cristiana; dipende da Marco nei passi comuni
+    locator: 10,5-6; 15,24; 28,19
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; usata da Matteo e da Luca, quindi non indipendente da loro
+    locator: 7,26-29
+  - ref: William Wrede, Paul, trad. Edward Lummis, prefazione di J. Estlin Carpenter, Philip Green, Londra
+      / American Unitarian Association, Boston, 1908
+    type: secondaria
+    temporal_proximity: studio del 1904-1908
+    independence: critica storica protestante tedesca; tesi dichiaratamente forte
+    locator: pp. 63-64 ("Jesus had not contemplated a Gentile mission")
+  - ref: 'John P. Meier, A Marginal Jew: Rethinking the Historical Jesus, vol. II, Mentor, Message, and
+      Miracles, Doubleday, New York, 1994'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: esegeta cattolico, metodo storico-critico; discute e cita gli studi precedenti
+    locator: p. 315 ("Jesus understood his own mission as directed solely to his own people Israel");
+      p. 374, nota a p. 315 (Matteo 10,5-6 e 15,24); pp. 660-661 (donna siro-fenicia)
+  - ref: 'John P. Meier, A Marginal Jew: Rethinking the Historical Jesus, vol. III, Companions and Competitors,
+      Doubleday, New York, 2001'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: esegeta cattolico, metodo storico-critico; stesso autore del volume II, non una seconda
+      voce
+    locator: pp. 542-544 (Matteo 10,5-6); p. 251 (nessuna missione ai non ebrei)
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: 'l''apertura programmatica ai non ebrei non risulta venire da lui: la conclusione poggia
+    sull''attività che i Vangeli descrivono e sul giudizio di Wrede e Meier, non sull''autenticità di
+    Matteo 10,5-6, la cui origine va detta discussa'
+  limitations: Documentati sono i testi. Matteo 10,5-6 è nel solo Matteo e manca nei discorsi di missione
+    di Marco e di Luca; Meier non esclude del tutto che sia di Gesù, ma mette l'onere della prova su chi
+    lo sostiene. Meier giudica non storica anche la frase di Matteo 15,24 nel suo contesto, e ritiene
+    più probabile che il racconto della donna siro-fenicia sia nato fra i cristiani della prima generazione.
+    Wrede parla della missione, non dell'autenticità della frase. Contesa è l'origine delle parole; nessuna
+    delle fonti aperte misura una maggioranza.
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C37
+  claim: 'I quattro Vangeli, controllati per intero sul testo greco, non attribuiscono a Gesù alcuno scritto:
+    ogni forma del verbo "scrivere" riguarda la Scrittura, altre persone o l''autore stesso del testo;
+    Martin paragona la ricerca sul Gesù storico a quella su Socrate, che non lasciò scritti e che conosciamo
+    soprattutto attraverso i discepoli Platone e Senofonte, "and a few other things".'
+  claim_type: fatto
+  sources:
+  - ref: 'Vangeli di Matteo, Marco, Luca e Giovanni, in The Greek New Testament: SBL Edition, a cura di
+      Michael W. Holmes, Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70-100 d.C.
+    independence: fonti cristiane
+    locator: ricerca del verbo grapho e composti sul testo greco integrale dei quattro Vangeli
+  - ref: Dale B. Martin, "The Historical Jesus", RLST 152, Introduction to New Testament History and Literature,
+      lezione 13, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: 'lezione 13, trascrizione: "Socrates left no writings. All we know about Socrates are mainly
+      the things that either Plato, his disciple, said about him or Xenophon another of his disciples said
+      about him and a few other things"'
+  - ref: Debra Nails e S. Sara Monoson, "Socrates", Stanford Encyclopedia of Philosophy
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: voce specialistica, indipendente da Martin
+    locator: sezione 2.1 (Aristofane, "our earliest extant source"; Nuvole, 423 a.C.)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la realizzazione: nessun testo suo'
+  limitations: Il silenzio vale per i quattro Vangeli canonici. Il gesto di scrivere per terra (Giovanni
+    8,6-8) è in un brano che l'edizione usata non stampa nel testo principale. Socrate non è noto soltanto
+    attraverso i discepoli; la fonte più antica conservata è Aristofane, che discepolo non era e lo mise in
+    scena nelle Nuvole quando era vivo. Il paragone di Martin riguarda la mancanza di accesso diretto al personaggio
+    e il disaccordo fra le fonti; nella trascrizione dice di Socrate, non di Gesù, che non lasciò scritti.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C38
+  claim: Giuseppe conta circa quattromila Esseni, che mettono i beni in comune, e oltre seimila Farisei,
+    e attribuisce a Giuda il Galileo una corrente che riconosceva Dio come "only ruler and lord".
+  claim_type: numero
+  sources:
+  - ref: Flavio Giuseppe, Antiquities of the Jews, libro XVIII, trad. William Whiston, 1737 (Project Gutenberg
+      n. 2848; testo numerato su penelope.uchicago.edu)
+    type: primaria
+    temporal_proximity: circa 93-94 d.C.
+    independence: storico ebreo, non cristiano; indipendente dai Vangeli per i fatti di Giudea
+    locator: XVIII.1.2-6 (§§ 11-25)
+  - ref: Flavio Giuseppe, Antiquities of the Jews, libro XVII, trad. William Whiston, 1737 (Project Gutenberg
+      n. 2848; testo numerato su penelope.uchicago.edu)
+    type: primaria
+    temporal_proximity: circa 93-94 d.C.
+    independence: storico ebreo, non cristiano; indipendente dai Vangeli per i fatti di Giudea
+    locator: XVII.2.4 (§§ 41-45)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il mondo ebraico in cui Gesù è uno fra altri
+  limitations: Le cifre sono di Giuseppe e non controllabili; il legame fra Esseni e Qumran non è stato
+    verificato per questo dossier.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C39
+  claim: 'A Hillel il Talmud babilonese (Shabbat 31a) attribuisce la risposta a chi voleva imparare la
+    Legge stando su un piede solo: "That which is hateful to you do not do to another; that is the entire
+    Torah, and the rest is its interpretation"; la regola di Matteo 7,12 le è vicina in forma positiva.'
+  claim_type: citazione
+  sources:
+  - ref: Talmud babilonese, trattato Shabbat, trad. William Davidson Edition (Sefaria)
+    type: primaria
+    temporal_proximity: redazione V-VI secolo d.C., circa 500 anni dopo Hillel
+    independence: tradizione rabbinica, indipendente dai Vangeli
+    locator: 31a
+  - ref: 'Vangelo di Matteo, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 80-90 d.C., 50-60 anni dopo
+    independence: fonte cristiana; dipende da Marco nei passi comuni
+    locator: 7,12
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: mostrare che una massima celebre circolava nel giudaismo
+  limitations: 'La fonte su Hillel è molto più tarda dei Vangeli su Gesù: è tradizione, non documento.'
+  supports_hypotheses:
+  - H3
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C40
+  claim: L'attesa che alla fine dei tempi le nazioni si volgessero al Dio di Israele era già nei profeti
+    ebraici (Isaia 2,2-4; 56,6-7; Zaccaria 8,20-23); Marco 11,17 mette in bocca a Gesù proprio Isaia 56,7.
+  claim_type: fatto
+  sources:
+  - ref: 'Bibbia ebraica: Isaia e Zaccaria, trad. World English Bible'
+    type: primaria
+    temporal_proximity: VIII-V secolo a.C. circa (strati diversi)
+    independence: testi ebraici anteriori a Gesù
+    locator: Is 2,2-4; 56,6-7; Zc 8,20-23
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; usata da Matteo e da Luca, quindi non indipendente da loro
+    locator: 11,17
+  - ref: Paula Fredriksen, "Why Should a 'Law-Free' Mission Mean a 'Law-Free' Apostle?", Journal of Biblical
+      Literature 134, 2015, pp. 637-650
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: critica della lettura tradizionale di Paolo
+    locator: pp. 637-650
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: ciò che dell'universalismo veniva dal giudaismo, non da Paolo né da Costantino
+  limitations: I profeti attendono le nazioni per opera di Dio alla fine; una missione organizzata è altra
+    cosa.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+
+- claim_id: C41
+  claim: Il Tempio che Gesù vide era il cantiere di Erode, iniziato intorno al 20 a.C. e durato più di
+    ottant'anni; Shaye Cohen paragona la spianata a "something like ten football fields".
+  claim_type: fatto
+  sources:
+  - ref: Flavio Giuseppe, Antiquities of the Jews, libro XV, trad. William Whiston, 1737 (Project Gutenberg
+      n. 2848; testo numerato su penelope.uchicago.edu)
+    type: primaria
+    temporal_proximity: circa 93-94 d.C.
+    independence: storico ebreo, non cristiano; indipendente dai Vangeli per i fatti di Giudea
+    locator: 'XV.11.1 (§ 380): diciottesimo anno di Erode'
+  - ref: '"Temple Culture", in From Jesus to Christ: The First Christians, PBS Frontline, 1998 (interviste
+      a storici)'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: specialisti intervistati separatamente
+    locator: interventi di L. Michael White e Shaye J. D. Cohen
+  - ref: 'Vangelo di Giovanni, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 90-100 d.C., 60-70 anni dopo
+    independence: fonte cristiana; il rapporto con i sinottici è discusso
+    locator: 2,20 (quarantasei anni di lavori)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la scala fisica del luogo, contro l'idea di un banco in un cortile
+  limitations: 'La spianata attuale misura circa 150.000 m² (Wikipedia, "Temple Mount"): non è la misura
+    del cortile dei gentili, che nelle fonti consultate non è stata trovata.'
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C42
+  claim: Una balaustra alta tre cubiti separava il cortile aperto a tutti dalla parte riservata agli ebrei,
+    con iscrizioni in greco e in latino che vietavano l'ingresso agli stranieri; due esemplari greci sono
+    conservati, a Istanbul e a Gerusalemme.
+  claim_type: fatto
+  sources:
+  - ref: Flavio Giuseppe, The Jewish War, libro V, trad. William Whiston (testo numerato su penelope.uchicago.edu)
+    type: primaria
+    temporal_proximity: circa 75-79 d.C.
+    independence: storico ebreo, testimone della guerra del 66-70
+    locator: V.5.2 (§§ 193-194)
+  - ref: Wikipedia (en), "Temple Warning inscription", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: introduzione (trovata nel 1871)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'oggetto concreto: la soglia fra ebrei e non ebrei, prima di Paolo'
+  limitations: Giuseppe scrive dopo la distruzione, ma conosceva il Tempio come sacerdote.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C43
+  claim: La Mishnah (Shekalim 1,3) ricorda che i tavoli dei cambiavalute si aprivano il 15 di Adar nelle
+    province e il 25 nel Tempio, per raccogliere il mezzo siclo annuo; Bekhorot 8,7 lega le somme del
+    santuario all'argento di Tiro.
+  claim_type: fatto
+  sources:
+  - ref: Mishnah, trattati Shekalim e Bekhorot (Sefaria)
+    type: primaria
+    temporal_proximity: redatta circa 200 d.C., circa 130 anni dopo la fine del Tempio
+    independence: tradizione rabbinica, indipendente dai Vangeli
+    locator: Shekalim 1,3; Bekhorot 8,7
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: 'a che servivano i banchi: un servizio del culto, non un abuso'
+  limitations: Fonte tarda; la Pasqua cade a metà Nisan, quindi la data del 25 Adar riguarda la raccolta
+    annuale, non l'episodio.
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C44
+  claim: 'L''episodio del Tempio ha quattro versioni diverse: Marco 11,15-18 (compratori e venditori,
+    tavoli e seggi rovesciati, nessuno passa con oggetti, "per tutte le nazioni", ultima settimana); Matteo
+    21,12-13 (stesso giorno dell''arrivo, senza "per tutte le nazioni"); Luca 19,45-46 (due versetti,
+    solo venditori); Giovanni 2,13-20 (inizio dell''attività, buoi, pecore, frusta di corde, monete sparse).'
+  claim_type: fatto
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; usata da Matteo e da Luca, quindi non indipendente da loro
+    locator: 11,11; 11,15-18
+  - ref: 'Vangelo di Matteo, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 80-90 d.C., 50-60 anni dopo
+    independence: fonte cristiana; dipende da Marco nei passi comuni
+    locator: 21,12-13
+  - ref: 'Vangelo di Luca, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 80-90 d.C., 50-60 anni dopo
+    independence: fonte cristiana; dipende da Marco nei passi comuni
+    locator: 19,45-46
+  - ref: 'Vangelo di Giovanni, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 90-100 d.C., 60-70 anni dopo
+    independence: fonte cristiana; il rapporto con i sinottici è discusso
+    locator: 2,13-20
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il caso di studio del capitolo: confronto riga per riga'
+  limitations: 'Matteo e Luca dipendono da Marco: i racconti indipendenti sono al massimo due.'
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C45
+  claim: 'La maggioranza degli storici ritiene storico un gesto di Gesù nel Tempio: per Sanders "the crucial
+    act which led to his execution", per Martin "I think that''s historical", per Crossan "I would consider
+    the incident in the Temple historical"; secondo Bond, per Sanders il gesto annunciava la distruzione,
+    non una purificazione.'
+  claim_type: interpretazione
+  sources:
+  - ref: E. P. Sanders, Jesus and Judaism, 1985, estratti trascritti su earlychristianwritings.com (pagina
+      "E. P. Sanders")
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: studio critico; letto in estratti trascritti, non sul volume
+    locator: pp. 326-327, 334
+  - ref: Helen K. Bond, "E. P. Sanders and the Historical Jesus", Ancient Jew Review, 13 marzo 2024
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: valutazione di una specialista; riferisce il libro di Sanders
+    locator: testo intero
+  - ref: Dale B. Martin, "The Historical Jesus", RLST 152, Introduction to New Testament History and Literature,
+      lezione 13, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 13, trascrizione
+  - ref: '"Jesus'' Arrest, The Cleansing of the Temple", in From Jesus to Christ: The First Christians,
+      PBS Frontline, 1998 (interviste a storici)'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: specialisti intervistati separatamente
+    locator: interventi di John Dominic Crossan
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: la tesi prevalente, con il suo grado
+  limitations: Sanders è letto in estratti; la quota di "maggioranza" è un giudizio di Fredriksen, che
+    pure dissente.
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C46
+  claim: 'Paula Fredriksen contesta questa ricostruzione: più attestazioni provano l''antichità di una
+    notizia, non la sua verità; Giovanni la pone altrove nella vicenda; Paolo tace sulla profezia della
+    distruzione; a decidere Pilato sarebbe stata la folla che acclamava Gesù come messia.'
+  claim_type: interpretazione
+  sources:
+  - ref: 'Paula Fredriksen, "Arms and The Man: A Response to Dale Martin''s ''Jesus in Jerusalem: Armed
+      and Not Dangerous''", Journal for the Study of the New Testament 37.3, 2015, pp. 312-325'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: critica una tesi maggioritaria dall'interno della disciplina
+    locator: pp. 317-319
+  - ref: Paula Fredriksen, Jesus of Nazareth, King of the Jews, Knopf, 1999, riassunto su earlychristianwritings.com
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: tesi minoritaria argomentata; letta in riassunto
+    locator: scheda "Paula Fredriksen"
+  confidence: alta
+  historiographical_status: minoritaria
+  narrative_label: ricostruzione
+  narrative_usage: il dissenso che impedisce di dare il gesto come causa certa
+  limitations: Il silenzio di Paolo riguarda le sue lettere, come le legge Fredriksen.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H8
+  verification_status: verificato
+
+- claim_id: C47
+  claim: 'Per la Pasqua Giuseppe dà cifre enormi: in un conteggio sotto Cestio 255.600 vittime e, a dieci
+    persone per vittima, 2.700.000 persone; altrove non meno di tre milioni. Il conto non torna: 255.600
+    per dieci fa 2.556.000.'
+  claim_type: numero
+  sources:
+  - ref: Flavio Giuseppe, Guerra giudaica, testo greco a cura di Benedikt Niese, Flavii Iosephi Opera, vol.
+      6, Weidmann, Berlino, 1895 (Perseus Digital Library)
+    type: primaria
+    temporal_proximity: circa 75-79 d.C.
+    independence: storico ebreo, testimone della guerra del 66-70
+    locator: 'VI.422-427 (§ 424 "εἰκοσιπέντε μυριάδας [...] πρὸς δὲ πεντακισχίλια ἑξακόσια"; § 425 "ἵνʼ ἑκάστου
+      δέκα δαιτυμόνας θῶμεν, μυριάδες ἑβδομήκοντα καὶ διακόσιαι", cioè 270 miriadi); II.280 ("οὐκ ἐλάττους
+      τριακοσίων μυριάδων")'
+  - ref: Flavio Giuseppe, The Jewish War, Books IV-VII, testo greco e trad. H. St. J. Thackeray, Loeb Classical
+      Library, Heinemann / Harvard University Press, 1928 (ristampa 1961; Internet Archive)
+    type: primaria
+    temporal_proximity: circa 75-79 d.C.; edizione moderna
+    independence: edizione e traduzione indipendenti da Whiston
+    locator: 'VI.422-427, pp. 498-499, con apparato e nota a ("Text or arithmetic is at fault; the total
+      should be 2,556,000")'
+  - ref: 'Paula Fredriksen, "Arms and The Man: A Response to Dale Martin''s ''Jesus in Jerusalem: Armed
+      and Not Dangerous''", Journal for the Study of the New Testament 37.3, 2015, pp. 312-325'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storica del cristianesimo antico; usa la cifra di Giuseppe con riserva
+    locator: p. 323 (255.600 animali, "if we can trust the principles of Josephus's reckoning")
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: folla e tensione della festa, con la cautela sulla cifra
+  limitations: 'La traduzione di Whiston dà 256.500 vittime e 2.700.200 persone. La seconda cifra è un errore
+    di traduzione ("διακόσιαι" si accorda con "μυριάδες"), da non usare; la prima corrisponde a una variante,
+    che l''apparato di Thackeray segnala in un manoscritto (L) e nella versione latina, mentre Niese e Thackeray
+    stampano 255.600. Thackeray non decide se l''errore del conto sia nel testo o nell''aritmetica. Giuseppe
+    dice che i gruppi non avevano meno di dieci persone e spesso arrivavano a venti, ma il totale lo calcola
+    a dieci. Sono cifre di Giuseppe, non dati: nessuna stima moderna è stata verificata per questo dossier.
+    Dei due moderni letti, Thackeray segnala il conto sbagliato e Fredriksen la riserva sul metodo; nessuno
+    dei due, nelle pagine indicate, dice che la cifra è gonfiata né di quanto. Quel giudizio non ha qui una
+    fonte con nome.'
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C48
+  claim: 'Gesù fu crocifisso a Gerusalemme per ordine di Ponzio Pilato. I testimoni, con interessi opposti,
+    portano parti diverse della notizia: i quattro Vangeli la croce, Gerusalemme e Pilato; il testo tramandato
+    di Giuseppe la croce e Pilato; Tacito soltanto la condanna a morte sotto Pilato. La croce è già al centro
+    delle lettere di Paolo. Crossan giudica la crocifissione "as sure as anything historical can ever be".'
+  claim_type: fatto
+  sources:
+  - ref: Tacito, Annales, libro XV, testo latino (The Latin Library); trad. Alfred John Church e William
+      Jackson Brodribb, Annals, 1876 (Internet Classics Archive)
+    type: primaria
+    temporal_proximity: circa 116 d.C., circa 85 anni dopo la morte di Gesù e circa 50 dopo il 64
+    independence: senatore romano, ostile ai cristiani; la sua fonte non è dichiarata
+    locator: 'XV.44 ("per procuratorem Pontium Pilatum supplicio adfectus erat")'
+  - ref: 'Vangeli di Matteo, Marco, Luca e Giovanni, in The Greek New Testament: SBL Edition, a cura di
+      Michael W. Holmes, Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70-100 d.C., circa 40-70 anni dopo la morte di Gesù
+    independence: fonti cristiane; Marco è usato da Matteo e da Luca, quindi non sono quattro voci indipendenti
+    locator: Mc 11,11; 15,1-41; Mt 21,10; 27,26.35; Lc 23,24.33; 24,18-20; Gv 12,12; 19,16-20
+  - ref: 'Paolo, Prima lettera ai Corinzi e Galati, in The Greek New Testament: SBL Edition, a cura di
+      Michael W. Holmes, Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: anni 50 d.C., circa 20-28 anni dopo la morte di Gesù
+    independence: testimone diretto della propria vicenda; per Gesù riferisce notizie ricevute
+    locator: 1 Cor 1,23; 2,2; Gal 3,1
+  - ref: Flavio Giuseppe, Antiquities of the Jews, libro XVIII, trad. William Whiston, 1737 (Project Gutenberg
+      n. 2848; testo numerato su penelope.uchicago.edu)
+    type: primaria
+    temporal_proximity: circa 93-94 d.C.
+    independence: testo trasmesso con ritocchi cristiani
+    locator: 'XVIII.3.3 (§§ 63-64); controllato anche sul greco di Niese (Perseus): "σταυρῷ ἐπιτετιμηκότος
+      Πιλάτου"'
+  - ref: Wikipedia (en), "Historical Jesus", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: 'sezione sulla crocifissione (cita Crossan, Jesus: A Revolutionary Biography, p. 145)'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il fatto più sicuro della vita
+  limitations: Di Cristo Tacito (Annales XV.44) non nomina né la croce né Gerusalemme; dice "supplicio" e
+    parla della Giudea. Il passo di Giuseppe (Antichità XVIII.63-64) non nomina Gerusalemme, ed è trasmesso
+    con ritocchi cristiani secondo la maggioranza degli studiosi (C03, C04). Gerusalemme poggia quindi, fra questi testimoni, sui soli Vangeli. Paolo nomina
+    la croce ma non Pilato nelle tre lettere controllate parola per parola (Romani, 1 Corinzi, Galati). Il
+    giudizio di Crossan è letto solo nella voce di Wikipedia.
+  supports_hypotheses:
+  - H1
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C49
+  claim: 'La crocifissione era una pena dell''autorità romana, usata in Giudea contro i ribelli: Varo
+    ne crocifisse circa duemila dopo la morte di Erode (4 a.C.); i due crocifissi con Gesù sono detti
+    "lestai" (banditi) in Marco 15,27.'
+  claim_type: fatto
+  sources:
+  - ref: Flavio Giuseppe, Antiquities of the Jews, libro XVII, trad. William Whiston, 1737 (Project Gutenberg
+      n. 2848; testo numerato su penelope.uchicago.edu)
+    type: primaria
+    temporal_proximity: circa 93-94 d.C.
+    independence: storico ebreo, non cristiano; indipendente dai Vangeli per i fatti di Giudea
+    locator: XVII.10.10 (§ 295)
+  - ref: Flavio Giuseppe, The Jewish War, libro II, trad. William Whiston (testo numerato su penelope.uchicago.edu)
+    type: primaria
+    temporal_proximity: circa 75-79 d.C.
+    independence: storico ebreo, testimone della guerra del 66-70
+    locator: II.5.2 (§ 75)
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; usata da Matteo e da Luca, quindi non indipendente da loro
+    locator: 15,27
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la forma della pena dice da chi venne e di che cosa si trattava
+  limitations: 'La croce colpiva anche schiavi e banditi comuni: da sola non prova l''accusa politica.'
+  supports_hypotheses:
+  - H1
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C50
+  claim: Il resto osseo di un crocifisso della Giudea del I secolo descritto nelle fonti consultate è
+    il calcagno di Yehohanan, attraversato da un chiodo di ferro, trovato in un ossario a Giv'at ha-Mivtar,
+    Gerusalemme, nel 1968 e riesaminato da Zias e Sekeles nel 1985.
+  claim_type: fatto
+  sources:
+  - ref: Wikipedia (en), "Jehohanan", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: introduzione e sezione sul riesame del 1985
+  - ref: 'James H. Charlesworth, "Jesus and Jehohanan: An Archaeological Note on Crucifixion", Expository
+      Times, febbraio 1973 (ripubblicato da PBS Frontline)'
+    type: secondaria
+    temporal_proximity: studio del 1973, anteriore al riesame del 1985
+    independence: studioso delle origini cristiane
+    locator: testo intero
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: dettaglio materiale della pena
+  limitations: 'Scrivere "il resto più noto", non "l''unico al mondo": un censimento generale non è stato
+    fatto per questo dossier.'
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C51
+  claim: 'L''iscrizione sulla croce, "Il re dei Giudei" (Marco 15,26), è giudicata storica da Martin ("certain")
+    e da White: indica un''accusa politica romana; Giovanni 19,20 la dice scritta in ebraico, latino e
+    greco.'
+  claim_type: fatto
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; usata da Matteo e da Luca, quindi non indipendente da loro
+    locator: 15,26
+  - ref: 'Vangelo di Giovanni, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 90-100 d.C., 60-70 anni dopo
+    independence: fonte cristiana; il rapporto con i sinottici è discusso
+    locator: 19,19-22
+  - ref: Dale B. Martin, "The Historical Jesus", RLST 152, Introduction to New Testament History and Literature,
+      lezione 13, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 13, trascrizione
+  - ref: '"Jesus'' Arrest", in From Jesus to Christ: The First Christians, PBS Frontline, 1998 (interviste
+      a storici)'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: specialisti intervistati separatamente
+    locator: intervento di L. Michael White
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: il motivo formale della condanna, in tre parole
+  limitations: Le tre lingue sono solo in Giovanni.
+  supports_hypotheses:
+  - H1
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C52
+  claim: Del processo si sa poco. Per White la maggior parte degli episodi fra l'arresto e la condanna
+    pare opera di immaginazione letteraria; per Martin "probably none of it rises to the level of history".
+    I Vangeli raccontano che i discepoli fuggirono (Marco 14,50), ma portano Pietro fin dentro il cortile
+    del sommo sacerdote (Marco 14,54), e Giovanni vi fa entrare anche un altro discepolo, noto al sommo
+    sacerdote (18,15-16). Martin concede che Pietro fosse forse nel cortile, lontano dal processo, e ne
+    deduce che nessun discepolo sarebbe stato ammesso alle udienze, né davanti al sommo sacerdote né davanti
+    a Pilato, e che chi scrisse non aveva testimoni da cui sapere che cosa vi fu detto. White attribuisce
+    la decisione finale al solo Pilato, con un ruolo possibile dei capi del Tempio.
+  claim_type: interpretazione
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; usata da Matteo e da Luca, quindi non indipendente da loro
+    locator: 14,50; 14,53-54
+  - ref: 'Vangelo di Giovanni, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 90-100 d.C., 60-70 anni dopo
+    independence: fonte cristiana; rapporto con i sinottici discusso
+    locator: 18,15-16
+  - ref: Dale B. Martin, "The Historical Jesus", RLST 152, Introduction to New Testament History and Literature,
+      lezione 13, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 13, trascrizione
+  - ref: '"Jesus'' Arrest", in From Jesus to Christ: The First Christians, PBS Frontline, 1998 (interviste
+      a storici)'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: specialisti intervistati separatamente
+    locator: interventi di L. Michael White e John Dominic Crossan
+  - ref: 'Paula Fredriksen, "Arms and The Man: A Response to Dale Martin''s ''Jesus in Jerusalem: Armed
+      and Not Dangerous''", Journal for the Study of the New Testament 37.3, 2015, pp. 312-325'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: critica una tesi maggioritaria dall'interno della disciplina
+    locator: pp. 317-319 (poteri dei sommi sacerdoti)
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'responsabilità: prefetto romano e, probabilmente, autorità sacerdotali; mai "gli ebrei".
+    L''assenza di testimoni alle udienze si dà come argomento di Martin, dopo avere detto che i Vangeli
+    portano Pietro e, in Giovanni, un altro discepolo nel cortile; mai come fatto, e mai estesa a tutto
+    l''intervallo fra arresto e condanna'
+  limitations: Il peso dei capi sacerdotali resta discusso. Che nessun discepolo sia stato ammesso alle
+    udienze è un'inferenza di verosimiglianza di Martin, fondata sulla condizione sociale dei discepoli,
+    non un dato delle fonti; i Vangeli non dicono che il discepolo di Giovanni 18,15-16 abbia assistito
+    all'interrogatorio, ma lo fanno entrare con Gesù nel cortile.
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C53
+  claim: 'I sinottici pongono l''ultima cena nella notte di Pasqua (Marco 14,12), Giovanni pone la morte
+    alla vigilia (18,28; 19,14): le due cronologie non coincidono.'
+  claim_type: fatto
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; usata da Matteo e da Luca, quindi non indipendente da loro
+    locator: 14,12
+  - ref: 'Vangelo di Giovanni, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 90-100 d.C., 60-70 anni dopo
+    independence: fonte cristiana; il rapporto con i sinottici è discusso
+    locator: 18,28; 19,14
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: una contraddizione che il lettore può controllare da sé
+  limitations: Esistono tentativi di accordo, non esaminati qui.
+  supports_hypotheses:
+  - H2
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C54
+  claim: 'La data della morte è il 30 o il 33 d.C.: sotto Pilato, di venerdì, con la Pasqua ebraica calcolata
+    astronomicamente, restano plausibili soprattutto il 7 aprile 30 e il 3 aprile 33; Humphreys e Waddington
+    preferiscono il secondo. Il loro calcolo considera sia il 14 sia il 15 di Nisan, cioè sia la cronologia
+    di Giovanni sia quella attribuita ai sinottici, e conclude per il 14.'
+  claim_type: data
+  sources:
+  - ref: Colin J. Humphreys e W. G. Waddington, "The Date of the Crucifixion", Journal of the American
+      Scientific Affiliation 37, marzo 1985 (riprende Nature 306, 1983)
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: calcolo astronomico; autori favorevoli al 33
+    locator: 'testo intero, riletto in copia dell''Internet Archive; tabella 2 e sezione "Possible Dates for
+      the Crucifixion" ("For generality at this stage we assume that both dates may be possible")'
+  - ref: Flavio Giuseppe, Antiquities of the Jews, libro XVIII, trad. William Whiston, 1737 (Project Gutenberg
+      n. 2848; testo numerato su penelope.uchicago.edu)
+    type: primaria
+    temporal_proximity: circa 93-94 d.C.
+    independence: storico ebreo, non cristiano; indipendente dai Vangeli per i fatti di Giudea
+    locator: XVIII.4.2 (§ 89)
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: dare la forbice, non un giorno
+  limitations: Il calcolo dipende dal calendario ricostruito dagli autori, non dalla scelta preliminare del
+    14 di Nisan. I venerdì possibili cadono nel 27, 30, 33 e 34; il 27 è escluso con Luca 3,1-2 e con la durata
+    del governo di Pilato, il 34 con la data probabile della conversione di Paolo e perché richiederebbe un
+    inverno eccezionale. Solo dopo gli autori concludono per il 14 di Nisan. La preferenza per il 33 poggia
+    anche sulle tre Pasque del Vangelo di Giovanni e su un'eclissi di luna del 3 aprile 33, che collegano
+    ad Atti 2; gli autori riconoscono che anche il 7 aprile 30 ha sostenitori autorevoli.
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C55
+  claim: Solo Matteo racconta Pilato che si lava le mani e la folla che dice "il suo sangue ricada su
+    di noi e sui nostri figli" (27,24-25).
+  claim_type: fatto
+  sources:
+  - ref: 'Vangelo di Matteo, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 80-90 d.C., 50-60 anni dopo
+    independence: fonte cristiana; dipende da Marco nei passi comuni
+    locator: 27,24-25
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; usata da Matteo e da Luca, quindi non indipendente da loro
+    locator: 15,6-15 (scena parallela senza i due particolari)
+  - ref: 'Vangelo di Luca, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 80-90 d.C., 50-60 anni dopo
+    independence: fonte cristiana; dipende da Marco nei passi comuni
+    locator: 23,13-25 (idem)
+  - ref: 'Vangelo di Giovanni, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 90-100 d.C., 60-70 anni dopo
+    independence: fonte cristiana; il rapporto con i sinottici è discusso
+    locator: 18,38-19,16 (idem)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: origine testuale di una lunga accusa
+  limitations: Il testo è documentato; la scena è tradizione di un solo Vangelo.
+  supports_hypotheses:
+  - H3
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C56
+  claim: 'Melitone di Sardi, nel Peri Pascha (circa 160-170), scrive: "The God has been murdered; the
+    King of Israel has been put to death by an Israelite right hand" (§ 96): è fra le prime formulazioni
+    dell''accusa di deicidio.'
+  claim_type: citazione
+  sources:
+  - ref: Lynn Cohick, "Melito of Sardis's PERI PASCHA and Its 'Israel'", Harvard Theological Review, Cambridge
+      University Press (online 10 giugno 2011; estratto, cita §§ 96-97)
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: studio specialistico; letto l'estratto
+    locator: estratto iniziale
+  - ref: Wikipedia (en), "Jewish deicide", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: introduzione e storia (cita anche Jeremy Cohen su 1 Ts 2,14-16)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: una conseguenza non voluta, con autore e data
+  limitations: Cohick discute a chi si rivolga "Israele" nel testo.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C57
+  claim: La dichiarazione Nostra aetate (28 ottobre 1965, n. 4) afferma che quanto fu commesso nella passione
+    "non può essere imputato né indistintamente a tutti gli Ebrei allora viventi, né agli Ebrei del nostro
+    tempo"; nel n. 4 la parola "deicidio" non compare.
+  claim_type: citazione
+  sources:
+  - ref: Concilio Vaticano II, Dichiarazione Nostra aetate, testo italiano (vatican.va)
+    type: primaria
+    temporal_proximity: 28 ottobre 1965, coeva
+    independence: testo ufficiale della Chiesa cattolica
+    locator: n. 4
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la fine ufficiale dell'accusa per la Chiesa cattolica
+  limitations: Vale per la Chiesa cattolica; non è formulata come "revoca".
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H3
+  verification_status: verificato
+
+- claim_id: C58
+  claim: Paolo si presenta come ebreo della tribù di Beniamino, fariseo e persecutore della chiesa (Filippesi
+    3,5-6; Galati 1,13); nome Saulo, maestro Gamaliele e cittadinanza romana vengono solo dagli Atti.
+  claim_type: fatto
+  sources:
+  - ref: Dale B. Martin, "Paul as Missionary", RLST 152, Introduction to New Testament History and Literature,
+      lezione 14, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 14, trascrizione
+  - ref: 'Paolo, Lettera ai Galati, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes,
+      Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: anni 50 d.C., circa 20-28 anni dopo la morte di Gesù
+    independence: testimone diretto della propria vicenda; per Gesù riferisce notizie ricevute
+    locator: 1,13-16
+  - ref: 'Atti degli Apostoli, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: fine del I secolo, 30-50 anni dopo i fatti narrati
+    independence: fonte cristiana; stesso autore di Luca, punto di vista conciliatore
+    locator: 22,3; 22,25-28
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: biografia minima dalle sue parole, separata da quella degli Atti
+  limitations: Martin giudica le lettere più affidabili degli Atti.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C59
+  claim: 'Non risulta che Paolo abbia conosciuto Gesù in vita: per Wrede "Paul in all probability never
+    saw Jesus"; nelle lettere sicure Paolo rivendica solo un''apparizione del risorto (1 Cor 15,8).'
+  claim_type: interpretazione
+  sources:
+  - ref: William Wrede, Paul, trad. Edward Lummis, prefazione di J. Estlin Carpenter, Philip Green, Londra
+      / American Unitarian Association, Boston, 1908
+    type: secondaria
+    temporal_proximity: studio del 1904-1908
+    independence: critica storica protestante tedesca; tesi dichiaratamente forte
+    locator: p. 147
+  - ref: 'Paolo, Prima lettera ai Corinzi e Galati, in The Greek New Testament: SBL Edition, a cura di
+      Michael W. Holmes, Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: anni 50 d.C., circa 20-28 anni dopo la morte di Gesù
+    independence: testimone diretto della propria vicenda; per Gesù riferisce notizie ricevute
+    locator: 1 Cor 15,8; Gal 1,11-19
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: il trasmettitore più influente non era un testimone
+  limitations: '2 Corinzi 5,16 è talvolta letto diversamente: non esaminato.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C60
+  claim: 'A Gerusalemme, quattordici anni dopo la precedente tappa del suo racconto, Paolo ottenne da
+    Giacomo, Cefa e Giovanni "le colonne" l''accordo: lui e Barnaba ai non ebrei, loro ai circoncisi;
+    Tito, greco, non fu obbligato a circoncidersi (Galati 2,1-10).'
+  claim_type: fatto
+  sources:
+  - ref: 'Paolo, Lettera ai Galati, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes,
+      Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: anni 50 d.C., circa 20-28 anni dopo la morte di Gesù
+    independence: testimone diretto della propria vicenda; per Gesù riferisce notizie ricevute
+    locator: 2,1-10
+  - ref: Dale B. Martin, "Paul as Missionary", RLST 152, Introduction to New Testament History and Literature,
+      lezione 14, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 14, trascrizione
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il momento in cui la scelta è presa, raccontato da chi la prese
+  limitations: È la versione di una parte in causa.
+  supports_hypotheses:
+  - H1
+  - H3
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C61
+  claim: L'incontro di Gerusalemme è posto di solito fra il 48 e il 50 d.C.; la data si ricava a ritroso
+    dal soggiorno di Paolo a Corinto, ancorato al proconsole Gallione (Atti 18,12), che un'iscrizione
+    di Delfi del 52 nomina.
+  claim_type: data
+  sources:
+  - ref: Iscrizione di Delfi con il nome di Gallione (Fouilles de Delphes III 4, 286), in Wikipedia (en),
+      "Delphi Inscription", consultata il 12 dicembre 2026
+    type: primaria
+    temporal_proximity: 52 d.C., coeva
+    independence: lettera dell'imperatore Claudio
+    locator: datazione del proconsolato di Gallione, che ancora il soggiorno di Paolo a Corinto (Atti
+      18,12) al 50-52
+  - ref: '"Paul in Corinth", in From Jesus to Christ: The First Christians, PBS Frontline, 1998 (interviste
+      a storici)'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: specialisti intervistati separatamente
+    locator: 'intervento di L. Michael White: Corinto intorno all''anno 50'
+  - ref: Wikipedia (en), "Council of Jerusalem", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: introduzione (circa 48-50 d.C.)
+  - ref: 'Atti degli Apostoli, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: fine del I secolo, 30-50 anni dopo i fatti narrati
+    independence: fonte cristiana; stesso autore di Luca, punto di vista conciliatore
+    locator: 18,12
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: dire "verso la fine degli anni 40", appoggiandosi a Corinto e Gallione
+  limitations: Data calcolata, non attestata; letta in una sintesi enciclopedica. Il "circa 49" della
+    struttura sta nella forbice.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C62
+  claim: 'Atti 15 racconta la stessa questione in altro modo: un decreto che chiede ai non ebrei di astenersi
+    da carni degli idoli, sangue, animali soffocati e unioni illecite (15,20; 15,28-29), mentre Paolo
+    scrive che le colonne non gli imposero nulla in più (Gal 2,6); Wrede parla di "irreconcilable contradictions".'
+  claim_type: fatto
+  sources:
+  - ref: 'Atti degli Apostoli, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: fine del I secolo, 30-50 anni dopo i fatti narrati
+    independence: fonte cristiana; stesso autore di Luca, punto di vista conciliatore
+    locator: 15,1-29
+  - ref: 'Paolo, Lettera ai Galati, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes,
+      Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: anni 50 d.C., circa 20-28 anni dopo la morte di Gesù
+    independence: testimone diretto della propria vicenda; per Gesù riferisce notizie ricevute
+    locator: 2,6-10
+  - ref: William Wrede, Paul, trad. Edward Lummis, prefazione di J. Estlin Carpenter, Philip Green, Londra
+      / American Unitarian Association, Boston, 1908
+    type: secondaria
+    temporal_proximity: studio del 1904-1908
+    independence: critica storica protestante tedesca; tesi dichiaratamente forte
+    locator: pp. 67-68
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: due fonti cristiane che si contraddicono su una decisione fondativa
+  limitations: Alcuni studiosi ritengono che Galati 2 e Atti 15 parlino di incontri diversi.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C63
+  claim: Ad Antiochia Paolo affrontò Cefa, che dopo l'arrivo di uomini di Giacomo aveva smesso di mangiare
+    con i non ebrei (Galati 2,11-14).
+  claim_type: fatto
+  sources:
+  - ref: 'Paolo, Lettera ai Galati, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes,
+      Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: anni 50 d.C., circa 20-28 anni dopo la morte di Gesù
+    independence: testimone diretto della propria vicenda; per Gesù riferisce notizie ricevute
+    locator: 2,11-14
+  - ref: Paula Fredriksen, "Why Should a 'Law-Free' Mission Mean a 'Law-Free' Apostle?", Journal of Biblical
+      Literature 134, 2015, pp. 637-650
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: critica della lettura tradizionale di Paolo
+    locator: nota 19
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il conflitto a tavola: segno che Gesù non aveva lasciato una regola'
+  limitations: Paolo non dice come finì la lite.
+  supports_hypotheses:
+  - H3
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C64
+  claim: 'L''apertura ai non ebrei non fu opera del solo Paolo: secondo gli Atti cominciarono esuli di
+    Cipro e di Cirene ad Antiochia (11,20), con Pietro presso Cornelio (10,45), e solo lì i discepoli
+    furono chiamati cristiani (11,26); Paolo stesso scrive che a Roma c''era una comunità che non aveva
+    fondato (Romani 15,20-24).'
+  claim_type: fatto
+  sources:
+  - ref: 'Atti degli Apostoli, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: fine del I secolo, 30-50 anni dopo i fatti narrati
+    independence: fonte cristiana; stesso autore di Luca, punto di vista conciliatore
+    locator: 10,44-48; 11,19-26
+  - ref: 'Paolo, Lettera ai Romani, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes,
+      Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: anni 50 d.C., circa 20-28 anni dopo la morte di Gesù
+    independence: testimone diretto della propria vicenda; per Gesù riferisce notizie ricevute
+    locator: 1,13; 15,20-24
+  - ref: New American Bible Revised Edition, introduzioni ai singoli libri, United States Conference of
+      Catholic Bishops (bible.usccb.org)
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: edizione cattolica con introduzioni storico-critiche
+    locator: introduzione a Romani
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: dare a Paolo la sua parte, e ad anonimi la loro
+  limitations: Gli Atti scrivono decenni dopo e tendono a mettere Pietro all'origine.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H1
+  - H4
+  verification_status: verificato
+
+- claim_id: C65
+  claim: 'Wrede (1904) sostenne la tesi forte: Paolo "is to be regarded as the second founder of Christianity",
+    con un''influenza "beyond all doubt the stronger—not the better"; Paula Fredriksen (2015) lo riporta
+    dentro l''attesa ebraica delle nazioni che si volgono al Dio di Israele.'
+  claim_type: interpretazione
+  sources:
+  - ref: William Wrede, Paul, trad. Edward Lummis, prefazione di J. Estlin Carpenter, Philip Green, Londra
+      / American Unitarian Association, Boston, 1908
+    type: secondaria
+    temporal_proximity: studio del 1904-1908
+    independence: critica storica protestante tedesca; tesi dichiaratamente forte
+    locator: pp. 179-180
+  - ref: Paula Fredriksen, "Why Should a 'Law-Free' Mission Mean a 'Law-Free' Apostle?", Journal of Biblical
+      Literature 134, 2015, pp. 637-650
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: critica della lettura tradizionale di Paolo
+    locator: pp. 637-650
+  - ref: Dale B. Martin, "Paul as Missionary", RLST 152, Introduction to New Testament History and Literature,
+      lezione 14, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 14, trascrizione
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: le due tesi messe a confronto, senza fare di Paolo l'inventore di tutto
+  limitations: 'Non è stata fatta una rassegna della disciplina: quale delle due tesi prevalga oggi non
+    è affermato qui.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C66
+  claim: 'Martin riassume lo spostamento: Gesù predicava il regno di Dio, Paolo predica Gesù come re;
+    le sue comunità erano piccole case di città lungo le strade principali, e a Tessalonica un "apocalyptic
+    Jewish sect of Gentiles".'
+  claim_type: citazione
+  sources:
+  - ref: Dale B. Martin, "Paul as Missionary", RLST 152, Introduction to New Testament History and Literature,
+      lezione 14, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 14, trascrizione
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: che cosa cambia fra il predicatore e il predicato
+  limitations: Sintesi di un solo storico.
+  supports_hypotheses:
+  - H1
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C67
+  claim: Tutto il Nuovo Testamento è in greco comune (koinè), mentre Gesù parlava soprattutto aramaico
+    (restano parole come "eloi eloi lema sabachthani", Marco 15,34); la Bibbia dei primi cristiani era
+    la traduzione greca detta Settanta, iniziata con il Pentateuco ad Alessandria verso la metà del III
+    secolo a.C.
+  claim_type: fatto
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; usata da Matteo e da Luca, quindi non indipendente da loro
+    locator: 15,34
+  - ref: Dale B. Martin, "The Historical Jesus", RLST 152, Introduction to New Testament History and Literature,
+      lezione 13, Open Yale Courses, 2009
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del Nuovo Testamento, valutazione critica delle fonti
+    locator: lezione 13, trascrizione
+  - ref: Wikipedia (en), "Septuagint", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: introduzione e sezione "History"
+  - ref: Wikipedia (en), "Language of the New Testament", consultata il 12 dicembre 2026
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: dipende dagli studi citati in nota, non letti direttamente
+    locator: introduzione
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la lingua dell'ellenismo come mezzo di diffusione
+  limitations: La traduzione attraversò più generazioni; non c'è un'unica edizione antica.
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C68
+  claim: Il Tempio fu distrutto dai Romani nel 70 d.C.; da allora gli ebrei dell'impero pagarono a Roma
+    la tassa che prima andava al Tempio (fiscus judaicus).
+  claim_type: fatto
+  sources:
+  - ref: Flavio Giuseppe, The Jewish War, libro VI, trad. William Whiston (testo numerato su penelope.uchicago.edu)
+    type: primaria
+    temporal_proximity: circa 75-79 d.C.
+    independence: storico ebreo, testimone della guerra del 66-70
+    locator: VI.4.5-7 (§§ 249-266)
+  - ref: 'Shaye J. D. Cohen, "The Ways that Parted: Jews, Christians, and Jewish-Christians ca. 100-150
+      CE", 2013, preprint DASH, Harvard University'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del giudaismo antico
+    locator: tesi iniziale e sezione sul fiscus judaicus
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la data che cambia la condizione di ebrei e seguaci di Gesù
+  limitations: Le fonti consultate non attribuiscono al 70 una rottura immediata.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C69
+  claim: 'La separazione dal giudaismo non ha una data: Cohen sostiene che per i cristiani non ebrei non
+    ci fu alcuna separazione, perché "their ways had never been united", e che i Romani distinguevano
+    i due gruppi all''inizio del II secolo; la scuola di "The Ways that Never Parted" (Becker e Reed)
+    e Daniel Boyarin, da cui Cohen dissente, sfuma o nega la separazione; Ignazio, agli inizi del II secolo,
+    già oppone "Christianity" a "Judaism".'
+  claim_type: interpretazione
+  sources:
+  - ref: 'Shaye J. D. Cohen, "The Ways that Parted: Jews, Christians, and Jewish-Christians ca. 100-150
+      CE", 2013, preprint DASH, Harvard University'
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: storico del giudaismo antico
+    locator: tesi iniziale e sezione sul fiscus judaicus
+  - ref: Ignazio di Antiochia, Lettera ai Magnesii, trad. inglese su newadvent.org
+    type: primaria
+    temporal_proximity: inizio II secolo d.C.
+    independence: vescovo cristiano, contro i "giudaizzanti"
+    locator: cap. 10
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: scrivere "progressiva e disuguale", mai una data
+  limitations: Becker e Reed e Boyarin sono noti qui solo attraverso la critica di Cohen, non letti.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+
+- claim_id: C70
+  claim: 'Le stime dei cristiani nell''impero dipendono da pochi dati: Stark dà 1.000 nel 40 e circa 10%
+    dei 60 milioni nel 300, con una crescita del 40% per decennio; Ehrman 2-3 milioni nel 300 (3,5-5%)
+    e circa 30 milioni nel 400, metà della popolazione; Harnack 7-10%, MacMullen 2-5%.'
+  claim_type: numero
+  sources:
+  - ref: Jorge C. Lucero, "Subexponential Growth of Early Christianity", arXiv:2111.08833v1, novembre
+      2021
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: modello matematico su stime altrui (Stark 1997, Ehrman 2018)
+    locator: introduzione e sezione sui dati
+  - ref: 'Tim O''Neill, "Review: Bart D. Ehrman, The Triumph of Christianity", History for Atheists, aprile
+      2018 (riferisce Ehrman 2018, Harnack, MacMullen)'
+    type: terziaria
+    temporal_proximity: recensione contemporanea
+    independence: dipende dal libro recensito, non letto direttamente
+    locator: sezione "The Demographics of Conversion" (cita Ehrman p. 172)
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: 'la forbice: dal 2% al 10% circa alla vigilia di Costantino'
+  limitations: Stark, Ehrman, Harnack e MacMullen sono riportati da altri; Lucero avverte che i dati affidabili
+    sono "at the most, rough estimates of four data points".
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C71
+  claim: 'Secondo Ehrman, riferito da Lucero, la conversione di Costantino "may have contributed to the
+    growth of Christianity", ma "does not seem to have produced a noticeable impact in the growth pattern":
+    può avere contribuito, e nella curva della crescita non si vede uno scatto. Nel modello di Ehrman
+    la crescita è del 34% per decennio nel II e nel III secolo e del 26% nel IV, e arriva a quasi 30 milioni
+    di cristiani nel 400, metà dell''impero, la stima già accettata. Anche la curva unica di Lucero è
+    adattata a quattro stime di Ehrman, e i 30 milioni del 400 sono una di queste: mostra una crescita
+    compatibile con l''assenza di uno scatto, non che cosa sarebbe accaduto senza Costantino.'
+  claim_type: interpretazione
+  sources:
+  - ref: Jorge C. Lucero, "Subexponential Growth of Early Christianity", arXiv:2111.08833v1, novembre
+      2021
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: 'modello matematico costruito sulle stime di Ehrman 2018: non è una seconda voce accanto
+      a lui'
+    locator: '§ 1 (tassi di Ehrman per periodo), § 2 (i quattro dati di partenza: 30, 60, 300 e 400 d.C.),
+      tabella 1, § 4 (Costantino, anno 312)'
+  - ref: 'Tim O''Neill, "Review: Bart D. Ehrman, The Triumph of Christianity", History for Atheists, aprile
+      2018 (riferisce Ehrman 2018, Harnack, MacMullen)'
+    type: terziaria
+    temporal_proximity: recensione contemporanea
+    independence: dipende dal libro recensito, non letto direttamente
+    locator: sezione "The Demographics of Conversion" (cita Ehrman p. 172); riletta nella copia dell'Internet
+      Archive Wayback Machine, perché il sito rifiuta la richiesta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: ridimensiona con prudenza Costantino come motore demografico, non come svolta politica;
+    tesi da attribuire a Ehrman riferito da Lucero, sempre con "può avere contribuito". Non scrivere come
+    risultato che i cristiani sarebbero stati metà dell'impero "anche senza di lui"
+  limitations: 'Ehrman è letto solo attraverso Lucero e O''Neill. O''Neill gli attribuisce anche il controfattuale
+    (oltre metà dell''impero nel 400 pur senza la conversione, se il ritmo fosse continuato): è un''estrapolazione,
+    non un risultato del modello, perché il dato del 400 è assunto o già noto in partenza. Il tasso del
+    IV secolo (26% in Lucero, "around 25 percent" nella citazione di O''Neill) è quello dei decenni intorno
+    e dopo la conversione, più basso di quello precedente, non il ritmo già in corso. La curva di Lucero
+    dà 26,1 milioni nel 400 e un errore quadratico medio relativo del 19%; i dati sono "at the most, rough
+    estimates of four data points".'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H1
+  - H7
+  verification_status: verificato
+
+- claim_id: C72
+  claim: 'La tolleranza dei cristiani non comincia a Milano nel 313. Lattanzio attribuisce a Costantino,
+    appena preso il potere nel 306, una prima misura: "nihil egit prius quam Christianos cultui ac deo
+    suo reddere", restituire i cristiani al loro culto e al loro Dio. Nell''aprile 311 Galerio, che li
+    aveva perseguitati, concesse ai cristiani di esistere di nuovo e di ricostruire i luoghi di riunione
+    (editto affisso a Nicomedia il 30 aprile). Già verso il 260 Gallieno aveva fatto cessare una persecuzione
+    precedente e, con un rescritto ai vescovi riportato da Eusebio, aveva fatto liberare i luoghi di culto.'
+  claim_type: fatto
+  sources:
+  - ref: Lattanzio, De mortibus persecutorum, trad. inglese su newadvent.org; capp. 34, 35 e 48 anche
+      in Translations and Reprints from the Original Sources of European History, Univ. of Pennsylvania,
+      vol. 4 n. 1, pp. 28-30 (Fordham Sourcebook)
+    type: primaria
+    temporal_proximity: circa 313-315 d.C., pochissimi anni dopo i fatti
+    independence: autore cristiano vicino alla corte di Costantino
+    locator: cap. 24 (Costantino, 306); capp. 34-35 (Galerio, 311). Testo latino dei capp. 24, 34 e 35
+      controllato su The Latin Library
+  - ref: Eusebio di Cesarea, Storia ecclesiastica, trad. Arthur Cushman McGiffert, Nicene and Post-Nicene
+      Fathers, serie II, vol. 1, 1890 (newadvent.org)
+    type: primaria
+    temporal_proximity: libro VII circa 40-60 anni dopo Gallieno; libro VIII coevo
+    independence: vescovo cristiano; riporta il rescritto di Gallieno tradotto dal latino
+    locator: VII.13 (Gallieno); VIII.14.1 (Massenzio)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'sequenza di concessioni, non un primato: Costantino nel 306 secondo Lattanzio, Galerio
+    nel 311, Milano nel 313; Gallieno può stare in nota. Non scrivere che il primo atto di tolleranza
+    è di Galerio, né che non è di Costantino'
+  limitations: 'Il testo latino dell''editto di Galerio è trasmesso da un autore cristiano. Per la misura
+    del 306 l''unica fonte aperta è Lattanzio, vicino alla corte di Costantino, che non ne riporta il
+    testo né ne dice l''estensione: che valesse solo nei territori allora governati da Costantino è una
+    deduzione. Non sono stati letti studi moderni sulla sua portata. Eusebio (VIII.14.1) dice che anche
+    Massenzio, preso il potere a Roma, ordinò di cessare la persecuzione.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C73
+  claim: 'Il segno di Costantino ha due versioni: Lattanzio (circa 313-315) parla di un sogno, la notte
+    prima di Ponte Milvio (28 ottobre 312), con l''ordine di segnare gli scudi; Eusebio (circa 337-339)
+    di una croce di luce a mezzogiorno con la scritta "Conquer by this", raccontata a lui dall''imperatore
+    sotto giuramento molti anni dopo.'
+  claim_type: fatto
+  sources:
+  - ref: Lattanzio, De mortibus persecutorum, trad. inglese su newadvent.org; capp. 34, 35 e 48 anche
+      in Translations and Reprints from the Original Sources of European History, Univ. of Pennsylvania,
+      vol. 4 n. 1, pp. 28-30 (Fordham Sourcebook)
+    type: primaria
+    temporal_proximity: circa 313-315 d.C., pochissimi anni dopo i fatti
+    independence: autore cristiano vicino alla corte di Costantino
+    locator: cap. 44
+  - ref: Eusebio di Cesarea, Vita di Costantino, trad. inglese su newadvent.org
+    type: primaria
+    temporal_proximity: circa 337-339 d.C.
+    independence: vescovo cristiano, elogiatore di Costantino
+    locator: I.28-31
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'due racconti per un episodio: lo stesso metodo del Tempio'
+  limitations: Documentata la vittoria; i racconti del segno sono tradizione di parte cristiana.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C74
+  claim: 'Il cosiddetto editto di Milano è una lettera di Licinio, affissa a Nicomedia il 13 giugno 313,
+    che riferisce l''accordo con Costantino a Milano: libertà di culto ai cristiani "and all others" e
+    restituzione dei luoghi confiscati; T. D. Barnes ricorda che non fu emesso a Milano né era un editto.'
+  claim_type: fatto
+  sources:
+  - ref: Lattanzio, De mortibus persecutorum, trad. inglese su newadvent.org; capp. 34, 35 e 48 anche
+      in Translations and Reprints from the Original Sources of European History, Univ. of Pennsylvania,
+      vol. 4 n. 1, pp. 28-30 (Fordham Sourcebook)
+    type: primaria
+    temporal_proximity: circa 313-315 d.C., pochissimi anni dopo i fatti
+    independence: autore cristiano vicino alla corte di Costantino
+    locator: cap. 48
+  - ref: Peter J. Leithart, "Turning Point", First Things, 3 aprile 2013 (riferisce T. D. Barnes e David
+      Potter, Constantine the Emperor, pp. 148-149)
+    type: terziaria
+    temporal_proximity: articolo contemporaneo
+    independence: riferisce studi non letti direttamente
+    locator: testo intero
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: scrivere "accordo di Milano", con libertà per tutti i culti
+  limitations: Potter vi vede comunque l'inizio ufficiale di una nuova epoca nei rapporti fra Chiesa e
+    Stato.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C75
+  claim: Nel 325 Costantino convocò a Nicea più di 250 vescovi (cifra di Eusebio), che condannarono Ario
+    e fissarono una data comune della Pasqua; i canoni e la lettera sinodale non contengono alcun elenco
+    dei libri biblici.
+  claim_type: fatto
+  sources:
+  - ref: Eusebio di Cesarea, Vita di Costantino, trad. inglese su newadvent.org
+    type: primaria
+    temporal_proximity: circa 337-339 d.C.
+    independence: vescovo cristiano, elogiatore di Costantino
+    locator: III.6-9, 18
+  - ref: Concilio di Nicea, canoni e lettera sinodale, trad. inglese in Nicene and Post-Nicene Fathers
+      (newadvent.org)
+    type: primaria
+    temporal_proximity: 325 d.C., coevi
+    independence: atti del concilio
+    locator: canoni 1-20 e lettera sinodale
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'correggere un luogo comune: Nicea non stabilì il canone'
+  limitations: Il numero dei vescovi varia nelle fonti; il silenzio sul canone riguarda canoni e lettera
+    sinodale.
+  supports_hypotheses:
+  - H3
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C76
+  claim: L'elenco dei ventisette libri del Nuovo Testamento, uguale a quello odierno, è nella Lettera
+    festale 39 di Atanasio di Alessandria, del 367.
+  claim_type: fatto
+  sources:
+  - ref: Atanasio di Alessandria, Lettera festale 39, trad. inglese (newadvent.org)
+    type: primaria
+    temporal_proximity: 367 d.C., coeva
+    independence: vescovo, parte in causa nelle dispute del suo tempo
+    locator: § 5
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: il canone ha un autore e una data, più di tre secoli dopo Gesù
+  limitations: È un elenco di un vescovo, non una decisione per tutta la Chiesa; la formula "il primo"
+    non è stata verificata.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C77
+  claim: L'editto di Tessalonica (27 febbraio 380), di Graziano, Valentiniano II e Teodosio, è rivolto
+    al popolo di Costantinopoli; vuole tutti i popoli nella fede trinitaria di Damaso di Roma e di Pietro
+    di Alessandria e chiama gli altri "dementes vesanosque", eretici; il testo di CTh XVI.1.2 non nomina
+    i culti pagani.
+  claim_type: fatto
+  sources:
+  - ref: Codex Theodosianus, libro XVI, testo latino (The Latin Library; Université Grenoble Alpes, Droit
+      romain)
+    type: primaria
+    temporal_proximity: leggi coeve, raccolte nel 438 d.C.
+    independence: testo normativo dell'imperatore
+    locator: XVI.1.2
+  - ref: E. D. Hunt, "Imperial Law or Councils of the Church? Theodosius I and the Imposition of Doctrinal
+      Uniformity", Studies in Church History 43, 2007, pp. 57-68 (estratto)
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: studio specialistico; letto l'estratto
+    locator: estratto iniziale
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: '380: quale cristianesimo, prima ancora che quale religione'
+  limitations: 'R. M. Errington limita la portata effettiva della legge: dato visto solo in estratti di
+    ricerca, da verificare.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+
+- claim_id: C78
+  claim: 'Le leggi contro i sacrifici precedono Teodosio di decenni. Nel Codex Theodosianus una legge
+    del 341 ordina "cesset superstitio, sacrificiorum aboleatur insania"; un''altra (346 nei manoscritti,
+    354 o circa 356 per gli studiosi) chiude i templi in tutte le città, vieta di entrarvi e punisce con
+    la morte chi sacrifica; quella del 19 febbraio 356 prevede la pena capitale per chi sacrifica o venera
+    le immagini; quella del 21 dicembre 381, firmata anche da Teodosio, parla di "vetitis sacrificiis",
+    sacrifici già vietati. Le leggi del 24 febbraio 391 e dell''8 novembre 392 rinnovano il divieto e
+    lo estendono: la prima vieta di nuovo i sacrifici e l''ingresso nei templi, con multe per i magistrati;
+    la seconda arriva ai gesti domestici (incenso, lumi e ghirlande ai Lari e ai Penati) e tratta il sacrificio
+    come lesa maestà.'
+  claim_type: fatto
+  sources:
+  - ref: Codex Theodosianus, libro XVI, testo latino (The Latin Library; Université Grenoble Alpes, Droit
+      romain)
+    type: primaria
+    temporal_proximity: leggi coeve, raccolte nel 438 d.C.
+    independence: testo normativo dell'imperatore
+    locator: XVI.10.1 (320/321), XVI.10.2 (341), XVI.10.4 (346, 354 o 356), XVI.10.6 (356), XVI.10.7 (381),
+      XVI.10.8 (382), XVI.10.10 (391), XVI.10.12 (392)
+  - ref: Juan Antonio Jiménez Sánchez, "Constancio II y los cultos tradicionales romanos", Antigüedad
+      y Cristianismo 37, 2020, pp. 107-129
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: specialista della legislazione tardoantica; discute le interpretazioni precedenti
+    locator: §§ 1-3 (leggi del 341, 353 e 356, datazione di XVI.10.4), §§ 6-7 (interpretazioni)
+  - ref: Juan Antonio Jiménez Sánchez, "Teodosio I, Libanio y la prohibición de los sacrificios", Latomus
+      69, 2010, pp. 1088-1104
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: stesso autore dell'articolo del 2020, non una seconda voce
+    locator: pp. 1088-1089 e note 1-4; p. 1104
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'per legge, il culto antico è vietato nell''impero che aveva giustiziato Gesù, ma Teodosio
+    rinnova ed estende un divieto attestato nel Codice almeno dal 341. In cronologia: "391-392: Teodosio
+    rinnova ed estende il divieto dei culti pagani". Non scrivere che dopo il 380 "ci vollero altri undici
+    anni"'
+  limitations: 'Le leggi dicono ciò che l''imperatore voleva; quanto fossero applicate è un''altra domanda.
+    La legge del 341 si richiama a una precedente di Costantino ("contra legem divi principis parentis
+    nostri"), la cui portata non è stata verificata, e una legge datata 320/321 (XVI.10.1) ricorda come
+    già vietati i "sacrificiis domesticis": non dire quindi che il divieto comincia con i figli di Costantino.
+    La portata delle leggi prima del 391 è discussa: per Jiménez Sánchez quella del 341 e quella del 381
+    colpivano solo i sacrifici notturni o divinatori, quelle del 356 furono la prima proibizione generale
+    e vennero probabilmente revocate presto (ipotesi sua). Il divieto non fu continuo: Giuliano (361-363)
+    ristabilì i culti, e Valentiniano I e Valente li tollerarono. Nel 382 una legge (XVI.10.8) lasciava
+    aperto un tempio in Osroene, purché non vi si sacrificasse. La legge del 391 è indirizzata ad Albino,
+    a Roma; una del 16 giugno 391 (XVI.10.11) ripete il divieto per l''Egitto.'
+  supports_hypotheses:
+  - H1
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C79
+  claim: 'Nel 2020 i cristiani erano circa 2,27 miliardi, il 28,8% della popolazione mondiale (2,15 miliardi
+    e 30,6% nel 2010): 30,7% nell''Africa subsahariana, 24,1% in America Latina e Caraibi, 22,3% in Europa.'
+  claim_type: numero
+  sources:
+  - ref: Pew Research Center, How the Global Religious Landscape Changed from 2010 to 2020, 9 giugno 2025,
+      con il capitolo "Christian population change"
+    type: secondaria
+    temporal_proximity: rilevazioni 2010-2020
+    independence: istituto di ricerca demografica; censimenti e indagini
+    locator: tabelle sui cristiani per mondo e per regione
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la scala di oggi, una volta, con la fonte
+  limitations: Stime arrotondate di chi si dichiara cristiano; la serie 2010 è stata rivista.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C80
+  claim: 'Altri predicatori ebrei del secolo ebbero seguito e furono uccisi o dispersi: Giovanni (Antichità
+    XVIII.116-119), Teuda al Giordano (XX.97-98), "l''Egiziano" sul Monte degli Ulivi (XX.169-172); di
+    Giovanni gli Atti ricordano battezzati ancora a Efeso (19,1-7); nei passi citati nessuno di questi
+    movimenti è descritto come aperto ai non ebrei.'
+  claim_type: fatto
+  sources:
+  - ref: Flavio Giuseppe, Antiquities of the Jews, libro XVIII, trad. William Whiston, 1737 (Project Gutenberg
+      n. 2848; testo numerato su penelope.uchicago.edu)
+    type: primaria
+    temporal_proximity: circa 93-94 d.C.
+    independence: storico ebreo, non cristiano; indipendente dai Vangeli per i fatti di Giudea
+    locator: XVIII.5.2
+  - ref: Flavio Giuseppe, Antiquities of the Jews, libro XX, trad. William Whiston, 1737 (Project Gutenberg
+      n. 2848; testo numerato su penelope.uchicago.edu)
+    type: primaria
+    temporal_proximity: circa 93-94 d.C.
+    independence: storico ebreo, non cristiano; indipendente dai Vangeli per i fatti di Giudea
+    locator: XX.5.1 (§§ 97-98) e XX.8.6 (§§ 169-172)
+  - ref: 'Atti degli Apostoli, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: fine del I secolo, 30-50 anni dopo i fatti narrati
+    independence: fonte cristiana; stesso autore di Luca, punto di vista conciliatore
+    locator: 19,1-7
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: il confronto che tiene la linea lontana dallo zero
+  limitations: 'Che "senza Gesù" non ci sarebbe stato nulla di simile resta un controfattuale: le fonti
+    non lo provano.'
+  supports_hypotheses:
+  - H3
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C81
+  claim: 'Di Confucio la prima notizia esterna della morte (479 a.C.) è nel Zuozhuan, circa 100-150 anni
+    dopo, e il più antico manoscritto datato dei suoi detti è del 55 a.C.; per Gesù la prima fonte scritta
+    è a circa 20-25 anni e i racconti a 40-70: in entrambi i casi parlano i seguaci, non il maestro.'
+  claim_type: interpretazione
+  sources:
+  - ref: Dossier e registro delle prove del capitolo 1 (evidence_chapter_1.yaml), affermazioni C02 e C13,
+      con le fonti lì citate (Zuozhuan; manoscritto di Dingzhou)
+    type: secondaria
+    temporal_proximity: verificate nel dossier del capitolo 1
+    independence: richiamo interno, stesso metro
+    locator: C02, C13
+  - ref: New American Bible Revised Edition, introduzioni ai singoli libri, United States Conference of
+      Catholic Bishops (bible.usccb.org)
+    type: terziaria
+    temporal_proximity: sintesi contemporanea
+    independence: edizione cattolica con introduzioni storico-critiche
+    locator: introduzioni a 1 Tessalonicesi e Marco
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'lo stesso metro: distanza diversa di grado, trasmettitori determinanti in entrambi'
+  limitations: 'Il Zuozhuan è una cronaca, le lettere di Paolo scritti di un credente: generi diversi,
+    non solo distanze diverse.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato

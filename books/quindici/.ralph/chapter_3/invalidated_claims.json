@@ -1,0 +1,27 @@
+{
+  "C72": {
+    "reason": "The claim places Galerius (311) before Constantine, but Lactantius, the cited source, says in De mortibus persecutorum 24 that Constantine restored the Christians to their worship as his first act on taking power in 306.",
+    "claim": "Prima di Costantino, nell'aprile 311, Galerio concesse ai cristiani di esistere di nuovo e di ricostruire i luoghi di riunione (editto affisso a Nicomedia il 30 aprile).",
+    "at": "2026-12-12T12:08:55+0100"
+  },
+  "C78": {
+    "reason": "The claim says the ban on pagan cults arrives with the laws of 391 and 392, but the same title of the Codex Theodosianus has earlier bans: XVI.10.2 (341), XVI.10.4 (346/354), XVI.10.6 (356), XVI.10.7 (381).",
+    "claim": "Il divieto dei culti pagani arriva con le leggi del 24 febbraio 391 (niente sacrifici, niente visite ai templi) e dell'8 novembre 392 (vietati anche incenso, lumi e ghirlande ai Lari e ai Penati; il sacrificio trattato come lesa maestà).",
+    "at": "2026-12-12T12:08:55+0100"
+  },
+  "C47": {
+    "reason": "The Greek of Josephus, War VI.424-425 gives 270 myriads, i.e. 2,700,000 persons, and 255,600 victims; 2,700,200 and 256,500 come from Whiston's translation.",
+    "claim": "Per la Pasqua Giuseppe dà cifre enormi: 256.500 vittime e 2.700.200 persone in un conteggio sotto Cestio, tre milioni altrove.",
+    "at": "2026-12-12T13:15:46+0100"
+  },
+  "C48": {
+    "reason": "In part: Tacitus, Annals XV.44, attests an execution under Pilate, not a crucifixion and not Jerusalem. The crucifixion under Pilate itself stands on the other sources.",
+    "claim": "Gesù fu crocifisso a Gerusalemme per ordine di Ponzio Pilato: lo dicono, con interessi opposti, i quattro Vangeli, Tacito e il testo tramandato di Giuseppe, e la croce è già al centro delle lettere di Paolo; Crossan la giudica \"as sure as anything historical can ever be\".",
+    "at": "2026-12-12T13:15:46+0100"
+  },
+  "C37": {
+    "reason": "In part: Martin says Socrates is known 'mainly' through Plato and Xenophon 'and a few other things', not only through disciples. The statement on the four Gospels stands.",
+    "claim": "I quattro Vangeli, controllati per intero sul testo greco, non attribuiscono a Gesù alcuno scritto: ogni forma del verbo \"scrivere\" riguarda la Scrittura, altre persone o l'autore stesso del testo; Martin accosta il caso a Socrate, noto solo attraverso i discepoli.",
+    "at": "2026-12-12T13:15:46+0100"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "chapter": "6",
+  "phase": "ratchet_review",
+  "input_sha256": "46a635b1e7837c33287008a87b7ef69d35e96b9be58e71edbb97726c5b1307ef",
+  "verdict": "DONE",
+  "units": [
+    {
+      "unit": "U1",
+      "findings": {
+        "R-03": "closed"
+      },
+      "new_blocking": []
+    },
+    {
+      "unit": "U2",
+      "findings": {
+        "R-04": "closed"
+      },
+      "new_blocking": []
+    },
+    {
+      "unit": "U3",
+      "findings": {
+        "R-01": "closed",
+        "R-05": "closed"
+      },
+      "new_blocking": []
+    },
+    {
+      "unit": "U4",
+      "findings": {
+        "R-09": "closed"
+      },
+      "new_blocking": []
+    },
+    {
+      "unit": "U5",
+      "findings": {
+        "R-11": "closed"
+      },
+      "new_blocking": []
+    }
+  ]
+}

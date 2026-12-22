@@ -1,0 +1,145 @@
+{
+  "findings": [
+    {
+      "id": "R-01",
+      "class": "reader",
+      "claim_ids": [
+        "C26",
+        "C27"
+      ],
+      "paragraphs": [
+        "P51",
+        "P52",
+        "P53"
+      ],
+      "quote": "Anche il gas ebbe un seguito, ma per un'altra strada",
+      "problem": "La parola «seguito» suggerisce una discendenza diretta dal cloro di Ypres allo Zyklon B; l'elenco di istituti, persone e prodotti che segue rende difficile correggere questa prima impressione mentre si legge.",
+      "fix": "Esplicitare all'inizio la natura istituzionale del collegamento, dare risalto al ritiro di Haber dalla gestione, attribuire in modo ben visibile lo sviluppo commerciale e scandire a parte il successivo uso omicida; preservare il ruolo di Haber nella nascita della Degesch, la continuità del lavoro a Dahlem e la distinzione fra le decisioni dei diversi attori."
+    },
+    {
+      "id": "R-02",
+      "class": "reader",
+      "claim_ids": [
+        "C27",
+        "C28"
+      ],
+      "paragraphs": [
+        "P46",
+        "P53",
+        "P55",
+        "P57"
+      ],
+      "quote": "Dopo la liquidazione del 1923 la sintesi dell'ammoniaca non passa più per Haber.",
+      "problem": "Dopo il salto al 1999 e al 2023 si torna alla Grande Guerra e si arriva al 1946, e solo allora si legge delle dimissioni e della morte di Haber; il lettore apprende che Haber era già morto al momento dei fatti di Auschwitz prima di avere letto la fine della sua vita, il che rende più difficile collocare il punto in cui termina la sua azione.",
+      "fix": "Portare le dimissioni, l'esilio e la morte prima delle due eredità, e segnalare apertamente il ritorno al 1935 quando si apre la scena conclusiva; preservare la scelta di chiudere sulla commemorazione e la possibilità di seguire per intero le conseguenze agricole e quelle della disinfestazione."
+    },
+    {
+      "id": "R-03",
+      "class": "reader",
+      "claim_ids": [
+        "C10",
+        "C31"
+      ],
+      "paragraphs": [
+        "P03"
+      ],
+      "quote": "Il giorno dopo Haber scrisse alla BASF.",
+      "problem": "Il passaggio sulla pubblicazione inglese della lettera e la precisazione sulle rese interrompono la scena prima che sia chiaro perché quelle gocce contino, e le cinque ore sono già state raccontate nel capoverso precedente.",
+      "fix": "Stringere il capoverso attorno alla continuità della produzione e alla possibilità di ripetere la prova, lasciando nelle note il percorso di pubblicazione e il confronto fra le rese attribuite alla prova; preservare la voce della lettera di lavoro e la distinzione fra ciò che il passo documenta e ciò che altri resoconti gli attribuiscono."
+    },
+    {
+      "id": "R-04",
+      "class": "reader",
+      "claim_ids": [
+        "C06",
+        "C07",
+        "C08"
+      ],
+      "paragraphs": [
+        "P08"
+      ],
+      "quote": "Altri avevano già tentato la strada che poi fu quella di Haber",
+      "problem": "Nel giro di un capoverso si accumulano un'esplosione, un brevetto, due coppie di inventori, due procedimenti e due percentuali, e l'informazione decisiva — che la fissazione industriale esisteva già e aveva un limite di scala — arriva tardi.",
+      "fix": "Anticipare il limite di scala e usare la distinzione fra tentativi di sintesi diretta e processi già in fabbrica per ordinare il paragrafo, spostando in nota i nomi dei procedimenti e i dati puntuali che duplicano quel confronto; preservare l'esistenza di alternative e il costo dell'energia come ostacolo alla loro espansione."
+    },
+    {
+      "id": "R-05",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P02",
+        "P10"
+      ],
+      "quote": "In quelle condizioni c'era ben poco da prendere.",
+      "problem": "Si capisce che Haber e Le Rossignol cambiano le condizioni della prova, ma occorre dedurre da soli che cosa renda produttivo il ciclo continuo: pressione, catalizzatore e circolazione arrivano come una lista.",
+      "fix": "Dare una breve spiegazione del rapporto fra la resa di un singolo passaggio e la possibilità di far circolare di nuovo il gas, ricollegando la spiegazione alle gocce dell'incipit; preservare il contributo di Le Rossignol e la distanza fra una prova continua in laboratorio e un processo pronto per la fabbrica."
+    },
+    {
+      "id": "R-06",
+      "class": "reader",
+      "claim_ids": [],
+      "paragraphs": [
+        "P19",
+        "P21",
+        "P23"
+      ],
+      "quote": "Torniamo indietro, all'uomo che nel 1911 lasciò Karlsruhe per Berlino.",
+      "problem": "Dopo aver visto Haber al lavoro, il lettore lo ritrova in una sequenza di lutti familiari, conversione, incarichi e matrimonio; la carriera a Karlsruhe ripete in parte ciò che è già noto, mentre la direzione di Dahlem, che prepara la sua azione durante la guerra, ha poco spazio.",
+      "fix": "Alleggerire la genealogia e il riepilogo di Karlsruhe, dare più rilievo al passaggio alla direzione di Dahlem e alle persone che il lettore incontrerà di nuovo subito dopo; preservare l'origine familiare e la conversione, senza attribuirle un movente, il dottorato di Clara e il passaggio di Haber alla guida dell'istituto."
+    },
+    {
+      "id": "R-07",
+      "class": "reader",
+      "claim_ids": [
+        "C23"
+      ],
+      "paragraphs": [
+        "P32",
+        "P33"
+      ],
+      "quote": "Le carte scritte vicino ai fatti dicono meno.",
+      "problem": "Nel punto di maggiore tensione il lettore deve tenere insieme le date degli studi, quelle delle lettere, chi le scrisse e una serie di possibili moventi; Clara, appena presentata come chimica, torna in primo piano soprattutto attraverso le interpretazioni della sua morte.",
+      "fix": "Affidare alle note la cronologia minuta degli studi e della corrispondenza, e nel corpo distinguere con più spazio quello che emerge dalle lettere di Clara, quello che riferiscono gli altri e quello che le carte lasciano aperto; preservare la possibilità che la guerra abbia avuto un peso e la cautela verso ogni spiegazione unica."
+    },
+    {
+      "id": "R-08",
+      "class": "reader",
+      "claim_ids": [
+        "C13",
+        "C17"
+      ],
+      "paragraphs": [
+        "P36"
+      ],
+      "quote": "L'azoto, prima di tutto.",
+      "problem": "Garanzie d'acquisto, prestiti, due impianti e volumi produttivi precedono il passaggio che dà loro senso — dall'ammoniaca si ricavano nitrati per gli esplosivi — e per qualche riga è anche facile confondere questo uso bellico con il programma sui gas del paragrafo seguente.",
+      "fix": "Portare all'inizio il nesso fra blocco navale, nitrati ed esplosivi, attribuendo subito l'accordo a Bosch, e ridurre i dati dell'accordo e degli impianti a quelli che rendono visibile il salto di scala; preservare il ruolo dello Stato, la responsabilità di Bosch e la distinzione fra le due filiere belliche."
+    },
+    {
+      "id": "R-09",
+      "class": "reader",
+      "claim_ids": [
+        "C14"
+      ],
+      "paragraphs": [
+        "P47"
+      ],
+      "quote": "Nel 1999, su *Nature*, Vaclav Smil chiamò il processo",
+      "problem": "La vicinanza fra 130 e 152 milioni di tonnellate invita a leggere le cifre come una misura della crescita, anche se la seconda riguarda il solo azoto contenuto nell'ammoniaca, e la precisazione arriva mentre il confronto si è già formato.",
+      "fix": "Tenere nel corpo un solo dato di scala e affidare alla nota l'altra serie con la spiegazione delle unità, passando più rapidamente dalle tonnellate alla domanda sulle persone nutrite; preservare la differenza fra volume produttivo e popolazione che i modelli stimano dipendente dai fertilizzanti di sintesi."
+    },
+    {
+      "id": "R-10",
+      "class": "reader",
+      "claim_ids": [
+        "C16"
+      ],
+      "paragraphs": [
+        "P49"
+      ],
+      "quote": "L'azoto di sintesi ha anche un costo",
+      "problem": "L'apertura fa attendere un bilancio dei fertilizzanti di sintesi, ma le cifre successive riguardano invece i danni delle perdite di azoto reattivo in tutti i settori e i benefici economici diretti in agricoltura, ed è facile ricordarle come i due lati di un unico bilancio del processo Haber-Bosch.",
+      "fix": "Dichiarare il perimetro di ciascuna stima prima delle cifre, tenendo nel corpo il beneficio agricolo e il danno legato alla dispersione e lasciando in nota gli intervalli monetari se il confronto richiede troppo spazio; preservare la doppia conseguenza dell'azoto reattivo, utile ai campi e dannoso quando si disperde, e il carattere europeo e circoscritto delle stime."
+    }
+  ]
+}

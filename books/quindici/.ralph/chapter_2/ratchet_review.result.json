@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "chapter": "2",
+  "phase": "ratchet_review",
+  "input_sha256": "788f5f21a7c23e47eb5029d5aa4613cd010a12196b82bf25f5ad500ae4e40781",
+  "verdict": "DONE",
+  "units": [
+    {
+      "unit": "U1",
+      "findings": {
+        "R-10": "closed"
+      },
+      "new_blocking": []
+    }
+  ]
+}

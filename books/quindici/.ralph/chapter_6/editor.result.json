@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "chapter": "6",
+  "phase": "editor",
+  "input_sha256": "b2cb0bf05e6d3845e6f046cecf87b5172bf587fe6366b7f38d2a15561b1f07c8",
+  "verdict": "PASS",
+  "factual_gates": {
+    "unsupported_claims": 0,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 0,
+    "misleading_attributions": 0,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 0
+  },
+  "nufs": [
+    {
+      "id": "N1",
+      "category": "factual",
+      "score": 1,
+      "note": "Gli atti d'archivio della vita compaiono con data, importi e fonte e non dicono più di quanto registrano: Strasburgo 1434 (lettera su Nicolaus, C02), 1436 (nota 3), 1441 garanzia per Karle e 1442 debito proprio con San Tommaso (C02, correttamente distinti); il processo del 1439 con i 410 fiorini e le forme fuse 'davanti agli occhi di Gutenberg stesso' (C03, corretto rispetto alla lettura invalidata che le attribuiva a un testimone); Magonza 1448 (Gelthus, C04), 1450/1452 (Fust, C05), 6 novembre 1455 con la sentenza parziale condizionata e il giuramento di Fust correttamente limitato alla quota non spesa per l'opera comune (C06), 1465 (C10), 1468 (C11). Nascita e giorno della morte restano dati come tradizione."
+    },
+    {
+      "id": "N2",
+      "category": "factual",
+      "score": 1,
+      "note": "Gli oggetti di Magonza hanno il grado di certezza del registro: il sistema come ricostruzione (C13), le misure di Rangel e Alabert senza smentire il sistema (C14), C15 omesso come consentito dalla struttura; la Bibbia di 42 righe con cifre come stime e la distinzione corretta fra 48-49 esemplari superstiti e 21 completi (C16); la lettera di Piccolomini citata con le cautele del registro (C07); le opere minori correttamente ridotte a due edizioni di indulgenze (C17); il Salterio con data, stampatori e assenza di Gutenberg (C08)."
+    },
+    {
+      "id": "N3",
+      "category": "factual",
+      "score": 1,
+      "note": "I precedenti e la trasmissione sono dati con fonte: Sutra del Diamante 868, Bi Sheng, Jikji 1377 con il sostegno della monaca Myodeok e i monaci Seokchan e Daldam in nota (C18); San Cristoforo 1423, carte dal 1441, block-books datati con le filigrane di Stevenson (C19, corretto); trasmissione come congettura non provata nominando De Vinne e la scheda coreana (C20); l'argomento dell'alfabeto con entrambi gli autori (C25)."
+    },
+    {
+      "id": "N4",
+      "category": "factual",
+      "score": 1,
+      "note": "La scala della seconda vita è data con fonte e con la distinzione fra censito e stimato: la diffusione datata e corretta (Strasburgo 1459-1460, 12.475 volumi di Sweynheym e Pannartz, cifre ISTC per Venezia e Parigi, C21); 27.873 edizioni in 205 città e la forbice di stime sulle copie (C22); i prezzi come associazione statistica (C23); crescita urbana e produzione di titoli (C24); le cifre di Lutero e l'effetto stimato sulla Riforma con i rispettivi autori (C27); le attestazioni del nome dal 1474 al 1499, la leggenda di Coster e i monumenti (C29)."
+    },
+    {
+      "id": "N5",
+      "category": "understanding",
+      "score": 1,
+      "note": "Il capitolo distingue costantemente che cosa fece Gutenberg da ciò che fecero soci, garanti e finanziatori (Dritzehn, Heilmann, Dünne, Gelthus, Fust, Humery), lavoranti con nome (Keffer, Bertolf von Hanau), Fust e Schöffer con il proprio nome, e successori e studiosi (Bechtermuntz, Sweynheym e Pannartz, Manuzio e Griffo, De Vinne, de Ricci, Rangel e Alabert, Dittmar, Rubin, Baten e van Zanden, Eisenstein, Johns). Dichiara anche ciò che non si può attribuire: chi facesse che cosa nell'officina prima del 1455, la sorte degli strumenti dopo la causa. Non impone un giudizio di merito sul risultato."
+    },
+    {
+      "id": "N6",
+      "category": "understanding",
+      "score": 1,
+      "note": "Il tipo di prova è sempre riconoscibile nel testo: deposizione (il processo Dritzehn), atto di prestito (Gelthus, Fust), atto notarile (Helmasperger), lettera di testimone (Piccolomini), colophon (Salterio), oggetto misurato da studiosi moderni (Rangel e Alabert), catalogo (ISTC), stima econometrica (Dittmar, Rubin, Baten e van Zanden), cronaca (Cronaca di Colonia), lapide (Gelthus), rivendicazione nazionale (scheda coreana UNESCO). Restano aperte e dichiarate come tali le forme del 1439, l'esito della causa oltre il primo punto, l'attività dopo il 1455, le copie totali degli incunaboli e la portata della 'rivoluzione'."
+    },
+    {
+      "id": "N7",
+      "category": "understanding",
+      "score": 1,
+      "note": "Il filo del conto (creditore a Strasburgo, debitore a Magonza, cortigiano pagato in natura, strumenti di un altro alla morte) rende visibile dove cade il contributo della persona e quello degli altri per origine, realizzazione, controllo, diffusione, conseguenze e memoria, senza che il capitolo lo spieghi come metodo: la domanda 'inventore di un sistema o perfezionatore' resta aperta al lettore, come la contesa sulla rivoluzione della stampa."
+    },
+    {
+      "id": "N8",
+      "category": "narrative",
+      "score": null,
+      "note": "Il movimento dei conti e il tratto a forbice del 1457-1468 ('due registri') restano misurati e privi di drammatizzazione o ironia costruita; la chiusa sul pegno dichiarato da Gutenberg stesso risponde alla domanda posta in apertura senza riepilogo né frase a effetto. Nessuna scena oltre il refettorio del 1455."
+    }
+  ]
+}

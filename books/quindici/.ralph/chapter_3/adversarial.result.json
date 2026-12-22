@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "chapter": "3",
+  "phase": "adversarial",
+  "input_sha256": "d1a736c038185f3dcbf24a6384130515f075122ac549b12bc02b7431e200c60b",
+  "verdict": "BLOCKING",
+  "blocking": 4,
+  "advisory": 10,
+  "findings_by_class": {
+    "manuscript_error": 3,
+    "dossier_misreading": 6,
+    "inadequate_source": 1,
+    "inaccessible_source": 0,
+    "contested_interpretation": 4
+  },
+  "sources_checked": [
+    "C47: Josephus, War VI.423-425 in Greek (Perseus) and Whiston's English; the Greek contradicts the ledger",
+    "C42, C49: Josephus, War V.193-194 and II.75 in Greek; confirmed",
+    "C01, C02, C48: Tacitus, Annals XV.44 in Latin; C01 and C02 confirmed, C48 contradicted on Tacitus",
+    "C37, C20, C22, C25, C35, C45, C51, C52: Dale B. Martin, lecture 13, transcript; C37 contradicted on Socrates, the others confirmed",
+    "C66: Dale B. Martin, lecture 14, transcript; confirmed",
+    "C54: Humphreys and Waddington 1985, full article; dates confirmed, the ledger's limitation on the method contradicted",
+    "C45, C46: Paula Fredriksen, JSNT 37.3 (2015), PDF, pp. 312-323; confirmed",
+    "C45: Helen K. Bond 2024; confirmed",
+    "C32, C45, C51, C52: PBS Frontline, Crossan and White; confirmed except that the kingdom as already begun was not found in the Crossan section",
+    "C14, C44, C63, C64: SBL Greek New Testament, 1 Cor 15:3-8, Mark 11, Matt 21, Luke 19, John 2, Gal 2:11-14, Acts 11:19-20",
+    "C77, C78: Codex Theodosianus XVI.1.2 and XVI.10.2, 10.4, 10.7, 10.10, 10.12 in Latin; confirmed",
+    "C72, C73, C74: Lactantius, De mortibus persecutorum 24, 44, 48 in Latin; Eusebius, Life of Constantine I.28-31",
+    "C75: Eusebius, Life of Constantine III.18-19, Constantine's letter on Easter only",
+    "C39: Babylonian Talmud, Shabbat 31a (Sefaria)",
+    "C56: Melito, Peri Pascha 96, in a complete English translation; quotation confirmed"
+  ],
+  "inaccessible_sources": [
+    "C04: Olson and Schmidt not opened, so not verified",
+    "C35: Horbury on Sanders not opened, so not verified",
+    "C65: Fredriksen in JBL 134 not opened, so not verified",
+    "C21, C48: Dunn and Crossan read only as quoted in Wikipedia, not in the books",
+    "C56: Cohick's article and the Greek text of Melito not opened",
+    "C70, C71: Ehrman, Stark, Harnack and MacMullen known only through other authors",
+    "C08: epigraphic record HD004074 not read; dimensions and location seen only in an encyclopaedia entry"
+  ],
+  "invalidated_claims": [
+    {
+      "claim_id": "C47",
+      "reason": "The Greek of Josephus, War VI.424-425 gives 270 myriads, i.e. 2,700,000 persons, and 255,600 victims; 2,700,200 and 256,500 come from Whiston's translation."
+    },
+    {
+      "claim_id": "C48",
+      "reason": "In part: Tacitus, Annals XV.44, attests an execution under Pilate, not a crucifixion and not Jerusalem. The crucifixion under Pilate itself stands on the other sources."
+    },
+    {
+      "claim_id": "C37",
+      "reason": "In part: Martin says Socrates is known 'mainly' through Plato and Xenophon 'and a few other things', not only through disciples. The statement on the four Gospels stands."
+    }
+  ],
+  "findings": [
+    {
+      "id": "B-01",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C47"
+      ],
+      "paragraphs": [
+        "P20",
+        "P86"
+      ],
+      "quote": "La cifra è ritenuta gonfiata, e quei duecento in coda le danno l'aria di un conto fatto bene.",
+      "problem": "The trailing 'two hundred' does not exist. The Greek of Josephus, War VI.425 reads 'μυριάδες ἑβδομήκοντα καὶ διακόσιαι': the feminine numeral agrees with 'myriads', so 270 myriads = 2,700,000 persons. 2,700,200 is a mistranslation by Whiston that the ledger followed, and the chapter builds a remark on it. The 256,500 victims in note 16 are also Whiston's figure; the printed Greek has 255,600.",
+      "fix": "Write 2,700,000 in P20 and remove the sentence on the two hundred; give 255,600 victims in note 16 (P86). A true remark is available: ten persons for each of 255,600 victims makes 2,556,000, not 2,700,000. Correct C47 from the Greek text."
+    },
+    {
+      "id": "B-02",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C48",
+        "C02"
+      ],
+      "paragraphs": [
+        "P10"
+      ],
+      "quote": "Che Gesù sia stato crocifisso a Gerusalemme per ordine di Ponzio Pilato lo dicono i quattro Vangeli, e con loro Tacito e il testo tramandato di Giuseppe.",
+      "problem": "Tacitus, Annals XV.44, says only 'per procuratorem Pontium Pilatum supplicio adfectus': neither the cross nor Jerusalem. C02 and the chapter itself (P04, 'Mancano il genere di supplizio') say so. The passage of Josephus does not name Jerusalem either. The sentence credits the external witness with a confirmation he does not give.",
+      "fix": "State what each witness carries: the four Gospels the cross, Jerusalem and Pilate; the transmitted text of Josephus the cross and Pilate; Tacitus the execution under Pilate. Leave the rest of the paragraph. Correct C48 in the same way."
+    },
+    {
+      "id": "B-03",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C37"
+      ],
+      "paragraphs": [
+        "P39"
+      ],
+      "quote": "Nei quattro Vangeli nessuno scritto gli è attribuito, e Martin lo accosta per questo a Socrate, che conosciamo soltanto attraverso i discepoli.",
+      "problem": "Martin, lecture 13, says 'mainly the things that either Plato, his disciple, said about him or Xenophon [...] and a few other things'. 'Soltanto' is the ledger's word, not his, and it is false: Aristophanes, not a disciple, portrayed Socrates in his lifetime.",
+      "fix": "Replace 'soltanto' with 'soprattutto'; correct the Socrates part of C37."
+    },
+    {
+      "id": "B-04",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C54"
+      ],
+      "paragraphs": [
+        "P82"
+      ],
+      "quote": "Colin J. Humphreys e W. G. Waddington, «The Date of the Crucifixion» (1985), preferiscono il secondo; il loro calcolo assume la cronologia di Giovanni.",
+      "problem": "The article does the opposite: on 14 and 15 Nisan it says 'For generality at this stage we assume that both dates may be possible', computes the Fridays for both, rules out A.D. 27 and 34 on other evidence (Luke 3:1, Paul's conversion), and only then concludes for 14 Nisan. The note ascribes to the authors a circular argument they do not make.",
+      "fix": "Say that the calculation considers both the Synoptic and the Johannine chronology and that the authors conclude for the latter; they prefer 33 also because of the three Passovers in John. Correct the limitation in C54; its dates are confirmed."
+    }
+  ]
+}

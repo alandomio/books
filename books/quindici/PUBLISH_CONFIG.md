@@ -15,6 +15,14 @@ Only fields that don't already live elsewhere go in this file.
 - **Author:** Alan Domio
 - **Description:** Quindici vite, da Confucio a Turing, raccontate due volte: prima la persona, con i suoi anni, i suoi luoghi e le sue scelte; poi quello che scuole, Stati, chiese e collaboratori hanno costruito sul suo nome. Un libro che non si fida né del culto del genio solitario né della storia fatta da forze senza volto, e misura capitolo per capitolo dove passa la linea fra le due.
 
+## Anteprima (used by publish_kobo.sh)
+
+`publish_kobo.sh` builds a reader preview with only chapters 1, 6 and 13, the texts whose
+sha256 `PILOT_REVIEW.md` records, and copies it to the Kobo folder as `QUINDICI_ANTEPRIMA`.
+
+- **Preview:** Anteprima: 3 capitoli su 15
+- **Preview description:** Anteprima di Quindici: tre dei quindici capitoli, Confucio, Gutenberg e Haber. Gli altri capitoli sono in lavorazione e non fanno parte di questa edizione.
+
 ## Metadata (not yet read by publish.sh)
 
 `publish.sh` does not read these fields yet: filling them in does not change

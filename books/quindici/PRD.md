@@ -17,7 +17,7 @@
 ## 3. Tone & Voice
 - **Tone target:** Narrativa non-fiction con spina dorsale esplicativa, nella voce di un solo storico narratore (`STYLE_BIBLE.md`) che modula il registro: racconto dove le fonti permettono di raccontare, analisi dove serve capire, precisione dello studioso (fonti nominate, date esatte, documento distinto da tradizione) dove la certezza cambia la comprensione. La forma di ogni capitolo nasce dal suo materiale (`BOOK_ARCHITECTURE.md`): nessuno schema comune di apertura, sviluppo o chiusura.
 - **Anti-tone:** Agiografia ed elogio ("il più grande", "un genio senza pari"); demolizione per partito preso; registro accademico distaccato; tono da classifica o da quiz; moralismo a fine capitolo; ammiccamenti al presente; la frase memorabile per effetto; lo stesso schema ripetuto per quindici capitoli.
-- **Style references:** Walter Isaacson (la vita raccontata dal dettaglio), Malcolm Gladwell (la catena causale leggibile), Mary Beard e Carlo Ginzburg (che cosa dice davvero la fonte), Alessandro Barbero (il racconto orale preciso per il lettore italiano).
+- **Style references** (decisione dell'autore, 11 dicembre 2026): Alberto Angela (far vedere come funzionava, la scala resa con un paragone comune), Alessandro Barbero (il racconto orale preciso per il lettore italiano), Mario Seminerio (l'ironia asciutta che nasce dall'accostamento dei fatti, nei limiti di `STYLE_BIBLE.md` § Ironia); Mary Beard e Carlo Ginzburg per il metodo sulle fonti (che cosa dice davvero la fonte). Fino al 10 dicembre i riferimenti erano Isaacson, Gladwell, Beard, Ginzburg e Barbero.
 - **Language:** Italiano.
 
 ## 4. Structure

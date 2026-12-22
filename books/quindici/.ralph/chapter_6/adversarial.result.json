@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "chapter": "6",
+  "phase": "adversarial",
+  "input_sha256": "124c9235fd7ae8d2e77bdd920f79b2ad414d8e8055be40220bb51f3d003dc350",
+  "verdict": "BLOCKING",
+  "blocking": 10,
+  "advisory": 6,
+  "findings_by_class": {
+    "manuscript_error": 0,
+    "dossier_misreading": 5,
+    "inadequate_source": 5,
+    "inaccessible_source": 1,
+    "contested_interpretation": 5
+  },
+  "sources_checked": [
+    "C01: Checked De Vinne (1876, pp. 376-378) and de Ricci (1933, Treccani) directly for Else Gutenberg, patrician chronicles on 1420 exile, 1430 Conrad III amnesty, 1432 visit, and 'only known records of his early manhood'",
+    "C02: Checked De Vinne (1876, pp. 378-380, 402) directly and verified the Jan 2, 1441 St. Thomas Chapter archival act (Johannes Karle borrower; Gutenberg and Luthold von Ramstein guarantors/Bürgen); found De Vinne p. 402 explicitly states 1442-1448 is blank (no 1444 act in De Vinne)",
+    "C03: Checked De Vinne (1876, pp. 380-389, 397-399) and de Ricci (1933) directly; verified p. 397 clarifies 'melted before his eyes' refers to Gutenberg's eyes (not Anthony Heilmann's) and p. 384 clarifies the four pieces lay in the press and were not part of the press",
+    "C04: Checked De Vinne (1876, pp. 403-404) directly for the Oct 6, 1448 loan of 150 guilders (8.5/year interest) via Arnold Gelthus and Zum Jungen residence",
+    "C05: Checked SUB Göttingen Helmasperger Instrument (2° Cod. Ms. hist. lit. 123 Cim., Z. 22-47, modern German translation, Geldner commentary 1-2) and De Vinne (1876, pp. 418-432) directly for Fust's claims and Gutenberg's defense (sin geczuge, 300 guilders/year, keins soltes noch wuchers)",
+    "C06: Checked SUB Göttingen Helmasperger Instrument (2° Cod. Ms. hist. lit. 123 Cim., Z. 1-77, English/German summaries, Geldner commentary 1-5) and De Vinne (1876, pp. 425-430) directly; verified judgment (Z. 48-54) and Fust's oath (Z. 59-64, 'das nit uff vnser beder werck gangen ist') contradict Hessels/De Vinne's dropped-'nit' mistranslation, and Z. 14-15/55 distinguish cleric Heinrich Gunther from diner vnd knecht",
+    "C07: Checked primary Latin text of Enea Silvio Piccolomini's March 12, 1455 letter to Cardinal Juan de Carvajal ('De viro illo mirabili...', 'quinterniones aliquot diversorum librorum', 'mundissime ac correctissime littere', 'sine labore et absque berillo', '158/180 absoluta esse')",
+    "C08: Checked De Vinne (1876, pp. 451-460) for the Aug 14, 1457 Mainz Psalter colophon by Fust and Schöffer",
+    "C09: Checked De Vinne (1876, pp. 438-440, 464-465) and Dittmar (2009, note 22) directly for the Oct 27-28, 1462 sack of Mainz (~500 killed, Fust's house burned, printer dispersal)",
+    "C10: Checked De Vinne (1876, pp. 440-441) directly for Archbishop Adolph II's Jan 1465 Eltvill courtier charter (court dress, 20 mout corn, 2 voer wine)",
+    "C11: Checked De Vinne (1876, pp. 431, 433, 442-447) and de Ricci (1933) directly for Feb 1468 death, Franciscan church demolition (1742), Gelthus tablet (1499), and Feb 26, 1468 Humery receipt",
+    "C12: Checked SUB Göttingen (2000), De Vinne (1876, capp. XX-XXIII, p. 379), and de Ricci (1933) directly for absence of autographs, life portraits, and signed books (and presence of the 1434 first-person Nicolaus letter)",
+    "C13: Checked De Vinne (1876, pp. 54-67, 119, 538) and Rangel & Alabert (2010, arXiv:1002.0140, § 2.2-2.3) directly for the reconstructed Mainz system ('well established by 1470', lost ink recipe with high lead/copper)",
+    "C14: Checked Rangel & Alabert (2010, arXiv:1002.0140, full PDF) directly for Mitutoyo QVA-200 measurements on 2004 Seville microfilm of Matthew p. 1, 4 clusters for 21 'a', 3 clusters for 10 'i', Zedler 1929, and § 8 'matrix construction was quite evolved'",
+    "C16: Checked De Vinne (1876, pp. 42, 411, 424-425), Rangel & Alabert (2010, § 2.3), and Library of Congress (loc.gov) B42 census directly; found 48-49 surviving copies include incomplete/single-volume copies with only 21 complete, and vellum copies are calfskin (~170 calfskins)",
+    "C17: Checked De Vinne (1876, pp. 404-416, 432-434, 480-486), de Ricci (1933), and modern incunabula catalogs (GW 6555-6556 / ISTC) directly; confirmed only 30-line and 31-line 1454-1455 Cyprus indulgences exist (no 32-line edition)",
+    "C18: Checked UNESCO Jikji Memory of the World Nomination Form (2001, Part A, § 3.1-3.2, § 5.1) verbatim via NotebookLM corpus, British Library Diamond Sutra record (Or.8210/P.2), and De Vinne (1876, pp. 112-119)",
+    "C19: Checked De Vinne (1876, pp. 87-97, 193-255) directly for St. Christopher 1423, 1379 cards, Oct 11, 1441 Venetian decree, and block-book conjecture; verified C19 lists no source for 20th-century watermark studies",
+    "C20: Checked De Vinne (1876, pp. 76-77, 99-121) directly and UNESCO Jikji 2001 (§ 5.1) verbatim via NotebookLM corpus for Tabriz hypothesis and Marco Polo silence",
+    "C21: Checked De Vinne (1876, pp. 441-442, 493-512), de Ricci (1933), Dittmar (2009), Rubin (2012), ISTC city totals (~3,549 Venice, ~2,764 Paris), and March 1472 Bussi/Sweynheym & Pannartz petition (12,475 volumes vs De Vinne's slip 11,475)",
+    "C22: Checked Dittmar (2009, full PDF § 3, Table 2, notes 17 & 21), Rubin (2012, MPRA 34294, p. 6), and De Vinne (1876, p. 511) directly for 27,873 ISTC editions, 196/197 & 205 cities, 1,811 vs 2,204 Bairoch cities, 40 non-urban sites, and 4.88M / ~8M copy estimates",
+    "C23: Checked Dittmar (2009, pp. 1, 8), Baten & van Zanden (2007, UPF 1030, Endnote 2), Rubin (2012, MPRA 34294, p. 7), and Dittmar & Seabold (2019, CEP DP 1600, Table 5) directly",
+    "C24: Checked Dittmar (2009, full PDF Abstract, Table 1, Table 4, p. 21) and Baten & van Zanden (2007, UPF 1030, p. 13 & Endnote 2) directly for 60% faster city growth (1500-1600) and Western European annual book production (<10 in 1470s to 130 in 1790s per million/year)",
+    "C25: Checked De Vinne (1876, pp. 116-119), UNESCO Jikji 2001 (§ 5.1 via NotebookLM), Dittmar & Seabold (2019, CEP DP 1600, § 6 & note 6), and Rubin (2012, MPRA 34294, note 39) directly",
+    "C26: Checked Aldus Manutius 1501 octavo Virgil, 1503 'libelli portatiles' catalog description, and Francesco Griffo italic type via historical bibliographical records",
+    "C27: Checked Rubin (2012, MPRA 34294, full PDF: 300,000 copies via Spitz 1985; +52.1/+43.6/+28.7 pp IV estimates), Dittmar (2009, note 26: 20% of German pamphlets in 1520s), and Dittmar & Seabold (2019, CEP DP 1600, Table 13) directly",
+    "C28: Checked Adrian Johns (2006, History of Intellectual Culture 6(1), full 3-page PDF) directly; verified Johns 2006 never calls Eisenstein's print an 'immediate' agent of fixity",
+    "C29: Checked De Vinne (1876, pp. 254, 315-316, 335-336, 432, 445-448, 474-478) directly for Lignamine 1474, Palmer 1474, Gelthus tablet, Trithemius (<1490 vs ~1514 Annales Hirsaugienses), Heidelberg 1494, Wimpheling 1499, Cologne Chronicle 1499, Junius 1568/1588, and van der Linde"
+  ],
+  "inaccessible_sources": [
+    "C01: Full monographs of Stephan Füssel and Albert Kapr not accessible in full text (online biographical summaries only), so not verified",
+    "C07: Martin Davies (1996, The Library 6th ser., 18, pp. 193-215) full article not accessible directly, so not verified (Piccolomini's primary Latin letter was verified separately)",
+    "C15: Full articles of Blaise Agüera y Arcas & Paul Needham (2001) and Christoph Reske (Gutenberg-Jahrbuch 90, 2015) not accessible in full text, so not verified",
+    "C18: Tsien Tsuen-hsuin (1985) monograph and primary Chinese text of Shen Kuo's Mengxi bitan not accessible directly, so not verified",
+    "C19: Allan Stevenson's full watermark monographs on block-books not accessible directly, so not verified",
+    "C22: Eltjo Buringh & Jan Luiten van Zanden (2009, Journal of Economic History 69(2)) full paywalled article not accessible directly, so not verified",
+    "C27: Andrew Pettegree (Brand Luther, 2015) full book and Jared Rubin (REStat 2014) published version not accessible directly, so not verified (Rubin's 2012 MPRA 34294 working paper was verified in full)",
+    "C28: Elizabeth Eisenstein (1979) and David McKitterick (2003) full monographs not accessible directly, so not verified"
+  ],
+  "invalidated_claims": [
+    {
+      "claim_id": "C02",
+      "reason": "De Vinne (1876, p. 402), C02's sole source, states 'The period in his life between 1442 and 1448 is blank' and records no 1444 act for Gutenberg (contradicting C02's 'almeno dal 12 marzo 1434 al 1444'); furthermore, the actual Jan 2, 1441 St. Thomas Chapter archival act shows Johannes Karle was the borrower of the 100 pounds and Gutenberg acted only as guarantor (Bürge), contradicting C02's claim that Gutenberg borrowed 100 pounds in 1441."
+    },
+    {
+      "claim_id": "C03",
+      "reason": "De Vinne (1876, p. 397) explicitly clarifies that 'melted before his eyes' (p. 388) refers to Gutenberg's eyes ('Gutenberg sent for all the forms, which were melted before his eyes, which act he subsequently regretted... Gutenberg melted them'), directly contradicting C03's statement that the forms were melted before the eyes of the witness Anthony Heilmann."
+    },
+    {
+      "claim_id": "C06",
+      "reason": "The cited primary source, SUB Göttingen 2° Cod. Ms. hist. lit. 123 Cim. (Z. 48-64, English/German summary, and Geldner commentary 4-5), directly contradicts C06: both the conditional partial judgment (Z. 48-54) and Fust's oath (Z. 59-64: 'das nit uff vnser beder werck gangen ist') imposed repayment and 6% interest only on sums NOT spent on their common work (C06 copied Hessels/De Vinne's dropped-'nit' mistranslation). Moreover, Z. 14-15 and Z. 55 distinguish cleric 'der ersame her Henrich Guntherj, etwan pffarer zu sant Cristoforus' from Gutenberg's 'diner vnd knecht' (Keffer and Bertolf von Hanau)."
+    },
+    {
+      "claim_id": "C16",
+      "reason": "The cited Library of Congress census (loc.gov) directly contradicts C16's claim that 48-49 surviving copies are 'integre o sostanzialmente complete': 48-49 is the total of all surviving copies including single-volume and defective copies, of which only 21 are complete. In addition, Library of Congress states vellum copies are calfskin (~170 calfskins per modern estimates), contradicting the unattributed '>300 sheepskins' taken from De Vinne (1876, p. 42)."
+    }
+  ],
+  "findings": [
+    {
+      "id": "B-01",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C06"
+      ],
+      "paragraphs": [
+        "P25",
+        "P28",
+        "P30"
+      ],
+      "quote": "Deve rendere conto del denaro ricevuto; e se Fust proverà, con giuramento o con testimoni, di averlo preso a sua volta in prestito a interesse, Gutenberg dovrà pagargli gli interessi secondo il contratto.",
+      "problem": "Against SUB Göttingen (2° Cod. Ms. hist. lit. 123 Cim., Z. 48-64, English/German summary, and Geldner commentary 4-5): C06 copied Hessels's dropped-'nit' mistranslation in De Vinne (1876, p. 427), inverting the legal core of both the judgment and Fust's oath. The conditional partial judgment distinguished sums spent on the common work from sums NOT used for their common benefit ('die nit in ieren gemeinen nocze kummen wern'), ordering repayment and 6% interest only on the latter; Fust swore he borrowed 1,550 florins that went to Gutenberg and in part to their common work, and explicitly demanded interest only on the part NOT spent on their common work ('das nit uff vnser beder werck gangen ist'). P25, P28, and P30 all rest on this inverted reading.",
+      "fix": "Correct C06 against SUB Göttingen Z. 48-64 and revise P25, P28, and P30 to state that the partial conditional judgment distinguished money spent on the common work from money NOT spent for their common benefit, ordering repayment and 6% interest (upon proof) only on the latter, and that Fust's oath on 1,550 borrowed florins demanded interest specifically on the portion not used for their common work."
+    },
+    {
+      "id": "B-02",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C06"
+      ],
+      "paragraphs": [
+        "P29",
+        "P31"
+      ],
+      "quote": "I tre uomini mandati a sentire e a vedere sono lavoranti dell'officina con un nome.",
+      "problem": "Against SUB Göttingen (2° Cod. Ms. hist. lit. 123 Cim., Z. 14-15 and Z. 55) and De Vinne (1876, p. 426): the act separates the cleric 'der ersame her Henrich Guntherj, etwan pffarer zu sant Cristoforus czu Mencz' from 'Heinrich Keffer vnd Bechtolff von Hanauwe, diner vnd knecht' (repeated at Z. 55: 'der vorgenanten hern, Heinrichs etc., Heinrichs vnd Bechtolffs, diener'). Calling all three 'servitori e lavoranti, diner vnd knecht' (P29, from C06) and escalating in P31 to 'lavoranti dell'officina con un nome' fabricates a printshop-workman role for a former parish priest.",
+      "fix": "Correct C06 and revise P29 and P31 to distinguish former parish priest Heinrich Gunther from Gutenberg's two servants/workmen (diner vnd knecht), Heinrich Keffer and Bertolf von Hanau, without calling all three 'lavoranti dell'officina'."
+    },
+    {
+      "id": "B-03",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C03"
+      ],
+      "paragraphs": [
+        "P04"
+      ],
+      "quote": "Un testimone, Anthony Heilmann, dichiarò che tutte le forme erano state messe a fondere davanti ai suoi occhi.",
+      "problem": "Against De Vinne (1876, pp. 388, 397): C03 and P04 misread 'his eyes' on p. 388 as referring to witness Anthony Heilmann. On p. 397, De Vinne explicitly clarifies that 'his' refers to Gutenberg (matching the 1439 German 'das er ess sehe, vnd jn joch ettliche formen ruwetent'): 'Gutenberg sent for all the forms, which were melted before his eyes, which act he subsequently regretted... Gutenberg melted them.' Also note De Vinne p. 384 clarifies the four pieces lay in the press and were not part of the press, and p. 397 n. 1 notes scholarly disagreement over zurlossen ('melted' vs 'separated').",
+      "fix": "Correct C03 and revise P04 to state that Anthony Heilmann testified that Gutenberg had all the forms fetched to be melted (or taken apart) before Gutenberg's own eyes, and clarify that the four pieces held by two buttons lay in a press rather than being part of it."
+    },
+    {
+      "id": "B-04",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C02"
+      ],
+      "paragraphs": [
+        "P06"
+      ],
+      "quote": "Nel 1441 e nel 1442 prese denaro in prestito dal Capitolo di San Tommaso, in due volte.",
+      "problem": "Against the Jan 2, 1441 Strasbourg archival record and De Vinne (1876, p. 402): (1) In the actual Jan 2, 1441 St. Thomas Chapter act (established since Schorbach 1900), Johannes Karle was the borrower of the 100 pounds and Gutenberg (with knight Luthold von Ramstein) acted only as guarantor (Bürge); Gutenberg borrowed from St. Thomas himself only once, in November 1442 (80 pounds, with Martin Brechter). Turning a suretyship into a personal loan materially distorts the chapter's credit/debt thesis. (2) P06 also states 'Poi, fra il 1444 e il 1448, De Vinne non registra alcun atto che lo riguardi' (following C02's 'al 1444'), contradicting De Vinne (1876, p. 402), who writes 'The period in his life between 1442 and 1448 is blank' after the 1443 tax-book entry and records no 1444 act for Gutenberg.",
+      "fix": "Correct C02 and revise P06 to distinguish Gutenberg's 1441 role as guarantor (Bürge) for Johannes Karle from his own 1442 loan with Martin Brechter, and correct the attribution of the 1442-1448 gap in De Vinne (vs 1444-1448 in modern archival scholarship up to March 12, 1444)."
+    },
+    {
+      "id": "B-05",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C16"
+      ],
+      "paragraphs": [
+        "P24"
+      ],
+      "quote": "Oggi ne restano 48 o 49 completi o in gran parte completi.",
+      "problem": "Against the cited Library of Congress census (loc.gov): 48 or 49 is the total number of surviving book-form copies in varying states of completeness (including many single-volume and defective copies, such as Seville's New-Testament-only copy cited in P16), of which only 21 are complete. In the same paragraph P24, 'ogni esemplare in pergamena richiedeva più di 300 pelli di pecora' presents De Vinne's outdated 1876 estimate (p. 42) unattributed as fact, contradicting Library of Congress (calfskin vellum, ~170 calfskins per modern estimates).",
+      "fix": "Correct C16 and revise P24 to state that 48 or 49 copies survive in varying states of completeness, of which only 21 are complete; specify calfskin vellum (~170 calfskins in modern estimates) or attribute 'more than 300 sheepskins' explicitly to De Vinne (1876)."
+    },
+    {
+      "id": "B-06",
+      "class": "inadequate_source",
+      "claim_ids": [
+        "C17"
+      ],
+      "paragraphs": [
+        "P25"
+      ],
+      "quote": "Dalla stessa Magonza vengono frammenti di un *Donatus* a 27 righe per pagina, e tre edizioni di lettere d'indulgenza datate 1454-1455, a 30, 31 e 32 righe, su pergamena.",
+      "problem": "Relying on De Vinne (1876, p. 405) introduces an obsolete 19th-century bibliographic ghost: modern incunabula bibliography (Gesamtkatalog der Wiegendrucke GW 6555 and GW 6556; ISTC) recognizes only two typographic editions of the 1454-1455 Cyprus Indulgences, the 30-line and 31-line settings. There is no 32-line edition of 1454-1455. Moreover, treating both settings as products of a single workshop ignores modern debate over whether the 31-line (DK type) and 30-line (B42 type) indulgences came from one or two presses.",
+      "fix": "Update C17 against GW 6555-6556 / ISTC and revise P25 to refer to the two main typographic editions of 1454-1455 (30 and 31 lines, removing the nonexistent 32-line edition) without asserting they necessarily came from one single undivided press."
+    },
+    {
+      "id": "B-07",
+      "class": "inadequate_source",
+      "claim_ids": [
+        "C21"
+      ],
+      "paragraphs": [
+        "P34",
+        "P41",
+        "P42"
+      ],
+      "quote": "Venezia nel 1469, dove entro il 1500 si stamperanno 2.835 edizioni; Parigi nel 1469 o nel 1470, con 751 edizioni entro la fine del secolo; Westminster nel 1476 o nel 1477.",
+      "problem": "C21 uncritically imports three obsolete or erroneous 19th-century figures/dates from De Vinne (1876) as unattributed facts: (1) Venice 2,835 and Paris 751 (P42) come from Henry Hallam's 1837 enumeration in De Vinne (p. 511, which De Vinne himself called 'too small'), clashing with the modern ISTC cited in the very next paragraph (P43), where Venice has ~3,549 editions and Paris has ~2,764 editions (Hallam's figure understates Paris by nearly 4x); (2) Sweynheym & Pannartz's 11,475 copies (P41) repeats De Vinne's (p. 500) miscalculation for the 12,475 volumes listed in Bussi's actual March 1472 petition to Pope Sixtus IV; (3) 'Nel 1458 si stampa a Strasburgo' (P34) copies De Vinne's 1876 table (p. 493), whereas modern scholarship (and Rubin 2012 citing Febvre & Martin: 1459; earliest rubrication 1460) does not accept 1458 as a documented date.",
+      "fix": "Update C21 and revise P34, P41, and P42: replace Hallam's 1837 Venice/Paris edition counts with ISTC figures (or omit unverified city edition counts in P42), correct Sweynheym & Pannartz's 1472 petition total from 11,475 to 12,475 in P41, and qualify Strasbourg's start date to c. 1459-1460 in P34."
+    },
+    {
+      "id": "B-08",
+      "class": "inadequate_source",
+      "claim_ids": [
+        "C19"
+      ],
+      "paragraphs": [
+        "P18"
+      ],
+      "quote": "Quanto ai libri interamente incisi su legno, De Vinne riteneva che fossero stati fatti «probabilmente» prima del 1450; gli studi successivi sulle filigrane della carta li datano per lo più dopo quell'anno, fra il 1451 e il 1460 e oltre.",
+      "problem": "C19 lists only De Vinne (1876) in its sources, which cannot support 20th-century paper-watermark studies (Allan Stevenson is mentioned only parenthetically in limitations with no bibliographic citation). Moreover, Stevenson's watermark dating places the heyday of surviving block-books in the 1460s-1470s (with the earliest surviving Apocalypse impression c. 1450-1452), not 'fra il 1451 e il 1460', and dates surviving paper impressions rather than proving when blocks were first carved.",
+      "fix": "Add a proper bibliographic reference to Allan Stevenson's watermark studies in C19 (declaring if full text is unopened) and revise P18 to state that watermark analyses date most surviving block-book impressions to the 1460s and later (with earliest exceptions c. 1450-1452)."
+    },
+    {
+      "id": "B-09",
+      "class": "inadequate_source",
+      "claim_ids": [
+        "C27"
+      ],
+      "paragraphs": [
+        "P47"
+      ],
+      "quote": "Pettegree ha contato che nel 1521-1525 gli opuscoli evangelici di otto pagine, con la grafica di Lucas Cranach, superarono quelli cattolici di circa nove a uno.",
+      "problem": "Because Andrew Pettegree's Brand Luther (2015) was never opened (relied solely on third-party web summaries), C27 and P47 conflate two separate claims: Pettegree's 9-to-1 ratio in 1521-1525 compares total evangelical/Lutheran publications against Catholic opponents ('Luther and his supporters outpublished their opponents by a margin of 9 to 1'), NOT a subset restricted to 8-page pamphlets with Lucas Cranach's graphics. Writing 'Pettegree ha contato che...' presents an unverified, conflated secondary summary as an exact primary count.",
+      "fix": "Remove the unverified Pettegree sentence from P47 (as already permitted by chapter_6_struttura_validata.md), or consult Brand Luther (2015) directly and separate the aggregate 9:1 evangelical-vs-Catholic ratio from the 8-page quarto format and Cranach woodcut title borders."
+    },
+    {
+      "id": "B-10",
+      "class": "inadequate_source",
+      "claim_ids": [
+        "C28"
+      ],
+      "paragraphs": [
+        "P53"
+      ],
+      "quote": "Nel 1979 Elizabeth Eisenstein descrisse la stampa come un agente immediato di fissità dei testi.",
+      "problem": "C28 relies solely on a 3-page book review by Eisenstein's chief critic (Adrian Johns 2006, History of Intellectual Culture 6(1)) without consulting Eisenstein (1979) or her 2002 AHR rebuttal. Even Johns (2006) itself never uses the word 'immediate' ('immediato') to characterize Eisenstein's thesis (he refers to 'elemental power' / 'elemental starting-points' vs 'achievements'). Attributing 'un agente immediato di fissità' directly to Eisenstein (1979) erects a straw man unsupported even by the sole cited source.",
+      "fix": "Correct C28 and P53 by removing 'immediato', framing Eisenstein's thesis accurately (as treating print as a foundational/elemental driver of textual fixity and uniformity, as summarized in the debate cited by Johns 2006) rather than claiming she posited 'immediate' fixity."
+    }
+  ]
+}

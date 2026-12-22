@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "chapter": "6",
+  "phase": "editorial_check",
+  "input_sha256": "29a535b8f0f8e152f253c3c18519ab326b933a5a795836c8626eae4e3505d5fe",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 0,
+  "findings_by_class": {
+    "manuscript_error": 0,
+    "dossier_misreading": 0,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C05: SUB Göttingen, Das Helmaspergersche Notariatsinstrument (2° Cod. Ms. hist. lit. 123 Cim., 6 novembre 1455), trascrizione Z. 22-51 verificata su gutenbergdigital.de (risposta di Gutenberg Z. 37-41 su 'sin geczuge' e 'des egenanten Johann pffant sin solten'); Theodore Low De Vinne, The Invention of Printing (1876), cap. 21 verificato su Wikisource.",
+    "C29: Theodore Low De Vinne, The Invention of Printing (1876), cap. 22 verificato su Wikisource (Lignamine 1474, Palmer 1474, Gelthus, Trithemius, Cronaca di Colonia) e capp. su Junius/Batavia, Coster e van der Linde."
+  ],
+  "inaccessible_sources": [],
+  "invalidated_claims": [],
+  "locked_findings": {
+    "R-01": "kept",
+    "R-02": "kept",
+    "R-03": "kept",
+    "R-04": "kept",
+    "R-05": "kept",
+    "R-06": "kept",
+    "R-07": "kept",
+    "R-08": "kept",
+    "R-09": "kept",
+    "R-10": "kept",
+    "R-11": "kept",
+    "R-12": "kept",
+    "R-13": "kept"
+  },
+  "findings": []
+}
