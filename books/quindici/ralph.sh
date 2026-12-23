@@ -44,7 +44,8 @@
 #   ./ralph.sh <chapter> corrections   The corrections in author_corrections_N.md, on the author's own text: only the
 #                                      paragraphs it names may change; then the factual regression check
 #   ./ralph.sh <chapter> passages      Trial versions of one passage for the author to choose from, as asked in
-#                                      author_passages_N.md: an analysis first, then the versions written from it,
+#                                      author_passages_N.md: an analysis first, then the sources it lacks as entries ready
+#                                      for the evidence ledger, then the versions written from both,
 #                                      then a fact check of both, all in .ralph/chapter_N/passages/;
 #                                      the chapter is not touched. With --force, once more on the fact check's findings
 #   ./ralph.sh <chapter> author_ok     The author has read this very text (chapters 3, 4, 13, 14; on their word only)
@@ -130,6 +131,7 @@ declare -A MODEL_TO_AGENT=(
   [gpt-5.6-sol]="codex"
   [gpt-5.5]="codex"
   [gpt-6.2-sol]="codex"
+  [gpt-6.3-astra]="codex"
 )
 
 declare -A MODEL_TO_PROVIDER_MODEL=(
@@ -140,6 +142,7 @@ declare -A MODEL_TO_PROVIDER_MODEL=(
   [gpt-5.6-sol]="gpt-5.6-sol"
   [gpt-5.5]="gpt-5.5"
   [gpt-6.2-sol]="gpt-6.2-sol"
+  [gpt-6.3-astra]="gpt-6.3-astra"
 )
 
 declare -A MODEL_TO_DISPLAY_NAME=(
@@ -155,6 +158,7 @@ declare -A MODEL_TO_DISPLAY_NAME=(
   [gpt-5.6-sol]="GPT 5.6 Sol"
   [gpt-5.5]="GPT 5.5"
   [gpt-6.2-sol]="GPT 6.2 Sol"
+  [gpt-6.3-astra]="GPT 6.3 Astra"
 )
 
 declare -A PHASE_MODEL_KEYS=()
@@ -204,6 +208,7 @@ normalize_model_key() {
     gpt-5.6|gpt5.6|gpt56) echo "gpt-5.6" ;;
     gpt-5.6-sol|gpt5.6sol|gpt56sol) echo "gpt-5.6-sol" ;;
     gpt-6.2-sol|gpt6.2sol|gpt62sol) echo "gpt-6.2-sol" ;;
+    gpt-6.3-astra|gpt6.3astra|gpt63astra) echo "gpt-6.3-astra" ;;
     *)
       err "Unsupported model: $1"
       err "Supported models: haiku | sonnet | opus | gemini-flash-3.5 | gemini-flash-3.6 | gemini-flash-3.7 | gemini-flash-3.8 | gemini-4-hydrogen | gemini-4-neon | gpt-5.4 | gpt-5.5 | gpt-5.6 | gpt-5.6-sol"
@@ -215,12 +220,13 @@ normalize_model_key() {
 normalize_reasoning_level() {
   local raw="${1,,}"
   case "$raw" in
+    low) echo "low" ;;
     medium|med) echo "medium" ;;
     high) echo "high" ;;
     xhigh|x-high|veryhigh|very-high|max) echo "xhigh" ;;
     *)
       err "Unsupported reasoning level: $1"
-      err "Supported levels: medium | high | xhigh"
+      err "Supported levels: low | medium | high | xhigh"
       exit 1
       ;;
   esac
@@ -247,29 +253,23 @@ init_phase_model_defaults() {
   # The Adversarial Reviewer runs at a different effort from the Writer (medium): see below.
   PHASE_REASONING_LEVELS["adversarial"]="xhigh"
 
-  # Per-phase model assignment. Author's decision (REG-01, 9 December 2026): Anthropic models, with two
-  # later exceptions on agy (Researcher and Adversarial Reviewer, below). Architect phases 1 and 2
+  # Per-phase model assignment. Author's decision (REG-01, 9 December 2026): Anthropic models, with
+  # later exceptions: Gemini via agy (Researcher, Adversarial Reviewer), GPT via codex (Reviewer, reader). Architect phases 1 and 2
   # and the Adversarial Reviewer ran on GPT 5.6 Sol via codex until 9 December.
   # Architect: structural/logical reasoning + strict constraint adherence.
   PHASE_MODEL_KEYS["architect"]="opus"
   PHASE_MODEL_KEYS["architect2"]="opus"
   # Adversarial Reviewer: attacks the Writer's inferences and attributions. Gemini 4 Neon via agy,
-  # author's decision (REG-04, 10 December 2026): the adversary gets a provider different from the Writer's,
-  # so its independence no longer rests only on a fresh session. No silent fallback if agy fails.
+  # author's decision (REG-04, confirmed by REG-58), high effort (delegated, REG-60): a provider different from
+  # the Writer's. It is the Researcher's model too, so it runs in a fresh session, never reads the Researcher's
+  # logs and opens the original sources again. If agy fails the run stops: no other model stands in.
   PHASE_MODEL_KEYS["adversarial"]="gemini-4-neon"
-  # Quota deviation (author's decision, REG-06, "ricerca con Claude"): the agy Gemini quota
-  # ran out account-wide until about 15 December, so the Researcher and the Adversarial Reviewer (and
-  # the ratchet phases that use them) run on Claude Opus at high effort for the remaining chapters.
-  # Codex stays the independent reader. Restore the two Gemini lines below when the deviation ends.
-  PHASE_MODEL_KEYS["adversarial"]="opus"
   PHASE_REASONING_LEVELS["adversarial"]="high"
   PHASE_MODEL_KEYS["book_reviewer"]="opus"
-  # Researcher: Gemini 4 Hydrogen via agy, author's decision (REG-02, 9 December 2026), the
-  # one exception to Anthropic-only: research gets a second provider. It still queries the book's
-  # NotebookLM corpus first. (Gemini Flash 3.8, the old default, is no longer offered by agy.)
-  # If agy fails, the run stops with agy's error: there is no silent fallback to another model.
-  PHASE_MODEL_KEYS["researcher"]="gemini-4-hydrogen"
-  PHASE_MODEL_KEYS["researcher"]="opus"   # quota deviation, see the Adversarial Reviewer above
+  # Researcher: Gemini 4 Neon via agy, author's decision (REG-57, 23 December 2026), high effort (delegated,
+  # REG-60). It also corrects the ledger in the ratchet and reads the sources of trial passages. It queries
+  # the book's NotebookLM corpus first. If agy fails, the run stops with agy's error: no silent fallback.
+  PHASE_MODEL_KEYS["researcher"]="gemini-4-neon"
   PHASE_REASONING_LEVELS["researcher"]="high"
   # Writer Stage 1: strongest literary/prose fidelity.
   PHASE_MODEL_KEYS["writer1"]="opus"
@@ -278,8 +278,14 @@ init_phase_model_defaults() {
   PHASE_REASONING_LEVELS["findings_extract"]="medium"
   # Writer Stage 2 and Editor keep the default (sonnet) — fine-grained style
   # editing and scoring against Claude-authored drafts, at retry-loop cost.
-  # Reviewer: deep deductive critique plus creative rewriting.
+  # Reviewer: from chapter 2 on GPT 6.3 Astra via codex, low effort, author's decision (REG-59). It judges and
+  # proposes, and never touches the text; its proposals go to the Writer's last pass. No fallback if codex fails.
+  # Chapter 1 keeps Opus.
   PHASE_MODEL_KEYS["reviewer"]="opus"
+  if [[ "$CHAPTER" != "1" ]]; then
+    PHASE_MODEL_KEYS["reviewer"]="gpt-6.3-astra"
+    PHASE_REASONING_LEVELS["reviewer"]="low"
+  fi
   # Independent reader: GPT 6.2 Sol via codex, high effort, author's decision (REG-05). It
   # runs outside the book with only the chapter and the reader profile, at most twice per text: the
   # review and the score after the last cut. If codex is out of quota Opus reads instead and the manifest
@@ -645,6 +651,7 @@ run_agent() {
           grep -m3 '^ERROR' "${log_file}.err" >&2 || tail -3 "${log_file}.err" >&2
           return $codex_status
         }
+      log "Codex tokens, ${phase}: $(grep -iA1 'tokens used' "${log_file}.err" | grep -oE '[0-9][0-9.,]*' | tail -1)"
       wait_for_agent_output_file "$log_file" "$wait_timeout"
       ;;
     agy)
@@ -1073,14 +1080,16 @@ ${SAME_CHAPTER_LEDGER}
   this chapter's own: do not copy another chapter's.
 - Counterfactual analysis, always, in a section "## Il mondo senza di lui", which is not a section of the chapter:
 $(counterfactual_rule)
-  Answer the two on lines of their own, **Sopravvivenza:** and **Nascita:**. Then: what existed before; what is really the
-  person's own, and how far the sources let us tell it from those around them; the strongest rival, and how different; what
-  would plausibly have come anyway, and what would have changed in time, form, spread or legitimacy; what later people and
-  institutions made; what cannot be known; the evidence against your own answer. Use only alternatives the evidence
+  Answer them on lines of their own, **Sopravvivenza:**, **Sostituibilità:** and **Specificità:**. Then: what existed
+  before; how far the sources let us tell the person from those around them; the strongest real alternative, and how
+  different; what would plausibly have come anyway, and what would have changed in time, form, spread or legitimacy; what
+  later people and institutions made; what cannot be known; the evidence against your own answer. Use only alternatives the evidence
   carries. Then decide, on one line of its own: **Controfattuale:** INTEGRARE, DOMANDA BREVE or OMETTERE, followed by a
   dash and the reason (and, unless omitted, the place where it serves the story without consuming the ending). If the
   hypothesis is barren, OMETTERE is the right answer; the reason is handed to the author with the chapter, so write it
   for them, and never give as the author's a choice they have not made. Never plan a fixed section on the world without the person.
+  A rival is not required in the text: one enters only if the story needs it. Look in NARRATIVE_LEDGER.md at how the
+  chapters already written did it; if two of them have a rival, a third needs a further reason, and you give it.
 - Update the factual NUFs with verified claim ids; keep understanding NUFs neutral about the result. A NUF asks only
   for what the reader must take away, not for a list, a source or a degree of certainty.
 - Keep the plan short, about 2,000 words: it is a story line for the Writer, not a second ledger. The chapter's length
@@ -1242,6 +1251,9 @@ Presence in the evidence ledger is not evidence. For the central claims, open th
 ledger when they are accessible to you, and check them yourself: decisive literal quotes; claims the interpretation
 depends on; attributions of individual responsibility; contested causal conclusions; quantitative data supporting
 an interpretation; claims that contradict consolidated historiography.
+The Researcher who wrote the ledger may be the same model as you: agreeing with it proves nothing. Do not read
+${LOG_DIR}. In the review say how many original sources you opened again, which ones, and how many say something other
+than the ledger; if you only had the ledger to go by, say that too.
 Say where every error comes from (class): manuscript_error (the chapter misstates the ledger), dossier_misreading (the
 ledger misstates its source), inadequate_source (the source cannot carry the claim), inaccessible_source (you could
 not check it: declare it, never count it as verified), contested_interpretation (a legitimate scholarly dispute).
@@ -1730,7 +1742,15 @@ run_editor() {
 reviewer_prompt() {
   local mode="$1" target mode_rules voice
   voice=$(voice_rules)
-  if [[ "$mode" == "VERIFY" ]] && ! $DRY_RUN && st ratchet-cleared "$CHAPTER" 2>/dev/null; then
+  if [[ "$mode" == "VERIFY" ]] && ! $DRY_RUN && st review-judges "$CHAPTER" 2>/dev/null; then
+    target="$REVIEW_VERIFY"
+    mode_rules="YOU JUDGE, YOU DO NOT REWRITE. Do NOT modify ${CHAPTER_FILE} at all: any byte changed rejects the review
+and the text is put back. Put every edit you would suggest in a section titled ${AUTHOR_PROPOSALS_TITLE} in
+${REVIEW_VERIFY}: for each, the exact quote, the proposed wording, its severity and the reason. The Writer's last pass
+reads them and takes or rejects each one with a reason; a choice of poetics goes to the author.
+PASS sends the text on as it is; REWRITE (a P0 finding) sends your P0 proposals to one fix round. Do not read
+${LOG_DIR}: judge the text, not how it was made."
+  elif [[ "$mode" == "VERIFY" ]] && ! $DRY_RUN && st ratchet-cleared "$CHAPTER" 2>/dev/null; then
     target="$REVIEW_VERIFY"
     mode_rules="LOCKED TEXT: the targeted revision (ratchet), or the regression check after an editorial pass, cleared
 this text and the Adversarial Reviewer re-checked every changed paragraph; the Editor passed it. Score and verify it, but do NOT modify ${CHAPTER_FILE} at all: any byte
@@ -2265,17 +2285,24 @@ run_author_corrections() {
   run_editorial_check
 }
 
-# The counterfactual analysis (author's directives, REG-16, REG-17, REG-18): open at the start, two questions kept apart.
+# The counterfactual analysis (author's directives, REG-16, REG-17, REG-55): open at the start, three questions kept apart.
 counterfactual_rule() {
   cat <<'ENDCF'
 The aim is to find out what this person contributed compared with the collective forces of the time, not to prove that
 they were irreplaceable, nor that they were not. No conclusion is given beforehand: accelerator, catalyst, one of many, a
 name that gathers the work of others, a real fork, undecidable are all good answers, and more than one may hold.
-Keep two questions apart, and never let the answer to one stand for the other:
+Keep three questions apart, and never let the answer to one stand for another:
 - SURVIVAL: did the thing go on without the person, once it existed? This is history: the documents answer it.
-- EMERGENCE: would the same thing have come if the person had never been born? This is a hypothesis: what existed
-  already, who else was trying or thinking the same, what was specifically theirs, what cannot be known.
-"The person stops halfway" is a third case: use it only if it says something the other two do not.
+- REPLACEABILITY: would the same thing have come, from others or in another way, if the person had never been born? This
+  is a hypothesis: what existed already, who else was trying, what cannot be known. Say how solid it is.
+- SPECIFICITY: what changed because of the way this person did it? "Nothing that can be shown" and "it cannot be told from
+  those around them" are good answers.
+Start from real alternatives, before imagining one. Of each say what exactly they were after, which may not be the same
+thing; whether they could have known of this person, or the reverse: living in the same years is not being independent;
+who tells us about them, and with what interest. If you find none, say so: it does not prove that nobody could have
+taken the person's place. A document and a scholar's conviction about it are two things, reported apart. Nothing decisive
+rests on an abstract, or on a source read only through others.
+"The person stops halfway" is a third case: use it only if it says something the other three do not.
 ENDCF
 }
 
@@ -2293,7 +2320,7 @@ Do not read the section on the world without the person in the chapter plan, nor
 are earlier answers.
 $(file_exists "${PASSAGES_DIR}/check.md" && echo "4. Read ${PASSAGES_DIR}/check.md — the fact check. Your analysis exists in ${PASSAGES_DIR}/analysis.md: repair only what it found there, with the smallest change; if it found nothing there, leave the file as it is.")
 
-## Two questions
+## Three questions
 $(counterfactual_rule)
 
 ## Method
@@ -2308,9 +2335,43 @@ and what is your inference. Where a decisive point is not in the ledger, open a 
 
 ## Output: Write ${PASSAGES_DIR}/analysis.md
 In Italian, for the author to read: one page, 600-800 words, plain sentences, no jargon of the project. The claim ids go in
-brackets. Headings: Sopravvivenza; Nascita (the eight questions, one or two sentences each, numbered); Contro questa
+brackets. Headings: Sopravvivenza; Sostituibilità; Specificità (put each of the eight answers, one or two sentences, numbered, under
+the question it serves); Contro questa
 lettura; Che cosa se ne può dire (three or four sentences: the answer, how sure, and what stays open); Per il racconto
 (what a passage could use, and whether it is worth having one: "non vale la pena" is allowed).
+Write no other file.
+ENDPROMPT
+}
+
+# What the passages rest on and the ledger lacks, as entries ready for it. They stay out of the ledger until the author
+# chooses: a changed ledger makes every check of the finished chapter stale.
+passages_sources_prompt() {
+  cat <<ENDPROMPT
+You are THE RESEARCHER for this book project. The author will read trial versions of a passage for a finished chapter. You
+make sure that everything they rest on has a source someone has read. You write no prose for the chapter.
+
+## Read These Files
+1. Read ${PASSAGES_BRIEF} — what the author asks, and what this round must settle
+2. Read ${PASSAGES_DIR}/analysis.md — the analysis: what it marks "fuori registro" is your work
+$(file_exists "${PASSAGES_DIR}/facts.md" && echo "3. Read ${PASSAGES_DIR}/facts.md — what the present versions state outside the ledger")
+4. Read ${EVIDENCE} — the ledger, for its format and for what it already carries: leave it as it is
+
+## Method
+- Open the sources yourself. Prefer the text itself, in the original or in a full translation, to a study that quotes it,
+  and a study to an encyclopedia. For each one say what you read: the full text, an excerpt quoted by someone else (by
+  whom), an abstract, a search result.
+- Nothing decisive may rest on an abstract, a search result or another's summary. If you cannot open the text, look for one
+  you can; otherwise the claim is da_verificare, and the analysis may not lean on it.
+- Keep a document apart from what a scholar is convinced it proves: the record says one thing, the scholar concludes
+  another. Give both, with the scholar's interest in the matter if they had one, and who disagrees.
+- Hostile or late sources: say who speaks, how long after, and against whom.
+
+## Output
+Write ${PASSAGES_DIR}/claims.yaml: a YAML list in exactly the format of the ledger, every field filled, with claim ids that
+continue after its highest one. One claim per thing a reader may be told. In locator the place and the words, in the
+original where you read it. In limitations start with "Letto direttamente:" and "Solo tramite altri:".
+Where your reading contradicts ${PASSAGES_DIR}/analysis.md, or a point there leans on something unread, correct that line
+in it with the smallest change, and put the new claim ids in place of "fuori registro". Leave the rest of it as it is.
 Write no other file.
 ENDPROMPT
 }
@@ -2327,19 +2388,19 @@ finished. You write only those. The chapter does not change.
 3. Read ${STYLE_BIBLE} — the voice and the contract with the reader
 4. Read ${PASSAGES_DIR}/analysis.md — the analysis. The passage goes where it leads and is no surer than it is; it may
    end on an open question. It is not a summary of it: one thought, told as this chapter tells things
-5. Read ${EVIDENCE} and ${DOSSIER} — the facts
+5. Read ${EVIDENCE}, ${DOSSIER} and ${PASSAGES_DIR}/claims.yaml, if it exists — the facts; the last holds the sources read for this passage
 $([[ -d "${PASSAGES_DIR}/bozza1" ]] && echo "6. Read ${PASSAGES_DIR}/bozza1 — earlier drafts, written towards a conclusion fixed beforehand. Keep an image or a line only if it survives the analysis; owe them nothing else.")
 $(file_exists "${PASSAGES_DIR}/check.md" && echo "7. Read ${PASSAGES_DIR}/check.md — the fact check of your earlier versions, in the same folder. Repair what it found with the smallest change and leave every other word of them as it is.")
 
 $(voice_rules)
 
-## Output: one file per version, ${PASSAGES_DIR}/<version>.md (A.md, B.md)
+## Output: one file per version, ${PASSAGES_DIR}/<version>.md (A.md, B.md, or the names the brief gives)
 Line 1: AFTER: Pnn (the paragraph the passage follows) or REPLACES: Pnn (the paragraph whose place it takes). Line 2: SEAM: none, or the one joining phrase that would change
 outside the passage, as Pnn: old words -> new words. Then a blank line, then the passage as it would stand in the
 chapter, and nothing else.
 Also write ${PASSAGES_DIR}/facts.md: for each version, every factual statement it makes with the claim id that carries it;
 a statement no claim carries goes under the heading "Fuori registro".
-Each version must work alone: the author will take one of them. Write no other file.
+Each version must work alone: the author will take one of them. Write no other file, unless the brief asks for one.
 ENDPROMPT
 }
 
@@ -2349,8 +2410,9 @@ You are THE ADVERSARIAL REVIEWER for this book project: the historical fact chec
 You check a counterfactual analysis and the versions of a passage written from it. The chapter itself is already checked.
 
 ## Read These Files
-1. Read in ${PASSAGES_DIR}: analysis.md; every version (A.md, B.md, as many as there are); facts.md, the writer's own
-   list of supports. Leave the folder bozza1 alone: earlier drafts
+1. Read in ${PASSAGES_DIR}: analysis.md; every version (A.md, B.md, as many as there are, or those the brief names for
+   this round); facts.md, the writer's own list of supports; claims.yaml, if it exists, the entries for the ledger: open
+   their sources again and check that they say what the claim says, and that what was only read through others is declared. Leave the folders bozza1 and stesura1 alone: earlier drafts
 2. Read ${PASSAGES_BRIEF} — what the author asked; ${CHAPTER_FILE} — the chapter each passage enters
 3. Read ${EVIDENCE} and ${DOSSIER}
 
@@ -2359,7 +2421,7 @@ $(blocking_rule)
 Check each version on its own: its facts, its chronology, how it represents other schools or people, what it credits to
 the person and what to later interpreters, whether an outcome that never happened is told as certain, and whether it
 contradicts the chapter. A passage that claims more than the analysis allows is a finding. In the analysis, look above
-all for a rival, a predecessor or a source it missed that would change its answer, and for the two questions mixed up:
+all for a rival, a predecessor or a source it missed that would change its answer, and for the three questions mixed up:
 $(counterfactual_rule)
 For what the writer lists as outside the ledger, open a source yourself and name it.
 
@@ -2380,20 +2442,29 @@ run_passages() {
   fi
   require_register
   $DRY_RUN || mkdir -p "$PASSAGES_DIR"
-  local before; before=$(sha256sum "$CHAPTER_FILE")
+  local before ledger twice; before=$(sha256sum "$CHAPTER_FILE"); ledger=$(sha256sum "$EVIDENCE" 2>/dev/null) || true
   CURRENT_CHAPTER="$CHAPTER"; CURRENT_RESULT=""; CURRENT_INPUT_SHA=""
   local step model prompt rc log_file
-  for step in passages_analysis passages_write passages_check; do
+  for step in passages_analysis passages_sources passages_write passages_check; do
     if [[ "$step" == "passages_analysis" ]]; then model="architect"; prompt="$(passages_analysis_prompt)"
     elif [[ "$step" == "passages_write" ]]; then
       file_exists "${PASSAGES_DIR}/analysis.md" || $DRY_RUN || { err "No analysis was written: no version without it."; exit 1; }
       model="writer1"; prompt="$(passages_write_prompt)"
+    elif [[ "$step" == "passages_sources" ]]; then
+      file_exists "${PASSAGES_DIR}/analysis.md" || $DRY_RUN || { err "No analysis was written: no version without it."; exit 1; }
+      model="researcher"; prompt="$(passages_sources_prompt)"
     else model="adversarial"; prompt="$(passages_check_prompt)"; $DRY_RUN || rm -f "${PASSAGES_DIR}/check.md"; fi
     log_file=$(log_run "$step"); CURRENT_PHASE="$step"; rc=0
     log "Running ${step}... (log: ${log_file##*/})"
     run_agent "$model" "$prompt" "$log_file" || rc=$?
     [[ $rc -eq 0 ]] || { err "${step} failed (code ${rc})."; exit 1; }
     [[ "$(sha256sum "$CHAPTER_FILE")" == "$before" ]] || { err "${step} changed ${CHAPTER_FILE##*/}: restore it."; exit 1; }
+    [[ "$step" == "passages_sources" ]] || continue
+    [[ "$(sha256sum "$EVIDENCE" 2>/dev/null)" == "$ledger" ]] || { err "${step} changed ${EVIDENCE##*/}: restore it."; exit 1; }
+    file_exists "${PASSAGES_DIR}/claims.yaml" || continue
+    st validate-evidence "${PASSAGES_DIR}/claims.yaml" || { err "claims.yaml is not in the format of the ledger."; exit 1; }
+    twice=$(grep -hoE 'claim_id: *C[0-9]+' "$EVIDENCE" "${PASSAGES_DIR}/claims.yaml" 2>/dev/null | sort | uniq -d | tr '\n' ' ') || true
+    [[ -z "$twice" ]] || { err "claims.yaml takes ids the ledger already has: ${twice}"; exit 1; }
   done
   $DRY_RUN && return 0
   local found; found=$(sed -n '1s/^BLOCKING: *\([0-9][0-9]*\).*$/\1/p' "${PASSAGES_DIR}/check.md" 2>/dev/null) || true

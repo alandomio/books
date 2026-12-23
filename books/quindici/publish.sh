@@ -10,7 +10,8 @@
 #                      missing or unapproved manuscripts only produce warnings.
 #   --release          Build dist/book.epub/.pdf only if ralph_state.py release-check passes:
 #                      all 18 manuscripts present and APPROVED for their current text, no
-#                      unresolved [CONTINUE]/[BLOCKED], bibliografia.md present, a global
+#                      unresolved [CONTINUE]/[BLOCKED], no open row in CORREZIONI_APERTE.md,
+#                      bibliografia.md present, a global
 #                      Book-level review covering all 18 current texts with verdict PASS.
 #
 # Requires: pandoc, and a PDF engine (default assumes `weasyprint`; see below).
@@ -154,6 +155,10 @@ done
 if [[ $included -eq 0 ]]; then
   err "No manuscript found (${MANUSCRIPTS[0]} … ${MANUSCRIPTS[-1]})."
   exit 1
+fi
+
+if [[ "$MODE" == "draft" ]]; then
+  while IFS= read -r line; do [[ -z "$line" ]] || log "  Warning: ${line} (draft only)"; done < <(state open-corrections)
 fi
 
 for f in "${BACK_MATTER[@]}"; do

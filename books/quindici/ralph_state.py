@@ -97,6 +97,9 @@ METADISCOURSE_READABLE = ("«questo capitolo», «questi capitoli», «di/in que
 NOTE_REF_RE = re.compile(r"\[\^([^\]\s]+)\](?!:)")
 NOTE_DEF_RE = re.compile(r"^\[\^([^\]\s]+)\]:\s*\S")
 EDITORIAL_KEEP = ("kept", "cut", "regressed")
+# The Reviewer may correct the text only in these chapters. In all the others it judges and proposes (author, REG-59): the
+# Writer's last pass takes its proposals, and a P0 finding gets one targeted revision.
+REVIEWER_REWRITES = ("1",)
 # Reader loop (author, REG-05): an independent reader (Codex) reviews every
 # approved chapter with only the text and the reader profile; its findings of high and medium
 # gravity go through the ratchet like blocking findings, then the reader scores the text again.
@@ -128,7 +131,10 @@ BLOCKING_CRITERIA = ("fatti", "contratto")
 FINDING_KINDS = ("FACT", "CAUSALITY", "TRADITION", "COUNTERFACTUAL", "VOICE", "RHYTHM", "STRUCTURE", "COPY")
 BLOCKING_SEVERITY = "P0"
 # The two questions of the counterfactual analysis are answered apart (author, REG-16 and REG-18).
-COUNTERFACTUAL_QUESTIONS = ("Sopravvivenza", "Nascita")
+COUNTERFACTUAL_QUESTIONS = ("Sopravvivenza", "Sostituibilità", "Specificità")
+# Findings left open when a chapter is delivered: a release waits for each of them to be applied or rejected (REG-56).
+CORRECTIONS = "CORREZIONI_APERTE.md"
+CORRECTION_ROW_RE = re.compile(r"^\|\s*(\d+|prefazione)\s*\|.*\|\s*([^|]*?)\s*\|\s*$", re.M)
 # Register of editorial decisions (author, REG-19): who decided what, and with which words.
 REGISTER = "REGISTRO_DECISIONI.md"
 REGISTER_COLUMNS = 8
@@ -303,6 +309,7 @@ class Book:
             "reader_score": r / f"reader_score_{ch}.md",
             "locked_findings": d / "locked_findings.json",
             "approved_text": d / "approved_text.md",
+            "reviewed_text": d / "reviewed_text.md",
             "author_corrections": self.root / f"author_corrections_{ch}.md",
         }
 
@@ -573,7 +580,11 @@ class Book:
         has run on it yet: its proposals go through one targeted revision (the ratchet)."""
         m = m if m is not None else self.load_manifest(ch)
         return self._review_of_current_text(ch, m, "reviewer_verify") is not None \
-            and self.ratchet_cleared(ch, m) and not self.verify_fix_chain(ch, m)
+            and (self.ratchet_cleared(ch, m) or self.reviewer_judges(ch)) and not self.verify_fix_chain(ch, m)
+
+    @staticmethod
+    def reviewer_judges(ch: str) -> bool:
+        return ch not in REVIEWER_REWRITES
 
     def review_mode(self, ch: str) -> str:
         """VERIFY when the current text is the Reviewer's own rewrite, or a text the ratchet cleared
@@ -584,7 +595,7 @@ class Book:
         cur = self.artifact_hash(ch, "chapter")
         if lin and lin[-1]["by"] == "reviewer" and lin[-1]["sha"] == cur:
             return "VERIFY"
-        if self.ratchet_cleared(ch, m) or self.author_text(ch, m):
+        if self.reviewer_judges(ch) or self.ratchet_cleared(ch, m) or self.author_text(ch, m):
             return "VERIFY"
         return "EDIT"
 
@@ -791,7 +802,7 @@ class Book:
             if local_paths:
                 details["local_paths_removed"] = local_paths
         except StateError as exc:
-            restored = self._restore_approved(ch, pending) if phase == "editorial" else ""
+            restored = self._restore_approved(ch, pending) if phase in ("editorial", "reviewer_verify") else ""
             self.record(ch, phase, "invalid", None, pending["inputs"], {}, {"summary": str(exc) + restored}, m)
             return EXIT_INVALID, f"{phase.upper()} REJECTED: {exc}{restored}"
         status = {EXIT_REVALIDATE: "revalidate", EXIT_REWRITE: "rewrite"}.get(code, "ok")
@@ -956,7 +967,7 @@ class Book:
         lost = [q for q in COUNTERFACTUAL_QUESTIONS
                 if not re.search(rf"^\W*\*\*{q}:?\*\*:?\s*\w", val.read_text(encoding="utf-8"), re.M)]
         if lost:
-            raise StateError("the counterfactual analysis answers two separate questions, each on a line of its own that "
+            raise StateError("the counterfactual analysis answers three separate questions, each on a line of its own that "
                              "starts with its name; missing: " + ", ".join(lost))
         return EXIT_OK, "DONE", {"summary": f"ARCHITECT2 DONE ({len(refs)} claims cited; counterfactual: {cf.group(1)})",
                                  "counterfactual": cf.group(1)}
@@ -1215,8 +1226,9 @@ class Book:
         return {"approved_words": data["approved_words"]} | extra
 
     def _restore_approved(self, ch: str, pending: dict) -> str:
-        """A rejected editorial pass leaves the approved text in place."""
-        snap, chapter = self.paths(ch)["approved_text"], self.paths(ch)["chapter"]
+        """A rejected editorial pass, or a Reviewer who touched the text it only judges, leaves the text as it was."""
+        snap = self.paths(ch)["reviewed_text" if pending["phase"] == "reviewer_verify" else "approved_text"]
+        chapter = self.paths(ch)["chapter"]
         if sha_file(snap) == pending["chapter_before"] and sha_file(chapter) != pending["chapter_before"]:
             chapter.write_text(snap.read_text(encoding="utf-8"), encoding="utf-8")
             return " (approved text restored)"
@@ -1623,7 +1635,8 @@ class Book:
     def _begin_hook(self, ch: str, phase: str) -> dict:
         p = self.paths(ch)
         if phase == "reviewer_verify":
-            return {"locked": self.ratchet_cleared(ch) or self.author_text(ch)}
+            self.paths(ch)["reviewed_text"].write_bytes(self.paths(ch)["chapter"].read_bytes())
+            return {"locked": self.reviewer_judges(ch) or self.ratchet_cleared(ch) or self.author_text(ch)}
         if phase == "editorial":
             return self._editorial_begin(ch)
         if phase in ("adversarial", "findings_extract", "editorial_check"):
@@ -2112,8 +2125,22 @@ class Book:
         return True, "pilot authorised by the author"
 
     # ── release gate (publish.sh --release) ────────────────────────────────
+    def open_corrections(self) -> list[str]:
+        """Findings nobody has applied or rejected yet, and rows that do not say it clearly."""
+        path = self.root / CORRECTIONS
+        if not path.is_file():
+            return [f"missing {CORRECTIONS}"]
+        out = []
+        for m in CORRECTION_ROW_RE.finditer(path.read_text(encoding="utf-8")):
+            quote, outcome = m.group(0).split("|")[2].strip(), m.group(2)
+            if re.match(r"(APPLICATA|RESPINTA)\b\W+\w", outcome):
+                continue
+            what = "is still open" if outcome == "APERTA" else f"has no valid outcome ({outcome or 'empty'})"
+            out.append(f"{CORRECTIONS}: chapter {m.group(1)}, {quote} {what}")
+        return out
+
     def release_problems(self) -> list[str]:
-        problems = []
+        problems = self.open_corrections()
         for ch in RELEASE_ORDER:
             path = self.paths(ch)["chapter"]
             if not path.is_file():
@@ -2542,8 +2569,8 @@ def contract(book: Book, ch: str, phase: str, input_sha: str) -> str:
         example = dict(base, verdict="DONE")
         if phase == "architect2":
             extra = ("The runner rejects a plan without one line '**Controfattuale:** INTEGRARE | DOMANDA BREVE | OMETTERE "
-                     "— reason' (one of the three words, then the reason), or without the lines '**Sopravvivenza:** ...' "
-                     "and '**Nascita:** ...' in the section on the world without the person.\n")
+                     "— reason' (one of the three words, then the reason), or without the lines '**Sopravvivenza:** ...', "
+                     "'**Sostituibilità:** ...' and '**Specificità:** ...' in the section on the world without the person.\n")
         if phase in ("writer1", "writer2"):
             extra = ("The runner rejects a text that contains a claim id, a phrase about the research process ("
                      + METADISCOURSE_READABLE + "), or notes that break the format: markers numbered in order of "
@@ -2784,6 +2811,9 @@ def main(argv=None) -> int:
     s.add_argument("chapter")
     s.add_argument("--by", default="")
     sub.add_parser("release-check")
+    s = sub.add_parser("review-judges")
+    s.add_argument("chapter")
+    sub.add_parser("open-corrections")
     sub.add_parser("register-check").add_argument("deliveries", nargs="*")
     sub.add_parser("pilot-status")
     sub.add_parser("approved")
@@ -2916,6 +2946,10 @@ def main(argv=None) -> int:
             if not problems:
                 print(f"{REGISTER}: {len(book.register_rows())} decisions, no approval without the author's words")
             return 1 if problems else 0
+        elif a.cmd == "review-judges":
+            return 0 if book.reviewer_judges(a.chapter) else 1
+        elif a.cmd == "open-corrections":
+            print("\n".join(book.open_corrections()))
         elif a.cmd == "release-check":
             problems = book.release_problems()
             for p in problems:

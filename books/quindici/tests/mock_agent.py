@@ -167,6 +167,13 @@ def main():
         if PHASE == "passages_analysis":
             if not step.get("silent"):
                 (folder / "analysis.md").write_text("Un'analisi.\n", encoding="utf-8")
+        elif PHASE == "passages_sources":
+            if "claim" in step:   # one more entry in the format of the ledger, under the id the scenario gives
+                item = dict(rs.yaml.safe_load(p["evidence"].read_text(encoding="utf-8"))[0], claim_id=step["claim"])
+                item.update(step.get("fields", {}))
+                (folder / "claims.yaml").write_text(rs.yaml.safe_dump([item], allow_unicode=True), encoding="utf-8")
+            if step.get("touch_ledger"):
+                p["evidence"].write_text(p["evidence"].read_text(encoding="utf-8") + "# altro\n", encoding="utf-8")
         elif PHASE == "passages_write":
             (folder / "A.md").write_text("AFTER: P01\nSEAM: none\n\nUna prova.\n", encoding="utf-8")
         else:
@@ -187,7 +194,7 @@ def main():
     elif PHASE == "architect2":
         text = p["struttura"].read_text(encoding="utf-8").replace(
             "**Stato struttura:** SCAFFOLDED", "**Stato struttura:** RESEARCH_VALIDATED")
-        files["validata"] = text + "\n## Revisione dopo la ricerca\n- H1 diventa FINDING (C01, C02).\n\n**Sopravvivenza:** sì, lo dicono i documenti.\n**Nascita:** non si può sapere.\n\n**Controfattuale:** OMETTERE — ipotesi sterile.\n"
+        files["validata"] = text + "\n## Revisione dopo la ricerca\n- H1 diventa FINDING (C01, C02).\n\n**Sopravvivenza:** sì, lo dicono i documenti.\n**Sostituibilità:** non si può sapere.\n**Specificità:** niente che si possa dimostrare.\n\n**Controfattuale:** OMETTERE — ipotesi sterile.\n"
         result["verdict"] = "DONE"
     elif PHASE == "writer1":
         dossier_line = re.sub(r"C(\d\d)", r"prova \1", p["dossier"].read_text(encoding="utf-8").splitlines()[-1])

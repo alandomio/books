@@ -21,7 +21,7 @@ BOOK_SRC = Path(__file__).resolve().parent.parent
 MOCK = Path(__file__).resolve().parent / "mock_agent.py"
 COPY = ["ralph.sh", "ralph_state.py", "publish.sh", "PRD.md", "INSTRUCTION.md", "STYLE_BIBLE.md",
         "BOOK_ARCHITECTURE.md", "NARRATIVE_LEDGER.md", "PUBLISH_CONFIG.md", "PILOT_REVIEW.md",
-        "REGISTRO_DECISIONI.md"]
+        "REGISTRO_DECISIONI.md", "CORREZIONI_APERTE.md"]
 STRUTTURE = ["prefazione", "1", "2", "6", "13"]
 ANSI = re.compile(r"\x1b\[[0-9;]*m")
 
@@ -156,6 +156,22 @@ class Pipeline(unittest.TestCase):
         self.set_scenario({"passages_write": {"touch_chapter": True}})
         self.assertIn("changed chapter_1.md", self.ralph("1", "passages", "--force").out)
 
+    def test_the_sources_of_a_trial_passage_stay_out_of_the_ledger(self):
+        self.author_text()
+        self.file("author_passages_1.md").write_text("# Una versione\n")
+        ledger = self.file("evidence_chapter_1.yaml").read_text()
+        self.set_scenario({"passages_sources": [{"claim": "C01"}, {"claim": "C90", "fields": {"limitations": ""}},
+                                                {"touch_ledger": True}, {"claim": "C90"}]})
+        self.assertIn("takes ids the ledger already has", self.ralph("1", "passages").out)
+        self.assertIn("not in the format of the ledger", self.ralph("1", "passages").out)
+        self.assertIn("changed evidence_chapter_1.yaml", self.ralph("1", "passages").out)
+        self.assertEqual(self.calls("passages_write"), [], "no prose on sources that do not hold")
+        self.file("evidence_chapter_1.yaml").write_text(ledger)
+        p = self.ralph("1", "passages")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertTrue(self.file(".ralph/chapter_1/passages/claims.yaml").is_file())
+        self.assertEqual(self.file("evidence_chapter_1.yaml").read_text(), ledger)
+
     # ── register of editorial decisions (REG-19) ──────────────────────────────
     def test_no_approval_without_the_authors_words(self):
         reg = self.file("REGISTRO_DECISIONI.md")
@@ -189,7 +205,7 @@ class Pipeline(unittest.TestCase):
     def test_a_phase_may_not_invent_a_decision_of_the_author(self):
         plan = self.file("chapter_1_struttura.md").read_text().replace(
             "**Stato struttura:** SCAFFOLDED", "**Stato struttura:** RESEARCH_VALIDATED") + "\nC01.\n"
-        lines = "**Sopravvivenza:** sì.\n**Nascita:** forse.\n\n**Controfattuale:** OMETTERE — {}\n"
+        lines = "**Sopravvivenza:** sì.\n**Sostituibilità:** forse.\n**Specificità:** niente che si possa dimostrare.\n\n**Controfattuale:** OMETTERE — {}\n"
         self.assertEqual(self.ralph("1", "researcher").returncode, 0)
         self.set_scenario({"architect2": [
             {"files": {"validata": plan + lines.format("l'autore lo lascia fuori.")}},
@@ -198,7 +214,7 @@ class Pipeline(unittest.TestCase):
         p = self.ralph("1", "architect2")
         self.assertIn("gives the author a decision without its id", p.out)
         p = self.ralph("1", "architect2")
-        self.assertIn("missing: Sopravvivenza, Nascita", p.out)
+        self.assertIn("missing: Sopravvivenza, Sostituibilità, Specificità", p.out)
         p = self.ralph("1", "architect2")
         self.assertEqual(p.returncode, 0, p.out)
         self.assertIn("ipotesi sterile", self.ralph("1", "status").out, "the reason is shown for the delivery")
@@ -248,10 +264,10 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(len(self.calls("editor")), 1)
 
     # ── model routing ───────────────────────────────────────────────────────
-    def test_researcher_routes_to_claude_during_the_quota_deviation_and_agy_on_request(self):
+    def test_researcher_and_fact_checker_route_to_neon(self):
         p = self.ralph("1", "researcher", "--dry-run")
         self.assertEqual(p.returncode, 0, p.out)
-        self.assertIn("Would invoke claude with Opus 5.6 (high)", p.out)
+        self.assertIn("Would invoke agy with Gemini 4 Neon (high) as gemini-4-neon-high", p.out)
         p = self.ralph("1", "researcher", "--dry-run", "--phase-model", "researcher=gemini-4-hydrogen:medium")
         self.assertEqual(p.returncode, 0, p.out)
         self.assertIn("Would invoke agy with Gemini 4 Hydrogen (medium) as gemini-4-hydrogen-medium", p.out)
@@ -408,6 +424,26 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(len(self.calls("reviewer_verify")), 1)
         self.assertIn("corretto dal Reviewer", self.file("chapter_1.md").read_text())
 
+    def test_from_chapter_2_on_the_reviewer_judges_and_does_not_write(self):
+        self.assertIn("Would invoke codex with GPT 6.3 Astra (low)", self.ralph("6", "reviewer", "--dry-run").out)
+        self.assertIn("reviewer=Opus 5.6 / xhigh", self.ralph("1", "status").out)
+        self.set_scenario({"reviewer_verify": [{"modify_chapter": "Capitolo 6. Riscritto dal Reviewer.\n"}, {}]})
+        p = self.ralph("6")
+        self.assertNotEqual(p.returncode, 0)
+        self.assertIn("modified in VERIFY mode", p.out)
+        self.assertNotIn("Riscritto", self.file("chapter_6.md").read_text(), "the text is put back")
+        self.approve("6")
+        self.assertEqual(self.calls("reviewer", "6"), [])
+        self.assertIn("YOU JUDGE, YOU DO NOT REWRITE", self.calls("reviewer_verify", "6")[-1]["prompt"])
+
+    def test_a_judging_reviewer_sends_a_factual_error_to_one_fix_round(self):
+        self.set_scenario({"reviewer_verify": {"result": {"verdict": "REWRITE", "criteria": BAD_FACTS},
+                                               "files": {"review_verify": "# Verifica\n\n## Proposte per l'autore\n\nT1.\n"}}})
+        p = self.ralph("6")
+        self.assertNotEqual(p.returncode, 0)
+        self.assertIn("one automatic fix round", p.out)
+        self.assertNotIn(self.state("6"), ("REVIEWED", "APPROVED"))
+
     def test_verify_with_a_factual_error_is_not_approved(self):
         self.set_scenario({
             "reviewer": {"modify_chapter": "Capitolo 1. Testo corretto dal Reviewer.\n"},
@@ -527,7 +563,7 @@ class Pipeline(unittest.TestCase):
     def test_the_plan_must_decide_on_the_counterfactual(self):
         plan = self.file("chapter_1_struttura.md").read_text().replace("SCAFFOLDED", "RESEARCH_VALIDATED") + "\nC01\n"
         self.set_scenario({"architect2": [{"files": {"validata": plan}},
-                                          {"files": {"validata": plan + "\n**Sopravvivenza:** sì.\n**Nascita:** forse.\n\n"
+                                          {"files": {"validata": plan + "\n**Sopravvivenza:** sì.\n**Sostituibilità:** forse.\n**Specificità:** no.\n\n"
                                                                  "**Controfattuale:** DOMANDA BREVE — prima della tomba.\n"}}]})
         p = self.ralph("1")
         self.assertEqual(p.returncode, 1, p.out)
@@ -1185,9 +1221,11 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(len(self.calls("findings_extract")), 1)
         self.assertEqual(len(self.calls("writer1")), 1)
 
-    def test_adversarial_routes_to_claude_during_the_quota_deviation_and_agy_on_request(self):
+    def test_adversarial_routes_to_neon_and_to_claude_on_request(self):
         p = self.ralph("1", "adversarial", "--dry-run")
         self.assertEqual(p.returncode, 0, p.out)
+        self.assertIn("Would invoke agy with Gemini 4 Neon (high) as gemini-4-neon-high", p.out)
+        p = self.ralph("1", "adversarial", "--dry-run", "--phase-model", "adversarial=opus:high")
         self.assertIn("Would invoke claude with Opus 5.6 (high)", p.out)
         p = self.ralph("1", "adversarial", "--dry-run", "--phase-model", "adversarial=gemini-4-neon:xhigh")
         self.assertEqual(p.returncode, 0, p.out)
@@ -1236,6 +1274,21 @@ class Pipeline(unittest.TestCase):
                        "no valid global Book-level review", "Release blocked"):
             self.assertIn(needle, p.stdout + p.stderr)
         self.assertFalse((self.dir / "dist" / "book.epub").exists())
+
+    def test_known_corrections_close_before_a_release(self):
+        path = self.file("CORREZIONI_APERTE.md")
+        row = "| 1 | «testo» | proposta | perché | {} |\n"
+        book = rs.Book(self.dir)
+        for outcome, said in (("APERTA", "is still open"), ("", "no valid outcome"), ("RESPINTA", "no valid outcome"),
+                              ("RESPINTA: è la data tradizionale", None), ("APPLICATA: 24/12/2026", None)):
+            path.write_text("| Capitolo | Testo | Proposta | Perché | Esito |\n|---|---|---|---|---|\n" + row.format(outcome))
+            left = book.open_corrections()
+            self.assertEqual(len(left), 1 if said else 0, outcome)
+            self.assertEqual([x for x in left if x not in book.release_problems()], [])
+            if said:
+                self.assertIn(said, left[0])
+        path.unlink()
+        self.assertIn("missing CORREZIONI_APERTE.md", book.release_problems())
 
 
 if __name__ == "__main__":

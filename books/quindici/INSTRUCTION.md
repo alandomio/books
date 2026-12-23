@@ -30,7 +30,7 @@ Adversarial Reviewer       controllo dei fatti                      → adversar
 Editor                     cancelli e NUF                           → [FACT_CHECKED] o feedback_chapter_X.md
 Reviewer                   criteri di accettazione                  → review_chapter_X.md     [REVIEWED]
 Book-level Reviewer        somiglianze fra capitoli                 → book_review.md
-Lettore indipendente       Codex, solo capitolo e profilo           → reader_check_X.md
+Lettore indipendente       solo capitolo e profilo                  → reader_check_X.md
     se rilievi di gravità alta o media: Writer fase 2, ultima mano
     → controllo delle regressioni; se P0, cricchetto                → editorial_check_X.md
     → nuova lettura                                                 → reader_score_X.md       [APPROVED]
@@ -47,7 +47,7 @@ Non si aggiungono fasi se una esistente può prendersi la responsabilità.
 - **Capitolo:** `NONE` → `DRAFT` → `EDITED` → `FACT_CHECKED` → `REVIEWED` → `APPROVED`, oppure `BOOK_REVIEW_BLOCKED`. Lo stato non è scritto da un agente: `ralph_state.py` lo **ricava** dai manifest (§ 2.2) ogni volta che serve.
   - **Impronta esatta.** Ogni file è identificato dallo SHA-256 dei suoi byte. Qualunque modifica al capitolo dopo `FACT_CHECKED`, anche di un solo segno ("-10" e "+10", "1,5%" e "15%"), invalida Adversarial Reviewer, Editor, Reviewer e Book-level Reviewer. Non c'è esenzione tipografica: ricontrollare un refuso costa meno che lasciar passare un numero sbagliato.
   - **Modifiche a mano.** `ralph.sh` non sovrascrive mai un file che non ha prodotto lui: chiede `./ralph.sh N adopt`, che accetta le modifiche dell'autore (per esempio un dossier completato dove il Researcher aveva scritto `[BLOCKED]`) e rende obsolete le fasi successive, oppure `--force`.
-  - **Il Reviewer non approva le proprie riscritture:** se cambia il testo, il capitolo torna ad Adversarial Reviewer ed Editor e poi a un secondo passaggio del Reviewer in sola verifica, che può solo dare PASS senza toccare il testo.
+  - **Il Reviewer giudica e propone, non riscrive** (REG-59). Se tocca il testo, il programma respinge la revisione e rimette il testo di prima. Le sue proposte vanno all'ultima mano; un P0 va a una sola revisione mirata. Solo nel capitolo 1 vale ancora la regola vecchia, che però non si applica a un testo dell'autore.
 
 - **`APPROVED` vuol dire che il capitolo ha superato i controlli.** È un nome interno del programma, non un'approvazione dell'autore: quella esiste solo nel registro delle decisioni (§ 2.3). In tutto ciò che l'autore legge si scrive «ha superato i controlli».
 - **Lettura dell'autore.** I capitoli 3, 4, 13 e 14 (REG-23), superati tutti i controlli, sono `AWAITING_AUTHOR`. Diventano `APPROVED` solo con `./ralph.sh N author_ok`, che si lancia su parola dell'autore dopo che ha letto quel testo esatto.
@@ -78,6 +78,7 @@ Non si aggiungono fasi se una esistente può prendersi la responsabilità.
 - **Output:** `chapter_X_struttura.md`, `SCAFFOLDED`: ipotesi con la domanda di ricerca e che cosa le smentirebbe, aperture possibili, linea per dimensione (`PRD.md` § 6), domande sul mondo senza il protagonista, punti contesi, NUF, beat come proposta, brief per il Researcher. Le strutture dei capitoli 0-16 e della prefazione esistono già: si rifanno solo con `--force`.
 
 ### 🕵️ Researcher
+- **Modello:** Gemini Neon tramite agy (REG-57), a sforzo alto (REG-60). Se agy non risponde il programma si ferma.
 - **Role:** Investigatore. Nessuna invenzione; può smentire l'Architect, e lo dice.
 - **Cerca** fatti e cronologia; gli aneddoti tramandati, leggende comprese, dette tali; i dettagli concreti che servono a una scena; chi altro c'era e quali alternative esistevano negli stessi anni.
 - **Fonti, in ordine:** enciclopedie accademiche, monografie, articoli, edizioni critiche; documenti nel RAG; il notebook del § 1, interrogato con lo skill `notebooklm` prima del web; ricerca web. Wikipedia solo per orientarsi. Una fonte del notebook entra con il suo riferimento bibliografico, non come "NotebookLM".
@@ -107,8 +108,14 @@ Non si aggiungono fasi se una esistente può prendersi la responsabilità.
 
 ### 🏛️ Chapter Architect — fase 2 (dopo la ricerca)
 - **Compito:** trasforma le ipotesi in `FINDING` o le abbandona, citando i `claim_id`; disegna una storia: di che cosa parla in una frase, scena d'apertura, poche scene, arco, climax, motivi che tornano, chiusa. Per ogni beat: chi vuole che cosa, che cosa cambia, su quali claim poggia, che cosa si può ricostruire, che cosa resta fuori. La forma è di questo capitolo e di nessun altro.
-- **Il mondo senza di lui** (REG-16). L'analisi si scrive per ogni capitolo, senza una conclusione decisa prima: cerca il contributo della persona rispetto alle forze collettive, non la prova che fosse insostituibile né il contrario. Tiene separate due domande (REG-18), ciascuna su una riga: `**Sopravvivenza:**` la cosa è andata avanti senza di lui, una volta nata? è storia, rispondono i documenti; `**Nascita:**` sarebbe venuta lo stesso se lui non fosse mai nato? è un'ipotesi: che cosa c'era già, chi altro ci provava, che cosa fu proprio suo, che cosa non si può sapere. Prima di dire «suo» si cerca il rivale più forte. Acceleratore, uno fra tanti, nome che raccoglie il lavoro altrui, biforcazione vera e indecidibile sono tutte risposte buone.
-- **Nel testo solo se serve.** Una riga `**Controfattuale:** INTEGRARE | DOMANDA BREVE | OMETTERE — motivo`: forma, lunghezza e luogo dipendono dal racconto, nessuna sezione è dovuta. Il motivo arriva sempre all'autore, con il suo posto nel registro. Se l'autore vuole leggere delle versioni prima di scegliere, si descrivono in `author_passages_X.md`: `./ralph.sh X passages` scrive prima l'analisi, poi le versioni, poi controlla i fatti, senza toccare il capitolo.
+- **Il mondo senza di lui** (REG-16, REG-55). L'analisi si scrive per ogni capitolo, senza una conclusione decisa prima (REG-17). Tiene separate tre domande, ciascuna su una riga sua:
+  - `**Sopravvivenza:**` una volta nata, la cosa è andata avanti senza di lui? È storia: rispondono i documenti.
+  - `**Sostituibilità:**` sarebbe venuta lo stesso, da altri o in un altro modo, se lui non fosse mai nato? È un'ipotesi: si dice quanto è solida.
+  - `**Specificità:**` che cosa è cambiato proprio per come l'ha fatto lui? «Niente che si possa dimostrare» e «non si può separare da chi gli stava intorno» sono risposte buone.
+- **Si parte da alternative vere** (REG-55). Prima di immaginare un altro al suo posto si cerca chi ci stava provando davvero. Di ognuno si dice che cosa cercava di preciso, che può non essere la stessa cosa; se poteva sapere di lui, o lui di lei, perché vivere negli stessi anni non vuol dire essere indipendenti; chi ce lo racconta, e con quale interesse. Se non se ne trova nessuno, lo si scrive: non prova che la persona fosse insostituibile.
+- **Un rivale non è obbligatorio** (REG-55). Nel testo entra solo se serve alla storia. Se due capitoli ne hanno già uno, il terzo ha bisogno di un motivo in più.
+- **L'analisi si contraddice da sola.** Porta le prove contro la propria risposta. Nessun punto decisivo poggia su un sommario o su una fonte letta solo attraverso altri. Un documento e la convinzione dello studioso che lo interpreta si riportano separati.
+- **Nel testo solo se serve.** Una riga `**Controfattuale:** INTEGRARE | DOMANDA BREVE | OMETTERE — motivo`: forma, lunghezza e luogo dipendono dal racconto, nessuna sezione è dovuta. Il motivo arriva sempre all'autore, con il suo posto nel registro. Se l'autore vuole leggere delle versioni prima di scegliere, si descrivono in `author_passages_X.md`: `./ralph.sh X passages` scrive l'analisi, apre le fonti che mancano al registro (`claims.yaml`, da unire al registro delle prove quando l'autore sceglie), scrive le versioni e controlla i fatti, senza toccare il capitolo.
 - **Output:** `chapter_X_struttura_validata.md`, `RESEARCH_VALIDATED`, con `## Revisione dopo la ricerca`. Ogni `claim_id` citato esiste nel registro. Se il registro è quello che un cricchetto ha corretto e chiuso, la fase 2 riparte da lì senza nuova ricerca.
 
 ### ✍️ Writer fase 1 — prosa
@@ -121,6 +128,7 @@ Non si aggiungono fasi se una esistente può prendersi la responsabilità.
 - **In entrambe:** una qualificazione essenziale non si toglie per il ritmo; si cerca una frase migliore.
 
 ### 🗡️ Adversarial Reviewer (controllo dei fatti)
+- **Modello:** Gemini Neon tramite agy (REG-58), lo stesso del Researcher. Per questo lavora in una sessione nuova, non legge i registri di lavorazione del Researcher, riapre le fonti dei fatti centrali e dice quante ne ha riaperte e quante smentiscono il registro. Se conferma e basta, chi consegna lo scrive.
 - **Distingue, per sé, i cinque tipi F/T/R/I/C** di `STYLE_BIBLE.md` e apre le fonti originali dei fatti centrali: essere nel registro non è una prova, non esserci non è un errore.
 - **Rilievi.** Id stabile, paragrafo e citazione minima; tipo (FACT, CAUSALITY, TRADITION, COUNTERFACTUAL, VOICE, RHYTHM, STRUCTURE, COPY); gravità; prova e grado di certezza; conseguenza sul lettore; intervento minimo e il suo costo; esito.
 - **Gravità.** **P0:** falso sostanziale o grave violazione del contratto. **P1:** problema significativo (una causa suggerita come unica, una precisione che le fonti non hanno, una parola che manca). **P2:** miglioramento. **P3:** preferenza. **Solo un P0 blocca**, e il runner respinge un rilievo bloccante che non lo sia.
@@ -136,7 +144,7 @@ Non si aggiungono fasi se una esistente può prendersi la responsabilità.
 - Il Writer riscrive un capitolo `APPROVED` seguendo la revisione del lettore. Poi il controllo delle regressioni confronta il nuovo testo con quello di partenza: è una regressione solo un P0 che prima non c'era. Un taglio non lo è. Seguono Editor, Reviewer in sola verifica e Book-level Reviewer.
 
 ### 📖 Lettore indipendente
-- Codex (GPT 6.2 Sol), in una cartella con due soli file: il capitolo e il profilo del lettore (`PRD.md` § 2). Dice come si legge, non se è vero. **Codex si usa solo qui, al massimo due volte per testo**: la revisione e la nuova lettura dopo l'ultima mano. Se ha finito la quota legge Opus 5.6 e il manifest lo dice; per ogni altro errore il runner esce con codice 7.
+- GPT 6.2 Sol tramite Codex (REG-05), in una cartella con due soli file: il capitolo e il profilo del lettore (`PRD.md` § 2). Dice come si legge, non se è vero. **Codex si usa solo per due revisioni**, questa e quella del Reviewer. Qui al massimo due volte per testo: la revisione e la nuova lettura dopo l'ultima mano. Chi consegna riporta i token di ogni chiamata. Se ha finito la quota legge Opus 5.6 e il manifest lo dice; per ogni altro errore il runner esce con codice 7.
 - Rilievi di gravità alta o media → ultima mano → controllo delle regressioni → nuova lettura. Un giro solo. I voti del lettore sono una misura, non una soglia.
 
 ### ⚖️ Editor (cancelli)
@@ -146,10 +154,11 @@ Non si aggiungono fasi se una esistente può prendersi la responsabilità.
 - **FAIL:** `feedback_chapter_X.md` e ritorno al Writer fase 1, al massimo 3 tentativi, poi circuit breaker.
 
 ### 📋 Reviewer
+- **Modello:** GPT 6.3 Astra tramite Codex, a sforzo basso, dal capitolo 2 in poi (REG-59). Se Codex non risponde il programma si ferma.
 - **Criteri di accettazione, senza voti** (`soddisfatto`, `in_parte`, `non_soddisfatto`): identità del capitolo in una frase; apertura; protagonista umano; arco, motivi e chiusa; ironia utile e varia; dialoghi e ricostruzioni nel contratto; nessun errore essenziale; concetti necessari senza lezioni; controfattuale ancorato, o assente con un motivo interno; voce, ritmo e finale non peggiorati; note discrete.
 - **Fermano il capitolo solo `fatti` e `contratto`,** e solo per un P0. Il resto diventa lavoro per l'ultima mano. Una scelta di poetica aperta va all'autore.
-- **Niente auto-approvazione:** se modifica il testo, tornano controllo dei fatti ed Editor e poi un Reviewer in sola verifica. Un testo che il cricchetto ha chiuso non lo riscrive: propone in «Proposte per l'autore».
-- **REWRITE su un testo chiuso:** le sole proposte P0 passano una volta dal cricchetto; se fallisce ancora decide l'autore.
+- **Non tocca il testo** (REG-59): propone in «Proposte per l'autore», con citazione, parole nuove, gravità e motivo. Le legge l'ultima mano, che accetta o respinge ciascuna con un motivo.
+- **REWRITE:** le sole proposte P0 passano una volta dal cricchetto; se fallisce ancora decide l'autore.
 - **Al PASS** scrive `.ralph/chapter_X/index_entry.md` (Termini canonici, Claim centrali, Posizioni narrative prese).
 
 ### 📚 Book-level Reviewer
@@ -170,6 +179,7 @@ Non si aggiungono fasi se una esistente può prendersi la responsabilità.
 | `NARRATIVE_LEDGER.md` | `ralph_state.py` dai contributi del Book-level Reviewer | Aggiornato a ogni capitolo `APPROVED` |
 | `book_review.md` | `ralph_state.py` dalle note del Book-level Reviewer | Cumulativo |
 | `REGISTRO_DECISIONI.md` | Autore e chi coordina | Chi ha deciso che cosa, con le parole dell'autore |
+| `CORREZIONI_APERTE.md` | Chi consegna il capitolo | Rilievi rimasti aperti; bloccano la pubblicazione |
 | `PILOT_REVIEW.md` | Autore | Revisione comparativa del pilota; sblocca gli altri capitoli |
 | `chapter_X_struttura.md` | Architect fase 1 | `SCAFFOLDED`: registro delle ipotesi |
 | `chapter_X_struttura_validata.md` | Architect fase 2 | `RESEARCH_VALIDATED` |
@@ -194,7 +204,9 @@ Non si aggiungono fasi se una esistente può prendersi la responsabilità.
 
 I capitoli si chiamano `chapter_N` (0 = introduzione, 1-15 = le vite, 16 = conclusione) e `chapter_prefazione` per la prefazione, che `publish.sh` mette davanti a tutto.
 
-**Pubblicazione.** `./publish.sh --draft` (predefinito) costruisce `dist/book-draft.*` con i manoscritti presenti e avvisa per quelli che mancano o non hanno superato i controlli. `./publish.sh --release` costruisce `dist/book.*` solo se i 18 manoscritti attesi (prefazione, introduzione, quindici vite, conclusione) esistono, sono `APPROVED` per il testo attuale e non contengono `[CONTINUE]` o `[BLOCKED]`, se c'è `bibliografia.md` e se l'ultima revisione globale copre tutti e 18 i testi attuali con esito PASS.
+**Correzioni note** (REG-56). Ogni rilievo che resta aperto alla consegna di un capitolo va in `CORREZIONI_APERTE.md`, con l'esito: `APERTA`, `APPLICATA: quando` o `RESPINTA: motivo`. La bozza le elenca, la pubblicazione si ferma finché ce n'è una aperta.
+
+**Pubblicazione.** `./publish.sh --draft` (predefinito) costruisce `dist/book-draft.*` con i manoscritti presenti e avvisa per quelli che mancano o non hanno superato i controlli. `./publish.sh --release` costruisce `dist/book.*` solo se i 18 manoscritti attesi (prefazione, introduzione, quindici vite, conclusione) esistono, sono `APPROVED` per il testo attuale e non contengono `[CONTINUE]` o `[BLOCKED]`, se in `CORREZIONI_APERTE.md` non resta niente di aperto, se c'è `bibliografia.md` e se l'ultima revisione globale copre tutti e 18 i testi attuali con esito PASS.
 
 ---
 
