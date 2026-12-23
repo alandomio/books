@@ -1,0 +1,686 @@
+# Bibliografia generale
+
+Bibliografia generale di *Il ritorno degli interessi*, ricavata soltanto dai dieci elenchi di lavoro `fonti_chapter_1.md` … `fonti_chapter_10.md`: nessun dato è stato aggiunto da ricerche o a memoria, e ciò che negli elenchi manca resta «da completare». Chiusura documentale: 8 dicembre 2026.
+
+Legenda della verifica: **P** = riletto sul testo originale; **S** = confermato da fonte secondaria; **D** = solo dal dossier di ricerca, non riaperto. Per ogni voce è indicato il livello più alto raggiunto in uno dei capitoli: molte voci P o S hanno singoli passi ancora D, annotati negli elenchi di capitolo.
+
+Conteggi: **533 voci uniche** (71 citate in più capitoli), di cui **116 P**, **60 S**, **357 D**; **359** hanno almeno un campo «da completare»; **11** portano una DISCORDANZA fra capitoli.
+
+Criteri: una fonte citata in più capitoli compare una volta; le voci collettive degli elenchi (cronache di più testate, fonti senza titolo) restano collettive e sono ordinate sotto il primo nome. Discorsi, dichiarazioni, messaggi e interviste di singole persone stanno in «Stampa e interviste»; i sondaggi in «Statistiche e banche dati»; i documenti di lavoro firmati in «Libri e articoli scientifici».
+
+## Trattati, costituzioni, leggi, regolamenti e sentenze
+
+- Accordo di cooperazione Montenegro-Emirati Arabi Uniti su turismo e immobili, marzo 2025, articolo 2.4, riapprovato nel giugno 2025, testo da completare, via europeanwesternbalkans.com, balcanicaucaso.org, transparency.org — [capitoli: 2] — [verifica: D]
+- Accordo di libero scambio Serbia-Cina, in vigore dal 1° luglio 2024, estremi da completare — [capitoli: 2] — [verifica: D]
+- Accordo fra Serbia e Cina sulla cooperazione economica e tecnica nelle infrastrutture, 2009 e accordi successivi ratificati, parlament.gov.rs, paragraf.rs, estremi di gazzetta da completare — [capitoli: 2] — [verifica: D]
+- *Accordo quadro generale per la pace in Bosnia-Erzegovina* (Dayton), siglato il 21 novembre 1995, firmato a Parigi il 14 dicembre 1995, articolo V e formula delle firme; Allegato 4, articoli I(3), III(3)(a), IV(3)(d), V(2)(d); Allegato 10, articolo V; osce.org/files/f/documents/e/0/126173.pdf, ohr.int/dayton-peace-agreement/annex-4/, ohr.int/dayton-peace-agreement/annex-10/ — [capitoli: 2] — [verifica: P]
+- Accordo relativo a un programma internazionale dell'energia, novembre 1974, iea.org — [capitoli: 9] — [verifica: D]
+- Accordo UE-Mercosur, firma ad Asunción, 17 gennaio 2026, applicazione provvisoria dal 1° maggio 2026, europa.eu, estremi da completare — [capitoli: 7, 10] — [verifica: D]
+- *Agreement on the New Development Bank*, Fortaleza, 15 luglio 2014, artt. 6-8, ndb.int/wp-content/themes/ndb/pdf/Agreement-on-the-New-Development-Bank.pdf — [capitoli: 7] — [verifica: P]
+- Assemblea della Repubblica socialista di Serbia, legge sull'indebitamento presso la Banca nazionale di Serbia, fascicolo speciale della gazzetta ufficiale serba (numero da completare), 28 dicembre 1990, testo integrale non consultato — [capitoli: 1] — [verifica: D]
+- Atti di adesione all'Unione europea di Slovenia (1° maggio 2004) e Croazia (1° luglio 2013), europa.eu, estremi da completare — [capitoli: 1] — [verifica: D]
+- Atti sugli ingressi tardivi: referendum danese del 1° giugno 2022; decisioni della Commissione sulla Procura europea del 29 febbraio e 17 luglio 2024; decisione (UE) 2025/1407 del Consiglio dell'8 luglio 2025 — [capitoli: 3] — [verifica: D]
+- *Bundesgesetzblatt* 2025 I, n. 94, 24 marzo 2025 — [capitoli: 4] — [verifica: D]
+- Consiglio dell'Unione europea, pacchetti di sanzioni: quinto (8 aprile 2022), sesto (3 giugno 2022), quattordicesimo (24 giugno 2024), diciannovesimo (23 ottobre 2025), numeri dei regolamenti da completare — [capitoli: 9] — [verifica: D]
+- Corte d'appello del circuito federale, *V.O.S. Selections, Inc. v. Trump*, 29 agosto 2025, 149 F.4th 1312 — [capitoli: 5] — [verifica: D]
+- Corte del commercio internazionale, cause riunite sui dazi dell'articolo 301 (*In re Section 301 Forced Labor Cases*), udienze a fine settembre 2026, numero di registro da completare — [capitoli: 5] — [verifica: D]
+- Corte del commercio internazionale, *State of Oregon v. United States*, 7 maggio 2026, Slip Op. 26-47, cit.uscourts.gov/sites/cit/files/26-47.pdf — [capitoli: 5] — [verifica: S]
+- Corte del commercio internazionale, *V.O.S. Selections, Inc. v. United States*, 28 maggio 2025, 772 F. Supp. 3d 1350 — [capitoli: 5] — [verifica: D]
+- Corte di giustizia dell'Unione europea, causa C-225/24, *Parlamento / Commissione*, ricorso del 25 marzo 2024; conclusioni dell'avvocata generale Ćapeta, comunicato n. 15/26 del 12 febbraio 2026, curia.europa.eu/site/upload/docs/application/pdf/2026-02/cp260015en.pdf — [capitoli: 3] — [verifica: P]
+- Corte di giustizia dell'Unione europea, cause riunite C-643/15 e C-647/15, sentenza del 6 settembre 2017 — [capitoli: 3] — [verifica: D]
+- Corte distrettuale del Distretto di Columbia, *Learning Resources, Inc. v. Trump*, 29 maggio 2025, 784 F. Supp. 3d 209 — [capitoli: 5] — [verifica: D]
+- Corte Suprema degli Stati Uniti, *Federal Energy Administration v. Algonquin SNG, Inc.*, 426 U.S. 548 (1976) — [capitoli: 5] — [verifica: D]
+- Corte Suprema degli Stati Uniti, *Learning Resources, Inc. v. Trump*, n. 24-1287, con *Trump v. V.O.S. Selections, Inc.*, n. 25-250, decisa il 20 febbraio 2026, 607 U.S. ___ (2026), slip opinion: syllabus pp. 1-4, opinione di Roberts parti II, II-A-2 (pagina da completare), II-B, dissenso di Kavanaugh pp. 5-6 e pagina conclusiva, supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf — [capitoli: 5] — [verifica: P]
+- Costituzione della Repubblica di Serbia, articolo 16, estremi di gazzetta da completare — [capitoli: 2] — [verifica: D]
+- Costituzione della Repubblica francese, articolo 88-5, testo in vigore, conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur (leggi costituzionali del 2005 e del 2008 da completare) — [capitoli: 2] — [verifica: P]
+- Costituzione della Repubblica socialista federativa [cap. 1] / federale [cap. 7] di Jugoslavia, 1974 [cap. 1] / 21 febbraio 1974 [cap. 7], Principio fondamentale I, Principi fondamentali sezione VII, articoli 3, 286, 295, 299-302, 321, 327, 330, 333, en.wikisource.org/wiki/Constitution_of_Yugoslavia_(1974) (trascrizione, non una gazzetta) — [capitoli: 1, 7] — [verifica: P] — **DISCORDANZA** (capp. 1, 7): nome dello Stato nel titolo: «federativa» (cap. 1) contro «federale» (cap. 7); il cap. 1 l'ha riletta (P), il cap. 7 la cita solo dal dossier (D)
+- Decisione di esecuzione (UE) 2026/410 del Consiglio (SAFE), 17 febbraio 2026, estremi da completare — [capitoli: 3, 4] — [verifica: D]
+- Decisione (UE) 2015/1601 del Consiglio, 22 settembre 2015, base articolo 78(3) TFUE, CELEX 32015D1601 — [capitoli: 3] — [verifica: P]
+- Decisione (UE) 2026/258 del Consiglio, che autorizza una cooperazione rafforzata per l'istituzione di un prestito all'Ucraina, 29 gennaio 2026, GU L del 2.2.2026, base articolo 329(1) TFUE, CELEX 32026D0258 — [capitoli: 3] — [verifica: P]
+- Decisioni del Consiglio di autorizzazione delle cooperazioni rafforzate: 2010/405/UE (12 luglio 2010), 2011/167/UE (10 marzo 2011), 2013/52/UE (22 gennaio 2013), (UE) 2016/954 (9 giugno 2016) — [capitoli: 3] — [verifica: P]
+- Direttiva (UE) 2024/2831 del Parlamento europeo e del Consiglio, relativa al miglioramento delle condizioni di lavoro nel lavoro mediante piattaforme digitali, 23 ottobre 2024, GU L dell'11.11.2024; esito del voto al Consiglio del 14 ottobre 2024, doc. 14502/24, data.consilium.europa.eu/doc/document/ST-14502-2024-INIT/en/pdf — [capitoli: 3] — [verifica: P]
+- *FFF Associates, Inc. v. Trump*, azione collettiva, Corte del commercio internazionale, dicembre 2026, numero di registro da completare — [capitoli: 5] — [verifica: D]
+- Gazzetta ufficiale dell'Unione europea, atti delle dieci decisioni della nota 3 del cap. 3: decisione (UE, Euratom) 2020/2053 del 14 dicembre 2020, sesto pacchetto di sanzioni (giugno 2022), pacchetti dell'aprile e del luglio 2026, obiettivo climatico al 2040 (5 marzo 2026), estremi da completare — [capitoli: 3] — [verifica: D]
+- Goldwater-Nichols Act, Pub. L. 99-433, 1° ottobre 1986, sezione 603; 50 U.S.C. § 3043(a)(3), law.cornell.edu/uscode/text/50/3043 — [capitoli: 10] — [verifica: P]
+- Governo dei Paesi Bassi, *Regeling geavanceerde productieapparatuur voor halfgeleiders*, pubblicato il 30 giugno 2023, in vigore dal 1° settembre 2023, numero dello *Staatscourant* da completare; comunicato del 6 settembre 2024: government.nl/latest/news/2024/09/06/the-netherlands-expands-export-control-measure-advanced-semiconductor-manufacturing-equipment — [capitoli: 6] — [verifica: S]
+- Indonesia, regolamento del ministero dell'Energia n. 11/2019, in vigore dal 1° gennaio 2020, fonti secondarie nel dossier (usitc.gov) — [capitoli: 9] — [verifica: D]
+- Legge speciale serba per Belgrade Waterfront, 2015, estremi da completare, via transparency.org, failedarchitecture.com — [capitoli: 2] — [verifica: D]
+- Ministero del Commercio della RPC (MOFCOM), annunci nn. 55, 56, 57, 58 e 62 del 2025, autunno 2025, estremi da completare — [capitoli: 6, 9] — [verifica: D]
+- Ministero del Commercio della RPC (MOFCOM), *Annuncio n. 61 del 2025*, 9 ottobre 2025, punti 1(a), 2, 4 e 8, traduzione CSET (Georgetown University, a cura di Ben Murphy): cset.georgetown.edu/publication/mofcom-notice-2025-61/; originale: mofcom.gov.cn/zwgk/zcfb/art/2025/art_7fc9bff0fb4546ecb02f66ee77d0e5f6.html — [capitoli: 6, 9] — [verifica: P]
+- Ministero del Commercio della RPC (MOFCOM) e Amministrazione generale delle dogane, annuncio di proroga della sospensione, 9 novembre 2026, numero e indirizzo da completare; nota Thomson Reuters ONESOURCE: thomsonreuters.com/en-us/help/onesource-global-trade/regulatory-insights/2026/november-9th/china-extends-rare-earth-export-controls-2027 — [capitoli: 6, 9] — [verifica: S]
+- Ministero del Commercio della RPC (MOFCOM) e Amministrazione generale delle dogane, *Annuncio n. 18 del 2025*, 4 aprile 2025, testo ufficiale: indirizzo da completare — [capitoli: 6, 9] — [verifica: S]
+- Ministero del Commercio della RPC (MOFCOM) e Amministrazione generale delle dogane, *Annuncio n. 70 del 2025*, 7 novembre 2025, mofcom.gov.cn/zwgk/zcfb/art/2025/art_b1ec77dd3f0d4762952904df7cdaadec.html, testo riprodotto in tid.gov.hk/en/tradecircular/files/2025/ci9772025a.pdf — [capitoli: 6, 9, 10] — [verifica: P]
+- New START, scadenza del 5 febbraio 2026, armscontrol.org, Dipartimento di Stato, estremi da completare — [capitoli: 10] — [verifica: D]
+- Ordini esecutivi e comunicati statunitensi sulla Cina: 9 aprile 2025 (sospensione di novanta giorni), Ginevra 12 maggio 2025, Busan 30 ottobre 2025, riferimenti da completare — [capitoli: 5] — [verifica: D]
+- Organizzazione mondiale del commercio, controversia DS431, *China – Rare Earths*, rapporti del 2014, wto.org — [capitoli: 9] — [verifica: D]
+- Parlamento della Lituania, emendamento alla legge sull'elettricità, novembre 2024, numero dell'atto da completare (fonti secondarie: pveurope.eu, ess-news.com) — [capitoli: 9] — [verifica: D]
+- Parlamento europeo, ricorso di annullamento contro il regolamento SAFE, giugno 2025, numero di causa da completare — [capitoli: 3] — [verifica: D]
+- Presidente degli Stati Uniti, Executive Order 14114, 22 dicembre 2023, *Federal Register*, riferimento da completare — [capitoli: 8] — [verifica: D]
+- Presidente degli Stati Uniti, memorandum *Withdrawing the United States from International Organizations, Conventions, and Treaties that Are Contrary to the Interests of the United States*, 7 gennaio 2026, 91 FR 2281, sezioni 2(a) e 2(b), whitehouse.gov/presidential-actions/2026/01/ (elenco nominativo e stato dei singoli ritiri da completare) — [capitoli: 10] — [verifica: P]
+- Presidente degli Stati Uniti, ordine esecutivo 14154, *Unleashing American Energy*, 20 gennaio 2025, sezioni 7 e 8, *Federal Register*, riferimento da completare — [capitoli: 5, 9] — [verifica: D]
+- Presidente degli Stati Uniti, ordine esecutivo 14257, 2 aprile 2025, *Federal Register* vol. 90, n. 65, 7 aprile 2025, p. 15041 (citate pp. 15044-15046, allegati I e II), govinfo.gov/content/pkg/FR-2025-04-07/html/2025-06063.htm — [capitoli: 5] — [verifica: P]
+- Presidente degli Stati Uniti, Proclamazione 11012, *Imposing a Temporary Import Surcharge To Address Fundamental International Payments Problems*, firmata il 20 febbraio 2026, *Federal Register* vol. 91, n. 37, 25 febbraio 2026, p. 9339, FR Doc. 2026-03824, govinfo.gov/content/pkg/FR-2026-02-25/html/2026-03824.htm — [capitoli: 5, 7, 10] — [verifica: P]
+- Presidente degli Stati Uniti, Proclamazione 11048, *Imposing Additional Duties To Offset Canadian Discrimination Against the Commerce of the United States With Respect to Motor Vehicles* (e le due proclamazioni parallele su alcolici e latticini), 20 luglio 2026, *Federal Register* 23 luglio 2026, FR Doc. 2026-14997, govinfo.gov/content/pkg/DCPD-202600476/html/DCPD-202600476.htm; Proclamazione 11056 (18 agosto 2026) — [capitoli: 5] — [verifica: P]
+- Presidente della Federazione russa, decreto n. 172, 31 marzo 2022, indirizzo da completare — [capitoli: 9] — [verifica: S]
+- Proclamazioni presidenziali sui contingenti per acciaio e alluminio (Unione europea, poi Regno Unito e Giappone), in vigore dal 1° gennaio 2022, numeri e riferimenti da completare — [capitoli: 5] — [verifica: D]
+- Procura superiore di Novi Sad, atto d'accusa, 30 dicembre 2024, ripresentato nel settembre 2025, numero dell'atto da completare, via betabriefing.com, europeanwesternbalkans.com, krik.rs — [capitoli: 2] — [verifica: D]
+- Public Law 119-21 (legge fiscale), 4 luglio 2025 — [capitoli: 5] — [verifica: D]
+- Regolamento (UE) 2017/1939 del Consiglio (Procura europea), 12 ottobre 2017, base articolo 86 TFUE — [capitoli: 3] — [verifica: P]
+- Regolamento (UE) 2022/1032 sugli stoccaggi di gas; regolamento (UE) 2025/1733, eur-lex.europa.eu (capacità degli stoccaggi: dati del dossier da eui.eu, engie.com) — [capitoli: 9] — [verifica: D]
+- Regolamento (UE) 2023/1781 del Parlamento europeo e del Consiglio (legge europea sui chip), GU L 229 del 18 settembre 2023, CELEX 32023R1781; decisione (UE) 2022/2481 (programma «Decennio digitale»), articolo 4, GU L 323 del 19 dicembre 2022, CELEX 32022D2481 — [capitoli: 6] — [verifica: P]
+- Regolamento (UE) 2024/1252 del Parlamento europeo e del Consiglio, 11 aprile 2024, GU L del 3 maggio 2024, art. 5, par. 1, lett. a), punto ii), e lett. b), eur-lex.europa.eu/eli/reg/2024/1252/oj — [capitoli: 9] — [verifica: P]
+- Regolamento (UE) 2024/1263, articolo 26, Gazzetta ufficiale dell'Unione, 2024, estremi da completare — [capitoli: 4] — [verifica: D]
+- Regolamento (UE) 2024/1449 del Parlamento europeo e del Consiglio, che istituisce lo strumento per le riforme e la crescita per i Balcani occidentali, 14 maggio 2024, GU L del 24.5.2024, CELEX 32024R1449 — [capitoli: 2] — [verifica: P]
+- Regolamento (UE) 2024/792 del Parlamento europeo e del Consiglio, che istituisce lo strumento per l'Ucraina, 29 febbraio 2024, CELEX 32024R0792 — [capitoli: 3] — [verifica: P]
+- Regolamento (UE) 2025/1106 del Consiglio, che istituisce lo strumento di azione per la sicurezza dell'Europa (SAFE), 27 maggio 2025, GU L del 28.5.2025, base articolo 122 TFUE, articoli 1, 4(1), 4(3), 10(2), 12(1), 16(10), 16(11), considerando 28, CELEX 32025R1106, data.europa.eu/eli/reg/2025/1106/oj — [capitoli: 3, 4, 10] — [verifica: P]
+- Regolamento (UE) 2025/1494 del Consiglio (diciottesimo pacchetto), 18 luglio 2025 — [capitoli: 8] — [verifica: D]
+- Regolamento (UE) 2025/2600 del Consiglio, relativo a misure di emergenza per far fronte alle gravi difficoltà economiche causate dalle azioni della Russia, 12 dicembre 2025, GU L del 13.12.2025, base articolo 122(1) TFUE, CELEX 32025R2600 — [capitoli: 3] — [verifica: P]
+- Regolamento (UE) 2026/1455 del Parlamento europeo e del Consiglio (attuazione dell'intesa di Turnberry), 25 giugno 2026, Gazzetta ufficiale del 30 giugno, in vigore dal 1° luglio 2026; testo approvato TA-10-2026-0196 del 16 giugno 2026, scheda oeil.europarl.europa.eu n. 1905592 — [capitoli: 5, 10] — [verifica: S]
+- Regolamento (UE) 2026/261 del Parlamento europeo e del Consiglio, 26 gennaio 2026, GU L del 2 febbraio 2026, in vigore dal 3 febbraio, articoli 3, 4 e 14, eur-lex.europa.eu/eli/reg/2026/261/oj (testo approvato PE-CONS 63/1/25 REV 1) — [capitoli: 8, 9] — [verifica: P]
+- Regolamento (UE) 2026/467 del Parlamento europeo e del Consiglio, che attua la cooperazione rafforzata sul prestito di sostegno all'Ucraina per il 2026 e il 2027, 24 febbraio 2026, GU L del 26.2.2026, articolo 4, CELEX 32026R0467 — [capitoli: 3] — [verifica: P]
+- *Službeni glasnik Republike Srbije*, n. 6/1990, p. 151 (imposta speciale del 23 ottobre 1990) — [capitoli: 1] — [verifica: D]
+- Trattato del Nord Atlantico, 4 aprile 1949, articolo 5 — [capitoli: 4] — [verifica: D]
+- *Trattato di amicizia, alleanza e mutua assistenza* fra URSS e RPC, Mosca, 14 febbraio 1950, articolo 1 — [capitoli: 8] — [verifica: D]
+- Trattato di Aquisgrana sulla cooperazione e l'integrazione franco-tedesche, firmato il 22 gennaio 2019, articolo 4(1), UNTS n. 56239, auswaertiges-amt.de/blob/2192638/ccd486958222bd5a490d42c57dd7ed03/treaty-of-aachen-data.pdf — [capitoli: 3] — [verifica: P]
+- *Trattato di buon vicinato e cooperazione amichevole* fra Russia e RPC, Mosca, 16 luglio 2001, articolo 9, proroghe del 28 giugno 2021 e del 20 maggio 2026 — [capitoli: 8] — [verifica: S]
+- Trattato fra Russia e Corea del Nord, Pyongyang, 19 giugno 2024, articolo 4 — [capitoli: 8] — [verifica: D]
+- Trattato sul funzionamento dell'Unione europea, versione consolidata, GU C 202 del 7.6.2016, CELEX 12016E/TXT, articoli 235(1), 238, 312(2), 326-334, 353, 354 — [capitoli: 3] — [verifica: P]
+- Trattato sull'Unione europea, versione consolidata, GU C 202 del 7.6.2016, CELEX 12016M/TXT, articoli 7(2), 15(4), 16(4), 20, 31, 42(7), 48(7), 49 — [capitoli: 2, 3, 4] — [verifica: P]
+- *Treaty for the Establishment of a BRICS Contingent Reserve Arrangement*, Fortaleza, 15 luglio 2014, fonte da completare — [capitoli: 7] — [verifica: D]
+- Tribunale penale internazionale per l'ex Jugoslavia, *The Prosecutor v. Slobodan Milošević*, causa IT-02-54-T, trascrizione dell'udienza, 23 ottobre 2003, pp. 27993, 28012-28014, 28016-28018, icty.org/x/cases/slobodan_milosevic/trans/en/031023ED.htm — [capitoli: 1] — [verifica: P]
+- U.S. Department of Commerce, Bureau of Industry and Security, *Expansion of End-User Controls To Cover Affiliates of Certain Listed Entities*, 90 FR 47201, 30 settembre 2025, FR Doc. 2025-19001, federalregister.gov/documents/2025/09/30/2025-19001/ — [capitoli: 6] — [verifica: P]
+- U.S. Department of Commerce, Bureau of Industry and Security, *Extension of the Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities*, 91 FR 70789, 9 novembre 2026, FR Doc. 2026-22793, federalregister.gov/documents/2026/11/09/2026-22793/ — [capitoli: 6, 10] — [verifica: P]
+- U.S. Department of Commerce, Bureau of Industry and Security, *Implementation of Additional Export Controls: Certain Advanced Computing and Semiconductor Manufacturing Items; Supercomputer and Semiconductor End Use; Entity List Modification*, 87 FR 62186-62215, 13 ottobre 2022, FR Doc. 2022-21658, federalregister.gov/documents/2022/10/13/2022-21658/ — [capitoli: 6] — [verifica: P]
+- U.S. Department of Commerce, Bureau of Industry and Security, *One Year Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities*, 90 FR 50857, 12 novembre 2025, FR Doc. 2025-19846, govinfo.gov/content/pkg/FR-2025-11-12/html/2025-19846.htm — [capitoli: 6, 10] — [verifica: P]
+- U.S. Department of Commerce, Bureau of Industry and Security, regole del 17 ottobre 2023 e del dicembre 2024, *Federal Register*, citazioni da completare — [capitoli: 6] — [verifica: D]
+- *Zakon o narodnoj odbrani*, *Službeni list SFRJ* n. 8/1969 — [capitoli: 1] — [verifica: D]
+
+## Documenti ufficiali di governi e organizzazioni internazionali
+
+- Agenzia europea per la difesa, comitato direttivo ministeriale, novembre 2007, documento da completare — [capitoli: 4] — [verifica: D]
+- Agenzia europea per la difesa, *Defence Data 2025-2026*, luglio 2026 (dati al 20 aprile 2026), cap. 3, pp. 16-17, figure 1, 2, 6, 9, 12, 13, eda.europa.eu/docs/default-source/eda-publications/2026-eda_defencedata_webpublic.pdf — [capitoli: 4] — [verifica: P]
+- Agenzia internazionale dell'energia, comunicato sul rilascio coordinato delle scorte, 11 marzo 2026, iea.org, indirizzo da completare — [capitoli: 9] — [verifica: D]
+- Agenzia internazionale dell'energia e Centro comune di ricerca (JRC) della Commissione europea, analisi sul contenuto di terre rare dei veicoli, 2025-2026, documento e pagina da completare, iea.org, fuelseurope.eu, eitrawmaterials.eu — [capitoli: 6] — [verifica: D]
+- Agenzia internazionale dell'energia, *Global Critical Minerals Outlook 2026*, 16 luglio 2026 (data dalla stampa; mese da confermare secondo il cap. 9), Executive summary e «Policy pathways», iea.org/reports/global-critical-minerals-outlook-2026/executive-summary — [capitoli: 6, 9] — [verifica: P]
+- Agenzia internazionale dell'energia, *Rare Earth Elements*, Executive summary, 2026, data e pagina da completare, iea.org/reports/rare-earth-elements/executive-summary — [capitoli: 6] — [verifica: P]
+- Agenzia internazionale dell'energia (Shobhan Dhir, Tae-Yoon Kim), «A price worth paying? A mineral security premium as insurance against supply disruptions», 30 settembre 2026, iea.org/commentaries/a-price-worth-paying-a-mineral-security-premium-as-insurance-against-supply-disruptions — [capitoli: 6] — [verifica: P]
+- Agenzia internazionale dell'energia, *The Path to a New Era for Nuclear Energy*, 2025, pagine da completare — [capitoli: 9] — [verifica: D]
+- Agenzia internazionale dell'energia, *The Role of Critical Minerals in Clean Energy Transitions*, maggio 2021, p. 14 (p. 2 della sintesi), iea.org — [capitoli: 9] — [verifica: D]
+- Agenzia internazionale dell'energia, *World Energy Outlook 2026*, 19 novembre 2026, Executive summary, iea.org/reports/world-energy-outlook-2026/executive-summary (rapporto integrale non aperto, pagine da completare) — [capitoli: 6, 8, 9] — [verifica: P] — **DISCORDANZA** (capp. 6, 8, 9): quota del gas liquefatto di Hormuz diretta in Asia («circa il 90 per cento»): S nel cap. 8, D nel cap. 9 («non è nella sintesi»), che per l'89 per cento rinvia invece all'EIA
+- Agenzia polacca per gli armamenti; ministero della Difesa polacco, 2020-2026, riferimenti da completare — [capitoli: 4] — [verifica: D]
+- Ambasciata degli Stati Uniti a Belgrado, cablogramma *Who Killed Yugoslavia?*, 12 maggio 1992, pbs.org/wgbh/pages/frontline/shows/karadzic/bosnia/lastcable.html — [capitoli: 1] — [verifica: P]
+- Assemblea generale dell'ONU, risoluzione ES-11/8, «The path to peace», 24 febbraio 2025, un.org, scheda di voto da completare — [capitoli: 7] — [verifica: S]
+- Assemblea generale dell'ONU, risoluzione ES-6/2, 14 gennaio 1980, digitallibrary.un.org/record/616935 (scheda di voto) — [capitoli: 7] — [verifica: S]
+- Atti elettorali serbi del 1990, voto del 9 e ballottaggio del 23 dicembre 1990, fonte primaria da completare — [capitoli: 1] — [verifica: D]
+- Banca centrale europea, intervento citato dall'OMC, 24 settembre 2026, ecb.europa.eu/press/key/date/2026/html/ecb.sp260924~e0eceef02c.en.pdf — [capitoli: 6] — [verifica: D]
+- Banca di Russia / IntelliNews, quota dello yuan nei pagamenti dell'export russo, 2024-2026, riferimento da completare — [capitoli: 8] — [verifica: D]
+- Banca di Russia, comunicati sul mercato valutario, luglio 2024, cbr.ru/eng/press/pr/?id=39832 — [capitoli: 8] — [verifica: S]
+- Banca europea per gli investimenti; ministero serbo per l'Integrazione europea, documenti da completare, eib.org, mei.gov.rs — [capitoli: 2] — [verifica: D]
+- Banca europea per la ricostruzione e lo sviluppo, *Transition Reports*, edizioni da completare — [capitoli: 1] — [verifica: D]
+- Bilancio dello Stato polacco 2026; BGK, Fondo di sostegno alle Forze armate, 2025-2026, fonti di stampa (*Dziennik Zbrojny*, *Portal Militarny*), documenti primari da completare — [capitoli: 4] — [verifica: D]
+- Bulgargaz e ministero bulgaro dell'Energia, comunicazione del 26 aprile 2022, documento primario da completare (fonti secondarie: Al Jazeera, Enerdata, RFE/RL, OSW, 27 aprile 2022) — [capitoli: 9] — [verifica: S]
+- Camera dei rappresentanti degli Stati Uniti, H.Res. 11, 10 gennaio 2023, clerk.house.gov, numero di votazione da completare — [capitoli: 5] — [verifica: D]
+- Camera dei rappresentanti degli Stati Uniti, risoluzione sulla revoca dell'emergenza sul Canada, 11 febbraio 2026, clerk.house.gov, numero da completare — [capitoli: 5] — [verifica: D]
+- Cantwell, Maria, e Grassley, Chuck, *Trade Review Act*, Senato degli Stati Uniti, 2025, numero del disegno di legge da completare — [capitoli: 5] — [verifica: D]
+- Casa Bianca e Commissione europea, *Joint Statement on a United States-European Union Framework on an Agreement on Reciprocal, Fair, and Balanced Trade*, 21 agosto 2025 (intesa di Turnberry del 27 luglio 2025), punto 7, ustr.gov, whitehouse.gov, indirizzo da completare — [capitoli: 4, 5, 9, 10] — [verifica: S]
+- Casa Bianca e Cremlino, vertice di Anchorage, 15 agosto 2025, estremi da completare — [capitoli: 8] — [verifica: D]
+- Casa Bianca, memorandum presidenziale e scheda informativa sulla revisione quadriennale, 14 maggio 2024, whitehouse.gov, indirizzi da completare — [capitoli: 5] — [verifica: D]
+- Casa Bianca, *National Security Strategy of the United States of America*, novembre 2025 (pubblicata il 4 dicembre 2025), pp. 5, 10, 12, 15, 23, 27, whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf (pagina della citazione del cap. 4 da completare) — [capitoli: 4, 10] — [verifica: P] — **DISCORDANZA** (capp. 4, 10): data: «4 dicembre 2025» (cap. 4) contro «novembre 2025, pubblicata il 4 dicembre» (cap. 10, che non ha riaperto la data di pubblicazione); la frase citata nel cap. 4 resta D
+- Casa Bianca, scheda informativa sull'intesa di Busan, 30 ottobre - 1° novembre 2025, whitehouse.gov, indirizzo da completare — [capitoli: 6, 10] — [verifica: D]
+- CIA, *Yugoslavia: Military Dynamics of a Potential Civil War*, marzo 1991, p. 1 (citato da Treverton e Miles 2015) — [capitoli: 1] — [verifica: S]
+- Comando statunitense in Europa; legge di autorizzazione della difesa, 2025-2026, oplan.de per il conteggio, articolo di legge da completare — [capitoli: 4] — [verifica: D]
+- Commissione europea, *2025 Strategic Foresight Report: Resilience 2.0*, COM(2025) 484 final, 9 settembre 2025, pp. 3 e 5, eur-lex.europa.eu — [capitoli: 9, 10] — [verifica: D]
+- Commissione europea, *2026 Communication on EU Enlargement Policy*, COM(2026) 690 final, 4 novembre 2026, pagine da completare; presentazione di Marta Kos, trascrizione da completare — [capitoli: 2] — [verifica: D]
+- Commissione europea; ACER; Bruegel, volumi di gas importato, 2021-2025, documenti da completare — [capitoli: 9] — [verifica: D]
+- Commissione europea, *Albania 2026 Report*, 4 novembre 2026, numero SWD e pagine da completare — [capitoli: 2] — [verifica: D]
+- Commissione europea, *Bosnia and Herzegovina 2026 Report*, SWD(2026) 691 final, 4 novembre 2026, pagina da completare — [capitoli: 2] — [verifica: D]
+- Commissione europea, comunicato «EU and India conclude landmark Free Trade Agreement», 27 gennaio 2026, copia: eeas.europa.eu/delegations/malawi/eu-and-india-conclude-landmark-free-trade-agreement_en — [capitoli: 6] — [verifica: P]
+- Commissione europea, comunicato sulla riforma giudiziaria ungherese, 13 dicembre 2023, employment-social-affairs.ec.europa.eu/news/commission-considers-hungarys-judicial-reform-addressed-deficiencies-judicial-independence-maintains-2023-12-13_en — [capitoli: 3] — [verifica: P]
+- Commissione europea, decisioni sui progetti strategici della legge sulle materie prime critiche (60 progetti nel 2025; 46 il 9 ottobre 2026) e piano RESourceEU (3 dicembre 2025), documenti da completare — [capitoli: 6, 9] — [verifica: D]
+- Commissione europea, DG Energia, «Quarterly reports confirm continued electricity and gas market resilience», 31 marzo 2025, energy.ec.europa.eu/news/quarterly-reports-confirm-continued-electricity-and-gas-market-resilience-2025-03-31_en — [capitoli: 9] — [verifica: P]
+- Commissione europea, DG GROW, «Rare earth elements, permanent magnets and motors», single-market-economy.ec.europa.eu (riaperta per le quote cinesi nei magneti permanenti; fonte originaria del cap. 9 da completare) — [capitoli: 9] — [verifica: S] — **DISCORDANZA** (capp. 6, 9): verifica del 94 per cento dei magneti sinterizzati prodotto in Cina: P nel cap. 6 (AIE, *Rare Earth Elements*, sintesi, dato 2024) contro «non riscontrato» nel cap. 9 (le fonti aperte dicono «circa 90»)
+- Commissione europea, dichiarazione, 21 febbraio 2026, indirizzo da completare — [capitoli: 5] — [verifica: D]
+- Commissione europea e Alto rappresentante, *Joint White Paper for European Defence – Readiness 2030*, JOIN(2025) 120 final [cap. 4] / *White Paper for European Defence – Readiness 2030* [cap. 9], Bruxelles, 19 marzo 2025, pagine da completare — [capitoli: 4, 9] — [verifica: D] — **DISCORDANZA** (capp. 4, 9): titolo: con «Joint» e sigla JOIN(2025) 120 final (cap. 4), senza (cap. 9)
+- Commissione europea e Alto rappresentante, *Strategia europea per la sicurezza economica*, JOIN(2023) 20 final, Bruxelles, 20 giugno 2023, eur-lex.europa.eu, pagina da completare — [capitoli: 6] — [verifica: D]
+- Commissione europea, elenchi delle materie prime critiche, 2011 e 2023, documenti da completare — [capitoli: 9] — [verifica: D]
+- Commissione europea, *Kosovo 2026 Report*, 4 novembre 2026, numero SWD e pagine da completare — [capitoli: 2] — [verifica: D]
+- Commissione europea, *Libro bianco sul futuro dell'Europa. Riflessioni e scenari per l'UE a 27 verso il 2025*, COM(2017) 2025 final, 1° marzo 2017, scenario 3, pp. 20-21, eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM:2017:2025:FIN — [capitoli: 3] — [verifica: P]
+- Commissione europea, *Montenegro 2026 Report*, SWD(2026) 694 final, 4 novembre 2026, pagine da completare — [capitoli: 2] — [verifica: S]
+- Commissione europea, pagina «AggregateEU»; comunicato del 26 marzo 2025 sulla seconda tornata a medio termine, energy.ec.europa.eu/topics/energy-security/eu-energy-platform/aggregateeu_en — [capitoli: 9] — [verifica: P]
+- Commissione europea, proposta COM(2026) 561 final, 12 ottobre 2026; decisione di esecuzione del Consiglio del 17 novembre 2026, estremi da completare — [capitoli: 3, 4] — [verifica: D]
+- Commissione europea, proposta di regolamento «Chips Act 2.0», COM(2026) 504 final, 2026/0139 (COD), Bruxelles, 3 giugno 2026, relazione, pp. 1 e 4, digital-strategy.ec.europa.eu/en/library/proposal-chips-act-20 — [capitoli: 6] — [verifica: P]
+- Commissione europea, proposta sul Quadro finanziario pluriennale 2028-2034, COM(2025) 570, 16 luglio 2025 — [capitoli: 3, 4, 10] — [verifica: S]
+- Commissione europea, *REPowerEU Plan*, COM(2022) 230 final, 18 maggio 2022, eur-lex.europa.eu — [capitoli: 9] — [verifica: D]
+- Commissione europea, resoconto del 25° vertice UE-Cina, Pechino, 24 luglio 2025, ec.europa.eu, indirizzo da completare — [capitoli: 6] — [verifica: D]
+- Commissione europea, *Serbia 2026 Report*, SWD(2026) 695 final, 4 novembre 2026 (doc. Consiglio 15404/26 ADD 7), sezione sui criteri economici e capitolo 31 (altre pagine da completare), data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-7/en/pdf — [capitoli: 2] — [verifica: P]
+- Compromesso di Lussemburgo, 29 gennaio 1966, *Bollettino delle Comunità europee* n. 3/1966, pagine da completare — [capitoli: 3] — [verifica: D]
+- Conferenza afro-asiatica di Bandung, comunicato finale, 18-24 aprile 1955, fonte da completare — [capitoli: 7] — [verifica: D]
+- Conferenze intergovernative UE-Montenegro del novembre 2026, eunews.it, 6 novembre 2026 (capitoli 1 e 12, totale 23); seconda conferenza (il dossier indica il 19 novembre) da completare — [capitoli: 2] — [verifica: S]
+- Congressional Budget Office, *CBO's Updated Budgetary Projections of Tariffs as of July 31, 2026*, 20 agosto 2026, cbo.gov/publication/62704 — [capitoli: 5] — [verifica: S]
+- Congressional Budget Office, *The Budget and Economic Outlook: 2026 to 2036*, 11 febbraio 2026, capitolo 5, tabella 5-1, cbo.gov/publication/61882 (rapporto non scaricabile: confermato da fonti secondarie) — [capitoli: 5, 10] — [verifica: S] — **DISCORDANZA** (capp. 5, 10): dato attribuito: aliquota effettiva «dal 2 per cento del 2024 al 15 nel novembre 2025» (cap. 5, S) contro «dal 2 al 10 per cento» (cap. 10, D per il 10 al 31 luglio 2026, che il cap. 5 attribuisce invece al rapporto CBO del 20 agosto 2026)
+- Congressional Research Service, rapporti sull'IEEPA, titolo, numero e data da completare — [capitoli: 5] — [verifica: D]
+- Consiglio dell'Unione europea, adozione del Patto su migrazione e asilo, 14 maggio 2024, esito del voto doc. 9978/24 (non letto) — [capitoli: 3] — [verifica: S]
+- Consiglio dell'Unione europea, attivazione della clausola di salvaguardia nazionale, 8 luglio 2025 e atti successivi, riferimenti da completare — [capitoli: 4] — [verifica: D]
+- Consiglio dell'Unione europea, chiusura della procedura dell'articolo 7 contro la Polonia, 29 maggio 2024, comunicato da completare; stato della procedura ungherese (ottobre 2026) da completare — [capitoli: 3] — [verifica: D]
+- Consiglio dell'Unione europea, comunicato; Eucrim; bne IntelliNews, accordo del 12-13 dicembre 2022 (aiuti all'Ucraina, imposta minima, piano ungherese), indirizzi da completare — [capitoli: 3] — [verifica: S]
+- Consiglio dell'Unione europea, comunicazione sulla fine della procedura scritta, accordi UE-Mercosur, CM 1113/26, 9 gennaio 2026 [cap. 3] / decisione sulla firma dell'accordo UE-Mercosur, 9 gennaio 2026, atto da completare [capp. 6 e 7], data.consilium.europa.eu/doc/document/CM-1113-2026-INIT/en/pdf — [capitoli: 3, 6, 7] — [verifica: P] — **DISCORDANZA** (capp. 3, 6, 7): tipo di atto: «comunicazione sulla fine della procedura scritta, CM 1113/26» (cap. 3, riletta) contro «decisione sulla firma», senza estremi (capp. 6 e 7, solo dossier); voti coincidenti (21, 5, 1)
+- Consiglio dell'Unione europea, pagina «Maggioranza qualificata», consilium.europa.eu, indirizzo da completare — [capitoli: 3] — [verifica: D]
+- Consiglio europeo, conclusioni del 17-18 ottobre 2019, estremi da completare — [capitoli: 2] — [verifica: D]
+- Consiglio europeo, conclusioni del 18-19 dicembre 2025, EUCO 24/25 e EUCO 26/25 (lette solo attraverso i considerando della decisione 2026/258) — [capitoli: 3] — [verifica: P]
+- Consiglio europeo, *Conclusioni della riunione del 14 e 15 dicembre 2023*, EUCO 20/23, 15 dicembre 2023, punti 15 e 23, data.consilium.europa.eu/doc/document/ST-20-2023-INIT/en/pdf — [capitoli: 3] — [verifica: P]
+- Consiglio europeo straordinario del 1° febbraio 2024, conclusioni da completare — [capitoli: 3] — [verifica: D]
+- Consiglio (Giustizia e affari interni), orientamenti generali sui regolamenti asilo, 8-9 giugno 2023, doc. 10443/23 e 10444/23, data.consilium.europa.eu/doc/document/ST-10443-2023-INIT/en/pdf — [capitoli: 3] — [verifica: P]
+- Consiglio (Occupazione e politica sociale), accordo sulla direttiva piattaforme, 11 marzo 2024; Euractiv, documenti da completare — [capitoli: 3] — [verifica: S]
+- Corte penale internazionale, elenco degli Stati parte (125, maggio 2026); United Nations Treaty Collection (ritiro delle firme di Stati Uniti e Russia), icc-cpi.int, un.org — [capitoli: 10] — [verifica: D]
+- Costa, António, schema negoziale sul Quadro finanziario 2028-2034, 21 novembre 2026, documento da completare — [capitoli: 3, 4] — [verifica: D]
+- Cremlino e governo cinese, dichiarazione congiunta Cina-Russia e resoconti della visita di Stato, Pechino, 19-21 maggio 2026 (dichiarazione del 20 maggio), en.kremlin.ru, english.www.gov.cn, fmprc.gov.cn, paragrafo e indirizzi da completare — [capitoli: 8, 10] — [verifica: S]
+- Deutscher Bundestag, *Drucksache 20/15096* e *20/15117*, 10 e 16 marzo 2025, bundestag.de — [capitoli: 4] — [verifica: D]
+- Deutscher Bundestag, *Plenarprotokoll 20/214*, 18 marzo 2025, bundestag.de, pagine da completare — [capitoli: 4] — [verifica: D]
+- Deutscher Bundestag, seduta straordinaria del 27 febbraio 2022, intervento di Christian Lindner, numero del resoconto e pagina da completare, bundestag.de — [capitoli: 9] — [verifica: D]
+- Dichiarazione comune Russia-Cina e discorso di Xi a Mosca, 8-9 maggio 2025, fonte da completare — [capitoli: 8] — [verifica: D]
+- Dichiarazione degli Amici della coesione, 26 maggio 2026; dichiarazione dei sei «frugali», 27 agosto 2026, testi e indirizzi da completare — [capitoli: 3] — [verifica: D]
+- *Dichiarazione di Roma* dei capi di Stato e di governo, 25 marzo 2017, consilium.europa.eu, indirizzo da completare — [capitoli: 3] — [verifica: D]
+- Dipartimento del Tesoro degli Stati Uniti, nota del segretario Scott Bessent, 20 febbraio 2026, treasury.gov, comunicato da completare — [capitoli: 5] — [verifica: D]
+- Dipartimento del Tesoro degli Stati Uniti, OFAC, designazione di Gazprom Neft e NIS, 10 gennaio 2025, e licenza a MOL, 5 novembre 2026, treas.gov, estremi da completare — [capitoli: 2] — [verifica: D]
+- Dipartimento del Tesoro degli Stati Uniti, OFAC, designazione di Rosneft e Lukoil, 22 ottobre 2025, treasury.gov, comunicato da completare — [capitoli: 8] — [verifica: D]
+- Dipartimento della Difesa degli Stati Uniti, rapporti annuali sulla potenza militare cinese, edizione e pagina da completare — [capitoli: 10] — [verifica: D]
+- Dipartimento di Stato degli Stati Uniti, *Foreign Relations of the United States*, volumi 1950-1961, volume e documento da completare — [capitoli: 7] — [verifica: D]
+- Dipartimento di Stato degli Stati Uniti; ministero delle Forze armate francese; RUSI, fonti sulle basi e sugli accordi di difesa degli Emirati, 2009-2026, documenti da completare — [capitoli: 7] — [verifica: D]
+- Draghi, Mario, *The Future of European Competitiveness*, Commissione europea, settembre 2024, parte e pagine da completare — [capitoli: 3, 4] — [verifica: D]
+- ENTSO-E, Expert Panel, *Final Report on the 28 April 2025 Iberian Blackout*, entsoe.eu, data e pagine da completare — [capitoli: 9] — [verifica: D]
+- Euratom Supply Agency, rapporto annuale, edizione e pagina da completare — [capitoli: 9] — [verifica: D]
+- Federazione Russa e Repubblica Popolare Cinese, *Joint Statement on the International Relations Entering a New Era and the Global Sustainable Development*, 4 febbraio 2022, sezioni I e III, versione inglese del Cremlino, en.kremlin.ru/supplement/5770 — [capitoli: 8] — [verifica: D]
+- Fondo monetario internazionale, *World Economic Outlook*, 2025, edizione da completare (il dossier lo ricava da siti secondari) — [capitoli: 8] — [verifica: D]
+- Fondo monetario internazionale, *World Economic Outlook*, ottobre 2026, imf.org, base dati — [capitoli: 7] — [verifica: D]
+- Forum parlamentare dei BRICS, Nuova Delhi, 26-27 ottobre 2026 (PIB; ministero degli Esteri iraniano; *The Hindu*), indirizzi da completare — [capitoli: 7] — [verifica: D]
+- Governo birmano, dichiarazioni (L'Avana, 7 settembre 1979) e verbali dell'Assemblea generale dell'ONU (New York, 28 settembre 1979), verbale ONU da completare; *Washington Post*, 29 settembre 1979 — [capitoli: 7] — [verifica: S]
+- Governo dei Paesi Bassi, comunicazioni sul caso Nexperia; Camera delle imprese (Ondernemingskamer), 30 settembre - 19 novembre 2025, government.nl, atti da completare — [capitoli: 6] — [verifica: D]
+- Governo federale tedesco, «Together for peace in Ukraine and European security» (riunione della Coalizione dei volenterosi, Berlino), 19 novembre 2026, bundesregierung.de/breg-en/news/coalition-of-willing-berlin-2461990 — [capitoli: 3, 8] — [verifica: P]
+- Governo polacco, *Program Polskiej Prezydencji w Radzie UE*, Varsavia, dicembre 2024, indirizzo da completare — [capitoli: 3] — [verifica: D]
+- Gruppo Banca mondiale, *Annual Report 2025*, esercizio 2025, worldbank.org, indirizzo da completare — [capitoli: 7] — [verifica: D]
+- Intesa Stati Uniti-Giappone, luglio 2025, formalizzata nel settembre 2025, riferimenti da completare — [capitoli: 5] — [verifica: D]
+- JOGMEC, scorte di metalli rari, jogmec.go.jp, documento da completare — [capitoli: 9] — [verifica: D]
+- Major, John, dichiarazione alla Camera dei Comuni, Hansard, HC Deb 23 giugno 1993, vol. 227, col. 324, api.parliament.uk/historic-hansard/commons/1993/jun/23/european-council-copenhagen — [capitoli: 1] — [verifica: P]
+- Memorandum di Islamabad fra Stati Uniti e Iran, 17 giugno 2026, §§ 3 e 6, testo e fonte primaria da completare (il dossier cita *The Hindu* e fonti secondarie) — [capitoli: 6, 9, 10] — [verifica: D]
+- Milei, Javier, lettera ai capi di Stato dei BRICS, 22 dicembre 2023, fonte da completare — [capitoli: 7] — [verifica: D]
+- Ministero degli Esteri della RPC, conferenza stampa di Mao Ning, 4 luglio 2025, indirizzo da completare — [capitoli: 8] — [verifica: D]
+- Ministero degli Esteri della RPC, conferenza stampa ordinaria di Hua Chunying, 24 febbraio 2022, fmprc.gov.cn, indirizzo da completare — [capitoli: 8] — [verifica: D]
+- Ministero degli Esteri dell'India (MEA), *Chair's Statement and Outcome Document at BRICS Foreign Ministers' Meeting*, Nuova Delhi, 15 maggio 2026, § 21, mea.gov.in, indirizzo da completare (riletto in una riproduzione: lcbackerblog.blogspot.com/2026/05/chairs-statement-and-outcome-document.html) — [capitoli: 7] — [verifica: S]
+- Ministero degli Esteri dell'India (MEA) ed Emirates News Agency (WAM), comunicati sulla visita di Modi ad Abu Dhabi, 15 maggio 2026, indirizzi da completare — [capitoli: 7] — [verifica: D]
+- Ministero degli Esteri dell'India (MEA), portavoce Randhir Jaiswal, risposta alla stampa, 14 marzo 2026, mea.gov.in, indirizzo da completare — [capitoli: 7] — [verifica: S]
+- Ministero degli Esteri tedesco, dichiarazione del Gruppo di amici del voto a maggioranza qualificata in politica estera, 4 maggio 2023, indirizzo da completare — [capitoli: 3] — [verifica: D]
+- Ministero del Commercio della RPC, contromisure su Urbo Bankas e Mano Bankas, 13 agosto 2025, revoca nell'aprile 2026, fonti da completare — [capitoli: 8] — [verifica: D]
+- Ministero della Difesa italiano, *Documento programmatico pluriennale*, edizione da completare — [capitoli: 4] — [verifica: D]
+- Ministero dell'Economia, del Commercio e dell'Industria del Giappone (METI), controlli su 23 categorie di macchinari, 23 luglio 2023, fonte da completare — [capitoli: 6] — [verifica: D]
+- Ministero federale delle Finanze tedesco, 2025-2026, documento da completare, bundesfinanzministerium.de — [capitoli: 4] — [verifica: D]
+- Ministero federale dell'Economia tedesco; Uniper; Enagás; S&P Global, terminale di Wilhelmshaven, 15-17 dicembre 2022, documenti da completare — [capitoli: 9] — [verifica: D]
+- Ministero federale tedesco della Difesa; Reuters, European Sky Shield, luglio 2023, indirizzi da completare — [capitoli: 3] — [verifica: D]
+- Ministero francese per l'Europa e gli affari esteri; Reuters, nascita del formato Weimar+, 12 febbraio 2025, dichiarazione da completare — [capitoli: 3] — [verifica: D]
+- Ministero serbo della Difesa; ministero cinese della Difesa nazionale, comunicati, luglio 2025, da completare, mod.gov.rs, mod.gov.cn — [capitoli: 2] — [verifica: D]
+- Ministero serbo delle Costruzioni, dei trasporti e delle infrastrutture; CHOICE (chinaobservers.eu); Starting, documenti da completare, mgsi.gov.rs, starting.rs, atlatszo.rs — [capitoli: 2] — [verifica: D]
+- Movimento dei Non Allineati, presidenza ugandese, *Kampala Declaration of the 19th Summit of Heads of State and Government of the Non-Aligned Movement*, Kampala, 19-20 gennaio 2024, doc. NAM 2024/CoB/Doc.9, nam.go.ug/sites/default/files/2024-02/Kampala%20Declaration.pdf; sito nam.go.ug (elenchi di membri e osservatori) — [capitoli: 7] — [verifica: P]
+- National Intelligence Council, *Global Trends 2040: A More Contested World*, marzo 2021, pp. 51, 108, 110-119 (PDF non scaricabile), versione HTML: archive.dni.gov/index.php/gt2040-home/scenarios-for-2040/a-world-adrift e «Structural Forces: Environment» — [capitoli: 8, 9, 10] — [verifica: P]
+- National Intelligence Estimate 15-61, *Outlook for Yugoslavia*, 23 maggio 1961, in NIC 2006-004, p. 257 — [capitoli: 1] — [verifica: S]
+- National Intelligence Estimate 15-67, *The Yugoslav Experiment*, 13 aprile 1967, in NIC 2006-004, p. 307 — [capitoli: 1] — [verifica: S]
+- National Intelligence Estimate 15-90, *Yugoslavia Transformed*, 18 ottobre 1990, in NIC 2006-004 (dicembre 2006), pp. 669-670, cia.gov/readingroom/document/5235e80c993294098d5174dd — [capitoli: 1] — [verifica: S]
+- NATO, comunicazioni sul SACEUR e sui comandi interforze, 4 luglio 2025, 6 e 10 febbraio 2026, 24 settembre 2026, nato.int, dvidshub.net, documento da completare — [capitoli: 4, 10] — [verifica: D]
+- NATO, KFOR; Anadolu, comunicati sul comando del generale Özkan Ulutaş, da completare, nato.int, aa.com.tr — [capitoli: 2] — [verifica: D]
+- NATO, pagine sugli Stati membri e sui partner, nato.int, indirizzi da completare — [capitoli: 2] — [verifica: D]
+- NATO, *The Hague Summit Declaration*, 25 giugno 2025, nato.int, indirizzo da completare — [capitoli: 3, 4, 10] — [verifica: S]
+- NATO, *Washington Summit Declaration*, 10 luglio 2024, § 26, nato.int — [capitoli: 8] — [verifica: D]
+- Nazioni Unite, Consiglio di sicurezza, progetti di risoluzione S/1994/1358 (2 dicembre 1994, S/PV.3475) e S/2015/508 (8 luglio 2015, S/PV.7481), elenco dei veti della biblioteca Dag Hammarskjöld, un.org/depts/dhl/resguide/scact_veto_table_en.htm — [capitoli: 2] — [verifica: P]
+- Nazioni Unite, elenco delle ammissioni degli Stati membri, un.org, pagina da completare — [capitoli: 7] — [verifica: D]
+- Nazioni Unite, intervento del Segretario generale António Guterres alla Quinta commissione, 17 ottobre 2025; bilancio ordinario 2026 approvato dall'Assemblea generale, dicembre 2025, un.org (fonti secondarie: passblue.com, devex.com, apnews.com), simbolo dei documenti da completare — [capitoli: 10] — [verifica: D]
+- New Development Bank, *A Statement by the New Development Bank*, 3 marzo 2022, ndb.int/news/a-statement-by-the-new-development-bank/ — [capitoli: 7] — [verifica: P]
+- New Development Bank, *Annual Report 2025*, luglio 2026, messaggio della presidente, §§ 1.2 e 3.1, sezione sui rating, ndb.int/wp-content/uploads/2026/07/NDB_AnnualReport2025.pdf — [capitoli: 7] — [verifica: P]
+- New Development Bank, *General Strategy for 2022-2026*, 19 maggio 2022, ndb.int, indirizzo da completare — [capitoli: 7] — [verifica: D]
+- Office of the Director of National Intelligence, riorganizzazione «ODNI 2.0», agosto 2025, dni.gov (fonti secondarie: cnn.com, courthousenews.com) — [capitoli: 10] — [verifica: D]
+- Organizzazione mondiale del commercio, Dichiarazione ministeriale sul commercio dei prodotti delle tecnologie dell'informazione (ITA), Singapore, 13 dicembre 1996, wto.org, sigla del documento da completare — [capitoli: 6] — [verifica: D]
+- Organizzazione mondiale del commercio, documento dell'ottobre 2026 da completare (Brent a 138 dollari l'8 aprile 2026) — [capitoli: 8] — [verifica: D]
+- Organizzazione mondiale del commercio, *Global Trade Outlook and Statistics – Update: October 2026*, 8 ottobre 2026, pp. 3, 6 (tabella 1), 7, 15, 23, 25, 31-32, 35-36, tabella 2 dell'appendice, wto.org/english/res_e/booksp_e/gtos1026_e.pdf — [capitoli: 5, 6, 9, 10] — [verifica: P]
+- Organizzazione mondiale del commercio, organo d'appello e meccanismo provvisorio d'appello (MPIA, 2020), conferenza ministeriale di Yaoundé (marzo 2026), simbolo dei documenti da completare; Commissione europea, DG Commercio, «EU welcomes Cambodia to WTO appeal arrangement», 9 settembre 2026, policy.trade.ec.europa.eu/news/eu-welcomes-cambodia-wto-appeal-arrangement-2026-09-09_en — [capitoli: 10] — [verifica: P]
+- Parlamento europeo, comunicato sull'elezione della presidente della Commissione, 18 luglio 2024, europarl.europa.eu/news/en/press-room/20240710IPR22812/ — [capitoli: 3] — [verifica: P]
+- Parlamento europeo, documento sulla dipendenza dai magneti cinesi, 2025, da completare, europa.eu — [capitoli: 6] — [verifica: D]
+- Presidenza brasiliana dei BRICS, annuncio sull'Indonesia, 6 gennaio 2025; XVII vertice BRICS, *Rio de Janeiro Declaration*, 6 luglio 2025, § 3, indirizzi da completare — [capitoli: 7] — [verifica: D]
+- Presidenza del Consiglio dei ministri, comunicato sull'incontro Meloni-Orbán, 27 ottobre 2025, governo.it/it/node/30142 — [capitoli: 3] — [verifica: D]
+- Presidenza indiana dei BRICS 2026, sito ufficiale brics2026.gov.in (pagina iniziale, «About BRICS») — [capitoli: 7] — [verifica: P]
+- Presidenza irlandese del Consiglio, schema negoziale sul Quadro finanziario 2028-2034, 10 ottobre 2026, documento da completare (letto attraverso l'IW-Report 52/2026) — [capitoli: 3, 10] — [verifica: P]
+- Proroga della tregua di Busan, annuncio di fine settembre 2026, atto di novembre 2026, riferimenti da completare (cfr. gli atti del 9 novembre 2026 schedati dal cap. 6) — [capitoli: 5] — [verifica: D]
+- Revisione congiunta dell'accordo Stati Uniti-Messico-Canada, 1° luglio 2026, comunicati da completare — [capitoli: 5] — [verifica: D]
+- Riunione preparatoria del Cairo, criteri del non allineamento, 5-12 giugno 1961, fonti indicate dal dossier: Oxford Public International Law, Brill, titoli e pagine da completare — [capitoli: 7] — [verifica: D]
+- Seconda Conferenza dei capi di Stato o di governo dei Paesi non allineati, *Programme for Peace and International Co-operation*, Il Cairo, 10 ottobre 1964, documento ONU A/5763, 29 ottobre 1964, Introduzione e sezioni I, III, VII, VIII, IX, X, pp. 3 e 25-26 secondo il dossier (altre pagine da completare), digitallibrary.un.org/record/577607 — [capitoli: 7] — [verifica: D]
+- Segretariato della cooperazione strutturata permanente; Consiglio, maggio 2023, indirizzi da completare — [capitoli: 3] — [verifica: D]
+- Senato degli Stati Uniti, S.J.Res. 37 (2 aprile 2025) e risoluzione sui dazi globali (ottobre 2025), senate.gov, numeri di votazione da completare — [capitoli: 5] — [verifica: D]
+- Senato della Repubblica, resoconto stenografico della seduta del 26 ottobre 2022, replica della presidente del Consiglio, senato.it, numero di seduta e pagina da completare — [capitoli: 9] — [verifica: D]
+- Servizio di intelligence estero dell'Estonia (Välisluureamet), *International Security and Estonia 2026*, 10 febbraio 2026, cap. 6.2, pp. 69-71 (pagina del passo citato nel cap. 4 da completare), valisluureamet.ee/doc/raport/2026-en.pdf — [capitoli: 4, 8] — [verifica: P]
+- Servizio europeo per l'azione esterna, allegato di attuazione di Ocrida, 18 marzo 2023, indirizzo da completare — [capitoli: 2] — [verifica: D]
+- Servizio europeo per l'azione esterna, *Belgrade-Pristina Dialogue: Agreement on the path to normalisation between Kosovo and Serbia*, 27 febbraio 2023, articoli 1, 4 e 7, eeas.europa.eu/eeas/belgrade-pristina-dialogue-eu-proposal-agreement-path-normalisation-between-kosovo-and-serbia_en — [capitoli: 2] — [verifica: P]
+- Servizio europeo per l'azione esterna, capacità militare di pianificazione e condotta, 2025, documento da completare — [capitoli: 4] — [verifica: D]
+- SGDSN, *Revue nationale stratégique 2025*, 14 luglio 2025, p. 8, §§ 7, 113, 147, 183, sgdsn.gouv.fr — [capitoli: 4, 10] — [verifica: D]
+- State Council Information Office della RPC, *China's Energy Transition*, libro bianco, 29 agosto 2024, scio.gov.cn, indirizzo da completare — [capitoli: 9] — [verifica: D]
+- Ufficio dell'Alto rappresentante, «Acting High Representative Louis J. Crishock assumes office», 1° luglio 2026, ohr.int/acting-high-representative-louis-j-crishock-assumes-office/ — [capitoli: 2] — [verifica: P]
+- UNCTAD, analisi sul Mar Rosso, 2024, titolo e pagine da completare, unctad.org — [capitoli: 6] — [verifica: D]
+- UNCTAD, documento del 2026 sui transiti di Hormuz, da completare (lo stesso dato è attribuito dai capp. 6 e 9 al *Review of Maritime Transport 2026*) — [capitoli: 8] — [verifica: D]
+- UNCTAD, nota del 10 marzo 2026 sui transiti di Hormuz (141 navi di media in febbraio), estremi da completare — [capitoli: 10] — [verifica: D]
+- UNCTAD, *Review of Maritime Transport 2026: Shipping at a crossroads*, 26 novembre 2026, prefazione p. xii [cap. 9], sintesi e riquadro «In numbers», pagine da completare [cap. 6], pp. 103-104 [cap. 10], unctad.org/system/files/official-document/rmt2026_en.pdf — [capitoli: 6, 9, 10] — [verifica: P] — **DISCORDANZA** (capp. 6, 9, 10): collocazione del dato su Hormuz (−95 per cento, oltre 20.000 marittimi): «sintesi, riquadro In numbers», pagine da completare, D (cap. 6) contro «prefazione, p. xii», P (cap. 9); il cap. 8 attribuisce lo stesso dato a un documento UNCTAD non identificato
+- US Army Security Assistance Command, anno fiscale 2026, documento da completare — [capitoli: 4] — [verifica: D]
+- U.S. Customs and Border Protection, rapporto sull'avanzamento dei rimborsi alla Corte del commercio internazionale, fine novembre-dicembre 2026, causa e numero di registro da completare (via geodis.com, nrf.com, whiteandwilliams.com) — [capitoli: 5] — [verifica: D]
+- U.S. Department of Energy, comunicato sull'ampliamento del terminale Freeport LNG, maggio 2019 (giorno da completare), energy.gov — [capitoli: 9] — [verifica: D]
+- U.S. Department of Energy, sospensione delle nuove autorizzazioni all'esportazione di gas liquefatto, 26 gennaio 2024, fonti secondarie nel dossier (csis.org, mayerbrown.com), estremi da completare — [capitoli: 9] — [verifica: D]
+- U.S. International Trade Commission, rapporto sugli effetti economici dei dazi degli articoli 232 e 301, 2023, titolo e numero di pubblicazione da completare — [capitoli: 5] — [verifica: S]
+- U.S.-China Economic and Security Review Commission (USCC), *2025 Annual Report to Congress*, 18 novembre 2025, pp. 105-106, 111, 114-115, 119-122, 130, uscc.gov — [capitoli: 8] — [verifica: D]
+- *U.S.–Russia–China Heads of State Declaration toward Peace* (*Dichiarazione per la pace*), Shenzhen, 19 novembre 2026, whitehouse.gov, kremlin.ru, fmprc.gov.cn (testo ufficiale non trovato) — [capitoli: 8, 10] — [verifica: S]
+- USTR, azione in forza dell'articolo 301 sul Brasile, 22 luglio 2026, riferimento da completare — [capitoli: 5] — [verifica: D]
+- USTR, *Four-Year Review of Actions Taken in the Section 301 Investigation: China's Acts, Policies, and Practices Related to Technology Transfer, Intellectual Property, and Innovation*, 14 maggio 2024, sommario, capitolo sugli effetti economici, conclusioni, nota 70 (numeri di pagina da completare), ustr.gov/sites/default/files/USTR Report Four Year Review of China Tech Transfer Section 301.pdf — [capitoli: 5, 9] — [verifica: P]
+- USTR, indagini in forza dell'articolo 301 sul divieto di importare beni prodotti con lavoro forzato: avvio 12 marzo 2026 (91 FR 12884, 17 marzo 2026), determinazioni proposte 2 giugno (91 FR 34272), azione finale 23 luglio (91 FR 47318, 28 luglio 2026), ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations — [capitoli: 5] — [verifica: P]
+- USTR, liste dei dazi dell'articolo 301 (2018-2019), avvisi del *Federal Register*, riferimenti da completare — [capitoli: 5] — [verifica: D]
+- USTR, *Reciprocal Tariff Calculations*, 2 aprile 2025, ustr.gov, indirizzo da completare — [capitoli: 5] — [verifica: D]
+- Vertice BRICS, *BRICS New Delhi Declaration: Building for Resilience, Innovation, Cooperation and Sustainability*, Nuova Delhi, 12 settembre 2026, §§ 10, 13, 16, 20, 28, 112, 113, 138, 140, pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability/ (il cap. 10 rinvia a pib.gov.in e mea.gov.in) — [capitoli: 7, 10] — [verifica: P]
+- Vertice UE-Balcani occidentali, *Dichiarazione di Salonicco*, 21 giugno 2003, doc. 10229/03 (Presse 163), punto 2, ec.europa.eu/commission/presscorner/detail/en/PRES_03_163 — [capitoli: 2] — [verifica: P]
+- von der Leyen, Ursula, dichiarazione su *ReArm Europe*, 4 marzo 2025; Consiglio europeo straordinario, conclusioni del 6 marzo 2025, indirizzi da completare — [capitoli: 4] — [verifica: D]
+- XV vertice BRICS, *BRICS Membership Expansion: Guiding Principles, Standards, Criteria and Procedures*; *Johannesburg II Declaration*, Johannesburg, 23 agosto 2023, BRICS Information Centre, Università di Toronto, indirizzo da completare — [capitoli: 7] — [verifica: D]
+- XVI vertice BRICS, *Kazan Declaration*, Kazan, 23 ottobre 2024, §§ 5, 62, 66, indirizzo da completare — [capitoli: 7] — [verifica: D]
+- Zwierzchowski, Jan, e Tabeau, Ewa, «The 1992-95 War in Bosnia and Herzegovina: Census-Based Multiple System Estimation of Casualties' Undercount», Ufficio del procuratore dell'Aia, unità demografica, 2010, icty.org — [capitoli: 1, 2] — [verifica: D]
+
+## Statistiche e banche dati
+
+- Amministrazione generale delle dogane cinesi (GACC), tramite fonti secondarie, 2021-novembre 2026, fonte primaria da completare — [capitoli: 8] — [verifica: D]
+- Arhiv javnih skupova, stime dei partecipanti, javniskupovi.org, riprese da autonomija.info e vreme.com, dicembre 2024 e marzo 2025, pagina da completare — [capitoli: 2] — [verifica: D]
+- Baker, Scott, Bloom, Nicholas, e Davis, Steven, Global Economic Policy Uncertainty Index, policyuncertainty.com; FRED, serie GEPUCURRENT e GEPUPPP — [capitoli: 10] — [verifica: D]
+- Banca dei regolamenti internazionali, *Triennial Central Bank Survey: OTC foreign exchange turnover in April 2025*, 2025, tabelle 1 e 4, grafico 2.A, bis.org/statistics/rpfx25_fx.htm — [capitoli: 7] — [verifica: P]
+- Banca mondiale, *World Development Indicators*, «Trade (% of GDP)», aggregato mondiale, indicatore NE.TRD.GNFS.ZS, ultimo aggiornamento 11 novembre 2026, data.worldbank.org/indicator/NE.TRD.GNFS.ZS — [capitoli: 6] — [verifica: P]
+- BOFIT (Banca di Finlandia) e wiiw (Istituto di Vienna), serie sul commercio russo, 2021-2025, bofit.fi, wiiw.ac.at, pubblicazione precisa da completare — [capitoli: 8] — [verifica: D]
+- Bruegel, *National fiscal policy responses to the energy crisis*, banca dati, ultimo aggiornamento 26 giugno 2023, bruegel.org/dataset/national-policies-shield-consumers-rising-energy-prices — [capitoli: 9] — [verifica: P]
+- Bureau of Economic Analysis, prodotto interno lordo, terzo trimestre 2026, seconda stima, novembre 2026, bea.gov — [capitoli: 5] — [verifica: D]
+- Bureau of Labor Statistics, *Current Employment Statistics*, serie CES3000000001; *The Employment Situation – November 2026*, comunicato del 4 dicembre 2026, tabella B-1, bls.gov/news.release/archives/empsit_12042026.htm — [capitoli: 5] — [verifica: P]
+- Chicago Council on Global Affairs; Stanford Public Pulse, 2025-2026, rapporti da completare — [capitoli: 5] — [verifica: D]
+- China Association of Automobile Manufacturers, dati 2025, fonti secondarie nel dossier (cnevpost.com, gov.cn) — [capitoli: 9] — [verifica: D]
+- Commissione europea, DG Commercio, scheda statistica «Western Balkans 6» (dati Eurostat Comext), edizione 2026, webgate.ec.europa.eu/isdb_results/factsheets/region/details_western-balkans-6_en.pdf — [capitoli: 2] — [verifica: P]
+- Commissione europea, *Standard Eurobarometer 105, Spring 2026*, allegato dei dati, interviste 12 marzo-5 aprile 2026, QA13.3, QA6.10, QA6.12, QB2.2, copia: cibum.gr/wp-content/uploads/2026/07/Eurobarometer_Standard_STD105_data_annex_en.pdf, indirizzo ufficiale da completare — [capitoli: 3] — [verifica: P]
+- Consiglio di cooperazione regionale, *Balkan Barometer 2025. Public Opinion*, risultati principali, figure 5 e 6, rcc.int/balkanbarometer/key_findings_2025/2/, rapporto completo da completare — [capitoli: 2] — [verifica: P]
+- Dipartimento del Tesoro degli Stati Uniti, Bureau of the Fiscal Service, *Monthly Treasury Statement*, tabella 4, voce «Customs Duties», settembre 2024 - ottobre 2026, fiscaldata.treasury.gov (insieme di dati mts_table_4) — [capitoli: 5] — [verifica: P]
+- Direzione generale delle dogane del Vietnam; U.S. Census Bureau, 2018-2025, tabelle da completare (i dati vietnamiti vengono da siti secondari), census.gov — [capitoli: 6] — [verifica: D]
+- European Heat Pump Association, dati di mercato, ehpa.org, rapporto e data da completare — [capitoli: 9] — [verifica: D]
+- Eurostat, commercio di beni UE-Cina, 2025, tabella da completare, ec.europa.eu/eurostat — [capitoli: 6] — [verifica: D]
+- Eurostat, comunicato sul commercio internazionale di beni del secondo trimestre 2026, 25 agosto 2026, titolo e indirizzo da completare; serie rivista: tabella ext_st_eu27_2020sitc, aggiornata il 13 novembre 2026; comunicato sul terzo trimestre, 25 novembre 2026 — [capitoli: 9] — [verifica: P]
+- Eurostat, debito pubblico trimestrale, metà 2026, tabella da completare — [capitoli: 4] — [verifica: D]
+- Eurostat, *EU imports of energy products – latest developments*, Statistics Explained, dati del secondo trimestre 2026 estratti a settembre 2026, ec.europa.eu/eurostat/statistics-explained/index.php?title=EU_imports_of_energy_products_-_latest_developments, file Energy_update_SEP_2026.xlsx (l'edizione usata dal cap. 5 per i totali 2024 e 2025 è da completare) — [capitoli: 5, 8, 9] — [verifica: P]
+- Eurostat, *International trade in products related to green energy*, Statistics Explained, dati estratti a settembre 2026; nota Eurostat dell'ottobre 2026 ripresa dalla stampa (Cyprus Mail, 26 ottobre 2026) — [capitoli: 9] — [verifica: P]
+- Federal Reserve, *G.17 Industrial Production and Capacity Utilization*, novembre 2026, federalreserve.gov/releases/g17 — [capitoli: 5] — [verifica: D]
+- Fondo monetario internazionale, COFER, 1999-2026 (dato del settembre 2025), data.imf.org, serie da completare — [capitoli: 7, 10] — [verifica: D]
+- Fondo monetario internazionale, *IMF Members' Quotas and Voting Power*; scheda *IMF Quotas*, imf.org/en/About/executive-board/members-quotas, imf.org/en/about/factsheets/sheets/2022/imf-quotas — [capitoli: 7] — [verifica: S]
+- Fondo monetario internazionale, PortWatch, fine novembre 2026, portwatch.imf.org (il dossier lo ricava da siti secondari) — [capitoli: 6, 10] — [verifica: D]
+- Global Trade Alert, banca dati, consultazione del dicembre 2026, globaltradealert.org — [capitoli: 6] — [verifica: D]
+- Hormuz.now e altre rilevazioni AIS sui transiti di Hormuz, novembre-dicembre 2026, fonte da completare; lloydslist.com — [capitoli: 6, 10] — [verifica: D]
+- International Republican Institute, *Western Balkans Regional Poll* (rilevazione Ipsos), maggio-luglio 2025 (Serbia: 10 maggio-5 giugno 2025, n = 1.216), diapositive di metodo, 90 e 92, iri.org/wp-content/uploads/2025/09/BALKANS-25-RS-01-PT-All-Countries-FOR-PUBLICATION-.pdf — [capitoli: 2] — [verifica: P]
+- Keating, Elizabeth, e Ritter, Zacc, Gallup World Poll, 18 maggio 2017, news.gallup.com/poll/210866/balkans-harm-yugoslavia-breakup.aspx — [capitoli: 1] — [verifica: P]
+- MONSTAT, censimento della popolazione 2023, risultati definitivi, comunicato in inglese, monstat.org/uploads/files/popis%202021/saopstenja/SAOPSTENJE_Popis%20stanovnistva%202023%20I_ENG.pdf — [capitoli: 2] — [verifica: P]
+- Munich Security Conference / Kekst CNC, *Munich Security Index 2026*, rilevazione 5-25 novembre 2025, pubblicato nel febbraio 2026 — [capitoli: 10] — [verifica: D]
+- NATO, *Defence Expenditure of NATO Countries (2014-2025)*, agosto 2025, nato.int — [capitoli: 4] — [verifica: D]
+- SIPRI, Arms Transfers Database, sipri.org, estrazione da completare — [capitoli: 2] — [verifica: D]
+- Ufficio elettorale nazionale ungherese (NVI), risultati definitivi, 18 aprile 2026, valasztas.hu, pagina da completare — [capitoli: 3] — [verifica: S]
+- Ufficio federale di statistica (Jugoslavia), censimento del 1981, pubblicato nel 1982-1983, tabella da completare — [capitoli: 1] — [verifica: D]
+- Ufficio nazionale di statistica della RPC, *Statistical Communiqué on the 2025 National Economic and Social Development*, 28 febbraio 2026, tabelle 12 e 13, stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html — [capitoli: 8] — [verifica: D]
+- Ufficio statistico della Repubblica di Serbia; Agenzia serba per lo sviluppo, tabelle da completare, stat.gov.rs, ras.gov.rs — [capitoli: 2] — [verifica: D]
+- U.S. Census Bureau e Bureau of Economic Analysis, FT-900, 2025-2026, edizioni da completare — [capitoli: 5] — [verifica: D]
+- U.S. Census Bureau, *Income in the United States: 2025*, settembre 2026, numero del rapporto da completare — [capitoli: 5] — [verifica: D]
+- U.S. Census Bureau, statistiche del commercio estero (Cina), census.gov/foreign-trade/balance/c5700.html, serie FRED IMPCH — [capitoli: 5] — [verifica: P]
+- U.S. Census Bureau, *Value of Construction Put in Place* (C30), manifattura, 2024-2026, census.gov/construction/c30 — [capitoli: 5] — [verifica: D]
+- U.S. Energy Information Administration, 2026, pubblicazione da completare — [capitoli: 5] — [verifica: D]
+- U.S. Energy Information Administration, *Short-Term Energy Outlook*, edizione del 2026 da completare, eia.gov — [capitoli: 9] — [verifica: D]
+- U.S. Energy Information Administration, su dati doganali cinesi, 2025, eia.gov, documento da completare — [capitoli: 9] — [verifica: D]
+- U.S. Energy Information Administration, *World Oil Transit Chokepoints*, aggiornamento del 3 marzo 2026 (dati al primo semestre 2025), eia.gov, indirizzo da completare — [capitoli: 6, 9] — [verifica: D]
+- U.S. Geological Survey, *Mineral Commodity Summaries 2026*, febbraio 2026 (ver. 1.1, marzo 2026), scheda «Rare earths», pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf (riletta); schede su ferro e acciaio, bismuto e antimonio (non rilette, pagine da completare) — [capitoli: 5, 6, 9] — [verifica: P]
+- Van Green, Ted, Cerda, Andy, e Shepard, Steven, *Americans Largely Disapprove of Trump's Tariff Increases*, Pew Research Center, 4 febbraio 2026, pewresearch.org/politics/2026/02/04/americans-largely-disapprove-of-trumps-tariff-increases/ — [capitoli: 5] — [verifica: P]
+
+## Libri e articoli scientifici
+
+- Aiyar, Shekhar, Ilyina, Anna, e altri undici autori, *Geoeconomic Fragmentation and the Future of Multilateralism*, FMI, Staff Discussion Note SDN/2023/001, 15 gennaio 2023, p. 4 [cap. 10], p. 5 e grafico sull'apertura commerciale (pagina da completare) [cap. 6], p. 7 [cap. 9], imf.org/en/Publications/Staff-Discussion-Notes/Issues/2023/01/11/Geo-Economic-Fragmentation-and-the-Future-of-Multilateralism-527266 — [capitoli: 6, 9, 10] — [verifica: P] — **DISCORDANZA** (capp. 6, 9, 10): pagina della forbice dei costi (0,2-7 per cento del prodotto): p. 5, D (cap. 6) contro p. 4, P (cap. 10); per l'altra citazione il cap. 9 corregge il dossier da p. 10 a p. 7
+- Bartlett, Will, (1991), titolo e sede da completare — [capitoli: 1] — [verifica: D]
+- Botev, Nikolai, «Where East Meets West: Ethnic Intermarriage in the Former Yugoslavia, 1962 to 1989», *American Sociological Review*, 1994, volume e pagine da completare — [capitoli: 1] — [verifica: D]
+- Brekalo, Miljenko, e Penava Brekalo, Zvjezdana (Snježana secondo la pagina del portale Hrčak: da controllare), «The causes of the public finance crash in the SFRY», *Mostariensia* 22, n. 2 (2018), pp. 129-147 (citate pp. 130-146, tabelle 1, 2 e 5, note 23, 30, 39, 41, 42), hrcak.srce.hr/233747, PDF hrcak.srce.hr/file/339966 — [capitoli: 1] — [verifica: P]
+- Brooks, Stephen G., e Wohlforth, William C., «The Myth of Multipolarity: American Power's Staying Power», *Foreign Affairs*, maggio/giugno 2023, pagine da completare — [capitoli: 10] — [verifica: S]
+- Brooks, Stephen G., e Wohlforth, William C., «The Rise and Fall of the Great Powers in the Twenty-First Century: China's Rise and the Fate of America's Global Position», *International Security*, vol. 40, n. 3 (inverno 2015/16), pp. 7-53 (citate pp. 8, 17, 43-44, 48), belfercenter.org (isec_a_00225.pdf) — [capitoli: 10] — [verifica: P]
+- Čavoški, Jovan, *Non-Aligned Movement Summits: A History*, Bloomsbury, 2022, pagine da completare — [capitoli: 7] — [verifica: D]
+- Damjan, Jože, (2004), titolo e sede da completare, p. 336 (citato da Uvalić 2024) — [capitoli: 1] — [verifica: S]
+- Dimitrijević, Vojin, EUI Working Paper RSC 94/9, 1994, titolo da completare — [capitoli: 1] — [verifica: D]
+- Dinkel, Jürgen, *The Non-Aligned Movement: Genesis, Organization and Politics (1927-1992)*, Brill, 2018, pagine da completare — [capitoli: 7] — [verifica: D]
+- Farrell, Henry, e Newman, Abraham L., «Weaponized Interdependence: How Global Economic Networks Shape State Coercion», *International Security*, vol. 44, n. 1, estate 2019, pp. 42-79 — [capitoli: 6] — [verifica: D]
+- Fink-Hafner, Danica, *Slovenia since 1989*, 2006, editore da completare, p. 238 (citata da Galasso 2024, nota 41) — [capitoli: 1] — [verifica: D]
+- Flaaen, Aaron, e Pierce, Justin, *Disentangling the Effects of the 2018-2019 Tariffs on a Globally Connected U.S. Manufacturing Sector*, Federal Reserve Board, Finance and Economics Discussion Series 2019-086 (poi *Review of Economics and Statistics*), federalreserve.gov — [capitoli: 5] — [verifica: S]
+- Gabuev, Alexander, «China's New Vassal», *Foreign Affairs*, agosto 2022 — [capitoli: 8] — [verifica: D]
+- Galasso (nome di battesimo da completare), «Dalla dissoluzione della Jugoslavia alla jugonostalgia», *Qualestoria* n. 2, dicembre 2024, pp. 47-66 (citata nota 41), DOI 10.13137/0393-6082/36701 — [capitoli: 1] — [verifica: D]
+- Häge, Frank M., «Who Decides in the Council of the European Union?», *Journal of Common Market Studies* 46, n. 3 (2008), pp. 533-558, tabella 2 e conclusioni — [capitoli: 3] — [verifica: P]
+- Jović, Borisav, *Poslednji dani SFRJ*, 1996, editore da completare, pp. 17-18 (citato in Brekalo e Penava Brekalo 2018; fonte unica, di seconda mano) — [capitoli: 1] — [verifica: S]
+- Jović, Dejan, *Yugoslavia: A State that Withered Away*, Purdue University Press, 2009, pagine da completare — [capitoli: 1] — [verifica: D]
+- Kaplan, Robert D., *Balkan Ghosts: A Journey Through History*, editore da completare, 1993 — [capitoli: 1] — [verifica: D]
+- Kendall-Taylor, Andrea, e Fontaine, Richard, «The Axis of Upheaval», *Foreign Affairs*, maggio-giugno 2024, pagine da completare — [capitoli: 8] — [verifica: D]
+- Klanjšek, Rudi, e Flere, Sergej, «Exit Yugoslavia: longing for mononational states or entrepreneurial manipulation?», *Nationalities Papers* 39, n. 5 (settembre 2011), pp. 791-810, DOI 10.1080/00905992.2011.599374 — [capitoli: 1] — [verifica: S]
+- Korhonen, Iikka, e Simola, Heli, *From sanctions to price surges: The dynamics of Russia's import prices*, BOFIT Discussion Papers 8/2025, Banca di Finlandia, sezione 3, figure 2 e 3, conclusioni, publications.bof.fi/handle/10024/54283 (numeri di pagina dell'edizione BOFIT da completare) — [capitoli: 8] — [verifica: P]
+- Lorenčič, Aleksander, «Prelom s starim, začetek novega: slovensko gospodarstvo v času prehoda iz socializma v kapitalizem», *Zgodovinski časopis* 65, n. 3-4 (2011), pp. 458-479 — [capitoli: 1] — [verifica: D]
+- Lüthi, Lorenz M., «The Non-Aligned Movement and the Cold War, 1961-1973», *Journal of Cold War Studies*, vol. 18, n. 4, 2016, p. 98 — [capitoli: 7] — [verifica: D]
+- Mearsheimer, John J., «Bound to Fail: The Rise and Fall of the Liberal International Order», *International Security*, vol. 43, n. 4 (primavera 2019), pp. 7-50 (citate pp. 7, 38, 43, 48-49) — [capitoli: 8, 10] — [verifica: D]
+- Novak, Stéphanie, «The Silence of Ministers», *Journal of Common Market Studies*, 2013, sottotitolo, fascicolo e pagine da completare — [capitoli: 3] — [verifica: D]
+- Petak, Zdravko, «Ekonomski federalizam u socijalističkoj Jugoslaviji», *Politička misao* 49, n. 4 (2012, uscito nel febbraio 2013), pp. 212-227 (citate pp. 215-219, 221 nota 7, 224 nota 12, tabelle 2, 3 e 4), hrcak.srce.hr/97879, PDF hrcak.srce.hr/file/144143 — [capitoli: 1] — [verifica: P]
+- Pitron, Guillaume, *La guerre des métaux rares*, Les Liens qui Libèrent, 2018, pagina da completare — [capitoli: 9] — [verifica: D]
+- Posen, Adam S., «The New Economic Geography: Who Profits in a Post-American World?», *Foreign Affairs*, settembre-ottobre 2025, pagine da completare — [capitoli: 6] — [verifica: D]
+- Prashad, Vijay, *The Darker Nations*, The New Press, 2007, pagine da completare — [capitoli: 7] — [verifica: D]
+- Rotunno, Lorenzo, Ruta, Michele, e Verma, Priyam, *Industrial Policy and Trade Tensions in Strategic Sectors*, IMF Working Paper WP/26/155, 24 luglio 2026, sezione 4.3, nota 36, figura A.11, imf.org/en/publications/wp/issues/2026/07/24/industrial-policy-and-trade-tensions-in-strategic-sectors-578065 — [capitoli: 6] — [verifica: P]
+- Spasić, Ivana, titolo da completare, *Sociologija* n. 4, 2012, pp. 577-594 (citata da Galasso 2024) — [capitoli: 1] — [verifica: D]
+- Sundaram, Sasikumar, e Parmar, Inderjeet, «Towards Critical Multiplexity in International Relations», *International Affairs*, vol. 102, n. 2 (marzo 2026), pp. 435-454 (citate pp. 436, 438, 452) — [capitoli: 7, 10] — [verifica: D]
+- Uvalić, Milica, «Economic nationalism in Yugoslavia: Reflections on its impact 30 years later», *Tragovi* 7, n. 1 (2024), pp. 7-36 (citate pp. 7-9, 11-16, 18-25, 29-31, 33-34, tabella 1 da OCSE 1992, pubblicazione OCSE da completare), DOI 10.52328/t.7.1.1, hrcak.srce.hr/319021 — [capitoli: 1] — [verifica: P]
+- Waltz, Kenneth N., «Structural Realism after the Cold War», *International Security*, vol. 25, n. 1 (estate 2000), pp. 5-41 (citate pp. 9, 26, 37, 39) — [capitoli: 8, 10] — [verifica: D]
+- Woodward, Susan L., *Balkan Tragedy: Chaos and Dissolution After the Cold War*, Brookings Institution, 1995, pagine da completare — [capitoli: 1] — [verifica: D]
+- Woodward, Susan L., *Socialist Unemployment*, 1995, editore e pagine da completare — [capitoli: 1] — [verifica: D]
+- Zimmermann, Warren, *Origins of a Catastrophe: Yugoslavia and Its Destroyers* (ed. croata *Izvori jedne katastrofe*, Zagabria 1997), editore da completare, pp. 45 e 64-65 dell'edizione croata (citate in Brekalo e Penava Brekalo 2018), p. 84 dell'edizione inglese (citata in Treverton e Miles 2015) — [capitoli: 1] — [verifica: S]
+
+## Rapporti di centri di ricerca
+
+- AidData; SeeNews; ECIPE; CHOICE; wiiw, documenti sul prestito Eximbank al Montenegro, da completare — [capitoli: 2] — [verifica: D]
+- Altman, Steven A., e Bastian, Caroline R., *DHL Global Connectedness Report 2026*, DHL / NYU Stern, 10 marzo 2026, cap. 1 p. 9, cap. 2 p. 14, cap. 5 figure 5.2 e 5.3, DOI 10.58153/rm518-hve77, ultraviolet.library.nyu.edu/records/rm518-hve77 — [capitoli: 6, 10] — [verifica: P]
+- Altman, Steven A., e Bastian, Caroline R., «Tech beats tariffs: Global trade growth accelerates and globalization sets new record» [cap. 6] / *DHL Globalization Tracker – Tech beats tariffs* [cap. 5] / *Global Connectedness Tracker* [cap. 10], DHL e NYU Stern, 7 ottobre 2026, comunicato: stern.nyu.edu/experience-stern/faculty-research/research-highlights/tech-beats-tariffs-global-trade-growth-accelerates-and-globalization-sets-new-record-dhl (rapporto integrale non aperto; pagine da completare) — [capitoli: 5, 6, 10] — [verifica: P] — **DISCORDANZA** (capp. 5, 6, 10): titolo della pubblicazione: «DHL Globalization Tracker – Tech beats tariffs» (cap. 5) contro «Global Connectedness Tracker» (cap. 10) contro il titolo del comunicato riletto dal cap. 6
+- Banca eurasiatica di sviluppo, *Monitoring of Mutual Investments*, 2024-2025, eabr.org, edizione da completare — [capitoli: 8] — [verifica: D]
+- Bechev, Dimitar, e Cvijić, Srdjan, *Friends or foes? External actors and the EU's Western Balkans policy*, Centro di Belgrado per la politica di sicurezza (BCSP), marzo 2026, con fondi Horizon Europe (InvigoratEU), pp. 8-9, 12-17, 21-24 (una pagina da completare), indirizzo da completare — [capitoli: 2] — [verifica: D]
+- Bond, Kingsmill, Butler-Sloss, Sam, e Walter, Daan, *Energy security in an insecure world: The new electrotech strategy*, Ember, 22 aprile 2025, ember-energy.org, indirizzo da completare — [capitoli: 9] — [verifica: D]
+- Bown, Chad P., serie sui dazi fra Stati Uniti e Cina, Peterson Institute for International Economics, piie.com, aggiornamento da completare — [capitoli: 5] — [verifica: D]
+- Bruegel; IISS, critiche alla stima sugli acquisti da fornitori esterni, titoli da completare, bruegel.org, iiss.org — [capitoli: 4] — [verifica: D]
+- Burilkov, Alexandr, e Wolff, Guntram, *Defending Europe without the US: first estimates of what is needed*, Kiel Policy Brief n. 183 / Bruegel, febbraio 2025, kielinstitut.de — [capitoli: 4] — [verifica: S]
+- Busch, Berthold, Kauder, Björn, e Sultan, Samina, *EU-Haushalt 2025: Die Nettopositionen der Mitgliedstaaten*, IW-Report 52/2026, Institut der deutschen Wirtschaft, Colonia, 24 novembre 2026, sintesi, capitolo 2, tabella A-1, DOI 10.67087/12.21759, iwkoeln.de/fileadmin/user_upload/Studien/Report/PDF/2026/IW-Report_2026-EU-Haushalt-2025.pdf — [capitoli: 3] — [verifica: P]
+- Carnegie Endowment; Clingendael; ExPro, scadenza del contratto di transito Gazprom-Naftogaz (1° gennaio 2025), titoli da completare — [capitoli: 9] — [verifica: D]
+- Centri civilnih inicijativa, monitoraggio dell'Assemblea parlamentare della Bosnia-Erzegovina, rapporto e data da completare — [capitoli: 2] — [verifica: D]
+- Centro di ricerca e documentazione di Sarajevo, *Bosnian Book of the Dead*, edizione da completare — [capitoli: 1, 2] — [verifica: D]
+- Columbia CGEP; IEEJ; Asia Times, storia del negoziato su Forza della Siberia 2, 2006-2026, titoli da completare — [capitoli: 8] — [verifica: D]
+- Conferenza di Monaco sulla sicurezza, *Munich Security Report 2026: Under Destruction*, febbraio 2026 (in stampa il 20 gennaio 2026), capitoli 1, 2 (Nicole Koenig, figura 2.4), 4, 5 (figura 5.2), pp. 22, 61-63 (altre pagine da completare), securityconference.org — [capitoli: 4, 5, 8, 10] — [verifica: D]
+- Cooper, Julian, *A Budget for a Fifth Year of War: Military Spending in Russia's Budget for 2026*, SIPRI Insights on Peace and Security n. 2026/01, marzo 2026, pp. 3, 6, 9, 12, 14, 20, 22 — [capitoli: 8] — [verifica: D]
+- CREA e Renewables First, stima dei combustibili evitati in Pakistan, documento da completare, energyandcleanair.org — [capitoli: 9] — [verifica: S]
+- Dell'Oro Group; Agenzia internazionale dell'energia, spesa per i centri dati, 2026, documenti da completare, delloro.com, iea.org — [capitoli: 6] — [verifica: D]
+- DGAP, analisi sul veto francese e sul nuovo metodo di allargamento, ottobre 2019, titolo da completare, dgap.org — [capitoli: 2] — [verifica: D]
+- DHL e NYU Stern, comunicato «Globalization holds firm at record level while U.S. and China continue to decouple», 10 marzo 2026, stern.nyu.edu/experience-stern/faculty-research/research-highlights/globalization-holds-firm-record-level-while-us-and-china-continue-decouple-dhl-global-connectedness — [capitoli: 6] — [verifica: P]
+- Ember e Renewables First, *The solarisation of Pakistan's energy economy*, 25 giugno 2026, ember-energy.org, indirizzo da completare — [capitoli: 9] — [verifica: P]
+- Ember, *European Electricity Review 2026*, dati 2025, ember-energy.org, data e pagine da completare — [capitoli: 9] — [verifica: D]
+- EPRS, studio sul dialogo Belgrado-Pristina, novembre 2025, autore, titolo, numero PE e pagine da completare — [capitoli: 2] — [verifica: D]
+- García e Molina (nomi di battesimo da completare), studio del Real Instituto Elcano, 2023, titolo e indirizzo da completare — [capitoli: 3] — [verifica: D]
+- Gruppo di lavoro franco-tedesco sulla riforma istituzionale dell'Unione, *Sailing on High Seas: Reforming and Enlarging the EU for the 21st Century*, Parigi-Berlino, 18 settembre 2023, frontespizio, sintesi, sezioni II.2, III.1, III.2, conclusioni, copia: eunews.it/wp-content/uploads/2023/09/report-franco-germanEU-reform.pdf — [capitoli: 3] — [verifica: P]
+- Humanitarian Law Center; International Center for Transitional Justice, pubblicazioni e date da completare, hlc-rdc.org, ictj.org — [capitoli: 1] — [verifica: D]
+- IEEFA; Bruegel, scomposizione del calo della domanda di gas, documenti da completare — [capitoli: 9] — [verifica: D]
+- IEEFA, *European LNG Tracker*, ieefa.org/european-lng-tracker (il sito rifiuta lo scaricamento) — [capitoli: 9] — [verifica: S]
+- Institute for Energy Economics and Financial Analysis (IEEFA), 2025, titolo da completare — [capitoli: 5] — [verifica: D]
+- International Institute for Strategic Studies, *Defending Europe Without the United States: Costs and Consequences*, maggio 2025, iiss.org — [capitoli: 4] — [verifica: S]
+- Istituto della Scuola di economia di Kiev (KSE Institute), 2024-2025, rapporto da completare — [capitoli: 8] — [verifica: D]
+- Kaczyński, Piotr Maciej, «Europe after the elections: towards the new EU political system?», Real Instituto Elcano, 20 novembre 2024, indirizzo da completare — [capitoli: 3] — [verifica: D]
+- Kovsh, Andrey, EAI Background Brief n. 1868, East Asian Institute, Università nazionale di Singapore, 9 febbraio 2026, sommario, titolo e indirizzo da completare — [capitoli: 7] — [verifica: D]
+- Loss, Rafael, Prochwicz Jazowska, Marta, e Puglierin, Jana, *Making defence European again*, ECFR, 4 giugno 2026, ecfr.eu, pagine da completare — [capitoli: 4] — [verifica: D]
+- Maddox, Bronwen, Chatham House, 18 novembre 2026, titolo da completare — [capitoli: 10] — [verifica: D]
+- Marrone, Alessandro, studio sulla spesa per la difesa e su SAFE, Istituto Affari Internazionali, 2026, titolo e pagine da completare — [capitoli: 3, 4] — [verifica: D]
+- MERICS; Epoch AI; Council on Foreign Relations, 2025-2026, pubblicazioni da completare — [capitoli: 6] — [verifica: D]
+- National Renewable Energy Laboratory, studi sul degrado dei moduli fotovoltaici, titolo e anno da completare (il dossier cita fonti secondarie) — [capitoli: 9] — [verifica: D]
+- Next Move Strategy Consulting (Liza Phukan), «Rare earth price shocks: magnet cost», aggiornamento di ricerca, 3 ottobre 2026, nextmsc.com/industry-deep-dive/rare-earth-price-shocks-magnet-cost — [capitoli: 6] — [verifica: P]
+- Raja Mohan, C., *India's BRICS challenge: managing a divided coalition*, ISAS Brief n. 1378, Institute of South Asian Studies, Università nazionale di Singapore, 20 maggio 2026, pp. 1-2, isas.nus.edu.sg, indirizzo da completare — [capitoli: 7] — [verifica: D]
+- Reshoring Initiative (Harry Moser), rapporti annuali e trimestrali, 2024-2026, reshorenow.org, edizioni da completare — [capitoli: 5] — [verifica: D]
+- Rosslowe, Chris, *Shockproof: how electrification can strengthen EU energy security*, Ember, 16 ottobre 2025, ember-energy.org/latest-insights/shockproof-how-electrification-can-strengthen-eu-energy-security/ — [capitoli: 9, 10] — [verifica: P]
+- Sahai, Vrinda, *Managing Divergence: India's BRICS Presidency in 2026*, Carnegie India, 5 giugno 2026, sezioni *Membership*, *The New Development Bank*, *Intra-Bloc Trade*, *The Indian Presidency*, figure 2 e 3, tabella 1, carnegieendowment.org/research/2026/06/managing-divergence-indias-brics-presidency-in-2026 — [capitoli: 7] — [verifica: P]
+- Sickell, JulieAnn, Escobar, Brooke, e Pandey, Oshin, *Serbia. Chinese Development Finance, 2000-2023. Country Profile*, AidData (William & Mary), maggio 2026, sommario, figura 1.12, sezione sul debito, appendice A (pagine da completare), docs.aiddata.org/ad4/pdfs/chinese-development-finance-profiles/2026/Serbia_2000_2023_China_Development_Finance_Profile.pdf — [capitoli: 2] — [verifica: P]
+- Simola, Heli, *The Effects of Economic Sanctions on Russia*, *Europe and the war in Ukraine – Policy papers* 3/6, ESCP / Sorbonne Nouvelle / Inalco, gennaio 2026, figura 1, inalco.fr (PDF), pagine da completare — [capitoli: 8] — [verifica: D]
+- SIPRI, *SIPRI Yearbook 2026*, cap. 8 «World nuclear forces», sintesi, giugno 2026, tabella delle forze nucleari mondiali (gennaio 2026), sipri.org/sites/default/files/2026-06/yb26_summary_en_1.pdf — [capitoli: 7] — [verifica: P]
+- SIPRI, *Trends in International Arms Transfers*, 2026, estremi da completare — [capitoli: 4] — [verifica: D]
+- SIPRI, *Trends in World Military Expenditure, 2014*, aprile 2015 (SIPRIFS1504.pdf) — [capitoli: 10] — [verifica: P]
+- SIPRI, *Trends in World Military Expenditure, 2025*, aprile 2026, tabella 1, sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf — [capitoli: 4, 10] — [verifica: P]
+- Stanicek, Branislav, e Caprile, Anna, *Russia and the Western Balkans. Geopolitical confrontation, economic influence and political interference*, EPRS, PE 747.096, aprile 2023, pp. 2, 4 (figura 2), 9, europarl.europa.eu/RegData/etudes/BRIE/2023/747096/EPRS_BRI(2023)747096_EN.pdf — [capitoli: 2] — [verifica: P]
+- Tax Foundation, 2025-2026, pubblicazione da completare (il dossier la cita attraverso visualcapitalist.com) — [capitoli: 5] — [verifica: D]
+- The Budget Lab at Yale, pagina istituzionale, budgetlab.yale.edu, indirizzo da completare — [capitoli: 5] — [verifica: D]
+- The Budget Lab at Yale, *The State of U.S. Tariffs*, 24 luglio 2026, budgetlab.yale.edu/research/state-us-tariffs (PDF: publication_1568); aggiornamento del novembre 2026 (non riletto) — [capitoli: 5] — [verifica: P]
+- Todorović (nomi di battesimo da completare) e coautori, rapporto sulle ambizioni e le leve della Turchia nei Balcani occidentali, InvigoratEU (Horizon Europe; Università di Duisburg-Essen e IEP Berlino), 2025, titolo esatto e indirizzo da completare — [capitoli: 2] — [verifica: D]
+- Treverton, Gregory F., e Miles, Renanah, *Unheeded Warning of War: Why Policymakers Ignored the 1990 Yugoslavia Estimate*, Center for the Study of Intelligence, CIA, ottobre 2015, pp. 1, 3-21, cia.gov/resources/csi/static/Unheeded-Warning-Yugoslavia.pdf — [capitoli: 1, 7] — [verifica: P]
+- Valensise e Goretti (nomi di battesimo da completare), rapporto sulla politica estera italiana, Istituto Affari Internazionali, 2025, titolo, pagine e indirizzo da completare — [capitoli: 3, 4] — [verifica: D]
+- von Ondarza, Nicolai, e Stürzer, Isabella, «The State of Consensus in the EU. What Is the Way Forward in the Debate about Expanding Qualified Majority Decisions?», SWP Comment 2024/C 16, Stiftung Wissenschaft und Politik, aprile 2024, pp. 1-7, DOI 10.18449/2024C16, swp-berlin.org/10.18449/2024C16/ — [capitoli: 3] — [verifica: P]
+- von Ondarza, Nicolai, «EU Analytics: August 2025 – a year of Council votes in review», *Der (europäische) Föderalist*, agosto 2025, indirizzo da completare — [capitoli: 3] — [verifica: D]
+- Yu Jie, *China and Russia's strategic duo endures – but its limits are clear*, Chatham House, 21 maggio 2026, chathamhouse.org, indirizzo da completare — [capitoli: 8] — [verifica: D]
+
+## Stampa e interviste
+
+- Al Jazeera, «BRICS summit 2026: what are the key takeaways», 13 settembre 2026, aljazeera.com/news/2026/9/13/brics-summit-2026-what-are-the-key-takeaways; MEA, Cremlino, WAM, cronache del vertice del 12-13 settembre 2026 (indirizzi da completare) — [capitoli: 7] — [verifica: S]
+- All India Radio (News On Air), «India-EU Free Trade Pact to be signed on 16th next month, says EU Ambassador», 27 novembre 2026, newsonair.gov.in; proposta della Commissione per la firma COM(2026) 483, 11 settembre 2026 — [capitoli: 6] — [verifica: S]
+- al-monitor.com; qatarday.com; forbesmiddleeast.com, tregua dell'8 aprile 2026, transiti a fine settembre, attacco alla *Umm Slal* del 7 dicembre 2026, documenti da completare — [capitoli: 9] — [verifica: D]
+- Anadolu; Enerdata; S&P Global; bne IntelliNews, cronache sul gas russo nei Balcani, aa.com.tr, 29 maggio 2022, altri indirizzi da completare — [capitoli: 2] — [verifica: D]
+- Annuncio del presidente degli Stati Uniti sui social (aliquota al 15 per cento), 21 febbraio 2026, fonte primaria da completare — [capitoli: 5] — [verifica: S]
+- arabnews.pk; energynews.pro; csis.org, contratti di gas liquefatto del Pakistan con il Qatar e tagli ai fertilizzanti, estremi da completare — [capitoli: 9] — [verifica: D]
+- *Army Recognition*; *Militarnyi*, contratto tedesco per i Leopard 2A8, luglio 2024 (e luglio 2023, novembre 2025), estremi da completare — [capitoli: 4] — [verifica: D]
+- Associated Press; CBS News; Ballotpedia, risultati delle elezioni di metà mandato e rilevazioni all'uscita dai seggi, 3 novembre 2026, articoli da completare — [capitoli: 5, 10] — [verifica: D]
+- Associated Press (ripresa da PBS NewsHour), «Under new unusual agreement, U.S. will get a 15% cut of Nvidia and AMD chip sales to China», 11 agosto 2025, pbs.org/newshour/politics/under-new-unusual-agreement-u-s-will-get-a-15-cut-of-nvidia-and-amd-chip-sales-to-china; *Financial Times*, Bloomberg, *The Guardian*, CBS News (indirizzi da completare) — [capitoli: 6] — [verifica: S]
+- Bermingham, Finbarr, *South China Morning Post*, 4 luglio 2025, titolo da completare — [capitoli: 8] — [verifica: S]
+- Biden, Joseph, discorso a New York, luglio 2019, American Presidency Project (presidency.ucsb.edu), data e indirizzo da completare — [capitoli: 5] — [verifica: D]
+- Biden, Joseph, intervista alla radio pubblica (NPR), agosto 2020, ripresa da *Forbes*, data e indirizzo da completare — [capitoli: 5] — [verifica: D]
+- Binder, David, «Yugoslavia Seen Breaking Up Soon», *The New York Times*, 28 novembre 1990, pagina da completare — [capitoli: 1] — [verifica: S]
+- BIRN; Beta; European Western Balkans, articoli sul campo di addestramento presso Loznica, fine settembre 2025, da completare — [capitoli: 2] — [verifica: D]
+- Bloomberg, assicurazioni degli Houthi a Russia e Cina, marzo 2024, articolo da completare — [capitoli: 6] — [verifica: D]
+- Bloomberg (Keith Naughton, Matthew Miller), ripreso da *Fortune*, «Ford CEO says rare earth supply is 'day to day' after plant halt», 13 giugno 2025, fortune.com/2025/06/13/ford-ceo-says-rare-earth-supply-is-day-to-day-after-plant-halt/; *New York Times* ripreso da Kelley Blue Book, 29 maggio 2025; Argus Media, «Ford pauses production at Chicago plant» (data da completare); CBS News (indirizzo da completare) — [capitoli: 6, 9] — [verifica: S]
+- *Borba* (Belgrado), 8 gennaio 1991, p. 4, e 10 gennaio 1991 («Tajni novac, javna bruka»), via pretraziva.rs — [capitoli: 1] — [verifica: D]
+- Born's Tech and Windows World, 28 novembre 2024 (borncity.com); Heise; dichiarazione di Deye; solarboi.com, ess-news.com, caso Deye, estremi da completare — [capitoli: 9] — [verifica: S]
+- Business Insider; RFE/RL; Newsweek, banche cinesi e pagamenti russi, primi mesi del 2024, articoli da completare — [capitoli: 8] — [verifica: D]
+- CEE Bankwatch; Radio Free Europe, articoli su Kostolac B, da completare, bankwatch.org, rferl.org — [capitoli: 2] — [verifica: D]
+- *Chatham House* e altri, cronache del negoziato Regno Unito-Unione su SAFE, 28 novembre 2025, estremi da completare — [capitoli: 4] — [verifica: D]
+- Christopher, Warren, dichiarazione, 1993, sede e data precise da completare (il dossier rinvia a fonti secondarie) — [capitoli: 1] — [verifica: D]
+- CREA e altri, stampa di settore sul greggio russo in Cina, 2026, articoli da completare — [capitoli: 8] — [verifica: D]
+- Cronache dello sbarco a Gdynia, 6 dicembre 2022, fonte da completare — [capitoli: 4] — [verifica: D]
+- Cronache sull'attacco di Banjska, 24 settembre 2023, fonti da completare (il dossier rinvia a Wikipedia) — [capitoli: 2] — [verifica: D]
+- EUalive; RFE/RL; SafeJournalists, cronache su RT Balkan, 15 novembre 2022, indirizzi da completare — [capitoli: 2] — [verifica: D]
+- European Western Balkans; RFE/RL, cronache sulla condanna di Dodik, febbraio e agosto 2025, articoli da completare — [capitoli: 2] — [verifica: D]
+- *Financial Times*, dicembre 2025, articolo da completare — [capitoli: 5] — [verifica: D]
+- *Financial Times*, reti di contrabbando di chip, 2025-2026, articolo da completare — [capitoli: 6] — [verifica: D]
+- Fink, Larry, lettera agli azionisti di BlackRock, marzo 2022, blackrock.com, indirizzo da completare — [capitoli: 6] — [verifica: D]
+- Fonti di stampa su FCAS e MGCS, 2025-2026, da completare — [capitoli: 4] — [verifica: D]
+- Fonti sull'F-35 (Pentagono, Lockheed Martin, stampa specializzata), 2025-2026, da completare — [capitoli: 4] — [verifica: D]
+- Freund, Daniel, e Verhofstadt, Guy, messaggi su X; *Politico Europe*, 13-14 dicembre 2023, indirizzi da completare — [capitoli: 3] — [verifica: D]
+- Furman, Jason, intervista a CNBC (*Squawk Box*), febbraio 2026, data e indirizzo da completare — [capitoli: 5] — [verifica: D]
+- Governo britannico; BBC; *Politico Europe*, coalizione dei volenterosi, 2 marzo 2025, indirizzi da completare — [capitoli: 3] — [verifica: D]
+- Harden, Blaine, «Bank Scandal Stirs Yugoslav Outcry; Serbian Monetary Manipulation Heightens Political Tensions», *The Washington Post*, corrispondenza da Zagabria del 10 gennaio 1991, pubblicata l'11, pagina da completare — [capitoli: 1] — [verifica: D]
+- Hegseth, Pete, interventi, Bruxelles, 12 febbraio 2025, e 6 dicembre 2026, war.gov — [capitoli: 4] — [verifica: D]
+- IATA e stampa di settore sul trasporto aereo delle merci, 2026, fonti da completare — [capitoli: 6] — [verifica: D]
+- Interfax, contratto Gazprom-CNPC, 4 febbraio 2022, pagina da completare — [capitoli: 8] — [verifica: D]
+- Interfax, dichiarazioni di Alexei Miller, 2 settembre 2025, estremi da completare — [capitoli: 8] — [verifica: S]
+- Jaishankar, S., intervento al Forum di Doha, 7 dicembre 2024, MEA / ANI, indirizzo da completare — [capitoli: 7] — [verifica: D]
+- Jaishankar, S., intervento alla Conferenza di Monaco sulla sicurezza, febbraio 2024, fonte da completare — [capitoli: 7] — [verifica: D]
+- Jeffries, Hakeem, dichiarazione, 17 novembre 2026, democraticleader.house.gov, indirizzo da completare — [capitoli: 5] — [verifica: D]
+- Juncker, Jean-Claude, orientamenti politici e discorso al Parlamento europeo, Strasburgo, 15 luglio 2014, titolo esatto e pagina da completare — [capitoli: 2] — [verifica: D]
+- Krugman, Paul, bollettino su Substack, febbraio 2026, titolo e data da completare — [capitoli: 5] — [verifica: D]
+- Kubilius, Andrius, dichiarazione sui tagli alla difesa nel Quadro finanziario, fine novembre 2026, sede da completare — [capitoli: 4] — [verifica: D]
+- *Kyiv Independent*; ISW, novembre-dicembre 2026, estremi da completare — [capitoli: 4] — [verifica: D]
+- kyivpost.com; rferl.org, Ucraina: piano in 28 punti (20 novembre 2025), colloqui di Abu Dhabi (novembre 2026), proposta del 29 novembre 2026, documenti da completare — [capitoli: 10] — [verifica: D]
+- Liberty Justice Center; MPR News; CBS News; Cato Institute; Business Insider, atti di causa e stampa sui ricorrenti, 2025-2026, articoli e indirizzi da completare — [capitoli: 5] — [verifica: D]
+- Lula da Silva, Luiz Inácio, discorso al XVII vertice BRICS, Rio de Janeiro, 6 luglio 2025, BRICS Information Centre, Università di Toronto, indirizzo da completare — [capitoli: 7] — [verifica: D]
+- Macron, Emmanuel, intervista a *L'Opinion*, 14 maggio 2023; risposta di Dmitrij Peskov, 15 maggio 2023 — [capitoli: 8] — [verifica: D]
+- MEA (8 e 18 aprile 2026); Arab News; EGA; ministero della Difesa degli Emirati; riepiloghi regionali, cronache della guerra del 2026, 28 febbraio - metà 2026, articoli e comunicati da completare — [capitoli: 7] — [verifica: D]
+- Michel, Charles, messaggio su X; Orbán, Viktor, video su Facebook; Rutte, Mark, dichiarazione, 14 dicembre 2023, indirizzi da completare — [capitoli: 3] — [verifica: D]
+- Notes from Poland; Anadolu, proposta di Nawrocki sul veto e replica di Sikorski, novembre-dicembre 2025, indirizzi da completare — [capitoli: 3] — [verifica: D]
+- npr.org; theguardian.com; brookings.edu, cattura di Nicolás Maduro, 3 gennaio 2026, fonte primaria da completare — [capitoli: 10] — [verifica: D]
+- Observer Research Foundation, *BRICS in a fractured order: what the Foreign Ministers' Meeting revealed*, maggio 2026, orfonline.org/expert-speak/brics-in-a-fractured-order-what-the-foreign-ministers-meeting-revealed; ThePrint; IANS (estremi da completare) — [capitoli: 7] — [verifica: S]
+- O'Neill, Jim, intervista al *Financial Times*, agosto 2023, data e titolo da completare — [capitoli: 7] — [verifica: D]
+- passblue.com; globaldispatches.org, decima votazione informale del Consiglio di sicurezza sul Segretario generale, 30 novembre 2026 — [capitoli: 10] — [verifica: D]
+- Peskov, Dmitry, dichiarazione del 7 dicembre 2025, TASS, Reuters, estremi da completare — [capitoli: 10] — [verifica: D]
+- *Politico Europe*, 30 giugno e 6 ottobre 2023, conclusioni sulla migrazione bloccate, indirizzi da completare — [capitoli: 3] — [verifica: D]
+- *Politico Europe*; Euractiv, cronache del Consiglio europeo straordinario del 26-27 novembre 2026, indirizzi da completare — [capitoli: 3, 10] — [verifica: S]
+- *Politico Europe*; *Financial Times*; ARD *Tagesthemen*, cronache del Consiglio europeo del 18-19 dicembre 2025, indirizzi da completare — [capitoli: 3] — [verifica: D]
+- *Polskie Radio*; *Notes from Poland*, articoli sui contratti SAFE polacchi, 2026, estremi da completare — [capitoli: 4] — [verifica: D]
+- Radio Slobodna Evropa; KRIK; SeeNews; Al Jazeera; Nova, cronache del crollo di Novi Sad, 1° novembre 2024 - 21 marzo 2025, articoli e indirizzi da completare (il dossier cita anche la voce di Wikipedia «Novi Sad railway station canopy collapse») — [capitoli: 2] — [verifica: D]
+- Reporteri; Türkiye Today; Anadolu, cronache su droni e fabbrica di munizioni in Kosovo, luglio 2023 e 16 dicembre 2024, indirizzi da completare — [capitoli: 2] — [verifica: D]
+- Reuters e altri, sospensione degli acquisti cinesi di greggio russo via mare, ottobre 2025, articoli da completare — [capitoli: 8] — [verifica: D]
+- Reuters, inchiesta sui dispositivi di comunicazione negli inverter cinesi, maggio 2025, titolo e giorno da completare — [capitoli: 9] — [verifica: D]
+- Reuters; *Politico Europe*; Euractiv, cronache sull'Ungheria dopo il voto, maggio-agosto 2026; decisione della Commissione sulla Procura europea, 10 luglio 2026, indirizzi da completare — [capitoli: 3] — [verifica: D]
+- Reuters, Sinopec sospende le trattative con Sibur, marzo 2022, data da completare — [capitoli: 8] — [verifica: D]
+- Rutte, Mark, e Colby, Elbridge, interventi, 27 agosto 2026, war.gov, canale NATO — [capitoli: 4] — [verifica: D]
+- Sánchez, Pedro, lettera al segretario generale della NATO, 19 giugno 2025; *El País*, indirizzi da completare — [capitoli: 3] — [verifica: D]
+- Scholz, Olaf, conferenza stampa, 15 dicembre 2023, riferita da Anadolu e *Ukrainska Pravda*, trascrizione da completare — [capitoli: 3] — [verifica: D]
+- Scholz, Olaf, discorso all'Università Carlo, Praga, 29 agosto 2022, trascrizione della cancelleria federale, indirizzo da completare — [capitoli: 3] — [verifica: D]
+- Schumer, Chuck, dichiarazione, 20 febbraio 2026, democrats.senate.gov, indirizzo da completare — [capitoli: 5, 10] — [verifica: D]
+- Siluanov, Anton, 11° Dialogo finanziario Russia-Cina e intervista a Rossija-1, Pechino, 4 novembre 2025, ripresi da Fontanka (fontanka.ru/2025/11/04/76105903/), *Expert*, Brasil de Fato [cap. 7] / RIA Novosti, Rossija-1 [cap. 8] — [capitoli: 7, 8] — [verifica: S] — **DISCORDANZA** (capp. 7, 8): sede della fonte: Fontanka, *Expert*, Brasil de Fato (cap. 7) contro RIA Novosti / Rossija-1 (cap. 8); dato coincidente (99,1 per cento), nessun documento primario del ministero
+- *South China Morning Post*; *The Business Times* (Singapore), ottobre 2022, articoli da completare — [capitoli: 6] — [verifica: D]
+- Stampa sui negoziati dell'India, dopo il 20 febbraio 2026, articoli da completare — [capitoli: 5] — [verifica: D]
+- Streeting, Wes, intervista a Sky News, 26 luglio 2026 (ripresa da unn.ua); discorso al Center for Strategic and International Studies, Washington, 15 ottobre 2026 (gov.uk) — [capitoli: 10] — [verifica: S]
+- Sullivan, Jake, *Remarks on Renewing American Economic Leadership*, Brookings Institution, 27 aprile 2023, whitehouse.gov (archivio), indirizzo da completare — [capitoli: 6] — [verifica: D]
+- Tajani, Antonio, dichiarazioni (ANSA, Italpress, Farnesina), 2024-2025, date e sedi da completare — [capitoli: 3] — [verifica: D]
+- Tajani, Antonio; Palazzo Chigi, dichiarazione sulle truppe in Ucraina, marzo 2025, ANSA, comunicato da completare — [capitoli: 3] — [verifica: D]
+- *The Business Times*; Seatrade Maritime; gCaptain e altri, stampa di settore sui porti di CK Hutchison, 2025-2026, articoli da completare — [capitoli: 6] — [verifica: D]
+- *The Guardian*, 20 e 21 febbraio 2026, titoli e indirizzi da completare — [capitoli: 5] — [verifica: D]
+- *The Guardian*, 28 gennaio 2025; governo serbo, srbija.gov.rs, marzo 2025, dimissioni di Miloš Vučević, indirizzi da completare — [capitoli: 2] — [verifica: D]
+- *The Guardian*; Associated Press; Consiglio europeo, conclusioni EUCO 13/20, veto cipriota sulle sanzioni alla Bielorussia, 21 settembre e 1°-2 ottobre 2020, indirizzi da completare — [capitoli: 3] — [verifica: D]
+- *The Guardian*; Reuters; *Politico Europe*, cronache del Consiglio europeo del 14 dicembre 2023; cartella stampa del palazzo Europa (Philippe Samyn; Georges Meurant), indirizzi da completare — [capitoli: 3] — [verifica: D]
+- *The Guardian*; *Washington Post*; RUSI, cronache del ritiro dalla Romania, fine ottobre 2025, estremi da completare — [capitoli: 4] — [verifica: D]
+- *Time*, «Showdown in Havana»; *Washington Post*; Castro, Fidel, discorsi, cronache del sesto vertice dei Non Allineati, L'Avana, 3-9 settembre 1979, numeri e date da completare — [capitoli: 7] — [verifica: D]
+- Trump, Donald, comizio di Glendale (Arizona), ottobre 2024, Business Insider, data da completare — [capitoli: 8] — [verifica: D]
+- Trump, Donald, conferenza stampa, 20 febbraio 2026, trascrizione NPR, indirizzo da completare — [capitoli: 5] — [verifica: D]
+- Trump, Donald, messaggi su Truth Social, 30 novembre 2024 e 6 luglio 2025, riprese di Fortune, CNN, AP, indirizzi da completare — [capitoli: 7] — [verifica: D]
+- Vučić, Aleksandar, messaggio su X, 8 ottobre 2025, ripreso da eualive.net, indirizzo da completare — [capitoli: 2] — [verifica: D]
+- Woldenberg, Rick, dichiarazioni alla stampa, 2025, articoli da completare — [capitoli: 5] — [verifica: D]
+- Wyden, Ron, *Wyden Statement on Trump's New, Unprecedented Tariffs on Canadian Goods*, Commissione Finanze del Senato, 22 luglio 2026 (data dal dossier), finance.senate.gov/ranking-members-news/wyden-statement-on-trumps-new-unprecedented-tariffs-on-canadian-goods — [capitoli: 5] — [verifica: S]
+- Yellen, Janet, *Remarks on the Way Forward for the Global Economy*, Atlantic Council, Washington, 13 aprile 2022, treasury.gov, indirizzo da completare — [capitoli: 6] — [verifica: D]
+
+## Altro
+
+- Accademia serba delle scienze e delle arti, bozza di Memorandum, autunno 1986, helsinki.org.rs, pagine da completare — [capitoli: 1] — [verifica: D]
+- Capacità eolica e solare installata nell'Unione, 2021-2025, fonte da completare (il dossier non la indica) — [capitoli: 9] — [verifica: D]
+- Carichi di gas liquefatto russo nei porti di Francia, Belgio e Spagna, 2026, fonte da completare — [capitoli: 9] — [verifica: D]
+- Chiusura dell'impianto di gallio di Stade (2016) e investimento di Metlen, metlen.com, csis.org, scrreen.eu, documenti da completare — [capitoli: 9] — [verifica: D]
+- CLEPA, comunicato sulle licenze cinesi, 4 giugno 2025, clepa.eu, indirizzo da completare — [capitoli: 6, 9] — [verifica: D]
+- Cronologia degli attacchi del 28 febbraio 2026 e della chiusura di Hormuz, fonti secondarie (understandingwar.org, britannica.com, parliament.uk), documenti primari da completare — [capitoli: 9] — [verifica: D]
+- Elenco dei vertici BRICS e cronache, 2009-2026, fonte da completare — [capitoli: 7] — [verifica: D]
+- Facoltà di scienze tecniche di Novi Sad, perizia sulla pensilina, data e titolo da completare, riferita da nova.rs e sarajevotimes.com — [capitoli: 2] — [verifica: D]
+- Gazprom / stampa, volumi di gas, 2021-2025, fonte da completare — [capitoli: 8] — [verifica: D]
+- Gazprom e Siemens Energy, comunicati su Nord Stream 1, giugno-settembre 2022, fonti secondarie nel dossier (RFE/RL, Novaja Gazeta Europa, The Guardian, City A.M.), estremi da completare — [capitoli: 9] — [verifica: D]
+- Gruppo Iren, relazione sulla gestione 2021, «Market context» (report2021.gruppoiren.it), per la media TTF 2021; picchi dell'agosto 2022 da europeangashub.com e tradingeconomics.com (non riaperti) — [capitoli: 9] — [verifica: S]
+- InfluenceWatch e sito di Ember, natura e finanziatori di Ember, pagina da completare — [capitoli: 9] — [verifica: D]
+- Livello degli stoccaggi di gas nell'Unione, autunno 2026, fonte da completare (il dossier non la indica) — [capitoli: 9] — [verifica: D]
+- MP Materials, comunicato «MP Materials Announces Transformational Public-Private Partnership with the Department of Defense to Accelerate U.S. Rare Earth Magnet Independence», 10 luglio 2025, mpmaterials.com/news/mp-materials-announces-transformational-public-private-partnership-with-the-department-of-defense-to-accelerate-u-s-rare-earth-magnet-independence/ — [capitoli: 6, 9] — [verifica: P]
+- PGNiG, *Current Report No. 26/2022*, 12 aprile 2022 (data dal dossier), orlen.pl — [capitoli: 9] — [verifica: D]
+- PGNiG, *Current Report No. 27/2022*, 26 aprile 2022, archivio ORLEN (orlen.pl, relazioni con gli investitori) — [capitoli: 9] — [verifica: P]
+- Produzione di automobili negli Stati Uniti nei primi sette mesi del 2025, fonte da completare (il capitolo la attribuisce al servizio geologico) — [capitoli: 5] — [verifica: D]
+- QatarEnergy, dichiarazione di forza maggiore dopo l'attacco a Ras Laffan; quotazioni del gasolio del 2 aprile 2026, marzo-aprile 2026, fonti da completare — [capitoli: 9] — [verifica: D]
+- Quote di mercato degli inverter in Europa, fonte da completare — [capitoli: 9] — [verifica: D]
+- Riserva commerciale statunitense di minerali («Project Vault»), 2026, fonti del dossier (iea.org, theoregongroup.com), estremi da completare — [capitoli: 9] — [verifica: D]
+- Suzuki, fermo dello stabilimento di Sagara, 26 maggio-16 giugno 2025, fonte da completare (rinvio al dossier del cap. 6) — [capitoli: 9] — [verifica: D]
+- Uniper SE, risultati dell'esercizio 2022 e pacchetto di stabilizzazione, comunicati del dicembre 2022 e del febbraio 2023, uniper.energy (non raggiungibile); ministero federale dell'Economia tedesco, comunicato del 22 dicembre 2022 — [capitoli: 9] — [verifica: S]
+- Versamenti degli Stati Uniti alle Nazioni Unite, settembre 2026, fonte primaria da completare — [capitoli: 10] — [verifica: D]
+- Wilson Center Digital Archive; Atomic Archive, cronologie delle prime esplosioni nucleari (16 ottobre 1964, Lop Nur; 18 maggio 1974, Pokhran), documenti da completare — [capitoli: 7] — [verifica: D]
+- WindEurope, tempi di autorizzazione dell'eolico a terra, documento e data da completare, windeurope.org — [capitoli: 9] — [verifica: D]
+
+## Discordanze fra capitoli
+
+1. **Costituzione della Repubblica socialista federativa [cap. 1] / federale [cap. 7] di Jugoslavia, 1974 [cap. 1] / 21 febbraio 1974 [cap. 7]** (capp. 1, 7) — nome dello Stato nel titolo: «federativa» (cap. 1) contro «federale» (cap. 7); il cap. 1 l'ha riletta (P), il cap. 7 la cita solo dal dossier (D).
+2. **Consiglio dell'Unione europea, comunicazione sulla fine della procedura scritta, accordi UE-Mercosur** (capp. 3, 6, 7) — tipo di atto: «comunicazione sulla fine della procedura scritta, CM 1113/26» (cap. 3, riletta) contro «decisione sulla firma», senza estremi (capp. 6 e 7, solo dossier); voti coincidenti (21, 5, 1).
+3. **Commissione europea e Alto rappresentante, *Joint White Paper for European Defence – Readiness 2030*** (capp. 4, 9) — titolo: con «Joint» e sigla JOIN(2025) 120 final (cap. 4), senza (cap. 9).
+4. **Casa Bianca, *National Security Strategy of the United States of America*** (capp. 4, 10) — data: «4 dicembre 2025» (cap. 4) contro «novembre 2025, pubblicata il 4 dicembre» (cap. 10, che non ha riaperto la data di pubblicazione); la frase citata nel cap. 4 resta D.
+5. **Congressional Budget Office, *The Budget and Economic Outlook: 2026 to 2036*** (capp. 5, 10) — dato attribuito: aliquota effettiva «dal 2 per cento del 2024 al 15 nel novembre 2025» (cap. 5, S) contro «dal 2 al 10 per cento» (cap. 10, D per il 10 al 31 luglio 2026, che il cap. 5 attribuisce invece al rapporto CBO del 20 agosto 2026).
+6. **Altman, Steven A., e Bastian, Caroline R., «Tech beats tariffs: Global trade growth accelerates and globalization sets new record» [cap. 6] / *DHL Globalization Tracker – Tech beats tariffs* [cap. 5] / *Global Connectedness Tracker* [cap. 10]** (capp. 5, 6, 10) — titolo della pubblicazione: «DHL Globalization Tracker – Tech beats tariffs» (cap. 5) contro «Global Connectedness Tracker» (cap. 10) contro il titolo del comunicato riletto dal cap. 6.
+7. **UNCTAD, *Review of Maritime Transport 2026: Shipping at a crossroads*** (capp. 6, 9, 10) — collocazione del dato su Hormuz (−95 per cento, oltre 20.000 marittimi): «sintesi, riquadro In numbers», pagine da completare, D (cap. 6) contro «prefazione, p. xii», P (cap. 9); il cap. 8 attribuisce lo stesso dato a un documento UNCTAD non identificato.
+8. **Agenzia internazionale dell'energia, *World Energy Outlook 2026*** (capp. 6, 8, 9) — quota del gas liquefatto di Hormuz diretta in Asia («circa il 90 per cento»): S nel cap. 8, D nel cap. 9 («non è nella sintesi»), che per l'89 per cento rinvia invece all'EIA.
+9. **Aiyar, Shekhar, Ilyina, Anna, e altri undici autori, *Geoeconomic Fragmentation and the Future of Multilateralism*** (capp. 6, 9, 10) — pagina della forbice dei costi (0,2-7 per cento del prodotto): p. 5, D (cap. 6) contro p. 4, P (cap. 10); per l'altra citazione il cap. 9 corregge il dossier da p. 10 a p. 7.
+10. **Siluanov, Anton, 11° Dialogo finanziario Russia-Cina e intervista a Rossija-1, Pechino, 4 novembre 2025, ripresi da Fontanka (fontanka.ru/2025/11/04/76105903/)** (capp. 7, 8) — sede della fonte: Fontanka, *Expert*, Brasil de Fato (cap. 7) contro RIA Novosti / Rossija-1 (cap. 8); dato coincidente (99,1 per cento), nessun documento primario del ministero.
+11. **Commissione europea, DG GROW, «Rare earth elements, permanent magnets and motors»** (capp. 6, 9) — verifica del 94 per cento dei magneti sinterizzati prodotto in Cina: P nel cap. 6 (AIE, *Rare Earth Elements*, sintesi, dato 2024) contro «non riscontrato» nel cap. 9 (le fonti aperte dicono «circa 90»).
+
+## Fonti centrali ancora solo D
+
+Fonti che reggono cifre o citazioni del testo e che nessun capitolo ha riaperto, in ordine di capitolo.
+
+- cap. 1 — **Accademia serba delle scienze e delle arti, bozza di Memorandum, autunno 1986**: reddito reale 1981-1985, «causa fondamentale della crisi», «la metà dell'accumulazione netta».
+- cap. 1 — **Assemblea della Repubblica socialista di Serbia, legge sull'indebitamento presso la Banca nazionale di Serbia, fascicolo speciale della gazzetta ufficiale serba (numero da completare)**: seduta segreta e 18,2 miliardi di dinari di emissione primaria (cercata e non trovata; la somma è confermata solo dalla deposizione Marković).
+- cap. 1 — **Banca europea per la ricostruzione e lo sviluppo, *Transition Reports***: minimo del prodotto sloveno all'82 per cento, bosniaco al 20-30.
+- cap. 1 — **Bartlett, Will, (1991)**: disoccupazione sotto il 3 per cento in Slovenia e al 36,6 in Kosovo (insieme a Woodward 1995).
+- cap. 1 — ***Borba* (Belgrado), 8 gennaio 1991**: plico anonimo, seduta di sette ore, «siluro a tempo», conferenza stampa della Banca nazionale.
+- capp. 1, 2 — **Centro di ricerca e documentazione di Sarajevo, *Bosnian Book of the Dead***: 97.207 vittime.
+- cap. 1 — **Christopher, Warren, dichiarazione**: citazione «Odi così antichi…» (parole esatte e occasione cercate, non trovate).
+- cap. 1 — **Galasso (nome di battesimo da completare), «Dalla dissoluzione della Jugoslavia alla jugonostalgia»**: le due letture della Carta del 1974, opposizione slovena all'aumento del 133 per cento, date del voto del 1990.
+- cap. 1 — **Harden, Blaine, «Bank Scandal Stirs Yugoslav Outcry; Serbian Monetary Manipulation Heightens Political Tensions»**: controvalore di 1,3 miliardi di dollari (articolo non reperito; le fonti secondarie danno 1,3 o 1,4).
+- cap. 1 — **Humanitarian Law Center; International Center for Transitional Justice, pubblicazioni e date da completare, hlc-rdc.org**: 130.000 e 140.000 morti, quasi quattro milioni di sfollati.
+- cap. 1 — **Lorenčič, Aleksander, «Prelom s starim, začetek novega: slovensko gospodarstvo v času prehoda iz socializma v kapitalizem»**: boicottaggio serbo, danno oltre 100 milioni di dollari.
+- cap. 1 — **Ufficio federale di statistica (Jugoslavia), censimento del 1981, pubblicato nel 1982-1983**: 1.219.045 «jugoslavi» su 22.424.711 (le fonti secondarie danno altre cifre: da ricontrollare).
+- capp. 1, 2 — **Zwierzchowski, Jan, e Tabeau, Ewa, «The 1992-95 War in Bosnia and Herzegovina: Census-Based Multiple System Estimation of Casualties' Undercount»**: 104.732 vittime stimate.
+- cap. 2 — **AidData; SeeNews; ECIPE; CHOICE; wiiw, documenti sul prestito Eximbank al Montenegro, da completare**: 943,9 milioni di dollari (2014), 41 km della Bar-Boljare.
+- cap. 2 — **Arhiv javnih skupova, stime dei partecipanti, javniskupovi.org**: 275.000-325.000 persone il 15 marzo 2025.
+- cap. 2 — **Banca europea per gli investimenti; ministero serbo per l'Integrazione europea, documenti da completare, eib.org**: oltre 7 miliardi di euro a fondo perduto dall'Unione dal 2000, circa 5,2 miliardi di prestiti BEI.
+- cap. 2 — **Bechev, Dimitar, e Cvijić, Srdjan, *Friends or foes? External actors and the EU's Western Balkans policy***: molte citazioni («guastatore più netto», «convergenza significativa», «A differenza del passato…») e i dati su NIS; non trovato nella ricerca.
+- cap. 2 — **Centri civilnih inicijativa, monitoraggio dell'Assemblea parlamentare della Bosnia-Erzegovina, rapporto e data da completare**: circa un quarto dei disegni di legge fermati.
+- cap. 2 — **Commissione europea, *2026 Communication on EU Enlargement Policy***: cronologia delle candidature, tabella di marcia per il Montenegro (chiusura a dicembre 2026, firma a giugno 2027), citazioni di Marta Kos.
+- cap. 2 — **Commissione europea, *Bosnia and Herzegovina 2026 Report***: due terzi dello stock di investimenti esteri dell'Unione; condanna di Dodik.
+- cap. 2 — **Dipartimento del Tesoro degli Stati Uniti, OFAC, designazione di Gazprom Neft e NIS**: NIS: sanzioni, cinque proroghe, licenza fino al 28 febbraio 2027.
+- cap. 2 — **EPRS, studio sul dialogo Belgrado-Pristina, novembre 2025**: giudizio di Daniel Serwer, Piano economico e di investimenti («circa 9 miliardi di euro»).
+- cap. 2 — **Facoltà di scienze tecniche di Novi Sad, perizia sulla pensilina, data e titolo da completare**: 23,11 tonnellate di sovraccarico, circa il 40 per cento dei tiranti corroso o ceduto.
+- cap. 2 — **Juncker, Jean-Claude, orientamenti politici e discorso al Parlamento europeo**: citazione «Nei prossimi cinque anni non ci saranno altri allargamenti».
+- cap. 2 — **Radio Slobodna Evropa; KRIK; SeeNews; Al Jazeera; Nova, cronache del crollo di Novi Sad, 1° novembre 2024 - 21 marzo 2025**: ora del crollo, sedici vittime, storia dell'edificio.
+- cap. 2 — **Todorović (nomi di battesimo da completare) e coautori, rapporto sulle ambizioni e le leve della Turchia nei Balcani occidentali**: 780 militari turchi in KFOR, 0,7 per cento dello stock di investimenti in Serbia, citazione «può insediarsi dove c'è spazio…».
+- cap. 2 — **Ufficio statistico della Repubblica di Serbia; Agenzia serba per lo sviluppo, tabelle da completare, stat.gov.rs**: Russia al 7-8 per cento delle esportazioni serbe e circa 11 delle importazioni nel 2013-2014.
+- capp. 3, 4 — **Commissione europea, proposta COM(2026) 561 final, 12 ottobre 2026; decisione di esecuzione del Consiglio del 17 novembre 2026**: tetto italiano ridotto a 8.000.958.000 euro.
+- cap. 3 — **Consiglio dell'Unione europea, pagina «Maggioranza qualificata»**: «circa l'80 per cento» delle leggi a maggioranza qualificata (il sito respinge le richieste).
+- capp. 3, 4 — **Decisione di esecuzione (UE) 2026/410 del Consiglio (SAFE), 17 febbraio 2026, estremi da completare**: Polonia 43,73 miliardi, 19 Stati richiedenti.
+- capp. 3, 4 — **Draghi, Mario, *The Future of European Competitiveness***: 78 per cento degli acquisti a fornitori esterni e 63 a statunitensi (stima IRIS); passerelle e cooperazione rafforzata.
+- capp. 3, 4 — **Marrone, Alessandro, studio sulla spesa per la difesa e su SAFE**: 14,9 miliardi chiesti dall'Italia, 2,5 per cento nel 2030, linea italiana su NATO e Unione.
+- cap. 3 — ***Politico Europe*; *Financial Times*; ARD *Tagesthemen***: citazioni di De Wever e Merz, schieramenti, ora dell'accordo.
+- cap. 3 — **Reuters; *Politico Europe*; Euractiv**: sblocco di 16,4-17 miliardi, ingresso nella Procura europea il 2 agosto.
+- cap. 3 — **Scholz, Olaf, conferenza stampa, 15 dicembre 2023, riferita da Anadolu e *Ukrainska Pravda***: citazione «Ho suggerito al primo ministro ungherese…».
+- cap. 3 — **Scholz, Olaf, discorso all'Università Carlo**: citazioni sul «passaggio graduale al voto a maggioranza».
+- capp. 3, 4 — **Valensise e Goretti (nomi di battesimo da completare), rapporto sulla politica estera italiana, Istituto Affari Internazionali**: «dissenso esplicito» di Washington, asse italo-francese, NATO «e non l'Unione»: fonte unica (nota 4 del cap. 3).
+- cap. 3 — **von Ondarza, Nicolai, «EU Analytics: August 2025 – a year of Council votes in review»**: 74 voti fra luglio 2024 e giugno 2025, 82,4 per cento, astensioni di Visegrád e frugali.
+- cap. 4 — **Agenzia polacca per gli armamenti; ministero della Difesa polacco, 2020-2026, riferimenti da completare**: F-35 per 4,6 miliardi di dollari, 14,1 e 7,8 miliardi di zloty nel primo semestre 2025.
+- cap. 4 — **Bilancio dello Stato polacco 2026; BGK, Fondo di sostegno alle Forze armate, 2025-2026, fonti di stampa (*Dziennik Zbrojny*, *Portal Militarny*)**: 124,8 miliardi di zloty (3,0 per cento), 77,2-79,5 miliardi dal Fondo.
+- capp. 4, 9 — **Commissione europea e Alto rappresentante, *Joint White Paper for European Defence – Readiness 2030***: «almeno 800 miliardi», parametro del 35 per cento, scenario di Taiwan.
+- capp. 4, 5, 8, 10 — **Conferenza di Monaco sulla sicurezza, *Munich Security Report 2026: Under Destruction***: mai riaperto in nessuno dei quattro capitoli: quote americane nelle agenzie ONU, manifattura al 7,9 per cento, 72 per cento degli scambi alle condizioni OMC, etichette per Germania, Francia e Italia.
+- cap. 4 — **Deutscher Bundestag, *Drucksache 20/15096* e *20/15117***: soglia dell'1 per cento, fondo da 500 miliardi.
+- cap. 4 — **Deutscher Bundestag, *Plenarprotokoll 20/214***: 512 sì e 206 no, soglia 489, correzione del conteggio.
+- cap. 4 — **Eurostat, debito pubblico trimestrale, metà 2026**: 63,4, 119,1 e 139,9 per cento.
+- cap. 4 — **Loss, Rafael, Prochwicz Jazowska, Marta, e Puglierin, Jana, *Making defence European again***: 38 per cento, tre scenari, «necessario, ma non sufficiente» (citazioni confermate solo dal notebook).
+- cap. 4 — **NATO, *Defence Expenditure of NATO Countries (2014-2025)***: 608 miliardi di dollari, Polonia al 4,48 per cento, Italia 45,3 miliardi e 2,01 per cento.
+- capp. 4, 10 — **SGDSN, *Revue nationale stratégique 2025***: deterrenza non condivisa, aggressione russa di qui a tre-cinque anni.
+- cap. 4 — **SIPRI, *Trends in International Arms Transfers***: 58 per cento delle importazioni dei membri europei della NATO dagli Stati Uniti nel 2021-2025.
+- capp. 5, 10 — **Associated Press; CBS News; Ballotpedia, risultati delle elezioni di metà mandato e rilevazioni all'uscita dai seggi**: 260-262 seggi alla Camera, 56 al Senato, 89 per cento cita il carovita.
+- cap. 5 — **Bown, Chad P., serie sui dazi fra Stati Uniti e Cina**: aliquota media sulle merci cinesi: 20,7, 51,1 e 35,2 per cento.
+- cap. 5 — **Institute for Energy Economics and Financial Analysis (IEEFA), 2025, titolo da completare**: circa 65 miliardi di euro di energia dagli Stati Uniti nel 2024.
+- cap. 5 — **Liberty Justice Center; MPR News; CBS News; Cato Institute; Business Insider, atti di causa e stampa sui ricorrenti**: dipendenti, costi a container, dazi da 2,3 a 100,2 milioni di dollari.
+- cap. 5 — **Produzione di automobili negli Stati Uniti nei primi sette mesi del 2025, fonte da completare (il capitolo la attribuisce al servizio geologico)**: −11 per cento sullo stesso periodo del 2024.
+- cap. 5 — **Reshoring Initiative (Harry Moser), rapporti annuali e trimestrali, 2024-2026**: 244.940 posti annunciati nel 2024, 247.000 nel 2025, passo di 309.000 a metà 2026.
+- cap. 5 — **Tax Foundation, 2025-2026, pubblicazione da completare (il dossier la cita attraverso visualcapitalist.com)**: picco dell'aliquota al 14,5 per cento, il più alto dal 1938.
+- cap. 5 — **U.S. Census Bureau e Bureau of Economic Analysis, FT-900, 2025-2026**: disavanzo dei beni a 1.230-1.240 miliardi nel 2025.
+- cap. 5 — **U.S. Census Bureau, *Value of Construction Put in Place* (C30)**: massimo di 249,1 miliardi nel settembre 2024 e medie successive.
+- cap. 5 — **U.S. Customs and Border Protection, rapporto sull'avanzamento dei rimborsi alla Corte del commercio internazionale**: 130,94 e 138,73 miliardi (nota 6): rapporto NON TROVATO, quelli rintracciati danno cifre diverse.
+- cap. 5 — **U.S. Energy Information Administration, 2026, pubblicazione da completare**: esportazioni di gas liquefatto +26 per cento nel 2025 (dato che il cap. 9 riporta senza fonte).
+- capp. 6, 9 — **CLEPA, comunicato sulle licenze cinesi, 4 giugno 2025**: circa il 25 per cento delle domande di licenza approvato.
+- cap. 6 — **Eurostat, commercio di beni UE-Cina, 2025**: importazioni 559,9 miliardi di euro, esportazioni 199,4.
+- cap. 6 — **Global Trade Alert, banca dati, consultazione del dicembre 2026**: nuovi interventi discriminatori: 3.159 nel 2022, 4.997 nel 2026.
+- capp. 6, 10 — **Hormuz.now e altre rilevazioni AIS sui transiti di Hormuz, novembre-dicembre 2026, fonte da completare; lloydslist.com**: 209 passaggi commerciali nel novembre 2026 (fonte debole).
+- capp. 6, 9, 10 — **Memorandum di Islamabad fra Stati Uniti e Iran, 17 giugno 2026, §§ 3 e 6, testo e fonte primaria da completare (il dossier cita *The Hindu* e fonti secondarie)**: quattordici punti, ripresa dei transiti entro trenta giorni.
+- capp. 6, 9 — **U.S. Energy Information Administration, *World Oil Transit Chokepoints***: 20,9 milioni di barili al giorno, un quarto del petrolio via mare, 89 per cento verso l'Asia, 4,7 milioni di aggiramento.
+- cap. 7 — **Dipartimento di Stato degli Stati Uniti, *Foreign Relations of the United States***: oltre un miliardo di dollari di assistenza alla Jugoslavia, oltre 800 milioni di aiuti militari.
+- capp. 7, 10 — **Fondo monetario internazionale, COFER, 1999-2026 (dato del settembre 2025)**: dollaro dal 71 per cento circa del 1999 al 57 del settembre 2025; renminbi al 2,1.
+- cap. 7 — **Fondo monetario internazionale, *World Economic Outlook***: Cina circa 60 per cento del prodotto dei BRICS+; gruppo al 28 per cento a cambi correnti e al 35-37 a parità di potere d'acquisto.
+- cap. 7 — **Kovsh, Andrey, EAI Background Brief n. 1868**: Russia «piattaforma strumentale», Cina «imprenditoria istituzionale» (letto solo il sommario, dal notebook).
+- cap. 7 — **Raja Mohan, C., *India's BRICS challenge: managing a divided coalition***: sei o più citazioni testuali («contraddizioni strutturali», «frammentazione del mondo non occidentale», «fortissimi nella retorica») prese dal notebook.
+- cap. 7 — **Seconda Conferenza dei capi di Stato o di governo dei Paesi non allineati, *Programme for Peace and International Co-operation***: tutte le citazioni del Programma del Cairo e i numeri dei partecipanti (47 e dieci osservatori): documento non riletto.
+- capp. 7, 10 — **Sundaram, Sasikumar, e Parmar, Inderjeet, «Towards Critical Multiplexity in International Relations»**: primato senza egemonia, il «multiplex», cooptazione di BRICS e G20.
+- cap. 7 — ***Time*, «Showdown in Havana»; *Washington Post*; Castro**: 95 membri, «alleato naturale», ultima missione all'estero di Tito (una voce enciclopedica dà 93 e «penultimo» viaggio).
+- cap. 7 — **XVI vertice BRICS, *Kazan Declaration***: categoria dei Paesi partner, banca «di tipo nuovo», «BRICS Clear».
+- cap. 8 — **Banca di Russia / IntelliNews, quota dello yuan nei pagamenti dell'export russo, 2024-2026**: 44-45 per cento a metà 2024, 21-22 a fine 2026.
+- cap. 8 — **BOFIT (Banca di Finlandia) e wiiw (Istituto di Vienna), serie sul commercio russo, 2021-2025**: quota cinese: 25 e 15 per cento nel 2021, 45-50 e circa 30 nel 2024-2025.
+- cap. 8 — **Cooper, Julian, *A Budget for a Fifth Year of War: Military Spending in Russia's Budget for 2026***: crescita 2025, entrate da idrocarburi, disavanzo, spesa militare al 7,5 per cento del prodotto.
+- cap. 8 — **Federazione Russa e Repubblica Popolare Cinese, *Joint Statement on the International Relations Entering a New Era and the Global Sustainable Development***: «no limits», «superior to political and military alliances», conteggio delle occorrenze di «alliance» (il sito non ha risposto).
+- cap. 8 — **Istituto della Scuola di economia di Kiev (KSE Institute), 2024-2025, rapporto da completare**: 75 per cento delle importazioni russe di beni ad alta priorità.
+- capp. 8, 10 — **Mearsheimer, John J., «Bound to Fail: The Rise and Fall of the Liberal International Order»**: un ordine sottile e due ordini spessi, la Russia cambierà campo.
+- cap. 8 — **Organizzazione mondiale del commercio, documento dell'ottobre 2026 da completare (Brent a 138 dollari l'8 aprile 2026)**: dato NON CONFERMATO: la ricerca trova massimi intorno a 126 dollari a fine aprile.
+- cap. 8 — **Simola, Heli, *The Effects of Economic Sanctions on Russia***: quote della Cina nel commercio russo, 70-90 per cento in macchine e veicoli, sconto di 14 dollari, «quasi il 60 per cento» (frasi confermate solo dal notebook).
+- cap. 8 — **Ufficio nazionale di statistica della RPC, *Statistical Communiqué on the 2025 National Economic and Social Development***: 2,7 e 4,8 per cento, quote di ASEAN, UE e Stati Uniti, greggio russo al 17,4 per cento (tabella non riaperta).
+- cap. 8 — **U.S.-China Economic and Security Review Commission (USCC), *2025 Annual Report to Congress***: frase di Wang Yi, 80 per cento dell'elettronica dei droni, Su-35, S-400, 600 militari.
+- capp. 8, 10 — **Waltz, Kenneth N., «Structural Realism after the Cold War»**: le istituzioni durano finché servono chi le ha create; gli Stati Uniti chiave dei rapporti fra Russia e Cina.
+- cap. 8 — **Yu Jie, *China and Russia's strategic duo endures – but its limits are clear***: «limiti amministrati con cura», frontiera di 4.200 km (non trovato nella ricerca).
+- cap. 9 — **Agenzia internazionale dell'energia, comunicato sul rilascio coordinato delle scorte, 11 marzo 2026**: 400 milioni di barili.
+- cap. 9 — **Agenzia internazionale dell'energia, *The Path to a New Era for Nuclear Energy***: 52 reattori, 25 cinesi e 23 russi; 40 per cento dell'arricchimento.
+- cap. 9 — **Bond, Kingsmill, Butler-Sloss, Sam, e Walter, Daan, *Energy security in an insecure world: The new electrotech strategy***: 37 per cento, riduzione del 70 per cento, 92 per cento della popolazione.
+- cap. 9 — **Capacità eolica e solare installata nell'Unione, 2021-2025, fonte da completare (il dossier non la indica)**: oltre 260 gigawatt.
+- cap. 9 — **China Association of Automobile Manufacturers, dati 2025, fonti secondarie nel dossier (cnevpost.com, gov.cn)**: 16,49 milioni di veicoli a nuova energia su 34,4 milioni.
+- capp. 9, 10 — **Commissione europea, *2025 Strategic Foresight Report: Resilience 2.0***: citazioni «Sta creando anche nuove dipendenze», «dominio in stile OPEC».
+- cap. 9 — **Commissione europea; ACER; Bruegel, volumi di gas importato, 2021-2025**: 45 per cento del gas nel 2021, 140-155 miliardi di metri cubi via tubo, 36 nel 2025, Stati Uniti da 19 a oltre 75.
+- cap. 9 — **Ember, *European Electricity Review 2026***: eolico e solare dal 20 al 30 per cento, sorpasso sui fossili.
+- cap. 9 — **European Heat Pump Association, dati di mercato, ehpa.org**: 3 milioni di pompe di calore nel 2022, 2,31 nel 2024, 29,3 milioni di abitazioni.
+- cap. 9 — **Livello degli stoccaggi di gas nell'Unione, autunno 2026, fonte da completare (il dossier non la indica)**: 75 per cento a fine ottobre, 61-64 a fine novembre.
+- cap. 9 — **Quote di mercato degli inverter in Europa, fonte da completare**: Huawei e Sungrow al 40 per cento circa.
+- cap. 9 — **Senato della Repubblica, resoconto stenografico della seduta del 26 ottobre 2022, replica della presidente del Consiglio**: citazione di Giorgia Meloni.
+- cap. 9 — **U.S. Energy Information Administration, *Short-Term Energy Outlook***: esportazioni di gas liquefatto oltre 17 miliardi di piedi cubi al giorno, benzina a 3,84 dollari.
+- cap. 10 — **Nazioni Unite, intervento del Segretario generale António Guterres alla Quinta commissione, 17 ottobre 2025; bilancio ordinario 2026 approvato dall'Assemblea generale**: 3,45 miliardi di dollari, circa 2.900 posti in meno, quota USA al 22 per cento.
+- cap. 10 — **Versamenti degli Stati Uniti alle Nazioni Unite, settembre 2026, fonte primaria da completare**: 725 milioni di dollari versati, arretrati di circa 1,31 miliardi.
+
+Fuori elenco perché di livello S, ma con un dato che la verifica non ha trovato in nessuna fonte: conferenze intergovernative UE-Montenegro (totale di 25 capitoli chiusi, cap. 2); dichiarazione di Shenzhen (le «circa 220 parole», testo ufficiale non trovato, capp. 8 e 10); Streeting (la formula attribuita nel cap. 10 non è nelle due fonti).
