@@ -126,7 +126,7 @@ Analisi interna; nulla di questo entra nel testo.
 - **Che cosa non si può sapere:** se un altro canone avrebbe retto quanto il suo (C48).
 - **Ipotesi:** catalizzatore per la scuola, simbolo di raccolta per gli Stati; una biforcazione solo per il lessico morale.
 
-**Controfattuale:** OMETTERE — l'autore lo lascia fuori da questo capitolo. Il testo risponde già in altro modo, mostrando chi ha adoperato il nome e per che cosa.
+**Controfattuale:** OMETTERE — solo per ora. Tenerlo fuori era un'istruzione di lavorazione, non una scelta dell'autore, che il 23 dicembre 2026 ne ha chiesto conto. Due versioni di prova sono descritte in author_passages_1.md: decide lui.
 
 ## NUF — Che cosa il lettore porta via
 

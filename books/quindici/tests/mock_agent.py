@@ -162,6 +162,16 @@ def main():
         print(f"mock {PHASE} chapter {CH} done")
         return 0
 
+    if PHASE in ("passages_write", "passages_check"):   # trial passages: plain files, no tracked result
+        folder = BOOK / ".ralph" / f"chapter_{CH}" / "passages"
+        if PHASE == "passages_write":
+            (folder / "A.md").write_text("AFTER: P01\nSEAM: none\n\nUna prova.\n", encoding="utf-8")
+        else:
+            (folder / "check.md").write_text(step.get("check", "BLOCKING: 0\n"), encoding="utf-8")
+        if step.get("touch_chapter"):
+            p["chapter"].write_text("altro\n", encoding="utf-8")
+        return 0
+
     if PHASE == "architect":
         files["struttura"] = (f"# Struttura {CH}\n\n**Stato struttura:** SCAFFOLDED\n\n"
                               "utility(factual) [BLOCCANTE]: fatto\nutility(understanding) [BLOCCANTE]: capire\n"

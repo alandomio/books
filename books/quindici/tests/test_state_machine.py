@@ -128,6 +128,30 @@ class Pipeline(unittest.TestCase):
         self.assertIn("is the author's own text", p.out)
         self.assertNotEqual(p.returncode, 0)
 
+    def test_trial_passages_leave_the_chapter_alone(self):
+        self.author_text()
+        p = self.ralph("1", "passages")
+        self.assertNotEqual(p.returncode, 0)
+        self.assertIn("Missing author_passages_1.md", p.out)
+        self.file("author_passages_1.md").write_text("# Due versioni\n")
+        manifest = self.file(".ralph/chapter_1/manifest.json").read_text()
+        folder = self.file(".ralph/chapter_1/passages")
+        self.set_scenario({"passages_check": [{"check": ""}, {"check": "BLOCKING: 1\n"}, {"check": "BLOCKING: 0\n"}]})
+        self.assertIn("gave no verdict", self.ralph("1", "passages").out)
+        p = self.ralph("1", "passages", "--force")
+        self.assertEqual(p.returncode, 5, p.out)
+        self.assertIn("1 blocking error(s)", p.out)
+        p = self.ralph("1", "passages", "--force")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertIn("Repair what it found", self.calls("passages_write")[-1]["prompt"])
+        self.assertTrue((folder / "A.md").is_file())
+        self.ralph("1", "passages")
+        self.assertEqual(len(self.calls("passages_write")), 3, "written once: again only with --force")
+        self.assertEqual(self.file("chapter_1.md").read_text(), self.AUTHOR)
+        self.assertEqual(self.file(".ralph/chapter_1/manifest.json").read_text(), manifest)
+        self.set_scenario({"passages_write": {"touch_chapter": True}})
+        self.assertIn("changed chapter_1.md", self.ralph("1", "passages", "--force").out)
+
     def test_the_authors_text_goes_to_the_author_when_a_repetition_is_found(self):
         self.author_text()
         rep = [{"kind": "opening", "other_chapter": "6", "justified": False}]

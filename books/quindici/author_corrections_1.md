@@ -20,7 +20,7 @@ Le quattro correzioni ai paragrafi sono già nel testo e non si toccano più. Re
 
 ## Il controfattuale
 
-In questo capitolo non si inserisce.
+In questo giro non si inserisce: era un'istruzione di lavorazione, non una scelta dell'autore. Le due versioni che ha chiesto sono in author_passages_1.md, e sceglie lui.
 
 ## Punti da controllare
 

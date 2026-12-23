@@ -43,6 +43,9 @@
 #   ./ralph.sh <chapter> adopt --author   The chapter is the author's own text: from here on it is locked
 #   ./ralph.sh <chapter> corrections   The corrections in author_corrections_N.md, on the author's own text: only the
 #                                      paragraphs it names may change; then the factual regression check
+#   ./ralph.sh <chapter> passages      Trial versions of one new passage for the author to choose from, as asked in
+#                                      author_passages_N.md: written and fact checked in .ralph/chapter_N/passages/;
+#                                      the chapter is not touched. With --force, once more on the fact check's findings
 #   ./ralph.sh <chapter> author_ok     The author has read this very text (chapters 3, 4, 13, 14; on their word only)
 #   ./ralph.sh pilot_status            Pilot chapters, their hashes and whether others may start
 #
@@ -158,7 +161,7 @@ PIPELINE_PHASES=(architect researcher architect2 writer1 writer2 adversarial fin
 # ─── ARGS ──────────────────────────────────────────────────────────────────
 if [[ $# -lt 1 ]]; then
   echo "Usage: ./ralph.sh <chapter_number|review_all> [phase] [--force] [--dry-run] [--resume] [--model <model[:level]>] [--reasoning <level>] [--phase-model <phase=model[:level]>]"
-  echo "Phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | ratchet | editorial | editor | reviewer | book_light | lint | status | adopt"
+  echo "Phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | ratchet | editorial | editor | reviewer | book_light | passages | lint | status | adopt"
   echo "Special: ./ralph.sh review_all | ./ralph.sh book_review | ./ralph.sh pilot_status"
   echo "Chapters: 0-16 and prefazione"
   exit 1
@@ -388,7 +391,7 @@ esac
 shift
 while [[ $# -gt 0 ]]; do
   case "$1" in
-    all|architect|researcher|architect2|writer|writer1|writer2|adversarial|ratchet|editorial|editorial_check|editor|reviewer|book_light|reader|lint|status|adopt|corrections|author_ok)
+    all|architect|researcher|architect2|writer|writer1|writer2|adversarial|ratchet|editorial|editorial_check|editor|reviewer|book_light|reader|lint|status|adopt|corrections|passages|author_ok)
       PHASE="$1"; shift ;;
     --force)    FORCE=true; shift ;;
     --dry-run)  DRY_RUN=true; shift ;;
@@ -459,6 +462,8 @@ set_chapter_paths() {
   LOCKED_FINDINGS="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/locked_findings.json"
   APPROVED_TEXT="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/approved_text.md"
   AUTHOR_NOTE="${PROJECT_DIR}/author_corrections_${CHAPTER}.md"
+  PASSAGES_BRIEF="${PROJECT_DIR}/author_passages_${CHAPTER}.md"
+  PASSAGES_DIR="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/passages"
   RATCHET_SOURCE="${ADVERSARIAL}"
   RATCHET_KIND="adversarial"
   RATCHET_WHO="Adversarial Reviewer's blocking"
@@ -802,6 +807,8 @@ show_status() {
   echo ""
   st status "$CHAPTER" || true
   echo ""
+  # The author is told what was decided on the counterfactual, and why (never left out silently).
+  file_exists "$VALIDATA" && { grep -m1 '^\*\*Controfattuale:\*\*' "$VALIDATA" || true; echo ""; }
   echo -e "${DIM}Manifest: ${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/manifest.json — Logs: ${LOG_DIR}/${NC}"
   echo ""
 }
@@ -1021,8 +1028,8 @@ run_architect2() {
 ## THE CHAPTER IS ALREADY WRITTEN, BY THE AUTHOR
 ${CHAPTER_FILE} is the author's own text and will not be rewritten to fit a plan. Read it first. Your plan describes its
 design as it is (one sentence, scenes, arc, motifs, ending) so that the reviewers judge the text by its own intention; it
-proposes no change. The NUFs say what this text gives the reader. The author leaves the counterfactual out:
-**Controfattuale:** OMETTERE, with that reason. Where the task below says design, read describe."
+proposes no change. The NUFs say what this text gives the reader. If the text has no counterfactual, decide as below
+whether one would serve it: the author reads your reason. Where the task below says design, read describe."
   fi
   local PROMPT
   PROMPT=$(cat <<ENDPROMPT
@@ -1061,7 +1068,8 @@ ${SAME_CHAPTER_LEDGER}
   symbol (more than one is possible; never simply indispensable or irrelevant). Use only alternatives the evidence
   carries. Then decide, on one line of its own: **Controfattuale:** INTEGRARE, DOMANDA BREVE or OMETTERE, followed by a
   dash and the reason (and, unless omitted, the place where it serves the story without consuming the ending). If the
-  hypothesis is barren, OMETTERE is the right answer. Never plan a fixed section on the world without the person.
+  hypothesis is barren, OMETTERE is the right answer; the reason is handed to the author with the chapter, so write it
+  for them, and never give as the author's a choice they have not made. Never plan a fixed section on the world without the person.
 - Update the factual NUFs with verified claim ids; keep understanding NUFs neutral about the result. A NUF asks only
   for what the reader must take away, not for a list, a source or a degree of certainty.
 - Keep the plan short, about 2,000 words: it is a story line for the Writer, not a second ledger. The chapter's length
@@ -2246,6 +2254,82 @@ run_author_corrections() {
   run_editorial_check
 }
 
+# Trial versions of a new passage, for the author to choose from. The chapter and its state are not touched.
+passages_write_prompt() {
+  cat <<ENDPROMPT
+You are THE WRITER for this book project. The author wants to choose between versions of one new passage for a chapter
+that is finished. You write only those passages. The chapter does not change.
+
+## Read These Files
+1. Read ${PASSAGES_BRIEF} — what the author asks: the versions, their places, the limits
+2. Read ${CHAPTER_FILE} — the whole chapter, for its voice, its motifs and its ending; ${PARAGRAPHS} numbers its paragraphs
+3. Read ${STYLE_BIBLE} — the voice and the contract with the reader
+4. Read ${EVIDENCE} and ${DOSSIER} — the facts; and the section on the world without the person in ${VALIDATA}
+$(file_exists "${PASSAGES_DIR}/check.md" && echo "5. Read ${PASSAGES_DIR}/check.md — the fact check of your earlier versions, in the same folder. Repair what it found with the smallest change and leave every other word of them as it is.")
+
+$(voice_rules)
+
+## Output: one file per version, ${PASSAGES_DIR}/<version>.md (A.md, B.md)
+Line 1: AFTER: Pnn (the paragraph the passage follows). Line 2: SEAM: none, or the one joining phrase that would change
+outside the passage, as Pnn: old words -> new words. Then a blank line, then the passage as it would stand in the
+chapter, and nothing else.
+Also write ${PASSAGES_DIR}/facts.md: for each version, every factual statement it makes with the claim id that carries it;
+a statement no claim carries goes under the heading "Fuori registro".
+Each version must work alone: the author will take one of them. Write no other file.
+ENDPROMPT
+}
+
+passages_check_prompt() {
+  cat <<ENDPROMPT
+You are THE ADVERSARIAL REVIEWER for this book project: the historical fact checker. You do not judge or edit prose.
+You check trial versions of one new passage; the author will choose one. The chapter itself is already checked.
+
+## Read These Files
+1. Read every version in ${PASSAGES_DIR} (A.md, B.md), and facts.md there: the writer's own list of supports
+2. Read ${PASSAGES_BRIEF} — what the author asked; ${CHAPTER_FILE} — the chapter each passage enters
+3. Read ${EVIDENCE} and ${DOSSIER}
+
+$(blocking_rule)
+
+Check each version on its own: its facts, its chronology, how it represents other schools or people, what it credits to
+the person and what to later interpreters, whether an outcome that never happened is told as certain, and whether it
+contradicts the chapter. For what the writer lists as outside the ledger, open a source yourself and name it.
+
+## Output: Write ${PASSAGES_DIR}/check.md
+First line: BLOCKING: followed by the number of P0 findings over all versions, as a digit. Then one section per version
+with its findings, and the sources you opened. ${FINDING_FORMAT}
+No finding is a good result. Write no other file.
+ENDPROMPT
+}
+
+run_passages() {
+  divider "🧪  TRIAL PASSAGES — Chapter ${CHAPTER}"
+  file_exists "$PASSAGES_BRIEF" || { err "Missing ${PASSAGES_BRIEF##*/}: what the author asks."; exit 1; }
+  file_exists "$CHAPTER_FILE" || { err "Missing ${CHAPTER_FILE##*/}."; exit 1; }
+  if ! $FORCE && file_exists "${PASSAGES_DIR}/check.md"; then
+    ok "The versions are written and checked in ${PASSAGES_DIR#"$PROJECT_DIR"/} (--force for a round on the findings)."
+    return 0
+  fi
+  $DRY_RUN || mkdir -p "$PASSAGES_DIR"
+  local before; before=$(sha256sum "$CHAPTER_FILE")
+  CURRENT_CHAPTER="$CHAPTER"; CURRENT_RESULT=""; CURRENT_INPUT_SHA=""
+  local step model prompt rc log_file
+  for step in passages_write passages_check; do
+    if [[ "$step" == "passages_write" ]]; then model="writer1"; prompt="$(passages_write_prompt)"
+    else model="adversarial"; prompt="$(passages_check_prompt)"; $DRY_RUN || rm -f "${PASSAGES_DIR}/check.md"; fi
+    log_file=$(log_run "$step"); CURRENT_PHASE="$step"; rc=0
+    log "Running ${step}... (log: ${log_file##*/})"
+    run_agent "$model" "$prompt" "$log_file" || rc=$?
+    [[ $rc -eq 0 ]] || { err "${step} failed (code ${rc})."; exit 1; }
+    [[ "$(sha256sum "$CHAPTER_FILE")" == "$before" ]] || { err "${step} changed ${CHAPTER_FILE##*/}: restore it."; exit 1; }
+  done
+  $DRY_RUN && return 0
+  local found; found=$(sed -n '1s/^BLOCKING: *\([0-9][0-9]*\).*$/\1/p' "${PASSAGES_DIR}/check.md" 2>/dev/null) || true
+  [[ -n "$found" ]] || { err "The fact check gave no verdict (first line of passages/check.md)."; exit 1; }
+  [[ "$found" == "0" ]] || { err "The fact check found ${found} blocking error(s): ./ralph.sh ${CHAPTER} passages --force"; exit 5; }
+  ok "The versions are ready for the author in ${PASSAGES_DIR#"$PROJECT_DIR"/}; ${CHAPTER_FILE##*/} is unchanged."
+}
+
 run_editorial_pass() {
   divider "✍️  EDITORIAL PASS — Chapter ${CHAPTER}"
   if is_author_text; then
@@ -2519,12 +2603,13 @@ case "$PHASE" in
   review_all)  run_review_all ;;
   status)      show_status ;;
   corrections) run_author_corrections ;;
+  passages)    run_passages ;;
   adopt)       if $AUTHOR_TEXT; then st adopt "$CHAPTER" --author; else st adopt "$CHAPTER"; fi && show_status ;;
   author_ok)   st author-ok "$CHAPTER" ;;
   pilot_status) st pilot-status ;;
   *)
     err "Unknown phase: ${PHASE}"
-    echo "Valid phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | ratchet | editorial | editor | reviewer | book_light | lint | status | adopt"
+    echo "Valid phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | ratchet | editorial | editor | reviewer | book_light | passages | lint | status | adopt"
     exit 1
     ;;
 esac
