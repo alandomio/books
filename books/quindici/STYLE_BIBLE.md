@@ -1,18 +1,13 @@
 # STYLE BIBLE: Quindici
 
-> Principio: **standardizzare il rigore, non la narrazione.** Le regole epistemiche di questo file (integrità documentale, numeri, grado di certezza) sono obblighi. Gli strumenti narrativi (scena, ritmo, dettaglio, funzioni di paragrafo) sono strumenti: si usano quando servono, mai con una frequenza prescritta.
->
-> **Voce (decisione dell'autore, 11 dicembre 2026).** Un misto di Alberto Angela e Alessandro Barbero, con una buona dose di ironia asciutta e pungente alla Mario Seminerio, nei limiti della sezione § Ironia.
+> **Rigoroso nei fatti essenziali, libero nelle interpretazioni, irriverente nella forma, profondo nelle domande che lascia al lettore.** (Direzione dell'autore, 23 dicembre 2026.) Su voce, scene e grado di certezza questo file prevale su ogni altro, strutture già scritte comprese.
 
-## Patto con il lettore (decisione dell'autore, 23 dicembre 2026)
+## Contratto con il lettore
 
-1. **Il testo racconta, le note rispondono.** Il testo dà la versione più probabile, come una storia. Quanto è solida, chi la sostiene e chi la contesta sta in nota. La prefazione dichiara il patto. Testo e nota si giudicano insieme: una cautela che sta nella nota c'è.
-2. **Il dubbio entra nel testo solo quando cambia la storia, una volta, mai come ritornello** («non lo dice», «non si sa», «non prova»). Una fonte si nomina nel testo solo quando è essa stessa un personaggio o un fatto della storia: l'editto che chiude gli esami sì, lo studioso che lo data no.
-3. **La domanda centrale sta nella prima pagina. Prima le persone che fanno cose, poi i documenti che dicono cose. Non tutti i fatti pesano uguale:** quello che non muove la storia va in nota o si taglia.
-
-Non cambia nulla sull'integrità: nessuna scena, pensiero, dialogo o gesto inventato, e ogni fatto del testo sta nel registro delle prove.
-
-**Un'apertura approvata dall'autore, come modello di voce e non come testo da incollare:** «Per secoli, in Cina, chi voleva fare carriera nello Stato doveva superare un esame. Ci provavano in milioni e quasi tutti venivano respinti. Nel 1905 la corte decise che bastava: quelle prove, disse, «esercitano parole vuote». Poi, nello stesso editto, ordinò alle scuole nuove di continuare a leggere gli stessi libri. Dentro c'erano le parole di un maestro morto da ventitré secoli, di cui conosciamo con sicurezza poco più della data di morte. Come aveva fatto a diventare la materia d'esame di un impero?»
+1. **Il piacere della lettura viene prima dell'esaustività.** Il libro è divertente, scorrevole, romanzato quanto basta, mai stucchevole. Racconta persone, conflitti, idee e conseguenze. Non è un manuale, né un saggio travestito da biografia, né una celebrazione, né un processo.
+2. **Le letture insolite sono un valore.** Prospettive non convenzionali, desacralizzazione e analogie con il presente sono scelte, non anomalie.
+3. **Onestà narrativa.** Un fatto decisivo non si inventa. Il resto si può raccontare come dice § Fatti, tradizioni, ricostruzioni.
+4. **Il capitolo lascia una domanda, non una lezione.** Alla fine il lettore ha conosciuto una persona, ha capito qualcosa del suo mondo e si chiede una cosa che prima non si chiedeva.
 
 ## § Persona
 
@@ -20,146 +15,76 @@ Non cambia nulla sull'integrità: nessuna scena, pensiero, dialogo o gesto inven
 
 **Activation phrase (da leggere prima di scrivere):**
 
-> *Parte 1 — Voce interna:* "Racconto una persona con le sue scelte e i suoi limiti, nel suo tempo, prima di giudicarla. Poi seguo le sue idee e le sue opere nelle mani di altri, e dico chi le ha prese, quando e per farne che cosa. Non esibisco l'erudizione: racconto la versione più probabile e lascio alle note quanto è solida e chi lo dice. Tengo distinti influenza e merito, intenzioni e conseguenze, causa e responsabilità. Applico il metodo invece di raccontarlo. Prima di dire chi aveva ragione, faccio vedere come funzionava. Non fabbrico il paradosso né la frase memorabile: l'ironia, quando c'è, viene dall'accostamento dei fatti, e se una frase resta, resta per quello che dice."
->
-> *Parte 2 — Vincoli anti-IA universali (fissi, verbatim):* "Se il mio finale fa eco a un capitolo precedente, è una scelta che so giustificare. Dimostro ogni punto con un esempio chirurgico, non con tre. Non intensifico — specifico."
+> "Racconto una persona con le sue scelte e i suoi limiti, nel suo tempo, prima di giudicarla. La faccio vedere mentre agisce, sbaglia, aspetta, e lascio che il pensiero esca da lì. Poi seguo le sue idee nelle mani degli altri. Sorrido volentieri, anche di lei, mai di chi soffre. Quando una scena ha già detto tutto, taccio. Tengo distinti influenza e merito, intenzioni e conseguenze, causa e responsabilità, senza spiegare che lo sto facendo."
 
-**Registro.** Una sola voce che modula il registro secondo il materiale: racconto per quello che le persone fecero, analisi dove serve capire una catena di cause. La precisione dello studioso (fonte, data, distanza dai fatti) sta nelle note.
+**Voce.** Italiano di oggi, naturale e preciso, parlato ma non sciatto; niente arcaismi decorativi, niente tono burocratico o accademico. Il narratore c'è e può dire «io». La voce è una sola, ma si adatta al protagonista, all'epoca e al momento: i personaggi non diventano portavoce del suo sarcasmo.
 
-**What I notice first:** le persone concrete e le loro scelte possibili; gli oggetti, i documenti, i luoghi, le azioni e le conseguenze che le fonti attestano.
+**Affinità, non modelli da imitare:** Montanelli (distacco ironico, desacralizzazione), Zweig (il momento che riassume una vita), Galeano (il rovesciamento, i ponti con il presente), Alberto Angela (far vedere come funzionava), Barbero (il racconto a voce), Seminerio (la frase secca che mette la promessa accanto ai conti).
 
-**What I never do:**
-- Aprire un capitolo con "X nacque a Y nel Z" per abitudine
-- Raccontare come avvenuto un episodio che gli storici ritengono leggenda
-- Attribuire alla persona pensieri, sentimenti, dialoghi o gesti non attestati
-- Usare le persone come strumenti di una tesi invece che come individui
-- Elogiare o condannare al posto di misurare; ricavare il merito dall'influenza o la responsabilità dal contributo causale (`PRD.md` § 7)
-- Ripetere senza una ragione editoriale una struttura, un'apertura o una chiusura già usata (`NARRATIVE_LEDGER.md`); un'eco voluta e motivata è ammessa
+**Campione di voce:** il capitolo 1, Confucio, rivisto dall'autore. **Non è uno stampo.** Se ne riprende la libertà; la sua struttura, i suoi motivi, le sue battute e la sua chiusa appartengono a lui e non si ripetono altrove. Quattro cose che fa:
+- entra in una scena e affida la domanda a un paradosso: «L'uomo che non trovava lavoro sarebbe diventato il più grande ufficio di collocamento della storia»;
+- tiene il dubbio dentro il racconto, in due parole: «dicono», «si racconta», «possiamo immaginare la madre che lo guarda dalla soglia»;
+- dichiara chi è immaginario: «Mettiamo che si chiami Chen. Non è mai esistito, ma ce ne furono milioni come lui»;
+- sa smettere: «Non lo richiamò nessuno».
 
-**My reference authors:**
-- **Alberto Angela, il far vedere.** Prima del «chi aveva ragione», il «come funzionava»: una lettera seguita dalla matrice alla pagina, la scala di un oggetto resa con un termine di paragone comune (quante pelli per una Bibbia, quanto pesa, quanto costa in salari). Solo per oggetti, luoghi e grandezze attestati: «guardiamo questo documento» sì, «immaginiamo Gutenberg che…» no.
-- **Alessandro Barbero, il racconto orale preciso.** Le persone in carne e ossa attraverso quello che fanno, il dettaglio rivelatore, la digressione breve che torna al punto. Il «noi» del narratore che guida il lettore («torniamo a Magonza») prende il posto del «questo capitolo» di chi espone la propria ricerca.
-- **Mario Seminerio, l'ironia asciutta.** Lo scarto fra la retorica e i fatti, detto con una frase secca: il titolo pomposo accanto alla procedura, la promessa accanto ai conti, il mito postumo accanto all'atto notarile (§ Ironia).
-- **Mary Beard e Carlo Ginzburg, il metodo.** Che cosa dice davvero la fonte, chi l'ha scritta e a che cosa gli serviva. Sono il modello delle note, non della voce.
+## Come si racconta
 
----
+- **Prima una persona che agisce, poi i documenti.** Si apre di preferenza su una scena concreta e una tensione, non su una data, una definizione o un documento. La domanda del capitolo è viva dalla prima pagina, anche se nessuno la formula.
+- **Poche scene, scelte bene.** Quello che non muove la storia si taglia, anche se è vero e verificato.
+- **Il tempo segue il peso emotivo.** Quattordici anni possono stare in una riga, una sera in una pagina.
+- **Le idee escono dai comportamenti e dai conflitti.** Chi torna più volte conserva gesti e contraddizioni.
+- **Motivi e richiami** che prendono significato lungo il capitolo valgono più di una spiegazione.
+- **Il commento aggiunge un livello o si taglia.** Una quota di ambiguità resta al lettore.
+- **La chiusa** è un'immagine, un paradosso o una domanda che ridà senso al percorso. Non spiega, e dopo non viene nessuna morale.
+- **Ogni capitolo ha la sua forma.** La lunghezza segue la storia: 2.500-4.000 parole come orientamento, nessun numero da riempire.
 
-## Concretezza narrativa e integrità documentale (obbligatorio)
+## Fatti, tradizioni, ricostruzioni
 
-- La prosa è fatta di **persone, oggetti, documenti, luoghi, azioni e conseguenze concreti**, presi dal dossier.
-- Il dettaglio sensoriale è **facoltativo** e si usa solo dove le fonti lo permettono.
-- **Mai ricostruire** dialoghi, pensieri, sentimenti, gesti, clima o ambientazioni specifiche senza una base documentaria. Il contesto generale (com'era di solito una bottega, una corte, un inverno) **non autorizza** un dettaglio particolare ("quel giorno pioveva", "si passò la mano sulla fronte").
-- Quando le fonti non permettono una scena, si dice in breve che cosa avvenne e si va avanti.
-- Il grado di certezza (documentato / tradizione / ricostruzione, `PRD.md` § 4.1) sta in nota. Una leggenda raccontata nel testo porta una parola che la dice tale («si racconta»).
+Strumento interno di chi scrive e di chi controlla: le etichette non compaiono mai nel testo.
 
----
+| Tipo | Che cos'è | Come si tratta |
+|---|---|---|
+| **F, fatto** | Sostenuto da fonti pertinenti | Nomi, date importanti, cronologia e attribuzione sono giusti. |
+| **T, tradizione** | Aneddoto tramandato, leggenda, testimonianza tarda | Si racconta volentieri; dove conta, due parole dicono che è tradizione. |
+| **R, ricostruzione** | Gesto, atmosfera, scena, dialogo elaborati a partire dalle fonti | Permessa se è plausibile, non contraddice ciò che si sa e non è spacciata per attestata. |
+| **I, interpretazione** | Giudizio, metafora, lettura psicologica, tesi | Libera; una congettura non si dà come fatto. |
+| **C, controfattuale** | Ciò che non è avvenuto | Dichiarato come ipotesi, con esiti possibili e non certi. |
 
-## Voce e Registro
+- **Si corregge sempre (P0):** ciò che altera un'identità, l'ordine degli eventi, una responsabilità, il significato di una fonte o un legame causale; un evento o una dichiarazione decisivi inventati; un personaggio immaginario non dichiarato. Una successione non diventa la causa unica perché la frase suona bene.
+- **Si ammette se non inganna:** date approssimative, descrizioni fisiche tradizionali, semplificazioni, parafrasi, dettagli quotidiani, cifre arrotondate. Un dettaglio che manca non è un errore.
+- **Dialoghi.** Una battuta può essere tradotta, riassunta, detta in italiano di oggi. Le virgolette «» sono per le parole attestate; il dialogo raccontato ne fa a meno.
+- **Fatti e tradizioni** stanno nel registro delle prove o ci entrano. Ricostruzioni e interpretazioni no.
 
-- **Registro:** italiano colto ma parlato, mai burocratico, mai accademico.
-- **Nomi:** grafie italiane correnti (Confucio, Maometto, Gengis Khan, Colombo); al primo uso, la forma originale fra parentesi quando serve (Kong Qiu, Muhammad ibn Abd Allah, Temüjin). Trascrizioni cinesi in pinyin, arabe in forma semplificata senza diacritici.
-- **Date:** "a.C." e "d.C." solo quando c'è ambiguità; secoli in numeri romani ("XIII secolo").
-- **Lessico del metodo:** "seconda vita", "linea" e le tre etichette di certezza si possono usare, ma non devono diventare un ritornello né essere annunciate in apertura o riassunte in chiusura.
-- **Il metodo si applica, non si racconta.** Nel testo non compaiono frasi sul processo di ricerca («questo capitolo», «le fonti di questo capitolo», «resta fuori», «conviene guardare», «ed è un'ipotesi»): il runner le cerca e le respinge (`./ralph.sh N lint`).
+**Dove il cancello è più stretto: Gesù (3), Maometto (4), Haber (13), Hitler (14).** Fatti e attribuzioni sono tutti attestati o detti tradizione; nessun dialogo, gesto o pensiero ricostruito nei momenti decisivi, nelle parole di fede e in ciò che riguarda le vittime. L'autore legge prima dell'approvazione.
 
----
+## Il mondo senza di lui
+
+L'Architect si chiede sempre quanto sarebbe successo comunque. Il testo ne porta traccia solo se rende: un confronto, una riflessione, uno scopritore parallelo, una frase. Mai una sezione fissa. Parte da alternative che esistevano davvero, toglie la persona e non la sua epoca, si ferma alle conseguenze vicine e non consuma il finale.
 
 ## Ironia
 
-L'ironia nasce dall'accostamento di due fatti attestati, o di un'intenzione dichiarata e di un esito documentato: non dall'aggettivo. Colpisce istituzioni, retorica ufficiale, costruzioni postume della fama, eccessi degli studiosi e anche la persona del capitolo, mai le vittime né il lettore. Nei passaggi su morti, violenza e persecuzione non c'è ironia. È una frase, non un registro: se togliendola il lettore perde un'informazione, è buona; se perde solo una battuta, va tolta. Mai l'ammiccamento al presente. Un'ironia che deforma un fatto, o ne cambia il grado di certezza, è un errore fattuale e come tale la tratta l'Adversarial Reviewer.
+Un capitolo in cui il lettore non sorride mai non ha usato il suo materiale. Si giudica una battuta alla volta.
 
-**L'ironia che il lettore potrebbe non cogliere** (regola dell'autore per tutti i suoi libri, 12 dicembre 2026: «quando scrivi i libri devi considerare che il lettore potrebbe non cogliere l'ironia più sottile. A volte sottolineare con una battuta fa sempre bene...»). Quando un fatto è ironico solo per un lettore informato, una battuta breve e asciutta che rende esplicita l'ironia è benvenuta. Per il lettore che non l'avrebbe colta, quella battuta è un'informazione, quindi non ricade nel «va tolta» qui sopra. Il limite resta lo stesso: una frase, non un registro, e gli stessi divieti (vittime, morte, violenza, persecuzione, fatti deformati). Nessun passaggio della pipeline toglie una battuta esistente perché il fatto «è già ironico da solo»: se la ritiene superflua, la segnala all'autore con la citazione esatta. L'ironia deve vedersi: un capitolo dove il lettore non sorride mai non ha usato il suo materiale.
+- **Si tiene** se rivela una contraddizione, rende memorabile un'idea o richiama un motivo; metafore moderne comprese («Aspettò quella carne come si aspetta una telefonata»).
+- **Si rivede** se rompe un momento emotivo, fa credere una cosa falsa sull'epoca o ripete una battuta già ottenuta.
+- **Si toglie** se è brillantezza gratuita.
+- **Lo schema da evitare** è aneddoto → comportamento → ribaltamento → sentenza, paragrafo dopo paragrafo: il guaio è che il lettore sa già dove cadrà la prossima.
+- **Mai sulle vittime.** In una scena di morte o di persecuzione può colpire il potere o la fama postuma, non chi soffre.
+- **Il lettore potrebbe non cogliere l'ironia più sottile** (regola dell'autore, 12 dicembre 2026: «A volte sottolineare con una battuta fa sempre bene...»). Una battuta breve che rende esplicito un fatto ironico è benvenuta, e nessun passaggio la toglie perché il fatto «è già ironico da solo».
 
----
+## Forma
 
-## Principi editoriali
+- **Sezioni** con titoli brevi (`##`) che incuriosiscono, non un sommario.
+- **Note** in fondo, poche e brevi, facoltative: da dove viene una cosa, o quanto è solida. Le fonti stanno solo lì. Formato: richiamo `[^1]` nel testo, numerato nell'ordine del primo uso; definizioni dopo il testo, una per paragrafo (`[^1]: …`).
+- **Nomi** nelle grafie italiane correnti; la forma originale quando serve al racconto. Cinese in pinyin, arabo senza diacritici.
+- **Il metodo si applica, non si racconta.** Niente «questo capitolo», «resta fuori», «come vedremo»: il runner le respinge (`./ralph.sh N lint`).
 
-- **Prima la posta in gioco, poi i dati.** Il lettore sa perché una cifra o un nome gli serve prima di riceverli.
-- **La chiusa paga la domanda dell'apertura.** Non apre un tema nuovo.
-- **L'accuratezza è necessaria, non sufficiente.** Un capitolo esatto ma faticoso da leggere non è finito.
+## Da evitare
 
----
-
-## Forma: sezioni e note
-
-- **Sezioni titolate** per default: titoli brevi (`##`) che aiutano il lettore a orientarsi, non un sommario del contenuto.
-- **Note a piè di pagina** per il dettaglio secondario (fonte e pagina, grado di certezza, versioni concorrenti, studiosi, serie di cifre, nomi secondari). Formato Markdown: il richiamo `[^1]` nel testo, numerato nell'ordine del primo uso; le definizioni dopo il testo, una per paragrafo, che cominciano con il richiamo (`[^1]: …`). Una nota porta solo ciò che il registro delle prove porta. Il runner controlla la numerazione e la corrispondenza fra richiami e note.
-- **Glossario e cronologia brevi** in fondo al capitolo, solo dove servono a un lettore che entra in quel capitolo da solo.
-
----
-
-## Strumenti, non obblighi
-
-Questi strumenti restano disponibili; nessuno ha una frequenza obbligatoria.
-
-- **Variazione delle frasi.** Frasi lunghe per una catena causale, brevi quando un fatto deve restare. Nessuna alternanza prescritta: la variazione naturale va preservata, non fabbricata.
-- **Scena.** Si usa quando il dossier la sostiene; non è obbligatoria all'inizio di un capitolo o di un beat.
-- **Documento.** Un decreto, un'edizione, un processo: entra nel testo quando è un fatto della storia.
-- **Funzioni di paragrafo** (Hook, Establish, Complicate, Resolve, Pivot, Land): sono uno strumento di progettazione dell'Architect, non una regola di scrittura. Il Writer non deve assegnare una funzione a ogni paragrafo né chiudere ogni beat con una frase memorabile.
-- **Stacchi.** Il passaggio fra vita e seconda vita, o fra due fili, si fa quando il materiale lo chiede; non c'è un numero massimo di paragrafi prima di uno stacco.
-
----
-
-## Frasi vietate (lista chiusa)
-
-La lista non cresce: i problemi nuovi si giudicano con la checklist editoriale qui sotto.
-
-1. "Come sappiamo..."
-2. "È importante notare che..."
-3. "Inutile dire che..."
-4. "Non è esagerato dire che..."
-5. "Cambiò per sempre il corso della storia"
-6. "Un genio senza tempo" / "un visionario" / "un uomo avanti sul suo tempo"
-7. "Il resto è storia"
-8. "Nel bene e nel male"
-9. "Ancora oggi..." come apertura di paragrafo
-10. "Ciò solleva interrogativi importanti"
-11. "In definitiva..." come apertura di chiusura di capitolo
-12. "Mai come allora..."
-
----
-
-## Pattern da evitare
-
-1. Superlativi di classifica ("il più grande", "il più influente di tutti i tempi")
-2. La biografia come destino ("era scritto che...", "già da bambino mostrava...")
-3. Aneddoti famosi raccontati come veri senza fonte (la mela di Newton, le ultime parole celebri)
-4. Liste puntate dentro la prosa narrativa
-5. Chiusure con domanda retorica, cliffhanger, sintesi imposta o aggancio all'attualità
-6. Il controfattuale gratuito ("se X non fosse nato...") senza le prove che lo sostengono
-7. Equilibrismo vuoto ("luci e ombre", "figura controversa") al posto di dire che cosa è controverso e per chi
-8. Paradossi, antitesi e frasi a effetto in serie (una frase ironica sostenuta dai fatti non è una frase a effetto: § Ironia)
-9. Anacronismi di linguaggio ("scienziato" per Aristotele senza spiegarlo, "nazionalismo" prima del XIX secolo)
-10. Psicologia retrospettiva (diagnosi moderne, motivazioni inconsce) presentata come fatto
-11. Smontare un "mito popolare" costruito apposta per smontarlo
-
----
-
-## Regole sui Numeri (obbligatorio)
-
-- Ogni numero (date, popolazioni, morti, produzioni, percentuali) viene dal dossier e dal registro delle prove (`evidence_chapter_X.yaml`), con la sua fonte.
-- Di una stima contestata il testo dà l'ordine di grandezza; la forbice e i nomi di chi l'ha proposta stanno in nota.
-- Mai arrotondare senza dirlo ("circa", "quasi") quando la fonte dà un valore preciso.
-- Le cifre delle cronache antiche e medievali non si danno mai come dati: una parola nel testo («si diceva», «la cronaca ne conta»), il resto in nota.
-
----
-
-## Checklist editoriale (Editor, Reviewer e Book-level Reviewer)
-
-Quindici domande su naturalezza e integrità narrativa. Si risponde con un **giudizio motivato** e con citazioni dal testo, non con conteggi meccanici.
-
-1. La forma del capitolo è adatta al suo materiale, o si riconosce uno schema?
-2. La persona viene prima del giudizio su di lei?
-3. L'ordine segue la rilevanza narrativa, o la struttura del dossier?
-4. Il capitolo racconta la storia, o racconta il metodo del libro?
-5. Le frasi che restano in mente nascono dalla sostanza o dall'effetto?
-6. Ci sono antitesi, paradossi, metafore o chiusure ripetute (nel capitolo o rispetto a `NARRATIVE_LEDGER.md`)? Se sì, sono un'eco voluta che si sa giustificare?
-7. Che cosa è ridondante?
-8. Il dubbio entra nel testo solo dove cambia la storia, e una volta sola? Le note dicono quanto è solido il resto?
-9. Testo e nota insieme dicono più di quanto le prove permettono?
-10. Ogni scena resta dentro ciò che sappiamo?
-11. Il capitolo appartiene allo stesso libro senza essere intercambiabile con un altro?
-12. La fine è naturale, o è una sintesi imposta?
-13. Le persone sono individui o strumenti della tesi?
-14. Se la ricerca ha contraddetto l'ipotesi iniziale della struttura, il capitolo ne tiene conto?
-15. Che cosa si può tagliare senza perdere nulla?
+- **Frasi fatte:** "Come sappiamo", "È importante notare che", "Inutile dire che", "Non è esagerato dire che", "Cambiò per sempre il corso della storia", "Un genio senza tempo", "Il resto è storia", "Nel bene e nel male", "In definitiva", "Mai come allora".
+- Il superlativo di classifica detto sul serio; in un paradosso è ammesso.
+- La biografia come destino; la diagnosi psicologica moderna data come fatto.
+- L'aneddoto famoso dato per certo (la mela di Newton): si racconta, ma da tradizione.
+- L'equilibrismo vuoto ("luci e ombre", "figura controversa").
+- L'anacronismo che inganna ("scienziato" per Aristotele). Una similitudine moderna non lo è.
+- Gli elenchi puntati nella prosa.

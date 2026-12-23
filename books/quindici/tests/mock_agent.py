@@ -110,7 +110,7 @@ def default_findings(p, count, invalidated):
     out = []
     for k in range(count):
         pid = rs.para_id(k % len(blocks) + 1)
-        out.append({"id": f"B-{k + 1:02d}", "class": "manuscript_error",
+        out.append({"id": f"B-{k + 1:02d}", "kind": "FACT", "severity": "P0", "class": "manuscript_error",
                     "claim_ids": list(invalidated) if k == 0 else [], "paragraphs": [pid],
                     "quote": blocks[k % len(blocks)][:30], "problem": "rilievo di prova", "fix": "correzione minima"})
     return out
@@ -174,7 +174,7 @@ def main():
     elif PHASE == "architect2":
         text = p["struttura"].read_text(encoding="utf-8").replace(
             "**Stato struttura:** SCAFFOLDED", "**Stato struttura:** RESEARCH_VALIDATED")
-        files["validata"] = text + "\n## Revisione dopo la ricerca\n- H1 diventa FINDING (C01, C02).\n"
+        files["validata"] = text + "\n## Revisione dopo la ricerca\n- H1 diventa FINDING (C01, C02).\n\n**Controfattuale:** OMETTERE — ipotesi sterile.\n"
         result["verdict"] = "DONE"
     elif PHASE == "writer1":
         dossier_line = re.sub(r"C(\d\d)", r"prova \1", p["dossier"].read_text(encoding="utf-8").splitlines()[-1])
@@ -278,8 +278,7 @@ def main():
             if step.get("proposals", True) else "")
         files["index_entry"] = f"### Capitolo {CH}\n- Claim centrali: C01\n"
         result.update(mode="VERIFY" if PHASE == "reviewer_verify" else "EDIT", verdict="PASS",
-                      scores={"narrative_structure": 8, "language_voice": 8, "factual_accuracy": 9,
-                              "reader_alignment": 8, "concreteness_integrity": 8, "originality_contribution": 8})
+                      criteria={k: "soddisfatto" for k in rs.REVIEW_CRITERIA})
     elif PHASE == "book_light":
         files["ledger_entry"] = (f"| {CH} | inchiesta | documento | cronologica | una vita | documento | APPROVATO |\n"
                                  f"## Capitolo {CH}\n- **Architettura usata:** inchiesta\n")

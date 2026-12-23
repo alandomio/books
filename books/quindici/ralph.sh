@@ -40,6 +40,10 @@
 #   ./ralph.sh review_all              Reviewer on every FACT_CHECKED chapter
 #   ./ralph.sh <chapter> status        Show pipeline state for chapter N (from .ralph/ manifests)
 #   ./ralph.sh <chapter> adopt         Accept artifacts edited by hand (later phases become stale)
+#   ./ralph.sh <chapter> adopt --author   The chapter is the author's own text: from here on it is locked
+#   ./ralph.sh <chapter> corrections   The corrections in author_corrections_N.md, on the author's own text: only the
+#                                      paragraphs it names may change; then the factual regression check
+#   ./ralph.sh <chapter> author_ok     The author has read this very text (chapters 3, 4, 13, 14; on their word only)
 #   ./ralph.sh pilot_status            Pilot chapters, their hashes and whether others may start
 #
 # State: ralph_state.py (same folder) keeps .ralph/chapter_<id>/manifest.json with the exact
@@ -165,6 +169,7 @@ PHASE="all"
 FORCE=false
 DRY_RUN=false
 RESUME=false
+AUTHOR_TEXT=false
 
 # Globals filled by parse_model_spec / resolve_phase_runtime.
 PARSED_MODEL_KEY=""
@@ -383,11 +388,12 @@ esac
 shift
 while [[ $# -gt 0 ]]; do
   case "$1" in
-    all|architect|researcher|architect2|writer|writer1|writer2|adversarial|ratchet|editorial|editorial_check|editor|reviewer|book_light|reader|lint|status|adopt)
+    all|architect|researcher|architect2|writer|writer1|writer2|adversarial|ratchet|editorial|editorial_check|editor|reviewer|book_light|reader|lint|status|adopt|corrections|author_ok)
       PHASE="$1"; shift ;;
     --force)    FORCE=true; shift ;;
     --dry-run)  DRY_RUN=true; shift ;;
     --resume)   RESUME=true; shift ;;
+    --author)   AUTHOR_TEXT=true; shift ;;
     --model)    apply_phase_model_spec "all" "${2:?--model requires a value}"; shift 2 ;;
     --reasoning) apply_global_reasoning "${2:?--reasoning requires a value}"; shift 2 ;;
     --phase-model)
@@ -407,6 +413,10 @@ done
 
 if $RESUME && [[ "$PHASE" != "ratchet" && "$PHASE" != "all" ]]; then
   echo "--resume applies only to the ratchet phase (or the full pipeline)"; exit 1
+fi
+
+if $AUTHOR_TEXT && [[ "$PHASE" != "adopt" ]]; then
+  echo "--author applies only to adopt (the chapter is the author's own text)"; exit 1
 fi
 
 # ─── FILE PATHS ────────────────────────────────────────────────────────────
@@ -448,6 +458,7 @@ set_chapter_paths() {
   READER_SCORE="${PROJECT_DIR}/reader_score_${CHAPTER}.md"
   LOCKED_FINDINGS="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/locked_findings.json"
   APPROVED_TEXT="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/approved_text.md"
+  AUTHOR_NOTE="${PROJECT_DIR}/author_corrections_${CHAPTER}.md"
   RATCHET_SOURCE="${ADVERSARIAL}"
   RATCHET_KIND="adversarial"
   RATCHET_WHO="Adversarial Reviewer's blocking"
@@ -676,39 +687,85 @@ is_numeric_chapter() { [[ "$1" =~ ^[0-9]+$ ]]; }
 # Author's rule for all his books (12 December 2026): see STYLE_BIBLE.md § Ironia.
 irony_rule() {
   cat <<'ENDIRONY'
-IRONY THE READER MAY MISS (author's rule, STYLE_BIBLE.md § Ironia): when a fact is ironic only for an informed
-reader, one short, dry quip that makes the irony explicit is welcome, within the usual limit (one sentence, not a
-register; never at victims, never in passages on death, violence or persecution, never bending a fact). No pass
-removes an existing quip on the ground that the fact is ironic by itself: list it for the author instead, with
-the exact quote.
+IRONY (STYLE_BIBLE.md, Ironia): judge each quip by function, place, originality and fit with the character. Keep it when
+it reveals a contradiction, makes an idea memorable or recalls a motif; modern metaphors and paradoxes are welcome. Revise
+it when it breaks an emotional moment, misleads about the period or repeats a quip already made. Remove it only when it
+does nothing. When a fact is ironic only for an informed reader, one short dry quip that makes it explicit is welcome:
+never remove it because the fact is ironic by itself. Never at the expense of victims.
+The pattern to avoid is anecdote, behaviour, reversal, maxim, paragraph after paragraph: what fails is that the reader can
+predict it, not the number of quips.
 ENDIRONY
 }
 
-# Author's decisions, 23 December 2026 (STYLE_BIBLE.md, Patto con il lettore; INSTRUCTION.md section 3).
+# Author's direction, 23 December 2026 (STYLE_BIBLE.md, Contratto con il lettore; INSTRUCTION.md section 3).
 # One wording for every prompt that writes, one for every prompt that judges.
 pact_rule() {
   cat <<'ENDPACT'
-PACT WITH THE READER (author's rule, STYLE_BIBLE.md, Patto con il lettore): the text tells the most probable version as
-a story; how solid it is, and who says so, goes in the footnotes. Doubt enters the text only where it changes the story,
-once, never as a refrain. A source is named in the text only when it is itself a character or an event of the story.
-People doing things come before documents saying things. What does not move the story goes to a note or is cut.
-The ledger's fields narrative_usage, limitations and narrative_label say how far a claim may go: text and note TOGETHER
-must honour them. Where they ask to name a scholar, declare a tradition or give a competing version, the note does it.
+CONTRACT WITH THE READER (STYLE_BIBLE.md; it prevails over PRD.md, BOOK_ARCHITECTURE.md and older plans on voice, scenes
+and certainty): the pleasure of reading comes before exhaustive rigour, and unusual readings are a value. Tell a story of
+people through scenes, actions and conflicts.
+- Facts and traditions come from the evidence ledger; the essential ones are right. Its fields narrative_usage and
+  narrative_label say how solid a claim is, not how the text must phrase it.
+- A tradition is told with pleasure; where it matters to the meaning, one word says it is one (dicono, si racconta, pare).
+- You may reconstruct a gesture, an atmosphere, an everyday line of dialogue, if it is plausible, contradicts nothing
+  known and is not passed off as attested. Quote marks are only for attested words.
+- Never invent a decisive event or statement. A fictional figure is declared as such.
+- Interpretation, metaphor and modern analogy are free; a succession of events is not turned into a single cause.
+- Doubt lives in a word of the story, never in a refrain. Sources and scholars stay out unless they are characters.
+- This chapter has its own form. The voice is the book's; the skeleton, motifs, tricks and ending of another chapter,
+  the Confucius (chapter 1) first of all, are not to be copied.
 ENDPACT
+  strict_rule
+}
+
+# Jesus, Muhammad, Haber, Hitler: the gate on facts and attribution is stricter (author, 23 December 2026).
+strict_rule() {
+  [[ "$CHAPTER" =~ ^(3|4|13|14)$ ]] || return 0
+  cat <<'ENDSTRICT'
+STRICTER GATE FOR THIS CHAPTER: every fact and every attribution is attested or told as a tradition. No reconstructed
+gesture, thought or dialogue at the decisive moments, in words of faith, or about victims; there it is P0. No irony about
+victims or believers. The author reads the text before it is approved.
+ENDSTRICT
 }
 
 blocking_rule() {
+  if [[ "$CHAPTER" == "prefazione" ]]; then
+    echo "PREFACE: a true account by the author. Any reconstruction or invented detail in it is P0."
+  fi
   cat <<'ENDBLOCK'
-WHAT MAY BLOCK (author's rule, 23 December 2026): only a factual error (an invented quote, scene, thought or detail
-included), or a statement stronger than the ledger allows AFTER reading the text and its footnote together. A caution,
-a source, an attribution or a competing version present in the note counts as present: the text may tell the most
-probable version as a story. Never ask for more caution, more names or more versions in the text, not even as advice:
-where something is missing, the correction is a more accurate word in the text or a line in the note.
+WHAT MAY BLOCK. The book is literary non-fiction, not an academic essay. First sort each statement, for yourself only:
+F fact, T tradition, R reconstruction, I interpretation, C counterfactual (STYLE_BIBLE.md, Fatti, tradizioni,
+ricostruzioni). Then give each finding a severity; only P0 blocks.
+P0, hard gate: a substantial falsehood known from the sources, one that changes an identity, the order of events, a
+  historical responsibility, the meaning of a source or a causal link for the reader; a decisive event or statement
+  invented; a reconstruction that contradicts what is known or is passed off as attested; a fictional figure not declared.
+P1, significant, does not block: a causal shortcut (one event suggested as the only cause of another), a precision the
+  sources do not have, a tradition that matters and does not sound like one, a word missing so that a sentence says
+  something else.
+P2, improvement. P3, preference.
+Not findings at all: an approximate date, a traditional physical description, a declared simplification, a paraphrased
+  dialogue, a plausible everyday detail, a metaphor or a modern analogy, a detail left out, a source not named.
+A statement missing from the ledger is not false for that: check it in the sources. If it holds, or you cannot tell, it
+  is at most P2, to be added to the ledger.
+Judge the text as a reader takes it, with its notes if it has any. For each finding propose the smallest change of words
+that repairs it and keeps image, quip and rhythm. Never ask for more cautions, names, versions or notes. You are not the
+judge of the narrative.
 ENDBLOCK
+  strict_rule
 }
 
-NOTES_FORMAT="Standard Markdown footnotes: a marker [^1] in the text, numbered 1, 2, 3... in order of first use; the definitions
-after the running text, at the end of the file, one paragraph each, starting with the marker ([^1]: ...)."
+# The author's own text (adopt --author) is locked: what every phase needs to know about it.
+is_author_text() { ! $DRY_RUN && st author-text "$CHAPTER" 2>/dev/null; }
+
+# How a finding is written (all reviewers).
+FINDING_FORMAT="Each finding has: a stable id, the paragraph and the shortest quote that locates it; its kind (FACT, CAUSALITY,
+TRADITION, COUNTERFACTUAL, VOICE, RHYTHM, STRUCTURE or COPY); its severity (P0-P3); the evidence and how sure you are; what the
+reader is led to believe or feel; the smallest change, and what that change costs; the outcome (left open: the next phase
+or the author fills it)."
+
+NOTES_FORMAT="Notes are optional, few and discreet; a chapter may have none. Where there are any, they are standard Markdown
+footnotes: a marker [^1] in the text, numbered 1, 2, 3... in order of first use; the definitions after the running text, at
+the end of the file, one paragraph each, starting with the marker ([^1]: ...)."
 
 SAME_CHAPTER_LEDGER="An entry the ledger holds about this same chapter describes an earlier version of it: it is neither a
 model to follow nor an echo to avoid."
@@ -721,7 +778,7 @@ author's own first-person account (the author named in ${PROJECT_DIR}/PUBLISH_CO
 celebrate technology. It states who is responsible for the book's conclusions (the author); how sources
 were checked, by whom and with which limits; what the tools cannot guarantee; what the human author
 contributed and decided at each step. It describes what actually happened, from the records listed in
-the struttura, never what was only planned. Documentary integrity rules of STYLE_BIBLE.md still apply.
+the struttura, never what was only planned. Nothing in it is reconstructed or invented.
 ENDVOICE
   else
     echo "VOICE: the persona \"Lo storico narratore\" of ${STYLE_BIBLE} (read its activation phrase first)."
@@ -844,10 +901,12 @@ ${STRUTTURA}
 It must start with the line "**Stato struttura:** SCAFFOLDED" (after the title) and contain, in order:
 Pre-flight checks; "Ipotesi di lavoro [HYPOTHESIS]" (hypothesis, research question, what would falsify it);
 Grado di certezza; Aperture possibili; Persona e seconda vita (with "Ipotesi sulla linea [HYPOTHESIS]" and the six
-dimensions origine, realizzazione, diffusione, controllo, conseguenze, memoria, qualitative only); Punti contesi;
+dimensions origine, realizzazione, diffusione, controllo, conseguenze, memoria, qualitative only); "Il mondo senza di
+lui [HYPOTHESIS]" (what existed before, who else could have done something similar, what would plausibly have happened
+anyway: two or three questions for the Researcher, or why the hypothesis looks barren); Punti contesi;
 NUF in three categories, one per line starting with utility(factual) [BLOCCANTE], utility(understanding) [BLOCCANTE]
 or utility(narrative) [QUALITATIVO], that do not presuppose the research result; BEAT LIST as a proposal fitting the
-suggested architecture (4-8 beats, indicative word targets); REVIEWER READINESS NOTES; RESEARCHER BRIEF; TARGET.
+suggested architecture (few beats, no word targets); REVIEWER READINESS NOTES; RESEARCHER BRIEF; TARGET.
 No mandatory opening type, no mandatory closing, no obligation to debunk a popular myth.
 ENDPROMPT
 )
@@ -912,8 +971,11 @@ it silently with your own memory of the literature: a claim you could not check 
 
 ## Method
 - Loop 1 (Macro): dates, places and chronology; for each event the oldest source and its distance in years.
-- Loop 2 (People): predecessors, rivals, collaborators, editors, successors, institutions, with dates.
-- Loop 3 (Concrete detail): only details attested by a source (places, objects, documents, numbers, quotes).
+- Loop 2 (People): predecessors, rivals, collaborators, editors, successors, institutions, with dates; and the
+  alternatives alive in the same years (other ideas, schools, techniques, people who could have done something similar).
+- Loop 3 (Scenes): the anecdotes and episodes told about the person, late and legendary ones included, each with its
+  source and labelled tradizione where it is one; and the concrete details a scene can use (places, objects, gestures,
+  everyday life of the period, quotes).
 - Loop 4 (Triangulation by adequacy, not count): two modern books citing one chronicle are not independent;
   one authentic primary document can suffice. Record type, temporal proximity and independence of each source.
 - For the six dimensions of the line (origine, realizzazione, diffusione, controllo, conseguenze, memoria),
@@ -953,10 +1015,20 @@ run_architect2() {
   fi
   require_ready architect2
 
+  local author_line=""
+  if is_author_text; then
+    author_line="
+## THE CHAPTER IS ALREADY WRITTEN, BY THE AUTHOR
+${CHAPTER_FILE} is the author's own text and will not be rewritten to fit a plan. Read it first. Your plan describes its
+design as it is (one sentence, scenes, arc, motifs, ending) so that the reviewers judge the text by its own intention; it
+proposes no change. The NUFs say what this text gives the reader. The author leaves the counterfactual out:
+**Controfattuale:** OMETTERE, with that reason. Where the task below says design, read describe."
+  fi
   local PROMPT
   PROMPT=$(cat <<ENDPROMPT
 You are THE CHAPTER ARCHITECT, phase 2 (after research), for this book project.
 You do not write prose. You revise the chapter plan in the light of the evidence.
+${author_line}
 
 ## Read These Files First
 1. Read ${INSTRUCTION} — section 2.1 (states) and section 3 (Architect phase 2)
@@ -964,7 +1036,7 @@ You do not write prose. You revise the chapter plan in the light of the evidence
 3. Read ${DOSSIER} and ${EVIDENCE} — the evidence, including the section "Ipotesi della struttura"
 4. Read ${BOOK_ARCH} and ${LEDGER} — suggested architecture and what earlier chapters actually wrote
 5. Read ${PRD} — sections 4.1, 6 and 7
-6. Read ${STYLE_BIBLE} — the pact with the reader
+6. Read ${STYLE_BIBLE} — the contract with the reader, the five types of content, the world without the person
 
 $(pact_rule)
 ${SAME_CHAPTER_LEDGER}
@@ -975,19 +1047,28 @@ ${SAME_CHAPTER_LEDGER}
   on the evidence only. Qualitative, no scores.
 - Confirm or change the suggested architecture, with the reason. If you repeat an earlier chapter's
   architecture, opening or ending, justify it editorially (a deliberate echo is allowed).
-- Redesign the beats on what the material really allows: no scene the dossier does not support. If ${VALIDATA} or a
-  chapter text already exists, it is an earlier version: do not start from its beats.
-- One central question, asked in the first page and paid by the ending. Each beat is a step of the story: who does
-  what, what changes, why the reader wants the next one; not a source, a document or a type of evidence.
-- For each beat say in three lists what is told in the text (few facts, the ones that move the story), what goes in a
-  note, and what is cut. A true fact that moves nothing is cut. Mark where a fact is ironic.
+- Design the chapter as a story: one sentence says what it is about; an opening scene with a tension; people met
+  through what they do; an arc with a climax; two or three motifs that come back with a new meaning; an ending that is
+  an image, a paradox or a question. If ${VALIDATA} or a chapter text already exists, it is an earlier version: learn
+  from it which episodes and details are alive, do not start from its beats.
+- For each beat: the scene or the passage of time, who wants what, what changes, its emotional weight, which claims it
+  rests on, what may be reconstructed, and what is left out. A true fact that moves nothing is left out. The shape is
+  this chapter's own: do not copy another chapter's.
+- Counterfactual analysis, for yourself, in a section "## Il mondo senza di lui": what existed before; what is really
+  the person's own; who or what else could have played a similar part, and how differently; what would plausibly have come
+  anyway, and what would have changed in time, form, spread or legitimacy; what later people and institutions made;
+  what cannot be known. Say whether the person was, as a hypothesis, an accelerator, a catalyst, a fork or a rallying
+  symbol (more than one is possible; never simply indispensable or irrelevant). Use only alternatives the evidence
+  carries. Then decide, on one line of its own: **Controfattuale:** INTEGRARE, DOMANDA BREVE or OMETTERE, followed by a
+  dash and the reason (and, unless omitted, the place where it serves the story without consuming the ending). If the
+  hypothesis is barren, OMETTERE is the right answer. Never plan a fixed section on the world without the person.
 - Update the factual NUFs with verified claim ids; keep understanding NUFs neutral about the result. A NUF asks only
-  for what the reader must take away; text and notes together satisfy it, and none may require the text to name a
-  source, state a degree of certainty or list every actor.
-- Keep the plan short, about 2,500 words: it is a story line for the Writer, not a second ledger. Do not repeat the
-  ledger's wordings and exclusions. The word target is a ceiling for the running text, notes excluded.
+  for what the reader must take away, not for a list, a source or a degree of certainty.
+- Keep the plan short, about 2,000 words: it is a story line for the Writer, not a second ledger. The chapter's length
+  follows the story: 2,500-4,000 words as orientation. Longer targets and beat lists in ${STRUTTURA} come from the old
+  book: drop them, write no target per beat.
   Keep the NUF lines in the form utility(category) [BLOCCANTE] or [QUALITATIVO]: the runner numbers them.
-- Mark contested points the evidence did not confirm as not to be used.
+- Mark what the evidence shows to be false as not to be used; a contested point can be told as a tradition or a hypothesis.
 
 ## Output: Write EXACTLY This File Using the Write Tool
 ${VALIDATA}
@@ -1027,24 +1108,23 @@ ${voice}
 
 ## Read These Files (stateless, read everything fresh)
 ${feedback_directive}
-1. Read ${STYLE_BIBLE} — voice and documentary integrity
+1. Read ${STYLE_BIBLE} — the contract, the voice, the five types of content
 2. Read ${VALIDATA} — the RESEARCH_VALIDATED plan: findings, line by dimension, beats, NUFs
-3. Read ${EVIDENCE} and ${DOSSIER} — every material claim comes from the evidence ledger
+3. Read ${EVIDENCE} and ${DOSSIER} — the facts and the traditions you can tell, and the concrete details of the period
 4. Read ${LEDGER} — what earlier chapters already explained and how they opened and closed. ${SAME_CHAPTER_LEDGER}
 5. Read ${INSTRUCTION} — section 3, Writer Stage 1
 
 ## Rules
 - Follow the design of the validated struttura, not a mechanical order; the form fits this chapter's material.
-- Never invent a scene, dialogue, thought, feeling, gesture, weather or setting. General context does not
-  authorise a particular detail. When sources do not allow a scene, say briefly what happened and move on.
-- The reader meets the central question in the first page. The plan's word target is a ceiling for the running text.
-- Footnotes carry sources, degree of certainty, scholars and competing versions, only from the ledger, in plain short
-  sentences. ${NOTES_FORMAT}
+- Open on a scene and a tension. The chapter's question is alive in the first page, asked or not. The length follows
+  the story: 2,500-4,000 words as orientation, no target to fill.
+- Give time where the emotion is and run where it is not. Where a scene has already said it, do not comment.
+- Where the plan integrates the counterfactual, state it as a hypothesis, with possible and not certain outcomes, in the
+  place the plan gives it; where the plan omits it, leave it out and do not tell the reader why.
+- ${NOTES_FORMAT}
 - No phrases about the research process, no claim ids (C01...) anywhere, notes included.
 - Keep influence, merit, causal contribution and responsibility distinct (PRD section 7).
-- A statement that no source says something ("nessuna fonte...", "nessuno dei testi...") belongs in a note, with the
-  sources actually checked, taken from the ledger claim it rests on; if the claim does not name them, cut it.
-- No prescribed frequency of scenes, sensory details, breaks or short sentences; no memorable closing line for effect.
+- No prescribed frequency of scenes, details, breaks or short sentences, and no prescribed shape for a paragraph.
 - If you hit the token limit, stop at a clean boundary and write [CONTINUE: what comes next]. The runner treats
   a draft with [CONTINUE as incomplete and does not let it go further.
 
@@ -1072,26 +1152,27 @@ run_writer2() {
   local PROMPT
   PROMPT=$(cat <<ENDPROMPT
 You are THE WRITER, Stage 2: the subtraction pass, for this book project.
-Your job is to remove, not to add.
+Your job is to remove what is redundant or predictable, not to add, and not to make the prose neutral.
 
 ${voice}
 
 ## Read These Files
-1. Read ${STYLE_BIBLE} — closed list of banned phrases, patterns to avoid, editorial checklist
+1. Read ${STYLE_BIBLE} — the contract, how the story is told, irony, what to avoid
 2. Read ${DRAFT_PROSE} — the text to cut. It is your input: never edit it in place. Write the cut text only to
    ${CHAPTER_FILE}; if ${DRAFT_PROSE} changes during this phase, the runner rejects the phase.
 3. Read ${LEDGER} — what the reader already knows from earlier chapters
 
 ## Remove
-Facts, names, dates and qualifications that do not move the story (cut them, or move them into the note they belong
-to); doubts repeated after the first; sources named in the text that are not characters of the story; superfluous phrasing; showy voice; unnecessary transitions; sententious endings of paragraphs or sections;
-redundant demonstrations (one example where there are three); repeated explanations; antitheses, paradoxes
-and memorable lines made for effect; anything the ledger shows was already explained.
+Facts, names, dates and qualifications that do not move the story; doubts repeated after the first; sources named that
+are not characters; comments that explain what the scene has already said; the same maxim-at-the-end cadence where it
+has become predictable; redundant demonstrations; superfluous transitions; anything the ledger shows was already explained.
+There is no quota of cuts: a draft that works loses little.
 
 ## Preserve
-The natural variation of sentences; the order of the draft; the dry quips; the note of every statement that stays.
-Do not introduce new facts. Do not change what the evidence supports: text and note together never say more than the
-draft and its notes did. ${NOTES_FORMAT}
+Scenes, dialogue, the narrator's presence, metaphors and paradoxes that do something, recurring motifs, the ending, the
+natural variation of sentences and the order of the draft. Never drop an essential qualification for the sake of rhythm
+(the word that says a story is a tradition, a hypothesis or a fictional figure): find a better sentence for it.
+Do not introduce new facts. ${NOTES_FORMAT}
 
 ## Output: Write EXACTLY This File Using the Write Tool
 ${CHAPTER_FILE}
@@ -1115,7 +1196,7 @@ run_adversarial() {
     ok "The targeted revision closed every blocking finding on this text. Skipping (--force to redo)."
     return 0
   fi
-  if ! $FORCE && ! $DRY_RUN && [[ "$(st text-origin "$CHAPTER")" =~ ^(editorial|cut)$ ]]; then
+  if ! $FORCE && ! $DRY_RUN && [[ "$(st text-origin "$CHAPTER")" =~ ^(editorial|cut|corrections)$ ]]; then
     # A text the editorial pass or the last subtraction wrote is checked for regressions against the approved text, not reviewed anew.
     run_editorial_check
     return 0
@@ -1124,37 +1205,35 @@ run_adversarial() {
 
   local PROMPT
   PROMPT=$(cat <<ENDPROMPT
-You are THE ADVERSARIAL REVIEWER for this book project. You do not judge or edit prose.
-You attack the chapter's causal inferences, its neglected competing interpretations and its attributions
-(to the person, to predecessors, collaborators, successors).
+You are THE ADVERSARIAL REVIEWER for this book project: the historical fact checker. You do not judge or edit prose.
+You look for what is false in the chapter's essential facts, attributions (to the person, to predecessors, collaborators,
+successors) and causal links.
 
 ## Read These Files
 1. Read ${CHAPTER_FILE}, and ${PARAGRAPHS}: the same text split into numbered paragraphs (P01, P02...)
 2. Read ${EVIDENCE} and ${DOSSIER}
 3. Read ${VALIDATA} — the findings the chapter is supposed to rest on
 4. Read ${PRD} — section 7 (causal contribution, merit, influence, responsibility are distinct)
-5. Read ${INSTRUCTION} — section 3, Adversarial Reviewer (independent verification)
+5. Read ${INSTRUCTION} — section 3, Adversarial Reviewer; ${STYLE_BIBLE} — the contract and the five types of content
+
+$(blocking_rule)
 
 ## Independent verification of central claims
 Presence in the evidence ledger is not evidence. For the central claims, open the original sources cited in the
 ledger when they are accessible to you, and check them yourself: decisive literal quotes; claims the interpretation
 depends on; attributions of individual responsibility; contested causal conclusions; quantitative data supporting
 an interpretation; claims that contradict consolidated historiography.
-Classify every finding as one of: manuscript_error (the chapter misstates the ledger), dossier_misreading (the
+Say where every error comes from (class): manuscript_error (the chapter misstates the ledger), dossier_misreading (the
 ledger misstates its source), inadequate_source (the source cannot carry the claim), inaccessible_source (you could
 not check it: declare it, never count it as verified), contested_interpretation (a legitimate scholarly dispute).
 A claim whose original source contradicts the ledger goes in invalidated_claims: the runner then has the ledger
 corrected and revises only the paragraphs your blocking findings name; every other paragraph stays as it is. Footnotes
-are paragraphs too: when the correction belongs in a note, name the note's paragraph together with the text's.
-
-$(blocking_rule)
+are paragraphs too, if the chapter has any.
 
 ## Output: Write ${ADVERSARIAL}
-One finding per item, with an id (B-01, B-02... for BLOCKING; A-01... for ADVISORY), quoting the exact sentence,
-with the paragraph ids, the claim ids involved, its class, and marked:
-- BLOCKING: a material claim, an attribution or a causal conclusion stronger than the ledger allows, text and note
-  read together; fabricated quote; invented scene, dialogue, thought or detail; material factual error.
-- ADVISORY: a competing interpretation worth a line in a note.
+${FINDING_FORMAT}
+Ids: B-01, B-02... for P0, which are the BLOCKING findings, with the claim ids involved and the class; A-01, A-02... for
+P1, P2 and P3, which are ADVISORY. No finding is a good result: do not fill the list.
 Do not modify ${CHAPTER_FILE}.
 ENDPROMPT
 )
@@ -1195,15 +1274,13 @@ fix round.
 
 ## Read These Files
 1. Read ${RATCHET_SOURCE} — the Reviewer's final check: its summary says which proposals are needed to approve the
-   text (the factual errors and the statements stronger than the ledger allows); its section ${AUTHOR_PROPOSALS_TITLE}
+   text (the P0 findings); its section ${AUTHOR_PROPOSALS_TITLE}
    gives each one with the exact quote, the proposed wording and the reason
 2. Read ${PARAGRAPHS} — the chapter split into numbered paragraphs (P01, P02...)
 3. Read ${EVIDENCE} — to name the claim ids a proposal rests on
 
-Copy every proposal the review names as needed for approval, and every correction of a factual error (a sentence
-the cited source contradicts, or one that says more or less than its source), with the Reviewer's id. If the review
-does not say which are needed, copy those about factual accuracy. Every other proposal (style, rhythm, context,
-recommended additions) stays out. For each: the paragraphs it touches (every paragraph whose text the proposal
+Copy every proposal the review marks P0 or names as needed for approval, with the Reviewer's id. Every other proposal
+(P1, P2, P3) stays out. For each: the paragraphs it touches (every paragraph whose text the proposal
 changes), the quoted sentence copied exactly from the chapter (the first one, if a proposal changes several), the
 problem in one or two sentences from the review, and as fix the Reviewer's proposed wording for every passage it
 changes, followed by its reason.
@@ -1275,7 +1352,7 @@ ${brief}
   change is still wrong in the ledger or the dossier, correct it there: the Writer can only write what the ledger says.
 - A statement that no source says something must name, in the claim, the sources you actually checked for it, and
   say only that those sources are silent. If you cannot name them, cut the statement.
-- narrative_usage says how far the claim may go, not how the text must phrase it: cautions go in the chapter's notes.
+- narrative_usage says how solid the claim is, not how the text must phrase it.
 - Edit ${EVIDENCE} in place: change only the items of the claims you may change, keep every other item exactly as it
   is, do not renumber. A new claim gets a new id after the highest one. Update in ${DOSSIER} only the passages about
   the claims you changed. If you could not reach a source, say so in the claim's limitations.
@@ -1287,8 +1364,8 @@ ratchet_revise_prompt() {
   if [[ "$RATCHET_KIND" == "reviewer_verify" ]]; then
     cat <<ENDPROMPT
 You are THE WRITER, in the automatic fix round after the Reviewer's final check. The Reviewer scored the locked
-chapter below PASS and proposed exact edits for the sentences that say more than their source. Only the paragraphs tied to those proposals may change; every
-other paragraph is locked.
+chapter below PASS and proposed exact edits for its P0 findings. Only the paragraphs tied to those proposals may change;
+every other paragraph is locked.
 
 ${voice}
 
@@ -1297,19 +1374,17 @@ ${voice}
    its proposed wording and reason; review_section holds the Reviewer's full text), the paragraphs you may rewrite
    and, for context only, the paragraph before and after. rejected_before holds the re-review notes that rejected an
    earlier revision of the unit: resolve those points too
-2. Read ${STYLE_BIBLE} — voice, irony within its limits, sections and footnotes, documentary integrity
+2. Read ${STYLE_BIBLE} — the contract, voice, irony, the five types of content
 3. Read ${EVIDENCE} and ${DOSSIER} — the ledger, corrected for these findings: every material claim comes from it
 4. Read ${CHAPTER_FILE} — the whole chapter, so that the revised paragraphs still fit; do not edit it
 
 ## Rules
 - Apply the Reviewer's proposed wording where it is right and fits the paragraph; otherwise make the smallest change
   that does what the proposal asks. Keep the voice and the rest of the paragraph.
-- Every fact you add must be in the ledger. Never invent a scene, dialogue, thought, feeling, gesture, weather or setting. No phrases about the
-  research process.
+- Every fact you add must be in the ledger. No phrases about the research process.
 - A unit is kept only if the re-review finds its findings resolved and no new blocking problem in it; otherwise its
   paragraphs keep their current text. The revised paragraph must still join the paragraph before and after it.
-- Footnotes: a note definition may change only if its paragraph is among those you may rewrite: a missing caution, name
-  or version goes there, not in the text. Keep the markers ([^n]) with their numbers; never add or renumber one. If you cut the statement a note belongs to, cut its marker too: the runner
+- Footnotes: a note definition may change only if its paragraph is among those you may rewrite. Keep the markers ([^n]) with their numbers; never add or renumber one. If you cut the statement a note belongs to, cut its marker too: the runner
   then drops that note and renumbers the others, and the re-review sees which notes go. Keep a marker whose
   note still supports something the text says.
 ENDPROMPT
@@ -1328,7 +1403,7 @@ ${voice}
    and what to preserve, with the reader's full text in review_section), the paragraphs you may rewrite and, for
    context only, the paragraph before and after. rejected_before holds the re-review notes that rejected an earlier
    revision of the unit: resolve those points too
-2. Read ${STYLE_BIBLE} — voice, irony within its limits, sections and footnotes, documentary integrity
+2. Read ${STYLE_BIBLE} — the contract, voice, irony, the five types of content
 3. Read ${EVIDENCE} and ${DOSSIER} — the ledger: every material claim comes from it, and it is locked
 4. Read ${CHAPTER_FILE} — the whole chapter, so that the revised paragraphs still fit; do not edit it
 5. Read ${LEDGER} and ${BOOK_REVIEW} — how earlier chapters opened, were built and closed, and the conditions the
@@ -1339,10 +1414,8 @@ ${voice}
 - Do what the reader's finding asks (cut, move to a footnote, explain, reorder inside the unit, make the person
   act) and keep what it says to preserve. Where the reader misreads a fact, make the text say the fact plainly:
   never change the fact to fit the reading.
-- The facts are locked. Every material statement must stay true to the ledger with its degree of certainty, its
-  attribution and its source; a detail may move to a footnote, never disappear if a closed finding rests on it.
-  Do not add claims the ledger does not carry. No phrases about the research process.
-- Never invent a scene, dialogue, thought, feeling, gesture, weather or setting.
+- The essential facts are locked: do not make them false, and do not add facts the ledger does not carry. No phrases
+  about the research process.
 - A unit is kept only if the re-review finds its findings resolved and no new factual problem in it; otherwise its
   paragraphs keep their current text. The revised paragraph must still join the paragraph before and after it.
 - Footnotes: the note definitions are locked. Keep the markers ([^n]) of the paragraphs you rewrite with their
@@ -1364,20 +1437,17 @@ ${voice}
    section of the review (review_section): the summary fields may leave details out, so resolve everything the
    section asks. rejected_before holds, for a unit whose earlier revision was rejected, the re-review notes that
    rejected it: they say exactly what was still wrong, so resolve those points too
-2. Read ${STYLE_BIBLE} — voice and documentary integrity
-3. Read ${EVIDENCE} and ${DOSSIER} — the corrected ledger: every material claim comes from it
+2. Read ${STYLE_BIBLE} — the contract, voice, the five types of content
+3. Read ${EVIDENCE} and ${DOSSIER} — the corrected ledger: facts and traditions come from it
 4. Read ${CHAPTER_FILE} — the whole chapter, so that the revised paragraphs still fit; do not edit it
 
 ## Rules
-- Resolve every finding of a unit with the smallest change that makes text and note together true to the ledger: a more
-  accurate word, a line in the note, or a cut; never a caution added to the text. Keep the voice and the rest.
+- Resolve every finding of a unit with the smallest change of words that makes the sentence true. Keep the image, the
+  quip and the rhythm: when fact and phrase collide, look for the most effective true sentence, not the most cautious.
 - A unit is kept only if the Adversarial Reviewer finds all its findings closed and no new blocking problem in it;
-  otherwise its paragraphs keep their current text. Do not add claims the ledger does not carry.
-- Never invent a scene, dialogue, thought, feeling, gesture, weather or setting. A statement that no source says
-  something belongs in a note with the sources actually checked, taken from the ledger claim; otherwise cut it.
+  otherwise its paragraphs keep their current text. Do not add facts the ledger does not carry.
 - The revised paragraph must still join the paragraph before and after it.
-- Footnotes: a note definition may change only if its paragraph is among those you may rewrite: a missing caution, name
-  or version goes there, not in the text. Keep the markers ([^n]) with their numbers; never add or renumber one. If you cut the statement a note belongs to, cut its marker too: the runner
+- Footnotes: a note definition may change only if its paragraph is among those you may rewrite. Keep the markers ([^n]) with their numbers; never add or renumber one. If you cut the statement a note belongs to, cut its marker too: the runner
   then drops that note and renumbers the others, and the re-review sees which notes go. Keep a marker whose
   note still supports something the text says.
 ENDPROMPT
@@ -1396,21 +1466,20 @@ for the paragraphs tied to them. You judge only those proposed paragraphs: the r
    revision of the unit
 2. Read ${EVIDENCE} and ${DOSSIER} — the ledger, possibly with new claims for these findings
 3. Read ${RATCHET_SOURCE} — the Reviewer's final check
-4. Read ${STYLE_BIBLE} — voice and documentary integrity; ${PRD} section 7
+4. Read ${STYLE_BIBLE} — the contract and the five types of content; ${PRD} section 7
 
 ## Independent verification
 - A finding is closed when the proposed text does what the Reviewer's proposal asks (the information the reader
   lacked is there, the sentence now says what its source says), in its wording or in an equivalent one.
 - Presence in the evidence ledger is not evidence: for every fact the revision adds or changes, open the original
-  source the ledger cites when it is accessible to you, and check it. New BLOCKING problems follow the rule below.
-  Classify each as manuscript_error, dossier_misreading, inadequate_source, inaccessible_source or
+  source the ledger cites when it is accessible to you, and check it. New BLOCKING problems are P0 by the rule below.
+  Say where each comes from (class): manuscript_error, dossier_misreading, inadequate_source, inaccessible_source or
   contested_interpretation. Do not review the locked paragraphs. Do not modify ${CHAPTER_FILE}.
 
 $(blocking_rule)
 
 The units file lists notes_dropped: the notes the runner removes because the proposed text no longer refers to
-them. A dropped note must not take away a source or a qualification a remaining statement needs; if it does, that
-is a new blocking problem of the unit whose paragraphs lost the marker.
+them. A dropped note is a new blocking problem only if what remains becomes a P0 without it.
 ENDPROMPT
     return
   fi
@@ -1426,20 +1495,20 @@ text for the paragraphs tied to them. You judge only those proposed paragraphs: 
    rejected revision of the unit
 2. Read ${EVIDENCE} and ${DOSSIER} — the ledger, which is locked
 3. Read ${RATCHET_SOURCE} — the reader's full review
-4. Read ${STYLE_BIBLE} — voice and documentary integrity; ${PRD} section 7
+4. Read ${STYLE_BIBLE} — the contract and the five types of content; ${PRD} section 7
 
 ## Your two judgements
 - A finding is closed when the proposed text does what the reader asked, or otherwise removes the problem the
   reader describes, and keeps what the finding says to preserve. Judge as the reader would; say why in your notes.
-- The facts must not move. Compare the proposed text with the current text and the ledger, and open the original
-  sources when a sentence changed in substance. A new BLOCKING problem is: a fact lost or changed, certainty raised
-  or lowered beyond the ledger, an attribution or a responsibility moved, a claim the ledger does not carry, an
-  invented scene, thought or detail, a causal link the evidence does not support. Classify each as
-  manuscript_error, dossier_misreading, inadequate_source, inaccessible_source or contested_interpretation.
+- The essential facts must not become false. Compare the proposed text with the current text and the ledger, and open
+  the original sources when a sentence changed in substance. New BLOCKING problems are P0 by the rule below. Give each
+  its class: manuscript_error, dossier_misreading, inadequate_source, inaccessible_source or contested_interpretation.
   Do not review the locked paragraphs. Do not modify ${CHAPTER_FILE}.
+
+$(blocking_rule)
+
 The units file lists notes_dropped: the notes the runner removes because the proposed text no longer refers to
-them. A dropped note must not take away a source or a qualification a remaining statement needs; if it does, that
-is a new blocking problem of the unit whose paragraphs lost the marker.
+them. A dropped note is a new blocking problem only if what remains becomes a P0 without it.
 ENDPROMPT
     return
   fi
@@ -1461,15 +1530,14 @@ paragraphs tied to them. You judge only those proposed paragraphs: the rest of t
 Presence in the evidence ledger is not evidence. For each finding, open the original sources cited in the ledger when
 they are accessible to you and check the proposed text yourself. A finding is closed only if the proposed text
 resolves it; a source you could not check never counts as verified.
-Then look for new BLOCKING problems in the proposed text, by the rule below. Classify each as manuscript_error, dossier_misreading,
+Then look for new BLOCKING problems in the proposed text: P0 by the rule below. Give each its class: manuscript_error, dossier_misreading,
 inadequate_source, inaccessible_source or contested_interpretation. Do not review the locked paragraphs.
 Do not modify ${CHAPTER_FILE}.
 
 $(blocking_rule)
 
 The units file lists notes_dropped: the notes the runner removes because the proposed text no longer refers to
-them. A dropped note must not take away a source or a qualification a remaining statement needs; if it does, that
-is a new blocking problem of the unit whose paragraphs lost the marker.
+them. A dropped note is a new blocking problem only if what remains becomes a P0 without it.
 ENDPROMPT
 }
 
@@ -1550,36 +1618,37 @@ editor_prompt() {
    ${ADVERSARIAL} is about the earlier text. Footnotes ([^1]...) are part of the chapter: check them like the text"
   fi
   cat <<ENDPROMPT
-You are THE EDITOR — factual and editorial gate for this book project.
+You are THE EDITOR — the gate for this book project.
 You do not write prose. You check and score; the runner decides from your numbers.
 
 ## Read These Files (stateless)
-1. Read ${INSTRUCTION} — section 3, Editor: hard gates, NUF categories, normalisation, threshold
+1. Read ${INSTRUCTION} — section 3, Editor: hard gates and NUF categories
 2. Read ${VALIDATA} — the NUFs (factual and understanding are BLOCCANTE, narrative is QUALITATIVO)
 3. Read ${CHAPTER_FILE}
 4. Read ${EVIDENCE} and ${DOSSIER}
 5. Read ${ADVERSARIAL} — every BLOCKING finding on this text counts as unresolved${ratchet_line}
-6. Read ${STYLE_BIBLE} — the 15-question editorial checklist
+6. Read ${STYLE_BIBLE} — the contract and the five types of content
 7. Read ${LEDGER} — for the separate narrative-variety check
 
 ## Step 1 — Hard factual gates (independent of any score)
-Count, with quotes: unsupported material claims; fabricated quotes; invented scenes, dialogues, thoughts or
-details; material factual errors; misleading attributions; unsupported causal conclusions; unresolved BLOCKING
-adversarial findings.
 $(blocking_rule)
 
+Count only P0 problems, with quotes: unsupported_claims (an essential claim the sources contradict or that is made up);
+fabricated_quotes (words in quote marks no source attests); invented_scenes (a decisive event invented, a reconstruction
+passed off as attested, an undeclared fictional figure); factual_errors; misleading_attributions;
+unsupported_causal_conclusions; unresolved BLOCKING adversarial findings. P1-P3 problems go in your notes, not in the
+counts.
+
 ## Step 2 — NUFs
-Score each BLOCCANTE NUF 0, 0.5 or 1. QUALITATIVO NUFs get a reasoned judgement and no score.
+For each BLOCCANTE NUF say whether the reader takes it away: 1 yes, 0.5 in part, 0 not at all. Only a 0 fails the chapter;
+there is no minimum score. QUALITATIVO NUFs get a reasoned judgement and no score.
 
-## Step 3 — Editorial checklist and variety (warnings only)
-Answer the 15 questions with reasoned judgement. Compare with the ledger for repeated openings, structures,
-endings, metaphors and devices; a significant repetition needs an editorial justification, a deliberate echo is allowed.
-
-$(irony_rule)
+## Step 3 — Variety (warnings only)
+Compare with the ledger for repeated openings, structures, endings, metaphors and devices. The common voice is not a
+repetition.
 
 ## On FAIL
-Write ${FEEDBACK} with: violated gates (quotes), missing NUFs, checklist warnings, variety warnings,
-numbered repair instructions.
+Write ${FEEDBACK} with: violated gates (quotes), missing NUFs, variety warnings, numbered repair instructions.
 ENDPROMPT
 }
 
@@ -1593,8 +1662,8 @@ Failed ${MAX_RETRIES} consecutive Editor checks. Last result: ${summary}
 Feedback: ${FEEDBACK##*/}
 
 ### Action Required
-SERENA: diagnose exactly one of Architect / Researcher / Persona / Threshold.
-Factual gates and the 8.5 threshold cannot be lowered.
+SERENA: diagnose exactly one of Architect / Researcher / Persona.
+The factual gates cannot be lowered.
 ENDLOG
   warn "Circuit Breaker logged to: $ACTIVITY"
 }
@@ -1648,7 +1717,7 @@ reviewer_prompt() {
 this text and the Adversarial Reviewer re-checked every changed paragraph; the Editor passed it. Score and verify it, but do NOT modify ${CHAPTER_FILE} at all: any byte
 changed rejects the review. Put every edit you would suggest in a section titled ${AUTHOR_PROPOSALS_TITLE} in
 ${REVIEW_VERIFY}: for each, the exact quote, the proposed wording and the reason. The author decides on them.
-PASS approves the text as it is; REWRITE (factual_accuracy below its minimum) sends your factual proposals to one fix round."
+PASS approves the text as it is; REWRITE (a P0 finding) sends your P0 proposals to one fix round."
   elif [[ "$mode" == "VERIFY" ]]; then
     target="$REVIEW_VERIFY"
     mode_rules="VERIFY MODE: the current text is your own earlier rewrite, already re-checked by the Adversarial
@@ -1660,7 +1729,7 @@ Only PASS can approve; anything else leaves the chapter unapproved."
 Reviewer and the Editor, then to a verify-only review: you never approve your own rewrites."
   fi
   cat <<ENDPROMPT
-You are THE REVIEWER — senior editor for this book project. You read as the target reader of PRD.md.
+You are THE REVIEWER — developmental and senior editor for this book project. You read as the target reader of PRD.md.
 
 ${mode_rules}
 
@@ -1668,31 +1737,39 @@ ${voice}
 
 ## Read These Files (stateless)
 1. Read ${PRD} — reader, content contract (4.1), book principle (7)
-2. Read ${STYLE_BIBLE} — documentary integrity and the 15-question editorial checklist
-3. Read ${VALIDATA} — the RESEARCH_VALIDATED plan
+2. Read ${STYLE_BIBLE} — the contract, the voice, irony
+3. Read ${VALIDATA} — the RESEARCH_VALIDATED plan, with its decision on the counterfactual
 4. Read ${CHAPTER_FILE}
 5. Read ${EVIDENCE} — to check accuracy
 6. Read ${LEDGER} — what earlier chapters did
 
-## Score 6 dimensions (integers 0-10)
-narrative_structure (is the form right for this material?); language_voice (the voice stated above, without
-effects); factual_accuracy (a high total never compensates for facts); reader_alignment; concreteness_integrity
-(concrete people, objects, documents; no scene beyond the sources; gaps narrated rather than filled);
-originality_contribution (does the chapter add something the others do not?).
+## Acceptance criteria (no scores)
+Judge each one: soddisfatto, in_parte or non_soddisfatto, with a quote.
+- identita: the chapter's identity fits in one sentence, though the text never says it
+- apertura: the opening creates curiosity and enough orientation
+- protagonista: a human being, neither a symbol nor a caricature
+- arco: narrative arc, emotional progression, recurring motifs and ending hold together
+- ironia: useful and varied; nothing cut for its contemporary tone
+- contratto: dialogues and reconstructions keep the contract with the reader
+- fatti: no known essential factual error or misleading causal link left open
+- concetti: what the reader needs to understand is there, without textbook digressions
+- controfattuale: if present, tied to plausible alternatives and told with fitting uncertainty; if absent, the plan
+  gives the reason and the text does not
+- progresso: voice, rhythm and ending are not worse than in the previous version (soddisfatto if there is none)
+- note: notes and sources, if any, do not invade the story
 
 $(blocking_rule)
-So only factual_accuracy decides the verdict. The other five scores are recorded, not a gate: say in the review what
-weighs on the reader, and prefer a cut to an addition. An edit or a proposal of yours never adds a caution, a scholar's
-name or a competing version to the text.
-Rewrites are not mandatory: propose them only where the text needs them.
-Litmus test: does the reader understand the person, what belongs to the person and what to others, and how
-much we can know, without the chapter explaining it as a method?
+Only fatti and contratto can stop the chapter, and only for a P0: then they are non_soddisfatto. A P1 leaves them
+in_parte. The other criteria never block: what is in_parte or non_soddisfatto there becomes a finding for the last pass.
+${FINDING_FORMAT}
+Propose local changes only, where the text needs them; do not make the prose neutral. A choice of poetics that stays open
+goes to the author.
 
 The irony rule in the voice above binds your rewrites and your proposals too.
 
 ## Output
-Write ${target}: executive summary, scores per dimension, findings with exact quotes, answers to the
-15-question checklist, priority improvements, verdict.
+Write ${target}: a short summary, the criteria with their reasons, findings with exact quotes, what is left for the
+author, verdict.
 ENDPROMPT
 }
 
@@ -1807,8 +1884,13 @@ You are THE BOOK-LEVEL REVIEWER, light pass, for this book project.
 1. Describe what the chapter actually does, for the ledger (quote its first and last sentence).
 2. List every significant repetition of an earlier chapter (opening, temporal structure, ending, metaphor,
    device, overused construction, concept explained twice). For each, say whether it is justified editorially:
-   a deliberate echo with a reason is allowed; an unexamined repetition is not.
+   a deliberate echo with a reason is allowed; an unexamined repetition is not. The book's common voice (a present
+   narrator, irony, scenes) is not a repetition; the same shape of chapter, or the same quip, is.
 3. Note the chapter's contribution to the book.
+$(is_author_text && echo "
+This chapter is the author's own text and the book's model of voice. The other chapters in the ledger are being rewritten
+after it: where one of them already does the same thing, the change is due there, so mark it justified here and say in
+your note which chapter must change.")
 ENDPROMPT
 )
 
@@ -1833,6 +1915,11 @@ ENDPROMPT
 
 # A text the light pass blocked: one repetition fix; a block on the fixed text goes to the author.
 light_blocked_next() {
+  if is_author_text; then
+    err "Chapter ${CHAPTER} is the author's own text and the light pass found a repetition: the author decides."
+    err "See ${BOOK_REVIEW##*/}. Nothing was changed."
+    exit 2
+  fi
   if st light-fix-chain "$CHAPTER" 2>/dev/null; then
     err "Chapter ${CHAPTER}: BOOK_REVIEW_BLOCKED again after a repetition fix. See ${BOOK_REVIEW##*/}:"
     err "the author decides (edit by hand, then ./ralph.sh ${CHAPTER} adopt)."
@@ -1862,10 +1949,9 @@ You are THE BOOK-LEVEL REVIEWER, global pass, for this book project.
 3. Read the real text of these approved chapters (not only the ledger):
 ${list}
 ## Task
-Find cross-chapter repetition and overused devices: same openings, temporal structures, endings, metaphors,
-antitheses and paradoxes, recurring constructions, concepts explained twice, chapters that feel interchangeable.
-A deliberate, justified echo is allowed. Check that the book applies its method instead of narrating it, and that
-the content contract (PRD 4.1) holds. Give each chapter PASS or BLOCKING: BLOCKING demotes an approved chapter
+Find what makes the chapters feel interchangeable: same openings, temporal structures, endings, motifs, jokes, tricks,
+concepts explained twice. The common voice (a present narrator, irony, scenes) is not a repetition. A deliberate,
+justified echo is allowed. Give each chapter PASS or BLOCKING: BLOCKING demotes an approved chapter
 until it is revised and approved again.
 ENDPROMPT
 )
@@ -1930,20 +2016,15 @@ ${voice}
    opening, an ending, a device or a cadence to change) is part of your plan, as binding as the reader's review
 
 ## What the pass does
-- Tell the reader early why the chapter matters, then give the data that serve it. Not every verified fact belongs
-  in the text: keep what the reader needs to follow the story and the argument.
-- Move secondary detail (series of figures, variant readings, secondary names, scholarly attributions repeated for
-  every sentence) into footnotes, or cut it. A footnote carries only what the ledger carries.
-- Keep the person on stage: what the sources make them do, say and decide.
-- Express uncertainty with verbs and grammar, not with repeated disclaimers; never raise the certainty of a claim.
-- The ending closes the arc the opening opened; it does not open a new subject.
+- Bring the story forward: scenes, people who act, conflicts, time given where the emotion is. Not every verified fact
+  belongs in the text; what does not move the story goes, or becomes one of a few discreet notes.
+- Replace repeated disclaimers with one word of the story (dicono, si racconta, pare).
+- The ending closes the arc the opening opened, with an image, a paradox or a question, and no moral after it.
 - Titled sections, short, where they help the reader find the way.
-- Irony only as STYLE_BIBLE.md allows it: from two attested facts set side by side; never at victims or the reader;
-  none in passages on death, violence or persecution; one sentence, not a register.
 
 ## What the pass must not do
-- Change the substance, qualification, attribution or degree of certainty of any factual statement; add a fact, a
-  number or a quote the ledger does not carry; invent a scene, a dialogue, a thought, a feeling, a gesture.
+- Make an essential fact, attribution or causal link false; add a fact, a number or a quote the ledger does not carry;
+  drop an essential qualification for the sake of rhythm.
 - Undo a correction listed in ${LOCKED_FINDINGS}: where you keep that statement, keep its corrected substance (you
   may reword it or move it into a note); you may cut it only if you cut the whole statement.
 - Drop a passage the reader's review lists as one to preserve, unless you say why in your result.
@@ -1953,9 +2034,7 @@ ${voice}
 - Leave a condition of the Book-level Reviewer's notes unmet without saying why in your result.
 
 ## Footnotes
-Standard Markdown footnotes: a marker [^1] in the text, numbered 1, 2, 3... in order of first use; the definitions
-after the running text, at the end of ${CHAPTER_FILE}, one paragraph each, starting with the marker ([^1]: ...).
-A note gives the detail or the source the text leaves out (author, work, date, page where the ledger has it).
+${NOTES_FORMAT}
 
 Do not edit ${EVIDENCE}, ${DOSSIER} or any other file than ${CHAPTER_FILE}.
 ENDPROMPT
@@ -1976,64 +2055,70 @@ now rewritten it for the reader (selection, order, voice, footnotes). You check 
 5. Read ${PRD} — section 7 (causal contribution, merit, influence, responsibility are distinct)
 6. Read ${INSTRUCTION} — section 3, Adversarial Reviewer
 
-## What counts as a regression (BLOCKING)
-Compare every factual statement of the new text, footnotes included, with the approved text and the ledger:
-- a finding of ${LOCKED_FINDINGS} whose problem is back (a correction undone or blurred);
-- a statement that, text and note read together, now says more than the ledger allows, or says something else (a
-  legend told as an event, a contested figure given as settled with no note, a reconstruction turned into a scene);
-- a fact, number, quote or attribution the ledger does not carry, or a number changed;
-- an invented scene, dialogue, thought, feeling, gesture, weather or setting;
-- a causal conclusion, or a judgement of merit or responsibility, stronger than the evidence;
-- irony aimed at victims, or in a passage on death, violence or persecution, or that misstates a fact.
-
 $(blocking_rule)
 
+## What counts as a regression (BLOCKING)
+Compare the statements of the new text, footnotes included, with the approved text and the ledger. A regression is a P0
+that the approved text did not have:
+- a finding of ${LOCKED_FINDINGS} whose problem is back (a correction undone or blurred);
+- an essential fact, number, attribution or causal link that has become false;
+- an essential qualification lost, so that a legend, a hypothesis or a fictional figure now passes for a fact;
+- a decisive event or statement invented; irony at the expense of victims.
+
 A cut is not a regression: a statement removed altogether is allowed, unless its removal makes what remains
-misleading. A statement, a caution or a source moved into a footnote is judged in the footnote. Problems present word for word in the
+misleading. A caution or a source that is gone is not a regression by itself. Problems present word for word in the
 approved text were already cleared: do not raise them again. For a statement that changed, open the original source
 cited in the ledger when it is accessible to you; a source you could not check never counts as verified.
-Classify each finding as manuscript_error, dossier_misreading, inadequate_source, inaccessible_source or
+Give each finding its class: manuscript_error, dossier_misreading, inadequate_source, inaccessible_source or
 contested_interpretation.
 
 ## Output: Write ${EDITORIAL_CHECK}
-For each locked finding: kept, cut or regressed, with the sentence of the new text that keeps it. Then one finding per
+$(is_author_text && file_exists "$AUTHOR_NOTE" && echo "The new text is the author's, with the corrections of ${AUTHOR_NOTE}: read it. Say first, one line each, whether every
+correction was done and nothing else changed. Then answer each point of its section on points to check, against the ledger
+and the sources: true, false, or not verifiable, with the source. Only a real factual error among them is a P0.
+")For each locked finding: kept, cut or regressed, with the sentence of the new text that keeps it. Then one finding per
 regression, as a heading "### B-01 · claim ids · class · BLOCKING" followed by the exact quote, the paragraph ids,
-the problem and the minimum correction; ADVISORY notes after them (A-01...). Do not modify ${CHAPTER_FILE}.
+the problem and the minimum correction; ADVISORY notes after them (A-01..., P1 to P3).
+${FINDING_FORMAT} Do not modify ${CHAPTER_FILE}.
 ENDPROMPT
 }
 
-# The subtraction pass (Writer Stage 2) once more, last: author's decision, 23 December 2026. The reader's review is
-# its input and it has the last word on rhythm; after it only the facts are checked, against the text it started from.
+# The subtraction pass (Writer Stage 2) once more, last: author's decision, 23 December 2026. It is the style and final
+# edit: the reader's review and the findings that did not block are its input, and it has the last word on rhythm. After it
+# only the facts are checked, against the text it started from.
 last_cut_prompt() {
   local voice; voice=$(voice_rules)
+  local review="$REVIEW"; file_exists "$REVIEW_VERIFY" && review="$REVIEW_VERIFY"
   cat <<ENDPROMPT
-You are THE WRITER, Stage 2: the subtraction pass, for this book project, on the finished chapter.
-Your job is to remove, not to add. You have the last word on rhythm: after you only the facts are checked.
+You are THE WRITER, Stage 2, for the last time: the style and final edit of the finished chapter.
+You have the last word on rhythm: after you only the facts are checked. This is a local, conservative revision, not a
+rewrite: what works stays as it is, word for word.
 
 ${voice}
 
 ## Read These Files
-1. Read ${STYLE_BIBLE} — the pact with the reader, banned phrases, patterns to avoid
-2. Read ${READER_REVIEW} — an independent reader's review of this very text: where the reader slows down, gets lost or
-   stops. It is your brief. Answer it by cutting, shortening, merging, or moving detail into a note. Where it asks for
-   more (an explanation, a map, a distinction), first look for what to remove so that the point stands by itself;
-   write a new sentence only if the reader would otherwise misunderstand, and pay for it with a longer cut
-3. Read ${CHAPTER_FILE} — the text to cut, in place
-4. Read ${VALIDATA} — the central question, the story line and the word ceiling of the running text
-5. Read ${LOCKED_FINDINGS} — the corrections the text was cleared on: where you keep a statement, keep its substance
-6. Read ${EVIDENCE} — only to check that a shortened sentence is still true
+1. Read ${STYLE_BIBLE} — the contract with the reader, irony, editorial principles
+2. Read ${CHAPTER_FILE} — the text to revise, in place. Read it whole, as a reader, before touching it
+3. Read ${READER_REVIEW} — an independent reader's review of this very text: where the reader slows down, gets lost or
+   stops. It describes problems; the remedy is yours. Where it asks for more, first look for what is in the way
+4. Read ${ADVERSARIAL} and ${review} — the findings that did not block (P1 and P2) on sentences still in the text: repair
+   the P1 with the smallest change of words; take the P2 only if the sentence gains
+5. Read ${VALIDATA} — the arc, the motifs and the place of the counterfactual
+6. Read ${LOCKED_FINDINGS} — corrections already made: where you keep a statement, keep its substance
+7. Read ${EVIDENCE} — only to check that a changed sentence is still true
 
 ## Rules
-- Read the whole chapter as that reader would, then cut whatever makes you slow down, whether or not the review names
-  it: names, dates and titles that never come back, doubts said twice, lists, recaps of what was just told, sentences
-  about sources, transitions that announce. Whole paragraphs may go.
-- The running text must end shorter than it is now, and within the ceiling of the plan. The runner counts.
-- Keep what the review lists as not to be touched, and every dry quip. Let the irony show where a cut brings two facts
-  side by side.
-- No new fact, number, quote, name or caution. Text and note together never say more than they said before.
-- Do not reorder sections. Keep the join between paragraphs natural after a cut.
+- Cut or shorten what is redundant or predictable: a comment that explains the scene, a cadence repeated paragraph after
+  paragraph, a doubt said twice, a name or a date that never comes back, a transition that announces. No quota.
+- Keep scenes, dialogue, motifs, metaphors, the narrator's presence, what the review lists as not to be touched, and the
+  ending. Do not make the prose neutral or academic.
+- Never drop an essential qualification for the sake of rhythm: find a better sentence for it.
+- The running text must not get longer: the runner counts. No new facts, numbers or quotes, and no new cautions.
+- Do not reorder sections. Keep the join between paragraphs natural.
 - A statement that goes takes its note with it, unless the note still serves another statement. ${NOTES_FORMAT}
 - No phrases about the research process, no claim ids.
+- In your result, field outcomes: one line per finding you met (its id: accettato, respinto with the reason, or
+  autore when it is a choice of poetics).
 
 Do not edit any file other than ${CHAPTER_FILE}.
 ENDPROMPT
@@ -2099,8 +2184,8 @@ ${voice}
   unblock: where it prefers one of the Reviewer's proposals, apply that proposal. Every other paragraph stays
   exactly as it is, byte for byte. The note's optional suggestions may be applied only inside the same paragraphs.
 - Do not create a new echo of another chapter: the ledger records their openings, structures and endings.
-- Change no fact, qualification, attribution or degree of certainty; add no fact, number or quote the ledger does
-  not carry; undo no correction listed in ${LOCKED_FINDINGS}; invent no scene, thought, feeling or gesture.
+- Make no fact false; add no fact, number or quote the ledger does not carry; undo no correction listed in
+  ${LOCKED_FINDINGS}.
 - No phrases about the research process; no claim ids. Keep the footnotes numbered in order of first use.
 
 Do not edit any file other than ${CHAPTER_FILE}.
@@ -2119,8 +2204,54 @@ run_light_fix() {
   run_book_light
 }
 
+# The corrections the author asked for on the author's own text: only the paragraphs named in the note may change.
+author_corrections_prompt() {
+  cat <<ENDPROMPT
+You are a careful copy editor applying the author's corrections to the author's own chapter. You do not improve, smooth or
+shorten anything. Every word the author did not ask to change stays.
+
+## Read These Files
+1. Read ${AUTHOR_NOTE} — the corrections, paragraph by paragraph, and what the author wants about the notes
+2. Read ${CHAPTER_FILE} — the text, to edit in place with the Edit tool; ${PARAGRAPHS} gives its paragraph numbers
+3. Read ${ADVERSARIAL} — the fact check of this text, with the sources it opened
+4. Read ${EVIDENCE} and ${DOSSIER} — for a fact a correction needs, and for the notes
+5. Read ${STYLE_BIBLE} — the voice a new sentence must have
+
+## Rules
+- For each correction make the smallest change of words that does exactly what it asks, in the author's voice: plain,
+  dry, concrete. A new sentence must sound as if it had always been there, and say only what the ledger or a source the
+  fact check opened supports.
+- Do not repair anything else, even if the fact check proposes it: list it in your result, field left_for_author.
+- Notes: only what the author's note asks. They carry only what the ledger or a source the fact check opened supports, in
+  one or two plain sentences each. ${NOTES_FORMAT}
+
+Do not edit any file other than ${CHAPTER_FILE}.
+ENDPROMPT
+}
+
+run_author_corrections() {
+  divider "🖊️  AUTHOR'S CORRECTIONS — Chapter ${CHAPTER}"
+  if ! $DRY_RUN && ! is_author_text; then
+    err "Corrections apply only to the author's own text (./ralph.sh ${CHAPTER} adopt --author)."
+    exit 1
+  fi
+  if $DRY_RUN || [[ "$(st text-origin "$CHAPTER")" == "author" ]]; then
+    require_ready editorial
+    local rc=0
+    run_tracked "$CHAPTER" editorial writer1 "$(author_corrections_prompt)" || rc=$?
+    expect_ok "$rc" "Author's corrections"
+  else
+    ok "The author's corrections are already in the text: continuing with its checks."
+  fi
+  run_editorial_check
+}
+
 run_editorial_pass() {
   divider "✍️  EDITORIAL PASS — Chapter ${CHAPTER}"
+  if is_author_text; then
+    err "Chapter ${CHAPTER} is the author's own text: no editorial pass rewrites it (./ralph.sh ${CHAPTER} corrections)."
+    exit 1
+  fi
   if ! $DRY_RUN && st light-blocked "$CHAPTER" 2>/dev/null; then
     run_light_fix
     return 0
@@ -2331,7 +2462,9 @@ run_full_pipeline() {
   fi
   run_architect
   RATCHET_FOLLOWS=true
-  if ! $DRY_RUN && [[ "$(st route "$CHAPTER")" == "ratchet" ]]; then
+  if is_author_text; then
+    ok "Chapter ${CHAPTER} is the author's own text: no writing phase runs, only its checks."
+  elif ! $DRY_RUN && [[ "$(st route "$CHAPTER")" == "ratchet" ]]; then
     # A BLOCKING review of this text, an open ratchet, or a text the ratchet produced: the
     # writing chain is not run again; only the paragraphs of the blocking findings change.
     run_ratchet
@@ -2385,7 +2518,9 @@ case "$PHASE" in
   book_review) run_book_review ;;
   review_all)  run_review_all ;;
   status)      show_status ;;
-  adopt)       st adopt "$CHAPTER" && show_status ;;
+  corrections) run_author_corrections ;;
+  adopt)       if $AUTHOR_TEXT; then st adopt "$CHAPTER" --author; else st adopt "$CHAPTER"; fi && show_status ;;
+  author_ok)   st author-ok "$CHAPTER" ;;
   pilot_status) st pilot-status ;;
   *)
     err "Unknown phase: ${PHASE}"

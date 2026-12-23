@@ -27,9 +27,7 @@ ANSI = re.compile(r"\x1b\[[0-9;]*m")
 sys.path.insert(0, str(BOOK_SRC))
 import ralph_state as rs  # noqa: E402
 
-GOOD_SCORES_44 = {"narrative_structure": 7, "language_voice": 7, "factual_accuracy": 9,
-                  "reader_alignment": 7, "concreteness_integrity": 7, "originality_contribution": 7}
-LOW_ACCURACY = dict(GOOD_SCORES_44, factual_accuracy=8)
+BAD_FACTS = {"fatti": "non_soddisfatto"}
 
 
 class Pipeline(unittest.TestCase):
@@ -89,11 +87,75 @@ class Pipeline(unittest.TestCase):
     def file(self, name):
         return self.dir / name
 
+    # ── the author's own text, and the author's reading ─────────────────────
+    AUTHOR = "Prima scena del capitolo.\n\nSeconda scena, da correggere.\n\nUltima riga.\n"
+
+    def author_text(self):
+        self.approve()
+        self.file("chapter_1.md").write_text(self.AUTHOR)
+        p = self.ralph("1", "adopt", "--author")
+        self.assertEqual(p.returncode, 0, p.out)
+
+    def test_only_the_named_paragraphs_of_the_authors_text_may_change(self):
+        self.author_text()
+        self.file("author_corrections_1.md").write_text("# Correzioni\n\n- **P02**: la scena.\n")
+        p = self.ralph("1", "corrections")
+        self.assertNotEqual(p.returncode, 0)
+        self.assertIn("the fact checker reads the author's text before the corrections", p.out)
+        self.assertEqual(self.ralph("1", "adversarial").returncode, 0)
+        fixed = self.AUTHOR.replace("da correggere", "corretta")
+        self.set_scenario({"editorial": [
+            {"editorial": fixed.replace("Ultima riga.", "Ultima riga, limata.")},
+            {"editorial": fixed.replace("Ultima riga.", "Ultima riga.[^1]") + "\n[^1]: Dal registro.\n"}],
+            "reader": {"gravity": ["alta"]}})
+        p = self.ralph("1", "corrections")
+        self.assertNotEqual(p.returncode, 0, p.out)
+        self.assertIn("changed too: P03", p.out)
+        self.assertEqual(self.file("chapter_1.md").read_text(), self.AUTHOR, "the author's text is restored")
+        p = self.ralph("1", "corrections")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertEqual(self.manifest()["phases"]["editorial"]["details"]["changed"], ["P02"])
+        writers = len(self.calls("writer1"))
+        p = self.approve()
+        self.assertEqual(len(self.calls("writer1")), writers, "no writing phase touches the author's text")
+        self.assertEqual(self.manifest()["lineage"][-1]["by"], "corrections", "the reader opens no last pass")
+        self.assertEqual(len(self.calls("reader")), 1 + 1, "one reading of the new text, as a measure")
+        self.assertEqual(len(self.calls("reader_rescore")), 0)
+        p = self.ralph("1", "editorial")
+        self.assertIn("is the author's own text", p.out)
+        self.assertNotEqual(p.returncode, 0)
+
+    def test_the_authors_text_goes_to_the_author_when_a_repetition_is_found(self):
+        self.author_text()
+        rep = [{"kind": "opening", "other_chapter": "6", "justified": False}]
+        self.set_scenario({"book_light": {"result": {"verdict": "BLOCKING", "repetitions": rep}}})
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 2, p.out)
+        self.assertIn("the author decides", p.out)
+        self.assertEqual(self.file("chapter_1.md").read_text(), self.AUTHOR)
+
+    def test_a_delicate_chapter_waits_for_the_authors_reading(self):
+        p = self.ralph("13")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertEqual(self.state("13"), "AWAITING_AUTHOR")
+        self.assertIn("STRICTER GATE FOR THIS CHAPTER", self.calls("writer1", "13")[0]["prompt"])
+        self.assertIn("STRICTER GATE FOR THIS CHAPTER", self.calls("adversarial", "13")[0]["prompt"])
+        self.assertIn("chapter_13.md is AWAITING_AUTHOR, not APPROVED", rs.Book(self.dir).release_problems())
+        self.assertEqual(self.ralph("13", "author_ok").returncode, 0)
+        self.assertEqual(self.state("13"), "APPROVED")
+        self.file("chapter_13.md").write_text("Un altro testo.\n")
+        self.assertNotEqual(self.state("13"), "APPROVED", "the reading counts for that text only")
+
+    def test_author_ok_needs_every_gate(self):
+        p = self.ralph("13", "author_ok")
+        self.assertNotEqual(p.returncode, 0)
+        self.assertIn("has not passed every gate yet", p.out)
+
     # ── happy path and idempotence ─────────────────────────────────────────
     def test_full_pipeline_approves_and_reruns_nothing(self):
         self.approve()
-        for phase in ("writer1", "writer2", "editor", "reviewer"):
-            self.assertIn("IRONY THE READER MAY MISS", self.calls(phase)[0]["prompt"], phase)
+        for phase in ("writer1", "writer2", "reviewer"):
+            self.assertIn("one short dry quip that makes it explicit is welcome", self.calls(phase)[0]["prompt"], phase)
         self.assertIn("<!-- ralph:ledger:chapter_1 -->", self.file("NARRATIVE_LEDGER.md").read_text())
         self.assertIn("<!-- ralph:index:chapter_1 -->", self.file("chapter_index.md").read_text())
         p = self.ralph("1")
@@ -165,8 +227,13 @@ class Pipeline(unittest.TestCase):
             self.assertNotEqual(rs.sha_file(a), rs.sha_file(b), (x, y))
 
     # ── P0.2 Editor verdict ────────────────────────────────────────────────
-    def test_editor_pass_with_low_score_rejected(self):
-        self.set_scenario({"editor": {"nuf_scores": [0.5, 0.5, 0.5, 0.5, 0.5], "result": {"verdict": "PASS"}}})
+    def test_editor_has_no_minimum_score(self):
+        # Author's direction, 23 December 2026: acceptance criteria, not a minimum score.
+        self.set_scenario({"editor": {"nuf_scores": [0.5]}})
+        self.approve()
+
+    def test_editor_pass_with_a_missed_need_rejected(self):
+        self.set_scenario({"editor": {"nuf_scores": [1, 0, 1, 1, 1], "result": {"verdict": "PASS"}}})
         p = self.ralph("1")
         self.assertNotEqual(p.returncode, 0)
         self.assertIn("contradictory verdict PASS", p.out)
@@ -193,7 +260,7 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(self.state("1"), "EDITED")
 
     def test_editor_fail_rewrites_then_passes(self):
-        self.set_scenario({"editor": [{"nuf_scores": [0.5], "result": {"verdict": "FAIL"}}, {}]})
+        self.set_scenario({"editor": [{"nuf_scores": [0], "result": {"verdict": "FAIL"}}, {}]})
         self.approve()
         self.assertEqual(len(self.calls("writer1")), 2)
         self.assertIn("feedback_chapter_1.md", self.calls("writer1")[1]["prompt"])
@@ -250,7 +317,7 @@ class Pipeline(unittest.TestCase):
 
     def test_reviewer_rewrite_triggers_factual_validation_then_verify(self):
         self.set_scenario({"reviewer": {"modify_chapter": "Capitolo 1. Testo corretto dal Reviewer.\n",
-                                        "result": {"verdict": "PASS", "scores": GOOD_SCORES_44}}})
+                                        "result": {"verdict": "PASS", "criteria": {}}}})
         self.approve()
         self.assertEqual(len(self.calls("adversarial")), 2)
         self.assertEqual(len(self.calls("editor")), 2)
@@ -260,7 +327,7 @@ class Pipeline(unittest.TestCase):
     def test_verify_with_a_factual_error_is_not_approved(self):
         self.set_scenario({
             "reviewer": {"modify_chapter": "Capitolo 1. Testo corretto dal Reviewer.\n"},
-            "reviewer_verify": {"result": {"verdict": "REWRITE", "scores": LOW_ACCURACY},
+            "reviewer_verify": {"result": {"verdict": "REWRITE", "criteria": BAD_FACTS},
                                 "files": {"rewrite_plan_chapter_1.md": "# Piano\n"}}})
         p = self.ralph("1")
         self.assertEqual(p.returncode, 2, p.out)
@@ -269,39 +336,37 @@ class Pipeline(unittest.TestCase):
 
     def test_reviewer_blocks_only_for_facts(self):
         # Author's decision, 23 December 2026: a low reading score is recorded, it does not stop the text.
-        low = {"narrative_structure": 5, "language_voice": 6, "factual_accuracy": 9,
-               "reader_alignment": 4, "concreteness_integrity": 6, "originality_contribution": 5}
-        self.set_scenario({"reviewer": {"result": {"verdict": "PASS", "scores": low}}})
+        low = {"arco": "non_soddisfatto", "ironia": "in_parte", "fatti": "in_parte"}
+        self.set_scenario({"reviewer": {"result": {"verdict": "PASS", "criteria": low}}})
         self.approve()
         d = self.manifest()["phases"]["reviewer"]["details"]
-        self.assertIn("reader_alignment", d["below"])
-        self.assertIn("low, not blocking", d["summary"])
+        self.assertEqual(d["criteria"]["arco"], "non_soddisfatto")
+        self.assertIn("8/11 criteria met; for the last pass: arco, ironia, fatti", d["summary"])
         for phase in ("adversarial", "editor", "reviewer"):
             self.assertIn("WHAT MAY BLOCK", self.calls(phase)[0]["prompt"], phase)
         for phase in ("architect2", "writer1", "writer2"):
-            self.assertIn("PACT WITH THE READER", self.calls(phase)[0]["prompt"], phase)
+            self.assertIn("CONTRACT WITH THE READER", self.calls(phase)[0]["prompt"], phase)
 
     def test_verify_that_changes_text_is_rejected(self):
         self.set_scenario({
             "reviewer": {"modify_chapter": "Capitolo 1. Testo corretto dal Reviewer.\n",
-                         "result": {"verdict": "PASS", "scores": GOOD_SCORES_44}},
+                         "result": {"verdict": "PASS", "criteria": {}}},
             "reviewer_verify": {"modify_chapter": "Capitolo 1. Altra riscrittura.\n"}})
         p = self.ralph("1")
         self.assertNotEqual(p.returncode, 0)
         self.assertIn("modified in VERIFY mode", p.out)
         self.assertNotIn(self.state("1"), ("REVIEWED", "APPROVED"))
 
-    def test_reviewer_pass_below_accuracy_minimum_rejected(self):
-        scores = dict(GOOD_SCORES_44, narrative_structure=10, language_voice=10, factual_accuracy=8)
-        self.set_scenario({"reviewer": {"result": {"verdict": "PASS", "scores": scores}}})
+    def test_reviewer_pass_with_a_factual_error_rejected(self):
+        self.set_scenario({"reviewer": {"result": {"verdict": "PASS", "criteria": BAD_FACTS}}})
         p = self.ralph("1")
         self.assertNotEqual(p.returncode, 0)
-        self.assertIn("implies REWRITE", p.out)
+        self.assertIn("the criteria imply REWRITE (fatti not met)", p.out)
         self.assertEqual(self.state("1"), "FACT_CHECKED")
 
     # ── P0.5 isolation ─────────────────────────────────────────────────────
     def test_two_chapters_concurrently_have_isolated_feedback(self):
-        self.set_scenario({"editor": {"sleep": 0.5, "nuf_scores": [0.5], "result": {"verdict": "FAIL"}}})
+        self.set_scenario({"editor": {"sleep": 0.5, "nuf_scores": [0], "result": {"verdict": "FAIL"}}})
         procs = [self.popen(ch, RALPH_MAX_RETRIES=1) for ch in ("1", "6")]
         outs = [p.communicate(timeout=300)[0] for p in procs]
         for p, out in zip(procs, outs):
@@ -347,10 +412,10 @@ class Pipeline(unittest.TestCase):
              "Un paragrafo che la revisione avversaria non contesta e che resta com'è.\n\n"
              "L'ultimo paragrafo parla della memoria, con un errore da correggere.\n")
     FINDINGS = [
-        {"id": "B-01", "class": "dossier_misreading", "claim_ids": ["C01"], "paragraphs": ["P01"],
+        {"id": "B-01", "kind": "FACT", "severity": "P0", "class": "dossier_misreading", "claim_ids": ["C01"], "paragraphs": ["P01"],
          "quote": "la pressione dell'apparato era di circa 175 atmosfere", "problem": "la fonte dice 200",
          "fix": "scrivere 200"},
-        {"id": "B-02", "class": "manuscript_error", "claim_ids": ["C02"], "paragraphs": ["P04"],
+        {"id": "B-02", "kind": "FACT", "severity": "P0", "class": "manuscript_error", "claim_ids": ["C02"], "paragraphs": ["P04"],
          "quote": "L'ultimo paragrafo parla della memoria", "problem": "errore nel testo", "fix": "correggere"}]
 
     def blocking_review(self, **over):
@@ -363,6 +428,27 @@ class Pipeline(unittest.TestCase):
                 "ratchet_research": {"files": {"evidence": corrected}}}
         scen.update(over)
         self.set_scenario(scen)
+
+    def test_only_a_p0_finding_blocks(self):
+        lesser = [dict(self.FINDINGS[0], severity="P1", kind="CAUSALITY"), self.FINDINGS[1]]
+        self.blocking_review(adversarial=[{"result": {"verdict": "BLOCKING", "blocking": 2}, "findings": lesser},
+                                          {"result": {"advisory": 3}}])
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 1, p.out)
+        self.assertIn("a blocking finding needs severity P0", p.out)
+        self.assertNotEqual(self.state("1"), "FACT_CHECKED")
+        self.approve()
+        self.assertEqual(self.calls("ratchet_revise"), [], "P1-P3 findings do not open the ratchet")
+
+    def test_the_plan_must_decide_on_the_counterfactual(self):
+        plan = self.file("chapter_1_struttura.md").read_text().replace("SCAFFOLDED", "RESEARCH_VALIDATED") + "\nC01\n"
+        self.set_scenario({"architect2": [{"files": {"validata": plan}},
+                                          {"files": {"validata": plan + "\n**Controfattuale:** DOMANDA BREVE — prima della tomba.\n"}}]})
+        p = self.ralph("1")
+        self.assertEqual(p.returncode, 1, p.out)
+        self.assertIn("INTEGRARE | DOMANDA BREVE | OMETTERE", p.out)
+        self.approve()
+        self.assertEqual(self.manifest()["phases"]["architect2"]["details"]["counterfactual"], "DOMANDA BREVE")
 
     def paragraphs(self):
         return rs.split_blocks(self.file("chapter_1.md").read_text())
@@ -518,8 +604,8 @@ class Pipeline(unittest.TestCase):
 
     def test_reviewer_corrections_on_a_locked_text_go_to_the_author(self):
         self.blocking_review(reviewer_verify=[
-            {"result": {"verdict": "REWRITE", "scores": LOW_ACCURACY}, "proposals": False},
-            {"result": {"verdict": "REWRITE", "scores": LOW_ACCURACY}}])
+            {"result": {"verdict": "REWRITE", "criteria": BAD_FACTS}, "proposals": False},
+            {"result": {"verdict": "REWRITE", "criteria": BAD_FACTS}}])
         p = self.ralph("1")
         self.assertEqual(p.returncode, 1, p.out)
         self.assertIn("needs the section 'Proposte per l'autore'", p.out)
@@ -671,7 +757,7 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(ph["reader_rescore"]["details"]["scores"]["complessivo"], 8)
         cut = self.calls("editorial")
         self.assertEqual(len(cut), 1)
-        self.assertIn("the subtraction pass", cut[0]["prompt"])
+        self.assertIn("the style and final edit", cut[0]["prompt"])
         self.assertIn("last word on rhythm", cut[0]["prompt"])
         self.assertEqual(self.file("reader_review_1.md").read_text(), self.file("reader_check_1.md").read_text())
         self.assertEqual(self.calls("findings_extract"), [], "the reader's findings are the cut's brief, not a ratchet round")
@@ -691,12 +777,12 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(p.returncode, 0, p.out)
         self.assertEqual({x: len(self.calls(x)) for x in counts}, counts, "nothing reruns")
 
-    def test_a_last_cut_that_does_not_shorten_the_text_is_rejected(self):
+    def test_a_last_pass_that_lengthens_the_text_is_rejected(self):
         self.set_scenario({"writer1": {"files": {"draft": self.DRAFT}}, "reader": self.READER,
                            "editorial": [{"editorial": self.DRAFT + "\nUna cautela in più.\n"}, {}]})
         p = self.ralph("1")
         self.assertEqual(p.returncode, 1, p.out)
-        self.assertIn("must leave a shorter text", p.out)
+        self.assertIn("must not lengthen the text", p.out)
         self.assertEqual(self.file("chapter_1.md").read_text(), self.DRAFT)
         self.assertEqual(self.state("1"), "APPROVED")
         self.approve()
@@ -709,7 +795,7 @@ class Pipeline(unittest.TestCase):
         self.approve()
         self.assertEqual(self.ratchet()["review"], "editorial_check")
         self.assertEqual([x["by"] for x in self.manifest()["lineage"]][-2:], ["cut", "ratchet"])
-        self.assertIn("a missing caution", self.calls("ratchet_revise")[0]["prompt"])
+        self.assertIn("not the most cautious", self.calls("ratchet_revise")[0]["prompt"])
         self.assertEqual(len(self.calls("editor")), 1, "no gate but the factual one after the cut")
         self.assertEqual(len(self.calls("reader_rescore")), 1)
 
@@ -781,7 +867,7 @@ class Pipeline(unittest.TestCase):
 
     def test_editorial_pass_on_a_cleared_text_the_editor_failed(self):
         # Chapter 1 of the pilot: the ratchet cleared the facts, the Editor failed the reading.
-        self.blocking_review(editor=[{"nuf_scores": [0.5], "result": {"verdict": "FAIL"}}, {}],
+        self.blocking_review(editor=[{"nuf_scores": [0], "result": {"verdict": "FAIL"}}, {}],
                              reader={"gravity": ["alta", "media"]})
         p = self.ralph("1")
         self.assertEqual(p.returncode, 2, p.out)
@@ -796,9 +882,7 @@ class Pipeline(unittest.TestCase):
     def test_a_rewrite_verdict_on_a_cleared_text_goes_to_the_author(self):
         # Chapter 3: the Reviewer found accuracy below 9 on a text the ratchet cleared; after the fix
         # round it still does, so the author decides.
-        low = {"narrative_structure": 8, "language_voice": 8, "factual_accuracy": 8,
-               "reader_alignment": 7, "concreteness_integrity": 8, "originality_contribution": 9}
-        self.blocking_review(reviewer_verify={"result": {"verdict": "REWRITE", "scores": low},
+        self.blocking_review(reviewer_verify={"result": {"verdict": "REWRITE", "criteria": BAD_FACTS},
                                               "files": {"rewrite_plan_chapter_1.md": "# Piano\n- F1: cifra.\n"}})
         p = self.ralph("1")
         self.assertEqual(p.returncode, 2, p.out)
@@ -810,7 +894,7 @@ class Pipeline(unittest.TestCase):
     # ── automatic fix round after the final check (author's decision, 12 December 2026) ──
     def test_a_failed_final_check_takes_one_automatic_fix_round(self):
         # The final check found a factual error on a locked text.
-        self.blocking_review(reviewer_verify=[{"result": {"verdict": "REWRITE", "scores": LOW_ACCURACY}}, {}])
+        self.blocking_review(reviewer_verify=[{"result": {"verdict": "REWRITE", "criteria": BAD_FACTS}}, {}])
         p = self.approve()
         self.assertIn("one automatic fix round", p.out)
         r = self.ratchet()
@@ -835,7 +919,7 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(len(self.calls("reviewer_verify")), n, "nothing reruns")
 
     def test_a_second_final_check_failure_goes_to_the_author(self):
-        fail = {"result": {"verdict": "REWRITE", "scores": LOW_ACCURACY}}
+        fail = {"result": {"verdict": "REWRITE", "criteria": BAD_FACTS}}
         self.blocking_review(reviewer_verify=[fail, fail])
         p = self.ralph("1")
         self.assertEqual(p.returncode, 2, p.out)
@@ -850,7 +934,7 @@ class Pipeline(unittest.TestCase):
         self.assertEqual({ph: len(self.calls(ph)) for ph in n}, n, "no second fix round, no new check")
 
     def test_a_fix_round_after_the_reader_round_keeps_the_round(self):
-        fail = {"result": {"verdict": "REWRITE", "scores": LOW_ACCURACY}}
+        fail = {"result": {"verdict": "REWRITE", "criteria": BAD_FACTS}}
         self.old_reader_round(reviewer_verify=[fail, {}])
         p = self.approve()
         self.assertEqual(len(self.calls("reader")), 1, "no new reader review after the fix")
@@ -1034,8 +1118,10 @@ class Pipeline(unittest.TestCase):
         p = self.ralph("2", "researcher")
         self.assertNotEqual(p.returncode, 0)
         self.assertIn("pilot", p.out)
-        for ch in rs.PILOT_CHAPTERS:
+        for ch in ("1", "6"):
             self.approve(ch)
+        self.assertEqual(self.ralph("13").returncode, 0)
+        self.assertEqual(self.ralph("13", "author_ok").returncode, 0)
         self.assertNotEqual(self.ralph("2", "researcher").returncode, 0, "approval alone does not authorise")
         hashes = self.ralph("pilot_status").out
         lines = [l for l in hashes.splitlines() if l.startswith("- chapter_")]

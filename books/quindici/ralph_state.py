@@ -39,9 +39,19 @@ was met.
 - The subtraction pass has the last word on rhythm (author's decision, 23
   December 2026): on an APPROVED text the independent reader reviewed, it runs
   once more with that review as its input (the editorial phase in mode "cut")
-  and must leave a shorter text. Only the regression check follows; the cut
+  and must not lengthen the text. Only the regression check follows; the cut
   text keeps the approval once the check, or the ratchet on its findings, is
-  clear. The Reviewer's verdict depends on factual accuracy alone.
+  clear.
+- Only a P0 finding blocks: a substantial falsehood or a serious breach of the
+  contract with the reader (STYLE_BIBLE.md). There are no minimum scores: the
+  Editor fails a chapter on a violated gate or a blocking NUF at 0, the
+  Reviewer on the acceptance criteria "fatti" and "contratto".
+- A text the author wrote or revised (adopt --author) is locked for every
+  phase: only the paragraphs named in author_corrections_N.md may change (the
+  editorial phase in mode "author"), the reader's review is a measure and
+  opens no last pass, a repetition goes to the author.
+- Chapters 3, 4, 13 and 14 stay AWAITING_AUTHOR after every gate until
+  author-ok records that the author read that very text.
 
 Requires Python 3.9+ and PyYAML. Standard library otherwise.
 """
@@ -65,6 +75,8 @@ except ImportError:  # pragma: no cover - reported at runtime
 
 SCHEMA_VERSION = 1
 PILOT_CHAPTERS = ("1", "6", "13")
+# Jesus, Muhammad, Haber, Hitler: the author reads the text before it counts as approved (23 December 2026).
+AUTHOR_READS = ("3", "4", "13", "14")
 RELEASE_ORDER = ["prefazione"] + [str(n) for n in range(17)]
 CHAPTER_ID_RE = re.compile(r"^(prefazione|[0-9]{1,2})$")
 CLAIM_ID_RE = re.compile(r"^C[0-9]{2,}$")
@@ -98,7 +110,6 @@ READER_SCORES = (("incipit", r"incipit"), ("struttura", r"struttura"), ("densita
 # left open is reported as residual (the facts were re-checked on every accepted unit).
 READER_MAX_ITERATIONS = 3
 
-EDITOR_THRESHOLD = 8.5
 EDITOR_GATES = (
     "unsupported_claims",
     "fabricated_quotes",
@@ -108,14 +119,16 @@ EDITOR_GATES = (
     "unsupported_causal_conclusions",
     "unresolved_adversarial_blocking",
 )
-REVIEW_DIMENSIONS = {  # name -> minimum
-    "narrative_structure": 7,
-    "language_voice": 7,
-    "factual_accuracy": 9,
-    "reader_alignment": 7,
-    "concreteness_integrity": 7,
-    "originality_contribution": 7,
-}
+# Acceptance criteria in place of minimum scores (author's direction, 23 December 2026). Only the two
+# that a P0 finding violates can stop a chapter; the others become findings for the last pass.
+REVIEW_CRITERIA = ("identita", "apertura", "protagonista", "arco", "ironia", "contratto", "fatti", "concetti",
+                   "controfattuale", "progresso", "note")
+CRITERION_VALUES = ("soddisfatto", "in_parte", "non_soddisfatto")
+BLOCKING_CRITERIA = ("fatti", "contratto")
+# Findings protocol: what a finding is about and how much it weighs. Only P0 blocks.
+FINDING_KINDS = ("FACT", "CAUSALITY", "TRADITION", "COUNTERFACTUAL", "VOICE", "RHYTHM", "STRUCTURE", "COPY")
+BLOCKING_SEVERITY = "P0"
+COUNTERFACTUAL_RE = re.compile(r"^\W*Controfattuale:?\**:?\s*\**\s*(INTEGRARE|DOMANDA BREVE|OMETTERE)\b\W*\w", re.M)
 ADVERSARIAL_CLASSES = (
     "manuscript_error",
     "dossier_misreading",
@@ -272,6 +285,7 @@ class Book:
             "reader_score": r / f"reader_score_{ch}.md",
             "locked_findings": d / "locked_findings.json",
             "approved_text": d / "approved_text.md",
+            "author_corrections": self.root / f"author_corrections_{ch}.md",
         }
 
     def result_path(self, ch: str, phase: str) -> Path:
@@ -349,6 +363,8 @@ class Book:
     def upstream_ok(self, ch: str, up, cond: str, m: dict) -> tuple[bool, str]:
         names = up if isinstance(up, tuple) else (up,)
         reasons = []
+        if cond == "produced" and self.author_text(ch, m):
+            return True, ""
         for name in names:
             if cond == "produced":
                 fn = self.ratchet_produced if name == "ratchet" else self.phase_passed
@@ -401,6 +417,34 @@ class Book:
                 return False, f"{self.paths(ch)[key].name} changed after the ratchet"
         return True, "cleared"
 
+    def author_text(self, ch: str, m: dict | None = None) -> bool:
+        """The current text is the author's own (adopt --author), or descends from it only through the
+        corrections the author asked for and the targeted revision of a P0 finding."""
+        m = m if m is not None else self.load_manifest(ch)
+        lin = m.get("lineage") or []
+        idx = [i for i, x in enumerate(lin) if x["by"] == "author"]
+        if not idx or lin[-1]["sha"] != self.artifact_hash(ch, "chapter"):
+            return False
+        return all(b in ("corrections", "ratchet") for b in self._lineage_since(ch, m, idx[-1]))
+
+    def author_read(self, ch: str, m: dict | None = None) -> bool:
+        """The author has read this very text: recorded by author-ok, or in PILOT_REVIEW.md."""
+        m = m if m is not None else self.load_manifest(ch)
+        cur = self.artifact_hash(ch, "chapter")
+        if (m.get("author_ok") or {}).get("sha") == cur:
+            return True
+        p = self.root / "PILOT_REVIEW.md"
+        return p.is_file() and f"- chapter_{ch}.md: {cur}" in p.read_text(encoding="utf-8")
+
+    def author_ok(self, ch: str) -> str:
+        """Record the author's reading. Run only on the author's word."""
+        if self.gates_state(ch) != "APPROVED":
+            raise StateError(f"chapter {ch} has not passed every gate yet ({self.gates_state(ch)})")
+        m = self.load_manifest(ch)
+        m["author_ok"] = {"sha": self.artifact_hash(ch, "chapter"), "at": now_iso()}
+        self.save_manifest(ch, m)
+        return self.chapter_state(ch)
+
     def cut_text(self, ch: str, m: dict | None = None) -> bool:
         """The current text is the last subtraction pass's, or that text after the targeted revision of
         the regressions its check found."""
@@ -426,6 +470,7 @@ class Book:
                 return False, why
         for spec in PHASES[phase]["inputs"]:
             if phase == "editorial" and spec == "reader_review?" and not self.light_blocked(ch, m) \
+                    and not self.author_text(ch, m) \
                     and not self.phase_fresh(ch, "reader", m)[0] and self.artifact_hash(ch, "reader_review") == "absent":
                 # A full pass starts from a reader's review (the begin hook copies the one of this text);
                 # a repetition fix needs none.
@@ -436,13 +481,20 @@ class Book:
             st = struttura_state(self.paths(ch)["validata"])
             if st != "RESEARCH_VALIDATED":
                 return False, f"validated struttura is {st}"
-        if phase == "editorial":
-            state = self.chapter_state(ch)
+        if phase == "editorial" and self.author_text(ch, m):
+            if self.text_origin(ch) != "author":
+                return False, "the author's corrections were already applied to this text"
+            if not self.phase_passed(ch, "adversarial", m)[0]:
+                return False, "the fact checker reads the author's text before the corrections (./ralph.sh N adversarial)"
+            if self.artifact_hash(ch, "author_corrections") == "absent":
+                return False, f"missing input {self.paths(ch)['author_corrections'].name}"
+        elif phase == "editorial":
+            state = self.gates_state(ch)
             if state != "APPROVED" and not self.ratchet_produced(ch, m=m)[0] and not self.light_blocked(ch, m):
                 return False, ("the editorial pass starts from an APPROVED text, from one the ratchet cleared, or "
                                f"from one the light pass blocked (chapter is {state})")
         if phase in ("reader", "reader_rescore"):
-            state = self.chapter_state(ch)
+            state = self.gates_state(ch)
             if state != "APPROVED" and not (phase == "reader" and (self.ratchet_produced(ch, m=m)[0]
                                                                    or self.light_blocked(ch, m))):
                 return False, f"the reader reads an APPROVED text (chapter is {state})"
@@ -516,7 +568,7 @@ class Book:
         cur = self.artifact_hash(ch, "chapter")
         if lin and lin[-1]["by"] == "reviewer" and lin[-1]["sha"] == cur:
             return "VERIFY"
-        if self.ratchet_cleared(ch, m):
+        if self.ratchet_cleared(ch, m) or self.author_text(ch, m):
             return "VERIFY"
         return "EDIT"
 
@@ -532,6 +584,11 @@ class Book:
 
     # ── derived state ──────────────────────────────────────────────────────
     def chapter_state(self, ch: str) -> str:
+        state = self.gates_state(ch)
+        return "AWAITING_AUTHOR" if state == "APPROVED" and ch in AUTHOR_READS and not self.author_read(ch) else state
+
+    def gates_state(self, ch: str) -> str:
+        """The state the gates alone give, before the author's reading where it is required."""
         m = self.load_manifest(ch)
         passed = lambda p: self.phase_passed(ch, p, m)[0]  # noqa: E731
         if passed("book_light") or self.cut_cleared(ch, m):
@@ -567,7 +624,7 @@ class Book:
             raise StateError(f"unknown phase {phase}")
         if not force:
             self.check_overwrite(ch, phase)
-        if mode == "cut" and not (self.phase_fresh(ch, "reader")[0] and self.chapter_state(ch) == "APPROVED"):
+        if mode == "cut" and not (self.phase_fresh(ch, "reader")[0] and self.gates_state(ch) == "APPROVED"):
             raise StateError("the last subtraction pass needs an APPROVED text the independent reader has reviewed")
         extra = self._begin_hook(ch, phase)
         if mode == "cut":
@@ -782,7 +839,12 @@ class Book:
             raise StateError("claim ids cited by the Architect are not in the evidence ledger: " + ", ".join(missing))
         if not refs:
             raise StateError("validated struttura cites no claim id from the evidence ledger")
-        return EXIT_OK, "DONE", {"summary": f"ARCHITECT2 DONE ({len(refs)} claims cited)"}
+        cf = COUNTERFACTUAL_RE.search(val.read_text(encoding="utf-8"))
+        if not cf:
+            raise StateError("the plan needs one line '**Controfattuale:** INTEGRARE | DOMANDA BREVE | OMETTERE' "
+                             "followed by the reason")
+        return EXIT_OK, "DONE", {"summary": f"ARCHITECT2 DONE ({len(refs)} claims cited; counterfactual: {cf.group(1)})",
+                                 "counterfactual": cf.group(1)}
 
     def _commit_writer1(self, ch, phase, res, pending, outputs, m):
         self._expect_verdict(res, {"DONE"})
@@ -838,7 +900,7 @@ class Book:
         if inval and not blocking:
             raise StateError("an invalidated claim the chapter relies on is a BLOCKING finding: blocking is 0")
         findings = validate_findings(res.get("findings"), split_blocks(self.paths(ch)["chapter"].read_text(
-            encoding="utf-8")), set(ids), blocking, [i["claim_id"] for i in inval])
+            encoding="utf-8")), set(ids), blocking, [i["claim_id"] for i in inval], graded=True)
         details = {"summary": f"ADVERSARIAL {verdict} ({blocking} blocking, {advisory} advisory, "
                               f"{len(inval)} claims invalidated, {len(inacc)} sources inaccessible)",
                    "blocking": blocking, "advisory": advisory, "invalidated": [i["claim_id"] for i in inval],
@@ -906,8 +968,6 @@ class Book:
         if meta:
             reasons.append(f"{len(meta)} phrases about the research process (runner check): "
                            + "; ".join(f"{pid} «{x}»" for pid, x in meta[:6]))
-        if score < EDITOR_THRESHOLD:
-            reasons.append(f"score {score} < {EDITOR_THRESHOLD}")
         computed = "FAIL" if reasons else "PASS"
         if verdict != computed:
             raise StateError(f"contradictory verdict {verdict}: runner computes {computed} "
@@ -927,22 +987,24 @@ class Book:
         verdict = self._expect_verdict(res, {"PASS", "REWRITE"})
         if res.get("mode") != mode:
             raise StateError(f"result mode {res.get('mode')!r}, expected {mode}")
-        scores = res.get("scores")
-        if not isinstance(scores, dict) or set(scores) != set(REVIEW_DIMENSIONS) or any(
-                not isinstance(v, int) or isinstance(v, bool) or not 0 <= v <= 10 for v in scores.values()):
-            raise StateError("scores must give an integer 0-10 for each of " + ", ".join(REVIEW_DIMENSIONS))
-        total = sum(scores.values())
-        below = [k for k, mn in REVIEW_DIMENSIONS.items() if scores[k] < mn]
-        # Author's decision, 23 December 2026: a reviewer blocks only for facts. The other dimensions are
-        # recorded; how the chapter reads is the independent reader's judgement and the last cut's work.
-        computed = "REWRITE" if "factual_accuracy" in below else "PASS"
+        criteria = res.get("criteria")
+        if not isinstance(criteria, dict) or set(criteria) != set(REVIEW_CRITERIA) or \
+                any(v not in CRITERION_VALUES for v in criteria.values()):
+            raise StateError("criteria must give one of " + ", ".join(CRITERION_VALUES) + " for each of "
+                             + ", ".join(REVIEW_CRITERIA))
+        stops = [k for k in BLOCKING_CRITERIA if criteria[k] == "non_soddisfatto"]
+        computed = "REWRITE" if stops else "PASS"
         if verdict != computed:
-            raise StateError(f"contradictory verdict {verdict}: factual_accuracy {scores['factual_accuracy']}/10 "
-                             f"implies {computed}")
+            raise StateError(f"contradictory verdict {verdict}: the criteria imply {computed}"
+                             + (f" ({', '.join(stops)} not met)" if stops else ""))
         changed = self.artifact_hash(ch, "chapter") != pending["chapter_before"]
-        details = {"summary": f"REVIEWER {mode} {verdict} {total}/60" + (" (text changed)" if changed else "")
-                   + (f" (low, not blocking: {', '.join(below)})" if below and computed == "PASS" else ""),
-                   "scores": scores, "total": total, "changed": changed, "below": below}
+        met = sum(v == "soddisfatto" for v in criteria.values())
+        weak = [k for k, v in criteria.items() if v != "soddisfatto" and k not in stops]
+        details = {"summary": f"REVIEWER {mode} {verdict} {met}/{len(criteria)} criteria met"
+                   + (" (text changed)" if changed else "")
+                   + (f"; blocking: {', '.join(stops)}" if stops else "")
+                   + (f"; for the last pass: {', '.join(weak)}" if weak else ""),
+                   "criteria": criteria, "changed": changed}
         if verdict == "REWRITE":
             if changed:
                 raise StateError("REWRITE verdict must not modify the chapter")
@@ -1001,7 +1063,14 @@ class Book:
         text = p["chapter"].read_text(encoding="utf-8")
         m = self.load_manifest(ch)
         extra = {}
-        if self.light_blocked(ch, m):
+        if self.author_text(ch, m):
+            allowed = author_paragraphs(p["author_corrections"].read_text(encoding="utf-8"))
+            if not allowed:
+                raise StateError(f"{p['author_corrections'].name} names no paragraph (lines like '- **P22**: ...')")
+            extra.update(mode="author", allowed=allowed)
+            p["paragraphs"].parent.mkdir(parents=True, exist_ok=True)
+            p["paragraphs"].write_text(paragraph_view(split_blocks(text)), encoding="utf-8")
+        elif self.light_blocked(ch, m):
             # A repetition fix: only the sentences the light pass blocked change; no reader review.
             extra["mode"] = "light"
             r0 = self.ratchet_load(ch)
@@ -1046,12 +1115,20 @@ class Book:
         self._check_prose(text)
         words, notes = body_words(text), len(note_blocks(split_blocks(text)))
         before = pending["approved_words"]
-        what = {"light": "REPETITION FIX DONE", "cut": "LAST SUBTRACTION DONE"}.get(pending.get("mode"), "EDITORIAL DONE")
-        if pending.get("mode") == "cut" and words >= before:
-            raise StateError(f"the last subtraction pass must leave a shorter text: {before} -> {words} words")
+        changed = []
+        if pending.get("mode") == "author":
+            changed = changed_paragraphs(self.paths(ch)["approved_text"].read_text(encoding="utf-8"), text)
+            outside = [x for x in changed if x not in pending["allowed"]]
+            if outside:
+                raise StateError("only the paragraphs the author named may change (" + ", ".join(pending["allowed"])
+                                 + "); changed too: " + ", ".join(outside))
+        what = {"author": f"AUTHOR'S CORRECTIONS DONE (changed {', '.join(changed) or 'nothing'})",
+                "light": "REPETITION FIX DONE", "cut": "LAST SUBTRACTION DONE"}.get(pending.get("mode"), "EDITORIAL DONE")
+        if pending.get("mode") == "cut" and words > before:
+            raise StateError(f"the last pass must not lengthen the text: {before} -> {words} words")
         return EXIT_OK, "DONE", {"summary": f"{what} ({before} -> {words} words in the text, {notes} notes)",
                                  "words_before": before, "words_after": words, "notes": notes,
-                                 "mode": pending.get("mode", "full")}
+                                 "mode": pending.get("mode", "full")} | ({"changed": changed} if changed else {})
 
     def _commit_editorial_check(self, ch, phase, res, pending, outputs, m):
         judged = res.get("locked_findings")
@@ -1123,9 +1200,14 @@ class Book:
             if self.cut_cleared(ch, m):
                 return "done" if self.phase_fresh(ch, "reader_rescore", m)[0] else "rescore"
             return "ratchet" if r and r["chapter_sha"] == cur and r["status"] in ("open", "stalled") else "check"
+        if self.author_text(ch, m):
+            # The author's text: one reading, as a measure.
+            if self.gates_state(ch) != "APPROVED":
+                return "not-approved"
+            return "done" if self.phase_fresh(ch, "reader", m)[0] else "review"
         carried = not reader_round and self.reader_carried(ch, m)
         source, _ = self._blocking_review(ch, m)
-        state = self.chapter_state(ch)
+        state = self.gates_state(ch)
         if state != "APPROVED" and not reader_round and not carried and source is None \
                 and self.ratchet_produced(ch, m=m)[0] and not self.phase_fresh(ch, "reader", m)[0]:
             # A text the ratchet cleared, before the Editor: the reader may read it for an editorial pass.
@@ -1426,7 +1508,7 @@ class Book:
     def _begin_hook(self, ch: str, phase: str) -> dict:
         p = self.paths(ch)
         if phase == "reviewer_verify":
-            return {"locked": self.ratchet_cleared(ch)}
+            return {"locked": self.ratchet_cleared(ch) or self.author_text(ch)}
         if phase == "editorial":
             return self._editorial_begin(ch)
         if phase in ("adversarial", "findings_extract", "editorial_check"):
@@ -1744,7 +1826,7 @@ class Book:
                                  "# NARRATIVE GLOSSARY\n\nGenerato da ralph.sh dai contributi del Writer fase 2.\n")
         if phase == "editorial" and code == EXIT_OK:
             light = pending.get("mode") == "light"
-            by = {"light": "light_fix", "cut": "cut"}.get(pending.get("mode"), "editorial")
+            by = {"light": "light_fix", "cut": "cut", "author": "corrections"}.get(pending.get("mode"), "editorial")
             m.setdefault("lineage", []).append({"sha": outputs["chapter"], "by": by, "at": now_iso()})
             if light and pending.get("reader_round"):
                 m["reader_round"] = pending["reader_round"]
@@ -1856,8 +1938,9 @@ class Book:
         return (EXIT_FAIL if blocked else EXIT_OK), f"BOOK REVIEW {verdict} (blocked: {', '.join(blocked) or 'none'})"
 
     # ── human actions ──────────────────────────────────────────────────────
-    def adopt(self, ch: str) -> list[str]:
-        """Accept artifacts edited by hand: downstream phases become stale."""
+    def adopt(self, ch: str, author: bool = False) -> list[str]:
+        """Accept artifacts edited by hand: downstream phases become stale. With author, the chapter is
+        the author's own text and stays locked (see author_text)."""
         m = self.load_manifest(ch)
         changed = []
         for phase, e in m["phases"].items():
@@ -1871,7 +1954,7 @@ class Book:
                     lin = m.get("lineage") or []
                     if lin and cur != lin[-1]["sha"] and cur != "absent":
                         self._no_incomplete(self.paths(ch)["chapter"])
-                        lin.append({"sha": cur, "by": "adopt", "at": now_iso()})
+                        lin.append({"sha": cur, "by": "author" if author else "adopt", "at": now_iso()})
                         changed.append(self.paths(ch)[key].name)
                     continue
                 if cur != h and cur != "absent":
@@ -1946,6 +2029,20 @@ class Book:
 
 
 # ── helpers ────────────────────────────────────────────────────────────────
+def author_paragraphs(text: str) -> list[str]:
+    """The paragraphs the author's note allows to change: list items that start with their id."""
+    return sorted(set(re.findall(r"^\s*(?:[-*]|\d+[.)])\s*\**(P\d{2,})\b", text, re.M)), key=lambda x: int(x[1:]))
+
+
+def changed_paragraphs(before: str, after: str) -> list[str]:
+    """Ids (in the text before) of the running-text paragraphs whose words changed. Note markers do not count:
+    notes may be added. A paragraph added or removed shifts the rest and shows as a change."""
+    def body(text):
+        return [" ".join(NOTE_REF_RE.sub("", b).split()) for b in split_blocks(text) if not NOTE_DEF_RE.match(b)]
+    a, b = body(before), body(after)
+    return [para_id(i + 1) for i in range(max(len(a), len(b))) if (a[i:i + 1] or [None]) != (b[i:i + 1] or [None])]
+
+
 def struttura_state(path: Path) -> str:
     if not path.is_file():
         return "MISSING"
@@ -2183,7 +2280,7 @@ def quote_in(quote, text: str) -> bool:
 
 
 def validate_findings(findings, blocks: list[str], ledger_ids: set, expect: int, invalidated: list,
-                      classes: tuple = None) -> list[dict]:
+                      classes: tuple = None, graded: bool = False) -> list[dict]:
     """BLOCKING findings tied to paragraphs: the ratchet revises exactly these paragraphs."""
     if not isinstance(findings, list):
         if expect == 0:
@@ -2218,12 +2315,16 @@ def validate_findings(findings, blocks: list[str], ledger_ids: set, expect: int,
             raise StateError(f"finding {fid}: the quote is not in paragraphs {', '.join(paras)} of the chapter")
         if not isinstance(f.get("problem"), str) or not f["problem"].strip():
             raise StateError(f"finding {fid}: problem missing")
+        if graded and (f.get("kind") not in FINDING_KINDS or f.get("severity") != BLOCKING_SEVERITY):
+            raise StateError(f"finding {fid}: a blocking finding needs severity {BLOCKING_SEVERITY} and a kind among "
+                             f"{', '.join(FINDING_KINDS)}; a lesser one is ADVISORY and stays in the review")
         fix = f.get("fix")
         if fix is not None and not isinstance(fix, str):
             raise StateError(f"finding {fid}: fix must be text")
         out.append({"id": fid, "class": f["class"], "claim_ids": list(claims),
                     "paragraphs": sorted(set(paras), key=lambda x: int(x[1:])), "quote": f["quote"],
-                    "problem": f["problem"].strip(), "fix": (fix or "").strip()})
+                    "problem": f["problem"].strip(), "fix": (fix or "").strip(),
+                    **{k: f[k] for k in ("kind", "severity") if isinstance(f.get(k), str)}})
     missing = sorted(set(invalidated) - {c for f in out for c in f["claim_ids"]})
     if missing:
         raise StateError("invalidated claims not tied to any blocking finding: " + ", ".join(missing))
@@ -2324,6 +2425,9 @@ def contract(book: Book, ch: str, phase: str, input_sha: str) -> str:
     extra = ""
     if phase in ("architect", "researcher", "architect2", "writer1", "writer2"):
         example = dict(base, verdict="DONE")
+        if phase == "architect2":
+            extra = ("The runner rejects a plan without one line '**Controfattuale:** INTEGRARE | DOMANDA BREVE | OMETTERE "
+                     "— reason' (one of the three words, then the reason).\n")
         if phase in ("writer1", "writer2"):
             extra = ("The runner rejects a text that contains a claim id, a phrase about the research process ("
                      + METADISCOURSE_READABLE + "), or notes that break the format: markers numbered in order of "
@@ -2337,7 +2441,8 @@ def contract(book: Book, ch: str, phase: str, input_sha: str) -> str:
                        sources_checked=["C01: what you checked in the original source"],
                        inaccessible_sources=["C02: source not accessible, so not verified"],
                        invalidated_claims=[{"claim_id": "C03", "reason": "the original source says otherwise"}],
-                       findings=[{"id": "B-01", "class": "dossier_misreading", "claim_ids": ["C03"],
+                       findings=[{"id": "B-01", "kind": "FACT", "severity": "P0",
+                                  "class": "dossier_misreading", "claim_ids": ["C03"],
                                   "paragraphs": ["P07", "P12"], "quote": "the exact sentence, copied from the chapter",
                                   "problem": "what is wrong, against which source",
                                   "fix": "the minimum correction"}])
@@ -2350,10 +2455,17 @@ def contract(book: Book, ch: str, phase: str, input_sha: str) -> str:
                  "you quote and every other paragraph that states or rests on the same problem (for an invalidated "
                  "claim, every paragraph that rests on it). Only those paragraphs will be revised; the others are "
                  "locked. quote is copied exactly from the chapter. Every invalidated claim must appear in the "
-                 "claim_ids of a finding. ADVISORY findings stay in the review file only.\n")
+                 "claim_ids of a finding. Only P0 findings go here (kind: " + ", ".join(FINDING_KINDS) + "); P1, P2 and "
+                 "P3 are ADVISORY and stay in the review file only. findings_by_class counts every finding.\n")
     elif phase == "editorial":
         example = dict(base, verdict="DONE")
-        extra = (f"Rewrite {p['chapter']} in place. The runner rejects the result if the text contains a claim id, "
+        pend = json.loads(book.pending_path(ch, phase).read_text(encoding="utf-8"))
+        if pend.get("mode") == "cut":
+            example["outcomes"] = {"A-01": "accettato | respinto: reason | autore: reason"}
+        locked_line = ("Only these paragraphs may change, by the numbering of " + str(p["paragraphs"]) + ": "
+                       + ", ".join(pend["allowed"]) + ". Every other one must keep every word (a note marker may be "
+                       "added): the runner compares them.\n") if pend.get("mode") == "author" else ""
+        extra = (locked_line + f"Edit {p['chapter']} in place. The runner rejects the result if the text contains a claim id, "
                  "a phrase about the research process (" + METADISCOURSE_READABLE + "), or notes that break "
                  "the format: markers [^1], [^2]... numbered in order of first use, one definition per marker, "
                  "each definition a single paragraph starting with its marker ([^1]: ...), all definitions after "
@@ -2364,7 +2476,8 @@ def contract(book: Book, ch: str, phase: str, input_sha: str) -> str:
                        findings_by_class={c: 0 for c in ADVERSARIAL_CLASSES},
                        sources_checked=["C01: what you checked"], inaccessible_sources=[], invalidated_claims=[],
                        locked_findings={f: "kept | cut | regressed" for f in pending["locked_ids"]},
-                       findings=[{"id": "B-01", "class": "manuscript_error", "claim_ids": ["C03"],
+                       findings=[{"id": "B-01", "kind": "FACT", "severity": "P0",
+                                  "class": "manuscript_error", "claim_ids": ["C03"],
                                   "paragraphs": ["P07"], "quote": "the exact sentence, copied from the new text",
                                   "problem": "what regressed against the approved text or the ledger",
                                   "fix": "the minimum correction"}])
@@ -2444,16 +2557,15 @@ def contract(book: Book, ch: str, phase: str, input_sha: str) -> str:
                      + "; ".join(f"{pid} «{x}»" for pid, x in meta) + "): they make the verdict FAIL; list them "
                      "in the feedback.\n") if meta else ""
         extra = (f"The NUFs of the validated struttura, in order of appearance, have these ids:\n{listing}\n"
-                 f"Score every one. The runner recomputes score = 10 x sum / count of blocking NUFs and applies: "
-                 f"PASS only if every factual gate is 0, no blocking NUF is 0 and score >= {EDITOR_THRESHOLD}. "
+                 f"Judge every one. The runner applies: PASS if every factual gate is 0 and no blocking NUF is 0. "
                  f"A verdict that contradicts these numbers is rejected. On FAIL also write {p['feedback']}.\n"
                  + meta_line)
     elif phase in ("reviewer", "reviewer_verify"):
         mode = "VERIFY" if phase == "reviewer_verify" else "EDIT"
         example = dict(base, mode=mode, verdict="PASS | REWRITE",
-                       scores={k: 0 for k in REVIEW_DIMENSIONS})
-        extra = (f"The runner computes: REWRITE if factual_accuracy < {REVIEW_DIMENSIONS['factual_accuracy']}, otherwise "
-                 "PASS. The other scores are recorded and never block. A contradictory verdict is rejected. On PASS write the chapter_index entry for this chapter to "
+                       criteria={k: " | ".join(CRITERION_VALUES) for k in REVIEW_CRITERIA})
+        extra = (f"The runner computes: REWRITE if {' or '.join(BLOCKING_CRITERIA)} is non_soddisfatto (a P0 finding), "
+                 "otherwise PASS. A contradictory verdict is rejected. On PASS write the chapter_index entry for this chapter to "
                  f"{p['index_entry']} (Termini canonici, Claim centrali with claim ids, Posizioni narrative prese); "
                  f"do not edit chapter_index.md yourself. On REWRITE do not touch the chapter; "
                  f"in EDIT mode also write {p['rewrite_plan']}.\n")
@@ -2516,7 +2628,10 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--root", default=os.environ.get("BOOK_DIR") or os.path.dirname(os.path.abspath(__file__)))
     sub = ap.add_subparsers(dest="cmd", required=True)
-    for name in ("state", "status", "mode", "pilot-check", "adopt", "nufs"):
+    s = sub.add_parser("adopt")
+    s.add_argument("chapter")
+    s.add_argument("--author", action="store_true")
+    for name in ("state", "status", "mode", "pilot-check", "nufs", "author-text", "author-ok"):
         sub.add_parser(name).add_argument("chapter")
     for name in ("fresh", "passed", "ready", "result-path"):
         s = sub.add_parser(name)
@@ -2590,7 +2705,7 @@ def main(argv=None) -> int:
             ok, why = book.pilot_check("2")
             print(f"Other chapters: {'authorised' if ok else 'blocked'} — {why}")
         elif a.cmd == "adopt":
-            changed = book.adopt(ch)
+            changed = book.adopt(ch, a.author)
             print("adopted: " + (", ".join(changed) if changed else "nothing changed"))
         elif a.cmd == "nufs":
             for n in parse_nufs(book.paths(ch)["validata"]):
@@ -2657,6 +2772,10 @@ def main(argv=None) -> int:
                 print(f"notes: {x}")
             print(f"{body_words(text)} words in the text, {len(note_blocks(split_blocks(text)))} notes")
             return 1 if meta or notes else 0
+        elif a.cmd == "author-text":
+            return 0 if book.author_text(ch) else 1
+        elif a.cmd == "author-ok":
+            print(book.author_ok(ch))
         elif a.cmd == "ledger-cleared":
             return 0 if book.ledger_cleared(ch)[0] else 1
         elif a.cmd == "ratchet-cleared":
