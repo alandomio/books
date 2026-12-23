@@ -47,7 +47,7 @@ h3 {
 .byline {
     display: block;
     font-family: "Helvetica Neue", "Arial", sans-serif;
-    font-size: 0.75em;
+    font-size: 0.95em;
     font-weight: 600;
     letter-spacing: 1.5px;
     text-transform: uppercase;
@@ -68,7 +68,7 @@ h1+p, h2+p, h3+p, .byline+p {
 
 blockquote {
     font-family: "Courier New", monospace;
-    font-size: 0.9em;
+    font-size: 0.95em;
     background-color: #f4f1ea;
     border-left: 4px solid #0d2b45;
     padding: 1em 1.2em;
@@ -94,7 +94,7 @@ nav#TOC a { text-decoration: none; color: #0d2b45; }
     padding: 1em;
     margin: 1.4em 0;
     font-family: "Courier New", monospace;
-    font-size: 0.85em;
+    font-size: 0.95em;
 }
 .scan-result h4, .scan-result h3 {
     margin-top: 0;
@@ -133,7 +133,7 @@ nav#TOC a { text-decoration: none; color: #0d2b45; }
 .target-profile li {
     margin-bottom: 0.4em;
     font-family: "Helvetica Neue", "Arial", sans-serif;
-    font-size: 0.9em;
+    font-size: 0.95em;
     border-bottom: 1px solid #e0dccd;
     padding-bottom: 0.2em;
 }
@@ -147,7 +147,7 @@ nav#TOC a { text-decoration: none; color: #0d2b45; }
     padding: 1em 1em 1em 2.6em;
     margin: 1.4em 0;
     font-family: "Helvetica Neue", "Arial", sans-serif;
-    font-size: 0.9em;
+    font-size: 0.95em;
     position: relative;
 }
 .reality-check h4, .reality-check h3 {
@@ -171,7 +171,7 @@ nav#TOC a { text-decoration: none; color: #0d2b45; }
     padding: 1em 1em 1em 2.6em;
     margin: 1.4em 0;
     font-family: "Helvetica Neue", "Arial", sans-serif;
-    font-size: 0.85em;
+    font-size: 0.95em;
 }
 .memo-box h4, .memo-box h3 {
     margin-top: 0;
@@ -226,7 +226,7 @@ nav#TOC a { text-decoration: none; color: #0d2b45; }
     padding: 1em;
     margin: 1.4em 0;
     font-family: "Helvetica Neue", "Arial", sans-serif;
-    font-size: 0.9em;
+    font-size: 0.95em;
 }
 .documento h3, .documento h4 {
     margin-top: 0;
@@ -239,5 +239,37 @@ nav#TOC a { text-decoration: none; color: #0d2b45; }
     font-weight: bold;
 }
 .documento img { display: block; max-width: 100%; margin: 0.5em auto; }
-.documento figcaption, .documento .caption { font-size: 0.85em; color: #555; font-style: italic; text-align: center; }
+.documento figcaption, .documento .caption { font-size: 0.95em; color: #555; font-style: italic; text-align: center; }
 .documento strong { color: #0d2b45; }
+
+/* Icone tonde nei titoli dei riquadri, come nel PDF. Nel PDF stanno in posizione assoluta
+   accanto al riquadro; nei lettori EPUB (Kobo, Apple Books) la posizione assoluta e' poco
+   affidabile, quindi qui l'icona sta nel titolo, prima del testo. */
+.reality-check, .memo-box { padding-left: 1em; }
+.reality-check h3::before, .reality-check h4::before,
+.memo-box h3::before, .memo-box h4::before {
+    display: inline-block;
+    width: 1.5em;
+    height: 1.5em;
+    line-height: 1.5em;
+    margin-right: 0.5em;
+    border-radius: 50%;
+    text-align: center;
+    color: #fff;
+    font-weight: bold;
+    font-style: normal;
+    text-transform: none;
+}
+.reality-check h3::before, .reality-check h4::before {
+    content: "?";
+    background-color: #c8862b;
+    font-family: "Helvetica Neue", "Arial", sans-serif;
+}
+.memo-box h3::before, .memo-box h4::before {
+    content: "i";
+    background-color: #2e7d94;
+    font-family: "Georgia", serif;
+}
+.reality-check ol { margin: 0; padding-left: 1.4em; }
+.reality-check ol li { margin-bottom: 0.3em; color: #333; }
+.memo-box p { margin: 0 0 0.4em 0; color: #333; }

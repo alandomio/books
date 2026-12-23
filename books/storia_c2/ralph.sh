@@ -33,6 +33,8 @@
 #   --reasoning <level>      Override reasoning for all phases (medium|high|xhigh)
 #   --phase-model P=SPEC     Override one phase, e.g. architect=gpt-5.5:xhigh
 #   --dry-run                Show what would run without calling any model
+#   --skip <phase>           Skip a phase of the full pipeline (repeatable),
+#                            e.g. --skip researcher when the dossier is final
 #
 # Approval gate (D7, D8): after the test reader has read the Italian chapter and the
 # captain approves it, create chapter_<N>_it.approved (any content, e.g. date and notes).
@@ -67,8 +69,8 @@ divider() { echo -e "\n${BOLD}${CYAN}══════════════�
 # ─── CONFIG ────────────────────────────────────────────────────────────────
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 MAX_RETRIES=3
-DEFAULT_MODEL_KEY="sonnet"
-DEFAULT_REASONING_LEVEL="high"
+DEFAULT_MODEL_KEY="gemini-4-hydrogen"
+DEFAULT_REASONING_LEVEL="medium"
 LOG_DIR="${PROJECT_DIR}/.ralph_logs"
 OUTPUT_FILE="${PROJECT_DIR}/.ralph_output"
 
@@ -79,30 +81,38 @@ declare -A MODEL_TO_AGENT=(
   [gemini-flash-3.6]="agy"
   [gemini-flash-3.7]="agy"
   [gemini-flash-3.8]="agy"
+  [gemini-4-hydrogen]="agy"
   [gpt-5.6]="codex"
   [gpt-5.6-sol]="codex"
   [gpt-5.5]="codex"
+  [gpt-6.1-sol]="codex"
+  [gpt-6.1-terra]="codex"
 )
 
 declare -A MODEL_TO_PROVIDER_MODEL=(
   [haiku]="haiku"
-  [sonnet]="claude-sonnet-5"
-  [opus]="opus"
+  [sonnet]="claude-sonnet-5-5"
+  [opus]="claude-opus-5-5"
   [gpt-5.6]="gpt-5.6"
   [gpt-5.6-sol]="gpt-5.6-sol"
   [gpt-5.5]="gpt-5.5"
+  [gpt-6.1-sol]="gpt-6.1-sol"
+  [gpt-6.1-terra]="gpt-6.1-terra"
 )
 
 declare -A MODEL_TO_DISPLAY_NAME=(
   [haiku]="Haiku"
-  [sonnet]="Sonnet 5"
-  [opus]="Opus"
+  [sonnet]="Sonnet 5.5"
+  [opus]="Opus 5.5"
   [gemini-flash-3.6]="Gemini Flash 3.6"
   [gemini-flash-3.7]="Gemini Flash 3.7"
   [gemini-flash-3.8]="Gemini Flash 3.8"
+  [gemini-4-hydrogen]="Gemini 4 Hydrogen"
   [gpt-5.6]="GPT 5.6"
   [gpt-5.6-sol]="GPT 5.6 Sol"
   [gpt-5.5]="GPT 5.5"
+  [gpt-6.1-sol]="GPT 6.1 Sol"
+  [gpt-6.1-terra]="GPT 6.1 Terra"
 )
 
 declare -A PHASE_MODEL_KEYS=()
@@ -111,7 +121,7 @@ PIPELINE_PHASES=(architect researcher photo writer1 writer2 repair editor review
 
 # ─── ARGS ──────────────────────────────────────────────────────────────────
 usage() {
-  echo "Usage: ./ralph.sh <chapter_number|review_all> [phase] [--force] [--dry-run] [--model <model[:level]>] [--reasoning <level>] [--phase-model <phase=model[:level]>]"
+  echo "Usage: ./ralph.sh <chapter_number|review_all> [phase] [--force] [--dry-run] [--skip <phase>] [--model <model[:level]>] [--reasoning <level>] [--phase-model <phase=model[:level]>]"
   echo "Phases: all | plan | architect | researcher | photo | writer | writer1 | writer2 | editor | repair | reviewer | linguista | status"
 }
 
@@ -124,9 +134,10 @@ CHAPTER="${1}"
 PHASE="all"
 FORCE=false
 DRY_RUN=false
+declare -A SKIP_PHASES=()
 
-if [[ "$CHAPTER" != "review_all" && ! "$CHAPTER" =~ ^([0-9]|1[0-2])$ ]]; then
-  err "Chapter must be a number from 0 to 12 (or review_all), got: ${CHAPTER}"
+if [[ "$CHAPTER" != "review_all" && ! "$CHAPTER" =~ ^([0-9]|1[0-3])$ ]]; then
+  err "Chapter must be a number from 0 to 13 (or review_all), got: ${CHAPTER}"
   exit 1
 fi
 
@@ -147,12 +158,15 @@ normalize_model_key() {
     gemini-flash-3.6|gemini-3.6-flash) echo "gemini-flash-3.6" ;;
     gemini-flash-3.7|gemini-3.7-flash) echo "gemini-flash-3.7" ;;
     gemini-flash-3.8|gemini-3.8-flash) echo "gemini-flash-3.8" ;;
+    gemini-4-hydrogen|gemini4hydrogen|hydrogen|gemini-hydrogen) echo "gemini-4-hydrogen" ;;
     gpt-5.5|gpt5.5) echo "gpt-5.5" ;;
     gpt-5.6|gpt5.6) echo "gpt-5.6" ;;
     gpt-5.6-sol|gpt5.6sol) echo "gpt-5.6-sol" ;;
+    gpt-6.1-sol|gpt6.1sol|gpt-6.1|gpt6.1) echo "gpt-6.1-sol" ;;
+    gpt-6.1-terra|gpt6.1terra) echo "gpt-6.1-terra" ;;
     *)
       err "Unsupported model: $1"
-      err "Supported models: haiku | sonnet | opus | gemini-flash-3.6 | gemini-flash-3.7 | gemini-flash-3.8 | gpt-5.5 | gpt-5.6 | gpt-5.6-sol"
+      err "Supported models: haiku | sonnet | opus | gemini-flash-3.6 | gemini-flash-3.7 | gemini-flash-3.8 | gemini-4-hydrogen | gpt-5.5 | gpt-5.6 | gpt-5.6-sol | gpt-6.1-sol (alias gpt-6.1) | gpt-6.1-terra"
       exit 1
       ;;
   esac
@@ -177,14 +191,6 @@ init_phase_model_defaults() {
     PHASE_MODEL_KEYS["$phase"]="$DEFAULT_MODEL_KEY"
     PHASE_REASONING_LEVELS["$phase"]="$DEFAULT_REASONING_LEVEL"
   done
-  # Same cost/quality split as storia_c: structure and review at max effort,
-  # search-grounded research on Gemini Flash, first-draft prose on Opus.
-  PHASE_MODEL_KEYS["architect"]="gpt-5.6-sol";  PHASE_REASONING_LEVELS["architect"]="xhigh"
-  PHASE_MODEL_KEYS["researcher"]="gemini-flash-3.8"; PHASE_REASONING_LEVELS["researcher"]="medium"
-  PHASE_MODEL_KEYS["photo"]="gemini-flash-3.8"; PHASE_REASONING_LEVELS["photo"]="medium"
-  PHASE_MODEL_KEYS["writer1"]="opus";           PHASE_REASONING_LEVELS["writer1"]="medium"
-  PHASE_REASONING_LEVELS["writer2"]="medium"
-  PHASE_MODEL_KEYS["reviewer"]="opus";          PHASE_REASONING_LEVELS["reviewer"]="xhigh"
 }
 
 parse_model_spec() {
@@ -242,6 +248,14 @@ while [[ $# -gt 0 ]]; do
       PHASE="$1"; shift ;;
     --force)     FORCE=true; shift ;;
     --dry-run)   DRY_RUN=true; shift ;;
+    --skip)
+      skip_phase="${2:?--skip requires a phase}"
+      case "$skip_phase" in
+        architect|researcher|photo|reviewer) SKIP_PHASES["$skip_phase"]=1 ;;
+        *) err "--skip supports: architect | researcher | photo | reviewer (got: ${skip_phase})"; exit 1 ;;
+      esac
+      shift 2
+      ;;
     --model)     apply_phase_model_spec "all" "${2:?--model requires a value}"; shift 2 ;;
     --reasoning) apply_global_reasoning "${2:?--reasoning requires a value}"; shift 2 ;;
     --phase-model)
@@ -327,7 +341,8 @@ resolve_phase_runtime() {
   RESOLVED_DISPLAY_NAME="${MODEL_TO_DISPLAY_NAME[$model_key]}"
 
   if [[ "$agent" == "agy" ]]; then
-    # agy wants the machine slug gemini-<major.minor>-flash-<low|medium|high>.
+    # agy wants the machine slug gemini-<major.minor>-flash-<low|medium|high>
+    # or gemini-4-hydrogen-<low|medium|high|xhigh>.
     if [[ "$model_key" =~ ^gemini-flash-([0-9]+\.[0-9]+)$ ]]; then
       local level="$reasoning"
       if [[ "$reasoning" == "xhigh" ]]; then
@@ -336,6 +351,8 @@ resolve_phase_runtime() {
         RESOLVED_REASONING="high"
       fi
       RESOLVED_PROVIDER_MODEL="gemini-${BASH_REMATCH[1]}-flash-${level}"
+    elif [[ "$model_key" == "gemini-4-hydrogen" ]]; then
+      RESOLVED_PROVIDER_MODEL="gemini-4-hydrogen-${reasoning}"
     else
       err "Unsupported agy model key: ${model_key}"
       exit 1
@@ -1026,7 +1043,7 @@ Score: voice of Alex and Maja, clarity for a 12-year-old, how the scenes carry t
 
 ## Verdict
 ### PASS
-Print: "EDITOR PASS ✓ Score IT: X.X/10". Delete the feedback file: rm -f ${FEEDBACK}
+Print: "EDITOR PASS ✓ Score IT: X.X/10" (this exact English line, always, as the last line of your reply). Delete the feedback file: rm -f ${FEEDBACK}
 ### FAIL
 Classify REPAIR_MODE: TARGETED (a few localised, quotable passages: long sentences, one unsourced figure, a missing byline, a hard word) or STRUCTURAL (a missing section, wrong scene count, length far off, a planned element absent). When in doubt, STRUCTURAL.
 Print: "EDITOR FAIL ✗ Score IT: X.X/10 | REPAIR_MODE: [TARGETED|STRUCTURAL]"
@@ -1038,6 +1055,21 @@ ENDPROMPT
     local output
     output=$(run_agent "editor" "$PROMPT" "$log_file" 2>&1 || true)
     echo "$output"
+
+    # The model sometimes ends with a free-form sentence (e.g. "Capitolo 6 (IT)
+    # approvato") instead of the verdict line: ask once more for the line only.
+    if ! grep -qE "EDITOR (PASS|FAIL)" <<<"$output"; then
+      warn "Editor output has no EDITOR PASS/FAIL line. Asking for the verdict line again..."
+      local verdict_prompt
+      verdict_prompt="${PROMPT}
+
+## IMPORTANT
+A previous Editor run on this same chapter ended without the required verdict line. Redo the audit and end your reply with EXACTLY one of these lines, in English, with nothing after it:
+EDITOR PASS ✓ Score IT: X.X/10
+EDITOR FAIL ✗ Score IT: X.X/10 | REPAIR_MODE: [TARGETED|STRUCTURAL]"
+      output=$(run_agent "editor" "$verdict_prompt" "${log_file%.log}_verdict.log" 2>&1 || true)
+      echo "$output"
+    fi
 
     local passed=false mode=""
     if echo "$output" | grep -q "EDITOR PASS"; then
@@ -1257,18 +1289,24 @@ run_review_all() {
 }
 
 # ─── FULL PIPELINE ─────────────────────────────────────────────────────────
+skipped() {
+  [[ -n "${SKIP_PHASES[$1]:-}" ]] || return 1
+  warn "Skipping ${1} (--skip ${1})"
+  return 0
+}
+
 run_full_pipeline() {
   log "Starting full pipeline — Chapter ${CHAPTER} (Italian first)"
   log "Force: ${FORCE} | Project: ${PROJECT_DIR}"
   $DRY_RUN && print_stage_plan
 
-  run_architect
-  run_researcher
-  run_photo
+  skipped "architect"  || run_architect
+  skipped "researcher" || run_researcher
+  skipped "photo"      || run_photo
   run_writer1
   run_writer2
   run_editor
-  run_reviewer
+  skipped "reviewer"   || run_reviewer
 
   echo ""
   ok "Italian pipeline complete — Chapter ${CHAPTER}"

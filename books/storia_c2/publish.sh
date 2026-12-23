@@ -20,6 +20,11 @@
 #
 # Requires: pandoc, and a PDF engine (default weasyprint).
 #
+# After the build, every EPUB/PDF just produced is copied to the Google Drive
+# Kobo folder (KOBO_DIR, default ~/googledrive/Rakuten Kobo) as
+# CHRONOS_C2_<LANG>.<ext>, so it does not overwrite storia_b's CHRONOS_IT.epub.
+# If the folder is missing (Drive not mounted) the copy is skipped with a warning.
+#
 # Per-book settings live in INSTRUCTION.md (Title, Version) and PUBLISH_CONFIG.md
 # (Author, Description, Slovenian title); edit those, not this script.
 # ══════════════════════════════════════════════════════════════════════════════
@@ -36,6 +41,8 @@ DIST_DIR="${PROJECT_DIR}/dist"
 PDF_CSS="${PROJECT_DIR}/style.css"
 EPUB_CSS="${PROJECT_DIR}/epub_style.css"
 BOOK_ID="chronos-seconda-media-storia_c2"
+KOBO_DIR="${KOBO_DIR:-${HOME}/googledrive/Rakuten Kobo}"
+KOBO_PREFIX="CHRONOS_C2"
 
 PDF_ENGINE="${PDF_ENGINE:-weasyprint}"
 # Used through a nameref in build_edition, which shellcheck cannot follow.
@@ -183,5 +190,33 @@ build_edition() {
 
 if $DO_IT; then build_edition "it" "$TITLE_IT" "$DESCRIPTION_IT" FRONT_MATTER_IT; fi
 if $DO_SL; then build_edition "sl" "$TITLE_SL" "$DESCRIPTION_SL" FRONT_MATTER_SL; fi
+
+# Copy the EPUB/PDF built in this run to the Google Drive Kobo folder.
+copy_to_kobo() {
+  local -a langs=() exts=()
+  local lang ext src dest
+  $DO_IT && langs+=("it")
+  $DO_SL && langs+=("sl")
+  $DO_EPUB && exts+=("epub")
+  $DO_PDF && exts+=("pdf")
+
+  if [[ ! -d "$KOBO_DIR" ]]; then
+    log "Warning: Kobo folder not found at '${KOBO_DIR}' (Google Drive not mounted?) — skipping copy."
+    return 0
+  fi
+  for lang in "${langs[@]}"; do
+    for ext in "${exts[@]}"; do
+      src="${DIST_DIR}/book_${lang}.${ext}"
+      [[ -f "$src" ]] || continue
+      dest="${KOBO_DIR}/${KOBO_PREFIX}_${lang^^}.${ext}"
+      if cp -f "$src" "$dest"; then
+        log "Kobo: ${dest}"
+      else
+        err "Could not copy ${src} to ${dest}."
+      fi
+    done
+  done
+}
+copy_to_kobo
 
 log "Done. Output in ${DIST_DIR}/"
