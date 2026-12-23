@@ -92,11 +92,15 @@ Glossario bilingue dei concetti/entità centrali introdotti capitolo per capitol
 
 **Circumnavigazione / Objadranje sveta** — il giro completo del pianeta per mare, compiuto per la prima volta dalla spedizione salpata da Sanlúcar il 20 settembre 1519 al comando di Magellano (ucciso nelle Filippine il 27 aprile 1521); rientra un'unica nave, condotta da Elcano, il 6 settembre 1522.
 
+**Snodo commerciale / Trgovsko vozlišče** — luogo in cui merci e vie di trasporto si incontrano e cambiano direzione.
+
 ## Capitolo 2
 
 **Indulgenza / Odpustek** — la remissione della pena per peccati già perdonati, concessa dalla Chiesa; il problema del 1517 non è l'indulgenza in sé, ma il suo legame con un pagamento in denaro.
 
 **Giustificazione per fede / Opravičenje po veri** — il centro della dottrina di Lutero: la salvezza è un dono gratuito di Dio ricevuto per fede, non il frutto di opere o di somme versate.
+
+**Riforma / Reformacija** — la frattura religiosa nata dalle critiche alla Chiesa di Roma nel Cinquecento, da cui ebbero origine nuove Chiese cristiane.
 
 **Predestinazione / Predestinacija** — il centro della dottrina di Calvino: Dio ha stabilito dall'eternità, con un decreto che nessuno può giudicare, chi riceve la grazia e chi no.
 
@@ -167,6 +171,12 @@ Glossario bilingue dei concetti/entità centrali introdotti capitolo per capitol
 **Corrispondenza scientifica / Znanstvena korespondenca** — lo scambio regolare di lettere fra studiosi lontani, canale principale della ricerca nel Seicento: misure, disegni e obiezioni viaggiano per posta, con risposte che arrivano mesi dopo.
 
 **Membro / Fellow (Član)** — chi viene eletto in una società scientifica dagli altri soci; non una laurea né un titolo nobiliare, ma l'ammissione a una conversazione con l'obbligo di farsi controllare.
+
+**Intendente / Intendant** — funzionario inviato dal re nelle province per giustizia, ordine e tasse, revocabile dal sovrano quando vuole.
+
+**Rivoluzione scientifica / Znanstvena revolucija** — il grande cambiamento, soprattutto nel Seicento, nel modo di studiare la natura attraverso osservazione, misura, calcolo e controllo delle spiegazioni.
+
+**Filosofo naturale / Naravni filozof** — nome usato nel Seicento per chi studiava la natura, prima che nascesse la parola "scienziato".
 
 ## Capitolo 4
 

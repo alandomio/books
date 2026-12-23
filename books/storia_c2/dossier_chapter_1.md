@@ -60,6 +60,11 @@
 38. **Source:** Mihelič, Darja. *Mestno prebivalstvo na Slovenskem v srednjem veku*, 1999 | **[ESTIMATE] Fact:** Nel 1489 la popolazione stanziale di Lubiana all'interno delle mura dei tre borghi era stimata tra i 4.000 e i 5.000 abitanti, costituendo il centro demografico ed economico maggiore della Carniola ma rimanendo una realtà medio-piccola rispetto ai grandi empori tedeschi o italiani contemporanei.
 39. **Source:** Gestrin, Ferdo. *Trgovina slovenskega zaledja*, 1965 | **[RECONSTRUCTED] Fact:** Nelle controversie quotidiane al banco del dazio (*mitnica*) sul molo del *Breg*, i gabellieri tedeschi del duca dovevano impiegare assistenti o interpreti bilingui locali per tradurre a voce le tariffe d'ufficio e contestare il peso delle botti di sale o delle barre di chiodi ai carrettieri e barcaioli sloveni provenienti da Vrhnika, che non sapevano leggere le pergamene scritte in gotico tedesco.
 
+### AGGIUNTE storia_c2 — Umanesimo e cartografia (*Poročilo: Humanizem, nova znanstvena odkritja in izum tiska*)
+40. **Source:** *Poročilo: Humanizem, nova znanstvena odkritja in izum tiska* | **Fact:** A metà del XIV secolo, nelle ricche città italiane (**Firenze, Venezia, Roma, Genova**), iniziò a svilupparsi l'**umanesimo** (*humanizem*). In contrasto con la mentalità medievale centrata sulla fede e sull'aldilà (*onostranstvo*), gli umanisti posero al centro l'essere umano, le sue capacità e il suo rapporto personale con Dio, attingendo dalle opere degli antichi scrittori greci e romani.
+41. **Source:** *Poročilo: Humanizem, nova znanstvena odkritja in izum tiska* | **Fact:** Gli umanisti sostennero il pensiero critico, incoraggiarono l'esplorazione della natura e dell'uomo e studiarono le scienze antiche; un ruolo importante fu svolto dagli studiosi bizantini (*bizantinski učenjaki*) rifugiatisi in Europa dopo la caduta di Costantinopoli (1453).
+42. **Source:** *Poročilo: Humanizem, nova znanstvena odkritja in izum tiska* | **Fact:** **Cartografia delle scoperte:** Nel **1513** **Martin Waldseemüller** realizzò la prima carta geografica del mondo che includeva il Nuovo Mondo (*Novi svet*).
+
 ---
 
 ## [SHADOW]

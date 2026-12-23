@@ -57,6 +57,15 @@
   - **Controriforma:** reazione politica, giudiziaria, repressiva e dogmatica della Chiesa cattolica per arginare, contrastare e riconquistare i territori passati al protestantesimo (Inquisizione, Indice, alleanze confessionali con i sovrani cattolici).
 * **Source:** Concilio di Trento, Sessione XXIII, Canone XVIII (*De reformatione*), 15 luglio 1563; John W. O'Malley, *The First Jesuits*, Harvard University Press, 1993. | **Fact:** Il Concilio di Trento rispose sul piano dottrinale riaffermando il valore congiunto della Sacra Scrittura e della Tradizione apostolica, la giustificazione per fede e opere, e i sette sacramenti; sul piano pratico e formativo, impose l'obbligo di residenza ai vescovi e istituì i **seminari diocesani** per l'istruzione del clero. Parallelamente, i Gesuiti fondarono una rete capillare di **collegi** gratuiti per laici e giovani ecclesiastici (il primo collegio per studenti laici fu aperto a Messina nel 1548; nel 1551 nacque il Collegio Romano), fondati sul metodo pedagogico della *Ratio Studiorum*, unendo rigore teologico e discipline umanistiche.
 
+### AGGIUNTE storia_c2 — Invenzione e conseguenze della stampa (*Poročilo: Humanizem, nova znanstvena odkritja in izum tiska*)
+* **Source:** *Poročilo: Humanizem, nova znanstvena odkritja in izum tiska* | **[ESTIMATE] Fact:** La svolta decisiva fu portata dall'invenzione della stampa a caratteri mobili in metallo (*tisk s premičnimi kovinskimi črkami*), perfezionata in Germania **intorno al 1450** da **Johannes Gutenberg**. Inizialmente vennero stampati libri religiosi (la prima **Bibbia**, con una tiratura di **circa 200 copie**), poi poesia, libri scientifici e avvisi.
+* **Source:** *Poročilo: Humanizem, nova znanstvena odkritja in izum tiska* | **Fact:** Conseguenze principali della stampa a caratteri mobili:
+  - La quantità di libri aumentò notevolmente; i libri divennero più economici rispetto ai manoscritti e più accessibili.
+  - La maggiore accessibilità stimolò l'interesse per il sapere e la diffusione di università e biblioteche.
+  - Crebbe l'importanza delle lingue volgari / nazionali (*ljudski oz. narodni jeziki*).
+  - Le persone poterono leggere e interpretare autonomamente la Bibbia (favorendo nuove interpretazioni religiose).
+  - Fu resa possibile la rapida diffusione delle informazioni e delle idee umanistiche in tutta Europa.
+
 ---
 
 ## 2. [SHADOW] — Dettagli Sensoriali e Life Hack Storico
