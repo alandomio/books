@@ -49,6 +49,9 @@ was met.
   phase: only the paragraphs named in author_corrections_N.md may change (the
   editorial phase in mode "author"), the reader's review is a measure and
   opens no last pass, a repetition goes to the author.
+- Approved words enter by exact replacement (insert, from author_insertions_N.yaml), with the
+  sources they rest on: no model writes them. The text is then locked like the author's own: a finding of any phase goes
+  to the author, and no revision round opens on it.
 - Chapters 3, 4, 13 and 14 stay AWAITING_AUTHOR after every gate until
   author-ok records that the author read that very text.
 
@@ -74,6 +77,9 @@ except ImportError:  # pragma: no cover - reported at runtime
 
 SCHEMA_VERSION = 1
 PILOT_CHAPTERS = ("1", "6", "13")
+# A chapter the author started with a decision of its own opens alone, before the pilot review (delegated, REG-65). The row must
+# be APPROVATA DALL'AUTORE and its scope must be that one chapter.
+CHAPTER_STARTS = {"2": "REG-64"}
 # Jesus, Muhammad, Haber, Hitler: the author reads the text before it counts as approved (delegated, REG-23).
 AUTHOR_READS = ("3", "4", "13", "14")
 RELEASE_ORDER = ["prefazione"] + [str(n) for n in range(17)]
@@ -131,6 +137,7 @@ BLOCKING_CRITERIA = ("fatti", "contratto")
 FINDING_KINDS = ("FACT", "CAUSALITY", "TRADITION", "COUNTERFACTUAL", "VOICE", "RHYTHM", "STRUCTURE", "COPY")
 BLOCKING_SEVERITY = "P0"
 # The two questions of the counterfactual analysis are answered apart (author, REG-16 and REG-18).
+PLAN_MARK = "◊"   # in a plan: a detail the evidence ledger does not carry yet
 COUNTERFACTUAL_QUESTIONS = ("Sopravvivenza", "Sostituibilità", "Specificità")
 # Findings left open when a chapter is delivered: a release waits for each of them to be applied or rejected (REG-56).
 CORRECTIONS = "CORREZIONI_APERTE.md"
@@ -311,6 +318,8 @@ class Book:
             "approved_text": d / "approved_text.md",
             "reviewed_text": d / "reviewed_text.md",
             "author_corrections": self.root / f"author_corrections_{ch}.md",
+            "plan_claims": d / "plan_claims.yaml",
+            "author_insertions": self.root / f"author_insertions_{ch}.yaml",
         }
 
     def result_path(self, ch: str, phase: str) -> Path:
@@ -388,7 +397,7 @@ class Book:
     def upstream_ok(self, ch: str, up, cond: str, m: dict) -> tuple[bool, str]:
         names = up if isinstance(up, tuple) else (up,)
         reasons = []
-        if cond == "produced" and self.author_text(ch, m):
+        if cond == "produced" and (self.author_text(ch, m) or self.inserted_text(ch, m)):
             return True, ""
         for name in names:
             if cond == "produced":
@@ -437,10 +446,56 @@ class Book:
         e = m["phases"].get("ratchet")
         if not e or e.get("status") != "ok" or e.get("verdict") != "PASS":
             return False, "no converged ratchet"
+        added = m.get("ledger_additions") or {}
         for key in ("dossier", "evidence"):
-            if self.artifact_hash(ch, key) != e["inputs"].get(key):
+            cur = self.artifact_hash(ch, key)
+            if key == "evidence" and cur == added.get("sha"):
+                cur = added["base"]   # the cleared entries, with new ones after them
+            if cur != e["inputs"].get(key):
                 return False, f"{self.paths(ch)[key].name} changed after the ratchet"
         return True, "cleared"
+
+    def add_sources(self, ch: str) -> str:
+        """Entries for the details of a plan that the ledger lacks (delegated, REG-66), appended to it: the old ones stay as they
+        are, byte for byte, so what was cleared on them still is. The plan now cites the new ids and stays current."""
+        p, m = self.paths(ch), self.load_manifest(ch)
+        plan = m["phases"].get("architect2") or {}
+        old = p["evidence"].read_text(encoding="utf-8")
+        if plan.get("inputs", {}).get("evidence") != sha_file(p["evidence"]):
+            raise StateError("the plan was not drawn from this ledger: run architect2 first")
+        new = p["plan_claims"].read_text(encoding="utf-8") if p["plan_claims"].is_file() else ""
+        entries = load_yaml(p["plan_claims"]) if new.strip() else []
+        if not isinstance(entries, list) or not entries:
+            raise StateError(f"{p['plan_claims'].name} holds no entry")
+        if PLAN_MARK in p["validata"].read_text(encoding="utf-8"):
+            raise StateError(f"the plan still has details marked {PLAN_MARK}: each one gets a claim id or leaves the plan")
+        base = sha_file(p["evidence"])
+        p["evidence"].write_text(old.rstrip("\n") + "\n\n" + new.lstrip(), encoding="utf-8")
+        try:
+            errors, ids = validate_evidence(p["evidence"])
+            if errors:
+                raise StateError("evidence ledger invalid: " + "; ".join(errors[:8]))
+            _, _, details = self._commit_architect2(ch, "architect2", {"verdict": "DONE"}, {}, {}, m)
+        except StateError:
+            p["evidence"].write_text(old, encoding="utf-8")
+            raise
+        now = sha_file(p["evidence"])
+        before = m.get("ledger_additions") or {}
+        m["ledger_additions"] = {"base": before["base"] if before.get("sha") == base else base, "sha": now, "at": now_iso()}
+        plan["inputs"]["evidence"] = now
+        plan["outputs"]["validata"] = sha_file(p["validata"])
+        plan["details"] = details
+        res = m["phases"].get("researcher")
+        if res and res["outputs"].get("evidence") == base:
+            res["outputs"]["evidence"] = now
+        for key in ("evidence", "validata"):
+            seen = m.setdefault("produced", {}).setdefault(key, [])
+            if sha_file(p[key]) not in seen:
+                seen.append(sha_file(p[key]))
+        summary = f"SOURCES DONE ({len(entries)} entries added, {len(ids)} in the ledger); {details['summary']}"
+        m.setdefault("history", []).append({"phase": "sources", "status": "ok", "verdict": "DONE", "at": now_iso(), "summary": summary})
+        self.save_manifest(ch, m)
+        return summary
 
     def author_text(self, ch: str, m: dict | None = None) -> bool:
         """The current text is the author's own (adopt --author), or descends from it only through the
@@ -450,7 +505,13 @@ class Book:
         idx = [i for i, x in enumerate(lin) if x["by"] == "author"]
         if not idx or lin[-1]["sha"] != self.artifact_hash(ch, "chapter"):
             return False
-        return all(b in ("corrections", "ratchet") for b in self._lineage_since(ch, m, idx[-1]))
+        return all(b in ("corrections", "ratchet", "inserted") for b in self._lineage_since(ch, m, idx[-1]))
+
+    def inserted_text(self, ch: str, m: dict | None = None) -> bool:
+        """The current text came out of an insertion: approved words, put in by the program."""
+        m = m if m is not None else self.load_manifest(ch)
+        lin = m.get("lineage") or []
+        return bool(lin) and lin[-1]["by"] == "inserted" and lin[-1]["sha"] == self.artifact_hash(ch, "chapter")
 
     def author_read(self, ch: str, m: dict | None = None) -> bool:
         """The author has read this very text: recorded by author-ok, or in PILOT_REVIEW.md."""
@@ -579,7 +640,7 @@ class Book:
         """The Reviewer's final check failed (CORRECTIONS or REWRITE) on a locked text, and no fix round
         has run on it yet: its proposals go through one targeted revision (the ratchet)."""
         m = m if m is not None else self.load_manifest(ch)
-        return self._review_of_current_text(ch, m, "reviewer_verify") is not None \
+        return not self.inserted_text(ch, m) and self._review_of_current_text(ch, m, "reviewer_verify") is not None \
             and (self.ratchet_cleared(ch, m) or self.reviewer_judges(ch)) and not self.verify_fix_chain(ch, m)
 
     @staticmethod
@@ -1210,6 +1271,12 @@ class Book:
             p["reader_review"].write_text(p["reader_check"].read_text(encoding="utf-8"), encoding="utf-8")
         elif not p["reader_review"].is_file():
             raise StateError(f"the editorial pass needs a reader's review: run ./ralph.sh {ch} reader first")
+        return self._snapshot_approved(ch) | extra
+
+    def _snapshot_approved(self, ch: str) -> dict:
+        """The text a change starts from and what it was cleared on: the regression check compares with both."""
+        p = self.paths(ch)
+        text = p["chapter"].read_text(encoding="utf-8")
         r = self.ratchet_load(ch)
         findings = []
         if r and r.get("status") == "converged" and r["chapter_sha"] == self.artifact_hash(ch, "chapter"):
@@ -1223,7 +1290,7 @@ class Book:
         p["locked_findings"].parent.mkdir(parents=True, exist_ok=True)
         p["locked_findings"].write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         p["approved_text"].write_text(text, encoding="utf-8")
-        return {"approved_words": data["approved_words"]} | extra
+        return {"approved_words": data["approved_words"]}
 
     def _restore_approved(self, ch: str, pending: dict) -> str:
         """A rejected editorial pass, or a Reviewer who touched the text it only judges, leaves the text as it was."""
@@ -1327,8 +1394,8 @@ class Book:
             if self.cut_cleared(ch, m):
                 return "done" if self.phase_fresh(ch, "reader_rescore", m)[0] else "rescore"
             return "ratchet" if r and r["chapter_sha"] == cur and r["status"] in ("open", "stalled") else "check"
-        if self.author_text(ch, m):
-            # The author's text: one reading, as a measure.
+        if self.author_text(ch, m) or self.inserted_text(ch, m):
+            # The author's text, or approved words: one reading, as a measure.
             if self.gates_state(ch) != "APPROVED":
                 return "not-approved"
             return "done" if self.phase_fresh(ch, "reader", m)[0] else "review"
@@ -1427,6 +1494,8 @@ class Book:
         """Return the ratchet state for the current text: open, stalled, converged or extract
         (the review has no structured findings yet). Starts a new round on a BLOCKING review."""
         m = self.load_manifest(ch)
+        if self.inserted_text(ch, m):
+            raise StateError("approved words are not revised: the findings go to the author")
         cur = self.artifact_hash(ch, "chapter")
         r = self.ratchet_load(ch)
         source, e = self._blocking_review(ch, m)
@@ -2104,10 +2173,75 @@ class Book:
             self.save_manifest(ch, m)
         return changed
 
+    def insert(self, ch: str) -> str:
+        """Put approved words into the chapter, by exact replacement, and their sources into the ledger, in
+        one step. Everything is checked before anything is written."""
+        p, m = self.paths(ch), self.load_manifest(ch)
+        if not p["author_insertions"].is_file():
+            raise StateError(f"missing input {p['author_insertions'].name}")
+        spec_sha = sha_file(p["author_insertions"])
+        if self.inserted_text(ch, m) and m.get("inserted_spec") == spec_sha:
+            return "the approved words are already in the text"
+        # New approved words may also follow the checks of the last ones, which send their findings to the author.
+        if not self.author_text(ch, m) and not self.inserted_text(ch, m) and self.gates_state(ch) != "APPROVED":
+            raise StateError(f"an insertion starts from an APPROVED text or the author's own (chapter is {self.gates_state(ch)})")
+        spec = load_yaml(p["author_insertions"])
+        approved = {r["id"] for r in self.register_rows() if r["status"] == "APPROVATA DALL'AUTORE"}
+        new = {k: p[k].read_text(encoding="utf-8") for k in ("chapter", "validata", "evidence")}
+        before = body_words(new["chapter"])
+        for n, e in enumerate(spec["edits"], 1):
+            key = e.get("file", "chapter")
+            if key not in ("chapter", "validata"):
+                raise StateError(f"edit {n}: file is chapter or validata")
+            if e.get("decision") not in approved:
+                raise StateError(f"edit {n}: {e.get('decision')} is not APPROVATA DALL'AUTORE in the register")
+            if new[key].count(e["find"]) != 1:
+                raise StateError(f"edit {n}: the text to find is there {new[key].count(e['find'])} times, not once")
+            words = e.get("replace", "")
+            if e.get("passage"):
+                # The first block of a passage file says where it goes: it is not text.
+                words = (self.root / e["passage"]).read_text(encoding="utf-8").split("\n\n", 1)[1].strip()
+                if e.get("where") == "after":
+                    words = e["find"] + "\n\n" + words
+            new[key] = new[key].replace(e["find"], words)
+        if spec.get("sources"):
+            new["evidence"] = new["evidence"].rstrip("\n") + "\n\n" + (self.root / spec["sources"]).read_text(encoding="utf-8").lstrip()
+        self._check_prose(new["chapter"])
+        trial = self.chapter_dir(ch) / "evidence_trial.yaml"
+        trial.write_text(new["evidence"], encoding="utf-8")
+        errors, _ = validate_evidence(trial)
+        trial.unlink()
+        if errors:
+            raise StateError("evidence ledger invalid: " + "; ".join(errors[:8]))
+        self._snapshot_approved(ch)
+        for key, text in new.items():
+            p[key].write_text(text, encoding="utf-8")
+            seen = m.setdefault("produced", {}).setdefault(key, [])
+            if sha_file(p[key]) not in seen:
+                seen.append(sha_file(p[key]))
+        for phase, key in (("researcher", "evidence"), ("architect2", "validata")):
+            if phase in m["phases"]:
+                m["phases"][phase]["outputs"][key] = sha_file(p[key])
+        after = body_words(new["chapter"])
+        summary = f"INSERTION DONE ({len(spec['edits'])} exact edits; {before} -> {after} words in the text)"
+        m["phases"]["editorial"] = {"status": "ok", "verdict": "DONE", "at": now_iso(),
+                                    "inputs": self.current_inputs(ch, "editorial"),
+                                    "outputs": {"chapter": sha_file(p["chapter"])},
+                                    "details": {"summary": summary, "mode": "insert", "words_before": before, "words_after": after}}
+        m["inserted_spec"] = spec_sha
+        m.setdefault("lineage", []).append({"sha": sha_file(p["chapter"]), "by": "inserted", "at": now_iso()})
+        m.setdefault("history", []).append({"phase": "insert", "status": "ok", "verdict": "DONE", "at": now_iso(), "summary": summary})
+        self.save_manifest(ch, m)
+        return summary
+
     # ── pilot gate ─────────────────────────────────────────────────────────
     def pilot_check(self, ch: str) -> tuple[bool, str]:
         if ch in PILOT_CHAPTERS:
             return True, "pilot chapter"
+        start = CHAPTER_STARTS.get(ch)
+        if start and any(r["id"] == start and r["status"] == "APPROVATA DALL'AUTORE" and r["scope"] == f"Capitolo {ch}"
+                         for r in self.register_rows()):
+            return True, f"started by {start}; the pilot review is still due for the others"
         p = self.root / "PILOT_REVIEW.md"
         if not p.is_file():
             return False, "PILOT_REVIEW.md missing: the author's comparative review of the pilot is required"
@@ -2628,6 +2762,8 @@ def contract(book: Book, ch: str, phase: str, input_sha: str) -> str:
                  "correction is still there, in the text or in a note), cut (the statement is gone altogether, which "
                  "is not a regression) or regressed (the problem is back). Each regressed finding is also a BLOCKING "
                  "finding. verdict is BLOCKING if blocking > 0 or invalidated_claims is not empty, otherwise PASS. "
+                 "findings lists only the BLOCKING findings, as many as blocking, [] when there are none: P1, P2 and P3 are "
+                 "ADVISORY and stay in the review file only. "
                  f"paragraphs uses the numbering of {p['paragraphs']} (notes are paragraphs too); quote is copied "
                  "exactly from the new text. Only the paragraphs your findings name will be revised.\n")
     elif phase == "findings_extract":
@@ -2780,7 +2916,7 @@ def main(argv=None) -> int:
     s = sub.add_parser("adopt")
     s.add_argument("chapter")
     s.add_argument("--author", action="store_true")
-    for name in ("state", "status", "mode", "pilot-check", "nufs", "author-text", "author-ok"):
+    for name in ("state", "status", "mode", "pilot-check", "nufs", "author-text", "author-ok", "insert", "add-sources"):
         sub.add_parser(name).add_argument("chapter")
     for name in ("fresh", "passed", "ready", "result-path"):
         s = sub.add_parser(name)
@@ -2855,7 +2991,7 @@ def main(argv=None) -> int:
         elif a.cmd == "pilot-status":
             for pc in PILOT_CHAPTERS:
                 print(f"- chapter_{pc}.md: {book.artifact_hash(pc, 'chapter')}  ({book.chapter_state(pc)})")
-            ok, why = book.pilot_check("2")
+            ok, why = book.pilot_check("3")
             print(f"Other chapters: {'authorised' if ok else 'blocked'} — {why}")
         elif a.cmd == "adopt":
             changed = book.adopt(ch, a.author)
@@ -2879,6 +3015,10 @@ def main(argv=None) -> int:
                 print("full")
         elif a.cmd == "ratchet-start":
             print(book.ratchet_start(ch))
+        elif a.cmd == "add-sources":
+            print(book.add_sources(ch))
+        elif a.cmd == "insert":
+            print(book.insert(ch))
         elif a.cmd == "text-origin":
             print(book.text_origin(ch))
         elif a.cmd == "editorial-done":

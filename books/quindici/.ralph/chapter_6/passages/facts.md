@@ -25,7 +25,7 @@ Nessun fatto.
 
 ### Interpretazioni e ipotesi (non fatti)
 - «A trentuno, si suppone, poteva parlare»: battuta del narratore.
-- «Una lettera alla volta, come con un timbro»: immagine per l'ipotesi di C41 e C42. Nessun atto descrive il gesto.
+- «Una lettera alla volta, come con un timbro»: immagine per l'ipotesi di C41 e C42 (Hartwig, p. 18, in C42). Nessun atto descrive il gesto.
 - Le grammatichette che «forse» avremmo avuto, la Bibbia su cui il narratore non scommetterebbe: ipotesi dell'analisi, «Nascita», punti 5 e 6.
 - «Che cosa gli mancava?»: domanda aperta.
 

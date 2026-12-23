@@ -714,3 +714,652 @@
   supports_hypotheses: [H_LINEA]
   challenges_hypotheses: []
   verification_status: verificato
+
+- claim_id: C30
+  claim: "Il 4 luglio 1444, ad Avignone, l'argentiere Procopio Waldvogel (qui «Procopius de Bragansis») dichiara di avere in mano, dallo studente Manaud Vitalis, due alfabeti d'acciaio, due forme di ferro, uno strumento d'acciaio detto vite, quarantotto forme di stagno e altre forme «che riguardano l'arte di scrivere», da restituire a richiesta."
+  claim_type: fatto
+  sources:
+    - ref: "Pierre-Henri Requin, «Documents inédits sur les origines de la typographie», Bulletin historique et philologique du Comité des travaux historiques et scientifiques, 1890, pp. 328-350 (edizione dei 23 atti notarili)"
+      type: primaria
+      temporal_proximity: "coeva: atti notarili del 1444-1446, editi nel 1890"
+      independence: "edizione dello scopritore, che li interpreta come prove di tipografia; il testo latino è dei notai Agulhac e de Brieude"
+      locator: "archive.org/details/BulletinHistoriqueEtPhilologique1890 (testo OCR letto per intero): atto n. 1, 4 luglio 1444: «teneat et possideat a dicto magistro Manaudo, duo abecedaria calibis et duas formas ferreas, unum instrumentum calibis vocatum vitis, quadraginta octo formas stangni necnon diversas alias formas ad artem scribendi pertinentes»; «promisit restituere … ad primam … requisicionem»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Dire che li aveva in mano e doveva renderli. Non dire che erano caratteri da stampa: l'atto dice «forme» e «arte di scrivere»."
+  limitations: "Letto direttamente: gli atti in latino nell'edizione Requin 1890 (testo OCR). Solo tramite altri: i registri notarili, visti da Requin. Non si sa chi avesse fatto gli oggetti: nell'atto del 1446 è Waldvogel ad averne fatti per lo stesso studente. «Vite» non vuol dire torchio: l'atto non ne spiega l'uso."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C31
+  claim: "Il 5 aprile 1446 un atto dice che Waldvogel aveva fatto per gli studenti Manaud Vitalis e Arnaud de Coselhac strumenti «per scrivere artificialmente» di ferro, acciaio, rame, ottone, piombo, stagno e legno, e aveva insegnato loro l'arte; Vitalis vende la sua parte a Waldvogel e a Girard Ferrose per dodici fiorini."
+  claim_type: fatto
+  sources:
+    - ref: "Pierre-Henri Requin, «Documents inédits sur les origines de la typographie», Bulletin historique et philologique du Comité des travaux historiques et scientifiques, 1890, pp. 328-350 (edizione dei 23 atti notarili)"
+      type: primaria
+      temporal_proximity: "coeva: atti notarili del 1444-1446, editi nel 1890"
+      independence: "edizione dello scopritore, che li interpreta come prove di tipografia; il testo latino è dei notai Agulhac e de Brieude"
+      locator: "archive.org/details/BulletinHistoriqueEtPhilologique1890 (testo OCR letto per intero): atto n. 15, 5 aprile 1446: «nonnulla instrumenta sive artificia causa artificialiter scribendi tam de ferro, de callibe, de cupro, de lethono, de plumbo, de stagno et de fuste»; «dictamque artem scribendi artificialiter eos docuerit»; «precio duodecim florenorum»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Si può elencare il metallo e il legno, e dire il prezzo della parte."
+  limitations: "Letto direttamente: gli atti in latino nell'edizione Requin 1890 (testo OCR). Solo tramite altri: i registri notarili, visti da Requin. L'elenco dà i materiali, non le quantità né la forma. Il valore dell'insieme non è scritto: i 48 fiorini di cui si discute nel 1902 nascono dall'ipotesi di quattro parti uguali."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C32
+  claim: "Nello stesso momento in cui esce dalla società, il 5 aprile 1446, Vitalis giura sui Vangeli, su richiesta di Waldvogel, che l'arte di scrivere è vera, verissima, facile, possibile e utile per chi voglia lavorarci con diligenza."
+  claim_type: citazione
+  sources:
+    - ref: "Pierre-Henri Requin, «Documents inédits sur les origines de la typographie», Bulletin historique et philologique du Comité des travaux historiques et scientifiques, 1890, pp. 328-350 (edizione dei 23 atti notarili)"
+      type: primaria
+      temporal_proximity: "coeva: atti notarili del 1444-1446, editi nel 1890"
+      independence: "edizione dello scopritore, che li interpreta come prove di tipografia; il testo latino è dei notai Agulhac e de Brieude"
+      locator: "archive.org/details/BulletinHistoriqueEtPhilologique1890 (testo OCR letto per intero): atto n. 15, in fine: «ad requisicionem dicti Procopii, medio suo juramento ad sancta Dei evangelia prestito, dixit … dictam artem scribendi … esse veram et verissimam, esseque facilem, possibilem et utilem laborare volenti et diligenti eam»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Il giuramento si può raccontare con la sua ironia, dicendo che lo chiese Waldvogel."
+  limitations: "Letto direttamente: gli atti in latino nell'edizione Requin 1890 (testo OCR). Solo tramite altri: i registri notarili, visti da Requin. È una dichiarazione chiesta dalla parte interessata: prova che Waldvogel la voleva, non che l'arte funzionasse. Il motivo dell'uscita di Vitalis non è scritto."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C33
+  claim: "Waldvogel insegnò la sua arte a più persone e ne limitò la diffusione: nell'agosto 1444 Ferrose, che lascia la società, non può insegnarla né usarla ad Avignone e per dodici leghe attorno; Georges de la Jardina paga dieci fiorini per impararla in un mese, e nessuno dei due può insegnarla senza il permesso dell'altro."
+  claim_type: fatto
+  sources:
+    - ref: "Pierre-Henri Requin, «Documents inédits sur les origines de la typographie», Bulletin historique et philologique du Comité des travaux historiques et scientifiques, 1890, pp. 328-350 (edizione dei 23 atti notarili)"
+      type: primaria
+      temporal_proximity: "coeva: atti notarili del 1444-1446, editi nel 1890"
+      independence: "edizione dello scopritore, che li interpreta come prove di tipografia; il testo latino è dei notai Agulhac e de Brieude"
+      locator: "archive.org/details/BulletinHistoriqueEtPhilologique1890 (testo OCR letto per intero): atti nn. 3-4, 26 agosto 1444: «prope eamdem civitatem per duodecim leucas»; atto n. 6, stesso giorno: «in arte scribendi bene et condecenter … hinc ad unum mensem», «nisi de licentia alterius»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Allievi nominati negli atti: Vitalis, Coselhac, de la Jardina, Davin; Ferrose fu socio. Le formule sono «arte di scrivere» e «scrivere artificialmente»."
+  limitations: "Letto direttamente: gli atti in latino nell'edizione Requin 1890 (testo OCR). Solo tramite altri: i registri notarili, visti da Requin. Van der Linde, Hessels e Delisle datano l'atto n. 6 al 27 agosto; nell'edizione Requin è il 26. Clausole simili proteggono un mestiere e non dicono quale."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C34
+  claim: "Il 26 aprile 1446 Waldvogel riprende i suoi pegni da Davin di Caderousse, ebreo di Avignone, tranne un mantello e quarantotto lettere incise nel ferro; Davin dichiara di avere ricevuto tutti gli strumenti per scrivere artificialmente in lettere latine e promette di non insegnare l'arte a nessuno per trenta leghe attorno ai luoghi in cui si trovi Waldvogel."
+  claim_type: fatto
+  sources:
+    - ref: "Pierre-Henri Requin, «Documents inédits sur les origines de la typographie», Bulletin historique et philologique du Comité des travaux historiques et scientifiques, 1890, pp. 328-350 (edizione dei 23 atti notarili)"
+      type: primaria
+      temporal_proximity: "coeva: atti notarili del 1444-1446, editi nel 1890"
+      independence: "edizione dello scopritore, che li interpreta come prove di tipografia; il testo latino è dei notai Agulhac e de Brieude"
+      locator: "archive.org/details/BulletinHistoriqueEtPhilologique1890 (testo OCR letto per intero): atto n. 17, 26 aprile 1446: «excepto uno mantello et quadraginta octo litteris gravatis in ferro»; «omnia artificia, ingenia et instrumenta ad scribendum artificialiter in litera latina»; «in partibus presentibus nec aliis in quibus ipsum Procopium adesse contingent per xxx leucas prope»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Scrivere «trenta leghe», non «trenta miglia». Le quarantotto lettere sono di ferro e restano a Davin; le quarantotto forme del 1444 sono di stagno e venivano da Vitalis: non confonderle."
+  limitations: "Letto direttamente: gli atti in latino nell'edizione Requin 1890 (testo OCR). Solo tramite altri: i registri notarili, visti da Requin. L'OCR del 1890 legge «quadringinta»; quarantotto è il numero dato da Requin (1902) e da Hessels (1911), mentre un «408» che circola in rete è una lettura sbagliata. Hessels rende le leghe con «30 m.», van der Linde con «Meilen»: di qui le miglia. La penale è di 100 scudi. Quanto fosse lunga la lega non è detto."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C35
+  claim: "Il 10 marzo 1446 Waldvogel promette a Davin ventisette lettere ebraiche tagliate nel ferro, con strumenti di legno, stagno e ferro, secondo l'arte di scrivere mostratagli due anni prima; in cambio Davin gli insegnerà a tingere, e si impegna al segreto."
+  claim_type: fatto
+  sources:
+    - ref: "Pierre-Henri Requin, «Documents inédits sur les origines de la typographie», Bulletin historique et philologique du Comité des travaux historiques et scientifiques, 1890, pp. 328-350 (edizione dei 23 atti notarili)"
+      type: primaria
+      temporal_proximity: "coeva: atti notarili del 1444-1446, editi nel 1890"
+      independence: "edizione dello scopritore, che li interpreta come prove di tipografia; il testo latino è dei notai Agulhac e de Brieude"
+      locator: "archive.org/details/BulletinHistoriqueEtPhilologique1890 (testo OCR letto per intero): atto n. 13, 10 marzo 1446: «viginti septem litteras ebreaycas formatas, scisas in ferro … juxta scienciam et praticam scribendi, sunt duo anni elapsi, ipsi judeo per dictum Procopium ostensam et doctam»; «unacum ingeniis de fuste, de stagno et de ferro»; «alicui mundi … presentem scientiam in theorica nec pratiqua»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Ventisette lettere: un alfabeto ebraico con le cinque finali (deduzione da 22 + 5). Poche per comporre una pagina, giuste per una serie di punzoni: il numero non decide. Per Febvre e Martin potrebbero essere punzoni o matrici [C42]; van der Linde lo nega, perché senza la forma per fondere non servivano a niente [C40]."
+  limitations: "Letto direttamente: gli atti in latino nell'edizione Requin 1890 (testo OCR). Solo tramite altri: i registri notarili, visti da Requin. Che Davin fosse tintore di mestiere si deduce dal fatto che insegna a tingere. Le lettere sono promesse: gli atti non registrano la consegna. Ebreo è Davin («judeo»), non Waldvogel, che nessun atto chiama così."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C36
+  claim: "Ad Avignone girano somme piccole: trenta fiorini resi a Ferrose, dieci pagati da un allievo, ventisette prestati dallo stesso allievo, dodici per la parte di Vitalis; il 30 aprile 1446 Waldvogel prende in prestito cinque ducati «per necessità urgenti» e lo stesso giorno ne paga cinque che doveva a un frate organista."
+  claim_type: numero
+  sources:
+    - ref: "Pierre-Henri Requin, «Documents inédits sur les origines de la typographie», Bulletin historique et philologique du Comité des travaux historiques et scientifiques, 1890, pp. 328-350 (edizione dei 23 atti notarili)"
+      type: primaria
+      temporal_proximity: "coeva: atti notarili del 1444-1446, editi nel 1890"
+      independence: "edizione dello scopritore, che li interpreta come prove di tipografia; il testo latino è dei notai Agulhac e de Brieude"
+      locator: "archive.org/details/BulletinHistoriqueEtPhilologique1890 (testo OCR letto per intero): atti nn. 3-4 (30 fiorini), 6-8 (10 e 27 fiorini, «monete currentis in Avinione»), 15 (12 fiorini), 18-19, 30 aprile 1446 (5 ducati, «suis urgentibus necessitatibus»)"
+    - ref: "Pierre-Henri Requin, La question de l'imprimerie à Avignon en 1444 et en 1446. Réponse à M. Bayle, Marsiglia 1902"
+      type: secondaria
+      temporal_proximity: "~457 anni dopo"
+      independence: "interessata: lo scopritore risponde a un critico"
+      locator: "archive.org/details/laquestiondelimp00requ (testo letto per intero): p. 16: discute i 48 fiorini del materiale"
+    - ref: "Antonius van der Linde, «Waldvogel, Prokop», Allgemeine Deutsche Biographie, vol. 40, 1896, pp. 725-728"
+      type: secondaria
+      temporal_proximity: "~450 anni dopo"
+      independence: "interessata: difensore di Gutenberg e demolitore della leggenda di Coster (1870)"
+      locator: "de.wikisource.org, voce ADB (testo letto per intero): i «Geldbeträge» sono «viel zu gering» per una tipografia"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Il confronto con i milleseicento fiorini di Fust [C05] vale come ordine di grandezza, detto con cautela."
+  limitations: "Letto direttamente: atti in latino (ed. Requin 1890), Requin 1902, van der Linde 1896. Solo tramite altri: il cambio fra le monete. Il fiorino corrente di Avignone (24 soldi) non è il fiorino d'oro di Magonza. Gli atti rimasti non sono un bilancio: possono mancare altri prestiti."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C37
+  claim: "Nei ventitré atti di Avignone non compaiono carta, pergamena, inchiostro, libri, torchio, stampa, né il nome di Gutenberg; e nessun foglio stampato è stato attribuito con sicurezza a Waldvogel."
+  claim_type: fatto
+  sources:
+    - ref: "Pierre-Henri Requin, «Documents inédits sur les origines de la typographie», Bulletin historique et philologique du Comité des travaux historiques et scientifiques, 1890, pp. 328-350 (edizione dei 23 atti notarili)"
+      type: primaria
+      temporal_proximity: "coeva: atti notarili del 1444-1446, editi nel 1890"
+      independence: "edizione dello scopritore, che li interpreta come prove di tipografia; il testo latino è dei notai Agulhac e de Brieude"
+      locator: "archive.org/details/BulletinHistoriqueEtPhilologique1890 (testo OCR letto per intero): ricerca di queste parole nei 23 atti: nessuna occorrenza"
+    - ref: "John Henry Hessels, «Typography», Encyclopaedia Britannica, 11ª ed., vol. 27, 1911"
+      type: secondaria
+      temporal_proximity: "~465 anni dopo"
+      independence: "interessata: difende la tradizione di Haarlem («those who accept the Haarlem tradition, as we do»)"
+      locator: "en.wikisource.org, voce EB1911 (parti pertinenti lette): «the absence of all allusions to paper, ink and other things necessary for printing with movable types»"
+    - ref: "Antonius van der Linde, «Waldvogel, Prokop», Allgemeine Deutsche Biographie, vol. 40, 1896, pp. 725-728"
+      type: secondaria
+      temporal_proximity: "~450 anni dopo"
+      independence: "interessata: difensore di Gutenberg e demolitore della leggenda di Coster (1870)"
+      locator: "de.wikisource.org, voce ADB (testo letto per intero): sull'assenza di carta e inchiostro: «verschlägt auch nichts», perché l'arte le comprenderebbe da sé"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Si può dire «gli atti non nominano»; non «non usava»."
+  limitations: "Letto direttamente: i 23 atti (OCR), Hessels, van der Linde. Solo tramite altri: i registri originali. L'argomento è un silenzio, e i due studiosi gli danno peso opposto pur negando entrambi una tipografia. La ricerca è su testo OCR: una parola deformata può sfuggire. Per i fogli ebraici proposti nel 2023 vedi C47."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C38
+  claim: "Dopo l'estate del 1446 di Waldvogel non si è trovata traccia: il 1º luglio e il 4 agosto 1446 due quietanze lo dicono «assente», e Requin non ritrova né lui né i suoi allievi in nessuna città d'Europa."
+  claim_type: fatto
+  sources:
+    - ref: "Pierre-Henri Requin, «Documents inédits sur les origines de la typographie», Bulletin historique et philologique du Comité des travaux historiques et scientifiques, 1890, pp. 328-350 (edizione dei 23 atti notarili)"
+      type: primaria
+      temporal_proximity: "coeva: atti notarili del 1444-1446, editi nel 1890"
+      independence: "edizione dello scopritore, che li interpreta come prove di tipografia; il testo latino è dei notai Agulhac e de Brieude"
+      locator: "archive.org/details/BulletinHistoriqueEtPhilologique1890 (testo OCR letto per intero): atto n. 22, 1º luglio 1446: «a dicto Procopio, absenti»; atto n. 23, 4 agosto 1446: «Procopio et Girardo absentibus»"
+    - ref: "Pierre-Henri Requin, «Documents inédits sur les origines de la typographie», Bulletin historique et philologique du Comité des travaux historiques et scientifiques, 1890, pp. 328-350 (edizione dei 23 atti notarili)"
+      type: secondaria
+      temporal_proximity: "~445 anni dopo"
+      independence: "interessata: Requin è lo scopritore degli atti"
+      locator: "archive.org/details/BulletinHistoriqueEtPhilologique1890 (testo OCR letto per intero): p. 331: «jusqu'à présent on ne retrouve ni Valdfoghel, ni ses élèves, dans aucune ville d'Europe»"
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "«Dopo il 1446 se ne perdono le tracce» è corretto. Non dire che fuggì o morì."
+  limitations: "Letto direttamente: atti e Requin 1890. Solo tramite altri: nulla. «Assente» in una quietanza vuol dire non presente davanti al notaio, non per forza partito dalla città. Il silenzio dipende dalle ricerche fatte: non ho trovato studi posteriori che lo rompano."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C39
+  claim: "Requin, che trovò gli atti, vi vedeva «prove» di stampa a caratteri mobili dal 1444, ma non sosteneva che avessero dato risultati pratici: dovendo scegliere se Avignone avesse avuto una vera tipografia, propendeva per il no."
+  claim_type: attribuzione
+  sources:
+    - ref: "Pierre-Henri Requin, «Documents inédits sur les origines de la typographie», Bulletin historique et philologique du Comité des travaux historiques et scientifiques, 1890, pp. 328-350 (edizione dei 23 atti notarili)"
+      type: secondaria
+      temporal_proximity: "~445 anni dopo"
+      independence: "interessata: Requin è lo scopritore degli atti"
+      locator: "archive.org/details/BulletinHistoriqueEtPhilologique1890 (testo OCR letto per intero): p. 333: «nous pencherions pour cette dernière [la negativa], mais sans insister outre mesure»; «Ce qui est certain, c'est qu'Avignon a vu des essais de typographie, d'imprimerie à caractères mobiles, dès le commencement de l'année 1444»; p. 331: «cette invention était alors dans l'air»"
+    - ref: "Pierre-Henri Requin, La question de l'imprimerie à Avignon en 1444 et en 1446. Réponse à M. Bayle, Marsiglia 1902"
+      type: secondaria
+      temporal_proximity: "~457 anni dopo"
+      independence: "interessata: lo scopritore risponde a un critico"
+      locator: "archive.org/details/laquestiondelimp00requ (testo letto per intero): p. 4: «des essais, peut-être infructueux»; p. 8: «nous ignorons même s'il a pu obtenir des résultats pratiques»"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "Non scrivere «per Requin era stampa»: scrivere «prove di stampa, forse senza risultati»."
+  limitations: "Letto direttamente: Requin 1890 e 1902. Solo tramite altri: Bayle (Nîmes 1900), che pensava a tutt'altro che la stampa, letto in Requin. Non aperti gli altri opuscoli di Requin del 1890-1891. Gli atti dicono «scrivere»: «tipografia» è parola di Requin."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C40
+  claim: "Per Antonius van der Linde quelli di Avignone furono «tentativi insufficienti» di produrre scrittura senza canna né penna, con tipi durevoli di metallo: Waldvogel non inventò né esercitò la tipografia."
+  claim_type: attribuzione
+  sources:
+    - ref: "Antonius van der Linde, «Waldvogel, Prokop», Allgemeine Deutsche Biographie, vol. 40, 1896, pp. 725-728"
+      type: secondaria
+      temporal_proximity: "~450 anni dopo"
+      independence: "interessata: difensore di Gutenberg e demolitore della leggenda di Coster (1870)"
+      locator: "de.wikisource.org, voce ADB (testo letto per intero): «Unzulängliche Versuche, Schrift herzustellen ohne Rohr und Feder, sondern mittels dauernder Typen von Metall … aber die Typographie hat Prokop W. von Prag weder erfunden noch ausgeübt»"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "È il giudizio più vicino a «un modo meccanico di scrivere». Dire di chi è."
+  limitations: "Letto direttamente: la voce intera. Solo tramite altri: nulla. Van der Linde difendeva il primato di Gutenberg. Le sue ragioni: somme piccole, poche lettere, nessuno strumento per fondere, segreto a raggio limitato, sparizione senza tracce."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C41
+  claim: "John Henry Hessels pensava che ad Avignone si insegnasse a imprimere certe lettere, forse iniziali o capolettera, in modo più regolare; ma aggiungeva che la natura di quella «scrittura» non si può dire."
+  claim_type: attribuzione
+  sources:
+    - ref: "John Henry Hessels, «Typography», Encyclopaedia Britannica, 11ª ed., vol. 27, 1911"
+      type: secondaria
+      temporal_proximity: "~465 anni dopo"
+      independence: "interessata: difende la tradizione di Haarlem («those who accept the Haarlem tradition, as we do»)"
+      locator: "en.wikisource.org, voce EB1911 (parti pertinenti lette): «an art of taking impressions of certain letters (perhaps initials or capitals) in a more regular and steady fashion»; «What the nature of this writing was … we cannot say»"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "Sostiene «forse non cercava la stampa»; sempre come ipotesi di Hessels."
+  limitations: "Letto direttamente: la parte su Avignone. Solo tramite altri: nulla. Hessels difendeva Haarlem: anche lui aveva un altro candidato. Rende le leghe con «miglia»."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C42
+  claim: "Su che cosa fosse l'arte di Waldvogel gli studiosi non si sono accordati: lettere impresse su legature, bella scrittura, stampigliatura di lettere, prove di stampa. Per Duff era senza dubbio stampa a caratteri mobili, forse lettere o parole impresse con tipi intagliati: aperto è il metodo. Per Labande erano prove di stampa vera e propria. Febvre e Martin non danno una risposta finale."
+  claim_type: interpretazione
+  sources:
+    - ref: "Otto Hartwig, in Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, a cura di Otto Hartwig, 1900"
+      type: secondaria
+      temporal_proximity: "~455 anni dopo"
+      independence: "volume celebrativo per i cinquecento anni di Gutenberg"
+      locator: "archive.org/details/festschriftzumfu00hart_0 (passi letti): pp. 16-17, nota 1: non è escluso che l'arte «sich lediglich auf den Aufdruck von Worten und Sätzen auf Bucheinbände bezog»; p. 18: con tante lettere «man kaum glauben kann, sie seien nur für Aufdrucke auf Buchbinderbände hergestellt worden»; ritiene probabile che si sia tentato con singoli tipi di metallo, anneriti e impressi direttamente su carta o pergamena"
+    - ref: "Wilhelm Ludwig Schreiber, in Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, a cura di Otto Hartwig, 1900"
+      type: secondaria
+      temporal_proximity: "~455 anni dopo"
+      independence: "volume celebrativo per i cinquecento anni di Gutenberg"
+      locator: "archive.org/details/festschriftzumfu00hart_0 (passi letti): pp. 66-69: riproduzione da lastre di metallo oppure «nur an einfaches Schönschreiben»; «Von Papier oder Pergament ist überhaupt keine Rede»"
+    - ref: "Léon-Honoré Labande, in Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, a cura di Otto Hartwig, 1900"
+      type: secondaria
+      temporal_proximity: "~455 anni dopo"
+      independence: "archivista di Avignone; volume celebrativo per Gutenberg"
+      locator: "archive.org/details/festschriftzumfu00hart_0 (passi letti): pp. 432-434: «des essais d'impression typographique au vrai sens du mot»; «l'argent lui manqua»; «il est à présumer qu'il imprima au moins des spécimens»"
+    - ref: "E. Gordon Duff, Early Printed Books, Londra 1893"
+      type: secondaria
+      temporal_proximity: "~447 anni dopo"
+      independence: "indipendente"
+      locator: "gutenberg.org/ebooks/63237, cap. V, pp. 78-80 (passo letto): «There seems to be no doubt that these various entries refer to printing with movable types»; il metodo pare «some method of stamping letters or words from cut type, than printing from cast type in a press … the question must be left undecided»; «some kind of printing was being practised at Avignon as early as 1444»"
+    - ref: "Lucien Febvre e Henri-Jean Martin, The Coming of the Book, trad. inglese"
+      type: secondaria
+      temporal_proximity: "~510 anni dopo"
+      independence: "indipendente"
+      locator: "archive.org/details/in.ernet.dli.2015.99632 (passo letto): p. 52: «impossible to give a final answer»; una stampa primitiva o una macchina per scrivere «seems improbable»; le lettere «could well be punches but equally well matrices»; p. 54: anche Waldvogel fra quelli che cercavano di «reproduce texts by mechanical means»; gli uomini al lavoro erano «numerous», e solo la mancanza di documenti, probabilmente, impedisce di aggiungere altri nomi fra il 1430 e il 1450"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "La frase «forse non cercava la stampa, ma un modo meccanico di scrivere» poggia su van der Linde [C40], Hessels [C41], Hartwig e Schreiber, che la sostengono solo in parte; il gesto della lettera impressa a mano, una alla volta, è in Hartwig, p. 18. Duff e Labande sono contrari: tenere il «forse». La chiusa «Che cosa gli mancava?» può appoggiarsi a Labande («il denaro»), come opinione."
+  limitations: "Letto direttamente: i passi citati di Hartwig, Schreiber, Labande, Duff, Febvre-Martin (in inglese). Solo tramite altri: Bayle e Delisle 1900, letti in Requin 1902. Non aperti Claudin e Stein."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C43
+  claim: "Waldvogel, orafo di Praga, acquistò la cittadinanza di Lucerna nel 1439 per un fiorino, con un orafo come garante."
+  claim_type: fatto
+  sources:
+    - ref: "Theodor von Liebenau, Ueberblick über die Geschichte der Buchdruckerei der Stadt Luzern, Lucerna 1900"
+      type: secondaria
+      temporal_proximity: "~460 anni dopo; cita registri lucernesi coevi"
+      independence: "storia locale: Lucerna ha interesse ad avere un posto nella vicenda"
+      locator: "archive.org/details/ueberblickberdi00liebgoog (pagine lette anche in immagine): pp. 8-9, dal Bürgerbuch n. 1 e dal Bussenbuch: garante l'orafo Stephan Tellsperg"
+    - ref: "Fritz Blaser, «Luzerner Buchdruckerlexikon, Teil I», Der Geschichtsfreund 84, 1929"
+      type: secondaria
+      temporal_proximity: "~485 anni dopo"
+      independence: "dipende da Liebenau per l'ipotesi"
+      locator: "e-periodica.ch, p. 167 (pagina letta in immagine): «Waldvogel, Prokopius, Goldschmied aus Prag, erwarb sich 1439 das Bürgerrecht von Luzern»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Utile solo se il racconto vuole il percorso di Waldvogel prima di Avignone."
+  limitations: "Letto direttamente: Liebenau e la pagina di Blaser. Solo tramite altri: i registri di Lucerna. Quando lasciò Lucerna non è scritto; Liebenau non lo trova nelle liste militari del 1440-1444."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C44
+  claim: "Che Waldvogel abbia saputo di Gutenberg da due mercanti di Strasburgo è una congettura di Liebenau (1900), non un documento: egli nota che Jörg Dritzehen e il ricco Heilmann frequentavano Lucerna. Blaser (1929) la dà come possibilità; il Dizionario storico della Svizzera la riporta come un fatto, senza citare documenti."
+  claim_type: interpretazione
+  sources:
+    - ref: "Theodor von Liebenau, Ueberblick über die Geschichte der Buchdruckerei der Stadt Luzern, Lucerna 1900"
+      type: secondaria
+      temporal_proximity: "~460 anni dopo; cita registri lucernesi coevi"
+      independence: "storia locale: Lucerna ha interesse ad avere un posto nella vicenda"
+      locator: "archive.org/details/ueberblickberdi00liebgoog (pagine lette anche in immagine): p. 9: «so wäre es möglich, dass er in Luzern von der Erfindung Gutenbergs Kunde erhalten»; «Es liegt deshalb die Vermutung sehr nahe»; p. 61, nota 3, dal Bussenbuch: «Jöry Drizechen … gegen Erni von Wil 1443»"
+    - ref: "Fritz Blaser, «Luzerner Buchdruckerlexikon, Teil I», Der Geschichtsfreund 84, 1929"
+      type: secondaria
+      temporal_proximity: "~485 anni dopo"
+      independence: "dipende da Liebenau per l'ipotesi"
+      locator: "e-periodica.ch, p. 167 (pagina letta in immagine): «Es besteht die Möglichkeit, dass er in Luzern Kunde von Gutenbergs Erfindung erhielt»"
+    - ref: "Thomas Freivogel, «Waldvogel, Procopius», Dizionario storico della Svizzera, versione del 2013"
+      type: terziaria
+      temporal_proximity: "~570 anni dopo"
+      independence: "non indipendente: bibliografia di studi precedenti, nessun documento citato"
+      locator: "hls-dhs-dss.ch/it/articles/018797/2013-08-07 (voce letta in italiano e in tedesco): «Grazie a due uomini d'affari di Strasburgo, che avevano conosciuto Johannes Gutenberg … apprese la tecnica di stampa a caratteri mobili»"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "I due mercanti possono entrare solo come voce o possibilità («c'è chi dice», «forse»), mai come fatto."
+  limitations: "Letto direttamente: Liebenau, Blaser, la voce del Dizionario. Solo tramite altri: il Bussenbuch di Lucerna. L'unica traccia datata è una multa a Dritzehen del 1443, quattro anni dopo che Waldvogel era diventato cittadino; nulla li mostra insieme. Dritzehen era fratello ed erede del socio morto e nel 1439 fece causa a Gutenberg. Che il Dizionario derivi da Liebenau è mia deduzione, dal confronto dei testi."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C45
+  claim: "Persone di Strasburgo compaiono ad Avignone: il merciaio Arbogast Basilie, della diocesi di Strasburgo, è testimone di due atti di Waldvogel il 5 aprile 1446; un argentiere di Strasburgo, Walter Riffe, compare in atti di un altro notaio più o meno negli stessi anni."
+  claim_type: fatto
+  sources:
+    - ref: "Pierre-Henri Requin, «Documents inédits sur les origines de la typographie», Bulletin historique et philologique du Comité des travaux historiques et scientifiques, 1890, pp. 328-350 (edizione dei 23 atti notarili)"
+      type: primaria
+      temporal_proximity: "coeva: atti notarili del 1444-1446, editi nel 1890"
+      independence: "edizione dello scopritore, che li interpreta come prove di tipografia; il testo latino è dei notai Agulhac e de Brieude"
+      locator: "archive.org/details/BulletinHistoriqueEtPhilologique1890 (testo OCR letto per intero): atti nn. 15-16, 5 aprile 1446: «Arbegasto Basilie, diocesis Argentine, mercerio»"
+    - ref: "Léon-Honoré Labande, in Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, a cura di Otto Hartwig, 1900"
+      type: secondaria
+      temporal_proximity: "~455 anni dopo"
+      independence: "archivista di Avignone; volume celebrativo per Gutenberg"
+      locator: "archive.org/details/festschriftzumfu00hart_0 (passi letti): p. 433, nota 1: Walter Riffe, argentiere di Strasburgo, negli atti del notaio Jacques Girardi, «à peu près à cette époque»; «peut-être un parent de l'ancien associé de Gutenberg»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Prova che fra le due città ci si muoveva. Non prova che passasse un segreto."
+  limitations: "Letto direttamente: i due atti e la nota di Labande. Solo tramite altri: gli atti su Riffe, visti da Labande, che non ne dà la data precisa. Basilie compare quando gli strumenti esistevano da quasi due anni. La parentela di Riffe con il socio di Gutenberg è un «forse» di Labande."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C46
+  claim: "Non ho trovato documenti che mostrino una notizia sulla stampa passata da Strasburgo ad Avignone, né in senso contrario. Hartwig, Schorbach e Labande ritenevano probabile un legame da Strasburgo ad Avignone, per la vicinanza di tempi e parole; Requin ammetteva di non sapere se Waldvogel avesse preso il segreto di Gutenberg. Van der Linde chiamava fantasticherie il viaggio da Praga ad Avignone passando per Strasburgo."
+  claim_type: interpretazione
+  sources:
+    - ref: "Otto Hartwig, in Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, a cura di Otto Hartwig, 1900"
+      type: secondaria
+      temporal_proximity: "~455 anni dopo"
+      independence: "volume celebrativo per i cinquecento anni di Gutenberg"
+      locator: "archive.org/details/festschriftzumfu00hart_0 (passi letti): pp. 16-17: «so scheint bei der Gleichzeitigkeit … ein innerer Zusammenhang … zu bestehen»; «Mehr lässt sich nicht behaupten»"
+    - ref: "Karl Schorbach, in Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, a cura di Otto Hartwig, 1900"
+      type: secondaria
+      temporal_proximity: "~455 anni dopo"
+      independence: "volume celebrativo per i cinquecento anni di Gutenberg"
+      locator: "archive.org/details/festschriftzumfu00hart_0 (passi letti): pp. 225-226: la somiglianza è «nicht zu verkennen», «anscheinend in irgend welchem Zusammenhange»"
+    - ref: "Léon-Honoré Labande, in Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, a cura di Otto Hartwig, 1900"
+      type: secondaria
+      temporal_proximity: "~455 anni dopo"
+      independence: "archivista di Avignone; volume celebrativo per Gutenberg"
+      locator: "archive.org/details/festschriftzumfu00hart_0 (passi letti): pp. 432-434: il processo del 1439 «avait fait du bruit»; Waldvogel «très probablement» ne sapeva"
+    - ref: "Pierre-Henri Requin, La question de l'imprimerie à Avignon en 1444 et en 1446. Réponse à M. Bayle, Marsiglia 1902"
+      type: secondaria
+      temporal_proximity: "~457 anni dopo"
+      independence: "interessata: lo scopritore risponde a un critico"
+      locator: "archive.org/details/laquestiondelimp00requ (testo letto per intero): pp. 11-12: «je ne sais pas comment Waldfoghel s'est emparé du secret de Gutenberg, je ne sais même pas s'il s'en est emparé»"
+    - ref: "Pierre-Henri Requin, «Documents inédits sur les origines de la typographie», Bulletin historique et philologique du Comité des travaux historiques et scientifiques, 1890, pp. 328-350 (edizione dei 23 atti notarili)"
+      type: secondaria
+      temporal_proximity: "~445 anni dopo"
+      independence: "interessata: Requin è lo scopritore degli atti"
+      locator: "archive.org/details/BulletinHistoriqueEtPhilologique1890 (testo OCR letto per intero): p. 331: «il se peut qu'elle ait eu lieu simultanément à Strasbourg et à Avignon»"
+    - ref: "Antonius van der Linde, «Waldvogel, Prokop», Allgemeine Deutsche Biographie 40, 1896"
+      type: secondaria
+      temporal_proximity: "~450 anni dopo"
+      independence: "interessata: difendeva il primato di Gutenberg"
+      locator: "Wikisource, p. 727 (voce letta per intero): il viaggio da Praga ad Avignone passando per Strasburgo è fra le «Hirngespinnste»; di una notizia arrivata per altre vie non parla"
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "Lasciare aperte l'eco e la strada indipendente. Nessuno degli studi letti propone il passaggio da Avignone a Strasburgo."
+  limitations: "Letto direttamente: i passi citati. Solo tramite altri: nulla. Hartwig, Schorbach e Labande scrivono per il giubileo di Gutenberg; Requin è lo scopritore degli atti. Un documento può esistere e non essere stato trovato."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C47
+  claim: "Uno studio del 2023 attribuisce a Waldvogel alcuni fogli stampati in ebraico trovati in una legatura; l'attribuzione non è dimostrata e non ne ho trovato conferme indipendenti."
+  claim_type: attribuzione
+  sources:
+    - ref: "M. Rosenfeld, E. Kassel, E. Naimy, «Gutenberg Did Not Print the First Book In Europe», 2023 TAGA Proceedings, pp. 1-22"
+      type: secondaria
+      temporal_proximity: "~577 anni dopo"
+      independence: "interessata: studio commissionato dal proprietario dei fogli"
+      locator: "library-files.taga.org/2023-proceedings/T20230001.pdf (letto in gran parte): conclusione, pp. 19-20: «a clear and convincing case: Procope Waldvogel was successful in printing a Hebrew book in the 1444-1446 time frame»; p. 13: «There is now a contradiction» fra la carta di Fabriano del 1536 e le date proposte"
+  confidence: bassa
+  historiographical_status: minoritaria
+  narrative_label: ricostruzione
+  narrative_usage: "Meglio non usarlo nel racconto. Se serve: «c'è chi gli attribuisce», con il dubbio."
+  limitations: "Letto direttamente: gran parte dello studio. Solo tramite altri: i fogli e le perizie. Gli autori lavoravano su incarico del proprietario. Il riscontro più vicino per la carta è del 1536-1541 e altrove i fogli sono datati solo a prima del 1489."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C48
+  claim: "L'abate Jean le Robert, di Saint-Aubert a Cambrai, annota nel gennaio 1445 (1446 per noi) un «doctrinal», la grammatica in versi di Alexandre de Villedieu, «gette en molle» mandato a prendere a Bruges; più tardi ne annota un altro «jettez en molle», comprato a Valenciennes, che gli fu rimandato perché «tutto sbagliato»."
+  claim_type: citazione
+  sources:
+    - ref: "Antonius van der Linde, The Haarlem Legend of the Invention of Printing by Lourens Janszoon Coster, trad. J. H. Hessels, Londra 1871"
+      type: primaria
+      temporal_proximity: "coeva nel testo (1446 e 1451); trascritta nel 1871 da un'edizione precedente"
+      independence: "il diario è un libro di conti senza tesi; lo trascrive un avversario di Haarlem"
+      locator: "archive.org/details/haarlemlegendofi00lind (passi letti): p. 6, nota 3, trascrizione: «Item pour .i. doctrinal gette en molle anvoiet querre a Brug. … ou mois de jenvier xlv.»; «.i. doctrinal … qui fu accatez a Vallen. et estoit jettez en molle … disans quil ne falloit rien et estoit tout faulx. Sen avoit accate .i. xx. patt. en papier»"
+    - ref: "Wilhelm Ludwig Schreiber, in Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, a cura di Otto Hartwig, 1900"
+      type: secondaria
+      temporal_proximity: "~455 anni dopo"
+      independence: "volume celebrativo per i cinquecento anni di Gutenberg"
+      locator: "archive.org/details/festschriftzumfu00hart_0 (passi letti): pp. 30-31: dà il testo francese da un facsimile e spiega che gennaio 1445 è 1446"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Dare le parole dell'abate («gettata in forma») e fermarsi lì: che cosa volessero dire è un'altra affermazione (C49)."
+  limitations: "Letto direttamente: la trascrizione francese in van der Linde 1871 e in Schreiber 1900. Solo tramite altri: il manoscritto. Le trascrizioni differiscono in dettagli (fogli 158 e 160 oppure 158 e 161). Il secondo acquisto è legato all'Ognissanti del «li» (1451)."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C49
+  claim: "Che cosa volesse dire «gettato in forma» è conteso: stampato di sicuro per Hessels (1911), che difendeva Haarlem; stampato da tavole di legno per van der Linde; da lastre fisse per Schreiber; copiato a mano per De Vinne."
+  claim_type: interpretazione
+  sources:
+    - ref: "John Henry Hessels, «Typography», Encyclopaedia Britannica, 11ª ed., vol. 27, 1911"
+      type: secondaria
+      temporal_proximity: "~465 anni dopo"
+      independence: "interessata: difende la tradizione di Haarlem («those who accept the Haarlem tradition, as we do»)"
+      locator: "en.wikisource.org, voce EB1911 (parti pertinenti lette): «Jean Le Robert's statements make it certain that printing was exercised before January 1446»; nota: «en molle» detto di libri tipografici in esempi dal 1474"
+    - ref: "Antonius van der Linde, The Haarlem Legend of the Invention of Printing by Lourens Janszoon Coster, trad. J. H. Hessels, Londra 1871"
+      type: secondaria
+      temporal_proximity: "~425 anni dopo"
+      independence: "interessata: il libro demolisce la leggenda di Coster"
+      locator: "archive.org/details/haarlemlegendofi00lind (passi letti): pp. 6-7: «printed from a (wooden) form»; prefazione di Hessels, pp. vii-ix: rassegna di Bernard (caratteri fusi), Skeen, Van Meurs (manoscritti)"
+    - ref: "Wilhelm Ludwig Schreiber, in Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, a cura di Otto Hartwig, 1900"
+      type: secondaria
+      temporal_proximity: "~455 anni dopo"
+      independence: "volume celebrativo per i cinquecento anni di Gutenberg"
+      locator: "archive.org/details/festschriftzumfu00hart_0 (passi letti): pp. 30-31: riproduzione meccanica, da lastre fisse e non da caratteri"
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York 1876"
+      type: secondaria
+      temporal_proximity: "~430 anni dopo"
+      independence: "indipendente; tipografo, scettico su Haarlem"
+      locator: "archive.org/details/inventionofprint00deviuoft (pagine lette): pp. 312-314: «we may conclude that both copies were written»"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "Tenere distinti: le parole dell'abate, la convinzione di Hessels, chi non è d'accordo."
+  limitations: "Letto direttamente: Hessels 1911, van der Linde 1871, Schreiber, De Vinne nei passi citati. Solo tramite altri: Bernard, Skeen e Van Meurs, letti nella prefazione di Hessels. L'uso di «en molle» per la stampa è attestato dal 1474, quasi trent'anni dopo; il diario non parla di Olanda, ma di Bruges e Valenciennes."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C50
+  claim: "La Cronaca di Colonia (1499) dice che l'arte fu trovata a Magonza, ma che il primo modello («vurbyldung») venne dall'Olanda, dai Donati stampati lì prima; e che il modo trovato poi era molto più magistrale e sottile."
+  claim_type: citazione
+  sources:
+    - ref: "Wilhelm Ludwig Schreiber, in Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, a cura di Otto Hartwig, 1900"
+      type: secondaria
+      temporal_proximity: "~455 anni dopo"
+      independence: "volume celebrativo per i cinquecento anni di Gutenberg"
+      locator: "archive.org/details/festschriftzumfu00hart_0 (passi letti): p. 32, testo originale: «so ist doch die eyrste vurbyldung vonden in Hollant vyss den Donaten, die daeselffst vur der tzijt gedruckt syn … is vill meysterlicher ind subtilicher vonden dan die selve manier was»"
+    - ref: "Theodore Low De Vinne, The Invention of Printing, New York 1876"
+      type: secondaria
+      temporal_proximity: "~430 anni dopo"
+      independence: "indipendente; tipografo, scettico su Haarlem"
+      locator: "archive.org/details/inventionofprint00deviuoft (pagine lette): pp. 315-318: traduzione di Hessels; nessun Donato noto attribuibile a prima dei primi esperimenti di Gutenberg"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "«Molto più magistrale» è fedele. Dire che è un racconto di fine secolo."
+  limitations: "Letto direttamente: il passo nell'originale citato da Schreiber e la traduzione in De Vinne. Solo tramite altri: la Cronaca nel suo insieme. Tarda: circa cinquant'anni dopo i fatti, sulla parola di Ulrich Zell, stampatore di Colonia [C29], formato nel mestiere di Magonza e quindi non sospetto di favorire l'Olanda (deduzione mia)."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C51
+  claim: "Alla Columbia University c'è un frammento di Doctrinale stampato nei Paesi Bassi, che la biblioteca data al 1463 al più tardi: era usato nella legatura di un manoscritto di Colonia finito quell'anno."
+  claim_type: data
+  sources:
+    - ref: "Columbia University Libraries, mostra Jewels in Her Crown, Printing, n. 3"
+      type: terziaria
+      temporal_proximity: "scheda moderna su un oggetto del 1463 al più tardi"
+      independence: "istituzione che possiede il pezzo; segue Paul Needham"
+      locator: "exhibitions.library.columbia.edu/exhibits/show/jewels/themes/printing/3 (scheda letta): «[Netherlands: Speculum (Prototypography Type 1) Press, not after 1463]»; UTS MS. 14, copista Conrad Itter"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: "«Del 1463 al più tardi»: è un limite, non la data di stampa."
+  limitations: "Letto direttamente: la scheda della biblioteca. Solo tramite altri: lo studio di Paul Needham, che la scheda riassume e che non ho aperto; per questo la claim è da verificare. La data vale per il manoscritto; che il foglio sia stato messo nella legatura allora è il ragionamento di Needham."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: da_verificare
+
+- claim_id: C52
+  claim: "A Norimberga il domenicano Konrad Forster imprimeva nomi e date sulle legature con lettere singole; restano ottantasei volumi firmati, fatti fra il 1433 e il 1461."
+  claim_type: fatto
+  sources:
+    - ref: "Ferdinand Geldner, «Forster, Konrad», Neue Deutsche Biographie, vol. 5, 1961"
+      type: terziaria
+      temporal_proximity: "~500 anni dopo; descrive legature datate conservate"
+      independence: "indipendente; Geldner era studioso di legature e incunaboli"
+      locator: "deutsche-biographie.de/sfz16696.html (voce letta): «mit Einzellettern aufgedruckt»; «86 derartig signierte Bände, die zwischen 1433 und 1461 hergestellt wurden, sind noch erhalten»"
+    - ref: "John Henry Hessels, «Typography», Encyclopaedia Britannica, 11ª ed., vol. 27, 1911"
+      type: secondaria
+      temporal_proximity: "~465 anni dopo"
+      independence: "interessata: difende la tradizione di Haarlem («those who accept the Haarlem tradition, as we do»)"
+      locator: "en.wikisource.org, voce EB1911 (parti pertinenti lette): sui legatori che intorno al 1436 usavano lettere singole"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Precedente europeo di lettere singole riusabili: su cuoio, senza inchiostro né pagine."
+  limitations: "Letto direttamente: la voce NDB e il passo di Hessels. Solo tramite altri: le legature. Nessuno dei testi letti lega Forster a Gutenberg o a Waldvogel; Hartwig non esclude per Avignone un'arte simile, su legature, che Waldvogel «auch in Nürnberg z. B. hätte lernen können» (p. 17, nota 1), ma non nomina Forster."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C53
+  claim: "Nel 1403 il re di Corea Taejong aprì una fonderia di caratteri perché nel paese i libri erano pochi e i letterati non potevano leggere abbastanza; il metallo venne in gran parte dal palazzo e in parte da offerte volontarie dei funzionari."
+  claim_type: fatto
+  sources:
+    - ref: "Annali di Taejong (Taejong sillok), libro 5, anno 3, secondo mese, giorno 13 (1403)"
+      type: primaria
+      temporal_proximity: "coeva nei fatti; annali compilati dopo la morte del re"
+      independence: "ufficiale: compilazione di corte, favorevole all'impresa del re"
+      locator: "sillok.history.go.kr/id/kca_10302013_001 (originale e traduzione coreana letti): 新置鑄字所。上慮本國書籍鮮少, 儒生不能博觀 … 多出內府銅鐵, 又命大小臣僚自願出銅鐵, 以支其用"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "«Con metallo del palazzo e dei funzionari». Mostra che cosa poteva fare uno Stato: non un'influenza sull'Europa [C20]."
+  limitations: "Letto direttamente: la voce degli Annali in cinese classico, con la traduzione coreana. Solo tramite altri: nulla. «Volontarie» è parola degli Annali, dentro un ordine del re. La voce dice l'apertura, non che cosa si stampò né quanto."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C54
+  claim: "In Germania i manoscritti prodotti crescerebbero da circa 294.000 nel Trecento a circa 515.000 nel Quattrocento: tre quarti in più, secondo una stima di Buringh e van Zanden."
+  claim_type: numero
+  sources:
+    - ref: "Eltjo Buringh e Jan Luiten van Zanden, «Charting the “Rise of the West”», The Journal of Economic History 69, 2009, nei dati ripresi da Our World in Data"
+      type: terziaria
+      temporal_proximity: "stima moderna, ~600 anni dopo"
+      independence: "non indipendente: Our World in Data ripete i numeri dello studio"
+      locator: "ourworldindata.org/grapher/manuscript-production-century.csv (dati letti): Germany, 1300: 293814; 1400: 515116"
+  confidence: bassa
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "Non dire «quasi raddoppiano»: sono tre quarti in più. Sempre come stima; meglio fuori dal racconto."
+  limitations: "Letto direttamente: la tabella di Our World in Data. Solo tramite altri: l'articolo, a pagamento e non aperto; metodo e margini d'errore non controllati. La lettura delle colonne «1300» e «1400» come Trecento e Quattrocento segue il titolo del grafico (produzione per secolo). L'analisi non può appoggiarsi su questo numero."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: da_verificare
+
+- claim_id: C55
+  claim: "A Strasburgo i soci riconoscono Gutenberg come chi possiede l'arte e la insegna; negli atti di Avignone nulla dice che Waldvogel avesse inventato la sua. È la differenza su cui insiste Schorbach, che pure ammette che la stampa a caratteri a Strasburgo non è provata."
+  claim_type: interpretazione
+  sources:
+    - ref: "Karl Schorbach, in Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, a cura di Otto Hartwig, 1900"
+      type: secondaria
+      temporal_proximity: "~455 anni dopo"
+      independence: "volume celebrativo per i cinquecento anni di Gutenberg"
+      locator: "archive.org/details/festschriftzumfu00hart_0 (passi letti): pp. 225-226: «Nicht die leiseste Andeutung findet sich, dass Waldvogel … jene Technik ersonnen habe, während Gutenberg durchaus als der Erfinder seiner Kunst erscheint und auch als solcher von seinen Genossen anerkannt wird»"
+    - ref: "Otto Hartwig, in Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, a cura di Otto Hartwig, 1900"
+      type: secondaria
+      temporal_proximity: "~455 anni dopo"
+      independence: "volume celebrativo per i cinquecento anni di Gutenberg"
+      locator: "archive.org/details/festschriftzumfu00hart_0 (passi letti): pp. 16-17: Waldvogel non si presenta mai come inventore"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "Sostiene che proprio di Gutenberg sia l'insieme che i soci pagano per imparare [C03]; non prova che l'idea fosse solo sua."
+  limitations: "Letto direttamente: i passi di Schorbach e Hartwig, e gli atti di Avignone. Solo tramite altri: il processo del 1439, letto negli studi. Il confronto è fra documenti diversi: una causa in cui si litiga sul segreto e quietanze che non hanno motivo di dire chi abbia inventato che cosa. Entrambi scrivono per il giubileo di Gutenberg."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C56
+  claim: "Il libro dei defunti della casa dei Fratelli della vita comune di Weidenbach, a Colonia, segna sotto il 1450 la morte di un Wynandus di Roermond, che aveva donato una brocca «con libri impressi», per un valore di venti fiorini; ma quella parte del libro fu scritta nel Cinquecento, su carte più vecchie, e per chi l'ha pubblicata l'anno non è sicuro."
+  claim_type: citazione
+  sources:
+    - ref: "Klemens Löffler, «Das Gedächtnisbuch des Kölner Fraterhauses Weidenbach», Annalen des Historischen Vereins für den Niederrhein 103, 1919, pp. 1-47 (edizione del manoscritto di Berlino, Ms. boruss. Quart. 249)"
+      type: primaria
+      temporal_proximity: "nota sotto il 1450, scritta nel primo decennio del Cinquecento secondo l'editore"
+      independence: "elenco di benefattori senza tesi sulla stampa; l'editore non ne sostiene nessuna"
+      locator: "zenodo.org/records/1514224 (letti l'introduzione e l'anno 1450; p. 15 anche in immagine): p. 15: «Eodem anno obiit Wynandus de Roremundis, qui dedit nobis urceum ad communionem fratrum cum libris impressis valore XX florenorum»; nota 10: «Auch ist das Jahr nicht unbedingt sicher, so dass die Notiz für die Geschichte des Buchdrucks schwer verwertbar ist»; p. 3: il libro è «erst im ersten Jahrzehnt des 16. Jahrhunderts angelegt», su «älteren Aufzeichnungen»"
+    - ref: "Wilhelm Ludwig Schreiber, in Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, a cura di Otto Hartwig, 1900"
+      type: secondaria
+      temporal_proximity: "~450 anni dopo"
+      independence: "volume celebrativo per i cinquecento anni di Gutenberg"
+      locator: "archive.org/details/festschriftzumfu00hart_0 (p. 31 letta anche in immagine): riporta la stessa nota e avverte: «imprimere wurde ebenso auf den Tafel- und Zeugdruck wie auf den Buchdruck angewendet»"
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "Meglio fuori dal racconto. Non è una testimonianza del 1450: se serve, dire subito quando fu scritta."
+  limitations: "Letto direttamente: l'edizione Löffler e la pagina di Schreiber. Solo tramite altri: il manoscritto; Barnikol, che secondo Löffler ne giudicava la mano più antica non anteriore alla metà del Cinquecento; Weale (1898), letto in Schreiber e non aperto. Nella stessa pagina un altro morto è segnato al 1450 e morì nel 1457. Schreiber usa la nota come prova di libri stampati prima di Magonza e non dice che è tarda. Se «impressis» fosse già nelle carte più vecchie non si può sapere (deduzione mia). Quali libri fossero non è detto; il valore è quello del dono intero, e per Schreiber stava quasi tutto nella brocca, che lui chiama calice."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C57
+  claim: "Dal 1470 circa le parole degli atti di Avignone si trovano anche per la stampa, ma negli esempi letti ciascuna per conto suo: a Parigi la stampa è «arte di scrivere», a Ulm un libro è fatto «artificialmente», «non con la penna, ma con caratteri di stagno»."
+  claim_type: interpretazione
+  sources:
+    - ref: "Pierre-Henri Requin, La question de l'imprimerie à Avignon en 1444 et en 1446. Réponse à M. Bayle, Marsiglia 1902"
+      type: secondaria
+      temporal_proximity: "~457 anni dopo Avignone; cita libri del 1469-1476"
+      independence: "interessata: lo scopritore risponde a un critico"
+      locator: "archive.org/details/laquestiondelimp00requ (testo OCR letto): pp. 24-26: Parigi, Epistolae Gasparini: «Artem scribendi suscipe promerita»; Ulm 1474, Johann Zainer: «non penna, sed stanneis caracteribus artificialiter effigiatus»; Augusta 1476: «artificialiter effigiata»"
+    - ref: "Léon-Honoré Labande, in Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, a cura di Otto Hartwig, 1900"
+      type: secondaria
+      temporal_proximity: "~455 anni dopo"
+      independence: "archivista di Avignone; volume celebrativo per Gutenberg"
+      locator: "archive.org/details/festschriftzumfu00hart_0 (passo letto): p. 434, nota 1: «Cette expression fut courante pendant toute la seconde moitié du XVe siècle pour désigner l'imprimerie»"
+    - ref: "Wilhelm Ludwig Schreiber, in Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, a cura di Otto Hartwig, 1900"
+      type: secondaria
+      temporal_proximity: "~455 anni dopo"
+      independence: "volume celebrativo per i cinquecento anni di Gutenberg"
+      locator: "archive.org/details/festschriftzumfu00hart_0 (passi letti): p. 68: la stampa detta «nova ars scribendi» nel libro di Parigi del 1470 e in Italia; p. 67, in senso opposto: il maestro di scrittura Johannes vamme Hagen insegnava a scrivere «magistraliter et artificialiter», anche «cum metallo extra pennam»"
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "La formula di Avignone non esclude la stampa e non la prova. Non dire che era il nome della stampa."
+  limitations: "Letto direttamente: Requin, Labande e Schreiber nei passi citati. Solo tramite altri: i libri di Parigi, Ulm e Augusta, letti in Requin; l'annuncio del maestro di scrittura, letto in Schreiber, che non ne dà la data. Gli esempi vengono almeno venticinque anni dopo Avignone. La formula intera, «scrivere artificialmente», non è in nessuno di quelli letti; Labande rinvia a Hain 15770 e a Madden, non aperti. Bayle, il critico di Requin, leggeva l'avverbio in altro modo."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato

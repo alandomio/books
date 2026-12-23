@@ -2,38 +2,51 @@
   "schema_version": 1,
   "chapter": "6",
   "phase": "adversarial",
-  "input_sha256": "df99067ca8bfa731ee5704c40a0e7578ca359b3c8081dae9f70e19e7540b3514",
-  "verdict": "PASS",
-  "blocking": 0,
-  "advisory": 9,
+  "input_sha256": "e4d6ff320b443246e57d43e43b0fbbd4edf351195ed398a88bb79775125f864a",
+  "verdict": "BLOCKING",
+  "blocking": 1,
+  "advisory": 4,
   "findings_by_class": {
-    "manuscript_error": 5,
+    "manuscript_error": 4,
     "dossier_misreading": 0,
-    "inadequate_source": 3,
+    "inadequate_source": 1,
     "inaccessible_source": 0,
-    "contested_interpretation": 1
+    "contested_interpretation": 0
   },
   "sources_checked": [
-    "C02: Schorbach 1900, Nr. XVII, conti di San Tommaso 1444/45 e 1445/46 in originale; De Vinne 1876, p. 379, arresto del segretario di Magonza",
-    "C03: Schorbach 1900, deposizioni e sentenza del processo Dritzehn in originale tedesco, confrontate con De Vinne 1876, pp. 380-389",
-    "C05: Schorbach 1900, trascrizione integrale dell'atto Helmasperger, pretesa di Fust e risposta di Gutenberg",
-    "C06: Schorbach 1900, trascrizione integrale dell'atto Helmasperger: presenti, attesa, giudizio, giuramento con la negazione 'nit'",
-    "C07: traduzione inglese della lettera di Piccolomini (White 2025, da Davies 1996) sul sito della John Rylands Library",
-    "C08: De Vinne 1876, pp. 455-459, colophon del Salterio e refuso",
-    "C09: De Vinne 1876, pp. 438-439, sacco del 1462; voce Mainzer Stiftsfehde per deposizione e manifesti",
-    "C10: Schorbach 1900, nomina del 1465 in originale; De Vinne 1876, p. 440",
-    "C11: Schorbach 1900, Nr. XXVII, ricevuta di Humery in originale e notizie sulla sua professione; regionalgeschichte.net",
-    "C17: Princeton University Library, scheda sulle indulgenze di Cipro",
-    "C18: voce Jikji, edizioni del 1377 e del 1378, ruolo di Myodeok (fonte enciclopedica, non la scheda UNESCO)",
-    "C21: De Vinne 1876, nota sul libro impegnato da Keffer; HistoryofInformation sulla supplica del 1472; voci su Pfister e Zainer",
-    "C29: De Vinne 1876, pp. 474-477 (Tritemio) e pp. 330-332 (Coster secondo Junius)"
+    "C02, C03, C06, C10, C11: Karl Schorbach, Die urkundlichen Nachrichten über Johann Gutenberg (Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, 1900, archive.org) — verificati gli atti originali: Helbelingzoll 12 marzo 1444 (Nr. XIV), processo di Strasburgo 1439 (pp. 198-208), strumento Helmasperger 6 novembre 1455 (Nr. XX, pp. 256-260), decreto di Adolfo II di Nassau del 17 gennaio 1465 (Nr. XXV, pp. 290-291) e ricevuta di Konrad Humery del 26 febbraio 1468 (Nr. XXVII, pp. 301-303).",
+    "C02, C03, C04, C05, C06, C08, C09, C10, C11, C21, C29: Theodore Low De Vinne, The Invention of Printing (1876, archive.org) — verificati Strasburgo 1434 e 1439 (pp. 378-399), Gelthus 1448 (pp. 403-404), Fust e Helmasperger 1455 (pp. 418-432), nota su Keffer (p. 437 n. 2 e p. 495), sacco di Magonza 1462 (pp. 438-440), decreto 1465 e Humery 1468 (pp. 440-443), Salterio 1457 (pp. 458-460), Sweynheym e Pannartz (pp. 500-502), Tritemio (pp. 473-477) e Coster/Junius (pp. 331-332).",
+    "C05, C06: SUB Göttingen, Das Helmaspergersche Notariatsinstrument (gutenbergdigital.de, notar_1.htm e notar_2.htm) — verificati contesto critico, giuramento dei 1.550 fiorini e assenza di decisione finale sullo scioglimento della società.",
+    "C21 (e P59 fuori registro): Antonius van der Linde, Gutenberg: Geschichte und Erdichtung (1878, archive.org, p. 58) e Jakob Franck, ADB vol. 15 (1882, de.wikisource.org) — verificata l'iscrizione latina originale dell'esemplare parigino del Tractatus rationis et conscientiae di Matteo di Cracovia (Hos duos sexternos accomodauit mihi Henrycus Keppfer de Moguncia...), che smentisce la traduzione errata di Bernard (1853) ripresa da De Vinne (1876, p. 437 n. 2).",
+    "C30, C31, C32, C33, C34, C35, C36, C37, C38, C39, C45, C46: Pierre-Henri Requin, Documents inédits sur les origines de la typographie (Bulletin historique et philologique, 1890, archive.org) — letti direttamente in latino gli atti notarili di Avignone nn. 1, 2, 3, 4, 13, 15, 16, 17, 22 e 23 su Procopio Waldvogel.",
+    "C43, C44: Theodor von Liebenau, Ueberblick über die Geschichte der Buchdruckerei der Stadt Luzern (1900, archive.org, pp. 8-9 e p. 61 n. 3) — verificati cittadinanza lucernese di Waldvogel (1439) e natura congetturale del contatto con Jörg Dritzehn e Heilmann.",
+    "C36, C37, C40, C46: Antonius van der Linde, voce Waldvogel, Prokop (ADB vol. 40, 1896, de.wikisource.org) — verificata l'analisi degli atti di Avignone.",
+    "C37, C41: John Henry Hessels, voce Typography (Encyclopaedia Britannica 11a ed., 1911, en.wikisource.org) — verificata la sintesi degli atti di Avignone.",
+    "C07: Enea Silvio Piccolomini, Epistola a Juan de Carvajal (12 marzo 1455) — verificato il testo latino (De viro illo mirabili apud Francfordiam viso... absque berillo) tramite trascrizioni accademiche online.",
+    "C08: Colophon latino del Salterio di Magonza (14 agosto 1457) — verificato il testo originale con il refuso spalmorum tramite Wikisource / Printing History.",
+    "C21: Giovanni Andrea Bussi, supplica per Sweynheym e Pannartz a papa Sisto IV (marzo 1472) — verificato il passo latino originale (12.475 codici; domus nostra satis magna plena est quinternionum, inanis rerum necessariarum)."
   ],
   "inaccessible_sources": [
-    "C07: testo latino completo della lettera di Piccolomini non accessibile; vista solo la traduzione, con un'omissione",
-    "C15: studi integrali sulle matrici non accessibili; il capitolo non vi si appoggia",
-    "C19: studi integrali di Stevenson sulle filigrane non accessibili; il capitolo non vi si appoggia",
-    "C21: testo latino della supplica del 1472 non accessibile; la frase sulla casa piena di fogli non e' verificata"
+    "C01, C03, C11, C17, C21: Seymour de Ricci, voce Gutenberg, Johann (Enciclopedia Italiana, 1933) — non aperta direttamente, quindi non contata come verificata.",
+    "C16: Library of Congress / Gutenberg-Museum e Rangel & Alabert (2010) — documenti integrali non aperti direttamente, quindi non contati come verificati.",
+    "C18, C20: Republic of Korea, Jikji UNESCO Memory of the World Nomination Form (2001) e British Library Or.8210/P.2 (Sutra del Diamante, 868) — testi integrali non aperti direttamente, quindi non contati come verificati.",
+    "C22, C23, C27: Jeremiah E. Dittmar, Ideas, Technology, and Economic Change (draft 2009) e Jared Rubin, Printing and Protestants (MPRA 34294, 2012) — working paper integrali nel corpus NotebookLM non aperti direttamente, quindi non contati come verificati.",
+    "C17: Gesamtkatalog der Wiegendrucke (GW 6555, GW 6556) / Scheide Library (Princeton) sulle indulgenze di Cipro — non aperti direttamente, quindi non contati come verificati."
   ],
   "invalidated_claims": [],
-  "findings": []
+  "findings": [
+    {
+      "id": "B-01",
+      "kind": "FACT",
+      "severity": "P0",
+      "class": "inadequate_source",
+      "claim_ids": [],
+      "paragraphs": [
+        "P59"
+      ],
+      "quote": "Il mestiere lo aveva imparato bene, il resto anche. A Parigi c'è un trattatello uscito forse dai torchi di Gutenberg, e una nota avverte che un Heinrich Keffer di Magonza, con ogni probabilità lui, lo ha lasciato in pegno per dodici giorni. Non era più passato a riprenderlo.",
+      "problem": "Rovescia il senso della nota manoscritta coeva conservata nell'esemplare della Bibliothèque nationale de France del Tractatus rationis et conscientiae di Matteo di Cracovia: il testo latino («Hos duos sexternos accomodauit mihi Henrycus Keppfer de Moguncia, numquam reuenit ut reacciperetur...», documentato in van der Linde, Gutenberg, 1878, p. 58, e Madden, Lettres d'un bibliographe, III, p. 69) attesta che Keffer prestò due fascicoli di sei fogli (duos sexternos) al proprietario, non che impegnò il libro per dodici giorni. Il passo dipende dalla nota di De Vinne (1876, p. 437 n. 2), che copiò la celebre traduzione errata di Auguste Bernard (1853: «douze jours» per duos sextenos e «mis en gage» per accomodavit), costruendoci sopra l'accostamento ai debiti di Gutenberg («il resto anche»).",
+      "fix": "Il mestiere lo aveva imparato bene. A Parigi c'è un trattatello uscito forse dai torchi di Gutenberg, e una nota avverte che un Heinrich Keffer di Magonza, con ogni probabilità lui, ne aveva prestati i due fascicoli al proprietario e non era più passato a riprenderseli."
+    }
+  ]
 }

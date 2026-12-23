@@ -1,0 +1,11 @@
+# Capitolo 1: le parole approvate dall'autore (REG-61). Le inserisce il programma, per sostituzione esatta.
+sources: .ralph/chapter_1/passages/claims.yaml
+edits:
+- decision: REG-61
+  find: Gli esami furono aboliti nel 1905, con un editto di poche righe. Sei anni dopo cadde anche l'impero. Si era retto a lungo anche su una scala, e quando la tolsero molti non ebbero più motivo di guardare in su.
+  where: after
+  passage: .ralph/chapter_1/passages/A2.md
+- decision: REG-61
+  file: validata
+  find: '**Controfattuale:** OMETTERE — solo per ora. Era una proposta del coordinatore (REG-31), registrata per errore come scelta dell''autore, che invece vuole leggerne due versioni (REG-17, `author_passages_1.md`): decide lui.'
+  replace: '**Controfattuale:** INTEGRARE — la storia dà un''alternativa vera, Deng Xi: «L''altro maestro», dopo la fine degli esami, con le parole approvate (REG-61).'

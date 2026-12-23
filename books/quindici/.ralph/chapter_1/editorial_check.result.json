@@ -2,32 +2,52 @@
   "schema_version": 1,
   "chapter": "1",
   "phase": "editorial_check",
-  "input_sha256": "e826283f52fb44f6cf8c7c6544726be24a6b66c9e02a036a0b71250d2e2c6289",
+  "input_sha256": "9edb42a73fed9114e5a0a5b246a52ad1f10c9d62c504e5e777656917057dd2a2",
   "verdict": "PASS",
   "blocking": 0,
-  "advisory": 0,
+  "advisory": 1,
   "findings_by_class": {
-    "manuscript_error": 0,
+    "manuscript_error": 1,
     "dossier_misreading": 0,
     "inadequate_source": 0,
     "inaccessible_source": 0,
     "contested_interpretation": 0
   },
   "sources_checked": [
-    "C23: Lunyu 7.7 (testo cinese); glossa di Zheng Xuan 謂年十五以上也 nelle citazioni di opere successive; Baihutong 十五入太學: la nuova nota 3 regge",
-    "Nota 9: Sang Ye e G. Barmé, «Commemorating Confucius in 1966-67», China Heritage Quarterly 20 (2009), pagina originale: titolo, arrivo delle guardie rosse, statue, scavo",
-    "C08, C56: Shiji 47 (Zheng, Jiagu e danzatrici, viaggio, lutto di Zigong, sacrificio a Lu)",
-    "C30: Shiji 6 (oltre 460 uccisi)",
-    "Shiji 97 e 99: il cappello, le spade nelle colonne, le prove del cerimoniale",
-    "C31, C32: Hanshu 6 (eruditi dei Cinque Classici, allievi)",
-    "C24: Lunyu 11.22; Lunyu 18.6 (il guado)",
-    "C25: Zuozhuan, Ai 15 (morte di Zilu)",
-    "Kongzi jiayu 39: nove figlie e Mengpi zoppo"
+    "C57, C58, C59: Lüshi chunqiu 18.4 (Li wei, zh.wikisource.org) e Chris Fraser SEP 2024 (plato.stanford.edu/entries/school-names/exploits.html) — confermati",
+    "C62: Lüshi chunqiu 12 (Xu yi, zh.wikisource.org) — confermata datazione 8° anno Qin (239 a.C.)",
+    "C59, C60: Zuozhuan Ding 9 e Zhao 20 (zh.wikisource.org), Liezi 6 (zh.wikisource.org), Xunzi 28 (zh.wikisource.org) — confermati esecuzione nel 501 a.C. da Si Chuan e adozione del codice su bambù, vs Zichan nelle fonti tarde",
+    "C61: Chris Fraser SEP 2024 (exploits.html) — confermata ipotesi di Deng Xi riformatore legale in buona fede",
+    "C65: Lunyu 12.13 e 2.3 (zh.wikisource.org) — confermati",
+    "C66: Zuozhuan Zhao 12 e Lunyu 12.1 (zh.wikisource.org) — confermata attribuzione a Confucio di «古也有志：克己復禮，仁也»",
+    "C80, C81, C82: Hanshu 30 (zh.wikisource.org), Shuihudi Neishi za listello 191 (zh.wikisource.org), Armin Selbitschka 2018 PDF (pp. 11, 14-16, listelli 474-476 di Zhangjiashan) — confermati",
+    "C01, C03, C06, C08, C09, C10, C23, C24, C25, C27: Shiji 47 e 67, Zuozhuan Ai 15, Lunyu 2.4, 7.7, 11.22 (11.21), 18.4, 18.6, Mengzi 3A4 e 6B6, Kongzi jiayu vol. 9 (zh.wikisource.org) — confermati",
+    "C30, C36, C37, C56: Shiji 6, 97, 99, Hanshu 1b, Song shi 429, Yuanshi 81, editto Qing 1905 (zh.wikisource.org), SEP Confucius (2024) e Zhu Xi (2025) — confermati"
   ],
   "inaccessible_sources": [
-    "Miyazaki, China's Examination Hell"
+    "Ichisada Miyazaki, China's Examination Hell (testo integrale non aperto; verificato via letteratura secondaria per P46-P47 invariati)",
+    "Jonathan Spence, God's Chinese Son (1996, testo integrale non aperto; verificato via letteratura secondaria per P50 invariato)",
+    "Zehao Zhou, PhD thesis Univ. of Maryland (2011) e Sang Ye & Geremie Barmé, China Heritage Quarterly 20 (2009) (testi integrali non aperti; verificati via schede secondarie per P58-P61 e P73 invariati)"
   ],
   "invalidated_claims": [],
   "locked_findings": {},
-  "findings": []
+  "findings": [
+    {
+      "id": "A-01",
+      "kind": "TRADITION",
+      "severity": "P2",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C57",
+        "C58",
+        "C62"
+      ],
+      "paragraphs": [
+        "P55"
+      ],
+      "quote": "La storia ci arriva da gente che non lo poteva soffrire e scriveva più di due secoli dopo.",
+      "problem": "«La storia» al singolare, subito dopo l'aneddoto dell'annegato (P54), può far credere al lettore che solo quell'episodio risalga a fonti tarde e ostili, mentre le tariffe in vesti e l'insegnare «a vincere le cause» (P53) vengono esattamente dallo stesso passo ostile del Lüshi chunqiu 18.4 (circa 239 a.C.).",
+      "fix": "Sostituire «La storia ci arriva» con «Tutto questo ci arriva» (o «Quel ritratto ci arriva»)."
+    }
+  ]
 }

@@ -108,7 +108,11 @@ In fondo, per la prima volta in un libro a stampa, c'erano una data, la vigilia 
 
 Gutenberg non era nominato. Era vivo, probabilmente a pochi passi da lì, e può darsi che certe idee di quel Salterio fossero ancora sue.
 
-Così un mondo senza il suo nome c'era già, e lui poteva andarlo a vedere. Funzionava. Mi chiedo piuttosto che cosa sarebbe successo se si fosse fermato lui prima, in quel dicembre del 1438, con le forme fuse in un crogiolo e un socio appena sepolto. Le figure sacre e le carte da gioco si stampavano già, dal legno; forse si sarebbero stampati dal legno anche i libri, e per un bel pezzo. Forse un orafo qualunque avrebbe avuto la stessa idea il mese dopo. Lui comunque non aveva smesso.
+Un mondo senza il suo nome, dunque, c'era già, e lui poteva andarlo a vedere. Funzionava.
+
+Per immaginarne uno in cui non fosse mai nato bisogna scendere ad Avignone, nel 1444. Ci lavorava un argentiere di Praga, Procopio Waldvogel, che aveva in prestito due alfabeti d'acciaio, una vite e certe forme di stagno. Insegnava a «scrivere artificialmente», e chi imparava doveva tacere. Lasciò in pegno quarantotto lettere di ferro a un allievo, il tintore ebreo Davin di Caderousse, che si impegnò a non rivelare niente finché l'altro restava nel raggio di trenta leghe. A trentuno, si suppone, poteva parlare. Uno studente suo socio, nell'andarsene, giurò su sua richiesta che quell'arte era vera, facile e utile. Nelle carte rimaste non c'è un libro, né un foglio, né una goccia d'inchiostro. Dopo il 1446, di Waldvogel più niente.
+
+Forse non cercava la stampa, ma un modo di scrivere una lettera alla volta, come con un timbro. Se invece la cercava, può darsi che una voce gli fosse arrivata da Strasburgo, con due mercanti che conoscevano Gutenberg; o che ci stesse arrivando da solo, e allora qualche grammatichetta per scolari forse l'avremmo avuta lo stesso. Su una Bibbia di milletrecento pagine non scommetterei. Eppure aveva il metallo, un segreto e perfino qualche debito. Che cosa gli mancava?
 
 E poi venne la guerra, e a cominciarla fu in parte una vecchia conoscenza. Piccolomini, il vescovo dei fascicoli, era diventato papa, Pio II. Nell'agosto del 1461 depose l'arcivescovo di Magonza, Diether, e mise al suo posto Adolfo di Nassau. Diether non si mosse, la città rimase con lui, e per un anno i due arcivescovi si insultarono per manifesti. Li stampavano Fust e Schöffer. Per tutti e due.
 
@@ -119,17 +123,15 @@ Fra loro c'erano dei lavoranti. Qualcuno aveva già preso la strada prima: a Str
 ## Il segreto in viaggio
 Heinrich Keffer, quello mandato a sentire e a vedere, si fermò a Norimberga e si mise a stampare. Il mestiere lo aveva imparato bene, il resto anche. A Parigi c'è un trattatello uscito forse dai torchi di Gutenberg, e una nota avverte che un Heinrich Keffer di Magonza, con ogni probabilità lui, lo ha lasciato in pegno per dodici giorni. Non era più passato a riprenderlo.
 
-Konrad Sweynheym e Arnold Pannartz attraversarono le Alpi. Stamparono dai benedettini di Subiaco, poi a Roma, e stamparono i classici, bene e tanti. Troppi. Nel 1472 fecero scrivere al papa una supplica: avevano tirato più di dodicimila volumi, e la casa era piena di fogli stampati e vuota di tutto il necessario. Chiedevano un aiuto per mangiare.
+Konrad Sweynheym e Arnold Pannartz attraversarono le Alpi. Stamparono i classici a Subiaco, poi a Roma, bene e tanti. Troppi. Nel 1472 fecero scrivere al papa una supplica: avevano tirato più di dodicimila volumi, e la casa era piena di fogli stampati e vuota di tutto il necessario.
 
-Altri fecero meglio. Un mercante inglese portò un torchio fino a Westminster. Prima della fine del secolo si stampava in più di duecento città, e un libro costava circa un terzo di quanto costava ai tempi di Dritzehn. Studenti che avrebbero passato l'inverno a copiarne uno cominciarono a possederne cinque, e a lamentarsi che ce n'erano troppi da leggere.
+Altri fecero meglio. Un mercante inglese portò un torchio fino a Westminster. Prima della fine del secolo si stampava in più di duecento città, e un libro costava circa un terzo di quanto costava ai tempi di Dritzehn.
 
 I torchi stampavano quello che si portava loro. Portarono ancora indulgenze, a pacchi, sempre con lo spazio bianco per il nome. Poi, una sessantina d'anni dopo quelle di Magonza, un frate agostiniano di Wittenberg ebbe da ridire sulle indulgenze, e portarono anche lui. In tre anni gli scritti di Martin Lutero girarono in più di trecentomila copie. Gli stampatori composero il perdono e la protesta contro il perdono con le stesse lettere, la stessa cura e, quando si poteva, il pagamento anticipato. Lutero, dalla sua, aveva ragioni, principi, contadini, un'epoca intera. Ma nessun eretico prima di lui era riuscito a essere in tanti posti nello stesso giorno.
 
-Poi venne la lite su chi fosse stato il primo. Peter Schöffer, ormai anziano e rispettato, disse la sua a un abate curioso, Tritemio. L'inventore era Gutenberg, certo; ma aveva speso ogni avere e stava per lasciar perdere, quando Fust lo salvò con il consiglio e con il denaro. E il modo facile di fondere le lettere, quello che aveva reso perfetta l'arte, lo aveva trovato un giovane pieno d'ingegno. Era lui.[^5]
+Poi venne la lite su chi fosse stato il primo. Peter Schöffer disse la sua a un abate curioso, Tritemio. L'inventore era Gutenberg, certo; ma aveva speso ogni avere e stava per lasciar perdere, quando Fust lo salvò con il consiglio e con il denaro. E il modo facile di fondere le lettere lo aveva trovato un giovane pieno d'ingegno. Era lui.[^5]
 
-A Haarlem, in Olanda, andarono oltre, e si fecero una leggenda con un inventore tutto loro. Passeggiando nel bosco dopo pranzo, un brav'uomo di nome Laurens Coster aveva intagliato delle lettere nella corteccia di un faggio, per i nipotini. Da lì a una stamperia il passo era stato breve. Finché, una notte di Natale, mentre la città era a messa, un lavorante aveva raccolto caratteri e attrezzi ed era scappato. A Magonza, naturalmente. E si chiamava Johann, naturalmente. La prova, assicuravano, stava ancora in casa degli eredi: certi fiaschi da vino, molto vecchi, ottenuti fondendo le ultime lettere rimaste.
-
-Magonza rispose con il bronzo. Nel 1837 scoprì in piazza una statua bellissima: un uomo alto, lo sguardo profondo, la barba da profeta, la Bibbia sotto il braccio. Che faccia avesse, non lo sapeva nessuno.
+A Haarlem, in Olanda, andarono oltre, e si fecero una leggenda con un inventore tutto loro, Laurens Coster. Una notte di Natale, mentre la città era a messa, un lavorante gli aveva rubato caratteri e attrezzi ed era scappato. A Magonza, naturalmente. E si chiamava Johann, naturalmente.
 
 Ma sto correndo troppo. È il gennaio del 1465, a Magonza il saccheggio è di due anni fa, e lui è ancora vivo.
 

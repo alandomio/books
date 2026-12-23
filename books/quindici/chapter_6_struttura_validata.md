@@ -15,7 +15,7 @@
 ## La forma
 
 - **Architettura:** confermato lo spunto di `BOOK_ARCHITECTURE.md`, «un uomo che promette segreti e chiede denaro»; abbandonata l'inchiesta sui documenti. È la storia di un segreto che passa di mano, con i soldi come filo.
-- **Il tempo:** in avanti dal Natale 1438. Nella notte del 1462 il racconto esce dalle mura con i lavoranti e corre fino a Lutero e alla statua; poi torna indietro, e lui è ancora vivo. **Il futuro viene prima della sua morte**, perché la seconda vita cominciò davvero mentre era in vita.
+- **Il tempo:** in avanti dal Natale 1438. Nella notte del 1462 il racconto esce dalle mura con i lavoranti e corre fino a Lutero e a Coster; poi torna indietro, e lui è ancora vivo. **Il futuro viene prima della sua morte**, perché la seconda vita cominciò davvero mentre era in vita.
 - **Differenza dal capitolo 1:** nessuna cerniera fra vita e posteri, nessun personaggio immaginario, nessuna statua o tomba nel finale.
 - **Culmine:** un'ora nel refettorio, e lui non c'è. **Lunghezza:** decide la storia, 2.500-4.000 parole.
 
@@ -123,7 +123,7 @@ Il nome che manca dai libri è un fatto, non un ritornello: basta a Francoforte 
 - **Che cosa non si può sapere:** se il Salterio sia in parte suo (C08); quanto avrebbe tardato un altro.
 - **Ipotesi:** acceleratore; forse una biforcazione fra legno e metallo; simbolo di raccolta nella memoria.
 
-**Controfattuale:** DOMANDA BREVE — la storia lo mette in scena da sola: dal 1457 il mondo senza Gutenberg esiste già, e lui è vivo per vederlo. Due o tre frasi nel beat 6, dopo il Salterio e prima del sacco: uscito lui, la stampa non si ferma; ma se dopo le forme fuse nel 1438 avesse smesso, forse l'Europa avrebbe inciso tavole ancora per un pezzo. Detto come ipotesi, senza date. Il finale resta alla ricevuta.
+**Controfattuale:** INTEGRARE — la storia dà un'alternativa vera, Waldvogel ad Avignone: dopo il Salterio, al posto dell'ipotesi del 1438, con le parole approvate (REG-61).
 
 ## NUF — Che cosa il lettore porta via
 

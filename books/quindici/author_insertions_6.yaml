@@ -1,0 +1,31 @@
+# Capitolo 6: le parole approvate dall'autore (REG-61, REG-62). Le inserisce il programma, per sostituzione esatta.
+sources: .ralph/chapter_6/passages/claims.yaml
+edits:
+- decision: REG-61
+  find: Così un mondo senza il suo nome c'era già, e lui poteva andarlo a vedere. Funzionava. Mi chiedo piuttosto che cosa sarebbe successo se si fosse fermato lui prima, in quel dicembre del 1438, con le forme fuse in un crogiolo e un socio appena sepolto. Le figure sacre e le carte da gioco si stampavano già, dal legno; forse si sarebbero stampati dal legno anche i libri, e per un bel pezzo. Forse un orafo qualunque avrebbe avuto la stessa idea il mese dopo. Lui comunque non aveva smesso.
+  passage: .ralph/chapter_6/passages/A2.md
+- decision: REG-62
+  find: 'Konrad Sweynheym e Arnold Pannartz attraversarono le Alpi. Stamparono dai benedettini di Subiaco, poi a Roma, e stamparono i classici, bene e tanti. Troppi. Nel 1472 fecero scrivere al papa una supplica: avevano tirato più di dodicimila volumi, e la casa era piena di fogli stampati e vuota di tutto il necessario. Chiedevano un aiuto per mangiare.'
+  replace: 'Konrad Sweynheym e Arnold Pannartz attraversarono le Alpi. Stamparono i classici a Subiaco, poi a Roma, bene e tanti. Troppi. Nel 1472 fecero scrivere al papa una supplica: avevano tirato più di dodicimila volumi, e la casa era piena di fogli stampati e vuota di tutto il necessario.'
+- decision: REG-62
+  find: Altri fecero meglio. Un mercante inglese portò un torchio fino a Westminster. Prima della fine del secolo si stampava in più di duecento città, e un libro costava circa un terzo di quanto costava ai tempi di Dritzehn. Studenti che avrebbero passato l'inverno a copiarne uno cominciarono a possederne cinque, e a lamentarsi che ce n'erano troppi da leggere.
+  replace: Altri fecero meglio. Un mercante inglese portò un torchio fino a Westminster. Prima della fine del secolo si stampava in più di duecento città, e un libro costava circa un terzo di quanto costava ai tempi di Dritzehn.
+- decision: REG-62
+  find: Poi venne la lite su chi fosse stato il primo. Peter Schöffer, ormai anziano e rispettato, disse la sua a un abate curioso, Tritemio. L'inventore era Gutenberg, certo; ma aveva speso ogni avere e stava per lasciar perdere, quando Fust lo salvò con il consiglio e con il denaro. E il modo facile di fondere le lettere, quello che aveva reso perfetta l'arte, lo aveva trovato un giovane pieno d'ingegno. Era lui.[^5]
+  replace: Poi venne la lite su chi fosse stato il primo. Peter Schöffer disse la sua a un abate curioso, Tritemio. L'inventore era Gutenberg, certo; ma aveva speso ogni avere e stava per lasciar perdere, quando Fust lo salvò con il consiglio e con il denaro. E il modo facile di fondere le lettere lo aveva trovato un giovane pieno d'ingegno. Era lui.[^5]
+- decision: REG-62
+  find: 'A Haarlem, in Olanda, andarono oltre, e si fecero una leggenda con un inventore tutto loro. Passeggiando nel bosco dopo pranzo, un brav''uomo di nome Laurens Coster aveva intagliato delle lettere nella corteccia di un faggio, per i nipotini. Da lì a una stamperia il passo era stato breve. Finché, una notte di Natale, mentre la città era a messa, un lavorante aveva raccolto caratteri e attrezzi ed era scappato. A Magonza, naturalmente. E si chiamava Johann, naturalmente. La prova, assicuravano, stava ancora in casa degli eredi: certi fiaschi da vino, molto vecchi, ottenuti fondendo le ultime lettere rimaste.'
+  replace: A Haarlem, in Olanda, andarono oltre, e si fecero una leggenda con un inventore tutto loro, Laurens Coster. Una notte di Natale, mentre la città era a messa, un lavorante gli aveva rubato caratteri e attrezzi ed era scappato. A Magonza, naturalmente. E si chiamava Johann, naturalmente.
+- decision: REG-62
+  find: |+
+    Magonza rispose con il bronzo. Nel 1837 scoprì in piazza una statua bellissima: un uomo alto, lo sguardo profondo, la barba da profeta, la Bibbia sotto il braccio. Che faccia avesse, non lo sapeva nessuno.
+
+  replace: ''
+- decision: REG-61
+  file: validata
+  find: '**Controfattuale:** DOMANDA BREVE — la storia lo mette in scena da sola: dal 1457 il mondo senza Gutenberg esiste già, e lui è vivo per vederlo. Due o tre frasi nel beat 6, dopo il Salterio e prima del sacco: uscito lui, la stampa non si ferma; ma se dopo le forme fuse nel 1438 avesse smesso, forse l''Europa avrebbe inciso tavole ancora per un pezzo. Detto come ipotesi, senza date. Il finale resta alla ricevuta.'
+  replace: '**Controfattuale:** INTEGRARE — la storia dà un''alternativa vera, Waldvogel ad Avignone: dopo il Salterio, al posto dell''ipotesi del 1438, con le parole approvate (REG-61).'
+- decision: REG-62
+  file: validata
+  find: corre fino a Lutero e alla statua;
+  replace: corre fino a Lutero e a Coster;

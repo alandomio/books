@@ -126,7 +126,7 @@ Oggi la statua è tornata al suo posto. Anche il cane, alla fine, ha trovato cas
 
 [^2]: Le nove figlie e il figlio zoppo sono nei *Detti familiari di Confucio*, una raccolta che ci è arrivata in una forma legata al III secolo dopo Cristo. È tradizione, non anagrafe.
 
-[^3]: *Dialoghi* 7.7. Una lettura antica intende la stessa espressione in un altro modo: non la carne, ma i quindici anni, la maggiore età.
+[^3]: *Dialoghi* 7.7. Una lettura antica intende la stessa espressione in un altro modo: non la carne, ma i quindici anni, l'età in cui si cominciava a studiare.
 
 [^4]: I *Dialoghi* spiegano la partenza con le ragazze di Qi, Mencio con la carne mai arrivata. Sima Qian, che aveva davanti le due versioni, le tenne tutte e due.
 
@@ -138,4 +138,4 @@ Oggi la statua è tornata al suo posto. Anche il cane, alla fine, ha trovato cas
 
 [^8]: Anche il cappello, le spade nelle colonne e le prove nel campo vengono da Sima Qian, che scriveva un secolo dopo, sotto la dinastia fondata da Liu Bang.
 
-[^9]: Lo scavo è ricostruito da Zehao Zhou in una tesi dell'Università del Maryland (2011) e da Sang Ye e Geremie Barmé in «Confucius in 1966-67». Della tomba si ricorda soltanto terra gialla.
+[^9]: Lo scavo è ricostruito da Zehao Zhou in una tesi dell'Università del Maryland (2011) e da Sang Ye e Geremie Barmé in «Commemorating Confucius in 1966-67». Della tomba si ricorda soltanto terra gialla.

@@ -126,7 +126,7 @@ Analisi interna; nulla di questo entra nel testo.
 - **Che cosa non si può sapere:** se un altro canone avrebbe retto quanto il suo (C48).
 - **Ipotesi:** catalizzatore per la scuola, simbolo di raccolta per gli Stati; una biforcazione solo per il lessico morale.
 
-**Controfattuale:** OMETTERE — solo per ora. Era una proposta del coordinatore (REG-31), registrata per errore come scelta dell'autore, che invece vuole leggerne due versioni (REG-17, `author_passages_1.md`): decide lui.
+**Controfattuale:** INTEGRARE — la storia dà un'alternativa vera, Deng Xi: «L'altro maestro», dopo la fine degli esami, con le parole approvate (REG-61).
 
 ## NUF — Che cosa il lettore porta via
 

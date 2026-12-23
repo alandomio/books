@@ -637,6 +637,34 @@
       "status": "ok",
       "summary": "READER BLOCKING (overall 8,5/10; 2 alta, 8 media, 1 bassa; read by GPT 6.2 Sol)",
       "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-23T18:36:44+0100",
+      "phase": "insert",
+      "status": "ok",
+      "summary": "INSERTION DONE (2 exact edits; 2874 -> 3169 words in the text)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-23T18:50:53+0100",
+      "phase": "adopt",
+      "status": "ok",
+      "summary": "adopted adversarial_review_1.md, ledger_entry.md, editorial_check_1.md, review_chapter_1_verifica.md",
+      "verdict": null
+    },
+    {
+      "at": "2026-12-23T19:02:47+0100",
+      "phase": "adversarial",
+      "status": "ok",
+      "summary": "ADVERSARIAL BLOCKING (2 blocking, 6 advisory, 0 claims invalidated, 9 sources inaccessible)",
+      "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-23T19:19:28+0100",
+      "phase": "editorial_check",
+      "status": "invalid",
+      "summary": "findings lists 1 items, but blocking is 0",
+      "verdict": null
     }
   ],
   "lineage": [
@@ -689,33 +717,72 @@
       "at": "2026-12-23T12:10:43+0100",
       "by": "corrections",
       "sha": "b27417be72c61e0cc54022a1da36d2e58c9ceb002d4c25b3db229aec72429e5e"
+    },
+    {
+      "at": "2026-12-23T18:36:44+0100",
+      "by": "inserted",
+      "sha": "bf542e0d162d2a238316ab0e880e81d63b31131e860433a087a3e1cfd978cbcb"
     }
   ],
   "phases": {
     "adversarial": {
-      "at": "2026-12-23T11:55:22+0100",
+      "at": "2026-12-23T19:02:47+0100",
       "details": {
-        "advisory": 7,
-        "blocking": 0,
-        "findings": [],
+        "advisory": 6,
+        "blocking": 2,
+        "findings": [
+          {
+            "claim_ids": [],
+            "class": "manuscript_error",
+            "fix": "Sostituire con: 'In Europa, per secoli, i posti si erano ereditati o comprati.'",
+            "id": "B-01",
+            "kind": "FACT",
+            "paragraphs": [
+              "P49"
+            ],
+            "problem": "P46 colloca la scena 'sotto gli ultimi imperatori' e P47 data Zhu Xi (morto nel 1200) 'sei secoli prima' (dunque Ottocento, prima di Hong Xiuquan in P50 e del 1905 in P51). Nell'Ottocento l'affermazione è storicamente falsa per le maggiori potenze europee: la Prussia aveva esami statali per funzionari dal 1770, la Francia abolì la venalità delle cariche il 4 agosto 1789 introducendo i concorsi, e la Gran Bretagna introdusse i concorsi aperti per il Civil Service (1853-1855 in India, 1870 in patria) e abolì l'acquisto dei gradi militari nel 1871. Il contrasto valeva invece per i molti secoli precedenti (fino al tardo Settecento).",
+            "quote": "In Europa, negli stessi anni, i posti si ereditavano o si compravano.",
+            "severity": "P0"
+          },
+          {
+            "claim_ids": [],
+            "class": "manuscript_error",
+            "fix": "Sostituire con: 'Scavarono per due giorni, poi usarono la dinamite; possiamo immaginare il momento in cui la polvere ricade e tutti si sporgono per vedere finalmente com'era fatto, l'uomo a cui davano la colpa di duemila anni.'",
+            "id": "B-02",
+            "kind": "FACT",
+            "paragraphs": [
+              "P60"
+            ],
+            "problem": "La ricostruzione esplicita ('possiamo immaginare il momento in cui le pale rallentano') contraddice ciò che è attestato nelle due fonti citate subito sotto nella nota 9 (P73): secondo la tesi di Zehao Zhou (University of Maryland, 2011, p. 173, su Kongfu dajienan p. 187) e Sang Ye e Geremie Barmé (2009), dopo due giorni di scavo fino a tre metri la squadra perse la pazienza, praticò dei fori, li riempì di dinamite e fece saltare la tomba; la folla si precipitò a guardare nella buca quando si posò la polvere.",
+            "quote": "Scavarono a lungo, e possiamo immaginare il momento in cui le pale rallentano e tutti si sporgono per vedere finalmente com'era fatto, l'uomo a cui davano la colpa di duemila anni.",
+            "severity": "P0"
+          }
+        ],
         "inaccessible_sources": [
-          "Not in the ledger, exam cell details: Miyazaki, China's Examination Hell, not accessible, so not verified",
-          "Not in the ledger, Hong Xiuquan's vision of Confucius punished: Taiping original not opened, known only at second hand"
+          "Nota 9 (P73): Sang Ye e Geremie Barmé, 'Commemorating Confucius in 1966-67' (China Heritage Quarterly 20, 2009) — pagina diretta non raggiunta (timeout / errore SSL); riscontrata solo per estratti di ricerca web",
+          "C11, C13, C14, C17: Maddalena Poli e Yumeng Li 2024 — testo integrale nel notebook NotebookLM non aperto direttamente in questa sessione",
+          "C16, C17, C33: Michael Hunter 2017 — testo nel notebook NotebookLM non aperto direttamente in questa sessione",
+          "C09, C10, C19, C26: Robert Eno 2015 — PDF non aperto direttamente in questa sessione",
+          "C37, C38, C49: Benjamin A. Elman 2013 — testo nel notebook NotebookLM non aperto direttamente in questa sessione",
+          "C38, C51: Ting Chen, James Kai-sing Kung e Chicheng Ma 2016 — testo nel notebook NotebookLM non aperto direttamente in questa sessione",
+          "C40, C41, C50: Liu Haifeng 2007 — testo nel notebook NotebookLM non aperto direttamente in questa sessione",
+          "C62, C70, C71, C72, C73, C74: Yuri Pines 2002 e 2017 — PDF non raggiunti direttamente sul sito dell'autore (HTTP 404 sul percorso articoli); riscontrati solo per estratti di ricerca web",
+          "Fuori registro (P46): Ichisada Miyazaki, China's Examination Hell — libro non accessibile in testo integrale; riscontrato solo per fonti secondarie"
         ],
         "invalidated": [],
-        "summary": "ADVERSARIAL PASS (0 blocking, 7 advisory, 0 claims invalidated, 2 sources inaccessible)"
+        "summary": "ADVERSARIAL BLOCKING (2 blocking, 6 advisory, 0 claims invalidated, 9 sources inaccessible)"
       },
       "inputs": {
-        "chapter": "a7d69b3ff17faff15f61229d52454553fe3ee026c612031b53d28dea201be55d",
+        "chapter": "bf542e0d162d2a238316ab0e880e81d63b31131e860433a087a3e1cfd978cbcb",
         "dossier": "c5f56690dc9dea9e4d5a7ebd3d5cc7551bfb1a3338d4d7ff0cdb8aba70ff50f5",
-        "evidence": "cb122c75310c677f69c5f8f8378a958e7a71b4a1e80e9f66cc6506c48a7ef3a9",
-        "validata": "85855ccd649b09442fe43bbd3a722d2bf92f27d1a91fa59c4456932ce7117d78"
+        "evidence": "0f24a5a17190f029029f93310f54df859c923b49d87a8326781277ff77330f1d",
+        "validata": "64dc8d01e58ed378b507e663db79fd2c6807a7470222d92d526b137cb783deaa"
       },
       "outputs": {
-        "adversarial": "f2a820b5f1fc68259dec5972a4e45af174f2d463541211e88f314a151be2c5f1"
+        "adversarial": "d790a864443dab900cf827ec3c5dda71ec62205659d3dd7f0c44ef55c43cb2d6"
       },
       "status": "ok",
-      "verdict": "PASS"
+      "verdict": "BLOCKING"
     },
     "architect2": {
       "at": "2026-12-23T11:46:22+0100",
@@ -729,7 +796,7 @@
         "struttura": "ac4b17f1c3ab4037506b3fb4b6e6133ff10a34de3eb817fc34c954bfeeabd57d"
       },
       "outputs": {
-        "validata": "85855ccd649b09442fe43bbd3a722d2bf92f27d1a91fa59c4456932ce7117d78"
+        "validata": "64dc8d01e58ed378b507e663db79fd2c6807a7470222d92d526b137cb783deaa"
       },
       "status": "ok",
       "verdict": "DONE"
@@ -745,7 +812,7 @@
       },
       "outputs": {
         "book_note": "103a78e9ba7686d2c443c1c1c10d03d6ad581ca3615ec620c0e59d8a97ce5093",
-        "ledger_entry": "cde384a0f68a12ac76e4d80942e9bf8e103bd22aa8cd0f5cebdb0cecc605c9b0"
+        "ledger_entry": "3822627be806f886a1d7d6557a9d7aecdbc086c5df7d68b11e83b10a5b149127"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -778,52 +845,41 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-23T12:10:43+0100",
+      "at": "2026-12-23T18:36:44+0100",
       "details": {
-        "mode": "author",
-        "notes": 9,
-        "summary": "AUTHOR'S CORRECTIONS DONE (changed nothing) (2874 -> 2874 words in the text, 9 notes)",
-        "words_after": 2874,
+        "mode": "insert",
+        "summary": "INSERTION DONE (2 exact edits; 2874 -> 3169 words in the text)",
+        "words_after": 3169,
         "words_before": 2874
       },
       "inputs": {
         "dossier": "c5f56690dc9dea9e4d5a7ebd3d5cc7551bfb1a3338d4d7ff0cdb8aba70ff50f5",
-        "evidence": "cb122c75310c677f69c5f8f8378a958e7a71b4a1e80e9f66cc6506c48a7ef3a9",
+        "evidence": "0f24a5a17190f029029f93310f54df859c923b49d87a8326781277ff77330f1d",
         "reader_review": "d3a5d3277eb2fa97850067e831c1096688189118f7caab1fc1aa04bde4885364",
-        "validata": "85855ccd649b09442fe43bbd3a722d2bf92f27d1a91fa59c4456932ce7117d78"
+        "validata": "64dc8d01e58ed378b507e663db79fd2c6807a7470222d92d526b137cb783deaa"
       },
       "outputs": {
-        "chapter": "b27417be72c61e0cc54022a1da36d2e58c9ceb002d4c25b3db229aec72429e5e"
+        "chapter": "bf542e0d162d2a238316ab0e880e81d63b31131e860433a087a3e1cfd978cbcb"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "editorial_check": {
-      "at": "2026-12-23T12:15:04+0100",
+      "at": "2026-12-23T19:19:28+0100",
       "details": {
-        "advisory": 0,
-        "blocking": 0,
-        "findings": [],
-        "inaccessible_sources": [
-          "Miyazaki, China's Examination Hell"
-        ],
-        "invalidated": [],
-        "locked_findings": {},
-        "summary": "EDITORIAL CHECK PASS (0 blocking, 0 advisory, 0 claims invalidated, 1 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
+        "summary": "findings lists 1 items, but blocking is 0"
       },
       "inputs": {
-        "approved_text": "424477dad97cf60656709088cfde3e75ca79469ec266945bf786381ac39c43b7",
-        "chapter": "b27417be72c61e0cc54022a1da36d2e58c9ceb002d4c25b3db229aec72429e5e",
+        "approved_text": "b27417be72c61e0cc54022a1da36d2e58c9ceb002d4c25b3db229aec72429e5e",
+        "chapter": "bf542e0d162d2a238316ab0e880e81d63b31131e860433a087a3e1cfd978cbcb",
         "dossier": "c5f56690dc9dea9e4d5a7ebd3d5cc7551bfb1a3338d4d7ff0cdb8aba70ff50f5",
-        "evidence": "cb122c75310c677f69c5f8f8378a958e7a71b4a1e80e9f66cc6506c48a7ef3a9",
-        "locked_findings": "d193d21d66193801941ccb058307e26628dc543a888c3436db71722cfd9dbdab",
-        "validata": "85855ccd649b09442fe43bbd3a722d2bf92f27d1a91fa59c4456932ce7117d78"
+        "evidence": "0f24a5a17190f029029f93310f54df859c923b49d87a8326781277ff77330f1d",
+        "locked_findings": "2b297b729cafcb03df14731f2226a83c7b8bcbe073c89de8ce7496295c19df25",
+        "validata": "64dc8d01e58ed378b507e663db79fd2c6807a7470222d92d526b137cb783deaa"
       },
-      "outputs": {
-        "editorial_check": "22c89329929aa17775d98a0ac5baaccf32fdfddfac0fad47e260f360e4953b37"
-      },
-      "status": "ok",
-      "verdict": "PASS"
+      "outputs": {},
+      "status": "invalid",
+      "verdict": null
     },
     "findings_extract": {
       "at": "2026-12-11T09:40:52+0100",
@@ -994,7 +1050,7 @@
       },
       "outputs": {
         "dossier": "c5f56690dc9dea9e4d5a7ebd3d5cc7551bfb1a3338d4d7ff0cdb8aba70ff50f5",
-        "evidence": "cb122c75310c677f69c5f8f8378a958e7a71b4a1e80e9f66cc6506c48a7ef3a9"
+        "evidence": "0f24a5a17190f029029f93310f54df859c923b49d87a8326781277ff77330f1d"
       },
       "status": "ok",
       "verdict": "DONE"
@@ -1024,7 +1080,7 @@
         "validata": "85855ccd649b09442fe43bbd3a722d2bf92f27d1a91fa59c4456932ce7117d78"
       },
       "outputs": {
-        "review_verify": "e5461a2801b8702d9c156da63adbd1b081e874ea1485362276b22ff6d6124a5e"
+        "review_verify": "66418d773568da62ea01971370874f01fce0a4bdf133b679de44b4673b4f61b2"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -1073,7 +1129,9 @@
       "890a8c6248be2de9c2ac9022fc73eacd1d6b8290957949b8cc1d6fa2f6723820",
       "adf855903e1bcfa34f3cbefabaa413a0701abb87b258b55aed299913943122e0",
       "ed3ec5412c00332dbda7674694deea4c1cd42e7fee17b379e1e3f1a8d98e6360",
-      "f2a820b5f1fc68259dec5972a4e45af174f2d463541211e88f314a151be2c5f1"
+      "f2a820b5f1fc68259dec5972a4e45af174f2d463541211e88f314a151be2c5f1",
+      "d2f061846527f0efdcc1f6a0bd6ef49f6c7b7673cebd353c9f5e9f3e789ad659",
+      "d790a864443dab900cf827ec3c5dda71ec62205659d3dd7f0c44ef55c43cb2d6"
     ],
     "book_note": [
       "47287d5ad6240904d9e8bc84158381d958ec29c500bf905284f595c5f1d332ed",
@@ -1095,7 +1153,8 @@
       "549951ab02eb71e0658ac37ab9998528b1cddfacd659506437b38a73b29f0dce",
       "a7d69b3ff17faff15f61229d52454553fe3ee026c612031b53d28dea201be55d",
       "424477dad97cf60656709088cfde3e75ca79469ec266945bf786381ac39c43b7",
-      "b27417be72c61e0cc54022a1da36d2e58c9ceb002d4c25b3db229aec72429e5e"
+      "b27417be72c61e0cc54022a1da36d2e58c9ceb002d4c25b3db229aec72429e5e",
+      "bf542e0d162d2a238316ab0e880e81d63b31131e860433a087a3e1cfd978cbcb"
     ],
     "dossier": [
       "3f034d1d9966ac4a0c00fbee58e199b40382bbfbfd0e3c0e8a5b572736093ccd",
@@ -1123,7 +1182,8 @@
     "editorial_check": [
       "a657d85679b656ae63b97104aa476fe4b6189995045799fb77b69022cac24c74",
       "a2126a39351619505e033b7c6ec76ca34ef9039a0b43ace55d59f06bce57e043",
-      "22c89329929aa17775d98a0ac5baaccf32fdfddfac0fad47e260f360e4953b37"
+      "22c89329929aa17775d98a0ac5baaccf32fdfddfac0fad47e260f360e4953b37",
+      "83622430b2c9284c21fe2e074413bae78c6c24382bdc54c2f400d97e457af3d3"
     ],
     "evidence": [
       "7e616d0668070d692c04b117ef1e92b2788990d3e98f17dbd3fce6c5284793be",
@@ -1134,7 +1194,8 @@
       "7cfa331ddaa439006b86bb1491f9e6cbb47422d14a5a57cc3591c8791c9754c1",
       "ecfe92a676c2888b70698be532868eb10233cbfab62554c0364de0a07ea5d888",
       "37aee75cd3724970733139466bc7fd103e7d3552205983c38208a34a5197d560",
-      "cb122c75310c677f69c5f8f8378a958e7a71b4a1e80e9f66cc6506c48a7ef3a9"
+      "cb122c75310c677f69c5f8f8378a958e7a71b4a1e80e9f66cc6506c48a7ef3a9",
+      "0f24a5a17190f029029f93310f54df859c923b49d87a8326781277ff77330f1d"
     ],
     "findings": [
       "63caac566dfbb7933e3c7ed24084832e36a8a5f2962daab697d51c7eea7c6242",
@@ -1173,7 +1234,8 @@
     "review_verify": [
       "7e64629c53328b622be969180face5198cb919825c1c99670178d6af43f63852",
       "11c85a708eeb1bd52482aa924eae1c6e62c19e4364516c28721697b48e10007e",
-      "e5461a2801b8702d9c156da63adbd1b081e874ea1485362276b22ff6d6124a5e"
+      "e5461a2801b8702d9c156da63adbd1b081e874ea1485362276b22ff6d6124a5e",
+      "66418d773568da62ea01971370874f01fce0a4bdf133b679de44b4673b4f61b2"
     ],
     "validata": [
       "c78dccbf3fb19c2bb6341cee31e4ed1d25b0a7ef4e77d3e27e49055a1dc5bd57",
@@ -1183,7 +1245,8 @@
       "0e359884a78c0a91a0bba34eaa31aeec7a9d15c1bc1bcb3c0d890a0000f8e08f",
       "8f99bc86a35e6bd557ab99e05b2d325c58f254ab3f627ad5649daf0f94912608",
       "de9fcd296ead714563d470717759b1f95b9fae1c3d5cb2c7d8b5c691b7d45297",
-      "85855ccd649b09442fe43bbd3a722d2bf92f27d1a91fa59c4456932ce7117d78"
+      "85855ccd649b09442fe43bbd3a722d2bf92f27d1a91fa59c4456932ce7117d78",
+      "64dc8d01e58ed378b507e663db79fd2c6807a7470222d92d526b137cb783deaa"
     ]
   },
   "schema_version": 1

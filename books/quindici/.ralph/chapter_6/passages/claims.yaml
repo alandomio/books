@@ -252,7 +252,7 @@
       type: secondaria
       temporal_proximity: "~455 anni dopo"
       independence: "volume celebrativo per i cinquecento anni di Gutenberg"
-      locator: "archive.org/details/festschriftzumfu00hart_0 (passi letti): pp. 16-17, nota 1: non è escluso che l'arte «sich lediglich auf den Aufdruck von Worten und Sätzen auf Bucheinbände bezog»"
+      locator: "archive.org/details/festschriftzumfu00hart_0 (passi letti): pp. 16-17, nota 1: non è escluso che l'arte «sich lediglich auf den Aufdruck von Worten und Sätzen auf Bucheinbände bezog»; p. 18: con tante lettere «man kaum glauben kann, sie seien nur für Aufdrucke auf Buchbinderbände hergestellt worden»; ritiene probabile che si sia tentato con singoli tipi di metallo, anneriti e impressi direttamente su carta o pergamena"
     - ref: "Wilhelm Ludwig Schreiber, in Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, a cura di Otto Hartwig, 1900"
       type: secondaria
       temporal_proximity: "~455 anni dopo"
@@ -272,11 +272,11 @@
       type: secondaria
       temporal_proximity: "~510 anni dopo"
       independence: "indipendente"
-      locator: "archive.org/details/in.ernet.dli.2015.99632 (passo letto): p. 52: «impossible to give a final answer»; una stampa primitiva o una macchina per scrivere «seems improbable»; le lettere «could well be punches but equally well matrices»; p. 54: anche Waldvogel fra quelli che cercavano di «reproduce texts by mechanical means»"
+      locator: "archive.org/details/in.ernet.dli.2015.99632 (passo letto): p. 52: «impossible to give a final answer»; una stampa primitiva o una macchina per scrivere «seems improbable»; le lettere «could well be punches but equally well matrices»; p. 54: anche Waldvogel fra quelli che cercavano di «reproduce texts by mechanical means»; gli uomini al lavoro erano «numerous», e solo la mancanza di documenti, probabilmente, impedisce di aggiungere altri nomi fra il 1430 e il 1450"
   confidence: alta
   historiographical_status: contesa
   narrative_label: ricostruzione
-  narrative_usage: "La frase «forse non cercava la stampa, ma un modo meccanico di scrivere» poggia su van der Linde [C40], Hessels [C41], Hartwig e Schreiber; Duff e Labande sono contrari: tenere il «forse». La chiusa «Che cosa gli mancava?» può appoggiarsi a Labande («il denaro»), come opinione."
+  narrative_usage: "La frase «forse non cercava la stampa, ma un modo meccanico di scrivere» poggia su van der Linde [C40], Hessels [C41], Hartwig e Schreiber, che la sostengono solo in parte; il gesto della lettera impressa a mano, una alla volta, è in Hartwig, p. 18. Duff e Labande sono contrari: tenere il «forse». La chiusa «Che cosa gli mancava?» può appoggiarsi a Labande («il denaro»), come opinione."
   limitations: "Letto direttamente: i passi citati di Hartwig, Schreiber, Labande, Duff, Febvre-Martin (in inglese). Solo tramite altri: Bayle e Delisle 1900, letti in Requin 1902. Non aperti Claudin e Stein."
   supports_hypotheses: []
   challenges_hypotheses: []
@@ -357,7 +357,7 @@
   verification_status: verificato
 
 - claim_id: C46
-  claim: "Non ho trovato documenti che mostrino una notizia sulla stampa passata da Strasburgo ad Avignone, né in senso contrario. Hartwig, Schorbach e Labande ritenevano probabile un legame da Strasburgo ad Avignone, per la vicinanza di tempi e parole; Requin ammetteva di non sapere se Waldvogel avesse preso il segreto di Gutenberg."
+  claim: "Non ho trovato documenti che mostrino una notizia sulla stampa passata da Strasburgo ad Avignone, né in senso contrario. Hartwig, Schorbach e Labande ritenevano probabile un legame da Strasburgo ad Avignone, per la vicinanza di tempi e parole; Requin ammetteva di non sapere se Waldvogel avesse preso il segreto di Gutenberg. Van der Linde chiamava fantasticherie il viaggio da Praga ad Avignone passando per Strasburgo."
   claim_type: interpretazione
   sources:
     - ref: "Otto Hartwig, in Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, a cura di Otto Hartwig, 1900"
@@ -385,6 +385,11 @@
       temporal_proximity: "~445 anni dopo"
       independence: "interessata: Requin è lo scopritore degli atti"
       locator: "archive.org/details/BulletinHistoriqueEtPhilologique1890 (testo OCR letto per intero): p. 331: «il se peut qu'elle ait eu lieu simultanément à Strasbourg et à Avignon»"
+    - ref: "Antonius van der Linde, «Waldvogel, Prokop», Allgemeine Deutsche Biographie 40, 1896"
+      type: secondaria
+      temporal_proximity: "~450 anni dopo"
+      independence: "interessata: difendeva il primato di Gutenberg"
+      locator: "Wikisource, p. 727 (voce letta per intero): il viaggio da Praga ad Avignone passando per Strasburgo è fra le «Hirngespinnste»; di una notizia arrivata per altre vie non parla"
   confidence: media
   historiographical_status: contesa
   narrative_label: ricostruzione

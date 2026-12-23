@@ -4,9 +4,9 @@
 
 ## 0. ORDINE DI LAVORO
 
-1. Confucio (1) è il testo che l'autore ha fatto revisionare e ha adottato (REG-13). Gutenberg (6) è il primo capitolo rifatto nella nuova voce. Aristotele (2), Gesù (3) e Haber (13) seguono (REG-14) solo dopo che l'autore ha letto Gutenberg (REG-30); poi gli altri; introduzione, conclusione e prefazione per ultime.
+1. Confucio (1) è il testo che l'autore ha fatto revisionare e ha adottato (REG-13). Gutenberg (6) è il primo capitolo rifatto nella nuova voce. Aristotele (2) è partito (REG-64). Gesù (3) e Haber (13) seguono (REG-14, REG-65); poi gli altri; introduzione, conclusione e prefazione per ultime.
 2. La ricerca già fatta resta valida: si rifà la struttura dal registro delle prove, non il registro.
-3. `ralph.sh` blocca i capitoli diversi da 1, 6 e 13 finché `PILOT_REVIEW.md` non riporta l'autorizzazione dell'autore con le impronte (`./ralph.sh pilot_status`) dei testi attuali.
+3. `ralph.sh` blocca i capitoli diversi da 1, 6 e 13, tranne il 2 (REG-65), finché `PILOT_REVIEW.md` non riporta l'autorizzazione dell'autore con le impronte (`./ralph.sh pilot_status`) dei testi attuali.
 
 ## 1. METADATA & VISION
 - **Title:** Quindici
@@ -115,7 +115,7 @@ Non si aggiungono fasi se una esistente può prendersi la responsabilità.
 - **Si parte da alternative vere** (REG-55). Prima di immaginare un altro al suo posto si cerca chi ci stava provando davvero. Di ognuno si dice che cosa cercava di preciso, che può non essere la stessa cosa; se poteva sapere di lui, o lui di lei, perché vivere negli stessi anni non vuol dire essere indipendenti; chi ce lo racconta, e con quale interesse. Se non se ne trova nessuno, lo si scrive: non prova che la persona fosse insostituibile.
 - **Un rivale non è obbligatorio** (REG-55). Nel testo entra solo se serve alla storia. Se due capitoli ne hanno già uno, il terzo ha bisogno di un motivo in più.
 - **L'analisi si contraddice da sola.** Porta le prove contro la propria risposta. Nessun punto decisivo poggia su un sommario o su una fonte letta solo attraverso altri. Un documento e la convinzione dello studioso che lo interpreta si riportano separati.
-- **Nel testo solo se serve.** Una riga `**Controfattuale:** INTEGRARE | DOMANDA BREVE | OMETTERE — motivo`: forma, lunghezza e luogo dipendono dal racconto, nessuna sezione è dovuta. Il motivo arriva sempre all'autore, con il suo posto nel registro. Se l'autore vuole leggere delle versioni prima di scegliere, si descrivono in `author_passages_X.md`: `./ralph.sh X passages` scrive l'analisi, apre le fonti che mancano al registro (`claims.yaml`, da unire al registro delle prove quando l'autore sceglie), scrive le versioni e controlla i fatti, senza toccare il capitolo.
+- **Nel testo solo se serve.** Una riga `**Controfattuale:** INTEGRARE | DOMANDA BREVE | OMETTERE — motivo`: forma, lunghezza e luogo dipendono dal racconto, nessuna sezione è dovuta. Il motivo arriva sempre all'autore, con il suo posto nel registro. Se l'autore vuole leggere delle versioni prima di scegliere, si descrivono in `author_passages_X.md`: `./ralph.sh X passages` scrive l'analisi, apre le fonti che mancano al registro (`claims.yaml`, da unire al registro delle prove quando l'autore sceglie), scrive le versioni e controlla i fatti, senza toccare il capitolo. Le versioni scelte entrano con `./ralph.sh X insert`, parola per parola (REG-63): da lì in poi le cambia solo l'autore.
 - **Output:** `chapter_X_struttura_validata.md`, `RESEARCH_VALIDATED`, con `## Revisione dopo la ricerca`. Ogni `claim_id` citato esiste nel registro. Se il registro è quello che un cricchetto ha corretto e chiuso, la fase 2 riparte da lì senza nuova ricerca.
 
 ### ✍️ Writer fase 1 — prosa
@@ -236,6 +236,8 @@ Esempi che lo giustificano: abbandonare l'architettura suggerita di un capitolo 
 ./ralph.sh 1 reviewer        # revisione editoriale (con rivalidazione e verifica se cambia il testo)
 ./ralph.sh 1 adopt           # accetta le modifiche a mano dell'autore; le fasi successive diventano obsolete
 ./ralph.sh 3 author_ok       # registra che l'autore ha letto questo testo (capitoli 3, 4, 13, 14; solo su sua parola)
+./ralph.sh 2 sources         # apre le fonti dei dettagli che il piano segna con ◊ e le aggiunge al registro delle prove (REG-66)
+./ralph.sh 1 insert          # le parole approvate in author_insertions_1.yaml entrano esatte, con le loro fonti (REG-63); poi due controlli dei fatti
 ./ralph.sh 1 passages        # analisi e versioni di prova di un passaggio (author_passages_1.md); il capitolo non cambia
 ./ralph.sh registro          # controlla il registro delle decisioni e le attribuzioni all'autore
 ./ralph.sh 1 book_light      # passaggio leggero del Book-level Reviewer

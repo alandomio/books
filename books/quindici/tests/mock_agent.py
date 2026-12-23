@@ -162,6 +162,13 @@ def main():
         print(f"mock {PHASE} chapter {CH} done")
         return 0
 
+    if PHASE == "plan_sources":   # new entries for the marked details of the plan
+        item = dict(rs.yaml.safe_load(p["evidence"].read_text(encoding="utf-8"))[0], claim_id=step.get("claim", "C90"))
+        p["plan_claims"].write_text(rs.yaml.safe_dump([item], allow_unicode=True), encoding="utf-8")
+        plan = p["validata"].read_text(encoding="utf-8")
+        p["validata"].write_text(plan if step.get("leave_marks") else plan.replace("◊", "(C90)"), encoding="utf-8")
+        return 0
+
     if PHASE.startswith("passages_"):   # trial passages: plain files, no tracked result
         folder = BOOK / ".ralph" / f"chapter_{CH}" / "passages"
         if PHASE == "passages_analysis":

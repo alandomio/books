@@ -22,7 +22,7 @@ MOCK = Path(__file__).resolve().parent / "mock_agent.py"
 COPY = ["ralph.sh", "ralph_state.py", "publish.sh", "PRD.md", "INSTRUCTION.md", "STYLE_BIBLE.md",
         "BOOK_ARCHITECTURE.md", "NARRATIVE_LEDGER.md", "PUBLISH_CONFIG.md", "PILOT_REVIEW.md",
         "REGISTRO_DECISIONI.md", "CORREZIONI_APERTE.md"]
-STRUTTURE = ["prefazione", "1", "2", "6", "13"]
+STRUTTURE = ["prefazione", "1", "2", "3", "6", "13"]
 ANSI = re.compile(r"\x1b\[[0-9;]*m")
 
 sys.path.insert(0, str(BOOK_SRC))
@@ -171,6 +171,58 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(p.returncode, 0, p.out)
         self.assertTrue(self.file(".ralph/chapter_1/passages/claims.yaml").is_file())
         self.assertEqual(self.file("evidence_chapter_1.yaml").read_text(), ledger)
+
+    def insertion(self, ch, find, replace, decision="REG-01", **spec):
+        self.file(f"author_insertions_{ch}.yaml").write_text(json.dumps(
+            {"edits": [{"find": find, "replace": replace, "decision": decision}], **spec}))
+        return self.ralph(ch, "insert")
+
+    def test_approved_words_enter_exactly_with_their_sources(self):
+        self.approve("6")
+        text = self.file("chapter_6.md").read_text()
+        line = [x for x in text.split("\n\n") if not x.startswith(("#", "[^"))][0].strip()
+        ledger = self.file("evidence_chapter_6.yaml").read_text()
+        for args, why in (((line, "Nuovo.", "REG-20"), "is not APPROVATA"),
+                          (("Parole che non ci sono.", "Nuovo."), "0 times, not once")):
+            p = self.insertion("6", *args)
+            self.assertNotEqual(p.returncode, 0)
+            self.assertIn(why, p.out)
+            self.assertEqual(self.file("chapter_6.md").read_text(), text)
+        claims = rs.yaml.safe_load(ledger)
+        self.file("nuove.yaml").write_text(rs.yaml.safe_dump([claims[0]], allow_unicode=True))
+        self.assertIn("evidence ledger invalid", self.insertion("6", line, "Nuovo.", sources="nuove.yaml").out)
+        self.assertEqual(self.file("evidence_chapter_6.yaml").read_text(), ledger, "all or nothing")
+        self.file("nuove.yaml").write_text(rs.yaml.safe_dump([claims[0] | {"claim_id": "C90"}], allow_unicode=True))
+        readings, drafts = len(self.calls("reader", "6")), len(self.calls("writer1", "6")) + len(self.calls("editorial", "6"))
+        p = self.insertion("6", line, "Parole approvate.", sources="nuove.yaml")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertEqual(self.file("chapter_6.md").read_text(), text.replace(line, "Parole approvate."))
+        self.assertIn("C90", self.file("evidence_chapter_6.yaml").read_text())
+        self.assertIn("lists only the BLOCKING findings", self.calls("editorial_check", "6")[-1]["prompt"])
+        self.assertNotEqual(self.state("6"), "APPROVED", "the checks start again on the new text")
+        for phase in ("editor", "reviewer", "book_light", "reader"):
+            p = self.ralph("6", phase)
+            self.assertEqual(p.returncode, 0, p.out)
+        self.assertEqual(self.state("6"), "APPROVED")
+        self.assertEqual(len(self.calls("reader", "6")), readings + 1, "one reading, as a measure")
+        self.assertEqual(len(self.calls("writer1", "6")) + len(self.calls("editorial", "6")), drafts, "no model writes")
+
+    def test_a_finding_on_approved_words_goes_to_the_author(self):
+        self.approve("6")
+        line = [x for x in self.file("chapter_6.md").read_text().split("\n\n") if not x.startswith(("#", "[^"))][0].strip()
+        revised = len(self.calls("ratchet_revise", "6"))
+        self.set_scenario({"adversarial": {"result": {"verdict": "BLOCKING", "blocking": 1}}})
+        self.assertNotEqual(self.insertion("6", line, "Parole approvate.").returncode, 0)
+        self.assertIn("Parole approvate.", self.file("chapter_6.md").read_text())
+        self.assertIn("the findings go to the author", self.ralph("6", "ratchet").out)
+        self.assertEqual(len(self.calls("ratchet_revise", "6")), revised)
+        self.set_scenario({})
+        p = self.insertion("6", "Parole approvate.", "Parole corrette.")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertIn("Parole corrette.", self.file("chapter_6.md").read_text())
+        checks = len(self.calls("adversarial", "6"))
+        self.assertIn("already in the text", self.ralph("6", "insert").out)
+        self.assertEqual(len(self.calls("adversarial", "6")), checks)
 
     # ── register of editorial decisions (REG-19) ──────────────────────────────
     def test_no_approval_without_the_authors_words(self):
@@ -1238,14 +1290,14 @@ class Pipeline(unittest.TestCase):
 
     # ── P1.11 preface voice, P1.12 pilot gate ──────────────────────────────
     def test_pilot_gate_and_preface_voice(self):
-        p = self.ralph("2", "researcher")
+        p = self.ralph("3", "researcher")
         self.assertNotEqual(p.returncode, 0)
         self.assertIn("pilot", p.out)
         for ch in ("1", "6"):
             self.approve(ch)
         self.assertEqual(self.ralph("13").returncode, 0)
         self.assertEqual(self.ralph("13", "author_ok").returncode, 0)
-        self.assertNotEqual(self.ralph("2", "researcher").returncode, 0, "approval alone does not authorise")
+        self.assertNotEqual(self.ralph("3", "researcher").returncode, 0, "approval alone does not authorise")
         hashes = self.ralph("pilot_status").out
         lines = [l for l in hashes.splitlines() if l.startswith("- chapter_")]
         review = self.file("PILOT_REVIEW.md")
@@ -1253,7 +1305,7 @@ class Pipeline(unittest.TestCase):
         text = re.sub(r"^- chapter_(1|6|13)\.md:.*$", lambda m: next(l.split("  (")[0] for l in lines
                       if l.startswith(f"- chapter_{m.group(1)}.md")), text, flags=re.M)
         review.write_text(text)
-        self.assertEqual(self.ralph("2", "researcher").returncode, 0, self.ralph("2", "status").out)
+        self.assertEqual(self.ralph("3", "researcher").returncode, 0, self.ralph("3", "status").out)
         self.approve("prefazione")
         prompt = self.calls("writer1", "prefazione")[0]["prompt"]
         self.assertIn("preface exception", prompt)
@@ -1261,8 +1313,46 @@ class Pipeline(unittest.TestCase):
         self.assertIn('persona "Lo storico narratore" of', self.calls("writer1", "1")[0]["prompt"])
         g = self.file("chapter_6.md")
         g.write_text(g.read_text() + "\nModifica.\n")
-        p = self.ralph("2", "architect2")
+        p = self.ralph("3", "architect2")
         self.assertNotEqual(p.returncode, 0, "a pilot changed after the review closes the gate again")
+
+    def test_a_plan_adds_the_sources_it_needs_and_changes_no_other(self):
+        self.assertEqual(self.ralph("1", "researcher").returncode, 0)
+        plan = self.file("chapter_1_struttura.md").read_text().replace(
+            "**Stato struttura:** SCAFFOLDED", "**Stato struttura:** RESEARCH_VALIDATED") + (
+            "\n- Una palla di bronzo ◊ (C01).\n\n**Sopravvivenza:** sì.\n**Sostituibilità:** no.\n**Specificità:** niente.\n\n"
+            "**Controfattuale:** OMETTERE — sterile.\n")
+        self.set_scenario({"architect2": {"files": {"validata": plan}},
+                           "plan_sources": [{"leave_marks": True}, {"claim": "C01"}, {}]})
+        self.assertEqual(self.ralph("1", "architect2").returncode, 0)
+        ledger, saved = self.file("evidence_chapter_1.yaml").read_text(), self.file("chapter_1_struttura_validata.md").read_text()
+        for why in ("still has details marked", "evidence ledger invalid"):
+            p = self.ralph("1", "sources")
+            self.assertNotEqual(p.returncode, 0)
+            self.assertIn(why, p.out)
+            self.assertEqual(self.file("evidence_chapter_1.yaml").read_text(), ledger)
+            self.assertEqual(self.file("chapter_1_struttura_validata.md").read_text(), saved)
+        p = self.ralph("1", "sources")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertTrue(self.file("evidence_chapter_1.yaml").read_text().startswith(ledger.rstrip("\n")), "additions only")
+        self.assertIn("C90", self.file("evidence_chapter_1.yaml").read_text())
+        plans = len(self.calls("architect2"))
+        self.approve()
+        self.assertEqual(len(self.calls("architect2")), plans, "the plan stays current")
+        self.assertIn("no detail outside", self.ralph("1", "sources").out)
+
+    def test_a_chapter_the_author_started_opens_alone(self):
+        book = rs.Book(self.dir)
+        self.assertTrue(book.pilot_check("2")[0])
+        for ch in ("3", "4", "5", "0", "prefazione"):
+            self.assertFalse(book.pilot_check(ch)[0], ch)
+        self.assertEqual(self.ralph("2", "researcher").returncode, 0)
+        reg = self.file("REGISTRO_DECISIONI.md")
+        text = reg.read_text()
+        row = next(x for x in text.splitlines() if x.startswith("| REG-64 "))
+        for other in ("", row.replace("APPROVATA DALL'AUTORE", "DELEGATA"), row.replace("| Capitolo 2 |", "| Libro |")):
+            reg.write_text(text.replace(row, other))
+            self.assertFalse(book.pilot_check("2")[0], other[:60])
 
     # ── P0.7 release ───────────────────────────────────────────────────────
     def test_release_publish_blocked_when_incomplete(self):

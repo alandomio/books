@@ -3,15 +3,15 @@
 ## Quattro pezzi
 Il giorno di Santo Stefano del 1438, a Strasburgo, un falegname entrò nella casa di un morto per smontare una cosa che aveva costruito a metà.
 
-La pressa era sua, l'aveva fatta con le sue mani. Quello che ci stava dentro no. Lo avevano fermato sulla piazza del mercato e gli avevano spiegato il lavoro in fretta: Andreas Dritzehn è morto, tu la pressa la conosci, vai là, tira fuori i pezzi e separali. Così, a guardarli, nessuno capirà che cosa sono.
+La pressa era sua, l'aveva fatta con le sue mani. Quello che ci stava dentro no. Lo avevano fermato nella via dei merciai e gli avevano spiegato il lavoro in fretta: Andreas Dritzehn è morto, tu la pressa la conosci, vai là, tira fuori i pezzi e separali. Così, a guardarli, nessuno capirà che cosa sono.
 
-Anche un servo era andato in giro con lo stesso messaggio, per conto del suo padrone, e con istruzioni più precise. I pezzi erano quattro. Li tenevano insieme due bottoni: bastava girarli e la cosa si apriva, e una volta aperta tornava a essere un po' di roba su un banco. Il padrone ci teneva molto. Poco prima di Natale aveva mandato a ritirare tutte le forme in giro per le case dei soci e le aveva fatte fondere davanti ai propri occhi. Per alcune, pare, gli era dispiaciuto.[^1]
+Anche un servo era andato in giro con lo stesso messaggio, per conto del suo padrone, e con istruzioni più precise. I pezzi erano quattro. Li tenevano insieme due bottoni: bastava girarli e la cosa si apriva, e una volta aperta tornava a essere un po' di roba su un banco. Il padrone ci teneva molto. Le forme, che erano un'altra faccenda, le aveva già mandate a ritirare poco prima di Natale, in giro per le case dei soci, tutte, e le aveva fatte fondere davanti ai propri occhi. Per alcune, pare, gli era dispiaciuto.[^1]
 
 Conrad Sahspach, il falegname, si chinò sulla pressa. Faceva freddo, e possiamo concedergli di aver guardato due volte. Poi guardò sotto, e intorno.
 
 I quattro pezzi non c'erano più.
 
-Li aveva già cercati il fratello del morto, senza trovarli. Un anno dopo, davanti a un giudice, una fila di testimoni avrebbe parlato di quella cosa, dell'opera, delle belle cose che faceva Andreas, e nessuno avrebbe saputo o voluto dire a che cosa servisse. Il padrone del servo ascoltava. Era un signore di Magonza sulla quarantina, viveva fuori le mura, dalle parti di Sant'Arbogasto, e aveva trovato il modo di farsi pagare per un segreto senza mai dire quale fosse. Si chiamava Johannes Gutenberg.
+Li cercò anche il fratello del morto, senza trovarli. Un anno dopo, davanti a un giudice, una fila di testimoni avrebbe parlato di quella cosa, dell'opera, delle belle cose che faceva Andreas, e nessuno avrebbe saputo o voluto dire a che cosa servisse. Il padrone del servo ascoltava. Era un signore di Magonza sulla quarantina, viveva fuori le mura, dalle parti di Sant'Arbogasto, e aveva trovato il modo di farsi pagare per un segreto senza mai dire quale fosse. Si chiamava Johannes Gutenberg.
 
 ## Specchi
 Era cominciata con gli specchi.
@@ -22,9 +22,9 @@ Il calcolo era ottimo. Poi il pellegrinaggio fu rinviato di un anno, e i soci si
 
 Fu allora che due di loro, Andreas Dritzehn e Andreas Heilmann, andarono un giorno a trovarlo a Sant'Arbogasto e si accorsero che stava lavorando a qualcos'altro. Qualcosa di cui non li aveva informati. Si offesero, com'è naturale. E da soci offesi fecero la cosa che lui avrebbe potuto sperare: gli chiesero quanto voleva per non nascondere più niente. Voleva altri duecentocinquanta fiorini, oltre ai centosessanta già pattuiti per gli specchi. Il contratto durava cinque anni e prevedeva che, se uno moriva, gli altri non fossero tenuti a rivelare nulla agli eredi.
 
-L'uomo che dettava queste condizioni aveva, in fatto di debiti e di crediti, una lunga esperienza. Veniva da una famiglia di patrizi che viveva di rendite cittadine, di quelle che la città paga finché può e poi smette. Quando Magonza smise, lui aspettò che il segretario comunale passasse da Strasburgo e lo fece mettere in prigione. Il poveretto giurò che avrebbe pagato trecentodieci fiorini. Il consiglio di Strasburgo, imbarazzato, pregò il signor Gutenberg di essere ragionevole, e il signor Gutenberg lo fu: liberò l'uomo e rinunciò alla somma.
+L'uomo che dettava queste condizioni aveva, in fatto di debiti e di crediti, una lunga esperienza. Veniva da una famiglia di patrizi che viveva di rendite cittadine, di quelle che la città paga finché può e poi smette. Quando Magonza smise, lui aspettò che il segretario comunale passasse da Strasburgo e lo fece mettere in prigione. Il poveretto giurò che avrebbe pagato. Il consiglio di Strasburgo, imbarazzato, pregò il signor Gutenberg di essere ragionevole, e il signor Gutenberg lo fu: liberò l'uomo e rinunciò alla somma.
 
-Dritzehn invece ci credeva.
+Gutenberg trattava. Dritzehn ci credeva.
 
 Lavorava di notte. Una sera Barbel di Zabern, che vendeva stoffe, gli chiese se non volesse smettere e dormire un po'. Prima devo finire questo, disse lui. Dio mi aiuti, fece lei, ma quanto spendete, saranno già dieci fiorini. Dieci! Sei un'oca, le rispose Andreas. Se tu avessi quello che ho speso oltre i trecento, ne avresti per tutta la vita. E se non riesce? Non può non riuscire, disse. Prima che passi un anno avremo indietro il capitale, e saremo ricchi.
 
@@ -34,26 +34,26 @@ A Natale si mise a letto in casa di un conoscente. Credo che sia il mio letto di
 
 I fratelli, naturalmente, fecero causa. Volevano entrare nella società al posto suo, oppure riavere il denaro. Volevano anche, si capisce, sapere. E Gutenberg si trovò nella posizione scomoda di doversi difendere in pubblico da gente che chiedeva di conoscere proprio ciò che lui non poteva nominare. Se la cavò con una precisione da notaio. Dal defunto, dichiarò, oltre a quanto già detto aveva ricevuto mezza botte di vino e un cesto di pere. In compenso Andreas aveva mangiato spesso a casa sua, e nessuno gli aveva mai presentato il conto.
 
-Volarono parole grosse. Di' la verità, gridò uno dei fratelli al servo di Gutenberg, anche se dovesse portarci tutti e due alla forca. Poi venne a deporre un orafo, Hans Dünne. Fu il più breve di tutti. Negli ultimi due o tre anni, disse, aveva guadagnato da Gutenberg un centinaio di fiorini, solo per cose che riguardavano lo stampare.
+Volarono parole grosse. Di' la verità, gridò uno dei fratelli al servo di Gutenberg, anche se dovesse portarci tutti e due alla forca. Poi venne a deporre un orafo, Hans Dünne. Fu il più breve di tutti. Tre anni prima, disse, o giù di lì, aveva guadagnato da Gutenberg un centinaio di fiorini, solo per cose che riguardavano lo stampare.
 
 Stampare. La parola rimase lì, nel verbale, e nessuno la raccolse.
 
 La sentenza arrivò il 12 dicembre 1439. Il contratto parlava chiaro: agli eredi di un socio spettavano cento fiorini. Andreas, morendo, ne doveva ancora ottantacinque. Gutenberg pagò la differenza, quindici fiorini, e tornò a Sant'Arbogasto con il suo segreto intatto.
 
 ## La lettera
-Rimase in città ancora qualche anno. Nel marzo del 1444 qualcuno segnò il suo nome su un registro delle tasse; poi per quattro anni e mezzo non lo segnò più nessuno, il che, trattandosi di lui, può anche voler dire che stava lavorando.
+Rimase in città ancora qualche anno. Nel marzo del 1444 qualcuno segnò il suo nome su un registro delle tasse; poi per quattro anni e mezzo non si sa più dove stesse, il che, trattandosi di lui, può anche voler dire che stava lavorando.
 
 Ricompare a Magonza nell'ottobre del 1448, e ricompare facendo debiti. Un parente chiede per lui centocinquanta fiorini e garantisce con gli affitti di certe sue case. Ma centocinquanta fiorini erano briciole. Nel 1450 arrivò l'uomo che poteva metterne sul tavolo ottocento, tutti insieme, o quasi: Johann Fust, cittadino di Magonza, che voleva il sei per cento e, in pegno, gli attrezzi che si sarebbero costruiti con i suoi soldi.
 
 Dritzehn si era accontentato di sperare. Fust, immagino, avrà chiesto di vedere.
 
-La scena non l'ha raccontata nessuno, e io me la figuro così. Una stanza troppo calda, odore di metallo. Gutenberg gli mette in mano un'asticciola d'acciaio, e in cima, in rilievo e alla rovescia, c'è una lettera: per inciderla ci vogliono la mano di un orafo e molta pazienza. Poi la batte con un colpo di martello su un pezzetto di rame, e nel rame resta l'impronta. La infila in fondo a un arnese di legno e metallo che sta in un pugno, due metà che scorrono l'una sull'altra: si allargano se c'è da fare una *m*, si stringono per una *i*. Prende un mestolino, versa, dà uno strattone verso l'alto perché il metallo scenda fino in fondo. Conta fino a due. Apre.
+La scena non l'ha raccontata nessuno, e io me la figuro così. Una stanza troppo calda, odore di metallo. Gutenberg gli mette in mano un'asticciola d'acciaio, e in cima, in rilievo e alla rovescia, c'è una lettera: per inciderla ci vogliono la mano di un orafo e molta pazienza. Poi la batte con un colpo di martello su un pezzetto di rame, e nel rame resta l'impronta. Infila il rame in fondo a un arnese di legno e metallo che sta in un pugno, due metà che scorrono l'una sull'altra: si allargano se c'è da fare una *m*, si stringono per una *i*. Prende un mestolino, versa, dà uno strattone verso l'alto perché il metallo scenda fino in fondo. Conta fino a due. Apre.
 
-Sul tavolo cade una letterina lucida, ancora calda. Poi un'altra. Poi un'altra. L'acciaio si era inciso una volta sola, e da quella fatica ne uscivano a centinaia, alte uguali, pronte a mettersi in fila per dire qualunque cosa. Una volta detta, si potevano sciogliere e rimettere in fila per dire il contrario.
+Sul tavolo cade una letterina lucida, ancora calda. Poi un'altra. Poi un'altra. L'acciaio si era inciso una volta sola, e da quella fatica ne uscivano a centinaia, alte uguali, pronte a mettersi in fila per dire qualunque cosa. Si componeva una pagina, la si inchiostrava, la si stampava cento volte uguale. Poi le stesse lettere si scioglievano e si rimettevano in fila per dire il contrario.
 
 È qui, di solito, che si annuncia l'invenzione della stampa. Bisogna dare a Fust una piccola delusione postuma.
 
-In Cina si stampava da secoli. Il più antico libro con una data è un sutra dell'868, che un certo Wang Jie fece stampare per regalarlo a tutti, e che dunque anticipa Gutenberg di quasi seicento anni. I caratteri mobili li aveva fatti un artigiano cinese nell'XI secolo, di terracotta. Quanto alle lettere di metallo, nel 1377, in un tempio di Cheongju, in Corea, due monaci avevano fuso i caratteri e stampato le parole dei maestri zen, con l'aiuto di una monaca. Il libro venne rozzo e le copie furono poche. L'anno dopo, visto che lo volevano leggere in tanti, lo rifecero alla vecchia maniera, intagliato nel legno.[^2]
+In Cina si stampava da secoli: il più antico libro con una data è un sutra dell'868, fatto stampare per regalarlo a tutti. I caratteri mobili li aveva fatti un artigiano cinese nell'XI secolo, di terracotta. Quanto alle lettere di metallo, nel 1377, in un tempio della Corea, due monaci avevano fuso i caratteri e stampato le parole dei maestri zen, con l'aiuto di una monaca. Il libro venne rozzo e le copie furono poche. L'anno dopo, visto che lo volevano leggere in tanti, lo rifecero alla vecchia maniera, intagliato nel legno.[^2]
 
 Che da quel tempio alla Renania sia passato qualcosa, un oggetto, un viaggiatore, una voce, è una bella idea, e nessuno è riuscito a dimostrarla.
 
@@ -93,24 +93,24 @@ Poi si legge. Fust sostiene di aver dato i primi ottocento fiorini perché l'ope
 
 Il giudizio è questo. Gutenberg faccia i conti di quello che ha ricevuto e di quello che ha speso. Il denaro andato nell'opera comune è andato nell'opera comune. Quello che è finito altrove, lo restituisca; e se Fust giura di averlo preso a prestito, ci paghi sopra anche gli interessi.[^4]
 
-Fust alza le dita e giura sui santi. Millecinquecentocinquanta fiorini, presi a prestito, consegnati a Gutenberg.
+Fust alza le dita e giura sui santi. Millecinquecentocinquanta fiorini, presi a prestito, consegnati a Gutenberg. Non è la somma da restituire: per sapere quella, bisogna prima fare i conti.
 
 Il notaio scrive i nomi di chi era presente. Fra i testimoni c'è un giovane chierico che ha una bella calligrafia e conosce l'officina dall'interno. Si chiama Peter, viene da Gernsheim. Più avanti si farà chiamare Schöffer.
 
-I tre escono. Hanno sentito e hanno visto. Che cosa abbiano raccontato, nessuno lo ha scritto. E l'atto, che elenca tutto, non dice chi si sia tenuto le lettere.
+I tre escono. Hanno sentito e hanno visto. Che cosa abbiano raccontato, nessuno lo ha scritto. E l'atto, che elenca tutto, non dice come finirono i conti, né chi si sia tenuto le lettere.
 
 L'uomo che per quasi vent'anni si era fatto pagare per non spiegare doveva mostrare i conti.
 
 ## Due nomi
 Ventun mesi dopo uscì a Magonza il libro più bello che si fosse mai stampato. Era un Salterio, enorme, su pergamena, da tenere aperto davanti a un coro intero. Le iniziali erano rosse e blu, ricami dentro ricami, e i due colori combaciavano come se li avesse posati una mano sola.
 
-In fondo, per la prima volta in un libro a stampa, c'erano una data, la vigilia dell'Assunzione del 1457, e i nomi di chi l'aveva fatto. Quest'opera, dicevano, è nata da un'ingegnosa invenzione di stampare e formare lettere, senza alcun uso di penna, per l'industria di Johann Fust e di Peter Schöffer. Nella stessa riga in cui spiegavano al mondo la meraviglia, i due scrissero *spalmorum* invece di *psalmorum*. Il primo libro firmato ha un refuso nella firma.
+In fondo, per la prima volta in un libro a stampa, c'erano una data, la vigilia dell'Assunzione del 1457, e i nomi di chi l'aveva fatto. Quest'opera, dicevano, è nata da un'ingegnosa invenzione di stampare e formare lettere, senza alcun uso di penna, per l'industria di Johann Fust e di Peter Schöffer. Nelle stesse righe in cui spiegavano al mondo la meraviglia, i due scrissero *spalmorum* invece di *psalmorum*. Il primo libro firmato ha un refuso nella firma.
 
 Gutenberg non era nominato. Era vivo, probabilmente a pochi passi da lì, e può darsi che certe idee di quel Salterio fossero ancora sue.
 
-Così un mondo senza di lui c'era già, e lui poteva andarlo a vedere. Funzionava. Mi chiedo piuttosto che cosa sarebbe successo se si fosse fermato lui prima, in quel dicembre del 1438, con le forme fuse in un crogiolo e un socio appena sepolto. Le figure sacre e le carte da gioco si stampavano già, dal legno; forse si sarebbero stampati dal legno anche i libri, e per un bel pezzo. Forse un altro orafo avrebbe avuto la stessa idea il mese dopo. Lui comunque non aveva smesso.
+Così un mondo senza il suo nome c'era già, e lui poteva andarlo a vedere. Funzionava. Mi chiedo piuttosto che cosa sarebbe successo se si fosse fermato lui prima, in quel dicembre del 1438, con le forme fuse in un crogiolo e un socio appena sepolto. Le figure sacre e le carte da gioco si stampavano già, dal legno; forse si sarebbero stampati dal legno anche i libri, e per un bel pezzo. Forse un orafo qualunque avrebbe avuto la stessa idea il mese dopo. Lui comunque non aveva smesso.
 
-E poi venne la guerra, e a cominciarla fu in parte una vecchia conoscenza. Il vescovo che leggeva senza occhiali era diventato papa, Pio II. Nell'agosto del 1461 depose l'arcivescovo di Magonza, Diether di Isenburg, e mise al suo posto Adolfo di Nassau. Diether non si mosse, la città rimase con lui, e per un anno i due arcivescovi si insultarono per manifesti. Li stampavano Fust e Schöffer. Per tutti e due.
+E poi venne la guerra, e a cominciarla fu in parte una vecchia conoscenza. Piccolomini, il vescovo dei fascicoli, era diventato papa, Pio II. Nell'agosto del 1461 depose l'arcivescovo di Magonza, Diether, e mise al suo posto Adolfo di Nassau. Diether non si mosse, la città rimase con lui, e per un anno i due arcivescovi si insultarono per manifesti. Li stampavano Fust e Schöffer. Per tutti e due.
 
 Nella notte fra il 27 e il 28 ottobre 1462 qualcuno, dall'interno, aprì la strada agli uomini di Adolfo. Entrarono con il buio. Si combatté nelle vie fino al giorno. I morti furono circa cinquecento, in gran parte gente della città. Le case furono svuotate, e il bottino si vendette al mercato del bestiame. La casa di Fust bruciò. Molti di quelli che erano sopravvissuti furono messi fuori dalle mura con ciò che avevano addosso.
 
@@ -121,17 +121,17 @@ Heinrich Keffer, quello mandato a sentire e a vedere, si fermò a Norimberga e s
 
 Konrad Sweynheym e Arnold Pannartz attraversarono le Alpi. Stamparono dai benedettini di Subiaco, poi a Roma, e stamparono i classici, bene e tanti. Troppi. Nel 1472 fecero scrivere al papa una supplica: avevano tirato più di dodicimila volumi, e la casa era piena di fogli stampati e vuota di tutto il necessario. Chiedevano un aiuto per mangiare.
 
-Altri fecero meglio. Venezia, Parigi, Colonia, Basilea, poi un mercante inglese che portò un torchio a Westminster. Prima della fine del secolo si stampava in più di duecento città, e un libro costava circa un terzo di quanto costava ai tempi di Dritzehn. Studenti che avrebbero passato l'inverno a copiarne uno cominciarono a possederne cinque, e a lamentarsi che ce n'erano troppi da leggere.
+Altri fecero meglio. Un mercante inglese portò un torchio fino a Westminster. Prima della fine del secolo si stampava in più di duecento città, e un libro costava circa un terzo di quanto costava ai tempi di Dritzehn. Studenti che avrebbero passato l'inverno a copiarne uno cominciarono a possederne cinque, e a lamentarsi che ce n'erano troppi da leggere.
 
 I torchi stampavano quello che si portava loro. Portarono ancora indulgenze, a pacchi, sempre con lo spazio bianco per il nome. Poi, una sessantina d'anni dopo quelle di Magonza, un frate agostiniano di Wittenberg ebbe da ridire sulle indulgenze, e portarono anche lui. In tre anni gli scritti di Martin Lutero girarono in più di trecentomila copie. Gli stampatori composero il perdono e la protesta contro il perdono con le stesse lettere, la stessa cura e, quando si poteva, il pagamento anticipato. Lutero, dalla sua, aveva ragioni, principi, contadini, un'epoca intera. Ma nessun eretico prima di lui era riuscito a essere in tanti posti nello stesso giorno.
 
 Poi venne la lite su chi fosse stato il primo. Peter Schöffer, ormai anziano e rispettato, disse la sua a un abate curioso, Tritemio. L'inventore era Gutenberg, certo; ma aveva speso ogni avere e stava per lasciar perdere, quando Fust lo salvò con il consiglio e con il denaro. E il modo facile di fondere le lettere, quello che aveva reso perfetta l'arte, lo aveva trovato un giovane pieno d'ingegno. Era lui.[^5]
 
-A Haarlem, in Olanda, andarono oltre, e si fecero un inventore tutto loro. Passeggiando nel bosco dopo pranzo, un brav'uomo di nome Laurens Coster aveva intagliato delle lettere nella corteccia di un faggio, per i nipotini. Da lì a una stamperia il passo era stato breve. Finché, una notte di Natale, mentre la città era a messa, un suo lavorante giurato al silenzio aveva raccolto caratteri e attrezzi ed era scappato. A Magonza, naturalmente. E si chiamava Johann, naturalmente. La prova che tutto questo era accaduto, assicuravano a Haarlem, stava ancora in casa degli eredi: certi fiaschi da vino, molto vecchi, ottenuti fondendo le ultime lettere rimaste.
+A Haarlem, in Olanda, andarono oltre, e si fecero una leggenda con un inventore tutto loro. Passeggiando nel bosco dopo pranzo, un brav'uomo di nome Laurens Coster aveva intagliato delle lettere nella corteccia di un faggio, per i nipotini. Da lì a una stamperia il passo era stato breve. Finché, una notte di Natale, mentre la città era a messa, un lavorante aveva raccolto caratteri e attrezzi ed era scappato. A Magonza, naturalmente. E si chiamava Johann, naturalmente. La prova, assicuravano, stava ancora in casa degli eredi: certi fiaschi da vino, molto vecchi, ottenuti fondendo le ultime lettere rimaste.
 
-Magonza rispose con il bronzo. Nel 1837 scoprì in piazza una statua, bellissima, opera di Thorvaldsen: un uomo alto, lo sguardo profondo, la barba da profeta, la Bibbia sotto il braccio. Nessuno aveva mai saputo che faccia avesse: da vivo non lo aveva ritratto nessuno. E su nessun libro aveva messo il nome.
+Magonza rispose con il bronzo. Nel 1837 scoprì in piazza una statua bellissima: un uomo alto, lo sguardo profondo, la barba da profeta, la Bibbia sotto il braccio. Che faccia avesse, non lo sapeva nessuno.
 
-Ma sto correndo troppo. Siamo nel gennaio del 1465, e lui è ancora vivo.
+Ma sto correndo troppo. È il gennaio del 1465, a Magonza il saccheggio è di due anni fa, e lui è ancora vivo.
 
 ## La ricevuta
 Ha passato i sessant'anni, e da qualche tempo non si sa bene di che cosa campi. Da Eltville, sul Reno, gli arriva una lettera dell'arcivescovo.
@@ -146,7 +146,7 @@ Morì nel febbraio del 1468. Lo seppellirono dai francescani, nella chiesa del c
 
 Prima che il mese finisse si presentò un giurista, Konrad Humery, che era stato anche cancelliere della città. Venne a prendere le cose del morto, perché quelle cose, spiegò, erano sue: lo erano prima e lo erano adesso. Come fosse andata, se le avesse pagate o prese in garanzia, non ritenne di precisarlo. L'arcivescovo gliele consegnò, ma non gratis. Humery dovette impegnarsi per iscritto a non adoperarle fuori da Magonza e, se un giorno le avesse vendute, a preferire un compratore di Magonza, a parità di prezzo.
 
-Quell'anno si stampava a Strasburgo, a Bamberga, a Colonia. A Roma, Sweynheym e Pannartz componevano Cicerone. Da qualche parte, in quello stesso momento, un ragazzo che di Gutenberg non aveva mai sentito il nome stava dando uno strattone verso l'alto e contava fino a due.
+A Roma, quell'anno, Sweynheym e Pannartz componevano Cicerone. Da qualche parte, in quello stesso momento, un ragazzo che di Gutenberg non aveva mai sentito il nome stava dando uno strattone verso l'alto e contava fino a due.
 
 La ricevuta porta la data del 26 febbraio. Il giurista passò in rassegna ogni cosa: le forme, le lettere, gli strumenti, gli attrezzi. Poi firmò e mise il sigillo. Non mancava niente.
 

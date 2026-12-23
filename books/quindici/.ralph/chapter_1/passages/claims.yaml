@@ -2,7 +2,7 @@
   claim: 'Secondo il Lüshi chunqiu Deng Xi, a Zheng, si accordava con chi aveva una causa: una veste per
     un processo grosso, giacca e calzoni per uno piccolo; quelli che gli portavano vesti per imparare
     a fare causa «non si potevano contare».'
-  claim_type: fatto
+  claim_type: attribuzione
   sources:
   - ref: Lüshi chunqiu, libro 18, cap. 4 «Li wei»
     type: primaria
@@ -33,7 +33,7 @@
   claim: Il Lüshi chunqiu racconta che un ricco di Zheng annegò nel fiume Wei in piena; chi aveva trovato
     il corpo chiedeva troppo, e Deng Xi disse prima alla famiglia e poi a lui di stare tranquilli, perché
     nessuno dei due poteva trattare con altri.
-  claim_type: fatto
+  claim_type: attribuzione
   sources:
   - ref: Lüshi chunqiu, libro 18, cap. 4 «Li wei»
     type: primaria

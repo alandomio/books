@@ -43,6 +43,11 @@
 #   ./ralph.sh <chapter> adopt --author   The chapter is the author's own text: from here on it is locked
 #   ./ralph.sh <chapter> corrections   The corrections in author_corrections_N.md, on the author's own text: only the
 #                                      paragraphs it names may change; then the factual regression check
+#   ./ralph.sh <chapter> sources       The details of the plan the ledger lacks (marked ◊ by the Architect): the Researcher
+#                                      opens their sources and adds entries; the ones already there do not change
+#   ./ralph.sh <chapter> insert        Approved words, put in by exact replacement as author_insertions_N.yaml
+#                                      says, with their sources into the ledger; then the fact check and the regression
+#                                      check. Nothing revises them: every finding goes to the author
 #   ./ralph.sh <chapter> passages      Trial versions of one passage for the author to choose from, as asked in
 #                                      author_passages_N.md: an analysis first, then the sources it lacks as entries ready
 #                                      for the evidence ledger, then the versions written from both,
@@ -401,7 +406,7 @@ esac
 shift
 while [[ $# -gt 0 ]]; do
   case "$1" in
-    all|architect|researcher|architect2|writer|writer1|writer2|adversarial|ratchet|editorial|editorial_check|editor|reviewer|book_light|reader|lint|status|adopt|corrections|passages|author_ok)
+    all|architect|researcher|architect2|writer|writer1|writer2|adversarial|ratchet|editorial|editorial_check|editor|reviewer|book_light|reader|lint|status|adopt|corrections|insert|sources|passages|author_ok)
       PHASE="$1"; shift ;;
     --force)    FORCE=true; shift ;;
     --dry-run)  DRY_RUN=true; shift ;;
@@ -474,6 +479,7 @@ set_chapter_paths() {
   AUTHOR_NOTE="${PROJECT_DIR}/author_corrections_${CHAPTER}.md"
   PASSAGES_BRIEF="${PROJECT_DIR}/author_passages_${CHAPTER}.md"
   PASSAGES_DIR="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/passages"
+  PLAN_CLAIMS="${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/plan_claims.yaml"
   RATCHET_SOURCE="${ADVERSARIAL}"
   RATCHET_KIND="adversarial"
   RATCHET_WHO="Adversarial Reviewer's blocking"
@@ -772,6 +778,14 @@ ENDBLOCK
 
 # The author's own text (adopt --author) is locked: what every phase needs to know about it.
 is_author_text() { ! $DRY_RUN && st author-text "$CHAPTER" 2>/dev/null; }
+# Approved words, just inserted: locked too.
+is_inserted() { ! $DRY_RUN && [[ "$(st text-origin "$CHAPTER" 2>/dev/null)" == "inserted" ]]; }
+inserted_note() {
+  is_inserted || return 0
+  echo "The new passages and cuts listed in ${PROJECT_DIR}/author_insertions_${CHAPTER}.yaml are approved, each by the decision it names; a program
+put them in, no one rewrote the chapter. Check them as strictly as the rest. Nothing will be revised on your review: every
+finding is a proposal for the author."
+}
 
 # How a finding is written (all reviewers).
 FINDING_FORMAT="Each finding has: a stable id, the paragraph and the shortest quote that locates it; its kind (FACT, CAUSALITY,
@@ -1096,6 +1110,8 @@ $(counterfactual_rule)
   follows the story: 2,500-4,000 words as orientation. Longer targets and beat lists in ${STRUTTURA} come from the old
   book: drop them, write no target per beat.
   Keep the NUF lines in the form utility(category) [BLOCCANTE] or [QUALITATIVO]: the runner numbers them.
+- A detail the story needs and the ledger lacks may enter the plan with the mark ◊ after it, and its source in a section
+  "## Fuori dal registro": the Researcher opens that source before anyone writes, and what does not hold is taken out.
 - Mark what the evidence shows to be false as not to be used; a contested point can be told as a tradition or a hypothesis.
 
 ## Output: Write EXACTLY This File Using the Write Tool
@@ -1245,6 +1261,8 @@ successors) and causal links.
 5. Read ${INSTRUCTION} — section 3, Adversarial Reviewer; ${STYLE_BIBLE} — the contract and the five types of content
 
 $(blocking_rule)
+
+$(inserted_note)
 
 ## Independent verification of central claims
 Presence in the evidence ledger is not evidence. For the central claims, open the original sources cited in the
@@ -1954,8 +1972,8 @@ ENDPROMPT
 
 # A text the light pass blocked: one repetition fix; a block on the fixed text goes to the author.
 light_blocked_next() {
-  if is_author_text; then
-    err "Chapter ${CHAPTER} is the author's own text and the light pass found a repetition: the author decides."
+  if is_author_text || is_inserted; then
+    err "Chapter ${CHAPTER} has words only the author changes and the light pass found a repetition: the author decides."
     err "See ${BOOK_REVIEW##*/}. Nothing was changed."
     exit 2
   fi
@@ -2095,6 +2113,8 @@ now rewritten it for the reader (selection, order, voice, footnotes). You check 
 6. Read ${INSTRUCTION} — section 3, Adversarial Reviewer
 
 $(blocking_rule)
+
+$(inserted_note)
 
 ## What counts as a regression (BLOCKING)
 Compare the statements of the new text, footnotes included, with the approved text and the ledger. A regression is a P0
@@ -2473,8 +2493,77 @@ run_passages() {
   ok "The versions are ready for the author in ${PASSAGES_DIR#"$PROJECT_DIR"/}; ${CHAPTER_FILE##*/} is unchanged."
 }
 
+plan_sources_prompt() {
+  cat <<ENDPROMPT
+You are THE RESEARCHER for this book project. The Architect drew the plan of a chapter; the details it marks with ◊ are not in
+the evidence ledger. You make sure that each of them has a source someone has read. You write no prose for the chapter.
+
+## Read These Files
+1. Read ${VALIDATA} — the plan; its section "Fuori dal registro" says where the Architect found each marked detail
+2. Read ${EVIDENCE} — the ledger, for its format and for what it already carries: leave it as it is
+3. Read ${STYLE_BIBLE} — the five types of content: a legend may be told, if the reader can tell it is one
+
+## Method
+- Open every source yourself, the text in the original where you can, or a full translation. Do not trust the plan's summary
+  of it: look for what the plan gets wrong, for the words that change the meaning, for what it leaves out.
+- Nothing may rest on an abstract, a search result or another's summary. If you cannot open the text, look for one you can;
+  otherwise the claim is da_verificare.
+- Late or hostile sources: say who speaks, how long after, and against whom.
+- Research only the marked details. Add nothing to the story.
+
+## Output
+1. Write ${PLAN_CLAIMS}: a YAML list in exactly the format of the ledger, every field filled, with claim ids that continue
+   after its highest one. One claim per thing a reader may be told. In locator the place and the words, in the original
+   where you read it. In limitations start with "Letto direttamente:" and "Solo tramite altri:".
+2. Edit ${VALIDATA} only where the mark ◊ is: put the claim id in its place. Where the source says something else, correct that
+   detail with the smallest change. Where it does not hold, or stays da_verificare, take the detail out and leave the
+   sentence whole. No mark may be left, in any section. Then replace the section "Fuori dal registro" with one of the same
+   name that lists, one line each, what you corrected or took out and why ("Nulla" if nothing). Change nothing else.
+Write no other file.
+ENDPROMPT
+}
+
+# What a new plan needs and the ledger lacks: additions only (delegated, REG-66).
+run_sources() {
+  divider "🔎  SOURCES THE PLAN NEEDS — Chapter ${CHAPTER}"
+  if ! $DRY_RUN && ! grep -q '◊' "$VALIDATA" 2>/dev/null; then
+    ok "The plan has no detail outside the evidence ledger."
+    return 0
+  fi
+  require_ready writer1
+  local ledger log_file rc=0
+  ledger=$(sha256sum "$EVIDENCE" 2>/dev/null) || true
+  $DRY_RUN || { cp "$VALIDATA" "${PLAN_CLAIMS%/*}/plan_before_sources.md"; rm -f "$PLAN_CLAIMS"; }
+  log_file=$(log_run sources); CURRENT_CHAPTER="$CHAPTER"; CURRENT_PHASE="plan_sources"; CURRENT_RESULT=""; CURRENT_INPUT_SHA=""
+  log "Running sources... (log: ${log_file##*/})"
+  run_agent researcher "$(plan_sources_prompt)" "$log_file" || rc=$?
+  $DRY_RUN && return 0
+  local summary=""
+  if [[ $rc -eq 0 && "$(sha256sum "$EVIDENCE" 2>/dev/null)" == "$ledger" ]] && summary=$(st add-sources "$CHAPTER"); then
+    ok "$summary"
+    return 0
+  fi
+  cp "${PLAN_CLAIMS%/*}/plan_before_sources.md" "$VALIDATA"
+  err "The sources step did not complete (code ${rc}): the plan is as it was. If the ledger itself changed, restore it."
+  exit 1
+}
+
+run_insert() {
+  divider "🖊️  APPROVED WORDS — Chapter ${CHAPTER}"
+  if $DRY_RUN; then ok "[DRY-RUN] Would insert the approved words and check the facts twice"; return 0; fi
+  require_register
+  local summary; summary=$(st insert "$CHAPTER") || { err "Nothing was inserted."; exit 1; }
+  ok "$summary"
+  run_adversarial
+  run_editorial_check
+}
+
 run_editorial_pass() {
   divider "✍️  EDITORIAL PASS — Chapter ${CHAPTER}"
+  if is_inserted; then
+    err "Chapter ${CHAPTER} has approved words: no editorial pass rewrites it."
+    exit 1
+  fi
   if is_author_text; then
     err "Chapter ${CHAPTER} is the author's own text: no editorial pass rewrites it (./ralph.sh ${CHAPTER} corrections)."
     exit 1
@@ -2698,6 +2787,7 @@ run_full_pipeline() {
   else
     run_researcher
     run_architect2
+    run_sources
     run_writer1
     run_writer2
   fi
@@ -2747,6 +2837,8 @@ case "$PHASE" in
   status)      show_status ;;
   corrections) run_author_corrections ;;
   passages)    run_passages ;;
+  insert)      run_insert ;;
+  sources)     run_sources ;;
   adopt)       if $AUTHOR_TEXT; then st adopt "$CHAPTER" --author; else st adopt "$CHAPTER"; fi && show_status ;;
   author_ok)   st author-ok "$CHAPTER" ;;
   pilot_status) st pilot-status ;;
