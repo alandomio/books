@@ -14,3 +14,6 @@ books/gdpr_pp
 .git_bak/
 toPdfViaTempFile*
 *_old.md
+
+# Book chapter backups made before a revision pass
+books/*/backup_pre_*/
