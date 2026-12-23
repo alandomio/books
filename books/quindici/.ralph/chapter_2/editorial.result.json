@@ -2,6 +2,24 @@
   "schema_version": 1,
   "chapter": "2",
   "phase": "editorial",
-  "input_sha256": "7f8bc9683d97599c4498ec09be3f0046a9420687bc07b307261cf274a3775b2d",
-  "verdict": "DONE"
+  "input_sha256": "d5bfe8c3f3e1787914f81d7595e942593c174162e18f126c63b99d3bda0256bf",
+  "verdict": "DONE",
+  "outcomes": {
+    "A-01": "accettato: la Metafisica diceva «forse soltanto che cosa veniva dopo, sullo scaffale o nel programma»",
+    "A-02": "accettato: che l'inno fosse di quelli per gli dèi lo dice ora l'accusa, non il narratore",
+    "A-03": "respinto: «negli anni della laguna» è abbastanza largo da restare vero, e il richiamo alla prima scena serve al testamento",
+    "A-04": "respinto: la semplificazione non inganna, e l'inciso spezzerebbe la cadenza dell'elenco",
+    "V2-01": "respinto: l'eccezione del libro letto da solo non cambia la scena, e la frase non ci guadagna",
+    "reader-01": "accettato: il testo dice che il maschio usa il braccio nell'accoppiamento e che per Aristotele non serve a generare; il presente toglie la successione fra i due passi",
+    "reader-02": "accettato: in acqua il più pesante scende più in fretta passato il primo tratto; la proporzione di dieci volte è tenuta distinta",
+    "reader-03": "accettato in parte: Teofrasto è richiamato come l'amico di Lesbo e la catena dei proprietari è più corta; nessuna frase di raccordo, perché il piano validato esclude una cerniera fra vita e posteri",
+    "reader-04": "respinto: il piano validato affida il riconoscimento dei titoli alla scena di Parigi; resta solo l'accenno al «programma» nel passo sulla Metafisica",
+    "reader-05": "accettato: 323 a.C., e Alessandro «non ancora Magno» al suo ingresso",
+    "reader-06": "accettato: le liberazioni stanno in una frase sola, e un a capo le separa dalle disposizioni condizionate; i nomi restano",
+    "reader-07": "accettato: «i libri, almeno quelli»; tolti i nomi di Scepsi e di Apellicone",
+    "reader-08": "accettato: antefatto accorciato, senza il nome di Amalrico; le ragioni della natura hanno due esempi già presenti nel capitolo",
+    "reader-09": "accettato: deliberare è spiegato come decidere da sé che cosa fare",
+    "reader-10": "accettato: la nota 2 sta ora accanto al testamento",
+    "reader-11": "accettato: il verme è trovato «su» un polpo, come nella frase precedente"
+  }
 }

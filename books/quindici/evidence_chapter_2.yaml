@@ -959,3 +959,395 @@
   challenges_hypotheses:
   - H1
   verification_status: verificato
+
+- claim_id: C41
+  claim: In Historia animalium IX.37 (621b12-15), Aristotele registra che d'inverno tutti i pesci lasciano la laguna (euripo) di Pirra a Lesbo tranne il ghiozzo, perché le acque della laguna sono più fredde del mare aperto, e vi rientrano in primavera.
+  claim_type: fatto
+  sources:
+  - ref: Aristotele, Historia animalium (ed. greca I. Bekker, First1KGreek tlg0086.tlg014; trad. ingl. D'Arcy Wentworth Thompson, Oxford, 1910)
+    type: primaria
+    temporal_proximity: coeva (IV secolo a.C., trasmessa nel corpus scolastico)
+    independence: fonte primaria diretta
+    locator: "IX.37, 621b12-15: «Ἐκ δὲ τοῦ εὐρίπου τοῦ ἐν Πύρρᾳ οἱ ἰχθύες χειμῶνος μὲν ἐκπλέουσιν ἔξω, πλὴν κωβιοῦ, διὰ τὸ ψῦχος (ψυχρότερος γάρ ἐστιν ὁ εὔριπος), ἅμα δὲ τῷ ἔαρι πάλιν εἰσπλέουσιν.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: documentare il sapere locale sulla laguna di Pirra registrato da Aristotele; l'attribuzione diretta di questa notizia ai pescatori resta ricostruzione plausibile della scena, non parola esplicita di questo passo
+  limitations: "Letto direttamente: Aristotele, Historia animalium IX.37 (621b12-15) in greco (ed. Bekker, First1KGreek) e nella traduzione integrale di D'Arcy W. Thompson (1910). Solo tramite altri: nulla. Nel passo Aristotele non nomina i pescatori come informatori (a differenza di HA V.12, V.15 e GA I.15) e poco sotto (621b17) nota che dentro la laguna di Pirra non vivono polpi; Thompson rende «ἅμα δὲ τῷ ἔαρι» liberamente come «early summer» anziché «in primavera»."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C42
+  claim: In Historia animalium VIII.20 (603a21-24), Aristotele riferisce che una volta nello stretto (laguna) di Pirra scomparvero i pettini (bivalvi, κτένες) non solo a causa dell'attrezzo da pesca con cui si raschiava il fondo, ma anche a causa delle siccità.
+  claim_type: fatto
+  sources:
+  - ref: Aristotele, Historia animalium (ed. greca I. Bekker, First1KGreek tlg0086.tlg014; trad. ingl. D'Arcy Wentworth Thompson, Oxford, 1910)
+    type: primaria
+    temporal_proximity: coeva (IV secolo a.C., trasmessa nel corpus scolastico)
+    independence: fonte primaria diretta
+    locator: "VIII.20, 603a21-24: «Ἐν δὲ τῷ Πυρραίῳ ποτ’ εὐρίπῳ ἐξέλιπον οἱ κτένες οὐ μόνον διὰ τὸ ὄργανον ᾧ θηρεύοντες ἀνέξυον, ἀλλὰ καὶ διὰ τοὺς αὐχμούς.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: precisare che il passo riguarda specificamente i pettini (κτένες), non tutti i molluschi, e che indica due cause insieme, l'attrezzo che raschiava il fondo e le siccità
+  limitations: "Letto direttamente: Aristotele, Historia animalium VIII.20 (603a21-24) in greco (ed. Bekker, First1KGreek) e nella traduzione integrale di D'Arcy W. Thompson (1910). Solo tramite altri: nulla. Thompson traduce «οἱ κτένες» con «the clam» a 603a22 pur avendo reso «κτένες» con «scallop» (pettine) alla riga precedente (603a21); il greco non nomina «draga» ma «l'attrezzo con cui pescando raschiavano»."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C43
+  claim: In Historia animalium VI.3 (561a4-13), Aristotele descrive lo sviluppo dell'uovo di gallina osservando che dopo tre giorni e tre notti appare nel bianco il cuore, simile a un punto di sangue, che palpita e si muove come un essere vivente.
+  claim_type: fatto
+  sources:
+  - ref: Aristotele, Historia animalium (ed. greca I. Bekker, First1KGreek tlg0086.tlg014; trad. ingl. D'Arcy Wentworth Thompson, Oxford, 1910)
+    type: primaria
+    temporal_proximity: coeva (IV secolo a.C., trasmessa nel corpus scolastico)
+    independence: fonte primaria diretta
+    locator: "VI.3, 561a6-13: «Ταῖς μὲν οὖν ἀλεκτορίσι τριῶν ἡμερῶν καὶ νυκτῶν παρελθουσῶν ἐπισημαίνει τὸ πρῶτον ... καὶ ὅσον στιγμὴ αἱματίνη ἐν τῷ λευκῷ ἡ καρδία. Τοῦτο δὲ τὸ σημεῖον πηδᾷ καὶ κινεῖται ὥσπερ ἔμψυχον»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: usare l'osservazione del terzo giorno come prova diretta del metodo empirico biologico di Aristotele (tenendo come ricostruzione l'apertura di un uovo al giorno, perché il testo descrive il terzo, il decimo e il ventesimo giorno)
+  limitations: "Letto direttamente: Aristotele, Historia animalium VI.3 (561a4-13) in greco (ed. Bekker, First1KGreek) e nella traduzione integrale di D'Arcy W. Thompson (1910). Solo tramite altri: nulla. Nel passo Aristotele individua il punto pulsante esplicitamente come il cuore (ἡ καρδία) e sbaglia nel collocare la testa e l'origine dell'embrione verso l'estremità appuntita dell'uovo (561a10)."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+
+- claim_id: C44
+  claim: Secondo un aneddoto tardo riferito da Diogene Laerzio (V.2), Platone avrebbe detto di Aristotele che lo aveva preso a calci come i puledri appena nati scalciano la madre.
+  claim_type: attribuzione
+  sources:
+  - ref: Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro V (testo greco Wikisource; trad. ingl. R. D. Hicks, Loeb, 1925)
+    type: primaria
+    temporal_proximity: III secolo d.C., circa 550 anni dopo i fatti
+    independence: tradizione aneddotica tarda anonima («φασίν»)
+    locator: "V.2: «Ἀπέστη δὲ Πλάτωνος ἔτι περιόντος· ὥστε φασὶν ἐκεῖνον εἰπεῖν, «Ἀριστοτέλης ἡμᾶς ἀπελάκτισε καθαπερεὶ τὰ πωλάρια γεννηθέντα τὴν μητέρα.»»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: raccontare la battuta solo come tradizione tarda («dicono»), senza trasformarla in un soprannome abituale e senza assumere il distacco da Platone ancora vivo
+  limitations: "Letto direttamente: Diogene Laerzio V.2 in greco e nella traduzione integrale di R. D. Hicks (1925). Solo tramite altri: parallelo in Eliano, Varia Historia IV.9 (segnalato in nota da Hicks). Fonte tarda e potenzialmente ostile: parla Diogene Laerzio circa 550 anni dopo, riportando una voce anonima («φασίν») di ambiente ostile o polemico contro Aristotele (accusato di ingratitudine verso Platone); l'aneddoto è inoltre legato all'affermazione che Aristotele si separò da Platone ancora in vita, contraddetta dalla cronologia di Apollodoro nello stesso Diogene Laerzio V.9 (C02)."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C45
+  claim: Secondo una tradizione aneddotica tarda raccolta da Diogene Laerzio (V.16), quando Aristotele si coricava per dormire gli veniva messa in mano una palla di bronzo sopra una bacinella, affinché cadendo nel recipiente lo svegliasse con il rumore.
+  claim_type: attribuzione
+  sources:
+  - ref: Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro V (testo greco Wikisource; trad. ingl. R. D. Hicks, Loeb, 1925)
+    type: primaria
+    temporal_proximity: III secolo d.C., circa 550 anni dopo i fatti
+    independence: diceria anonima tarda («ἔνιοι ... φασί»)
+    locator: "V.16: «καὶ ὁπότε κοιμῷτο, σφαῖραν χαλκῆν βάλλεσθαι αὐτῷ εἰς τὴν χεῖρα λεκάνης ὑποκειμένης, ἵν' ἐκπεσούσης τῆς σφαίρας εἰς τὴν λεκάνην ὑπὸ τοῦ ψόφου ἐξέγροιτο.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: presentare l'episodio della palla di bronzo esplicitamente come racconto tramandato («si racconta»), non come fatto documentato
+  limitations: "Letto direttamente: Diogene Laerzio V.16 in greco e nella traduzione integrale di R. D. Hicks (1925). Solo tramite altri: nulla. Fonte tarda: parla Diogene Laerzio circa 550 anni dopo la morte di Aristotele, citando anonimi «alcuni» («ἔνιοι ... φασί») subito dopo aneddoti ostili del pitagorico Licone contro Aristotele (piatti numerosi, bagno in olio caldo poi rivenduto). Il testo greco spiega il meccanismo (svegliarsi al rumore) senza esplicitare il motivo del non dormire troppo."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C46
+  claim: In Politica I.5 (1254b27-34), Aristotele afferma che la natura vorrebbe rendere diversi i corpi dei liberi e degli schiavi, ma riconosce che spesso accade il contrario, ossia che alcuni schiavi hanno corpi da liberi e altri anime da liberi.
+  claim_type: citazione
+  sources:
+  - ref: Aristotele, Politica, Libro I (testo greco Wikisource; trad. ingl. B. Jowett, MIT Classics)
+    type: primaria
+    temporal_proximity: coeva (IV secolo a.C., trasmessa nel corpus scolastico)
+    independence: fonte primaria diretta
+    locator: "I.5, 1254b27-34: «βούλεται μὲν οὖν ἡ φύσις καὶ τὰ σώματα διαφέροντα ποιεῖν τὰ τῶν ἐλευθέρων καὶ τῶν δούλων ... συμβαίνει δὲ πολλάκις καὶ τοὐναντίον, τοὺς μὲν τὰ σώματα ἔχειν ἐλευθέρων τοὺς δὲ τὰς ψυχάς»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: mostrare nella stessa pagina di Politica I.5 (C24) come Aristotele registri l'eccezione empirica frequente e tuttavia mantenga la tesi della schiavitù per natura (conclusione a 1255a1)
+  limitations: "Letto direttamente: Aristotele, Politica I.5 (1254b27-1255a2) in greco e nella traduzione integrale di B. Jowett. Solo tramite altri: nulla. Il passo non serve ad Aristotele per smentire la schiavitù naturale, ma per spostare la distinzione decisiva dal corpo all'anima, meno visibile (1254b38-39)."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C47
+  claim: Secondo Diogene Laerzio (V.5-8), l'accusa di empietà contro Aristotele nel 323 a.C. (attribuita a Eurimedonte o, secondo Favorino, a Demofilo) era motivata dall'inno da lui composto per l'amico morto Ermia di Atarneo (e dall'epigramma sulla sua statua a Delfi).
+  claim_type: attribuzione
+  sources:
+  - ref: Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro V (testo greco Wikisource; trad. ingl. R. D. Hicks, Loeb, 1925)
+    type: primaria
+    temporal_proximity: III secolo d.C., circa 550 anni dopo i fatti (cita Favorino, II sec. d.C.)
+    independence: tradizione biografica tarda che riporta il testo integrale dell'inno e dell'epigramma
+    locator: "V.5-8: «δίκην ἀσεβείας γραψαμένου ... ἐπειδήπερ τὸν ὕμνον ἐποίησεν εἰς τὸν προειρημένον Ἑρμίαν, ἀλλὰ καὶ ἐπίγραμμα ἐπὶ τοῦ ἐν Δελφοῖς ἀνδριάντος τοιοῦτον» (testo dell'inno alla Virtù per il «nutrito di Atarneo» a V.7-8: «Ἀρετά, πολύμοχθε γένει βροτείῳ ... σᾶς δ' ἕνεκεν φιλίου μορφᾶς Ἀταρνέος ἔντροφος ἀελίου χήρωσεν αὐγάς»)"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: presentare il motivo dell'inno a Ermia come dato della tradizione biografica tarda («dicono»), distinto dal contesto politico antimacedone dopo la morte di Alessandro (C08)
+  limitations: "Letto direttamente: Diogene Laerzio V.4-8 in greco e nella traduzione integrale di R. D. Hicks (1925). Solo tramite altri: Ateneo XV.696a-b (citato in C08). Fonte tarda: parla Diogene Laerzio nel III secolo d.C. (circa 550 anni dopo), riprendendo anche Favorino (II sec. d.C.) e Aristippo (che a V.4 definisce il componimento «παιᾶνα», peana); il testo cita come capo d'accusa sia l'inno sia l'epigramma di Delfi, e l'inno è formalmente rivolto alla Virtù (Ἀρετά) in memoria di Ermia."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C48
+  claim: Nel testamento tramandato da Diogene Laerzio (V.14), Aristotele lascia a Erpillide la scelta dell'abitazione tra la foresteria presso il giardino, se vorrà vivere a Calcide, o la propria casa paterna, se vorrà vivere a Stagira, da arredare a cura degli esecutori.
+  claim_type: fatto
+  sources:
+  - ref: Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro V (testo greco Wikisource; trad. ingl. R. D. Hicks, Loeb, 1925)
+    type: primaria
+    temporal_proximity: III secolo d.C., copia ritenuta derivata da documento autentico del IV sec. a.C.
+    independence: documento testamentario trasmesso dalla tradizione biografica ellenistica
+    locator: "V.14: «καὶ ἐὰν μὲν ἐν Χαλκίδι βούληται οἰκεῖν, τὸν ξενῶνα τὸν πρὸς τῷ κήπῳ· ἐὰν δὲ ἐν Σταγείροις, τὴν πατρῴαν οἰκίαν.»"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: precisare che la scelta per Erpillide è fra la foresteria presso il giardino a Calcide e la casa paterna di Aristotele a Stagira (evitando l'equivoco «quella del padre» di lei)
+  limitations: "Letto direttamente: Diogene Laerzio V.14 in greco e nella traduzione integrale di R. D. Hicks (1925). Solo tramite altri: nulla. Documento tramandato da una fonte tarda (Diogene Laerzio, III sec. d.C., circa 550 anni dopo), ritenuto dalla maggioranza degli studiosi sostanzialmente autentico ma con possibili ritocchi di trasmissione (v. C10)."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C49
+  claim: Nel testamento tramandato da Diogene Laerzio (V.16), Aristotele dispone che, ovunque venga sepolto, siano raccolte e deposte accanto a lui le ossa di Pizia, secondo quanto ella stessa aveva richiesto.
+  claim_type: fatto
+  sources:
+  - ref: Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro V (testo greco Wikisource; trad. ingl. R. D. Hicks, Loeb, 1925)
+    type: primaria
+    temporal_proximity: III secolo d.C., copia ritenuta derivata da documento autentico del IV sec. a.C.
+    independence: documento testamentario trasmesso dalla tradizione biografica ellenistica
+    locator: "V.16: «Ὅπου δ' ἂν ποιῶνται τὴν ταφήν, ἐνταῦθα καὶ τὰ Πυθιάδος ὀστᾶ ἀνελόντας θεῖναι, ὥσπερ αὐτὴ προσέταξεν»"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: dettagliare il tratto personale del testamento di Aristotele verso la moglie Pizia
+  limitations: "Letto direttamente: Diogene Laerzio V.16 in greco e nella traduzione integrale di R. D. Hicks (1925). Solo tramite altri: nulla. Trasmesso da fonte tarda (Diogene Laerzio, III sec. d.C., circa 550 anni dopo) come parte del testamento attribuito ad Aristotele (v. C10)."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C50
+  claim: Nel testamento tramandato da Diogene Laerzio (V.14-15), Aristotele dispone che Ambracide sia libera (con 500 dracme alle nozze della figlia), che Ticone, Filone e Olimpio con il suo bambino siano liberati quando la figlia si sposerà, e che nessuno dei giovani schiavi che lo hanno servito sia venduto, ma siano tenuti in servizio e liberati secondo merito raggiunta l'età.
+  claim_type: fatto
+  sources:
+  - ref: Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro V (testo greco Wikisource; trad. ingl. R. D. Hicks, Loeb, 1925)
+    type: primaria
+    temporal_proximity: III secolo d.C., copia ritenuta derivata da documento autentico del IV sec. a.C.
+    independence: documento testamentario trasmesso dalla tradizione biografica ellenistica
+    locator: "V.14-15: «Εἶναι δὲ καὶ Ἀμβρακίδα ἐλευθέραν καὶ δοῦναι αὐτῇ, ὅταν ἡ παῖς ἐκδοθῇ, πεντακοσίας δραχμὰς καὶ τὴν παιδίσκην ἣν ἔχει... Τύχωνα δ' ἐλεύθερον εἶναι, ὅταν ἡ παῖς ἐκδοθῇ, καὶ Φίλωνα καὶ Ὀλύμπιον καὶ τὸ παιδίον αὐτοῦ. Μὴ πωλεῖν δὲ τῶν παίδων μηδένα τῶν ἐμὲ θεραπευόντων, ἀλλὰ χρῆσθαι αὐτοῖς· ὅταν δ' ἐν ἡλικίᾳ γένωνται, ἐλευθέρους ἀφεῖναι κατ' ἀξίαν.»"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: mostrare i nomi e le condizioni precise delle manomissioni nel testamento, evitando di far credere che gli schiavi siano liberati tutti o subito (C10)
+  limitations: "Letto direttamente: Diogene Laerzio V.14-15 in greco e nella traduzione integrale di R. D. Hicks (1925). Solo tramite altri: nulla. Trasmesso da Diogene Laerzio (III sec. d.C., circa 550 anni dopo); il divieto di vendita riguarda «τῶν παίδων ... τῶν ἐμὲ θεραπευόντων» (i giovani schiavi che lo assistevano), che restano comunque in servizio («ἀλλὰ χρῆσθαι αὐτοῖς») fino all'età adulta e a giudizio di merito («κατ' ἀξίαν»)."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C51
+  claim: Nel testamento tramandato da Diogene Laerzio (V.13-15), Aristotele dispone anche il trasferimento o l'acquisto di schiavi e ancelle come beni ereditari (tre ancelle a scelta, la serva che ha già e il servo Pirreo a Erpillide; una serva ad Ambracide e una a Tale; denaro o un altro servo a Simone).
+  claim_type: fatto
+  sources:
+  - ref: Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro V (testo greco Wikisource; trad. ingl. R. D. Hicks, Loeb, 1925)
+    type: primaria
+    temporal_proximity: III secolo d.C., copia ritenuta derivata da documento autentico del IV sec. a.C.
+    independence: documento testamentario trasmesso dalla tradizione biografica ellenistica
+    locator: "V.13-15: «καὶ θεραπαίνας τρεῖς, ἐὰν βούληται, καὶ τὴν παιδίσκην ἣν ἔχει καὶ παῖδα τὸν Πυρραῖον» (V.13); «καὶ τὴν παιδίσκην ἣν ἔχει» ad Ambracide, «πρὸς τῇ παιδίσκῃ ἣν ἔχει, τῇ ὠνηθείσῃ, χιλίας δραχμὰς καὶ παιδίσκην» a Tale (V.14); «εἰς παῖδ' ἄλλον, ἢ παῖδα πρίασθαι ἢ ἀργύριον ἐπιδοῦναι» a Simone (V.15)."
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: impedire una lettura edulcorata o anacronistica del testamento come ripudio della schiavitù, mostrando che nello stesso atto diverse ancelle e servi sono lasciati in eredità
+  limitations: "Letto direttamente: Diogene Laerzio V.13-15 in greco e nella traduzione integrale di R. D. Hicks (1925). Solo tramite altri: nulla. Trasmesso da Diogene Laerzio (III sec. d.C., circa 550 anni dopo) come parte del testamento attribuito ad Aristotele (v. C10)."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C52
+  claim: In Historia animalium V.32 (557b8-13), Aristotele descrive le bestioline che si generano nei libri, alcune simili alle tarme dei vestiti e altre simili a piccoli scorpioni senza coda (pseudoscorpioni, menzionati anche in IV.7, 532a18).
+  claim_type: fatto
+  sources:
+  - ref: Aristotele, Historia animalium (ed. greca I. Bekker, First1KGreek tlg0086.tlg014; trad. ingl. D'Arcy Wentworth Thompson, Oxford, 1910)
+    type: primaria
+    temporal_proximity: coeva (IV secolo a.C., trasmessa nel corpus scolastico)
+    independence: fonte primaria diretta
+    locator: "V.32, 557b8-13: «Καὶ ἐν τοῖς βιβλίοις ἄλλα γίνεται, τὰ μὲν ὅμοια τοῖς ἐν τοῖς ἱματίοις, τὰ δὲ τοῖς σκορπίοις ἄνευ τῆς οὐρᾶς, μικρὰ πάμπαν»; cfr. IV.7, 532a18: «τὸ ἐν τοῖς βιβλίοις γινόμενον σκορπιῶδες»."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: creare il richiamo ironico fra i libri danneggiati da umidità e tarme nella cantina di Scepsi (C14) e la descrizione zoologica aristotelica degli animaletti dei libri
+  limitations: "Letto direttamente: Aristotele, Historia animalium V.32 (557b1-13) e IV.7 (532a18) in greco (ed. Bekker, First1KGreek) e nella traduzione integrale di D'Arcy W. Thompson (1910). Solo tramite altri: nulla. Poco prima (557b1-5) Aristotele definisce «οἱ σῆτες» e «ὁ σκώληξ οὗτος» le tarme/larve dei vestiti, usando la stessa parola (σῆτες) che ricorre in Strabone XIII.1.54."
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C53
+  claim: Secondo Strabone (Geografia XIII.1.54), Apellicone di Teo, che comprò i libri di Aristotele e Teofrasto dagli eredi di Neleo, era più bibliofilo che filosofo e, cercando di riparare le parti corrose, li trascrisse riempiendo male le lacune e li pubblicò pieni di errori.
+  claim_type: attribuzione
+  sources:
+  - ref: Strabone, Geografia, Libro XIII (testo greco Wikisource)
+    type: primaria
+    temporal_proximity: I secolo a.C.-I secolo d.C., circa 300-350 anni dopo Aristotele e 80-100 anni dopo Apellicone
+    independence: prima attestazione conservata del racconto di Scepsi (stessa fonte di C14)
+    locator: "XIII.1.54: «ἦν δὲ ὁ Ἀπελλικῶν φιλόβιβλος μᾶλλον ἢ φιλόσοφος· διὸ καὶ ζητῶν ἐπανόρθωσιν τῶν διαβρωμάτων εἰς ἀντίγραφα καινὰ μετήνεγκε τὴν γραφὴν ἀναπληρῶν οὐκ εὖ, καὶ ἐξέδωκεν ἁμαρτάδων πλήρη τὰ βιβλία.»"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: raccontare il ritratto di Apellicone dentro la cornice della tradizione di Scepsi («si racconta», C14), sapendo che la storiografia moderna discute il peso storico dell'episodio (C16)
+  limitations: "Letto direttamente: Strabone, Geografia XIII.1.54 in greco (Wikisource). Solo tramite altri: valutazione critica moderna del racconto di Scepsi (Barnes 1997, Primavesi 2007, già in C16). Fonte tarda e polemica: parla Strabone circa 300-350 anni dopo Aristotele e un secolo dopo Apellicone, con taglio critico contro Apellicone (definito «φιλόβιβλος μᾶλλον ἢ φιλόσοφος») e contro i librai romani per spiegare le difficoltà testuali dei Peripatetici posteriori."
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C54
+  claim: Nella propria autobiografia (ambientata da giovane a Bukhara), Avicenna racconta di aver letto la Metafisica di Aristotele quaranta volte fino a saperla a memoria senza comprenderne lo scopo, finché un mediatore al mercato dei librai gli vendette con insistenza per tre dirham un trattato di al-Farabi sugli scopi della Metafisica; tornato a casa lo lesse, comprese subito il testo e il giorno seguente distribuì molte elemosine ai poveri in ringraziamento a Dio.
+  claim_type: fatto
+  sources:
+  - ref: Ibn Sina (Avicenna), The Life of Ibn Sina. A Critical Edition and Annotated Translation, a cura di William E. Gohlman, State University of New York Press, 1974
+    type: primaria
+    temporal_proximity: XI secolo (autobiografia dettata al discepolo al-Juzjani; tramandata in biografi arabi medievali come al-Qifti)
+    independence: edizione critica del testo arabo e traduzione inglese annotata
+    locator: "pp. 33-35 (trad. critica): «even when I had gone back and read it forty times and had got to the point where I had memorized it... 'I will sell it to you for three dirhams.' So I bought it and, lo and behold, it was Abū Naṣr al-Fārābī's book on the objects of the Metaphysics. I returned home and was quick to read it, and in no time the objects of that book became clear to me... I rejoiced at this and the next day gave much in alms to the poor in gratitude to God»; p. 11 (Introduzione): «Arberry's translation also contains a number of minor errors, such as 'four dirhams' (p. 12) for 'three dirhams' (al-Qifṭī, p. 416, line 1)»."
+  - ref: Arberry, A. J., Avicenna on Theology, John Murray, Londra, 1951
+    type: primaria
+    temporal_proximity: traduzione inglese moderna dell'autobiografia (su al-Qifti)
+    independence: traduzione indipendente precedente a Gohlman (contiene l'errore «four dirhams»)
+    locator: "p. 12: «I read it over forty times, until I had the text by heart... I will sell it to you for four dirhams... upon the next day distributed much in alms to the poor»."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: raccontare l'aneddoto come testimonianza autobiografica celebre sul bisogno di commentatori (al-Farabi) per leggere la Metafisica, usando i dati corretti del testo arabo critico («quaranta volte», non «più di quaranta», e «tre dirham», non «quattro»)
+  limitations: "Letto direttamente: traduzione critica integrale e apparato di William E. Gohlman (1974, pp. 11, 33-35, 122) e traduzione integrale di A. J. Arberry (1951, pp. 9-13) da scansioni Internet Archive. Solo tramite altri: le parole arabe originali di al-Qifti (p. 416, r. 1) sono controllate tramite l'apparato e la traduzione critica di Gohlman, poiché l'OCR del testo arabo a fronte nel file DjVu non è leggibile. Fonte autobiografica autocelebrativa: parla lo stesso Avicenna (attraverso il discepolo al-Juzjani e compilatori posteriori) costruendo il ritratto della propria precocità intellettuale."
+  supports_hypotheses:
+  - H1
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C55
+  claim: Il decreto del sinodo provinciale riunito a Parigi nel 1210 sotto l'arcivescovo di Sens Pietro di Corbeil ordina di riesumare il corpo dell'eretico Amalrico di Bène gettandolo in terra non consacrata, di degradare e consegnare dieci seguaci al braccio secolare (e quattro al carcere perpetuo), di bruciare i quaderni di Davide di Dinant e vieta sotto pena di scomunica di leggere a Parigi, in pubblico o in segreto, i libri di Aristotele sulla filosofia naturale e i loro commenti.
+  claim_type: fatto
+  sources:
+  - ref: Denifle, Heinrich e Chatelain, Émile (edd.), Chartularium Universitatis Parisiensis, vol. 1, Parigi, 1889 (Internet Archive chartulariumuniv01univuoft)
+    type: primaria
+    temporal_proximity: coeva (1210, edita su testimonianze documentarie medievali)
+    independence: fonte documentaria ufficiale diretta (stesso atto di C33)
+    locator: "vol. 1, n. 11 (1210, Parisiis), p. 70: «Corpus magistri Amaurici extrahatur a cimeterio et projiciatur in terram non benedictam... isti degradentur penitus seculari curie relinquendi... Quaternuli magistri David de Dinant infra natale episcopo Parisiensi afferantur et comburantur, nec libri Aristotelis de naturali philosophia nec commenta legantur Parisius publice vel secreto, et hoc sub pena excommunicationis inhibemus.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: collocare il divieto parigino dei libri naturales (C33) dentro lo stesso decreto contro gli amalriciani e i quaderni di Davide di Dinant, distinguendo con rigore che al rogo vanno i quaderni di Davide e non i libri di Aristotele
+  limitations: "Letto direttamente: testo latino integrale di Chartularium Universitatis Parisiensis, vol. 1, n. 11, p. 70 (Denifle & Chatelain 1889, Internet Archive). Solo tramite altri: nulla. Il decreto è un atto di condanna ecclesiastica emanato dai vescovi della provincia di Sens contro eretici e dottrine ritenute pericolose a Parigi."
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C56
+  claim: In una lettera circolare inviata verso la fine del 1229 dai maestri del nuovo Studio di Tolosa ai maestri e agli studenti delle altre università, Tolosa invita gli scolari promettendo che là potranno ascoltare i libri di filosofia naturale proibiti a Parigi.
+  claim_type: citazione
+  sources:
+  - ref: Denifle, Heinrich e Chatelain, Émile (edd.), Chartularium Universitatis Parisiensis, vol. 1, Parigi, 1889 (Internet Archive chartulariumuniv01univuoft)
+    type: primaria
+    temporal_proximity: coeva (fine 1229)
+    independence: documento ufficiale diretto dei maestri di Tolosa
+    locator: "vol. 1, n. 72 (Circa finem anni 1229, Tolosae), pp. 129-131, in particolare p. 131: «Libros naturales, qui fuerant Parisius prohibiti, poterunt illic audire qui volunt nature sinum medullitus perscrutari.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: mostrare la concorrenza fra sedi universitarie e il limite geografico del divieto parigino del 1210
+  limitations: "Letto direttamente: testo latino integrale di Chartularium Universitatis Parisiensis, vol. 1, n. 72, pp. 129-131 (Denifle & Chatelain 1889, Internet Archive). Solo tramite altri: nulla. La lettera è un testo promozionale dei maestri di Tolosa per attirare iscritti nel nuovo Studio appena fondato dopo la crociata albigese."
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C57
+  claim: Con lo statuto approvato all'unanimità («nullo contradicente») il 19 marzo 1255, i maestri della Facoltà delle Arti di Parigi fissano i tempi minimi di lettura dei corsi iniziati a San Remigio (1 ottobre) per arginare il pericolo di maestri che correvano a terminare le lezioni troppo presto; tra le scadenze stabilite figurano gli Animali non prima di San Giovanni Battista, l'Anima all'Ascensione (se letta con i libri naturali, all'Annunciazione se con la logica), le Cause sette settimane, il Senso e le cose sentite sei, il Sonno e la veglia cinque, la Memoria due, la Morte e la vita una (con possibilità di dimezzare il tempo se un libro è letto da solo, e di impiegarne di più ma non di meno).
+  claim_type: fatto
+  sources:
+  - ref: Denifle, Heinrich e Chatelain, Émile (edd.), Chartularium Universitatis Parisiensis, vol. 1, Parigi, 1889 (Internet Archive chartulariumuniv01univuoft)
+    type: primaria
+    temporal_proximity: coeva (19 marzo 1255; datato 1254 stile pasquale, venerdì prima della Domenica delle Palme)
+    independence: atto statutario universitario diretto (stesso atto di C36)
+    locator: "vol. 1, n. 246 (1255, Martii 19), pp. 277-279: «de communi assensu nostro nullo contradicente propter novum et inestimabile periculum... magistris aliquibus lectiones suas terminare festinantibus... libros, quos in festo beati Remigii inceperint, temporibus inferius annotatis absolvere, non ante, teneantur... librum de animalibus in festo sancti Johannis Baptiste... librum de anima, si cum naturalibus legatur, in festo Ascensionis, si autem cum logicalibus, in festo Annunciationis beate Virginis... librum de causis in septem septimanis; librum de sensu et sensato in sex septimanis; librum de sompno et vigilia in quinque septimanis... librum de memoria et reminiscentia in duabus septimanis... librum de morte et vita in una septimana... Quilibet autem predictorum si per se legatur, non cum alio, poterit finiri in medietate temporis sue lecture pretaxati. In minori autem non licebit cuiquam predictos libros terminare. Plus tamen temporis licebit cuiquam apponere.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: sostenere sia i titoli delle sette sezioni del capitolo sia la scena di Parigi del 1255, ricordando che i tempi indicati sono durate minime (non massime) e che il Liber de causis non è autentico di Aristotele (C32)
+  limitations: "Letto direttamente: testo latino integrale di Chartularium Universitatis Parisiensis, vol. 1, n. 246, pp. 277-279 (Denifle & Chatelain 1889, Internet Archive). Solo tramite altri: nulla. Nel testo originale l'anno è segnato «MCCL quarto, die veneris ante Ramos palmarum» secondo lo stile pasquale parigino (corrispondente al 19 marzo 1255); per il De anima il termine dell'Ascensione vale quando è letto insieme ai libri naturali."
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C58
+  claim: Nella Giornata prima dei Discorsi e dimostrazioni matematiche intorno a due nuove scienze (Leida, 1638, p. 63), al dubbio espresso da Salviati che Aristotele non abbia mai sperimentato la caduta di due pietre di peso diverso, il personaggio Simplicio replica che Aristotele mostra di averlo sperimentato perché scrive «Veggiamo il più grave», e «quel vedersi accenna l'averne fatta l'esperienza».
+  claim_type: citazione
+  sources:
+  - ref: Galileo Galilei, Discorsi e dimostrazioni matematiche intorno a due nuove scienze, Leida, Appresso gli Elsevirii, 1638 (scansione Internet Archive discorsiedimostr00gali e trascrizione su Wikisource italiana)
+    type: primaria
+    temporal_proximity: XVII secolo (1638)
+    independence: fonte primaria diretta (stessa opera di C22)
+    locator: "Giornata prima, p. 63 (ed. Leida 1638): «Simp. Si vede pure dalle sue parole, ch'ei mostra d'haverlo sperimentato, perche ei dice: Veggiamo il più grave: hor quel' vedersi accenna l'haverne fatta l'esperienza.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: citare le parole di Simplicio come culmine della trasformazione di Aristotele in autorità testuale, rendendo chiaro che Simplicio è un personaggio polemico creato da Galileo
+  limitations: "Letto direttamente: Galileo Galilei, Discorsi (Leida, 1638), Giornata prima, pp. 62-64 (scansione Internet Archive e pagina proofread su Wikisource italiana). Solo tramite altri: Crew e de Salvio (p. 62 della traduzione inglese, già citata in C22). Fonte ostile/polemica: parla Galileo (1638), quasi due millenni dopo Aristotele, costruendo il personaggio letterario di Simplicio in polemica contro gli aristotelici contemporanei per mostrare la debolezza del loro argomento di autorità."
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C59
+  claim: Subito dopo la replica di Simplicio nei Discorsi (Leida, 1638, Giornata prima, p. 63), il personaggio Sagredo risponde di aver fatto lui stesso la prova e assicura che una palla d'artiglieria di cento, duecento o più libbre non precede nemmeno di un palmo l'arrivo a terra di una palla di moschetto di mezza libbra lasciata cadere da duecento braccia.
+  claim_type: citazione
+  sources:
+  - ref: Galileo Galilei, Discorsi e dimostrazioni matematiche intorno a due nuove scienze, Leida, Appresso gli Elsevirii, 1638 (scansione Internet Archive discorsiedimostr00gali e trascrizione su Wikisource italiana)
+    type: primaria
+    temporal_proximity: XVII secolo (1638)
+    independence: fonte primaria diretta (stessa opera di C22)
+    locator: "Giornata prima, p. 63 (ed. Leida 1638): «Sagr. Mà io, S. Simp. che n'hò fatto la prova, vi assicuro, che una palla d'artiglieria, che pesi cento, dugento, e anco più libbre, non anticiperà di un palmo solamente l'arrivo in terra della palla d'un moschetto, che ne pesi una mezza, venendo anco dall'altezza di dugento braccia.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: attribuire correttamente la battuta della palla di cannone e di moschetto a Sagredo nel dialogo galileiano, senza presentarla come verbale di un esperimento storico datato
+  limitations: "Letto direttamente: Galileo Galilei, Discorsi (Leida, 1638), Giornata prima, p. 63 (scansione Internet Archive e pagina proofread su Wikisource italiana). Solo tramite altri: nulla. Fonte polemica in forma dialogica: parla Galileo (1638) attraverso il personaggio letterario di Sagredo contro la fisica scolastica aristotelica; subito dopo Salviati osserva che la confutazione si può condurre anche senza esperimenti, per via di dimostrazione."
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C60
+  claim: Diogene Laerzio (IX.34, 37, 41, 45, 47) presenta Democrito di Abdera, più anziano di Aristotele (nato nel 460-457 a.C. secondo Apollodoro o nel 470-469 a.C. secondo Trasillo), riportando il giudizio di Trasillo che lo definisce «pentatleta nella filosofia» esperto di fisica, etica, matematica, discipline generali e arti, e il catalogo di Trasillo che gli attribuisce tra le opere non ordinate tre libri di Cause sugli animali (Αἰτίαι περὶ ζῴων αʹ βʹ γʹ).
+  claim_type: attribuzione
+  sources:
+  - ref: Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro IX (testo greco Wikisource; trad. ingl. R. D. Hicks, Loeb, 1925)
+    type: primaria
+    temporal_proximity: III secolo d.C., circa 600 anni dopo Democrito (cita Trasillo, I sec. d.C., circa 400 anni dopo)
+    independence: compilazione dossografica tarda basata sul catalogo di Trasillo
+    locator: "IX.37: «καὶ ἦν ὡς ἀληθῶς ἐν φιλοσοφίᾳ πένταθλος· τὰ γὰρ φυσικὰ καὶ τὰ ἠθικὰ <ἤσκητο>, ἀλλὰ καὶ τὰ μαθηματικὰ καὶ τοὺς ἐγκυκλίους λόγους καὶ περὶ τεχνῶν πᾶσαν εἶχεν ἐμπειρίαν»; IX.47 (tra «Τὰ δὲ ἀσύντακτά ἐστι τάδε»): «Αἰτίαι περὶ ζῴων αʹ βʹ γʹ» (nascita ad Abdera IX.34; cronologia IX.41; catalogo di Trasillo IX.45)."
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: usare solo come riferimento interno al controfattuale (se mai ripreso), dichiarando che dei tre libri zoologici sopravvive soltanto il titolo in un catalogo compilato secoli dopo
+  limitations: "Letto direttamente: Diogene Laerzio IX.34, 37, 41, 45-49 in greco e nella traduzione integrale di R. D. Hicks (1925). Solo tramite altri: nulla. Fonte tarda: parla Diogene Laerzio nel III secolo d.C. (circa 600 anni dopo Democrito), citando Trasillo del I secolo d.C. (circa 400 anni dopo Democrito); le opere elencate sono perdute salvo frammenti e la loro estensione o natura sistematica non è verificabile."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato

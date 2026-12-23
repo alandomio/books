@@ -9,7 +9,7 @@
 | # | Architettura usata | Apertura | Struttura temporale | Scala | Chiusura | Stato |
 |---|---|---|---|---|---|---|
 | 1 | Racconto in avanti in due tempi, la vita e poi chi la adopera, con la cerniera «Qui la vita finisce»: quattro paragrafi d'apertura senza titolo, poi sette sezioni titolate, 9 note | Scena a metà della vita, senza data: un vecchio solo a una porta, descritto da un passante; al quarto paragrafo il paradosso del disoccupato che darà lavoro a milioni: «Alla porta orientale di Zheng c'era un vecchio fermo da solo.» | In avanti dalla nascita a oggi, dopo la scena d'apertura presa oltre i cinquantacinque anni; il ritmo segue il peso emotivo (quasi quattordici anni in una riga, il guado in una pagina); un salto di molti secoli fra l'imperatore Wu e la cella d'esame, raccontata al presente; tre sole date nel testo (479 a.C., 1905, 1966) | Una sera a un fiume, una vita, un'alba di capodanno, nove giorni in una cella, circa ventiquattro secoli di seconda vita | Su un'immagine e un paradosso, dopo una tomba vuota e una domanda a chi legge; il cane dell'apertura torna in due frasi: «Nessuno gli ha chiesto se fosse quella giusta.» | APPROVATO |
-| 2 | Biografia di un corpus: la vita dell'autore, poi la sorte dei suoi testi, con il soggetto delle frasi che a metà strada passa dall'uomo a chi ha in mano i testi; nove sezioni titolate, nessun paragrafo d'apertura fuori sezione, una cronologia in fondo, 27 note | Un oggetto descritto al presente, senza data: il modo in cui si cita Aristotele, che porta i numeri di pagina di un'edizione del 1831: «Chi cita Aristotele scrive un indirizzo.» | In avanti dal 384 a.C. al 1638, dopo l'apertura al presente; nella terza sezione salti in avanti al 1829-1856, al 1910 e al 2014-2015; un tratto parallelo locale (la via greca e la via siriaco-araba, dal 200 circa al 1198) che converge nel latino del XII e del XIII secolo; un passo indietro non segnalato, da Moerbeke al 1210; nell'ultimo paragrafo un inciso torna al 1210 e al 1255 | Una riga di citazione, una vita (384-322 a.C.) con il suo spazio, quasi venti secoli di trasmissione (322 a.C.-1638), quarantacinque anni di atti parigini (1210-1255) | Su un'autorità che dura, fuori dalla memoria postuma: la confutazione di una pagina che il lettore ha già letto, poi il suo limite e i testi ancora in aula: «Il trattato che lo contiene era stato vietato a Parigi nel 1210 e prescritto nel 1255; quando uscirono i *Discorsi*, nelle università Aristotele si insegnava e si commentava ancora, per lo più in latino.» | APPROVATO |
+| 2 | Una lite lasciata in sospeso (di chi è la ragione sul braccio del polpo) che attraversa la vita, i lettori e i secoli fino alla risposta: otto sezioni titolate con le voci del programma di Parigi del 1255, nessun paragrafo d'apertura fuori sezione, nessuna cronologia, 5 note | Scena su una spiaggia, senza data e senza nome: uno straniero fa domande ai pescatori e finisce per dare loro torto; il nome arriva in fondo alla sezione: «Lo straniero era di nuovo sulla spiaggia, e faceva domande.» | In avanti, dopo la scena d'apertura presa verso i quarant'anni: nascita, Atene, Lesbo, il Liceo, la fuga e la morte alla quarta sezione; poi per scene lontane fra loro (la cantina, Bukhara poco prima del Mille, Parigi 1210-1255, Leida 1638, Parigi 1829); l'ultimo paragrafo torna sulla spiaggia, al presente e dichiaratamente immaginato | Una mattina su una spiaggia, un uovo al giorno, una vita, un pomeriggio in un mercato, una riunione di professori, ventidue secoli | Su un gesto, dopo la risposta alla lite: lui ascolta di nuovo i pescatori, dice di no e prende nota: «Lui scuote la testa, e intanto scrive tutto.» | APPROVATO |
 | 3 | Inchiesta documentaria in cui una domanda ne apre un'altra: chi fu ucciso, perché, chi era, che cosa annunciava, chi decise dopo di lui, a chi fu imputata la morte; nove sezioni titolate, nessun paragrafo d'apertura fuori sezione, una cronologia in fondo, 59 note | Una testimonianza involontaria: un autore ostile che parla d'altro e si ferma a spiegare una parola; nessuna data piena, l'anno dell'incendio a metà della frase; al terzo paragrafo l'itinerario («Cominciamo da lui»): «Tacito sta raccontando l'incendio di Roma del 64 e i cristiani che Nerone fece punire, quando si ferma a spiegare una parola.» | Prima la morte (30 o 33) e il Tempio, poi un passo indietro dichiarato in Galilea («occorre lasciare Gerusalemme»), con la nascita in fondo alla sezione; poi in avanti da Paolo al 392; l'ultima sezione riparte dal Vangelo di Matteo (80-90) e arriva al 1965, per tre momenti dichiarati lontani fra loro | Una riga di Tacito, un'esecuzione, una vita quasi senza date, quasi quattro secoli di seconda vita (fino al 392), un'accusa seguita dall'80-90 al 1965 | Su un documento letto con le sue parole, senza commento e senza accostamento; il penultimo paragrafo risponde alla domanda della prima sezione, l'ultimo no: «Dice che quanto fu commesso nella passione «non può essere imputato né indistintamente a tutti gli Ebrei allora viventi, né agli Ebrei del nostro tempo».» | APPROVATO |
 | 6 | Storia di un segreto che passa di mano, con il denaro come filo: otto sezioni titolate, nessun paragrafo d'apertura fuori sezione, 5 note. La diffusione e la fama sono raccontate prima della morte | Scena datata, in casa di un morto: un falegname deve smontare un oggetto e non lo trova; il nome del protagonista arriva per ultimo, in fondo alla sezione: «Il giorno di Santo Stefano del 1438, a Strasburgo, un falegname entrò nella casa di un morto per smontare una cosa che aveva costruito a metà.» | In avanti dal 26 dicembre 1438, con un breve passo indietro agli specchi; dopo il sacco del 1462 una corsa in avanti fino alla statua del 1837, poi il ritorno dichiarato al gennaio 1465 («Ma sto correndo troppo») e la fine nel febbraio 1468; al presente il refettorio del 1455 e l'inizio dell'ultima sezione | Un'ora in un refettorio, una notte di guerra, trent'anni di una vita (1438-1468), quasi quattro secoli in una sezione | Su un gesto e un oggetto dentro la vicenda, pochi giorni dopo la morte: un giurista controlla gli attrezzi e firma la ricevuta, mentre altrove un ragazzo fonde lettere; risponde senza dirlo ai pezzi spariti dell'inizio: «Non mancava niente.» | APPROVATO |
 | 13 | Narrazione parallela asimmetrica (il pane e il gas): quattro paragrafi d'apertura senza titolo, poi dieci sezioni titolate, 32 note | Scena datata costruita su un'assenza, con data e luogo in fondo al paragrafo: «Carl Bosch non vide l'ammoniaca.» | In avanti, con due passi indietro dichiarati. Il filo industriale arriva al 1923 prima del passo indietro sulla vita (1868-1911); il gas va dal 1914 al 1926; la fine dell'uomo (1933-1934) viene prima delle due continuazioni; il pane salta, dichiaratamente, al 1999-2011; il gas torna dal 1917 al 1941-1946; l'ultimo paragrafo risale dal dopoguerra al 1935, con un cartello («bisogna tornare») | Un giorno (2 luglio 1909), un pomeriggio (22 aprile 1915), una notte (1°-2 maggio 1915), una vita (1868-1934), un secolo d'industria | Su un'altra persona e su un atto di memoria contro un divieto: «Il discorso lo pronunciò Otto Hahn, lo stesso Hahn che era stato fra gli scienziati dei reparti speciali del gas.» | APPROVATO |
@@ -434,149 +434,99 @@ Copiare questo blocco per ogni capitolo approvato.
 <!-- ralph:ledger:chapter_2 -->
 ## Capitolo 2 — Aristotele. Il catalogo del mondo
 
+> Questa voce descrive il testo del 23 dicembre 2026 e sostituisce per intero quella sulla biografia di un corpus (nove sezioni, cronologia, 27 note). **I rinvii al capitolo 2 nelle voci 1, 3, 6 e 13 parlano di quella versione e non valgono più** (vedi «Collegamenti»).
+
 - **Architettura usata:**
-  - **La biografia di un corpus.** È quella che suggerisce `BOOK_ARCHITECTURE.md`. Fino al testamento il soggetto delle frasi è Aristotele. Dalla cantina di Scepsi in poi è chi ha in mano i testi, quasi sempre con un nome: Neleo, Apellicone, Silla, Andronico, Alessandro di Afrodisia, Ishaq ibn Hunayn, Giacomo da Venezia, Gerardo da Cremona, Moerbeke, la Facoltà delle Arti, Tommaso, Manuzio, Galileo.
-  - **La forma.** Nessun paragrafo fuori sezione, come nel 6. Nove sezioni titolate: «L'indirizzo», «Il figlio del medico», «Il polpo, le api, il vuoto», «Il meteco del Liceo», «Il testamento e la cantina», «Da Afrodisia a Cordova», «Il ritorno in latino», «Vietato, poi obbligatorio», «Le stamperie e il bersaglio». Poi una «Cronologia» di 21 voci, la prima del libro, e 27 note. 4.279 parole, titoli e cronologia compresi, note escluse (`./ralph.sh 2 lint`); 48 paragrafi di racconto.
-  - **La linea.** Il contenuto è suo, errori compresi. L'ordine, i titoli, le copie, le vie, l'obbligo e i numeri di pagina sono di altri. Il capitolo lo mostra senza enunciarlo.
-  - **Che cosa ha cambiato il giro del lettore (12 dicembre):** 19 paragrafi riscritti su 44, secondo il conto del Reviewer. Note e cronologia sono identiche.
-    - **La posta.** Il quinto paragrafo lega l'autorità di Aristotele al tipo di testi rimasti: «È su quei testi di scuola che si fondò l'autorità di Aristotele nelle università.» Il raccordo torna dopo il testamento: «Eppure ai libri era affidato ciò che del lavoro del Liceo poteva durare».
-    - **La perdita.** Le cifre sono uscite dal testo, tranne i circa 31 trattati. Resta la ragione per cui non se ne ricava una percentuale.
-    - **Platone.** Non più tre punti numerati, ma un ragionamento che va dalle Idee ai viventi.
-    - **Il polpo e il vuoto.** L'equivoco di Cuvier è spiegato, e il ragionamento sul vuoto ha i suoi passaggi. Rovelli è legato al caso del corpo che affonda.
-    - **Il testamento** ha un paragrafo intero sulle persone, e il silenzio sui libri ne ha uno suo.
-    - **Le due vie.** La *Fisica*, tradotta due volte, fa da filo.
-    - **La *Politica*** parte dalla casa, e il lettore la ritrova quando Moerbeke la traduce.
-    - **Il 1277.** Le due tesi condannate a Oxford sono dette in parole comuni.
-    - **La chiusa.** Un paragrafo nuovo dopo Galileo.
-- **Tipo di apertura:** un oggetto, al presente: una citazione smontata pezzo per pezzo.
-  - **Primo paragrafo:** la forma dell'indirizzo, con un esempio, *De generatione animalium* III.10, 760b27-33. Il titolo, il libro e il capitolo sono un sistema; pagina, colonna e riga un altro. Nessuna data.
-  - **Secondo:** Bekker, Berlino, 1831: «Bekker non scrisse una riga di Aristotele».
-  - **Terzo:** che cosa si trova a quell'indirizzo: testi interni alla scuola, con «le cuciture di un editore venuto dopo»; i dialoghi pubblicati sono perduti.
-  - **Quarto:** perché la perdita non ha una percentuale, e che genere di testi è rimasto.
-  - **Quinto:** la posta, in tre frasi: l'autorità fondata su testi di scuola, i «quasi due millenni» di lettura con gli statuti di Parigi, il passaggio dei testi da una scuola a un'altra. Nessuna domanda, nessun elenco di altri, nessuna frase di metodo.
-  - **Prima frase:** «Chi cita Aristotele scrive un indirizzo.»
-- **Struttura temporale:** in avanti, con il soggetto che cambia natura.
-  1. Il presente della citazione, poi il 1831.
-  2. La vita dal 384 al 343 a.C., con la distanza delle fonti (Strabone, Plutarco, Diogene Laerzio).
-  3. «Il polpo, le api, il vuoto»: i testi, fuori dalla cronologia, con salti in avanti al 1829-1856 (Cuvier, Steenstrup), al 1910 e al 2014 (Thompson, Leroi) e al 2015 (Rovelli).
-  4. Pella e il Liceo, dal 343 al 323 a.C.; il papiro del 1890-1891.
-  5. Il 323-322 a.C., poi Scepsi, Roma (86 e 84 a.C.), Andronico e Cicerone nel I secolo a.C.
-  6. Il tratto parallelo: la via greca (200 circa, IX-X secolo) e la via siriaco-araba (VIII-XII secolo); la *logica vetus* latina.
-  7. La convergenza nel latino del XII e del XIII secolo, fino a Moerbeke (1215-1286 circa).
-  8. Un passo indietro non segnalato, al 1210; poi il 1215, il 1231, il 1255, il 1267-1274, il 1277, il 1325.
-  9. L'insegnamento fra il 1500 e il 1650, con l'aldina in un inciso, fino ai *Discorsi* (1638).
-  10. L'ultimo paragrafo: un inciso torna al 1210 e al 1255, poi di nuovo il 1638.
-  11. La cronologia, in ordine di date, dal 384 a.C. al 1831.
-- **Scala:**
-  - una riga di citazione (760b27-33);
-  - una vita (384-322 a.C.), che a differenza del capitolo 1 conserva il suo spazio;
-  - quasi venti secoli di trasmissione (322 a.C.-1638);
-  - quarantacinque anni e quattro atti a Parigi (1210-1255), raccontati da vicino.
-- **Tipo di chiusura:** su un'autorità che dura, misurata contro una confutazione. È fuori dalla memoria postuma.
-  - **La sequenza:** i *Discorsi* del 1638 e il passo che confutano, *Fisica* IV.8, che il lettore ha letto nella terza sezione; il limite della confutazione («quel passo, non tutto Aristotele»); la storia di quel trattato, vietato e poi prescritto; Aristotele ancora insegnato e commentato.
-  - **Che cosa fa:** paga la posta del quinto paragrafo. Non torna all'oggetto dell'apertura, non elenca, non usa le parole del titolo. Il soggetto dell'ultima proposizione è Aristotele, cioè i suoi testi, e non un'altra persona.
-  - **In che cosa si scosta dalla struttura validata:** quella finiva su Galileo, ed escludeva un ritorno indietro nell'ultimo paragrafo e i commenti del 1500-1650 dopo la confutazione. Il paragrafo l'ha chiesto il lettore indipendente (rilievo 12), e il Reviewer l'ha accettato segnalando lo scarto (B11).
-  - **Che cosa resta da migliorare:** le ultime parole, «per lo più in latino», ripetono un'informazione di due paragrafi prima; che Aristotele si insegnasse ancora è detto tre volte nella sezione (B11). L'esperimento mentale di Galileo è nominato e non mostrato (B8).
-  - **L'apparato dopo la chiusa:** la cronologia finisce sul 1831 di Bekker, l'oggetto dell'apertura, per ordine di date e non per scelta di racconto.
-  - **Ultima frase:** «Il trattato che lo contiene era stato vietato a Parigi nel 1210 e prescritto nel 1255; quando uscirono i *Discorsi*, nelle università Aristotele si insegnava e si commentava ancora, per lo più in latino.»
-- **Metafore e immagini ricorrenti:**
-  - l'indirizzo: il titolo della prima sezione, l'apertura, e il richiamo nella terza sezione («Il passo è quello dell'indirizzo da cui siamo partiti»). È l'immagine propria del capitolo, e non deve tornare altrove;
-  - il catalogo: nel titolo, per Diogene Laerzio, per le 158 costituzioni («un catalogo nel senso più letterale»; proposta C1) e per Andronico;
-  - le «cuciture» di un editore, una volta;
-  - le «due vie», greca e siriaco-araba, con verbi di viaggio: «aprirono al testo una seconda via», «Lungo la via greca viaggiava il testo», «la *Fisica* le percorre tutte e due». Nel 6 «la pratica viaggiò» e «Un'altra strada porta più lontano»;
-  - il «bersaglio», solo nel titolo dell'ultima sezione;
-  - niente catena né anelli, niente «mani»;
-  - la prosa sta sugli oggetti: la pagina a due colonne, gli *stichoi*, il braccio del polpo, il papiro, il testamento, la cantina, i codici di Vienna e di Parigi, gli statuti, i tascabili di Lione.
+  - **Una lite in sospeso.** I pescatori dicono una cosa sul braccio del polpo, Aristotele dà loro torto, e il lettore sa chi avesse ragione solo nell'ultima sezione. In mezzo passano la vita, la morte e quelli che lo lessero.
+  - **Perché diverge da `BOOK_ARCHITECTURE.md`.** Lì si propone «il viaggio dei suoi appunti, di mano in mano». L'Architect l'ha lasciato cadere: era una sfilata di proprietari, e un segreto che passa di mano è già il capitolo 6. Del viaggio restano tre paragrafi, la cantina.
+  - **La forma.** «Gli animali, fino a San Giovanni», «Il sonno e la veglia, cinque settimane», «L'anima, fino all'Ascensione», «La morte e la vita, una settimana», «La memoria, due settimane», «Le cause, sette settimane», «Il senso e le cose sentite, sei settimane», «Fuori programma». 2.983 parole di testo e 5 note (`./ralph.sh 2 lint`); 61 paragrafi.
+  - **I titoli.** Sono le voci dello statuto di Parigi, con il tempo assegnato. Il lettore li riconosce nella sesta sezione, quando legge il programma. Il testo non lo fa notare.
+  - **Nessuna cerniera fra vita e posteri.** La quarta sezione finisce sulle ossa di Pizia, la quinta comincia con «I libri passarono a Teofrasto».
+  - **La linea.** Mostrata e mai enunciata. Suoi le osservazioni, gli errori e l'abitudine di scrivere anche ciò che gli dà torto; di altri l'ordine, i titoli, il commento, il divieto, il calendario.
+  - **Il controfattuale non c'è.** L'Architect propone di ometterlo, dopo averlo esaminato come chiede REG-16: la sola risposta che i testi sostengono è già il finale.
+- **Tipo di apertura:** scena concreta, a metà della vita, senza data e senza nome.
+  - Lo straniero chiede dove vanno i pesci d'inverno e perché sono spariti i pettini, e segna tutto. Gli mostrano il polpo.
+  - Il narratore dice che cosa è suo e che cosa no: «L'incontro lo metto in scena io. La notizia invece è sua».
+  - La sezione chiude su due forze pari, senza dire chi ha ragione e senza salti al futuro: «aveva dalla sua un ragionamento senza una crepa. Gli altri avevano dalla loro qualche migliaio di polpi.»
+  - **Prima frase:** «Lo straniero era di nuovo sulla spiaggia, e faceva domande.»
+- **Struttura temporale:** in avanti, con una scena anticipata e un ritorno finale.
+  1. La laguna di Pirra, verso i quarant'anni.
+  2. Il passo indietro al padre e a Stagira; Atene a diciassette anni; Platone; Asso e Lesbo; l'uovo; Alessandro; il Liceo; le api.
+  3. La pagina sugli schiavi, fuori dalla cronologia.
+  4. Il 323 a.C., la fuga a Calcide, la morte l'anno dopo, il testamento.
+  5. La cantina di Scepsi, Apellicone, Silla, Andronico; Bisanzio e Baghdad in due frasi; Bukhara, poco prima del Mille.
+  6. Parigi 1210, Tolosa 1229, Parigi 19 marzo 1255; un anno di lezioni, da San Remigio alla fine di giugno.
+  7. I commenti dal 1500 al 1650; la conversazione del 1638; un inciso al fisico di oggi.
+  8. Cuvier nel 1829; più di vent'anni dopo, la risposta; poi di nuovo la spiaggia.
+- **Scala:** una mattina, venti giorni di uova, una vita, un pomeriggio, una riunione, una conversazione dentro un libro; ventidue secoli fra la domanda e la risposta.
+- **Tipo di chiusura:** un gesto, dopo una risposta.
+  - **La sequenza:** il verme di Cuvier; il verme era un braccio; «Avevano ragione i pescatori.»; di loro non resta un nome, e si sa che lo dicevano perché lo scrisse chi li smentiva; lui di nuovo sulla barca, con il polpo intorno al polso.
+  - **Che cosa fa:** scioglie la lite e lascia aperto il giudizio su di lui. Nessuna morale, nessuna domanda al lettore, nessuna statua. L'immagine è dichiarata: «Me lo immagino ancora là».
+  - **Ultima frase:** «Lui scuote la testa, e intanto scrive tutto.»
+- **Metafore e immagini ricorrenti** (appartengono a questo capitolo):
+  - **il polpo e i pescatori:** aprono, tornano in fondo alla pagina sugli schiavi («Sul polpo aveva almeno chiesto ai pescatori.») e nell'aula di Parigi, chiudono;
+  - **lo straniero:** sulla spiaggia; ad Atene, dove non può comprare una casa; nell'ultimo paragrafo, «come si fa con gli stranieri»;
+  - **segnare, scrivere tutto:** il ghiozzo e le siccità all'inizio, l'ultima frase alla fine;
+  - **il tempo assegnato:** la palla di bronzo, un uovo al giorno, le settimane di Parigi;
+  - **il cavallo e il puledro**, per il dissenso con Platone;
+  - **il mare lontano:** «Il mare, da Parigi, è a parecchi giorni di cammino.»; Simplicio che «sarebbe dovuto uscire di casa».
 - **Espedienti e costruzioni usati più di una volta:**
-  - **La domanda indiretta in testa alla frase**, cinque volte: «Quanto sia andato perduto non si può dire con una percentuale»; «A che cosa servisse davvero quel braccio si chiarì più di due millenni dopo»; «Come fosse organizzata la scuola [...] si sa solo da testimonianze tarde»; «Se a darla sia stato Andronico, però, è a sua volta discusso»; «fin dove arrivasse il suo intervento resta aperto». La seconda porta una risposta, le altre lo statuto di un'informazione. Il 6 ne ha tre quasi gemelle: «si sa solo per stima»; «è, a sua volta, una ricostruzione»; «Fin dove arrivasse non si sa».
-  - **Ciò che non si può dire, poi ciò che si può**, una volta: «non si può dire con una percentuale [...] Si può dire invece di che genere sia ciò che è rimasto». Nell'1: «Di nessuna frase del *Lunyu* si può dire [...] Si può dire che il libro [...]».
-  - **L'antitesi «X, non Y» o «non X, ma Y»**, cinque volte: «non da quello comune»; «non gli viene affidata una ricerca, ma una famiglia»; «una sola forma, l'anima, e non più forme sovrapposte»; «non è ancora nessuna cosa determinata, ma soltanto la possibilità di diventarlo»; «La confutazione riguarda quel passo, non tutto Aristotele». Nessuna riguarda lo statuto di una cifra, la forma che il registro lascia al 13.
-  - **L'enumerazione annunciata e poi scandita:** una, Plutarco che «aggiunge due cose. La prima è una data [...] La seconda è un nome [...]», e una più leggera, le due tesi di Oxford («Una riguardava i viventi [...] L'altra diceva [...]»). «I punti sono tre» è uscita. La forma è in tutti e quattro i capitoli scritti.
-  - **La frase che attribuisce un testo:** «Bekker non scrisse una riga di Aristotele»; «Anche questa è una pagina sua, come quella sul polpo.»; «un trattato in cui il pensiero è suo nel senso pieno»; il *Liber de causis*, che «non era suo». Nessuna ha la forma «La decisione fu di [...]» dei capitoli 1 e 13.
-  - **La frase scissa con l'infinito:** «a isolare il primo, quello dell'accelerazione, fu Galileo»; «A portare fin lì è stata l'ipotesi del vuoto». Nell'1: «a trasmettere furono altri»; «a stabilirlo erano stati "probabilmente" un sovrano [...]».
-  - **Il richiamo di ciò che il lettore ha già visto:** Teofrasto, «era stato con Aristotele a Mitilene»; la *Politica*, «È il trattato che nel libro I parte dalla casa»; il passo di IV.8; «lo stesso Aristotele che osserva il polpo e vuole dati più sicuri sulle api». Con quest'ultimo, il richiamo «lo stesso [...] che» è in tutti e quattro i capitoli.
-  - **Il complemento anticipato e ripreso, con la fonte come soggetto**, due volte: «Dove Aristotele si staccò da Platone, invece, lo dicono con precisione i suoi trattati.»; «La loro sorte la racconta un geografo, circa tre secoli dopo.» È il rovescio della lacuna dislocata: la fonte parla.
-  - **Il silenzio della fonte, in forma diretta:** «Dei libri, invece, nessuna parola.»; «non menziona né quelli né la biblioteca»; «Il silenzio non prova che i libri andassero a Teofrasto, e non prova il contrario.»; «In Strabone Andronico non compare.»; «Della sua vita si sa pochissimo.» Nessuna lacuna nella forma «X, [la fonte] non lo dice».
-  - **La distanza delle fonti, detta in secoli:** «tre o quattro secoli dopo la sua morte»; «fra cinquecento e cinquecentocinquant'anni dopo»; «circa quattro secoli dopo»; «circa tre secoli dopo»; «di oltre cinque secoli dopo». Una volta diventa giudizio: «nessuna delle tre è coeva», quasi le parole dell'1 («Nessuna delle tre versioni è coeva»).
-  - **L'attacco con l'intervallo di anni:** «Cinque anni dopo, nell'agosto del 1215»; «Ventiquattro anni dopo, quei libri erano obbligatori.» Nel 6: «Due anni dopo cambia la scala.»
-  - **Il «noi» del narratore**, sette volte: «Prendiamone uno»; «che leggiamo»; «da cui siamo partiti»; «Torniamo al caso di prima»; «abbiamo un documento»; «che possediamo»; «Leggiamo l'atto» (C3). «Torniamo» è anche il verbo del 13.
-  - **La domanda esplicita con risposta immediata**, due volte: «E che cosa si trova, a quell'indirizzo?»; «che cosa succede quando la densità del mezzo è nulla?» Nel 6 sono tre.
-  - **L'accostamento senza commento** (§ Ironia): il testamento muto sui libri, riportato da chi trascrive anche il catalogo; i pescatori che avevano ragione; il titolo «il Commentatore» che passa da Alessandro ad Averroè; «vietate quarant'anni prima». Nell'ultima frase c'è un accostamento, ma spiegato da quella prima.
-  - **Uscite con il giro del lettore:** «I punti sono tre»; «un'altra cosa» come perno, che ora è solo nell'1, nel 6 e nel 13; «A farne una lettura obbligatoria [...] fu»; il chiasmo «l'ultimo nome del racconto e il primo dell'oggetto».
-  - **Nessun** «dunque», «bisogna», «conta chi»; nessun attacco sull'assenza; nessun «stesso» nell'ultima frase (nove nel testo, otto neutri).
+  - **La frase secca in fondo al paragrafo**, in buona parte dei paragrafi, come nel capitolo 1. Qui si ferma del tutto nella pagina sugli schiavi e nel testamento.
+  - **Il paragrafo di una riga**, cinque: «Lo straniero era di nuovo sulla spiaggia, e faceva domande.»; «La stessa mano scrive della casa.»; «Sul polpo aveva almeno chiesto ai pescatori.»; «Dei libri non parla.»; «Avevano ragione i pescatori.»
+  - **Il dubbio in una parola:** «dicono», «si racconta» (tre volte), «può darsi», «forse», «con ogni probabilità».
+  - **L'«io» del narratore**, due volte, per la stessa scena: «L'incontro lo metto in scena io» in apertura e «Me lo immagino ancora là» in chiusa.
+  - **La scena ipotetica dichiarata:** «Diciamo che ne ha messi a covare una ventina»; nel capitolo 1 «Mettiamo che si chiami Chen».
+  - **La formula «L'uomo di [un oggetto] era diventato [una cosa]»:** «L'uomo della palla di bronzo era diventato un calendario». Nel capitolo 1 «L'uomo che non trovava lavoro sarebbe diventato il più grande ufficio di collocamento della storia»; nel 6 «L'uomo che per quasi vent'anni si era fatto pagare per non spiegare doveva mostrare i conti». Tre capitoli bastano.
+  - **L'elenco nudo:** le settimane del programma; i nomi del testamento («Ambracide sia libera [...] sia libero Ticone»).
+  - **La battuta sul mestiere:** la riunione di professori in cui «nessuno fu contrario»; Cuvier che «era Cuvier»; i vermi che mangiano la pagina sui vermi.
+  - **Il dialogo raccontato**, senza virgolette, sulla spiaggia e al mercato. Le virgolette sono per le parole attestate, e nella settima sezione per quelle dei personaggi di Galileo.
 - **Concetti e fatti già spiegati al lettore:**
-  - **Come si cita Aristotele.** La numerazione di Bekker (1831): pagina, colonna, riga.
-  - **Che cosa sono i testi conservati.** Testi interni alla scuola (lezioni, bozze, compilazioni); i dialoghi pubblicati sono perduti, e Cicerone li leggeva ancora. Gli *stichoi*. Perché titoli e trattati non danno una percentuale.
-  - **Le fonti della vita:** Diogene Laerzio, Strabone e Plutarco, con la loro distanza.
-  - **La vita.** Il padre medico alla corte macedone; i vent'anni nell'Accademia; Asso e Lesbo; Pella e Alessandro; che cos'è un meteco; il Liceo; l'accusa di empietà; Calcide; il testamento.
-  - **Le Idee di Platone** e la critica di Aristotele: il mutamento, la forma e la materia nei viventi, il bene che si dice in molti modi. **I capitoli 3, 8 e 11, se toccano Platone, non le rispieghino.**
-  - **I testi suoi.**
-    - Il braccio del polpo, con l'errore di Aristotele, quello di Cuvier (1829) e la ragione dell'equivoco.
-    - La regola sulle api: dar credito all'osservazione più che alle teorie.
-    - La legge della caduta e il rifiuto del vuoto in *Fisica* IV.8, con il ragionamento passo per passo. La lettura di Rovelli, attribuita: il tratto a velocità costante, quello accelerato, il principio di Archimede. **Il capitolo 8 (Newton) li riceve già spiegati.**
-    - La casa come parte della città, lo schiavo «per natura» e la donna *akuron*, con i luoghi della *Politica*.
-    - Le 158 costituzioni e il papiro della *Costituzione degli Ateniesi*.
-  - **La cantina di Scepsi**, con le due versioni di Strabone e di Plutarco, e il disaccordo fra Barnes e Primavesi.
-  - **Andronico e il titolo *Metafisica***, come ricostruzione discussa.
-  - **Che cos'è un commento**, spiegato qui per la prima volta fra i capitoli scritti.
-  - **Le due vie.** La tradizione bizantina non si interruppe, e la sopravvivenza del testo greco non dipese dalle traduzioni arabe. Il movimento di traduzione di Baghdad e la Casa della Sapienza ridimensionata, secondo Gutas. **Il capitolo 4 (Maometto), se arriva agli Abbasidi, non lo rispieghi.**
-  - **Le traduzioni latine** dal greco e dall'arabo, con la *Fisica* in due versioni; la *logica vetus*; «il Commentatore».
-  - **Parigi.** I *libri naturales*, il 1210, gli statuti del 1215, la *Parens scientiarum* del 1231, gli statuti del 1255.
-  - **Tommaso:** i dodici commenti, il *Liber de causis* riconosciuto non aristotelico, le condanne del 1277 a Parigi e a Oxford, l'unica forma dell'uomo e la materia come possibilità, il chiarimento del 1325.
-  - **Aristotele nelle università** cattoliche e protestanti fino al primo Seicento; l'aldina, Basilea 1531, Lione. Gli effetti della stampa sul mercato sono del capitolo 6.
-  - **I *Discorsi* del 1638** come confutazione di IV.8, senza l'argomento.
-- **Fonti principali usate:**
-  - Aristotele: *De generatione animalium*, *Historia animalium*, *Fisica* IV.8, *Etica Nicomachea*, *Metafisica*, *Politica*;
-  - Diogene Laerzio, *Vite* V; Strabone, *Geografia* XIII.1.54; Plutarco, *Silla* 26; Cicerone, *Academica Priora*;
-  - l'edizione di Bekker (1831); Christopher Shields, «Aristotle» (SEP, 2020); Carlo Natali (2013);
-  - D'Arcy Thompson (1910) e Armand Marie Leroi (2014) per Lesbo; Georges Cuvier (1829); Carlo Rovelli (2014-2015);
-  - Frederic G. Kenyon (1891);
-  - Jonathan Barnes (1997), Oliver Primavesi (2007), Cohen e Reeve (SEP, 2021) per Scepsi e per Andronico;
-  - Dimitri Gutas (1998); Bernard G. Dod (1982); Dag Nikolaus Hasse (SEP, 2025);
-  - il *Chartularium Universitatis Parisiensis*; Robert Pasnau (SEP, 2022);
-  - David A. Lines (SEP, 2024); Coline Silvestre (2014);
-  - Galileo, *Discorsi* (1638).
+  - **La vita:** il padre medico e amico del re; Stagira; i vent'anni con Platone; Asso e Lesbo; Alessandro tredicenne; il Liceo; le centocinquantotto costituzioni; l'accusa di empietà; Calcide; il testamento.
+  - **Le Idee di Platone** e l'obiezione di Aristotele, con un cavallo. **Nessun capitolo le rispieghi.**
+  - **Il metodo, attraverso le api:** i fatti «non sono ancora stati abbastanza accertati», e in quel caso si crede all'osservazione più che alle teorie.
+  - **Lo schiavo «per natura»** e la donna «senza autorità», con i corpi che smentiscono la teoria nella stessa pagina.
+  - **Che cosa leggiamo:** appunti di scuola messi in ordine da altri; i libri scritti per il pubblico sono perduti; da dove viene il nome *Metafisica*.
+  - **La cantina di Scepsi**, come tradizione.
+  - **Avicenna e al-Farabi:** un libro che si capisce solo con un altro libro.
+  - **Parigi e Tolosa:** il divieto del 1210, la circolare del 1229, il programma del 1255; «il Filosofo» e «il Commentatore»; il *Libro delle cause*, che non era suo.
+  - **La caduta dei corpi:** la regola di Aristotele (dieci volte il peso, dieci volte la velocità) e la risposta di Sagredo. Il capitolo 8 riceve questo e niente di più.
+  - **Il braccio del polpo:** l'errore di Aristotele, quello di Cuvier, la soluzione.
+  - **Che cosa questo testo non spiega più**, e che le altre voci gli attribuiscono: la numerazione di Bekker; il papiro della *Costituzione degli Ateniesi*; il ragionamento sul vuoto in *Fisica* IV.8; che cos'è un meteco; le due vie dei manoscritti e la Casa della Sapienza; la *logica vetus* e i traduttori latini; gli statuti del 1215 e del 1231; Tommaso e il 1277; l'aldina e l'insegnamento nelle università; che cos'è un commento. Chi ne ha bisogno lo spieghi da sé.
+- **Fonti principali usate:** Aristotele, *Storia degli animali*, *Generazione degli animali*, *Politica*; Diogene Laerzio, *Vite* V; Strabone e Plutarco per la cantina; Cicerone; l'autobiografia di Avicenna; il *Chartularium Universitatis Parisiensis*; Galileo, *Discorsi* (1638); Cuvier (1829); Carlo Rovelli (2015); le voci della *Stanford Encyclopedia of Philosophy*. Nel testo compaiono solo come personaggi; le note ne ricordano alcune.
 - **Contributo al libro:**
-  - **Una citazione come manufatto.** Il lettore impara a leggere un riferimento e scopre che i numeri sono di un filologo del 1831.
-  - **Che cosa vuol dire che un testo sopravvive e diventa autorità**, la funzione che `BOOK_ARCHITECTURE.md` gli assegna. Ora il capitolo la porta fino in fondo: appunti nati per una scuola diventano il programma di un'altra, e un'autorità confutata in un punto resta in aula.
-  - **Il contenuto suo, errori compresi.** Né genio né freno della scienza.
-  - **La perdita di controllo raccontata con un documento che tace:** il testamento, che si occupa di persone e non nomina i libri.
-  - **Un'istituzione che passa dal divieto all'obbligo** in quattro atti datati.
-  - **Il solo momento in cui la seconda vita pone la domanda del libro e risponde**, per un libro solo: Tommaso e il *Liber de causis*.
-  - **La forma.** Il primo capitolo che va in avanti mentre il soggetto cambia natura, la prima apertura su un oggetto, la prima chiusa fuori dalla memoria postuma, la prima cronologia.
+  - **Un uomo curioso di tutto che diventa un'autorità su tutto**, la funzione che `BOOK_ARCHITECTURE.md` gli assegna, raccontata su un solo animale.
+  - **Un errore del protagonista che il lettore scopre insieme al suo merito:** sbagliò, e senza la sua ostinazione a scrivere tutto non si saprebbe chi aveva ragione.
+  - **Il primo enigma del libro:** una domanda posta nella prima pagina e risolta nell'ultima.
+  - **Il sapere di gente senza nome**, conservato da chi non ci credeva.
+  - **Una pagina fredda**, sugli schiavi, dove la stessa intelligenza non chiede a nessuno; e subito dopo un testamento in cui gli schiavi hanno un nome.
 - **Collegamenti con altri capitoli:**
-  - capitolo 1 (Confucio):
-    - un testo che sopravvive al suo uomo, su circa due millenni. Lì si risale lungo un'istituzione, qui si scende lungo l'oggetto;
-    - un'istituzione che rende obbligatori dei libri: il regolamento Yuan del 1313 e gli statuti di Parigi del 1255. È un'eco di materia, e il testo non la sottolinea;
-    - le due chiuse: lì la corte che «chiudeva gli esami e teneva i Classici», qui Aristotele che «si insegnava e si commentava ancora» dopo la confutazione. In tutti e due i capitoli i libri restano;
-    - gli strumenti dell'1 (attribuire non è dire, una copia datata non data il testo) sono applicati senza rispiegarli;
-  - capitolo 6 (Gutenberg):
-    - nessun paragrafo fuori sezione; il tratto parallelo locale («Due registri», «le due vie»);
-    - Manuzio, qui per l'Aristotele greco, là per il Virgilio in ottavo;
-  - capitolo 13 (Haber): l'ultimo paragrafo torna indietro nel tempo, lì al 1935, qui in un inciso;
-  - capitolo 4 (Maometto): il califfato abbaside e la Casa della Sapienza, già ridimensionata qui;
-  - capitolo 8 (Newton): la legge della caduta, il vuoto, il moto accelerato e i *Discorsi*. Se l'autore adotta la proposta B8, anche l'argomento delle due pietre è già dato qui;
-  - capitolo 11 (Marx): un testo e i suoi commentatori, un'autorità che altri costruiscono;
-  - capitolo 16: la linea che separa il contenuto (suo) dall'ordine, dalle vie e dall'obbligo (di altri).
+  - **Vincoli caduti.** Il testo nuovo non ha più: l'indirizzo di una citazione, le «due vie», il titolo «Vietato, poi obbligatorio», la chiusa sull'autorità che dura, la cronologia, la distanza delle fonti detta in secoli dentro il racconto.
+  - **Capitolo 1 (Confucio), il più vicino, anche per posizione:**
+    - condizioni rispettate: nessuna frase-cerniera, il divieto e l'obbligo come fatto e non come battuta né come chiusa, nessun maestro che continua a parlare da morto;
+    - restano vicini: l'estraneo senza nome guardato dalla gente del posto; la morte alla quarta sezione su otto; la scuola che lo rende obbligatorio; un maestro dissotterrato; la riva e i lavoratori che ne sanno di più; il ritorno all'immagine d'apertura.
+  - **Capitolo 6 (Gutenberg):**
+    - condizioni rispettate: niente titolo sul viaggio, la sfilata di proprietari ridotta a tre paragrafi, «Dei libri non parla.» senza battuta;
+    - restano vicini: il nome dato in fondo alla prima sezione; la corsa nei secoli e il ritorno all'uomo vivo.
+  - **Capitolo 3 (Gesù), da rifare:** non apra su un lago, su una barca o su dei pescatori; non tenga il nome in sospeso; i cristiani dalla pena alla fede prescritta sono la stessa curva di Parigi, da raccontare una volta e senza battuta.
+  - **Capitolo 13 (Haber), da rifare:** il ritorno indietro nell'ultimo paragrafo è ora in tre capitoli. Lì esca.
+  - **Capitolo 4 (Maometto):** di Baghdad qui c'è una frase. Se servono i traduttori, si spiegano là.
+  - **Capitolo 8 (Newton):** il vuoto e il moto accelerato non sono più spiegati qui. Galileo è già in scena come autore di una conversazione comica.
+  - **Capitolo 7 (Colombo) e capitolo 12 (Pasteur):** un errore non ammesso e un'autorità smentita dai fatti. Qui l'errore è scritto da chi lo fa; là serve un altro perno.
+  - **Capitolo 11 (Marx):** il pensatore diventato materia d'esame è già in due capitoli.
+  - **Capitolo 0 e capitolo 16:** i pescatori senza nome sono già la risposta di questo capitolo alla domanda sul «nome solo». Si possono richiamare, non raccontare di nuovo.
 - **Domande aperte:**
-  - **Proposte del Reviewer da adottare prima della pubblicazione** (`review_chapter_2_verifica.md`, terza lettura): A13 (Hunayn e Galeno), A4 (il possessivo su Tommaso), A8 («nello stesso tempo»), B4 («Quei libri»); per il grado di certezza A7, A11, A15, A2, A14, A1.
-  - **La chiusa:** B11 (i due tagli); B8 (mostrare l'argomento dei due corpi).
-  - **Un'aggiunta:** R2, gli statuti del 1255 che resero obbligatorio anche il *Liber de causis*.
-  - **Le note:** D3-D6, per i dati usciti dal testo e non ripresi (i titoli e le righe del catalogo, al-Ma'mun, i nomi delle due tesi, le 3.000-4.000 pubblicazioni).
-  - **Per il Researcher:** il testamento (C10), il motivo dell'accusa ed Ermia (C08), Plutarco e Apellicone (C14), i due argomenti di IV.8 (C21), le due pietre (C22), la radice quadrata di Rovelli (C23).
-  - **Formule, solo consigliate:** A11 per «nessuna delle tre è coeva»; L1-L3 del passaggio leggero, in `book_review.md`; C1, C3, C5.
-  - **Il rilievo 13 del lettore**, di gravità bassa (gli accusatori in nota), non è stato toccato.
-  - **La lunghezza:** 4.279 parole, contro le circa 6.500 indicative.
+  - **Dal Reviewer** (`review_chapter_2_verifica.md`): V2-01, «di regola» sui tempi minimi di Parigi.
+  - **Dal controllo dei fatti** (`adversarial_review_2.md`): quattro rilievi non bloccanti, fra cui lo «scaffale» della *Metafisica* (A-01) e l'inno per Ermia (A-02).
+  - **Dal passaggio leggero** (`book_review.md`): L1, «Suo padre era»; L2, «L'uomo della palla di bronzo era diventato».
+  - **Il titolo.** La parola «catalogo» non compare più nel testo.
+  - **Il lettore indipendente** non ha ancora letto questo testo.
 - **Storia delle revisioni:**
-  - 2026-12-11, Researcher e Architect fase 2. La struttura validata conferma la biografia di un corpus, apre sull'indirizzo e chiude sul 1638. Poi Writer fase 1 e fase 2;
-  - 2026-12-11, Adversarial Reviewer BLOCKING, con 13 rilievi. La revisione mirata a cricchetto li chiude in tre iterazioni;
-  - 2026-12-11, Editor PASS. Reviewer in sola verifica PASS (51/60);
-  - 2026-12-11, Book-level Reviewer, passaggio leggero: BLOCKING, per due ripetizioni del capitolo 1 (la posta enunciata; la lacuna dislocata sugli accusatori);
-  - 2026-12-11, correzione delle ripetizioni (Writer): due frasi, il resto identico. Controllo delle regressioni PASS;
-  - 2026-12-12, Editor PASS. Reviewer in sola verifica PASS (50/60). Book-level Reviewer, passaggio leggero: PASS;
-  - 2026-12-12, lettore indipendente: 7/10, 13 rilievi (2 di gravità alta, 10 media, 1 bassa). Il cricchetto per il lettore ne chiude dodici in due iterazioni;
-  - 2026-12-12, Editor PASS, nessun cancello violato. Reviewer in sola verifica PASS (50/60: 8, 8, 9, 8, 8, 9), testo invariato;
-  - 2026-12-12, Book-level Reviewer, passaggio leggero sul testo del giro del lettore: PASS. La chiusa nuova e le altre ripetizioni sono giustificate (`book_review.md`).
+  - 2026-12-11 / 2026-12-12, biografia di un corpus (4.279 parole con la cronologia, 27 note): aveva superato i controlli, poi è stata abbandonata (REG-14);
+  - 2026-12-23, avvio del capitolo (REG-64, REG-65); nuova struttura validata; i dettagli che mancavano al registro delle prove cercati alla fonte (REG-66);
+  - 2026-12-23, Writer fase 1 e fase 2: il testo è riscritto da capo, da 3.067 a 2.983 parole;
+  - 2026-12-23, Adversarial Reviewer PASS, quattro rilievi non bloccanti; Editor PASS, nessun cancello violato;
+  - 2026-12-23, Reviewer in sola verifica PASS, 11 criteri su 11 soddisfatti, una proposta;
+  - 2026-12-23, Book-level Reviewer, passaggio leggero: PASS, sedici somiglianze, tutte giustificate.
 <!-- /ralph:ledger:chapter_2 -->
 
 <!-- ralph:ledger:chapter_3 -->

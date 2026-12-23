@@ -1,185 +1,141 @@
 # Aristotele. Il catalogo del mondo
 
-## L'indirizzo
+## Gli animali, fino a San Giovanni
+Lo straniero era di nuovo sulla spiaggia, e faceva domande.
 
-Chi cita Aristotele scrive un indirizzo. L'indirizzo ha sempre la stessa forma: un titolo, un libro, un capitolo, poi un numero, una lettera e altri due numeri. Prendiamone uno: *De generatione animalium* III.10, 760b27-33. Il titolo indica l'opera, la *Generazione degli animali*; il III e il 10 indicano il libro e il capitolo, quello in cui si discute di come si riproducano le api. Il resto appartiene a un altro sistema: pagina 760, colonna b, righe dalla 27 alla 33.
+Quell'anno lo si vedeva spesso sulla riva della laguna di Pirra, nell'isola di Lesbo. Era vicino ai quaranta, sposato da poco, vestito meglio di quanto serva per stare in mezzo alle reti. Voleva sapere dove vanno i pesci d'inverno. Fuori, gli dicevano, perché qui dentro l'acqua è più fredda che in mare aperto; e in primavera rientrano. Tutti? Tutti tranne il ghiozzo. Lui segnava il ghiozzo. E le conchiglie, i pettini, che una volta c'erano e adesso no? Se li era portati via l'attrezzo con cui si raschia il fondo, e poi ci si erano messe le siccità. Segnava l'attrezzo, segnava le siccità.
 
-Quella pagina, quella colonna e quelle righe sono di un'edizione precisa, gli *Aristotelis Opera* che Immanuel Bekker curò per l'Accademia prussiana e che uscirono a Berlino nel 1831.[^1] Bekker non scrisse una riga di Aristotele: stabilì il testo greco e lo distribuì su pagine numerate, due colonne per pagina, righe contate. La sua numerazione è diventata quella standard, con cui Aristotele si cita.
+I pescatori avevano le reti da stendere e il pesce da vendere finché era fresco. Un uomo che chiede perché, a quell'ora del mattino, è un ingombro. Ma questo ascoltava le risposte, e in una persona istruita la cosa doveva sembrare abbastanza insolita da meritare un po' di pazienza.
 
-E che cosa si trova, a quell'indirizzo? Un testo che Aristotele non aveva preparato per i lettori. Le opere conservate sotto il suo nome sono testi interni alla scuola: appunti di lezione, bozze rielaborate, compilazioni di ricerca, con parti più rifinite e parti meno.[^2] Qua e là si sospettano le cuciture di un editore venuto dopo, difficili da isolare; la dottrina, però, nei trattati giudicati autentici è riconoscibilmente la sua. Il corpus più largo tramandato con il suo nome comprende anche raccolte collettive del Liceo e scritti spuri della scuola peripatetica. I libri che Aristotele pubblicò davvero, i dialoghi scritti per un pubblico più largo, sono perduti, salvo frammenti.
+Un giorno gli misero davanti un polpo. Veniva da fuori, perché nella laguna i polpi non ci stavano. È un maschio, dissero, e si vede da qui: questo braccio, il più appuntito, quello biancastro. È il suo pene. Con questo fa i figli.
 
-Anche la perdita ha le sue cifre, ma in unità che non si possono confrontare. Il catalogo antico trascritto da Diogene Laerzio attribuisce ad Aristotele 146 titoli, per un totale di 445.270 righe: gli *stichoi*, le righe standard con cui gli antichi misuravano la lunghezza di un libro. Del *Corpus Aristotelicum* moderno sopravvivono circa 31 trattati giudicati autentici, e nell'antichità le sue opere si stimavano in circa duecento.[^3] Titoli di un catalogo antico e trattati di un corpus moderno non si sottraggono gli uni dagli altri, e una percentuale della perdita non si può calcolare.
+Qualcuno avrà riso. Lui prese il braccio fra le dita, lo girò dalla parte delle ventose e lo seguì fino al corpo, per vedere dove andava a finire.
 
-La domanda è quanto, di ciò che si legge a 760b, sia di Aristotele, e quanto sia di chi lo ha ordinato, copiato, tradotto, commentato e infine prescritto. Aristotele è stato letto e commentato per quasi due millenni. A farne una lettura obbligatoria nelle università fu, nel XIII secolo, una facoltà con i suoi statuti.
+L'incontro lo metto in scena io. La notizia invece è sua: i pescatori, scrisse, dicono così. In un altro libro ci ragionò sopra e spiegò che avevano torto. Il seme passa per un condotto, e quel braccio sta fuori dal condotto, anzi fuori dal corpo. Al maschio serve per tenersi stretto alla femmina. A generare, no.[^1]
 
-## Il figlio del medico
+Lo straniero si chiamava Aristotele e aveva dalla sua un ragionamento senza una crepa. Gli altri avevano dalla loro qualche migliaio di polpi.
 
-Il padre, Nicomaco, era medico e amico del re di Macedonia Aminta III. Aristotele nacque nel 384 a.C. a Stagira, nella Grecia del nord, in una famiglia che aveva un piede alla corte macedone.
+## Il sonno e la veglia, cinque settimane
+Suo padre era medico, e amico del re dei Macedoni. Il ragazzo nacque a Stagira, nel nord, in una casa dove è facile immaginare che a tavola si parlasse di febbri e di ferite. A diciassette anni lo mandarono ad Atene, alla scuola di Platone. Ci restò vent'anni.
 
-Sono notizie che arrivano da lontano. Strabone e Plutarco scrivono tre o quattro secoli dopo la sua morte. Diogene Laerzio, l'autore delle *Vite e dottrine dei filosofi illustri* a cui si deve quasi tutto il resto, scrive nel III secolo d.C., fra cinquecento e cinquecentocinquant'anni dopo, e attinge a biografie ellenistiche che non ci sono arrivate.[^4] Le date della vita reggono perché queste fonti concordano e la critica moderna le accoglie; nessuna delle tre è coeva.
+Platone insegnava che le cose visibili sono copie. Il cavallo vero, quello che non zoppica e non invecchia, sta altrove, e per arrivarci gli occhi aiutano poco. L'allievo ascoltò a lungo, poi cominciò a chiedersi come facesse una forma che sta altrove a mettere al mondo un puledro. Per lui la forma del cavallo stava dentro il cavallo, e chi la cercava doveva entrare in una stalla. Platone, dicono, commentò che Aristotele lo aveva preso a calci come fanno i puledri appena nati con la madre. Per uno che diffidava dei cavalli visibili, era un'immagine presa molto dal vero.[^2]
 
-Verso i diciassette anni, intorno al 367, Aristotele entrò ad Atene nell'Accademia di Platone, e vi rimase legato fino alla morte di Platone, nel 347: vent'anni. Della vita quotidiana dell'Accademia e dei suoi rapporti personali con il maestro si sa poco, e quel poco è in larga parte aneddoto. Dove Aristotele si staccò da Platone, invece, lo dicono con precisione i suoi trattati.
+Morto il maestro, Aristotele lasciò Atene. Andò sulla costa dell'Asia, ad Asso, poi venne l'isola, dove aveva un amico, Teofrasto, che a Lesbo era di casa. E lì, o in qualunque altro posto dove si trovi una gallina, c'è una mattina in cui ha davanti un uovo.
 
-I punti sono tre. Il primo riguarda il bene: si dice in molti modi, scrive nell'*Etica Nicomachea*, e non c'è un'unica Forma del Bene che li contenga tutti. Il secondo riguarda il cambiamento: le Idee, separate dalle cose, non spiegano come le cose nascano e mutino né che cosa le muova; lo argomenta nella *Metafisica*. Il terzo riguarda i viventi: in essi la forma non si separa dalla materia, e l'anima non si separa dal corpo come nel dualismo platonico.[^5]
+Diciamo che ne ha messi a covare una ventina tutti insieme, e che ogni giorno ne apre uno. Il primo giorno non c'è niente da vedere. Il secondo nemmeno. Dopo tre giorni e tre notti, nel bianco, compare un punto di sangue. È grande quanto un segno di stilo, e batte. Si muove, scrive lui, come una cosa viva. È il cuore.
 
-Dopo la morte di Platone le tappe si ricostruiscono, in modo solido ma senza date esatte, dalla tradizione biografica e dai luoghi nominati nelle sue opere sugli animali. Aristotele passò circa tre anni ad Asso, in Asia Minore, presso Ermia; poi circa due anni sull'isola di Lesbo, a Mitilene, insieme a Teofrasto: fra il 345 e il 343, secondo la cronologia di Apollodoro che Diogene Laerzio riporta. In quegli anni sposò Pizia e ampliò le ricerche sugli animali marini.
+Chissà quanta gente, prima di lui, aveva rotto un uovo a metà della cova, per sbaglio, e l'aveva buttato con una smorfia. Aristotele lo sbaglio lo faceva apposta, e il giorno dopo ricominciava. Descrisse il terzo giorno, il decimo, il ventesimo.
 
-## Il polpo, le api, il vuoto
+Con tutto quello che restava da aprire, dormire era un inconveniente. Si racconta che si coricasse tenendo in mano una palla di bronzo, sopra una bacinella: quando il sonno gli allentava le dita la palla cadeva, e il fracasso lo rimetteva in piedi.
 
-Le opere zoologiche nominano molti luoghi di Lesbo, e in particolare la laguna di Pirra, l'attuale golfo di Kalloni. Da quei nomi D'Arcy Wentworth Thompson, che nel 1910 tradusse e annotò la *Historia animalium*, e Armand Marie Leroi, nel 2014, hanno ricostruito un lavoro di osservazione fatto sul posto.[^6] I testi registrano luoghi e animali; non descrivono le giornate di Aristotele sulla riva.
+Filippo di Macedonia lo chiamò a insegnare a suo figlio, un tredicenne di nome Alessandro. Anche all'allievo interessava il mondo intero, ma aveva in mente un altro modo di raccoglierlo.
 
-Uno di quegli animali è il polpo. Nella *Historia animalium* Aristotele descrive un braccio del maschio diverso dagli altri, che il maschio usa nell'accoppiamento, e riferisce, con un «alcuni affermano», quello che ne dicono altri, fra cui i pescatori.[^7] Nel *De generatione animalium* torna su quel braccio e smentisce proprio i pescatori: secondo lui serve soltanto a tenere unita la coppia e non è un organo utile alla generazione, perché sta fuori dal condotto del maschio, anzi del tutto fuori dal suo corpo.
+Il maestro tornò ad Atene, verso i cinquanta, e aprì una scuola sua nel ginnasio del Liceo. Voleva tutto, e in ordine: gli animali, il cielo, i sogni, le tragedie, i modi in cui un discorso tiene e quelli in cui imbroglia. Con gli allievi mise insieme le costituzioni di centocinquantotto città greche, una per una, come aveva fatto con i pesci. C'era anche quella di Atene, la città che gli permetteva di spiegarle le leggi e, siccome era straniero, non di comprarci una casa.
 
-Quella pagina ebbe un seguito più di due millenni dopo. Nel 1829 Georges Cuvier descrisse come verme parassita di un genere nuovo, con il nome di *Hectocotylus octopodis*, un organo trovato su un polpo. Gli esemplari non li aveva trovati lui: li aveva raccolti a Nizza Laurillard, conservatore delle gallerie di anatomia del Muséum, e per dichiarazione di Cuvier soltanto nel polpo che Lamarck chiamava «granuleux», non nel polpo comune né negli altri cefalopodi esaminati. Allo stesso genere Cuvier ricondusse un presunto verme che Stefano Delle Chiaje aveva descritto nell'*Argonauta*. Fra il 1851 e il 1856 Vérany, Vogt, Müller e infine Japetus Steenstrup, con una monografia del 1856, riconobbero nel presunto parassita il braccio riproduttivo del maschio. Nel polpo comune quel braccio resta attaccato al maschio; nelle forme descritte da Cuvier e da Delle Chiaje si stacca e rimane nella femmina. E serviva proprio alla generazione: la funzione che i pescatori attribuivano al braccio e che Aristotele aveva negato.
+Con le api si fermò. Come nascessero, chi fra loro fosse maschio e chi femmina: ci aveva costruito sopra un ragionamento lungo e bello, che filava. In fondo aggiunse che i fatti «non sono ancora stati abbastanza accertati»; se mai lo saranno, «bisognerà dar credito all'osservazione più che alle teorie, e alle teorie solo se ciò che affermano concorda con i fatti osservati».
 
-Sulle api Aristotele fu ancora più prudente. Il passo è quello dell'indirizzo da cui siamo partiti. Dopo aver discusso come si riproducano, scrive: «i fatti però non sono ancora stati abbastanza accertati; se mai lo saranno, bisognerà dar credito all'osservazione più che alle teorie, e alle teorie solo se ciò che affermano concorda con i fatti osservati».[^8] È una regola di metodo, dichiarata a proposito degli animali.
+Aveva riempito pagine sulle api, e avvertiva chi veniva dopo di fidarsi più delle api che delle pagine.
 
-Accanto agli animali, il corpus contiene la fisica. Nel libro IV della *Fisica*, al capitolo 8, Aristotele distingue il moto naturale dal moto violento e stabilisce una legge della caduta: la velocità con cui un corpo affonda in un mezzo è proporzionale al suo peso e inversamente proporzionale alla densità del mezzo. Aristotele ragiona per rapporti, con grandezze indicate da lettere ed esempi come il doppio, ma senza equazioni e senza misure. Tradotta in quei rapporti, la legge vuol dire che un corpo due volte più pesante cade due volte più in fretta, e che un corpo che affonda scende nell'acqua più adagio che nell'aria. Da qui il ragionamento sul vuoto. In un vuoto, cioè in un mezzo senza densità, un corpo cadrebbe a velocità infinita, oppure tutti i corpi cadrebbero alla stessa velocità; e il capitolo si chiude con la conclusione che «non esiste un vuoto separato».[^9] Anche questa è una pagina sua, come quella sul polpo.
+## L'anima, fino all'Ascensione
+La stessa mano scrive della casa.
 
-Nel 2015 il fisico Carlo Rovelli ha riletto quella legge con gli strumenti della meccanica moderna. Per lui descrive correttamente un caso preciso, quello di un corpo immerso in un fluido che cade a velocità costante, ed è in quel dominio un'approssimazione valida della meccanica newtoniana. Ciò che mancava ad Aristotele, nella lettura di Rovelli, erano la formulazione matematica, il principio di Archimede e la legge dell'accelerazione.[^10] È l'interpretazione di un fisico teorico, e fra gli storici della scienza non è un consenso.
+Una casa, spiega, è fatta di liberi e di schiavi, e ciascuno ha il posto che gli spetta. Chi è schiavo per natura capisce la ragione quando la sente da un altro, ma non ha la facoltà di deliberare. La donna ce l'ha, ma «senza autorità». Il padrone ce l'ha intera, e quindi comanda. La pagina procede con la calma di quelle sugli animali.
 
-## Il meteco del Liceo
+Poi arriva ai corpi. La natura, scrive, vorrebbe farli diversi: robusti quelli degli schiavi, per i lavori necessari; diritti quelli dei liberi, inadatti a quelle fatiche. Spesso però succede il contrario. Ci sono schiavi che hanno il corpo di un uomo libero, e altri che ne hanno l'anima.
 
-Nel 343 Filippo II di Macedonia chiamò Aristotele a Pella, come precettore del figlio Alessandro, che aveva tredici anni. Di questo incarico le fonti antiche dicono poco e tardi: Plutarco scrive circa quattro secoli dopo e idealizza il rapporto fra il filosofo e il futuro conquistatore. La durata si ricostruisce in due o tre anni, fino ai quindici anni del ragazzo; alcuni la allungano fino a otto.
+In casa sua gli schiavi c'erano. Per vederne uno gli bastava alzare gli occhi.
 
-Nel 335 Aristotele tornò ad Atene. Non vi era cittadino: era un meteco, uno straniero residente, e come tale non poteva acquistare immobili in città. La scuola nacque in uno spazio pubblico, presso il ginnasio dedicato ad Apollo Licio, da cui il nome di Liceo; i suoi membri furono chiamati Peripatetici. Lì, fino al 323, Aristotele organizzò con loro ricerche collettive e una biblioteca. Come fosse organizzata la scuola all'interno, e quanto fosse grande la biblioteca, si sa solo da testimonianze tarde.[^11]
+Il ragionamento ci passa accanto e prosegue. Se il corpo inganna, la differenza starà nell'anima, che è più difficile da vedere. Poche righe ancora ed ecco la conclusione: alcuni sono liberi per natura, altri sono schiavi, e per questi servire è utile ed è giusto.
 
-Una di quelle ricerche fu un catalogo nel senso più letterale: le costituzioni delle città greche. Diogene Laerzio ne conta 158. Ne resta una sola, la *Costituzione degli Ateniesi*, letta su un papiro egiziano che il British Museum acquisì nel 1890 e che Frederic G. Kenyon pubblicò nel gennaio del 1891.[^12] Alcuni studiosi attribuiscono la stesura materiale del testo a un allievo del Liceo, sotto la supervisione di Aristotele.
+Sul polpo aveva almeno chiesto ai pescatori.
 
-Ci sono poi pagine in cui il pensiero è suo nel senso pieno. Nel libro I della *Politica* Aristotele teorizza lo schiavo «per natura», privo di una facoltà deliberativa propria. E della donna scrive che quella facoltà la possiede, ma «senza autorità», *akuron*.[^13] Sono tesi scritte dentro la polis greca del IV secolo a.C., e vengono dalle stesse lezioni da cui vengono il polpo e la legge della caduta.
+## La morte e la vita, una settimana
+Nel 323 arrivò ad Atene la notizia che Alessandro era morto a Babilonia. In città c'era chi aspettava da anni di poter dire a voce alta che cosa pensava dei Macedoni, e Aristotele, fra i Macedoni, aveva amici, protettori e un ex allievo appena defunto. Gli arrivò un'accusa di empietà. Il motivo, dicono, era una poesia: aveva composto per un amico morto, Ermia, lo zio di sua moglie, un inno di quelli che si cantano agli dèi.
 
-## Il testamento e la cantina
+Ad Atene un filosofo lo avevano già condannato, tre quarti di secolo prima, e si chiamava Socrate. Aristotele se ne andò a Calcide, sull'isola di Eubea. Si racconta che lo facesse perché gli Ateniesi non peccassero due volte contro la filosofia.
 
-Nel 323 Alessandro morì a Babilonia. Ad Atene Aristotele fu accusato di empietà, *asebeia*. Da chi, le fonti tarde non lo dicono allo stesso modo: secondo Diogene Laerzio l'accusatore fu Eurimedonte, lo ierofante, oppure, secondo Favorino che lui stesso cita, Demofilo; Ateneo mette insieme i due nomi e fa di Demofilo l'accusatore, su istigazione di Eurimedonte. Aristotele lasciò la città per Calcide, nell'isola di Eubea, e lì morì di cause naturali l'anno dopo, nel 322. Aveva sessantadue anni, o sessantatré secondo Diogene Laerzio.
+L'anno dopo morì. Aveva poco più di sessant'anni. Resta il suo testamento.
 
-Della sua fine abbiamo un documento: il testamento, che Diogene Laerzio trascrive e che la maggior parte degli studiosi ritiene autentico, anche se ci è arrivato in una copia di oltre cinque secoli dopo, con possibili alterazioni minori.[^14] È un testo che si occupa di persone. Dispone di Erpillide e dei figli, Pizia e Nicomaco; nomina esecutore Antipatro e mette Teofrasto fra i tutori; libera alcuni schiavi. Il testo che Diogene Laerzio riporta, lui che altrove trascrive il catalogo dei 146 titoli, non menziona né la biblioteca né i libri. Il silenzio non prova che i libri andassero a Teofrasto, e non prova il contrario.
+A Erpillide, la donna con cui viveva da quando Pizia era morta, lascia la scelta della casa. Se vorrà stare a Calcide avrà la foresteria, quella vicino al giardino; se preferisce Stagira, la vecchia casa della famiglia di lui. Quale che sia, gli esecutori gliela arredino in modo decoroso, e che a lei vada bene.
 
-La sorte dei libri la racconta un geografo, circa tre secoli dopo. Nel libro XIII della *Geografia* Strabone scrive che la biblioteca di Aristotele passò a Teofrasto, e da Teofrasto a Neleo di Scepsi. Gli eredi di Neleo la nascosero in una cantina sotto terra, per sottrarla ai re di Pergamo, e lì i rotoli si guastarono per l'umidità e le tarme. Più tardi li comprò un bibliofilo, Apellicone di Teo. Il generale romano Silla, che nell'86 a.C. aveva preso Atene, si impadronì della biblioteca di Apellicone e la portò a Roma. Lì, scrive Strabone, ebbero accesso a quei libri il grammatico Tirannione e alcuni librai, di cui non fa il nome.
+Ambracide sia libera, e quando la figlia di Aristotele si sposerà riceva cinquecento dracme. Quel giorno sia libero Ticone. Siano liberi Filone, e Olimpio, e il bambino di Olimpio. Dei ragazzi che lo hanno servito non ne sia venduto nessuno: restino in casa, e una volta cresciuti abbiano la libertà, se l'avranno meritata.
 
-Plutarco, nella *Vita di Silla*, racconta la stessa vicenda e aggiunge due cose. La prima è una data: Silla prese la biblioteca di Apellicone nell'84, al ritorno da Efeso, due anni dopo la presa di Atene, e la portò in Italia solo dopo. La seconda è un nome: Tirannione fornì copie ad Andronico di Rodi, che le pubblicò e compilò i cataloghi. In Strabone Andronico non compare. Il racconto ha tratti da romanzo, e sul suo peso gli studiosi moderni non sono d'accordo. Jonathan Barnes, nel 1997, ha criticato il mito di un'edizione romana unica, da cui il corpus sarebbe stato salvato. Oliver Primavesi, nel 2007, ha rivalutato su base filologica l'importanza del ritrovamento di Scepsi e dell'ordinamento di Andronico per la forma che il corpus ha preso.[^15]
+A Erpillide vadano anche tre ancelle, se le vuole, oltre a quella che ha già. E il giovane Pirreo.
 
-Andronico è l'ultimo nome del racconto e il primo dell'oggetto. Secondo la ricostruzione tradizionale, quella che Barnes mette in dubbio, nel I secolo a.C. ordinò i trattati e diede loro una forma, dei titoli e una sequenza stabili. Fra quei trattati c'erano gli scritti che Aristotele chiamava «filosofia prima» o «sapienza». Nell'ordinamento stavano dopo i libri di fisica, e l'etichetta diceva dove: *ta meta ta physika*, «le cose dopo la fisica». Da quell'indicazione di posto viene il titolo *Metafisica*; che l'etichetta risalga ad Andronico, però, è a sua volta discusso. Il catalogo di Andronico non ci è arrivato, e fin dove arrivasse il suo intervento resta aperto.[^16]
+Dei libri non parla.
 
-Nello stesso secolo i dialoghi che Aristotele aveva pubblicato circolavano ancora. Cicerone li lesse e ne lodò lo stile come un fiume d'oro, *flumen orationis aureum*.[^17] Si sono conservati invece gli appunti della scuola, nell'ordine che, secondo la ricostruzione più accolta, un editore diede loro più di due secoli dopo la morte dell'autore.
+L'ultimo pensiero è per la sepoltura. La facciano dove credono, ma ci portino le ossa di Pizia, che aveva sposato negli anni della laguna, e le mettano accanto alle sue. Lo aveva chiesto lei.
 
-## Da Afrodisia a Cordova
+## La memoria, due settimane
+I libri passarono a Teofrasto, che li lasciò a un certo Neleo, che se li portò a casa, a Scepsi, in Asia Minore. Gli eredi di Neleo, si racconta, non erano gente di studio, ma capivano benissimo quando una cosa valeva. I re di Pergamo stavano mettendo su una biblioteca e cercavano rotoli in tutta la regione. Così calarono i libri in una cantina, sotto terra, e lì rimasero.
 
-Con Andronico il corpus ha una forma. Verso il 200 d.C. Alessandro di Afrodisia, che l'antichità chiamò «il Commentatore», e dopo di lui i commentatori neoplatonici fecero dei trattati di Aristotele l'oggetto di un'esegesi sistematica. Un commento, in questo senso, è un libro che accompagna un altro libro e lo spiega. Di molti di quei commenti rimane solo una parte, o una traduzione araba.
+Ci pensarono l'umidità e i vermi. In uno dei suoi libri Aristotele aveva descritto anche le bestioline che vivono nei libri: certe somigliano alle tarme dei vestiti, altre a scorpioni piccolissimi, senza coda. Può darsi che abbiano mangiato la pagina che parlava di loro.
 
-Intanto il testo greco veniva copiato. A Bisanzio la tradizione manoscritta di Aristotele non si interruppe mai. Fra il IX e il X secolo i testi furono trascritti dalla vecchia scrittura maiuscola nella nuova minuscola, e da quella stagione vengono i codici fondamentali che possediamo: il *Vindobonensis phil. gr. 100*, della metà del IX secolo, oggi a Vienna, e il *Parisinus gr. 1853*, del X, a Parigi.[^18] Delle copie più antiche in maiuscola restano soltanto rari frammenti. La sopravvivenza del testo greco non dipese dalle traduzioni arabe.
+Dopo un paio di secoli quel che restava lo comprò Apellicone, che era ricco e amava i libri più della filosofia. Dove trovava un buco lo riempiva di testa sua, e quasi sempre male. Poi Silla prese Atene, si prese anche la biblioteca e la spedì a Roma, dove finalmente qualcuno si mise a fare ordine, forse Andronico di Rodi.[^3]
 
-Le traduzioni arabe fecero un'altra cosa. Fra l'VIII e il X secolo, a Baghdad, il movimento di traduzione dell'età abbaside, avviato già sotto il califfo al-Mansur (754-775) da committenti dell'élite e proseguito sotto al-Ma'mun (813-833), portò Aristotele dal greco in siriaco e in arabo. Hunayn ibn Ishaq (809-873), un medico cristiano nestoriano, tradusse soprattutto Galeno, e Aristotele in versioni siriache; le principali traduzioni arabe di Aristotele sono di suo figlio, Ishaq ibn Hunayn, morto nel 910. È la ricostruzione di Dimitri Gutas, che smonta anche un mito: la Casa della Sapienza, la *Bayt al-Hikma*, non fu l'accademia di quelle traduzioni dal greco, ma una biblioteca e un archivio di corte, legati soprattutto ai testi persiani.[^19]
+Aveva davanti appunti. Lezioni, abbozzi, cose scritte per chi era in aula e poteva alzare la mano. Bisognava decidere che cosa veniva prima e che cosa dopo. C'erano dei quaderni difficilissimi sulle cause prime e sull'essere, che Aristotele chiamava filosofia prima; furono messi dopo quelli di fisica, e si chiamarono «le cose dopo la fisica», in greco *ta metà ta physikà*. Uno dei nomi più solenni del pensiero occidentale, *Metafisica*, all'inizio con ogni probabilità diceva a che punto dello scaffale andare a cercare.
 
-Su quei testi lavorarono i filosofi del mondo islamico. Al-Farabi (870-950 circa), Avicenna (980-1037) e Averroè, Ibn Rushd, di Cordova (1126-1198), commentarono Aristotele e lo rielaborarono. Così ciascuna delle due vie, la greca e la siriaco-araba, portava con sé sia i testi sia i loro commenti.
+I libri che aveva scritto per tutti, con cura, perché piacessero, a quel tempo si leggevano ancora. Cicerone ci sentiva scorrere «un fiume d'oro». Sono andati perduti. L'Aristotele che abbiamo è quello che parlava in classe.
 
-In latino, nello stesso tempo, di Aristotele si leggeva quasi soltanto la *logica vetus*, la «logica vecchia»: le *Categorie* e il *De interpretatione*, tradotti e commentati da Boezio (480-524 circa). Boezio si era proposto di tradurre tutto Aristotele e tutto Platone, e ne portò a termine solo una parte.
+A Bisanzio continuarono a copiarlo in greco, secolo dopo secolo. A Baghdad un medico cristiano e suo figlio lo portarono, con altri, in siriaco e in arabo.
 
-## Il ritorno in latino
+E un giorno, poco prima dell'anno Mille, a Bukhara, sulla strada dell'Asia centrale, un ragazzo chiuse la *Metafisica* per la quarantesima volta. Era il più bravo che si fosse mai visto da quelle parti, e lo sapeva. Aveva finito la logica, la geometria, la medicina. Quel libro ormai lo conosceva a memoria, dalla prima parola all'ultima, e non aveva idea di che cosa volesse dire. Si era rassegnato: è un libro che non si può capire.
 
-Nel XII secolo le due vie arrivano in latino. Dal greco, Giacomo da Venezia, attivo fra il 1125 e il 1154 circa, tradusse direttamente la *Fisica*, il *De anima*, gli *Analitici posteriori* e i primi libri della *Metafisica*. Della sua vita si sa pochissimo.
+Un pomeriggio passava per il mercato dei librai. Un venditore gli mise sotto il naso un volume e cominciò a decantarlo. Il ragazzo vide che era filosofia, e di quella filosofia, poi, e lo respinse. L'altro insistette. Costa poco, tre dirham. Lui lo comprò, forse per farlo smettere.
 
-Dall'arabo, nella seconda metà del secolo, lavorarono a Toledo Gerardo da Cremona, morto nel 1187, e Domenico Gundisalvo. Gerardo tradusse in latino opere di Aristotele trasmesse in arabo, fra cui la *Fisica*, il *De caelo* e gli *Analitici posteriori*, e testi di al-Farabi; Gundisalvo, con collaboratori come Avendauth, tradusse trattati di al-Farabi e di Avicenna, non opere di Aristotele. Alcuni testi arrivarono così due volte, da due lingue diverse: la *Fisica* e gli *Analitici posteriori*, per esempio, un lettore latino poteva averli nella versione di Giacomo, fatta sul greco, e in quella toledana, fatta sull'arabo.
+Era un trattato di al-Farabi, un filosofo morto da qualche decennio, e spiegava a che cosa servisse la *Metafisica*. Il ragazzo corse a casa e si mise a leggere. Le quaranta volte erano tutte lì, in fila nella testa, e una dopo l'altra le frasi si accesero.
 
-Nel XIII secolo Michele Scoto ed Ermanno Alemanno tradussero i commenti di Averroè. Circa trent'anni dopo la sua morte quei commenti circolavano nelle università, e Averroè divenne per i latini «il Commentatore»: il titolo che circa mille anni prima era stato di Alessandro di Afrodisia.
+In Europa lo avrebbero chiamato Avicenna, e tradotto, e studiato per secoli. Quella sera era soltanto felice. Il giorno dopo uscì e distribuì molte elemosine, per ringraziare Dio. I poveri di Bukhara sono forse gli unici ad aver mai cenato grazie alla *Metafisica*.[^4]
 
-Poi venne Guglielmo di Moerbeke (1215-1286 circa). Tradusse o rivide direttamente dal greco quasi l'intero corpus, servendosi anche delle versioni di Giacomo da Venezia, corrette sui manoscritti greci; e per la prima volta portò in latino la *Politica*.[^20]
+## Le cause, sette settimane
+A Parigi, nel 1210, un sinodo di vescovi fece dissotterrare un maestro morto da qualche anno, Amalrico di Bène, giudicato eretico, e lo fece gettare fuori dalla terra consacrata. Dei suoi seguaci, dieci furono consegnati al braccio secolare.
 
-## Vietato, poi obbligatorio
+Lo stesso decreto si occupava di Aristotele. Era tornato da poco, in latino, tradotto un po' dal greco e un po' dall'arabo, e parlava di un mondo che andava avanti con ragioni sue. I suoi libri sulla natura, a Parigi, non si dovevano leggere, né in pubblico né in segreto. Pena, la scomunica.
 
-Quei libri, appena arrivati, a Parigi furono proibiti. Il nome che ricorre nei documenti è *libri naturales*, i libri di filosofia naturale: la *Fisica* e le altre opere sulla natura, alcune delle quali le traduzioni del XII secolo avevano appena portato in latino. Nel 1210 un sinodo provinciale riunito a Parigi sotto l'arcivescovo di Sens vietò di leggere, in pubblico o in privato, i *libri naturales* di Aristotele e i loro commenti, sotto pena di scomunica. Il divieto valeva per Parigi: altrove, per esempio a Tolosa, i testi continuarono a circolare.
+A Tolosa presero nota. Nel 1229 aprirono un'università, avevano bisogno di studenti e mandarono una circolare alle altre sedi. Qui, facevano sapere, i libri naturali proibiti a Parigi li può ascoltare chiunque voglia esplorare il seno della natura fino al midollo. Il divieto era diventato pubblicità gratuita.
 
-Cinque anni dopo, nell'agosto del 1215, il legato papale Roberto di Courçon diede statuti all'università. Vi distingueva con precisione. I trattati di logica di Aristotele, vecchia e nuova, si leggevano nei corsi ordinari; l'*Etica* nei giorni festivi. La *Metafisica* e la filosofia naturale no: «I libri di Aristotele sulla Metafisica o sulla Filosofia naturale, o i compendi di queste opere, non siano letti».[^21] Negli anni seguenti il divieto fu rispettato solo in parte.
+Il 19 marzo 1255 i maestri delle arti di Parigi si riunirono per affrontare quello che il loro verbale chiama un pericolo «nuovo e incalcolabile». Stavolta l'eresia non c'entrava. Certi professori correvano. Volevano finire il corso prima degli altri, saltavano, tagliavano, e gli studenti si ritrovavano a primavera con un libro spiegato a metà. Si decise di fissare i tempi, uno per uno: chi voleva metterci di più era libero di farlo, di meno no. Il verbale tiene a precisare che nessuno fu contrario, e trattandosi di una riunione di professori si capisce la precisazione.
 
-Il 13 aprile 1231 papa Gregorio IX, con la bolla *Parens scientiarum*, mantenne la sospensione dei *libri naturales* finché non fossero stati esaminati e «purgati da ogni sospetto di errore». La commissione incaricata di purgarli non portò a termine una revisione formale.
+Si comincia a San Remigio, il primo di ottobre. L'anima dura fino all'Ascensione, gli animali fino a San Giovanni. Il senso e le cose sentite, sei settimane. Il sonno e la veglia, cinque. La memoria, due. La morte e la vita, una.
 
-Ventiquattro anni dopo, quei libri erano obbligatori. Leggiamo l'atto. Gli statuti della Facoltà delle Arti di Parigi, del 19 marzo 1255, prescrissero la lettura di quasi tutte le opere note di Aristotele: la *Fisica* e la *Metafisica*, vietate quarant'anni prima, il *De anima*, l'*Etica*.[^22] Secondo lo storico Dag Nikolaus Hasse, da allora i commenti di Averroè diventarono la principale letteratura secondaria dell'università. Gli statuti valevano per la facoltà parigina, ma divennero un modello per molte università europee.
+Era quasi tutto lui. C'erano anche i libri sulla natura, quelli della scomunica, e adesso insegnarli era un obbligo. L'uomo della palla di bronzo era diventato un calendario, e su quel calendario un ragazzo di quindici anni, a Parigi, misurava l'inverno. Non serviva più nemmeno il nome: si diceva «il Filosofo», e bastava. E siccome il Filosofo restava difficile, accanto gli misero chi lo spiegava meglio di tutti, un giudice musulmano di Cordova, Averroè. Quello era «il Commentatore».
 
-Tommaso d'Aquino (1225-1274), fra il 1267 e il 1273, scrisse dodici commenti alle sue opere principali, e nella scolastica Aristotele divenne «il Filosofo». Tommaso sosteneva l'armonia fra la ragione filosofica e la fede, e combatteva la tesi di Averroè dell'intelletto unico per tutti gli uomini. In un commento a Boezio scrive che se nelle parole dei filosofi si trova qualcosa di contrario alla fede, «questa non è filosofia ma un abuso della filosofia, dovuto a un difetto della ragione».[^23]
+Sette settimane andavano alle *Cause*, quanto al sonno e alla memoria messi insieme. Il libro delle *Cause* non era suo. Veniva da un filosofo pagano di otto secoli più giovane, Proclo, era passato per l'arabo, e viaggiava da tempo sotto il nome più grosso che avesse trovato.
 
-Per un libro, almeno, Tommaso arrivò a separare ciò che era di Aristotele da ciò che non lo era. Nel 1268 Moerbeke tradusse dal greco gli *Elementi di teologia* del filosofo neoplatonico Proclo, e grazie a quella traduzione Tommaso riconobbe che il *Liber de causis*, che circolava come opera di Aristotele, non era suo.
+Verso la fine di giugno, con il caldo, arrivavano in fondo agli animali. Fra quelle pagine c'erano anche il polpo, e i pescatori, e la spiegazione del perché avessero torto. Il maestro leggeva, gli studenti ascoltavano. Il mare, da Parigi, è a parecchi giorni di cammino.
 
-La sintesi di Tommaso non fu accolta in pace. Il 7 marzo 1277, tre anni dopo la sua morte, il vescovo di Parigi Étienne Tempier condannò 219 proposizioni. L'elenco colpiva anzitutto l'aristotelismo radicale, ma alcune di quelle proposizioni toccavano tesi di Tommaso. Sembra che a Parigi si preparasse anche una censura esplicita di tesi centrali di Tommaso, come l'unità della forma sostanziale e la materia prima come pura potenza, finché autorità superiori non la fermarono. Più tardi nello stesso mese, a Oxford, l'arcivescovo di Canterbury Robert Kilwardby condannò una serie di tesi fra le quali c'erano proprio quelle due. Nel 1325, due anni dopo la canonizzazione di Tommaso, il vescovo di Parigi chiarì che le condanne del 1277 non si applicavano al suo insegnamento, precisando però che il chiarimento non valeva come approvazione.[^24]
+## Il senso e le cose sentite, sei settimane
+Di spiegarlo non si smise più. Fra il 1500 e il 1650 si scrissero in latino più commenti ad Aristotele che in tutto il millennio precedente. C'erano i commenti, e i commenti ai commenti, e cattedre, e carriere, e uomini rispettabili che avevano dedicato gli occhi a una pagina di *Fisica* e ci tenevano, comprensibilmente, che fosse vera.
 
-## Le stamperie e il bersaglio
+Uno di loro si chiama Simplicio e vive in un libro. Galileo Galilei lo pubblicò a Leida nel 1638, e dentro ci sono tre amici che conversano. Si parla di cose che cadono. Aristotele ha scritto che un corpo più è pesante e più cade in fretta, in proporzione: dieci volte il peso, dieci volte la velocità. Salviati, che è il più vicino all'autore, ha un dubbio. Dubita che Aristotele abbia mai provato, con due pietre, a vedere se fosse vero.
 
-Fra il 1495 e il 1498 Aldo Manuzio pubblicò in cinque volumi la prima edizione greca delle opere di Aristotele. C'era quasi tutto, ma non la *Retorica* e la *Poetica*: un'edizione greca completa uscì solo a Basilea, nel 1531.[^25] Secondo David Lines, che si basa sui dati raccolti da Charles Lohr, fra il 1500 e il 1650 furono scritti più commenti latini ad Aristotele che nell'intero millennio precedente, e Aristotele restò materia d'insegnamento nelle università cattoliche e in quelle protestanti, soprattutto nelle traduzioni latine e solo di rado sul testo greco. Fra l'invenzione della stampa e il primo Seicento uscirono in Europa fra 3.000 e 4.000 pubblicazioni aristoteliche. A Lione, dove Coline Silvestre le ha contate, le edizioni crebbero del 42% nella seconda metà del Cinquecento: dai commentari accompagnati da Averroè si passò ai tascabili degli umanisti, fino ai gesuiti di Coimbra, i Conimbricensi, fra il 1594 e il 1600.[^26]
+Simplicio si sente chiamato in causa, e difende il maestro. Certo che ha provato. Basta leggere: scrive «Veggiamo il più grave». E «quel vedersi», osserva Simplicio, «accenna l'averne fatta l'esperienza».
 
-Nel 1638 uscirono i *Discorsi e dimostrazioni matematiche intorno a due nuove scienze* di Galileo Galilei. Sono un dialogo, scritto in polemica con gli aristotelici del suo tempo, e il testo che vi viene confutato è un passo preciso: il capitolo 8 del libro IV della *Fisica*, con la velocità di caduta legata al peso e il vuoto negato.[^27] Con l'esperimento mentale dei due corpi e con lo studio del moto accelerato, Galileo mostra che corpi della medesima materia cadono quasi insieme, e che nel vuoto il moto non sarebbe istantaneo.
+È una prova per via di grammatica. C'è un verbo, il verbo è vedere, sta alla prima persona plurale: di conseguenza qualcuno, un giorno, dev'essere salito da qualche parte con due pietre in mano. Simplicio è in buona fede. Non gli passa per la testa di prendere due pietre. Ha una finestra, probabilmente, e nel cortile dei sassi.
 
-## Cronologia
+Il terzo, Sagredo, ha ascoltato con pazienza. «Ma io, signor Simplicio, che n'ho fatto la prova», comincia, e il tono è quello di chi torna dal mare. Una palla di cannone di cento libbre, di duecento, anche di più, e una palla di moschetto che ne pesa mezza. Si lasciano cadere insieme da duecento braccia. Quella grossa non arriva a terra prima dell'altra nemmeno di un palmo.
 
-- **384 a.C.** Nascita a Stagira.
-- **367-347 a.C. circa** Nell'Accademia di Platone, ad Atene.
-- **347-343 a.C. circa** Asso e Lesbo (ricostruzione).
-- **343 a.C.** Chiamata a Pella come precettore di Alessandro.
-- **335-323 a.C.** Il Liceo ad Atene.
-- **322 a.C.** Morte a Calcide.
-- **86 a.C.** Silla prende Atene.
-- **84 a.C.** Silla si impadronisce della biblioteca di Apellicone, poi portata a Roma (secondo Plutarco).
-- **I secolo a.C.** Andronico di Rodi ordina i trattati (ricostruzione).
-- **200 d.C. circa** Alessandro di Afrodisia.
-- **VIII-X secolo** Traduzioni dal greco in siriaco e in arabo a Baghdad.
-- **IX-X secolo** Codici bizantini in minuscola.
-- **XII secolo** Giacomo da Venezia; Gerardo da Cremona e Domenico Gundisalvo a Toledo.
-- **1210, 1215, 1231** Divieti e sospensione a Parigi.
-- **1255** Gli statuti della Facoltà delle Arti di Parigi rendono obbligatorio Aristotele.
-- **1267-1273** I dodici commenti di Tommaso d'Aquino.
-- **1268** Moerbeke traduce Proclo; il *Liber de causis* riconosciuto non aristotelico.
-- **1277** Condanne di Tempier a Parigi e di Kilwardby a Oxford.
-- **1495-1498** Edizione greca di Aldo Manuzio.
-- **1638** I *Discorsi* di Galileo.
-- **1831** Edizione di Immanuel Bekker per l'Accademia prussiana.
+Va detto che Galileo scrive per vincere, e che anche quella palla di cannone cade dentro un libro. Un fisico di oggi, poi, si è preso la briga di rifare i conti della vecchia regola, e in acqua ha trovato che non funziona poi male: lì il corpo più pesante va giù davvero più in fretta.[^5] Forse Aristotele aveva visto qualcosa, dopotutto. Era uno che stava molto vicino alle barche, e dalle barche le cose non cadono, affondano.
 
-[^1]: Immanuel Bekker (a cura di), *Aristotelis Opera edidit Academia Regia Borussica*, Berlino 1831, voll. I-II. La paginazione indica la pagina, la colonna (a o b) e la riga.
+A Simplicio questo avrebbe fatto piacere. Ma per saperlo sarebbe dovuto uscire di casa.
 
-[^2]: Christopher Shields, «Aristotle», *Stanford Encyclopedia of Philosophy*, rev. 2020, § 2.
+## Fuori programma
+Nel 1829 Georges Cuvier, il grande naturalista di Parigi, ricevette da Nizza dei vermi. Li mandava un suo collaboratore, che li aveva trovati addosso a dei polpi. Sembravano parassiti mai visti, coperti di ventose. Cuvier li studiò e assegnò loro un genere nuovo, *Hectocotylus*, che vuol dire più o meno cento coppette. Un verme con le ventose, trovato in un polpo, qualche sospetto poteva darlo. Ma Cuvier era Cuvier, e il verme entrò nella scienza.
 
-[^3]: Diogene Laerzio, *Vite e dottrine dei filosofi illustri*, V.22-27; Shields 2020. I cataloghi antichi non danno lo stesso conteggio: fra 141 e 146 titoli in Diogene Laerzio, altre cifre in Esichio e in Tolomeo al-Gharib.
+Ci vollero più di vent'anni perché altri zoologi guardassero meglio. Il verme era un braccio. In certi polpi il maschio lo carica del seme e lo lascia nella femmina, dove continua a muoversi per conto suo; in quelli comuni rimane attaccato al padrone, fa il suo lavoro e torna indietro. Il lavoro, in tutti e due i casi, è lo stesso. Serve a fare i figli.
 
-[^4]: Strabone scrive fra il I secolo a.C. e il I d.C., Plutarco fra il I e il II secolo d.C. Fra i biografi ellenistici perduti, più vicini ai fatti, ci sono Ermippo e Apollodoro.
+Avevano ragione i pescatori.
 
-[^5]: *Etica Nicomachea* I.6, 1096a28; *Metafisica* I.9, 991a8-19 e 991b3-9; Shields 2020, §§ 5, 9 e 11. In *Fisica* II.2, 193b35-194a12, la critica è un'altra: chi sostiene le Idee separa nella definizione enti fisici, come la carne o l'osso, che non si definiscono senza materia e movimento.
+L'avevano avuta per ventidue secoli, a Lesbo e probabilmente in ogni altro porto, senza che la cosa cambiasse di molto il prezzo del polpo. Di loro non è rimasto un nome, né una barca. Sappiamo che lo dicevano perché l'uomo convinto che sbagliassero lo mise per iscritto.
 
-[^6]: D'Arcy Wentworth Thompson, *Historia Animalium*, Oxford 1910, prefazione e note; Armand Marie Leroi, *The Lagoon. How Aristotle Invented Science*, Londra 2014.
+Me lo immagino ancora là, seduto su una barca tirata in secco, con il polpo che gli si arriccia intorno al polso. Glielo spiegano un'altra volta, piano, scandendo le parole, come si fa con gli stranieri. Lui scuote la testa, e intanto scrive tutto.
 
-[^7]: *Historia animalium* IV.1, 524a; V.6, 541b; V.12, 544a. *De generatione animalium* I.15, 720b32-36. Il braccio è oggi chiamato ectocotile. Per Cuvier: «Mémoire sur un ver parasite d'un nouveau genre (*Hectocotylus octopodis*)», *Annales des sciences naturelles* 18 (1829), pp. 147-156; Laurillard, Nizza e il polpo «granuleux» alle pp. 149-150, Delle Chiaje a p. 156.
+[^1]: Il braccio del polpo è nella *Storia degli animali*, dove Aristotele stesso dice che il maschio lo usa nell'accoppiamento; il torto dato ai pescatori è nella *Generazione degli animali*. Quale dei due passi sia stato scritto prima, non è provato.
 
-[^8]: *De generatione animalium* III.10, 760b27-33. La resa italiana è nostra.
+[^2]: Il puledro, la palla di bronzo, l'inno e il testamento ci arrivano da Diogene Laerzio, che scriveva più di cinque secoli dopo. Degli aneddoti si può sorridere e dubitare; il testamento, per la maggior parte degli studiosi, è autentico nella sostanza.
 
-[^9]: *Fisica* IV.8, 214b12-216b21, in particolare 215a25-216b21; i rapporti con il doppio sono a 215b6-10; la distinzione fra moto naturale e moto violento torna in VIII.4, 254b10. La frase finale, 216b20-21, è resa in italiano dalla traduzione inglese di R. P. Hardie e R. K. Gaye (1930); non va confusa con la conclusione del capitolo 9, a 217b20.
+[^3]: La cantina la racconta Strabone, tre secoli dopo la morte di Aristotele; Andronico lo aggiunge Plutarco. Che tutto il suo pensiero sia passato di lì è improbabile, e quanto si debba ad Andronico è discusso.
 
-[^10]: Carlo Rovelli, «Aristotle's Physics: A Physicist's Look», Aix-Marseille Université e CNRS, 2014-2015.
+[^4]: L'episodio lo racconta Avicenna stesso, nell'autobiografia. Della propria bravura parla senza falsa modestia, il che rende più credibili le quaranta volte.
 
-[^11]: Shields 2020, § 1; Carlo Natali, *Aristotle. His Life and School*, a cura di D. S. Hutchinson, Princeton 2013.
-
-[^12]: Diogene Laerzio V.27. Il papiro è il British Museum Papyrus 131; Frederic G. Kenyon, *Aristotle on the Constitution of Athens*, Londra 1891.
-
-[^13]: *Politica* I.5, 1254b, e I.13, 1260a12-14.
-
-[^14]: Diogene Laerzio V.11-16.
-
-[^15]: Strabone, *Geografia* XIII.1.54; Plutarco, *Silla* 26. Jonathan Barnes, «Roman Aristotle», in *Philosophia Togata II*, Oxford 1997, pp. 1-69; Oliver Primavesi, «Ein Blick in den Stollen von Skepsis», *Philologus* 151 (2007).
-
-[^16]: Il catalogo di Andronico, i *pinakes*, è perduto. Sull'ordinamento e sul titolo, S. Marc Cohen e C. D. C. Reeve, «Aristotle's Metaphysics», *Stanford Encyclopedia of Philosophy*, 2021, introduzione e § 1. La ricostruzione tradizionale è criticata in Barnes 1997; un riassunto del ruolo attribuito ad Andronico in Coline Silvestre, *Les éditions d'Aristote à Lyon dans la seconde moitié du XVIe siècle*, Enssib 2014, pp. 12-14.
-
-[^17]: Cicerone, *Academica Priora* (*Lucullus*) 38.119. Cicerone scrive circa 275 anni dopo la morte di Aristotele.
-
-[^18]: Nelle edizioni critiche i due codici sono indicati con le sigle *J* (Vienna, Österreichische Nationalbibliothek) ed *E* (Parigi, Bibliothèque nationale de France).
-
-[^19]: Dimitri Gutas, *Greek Thought, Arabic Culture. The Graeco-Arabic Translation Movement in Baghdad and Early Abbasid Society*, Londra 1998.
-
-[^20]: Bernard G. Dod, «Aristoteles latinus», in *The Cambridge History of Later Medieval Philosophy*, a cura di N. Kretzmann et al., Cambridge 1982, pp. 45-79. Per la traduzione di Proclo del 1268, Dag Nikolaus Hasse, «Influence of Arabic and Islamic Philosophy on the Latin West», *Stanford Encyclopedia of Philosophy*, rev. 2025, § 6.
-
-[^21]: *Chartularium Universitatis Parisiensis*, vol. 1, n. 20, p. 78. La resa italiana è condotta sulla traduzione inglese della University of Pennsylvania, *Translations and Reprints*, vol. 2, n. 3 (1897). Il divieto del 1210 è nel *Chartularium*, vol. 1, n. 11; la bolla del 1231, ivi, n. 79.
-
-[^22]: *Chartularium Universitatis Parisiensis*, vol. 1, n. 246; Hasse 2025, § 1.
-
-[^23]: Tommaso d'Aquino, commento al *De trinitate* di Boezio, 2.3c, citato da Robert Pasnau, «Thomas Aquinas», *Stanford Encyclopedia of Philosophy*, 2022, § 1.2. La resa italiana è dalla traduzione inglese di Pasnau.
-
-[^24]: Pasnau 2022, § 9; Hasse 2025, § 4.1.
-
-[^25]: Aldo stampò in greco la *Retorica* e la *Poetica* nel 1508, nei *Rhetores Graeci*. L'edizione di Basilea del 1531, stampata da Johann Bebel, fu curata da Erasmo da Rotterdam e Simon Grynaeus; Silvestre 2014, p. 84, la registra come edizione di Erasmo.
-
-[^26]: David A. Lines, «Aristotelianism in the Renaissance», *Stanford Encyclopedia of Philosophy*, 2024; Silvestre 2014. A Lione le edizioni aristoteliche sono 88 nel 1496-1549 e 125 nel 1550-1600; i dati di dettaglio riguardano Lione, confrontata con Venezia e Parigi.
-
-[^27]: Galileo Galilei, *Discorsi e dimostrazioni matematiche intorno a due nuove scienze*, Leida 1638, giornata prima e giornata terza; trad. inglese di Henry Crew e Alfonso de Salvio, New York 1914, pp. 61-75.
+[^5]: È Carlo Rovelli, in un articolo del 2015. Vale per i corpi che affondano in un fluido quando hanno smesso di accelerare.

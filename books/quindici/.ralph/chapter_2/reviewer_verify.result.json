@@ -2,15 +2,20 @@
   "schema_version": 1,
   "chapter": "2",
   "phase": "reviewer_verify",
-  "input_sha256": "91874fb5d9cf17dbff50cd4cfbeb78d502dcb2f1787a96ad7a13c09ccd380d15",
+  "input_sha256": "ae4ec0c7e5ea4fc3bb5a3fba69f741c764387d3d7df9b07af94eedf423135c55",
   "mode": "VERIFY",
   "verdict": "PASS",
-  "scores": {
-    "narrative_structure": 8,
-    "language_voice": 8,
-    "factual_accuracy": 9,
-    "reader_alignment": 8,
-    "concreteness_integrity": 8,
-    "originality_contribution": 9
+  "criteria": {
+    "identita": "soddisfatto",
+    "apertura": "soddisfatto",
+    "protagonista": "soddisfatto",
+    "arco": "soddisfatto",
+    "ironia": "soddisfatto",
+    "contratto": "soddisfatto",
+    "fatti": "soddisfatto",
+    "concetti": "soddisfatto",
+    "controfattuale": "soddisfatto",
+    "progresso": "soddisfatto",
+    "note": "soddisfatto"
   }
 }

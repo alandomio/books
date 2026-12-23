@@ -1,108 +1,98 @@
 ## Giudizio d'insieme
 
-Il capitolo fa vedere come gli appunti di una scuola diventino libri da commentare, insegnare e infine contestare. L’«indirizzo» iniziale e il suo ritorno nel passo sulle api danno al lettore il piacere di aprire uno di quei libri e sorprendere Aristotele al lavoro. Anche la vicenda parigina rende concreto il suo peso storico attraverso un cambiamento di statuti. Il limite maggiore è il raccordo fra la vita e la circolazione delle opere. Dopo la morte di Aristotele, la successione di manoscritti, traduttori e commentatori occupa tanto spazio che si perde di vista che cosa, del lavoro del filosofo e del Liceo, stia passando di mano e trasformando il modo di studiare. La cautela sulle testimonianze sostiene il racconto quando chiarisce che cosa si può sapere di una persona o di un episodio. Quando si accumula in date, nomi e attribuzioni, la lettura prende il passo di un repertorio.
+Il capitolo fa conoscere Aristotele attraverso un gesto che resta in mente: ascolta i pescatori, dubita di quello che gli dicono e intanto prende nota. Da lì il lettore arriva senza fatica alle idee, perché prima ha visto un cavallo, un uovo aperto al terzo giorno, una casa in cui vivono persone schiavizzate. Il ritratto acquista spessore quando quella curiosità incontra i propri limiti. Dopo il testamento, il capitolo cambia protagonista: per molte pagine si seguono i libri, chi li nasconde, chi li traduce e chi li insegna. Le singole scene tengono, ma il motivo per cui appartengono alla stessa storia torna pienamente visibile solo quando il polpo ricompare. Il finale ripaga l’attesa. I punti in cui la lettura rischia di prendere una direzione sbagliata sono quelli in cui una distinzione decisiva resta nelle note, soprattutto a proposito del polpo e della caduta dei corpi.
 
 ## Punteggi qualitativi
 
-- **Incipit e domanda centrale — 8/10.** L’indirizzo incuriosisce subito e trova un riscontro nelle api. Il nesso fra il tipo di opere sopravvissute e la loro autorità resta implicito.
-- **Struttura e orientamento — 7/10.** I titoli di sezione e la cronologia aiutano a situarsi. Il passaggio dalla vita alla trasmissione dei testi richiede al lettore di ricostruire il filo.
-- **Densità e selezione delle informazioni — 6/10.** Le distinzioni sulle fonti hanno valore, ma i dettagli di attribuzione, traduzione ed edizione si accumulano anche dove basta un esempio.
-- **Ritmo — 6/10.** Il polpo, la cantina e gli statuti imprimono slancio. Le sequenze di traduttori e di condanne lo rallentano.
-- **Chiarezza per il non specialista — 7/10.** «Meteco» e «commento» si capiscono al primo incontro. Alcune nozioni platoniche e scolastiche richiedono un appiglio analogo.
-- **Voce e prosa — 8/10.** La voce è sobria e precisa. Sa dare risalto a un dettaglio con una frase breve, soprattutto quando entra direttamente nei documenti.
-- **Presenza della persona — 6/10.** Aristotele prende consistenza nelle osservazioni, nei giudizi e nel testamento. I legami personali e il lavoro quotidiano della scuola restano poco visibili.
-- **Conclusione — 6/10.** Galileo riporta in primo piano un passo già letto. Il capitolo si ferma prima di ricongiungere quella disputa alla storia dell’autorità di Aristotele.
-- **Complessivo — 7/10.** Una lettura autonoma con episodi memorabili, frenata dal carico di dettagli e da un raccordo debole fra la persona e la fortuna delle opere.
+- **Incipit e domanda centrale · 9/10.** Lo straniero incuriosisce prima di avere un nome, e il polpo dà subito una posta concreta al disaccordo fra chi osserva e chi ragiona.
+- **Struttura e orientamento · 7/10.** Il ritorno alla laguna chiude il percorso, mentre il passaggio dalla vita ai libri e il senso dei titoli si chiariscono con ritardo.
+- **Densità e selezione delle informazioni · 7/10.** Uova, api e testamento fanno molto in poco spazio. Nella trasmissione dei libri si accumulano nomi che il lettore fatica a tenere a mente.
+- **Ritmo · 8/10.** Le scene brevi e le battute fanno avanzare la lettura. I passaggi più lenti coincidono con le successioni di nomi, luoghi e date.
+- **Chiarezza per il non specialista · 7/10.** Il cavallo di Platone e lo scaffale della *Metafisica* rendono accessibili le idee. Nel caso di Galileo occorre la nota per capire fin dove arrivi il confronto.
+- **Voce e prosa · 9/10.** L’ironia nasce dai gesti e dalle situazioni, come il pescatore che ha da vendere il pesce e il professore che ha fretta di finire il corso.
+- **Presenza della persona · 8/10.** Aristotele prende forma nelle abitudini, nei rapporti e nelle disposizioni di casa. Dopo la sua morte si fa sentire soprattutto attraverso quello che altri fanno del suo nome.
+- **Conclusione · 9/10.** La scoperta del braccio restituisce la parola ai pescatori, e l’ultimo gesto di Aristotele tiene insieme ostinazione e attenzione.
+- **Complessivo · 8/10.** Il capitolo si legge da solo, lascia in mente una persona e invita a ripensare a come si forma un’autorità.
 
 ## Rilievi strutturati
 
-1. **Dove:** «L’indirizzo», ultimo paragrafo, «Aristotele è stato letto e commentato per quasi due millenni.»  
+1. **Dove:** «Gli animali, fino a San Giovanni», «L'incontro lo metto in scena io.» e nota 1.  
    **Gravità:** alta  
-   **Problema per il lettore:** La chiusa annuncia la svolta universitaria prima che si capisca come questa dipenda dal tipo di testi appena descritto. Alla morte di Aristotele, il passaggio a biblioteche, copie e traduzioni può sembrare l’inizio di un secondo saggio.  
-   **Azione proposta:** Rendere riconoscibile già qui la domanda che lega il destino degli scritti alla loro autorità. Riprenderla al passaggio dal testamento alla sorte dei libri, indicando che cosa del lavoro del Liceo viene trasmesso.  
-   **Da preservare:** La sorpresa che gli scritti sopravvissuti provengano soprattutto dalla scuola e l’anticipazione degli statuti.
+   **Problema per il lettore:** Nel corpo sembra che Aristotele abbia respinto in blocco ciò che i pescatori dicevano del braccio. In nota si scopre che in un’opera gli attribuisce un ruolo nell’accoppiamento e che l’ordine dei due passi è incerto. Chi legge solo il corpo arriva al finale con un disaccordo più netto di quello che il capitolo stesso documenta.  
+   **Azione proposta:** Portare nel corpo la distinzione tra uso del braccio nell’accoppiamento e funzione nella generazione. Evitare che la successione dei due passi sembri stabilita.  
+   **Da preservare:** La dichiarazione che l’incontro è messo in scena e la scoperta finale che il braccio serve effettivamente a generare.
 
-2. **Dove:** «Vietato, poi obbligatorio», ultimo paragrafo, «La sintesi di Tommaso non fu accolta in pace.»  
+2. **Dove:** «Il senso e le cose sentite, sei settimane», «Va detto che Galileo scrive per vincere».  
    **Gravità:** alta  
-   **Problema per il lettore:** «Unità della forma sostanziale» e «materia prima come pura potenza» arrivano senza una funzione comprensibile nel racconto. Fra Parigi, Oxford e il chiarimento del 1325, si rischia di leggere la condanna di singole proposizioni come una condanna generale dell’insegnamento di Tommaso.  
-   **Azione proposta:** Tenere nel corpo la portata dei diversi interventi e il loro effetto sull’insegnamento. Spostare in nota i nomi delle tesi e spiegare in termini concreti l’eventuale tesi necessaria per capire la controversia.  
-   **Da preservare:** Il carattere ancora controverso della ricezione di Aristotele dopo il 1255 e la cautela sull’ipotesi di una censura esplicita di Tommaso.
+   **Problema per il lettore:** Poco prima la regola è precisa, dieci volte il peso e dieci volte la velocità. Quando si legge che in acqua «non funziona poi male», si può credere che torni proprio quella proporzione. Il testo dice poi soltanto che il corpo più pesante scende più in fretta, e la condizione richiamata in nota restringe ancora il confronto.  
+   **Azione proposta:** Esplicitare nel corpo che cosa del confronto vale in acqua e in quali condizioni, distinguendo l’andare più in fretta dalla proporzione enunciata prima. Lasciare riconoscibile come congettura l’immagine di Aristotele che osserva dalle barche.  
+   **Da preservare:** La palla di cannone che cade dentro un libro e la battuta sulle cose che dalle barche affondano.
 
-3. **Dove:** «L’indirizzo», quarto paragrafo, «Anche la perdita ha le sue cifre».  
+3. **Dove:** Apertura di «La memoria, due settimane», «I libri passarono a Teofrasto».  
    **Gravità:** media  
-   **Problema per il lettore:** I 146 titoli, le 445.270 righe, i circa 31 trattati e la stima di duecento opere invitano a fare un calcolo che il paragrafo stesso dichiara impossibile. La distinzione fra opere pubblicate e materiali di scuola si allontana proprio quando comincia a incuriosire.  
-   **Azione proposta:** Tenere nel corpo la differenza fra le unità dei conteggi e trasferire in nota le cifre necessarie a documentarla.  
-   **Da preservare:** L’impossibilità di ricavare una percentuale delle opere perdute.
+   **Problema per il lettore:** Il testamento ha il peso di una conclusione. Alla ripartenza si seguono i proprietari dei rotoli, ma per qualche pagina resta in sospeso che cosa la loro storia aggiunga al ritratto dell’uomo appena morto.  
+   **Azione proposta:** Far emergere già nella prima sezione dopo il testamento il passaggio dagli appunti di un uomo che faceva domande ai testi su cui avrebbero studiato altri. Il contrasto fra i libri scritti per il pubblico e le lezioni sopravvissute offre già quel raccordo.  
+   **Da preservare:** La pausa di «Dei libri non parla.» e la chiusura del testamento sulle ossa di Pizia.
 
-4. **Dove:** «Il figlio del medico», quarto paragrafo, «I punti sono tre.»  
+4. **Dove:** Prima sezione e titoli successivi, a partire da «Gli animali, fino a San Giovanni».  
    **Gravità:** media  
-   **Problema per il lettore:** «Forma del Bene», «Idee» e «dualismo platonico» entrano quasi insieme. Chi incontra Platone per la prima volta in questo capitolo fatica a capire a quale problema risponda Aristotele, anche se riesce a seguire l’elenco.  
-   **Azione proposta:** Dare il maggior rilievo alla questione del cambiamento o a quella dei viventi, collegandola alle osservazioni di Lesbo. Ridurre le altre divergenze a quanto serve per orientarsi.  
-   **Da preservare:** Il fatto che la distanza intellettuale emerga dai trattati, mentre il rapporto personale con Platone resta poco documentato.
+   **Problema per il lettore:** All’inizio «fino a San Giovanni» sembra datare la scena di Lesbo. Le cinque settimane del titolo seguente invitano a cercare un’altra durata dentro la biografia. Il lettore può spendere attenzione a decifrare indicazioni che acquistano senso parecchio più avanti.  
+   **Azione proposta:** Dare presto un indizio discreto della natura scolastica di quelle scadenze. Riservare alla scena parigina la spiegazione del calendario.  
+   **Da preservare:** I titoli stessi e il piacere di riconoscerli quando il verbale assegna tempi e feste ai libri.
 
-5. **Dove:** «Il polpo, le api, il vuoto», terzo paragrafo, «Quella pagina ebbe un seguito più di due millenni dopo.»  
+5. **Dove:** Apertura di «La morte e la vita, una settimana», «Nel 323 arrivò ad Atene la notizia».  
    **Gravità:** media  
-   **Problema per il lettore:** Fra Laurillard, il polpo «granuleux», l’*Argonauta* e i quattro studiosi dell’Ottocento, è facile perdere di vista la domanda che rende vivo l’episodio: a che cosa serve quel braccio?  
-   **Azione proposta:** Accorciare la ricostruzione ottocentesca attorno allo scambio dell’organo per un parassita e al riconoscimento della sua funzione. Conservare la differenza fra braccio attaccato e braccio staccato nel punto in cui spiega l’equivoco. Spostare in nota il resto della catena di attribuzioni.  
-   **Da preservare:** Il rovesciamento finale a favore dei pescatori e il fatto che l’errore abbia avuto una storia lunga.
+   **Problema per il lettore:** È il primo anno espresso in cifre, dopo un racconto scandito quasi sempre dalle età di Aristotele. Il lettore che conosce appena il periodo deve ricavare sia l’era sia il legame con il tredicenne incontrato poche pagine prima.  
+   **Azione proposta:** Indicare l’era alla prima data assoluta e identificare Alessandro come Alessandro Magno già al suo ingresso nel capitolo.  
+   **Da preservare:** La battuta sui due modi di raccogliere il mondo e il nesso fra la morte dell’ex allievo e la vulnerabilità del maestro.
 
-6. **Dove:** «Il polpo, le api, il vuoto», quinto paragrafo, «Accanto agli animali, il corpus contiene la fisica.»  
+6. **Dove:** «La morte e la vita, una settimana», «Ambracide sia libera».  
    **Gravità:** media  
-   **Problema per il lettore:** In poche righe si passa dalla caduta nell’acqua e nell’aria a due esiti possibili nel vuoto, poi alla negazione del vuoto stesso. L’esempio quotidiano è chiaro, ma il lettore deve ricostruire da sé perché i due esiti portino a quella conclusione.  
-   **Azione proposta:** Esplicitare il passaggio inferenziale dopo l’esempio di acqua e aria. Chiarire a quale caso si riferisce la rilettura di Rovelli prima di introdurre le nozioni di meccanica moderna.  
-   **Da preservare:** L’esempio dei due mezzi e il carattere circoscritto e discusso della lettura moderna.
+   **Problema per il lettore:** I nomi e le condizioni arrivano tutti insieme. Si può uscire dal passo con l’impressione che Aristotele liberi le persone di casa, perdendo di vista i ragazzi la cui libertà dipende dal merito e le persone che vengono lasciate a Erpillide.  
+   **Azione proposta:** Alleggerire l’elenco e rendere percepibile il passaggio dalle liberazioni alle disposizioni condizionate e ai lasciti di persone. Basta conservare i nomi che danno corpo a ciascun caso.  
+   **Da preservare:** La voce concreta del testamento e la coesistenza di cura personale e potere sulla vita altrui.
 
-7. **Dove:** «Il testamento e la cantina», secondo paragrafo, «Della sua fine abbiamo un documento».  
+7. **Dove:** «La memoria, due settimane», «I libri passarono a Teofrasto» e nota 3.  
    **Gravità:** media  
-   **Problema per il lettore:** Dopo una biografia avara di scene, il testamento offre accesso alle responsabilità domestiche e ai legami di Aristotele. Il rapido elenco di nomi e il passaggio immediato alla biblioteca fanno durare poco questo contatto con la persona.  
-   **Azione proposta:** Dare più spazio a una o due disposizioni già riportate e rendere riconoscibili i legami familiari o di tutela attestati dal testo, prima di passare alla sorte dei libri.  
-   **Da preservare:** La concretezza del documento, le cautele sulla copia pervenuta e la presenza degli schiavi fra le persone di cui il testamento dispone.
+   **Problema per il lettore:** La cantina, i vermi, Apellicone e Roma formano una catena così vivida che sembra spiegare come ci sia arrivato tutto Aristotele. La nota limita proprio quella conclusione, mentre il «forse» nel corpo sembra riguardare soltanto l’identità di chi mise ordine.  
+   **Azione proposta:** Chiarire all’inizio dell’episodio che la vicenda della cantina è tramandata e che riguarda una parte della storia dei testi. Accorciare la successione dei proprietari dove il nome aggiunge poco al gesto.  
+   **Da preservare:** I rotoli rovinati e l’ipotesi che le bestioline abbiano mangiato la pagina in cui erano descritte.
 
-8. **Dove:** «Il testamento e la cantina» e «Da Afrodisia a Cordova», fra «Andronico è l'ultimo nome del racconto» e «Con Andronico il corpus ha una forma.»  
+8. **Dove:** Apertura di «Le cause, sette settimane», «A Parigi, nel 1210, un sinodo di vescovi».  
    **Gravità:** media  
-   **Problema per il lettore:** Dopo aver seguito le ragioni del dubbio sul ruolo di Andronico, il lettore incontra una frase di raccordo che suona come una certezza. Diventa difficile capire quanto dell’ordinamento gli si possa attribuire.  
-   **Azione proposta:** Mantenere lo stesso grado di certezza nei due passaggi e far poggiare il cambio di sezione sul corpus che i commentatori si trovano a leggere.  
-   **Da preservare:** L’etimologia di *Metafisica* come indicazione di posto e il dubbio su chi abbia dato quel titolo.
+   **Problema per il lettore:** Il cadavere dissotterrato e la sorte dei seguaci aprono una vicenda abbastanza forte da sembrare il centro della sezione. Al momento del divieto, il rapporto con Aristotele resta affidato alla formula «un mondo che andava avanti con ragioni sue», che dice poco a chi incontra qui per la prima volta i suoi libri sulla natura.  
+   **Azione proposta:** Accorciare l’antefatto su Amalrico e dare un appiglio concreto al lettore su che cosa significasse spiegare la natura attraverso le sue cause.  
+   **Da preservare:** La continuità fra il divieto parigino, l’annuncio di Tolosa e il successivo obbligo d’insegnamento.
 
-9. **Dove:** «Da Afrodisia a Cordova» e «Il ritorno in latino», da «Le traduzioni arabe fecero un'altra cosa.» a «Nel XII secolo le due vie arrivano in latino.»  
+9. **Dove:** «L'anima, fino all'Ascensione», «Una casa, spiega, è fatta di liberi e di schiavi».  
    **Gravità:** media  
-   **Problema per il lettore:** La distinzione fra la via greca e quella siriaco-araba è chiara finché resta in primo piano. Con le date dei califfi, le biografie dei traduttori e gli elenchi di opere si perde facilmente di vista che cosa viaggi lungo ciascuna via: il testo, il commento o una rielaborazione.  
-   **Azione proposta:** Usare la doppia traduzione della *Fisica* come esempio portante. Ridurre le liste di opere e spostare in nota le date e la digressione sulla Casa della Sapienza.  
-   **Da preservare:** La continuità della copiatura greca e il contributo dei filosofi del mondo islamico alla lettura e alla rielaborazione di Aristotele.
+   **Problema per il lettore:** «Facoltà di deliberare» e «senza autorità» si susseguono così rapidamente che può sfuggire la differenza fra capire una ragione, decidere in proprio e avere il potere di far valere una decisione. È su quelle distinzioni che il passo costruisce la gerarchia domestica.  
+   **Azione proposta:** Dare un appiglio concreto a «deliberare» nel contesto della casa e lasciare al lettore il tempo di cogliere le diverse posizioni.  
+   **Da preservare:** La calma con cui il ragionamento procede e il momento in cui basterebbe alzare gli occhi per incontrare una delle persone di cui parla.
 
-10. **Dove:** «Il meteco del Liceo», ultimo paragrafo, «Ci sono poi pagine in cui il pensiero è suo nel senso pieno.»  
-    **Gravità:** media  
-    **Problema per il lettore:** Le tesi sulla schiavitù e sulle donne ampliano il ritratto, ma la loro posizione in chiusura le lascia sospese. Quando la *Politica* ricompare con Moerbeke, il lettore trova il titolo senza un richiamo a ciò che ha letto del trattato.  
-    **Azione proposta:** Chiarire nel paragrafo quale posto abbiano queste tesi nell’indagine sulla polis. Richiamare quel passaggio all’arrivo della *Politica* in latino, così che il titolo designi un’opera già riconoscibile.  
-    **Da preservare:** La precisione della distinzione sulla facoltà deliberativa e la scelta di includere queste tesi nello stesso ritratto dell’osservatore degli animali.
-
-11. **Dove:** «Le stamperie e il bersaglio», primo paragrafo, «Fra il 1495 e il 1498 Aldo Manuzio pubblicò in cinque volumi».  
-    **Gravità:** media  
-    **Problema per il lettore:** L’edizione greca, il numero dei commenti, le migliaia di pubblicazioni, il dato di Lione e la varietà dei formati competono nello stesso paragrafo. Si arriva a Galileo con molti indizi di diffusione e poca percezione di quanto Aristotele pesasse ancora nell’insegnamento.  
-    **Azione proposta:** Mettere in primo piano la persistenza universitaria e scegliere un dato editoriale o un cambiamento di formato che la renda tangibile. Spostare in nota le altre cifre.  
-    **Da preservare:** La diffusione nelle università cattoliche e protestanti e la distanza fra disponibilità del testo greco e uso delle traduzioni latine.
-
-12. **Dove:** «Le stamperie e il bersaglio», ultimo paragrafo, «Nel 1638 uscirono i *Discorsi e dimostrazioni matematiche intorno a due nuove scienze*».  
-    **Gravità:** media  
-    **Problema per il lettore:** Il ritorno al capitolo della *Fisica* premia chi ricorda la prima lettura. Il passaggio immediato alla cronologia lascia però come ultima impressione la smentita della caduta, mentre il fatto che Galileo polemizzi ancora con gli aristotelici potrebbe chiudere la storia dell’autorità di quei testi.  
-    **Azione proposta:** Dare al racconto una breve chiusa che colleghi il bersaglio preciso di Galileo alla lunga presenza di quel testo nelle aule e nei commenti.  
-    **Da preservare:** Il rinvio allo stesso passo già incontrato e il carattere circoscritto della confutazione.
-
-13. **Dove:** «Il testamento e la cantina», primo paragrafo, «Nel 323 Alessandro morì a Babilonia.»  
+10. **Dove:** Nota 2, «Il puledro, la palla di bronzo, l'inno e il testamento».  
     **Gravità:** bassa  
-    **Problema per il lettore:** Al momento della partenza da Atene ci si deve fermare sui possibili nomi dell’accusatore e sulle fonti che li tramandano. La divergenza incide poco sulla comprensione dell’ultimo trasferimento.  
-    **Azione proposta:** Trasferire in nota le versioni sull’accusatore e la variante sull’età. Lasciare nel corpo la natura dell’accusa e la sequenza che porta a Calcide.  
-    **Da preservare:** La provenienza tarda delle testimonianze e la sobrietà del racconto della morte.
+    **Problema per il lettore:** Seguendo il richiamo dopo la battuta di Platone, si incontrano in anticipo l’inno e il testamento. Per tornare alla scena del puledro occorre attraversare una precisazione su materiali che acquisteranno senso più avanti.  
+    **Azione proposta:** Lasciare agli aneddoti i brevi segnali di incertezza già presenti nel corpo. Collocare l’eventuale precisazione sul testamento accanto al testamento.  
+    **Da preservare:** La diversa cautela con cui il capitolo tratta le battute tramandate e le disposizioni testamentarie.
+
+11. **Dove:** Apertura di «Fuori programma», «Nel 1829 Georges Cuvier».  
+    **Gravità:** bassa  
+    **Problema per il lettore:** I presunti vermi vengono trovati prima «addosso a dei polpi», poi «in un polpo». Proprio mentre si cerca di visualizzare il reperto, cambia la sua posizione.  
+    **Azione proposta:** Rendere coerente l’indicazione del luogo del ritrovamento, lasciando alla scena successiva l’identificazione del braccio.  
+    **Da preservare:** Le ventose come indizio a vista e le «cento coppette», che danno un’immagine al nome scientifico.
 
 ## Da non toccare
 
-- «Chi cita Aristotele scrive un indirizzo.» La prima frase trasforma una convenzione erudita in un gesto familiare e dà al lettore qualcosa da cercare.
-- «Sulle api Aristotele fu ancora più prudente.» Il ritorno all’indirizzo iniziale ripaga la curiosità e lascia che la regola di metodo emerga dalle parole di Aristotele.
-- «Il silenzio non prova che i libri andassero a Teofrasto». Il doppio limite imposto al silenzio del testamento mostra come si ragiona a partire da un documento incompleto.
-- «Gli eredi di Neleo la nascosero in una cantina sotto terra». L’umidità e le tarme danno una consistenza materiale alla trasmissione dei libri, entro una vicenda presentata come racconto di Strabone.
-- «Nello stesso secolo i dialoghi che Aristotele aveva pubblicato circolavano ancora.» Il «fiume d’oro» di Cicerone dà al lettore la misura di una prosa perduta e riporta per un momento la voce di Aristotele al centro.
-- «Ventiquattro anni dopo, quei libri erano obbligatori.» Il capovolgimento prende forza dalla brevità della frase e dalla lettura immediata dell’atto che lo rende concreto.
+- **«Lo straniero era di nuovo sulla spiaggia, e faceva domande.»** Il ritardo nel dare il nome fa entrare nella scena dalla parte dei pescatori. Il ghiozzo e le reti da stendere bastano a dare consistenza all’incontro.
+- **«Dopo tre giorni e tre notti, nel bianco, compare un punto di sangue.»** Il battito arriva dopo due giorni in cui il lettore ha aspettato insieme a chi apre le uova.
+- **«Aveva riempito pagine sulle api»**. La chiusa fa ricordare il criterio di Aristotele attraverso le api e le pagine, senza rallentare la scena.
+- **«In casa sua gli schiavi c'erano.»** Le due frasi portano il ragionamento dentro la casa. Il richiamo ai pescatori, in chiusura di sezione, lascia al lettore il giudizio.
+- **«L'ultimo pensiero è per la sepoltura.»** La richiesta di Pizia arriva in fondo al testamento e le restituisce una volontà propria con poche parole.
+- **«In Europa lo avrebbero chiamato Avicenna»**. Il nome arriva quando si è già parteggiato per il ragazzo al mercato. Le elemosine danno alla sua felicità una conseguenza concreta.
+- **«L'uomo della palla di bronzo era diventato un calendario»**. La battuta lega un oggetto della biografia a ciò che Aristotele diventa per uno studente di Parigi.
+- **«Me lo immagino ancora là»**. L’ultima scena rende esplicita la propria natura immaginata e affida il ritratto al gesto di scrivere mentre si scuote la testa.
 
 ## Lunghezza
 
-Il capitolo conta circa **4.600 parole**, di cui **3.600 di racconto**, **200 di cronologia** e **800 di note**. Un obiettivo ragionevole è **3.000–3.150 parole per il racconto**, con la cronologia a parte. Il taglio può concentrarsi sulle catene di attribuzione, sugli elenchi di traduzioni e sulle statistiche editoriali. Si libera così spazio, anche in un testo più breve, per i passaggi in cui il lettore ha bisogno di capire meglio Aristotele o di ritrovare il filo che collega le sue opere alle aule universitarie.
+Circa **3.000 parole di capitolo**, più **160 di note**. Un obiettivo di **2.850 parole per il corpo** basterebbe a snellire i passaggi in cui si accumulano nomi e antefatti, soprattutto fra la cantina, il testamento e il decreto parigino. Il margine consente anche di portare nel racconto le due precisazioni decisive sul polpo e sulla caduta dei corpi.
