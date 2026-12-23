@@ -1,6 +1,6 @@
 # Book PRD: Quindici
 
-> Il contratto fra l'autore e la pipeline. Genesi decisa dall'autore l'8 dicembre 2026 (§ 8); il contratto con il lettore è stato riscritto il 23 dicembre 2026, dopo la revisione del primo capitolo. Su voce, scene e certezza vale `STYLE_BIBLE.md`.
+> Il contratto fra l'autore e la pipeline. Genesi dell'8 dicembre 2026 (§ 8), attribuita all'autore e da confermare (REG-40); il contratto con il lettore è stato riscritto il 23 dicembre 2026, dopo la revisione del primo capitolo. Su voce, scene e certezza vale `STYLE_BIBLE.md`.
 
 ## 1. Vision
 - **Title:** Quindici
@@ -88,6 +88,6 @@ La prefazione racconta come il libro è stato fatto e dichiara il patto con il l
 - **Squilibrio della rosa, come domanda.** La rosa è per larga parte europea e tutta maschile, senza Africa, Americhe od Oceania come luoghi d'origine. Il libro non lo presenta come una conseguenza oggettiva dell'impatto: la visibilità storica dipende dall'accesso all'istruzione, al potere, alle istituzioni e alla memoria. L'introduzione ne fa una domanda del libro: perché alcune persone diventano il simbolo di un lavoro collettivo e altre scompaiono?
 - **Filo conduttore:** la persona e la seconda vita (§ 4.1, § 6).
 - **Nemico:** entrambi i miti (genio solitario e forze impersonali); la linea si sposta di capitolo in capitolo, e dove si sposta lo dice la ricerca.
-- **Figure delicate:** Gesù, Maometto, Haber e Hitler hanno il cancello sui fatti più stretto e la lettura dell'autore prima dell'approvazione. Hitler non è un omaggio: § 7.
-- **Riscrittura (23 dicembre 2026):** il Confucio rivisto dall'autore diventa il capitolo 1; Gutenberg è il primo capitolo rifatto nella nuova voce; Aristotele, Gesù e Haber seguono dopo la lettura dell'autore. La ricerca già fatta resta valida.
+- **Figure delicate:** Gesù, Maometto, Haber e Hitler hanno il cancello sui fatti più stretto e la lettura dell'autore prima di considerare chiuso il capitolo (REG-23; per Gesù e Maometto anche REG-15). Hitler non è un omaggio: § 7.
+- **Riscrittura (23 dicembre 2026):** il Confucio che l'autore ha fatto revisionare diventa il capitolo 1 (REG-13); Gutenberg è il primo capitolo rifatto nella nuova voce; Aristotele, Gesù e Haber seguono dopo la lettura dell'autore (REG-14, REG-30). La ricerca già fatta resta valida.
 - **Corpus:** il notebook NotebookLM con le fonti del libro (141 fonti, `INSTRUCTION.md` § 1) è pronto; la copertura è debole per i capitoli 2, 4, 5 e 8, che il Researcher integra con fonti web.

@@ -18,7 +18,7 @@ was met.
   book_review.md, activity.md) are written only by this module, from
   per-chapter fragments, under a file lock.
 - A BLOCKING adversarial review starts a convergence ratchet instead of a
-  rewrite of the chapter (author's decision, 10 December 2026). Paragraphs and
+  rewrite of the chapter (author's requirement, REG-03; its form, REG-20). Paragraphs and
   claims the review did not object to are locked. Each iteration revises only
   the paragraphs tied to open blocking findings, the Adversarial Reviewer
   re-reviews just those paragraphs, and a revision is kept only if it closes
@@ -30,14 +30,13 @@ was met.
   Only an explicit, logged resume reopens a stalled ratchet, under the same rule.
   A text the ratchet cleared is locked for the Reviewer too: it scores and
   verifies it, and its suggested edits go to the author as notes.
-- An editorial pass (author's decision, 11 December 2026) rewrites an APPROVED
+- An editorial pass (attributed to the author, REG-43) rewrites an APPROVED
   chapter in the book's voice from a reader's review, and may move detail into
   footnotes. The Adversarial Reviewer then checks only for regressions against
   the approved text and its closed findings; regressions go through the same
   ratchet. Notes and phrases about the research process are checked
   deterministically.
-- The subtraction pass has the last word on rhythm (author's decision, 23
-  December 2026): on an APPROVED text the independent reader reviewed, it runs
+- The subtraction pass has the last word on rhythm (delegated, REG-24): on an APPROVED text the independent reader reviewed, it runs
   once more with that review as its input (the editorial phase in mode "cut")
   and must not lengthen the text. Only the regression check follows; the cut
   text keeps the approval once the check, or the ratchet on its findings, is
@@ -75,7 +74,7 @@ except ImportError:  # pragma: no cover - reported at runtime
 
 SCHEMA_VERSION = 1
 PILOT_CHAPTERS = ("1", "6", "13")
-# Jesus, Muhammad, Haber, Hitler: the author reads the text before it counts as approved (23 December 2026).
+# Jesus, Muhammad, Haber, Hitler: the author reads the text before it counts as approved (delegated, REG-23).
 AUTHOR_READS = ("3", "4", "13", "14")
 RELEASE_ORDER = ["prefazione"] + [str(n) for n in range(17)]
 CHAPTER_ID_RE = re.compile(r"^(prefazione|[0-9]{1,2})$")
@@ -98,7 +97,7 @@ METADISCOURSE_READABLE = ("«questo capitolo», «questi capitoli», «di/in que
 NOTE_REF_RE = re.compile(r"\[\^([^\]\s]+)\](?!:)")
 NOTE_DEF_RE = re.compile(r"^\[\^([^\]\s]+)\]:\s*\S")
 EDITORIAL_KEEP = ("kept", "cut", "regressed")
-# Reader loop (author's decision, 11 December 2026): an independent reader (Codex) reviews every
+# Reader loop (author, REG-05): an independent reader (Codex) reviews every
 # approved chapter with only the text and the reader profile; its findings of high and medium
 # gravity go through the ratchet like blocking findings, then the reader scores the text again.
 READER_GRAVITY = ("alta", "media", "bassa")
@@ -119,7 +118,7 @@ EDITOR_GATES = (
     "unsupported_causal_conclusions",
     "unresolved_adversarial_blocking",
 )
-# Acceptance criteria in place of minimum scores (author's direction, 23 December 2026). Only the two
+# Acceptance criteria in place of minimum scores (delegated, REG-21). Only the two
 # that a P0 finding violates can stop a chapter; the others become findings for the last pass.
 REVIEW_CRITERIA = ("identita", "apertura", "protagonista", "arco", "ironia", "contratto", "fatti", "concetti",
                    "controfattuale", "progresso", "note")
@@ -128,6 +127,25 @@ BLOCKING_CRITERIA = ("fatti", "contratto")
 # Findings protocol: what a finding is about and how much it weighs. Only P0 blocks.
 FINDING_KINDS = ("FACT", "CAUSALITY", "TRADITION", "COUNTERFACTUAL", "VOICE", "RHYTHM", "STRUCTURE", "COPY")
 BLOCKING_SEVERITY = "P0"
+# The two questions of the counterfactual analysis are answered apart (author, REG-16 and REG-18).
+COUNTERFACTUAL_QUESTIONS = ("Sopravvivenza", "Nascita")
+# Register of editorial decisions (author, REG-19): who decided what, and with which words.
+REGISTER = "REGISTRO_DECISIONI.md"
+REGISTER_COLUMNS = 8
+REGISTER_STATES = ("PROPOSTA", "DELEGATA", "APPROVATA DALL'AUTORE", "ATTRIBUITA, DA CONFERMARE")
+REG_ID_RE = re.compile(r"\bREG-\d{2,3}\b")
+# A sentence that gives a decision to the author. "A scelta dell'autore" leaves it to them: it is not one.
+ATTRIBUTION_RE = re.compile(
+    r"(?<!\ba )\b(?:decision[ei]|scelt[ae]|direzion[ei]|direttiv[ae]|istruzion[ei]|volontà|regol[ae]|richiest[ae])"
+    r"(?: (?!è\b|resta\b|spetta\b)\w+)? dell['’]autore\b"
+    r"|\b(?:decis|scelt|volut|chiest|approvat|autorizzat)[oaie] dall['’]autore\b"
+    r"|\bl['’]autore (?:lo |la |li |le |ne |l['’])?(?:ha |aveva )(?:già )?(?:deciso|scelto|voluto|chiesto|approvato|autorizzato)\b"
+    r"|\bl['’]autore (?:lo |la |li |le )lascia fuori\b"
+    r"|(?<!need the )(?<!needs the )\bauthor['’]s (?:decision|direction|directive|rule|choice)s?\b"
+    r"|\bthe author (?:has |had )?(?:decided|chose|chosen|approved|accepted)\b", re.I)
+# Rules, notes and code: scanned at every run. What a phase writes (plans, reviews) is scanned when it is written.
+REGISTER_SCAN = ("INSTRUCTION.md", "STYLE_BIBLE.md", "PRD.md", "BOOK_ARCHITECTURE.md", "PILOT_REPORT.md",
+                 "PILOT_REVIEW.md", "author_*.md", "ralph.sh", "ralph_state.py", "publish.sh")
 COUNTERFACTUAL_RE = re.compile(r"^\W*Controfattuale:?\**:?\s*\**\s*(INTEGRARE|DOMANDA BREVE|OMETTERE)\b\W*\w", re.M)
 ADVERSARIAL_CLASSES = (
     "manuscript_error",
@@ -207,7 +225,7 @@ PHASES = {
     "ratchet": {"inputs": ["validata", "dossier", "evidence"], "outputs": ["chapter"], "upstream": []},
 }
 RESEARCH_CLASSES = ("dossier_misreading", "inadequate_source", "inaccessible_source")
-# The automatic fix round after the Reviewer's final check (author's decision, 12 December 2026):
+# The automatic fix round after the Reviewer's final check (attributed to the author, REG-45):
 # its findings are the Reviewer's proposals; missing_context is information the reader lacks (who a
 # person is, how a thread ends), which may need a new claim from a source the chapter already cites.
 VERIFY_FIX_CLASSES = ADVERSARIAL_CLASSES + ("missing_context",)
@@ -559,7 +577,7 @@ class Book:
 
     def review_mode(self, ch: str) -> str:
         """VERIFY when the current text is the Reviewer's own rewrite, or a text the ratchet cleared
-        (author's decision, 10 December 2026: the Reviewer scores and verifies a locked text, and its
+        (attributed to the author, REG-42: the Reviewer scores and verifies a locked text, and its
         suggested edits go to the author as notes)."""
         m = self.load_manifest(ch)
         lin = m.get("lineage") or []
@@ -768,6 +786,7 @@ class Book:
                     raise StateError(f"input {self.paths(ch)[k].name} changed during the run")
             outputs = self.check_outputs(ch, phase, pending)
             handler = getattr(self, f"_commit_{phase}", self._commit_producer)
+            self._check_attributions(ch, outputs)
             code, verdict, details = handler(ch, phase, res, pending, outputs, m)
             if local_paths:
                 details["local_paths_removed"] = local_paths
@@ -780,6 +799,99 @@ class Book:
         m = self.record(ch, phase, status, verdict, inputs, outputs, details, m)
         self._after_commit(ch, phase, code, verdict, outputs, pending, m)
         return code, details.get("summary", f"{phase.upper()} {verdict}")
+
+    # ── register of editorial decisions ────────────────────────────────────
+    def register_rows(self) -> list[dict]:
+        p = self.root / REGISTER
+        if not p.is_file():
+            return []
+        rows = []
+        for line in p.read_text(encoding="utf-8").splitlines():
+            if not re.match(r"\|\s*REG", line):
+                continue
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            keys = ("id", "date", "scope", "decision", "who", "status", "basis", "deviation")
+            rows.append(dict(zip(keys, cells), cells=len(cells)))
+        return rows
+
+    def register_errors(self) -> list[str]:
+        """An approval without the author's words, a date and the question is not an approval."""
+        rows, errors, seen = self.register_rows(), [], set()
+        if not rows:
+            return [f"{REGISTER} is missing or has no rows"]
+        for r in rows:
+            rid = r["id"]
+            if r["cells"] != REGISTER_COLUMNS or not REG_ID_RE.fullmatch(rid):
+                errors.append(f"{rid}: the row needs an id REG-nn and {REGISTER_COLUMNS} columns")
+                continue
+            if rid in seen:
+                errors.append(f"{rid}: used twice")
+            seen.add(rid)
+            if not re.fullmatch(r"\d{2}/\d{2}/\d{4}", r["date"]):
+                errors.append(f"{rid}: no date (dd/mm/yyyy)")
+            if r["status"] not in REGISTER_STATES:
+                errors.append(f"{rid}: unknown status «{r['status']}»")
+            if r["status"] == "APPROVATA DALL'AUTORE":
+                quote, _, question = r["basis"].partition("Domanda:")
+                if not re.search(r"«[^»]{3,}»", quote):
+                    errors.append(f"{rid}: approved by the author without their words")
+                if not question.strip():
+                    errors.append(f"{rid}: approved by the author without the question they were answering")
+            if r["status"] == "DELEGATA" and not re.search(r"Mandato: .*REG-\d", r["basis"]):
+                errors.append(f"{rid}: delegated without the mandate it relies on")
+            if not re.match(r"no$|sì: .", r["deviation"]):
+                errors.append(f"{rid}: deviation must be «no» or «sì: ...»")
+        return errors
+
+    def uncited_attributions(self, text: str, code: bool = False) -> list[str]:
+        """Places that give a decision to the author without a register id (same line; in code, within three)."""
+        ids = {r["id"] for r in self.register_rows()}
+        lines, out = text.replace("APPROVATA DALL'AUTORE", "").splitlines(), []   # the name of the status
+        for k, line in enumerate(lines):
+            near = " ".join(lines[max(0, k - 1):k + 3]) if code else line
+            hit = ATTRIBUTION_RE.search(re.sub(r"\n\s*#?\s*", " ", "\n".join(lines[k:k + 2]))) if code \
+                else ATTRIBUTION_RE.search(line)
+            if hit and code and not (ATTRIBUTION_RE.search(line) or not ATTRIBUTION_RE.search("\n".join(lines[k + 1:k + 2]))):
+                continue   # the next line holds it whole: reported there
+            if hit and not set(REG_ID_RE.findall(near)) & ids:
+                out.append(f"line {k + 1}: «{hit.group(0)}»")
+        return out
+
+    def _check_attributions(self, ch: str, outputs: dict) -> None:
+        for key in outputs:
+            if key in ("chapter", "draft", "evidence", "dossier"):
+                continue
+            p = self.paths(ch)[key]
+            if p.is_file() and p.suffix == ".md":
+                bad = self.uncited_attributions(p.read_text(encoding="utf-8", errors="replace"))
+                if bad:
+                    raise StateError(f"{p.name} gives the author a decision without its id in {REGISTER}: " + "; ".join(bad[:5]))
+
+    def register_check(self, deliveries: list[str] = ()) -> list[str]:
+        errors = self.register_errors()
+        for pattern in REGISTER_SCAN:
+            for p in sorted(self.root.glob(pattern)):
+                code = p.suffix in (".py", ".sh")
+                errors += [f"{p.name}, {x}: no register id"
+                           for x in self.uncited_attributions(p.read_text(encoding="utf-8"), code)]
+        for d in deliveries:
+            text = Path(d).read_text(encoding="utf-8")
+            first = re.search(r"^## (.+)$", text, re.M)
+            if not first or first.group(1).strip() != "Deviazioni":
+                errors.append(f"{Path(d).name}: the first section must be «Deviazioni», even when there is none")
+            errors += [f"{Path(d).name}, {x}: no register id" for x in self.uncited_attributions(text)]
+        return errors
+
+    def counterfactual_report(self, ch: str) -> str:
+        """What the plan decided on the counterfactual, and where the register has it: for the delivery."""
+        p = self.paths(ch)["validata"]
+        line = next((x for x in p.read_text(encoding="utf-8").splitlines() if COUNTERFACTUAL_RE.match(x)), "") \
+            if p.is_file() else ""
+        if not line:
+            return ""
+        ids = [r["id"] for r in self.register_rows()
+               if "controfattual" in r.get("decision", "").lower() and re.search(rf"\b{ch}\b", r.get("scope", ""))]
+        return f"{line}\nRegistro: {', '.join(ids) if ids else 'manca una riga, da aggiungere prima della consegna'}"
 
     # ── phase handlers ─────────────────────────────────────────────────────
     def _expect_verdict(self, res: dict, allowed: set[str]) -> str:
@@ -841,6 +953,11 @@ class Book:
         if not cf:
             raise StateError("the plan needs one line '**Controfattuale:** INTEGRARE | DOMANDA BREVE | OMETTERE' "
                              "followed by the reason")
+        lost = [q for q in COUNTERFACTUAL_QUESTIONS
+                if not re.search(rf"^\W*\*\*{q}:?\*\*:?\s*\w", val.read_text(encoding="utf-8"), re.M)]
+        if lost:
+            raise StateError("the counterfactual analysis answers two separate questions, each on a line of its own that "
+                             "starts with its name; missing: " + ", ".join(lost))
         return EXIT_OK, "DONE", {"summary": f"ARCHITECT2 DONE ({len(refs)} claims cited; counterfactual: {cf.group(1)})",
                                  "counterfactual": cf.group(1)}
 
@@ -2425,7 +2542,8 @@ def contract(book: Book, ch: str, phase: str, input_sha: str) -> str:
         example = dict(base, verdict="DONE")
         if phase == "architect2":
             extra = ("The runner rejects a plan without one line '**Controfattuale:** INTEGRARE | DOMANDA BREVE | OMETTERE "
-                     "— reason' (one of the three words, then the reason).\n")
+                     "— reason' (one of the three words, then the reason), or without the lines '**Sopravvivenza:** ...' "
+                     "and '**Nascita:** ...' in the section on the world without the person.\n")
         if phase in ("writer1", "writer2"):
             extra = ("The runner rejects a text that contains a claim id, a phrase about the research process ("
                      + METADISCOURSE_READABLE + "), or notes that break the format: markers numbered in order of "
@@ -2592,6 +2710,9 @@ def contract(book: Book, ch: str, phase: str, input_sha: str) -> str:
         "The runner, not you, decides the state transition from it. Copy schema_version, chapter, phase and "
         "input_sha256 exactly as below. input_sha256 identifies this run: copy it verbatim, it is not the hash of "
         "any file and you must not compute it. Anything missing, invalid or contradictory is rejected.\n"
+        "A decision is the author's only if REGISTRO_DECISIONI.md has it: name its id (REG-nn) on the same line, or say who "
+        "really decided. An instruction in a prompt, a plan or a note is not a decision of the author, and never becomes one "
+        "because you followed it. A file that breaks this is rejected.\n"
         f"{extra}Shape:\n{json.dumps(example, indent=2, ensure_ascii=False)}\n"
     )
 
@@ -2617,6 +2738,9 @@ def status_report(book: Book, ch: str) -> str:
         lines.append(f"Ratchet: {r['status']}{'' if current else ' (for an earlier text)'} — open blocking findings "
                      f"{trail} — report {book.paths(ch)['ratchet_report'].name}")
     lines.append(f"Chapter state: {book.chapter_state(ch)}")
+    cf = book.counterfactual_report(ch)
+    if cf:
+        lines.append(cf)
     ok, why = book.pilot_check(ch)
     lines.append(f"Pilot gate: {'open' if ok else 'CLOSED'} — {why}")
     return "\n".join(lines)
@@ -2660,6 +2784,7 @@ def main(argv=None) -> int:
     s.add_argument("chapter")
     s.add_argument("--by", default="")
     sub.add_parser("release-check")
+    sub.add_parser("register-check").add_argument("deliveries", nargs="*")
     sub.add_parser("pilot-status")
     sub.add_parser("approved")
     sub.add_parser("sha").add_argument("path")
@@ -2784,6 +2909,13 @@ def main(argv=None) -> int:
             return 0 if book.ratchet_needs_research(ch) else 1
         elif a.cmd == "ratchet-brief":
             print(book.ratchet_brief(ch))
+        elif a.cmd == "register-check":
+            problems = book.register_check(a.deliveries)
+            for x in problems:
+                print(x, file=sys.stderr)
+            if not problems:
+                print(f"{REGISTER}: {len(book.register_rows())} decisions, no approval without the author's words")
+            return 1 if problems else 0
         elif a.cmd == "release-check":
             problems = book.release_problems()
             for p in problems:

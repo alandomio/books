@@ -20,7 +20,7 @@ Rispetto al testo approvato cambiano solo le note 3 e 9, come chiesto nel second
 - **P47:** c'è. «il suo insegnamento… reso obbligatorio».
 - **P51:** c'è. «anche su una scala», «molti non ebbero»: gli esami non sono la causa unica della caduta.
 - **Note:** nove, brevi, in fondo, con nove richiami.
-- **Controfattuale:** non inserito, come richiesto.
+- **Controfattuale:** non inserito, come chiedeva il coordinatore (REG-31), non l'autore. *Corretto il 23 dicembre 2026.*
 - **Nient'altro è cambiato:** confermato dal confronto con il testo approvato.
 
 ## Rilievi chiusi (`locked_findings.json`)

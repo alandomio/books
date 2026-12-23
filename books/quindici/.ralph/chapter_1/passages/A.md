@@ -1,16 +1,14 @@
 AFTER: P51
 SEAM: none
 
-## Se il bambino non fosse nato
+## L'altro maestro
 
-Supponiamo che la ragazza non fosse salita sul monte Ni. O che ci fosse salita, e che quel giorno gli dèi avessero altro da fare.
+Fino a qualche anno prima che Confucio si perdesse davanti alla porta orientale, a Zheng aveva fatto scuola un altro. Si chiamava Deng Xi e insegnava a vincere le cause. Voleva una veste per un processo grosso, una giacca e un paio di calzoni per uno piccolo. Confucio si accontentava della carne secca, ma gli allievi di Deng Xi, dicono, non si riusciva a contarli.
 
-La Cina avrebbe forse trovato comunque il modo di unirsi: chi la unì, di Confucio, non sapeva che farsene. Gli Stati in guerra si diedero registri, tasse e funzionari senza aspettare la sua scuola. I funzionari avrebbero avuto bisogno di maestri, i maestri di libri, e prima o poi a qualcuno sarebbe venuto in mente un esame. Non serviva Confucio per accorgersi che i parenti non sono necessariamente intelligenti.
+Si racconta che un ricco annegò nel fiume in piena e che un tale ripescò il corpo. Per restituirlo chiedeva troppo, e la famiglia andò da Deng Xi. State tranquilli, disse lui: a chi altro può venderlo? Allora si preoccupò quello che aveva il corpo, e andò da Deng Xi anche lui. Sta' tranquillo, gli disse: da chi altro possono comprarlo?
 
-Anche di idee ce n'erano altre. I legisti pensavano che per governare gli uomini occorressero leggi, premi e castighi. I seguaci di Mozi volevano che si avesse cura del figlio del vicino come del proprio, e per molto tempo furono in vista quanto i confuciani. Altri ancora, come i due contadini del guado, diffidavano di chiunque avesse voglia di governare.
+La storia ci arriva da gente che non lo poteva soffrire e che scriveva più di due secoli dopo. Finì ucciso, e le fonti non sono d'accordo su chi lo volle morto. Una aggiunge che il governo di Zheng adottò il codice che aveva scritto lui.
 
-E molto di quello che porta il suo nome lo costruirono altri. Il libro lo misero insieme generazioni di allievi, i templi li ordinarono i sovrani, il programma venne da Zhu Xi e da chi lo rese obbligatorio, l'esame da una corte di mille anni dopo.
+Mettiamo che dei due maestri fosse mancato Confucio. Gli Stati in guerra avrebbero cercato lo stesso uomini capaci di tenere un registro e di riscuotere una tassa, e qualcuno glieli avrebbe preparati. Magari in una scuola come quella di Zheng, dove si studiava per avere ragione. Forse, con il tempo, sarebbe arrivato perfino un esame, su altri libri. Non è detto che avrebbe funzionato peggio.
 
-Che cosa sarebbe mancato, allora? Forse il peso di un'idea: che per governare gli altri bisogna prima imparare a governare sé stessi. Poteva arrivarci qualcun altro. Lui ne aveva fatto una scuola.
-
-Che poi, per secoli, qualcuno abbia potuto studiare il maestro senza imparare né l'una né l'altra cosa, è un problema che Confucio avrebbe riconosciuto benissimo.
+A Zheng si imparava a vincere gli altri. Che un uomo debba vincere sé stesso, a quanto pare, stava già scritto in un libro antico, e a dirlo era proprio Confucio. L'idea era lì, per chi sapeva leggere. Se lui non fosse nato, qualcun altro ci avrebbe aperto sopra una scuola?

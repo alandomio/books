@@ -1,6 +1,6 @@
 # STYLE BIBLE: Quindici
 
-> **Rigoroso nei fatti essenziali, libero nelle interpretazioni, irriverente nella forma, profondo nelle domande che lascia al lettore.** (Direzione dell'autore, 23 dicembre 2026.) Su voce, scene e grado di certezza questo file prevale su ogni altro, strutture già scritte comprese.
+> **Rigoroso nei fatti essenziali, libero nelle interpretazioni, irriverente nella forma, profondo nelle domande che lascia al lettore.** (Principio guida della nota di revisione che l'autore ha indicato come riferimento: REG-12, REG-21.) Su voce, scene e grado di certezza questo file prevale su ogni altro, strutture già scritte comprese.
 
 ## Contratto con il lettore
 
@@ -21,7 +21,7 @@
 
 **Affinità, non modelli da imitare:** Montanelli (distacco ironico, desacralizzazione), Zweig (il momento che riassume una vita), Galeano (il rovesciamento, i ponti con il presente), Alberto Angela (far vedere come funzionava), Barbero (il racconto a voce), Seminerio (la frase secca che mette la promessa accanto ai conti).
 
-**Campione di voce:** il capitolo 1, Confucio, rivisto dall'autore. **Non è uno stampo.** Se ne riprende la libertà; la sua struttura, i suoi motivi, le sue battute e la sua chiusa appartengono a lui e non si ripetono altrove. Quattro cose che fa:
+**Campione di voce:** il capitolo 1, Confucio, che l'autore ha fatto revisionare e ha adottato (REG-13). **Non è uno stampo.** Se ne riprende la libertà; la sua struttura, i suoi motivi, le sue battute e la sua chiusa appartengono a lui e non si ripetono altrove. Quattro cose che fa:
 - entra in una scena e affida la domanda a un paradosso: «L'uomo che non trovava lavoro sarebbe diventato il più grande ufficio di collocamento della storia»;
 - tiene il dubbio dentro il racconto, in due parole: «dicono», «si racconta», «possiamo immaginare la madre che lo guarda dalla soglia»;
 - dichiara chi è immaginario: «Mettiamo che si chiami Chen. Non è mai esistito, ma ce ne furono milioni come lui»;
@@ -55,7 +55,7 @@ Strumento interno di chi scrive e di chi controlla: le etichette non compaiono m
 - **Dialoghi.** Una battuta può essere tradotta, riassunta, detta in italiano di oggi. Le virgolette «» sono per le parole attestate; il dialogo raccontato ne fa a meno.
 - **Fatti e tradizioni** stanno nel registro delle prove o ci entrano. Ricostruzioni e interpretazioni no.
 
-**Dove il cancello è più stretto: Gesù (3), Maometto (4), Haber (13), Hitler (14).** Fatti e attribuzioni sono tutti attestati o detti tradizione; nessun dialogo, gesto o pensiero ricostruito nei momenti decisivi, nelle parole di fede e in ciò che riguarda le vittime. L'autore legge prima dell'approvazione.
+**Dove il cancello è più stretto: Gesù (3), Maometto (4), Haber (13), Hitler (14).** Fatti e attribuzioni sono tutti attestati o detti tradizione; nessun dialogo, gesto o pensiero ricostruito nei momenti decisivi, nelle parole di fede e in ciò che riguarda le vittime. L'autore legge prima che il capitolo sia chiuso (REG-23; per Gesù e Maometto le ricostruzioni seguono REG-15).
 
 ## Il mondo senza di lui
 
@@ -70,7 +70,7 @@ Un capitolo in cui il lettore non sorride mai non ha usato il suo materiale. Si 
 - **Si toglie** se è brillantezza gratuita.
 - **Lo schema da evitare** è aneddoto → comportamento → ribaltamento → sentenza, paragrafo dopo paragrafo: il guaio è che il lettore sa già dove cadrà la prossima.
 - **Mai sulle vittime.** In una scena di morte o di persecuzione può colpire il potere o la fama postuma, non chi soffre.
-- **Il lettore potrebbe non cogliere l'ironia più sottile** (regola dell'autore, 12 dicembre 2026: «A volte sottolineare con una battuta fa sempre bene...»). Una battuta breve che rende esplicito un fatto ironico è benvenuta, e nessun passaggio la toglie perché il fatto «è già ironico da solo».
+- **Il lettore potrebbe non cogliere l'ironia più sottile** (regola dell'autore, REG-08, 12 dicembre 2026: «A volte sottolineare con una battuta fa sempre bene...»). Una battuta breve che rende esplicito un fatto ironico è benvenuta, e nessun passaggio la toglie perché il fatto «è già ironico da solo».
 
 ## Forma
 

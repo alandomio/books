@@ -2,7 +2,7 @@
 
 **Stato struttura:** RESEARCH_VALIDATED
 
-**Che cos'è questo piano.** Il capitolo è già scritto, dall'autore. Il piano ne descrive il disegno, perché chi lo rilegge lo giudichi secondo la sua intenzione; non propone modifiche. Sostituisce la struttura di un testo precedente. Le quattro correzioni decise dall'autore (`author_corrections_1.md`) non sono ancora nel capitolo: il disegno regge con e senza.
+**Che cos'è questo piano.** Il capitolo è già scritto: è il testo che l'autore ha adottato (REG-13). Il piano ne descrive il disegno, perché chi lo rilegge lo giudichi secondo la sua intenzione; non propone modifiche. Sostituisce la struttura di un testo precedente. Le quattro correzioni approvate dall'autore (REG-13, `author_corrections_1.md`) non sono ancora nel capitolo: il disegno regge con e senza.
 
 **Base di prova:** `evidence_chapter_1.yaml` e `dossier_chapter_1.md`.
 
@@ -85,7 +85,7 @@ Richiami minori: *junzi*, la «bomba» che torna nella cella d'esame; la riva de
 - **Che cosa cambia:** il rito trova un cliente. Nasce il patto: al sovrano l'obbedienza, ai letterati la pagina scomoda.
 - **Peso:** commedia del potere. **È il culmine della seconda vita.**
 - **Claim:** C30 (il rogo, come racconto), C56 (Shusun Tong, il sacrificio a Lu).
-- **Fuori:** l'imperatore Wu e l'Accademia. Una frase decisa dall'autore li farà entrare; poggia su C32 e C33.
+- **Fuori:** l'imperatore Wu e l'Accademia. Una frase, fra le correzioni di REG-13, li farà entrare; poggia su C32 e C33.
 
 ### 7. La cella
 - **Scena:** Chen perquisito, chiuso, davanti a una riga del maestro; poi Hong Xiuquan, la visione, la guerra; il 1905.
@@ -126,7 +126,7 @@ Analisi interna; nulla di questo entra nel testo.
 - **Che cosa non si può sapere:** se un altro canone avrebbe retto quanto il suo (C48).
 - **Ipotesi:** catalizzatore per la scuola, simbolo di raccolta per gli Stati; una biforcazione solo per il lessico morale.
 
-**Controfattuale:** OMETTERE — solo per ora. Tenerlo fuori era un'istruzione di lavorazione, non una scelta dell'autore, che il 23 dicembre 2026 ne ha chiesto conto. Due versioni di prova sono descritte in author_passages_1.md: decide lui.
+**Controfattuale:** OMETTERE — solo per ora. Era una proposta del coordinatore (REG-31), registrata per errore come scelta dell'autore, che invece vuole leggerne due versioni (REG-17, `author_passages_1.md`): decide lui.
 
 ## NUF — Che cosa il lettore porta via
 
@@ -170,7 +170,7 @@ utility(narrative) [QUALITATIVO]: Si sorride spesso, mai dei morti; l'ultima rig
 - gli allievi che scrivono i detti: tradizione antica, che i manoscritti non confermano (C11);
 - *junzi* «figlio di principe»: il registro preferisce «principe» o «detentore di potere» (C26). Il passaggio dal rango alla condotta resta giusto.
 
-**Successioni, non cause:** il cerimoniale e il sacrificio a Lu, che nessuna fonte collega (C56); la fine degli esami e la caduta dell'impero, punto su cui l'autore ha già deciso un ritocco.
+**Successioni, non cause:** il cerimoniale e il sacrificio a Lu, che nessuna fonte collega (C56); la fine degli esami e la caduta dell'impero, punto già ritoccato con le correzioni di REG-13.
 
 **Scene che il registro non contiene o copre solo in parte.** Non esserci non è un errore: i passi si aprono alla fonte. I rinvii sono indicazioni di ricerca, non riscontrati in questa fase.
 - Il padre e la saracinesca (*Zuozhuan*, Xiang 10); il monte Ni (*Shiji* 47).
@@ -180,4 +180,4 @@ utility(narrative) [QUALITATIVO]: Si sorride spesso, mai dei morti; l'ultima rig
 - Le misure della cella e i giorni di prova, che il dossier segna come bloccati.
 - Il bando dell'insegnamento di Zhu Xi; Hong Xiuquan e la sua guerra; Qufu nel 1966 e la statua di oggi; il nome latino dato dai gesuiti, che C20 sfiora soltanto.
 
-I punti che l'autore chiede di controllare sono in `author_corrections_1.md`.
+I punti da controllare indicati dal coordinatore sono in `author_corrections_1.md`.

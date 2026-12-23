@@ -18,7 +18,7 @@ Nessuno.
 - **Prova:** l'editto del 2 settembre 1905 ferma gli esami (C37). Che la loro fine sia stata *la* causa della caduta dell'impero non lo dice nessuna fonte del registro. Certezza alta.
 - **Che cosa crede il lettore:** tolti gli esami, l'impero cade per questo.
 - **Intervento minimo:** «Si era retto a lungo anche su una scala, e quando la tolsero molti smisero di guardare in su.»
-- **Costo:** quasi nullo; si perde l'assoluto di «nessuno». L'autore ha già deciso il ritocco (`author_corrections_1.md`).
+- **Costo:** quasi nullo; si perde l'assoluto di «nessuno». Il ritocco è già fra le correzioni approvate (REG-13, `author_corrections_1.md`).
 - **Esito:**
 
 ### A-02 · P44 · CAUSALITY · P1
@@ -27,7 +27,7 @@ Nessuno.
 - **Classe:** manuscript_error
 - **Prova:** il sacrificio di Liu Bang a Lu è del 196-195 a.C. Le cattedre dei Classici e gli allievi mantenuti dallo Stato arrivano sotto l'imperatore Wu, nel 136 e nel 124 a.C. Certezza alta sulle date; gli agenti della svolta sono discussi.
 - **Che cosa crede il lettore:** l'impero adotta Confucio il giorno del sacrificio.
-- **Intervento minimo:** la frase su Wu già decisa dall'autore. Per esempio, dopo «un maiale» o in testa a P44: «Ci vollero ancora due generazioni, e un imperatore di nome Wu, perché i suoi libri diventassero una carriera.» Poi «Da allora» funziona da sé.
+- **Intervento minimo:** la frase su Wu, già fra le correzioni approvate (REG-13). Per esempio, dopo «un maiale» o in testa a P44: «Ci vollero ancora due generazioni, e un imperatore di nome Wu, perché i suoi libri diventassero una carriera.» Poi «Da allora» funziona da sé.
 - **Costo:** una frase.
 - **Esito:**
 
@@ -77,7 +77,7 @@ Nessuno.
 - **Costo:** la variante indebolisce il paradosso dell'«ufficio di collocamento».
 - **Esito:**
 
-## Punti chiesti dall'autore
+## Punti da controllare indicati dal coordinatore
 
 1. **I trent'anni:** *Shiji* 47 fa crescere gli allievi intorno a quell'età. Data tradizionale, va bene.
 2. **Il maschio zoppo:** *Kongzi jiayu* 39 (nove figlie, `孟皮… 有跛足`, `於是乃求婚於顏氏`). Il motivo dei riti è la spiegazione corrente, coperta da «dicono».
@@ -95,7 +95,7 @@ Nessuno.
 14. **Qufu:** oltre duecento guardie rosse dell'Università Normale di Pechino, i libri nel ventre delle statue, il cartello, il rogo, «soltanto terra gialla» nella tomba: confermati. Vedi A-05.
 15. **L'ufficio di collocamento:** paradosso, non è un rilievo.
 
-La correzione di P47 («il suo insegnamento») è di lingua ed è già decisa; quella di P13 è una scelta dell'autore, non un fatto.
+La correzione di P47 («il suo insegnamento») è di lingua ed è già decisa; quella di P13 è una scelta di racconto approvata dall'autore (REG-13), non un fatto.
 
 ## Fonti aperte in questa esecuzione
 

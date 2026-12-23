@@ -43,10 +43,13 @@
 #   ./ralph.sh <chapter> adopt --author   The chapter is the author's own text: from here on it is locked
 #   ./ralph.sh <chapter> corrections   The corrections in author_corrections_N.md, on the author's own text: only the
 #                                      paragraphs it names may change; then the factual regression check
-#   ./ralph.sh <chapter> passages      Trial versions of one new passage for the author to choose from, as asked in
-#                                      author_passages_N.md: written and fact checked in .ralph/chapter_N/passages/;
+#   ./ralph.sh <chapter> passages      Trial versions of one passage for the author to choose from, as asked in
+#                                      author_passages_N.md: an analysis first, then the versions written from it,
+#                                      then a fact check of both, all in .ralph/chapter_N/passages/;
 #                                      the chapter is not touched. With --force, once more on the fact check's findings
 #   ./ralph.sh <chapter> author_ok     The author has read this very text (chapters 3, 4, 13, 14; on their word only)
+#   ./ralph.sh registro                Register of editorial decisions: no approval without the author's words, no decision
+#                                      given to the author without its id
 #   ./ralph.sh pilot_status            Pilot chapters, their hashes and whether others may start
 #
 # State: ralph_state.py (same folder) keeps .ralph/chapter_<id>/manifest.json with the exact
@@ -244,24 +247,24 @@ init_phase_model_defaults() {
   # The Adversarial Reviewer runs at a different effort from the Writer (medium): see below.
   PHASE_REASONING_LEVELS["adversarial"]="xhigh"
 
-  # Per-phase model assignment. Author's decision (9 December 2026): Anthropic models, with two
+  # Per-phase model assignment. Author's decision (REG-01, 9 December 2026): Anthropic models, with two
   # later exceptions on agy (Researcher and Adversarial Reviewer, below). Architect phases 1 and 2
   # and the Adversarial Reviewer ran on GPT 5.6 Sol via codex until 9 December.
   # Architect: structural/logical reasoning + strict constraint adherence.
   PHASE_MODEL_KEYS["architect"]="opus"
   PHASE_MODEL_KEYS["architect2"]="opus"
   # Adversarial Reviewer: attacks the Writer's inferences and attributions. Gemini 4 Neon via agy,
-  # author's decision (10 December 2026): the adversary gets a provider different from the Writer's,
+  # author's decision (REG-04, 10 December 2026): the adversary gets a provider different from the Writer's,
   # so its independence no longer rests only on a fresh session. No silent fallback if agy fails.
   PHASE_MODEL_KEYS["adversarial"]="gemini-4-neon"
-  # Quota deviation (author's decision, 11 December 2026, "ricerca con Claude"): the agy Gemini quota
+  # Quota deviation (author's decision, REG-06, "ricerca con Claude"): the agy Gemini quota
   # ran out account-wide until about 15 December, so the Researcher and the Adversarial Reviewer (and
   # the ratchet phases that use them) run on Claude Opus at high effort for the remaining chapters.
   # Codex stays the independent reader. Restore the two Gemini lines below when the deviation ends.
   PHASE_MODEL_KEYS["adversarial"]="opus"
   PHASE_REASONING_LEVELS["adversarial"]="high"
   PHASE_MODEL_KEYS["book_reviewer"]="opus"
-  # Researcher: Gemini 4 Hydrogen via agy, author's decision (9 December 2026, afternoon), the
+  # Researcher: Gemini 4 Hydrogen via agy, author's decision (REG-02, 9 December 2026), the
   # one exception to Anthropic-only: research gets a second provider. It still queries the book's
   # NotebookLM corpus first. (Gemini Flash 3.8, the old default, is no longer offered by agy.)
   # If agy fails, the run stops with agy's error: there is no silent fallback to another model.
@@ -277,10 +280,10 @@ init_phase_model_defaults() {
   # editing and scoring against Claude-authored drafts, at retry-loop cost.
   # Reviewer: deep deductive critique plus creative rewriting.
   PHASE_MODEL_KEYS["reviewer"]="opus"
-  # Independent reader: GPT 6.2 Sol via codex, high effort, author's decision (11 December 2026). It
+  # Independent reader: GPT 6.2 Sol via codex, high effort, author's decision (REG-05). It
   # runs outside the book with only the chapter and the reader profile, at most twice per text: the
   # review and the score after the last cut. If codex is out of quota Opus reads instead and the manifest
-  # says so (author's decision, 23 December 2026); any other failure stops the reader loop.
+  # says so (delegated, REG-25); any other failure stops the reader loop.
   PHASE_MODEL_KEYS["reader"]="gpt-6.2-sol"
   PHASE_REASONING_LEVELS["reader"]="high"
 }
@@ -384,8 +387,9 @@ case "${CHAPTER}" in
   review_all)  PHASE="review_all" ;;
   book_review) PHASE="book_review" ;;
   pilot_status) PHASE="pilot_status" ;;
+  registro)    PHASE="registro" ;;
   prefazione|[0-9]|[0-9][0-9]) ;;
-  *) echo "Unknown chapter id: ${CHAPTER} (expected 0-50, prefazione, review_all, book_review or pilot_status)"; exit 1 ;;
+  *) echo "Unknown chapter id: ${CHAPTER} (expected 0-50, prefazione, review_all, book_review, pilot_status or registro)"; exit 1 ;;
 esac
 
 shift
@@ -689,7 +693,7 @@ EDITORIAL_MODE=""   # "cut" while the subtraction pass runs last, on the reader'
 
 is_numeric_chapter() { [[ "$1" =~ ^[0-9]+$ ]]; }
 
-# Author's rule for all his books (12 December 2026): see STYLE_BIBLE.md § Ironia.
+# Author's rule for all his books (REG-08): see STYLE_BIBLE.md § Ironia.
 irony_rule() {
   cat <<'ENDIRONY'
 IRONY (STYLE_BIBLE.md, Ironia): judge each quip by function, place, originality and fit with the character. Keep it when
@@ -702,7 +706,7 @@ predict it, not the number of quips.
 ENDIRONY
 }
 
-# Author's direction, 23 December 2026 (STYLE_BIBLE.md, Contratto con il lettore; INSTRUCTION.md section 3).
+# Delegated, REG-21, on the author's go REG-14 (STYLE_BIBLE.md, Contratto con il lettore; INSTRUCTION.md section 3).
 # One wording for every prompt that writes, one for every prompt that judges.
 pact_rule() {
   cat <<'ENDPACT'
@@ -723,7 +727,7 @@ ENDPACT
   strict_rule
 }
 
-# Jesus, Muhammad, Haber, Hitler: the gate on facts and attribution is stricter (author, 23 December 2026).
+# Jesus, Muhammad, Haber, Hitler: the gate on facts and attribution is stricter (delegated, REG-23; REG-15 for 3 and 4).
 strict_rule() {
   [[ "$CHAPTER" =~ ^(3|4|13|14)$ ]] || return 0
   cat <<'ENDSTRICT'
@@ -807,8 +811,6 @@ show_status() {
   echo ""
   st status "$CHAPTER" || true
   echo ""
-  # The author is told what was decided on the counterfactual, and why (never left out silently).
-  file_exists "$VALIDATA" && { grep -m1 '^\*\*Controfattuale:\*\*' "$VALIDATA" || true; echo ""; }
   echo -e "${DIM}Manifest: ${PROJECT_DIR}/.ralph/chapter_${CHAPTER}/manifest.json — Logs: ${LOG_DIR}/${NC}"
   echo ""
 }
@@ -816,9 +818,17 @@ show_status() {
 # ─── GENERIC TRACKED PHASE ─────────────────────────────────────────────────
 # Fail closed: a phase that is not ready (pilot gate, missing or stale
 # upstream) never starts.
+require_register() {
+  $DRY_RUN && return 0
+  st register-check > /dev/null && return 0
+  err "REGISTRO_DECISIONI.md or a rule that cites it is not in order (see above): nothing runs until it is."
+  exit 1
+}
+
 require_ready() {
   local phase="$1"
   $DRY_RUN && return 0
+  require_register
   if ! st pilot-check "$CHAPTER"; then
     err "Chapter ${CHAPTER}: production is blocked until the author records the pilot review (PILOT_REVIEW.md)."
     exit 1
@@ -1061,11 +1071,12 @@ ${SAME_CHAPTER_LEDGER}
 - For each beat: the scene or the passage of time, who wants what, what changes, its emotional weight, which claims it
   rests on, what may be reconstructed, and what is left out. A true fact that moves nothing is left out. The shape is
   this chapter's own: do not copy another chapter's.
-- Counterfactual analysis, for yourself, in a section "## Il mondo senza di lui": what existed before; what is really
-  the person's own; who or what else could have played a similar part, and how differently; what would plausibly have come
-  anyway, and what would have changed in time, form, spread or legitimacy; what later people and institutions made;
-  what cannot be known. Say whether the person was, as a hypothesis, an accelerator, a catalyst, a fork or a rallying
-  symbol (more than one is possible; never simply indispensable or irrelevant). Use only alternatives the evidence
+- Counterfactual analysis, always, in a section "## Il mondo senza di lui", which is not a section of the chapter:
+$(counterfactual_rule)
+  Answer the two on lines of their own, **Sopravvivenza:** and **Nascita:**. Then: what existed before; what is really the
+  person's own, and how far the sources let us tell it from those around them; the strongest rival, and how different; what
+  would plausibly have come anyway, and what would have changed in time, form, spread or legitimacy; what later people and
+  institutions made; what cannot be known; the evidence against your own answer. Use only alternatives the evidence
   carries. Then decide, on one line of its own: **Controfattuale:** INTEGRARE, DOMANDA BREVE or OMETTERE, followed by a
   dash and the reason (and, unless omitted, the place where it serves the story without consuming the ending). If the
   hypothesis is barren, OMETTERE is the right answer; the reason is handed to the author with the chapter, so write it
@@ -1265,7 +1276,7 @@ ENDPROMPT
 }
 
 # ─── CONVERGENCE RATCHET (targeted revision after a BLOCKING review) ───────
-# Author's decision (10 December 2026): corrections must make the text converge. Paragraphs and
+# The author (REG-03) wants corrections to converge; the form is delegated (REG-20): they must make the text converge. Paragraphs and
 # claims without a blocking finding are locked; each iteration revises only the paragraphs of the
 # open findings, the Adversarial Reviewer re-reviews only those, and a revision is kept only if it
 # closes its findings without a new blocking problem. The open count must fall at every iteration:
@@ -1816,7 +1827,7 @@ run_reviewer_flow() {
 }
 
 run_verify_fix() {
-  # Author's decision, 12 December 2026: one automatic fix round on the Reviewer's proposals, through the
+  # Attributed to the author, REG-45: one automatic fix round on the Reviewer's proposals, through the
   # ratchet (claim check, Adversarial re-review), then the Editor and the final check again.
   warn "The Reviewer's final check failed on the locked text: one automatic fix round on its proposals."
   run_ratchet
@@ -1996,7 +2007,7 @@ run_review_all() {
 }
 
 # ─── EDITORIAL PASS (on an APPROVED chapter) ───────────────────────────────
-# Author's decision (11 December 2026): one editorial pass rewrites an approved chapter in the book's voice,
+# Attributed to the author, REG-43: one editorial pass rewrites an approved chapter in the book's voice,
 # guided by a reader's review (reader_review_N.md), and may move detail into footnotes. Accuracy is not
 # re-litigated: the Adversarial Reviewer checks the new text only for regressions against the approved text,
 # its closed findings and the ledger; regressions go through the ratchet. Then the usual gates approve it again.
@@ -2091,7 +2102,7 @@ ${FINDING_FORMAT} Do not modify ${CHAPTER_FILE}.
 ENDPROMPT
 }
 
-# The subtraction pass (Writer Stage 2) once more, last: author's decision, 23 December 2026. It is the style and final
+# The subtraction pass (Writer Stage 2) once more, last (delegated, REG-24). It is the style and final
 # edit: the reader's review and the findings that did not block are its input, and it has the last word on rhythm. After it
 # only the facts are checked, against the text it started from.
 last_cut_prompt() {
@@ -2254,23 +2265,76 @@ run_author_corrections() {
   run_editorial_check
 }
 
-# Trial versions of a new passage, for the author to choose from. The chapter and its state are not touched.
+# The counterfactual analysis (author's directives, REG-16, REG-17, REG-18): open at the start, two questions kept apart.
+counterfactual_rule() {
+  cat <<'ENDCF'
+The aim is to find out what this person contributed compared with the collective forces of the time, not to prove that
+they were irreplaceable, nor that they were not. No conclusion is given beforehand: accelerator, catalyst, one of many, a
+name that gathers the work of others, a real fork, undecidable are all good answers, and more than one may hold.
+Keep two questions apart, and never let the answer to one stand for the other:
+- SURVIVAL: did the thing go on without the person, once it existed? This is history: the documents answer it.
+- EMERGENCE: would the same thing have come if the person had never been born? This is a hypothesis: what existed
+  already, who else was trying or thinking the same, what was specifically theirs, what cannot be known.
+"The person stops halfway" is a third case: use it only if it says something the other two do not.
+ENDCF
+}
+
+passages_analysis_prompt() {
+  cat <<ENDPROMPT
+You are THE CHAPTER ARCHITECT for this book project. You do not write prose for the chapter: you write the counterfactual
+analysis the author will read, and from which a writer will then draft a passage. Your analysis decides what the passage
+may say, so it comes before it and owes it nothing.
+
+## Read These Files
+1. Read ${PASSAGES_BRIEF} — what the author asks, in their words, and what is already known about the sources
+2. Read ${EVIDENCE} and ${DOSSIER} — the evidence
+3. Read ${CHAPTER_FILE} — what the chapter already tells
+Do not read the section on the world without the person in the chapter plan, nor any file in a folder named bozza1: they
+are earlier answers.
+$(file_exists "${PASSAGES_DIR}/check.md" && echo "4. Read ${PASSAGES_DIR}/check.md — the fact check. Your analysis exists in ${PASSAGES_DIR}/analysis.md: repair only what it found there, with the smallest change; if it found nothing there, leave the file as it is.")
+
+## Two questions
+$(counterfactual_rule)
+
+## Method
+Answer, in this order: 1. what world existed before, with which needs and resources; 2. what is really specific to this
+person, and how far the sources let us tell them from those around them; 3. which ideas, techniques, institutions or
+alternatives were already there; 4. who could have played a similar part, and with what differences; 5. what would
+plausibly have come anyway; 6. what their absence could have changed in time, form, spread or legitimacy; 7. what was
+made mostly by pupils, partners, interpreters, institutions; 8. what cannot be known.
+Give the evidence against your own answer as well as for it. Say what is documented, what is a scholar's interpretation
+and what is your inference. Where a decisive point is not in the ledger, open a source yourself and name it, marked
+"fuori registro"; if you cannot open one, say so. Look for the strongest rival before you call anything specific.
+
+## Output: Write ${PASSAGES_DIR}/analysis.md
+In Italian, for the author to read: one page, 600-800 words, plain sentences, no jargon of the project. The claim ids go in
+brackets. Headings: Sopravvivenza; Nascita (the eight questions, one or two sentences each, numbered); Contro questa
+lettura; Che cosa se ne può dire (three or four sentences: the answer, how sure, and what stays open); Per il racconto
+(what a passage could use, and whether it is worth having one: "non vale la pena" is allowed).
+Write no other file.
+ENDPROMPT
+}
+
+# Trial versions of a passage, for the author to choose from. The chapter and its state are not touched.
 passages_write_prompt() {
   cat <<ENDPROMPT
-You are THE WRITER for this book project. The author wants to choose between versions of one new passage for a chapter
-that is finished. You write only those passages. The chapter does not change.
+You are THE WRITER for this book project. The author wants to read one or more versions of a passage for a chapter that is
+finished. You write only those. The chapter does not change.
 
 ## Read These Files
 1. Read ${PASSAGES_BRIEF} — what the author asks: the versions, their places, the limits
 2. Read ${CHAPTER_FILE} — the whole chapter, for its voice, its motifs and its ending; ${PARAGRAPHS} numbers its paragraphs
 3. Read ${STYLE_BIBLE} — the voice and the contract with the reader
-4. Read ${EVIDENCE} and ${DOSSIER} — the facts; and the section on the world without the person in ${VALIDATA}
-$(file_exists "${PASSAGES_DIR}/check.md" && echo "5. Read ${PASSAGES_DIR}/check.md — the fact check of your earlier versions, in the same folder. Repair what it found with the smallest change and leave every other word of them as it is.")
+4. Read ${PASSAGES_DIR}/analysis.md — the analysis. The passage goes where it leads and is no surer than it is; it may
+   end on an open question. It is not a summary of it: one thought, told as this chapter tells things
+5. Read ${EVIDENCE} and ${DOSSIER} — the facts
+$([[ -d "${PASSAGES_DIR}/bozza1" ]] && echo "6. Read ${PASSAGES_DIR}/bozza1 — earlier drafts, written towards a conclusion fixed beforehand. Keep an image or a line only if it survives the analysis; owe them nothing else.")
+$(file_exists "${PASSAGES_DIR}/check.md" && echo "7. Read ${PASSAGES_DIR}/check.md — the fact check of your earlier versions, in the same folder. Repair what it found with the smallest change and leave every other word of them as it is.")
 
 $(voice_rules)
 
 ## Output: one file per version, ${PASSAGES_DIR}/<version>.md (A.md, B.md)
-Line 1: AFTER: Pnn (the paragraph the passage follows). Line 2: SEAM: none, or the one joining phrase that would change
+Line 1: AFTER: Pnn (the paragraph the passage follows) or REPLACES: Pnn (the paragraph whose place it takes). Line 2: SEAM: none, or the one joining phrase that would change
 outside the passage, as Pnn: old words -> new words. Then a blank line, then the passage as it would stand in the
 chapter, and nothing else.
 Also write ${PASSAGES_DIR}/facts.md: for each version, every factual statement it makes with the claim id that carries it;
@@ -2282,10 +2346,11 @@ ENDPROMPT
 passages_check_prompt() {
   cat <<ENDPROMPT
 You are THE ADVERSARIAL REVIEWER for this book project: the historical fact checker. You do not judge or edit prose.
-You check trial versions of one new passage; the author will choose one. The chapter itself is already checked.
+You check a counterfactual analysis and the versions of a passage written from it. The chapter itself is already checked.
 
 ## Read These Files
-1. Read every version in ${PASSAGES_DIR} (A.md, B.md), and facts.md there: the writer's own list of supports
+1. Read in ${PASSAGES_DIR}: analysis.md; every version (A.md, B.md, as many as there are); facts.md, the writer's own
+   list of supports. Leave the folder bozza1 alone: earlier drafts
 2. Read ${PASSAGES_BRIEF} — what the author asked; ${CHAPTER_FILE} — the chapter each passage enters
 3. Read ${EVIDENCE} and ${DOSSIER}
 
@@ -2293,11 +2358,14 @@ $(blocking_rule)
 
 Check each version on its own: its facts, its chronology, how it represents other schools or people, what it credits to
 the person and what to later interpreters, whether an outcome that never happened is told as certain, and whether it
-contradicts the chapter. For what the writer lists as outside the ledger, open a source yourself and name it.
+contradicts the chapter. A passage that claims more than the analysis allows is a finding. In the analysis, look above
+all for a rival, a predecessor or a source it missed that would change its answer, and for the two questions mixed up:
+$(counterfactual_rule)
+For what the writer lists as outside the ledger, open a source yourself and name it.
 
 ## Output: Write ${PASSAGES_DIR}/check.md
-First line: BLOCKING: followed by the number of P0 findings over all versions, as a digit. Then one section per version
-with its findings, and the sources you opened. ${FINDING_FORMAT}
+First line: BLOCKING: followed by the number of P0 findings over all files, as a digit. Then one section for the analysis
+and one per version, with the findings, and the sources you opened. ${FINDING_FORMAT}
 No finding is a good result. Write no other file.
 ENDPROMPT
 }
@@ -2310,12 +2378,16 @@ run_passages() {
     ok "The versions are written and checked in ${PASSAGES_DIR#"$PROJECT_DIR"/} (--force for a round on the findings)."
     return 0
   fi
+  require_register
   $DRY_RUN || mkdir -p "$PASSAGES_DIR"
   local before; before=$(sha256sum "$CHAPTER_FILE")
   CURRENT_CHAPTER="$CHAPTER"; CURRENT_RESULT=""; CURRENT_INPUT_SHA=""
   local step model prompt rc log_file
-  for step in passages_write passages_check; do
-    if [[ "$step" == "passages_write" ]]; then model="writer1"; prompt="$(passages_write_prompt)"
+  for step in passages_analysis passages_write passages_check; do
+    if [[ "$step" == "passages_analysis" ]]; then model="architect"; prompt="$(passages_analysis_prompt)"
+    elif [[ "$step" == "passages_write" ]]; then
+      file_exists "${PASSAGES_DIR}/analysis.md" || $DRY_RUN || { err "No analysis was written: no version without it."; exit 1; }
+      model="writer1"; prompt="$(passages_write_prompt)"
     else model="adversarial"; prompt="$(passages_check_prompt)"; $DRY_RUN || rm -f "${PASSAGES_DIR}/check.md"; fi
     log_file=$(log_run "$step"); CURRENT_PHASE="$step"; rc=0
     log "Running ${step}... (log: ${log_file##*/})"
@@ -2423,7 +2495,7 @@ run_reader_phase() {
   resolve_phase_runtime reader
   read_as_reader "$tmp" "$log_file" "$phase" || rc=$?
   if [[ $rc -ne 0 && "$RESOLVED_AGENT" == "codex" ]] && grep -qiE '^ERROR.*(usage limit|rate limit|quota)' "$log_file"; then
-    # Author's decision, 23 December 2026: do not wait for Codex's quota, read with Opus and say so.
+    # Delegated, REG-25: do not wait for Codex's quota, read with Opus and say so.
     local codex_key="${PHASE_MODEL_KEYS[reader]}"
     PHASE_MODEL_KEYS["reader"]="opus"
     resolve_phase_runtime reader
@@ -2607,6 +2679,7 @@ case "$PHASE" in
   adopt)       if $AUTHOR_TEXT; then st adopt "$CHAPTER" --author; else st adopt "$CHAPTER"; fi && show_status ;;
   author_ok)   st author-ok "$CHAPTER" ;;
   pilot_status) st pilot-status ;;
+  registro)    st register-check ;;
   *)
     err "Unknown phase: ${PHASE}"
     echo "Valid phases: all | architect | researcher | architect2 | writer | writer1 | writer2 | adversarial | ratchet | editorial | editor | reviewer | book_light | passages | lint | status | adopt"

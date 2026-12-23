@@ -6,7 +6,7 @@
 
 ## Versioni lette
 
-Le impronte si ottengono con `./ralph.sh pilot_status` quando i tre capitoli sono APPROVED. Se un capitolo pilota cambia dopo la revisione, l'autore lo rilegge e aggiorna la sua riga.
+Le impronte si ottengono con `./ralph.sh pilot_status` quando i tre capitoli sono APPROVED. Se un capitolo pilota cambia dopo la revisione, l'autore lo rilegge e aggiorna la sua riga. In questo file `APPROVED` è il nome interno del programma: vuol dire che un capitolo ha superato i controlli, non che l'autore lo ha approvato (REG-19).
 
 - chapter_1.md: 5615de7dcedb7b7092aa11c4c2f75e978c143ac0dc120264874489601572a887
 - chapter_6.md: d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056
@@ -63,4 +63,4 @@ Le impronte si ottengono con `./ralph.sh pilot_status` quando i tre capitoli son
 
 **Esito:** AUTORIZZATO
 **Data:** 11/12/2026
-**Note dell'autore:** Autorizzazione data dall'autore l'11/12/2026 alle 05:44, con queste parole: «ti ho detto di usare codex come revisore e andare avanti con i capitoli». Registrata dall'agente su istruzione esplicita dell'autore, dopo che i capitoli 1 e 6 hanno chiuso il passaggio editoriale e i tre capitoli pilota il giro del lettore indipendente (Codex), tutti e tre APPROVED. Le impronte in «Versioni lette» sono quelle delle versioni finali. Valutazione del lettore indipendente: capitolo 1 da 7 a 7,5/10; capitolo 6 7,5/10; capitolo 13 da 7,5 a 8/10.
+**Note dell'autore:** Autorizzazione data dall'autore l'11/12/2026 alle 05:44, con queste parole: «ti ho detto di usare codex come revisore e andare avanti con i capitoli». Registrata dall'agente su indicazione del coordinatore (REG-05: queste parole autorizzano ad andare avanti, non dicono che l'autore abbia letto i tre testi), dopo che i capitoli 1 e 6 hanno chiuso il passaggio editoriale e i tre capitoli pilota il giro del lettore indipendente (Codex), tutti e tre APPROVED. Le impronte in «Versioni lette» sono quelle delle versioni finali. Valutazione del lettore indipendente: capitolo 1 da 7 a 7,5/10; capitolo 6 7,5/10; capitolo 13 da 7,5 a 8/10.

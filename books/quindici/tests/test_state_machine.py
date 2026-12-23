@@ -20,7 +20,8 @@ from pathlib import Path
 BOOK_SRC = Path(__file__).resolve().parent.parent
 MOCK = Path(__file__).resolve().parent / "mock_agent.py"
 COPY = ["ralph.sh", "ralph_state.py", "publish.sh", "PRD.md", "INSTRUCTION.md", "STYLE_BIBLE.md",
-        "BOOK_ARCHITECTURE.md", "NARRATIVE_LEDGER.md", "PUBLISH_CONFIG.md", "PILOT_REVIEW.md"]
+        "BOOK_ARCHITECTURE.md", "NARRATIVE_LEDGER.md", "PUBLISH_CONFIG.md", "PILOT_REVIEW.md",
+        "REGISTRO_DECISIONI.md"]
 STRUTTURE = ["prefazione", "1", "2", "6", "13"]
 ANSI = re.compile(r"\x1b\[[0-9;]*m")
 
@@ -136,6 +137,9 @@ class Pipeline(unittest.TestCase):
         self.file("author_passages_1.md").write_text("# Due versioni\n")
         manifest = self.file(".ralph/chapter_1/manifest.json").read_text()
         folder = self.file(".ralph/chapter_1/passages")
+        self.set_scenario({"passages_analysis": {"silent": True}})
+        self.assertIn("no version without it", self.ralph("1", "passages").out)
+        self.assertEqual(self.calls("passages_write"), [], "the analysis comes before the prose")
         self.set_scenario({"passages_check": [{"check": ""}, {"check": "BLOCKING: 1\n"}, {"check": "BLOCKING: 0\n"}]})
         self.assertIn("gave no verdict", self.ralph("1", "passages").out)
         p = self.ralph("1", "passages", "--force")
@@ -151,6 +155,59 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(self.file(".ralph/chapter_1/manifest.json").read_text(), manifest)
         self.set_scenario({"passages_write": {"touch_chapter": True}})
         self.assertIn("changed chapter_1.md", self.ralph("1", "passages", "--force").out)
+
+    # ── register of editorial decisions (REG-19) ──────────────────────────────
+    def test_no_approval_without_the_authors_words(self):
+        reg = self.file("REGISTRO_DECISIONI.md")
+        good = reg.read_text()
+        self.assertEqual(self.ralph("registro").returncode, 0, self.ralph("registro").out)
+        row = "| REG-99 | {} | Libro | Prova. | Autore | {} | {} | no |\n"
+        said = "«sì». Domanda: va bene?"
+        for date, status, basis, why in (
+                ("23/12/2026", "APPROVATA DALL'AUTORE", "Lo ha detto. Domanda: va bene?", "without their words"),
+                ("dicembre", "APPROVATA DALL'AUTORE", "«certo che sì». Domanda: va bene?", "no date"),
+                ("23/12/2026", "APPROVATA DALL'AUTORE", "«certo che sì».", "without the question"),
+                ("23/12/2026", "DELEGATA", "Sembrava giusto.", "without the mandate"),
+                ("23/12/2026", "APPROVATA", said, "unknown status")):
+            reg.write_text(good + row.format(date, status, basis))
+            p = self.ralph("registro")
+            self.assertNotEqual(p.returncode, 0)
+            self.assertIn("REG-99", p.out)
+            self.assertIn(why, p.out)
+        self.assertNotEqual(self.ralph("1", "researcher").returncode, 0, "nothing runs on a register out of order")
+        self.assertEqual(self.calls("researcher"), [])
+        reg.write_text(good)
+        rules = self.file("STYLE_BIBLE.md")
+        text = rules.read_text()
+        rules.write_text(text + "\nNiente rime, per decisione dell'autore.\n")
+        self.assertIn("no register id", self.ralph("registro").out)
+        rules.write_text(text + "\nNiente rime, per decisione dell'autore (REG-98).\n")
+        self.assertIn("no register id", self.ralph("registro").out, "an id the register does not have is no id")
+        rules.write_text(text + "\nNiente rime, per decisione dell'autore (REG-08). Il resto è a scelta dell'autore.\n")
+        self.assertEqual(self.ralph("registro").returncode, 0)
+
+    def test_a_phase_may_not_invent_a_decision_of_the_author(self):
+        plan = self.file("chapter_1_struttura.md").read_text().replace(
+            "**Stato struttura:** SCAFFOLDED", "**Stato struttura:** RESEARCH_VALIDATED") + "\nC01.\n"
+        lines = "**Sopravvivenza:** sì.\n**Nascita:** forse.\n\n**Controfattuale:** OMETTERE — {}\n"
+        self.assertEqual(self.ralph("1", "researcher").returncode, 0)
+        self.set_scenario({"architect2": [
+            {"files": {"validata": plan + lines.format("l'autore lo lascia fuori.")}},
+            {"files": {"validata": plan + "**Controfattuale:** OMETTERE — ipotesi sterile.\n"}},
+            {"files": {"validata": plan + lines.format("ipotesi sterile.")}}]})
+        p = self.ralph("1", "architect2")
+        self.assertIn("gives the author a decision without its id", p.out)
+        p = self.ralph("1", "architect2")
+        self.assertIn("missing: Sopravvivenza, Nascita", p.out)
+        p = self.ralph("1", "architect2")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertIn("ipotesi sterile", self.ralph("1", "status").out, "the reason is shown for the delivery")
+
+    def test_a_delivery_note_opens_with_the_deviations(self):
+        note = self.file("consegna.md")
+        for text, ok in (("# Consegna\n\n## Testo\n", False), ("# Consegna\n\n## Deviazioni\n\nNessuna deviazione.\n", True)):
+            note.write_text(text)
+            self.assertEqual(rs.Book(self.dir).register_check([str(note)]) == [], ok)
 
     def test_the_authors_text_goes_to_the_author_when_a_repetition_is_found(self):
         self.author_text()
@@ -255,7 +312,7 @@ class Pipeline(unittest.TestCase):
 
     # ── P0.2 Editor verdict ────────────────────────────────────────────────
     def test_editor_has_no_minimum_score(self):
-        # Author's direction, 23 December 2026: acceptance criteria, not a minimum score.
+        # REG-21: acceptance criteria, not a minimum score.
         self.set_scenario({"editor": {"nuf_scores": [0.5]}})
         self.approve()
 
@@ -362,7 +419,7 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(self.state("1"), "FACT_CHECKED")
 
     def test_reviewer_blocks_only_for_facts(self):
-        # Author's decision, 23 December 2026: a low reading score is recorded, it does not stop the text.
+        # REG-21: a low reading score is recorded, it does not stop the text.
         low = {"arco": "non_soddisfatto", "ironia": "in_parte", "fatti": "in_parte"}
         self.set_scenario({"reviewer": {"result": {"verdict": "PASS", "criteria": low}}})
         self.approve()
@@ -470,7 +527,8 @@ class Pipeline(unittest.TestCase):
     def test_the_plan_must_decide_on_the_counterfactual(self):
         plan = self.file("chapter_1_struttura.md").read_text().replace("SCAFFOLDED", "RESEARCH_VALIDATED") + "\nC01\n"
         self.set_scenario({"architect2": [{"files": {"validata": plan}},
-                                          {"files": {"validata": plan + "\n**Controfattuale:** DOMANDA BREVE — prima della tomba.\n"}}]})
+                                          {"files": {"validata": plan + "\n**Sopravvivenza:** sì.\n**Nascita:** forse.\n\n"
+                                                                 "**Controfattuale:** DOMANDA BREVE — prima della tomba.\n"}}]})
         p = self.ralph("1")
         self.assertEqual(p.returncode, 1, p.out)
         self.assertIn("INTEGRARE | DOMANDA BREVE | OMETTERE", p.out)
@@ -643,7 +701,7 @@ class Pipeline(unittest.TestCase):
         self.assertIn("Proposte per l'autore", self.file("review_chapter_1_verifica.md").read_text())
         self.assertEqual(self.calls("book_light"), [])
 
-    # ── editorial pass on an approved chapter (author's decision, 11 December 2026) ──
+    # ── editorial pass on an approved chapter (REG-43) ──
     READER_REVIEW = "# Revisione del lettore\n\n1. Troppi dati prima della posta in gioco: spostarli in nota.\n"
 
     def editorial_ready(self, **over):
@@ -765,14 +823,14 @@ class Pipeline(unittest.TestCase):
         self.assertNotEqual(p.returncode, 0)
         self.assertIn("adds phrases about the research process", p.out)
 
-    # ── reader loop (author's decision, 11 December 2026) ─────────────────────────
+    # ── reader loop (REG-05) ─────────────────────────
     def reader_manifest(self):
         return self.manifest()["phases"]
 
     READER = {"gravity": ["alta", "media", "bassa"], "overall": 6}
 
     def test_the_last_cut_answers_the_reader_and_only_facts_are_checked_after_it(self):
-        # Author's decision, 23 December 2026: the subtraction pass has the last word on rhythm.
+        # REG-24: the subtraction pass has the last word on rhythm.
         self.set_scenario({"writer1": {"files": {"draft": self.DRAFT}}, "reader": self.READER})
         p = self.approve()
         ph, m = self.reader_manifest(), self.manifest()
@@ -918,7 +976,7 @@ class Pipeline(unittest.TestCase):
         self.assertIn("the author decides", p.out)
         self.assertNotEqual(self.state("1"), "APPROVED")
 
-    # ── automatic fix round after the final check (author's decision, 12 December 2026) ──
+    # ── automatic fix round after the final check (REG-45) ──
     def test_a_failed_final_check_takes_one_automatic_fix_round(self):
         # The final check found a factual error on a locked text.
         self.blocking_review(reviewer_verify=[{"result": {"verdict": "REWRITE", "criteria": BAD_FACTS}}, {}])

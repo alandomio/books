@@ -1,14 +1,8 @@
-AFTER: P47
+AFTER: P49
 SEAM: none
 
-La riga di quest'anno dice, più o meno: chi non sa raddrizzare sé stesso, come farà a raddrizzare gli altri? È un buon tema per uno a cui hanno appena guardato sotto le suole.
+Proviamo a togliere dalla cella il vecchio maestro e a lasciarci Chen. È meno difficile di quanto sembri. Uno Stato grande ha bisogno di registri, di tasse e di gente che sappia tenerli, e in qualche modo deve sceglierla. Una delle prime leggi degli Han, a quanto si tramanda, chiedeva già ai futuri scribi di recitare novemila caratteri, quando i letterati aspettavano ancora le loro cattedre. Chen potrebbe dunque essere seduto lì lo stesso, con il campo venduto e le suole già controllate.
 
-La prima notte Chen non dorme. Sta sdraiato sulle due assi e gli viene un pensiero che nel compito non può mettere. Se quel vecchio non fosse mai nato, io adesso dove sarei?
+Cambierebbe la riga. Forse parlerebbe di granai, o di pene, o sarebbe di un altro maestro. Chen la saprebbe comunque a memoria, la svilupperebbe nella forma prescritta e la mattina dopo avrebbe lo stesso mal di schiena.
 
-Forse qui. Gli Stati avevano bisogno di gente che tenesse i registri e riscuotesse le tasse, e se la procurarono senza aspettare il maestro. Qualcuno avrebbe dovuto istruirla, su qualche libro, e trovare un modo per sceglierla. Magari la riga sarebbe stata di Mozi, che chiedeva di amare i figli degli altri come i propri. O dei legisti, che piacevano al primo imperatore e si fidavano soltanto di leggi, premi e castighi; in quel caso, pensa Chen, il tema sarebbe stato più corto.
-
-La cella, del resto, il maestro non l'ha mai vista. Non ha composto il libro che Chen sa a memoria, non ha chiesto i templi che portano il suo nome, non ha scelto Zhu Xi, non ha mai esaminato nessuno per conto di un principe. Ci hanno pensato altri, un secolo dopo l'altro.
-
-Suo, per quel che se ne sa, è il pensiero dentro la riga: che chi governa gli altri debba cominciare da sé, e che sia la parte difficile. Ai legisti bastava che la gente obbedisse. Senza di lui, forse, nessuno lo avrebbe dato da svolgere a chi aspira a un posto.
-
-Chen avrebbe qualcosa da dire, in proposito. Quando fa chiaro rimette l'asse al posto del tavolo, intinge il pennello e comincia dalla forma prescritta.
+Se nella cella ci sarebbe anche la bomba, invece, non lo sappiamo. I sacchi di un granaio si contano benissimo restando quello che si è. Che a forza di studiare si debba diventare uomini migliori, nessuno era obbligato a metterlo nel programma. Qualche pezzo di quell'idea, pare, girava già prima di Confucio, e forse un altro, a Lu o altrove, li avrebbe messi insieme. Forse no. Allora Chen avrebbe studiato altrettanto, e il giorno dei risultati sarebbe stato bocciato soltanto all'esame.

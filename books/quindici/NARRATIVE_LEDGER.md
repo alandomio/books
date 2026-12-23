@@ -425,7 +425,7 @@ Copiare questo blocco per ogni capitolo approvato.
   - **Il lettore indipendente** non ha ancora letto questo testo.
 - **Storia delle revisioni:**
   - 2026-12-09 / 2026-12-11, versione a ritroso (circa 6.500 parole, 41 note), approvata e poi abbandonata;
-  - 2026-12-23, testo nuovo dell'autore (`adopt`); Architect fase 2 ne descrive il disegno, senza controfattuale per scelta dell'autore; Adversarial Reviewer PASS;
+  - 2026-12-23, testo nuovo dell'autore (`adopt`); Architect fase 2 ne descrive il disegno, senza controfattuale, per una proposta del coordinatore (REG-31) registrata per errore come scelta dell'autore; Adversarial Reviewer PASS;
   - 2026-12-23, correzioni dell'autore: quattro paragrafi (le lance, l'imperatore Wu, il bando di Zhu Xi, la scala), poi le note 3 e 9. Controllo editoriale PASS;
   - 2026-12-23, Editor PASS; Reviewer in sola verifica PASS, 10 criteri su 11 soddisfatti e «fatti» in parte;
   - 2026-12-23, Book-level Reviewer, passaggio leggero: PASS. Le somiglianze con i capitoli 2, 3, 6 e 13 si correggono in quei capitoli.

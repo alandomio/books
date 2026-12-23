@@ -1,81 +1,114 @@
 BLOCKING: 0
 
-# Controllo dei fatti: due versioni del controfattuale, capitolo 1
+# Verifica storica dei passaggi, capitolo 1 (seconda stesura)
 
-Nessun P0. Un P1 (versione B), tre P2. Nessuna delle due versioni contraddice il capitolo. Le proposte valgono solo per la versione che l'autore sceglierà.
+Gli id cominciano con R2 per non confondersi con quelli della verifica precedente, ora in `bozza1/check.md`.
+Nessun P0. Un P1, nella versione B. Il resto è P2.
 
-## Versione A. Se il bambino non fosse nato (dopo P51)
+## Analisi
 
-### A-01
-- **Dove:** terzo capoverso, «prima o poi a qualcuno sarebbe venuto in mente un esame».
-- **Tipo:** COUNTERFACTUAL. **Gravità:** P2.
-- **Prova e sicurezza:** il «forse» all'inizio del capoverso regge l'unificazione. L'esame, un esito mai avvenuto in quel mondo, arriva invece come certo. L'esame vero nasce sotto i Sui, circa mille anni dopo (C35), e niente dimostra che fosse inevitabile. Sicurezza alta sul fatto, media sull'effetto: il condizionale e il titolo dicono già che è un'ipotesi.
-- **Che cosa crede il lettore:** che l'esame sarebbe nato comunque.
-- **Modifica minima:** «prima o poi a qualcuno **poteva venire** in mente un esame».
-- **Costo:** quasi nullo; la battuta sui parenti resta com'è.
-- **Esito:** aperto.
+Le due domande restano separate: la sopravvivenza poggia su documenti, la nascita su ipotesi, e la conclusione dà a ciascuna la sua certezza. L'esito («probabilmente un catalizzatore», certezza modesta) è sostenuto e non è deciso in partenza. I precedenti citati ci sono tutti, e l'obiezione che possano essere echi di Confucio è già scritta.
 
-### A-02
-- **Dove:** terzo capoverso, «senza aspettare la sua scuola».
-- **Tipo:** CAUSALITY. **Gravità:** P2.
-- **Prova e sicurezza:** il senso generale regge: le riforme riguardano tutti gli Stati combattenti (C34) e nessuna fonte del registro le fa dipendere dalla scuola (C10). Però alcuni allievi in quelle amministrazioni lavorarono: Ran You riscuoteva per la casa Ji (Dialoghi 11, 求也爲之聚斂), e lo Shiji 121 parla di discepoli precettori e ministri (C10). «Lui» è più esatto di «la sua scuola», ed è anche la parola usata dall'autore nella richiesta. Sicurezza alta sulle fonti.
-- **Che cosa crede il lettore:** che la scuola sia rimasta del tutto fuori dalla nascita dei funzionari.
-- **Modifica minima:** «senza aspettare **lui**».
-- **Costo:** nullo.
-- **Esito:** aperto.
+### R2-AN1. Un rivale che manca: Shaozheng Mao, a Lu
+- **Dove:** Nascita, 4, «Il rivale più forte è Deng Xi»; e 8, «se a Lu un altro avrebbe raccolto gli stessi allievi».
+- **Tipo e gravità:** COUNTERFACTUAL, P2.
+- **Prova:** *Lunheng*, cap. 50: «Shaozheng Mao era a Lu, alla pari con Confucio. La scuola di Confucio tre volte si riempì e tre volte si vuotò; solo Yan Yuan non se ne andò» (少正卯在魯，與孔子并。孔子之門，三盈三虛，唯顏淵不去). *Xunzi* 28 lo dice «uomo famoso di Lu», capace di radunare seguaci, e racconta che Confucio lo fece uccidere. Che i testi lo dicano è certo. Che sia successo no: il *Lunheng* è del I secolo d.C. e l'esecuzione è molto discussa.
+- **Effetto sul lettore:** crede che l'unico altro maestro noto stesse a Zheng. La tradizione ne ricorda uno nella stessa città, con gli stessi allievi.
+- **Cambia la risposta?** No. Rende meno astratto il punto 8, che resta aperto.
+- **Modifica minima:** in 8, dopo «gli stessi allievi», aggiungere «(una tradizione tarda dice che Shaozheng Mao, a Lu, gliene portò via quasi tutti: *Lunheng* 50)». Costo: una riga nell'analisi. Le due versioni non ne hanno bisogno.
+- **Esito:**
 
-### Controllato e in ordine
-- «Per molto tempo furono in vista quanto i confuciani»: regge. Oltre a Han Feizi 50 (III secolo a.C.: 世之顯學，儒、墨也) c'è Mencio 3B, un secolo prima circa: le parole di Yang Zhu e di Mo Di «riempiono il mondo» (楊朱、墨翟之言盈天下). L'estensione segnalata in facts.md ha quindi un appoggio; da aggiungere al registro.
-- Il figlio del vicino: l'esempio non è solo del narratore. Mencio 3A, discutendo con il moista Yi Zhi, parla proprio dell'affetto per il figlio del fratello e per il neonato del vicino (鄰之赤子). La dottrina è in Mozi 14, 15 e 16.
-- I legisti con leggi, premi e castighi: Han Feizi 7 (le due maniglie, castighi e premi), 49 (以法爲教) e 50 (不務德而務法).
-- I parenti non necessariamente intelligenti: anche Mozi 8 chiede di promuovere i capaci, contadini e artigiani compresi, senza passare da Confucio.
-- «Poteva arrivarci qualcun altro»: è giusto, e più di quanto dica facts.md. Mozi 48 risponde a Gaozi: non sai governare te stesso, come potrai governare lo Stato? (子不能治子之身，惡能治國政).
-- L'idea attribuita a Confucio: Dialoghi 12 (子帥以正，孰敢不正), 13 (due passi) e 14 (脩己以安人). La parafrasi è fedele.
-- Il monte Ni: Shiji 47 (禱於尼丘得孔子). La preghiera è attribuita ai genitori; la ragazza che sale è già in P05.
-- L'esame «di mille anni dopo»: dal 479 a.C. al 587 o 605 d.C. (C02, C35).
-- Libro, templi, programma: C11, C17, C51, C36, C55; coerente con P36 e P47.
+### R2-AN2. Novemila caratteri, o cinquemila
+- **Dove:** Nascita, 5, «la prima legge Han chiedeva all'aspirante scriba di recitare novemila caratteri».
+- **Tipo e gravità:** FACT, P2.
+- **Prova:** *Hanshu* 30 dice davvero novemila (能諷書九千字以上) e attribuisce la legge a Xiao He. La legge ritrovata nella tomba 247 di Zhangjiashan, vicina ai fatti, dice però cinquemila (能風（諷）書五千字以上，乃得為史, listelli 475-476). L'analisi cita Zhangjiashan per l'ereditarietà del mestiere e non si accorge che corregge anche la cifra. Certezza alta sui due testi. Perché differiscano non è stabilito.
+- **Effetto sul lettore:** prende per testo di legge la cifra della fonte più tarda.
+- **Modifica minima:** «novemila caratteri (*Hanshu* 30; cinquemila nella legge ritrovata a Zhangjiashan)». Costo: nessuno.
+- **Esito:**
 
-## Versione B. La notte di Chen (dopo P47)
+### R2-AN3. Il ritratto ostile di Deng Xi dato come fatto
+- **Dove:** Nascita, 4, «Insegnava a vincere, non a governarsi».
+- **Tipo e gravità:** FACT, P2.
+- **Prova:** l'accusa viene dal solo *Lüshi chunqiu* 18, che approva la sua uccisione. *Zuozhuan*, Ding 9, dice che il governo usò il suo codice e biasima chi lo uccise. Fraser (Stanford Encyclopedia, supplemento a «School of Names») ne ricava che forse era un riformatore delle leggi in buona fede. Certezza alta sulle fonti. Che cosa insegnasse davvero non si sa.
+- **Effetto sul lettore:** il confronto con Confucio sembra poggiare su un fatto. L'analisi lo dice «racconto ostile» solo in fondo.
+- **Modifica minima:** «Secondo i nemici, insegnava a vincere, non a governarsi». Costo: tre parole.
+- **Esito:**
 
-### B-01
-- **Dove:** quinto capoverso, «Senza di lui, forse, nessuno lo avrebbe dato da svolgere».
-- **Tipo:** COUNTERFACTUAL. **Gravità:** P1.
-- **Prova e sicurezza:** la stessa idea è attestata in una scuola rivale, quella che il passaggio ha appena nominato. Mozi 48: «Governare è che la bocca lo dica e la persona lo metta in pratica […] Non sai governare te stesso, come potrai governare lo Stato?» (政者，口言之，身必行之 […] 子不能治子之身，惡能治國政). È quasi la riga del tema. Il testo immagina poche righe prima un esame su Mozi, e lì quel tema poteva uscire. Sicurezza alta sul testo. Mozi viene dopo Confucio, quindi la priorità di «Suo, per quel che se ne sa» non è smentita. Il «forse» evita il P0.
-- **Che cosa crede il lettore:** che nessun'altra scuola del tempo chiedesse al governante di cominciare da sé.
-- **Modifica minima:** «Senza di lui, **chissà se qualcuno** lo avrebbe dato da svolgere a chi aspira a un posto.» Un dubbio al posto di un altro, nessuna cautela in più.
-- **Costo:** la frase perde un po' della secchezza di «nessuno»; guadagna il tono di chi pensa di notte.
-- **Esito:** aperto.
+### R2-AN4. Non tutti gli allievi diventarono precettori e ministri
+- **Dove:** Sopravvivenza, «gli allievi andarono presso i signori come precettori e ministri».
+- **Tipo e gravità:** FACT, P2.
+- **Prova:** *Shiji* 121: i più importanti furono precettori e ministri, i minori amici e maestri di funzionari, alcuni si ritirarono e non si videro più (大者為師傅卿相，小者友教士大夫，或隱而不見). Certezza alta.
+- **Effetto sul lettore:** la sopravvivenza pare più forte e uniforme di come la racconta la fonte.
+- **Modifica minima:** «i più importanti fra gli allievi andarono». Costo: nessuno.
+- **Esito:**
 
-### B-02
-- **Dove:** terzo capoverso, «si fidavano soltanto di leggi, premi e castighi».
-- **Tipo:** FACT. **Gravità:** P2.
-- **Prova e sicurezza:** la triade è giusta (Han Feizi 7, 49, 50), «soltanto» è un po' troppo: lo stesso Han Feizi 49 conta anche sulla posizione di chi comanda (民者固服於勢). Sicurezza alta. È una semplificazione vicina a quelle ammesse, detta attraverso Chen.
-- **Che cosa crede il lettore:** una dottrina un po' più povera di quella vera, senza sbagliarne il senso.
-- **Modifica minima:** togliere «soltanto». Si può anche lasciare.
-- **Costo:** la battuta sul tema più corto perde un po' di spinta.
-- **Esito:** aperto.
+## Versione A, «L'altro maestro»
 
-### Controllato e in ordine
-- La riga del tema: Dialoghi 13, 不能正其身，如正人何. Parafrasi quasi letterale.
-- «E che sia la parte difficile»: interpretazione con un appoggio in Dialoghi 14 (perfino Yao e Shun ci faticavano, 堯舜其猶病諸).
-- I legisti piacevano al primo imperatore: oltre a Li Si (C29, C30), lo Shiji 63 racconta che il re di Qin, il futuro primo imperatore, letti due scritti di Han Fei disse che avrebbe voluto conoscerlo, a costo di morire. Da aggiungere al registro.
-- «Ai legisti bastava che la gente obbedisse»: Han Feizi 50, il saggio non conta sul bene che gli uomini gli fanno, ma sul fatto che non possano fare il male (不恃人之爲吾善也，而用其不得爲非也).
-- Il tema «più corto»: battuta, con un fondo vero (Han Feizi 49, 無書簡之文).
-- Amare i figli degli altri come i propri: Mozi 14-16 e Mencio 3A, come per la versione A.
-- «Non ha mai esaminato nessuno per conto di un principe»: regge. In Dialoghi 6 Ji Kangzi gli chiede se tre allievi siano adatti al governo; è un parere chiesto da un ministro, non un esame.
-- Libro, templi, Zhu Xi: C11, C17, C51, C36, C55.
-- Chen e la cella: immaginario dichiarato in P45; assi, suole e notte sono coerenti con P46. Il tema arriva in P47, Chen ci dorme sopra e comincia all'alba: è una ricostruzione plausibile. La ricerca fatta non ha stabilito a che ora si distribuissero i temi; non è un rilievo.
-- Con P48 («Chen verrà bocciato») non c'è conflitto: il passaggio finisce prima dell'esito.
+Nessun rilievo.
+
+Controllato:
+- **Cronologia.** Deng Xi muore nel 501. Confucio passa da Zheng dopo il 497. «Fino a qualche anno prima» regge.
+- **Le tariffe, gli allievi, l'annegato.** Corrispondono a *Lüshi chunqiu* 18, comprese le due risposte. «Dicono» e «si racconta» bastano.
+- **La morte e il codice.** Per il *Lüshi chunqiu* lo uccise Zichan, per lo *Zuozhuan* Si Chuan, circa vent'anni dopo la morte di Zichan. Il codice adottato è nello *Zuozhuan*.
+- **«A Zheng si imparava a vincere gli altri».** È il ritratto dei nemici, ma il testo ha appena detto da chi viene e ha ricordato il codice. Il lettore ha quello che gli serve.
+- **Il libro antico.** *Zuozhuan*, Zhao 12, fa dire a Confucio che la frase stava in un testo antico. «A quanto pare» copre il dubbio.
+- **L'ipotesi.** Che gli Stati cercassero comunque funzionari è ciò che l'analisi ritiene quasi certo. La scuola e l'esame sono al condizionale e la fine è una domanda. Nessun esito mai avvenuto è dato per certo, e nulla contraddice il capitolo.
+
+## Versione B, Chen senza il maestro
+
+### R2-B1. La prova degli scribi non era aperta a uno come Chen
+- **Dove:** paragrafo 1, «chiedeva già ai futuri scribi di recitare novemila caratteri» e «Chen potrebbe dunque essere seduto lì lo stesso».
+- **Tipo e gravità:** CAUSALITY, P1.
+- **Prova:** la legge di Zhangjiashan parla dei figli degli scribi, che cominciano a studiare a diciassette anni (史，卜子年十七歲學, listello 474). Quella di Shuihudi, di epoca Qin, vieta la scuola a chi non è figlio di scriba (非史子(殹)也，毋敢學學室, listello 191). Testi e traduzione in Selbitschka. Certezza alta sulla regola; quanto fosse rispettata sotto gli Han è meno sicuro. L'analisi lo dice («passava di regola da padre in figlio»), il passaggio no: afferma quindi più di quanto l'analisi permetta.
+- **Effetto sul lettore:** crede che esistesse già una prova aperta a tutti e che da lì discenda un esame per il figlio di una famiglia che ha venduto un campo. L'apertura è proprio la parte che la legge non prova.
+- **Modifica minima:** «ai futuri scribi» diventa «ai figli degli scribi», e cade «dunque»: «Chen potrebbe essere seduto lì lo stesso». Costo: nessuna parola in più e nessuna cautela in più. L'ipotesi resta, ma non si presenta come conseguenza della legge.
+- **Esito:**
+
+### R2-B2. La cifra
+- **Dove:** paragrafo 1, «a quanto si tramanda, chiedeva già [...] novemila caratteri».
+- **Tipo e gravità:** FACT, P2.
+- **Prova:** vedi R2-AN2. Novemila è la cifra di *Hanshu* 30, cinquemila quella della legge ritrovata. «A quanto si tramanda» rende la frase corretta così com'è.
+- **Effetto sul lettore:** nessun inganno. C'è però una fonte migliore, che permette di togliere una cautela.
+- **Modifica minima, facoltativa:** «Una delle prime leggi degli Han chiedeva già ai figli degli scribi di recitare cinquemila caratteri». Costo: una cifra meno imponente; in cambio cade «a quanto si tramanda». Va aggiornato `facts.md`.
+- **Esito:**
+
+### R2-B3. La bomba cambia contenuto
+- **Dove:** paragrafo 3, «Che a forza di studiare si debba diventare uomini migliori».
+- **Tipo e gravità:** COUNTERFACTUAL, P2.
+- **Prova:** nel capitolo la bomba è che nobile si diventa «chiunque fosse suo padre» (P10), e in P49 è il figlio del contadino che supera il figlio del ministro. Qui resta solo il miglioramento morale. L'analisi lascia aperto l'altro punto: se qualcuno avrebbe detto che nobili si diventa studiando, «anche senza esserci nati». Certezza buona: è un confronto fra i testi del progetto.
+- **Effetto sul lettore:** ritrova la parola «bomba» con dentro metà della carica. Può pensare che la parte sulla nascita sarebbe arrivata comunque, cosa che l'analisi non dice.
+- **Modifica minima:** «Che a forza di studiare si debba diventare uomini migliori, chiunque sia il padre, nessuno era obbligato a metterlo nel programma». Costo: quattro parole e un ritmo appena più lungo.
+- **Esito:**
+
+Controllato e senza rilievi: Chen è già dichiarato immaginario (P45); campo, suole e forma prescritta vengono da P46 e P47; le cattedre arrivano dopo (P44, C31, C32); «qualche pezzo di quell'idea, pare, girava già» è sostenuto da *Zuozhuan*, Zhao 5 e Zhao 12, e «pare» copre la data dei testi; «forse» e «forse no» tengono aperto l'esito.
+
+## Fatti dei passaggi (`facts.md`)
+
+### R2-F1. Rinvii alla verifica precedente
+- **Dove:** B, Fuori registro, «riscontro in check.md, AN1 e B1» e «riscontro in check.md, AN2».
+- **Tipo e gravità:** COPY, P2.
+- **Prova:** quei rinvii riguardano la verifica della prima stesura, che ora sta in `bozza1/check.md`. In questo file non portano a nulla. Certezza alta.
+- **Effetto:** nessuno sul lettore del libro; chi aggiorna il registro non trova il riscontro.
+- **Modifica minima:** rinviare direttamente alle fonti qui sotto: Selbitschka per gli scribi, *Zuozhuan*, Xiang 31, e *Guoyu* 17 per Zichan e Shen Shushi. Costo: nessuno.
+- **Esito:**
+
+Da aggiungere al registro, se si sceglie la versione relativa: per A, *Lüshi chunqiu* 18, *Zuozhuan* Ding 9 e Zhao 12; per B, *Hanshu* 30 e le leggi di Zhangjiashan e Shuihudi.
 
 ## Fonti aperte
 
-Testi cinesi su zh.wikisource.org, letti nei passi citati il 23 dicembre 2026:
-- *Lunyu* (Dialoghi), libri 6, 11, 12, 13, 14
-- *Han Feizi*, capitoli 7 (Er bing), 49 (Wu du), 50 (Xian xue)
-- *Mozi*, capitoli 8 (Shang xian shang), 14, 15, 16 (Jian ai), 48 (Gong meng)
-- *Mengzi*, 3A e 3B
-- *Shiji*, capitoli 47 e 63
+Testi, su zh.wikisource.org:
+- *Lüshi chunqiu* 18: Deng Xi, le tariffe, l'annegato, la morte per mano di Zichan.
+- *Zuozhuan*: Xi 33, Xiang 31, Zhao 2, Zhao 5, Zhao 12, Ding 9.
+- *Guoyu* 17: odi, riti e musica per educare il principe di Chu.
+- *Hanshu* 30: la prova dei novemila caratteri.
+- *Shiji* 121: gli allievi dopo la morte del maestro.
+- *Mozi* 8 e 48; *Huainanzi* 21; *Xunzi* 28; *Lunheng* 50.
+- *Liezi*, «Li ming»: anche qui Deng Xi è autore del codice e lo uccide Zichan.
 
-Dal registro, senza riaprire le fonti: C02, C10, C11, C17, C21, C26, C29, C30, C34, C35, C36, C48, C51, C55. Lo *Shiji* 121 è citato attraverso C10.
+Studi:
+- Chris Fraser, «Mohism», Stanford Encyclopedia of Philosophy: i moisti scomparsi entro la metà degli Han occidentali; scarso credito a Mozi ex confuciano. Conferma l'analisi.
+- Chris Fraser, supplemento a «School of Names», Stanford Encyclopedia of Philosophy: Deng Xi.
+- Armin Selbitschka, «I write therefore I am: Scribes, Literacy, and Identity in Early China», versione accettata, urbandharma.org/pdf8/I_Write.pdf: listelli 474-476 di Zhangjiashan e 191 di Shuihudi.
+- Yuri Pines, «Confucius' Elitism» (2017): visto solo il sommario, nei risultati di ricerca. Conferma la frase dell'analisi su *junzi*.
 
-Non aperto: ctext.org, che ha chiesto una verifica del browser.
+Non riscontrati qui: Pines 2002 oltre la descrizione editoriale; il commento di Du Yu a Ding 9; la data del *Lüshi chunqiu* (239 a.C. circa) e quella del *Lunheng*, che sono quelle correnti.

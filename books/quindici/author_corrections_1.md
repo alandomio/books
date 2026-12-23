@@ -1,6 +1,6 @@
-# Capitolo 1: correzioni dell'autore (23 dicembre 2026)
+# Capitolo 1: le quattro correzioni approvate dall'autore (REG-13, 23 dicembre 2026)
 
-Il testo è quello rivisto dall'autore. Cambiano solo questi quattro paragrafi, con il minimo intervento. Nessun'altra parola.
+Il testo è quello che l'autore ha fatto revisionare e ha adottato (REG-12, REG-13). Le quattro correzioni gli sono state proposte e le ha approvate (REG-13); le note in fondo e i punti da controllare sono istruzioni del coordinatore (REG-29). Cambiano solo questi quattro paragrafi, con il minimo intervento. Nessun'altra parola.
 
 - **P13**: togliere la frase «Deve essergli sembrata la prova che aveva ragione su tutto.» Il paragrafo finisce sulle lance.
 - **P44**: aggiungere una sola frase sull'imperatore Wu, fra Liu Bang e gli esami, perché l'adozione del maestro da parte dell'impero non sembri istantanea. Breve, nella voce del capitolo; il resto del paragrafo resta com'è.
@@ -20,7 +20,7 @@ Le quattro correzioni ai paragrafi sono già nel testo e non si toccano più. Re
 
 ## Il controfattuale
 
-In questo giro non si inserisce: era un'istruzione di lavorazione, non una scelta dell'autore. Le due versioni che ha chiesto sono in author_passages_1.md, e sceglie lui.
+In questo giro non si inserisce. Era una proposta del coordinatore (REG-31), registrata per errore come scelta dell'autore. Le due versioni che ha chiesto (REG-17) sono descritte in `author_passages_1.md`: sceglie lui.
 
 ## Punti da controllare
 

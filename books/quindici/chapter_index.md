@@ -159,7 +159,7 @@ Generato da ralph.sh dai contributi del Reviewer.
 - **Espedienti già usati:** il paradosso in fondo all'apertura; la frase di una riga da sola («Non lo richiamò nessuno»); il personaggio immaginario dichiarato e raccontato al presente; «possiamo immaginare», due volte; il narratore che dice «io» una volta sola, al guado; l'elenco di chi ha usato il nome (trono, stipendio, nemico).
 - **Voce:** dialoghi senza virgolette, analogie moderne (la telefonata, il marito in ritardo), dubbio in una parola («dicono», «pare», «si racconta»). L'ironia si ritira davanti ai morti.
 - **La linea:** sue la scuola e la parola; degli allievi il libro; delle corti il cerimoniale, le cattedre, il commento obbligatorio, l'esame. Il testo non la enuncia.
-- **Controfattuale:** assente, per decisione dell'autore.
+- **Controfattuale:** assente per ora, per una proposta del coordinatore (REG-31); l'autore sceglierà fra due versioni (REG-17).
 - **Già spiegato al lettore:** che cosa chiedeva un esame imperiale e com'era una cella; chi era Zhu Xi; la rivolta di Hong Xiuquan; le guardie rosse a Qufu.
 <!-- /ralph:index:chapter_1 -->
 

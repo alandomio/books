@@ -24,7 +24,7 @@ Resta un rilievo che pesa, già noto: il confronto con l'Europa «negli stessi a
 | contratto | soddisfatto | Le ricostruzioni si vedono («Possiamo immaginare la madre»), le tradizioni che contano hanno la loro parola («dicono», «si racconta», «a quanto si racconta»), i dialoghi stanno senza virgolette e seguono i passi antichi. |
 | fatti | in_parte | L'essenziale è giusto. Resta aperto un P1: «In Europa, negli stessi anni, i posti si ereditavano o si compravano.» (R1) |
 | concetti | soddisfatto | Il rito si capisce dalle ciotole, *junzi* dalla scuola («una parola vecchia con dentro una bomba»), il patto con l'impero in tre frasi, l'esame dalla cella. Nessuna digressione. |
-| controfattuale | soddisfatto | Non c'è, il testo non ne parla e il piano ne dà la ragione: «l'autore lo lascia fuori da questo capitolo». |
+| controfattuale | ~~soddisfatto~~ da rivalutare | Non c'è, e il revisore lo ha accettato perché il piano diceva «l'autore lo lascia fuori da questo capitolo». Era falso: lo aveva proposto il coordinatore (REG-31). L'esito poggiava solo su quello e non vale più; si rivaluta sulla versione che l'autore sceglierà (REG-17). *Corretto il 23 dicembre 2026.* |
 | progresso | soddisfatto | Il corpo è identico al testo approvato; sono cambiate solo le note 3 e 9, in meglio. Rispetto alla vecchia versione a ritroso (6.570 parole, 41 note) voce, ritmo e chiusa sono di un altro livello. |
 | note | soddisfatto | Nove, brevi, in fondo. Una fa anche sorridere: «È tradizione, non anagrafe.» |
 

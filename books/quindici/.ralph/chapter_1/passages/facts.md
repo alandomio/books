@@ -1,43 +1,35 @@
 # Fatti dei passaggi
 
-## A. Se il bambino non fosse nato (dopo P51)
+## A. L'altro maestro (dopo P51)
 
-- Chi unì la Cina non sapeva che farsene di Confucio: C30 (il rogo, come racconto dello Shiji); riprende P37. L'unificazione del 221 a.C.: C34.
-- Gli Stati combattenti si diedero registri, tasse e amministrazioni: C34. Che lo facessero «senza aspettare la sua scuola» è una sintesi: C10 dice che nessuna fonte letta documenta una politica di Stato a favore della scuola, ma attesta singoli confuciani presso i sovrani.
-- I seguaci di Mozi volevano una cura uguale per tutti, contro l'amore graduato dei confuciani: C21. Il figlio del vicino è un esempio del narratore.
-- Moisti e confuciani ugualmente in vista: C10 (Han Feizi 50). «Per molto tempo» è un'estensione: Han Feizi parla del III secolo a.C.
-- Il libro messo insieme in più generazioni: C11, C17. Che i raccoglitori fossero allievi è tradizione; riprende P36.
-- I templi ordinati dai sovrani: C51.
-- Il programma di Zhu Xi, reso obbligatorio da altri: C36, C55.
-- L'esame nato circa mille anni dopo di lui: C35 (587 o 605), con C02 per la morte.
-- L'insegnamento attribuito a Confucio, il governante come modello morale, la scuola: C26, C48. Quanto sia dell'uomo e quanto degli allievi non si separa.
+- La carne secca: C23; riprende P09.
+- Confucio perso a Zheng: C27; la porta orientale è già in P01.
+- Gli Stati in guerra ebbero bisogno di registri, tasse e funzionari: C34.
+- Gli esami veri nascono molto dopo, sotto i Sui: C35. Qui l'esame è solo un'ipotesi.
+- Confucio ebbe una scuola, cioè una cerchia di allievi: C25, C48.
 
-Ipotesi, non fatti: l'unificazione comunque, i maestri, i libri, l'esame, l'idea trovata da qualcun altro.
+Ipotesi, non fatti: una scuola come quella di Deng Xi che prepara i funzionari, un esame su altri libri, che funzionasse o no, un altro maestro al posto di Confucio.
 
 ### Fuori registro
 
-- La ragazza che sale a pregare sul monte Ni: è già in P05 (Shiji 47), ma nessun claim la contiene.
-- I legisti e la triade leggi, premi, castighi: C29 e C33 nominano i legisti, non la dottrina. Riscontrata dal controllo dei fatti: Han Feizi 7 («Le due maniglie», per premi e castighi) e 49.
-- I due contadini del guado: già in P22-P27 (Dialoghi 18.6), nessun claim.
-- «Per governare gli altri bisogna prima imparare a governare sé stessi» come idea di Confucio: riscontrata dal controllo dei fatti in Dialoghi 13.13, 13.6, 12.17 e 14.42; è una parafrasi. C36 riporta solo la formula simile dell'editto Yuan («coltivare sé e governare gli altri»).
+- Deng Xi a Zheng, le cause, la veste per un processo grosso, giacca e calzoni per uno piccolo, gli allievi che «non si contavano»: *Lüshi chunqiu* 18, «Li wei» (大獄一衣，小獄襦袴 […] 不可勝數). Riscontrato su zh.wikisource.org.
+- Il ricco annegato e il corpo ripescato: stesso capitolo (洧水甚大，鄭之富人有溺者). Il fiume è il Wei. Riscontrato. È tradizione, e il testo lo dice.
+- «Più di due secoli dopo», in tono ostile: il *Lüshi chunqiu* è datato di solito al 239 a.C. circa (data non riscontrata qui); il capitolo chiude lodando chi lo uccise.
+- La morte: per il *Lüshi chunqiu* lo fece uccidere Zichan; per lo *Zuozhuan*, Ding 9 (501 a.C.), Si Chuan (鄭駟歂殺鄧析，而用其竹刑). Riscontrati entrambi.
+- Il codice adottato dal governo di Zheng: *Zuozhuan*, Ding 9, stesso passo («usò il suo codice penale su bambù»). Che fosse un testo privato, scritto senza ordine del sovrano, lo dice il commento di Du Yu.
+- «Fino a qualche anno prima»: Deng Xi muore nel 501; Confucio passa da Zheng quando ha più di cinquantacinque anni (P04), quindi dopo il 497.
+- Vincere sé stessi in un libro antico, detto da Confucio: *Zuozhuan*, Zhao 12 (仲尼曰：古也有志，克己復禮，仁也). Riscontrato; *Dialoghi* 12.1 dà la formula senza citare il testo antico. «Vincere» è una delle traduzioni possibili di 克. L'attribuzione a Confucio è dello *Zuozhuan*, composto dopo di lui (C02): da qui «a quanto pare».
 
-## B. La notte di Chen (dopo P47)
+## B. Chen senza il maestro (dopo P49)
 
-- Chen è immaginario, dichiarato in P45. La notte, il pensiero e il gesto finale sono ricostruzione. Il tema toccato a lui è scelto dal narratore.
-- I temi presi dai Quattro Libri, Dialoghi compresi: C36, C55.
-- Gli Stati si procurarono chi tenesse registri e tasse: C34.
-- Mozi e l'amore uguale per tutti: C21. I figli degli altri sono un esempio del narratore.
-- I legisti piacevano al primo imperatore: C29, C30 per Li Si, contato fra i legisti e suo consigliere.
-- Il maestro non ha composto il libro: C11, C17.
-- I templi sono voluti da altri, dopo di lui: C51.
-- La scelta di Zhu Xi è di altri: C36, C55.
-- Nessuna fonte gli attribuisce gli esami: C48; nascono circa mille anni dopo: C35.
-- «Suo, per quel che se ne sa»: C26, C48 (uomo e allievi non si separano).
+- Chen è immaginario, dichiarato in P45. Il campo venduto, le suole, la forma prescritta: P46 e P47.
+- Uno Stato grande ha bisogno di registri, tasse e funzionari: C34. Che debba anche sceglierli per prove è una deduzione dell'analisi.
+- Le cattedre dei letterati arrivano più tardi, sotto Wu: C31, C32; riprende P44.
+- *Junzi* come ideale morale, la bomba: C26 (uomo e allievi non si separano); riprende P49.
 
-Ipotesi, non fatti: Chen in cella comunque, la riga di Mozi o dei legisti, nessuno che dia quel tema.
+Ipotesi, non fatti: Chen in cella comunque, la riga su granai o pene o di un altro maestro, l'assenza della bomba, un altro che mette insieme l'idea, la bocciatura «soltanto all'esame».
 
 ### Fuori registro
 
-- La riga del tema è una parafrasi di Dialoghi 13.13 (不能正其身，如正人何). Riscontrata dal controllo dei fatti. «E che sia la parte difficile» è interpretazione del narratore, con un appoggio in Dialoghi 14.42.
-- I legisti e la triade leggi, premi, castighi; «ai legisti bastava che la gente obbedisse»: C29 e C33 non contengono la dottrina. Riscontrate dal controllo dei fatti: Han Feizi 7 e 49; per l'obbedienza, 49 e 50.
-- Le due assi e la perquisizione fino alle suole: già in P46; le misure e gli usi della cella non sono coperti dal registro.
+- I novemila caratteri chiesti ai futuri scribi all'inizio degli Han: *Hanshu* 30, che attribuisce la legge a Xiao He (太史試學童，能諷書九千字以上，乃得為史). Riscontrato su zh.wikisource.org. Il testo dice «a quanto si tramanda» perché la fonte è posteriore di oltre due secoli. Non era un concorso aperto: il testo parla di «allievi» (學童), e le leggi di Shuihudi e Zhangjiashan riservano di regola quella formazione ai figli degli scribi (riscontro in check.md, AN1 e B1).
+- I pezzi dell'idea che giravano prima di Confucio: *Zuozhuan*, Zhao 5 (537 a.C., il rito non è solo cerimonia: 是儀也，不可謂禮) e Zhao 12 (il testo antico sul vincere sé stessi). Riscontrati. Si aggiungono Zichan, *Zuozhuan*, Xiang 31 (542 a.C., prima si studia e poi si governa), e Shen Shushi, *Guoyu* 17 (odi, riti e musica per educare un principe al bene): riscontro in check.md, AN2. Sono opere composte dopo Confucio: se i pezzi siano davvero anteriori è discusso, da qui «pare».

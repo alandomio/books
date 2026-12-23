@@ -162,9 +162,12 @@ def main():
         print(f"mock {PHASE} chapter {CH} done")
         return 0
 
-    if PHASE in ("passages_write", "passages_check"):   # trial passages: plain files, no tracked result
+    if PHASE.startswith("passages_"):   # trial passages: plain files, no tracked result
         folder = BOOK / ".ralph" / f"chapter_{CH}" / "passages"
-        if PHASE == "passages_write":
+        if PHASE == "passages_analysis":
+            if not step.get("silent"):
+                (folder / "analysis.md").write_text("Un'analisi.\n", encoding="utf-8")
+        elif PHASE == "passages_write":
             (folder / "A.md").write_text("AFTER: P01\nSEAM: none\n\nUna prova.\n", encoding="utf-8")
         else:
             (folder / "check.md").write_text(step.get("check", "BLOCKING: 0\n"), encoding="utf-8")
@@ -184,7 +187,7 @@ def main():
     elif PHASE == "architect2":
         text = p["struttura"].read_text(encoding="utf-8").replace(
             "**Stato struttura:** SCAFFOLDED", "**Stato struttura:** RESEARCH_VALIDATED")
-        files["validata"] = text + "\n## Revisione dopo la ricerca\n- H1 diventa FINDING (C01, C02).\n\n**Controfattuale:** OMETTERE — ipotesi sterile.\n"
+        files["validata"] = text + "\n## Revisione dopo la ricerca\n- H1 diventa FINDING (C01, C02).\n\n**Sopravvivenza:** sì, lo dicono i documenti.\n**Nascita:** non si può sapere.\n\n**Controfattuale:** OMETTERE — ipotesi sterile.\n"
         result["verdict"] = "DONE"
     elif PHASE == "writer1":
         dossier_line = re.sub(r"C(\d\d)", r"prova \1", p["dossier"].read_text(encoding="utf-8").splitlines()[-1])

@@ -15,7 +15,7 @@
 - **Repository pubblico:** nessun identificativo interno, percorso di file o nome di strumento oltre alle famiglie di modelli (Claude, GPT/ChatGPT, Gemini).
 
 ## Ipotesi di lavoro [HYPOTHESIS]
-Ipotesi: un lettore si fida di più di un libro scritto con strumenti di intelligenza artificiale se sa esattamente chi ha deciso che cosa: i modelli hanno proposto, discusso, cercato, scritto e corretto; l'autore ha scelto a ogni passaggio, e ha cambiato la pipeline quando una revisione esterna ne ha mostrato i difetti.
+Ipotesi: un lettore si fida di più di un libro scritto con strumenti di intelligenza artificiale se sa esattamente chi ha deciso che cosa: i modelli hanno proposto, discusso, cercato, scritto e corretto; l'autore ha scelto a ogni passaggio (REG-40, REG-42), e ha cambiato la pipeline quando una revisione esterna ne ha mostrato i difetti.
 
 **Domanda di ricerca:** quali decisioni sul libro sono state prese dall'autore, quali sono state proposte da modelli e accolte o respinte, e che cosa è cambiato nella pipeline dopo le revisioni?
 
@@ -26,7 +26,7 @@ Ipotesi: un lettore si fida di più di un libro scritto con strumenti di intelli
 
 ## Grado di certezza
 Qui il grado di certezza riguarda il libro stesso, ed è alto: le decisioni sono registrate per iscritto.
-- **Documentato:** le sintesi dei due consigli sulla selezione; le decisioni dell'autore con data; la configurazione della pipeline (`INSTRUCTION.md`, `ralph.sh`); le revisioni del primo piano (verifica fattuale e revisione editoriale dell'8 dicembre 2026); la storia del repository.
+- **Documentato:** le sintesi dei due consigli sulla selezione; le decisioni dell'autore (REG-40) con data; la configurazione della pipeline (`INSTRUCTION.md`, `ralph.sh`); le revisioni del primo piano (verifica fattuale e revisione editoriale dell'8 dicembre 2026); la storia del repository.
 - **Tradizione:** nessuna.
 - **Ricostruzione:** le ragioni non scritte di una scelta; se servono, l'autore le dichiara come sue ragioni di oggi.
 
@@ -43,7 +43,7 @@ Non applicabile come nei capitoli biografici. Applicata al libro stesso:
 
 ## Punti contesi
 1. **Che cos'era il "consiglio di esperti".** Non un gruppo di persone: tre voci di modelli di fornitori diversi, ciascuna con un ruolo (Claude come storico del mondo, un modello GPT come editor, Gemini come scettico dei controfattuali), moderate da un altro modello. Va detto con queste parole, senza lasciar intendere esperti umani.
-2. **Il primo consiglio.** Su diciotto candidati proposti da Gemini (dodici principali e sei riserve), raccomandò di togliere Tim Berners-Lee (all'unanimità), Alessandro Magno e Charles Darwin (a maggioranza di due su tre); l'autore aveva posto due vincoli: Napoleone per lo Stato moderno e il diritto, Turing per la civiltà digitale come emblema di un'opera collettiva. Il disaccordo sul terzo taglio (Darwin, Watt o Cai Lun) fu deciso dall'autore.
+2. **Il primo consiglio.** Su diciotto candidati proposti da Gemini (dodici principali e sei riserve), raccomandò di togliere Tim Berners-Lee (all'unanimità), Alessandro Magno e Charles Darwin (a maggioranza di due su tre); l'autore aveva posto due vincoli: Napoleone per lo Stato moderno e il diritto, Turing per la civiltà digitale come emblema di un'opera collettiva. Il disaccordo sul terzo taglio (Darwin, Watt o Cai Lun) fu deciso dall'autore (REG-40).
 3. **Cai Lun e il secondo consiglio.** L'autore tolse Cai Lun perché la sua influenza appartiene alla carta, una tecnica già esistente che lui perfezionò e fece adottare, più che alla persona. Il secondo consiglio mise a confronto Confucio e il Buddha per il posto rimasto, con Darwin che restava fuori, e scelse Confucio a maggioranza di due su tre (Gemini preferiva il Buddha); accolse l'obiezione dell'autore su Watt, che resta come emblema della rivoluzione industriale con i debiti verso Newcomen, Smeaton, Boulton e Hornblower dichiarati. L'autore confermò Confucio.
 4. **La pipeline.** Architect, Researcher, Writer, Editor, Reviewer, ciascuno un modello che legge solo i file su disco. Va spiegata in termini di che cosa fa ciascuno e di che cosa non può fare (per esempio: il Writer non può usare un fatto che non sia nel registro delle prove).
 5. **Le due revisioni del primo piano.** Una verifica fattuale indipendente trovò sette errori maggiori nelle strutture dei capitoli (per esempio una data di nascita data per documentata, un incarico di governo negato); la revisione editoriale di ChatGPT mostrò che le regole rischiavano di produrre quindici capitoli uguali e una prosa artificiale. Da lì: standardizzare il rigore e non la narrazione; strutture come ipotesi e non come tesi; cancelli fattuali indipendenti dai punteggi; una sola voce narrante; nessuna scena inventata. La prefazione racconta entrambe, con gli errori, perché sono la prova che il metodo si corregge.
@@ -53,7 +53,7 @@ Non applicabile come nei capitoli biografici. Applicata al libro stesso:
 ```
 utility(factual) [BLOCCANTE]: La composizione dei due consigli (tre modelli di fornitori diversi con i loro ruoli, un moderatore) e i loro esiti (i tre tagli del primo, Confucio due a uno nel secondo) sono riportati come nei registri delle decisioni → score += 1
 
-utility(factual) [BLOCCANTE]: Le decisioni dell'autore (i vincoli posti ai consigli, l'uscita di Cai Lun, Watt come emblema, la scelta di Confucio, la riscrittura della pipeline) sono distinte dalle proposte dei modelli, con data → score += 1
+utility(factual) [BLOCCANTE]: Le decisioni dell'autore (REG-40) (i vincoli posti ai consigli, l'uscita di Cai Lun, Watt come emblema, la scelta di Confucio, la riscrittura della pipeline) sono distinte dalle proposte dei modelli, con data → score += 1
 
 utility(understanding) [BLOCCANTE]: Il lettore può dire che cosa nel libro è stato deciso da una persona e che cosa è stato proposto, cercato o scritto da modelli → score += 1
 
@@ -68,7 +68,7 @@ Numero, ordine e proporzione dei beat sono una proposta coerente con l'architett
 ### Beat 1 — "Diciotto meno tre"
 **Core question:** Come si è arrivati ai quindici, e chi ha deciso?
 **Target:** 800-900 parole
-**Funzione:** Hook (l'elenco) → Establish (il consiglio di tre modelli e il moderatore) → Complicate (i disaccordi e le decisioni dell'autore).
+**Funzione:** Hook (l'elenco) → Establish (il consiglio di tre modelli e il moderatore) → Complicate (i disaccordi e le decisioni dell'autore (REG-40)).
 **Key facts da cercare (Researcher):**
 - Dalla sintesi del primo consiglio: i diciotto candidati, i tre tagli con le maggioranze, i vincoli dell'autore su Napoleone e Turing.
 - Dalla sintesi del secondo consiglio: Confucio contro il Buddha, il voto due a uno, l'obiezione su Watt accolta.
@@ -92,11 +92,11 @@ Numero, ordine e proporzione dei beat sono una proposta coerente con l'architett
 
 ## REVIEWER READINESS NOTES
 - **Tension points:** (1) un libro sull'attribuzione deve attribuire con precisione anche il proprio lavoro; (2) la tentazione di presentare il consiglio di modelli come autorità: va evitata.
-- **Catene da rendere esplicite:** proposta del modello → discussione → decisione dell'autore; errore trovato → regola cambiata.
+- **Catene da rendere esplicite:** proposta del modello → discussione → decisione dell'autore (REG-40); errore trovato → regola cambiata.
 - **Guardie di proporzionalità:** né entusiasmo per lo strumento né scuse rituali; nessun nome di strumento oltre alle famiglie di modelli; nessun identificativo interno.
 
 ## RESEARCHER BRIEF
-- **Fonti:** non pubbliche. I registri delle decisioni dell'autore, le sintesi dei due consigli e le due revisioni del primo piano sono fuori dal repository: il Researcher non li cerca sul web e marca `[BLOCKED: needs human input — estratti pubblicabili dei registri delle decisioni e delle sintesi dei consigli]` finché l'autore non li fornisce.
+- **Fonti:** non pubbliche. I registri delle decisioni dell'autore (REG-40), le sintesi dei due consigli e le due revisioni del primo piano sono fuori dal repository: il Researcher non li cerca sul web e marca `[BLOCKED: needs human input — estratti pubblicabili dei registri delle decisioni e delle sintesi dei consigli]` finché l'autore non li fornisce.
 - **Fonti nel repository:** `PRD.md` § 8, `INSTRUCTION.md`, `BOOK_ARCHITECTURE.md`, la storia dei commit della cartella del libro.
 - Oltre al dossier, scrivere `evidence_chapter_prefazione.yaml` (INSTRUCTION.md § Researcher), con un claim per ogni decisione citata.
 
