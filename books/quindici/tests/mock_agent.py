@@ -11,6 +11,7 @@ overrides behaviour per phase, one step per call:
 
 Step keys:
     exit            exit code of the agent (default 0)
+    error           reader: what a failing reader prints (default: a usage limit, which Opus covers for)
     files           {artifact_key: content or null}; null means "do not write it"
     result          dict merged into the default result (one level deep); null = no result file
     nuf_scores      scores given to the blocking NUFs, cycled (editor)
@@ -22,7 +23,8 @@ Step keys:
     review_units    ratchet_review: {unit id: {"open": [finding ids], "new_blocking": true}};
                     default closes every finding with no new blocking problem
     proposals       reviewer: false = no «Proposte per l'autore» section in the review (default: present)
-    editorial       editorial: new chapter text (default: the approved text, shortened, with one footnote)
+    editorial       editorial: new chapter text (default: the approved text, shortened, with one footnote;
+                    in the last subtraction pass, the text without its last paragraph)
     locked          editorial_check: {finding id: kept | cut | regressed} (default: every one kept)
     sleep           seconds to wait before acting
 Every call is appended to <scenario>.calls.jsonl with the prompt text.
@@ -30,6 +32,7 @@ Every call is appended to <scenario>.calls.jsonl with the prompt text.
 import fcntl
 import json
 import os
+import re
 import sys
 import time
 from pathlib import Path
@@ -150,7 +153,7 @@ def main():
 
     if PHASE in ("reader", "reader_rescore"):
         if step.get("exit"):
-            print("ERROR: You've hit your usage limit.")
+            print(step.get("error", "ERROR: You've hit your usage limit."))
             return step["exit"]
         default = ["bassa"]
         Path(os.environ["RALPH_READER_OUT"]).write_text(
@@ -174,7 +177,7 @@ def main():
         files["validata"] = text + "\n## Revisione dopo la ricerca\n- H1 diventa FINDING (C01, C02).\n"
         result["verdict"] = "DONE"
     elif PHASE == "writer1":
-        dossier_line = p["dossier"].read_text(encoding="utf-8").splitlines()[-1]
+        dossier_line = re.sub(r"C(\d\d)", r"prova \1", p["dossier"].read_text(encoding="utf-8").splitlines()[-1])
         files["draft"] = (f"Capitolo {CH}. Nel 1909 la variazione fu di -10 per cento rispetto all'anno prima.\n"
                           f"Dal dossier: {dossier_line}\n")
         result["verdict"] = "DONE"
@@ -199,7 +202,10 @@ def main():
                 "## Rilievi ADVISORY\n\nNessuno.\n"
     elif PHASE == "editorial":
         blocks = rs.split_blocks(p["chapter"].read_text(encoding="utf-8"))
+        mode = json.loads(book.pending_path(CH, PHASE).read_text(encoding="utf-8")).get("mode")
+        half = " ".join(blocks[0].split()[:len(blocks[0].split()) // 2]) + ".\n"
         files["chapter"] = step.get("editorial") or (
+            ("\n\n".join(blocks[:-1]) + "\n" if len(blocks) > 1 else half) if mode == "cut" else
             "## Una sezione titolata\n\n" + "\n\n".join(b.split(". ")[0] + "." for b in blocks)
             + "[^1]\n\n[^1]: Il dettaglio spostato in nota, dal registro.\n")
         result["verdict"] = "DONE"

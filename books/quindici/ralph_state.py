@@ -36,6 +36,12 @@ was met.
   the approved text and its closed findings; regressions go through the same
   ratchet. Notes and phrases about the research process are checked
   deterministically.
+- The subtraction pass has the last word on rhythm (author's decision, 23
+  December 2026): on an APPROVED text the independent reader reviewed, it runs
+  once more with that review as its input (the editorial phase in mode "cut")
+  and must leave a shorter text. Only the regression check follows; the cut
+  text keeps the approval once the check, or the ratchet on its findings, is
+  clear. The Reviewer's verdict depends on factual accuracy alone.
 
 Requires Python 3.9+ and PyYAML. Standard library otherwise.
 """
@@ -110,8 +116,6 @@ REVIEW_DIMENSIONS = {  # name -> minimum
     "concreteness_integrity": 7,
     "originality_contribution": 7,
 }
-REVIEW_PASS_TOTAL = 48
-REVIEW_REWRITE_TOTAL = 36
 ADVERSARIAL_CLASSES = (
     "manuscript_error",
     "dossier_misreading",
@@ -150,7 +154,7 @@ PHASES = {
     "architect": {"inputs": [], "outputs": ["struttura"], "upstream": []},
     "researcher": {"inputs": ["struttura", "invalidated?"], "outputs": ["dossier", "evidence"], "upstream": []},
     "architect2": {"inputs": ["struttura", "dossier", "evidence"], "outputs": ["validata"],
-                   "upstream": [("researcher", "passed")]},
+                   "upstream": [(("researcher", "ratchet"), "ledger")]},
     "writer1": {"inputs": ["validata", "dossier", "evidence"], "outputs": ["draft"],
                 "upstream": [("architect2", "passed")]},
     "writer2": {"inputs": ["draft"], "outputs": ["chapter", "glossary_entry?"],
@@ -348,6 +352,8 @@ class Book:
         for name in names:
             if cond == "produced":
                 fn = self.ratchet_produced if name == "ratchet" else self.phase_passed
+            elif cond == "ledger":
+                fn = self.ledger_cleared if name == "ratchet" else self.phase_passed
             else:
                 fn = self.phase_passed if cond == "passed" else self.phase_fresh
             ok, why = fn(ch, name, m)
@@ -382,6 +388,35 @@ class Book:
                 not lin or self.artifact_hash(ch, "chapter") != lin[-1]["sha"]:
             return False, "chapter changed outside the pipeline after the ratchet"
         return True, "produced"
+
+    def ledger_cleared(self, ch: str, phase: str = "ratchet", m: dict | None = None) -> tuple[bool, str]:
+        """Dossier and evidence ledger are exactly those a converged ratchet corrected and cleared: a new
+        structure may be drawn from them without a new Researcher run."""
+        m = m if m is not None else self.load_manifest(ch)
+        e = m["phases"].get("ratchet")
+        if not e or e.get("status") != "ok" or e.get("verdict") != "PASS":
+            return False, "no converged ratchet"
+        for key in ("dossier", "evidence"):
+            if self.artifact_hash(ch, key) != e["inputs"].get(key):
+                return False, f"{self.paths(ch)[key].name} changed after the ratchet"
+        return True, "cleared"
+
+    def cut_text(self, ch: str, m: dict | None = None) -> bool:
+        """The current text is the last subtraction pass's, or that text after the targeted revision of
+        the regressions its check found."""
+        m = m if m is not None else self.load_manifest(ch)
+        lin = m.get("lineage") or []
+        idx = [i for i, x in enumerate(lin) if x["by"] == "cut"]
+        if not idx or lin[-1]["sha"] != self.artifact_hash(ch, "chapter"):
+            return False
+        return all(b == "ratchet" for b in self._lineage_since(ch, m, idx[-1]))
+
+    def cut_cleared(self, ch: str, m: dict | None = None) -> bool:
+        """The last subtraction started from an APPROVED text and its facts are checked: the regression
+        check passed, or the ratchet closed every finding of it on exactly this text."""
+        m = m if m is not None else self.load_manifest(ch)
+        return self.cut_text(ch, m) and (self.phase_passed(ch, "editorial_check", m)[0]
+                                         or self.phase_passed(ch, "ratchet", m)[0])
 
     def ready(self, ch: str, phase: str) -> tuple[bool, str]:
         m = self.load_manifest(ch)
@@ -499,7 +534,7 @@ class Book:
     def chapter_state(self, ch: str) -> str:
         m = self.load_manifest(ch)
         passed = lambda p: self.phase_passed(ch, p, m)[0]  # noqa: E731
-        if passed("book_light"):
+        if passed("book_light") or self.cut_cleared(ch, m):
             state = "APPROVED"
         elif self.phase_fresh(ch, "book_light", m)[0]:
             state = "BOOK_REVIEW_BLOCKED"
@@ -525,14 +560,18 @@ class Book:
         return verdicts.get(ch) == "BLOCKING" and e["inputs"].get(ch) == self.artifact_hash(ch, "chapter")
 
     # ── begin / commit ─────────────────────────────────────────────────────
-    def begin(self, ch: str, phase: str, force: bool = False) -> str:
+    def begin(self, ch: str, phase: str, force: bool = False, mode: str | None = None) -> str:
         if phase == "book_review":
             return self.begin_book_review()
         if phase not in PHASES:
             raise StateError(f"unknown phase {phase}")
         if not force:
             self.check_overwrite(ch, phase)
+        if mode == "cut" and not (self.phase_fresh(ch, "reader")[0] and self.chapter_state(ch) == "APPROVED"):
+            raise StateError("the last subtraction pass needs an APPROVED text the independent reader has reviewed")
         extra = self._begin_hook(ch, phase)
+        if mode == "cut":
+            extra["mode"] = "cut"
         inputs = self.current_inputs(ch, phase)
         input_sha = sha_json({"chapter": ch, "phase": phase, "inputs": inputs})
         d = self.chapter_dir(ch)
@@ -748,12 +787,31 @@ class Book:
     def _commit_writer1(self, ch, phase, res, pending, outputs, m):
         self._expect_verdict(res, {"DONE"})
         self._no_incomplete(self.paths(ch)["draft"])
+        self._check_prose(self.paths(ch)["draft"].read_text(encoding="utf-8"))
         return EXIT_OK, "DONE", {"summary": "WRITER1 DONE"}
 
     def _commit_writer2(self, ch, phase, res, pending, outputs, m):
         self._expect_verdict(res, {"DONE"})
         self._no_incomplete(self.paths(ch)["chapter"])
-        return EXIT_OK, "DONE", {"summary": "WRITER2 DONE"}
+        text = self.paths(ch)["chapter"].read_text(encoding="utf-8")
+        self._check_prose(text)
+        before = body_words(self.paths(ch)["draft"].read_text(encoding="utf-8"))
+        return EXIT_OK, "DONE", {"summary": f"WRITER2 DONE ({before} -> {body_words(text)} words in the text, "
+                                            f"{len(note_blocks(split_blocks(text)))} notes)"}
+
+    @staticmethod
+    def _check_prose(text: str) -> None:
+        """What the runner can check in a text the Writer hands over: no ledger ids, no phrases about the
+        research process, well-formed notes."""
+        if CLAIM_REF_RE.search(text):
+            raise StateError("the chapter contains a claim id: the ledger ids do not belong in the prose or the notes")
+        meta = metadiscourse(text)
+        if meta:
+            raise StateError(f"{len(meta)} phrases about the research process: "
+                             + "; ".join(f"{pid} «{x}»" for pid, x in meta[:8]))
+        problems = check_notes(text)
+        if problems:
+            raise StateError("notes: " + "; ".join(problems[:8]))
 
     def _commit_adversarial(self, ch, phase, res, pending, outputs, m):
         verdict = self._expect_verdict(res, {"PASS", "BLOCKING"})
@@ -866,7 +924,7 @@ class Book:
 
     def _commit_reviewer(self, ch, phase, res, pending, outputs, m):
         mode = "VERIFY" if phase == "reviewer_verify" else "EDIT"
-        verdict = self._expect_verdict(res, {"PASS", "CORRECTIONS", "REWRITE"})
+        verdict = self._expect_verdict(res, {"PASS", "REWRITE"})
         if res.get("mode") != mode:
             raise StateError(f"result mode {res.get('mode')!r}, expected {mode}")
         scores = res.get("scores")
@@ -875,44 +933,36 @@ class Book:
             raise StateError("scores must give an integer 0-10 for each of " + ", ".join(REVIEW_DIMENSIONS))
         total = sum(scores.values())
         below = [k for k, mn in REVIEW_DIMENSIONS.items() if scores[k] < mn]
-        if total < REVIEW_REWRITE_TOTAL or scores["factual_accuracy"] < REVIEW_DIMENSIONS["factual_accuracy"]:
-            computed = "REWRITE"
-        elif total >= REVIEW_PASS_TOTAL and not below:
-            computed = "PASS"
-        else:
-            computed = "CORRECTIONS"
+        # Author's decision, 23 December 2026: a reviewer blocks only for facts. The other dimensions are
+        # recorded; how the chapter reads is the independent reader's judgement and the last cut's work.
+        computed = "REWRITE" if "factual_accuracy" in below else "PASS"
         if verdict != computed:
-            raise StateError(f"contradictory verdict {verdict}: scores {total}/60 (below minimum: "
-                             f"{', '.join(below) or 'none'}) imply {computed}")
+            raise StateError(f"contradictory verdict {verdict}: factual_accuracy {scores['factual_accuracy']}/10 "
+                             f"implies {computed}")
         changed = self.artifact_hash(ch, "chapter") != pending["chapter_before"]
-        details = {"summary": f"REVIEWER {mode} {verdict} {total}/60" + (" (text changed)" if changed else ""),
-                   "scores": scores, "total": total, "changed": changed}
+        details = {"summary": f"REVIEWER {mode} {verdict} {total}/60" + (" (text changed)" if changed else "")
+                   + (f" (low, not blocking: {', '.join(below)})" if below and computed == "PASS" else ""),
+                   "scores": scores, "total": total, "changed": changed, "below": below}
         if verdict == "REWRITE":
             if changed:
                 raise StateError("REWRITE verdict must not modify the chapter")
-            rp = self.paths(ch)["rewrite_plan"]
-            if not rp.is_file() or rp.stat().st_mtime_ns < pending["start_ns"]:
-                raise StateError(f"REWRITE without a fresh {rp.name}")
-            return EXIT_REWRITE, verdict, details
-        if mode == "VERIFY":
-            if changed:
-                raise StateError("the chapter was modified in VERIFY mode")
-            if verdict != "PASS" and pending.get("locked"):
-                # A text the ratchet cleared is not rewritten: the Reviewer's edits are notes for the author.
+            if pending.get("locked"):
+                # A text the ratchet cleared is not rewritten: the Reviewer's edits are proposals.
                 review = self.paths(ch)["review_verify"]
                 if not review.is_file() or review.stat().st_mtime_ns < pending["start_ns"] or \
                         AUTHOR_PROPOSALS not in review.read_text(encoding="utf-8"):
                     raise StateError(f"{verdict} on a locked text needs the section '{AUTHOR_PROPOSALS}' in "
                                      f"{review.name}: the proposed edits go to the author")
-                details["summary"] += " (locked text: proposals to the author)"
-                return EXIT_FAIL, verdict, details
-            if verdict != "PASS":
-                raise StateError(f"VERIFY mode accepts only PASS, got {verdict}")
+                return EXIT_REWRITE, verdict, details
+            rp = self.paths(ch)["rewrite_plan"]
+            if not rp.is_file() or rp.stat().st_mtime_ns < pending["start_ns"]:
+                raise StateError(f"REWRITE without a fresh {rp.name}")
+            return EXIT_REWRITE, verdict, details
+        if mode == "VERIFY" and changed:
+            raise StateError("the chapter was modified in VERIFY mode")
         if changed:
             self._no_incomplete(self.paths(ch)["chapter"])
             return EXIT_REVALIDATE, verdict, details
-        if verdict != "PASS":
-            raise StateError(f"{verdict} without any change to the chapter: nothing to promote")
         idx = self.paths(ch)["index_entry"]
         if not idx.is_file() or idx.stat().st_size == 0:
             raise StateError(f"PASS without the chapter_index fragment {idx.name}")
@@ -993,18 +1043,12 @@ class Book:
         path = self.paths(ch)["chapter"]
         self._no_incomplete(path)
         text = path.read_text(encoding="utf-8")
-        if CLAIM_REF_RE.search(text):
-            raise StateError("the chapter contains a claim id: the ledger ids do not belong in the prose or the notes")
-        meta = metadiscourse(text)
-        if meta:
-            raise StateError(f"{len(meta)} phrases about the research process: "
-                             + "; ".join(f"{pid} «{x}»" for pid, x in meta[:8]))
-        problems = check_notes(text)
-        if problems:
-            raise StateError("notes: " + "; ".join(problems[:8]))
+        self._check_prose(text)
         words, notes = body_words(text), len(note_blocks(split_blocks(text)))
         before = pending["approved_words"]
-        what = "REPETITION FIX DONE" if pending.get("mode") == "light" else "EDITORIAL DONE"
+        what = {"light": "REPETITION FIX DONE", "cut": "LAST SUBTRACTION DONE"}.get(pending.get("mode"), "EDITORIAL DONE")
+        if pending.get("mode") == "cut" and words >= before:
+            raise StateError(f"the last subtraction pass must leave a shorter text: {before} -> {words} words")
         return EXIT_OK, "DONE", {"summary": f"{what} ({before} -> {words} words in the text, {notes} notes)",
                                  "words_before": before, "words_after": words, "notes": notes,
                                  "mode": pending.get("mode", "full")}
@@ -1044,8 +1088,9 @@ class Book:
         g = data["gravity"]
         blocking = sum(g[k] for k in READER_BLOCKING)
         verdict = "BLOCKING" if blocking else "PASS"
+        by = f"; read by {res['reader']}" if res.get("reader") else ""
         summary = (f"READER {verdict} (overall {fmt_score(data['scores']['complessivo'])}/10; "
-                   + ", ".join(f"{g[k]} {k}" for k in READER_GRAVITY) + ")")
+                   + ", ".join(f"{g[k]} {k}" for k in READER_GRAVITY) + by + ")")
         return (EXIT_BLOCKING if blocking else EXIT_OK), verdict, {
             "summary": summary, "blocking": blocking, "scores": data["scores"], "gravity": g, "invalidated": []}
 
@@ -1057,20 +1102,27 @@ class Book:
         was = before.get("complessivo")
         summary = (f"READER RE-SCORE overall {fmt_score(data['scores']['complessivo'])}/10"
                    + (f" (was {fmt_score(was)})" if was is not None else "") + "; "
-                   + ", ".join(f"{g[k]} {k}" for k in READER_GRAVITY))
+                   + ", ".join(f"{g[k]} {k}" for k in READER_GRAVITY)
+                   + (f"; read by {res['reader']}" if res.get("reader") else ""))
         return EXIT_OK, "DONE", {"summary": summary, "scores": data["scores"], "gravity": g,
                                  "scores_before": before}
 
     def reader_stage(self, ch: str) -> str:
         """Where the chapter stands in the reader loop: review (no reader review of the approved
-        text), ratchet (its findings are open), verify (the round closed: Editor, Reviewer and the
-        light pass approve the text again), rescore, done; or not-approved."""
+        text), cut (the last subtraction pass is due on that review), check (its regression check is
+        due), rescore, done; or not-approved. Reader rounds opened through the ratchet before 23
+        December 2026 still finish there: ratchet (findings open), verify (the round closed: Editor,
+        Reviewer and the light pass approve the text again)."""
         m = self.load_manifest(ch)
         cur = self.artifact_hash(ch, "chapter")
         r = self.ratchet_load(ch)
         reader_round = bool(r) and r.get("review") == "reader" and r["chapter_sha"] == cur
         if r and r.get("review") == "reviewer_verify" and r["chapter_sha"] == cur and r["status"] != "converged":
             return "ratchet"
+        if self.cut_text(ch, m):
+            if self.cut_cleared(ch, m):
+                return "done" if self.phase_fresh(ch, "reader_rescore", m)[0] else "rescore"
+            return "ratchet" if r and r["chapter_sha"] == cur and r["status"] in ("open", "stalled") else "check"
         carried = not reader_round and self.reader_carried(ch, m)
         source, _ = self._blocking_review(ch, m)
         state = self.chapter_state(ch)
@@ -1093,7 +1145,7 @@ class Book:
         if self.phase_passed(ch, "reader", m)[0]:
             return "done"
         if source == "reader":
-            return "ratchet"
+            return "cut"
         return "review"
 
     def reader_summary(self, ch: str) -> str:
@@ -1692,8 +1744,8 @@ class Book:
                                  "# NARRATIVE GLOSSARY\n\nGenerato da ralph.sh dai contributi del Writer fase 2.\n")
         if phase == "editorial" and code == EXIT_OK:
             light = pending.get("mode") == "light"
-            m.setdefault("lineage", []).append({"sha": outputs["chapter"], "by": "light_fix" if light else "editorial",
-                                                "at": now_iso()})
+            by = {"light": "light_fix", "cut": "cut"}.get(pending.get("mode"), "editorial")
+            m.setdefault("lineage", []).append({"sha": outputs["chapter"], "by": by, "at": now_iso()})
             if light and pending.get("reader_round"):
                 m["reader_round"] = pending["reader_round"]
             self.save_manifest(ch, m)
@@ -2272,8 +2324,12 @@ def contract(book: Book, ch: str, phase: str, input_sha: str) -> str:
     extra = ""
     if phase in ("architect", "researcher", "architect2", "writer1", "writer2"):
         example = dict(base, verdict="DONE")
+        if phase in ("writer1", "writer2"):
+            extra = ("The runner rejects a text that contains a claim id, a phrase about the research process ("
+                     + METADISCOURSE_READABLE + "), or notes that break the format: markers numbered in order of "
+                     "first use, one definition per marker, each a single paragraph, all after the running text.\n")
         if phase == "writer2":
-            extra = (f"Write new central concepts for the glossary, if any, to {p['glossary_entry']} "
+            extra += (f"Write new central concepts for the glossary, if any, to {p['glossary_entry']} "
                      "(one line per term). Do not edit NARRATIVE_GLOSSARY.md yourself.\n")
     elif phase == "adversarial":
         example = dict(base, verdict="PASS or BLOCKING", blocking=0, advisory=0,
@@ -2394,14 +2450,13 @@ def contract(book: Book, ch: str, phase: str, input_sha: str) -> str:
                  + meta_line)
     elif phase in ("reviewer", "reviewer_verify"):
         mode = "VERIFY" if phase == "reviewer_verify" else "EDIT"
-        example = dict(base, mode=mode, verdict="PASS | CORRECTIONS | REWRITE",
+        example = dict(base, mode=mode, verdict="PASS | REWRITE",
                        scores={k: 0 for k in REVIEW_DIMENSIONS})
-        extra = ("Minimums: " + ", ".join(f"{k} >= {v}" for k, v in REVIEW_DIMENSIONS.items())
-                 + f". The runner computes: REWRITE if total < {REVIEW_REWRITE_TOTAL} or factual_accuracy < 9; "
-                 f"PASS if total >= {REVIEW_PASS_TOTAL} and every minimum is met; otherwise CORRECTIONS. "
-                 f"A contradictory verdict is rejected. On PASS write the chapter_index entry for this chapter to "
+        extra = (f"The runner computes: REWRITE if factual_accuracy < {REVIEW_DIMENSIONS['factual_accuracy']}, otherwise "
+                 "PASS. The other scores are recorded and never block. A contradictory verdict is rejected. On PASS write the chapter_index entry for this chapter to "
                  f"{p['index_entry']} (Termini canonici, Claim centrali with claim ids, Posizioni narrative prese); "
-                 f"do not edit chapter_index.md yourself. On REWRITE write {p['rewrite_plan']} and do not touch the chapter.\n")
+                 f"do not edit chapter_index.md yourself. On REWRITE do not touch the chapter; "
+                 f"in EDIT mode also write {p['rewrite_plan']}.\n")
     elif phase == "book_light":
         example = dict(base, verdict="PASS or BLOCKING",
                        repetitions=[{"kind": "opening | structure | ending | metaphor | device | explanation",
@@ -2471,6 +2526,7 @@ def main(argv=None) -> int:
     s.add_argument("chapter")
     s.add_argument("phase")
     s.add_argument("--force", action="store_true")
+    s.add_argument("--mode", choices=["cut"])
     s = sub.add_parser("contract")
     s.add_argument("chapter")
     s.add_argument("phase")
@@ -2485,8 +2541,11 @@ def main(argv=None) -> int:
     s.add_argument("path")
     for name in ("route", "ratchet-start", "ratchet-resume", "ratchet-needs-research", "ratchet-brief",
                  "ratchet-cleared", "text-origin", "lint", "editorial-done", "light-blocked", "light-fix-chain", "verify-fix-due", "verify-fix-chain", "verify-failed", "ratchet-source", "reader-stage",
-                 "reader-finish", "reader-summary"):
+                 "ledger-cleared", "reader-summary"):
         sub.add_parser(name).add_argument("chapter")
+    s = sub.add_parser("reader-finish")
+    s.add_argument("chapter")
+    s.add_argument("--by", default="")
     sub.add_parser("release-check")
     sub.add_parser("pilot-status")
     sub.add_parser("approved")
@@ -2513,7 +2572,7 @@ def main(argv=None) -> int:
         elif a.cmd == "result-path":
             print(book.result_path(ch, a.phase))
         elif a.cmd == "begin":
-            print(book.begin(ch, a.phase, a.force))
+            print(book.begin(ch, a.phase, a.force, a.mode))
         elif a.cmd == "contract":
             print(contract(book, ch, a.phase, a.input_sha))
         elif a.cmd == "commit":
@@ -2583,7 +2642,7 @@ def main(argv=None) -> int:
                     pending = json.loads(pp.read_text(encoding="utf-8"))
                     book.result_path(ch, phase).write_text(json.dumps(
                         {"schema_version": SCHEMA_VERSION, "chapter": ch, "phase": phase,
-                         "input_sha256": pending["input_sha256"], "verdict": "DONE"}),
+                         "input_sha256": pending["input_sha256"], "verdict": "DONE", "reader": a.by}),
                         encoding="utf-8")
                     print(phase)
                     break
@@ -2598,6 +2657,8 @@ def main(argv=None) -> int:
                 print(f"notes: {x}")
             print(f"{body_words(text)} words in the text, {len(note_blocks(split_blocks(text)))} notes")
             return 1 if meta or notes else 0
+        elif a.cmd == "ledger-cleared":
+            return 0 if book.ledger_cleared(ch)[0] else 1
         elif a.cmd == "ratchet-cleared":
             return 0 if book.ratchet_cleared(ch) else 1
         elif a.cmd == "ratchet-resume":
