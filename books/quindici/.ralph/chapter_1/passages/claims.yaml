@@ -1,0 +1,766 @@
+- claim_id: C57
+  claim: 'Secondo il Lüshi chunqiu Deng Xi, a Zheng, si accordava con chi aveva una causa: una veste per
+    un processo grosso, giacca e calzoni per uno piccolo; quelli che gli portavano vesti per imparare
+    a fare causa «non si potevano contare».'
+  claim_type: fatto
+  sources:
+  - ref: Lüshi chunqiu, libro 18, cap. 4 «Li wei»
+    type: primaria
+    temporal_proximity: circa 260 anni dopo la morte di Deng Xi (501 a.C.)
+    independence: 'ostile: il capitolo chiude lodando chi lo fece uccidere; nessuna fonte dichiarata'
+    locator: 'zh.wikisource.org/wiki/呂氏春秋/卷十八 (testo letto): 與民之有獄者約，大獄一衣，小獄襦袴。民之獻衣襦袴而學訟者，不可勝數'
+  - ref: Chris Fraser, "Deng Xi's Exploits", supplemento alla voce "School of Names", Stanford Encyclopedia
+      of Philosophy, revisione 2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente; si fonda su Zuozhuan e Lüshi chunqiu
+    locator: 'plato.stanford.edu/entries/school-names/exploits.html (testo letto): traduce il passo (18.4/454)
+      e avverte: «it cannot be considered historically accurate»; è «the received image of Deng Xi circa
+      235 B.C.»'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: le tariffe e la folla di allievi come racconto altrui («dicono», «si racconta»), mai
+    come dato
+  limitations: 'Letto direttamente: Lüshi chunqiu 18.4 in cinese, il supplemento di Fraser. Solo tramite
+    altri: nulla. È l''unica fonte antica trovata sulle tariffe e sugli allievi; «non si potevano contare»
+    è una formula, non un numero. Lo stesso passo lo accusa di far vincere chi voleva e di confondere
+    giusto e sbagliato (以非為是，以是為非).'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C58
+  claim: Il Lüshi chunqiu racconta che un ricco di Zheng annegò nel fiume Wei in piena; chi aveva trovato
+    il corpo chiedeva troppo, e Deng Xi disse prima alla famiglia e poi a lui di stare tranquilli, perché
+    nessuno dei due poteva trattare con altri.
+  claim_type: fatto
+  sources:
+  - ref: Lüshi chunqiu, libro 18, cap. 4 «Li wei»
+    type: primaria
+    temporal_proximity: circa 260 anni dopo la morte di Deng Xi (501 a.C.)
+    independence: 'ostile: il capitolo chiude lodando chi lo fece uccidere; nessuna fonte dichiarata'
+    locator: 'zh.wikisource.org/wiki/呂氏春秋/卷十八 (testo letto): 洧水甚大，鄭之富人有溺者。人得其死者。富人請贖之，其人求金甚多，以告鄧析。鄧析曰：「安之。人必莫之賣矣。」得死者患之，以告鄧析。鄧析又答之曰：「安之。此必無所更買矣。」'
+  - ref: Chris Fraser, "Deng Xi's Exploits", supplemento alla voce "School of Names", Stanford Encyclopedia
+      of Philosophy, revisione 2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente; si fonda su Zuozhuan e Lüshi chunqiu
+    locator: 'plato.stanford.edu/entries/school-names/exploits.html (testo letto): traduce l''aneddoto
+      (18.4/453) e nota che, a rigore, le due risposte non si contraddicono: «both of his remarks are
+      true»'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: si può raccontare per intero, come aneddoto («si racconta»)
+  limitations: 'Letto direttamente: Lüshi chunqiu 18.4 in cinese, il supplemento di Fraser. Solo tramite
+    altri: nulla. È un aneddoto con una morale, in un''opera ostile e tarda. Il testo non dice come andò
+    a finire né che Deng Xi fosse pagato dalle due parti.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C59
+  claim: 'Deng Xi fu ucciso, e le fonti non concordano su chi lo uccise: per lo Zuozhuan fu Si Chuan,
+    a capo del governo di Zheng, nel nono anno del duca Ding (501 a.C.); per il Lüshi chunqiu e il Liezi
+    fu Zichan, che secondo lo Zuozhuan era morto da circa vent''anni.'
+  claim_type: fatto
+  sources:
+  - ref: Zuozhuan, Ding gong 9 e Zhao gong 20
+    type: primaria
+    temporal_proximity: opera composta probabilmente nel IV secolo a.C., circa 100-150 anni dopo
+    independence: indipendente dal Lüshi chunqiu; vicino agli ambienti ru
+    locator: 'zh.wikisource.org/wiki/春秋左氏傳/定公 (testo letto): Ding 9: 鄭駟歂殺鄧析．而用其竹刑; Zhao 20 (522 a.C.),
+      pagina 昭公: 及子產卒．仲尼聞之．出涕曰．古之遺愛也'
+  - ref: Lüshi chunqiu, libro 18, cap. 4 «Li wei»
+    type: primaria
+    temporal_proximity: circa 260 anni dopo la morte di Deng Xi (501 a.C.)
+    independence: 'ostile: il capitolo chiude lodando chi lo fece uccidere; nessuna fonte dichiarata'
+    locator: 'zh.wikisource.org/wiki/呂氏春秋/卷十八 (testo letto): 子產患之，於是殺鄧析而戮之，民心乃服'
+  - ref: Liezi, cap. 6 «Li ming»
+    type: primaria
+    temporal_proximity: testo di datazione discussa, più tardo dello Zuozhuan
+    independence: 'incerta: può dipendere dalla stessa tradizione del Lüshi chunqiu'
+    locator: 'zh.wikisource.org/wiki/列子/力命篇 (testo letto): 子產執而戮之，俄而誅之'
+  - ref: Chris Fraser, "Deng Xi's Exploits", supplemento alla voce "School of Names", Stanford Encyclopedia
+      of Philosophy, revisione 2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente; si fonda su Zuozhuan e Lüshi chunqiu
+    locator: 'plato.stanford.edu/entries/school-names/exploits.html (testo letto): «The more reliable
+      Zuo Commentary tells us that Deng Xi was executed in 501 B.C., some 21 years after Zi Chan''s death,
+      by Si Chuan»'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: dire che fu ucciso e che le fonti non concordano su chi lo volle morto; la data del
+    501 e il nome di Si Chuan vengono dallo Zuozhuan
+  limitations: 'Letto direttamente: Zuozhuan Ding 9 e Zhao 20, Lüshi chunqiu 18.4 e Liezi 6 in cinese;
+    Fraser. Solo tramite altri: nulla. Lo Zuozhuan non dice perché fu ucciso. Fraser preferisce lo Zuozhuan
+    perché più antico e perché nel 501 Zichan era già morto.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C60
+  claim: 'Secondo lo Zuozhuan chi fece uccidere Deng Xi adottò il suo codice penale scritto su bambù.
+    Il giudizio aggiunto al racconto biasima l''uccisione, non il codice: se di un uomo si usa la via,
+    non lo si abbandona.'
+  claim_type: fatto
+  sources:
+  - ref: Zuozhuan, Ding gong 9 (501 a.C.)
+    type: primaria
+    temporal_proximity: opera composta probabilmente nel IV secolo a.C., circa 100-150 anni dopo
+    independence: indipendente dal Lüshi chunqiu; vicino agli ambienti ru
+    locator: 'zh.wikisource.org/wiki/春秋左氏傳/定公 (testo letto): 鄭駟歂殺鄧析．而用其竹刑．君子謂子然於是不忠．苟有可以加於國家者．棄其邪可也……故用其道不棄其人……況用其道．而不恤其人乎．子然無以勸能矣'
+  - ref: Du Yu, commento a Zuozhuan, Ding 9 (Chunqiu jingzhuan jijie 28), con la glossa di Kong Yingda
+    type: primaria
+    temporal_proximity: III secolo d.C., circa 750 anni dopo; la glossa è del VII secolo
+    independence: commento allo Zuozhuan, senza fonti proprie dichiarate
+    locator: 'zh.wikisource.org, 春秋經傳集解 (四部叢刊本)/卷第二十八 e 春秋左傳注疏 (四庫全書本)/卷55 (passo letto): 鄧析鄭大夫欲改鄭所鑄舊制不受君命而私造刑法書之於竹簡故言竹刑'
+  - ref: Chris Fraser, "Deng Xi's Exploits", supplemento alla voce "School of Names", Stanford Encyclopedia
+      of Philosophy, revisione 2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente; si fonda su Zuozhuan e Lüshi chunqiu
+    locator: 'plato.stanford.edu/entries/school-names/exploits.html (testo letto): «Si Chuan then adopted
+      his penal code»'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'il fatto che mostra la somiglianza con Confucio: eliminato in vita, usato dopo. Dire
+    «chi lo uccise adottò il suo codice» solo seguendo lo Zuozhuan; con Zichan come uccisore la frase
+    non regge'
+  limitations: 'Letto direttamente: Zuozhuan Ding 9 in cinese; il commento di Du Yu, nel solo passo citato.
+    Solo tramite altri: nulla. Che il codice fosse privato, scritto senza ordine del sovrano per cambiare
+    quello di Zheng, lo dice Du Yu, non lo Zuozhuan. Il giudizio non è un''assoluzione: parla di lasciar
+    correre «ciò che ha di storto» (棄其邪可也). Il contenuto del codice è perduto e quanto restò in uso non
+    è detto. Il Liezi dice che Zheng lo usava già sotto Zichan.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C61
+  claim: Secondo Chris Fraser, l'aver scritto un codice penale fa pensare che il Deng Xi storico possa
+    essere stato un riformatore delle leggi in buona fede, e non soltanto un avvocato senza scrupoli.
+  claim_type: interpretazione
+  sources:
+  - ref: Chris Fraser, "Deng Xi's Exploits", supplemento alla voce "School of Names", Stanford Encyclopedia
+      of Philosophy, revisione 2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente; si fonda su Zuozhuan e Lüshi chunqiu
+    locator: 'plato.stanford.edu/entries/school-names/exploits.html (testo letto): «Authorship of the
+      penal code suggests that the historical Deng Xi may in fact have been a well-intentioned legal reformer,
+      rather than merely an unscrupulous lawyer»'
+  - ref: Chris Fraser, "School of Names", § 3 «Deng Xi», Stanford Encyclopedia of Philosophy, revisione
+      2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'plato.stanford.edu/entries/school-names/ (testo letto): «All of our very limited information
+      about Deng Xi is second-hand»; codice «perhaps drawn up as an alternative to the official code»'
+  - ref: Xunzi, cap. 6 «Fei shier zi»
+    type: primaria
+    temporal_proximity: III secolo a.C., oltre 200 anni dopo
+    independence: 'ostile: polemica di un maestro ru, che lo accoppia a Hui Shi, vissuto due secoli più
+      tardi'
+    locator: 'zh.wikisource.org/wiki/荀子/非十二子篇 (testo letto): 不法先王，不是禮義，而好治怪說，玩琦辭……是惠施、鄧析也'
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: 'autorizza «forse»: il contrasto con Confucio non deve dipendere dalla malafede di
+    Deng Xi'
+  limitations: 'Letto direttamente: i due testi di Fraser, il passo di Xunzi in cinese. Solo tramite altri:
+    nulla. È un''inferenza dal solo fatto del codice, detta con cautela («suggests», «may»); nessuna fonte
+    antica descrive le intenzioni di Deng Xi. Che volesse «regole migliori» è una lettura, non una testimonianza.
+    L''immagine opposta viene da fonti ostili: Lüshi chunqiu e Xunzi. Non ho trovato uno studio che discuta
+    e respinga questa lettura.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C62
+  claim: 'Il Lüshi chunqiu si data da sé all''ottavo anno di Qin, di solito inteso come il 239 a.C.: più
+    di due secoli e mezzo dopo la morte di Deng Xi.'
+  claim_type: data
+  sources:
+  - ref: Lüshi chunqiu, libro 12, poscritto «Xu yi»
+    type: primaria
+    temporal_proximity: contemporanea alla compilazione
+    independence: testimonianza dell'opera su sé stessa
+    locator: 'zh.wikisource.org/wiki/呂氏春秋/卷十二 (testo letto): 維秦八年，歲在涒灘，秋，甲子朔'
+  - ref: Chris Fraser, "Deng Xi's Exploits", supplemento alla voce "School of Names", Stanford Encyclopedia
+      of Philosophy, revisione 2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente; si fonda su Zuozhuan e Lüshi chunqiu
+    locator: 'plato.stanford.edu/entries/school-names/exploits.html (testo letto): «the text dates from
+      more than 260 years after his death»; «circa 235 B.C.»'
+  - ref: 'Yuri Pines, "Confucius'' Elitism: The Concepts of junzi and xiaoren Revisited", in P. R. Goldin
+      (a cura di), A Concise Companion to Confucius, Wiley, 2017, pp. 164-184'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; stesso autore di Foundations (2002)
+    locator: 'testo intero sul sito dell''autore, yuri-pines-sinology.com (letto): p. 176: «the Lüshi
+      chunqiu [...] (c. 240 bce)»'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: «più di due secoli dopo» è esatto; non serve dare l'anno
+  limitations: 'Letto direttamente: il poscritto in cinese, Fraser, Pines 2017. Solo tramite altri: nulla;
+    la conversione in 239 a.C. è quella corrente, non riscontrata in uno studio apposito. Il poscritto
+    riguarda i primi dodici libri; il libro 18 può essere un poco più tardo.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C63
+  claim: Nel 536 a.C., secondo lo Zuozhuan, Zheng fuse in metallo il suo codice penale sotto Zichan, e
+    Shu Xiang di Jin gli scrisse che, conosciute le leggi, la gente avrebbe lasciato i riti e litigato
+    «anche sulla punta di un punteruolo».
+  claim_type: fatto
+  sources:
+  - ref: Zuozhuan, Zhao gong 6
+    type: primaria
+    temporal_proximity: opera composta probabilmente nel IV secolo a.C., oltre un secolo dopo
+    independence: indipendente dal Lüshi chunqiu; vicino agli ambienti ru
+    locator: 'zh.wikisource.org/wiki/春秋左氏傳/昭公 (testo letto): 鄭人鑄刑書．叔向使詒子產書曰……民知爭端矣．將棄禮而徵於書．錐刀之末．將盡爭之;
+      risposta di Zichan: 吾以救世也'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: 'sfondo per Deng Xi: a Zheng si discuteva già se bastassero regole scritte. Usare solo
+    se serve al passaggio'
+  limitations: 'Letto direttamente: Zuozhuan Zhao 6 in cinese. Solo tramite altri: nulla. La lettera è
+    un discorso riportato: vale la riserva di C71 sui discorsi dello Zuozhuan. Che il codice di Deng Xi
+    volesse correggere questo lo dice solo Du Yu (C60).'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C64
+  claim: 'Lo Zuozhuan fa criticare a Confucio il codice penale che Jin fuse su un tripode nel 513 a.C.:
+    se il popolo guarda al tripode, come onorerà chi sta sopra?'
+  claim_type: attribuzione
+  sources:
+  - ref: Zuozhuan, Zhao gong 29
+    type: primaria
+    temporal_proximity: opera composta probabilmente nel IV secolo a.C.; giudizio attribuito a Confucio,
+      forse di mano successiva
+    independence: indipendente dal Lüshi chunqiu; vicino agli ambienti ru
+    locator: 'zh.wikisource.org/wiki/春秋左氏傳/昭公 (testo letto): 以鑄刑鼎，著范宣子所謂刑書焉。仲尼曰：「晉其亡乎！失其度矣……民在鼎矣，何以尊貴？……貴賤無序，何以為國？」'
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: 'mostra che la tradizione metteva Confucio e i codici pubblici in contrasto, e per
+    quale ragione: l''ordine dei ranghi. Sempre come giudizio attribuito'
+  limitations: 'Letto direttamente: Zuozhuan Zhao 29 in cinese. Solo tramite altri: nulla. Se le parole
+    siano di Confucio non si può stabilire. La critica difende la gerarchia, e colpisce anche il merito
+    di quel codice (晉國之亂制也): non prova che volesse solo «uomini migliori» al posto delle regole.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C65
+  claim: Nei Dialoghi Confucio dice che nell'ascoltare le cause è come gli altri, ma che bisognerebbe
+    fare in modo che non ce ne fossero; e che guidato con leggi e pene il popolo le evita senza vergogna,
+    guidato con virtù e riti ha vergogna e si corregge.
+  claim_type: citazione
+  sources:
+  - ref: Lunyu 12.13 e 2.3
+    type: primaria
+    temporal_proximity: raccolta stratificata, fissata molto dopo la morte (C16, C17)
+    independence: testo della scuola
+    locator: 'zh.wikisource.org/wiki/論語/顏淵第十二 (testo letto): 聽訟，吾猶人也；必也使無訟乎; zh.wikisource.org/wiki/論語/為政第二
+      (testo letto): 道之以政，齊之以刑，民免而無恥；道之以德，齊之以禮，有恥且格'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: 'il termine di paragone più diretto con chi insegnava a fare causa: regge senza accusare
+    Deng Xi di nulla'
+  limitations: 'Letto direttamente: i due passi in cinese; la resa è mia. Solo tramite altri: nulla. Detti
+    attribuiti, non databili uno per uno. Nessuno dei due nomina Deng Xi: l''accostamento è nostro. Il
+    secondo mette le pene sotto i riti, non chiede di abolirle.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C66
+  claim: Lo Zuozhuan fa dire a Confucio che «vincere sé stessi e tornare al rito è umanità» stava già
+    in un testo antico; i Dialoghi gli danno la stessa formula senza citare alcun precedente.
+  claim_type: attribuzione
+  sources:
+  - ref: Zuozhuan, Zhao gong 12 (530 a.C.)
+    type: primaria
+    temporal_proximity: opera composta probabilmente nel IV secolo a.C.; giudizio attribuito a Confucio
+    independence: indipendente dal Lüshi chunqiu; vicino agli ambienti ru
+    locator: 'zh.wikisource.org/wiki/春秋左氏傳/昭公 (testo letto): 仲尼曰．古也有志．克己復禮．仁也．信善哉．楚靈王若能如是．豈其辱於乾谿'
+  - ref: Lunyu 12.1
+    type: primaria
+    temporal_proximity: raccolta stratificata, fissata molto dopo la morte (C16, C17)
+    independence: testo della scuola; non indipendente nella formula
+    locator: 'zh.wikisource.org/wiki/論語/顏淵第十二 (testo letto): 克己復禮爲仁'
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: '«a quanto pare stava già scritto in un libro antico, e a dirlo era proprio Confucio»:
+    la cautela serve'
+  limitations: 'Letto direttamente: i due passi in cinese. Solo tramite altri: nulla. 志 è un testo o una
+    registrazione antica, non si sa quale: «libro» è una resa libera. 克 può valere «vincere», «dominare»,
+    «disciplinare». Il testo antico non ci è arrivato: lo conosciamo solo da questa frase, che potrebbe
+    essere un''eco dei Dialoghi. Il giudizio riguarda il re Ling di Chu, che non seppe dominarsi, non
+    un programma di scuola.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C67
+  claim: Una frase vicina a Dialoghi 12.2 («fuori di casa comportati come davanti a un ospite, nel servizio
+    come in un sacrificio») è nello Zuozhuan in bocca a Jiu Ji di Jin, sotto l'anno 627 a.C., come cosa
+    sentita dire.
+  claim_type: attribuzione
+  sources:
+  - ref: Zuozhuan, Xi gong 33
+    type: primaria
+    temporal_proximity: opera composta probabilmente nel IV secolo a.C., circa 250 anni dopo l'anno indicato
+    independence: indipendente dal Lüshi chunqiu; vicino agli ambienti ru
+    locator: 'zh.wikisource.org/wiki/春秋左氏傳/僖公 (testo letto): 臼季使過冀……臣聞之，出門如賓，承事如祭，仁之則也'
+  - ref: Lunyu 12.2
+    type: primaria
+    temporal_proximity: raccolta stratificata, fissata molto dopo la morte (C16, C17)
+    independence: testo della scuola
+    locator: 'zh.wikisource.org/wiki/論語/顏淵第十二 (testo letto): 出門如見大賓，使民如承大祭'
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: un precedente possibile di una frase celebre, non la prova che Confucio copiasse
+  limitations: 'Letto direttamente: i due passi in cinese. Solo tramite altri: nulla. L''episodio è raccontato
+    all''indietro (初), quindi è anteriore al 627. Quale dei due testi venga prima non è stabilito (C71).
+    La seconda metà di 12.2, «non fare agli altri», nello Zuozhuan qui non c''è.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C68
+  claim: 'Nello Zuozhuan, nel 537 a.C., il ministro Ru Shuqi di Jin distingue il rito dalla cerimonia:
+    il duca di Lu non sbaglia un gesto, ma «questa è etichetta, non si può chiamare rito»; il rito serve
+    a conservare lo Stato e a non perdere il popolo.'
+  claim_type: attribuzione
+  sources:
+  - ref: Zuozhuan, Zhao gong 5; anche Zhao gong 25
+    type: primaria
+    temporal_proximity: opera composta probabilmente nel IV secolo a.C., oltre un secolo dopo
+    independence: indipendente dal Lüshi chunqiu; vicino agli ambienti ru
+    locator: 'zh.wikisource.org/wiki/春秋左氏傳/昭公 (testo letto): Zhao 5: 是儀也．不可謂禮．禮所以守其國．行其政令．無失其民者也; Zhao
+      25 (517 a.C.), You Ji, che cita Zichan: 是儀也．非禮也'
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: l'idea che il rito non sia solo cerimonia circolava, secondo questa fonte, quando Confucio
+    era un ragazzo
+  limitations: 'Letto direttamente: i due passi in cinese. Solo tramite altri: nulla. È un discorso riportato:
+    per la data dell''idea vale C71. Qui il rito serve a governare, non al lavoro su di sé.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C69
+  claim: 'Nello Zuozhuan, nel 542 a.C., Zichan rifiuta di affidare un distretto a un giovane senza esperienza:
+    «ho sentito che si studia e poi si entra al governo, non che si impari governando».'
+  claim_type: attribuzione
+  sources:
+  - ref: Zuozhuan, Xiang gong 31
+    type: primaria
+    temporal_proximity: opera composta probabilmente nel IV secolo a.C., oltre un secolo dopo
+    independence: indipendente dal Lüshi chunqiu; vicino agli ambienti ru
+    locator: 'zh.wikisource.org/wiki/春秋左氏傳/襄公 (testo letto): 僑聞學而後入政．未聞以政學者也'
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: studiare prima di governare è, secondo questa fonte, un'idea già ricevuta a Zheng
+  limitations: 'Letto direttamente: Zuozhuan Xiang 31 in cinese. Solo tramite altri: nulla. È un discorso
+    riportato (C71). Lo studio è preparazione al mestiere, come tirare con l''arco prima di cacciare:
+    non si dice che renda migliori né che apra le cariche a chi non è nobile. Pines (2017, nota 5) osserva
+    che nello Zuozhuan studio e lavoro su di sé restano marginali.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C70
+  claim: Il Guoyu fa consigliare a Shen Shushi, sotto il re Zhuang di Chu (613-591 a.C.), di educare il
+    principe ereditario con annali, odi, riti, musica e testi antichi, per volgerlo al bene; ma l'opera
+    è più tarda e ritoccata, e da sola non prova che l'idea fosse anteriore a Confucio.
+  claim_type: attribuzione
+  sources:
+  - ref: Guoyu, libro 17 («Chu yu» 1)
+    type: primaria
+    temporal_proximity: compilato dopo lo Zuozhuan, fra la metà e la fine degli Stati combattenti secondo
+      lo studio citato da Pines
+    independence: opera didattica, rimaneggiata
+    locator: 'zh.wikisource.org/wiki/國語/卷17 (testo letto): 教之春秋，而為之聳善而抑惡焉……教之詩，而為之導廣顯德……教之禮，使知上下之則；教之樂，以疏其穢而鎮其浮'
+  - ref: Yuri Pines, Foundations of Confucian Thought, University of Hawai'i Press, 2002
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; sostiene da anni l'attendibilità dei discorsi dello Zuozhuan, ed è parte
+      in causa nella disputa
+    locator: 'testo intero sul sito dell''autore, yuri-pines-sinology.com (letto nelle pagine citate):
+      pp. 39-44: i discorsi del Guoyu furono ritoccati («significantly modified to suit the editors''
+      purposes»); l''opera intera «cannot be regarded as a reliable source for Chunqiu thought»; fa parziale
+      eccezione per i discorsi di Lu e parte di quelli tardi di Jin, non per Chu. Date del regno di Zhuang:
+      p. 95'
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: 'precedente debole: non usarlo da solo per dire che un''idea c''era già'
+  limitations: 'Letto direttamente: Guoyu 17 in cinese, Pines 2002 alle pagine citate. Solo tramite altri:
+    la datazione linguistica di Yoshimoto, citata da Pines. Pines stesso usa altrove il passo con riserva
+    («if the Guoyu evidence may be trusted»). Riguarda l''educazione di un principe, non di chi non è
+    nato per governare.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C71
+  claim: Se i discorsi dello Zuozhuan conservino idee anteriori a Confucio è una disputa aperta. Pines
+    li ritiene nell'insieme uno specchio fedele del periodo, con interpolazioni; Schaberg, Eno e altri
+    dubitano che siano autentici.
+  claim_type: interpretazione
+  sources:
+  - ref: Yuri Pines, Foundations of Confucian Thought, University of Hawai'i Press, 2002
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; sostiene da anni l'attendibilità dei discorsi dello Zuozhuan, ed è parte
+      in causa nella disputa
+    locator: 'testo intero sul sito dell''autore, yuri-pines-sinology.com (letto nelle pagine citate):
+      pp. 34-39: lessico e idee cambiano lungo l''opera, e un autore tardo non avrebbe inventato questo
+      sviluppo («a reliable—and invaluable—repository of Chunqiu thought»); nota 82 a p. 35: Schaberg,
+      Tsuda, Eno 1990 fra i contrari; appendice 4, pp. 233-246: discorsi spuri, fra cui la lode di Confucio
+      di Meng Xizi, Zhao 7'
+  - ref: Yuri Pines, "Historiography, Thought, and Intellectual Development during the Springs and Autumns
+      Period", Oxford Handbook of Early China, 2020
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: stesso autore
+    locator: 'testo intero sul sito dell''autore (letto nelle pp. 518 e 521): «This question remains highly
+      controversial (cf. Schaberg 2001; Pines 2002)»; «It is plausible then that the Zuo zhuan as a whole
+      reflects the intellectual milieu»'
+  - ref: 'Yuri Pines, "Confucius'' Elitism: The Concepts of junzi and xiaoren Revisited", in P. R. Goldin
+      (a cura di), A Concise Companion to Confucius, Wiley, 2017, pp. 164-184'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; stesso autore di Foundations (2002)
+    locator: 'testo intero sul sito dell''autore, yuri-pines-sinology.com (letto): pp. 166-167: attendibilità
+      «hotly contested (Schaberg 2001; Pines 2002; Li Wai-yee 2007)»'
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: giustifica «pare» e «a quanto pare» per ogni precedente preso dallo Zuozhuan; non scegliere
+    per il lettore
+  limitations: 'Letto direttamente: Pines 2002 (pp. 34-44, 164-171, 184-187, 233-246), 2017 e 2020. Solo
+    tramite altri: Schaberg 2001, Eno 1990, Tsuda e Li Wai-yee, noti qui da Pines, che è l''avversario;
+    le loro ragioni vanno lette prima di esporle. Pines non garantisce i singoli discorsi. Fra gli spuri
+    che elenca non ci sono Xi 33, Xiang 31, Zhao 5 e Zhao 12, ma i giudizi di Confucio non li esamina.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C72
+  claim: 'Secondo Pines il senso morale di junzi non nasce con Confucio: nello Zuozhuan i nobili lo usano
+    sempre più per il comportamento, e un nobile che si comporta male può perdere il nome; resta però
+    un titolo dei nobili di rango alto e medio.'
+  claim_type: interpretazione
+  sources:
+  - ref: Yuri Pines, Foundations of Confucian Thought, University of Hawai'i Press, 2002
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; sostiene da anni l'attendibilità dei discorsi dello Zuozhuan, ed è parte
+      in causa nella disputa
+    locator: 'testo intero sul sito dell''autore, yuri-pines-sinology.com (letto nelle pagine citate):
+      pp. 164-171: «in the late Chunqiu period junzi referred primarily to moral conduct and not to pedigree»;
+      «none of the Zuo speakers ever refer to a shi as a superior man»'
+  - ref: 'Yuri Pines, "Confucius'' Elitism: The Concepts of junzi and xiaoren Revisited", in P. R. Goldin
+      (a cura di), A Concise Companion to Confucius, Wiley, 2017, pp. 164-184'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; stesso autore di Foundations (2002)
+    locator: 'testo intero sul sito dell''autore, yuri-pines-sinology.com (letto): pp. 166-169: «among
+      more than seventy instances [...] I could not find a single one in which it was applied to a person
+      of a shi status»'
+  - ref: Zuozhuan, Xiang gong 31 (542 a.C.)
+    type: primaria
+    temporal_proximity: opera composta probabilmente nel IV secolo a.C., oltre un secolo dopo
+    independence: indipendente dal Lüshi chunqiu; vicino agli ambienti ru
+    locator: 'zh.wikisource.org/wiki/春秋左氏傳/襄公 (testo letto): Han Hu, capo del governo di Zheng, di sé:
+      吾聞君子務知大者遠者．小人務知小者近者．我小人也'
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: 'corregge C26 nel racconto: nei Dialoghi il nome dell''uomo morale si allarga e si
+    impone, non spunta dal nulla'
+  limitations: 'Letto direttamente: Pines 2002 e 2017 alle pagine citate, Xiang 31 in cinese. Solo tramite
+    altri: Hsu 1965, che per Pines colloca la svolta intorno al tempo di Confucio. Dipende dall''attendibilità
+    dello Zuozhuan (C71), che Pines difende. Nel 2017 dice con più prudenza che il senso di rango resta
+    dominante. I conteggi sono suoi, non rifatti.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C73
+  claim: Secondo Pines è proprio di Confucio e della sua cerchia l'aver esteso junzi agli shi, lo strato
+    più basso della nobiltà, e l'aver messo al centro lo studio e il lavoro su di sé; ai contadini e agli
+    artigiani, sempre secondo lui, non pensava.
+  claim_type: interpretazione
+  sources:
+  - ref: 'Yuri Pines, "Confucius'' Elitism: The Concepts of junzi and xiaoren Revisited", in P. R. Goldin
+      (a cura di), A Concise Companion to Confucius, Wiley, 2017, pp. 164-184'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; stesso autore di Foundations (2002)
+    locator: 'testo intero sul sito dell''autore, yuri-pines-sinology.com (letto): p. 169: «novel departures
+      [...] of which the emphasis on self-cultivation and learning figures prominently»; p. 172: «revolutionary
+      character of the Analects»; pp. 174-175: «Confucius taught the shi», e che i popolani diventassero
+      in massa junzi «was probably as inconceivable for Confucius as the idea of female emancipation»;
+      pp. 177-178: è Xunzi a dirlo apertamente del figlio di un popolano'
+  - ref: Yuri Pines, Foundations of Confucian Thought, University of Hawai'i Press, 2002
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; sostiene da anni l'attendibilità dei discorsi dello Zuozhuan, ed è parte
+      in causa nella disputa
+    locator: 'testo intero sul sito dell''autore, yuri-pines-sinology.com (letto nelle pagine citate):
+      pp. 170-171: i nobili «never intended to open their stratum to newcomers of shi origin»; «Confucius
+      and his disciples obviously realized this»'
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: è il candidato migliore a «che cosa è suo»; dirlo di Confucio «e dei suoi». Non attribuirgli
+    come fatto l'apertura ai figli dei contadini
+  limitations: 'Letto direttamente: Pines 2017 per intero e 2002 alle pagine citate. Solo tramite altri:
+    Brindley 2009 e i fautori di un ideale universale, citati da Pines; che la questione sia aperta lo
+    dice lui stesso (p. 174). Pines legge i Dialoghi come voce del maestro e degli allievi insieme: uomo
+    e scuola non si separano (C26). Per lui la carne secca di 7.7 era un dono d''uso fra nobili, alla
+    portata di uno shi e «surely not» di contadini e artigiani: l''offerta minima di C23 non prova una
+    scuola aperta a tutti. 15.39 («nell''insegnamento non ci sono categorie») resta l''appiglio della
+    lettura opposta.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C74
+  claim: Il Mozi chiede di promuovere chi è capace anche se contadino o artigiano, perché «i funzionari
+    non siano nobili per sempre e il popolo non sia umile fino alla fine».
+  claim_type: citazione
+  sources:
+  - ref: Mozi, cap. 8 «Shang xian» I
+    type: primaria
+    temporal_proximity: scuola di Mozi, V-IV secolo a.C., dopo Confucio
+    independence: scuola rivale dei ru
+    locator: 'zh.wikisource.org/wiki/墨子/尚賢上 (testo letto): 雖在農與工肆之人，有能則舉之……故官無常貴，而民無終賤'
+  - ref: 'Yuri Pines, "Confucius'' Elitism: The Concepts of junzi and xiaoren Revisited", in P. R. Goldin
+      (a cura di), A Concise Companion to Confucius, Wiley, 2017, pp. 164-184'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; stesso autore di Foundations (2002)
+    locator: 'testo intero sul sito dell''autore, yuri-pines-sinology.com (letto): p. 175: «Mozi [...]
+      and his associates put forward the idea of "elevating the worthy", openly challenging the pedigree-based
+      aristocratic order»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'apertura verso il basso ha una voce esplicita fuori dalla scuola di Confucio, ma
+    dopo di lui
+  limitations: 'Letto direttamente: Mozi 8 in cinese, Pines 2017. Solo tramite altri: nulla. Viene dopo
+    Confucio: mostra che l''idea circolava, non che sarebbe nata senza di lui. Il merito è la capacità,
+    non lo studio dei testi.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C75
+  claim: 'Nel 540 a.C., secondo lo Zuozhuan, l''inviato di Jin Han Xuanzi vide i libri del grande scriba
+    di Lu e disse: «i riti di Zhou sono tutti a Lu».'
+  claim_type: attribuzione
+  sources:
+  - ref: Zuozhuan, Zhao gong 2
+    type: primaria
+    temporal_proximity: opera composta probabilmente nel IV secolo a.C., oltre un secolo dopo
+    independence: indipendente dal Lüshi chunqiu; vicino agli ambienti ru
+    locator: 'zh.wikisource.org/wiki/春秋左氏傳/昭公 (testo letto): 觀書於大史氏，見易象與魯春秋，曰：「周禮盡在魯矣，吾乃今知周公之德，與周之所以王也。」'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: Lu aveva fama di custode dei riti quando Confucio era bambino
+  limitations: 'Letto direttamente: Zuozhuan Zhao 2 in cinese. Solo tramite altri: nulla. È un complimento
+    di un inviato in visita, in un''opera vicina agli ambienti di Lu.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C76
+  claim: 'Mozi 48 e Dialoghi 13.13 dicono quasi la stessa cosa: chi non sa governare sé stesso non può
+    governare lo Stato, o correggere gli altri.'
+  claim_type: citazione
+  sources:
+  - ref: Mozi, cap. 48 «Gong Meng»
+    type: primaria
+    temporal_proximity: scuola di Mozi, dopo Confucio
+    independence: scuola rivale dei ru
+    locator: 'zh.wikisource.org/wiki/墨子/公孟 (testo letto), a Gaozi: 子不能治子之身，惡能治國政'
+  - ref: Lunyu 13.13
+    type: primaria
+    temporal_proximity: raccolta stratificata, fissata molto dopo la morte (C16, C17)
+    independence: testo della scuola
+    locator: 'zh.wikisource.org/wiki/論語/子路第十三 (testo letto): 不能正其身，如正人何'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: l'idea era condivisa anche fuori dalla scuola; non prova che sarebbe nata senza Confucio
+  limitations: 'Letto direttamente: i due passi in cinese. Solo tramite altri: nulla. Chi dipenda da chi
+    non si sa.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C77
+  claim: Lo Huainanzi, opera Han, racconta che Mozi studiò presso i ru e poi li lasciò; secondo Fraser
+    il Mozi non dà alcun motivo particolare per crederci.
+  claim_type: attribuzione
+  sources:
+  - ref: Huainanzi, cap. 21 «Yao lüe»
+    type: primaria
+    temporal_proximity: II secolo a.C., circa 250 anni dopo Mozi
+    independence: opera di corte Han
+    locator: 'zh.wikisource.org/wiki/淮南子/要略 (testo letto): 墨子學儒者之業，受孔子之術，以為其禮煩擾而不說……故背周道而行夏政'
+  - ref: Chris Fraser, "Mohism", Stanford Encyclopedia of Philosophy, revisione 2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'plato.stanford.edu/entries/mohism/ (testo letto): «claims that Mozi was an apostate Ru (Confucian),
+      but the Mozi itself provides no particular reason to believe this»'
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: se fosse vero, anche il rivale verrebbe da Confucio; dirlo solo con la riserva
+  limitations: 'Letto direttamente: Huainanzi 21 in cinese, Fraser. Solo tramite altri: nulla. Data dello
+    Huainanzi: quella corrente.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C78
+  claim: I moisti declinarono dopo l'unificazione Qin e sparirono entro la metà degli Han occidentali.
+  claim_type: fatto
+  sources:
+  - ref: Chris Fraser, "Mohism", Stanford Encyclopedia of Philosophy, revisione 2024
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'plato.stanford.edu/entries/mohism/ (testo letto): «the Mohist movement declined, eventually
+      vanishing altogether by the middle of the Western Han»; fra le cause, idee assorbite dai rivali'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'la sopravvivenza della scuola di Confucio non era scontata: una rivale altrettanto
+    famosa scomparve'
+  limitations: 'Letto direttamente: Fraser. Solo tramite altri: Graham 1989, citato da Fraser. È il giudizio
+    di uno specialista in una voce d''enciclopedia. Sparisce il movimento, non i testi né tutte le idee.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C79
+  claim: 'Una tradizione tarda dà a Confucio un rivale nella stessa Lu, Shaozheng Mao: secondo il Lunheng
+    la scuola di Confucio tre volte si riempì e tre volte si vuotò, e solo Yan Yuan non se ne andò.'
+  claim_type: attribuzione
+  sources:
+  - ref: Wang Chong, Lunheng, cap. 50 «Jiang rui»
+    type: primaria
+    temporal_proximity: I secolo d.C., oltre 500 anni dopo
+    independence: fonte non dichiarata; dipende dalla leggenda di Shaozheng Mao
+    locator: 'zh.wikisource.org/wiki/論衡/50 (testo letto): 少正卯在魯，與孔子并。孔子之門，三盈三虛，唯顏淵不去……夫門人去孔子歸少正卯'
+  - ref: Xunzi, cap. 28 «Youzuo»
+    type: primaria
+    temporal_proximity: III secolo a.C., oltre 200 anni dopo
+    independence: testo della scuola, che giustifica l'esecuzione
+    locator: 'zh.wikisource.org/wiki/荀子/宥坐篇 (testo letto): 夫少正卯，魯之聞人也……居處足以聚徒成羣'
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: rende concreta la domanda se a Lu un altro avrebbe raccolto gli stessi allievi; mai
+    come fatto
+  limitations: 'Letto direttamente: Lunheng 50 e Xunzi 28 in cinese. Solo tramite altri: nulla. Che gli
+    allievi fossero passati a lui lo dice solo il Lunheng; Xunzi dice che sapeva radunare seguaci. L''esecuzione
+    è respinta come aneddoto da gran parte della critica (C47), e anche la sua esistenza ne esce incerta.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C80
+  claim: Lo Hanshu attribuisce a Xiao He, all'inizio degli Han, una legge per cui l'allievo che sapeva
+    recitare e scrivere più di novemila caratteri poteva diventare scriba.
+  claim_type: numero
+  sources:
+  - ref: Ban Gu, Hanshu, cap. 30 «Yiwen zhi»
+    type: primaria
+    temporal_proximity: I secolo d.C., oltre 250 anni dopo
+    independence: archivi e bibliografia di corte Han
+    locator: 'zh.wikisource.org/wiki/漢書/卷030 (testo letto): 蕭何草律，亦著其法，曰：「太史試學童，能諷書九千字以上，乃得為史……」'
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: una prova scritta per scribi esisteva prima delle cattedre dei letterati; la cifra
+    va data come tramandata, oppure si usa C81
+  limitations: 'Letto direttamente: Hanshu 30 in cinese. Solo tramite altri: nulla. La legge ritrovata
+    a Zhangjiashan dice cinquemila (C81). È una prova di mestiere per allievi già in formazione, non un
+    concorso aperto.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C81
+  claim: La legge sugli scribi trovata nella tomba 247 di Zhangjiashan, dei primi Han, chiedeva all'allievo
+    di recitare e scrivere più di cinquemila caratteri per diventare scriba.
+  claim_type: numero
+  sources:
+  - ref: Legge sugli scribi (Shi lü), Zhangjiashan, tomba 247, listelli 475-476
+    type: primaria
+    temporal_proximity: documento dei primi Han; tomba fra il 221 e il 141 a.C. secondo Selbitschka
+    independence: indipendente dallo Hanshu
+    locator: 'trascrizione e traduzione in Selbitschka 2018, p. 15 del testo accettato: 能風（諷）書五千字以上，乃得為史'
+  - ref: 'Armin Selbitschka, "I Write Therefore I Am": Scribes, Literacy, and Identity in Early China,
+      Harvard Journal of Asiatic Studies 78.2, 2018, testo accettato'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: urbandharma.org/pdf8/I_Write.pdf (letto nelle pp. 11 e 14-16)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la cifra migliore per la prova degli scribi: viene da un documento, non da una storia
+    posteriore'
+  limitations: 'Letto direttamente: Selbitschka alle pagine citate. Solo tramite altri: il testo dei listelli,
+    nella trascrizione di Selbitschka; l''edizione del 2001 e Barbieri-Low e Yates non sono stati aperti.
+    Perché lo Hanshu dica novemila non è stabilito. Caratteri di testo, non per forza tutti diversi: Yates,
+    citato da Selbitschka, ne stima 2.500-3.500.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C82
+  claim: 'Il mestiere di scriba passava di regola da padre in figlio: una legge Qin vieta la scuola a
+    chi non è figlio di scriba, e quella dei primi Han fa cominciare a diciassette anni i figli degli
+    scribi.'
+  claim_type: fatto
+  sources:
+  - ref: Leggi Qin di Shuihudi, tomba 11, «Neishi za», listello 191
+    type: primaria
+    temporal_proximity: tomba del 217 a.C.
+    independence: documento amministrativo
+    locator: 'zh.wikisource.org/wiki/睡虎地秦簡/內史雜 (testo letto): 非史子殹（也），毋敢學學室，犯令者有罪'
+  - ref: Legge sugli scribi (Shi lü), Zhangjiashan, tomba 247, listello 474
+    type: primaria
+    temporal_proximity: documento dei primi Han
+    independence: documento amministrativo
+    locator: 'trascrizione in Selbitschka 2018, p. 11 del testo accettato: 史，卜子年十七歲學'
+  - ref: 'Armin Selbitschka, "I Write Therefore I Am": Scribes, Literacy, and Identity in Early China,
+      Harvard Journal of Asiatic Studies 78.2, 2018, testo accettato'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'urbandharma.org/pdf8/I_Write.pdf (letto nelle pp. 11 e 14-16): «becoming a shǐ was indeed
+      the privilege of sons of scribes»; il divieto «indicates that external candidates did try to enter»'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'una prova non è un concorso aperto: la selezione c''era, l''apertura no'
+  limitations: 'Letto direttamente: il listello 191 in cinese, Selbitschka alle pagine citate. Solo tramite
+    altri: il listello 474, nella trascrizione di Selbitschka. La legge Han da sola lascia dubbi sugli
+    esterni («leaves room for speculation»); quanto fosse rispettata non si sa.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato

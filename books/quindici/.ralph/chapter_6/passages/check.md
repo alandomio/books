@@ -1,96 +1,92 @@
 BLOCKING: 0
 
-# Verifica storica del passaggio, capitolo 6 (la stampa senza Gutenberg)
+# Verifica storica dopo l'ultimo ritocco, capitolo 6 (la stampa senza Gutenberg)
 
-Gli id cominciano con R2 per non confondersi con quelli della verifica precedente, che `facts.md` cita ancora (AN4, A1-A4).
-Nessun P0. Un P1, nell'analisi, che non tocca la versione A. Il resto è P2 o P3.
+Nessun P0 e nessun P1. Sulla `A2.md` non ho rilievi. Restano tre P2, due nell'analisi e uno nel registro; nessuno chiede di toccare il testo per il lettore.
+Il giro riguardava i soli rilievi R3: sono tutti risolti. La `A.md` è rimasta com'è per istruzione.
+Gli id nuovi cominciano con R4.
+
+## Rilievi R3: esito
+
+| Rilievo | Esito | Riscontro |
+|---|---|---|
+| R3-AN1 (Duff e Labande) | risolto | Duff, pp. 78-80, e Labande, p. 434, dicono quello che l'analisi riporta |
+| R3-AN2 («scrivere artificialmente») | risolto | «ciascuna per sé» è esatto per gli esempi letti in Requin 1902, pp. 24-26 |
+| R3-AN3 (Riffe e il merciaio) | risolto | atti nn. 15-16, «diocesis Argentine»; Labande, p. 433, nota 1, senza data precisa e con «peut-être» |
+| R3-AN4 (Colonia, 1450) | risolto, e meglio di come l'avevo proposto | l'edizione Löffler mostra che la nota è del Cinquecento e che l'anno non è sicuro: io l'avevo data senza saperlo |
+| R3-AN5 (Fust «primo inventore») | risolto | C29 e nota 5 del capitolo |
+| R3-C1 (C42, Duff) | risolto | la frase decisiva di Duff ora è nel locator |
+| R3-C2 (C35, le ventisette lettere) | risolto | Febvre e Martin, van der Linde |
+| R3-A2-1 («senza penna») | risolto | tolto |
+| R3-A2-2 («più niente») | risolto | «di Waldvogel più niente»: è lui a sparire dalle carte [C38] |
 
 ## Analisi
 
-Le due domande restano separate: la sopravvivenza poggia su documenti, la nascita su ipotesi. La conclusione dà a ciascuna la sua certezza e non è decisa in partenza. Gli atti di Avignone sono riportati bene: li ho riscontrati sul latino citato da van der Linde e da Hessels. Reggono anche l'ipotesi dei due mercanti e la stima sui manoscritti tedeschi (293.814 nel Trecento, 515.116 nel Quattrocento).
+Le due domande restano separate, e la risposta all'una non fa da prova per l'altra. La conclusione regge: sopravvivenza certa; nascita plausibile per una forma più semplice, indecidibile per quella che conosciamo; «forse un acceleratore», con sicurezza modesta. Non ho trovato rivali, precedenti o fonti che la cambino.
 
-### R2-AN1. Hessels non dubita: per lui la grammatica di Bruges era stampata
-- **Dove:** Nascita, 4, «nessuno sa dire con certezza se fosse stampata, né come (in De Vinne e Hessels; fuori registro)»; e «L'Olanda è più debole».
-- **Tipo e gravità:** FACT, P1 (significato di una fonte).
-- **Prova:** Hessels, Britannica 1911, scrive il contrario: le note dell'abate «make it certain that printing was exercised before January 1446», e in nota ricorda che «en molle», negli esempi raccolti da Bernard (dal 1474 in poi), si dice solo di libri stampati con i caratteri. Certezza alta su che cosa dice Hessels. Che abbia ragione è un'altra cosa: difendeva Haarlem, e quegli esempi sono tutti più tardi di quasi trent'anni. Quanto alla forza delle due piste, l'Olanda ha fogli stampati superstiti, uno non posteriore al 1463 (Columbia, studio di Needham). Avignone non ne ha nessuno di sicuro.
-- **Effetto sul lettore:** crede che anche il difensore della tesi olandese fosse incerto, e che la pista con gli stampati valga meno di quella senza.
-- **Cambia la risposta?** No. Rende un po' più solido «plausibile per una forma più semplice», e quella parte non dipende più dalla sola Avignone. I fogli superstiti sono datati dopo la Bibbia, quindi l'indipendenza non è provata.
-- **Modifica minima:** «per Hessels, che difendeva Haarlem, era stampata di sicuro; per altri non si può dire». E «L'Olanda è più debole» diventa «L'Olanda ha i fogli, ma non un nome né una data sicura prima di Magonza». Costo: una riga. La versione A può continuare a tacere l'Olanda: è un dettaglio lasciato fuori.
+### R4-AN1. Sul legame con Strasburgo manca chi lo respinge
+- **Dove:** Nascita, 8, «Diversi studiosi ritengono probabile un legame, nessuno lo prova»; anche C46.
+- **Tipo e gravità:** FACT, P2.
+- **Prova:** nella voce già letta per C40, van der Linde chiama «Hirngespinnste», fantasticherie, l'idea di un viaggio di Waldvogel da Praga ad Avignone passando per Strasburgo (ADB 40, p. 727). Certezza alta sul testo. Respinge il viaggio; di una notizia arrivata per altre vie non parla.
+- **Effetto sul lettore:** crede che gli studiosi letti pendano tutti per l'eco. Uno dei più citati nell'analisi non ci credeva.
+- **Cambia la risposta?** No: «resta aperto» diventa solo più equilibrato.
+- **Modifica minima:** «Diversi studiosi ritengono probabile un legame, van der Linde chiamava fantasticherie il viaggio per Strasburgo, nessuno prova niente». In C46, la stessa citazione. Costo: una riga.
 - **Esito:**
 
-### R2-AN2. Manca la differenza meglio documentata: i soldi
-- **Dove:** Nascita, 4, «erano tentativi insufficienti»; Contro questa lettura, «con segreti, soci e debiti».
-- **Tipo e gravità:** CAUSALITY, P2.
-- **Prova:** la prima obiezione di van der Linde è che le somme degli atti erano «viel zu gering» per una stamperia. Hessels calcola che tutti gli attrezzi in comune valessero circa 36 fiorini: Vitalis vendette la sua parte per 12. A Magonza Fust ne mise 800 e poi altri 800 [C05]. Certezza alta sulle cifre; le monete non sono le stesse, ma la distanza è enorme.
-- **Effetto sul lettore:** due uomini nelle stesse condizioni, e quindi una differenza che può stare solo nella persona. Invece almeno una condizione era diversa.
-- **Cambia la risposta?** No, ma sposta un po' di peso dalla persona al capitale. È proprio la distinzione che l'analisi cerca.
-- **Modifica minima:** dopo «soci e debiti», aggiungere «(ma ad Avignone di poche decine di fiorini, a Magonza di centinaia)». Costo: nessuno.
-- **Esito:**
-
-### R2-AN3. Un precedente europeo che manca: i legatori
-- **Dove:** Nascita, 3, «In Europa immagini e carte da gioco stampate dal legno».
+### R4-AN2. Manca il giudizio che risponde più da vicino alla domanda sulla nascita
+- **Dove:** «Gli dà troppo?», «fanno pensare a un problema maturo».
 - **Tipo e gravità:** COUNTERFACTUAL, P2.
-- **Prova:** Konrad Forster, domenicano di Norimberga, imprimeva sulle legature nomi e date con lettere singole («mit Einzellettern»). Restano 86 volumi firmati così, fra il 1433 e il 1461 (NDB). Anche Hessels ricorda i legatori che verso il 1436 usavano lettere isolate incise nell'ottone. Certezza alta. Non è stampa: niente fusione in serie, niente pagina composta, niente inchiostro su carta.
-- **Effetto sul lettore:** crede che in Europa, prima di Gutenberg, la lettera singola da riusare non ci fosse.
-- **Cambia la risposta?** No. Sostiene il punto 5, e rende più credibile la lettura di Hessels, cioè che ad Avignone si imprimessero lettere e non pagine.
-- **Modifica minima:** aggiungere al punto 3 «e i legatori che imprimevano nomi sul cuoio con lettere singole, a Norimberga dal 1433 (NDB, voce Forster; fuori registro)». Costo: una riga. La versione A non ne ha bisogno.
+- **Prova:** Febvre e Martin, nella pagina già citata in C42 (p. 54), scrivono che gli uomini al lavoro erano «numerous», e che solo la mancanza di documenti, probabilmente, impedisce di aggiungere altri nomi fra il 1430 e il 1450. Requin diceva l'invenzione «dans l'air» [C39]. Certezza alta sul testo. È un giudizio, non una prova: i nomi che fanno sono Coster, «if he did exist», Magonza e Avignone.
+- **Effetto sul lettore:** prende il «problema maturo» per una deduzione di chi scrive, ricavata da due soli casi. È una tesi sostenuta da storici.
+- **Cambia la risposta?** No. Rafforza «plausibile per una forma più semplice», non il resto.
+- **Modifica minima:** dopo «una sola voce che viaggia», aggiungere «Per Febvre e Martin a provarci erano in molti, e mancano le carte, non gli uomini [C42]». In C42, allungare la citazione di p. 54. Costo: una riga.
 - **Esito:**
 
-### R2-AN4. I templi coreani erano due
-- **Dove:** Contro questa lettura, «un tempio stampò con il metallo nel 1377 e l'anno dopo rifece il libro in legno».
-- **Tipo e gravità:** FACT, P3.
-- **Prova:** C18: il metallo a Heungdeok-sa, il legno a Chwiam-sa. Certezza alta.
-- **Effetto sul lettore:** crede che gli stessi monaci tornarono indietro. L'argomento regge comunque.
-- **Modifica minima:** «e l'anno dopo il libro fu rifatto in legno, in un altro tempio». Costo: nessuno.
+## Registro (`claims.yaml`)
+
+Ho ricontrollato sulle fonti le voci cambiate o aggiunte in questo giro (C35, C42, C56, C57) e quelle su cui poggia la A2. Dicono quello che riportano; ciò che è letto solo attraverso altri è dichiarato. C51 e C54 restano giustamente «da verificare».
+
+### R4-C1. C42: di Hartwig c'è la nota, non il testo
+- **Dove:** C42, il locator di Hartwig («pp. 16-17, nota 1») e l'uso narrativo; `facts.md`, la riga sul «forse».
+- **Tipo e gravità:** FACT, P2.
+- **Prova:** nella nota Hartwig non esclude che si trattasse solo di scritte su legature. Ma nel testo, p. 18, scrive che con tante lettere «man kaum glauben kann, sie seien nur für Aufdrucke auf Buchbinderbände hergestellt worden». Subito prima descrive un altro procedimento, che ritiene probabile sia stato tentato: singoli tipi di metallo, anneriti e impressi direttamente su carta o pergamena. Anche Schreiber, pp. 67-68, dà due strade: la bella scrittura, oppure una riproduzione da lastre di metallo, che è già un modo di stampare. Certezza alta sui testi.
+- **Effetto sul lettore:** nessuno oggi. Chi usa il registro crede però che Hartwig e Schreiber sostengano per intero «non cercava la stampa», e non sa che l'immagine del timbro ha una fonte.
+- **Modifica minima:** nel locator di Hartwig, aggiungere p. 18 con la frase citata. Nell'uso: «Hartwig e Schreiber la sostengono solo in parte; il gesto della lettera impressa a mano, una alla volta, è in Hartwig, p. 18». In `facts.md`, lo stesso rinvio accanto a «come con un timbro». Costo: nessuno per il testo.
 - **Esito:**
+
+## Versione A2
+
+Nessun rilievo.
+
+- **I fatti reggono sugli atti:** gli attrezzi tenuti da un altro e da rendere (n. 1); le quarantotto lettere di ferro rimaste a Davin e le trenta leghe (n. 17); il segreto finché Waldvogel resta nei dintorni (n. 13); il giuramento chiesto da Waldvogel nell'atto in cui lo studente vende la sua parte (n. 15). Nei ventitré atti la ricerca di carta, pergamena, inchiostro, libro, torchio e stampa non dà nulla.
+- **«Forse non cercava la stampa, ma un modo di scrivere una lettera alla volta, come con un timbro»** è una possibilità dichiarata, e ha un appoggio più preciso di quello indicato nel registro (R4-C1).
+- **Le ipotesi restano ipotesi.** I due mercanti sono dati con «può darsi»; le grammatichette valgono solo se ci stava arrivando da solo; sulla Bibbia parla il narratore. Non si dice che Waldvogel stampasse, né che avesse copiato.
+- **Le due domande si sentono distinte:** l'indicativo per il mondo senza il suo nome, il «forse» per quello senza di lui.
+- **Nessun contrasto con il capitolo.** Il passaggio ha 214 parole, entro il limite.
+
+I tagli proposti in `note.md` per «Il segreto in viaggio» non introducono errori di fatto. I conti tornano: 127 parole in meno contro 124 in più.
 
 ## Versione A
 
-Le due domande si sentono distinte: indicativo per il mondo senza il suo nome, condizionale per quello senza di lui. Non dice che Waldvogel stampasse, né che avesse copiato. Nessun esito mai avvenuto è dato per certo, e nulla contraddice il capitolo.
+Lasciata com'è per istruzione. Se l'autore scegliesse lei, restano aperti R2-A1 («il segreto»), R2-A2 («i debiti») e R3-A-1:
 
-Reggono sulle fonti: il 1444 e l'origine praghese; gli attrezzi avuti da un altro e da restituire; il segreto imposto agli allievi; le quarantotto lettere di ferro rimaste in pegno a Davin; le trenta miglia; il giuramento chiesto da Waldvogel; il silenzio degli atti su carta e inchiostro; la scomparsa dopo il 1446. «A trentuno, si suppone, poteva parlare» è una battuta, e la clausola la permette.
-
-### R2-A1. «Il segreto» sembra quello della stampa
-- **Dove:** terzo capoverso, «Eppure aveva il metallo, il segreto e perfino i debiti».
+- **Dove:** secondo capoverso, «nel raggio di trenta miglia».
 - **Tipo e gravità:** FACT, P2.
-- **Prova:** gli atti dicono che Waldvogel aveva un segreto, non quale. Per van der Linde non era tipografia, per Hessels forse un modo di imprimere iniziali. L'analisi lo mette fra le cose che non si possono sapere (Nascita, 8). Certezza alta.
-- **Effetto sul lettore:** dopo mezzo capitolo in cui «il segreto» è la stampa, può intendere che Waldvogel l'avesse già in mano. Poche righe prima il testo dice che non si sa.
-- **Modifica minima:** «Eppure aveva il metallo, un segreto e perfino i debiti». Costo: una sillaba, e un'eco un po' più debole.
+- **Prova:** l'atto n. 17 dice «per xxx leucas». Certezza alta.
+- **Effetto sul lettore:** un divieto più stretto di quello vero; la battuta su «trentuno» funziona uguale.
+- **Modifica minima:** «trenta leghe». Costo: nessuno.
 - **Esito:**
 
-### R2-A2. Debiti sì, ma di un'altra taglia
-- **Dove:** terzo capoverso, «e perfino i debiti. Che cosa gli mancava?»
-- **Tipo e gravità:** CAUSALITY, P2.
-- **Prova:** come in R2-AN2. I debiti ci sono (30 aprile 1446: cinque ducati presi in prestito per pagarne cinque), ma le somme sono di decine di fiorini, contro i milleseicento di Fust.
-- **Effetto sul lettore:** a parità di condizioni, la risposta alla domanda finale sembra una sola: gli mancava di essere Gutenberg. Le fonti ne offrono almeno un'altra, il denaro.
-- **Modifica minima:** «e perfino i debiti, in piccolo». La domanda resta aperta e la battuta anche. Costo: due parole, e un mezzo suggerimento prima della domanda. Se l'autore preferisce la chiusa asciutta, può restare com'è.
-- **Esito:**
+## Fonti aperte in questo giro
 
-### R2-A3. Lo studente giurò mentre se ne andava
-- **Dove:** secondo capoverso, «Uno studente che era suo socio, su sua richiesta, giurò».
-- **Tipo e gravità:** FACT, P3.
-- **Prova:** atto del 5 aprile 1446: Vitalis giura nello stesso atto in cui vende la sua parte e lascia la società. Certezza alta.
-- **Effetto sul lettore:** nessun errore. Gli sfugge che a garantire l'arte era uno che ne stava uscendo.
-- **Modifica minima, facoltativa:** «Uno studente suo socio, nel lasciare la società, giurò su sua richiesta che quell'arte era vera, facile e utile». Costo: quattro parole.
-- **Esito:**
+- P.-H. Requin, «Documents inédits», 1890 (archive.org, OCR): pp. 330-333 e gli atti nn. 1-3, 6-7, 13, 15-18; ricerca di parole su tutti i ventitré.
+- P.-H. Requin, *La question de l'imprimerie à Avignon*, 1902 (archive.org, OCR): pp. 24-26.
+- A. van der Linde, «Waldvogel, Prokop», ADB 40, 1896 (Wikisource), intera.
+- J. H. Hessels, «Typography», *Encyclopaedia Britannica* 1911 (Wikisource): gran parte della sezione su Avignone.
+- *Festschrift* per Gutenberg, 1900 (archive.org, OCR): Hartwig, pp. 16-19; Schreiber, pp. 31 e 67-69; Schorbach, pp. 225-226; Labande, pp. 433-434.
+- E. G. Duff, *Early Printed Books*, 1893 (gutenberg.org): il passo su Avignone.
+- L. Febvre e H.-J. Martin, *The Coming of the Book* (archive.org, OCR): i due passi su Waldvogel.
+- K. Löffler, «Das Gedächtnisbuch des Kölner Fraterhauses Weidenbach», 1919 (zenodo.org): p. 3 e p. 15, con le note.
+- *Dizionario storico della Svizzera*, voce 018797; NDB, «Forster, Konrad»; Columbia University Libraries, scheda del *Doctrinale*: i passi citati nel registro.
 
-### R2-A4. Avignone non è nel registro
-- **Dove:** secondo capoverso, tutto; `facts.md`, «Fuori registro».
-- **Tipo e gravità:** FACT, P2 (da aggiungere al registro, non da correggere nel testo).
-- **Prova:** i fatti reggono sulle fonti elencate qui sotto. La voce dei due mercanti è affermata dal Dizionario storico della Svizzera, mentre lo studio TAGA riporta solo congetture di autori diversi: «può darsi» è la forma giusta.
-- **Effetto sul lettore:** nessuno.
-- **Modifica minima:** un claim nuovo in `evidence_chapter_6.yaml` con ADB, Britannica e Dizionario storico della Svizzera. Costo: nessuno per il testo.
-- **Esito:**
-
-## Fonti aperte
-
-- A. van der Linde, «Waldvogel, Prokop», *Allgemeine Deutsche Biographie* 40 (1896), pp. 725-728 (Wikisource), con estratti latini degli atti.
-- J. H. Hessels, «Typography», *Encyclopaedia Britannica* 1911 (Wikisource): i cinque atti di Avignone, le note dell'abate di Cambrai, la Cronaca di Colonia, i legatori.
-- Th. Freivogel, «Waldvogel, Procopius», *Dizionario storico della Svizzera* (hls-dhs-dss.ch/it/articles/018797).
-- *2023 TAGA Proceedings*, T20230001 (library-files.taga.org), in parte: le ipotesi sui contatti con Gutenberg e i fogli ebraici.
-- «Procopius Waldvogel», Wikipedia in inglese, solo come orientamento.
-- «Forster, Konrad», *Neue Deutsche Biographie* (deutsche-biographie.de/sfz16696.html).
-- Columbia University Libraries, *Jewels in Her Crown*, n. 3: il *Doctrinale* olandese non posteriore al 1463.
-- Our World in Data, manoscritti per secolo, Germania.
-
-Non aperti: Requin (1890), quindi gli atti li conosco solo dagli estratti di van der Linde e Hessels; De Vinne, per il quale mi baso sul registro. History of Information, sul metallo coreano dal 1403, l'ho cercata senza trovare il passo: quel dato non è verificato qui.
+Non riaperti: Liebenau (l'OCR è illeggibile nei passi che servono) e Blaser per C43 e C44; van der Linde 1871 e De Vinne per C48-C50; gli Annali di Taejong (C53); gli atti TAGA (C47). Tranne Blaser, erano stati letti nella verifica precedente. Mai controllati: i registri originali di Avignone e di Lucerna, lo studio di Needham (C51), l'articolo di Buringh e van Zanden (C54). Per i fatti già nel capitolo mi baso sul registro.

@@ -1,26 +1,42 @@
 # Fatti per versione
 
-## A
+I claim da C01 a C29 stanno in `evidence_chapter_6.yaml`, quelli da C30 in poi in `claims.yaml`.
+
+## A2
 
 ### Nel registro
-- Il Salterio del 1457 uscì senza il nome di Gutenberg, che era ancora vivo: C08 (senza il nome); C10, C11 (vivo fino al 1468).
-- Gutenberg era stato a Strasburgo (richiamo nella voce portata dai mercanti): C02, C03.
-- Le grammatichette per scolari come primo prodotto semplice della stampa (richiamo a P31): C17.
-- La Bibbia di quasi milletrecento pagine (1.282, arrotondate): C16.
+- Il Salterio del 1457 uscì senza il nome di Gutenberg, che era ancora vivo: C08; C10, C11.
+- Procopio Waldvogel, argentiere, era ad Avignone nel 1444: C30. Veniva da Praga: C43.
+- Aveva in mano, da restituire a richiesta, due alfabeti d'acciaio, una vite (d'acciaio) e forme di stagno: C30.
+- Insegnava a «scrivere artificialmente»: C31, C34.
+- Chi imparava era tenuto al segreto o al divieto di insegnare: C33, C34, C35.
+- Quarantotto lettere di ferro rimasero in pegno a Davin di Caderousse, ebreo e suo allievo: C34. Che fosse tintore si deduce dal fatto che insegna a tingere: C35.
+- L'impegno di Davin valeva per trenta leghe attorno a dove si trovasse Waldvogel: C34. L'atto vieta di insegnare l'arte; il segreto è nell'atto del 10 marzo 1446 (C35). «Non rivelare niente» li riassume.
+- Uno studente, socio, giurò su richiesta di Waldvogel, nell'atto con cui lasciava la società, che l'arte era vera, facile e utile (parafrasi): C31, C32.
+- Gli atti non nominano libri, carta o inchiostro: C37.
+- Dopo il 1446 di Waldvogel non si trova traccia: C38.
+- Che forse non cercasse la stampa, ma un modo meccanico di scrivere: questione aperta, C42. Il «forse» poggia su van der Linde, C40, su Hessels (lettere impresse), C41, e su Hartwig e Schreiber, C42; Duff e Labande sono contrari, C42.
+- La voce portata da due mercanti di Strasburgo: congettura, data come possibilità, C44, C46. Gutenberg a Strasburgo: C02, C03.
+- Le grammatichette: C17. La Bibbia di quasi milletrecento pagine: C16.
+- Waldvogel aveva qualche debito, di piccola taglia: C36.
 
 ### Fuori registro
-Tutto ciò che riguarda Avignone viene da `analysis.md`, «Nascita» punti 4 e 8 e «Per il racconto», e da `check.md` (AN4, A1-A4); nessun claim lo sostiene. Io non ho aperto altre fonti.
-- Procopio Waldvogel, argentiere di Praga, era ad Avignone nel 1444.
-- Aveva in uso, ma non suoi (erano dello studente Manaud Vitalis, a cui doveva renderli a richiesta: atto del 4 luglio 1444), due alfabeti d'acciaio, una vite d'acciaio e forme di stagno (48 secondo l'analisi; il testo dice «certe», per non confonderle con le 48 lettere).
-- Insegnava a «scrivere artificialmente» e imponeva il segreto.
-- Impegnò 48 lettere di ferro presso Davin di Caderousse, tintore ebreo e suo allievo, che si obbligò a non rivelare nulla finché Waldvogel restava entro trenta miglia.
-- Uno studente, socio dell'impresa (lo stesso Vitalis, nell'atto del 1446 con cui ne esce), su richiesta di Waldvogel giurò che l'arte era vera, facile e utile (parafrasi, senza virgolette).
-- Gli atti non nominano carta, inchiostro o libri.
-- Dopo il 1446 se ne perdono le tracce.
-- La voce arrivata tramite due mercanti di Strasburgo che conoscevano Gutenberg: notizia contesa, data nel testo come possibilità.
-- Waldvogel aveva debiti: documentati, nel 1446 prende un prestito per pagarne un altro (`check.md`).
+Nessun fatto.
 
 ### Interpretazioni e ipotesi (non fatti)
-- «A trentuno, si suppone, poteva parlare»: battuta del narratore sulla clausola.
-- Senza Gutenberg forse sarebbero arrivati testi brevi, molto meno probabilmente una Bibbia: ipotesi dell'analisi, «Nascita» punti 5 e 6.
-- «Che cosa gli mancava?»: domanda aperta. Il testo non dice che Waldvogel stampasse, né che avesse copiato: «qualcosa di simile» lascia aperto che cosa fosse la sua arte.
+- «A trentuno, si suppone, poteva parlare»: battuta del narratore.
+- «Una lettera alla volta, come con un timbro»: immagine per l'ipotesi di C41 e C42. Nessun atto descrive il gesto.
+- Le grammatichette che «forse» avremmo avuto, la Bibbia su cui il narratore non scommetterebbe: ipotesi dell'analisi, «Nascita», punti 5 e 6.
+- «Che cosa gli mancava?»: domanda aperta.
+
+## A
+
+Testo invariato. I fatti sono gli stessi della A2 e ora hanno gli stessi claim, con queste differenze:
+- «Trenta miglia»: **smentito da C34**, che dice trenta leghe. Da correggere se si sceglie la A.
+- La vite è detta «d'acciaio»: C30.
+- Il giuramento non dice che lo studente stava lasciando la società: C32.
+- «I debiti», senza dire che erano piccoli: C36.
+- Manca l'ipotesi che non cercasse la stampa (C42): le strade possibili sono solo due.
+
+### Fuori registro
+Nessun fatto.
