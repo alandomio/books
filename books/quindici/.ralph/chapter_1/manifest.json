@@ -665,6 +665,13 @@
       "status": "invalid",
       "summary": "findings lists 1 items, but blocking is 0",
       "verdict": null
+    },
+    {
+      "at": "2026-12-23T20:31:28+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 1 advisory, 0 claims invalidated, 4 sources inaccessible); closed findings kept 0, cut 0, regressed 0",
+      "verdict": "PASS"
     }
   ],
   "lineage": [
@@ -865,9 +872,20 @@
       "verdict": "DONE"
     },
     "editorial_check": {
-      "at": "2026-12-23T19:19:28+0100",
+      "at": "2026-12-23T20:31:28+0100",
       "details": {
-        "summary": "findings lists 1 items, but blocking is 0"
+        "advisory": 1,
+        "blocking": 0,
+        "findings": [],
+        "inaccessible_sources": [
+          "Ichisada Miyazaki, China's Examination Hell (testo non disponibile integralmente in sessione; riguarda passaggi invariati di approved_text.md)",
+          "Jonathan Spence, God's Chinese Son (1996; testo non disponibile integralmente in sessione; riguarda passaggi invariati di approved_text.md)",
+          "Zehao Zhou, The Anti-Confucian Campaign during the Cultural Revolution, August 1966-January 1967, tesi PhD Univ. of Maryland 2011 (testo integrale non accessibile; riguarda passaggi invariati di approved_text.md)",
+          "Sang Ye e Geremie R. Barme, Commemorating Confucius in 1966-67, China Heritage Quarterly 20, 2009 (errore certificato SSL sul server remoto; riguarda passaggi invariati di approved_text.md)"
+        ],
+        "invalidated": [],
+        "locked_findings": {},
+        "summary": "EDITORIAL CHECK PASS (0 blocking, 1 advisory, 0 claims invalidated, 4 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
       },
       "inputs": {
         "approved_text": "b27417be72c61e0cc54022a1da36d2e58c9ceb002d4c25b3db229aec72429e5e",
@@ -877,9 +895,11 @@
         "locked_findings": "2b297b729cafcb03df14731f2226a83c7b8bcbe073c89de8ce7496295c19df25",
         "validata": "64dc8d01e58ed378b507e663db79fd2c6807a7470222d92d526b137cb783deaa"
       },
-      "outputs": {},
-      "status": "invalid",
-      "verdict": null
+      "outputs": {
+        "editorial_check": "8b5db9c6883869b923612b2a5524386820f997ae0df5214bbba4eddbceae5b01"
+      },
+      "status": "ok",
+      "verdict": "PASS"
     },
     "findings_extract": {
       "at": "2026-12-11T09:40:52+0100",
@@ -1183,7 +1203,8 @@
       "a657d85679b656ae63b97104aa476fe4b6189995045799fb77b69022cac24c74",
       "a2126a39351619505e033b7c6ec76ca34ef9039a0b43ace55d59f06bce57e043",
       "22c89329929aa17775d98a0ac5baaccf32fdfddfac0fad47e260f360e4953b37",
-      "83622430b2c9284c21fe2e074413bae78c6c24382bdc54c2f400d97e457af3d3"
+      "83622430b2c9284c21fe2e074413bae78c6c24382bdc54c2f400d97e457af3d3",
+      "8b5db9c6883869b923612b2a5524386820f997ae0df5214bbba4eddbceae5b01"
     ],
     "evidence": [
       "7e616d0668070d692c04b117ef1e92b2788990d3e98f17dbd3fce6c5284793be",

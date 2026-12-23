@@ -2714,6 +2714,7 @@ read_as_reader() {
       -C "$tmp" \
       -o "$tmp/review.md" \
       "$(reader_prompt)" < /dev/null > "$log_file" 2>&1 || rc=$?
+    log "Codex tokens, ${CURRENT_PHASE:-reader}: $(grep -iA1 'tokens used' "$log_file" | grep -oE '^[0-9][0-9.,]*$' | tail -1)"
   fi
   return $rc
 }
