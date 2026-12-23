@@ -1,102 +1,96 @@
 ## Giudizio d'insieme
 
-Il capitolo trasforma una domanda familiare, che cosa abbia inventato Gutenberg, in una storia di segreti venduti, strumenti dati in pegno, libri senza firma e lavoro condiviso. Il denaro dà al lettore un modo concreto di seguire sia l’uomo sia la nascita dell’officina. Le scene di Francoforte e del refettorio rendono leggibile il ragionamento storico anche a chi apre il volume da questo capitolo. Il limite maggiore è la selezione delle informazioni. In apertura i dettagli degli atti ritardano il passaggio da Strasburgo a Magonza, mentre nella parte finale la successione di città, cifre e studi allontana Gutenberg proprio quando si aspetta di capire che cosa, della trasformazione raccontata, gli si possa attribuire.
+Il capitolo fa venire voglia di sapere che cosa c’era nella pressa prima ancora di dire perché Gutenberg conti. Si legge come la storia di un uomo che riesce a farsi pagare per custodire un segreto e mette in circolazione un mestiere che non avrà più bisogno di lui. Fiorini, pere, vitelli e occhiali rendono concreta una trasformazione che altrimenti rischierebbe di sembrare una lezione; l’ironia non richiede al lettore né conoscenze preliminari né deferenza verso il personaggio. Il limite maggiore è che il filo biografico si allenta proprio quando l’invenzione comincia a camminare da sola: dopo il processo non è facile capire che cosa cambi per Gutenberg, e prima di ritrovarlo vivo nel 1465 si attraversano abbastanza città, dispute e secoli da aver già la sensazione che la sua storia sia finita.
 
 ## Punteggi qualitativi
 
-- **Incipit e domanda centrale — 8/10.** Il processo accende la curiosità e il conto che cambia segno dà una direzione precisa alla lettura.
-- **Struttura e orientamento — 7/10.** Il filo del denaro regge la prima metà, mentre i ritorni cronologici e la presenza di più Bibbie impongono qualche rilettura.
-- **Densità e selezione delle informazioni — 6/10.** Le distinzioni che cambiano il senso della storia competono con nomi, date e cifre di utilità soprattutto documentaria.
-- **Ritmo — 7/10.** Francoforte e il refettorio danno slancio al racconto, che rallenta nei riepiloghi dei prestiti e nella rassegna degli effetti della stampa.
-- **Chiarezza per il non specialista — 7/10.** La fabbricazione dei caratteri si segue bene. Richiedono più attenzione il rapporto fra somme e pretese e il passaggio dalle misure sulle lettere alle conclusioni sul metodo.
-- **Voce e prosa — 8/10.** La voce è concreta e controllata, e sa fare di un dettaglio d’archivio un momento narrativo.
-- **Presenza della persona — 7/10.** Gutenberg prende forma attraverso ciò che insegna, rivendica e lascia dietro di sé. Si perde di vista quando gli atti e gli studi si susseguono troppo in fretta.
-- **Conclusione — 7/10.** Il ritorno ai beni materiali e alla firma mancante chiude il percorso biografico. Le ultime cifre e il richiamo a Manuzio ne attenuano l’effetto.
-- **Complessivo — 7,5/10.** Una biografia autonoma con una domanda forte e scene memorabili, frenata dalla quantità di materiale che il lettore deve tenere a mente.
+- **Incipit e domanda centrale — 9/10:** quattro pezzi spariti fanno nascere una domanda immediata, che diventa più interessante quando il segreto trova chi è disposto a pagarlo.
+- **Struttura e orientamento — 7/10:** le scene hanno coordinate nette, ma dal processo in poi non sempre è chiaro che cosa sia cambiato per Gutenberg e in quale anno lo si ritrovi.
+- **Densità e selezione delle informazioni — 7/10:** molti dettagli fanno vedere o sorridere; altri chiedono di ricordare nomi e cifre che non serviranno più.
+- **Ritmo — 8/10:** la pressa vuota, la dimostrazione e l’attesa in convento trascinano; la rassegna dei primati e delle rivendicazioni rallenta in due punti distinti.
+- **Chiarezza per il non specialista — 7/10:** si vede nascere una lettera di metallo, ma il passaggio dalla lettera alla pagina e quello dal giuramento alle sue conseguenze richiedono un’inferenza di troppo.
+- **Voce e prosa — 9/10:** l’ironia nasce dagli oggetti e dalle situazioni, senza trasformare il passato in una caricatura.
+- **Presenza della persona — 8/10:** Gutenberg si riconosce da come tratta soci, creditori e giudici; dopo il processo, però, scompare a lungo anche come centro d’interesse.
+- **Conclusione — 9/10:** l’inventario risponde alla pressa vuota senza fingere di risolverne l’enigma, e il gesto dell’artigiano sconosciuto mostra che cosa è sopravvissuto.
+- **Complessivo — 8/10:** una biografia autonoma, piacevole da leggere e facile da ricordare, che guadagnerebbe soprattutto da raccordi più chiari e da qualche taglio mirato.
 
 ## Rilievi strutturati
 
-1. **Dove:** *Punzoni e matrici*, apertura, «Che cosa fabbricassero quegli strumenti si sa per altra via.»  
+1. **Dove:** «La lettera», «Sul tavolo cade una letterina lucida, ancora calda.»  
    **Gravità:** alta  
-   **Problema per il lettore:** «Quegli strumenti» rinvia direttamente al pegno di Fust. Il lettore può quindi prendere la sequenza tecnica che segue per una ricostruzione degli attrezzi effettivamente impegnati, mentre il capitolo ha appena spiegato che l’estensione del pegno è incerta. La distinzione cambia la risposta alla domanda centrale.  
-   **Azione proposta:** esplicitare subito il passaggio dagli strumenti menzionati nella lite al metodo ricostruito a partire dai libri e dalle descrizioni posteriori.  
-   **Da preservare:** la sequenza materiale dal punzone alla pagina e l’idea che la combinazione degli strumenti sia decisiva.
+   **Problema per il lettore:** si capisce come ottenere molte lettere uguali, ma non ancora come quelle lettere, una volta composte, permettano di stampare più volte la stessa pagina. Proprio nel momento della rivelazione, chi non ha mai visto un torchio deve indovinare il passaggio decisivo.  
+   **Azione proposta:** aggiungere un raccordo breve fra composizione della pagina, impressione di più copie e riuso dei caratteri, senza aprire una seconda spiegazione tecnica.  
+   **Da preservare:** il ritmo di «Poi un’altra. Poi un’altra.» e l’idea che le stesse lettere possano dire il contrario.
 
-2. **Dove:** *Il refettorio*, dopo la sentenza, «Fust giura subito dopo.»  
+2. **Dove:** «Mezzogiorno», «Il giudizio è questo.»  
+   **Gravità:** alta  
+   **Problema per il lettore:** dopo due somme da ottocento fiorini e un giuramento da millecinquecentocinquanta, è facile prendere l’ultima cifra per la somma che Gutenberg deve restituire. Si rischia così di uscire dalla scena con una certezza che il racconto non dà.  
+   **Azione proposta:** distinguere nel corpo del testo la somma dichiarata sotto giuramento, ciò che il giudizio impone a Gutenberg di rendicontare o restituire e ciò che l’atto non consente di sapere sull’esito.  
+   **Da preservare:** l’assenza di Gutenberg, l’attesa di Fust e l’incertezza su chi si sia tenuto le lettere.
+
+3. **Dove:** «Il segreto in viaggio», «Ma sto correndo troppo.»  
    **Gravità:** media  
-   **Problema per il lettore:** dopo due anticipi da 800 fiorini, compaiono 1.550 fiorini presi a prestito da Fust e una richiesta di circa 2.020. La precisazione finale chiarisce lo statuto della richiesta, ma il lettore deve ancora capire perché le altre somme appartengano a conti diversi.  
-   **Azione proposta:** presentare ciascun importo insieme alla sua funzione e lasciare in primo piano la condizione posta alla restituzione e agli interessi.  
-   **Da preservare:** il carattere parziale della sentenza e la distinzione tra quanto Fust rivendica e quanto il tribunale decide.
+   **Problema per il lettore:** dopo Lutero, la lite sul primato e la statua del 1837, si è già entrati in un congedo. Il ritorno al 1465 è dichiarato, ma costringe a ricollocare Gutenberg fra i vivi proprio quando dovrebbe riprendere la sua storia.  
+   **Azione proposta:** accorciare l’anticipazione e rientrare nella biografia subito dopo aver mostrato che il mestiere viaggia; conservare al massimo un breve affaccio sulla fama postuma prima del ritorno.  
+   **Da preservare:** il contrasto fra il mestiere ormai senza padrone e l’uomo ancora vivo, alle prese con la propria rendita.
 
-3. **Dove:** *Il prezzo di un segreto*, dopo la domanda guida, «A Strasburgo, del resto, il conto era in suo favore già da qualche anno.»  
+4. **Dove:** «Due nomi», «Così un mondo senza di lui c'era già, e lui poteva andarlo a vedere.»  
    **Gravità:** media  
-   **Problema per il lettore:** appena intravede il passaggio dal venditore di segreti al debitore di Fust, torna al 1434, segue due atti di prestito e retrocede ancora agli anni di famiglia. Deve ricostruire la cronologia prima che il racconto riprenda la direzione appena indicata.  
-   **Azione proposta:** tenere nel corpo la rinuncia al credito e dare una collocazione più compatta alle notizie sulle origini. Ridurre il dettaglio dei prestiti intermedi e portare in nota le date e i nomi che servono soprattutto a distinguere gli atti.  
-   **Da preservare:** Gutenberg che parla in prima persona nella lettera del 1434 e la diversa responsabilità di garante e debitore.
+   **Problema per il lettore:** l’assenza del nome sul Salterio rischia di sembrare la prova che Gutenberg sia ormai fuori dal mestiere. Il paragrafo precedente lascia invece aperta la possibilità che nel libro ci sia ancora qualcosa di suo.  
+   **Azione proposta:** distinguere la scomparsa dalla firma da un’eventuale uscita dall’officina; ridurre il controfattuale successivo se ritarda questa distinzione.  
+   **Da preservare:** il paradosso di Gutenberg vivo, forse a pochi passi da un libro che non lo nomina.
 
-4. **Dove:** *Punzoni e matrici*, prova sulle lettere, «Funzionava davvero così?»  
+5. **Dove:** «La lettera», «In Cina si stampava da secoli.»  
    **Gravità:** media  
-   **Problema per il lettore:** la domanda promette una verifica dell’intera sequenza, fino all’inchiostro e al torchio. Segue una prova molto più circoscritta, introdotta attraverso il nome di una Bibbia che deve ancora essere presentata. Occorre rileggere per capire quale passaggio del metodo sia in discussione.  
-   **Azione proposta:** restringere la domanda al rapporto fra lettere e matrici, orientare alla prima occorrenza sulla denominazione «Bibbia di 42 righe» e comprimere il dettaglio della controversia precedente.  
-   **Da preservare:** il dato delle quattro matrici per la *a*, la possibilità di ricavare molte lettere da ciascuna matrice e i limiti del campione.
+   **Problema per il lettore:** appena caduta la prima letterina, la successione di date, nomi, materiali e luoghi sospende la scena. Quando Fust torna a pagare, occorre riprendere il filo di ciò che ha appena visto e del perché valga il suo investimento.  
+   **Azione proposta:** stringere il confronto a ciò che distingue stampa, caratteri mobili e fabbricazione ripetibile dei caratteri; tenere un dettaglio concreto e lasciare alla nota i dati che non cambiano la distinzione.  
+   **Da preservare:** la rinuncia al primato assoluto, il vantaggio pratico dell’alfabeto latino in questa officina e l’assenza di prove di un passaggio dalla Corea alla Renania.
 
-5. **Dove:** *Prima di Magonza*, ipotesi di trasmissione, «La tecnica arrivò dall'Asia?»  
+6. **Dove:** «Specchi», «L'uomo che dettava queste condizioni aveva, in fatto di debiti e di crediti, una lunga esperienza.»  
    **Gravità:** media  
-   **Problema per il lettore:** nello stesso passaggio si chiede se la tecnica abbia viaggiato e perché un sistema a caratteri mobili potesse convenire. Dopo Tabriz, Marco Polo e il confronto fra sistemi di scrittura, l’argomento dell’alfabeto può sembrare una spiegazione sufficiente del diverso sviluppo della stampa, anche se il capitolo gli assegna una portata più limitata.  
-   **Azione proposta:** chiudere prima la questione documentaria della trasmissione, comprimere gli argomenti accessori e circoscrivere il confronto fra scritture alla convenienza di produrre i caratteri.  
-   **Da preservare:** l’incertezza sul passaggio di tecniche e il ritorno alle tavole di legno per far circolare il *Jikji*.
+   **Problema per il lettore:** subito dopo l’accordo sul segreto si apre un’altra vicenda di debiti, con un segretario, un consiglio e un’altra somma. Al ritorno, «Dritzehn invece ci credeva» non ha un termine di contrasto immediato.  
+   **Azione proposta:** comprimere l’episodio del segretario e rendere esplicito il contrasto fra Gutenberg, che detta le condizioni, e Dritzehn, che scommette sull’impresa.  
+   **Da preservare:** il rovesciamento che mostra il «debitore di Magonza» nei panni di un creditore tutt’altro che remissivo.
 
-6. **Dove:** *Fascicoli a Francoforte*, dopo la lettera di Piccolomini, «Le cifre della Bibbia sono quasi tutte stime.»  
+7. **Dove:** «Due nomi», «E poi venne la guerra, e a cominciarla fu in parte una vecchia conoscenza.»  
    **Gravità:** media  
-   **Problema per il lettore:** all’immagine nitida dei fascicoli seguono pagine, tiratura, supporti, pelli, copie superstiti e copie complete. Ogni cifra dice qualcosa di diverso e la scala dell’impresa, che dovrebbe emergere dal loro insieme, si coglie con meno immediatezza.  
-   **Azione proposta:** tenere nel corpo la tiratura approssimativa e un dettaglio materiale che faccia percepire il lavoro. Spostare in nota le ripartizioni e il censimento degli esemplari superstiti.  
-   **Da preservare:** la consistenza fisica dell’impresa, il carattere stimato della tiratura e l’incertezza sul confronto di prezzo con un manoscritto.
+   **Problema per il lettore:** per riconoscere Pio II bisogna ricordare Piccolomini, ma «il vescovo che leggeva senza occhiali» sposta su di lui ciò che nella lettera era promesso al cardinale. Proprio il richiamo destinato a orientare fa esitare.  
+   **Azione proposta:** riprendere il nome di Piccolomini e identificarlo attraverso la lettera o i fascicoli; ridurre i dettagli della contesa a quelli necessari per capire la scelta della città e il saccheggio.  
+   **Da preservare:** Fust e Schöffer che stampano per entrambi gli arcivescovi e Adolfo riconoscibile quando torna nel finale.
 
-7. **Dove:** *Le città e i prezzi*, apertura, «Intanto la stampa usciva da Magonza, e la portavano uomini di cui conosciamo il nome.»  
+8. **Dove:** «Il segreto in viaggio», «A Haarlem, in Olanda, andarono oltre, e si fecero un inventore tutto loro.»  
    **Gravità:** media  
-   **Problema per il lettore:** ritrova Keffer e i Bechtermuntz, deve riprendere la questione della Bibbia di 36 righe e incontra subito altri nomi e luoghi. L’elenco rende meno visibile il passaggio più interessante, quello dai legami personali alla diffusione oltre la cerchia di Magonza.  
-   **Azione proposta:** seguire uno o due percorsi riconoscibili e anticipare il rapporto cronologico fra l’inizio della diffusione e il sacco del 1462. Comprimere le altre tappe in un quadro d’insieme.  
-   **Da preservare:** almeno un lavorante già incontrato nel racconto e il fatto che la diffusione fosse cominciata prima del sacco.
+   **Problema per il lettore:** la leggenda ha la vivacità di una seconda storia d’origine. Prima che il tono ironico chiarisca come leggerla, la fuga dell’apprendista può sembrare un nuovo indizio sul segreto di Gutenberg.  
+   **Azione proposta:** chiamarla leggenda fin dall’ingresso e, se resta, ridurla a un solo dettaglio memorabile.  
+   **Da preservare:** l’idea che, una volta diffuso il mestiere, anche le città vogliano appropriarsi della sua origine; i fiaschi sono il dettaglio più efficace.
 
-8. **Dove:** *Le città e i prezzi*, crescita urbana, «Secondo Dittmar, le città che adottarono la stampa crebbero poi».  
+9. **Dove:** «Quattro pezzi», «Anche un servo era andato in giro con lo stesso messaggio»  
    **Gravità:** media  
-   **Problema per il lettore:** dopo il calo del prezzo dei libri, il capitolo apre in rapida successione la crescita urbana, la localizzazione delle cartiere, la frammentazione politica e il confronto con l’Asia. Si perde il rapporto fra il singolo risultato e la storia dell’officina da cui la sezione è partita.  
-   **Azione proposta:** dare priorità agli effetti che il lettore può collegare alla produzione e alla circolazione dei libri. Comprimere le questioni sulla geografia economica e accostare le cautele alle stime che restano nel corpo.  
-   **Da preservare:** la distinzione tra presenza di un torchio e concorrenza fra stampatori, insieme al limite geografico degli studi citati.
+   **Problema per il lettore:** le forme fatte fondere e i quattro pezzi spariti si affollano nello stesso momento. È facile ricordarli come un unico oggetto, oppure aspettarsi che la dimostrazione a Fust identifichi con certezza i pezzi dell’incipit.  
+   **Azione proposta:** distinguere meglio i due episodi e, quando si passa alla dimostrazione, far capire che si sta mostrando il funzionamento del procedimento, non ricostruendo l’identità dei quattro pezzi.  
+   **Da preservare:** i due bottoni, la sparizione e il sospetto che protegga il segreto tanto chi non sa quanto chi non vuole parlare.
 
-9. **Dove:** *Le città e i prezzi*, Riforma, «Fra il 1517 e il 1520 i primi trenta scritti di Martin Lutero».  
-   **Gravità:** media  
-   **Problema per il lettore:** il dato sulle copie vendute dà subito una misura della circolazione. Il seguito chiede di passare dalla quota degli opuscoli alla probabilità che una città adotti la Riforma, poi alle ipotesi sulla distanza e sulla morte degli stampatori. Il cambio di oggetto rende difficile capire che cosa misuri il dato più preciso.  
-   **Azione proposta:** separare la scala della circolazione dal tentativo di stimare un effetto sulla Riforma. Se si conserva la stima numerica, chiarirne il termine di confronto e collocare in nota il dettaglio delle ipotesi.  
-   **Da preservare:** la forza del dato sulle copie e la cautela sul contributo della stampa alla Riforma.
-
-10. **Dove:** *Il nome*, apertura, «Il nome che manca dai libri non manca dalla memoria dei contemporanei.»  
-    **Gravità:** media  
-    **Problema per il lettore:** il ritorno al nome è netto, ma la sequenza di attestazioni, date di stampa e date riferite chiede di distinguere in fretta quando si forma la fama e quando la si trova registrata. La formula «lo dà a stampa sotto l'anno 1458» concentra questa difficoltà.  
-    **Azione proposta:** ordinare il materiale per passaggi della memoria, dalle prime attribuzioni alle versioni che distribuiscono il merito, fino alla consacrazione pubblica. Chiarire la differenza fra la data dell’attestazione e l’anno a cui rinvia.  
-    **Da preservare:** il motivo della firma assente e la testimonianza che assegna ruoli diversi a Gutenberg, Fust e Schöffer.
-
-11. **Dove:** *Il nome*, ultimo capoverso, «I documenti e gli oggetti permettono meno, e lo permettono con precisione.»  
-    **Gravità:** media  
-    **Problema per il lettore:** il riepilogo ritrova l’uomo negli strumenti in pegno, nei lavoranti mandati ad ascoltare, nel grano e nel vino. L’ultima frase riapre in breve la rassegna della diffusione e lascia in primo piano due riferimenti già incontrati.  
-    **Azione proposta:** accorciare l’inventario finale e scegliere un solo richiamo alla diffusione, legandolo al lavoro concreto di chi riprese e trasformò il metodo.  
-    **Da preservare:** il ritorno ai beni materiali e il merito riconosciuto a chi continuò a stampare dopo Gutenberg.
-
-12. **Dove:** *Due registri*, vitalizio, «Nel gennaio 1465, con un atto datato da Eltville».  
+10. **Dove:** «La lettera», «La scena non l'ha raccontata nessuno, e io me la figuro così.»  
     **Gravità:** bassa  
-    **Problema per il lettore:** *mout* e *voer* fermano per un momento la lettura su quantità che non sa immaginare. Il valore biografico della scena sta soprattutto nella forma materiale del sostegno ricevuto.  
-    **Azione proposta:** lasciare nel corpo l’abito, il grano, il vino e l’esenzione dal dazio. Spostare in nota le quantità con le unità originali.  
-    **Da preservare:** la concretezza del vitalizio e il tenore della motivazione dell’atto.
+    **Problema per il lettore:** in «La infila» non si vede subito se nella forma entri la lettera, l’impronta o il pezzetto di rame. È un piccolo inciampo in una scena che funziona perché ogni gesto si vede.  
+    **Azione proposta:** nominare l’oggetto inserito nella forma invece di affidarlo al pronome.  
+    **Da preservare:** l’avvertenza iniziale che la scena è immaginata e la differenza di larghezza fra *m* e *i*.
+
+11. **Dove:** «La ricevuta», «Quell'anno si stampava a Strasburgo, a Bamberga, a Colonia.»  
+    **Gravità:** bassa  
+    **Problema per il lettore:** l’ultimo elenco geografico e il ritorno dei due stampatori di Roma ritardano l’immagine che dice già tutto: un ragazzo ripete il gesto senza conoscere Gutenberg.  
+    **Azione proposta:** ridurre l’elenco a un solo esempio, oppure passare direttamente al ragazzo.  
+    **Da preservare:** lo strattone, il conto fino a due e lo stacco che porta alla ricevuta.
 
 ## Da non toccare
 
-- **«Teniamo a mente questo conto, perché in sedici anni cambierà segno.»** Il passaggio dal sapere venduto agli strumenti in pegno tiene insieme la vicenda privata e la domanda sull’invenzione.
-- **«Seguiamolo nell'ordine delle operazioni.»** La sequenza si può seguire con gli occhi. La differenza di larghezza fra una *m* e una *i* dà un motivo immediato per capire come funziona la forma a mano.
-- **«Il *Jikji* ha un seguito istruttivo.»** Il ritorno al legno rende concreto il rapporto fra una tecnica disponibile e lo scopo per cui la si usa.
-- **«Il primo uomo che abbia descritto per iscritto un libro oggi attribuito all'officina di Gutenberg non dice chi l'abbia fatto.»** I fascicoli esposti e la lettura senza occhiali fanno vedere l’effetto della stampa attraverso gli occhi di un contemporaneo.
-- **«Gutenberg non c'è.»** La frase più breve della scena del refettorio dà rilievo all’assenza del protagonista. I lavoranti venuti a sentire e a vedere rendono percepibile quante persone gravitino attorno all’officina.
-- **«Su che cosa la stampa abbia fatto ai testi, gli storici discutono da tempo.»** Il paragrafo approda a una distinzione che resta in mente: moltiplicare le copie e rendere stabile un testo sono due risultati diversi.
+- **«Il giorno di Santo Stefano del 1438»** e **«I quattro pezzi non c'erano più.»** L’ingresso nella casa del morto e la riga isolata della sparizione promettono una storia, non un profilo scolastico.
+- **«Il calcolo era ottimo.»** I miracoli in magazzino fanno sorridere senza deridere i pellegrini e raccontano in una battuta il fiuto commerciale di Gutenberg.
+- **«Aveva impegnato l'eredità del padre.»** L’anello dato in pegno, il vino e le pere mostrano quanto costi a Dritzehn credere nell’impresa.
+- **«Stampare. La parola rimase lì»** dà al processo il suo scatto: la rivelazione arriva nella deposizione più breve, senza una voce che ne annunci l’importanza.
+- **«Provate a stare un momento dietro le spalle del cardinale.»** Le pagine tenute ogni anno un po’ più lontane fanno capire la novità meglio di un annuncio sulla fine del Medioevo.
+- **«La ricevuta porta la data del 26 febbraio.»** La precisione burocratica e il secco «Non mancava niente» chiudono il cerchio con l’incipit senza spiegarlo.
 
 ## Lunghezza
 
-Circa **5.340 parole complessive**, di cui **4.290 di testo principale** e **1.050 di note**. Il testo principale guadagnerebbe ritmo scendendo a **3.600–3.800 parole**. Il taglio si può concentrare sui prestiti intermedi, sugli inventari di cifre e tappe della diffusione e sulla discussione degli effetti economici. Le scene e le spiegazioni tecniche reggono la lettura autonoma del capitolo e meritano lo spazio che hanno.
+Circa **3.860 parole**, note comprese. Un obiettivo di **3.400–3.500 parole** lascerebbe spazio ai due chiarimenti essenziali senza allungare la lettura. Il margine viene soprattutto dalla rassegna dei primati, dalle rivendicazioni postume e dalle riprese geografiche, non dalle scene di bottega, dalla veglia di Dritzehn o dall’attesa in convento.

@@ -2,6 +2,29 @@
   "schema_version": 1,
   "chapter": "6",
   "phase": "editorial",
-  "input_sha256": "0ed33e56e3bf4c1e59eb06d12804aca51a1d14d2e449d6e0e9ab1b61baf872ae",
-  "verdict": "DONE"
+  "input_sha256": "79d70374ba11a7ad378f0b739411a8c7bbd929c9694576749a956830eba373d4",
+  "verdict": "DONE",
+  "outcomes": {
+    "A-01": "accettato: «non si sa più dove stesse»",
+    "A-02": "accettato: tolto l'elenco delle città, Bamberga compresa; resta Roma",
+    "A-03": "accettato: «Tre anni prima, disse, o giù di lì»",
+    "A-04": "accettato: «nella via dei merciai»",
+    "A-05": "respinto: C07 nel registro descrive il vir mirabilis come l'uomo che mostrava i fascicoli; la frase non gli attribuisce la stampa e il gioco fra mostrare e nascondere regge il paragrafo",
+    "A-06": "accettato: «Piccolomini, il vescovo dei fascicoli»",
+    "A-07": "respinto: non chiede modifiche al testo, solo l'aggiunta di quattro dettagli al registro",
+    "A-08": "accettato: «Nelle stesse righe»",
+    "A-09": "accettato: «Li cercò anche il fratello del morto»",
+    "lettore-1": "accettato: una frase su comporre, inchiostrare, stampare e scomporre la pagina",
+    "lettore-2": "accettato: la somma giurata è distinta da quella da restituire; l'atto non dice come finirono i conti",
+    "lettore-3": "accettato in parte: accorciati Haarlem e la statua, rientro nel 1465 ancorato al saccheggio; l'ordine resta quello della struttura validata",
+    "lettore-4": "accettato in parte: «un mondo senza il suo nome»; il controfattuale resta, è già breve",
+    "lettore-5": "accettato: confronto con l'Asia stretto, via Wang Jie, Cheongju e il conto dei secoli",
+    "lettore-6": "accettato in parte: via la somma del segretario; contrasto esplicito «Gutenberg trattava. Dritzehn ci credeva.»",
+    "lettore-7": "accettato: Piccolomini richiamato per nome, Diether senza predicato",
+    "lettore-8": "accettato: detta leggenda dall'ingresso e accorciata",
+    "lettore-9": "accettato in parte: le forme sono distinte dai quattro pezzi; nessuna avvertenza nuova nella dimostrazione, già dichiarata immaginata",
+    "lettore-10": "accettato: «Infila il rame»",
+    "lettore-11": "accettato: resta il solo esempio di Roma",
+    "verifica-L1-A2-A9-B1-B12": "respinto: riguardano una stesura precedente, le frasi citate non sono più nel testo"
+  }
 }

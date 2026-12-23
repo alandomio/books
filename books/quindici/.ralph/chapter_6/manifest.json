@@ -483,282 +483,188 @@
       "status": "ok",
       "summary": "READER RE-SCORE overall 7,5/10 (was 7,5); 1 alta, 9 media, 1 bassa",
       "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-23T12:40:08+0100",
+      "phase": "architect2",
+      "status": "ok",
+      "summary": "ARCHITECT2 DONE (29 claims cited; counterfactual: DOMANDA BREVE)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-23T12:46:40+0100",
+      "phase": "writer1",
+      "status": "ok",
+      "summary": "WRITER1 DONE",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-23T12:48:31+0100",
+      "phase": "writer2",
+      "status": "ok",
+      "summary": "WRITER2 DONE (3892 -> 3762 words in the text, 5 notes)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-23T12:57:34+0100",
+      "phase": "adversarial",
+      "status": "ok",
+      "summary": "ADVERSARIAL PASS (0 blocking, 5 advisory, 0 claims invalidated, 4 sources inaccessible)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-23T13:05:49+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR FAIL score=10.0/10 gates=1",
+      "verdict": "FAIL"
+    },
+    {
+      "at": "2026-12-23T13:06:35+0100",
+      "phase": "writer1",
+      "status": "ok",
+      "summary": "WRITER1 DONE",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-23T13:08:12+0100",
+      "phase": "writer2",
+      "status": "ok",
+      "summary": "WRITER2 DONE (3762 -> 3707 words in the text, 5 notes)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-23T13:15:42+0100",
+      "phase": "adversarial",
+      "status": "ok",
+      "summary": "ADVERSARIAL PASS (0 blocking, 9 advisory, 0 claims invalidated, 4 sources inaccessible)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-23T13:20:14+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=10.0/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-23T13:26:18+0100",
+      "phase": "reviewer",
+      "status": "ok",
+      "summary": "REVIEWER EDIT PASS 10/11 criteria met; for the last pass: fatti",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-23T13:31:29+0100",
+      "phase": "book_light",
+      "status": "ok",
+      "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-23T13:34:27+0100",
+      "phase": "reader",
+      "status": "ok",
+      "summary": "READER BLOCKING (overall 8/10; 2 alta, 7 media, 2 bassa; read by GPT 6.2 Sol)",
+      "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-23T13:36:01+0100",
+      "phase": "editorial",
+      "status": "ok",
+      "summary": "LAST SUBTRACTION DONE (3707 -> 3699 words in the text, 5 notes)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-23T13:38:16+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 2 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 0, cut 0, regressed 0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-23T13:42:14+0100",
+      "phase": "reader_rescore",
+      "status": "ok",
+      "summary": "READER RE-SCORE overall 8,5/10 (was 8); 1 alta, 7 media, 2 bassa; read by GPT 6.2 Sol",
+      "verdict": "DONE"
     }
   ],
   "lineage": [
     {
-      "at": "2026-12-09T21:40:12+0100",
+      "at": "2026-12-23T13:08:12+0100",
       "by": "writer2",
-      "sha": "088b876fdd1a24e6fe0dcad60c77421d816c4f9823cb438d7e8901ad41a432ae"
+      "sha": "8cd7a1bec418c2935b815f5e937cffed0de87369be099112980f9f2ca54b9a86"
     },
     {
-      "at": "2026-12-10T10:30:48+0100",
-      "by": "ratchet",
-      "sha": "3686b7c311440bcfe07afd420f16781ca922d668fd46ef7612a7f51eb477f291"
-    },
-    {
-      "at": "2026-12-10T12:25:29+0100",
-      "by": "ratchet",
-      "sha": "d95bc0290116ed941c46f265388736666ff75835781c1bef264466a280ea785a"
-    },
-    {
-      "at": "2026-12-10T12:44:17+0100",
-      "by": "reviewer",
-      "sha": "dc7d6d59c7677cb7e9e17e033c4d8d85c4d414f89b11dd9ddd47d5919bc432ca"
-    },
-    {
-      "at": "2026-12-10T13:39:04+0100",
-      "by": "ratchet",
-      "sha": "3223f2285ac093d22afb0a65d291a5d9637277f270f5e00d132a1b8b2702c23b"
-    },
-    {
-      "at": "2026-12-11T07:06:08+0100",
-      "by": "ratchet",
-      "sha": "4a8a783f7ede7f7b508d3e43e272fd0fb7e828841c7185e0653b2764dc90d2d0"
-    },
-    {
-      "at": "2026-12-11T10:59:14+0100",
-      "by": "editorial",
-      "sha": "c9b30437dd3762953bb75c09e9a8f5db085747bd5c73fd410906421ecd760b69"
-    },
-    {
-      "at": "2026-12-11T11:26:16+0100",
-      "by": "ratchet",
-      "sha": "e3fc9a961e33bd6cea58713143556710d7409263bad51f36f736ed4964a37f37"
-    },
-    {
-      "at": "2026-12-11T12:21:43+0100",
-      "by": "editorial",
-      "sha": "6bc2093ab622dfe84604cad87e32cc5b3a9a3ca04c0f124696a230c43c46fdab"
-    },
-    {
-      "at": "2026-12-11T12:45:12+0100",
-      "by": "ratchet",
-      "sha": "be3b3d25df66eca5bf988f5f5cf701ad5179387f01bfbb439a962428e971c1c7"
-    },
-    {
-      "at": "2026-12-11T13:39:24+0100",
-      "by": "ratchet",
-      "sha": "dec1dada224650628843adbac21f3b1ee75511843b61ee49ced3cf4fc49997b4"
-    },
-    {
-      "at": "2026-12-11T13:51:15+0100",
-      "by": "ratchet",
-      "sha": "4188158857237bbb70840055aaf4dc7ad424f9fd8aee1c1485da7bb586cab54c"
-    },
-    {
-      "at": "2026-12-11T15:31:21+0100",
-      "by": "light_fix",
-      "sha": "d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056"
+      "at": "2026-12-23T13:36:01+0100",
+      "by": "cut",
+      "sha": "2c251ebae54bfa1770b7381a0ffb157939f30d8d240cdacc4e227069955d5f6c"
     }
   ],
   "phases": {
     "adversarial": {
-      "at": "2026-12-10T13:08:32+0100",
+      "at": "2026-12-23T13:15:42+0100",
       "details": {
-        "advisory": 6,
-        "blocking": 10,
-        "findings": [
-          {
-            "claim_ids": [
-              "C06"
-            ],
-            "class": "dossier_misreading",
-            "fix": "Correct C06 against SUB Göttingen Z. 48-64 and revise P25, P28, and P30 to state that the partial conditional judgment distinguished money spent on the common work from money NOT spent for their common benefit, ordering repayment and 6% interest (upon proof) only on the latter, and that Fust's oath on 1,550 borrowed florins demanded interest specifically on the portion not used for their common work.",
-            "id": "B-01",
-            "paragraphs": [
-              "P25",
-              "P28",
-              "P30"
-            ],
-            "problem": "Against SUB Göttingen (2° Cod. Ms. hist. lit. 123 Cim., Z. 48-64, English/German summary, and Geldner commentary 4-5): C06 copied Hessels's dropped-'nit' mistranslation in De Vinne (1876, p. 427), inverting the legal core of both the judgment and Fust's oath. The conditional partial judgment distinguished sums spent on the common work from sums NOT used for their common benefit ('die nit in ieren gemeinen nocze kummen wern'), ordering repayment and 6% interest only on the latter; Fust swore he borrowed 1,550 florins that went to Gutenberg and in part to their common work, and explicitly demanded interest only on the part NOT spent on their common work ('das nit uff vnser beder werck gangen ist'). P25, P28, and P30 all rest on this inverted reading.",
-            "quote": "Deve rendere conto del denaro ricevuto; e se Fust proverà, con giuramento o con testimoni, di averlo preso a sua volta in prestito a interesse, Gutenberg dovrà pagargli gli interessi secondo il contratto."
-          },
-          {
-            "claim_ids": [
-              "C06"
-            ],
-            "class": "dossier_misreading",
-            "fix": "Correct C06 and revise P29 and P31 to distinguish former parish priest Heinrich Gunther from Gutenberg's two servants/workmen (diner vnd knecht), Heinrich Keffer and Bertolf von Hanau, without calling all three 'lavoranti dell'officina'.",
-            "id": "B-02",
-            "paragraphs": [
-              "P29",
-              "P31"
-            ],
-            "problem": "Against SUB Göttingen (2° Cod. Ms. hist. lit. 123 Cim., Z. 14-15 and Z. 55) and De Vinne (1876, p. 426): the act separates the cleric 'der ersame her Henrich Guntherj, etwan pffarer zu sant Cristoforus czu Mencz' from 'Heinrich Keffer vnd Bechtolff von Hanauwe, diner vnd knecht' (repeated at Z. 55: 'der vorgenanten hern, Heinrichs etc., Heinrichs vnd Bechtolffs, diener'). Calling all three 'servitori e lavoranti, diner vnd knecht' (P29, from C06) and escalating in P31 to 'lavoranti dell'officina con un nome' fabricates a printshop-workman role for a former parish priest.",
-            "quote": "I tre uomini mandati a sentire e a vedere sono lavoranti dell'officina con un nome."
-          },
-          {
-            "claim_ids": [
-              "C03"
-            ],
-            "class": "dossier_misreading",
-            "fix": "Correct C03 and revise P04 to state that Anthony Heilmann testified that Gutenberg had all the forms fetched to be melted (or taken apart) before Gutenberg's own eyes, and clarify that the four pieces held by two buttons lay in a press rather than being part of it.",
-            "id": "B-03",
-            "paragraphs": [
-              "P04"
-            ],
-            "problem": "Against De Vinne (1876, pp. 388, 397): C03 and P04 misread 'his eyes' on p. 388 as referring to witness Anthony Heilmann. On p. 397, De Vinne explicitly clarifies that 'his' refers to Gutenberg (matching the 1439 German 'das er ess sehe, vnd jn joch ettliche formen ruwetent'): 'Gutenberg sent for all the forms, which were melted before his eyes, which act he subsequently regretted... Gutenberg melted them.' Also note De Vinne p. 384 clarifies the four pieces lay in the press and were not part of the press, and p. 397 n. 1 notes scholarly disagreement over zurlossen ('melted' vs 'separated').",
-            "quote": "Un testimone, Anthony Heilmann, dichiarò che tutte le forme erano state messe a fondere davanti ai suoi occhi."
-          },
-          {
-            "claim_ids": [
-              "C02"
-            ],
-            "class": "dossier_misreading",
-            "fix": "Correct C02 and revise P06 to distinguish Gutenberg's 1441 role as guarantor (Bürge) for Johannes Karle from his own 1442 loan with Martin Brechter, and correct the attribution of the 1442-1448 gap in De Vinne (vs 1444-1448 in modern archival scholarship up to March 12, 1444).",
-            "id": "B-04",
-            "paragraphs": [
-              "P06"
-            ],
-            "problem": "Against the Jan 2, 1441 Strasbourg archival record and De Vinne (1876, p. 402): (1) In the actual Jan 2, 1441 St. Thomas Chapter act (established since Schorbach 1900), Johannes Karle was the borrower of the 100 pounds and Gutenberg (with knight Luthold von Ramstein) acted only as guarantor (Bürge); Gutenberg borrowed from St. Thomas himself only once, in November 1442 (80 pounds, with Martin Brechter). Turning a suretyship into a personal loan materially distorts the chapter's credit/debt thesis. (2) P06 also states 'Poi, fra il 1444 e il 1448, De Vinne non registra alcun atto che lo riguardi' (following C02's 'al 1444'), contradicting De Vinne (1876, p. 402), who writes 'The period in his life between 1442 and 1448 is blank' after the 1443 tax-book entry and records no 1444 act for Gutenberg.",
-            "quote": "Nel 1441 e nel 1442 prese denaro in prestito dal Capitolo di San Tommaso, in due volte."
-          },
-          {
-            "claim_ids": [
-              "C16"
-            ],
-            "class": "dossier_misreading",
-            "fix": "Correct C16 and revise P24 to state that 48 or 49 copies survive in varying states of completeness, of which only 21 are complete; specify calfskin vellum (~170 calfskins in modern estimates) or attribute 'more than 300 sheepskins' explicitly to De Vinne (1876).",
-            "id": "B-05",
-            "paragraphs": [
-              "P24"
-            ],
-            "problem": "Against the cited Library of Congress census (loc.gov): 48 or 49 is the total number of surviving book-form copies in varying states of completeness (including many single-volume and defective copies, such as Seville's New-Testament-only copy cited in P16), of which only 21 are complete. In the same paragraph P24, 'ogni esemplare in pergamena richiedeva più di 300 pelli di pecora' presents De Vinne's outdated 1876 estimate (p. 42) unattributed as fact, contradicting Library of Congress (calfskin vellum, ~170 calfskins per modern estimates).",
-            "quote": "Oggi ne restano 48 o 49 completi o in gran parte completi."
-          },
-          {
-            "claim_ids": [
-              "C17"
-            ],
-            "class": "inadequate_source",
-            "fix": "Update C17 against GW 6555-6556 / ISTC and revise P25 to refer to the two main typographic editions of 1454-1455 (30 and 31 lines, removing the nonexistent 32-line edition) without asserting they necessarily came from one single undivided press.",
-            "id": "B-06",
-            "paragraphs": [
-              "P25"
-            ],
-            "problem": "Relying on De Vinne (1876, p. 405) introduces an obsolete 19th-century bibliographic ghost: modern incunabula bibliography (Gesamtkatalog der Wiegendrucke GW 6555 and GW 6556; ISTC) recognizes only two typographic editions of the 1454-1455 Cyprus Indulgences, the 30-line and 31-line settings. There is no 32-line edition of 1454-1455. Moreover, treating both settings as products of a single workshop ignores modern debate over whether the 31-line (DK type) and 30-line (B42 type) indulgences came from one or two presses.",
-            "quote": "Dalla stessa Magonza vengono frammenti di un *Donatus* a 27 righe per pagina, e tre edizioni di lettere d'indulgenza datate 1454-1455, a 30, 31 e 32 righe, su pergamena."
-          },
-          {
-            "claim_ids": [
-              "C21"
-            ],
-            "class": "inadequate_source",
-            "fix": "Update C21 and revise P34, P41, and P42: replace Hallam's 1837 Venice/Paris edition counts with ISTC figures (or omit unverified city edition counts in P42), correct Sweynheym & Pannartz's 1472 petition total from 11,475 to 12,475 in P41, and qualify Strasbourg's start date to c. 1459-1460 in P34.",
-            "id": "B-07",
-            "paragraphs": [
-              "P34",
-              "P41",
-              "P42"
-            ],
-            "problem": "C21 uncritically imports three obsolete or erroneous 19th-century figures/dates from De Vinne (1876) as unattributed facts: (1) Venice 2,835 and Paris 751 (P42) come from Henry Hallam's 1837 enumeration in De Vinne (p. 511, which De Vinne himself called 'too small'), clashing with the modern ISTC cited in the very next paragraph (P43), where Venice has ~3,549 editions and Paris has ~2,764 editions (Hallam's figure understates Paris by nearly 4x); (2) Sweynheym & Pannartz's 11,475 copies (P41) repeats De Vinne's (p. 500) miscalculation for the 12,475 volumes listed in Bussi's actual March 1472 petition to Pope Sixtus IV; (3) 'Nel 1458 si stampa a Strasburgo' (P34) copies De Vinne's 1876 table (p. 493), whereas modern scholarship (and Rubin 2012 citing Febvre & Martin: 1459; earliest rubrication 1460) does not accept 1458 as a documented date.",
-            "quote": "Venezia nel 1469, dove entro il 1500 si stamperanno 2.835 edizioni; Parigi nel 1469 o nel 1470, con 751 edizioni entro la fine del secolo; Westminster nel 1476 o nel 1477."
-          },
-          {
-            "claim_ids": [
-              "C19"
-            ],
-            "class": "inadequate_source",
-            "fix": "Add a proper bibliographic reference to Allan Stevenson's watermark studies in C19 (declaring if full text is unopened) and revise P18 to state that watermark analyses date most surviving block-book impressions to the 1460s and later (with earliest exceptions c. 1450-1452).",
-            "id": "B-08",
-            "paragraphs": [
-              "P18"
-            ],
-            "problem": "C19 lists only De Vinne (1876) in its sources, which cannot support 20th-century paper-watermark studies (Allan Stevenson is mentioned only parenthetically in limitations with no bibliographic citation). Moreover, Stevenson's watermark dating places the heyday of surviving block-books in the 1460s-1470s (with the earliest surviving Apocalypse impression c. 1450-1452), not 'fra il 1451 e il 1460', and dates surviving paper impressions rather than proving when blocks were first carved.",
-            "quote": "Quanto ai libri interamente incisi su legno, De Vinne riteneva che fossero stati fatti «probabilmente» prima del 1450; gli studi successivi sulle filigrane della carta li datano per lo più dopo quell'anno, fra il 1451 e il 1460 e oltre."
-          },
-          {
-            "claim_ids": [
-              "C27"
-            ],
-            "class": "inadequate_source",
-            "fix": "Remove the unverified Pettegree sentence from P47 (as already permitted by chapter_6_struttura_validata.md), or consult Brand Luther (2015) directly and separate the aggregate 9:1 evangelical-vs-Catholic ratio from the 8-page quarto format and Cranach woodcut title borders.",
-            "id": "B-09",
-            "paragraphs": [
-              "P47"
-            ],
-            "problem": "Because Andrew Pettegree's Brand Luther (2015) was never opened (relied solely on third-party web summaries), C27 and P47 conflate two separate claims: Pettegree's 9-to-1 ratio in 1521-1525 compares total evangelical/Lutheran publications against Catholic opponents ('Luther and his supporters outpublished their opponents by a margin of 9 to 1'), NOT a subset restricted to 8-page pamphlets with Lucas Cranach's graphics. Writing 'Pettegree ha contato che...' presents an unverified, conflated secondary summary as an exact primary count.",
-            "quote": "Pettegree ha contato che nel 1521-1525 gli opuscoli evangelici di otto pagine, con la grafica di Lucas Cranach, superarono quelli cattolici di circa nove a uno."
-          },
-          {
-            "claim_ids": [
-              "C28"
-            ],
-            "class": "inadequate_source",
-            "fix": "Correct C28 and P53 by removing 'immediato', framing Eisenstein's thesis accurately (as treating print as a foundational/elemental driver of textual fixity and uniformity, as summarized in the debate cited by Johns 2006) rather than claiming she posited 'immediate' fixity.",
-            "id": "B-10",
-            "paragraphs": [
-              "P53"
-            ],
-            "problem": "C28 relies solely on a 3-page book review by Eisenstein's chief critic (Adrian Johns 2006, History of Intellectual Culture 6(1)) without consulting Eisenstein (1979) or her 2002 AHR rebuttal. Even Johns (2006) itself never uses the word 'immediate' ('immediato') to characterize Eisenstein's thesis (he refers to 'elemental power' / 'elemental starting-points' vs 'achievements'). Attributing 'un agente immediato di fissità' directly to Eisenstein (1979) erects a straw man unsupported even by the sole cited source.",
-            "quote": "Nel 1979 Elizabeth Eisenstein descrisse la stampa come un agente immediato di fissità dei testi."
-          }
-        ],
+        "advisory": 9,
+        "blocking": 0,
+        "findings": [],
         "inaccessible_sources": [
-          "C01: Full monographs of Stephan Füssel and Albert Kapr not accessible in full text (online biographical summaries only), so not verified",
-          "C07: Martin Davies (1996, The Library 6th ser., 18, pp. 193-215) full article not accessible directly, so not verified (Piccolomini's primary Latin letter was verified separately)",
-          "C15: Full articles of Blaise Agüera y Arcas & Paul Needham (2001) and Christoph Reske (Gutenberg-Jahrbuch 90, 2015) not accessible in full text, so not verified",
-          "C18: Tsien Tsuen-hsuin (1985) monograph and primary Chinese text of Shen Kuo's Mengxi bitan not accessible directly, so not verified",
-          "C19: Allan Stevenson's full watermark monographs on block-books not accessible directly, so not verified",
-          "C22: Eltjo Buringh & Jan Luiten van Zanden (2009, Journal of Economic History 69(2)) full paywalled article not accessible directly, so not verified",
-          "C27: Andrew Pettegree (Brand Luther, 2015) full book and Jared Rubin (REStat 2014) published version not accessible directly, so not verified (Rubin's 2012 MPRA 34294 working paper was verified in full)",
-          "C28: Elizabeth Eisenstein (1979) and David McKitterick (2003) full monographs not accessible directly, so not verified"
+          "C07: testo latino completo della lettera di Piccolomini non accessibile; vista solo la traduzione, con un'omissione",
+          "C15: studi integrali sulle matrici non accessibili; il capitolo non vi si appoggia",
+          "C19: studi integrali di Stevenson sulle filigrane non accessibili; il capitolo non vi si appoggia",
+          "C21: testo latino della supplica del 1472 non accessibile; la frase sulla casa piena di fogli non e' verificata"
         ],
-        "invalidated": [
-          "C02",
-          "C03",
-          "C06",
-          "C16"
-        ],
-        "summary": "ADVERSARIAL BLOCKING (10 blocking, 6 advisory, 4 claims invalidated, 8 sources inaccessible)"
+        "invalidated": [],
+        "summary": "ADVERSARIAL PASS (0 blocking, 9 advisory, 0 claims invalidated, 4 sources inaccessible)"
       },
       "inputs": {
-        "chapter": "dc7d6d59c7677cb7e9e17e033c4d8d85c4d414f89b11dd9ddd47d5919bc432ca",
-        "dossier": "f55ed160bfc587ead4b812d44497c8230b010c98898b43cdf0924fc3e61867db",
-        "evidence": "c5844df5ee13bbefc1510fa365973a279ead1e7c26f0e0585b9992471f3fbebf",
-        "validata": "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce"
+        "chapter": "8cd7a1bec418c2935b815f5e937cffed0de87369be099112980f9f2ca54b9a86",
+        "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
+        "evidence": "f9ca63b6f8deee4ded0b421d4638a09ef508a23e699788412c5b709978aed7c3",
+        "validata": "dc8274baa952684e447a7f67d58526961ba7b904ad302b766fd8690faa97864c"
       },
       "outputs": {
-        "adversarial": "34a1a1dc5c9578cfadb8776c1ac2c96090aba2a9842831908b5e3cebdab942c8"
+        "adversarial": "1bdbf59b3cbaf18ffc3d800af22c00d495b9c985767f0b99b005912340506843"
       },
       "status": "ok",
-      "verdict": "BLOCKING"
+      "verdict": "PASS"
     },
     "architect2": {
-      "at": "2026-12-09T21:29:59+0100",
+      "at": "2026-12-23T12:40:08+0100",
       "details": {
-        "summary": "ARCHITECT2 DONE (29 claims cited)"
+        "counterfactual": "DOMANDA BREVE",
+        "summary": "ARCHITECT2 DONE (29 claims cited; counterfactual: DOMANDA BREVE)"
       },
       "inputs": {
-        "dossier": "85ddcc88479bd25fb83d75ac411bf48f67b822fe9682083ae344c59c1d1061ab",
-        "evidence": "85c9c6d74981a19b4560a244e93a77b29282781ddef9f7cd16ff7154c1a427fd",
+        "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
+        "evidence": "f9ca63b6f8deee4ded0b421d4638a09ef508a23e699788412c5b709978aed7c3",
         "struttura": "f90870a59a106713a0b26bf5a1dd1a7014a730c29ae542515e5a59a38c0b2be6"
       },
       "outputs": {
-        "validata": "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce"
+        "validata": "dc8274baa952684e447a7f67d58526961ba7b904ad302b766fd8690faa97864c"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "book_light": {
-      "at": "2026-12-11T15:57:49+0100",
+      "at": "2026-12-23T13:31:29+0100",
       "details": {
         "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
         "unjustified": []
       },
       "inputs": {
-        "chapter": "d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056"
+        "chapter": "8cd7a1bec418c2935b815f5e937cffed0de87369be099112980f9f2ca54b9a86"
       },
       "outputs": {
-        "book_note": "a30827a10a9b160d4a5557e3f61760f573a00a907433200c0395d14af3cfd0ca",
-        "ledger_entry": "14d9db0ac801b5c998b68854d638e4f9bdf4ee94fa35306c1b94f84329fd1112"
+        "book_note": "78259495e04861756c103c8d83b375119b76488405ca6d69ce2533bb1457c1ce",
+        "ledger_entry": "4aee0c414ea51ce907797d841ff4982f12c884669a5bf9778718721959809531"
       },
       "status": "ok",
       "verdict": "PASS"
     },
     "editor": {
-      "at": "2026-12-11T15:42:48+0100",
+      "at": "2026-12-23T13:20:14+0100",
       "details": {
         "gates": {
           "fabricated_quotes": 0,
@@ -774,72 +680,58 @@
         "summary": "EDITOR PASS score=10.0/10 gates=0"
       },
       "inputs": {
-        "adversarial": "34a1a1dc5c9578cfadb8776c1ac2c96090aba2a9842831908b5e3cebdab942c8",
-        "chapter": "d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056",
+        "adversarial": "1bdbf59b3cbaf18ffc3d800af22c00d495b9c985767f0b99b005912340506843",
+        "chapter": "8cd7a1bec418c2935b815f5e937cffed0de87369be099112980f9f2ca54b9a86",
         "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
         "evidence": "f9ca63b6f8deee4ded0b421d4638a09ef508a23e699788412c5b709978aed7c3",
-        "validata": "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce"
+        "validata": "dc8274baa952684e447a7f67d58526961ba7b904ad302b766fd8690faa97864c"
       },
       "outputs": {},
       "status": "ok",
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-11T15:31:21+0100",
+      "at": "2026-12-23T13:36:01+0100",
       "details": {
-        "mode": "light",
-        "notes": 29,
-        "summary": "REPETITION FIX DONE (3975 -> 3958 words in the text, 29 notes)",
-        "words_after": 3958,
-        "words_before": 3975
+        "mode": "cut",
+        "notes": 5,
+        "summary": "LAST SUBTRACTION DONE (3707 -> 3699 words in the text, 5 notes)",
+        "words_after": 3699,
+        "words_before": 3707
       },
       "inputs": {
         "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
         "evidence": "f9ca63b6f8deee4ded0b421d4638a09ef508a23e699788412c5b709978aed7c3",
-        "reader_review": "554dec17d6fc167524578463a9efdd4235ea3b68c51131e101741ace89c3f15c",
-        "validata": "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce"
+        "reader_review": "5bfd7302c21e1752b552db5f544d824819ccfbeaea15988431ff39fefe332aeb",
+        "validata": "dc8274baa952684e447a7f67d58526961ba7b904ad302b766fd8690faa97864c"
       },
       "outputs": {
-        "chapter": "d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056"
+        "chapter": "2c251ebae54bfa1770b7381a0ffb157939f30d8d240cdacc4e227069955d5f6c"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "editorial_check": {
-      "at": "2026-12-11T15:36:15+0100",
+      "at": "2026-12-23T13:38:16+0100",
       "details": {
-        "advisory": 0,
+        "advisory": 2,
         "blocking": 0,
         "findings": [],
         "inaccessible_sources": [],
         "invalidated": [],
-        "locked_findings": {
-          "R-01": "kept",
-          "R-02": "kept",
-          "R-03": "kept",
-          "R-04": "kept",
-          "R-05": "kept",
-          "R-06": "kept",
-          "R-07": "kept",
-          "R-08": "kept",
-          "R-09": "kept",
-          "R-10": "kept",
-          "R-11": "kept",
-          "R-12": "kept",
-          "R-13": "kept"
-        },
-        "summary": "EDITORIAL CHECK PASS (0 blocking, 0 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 13, cut 0, regressed 0"
+        "locked_findings": {},
+        "summary": "EDITORIAL CHECK PASS (0 blocking, 2 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
       },
       "inputs": {
-        "approved_text": "4188158857237bbb70840055aaf4dc7ad424f9fd8aee1c1485da7bb586cab54c",
-        "chapter": "d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056",
+        "approved_text": "8cd7a1bec418c2935b815f5e937cffed0de87369be099112980f9f2ca54b9a86",
+        "chapter": "2c251ebae54bfa1770b7381a0ffb157939f30d8d240cdacc4e227069955d5f6c",
         "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
         "evidence": "f9ca63b6f8deee4ded0b421d4638a09ef508a23e699788412c5b709978aed7c3",
-        "locked_findings": "6eb5bf2d859300a2ebee7ada5945fd9e1dc1dab02c7b07784492fbad190b0f70",
-        "validata": "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce"
+        "locked_findings": "497c286911ad01903fee36b74d84ddb2fde91825609b3beb72d1e60c47bcaaf1",
+        "validata": "dc8274baa952684e447a7f67d58526961ba7b904ad302b766fd8690faa97864c"
       },
       "outputs": {
-        "editorial_check": "209eae1261c441be21010a2ca27661eaea75587625b8f6638306a13e150e8904"
+        "editorial_check": "0f3310fc2c8f01c416aa08692fe51b8b88b8792f1c4812bed798fa1acc74818a"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -929,74 +821,74 @@
       "verdict": "DONE"
     },
     "reader": {
-      "at": "2026-12-11T13:18:17+0100",
+      "at": "2026-12-23T13:34:27+0100",
       "details": {
-        "blocking": 13,
+        "blocking": 9,
         "gravity": {
           "alta": 2,
-          "bassa": 1,
-          "media": 11
+          "bassa": 2,
+          "media": 7
         },
         "invalidated": [],
         "scores": {
           "chiarezza": 7.0,
-          "complessivo": 7.5,
-          "conclusione": 6.0,
-          "densita": 6.0,
-          "incipit": 8.0,
-          "persona": 7.0,
-          "ritmo": 7.0,
+          "complessivo": 8.0,
+          "conclusione": 9.0,
+          "densita": 7.0,
+          "incipit": 9.0,
+          "persona": 8.0,
+          "ritmo": 8.0,
           "struttura": 7.0,
-          "voce": 8.0
+          "voce": 9.0
         },
-        "summary": "READER BLOCKING (overall 7,5/10; 2 alta, 11 media, 1 bassa)"
+        "summary": "READER BLOCKING (overall 8/10; 2 alta, 7 media, 2 bassa; read by GPT 6.2 Sol)"
       },
       "inputs": {
-        "chapter": "be3b3d25df66eca5bf988f5f5cf701ad5179387f01bfbb439a962428e971c1c7"
+        "chapter": "8cd7a1bec418c2935b815f5e937cffed0de87369be099112980f9f2ca54b9a86"
       },
       "outputs": {
-        "reader_check": "cff0a966750cda6b326273490589230d78ba228cbe2d6d03051704bcdc819b92"
+        "reader_check": "5bfd7302c21e1752b552db5f544d824819ccfbeaea15988431ff39fefe332aeb"
       },
       "status": "ok",
       "verdict": "BLOCKING"
     },
     "reader_rescore": {
-      "at": "2026-12-11T15:59:39+0100",
+      "at": "2026-12-23T13:42:14+0100",
       "details": {
         "gravity": {
           "alta": 1,
-          "bassa": 1,
-          "media": 9
+          "bassa": 2,
+          "media": 7
         },
         "scores": {
-          "chiarezza": 7.0,
-          "complessivo": 7.5,
-          "conclusione": 8.0,
-          "densita": 6.0,
+          "chiarezza": 8.0,
+          "complessivo": 8.5,
+          "conclusione": 9.5,
+          "densita": 7.0,
           "incipit": 9.0,
-          "persona": 7.0,
-          "ritmo": 7.0,
-          "struttura": 7.0,
-          "voce": 8.0
+          "persona": 8.0,
+          "ritmo": 8.0,
+          "struttura": 7.5,
+          "voce": 9.0
         },
         "scores_before": {
           "chiarezza": 7.0,
-          "complessivo": 7.5,
-          "conclusione": 6.0,
-          "densita": 6.0,
-          "incipit": 8.0,
-          "persona": 7.0,
-          "ritmo": 7.0,
+          "complessivo": 8.0,
+          "conclusione": 9.0,
+          "densita": 7.0,
+          "incipit": 9.0,
+          "persona": 8.0,
+          "ritmo": 8.0,
           "struttura": 7.0,
-          "voce": 8.0
+          "voce": 9.0
         },
-        "summary": "READER RE-SCORE overall 7,5/10 (was 7,5); 1 alta, 9 media, 1 bassa"
+        "summary": "READER RE-SCORE overall 8,5/10 (was 8); 1 alta, 7 media, 2 bassa; read by GPT 6.2 Sol"
       },
       "inputs": {
-        "chapter": "d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056"
+        "chapter": "2c251ebae54bfa1770b7381a0ffb157939f30d8d240cdacc4e227069955d5f6c"
       },
       "outputs": {
-        "reader_score": "4bc2cf7ac1162c4aa9d9588c0ae6953f9d294e77df05c9acb4a2089ca49df450"
+        "reader_score": "5afb187b00a6396b19942d98d20820d9d25bb2c2622316473b424e58a538d19f"
       },
       "status": "ok",
       "verdict": "DONE"
@@ -1019,29 +911,33 @@
       "verdict": "DONE"
     },
     "reviewer": {
-      "at": "2026-12-10T12:44:17+0100",
+      "at": "2026-12-23T13:26:18+0100",
       "details": {
-        "changed": true,
-        "scores": {
-          "concreteness_integrity": 9,
-          "factual_accuracy": 9,
-          "language_voice": 7,
-          "narrative_structure": 8,
-          "originality_contribution": 8,
-          "reader_alignment": 7
+        "changed": false,
+        "criteria": {
+          "apertura": "soddisfatto",
+          "arco": "soddisfatto",
+          "concetti": "soddisfatto",
+          "contratto": "soddisfatto",
+          "controfattuale": "soddisfatto",
+          "fatti": "in_parte",
+          "identita": "soddisfatto",
+          "ironia": "soddisfatto",
+          "note": "soddisfatto",
+          "progresso": "soddisfatto",
+          "protagonista": "soddisfatto"
         },
-        "summary": "REVIEWER EDIT PASS 48/60 (text changed)",
-        "total": 48
+        "summary": "REVIEWER EDIT PASS 10/11 criteria met; for the last pass: fatti"
       },
       "inputs": {
-        "chapter": "d95bc0290116ed941c46f265388736666ff75835781c1bef264466a280ea785a",
-        "evidence": "c5844df5ee13bbefc1510fa365973a279ead1e7c26f0e0585b9992471f3fbebf",
-        "validata": "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce"
+        "chapter": "8cd7a1bec418c2935b815f5e937cffed0de87369be099112980f9f2ca54b9a86",
+        "evidence": "f9ca63b6f8deee4ded0b421d4638a09ef508a23e699788412c5b709978aed7c3",
+        "validata": "dc8274baa952684e447a7f67d58526961ba7b904ad302b766fd8690faa97864c"
       },
       "outputs": {
-        "review": "a935afcd993780b7cdbc6b702d68c360c66cc59e1a5b4179a6702b5d2a0d1165"
+        "review": "a9fd4ccc9ddfec36e7bb28db6b8f43a65c79587fd4d668bca40fb2ae5b7581b4"
       },
-      "status": "revalidate",
+      "status": "ok",
       "verdict": "PASS"
     },
     "reviewer_verify": {
@@ -1071,31 +967,31 @@
       "verdict": "PASS"
     },
     "writer1": {
-      "at": "2026-12-09T21:35:23+0100",
+      "at": "2026-12-23T13:06:35+0100",
       "details": {
         "summary": "WRITER1 DONE"
       },
       "inputs": {
-        "dossier": "85ddcc88479bd25fb83d75ac411bf48f67b822fe9682083ae344c59c1d1061ab",
-        "evidence": "85c9c6d74981a19b4560a244e93a77b29282781ddef9f7cd16ff7154c1a427fd",
-        "validata": "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce"
+        "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
+        "evidence": "f9ca63b6f8deee4ded0b421d4638a09ef508a23e699788412c5b709978aed7c3",
+        "validata": "dc8274baa952684e447a7f67d58526961ba7b904ad302b766fd8690faa97864c"
       },
       "outputs": {
-        "draft": "1441526046d9fa479981edf13dfbc6045be4471d6ff623a980e763445ff1848d"
+        "draft": "e1e6b5689de96fa8fb69ae1705dc17eb4ee993bf0a77cc6499a2b448343cf258"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "writer2": {
-      "at": "2026-12-09T21:40:12+0100",
+      "at": "2026-12-23T13:08:12+0100",
       "details": {
-        "summary": "WRITER2 DONE"
+        "summary": "WRITER2 DONE (3762 -> 3707 words in the text, 5 notes)"
       },
       "inputs": {
-        "draft": "1441526046d9fa479981edf13dfbc6045be4471d6ff623a980e763445ff1848d"
+        "draft": "e1e6b5689de96fa8fb69ae1705dc17eb4ee993bf0a77cc6499a2b448343cf258"
       },
       "outputs": {
-        "chapter": "088b876fdd1a24e6fe0dcad60c77421d816c4f9823cb438d7e8901ad41a432ae",
+        "chapter": "8cd7a1bec418c2935b815f5e937cffed0de87369be099112980f9f2ca54b9a86",
         "glossary_entry": "absent"
       },
       "status": "ok",
@@ -1106,14 +1002,17 @@
     "adversarial": [
       "cf22667603b6c26318e06dd961a7e16d726780c9fb055cd98c48258537129ca7",
       "24784618c799b2a056d5ab21a48c8ff8c633b3098be4b9c4ba3c978ab458e1b4",
-      "34a1a1dc5c9578cfadb8776c1ac2c96090aba2a9842831908b5e3cebdab942c8"
+      "34a1a1dc5c9578cfadb8776c1ac2c96090aba2a9842831908b5e3cebdab942c8",
+      "c0c682e0a9e002b7592dcfdcca921a0dd55f5b3facd17db04b8e45147bceb36a",
+      "1bdbf59b3cbaf18ffc3d800af22c00d495b9c985767f0b99b005912340506843"
     ],
     "book_note": [
       "af4bbe15f7af5736435915064854ed982e909d309745e4aa393ab7474fcb92ed",
       "36139667032a4d73ee0c3dad74952d70e17359685a6142468a2a7d294ff7c59a",
       "93cc528477307efe47fd91e480b9cde5594f6a37df8978c1d3bfe6daa3870274",
       "bbd641549ae780f0319bcd96aba7561d3d6f167c8af4ecc85f27234fa49c4153",
-      "a30827a10a9b160d4a5557e3f61760f573a00a907433200c0395d14af3cfd0ca"
+      "a30827a10a9b160d4a5557e3f61760f573a00a907433200c0395d14af3cfd0ca",
+      "78259495e04861756c103c8d83b375119b76488405ca6d69ce2533bb1457c1ce"
     ],
     "chapter": [
       "42be92b7ed7c8529915da34859d311b1941e5b105da987117350f5a06f9a03a1",
@@ -1121,7 +1020,10 @@
       "dc7d6d59c7677cb7e9e17e033c4d8d85c4d414f89b11dd9ddd47d5919bc432ca",
       "c9b30437dd3762953bb75c09e9a8f5db085747bd5c73fd410906421ecd760b69",
       "6bc2093ab622dfe84604cad87e32cc5b3a9a3ca04c0f124696a230c43c46fdab",
-      "d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056"
+      "d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056",
+      "1f0e7d029937e3e48f79a8e464e0b7b8387f3ed6f3698b61057f5bb0474adeee",
+      "8cd7a1bec418c2935b815f5e937cffed0de87369be099112980f9f2ca54b9a86",
+      "2c251ebae54bfa1770b7381a0ffb157939f30d8d240cdacc4e227069955d5f6c"
     ],
     "dossier": [
       "c1bb0bcdcfc37da7f52960d7c69d59b20ddcd99b6a804427b687472dbe82112b",
@@ -1133,12 +1035,15 @@
     ],
     "draft": [
       "d771cab5c682be33e1d7a60efbd709706048b8bd3e549a8a76b66b96b947b3e8",
-      "1441526046d9fa479981edf13dfbc6045be4471d6ff623a980e763445ff1848d"
+      "1441526046d9fa479981edf13dfbc6045be4471d6ff623a980e763445ff1848d",
+      "8f339976bbd9fa6b00fd0c9d2959a26f9b93d885f9ae0c4df148070ab1961421",
+      "e1e6b5689de96fa8fb69ae1705dc17eb4ee993bf0a77cc6499a2b448343cf258"
     ],
     "editorial_check": [
       "2f0afd9f99bc632bff455bc2495c1dd56fa7a4434fda80b6a5a2ea5da1f20601",
       "849f4bba42b800b82da0033fb18c866524fc6fd0f64500928a54d13e9b3c394a",
-      "209eae1261c441be21010a2ca27661eaea75587625b8f6638306a13e150e8904"
+      "209eae1261c441be21010a2ca27661eaea75587625b8f6638306a13e150e8904",
+      "0f3310fc2c8f01c416aa08692fe51b8b88b8792f1c4812bed798fa1acc74818a"
     ],
     "evidence": [
       "2052482e06429f0c63b4ba52793be82fc5fa966ed85adae6f781da9e92f883bd",
@@ -1157,7 +1062,8 @@
       "2e14913584ce6c15ef657373b4f8949c8435b9ef3832e39ef1100ed46ba5e02b",
       "38edf22d26b04751f883b1eb7c74c8df9ccf58eea0ebbfa5d14c199be96810ab",
       "c07ce389bce60c8ad71d46e6ce52cb620f35bf62bc4b431003b96c116e461536",
-      "14d9db0ac801b5c998b68854d638e4f9bdf4ee94fa35306c1b94f84329fd1112"
+      "14d9db0ac801b5c998b68854d638e4f9bdf4ee94fa35306c1b94f84329fd1112",
+      "4aee0c414ea51ce907797d841ff4982f12c884669a5bf9778718721959809531"
     ],
     "patch": [
       "a627b43ff6b50c5db901e98d9caa721787b2221aeeb00690bc0e6b03edcbb595",
@@ -1186,13 +1092,16 @@
     "reader_check": [
       "842251063062afb14731c919db4c914a2befbbf5d84914ec0832789e407696d8",
       "554dec17d6fc167524578463a9efdd4235ea3b68c51131e101741ace89c3f15c",
-      "cff0a966750cda6b326273490589230d78ba228cbe2d6d03051704bcdc819b92"
+      "cff0a966750cda6b326273490589230d78ba228cbe2d6d03051704bcdc819b92",
+      "5bfd7302c21e1752b552db5f544d824819ccfbeaea15988431ff39fefe332aeb"
     ],
     "reader_score": [
-      "4bc2cf7ac1162c4aa9d9588c0ae6953f9d294e77df05c9acb4a2089ca49df450"
+      "4bc2cf7ac1162c4aa9d9588c0ae6953f9d294e77df05c9acb4a2089ca49df450",
+      "5afb187b00a6396b19942d98d20820d9d25bb2c2622316473b424e58a538d19f"
     ],
     "review": [
-      "a935afcd993780b7cdbc6b702d68c360c66cc59e1a5b4179a6702b5d2a0d1165"
+      "a935afcd993780b7cdbc6b702d68c360c66cc59e1a5b4179a6702b5d2a0d1165",
+      "a9fd4ccc9ddfec36e7bb28db6b8f43a65c79587fd4d668bca40fb2ae5b7581b4"
     ],
     "review_verify": [
       "ec2085a876cec44313f4829d2f785f7fce6cd5f6eee0fbea95e3561e207a35a9",
@@ -1203,7 +1112,8 @@
     ],
     "validata": [
       "db99b703bfd8c399dde04770f376e7b9a530f276399bd5db45862d0181003f8b",
-      "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce"
+      "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce",
+      "dc8274baa952684e447a7f67d58526961ba7b904ad302b766fd8690faa97864c"
     ]
   },
   "reader_round": {
