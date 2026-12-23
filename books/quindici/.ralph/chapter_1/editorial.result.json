@@ -2,6 +2,14 @@
   "schema_version": 1,
   "chapter": "1",
   "phase": "editorial",
-  "input_sha256": "a0c8adb8dd17c69bcdb897f21e14970f9fdb9d8a8c5ad6d6f646ca4744db048e",
-  "verdict": "DONE"
+  "input_sha256": "d2ba356b1da521d786a04f7818633831917f75a0f5d4c2d810cd25939a80867f",
+  "verdict": "DONE",
+  "left_for_author": [
+    "P49: «In Europa, negli stessi anni» è troppo largo, la Prussia esaminava i funzionari dal 1770; proposta: «In Europa, per secoli,».",
+    "P14: nello Shiji la carica di ministro della giustizia precede Jiagu; proposta: «Era ministro della giustizia.»",
+    "P54: la tomba di Confucio fu aperta insieme alle altre, non lasciata per ultima; proposta: «Il tumulo grande era il pezzo forte.»",
+    "P50: la punizione di Confucio compare nei racconti successivi della visione; proposta: «e, raccontò poi, Confucio, trascinato davanti a lui…». Si può lasciare.",
+    "P04: a Wei ricevette uno stipendio, ma nessun governo; il controllo non consiglia interventi.",
+    "Registro, C23: la stessa formula imprecisa sui quindici anni («maggiore età») va corretta anche lì."
+  ]
 }

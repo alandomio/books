@@ -2213,7 +2213,7 @@ shorten anything. Every word the author did not ask to change stays.
 ## Read These Files
 1. Read ${AUTHOR_NOTE} — the corrections, paragraph by paragraph, and what the author wants about the notes
 2. Read ${CHAPTER_FILE} — the text, to edit in place with the Edit tool; ${PARAGRAPHS} gives its paragraph numbers
-3. Read ${ADVERSARIAL} — the fact check of this text, with the sources it opened
+3. Read ${ADVERSARIAL} — the fact check of this text, with the sources it opened$(file_exists "$EDITORIAL_CHECK" && echo "; ${EDITORIAL_CHECK##*/} in the same folder, the check of the last round of corrections")
 4. Read ${EVIDENCE} and ${DOSSIER} — for a fact a correction needs, and for the notes
 5. Read ${STYLE_BIBLE} — the voice a new sentence must have
 
@@ -2235,13 +2235,13 @@ run_author_corrections() {
     err "Corrections apply only to the author's own text (./ralph.sh ${CHAPTER} adopt --author)."
     exit 1
   fi
-  if $DRY_RUN || [[ "$(st text-origin "$CHAPTER")" == "author" ]]; then
+  if $DRY_RUN || $FORCE || [[ "$(st text-origin "$CHAPTER")" == "author" ]]; then
     require_ready editorial
     local rc=0
     run_tracked "$CHAPTER" editorial writer1 "$(author_corrections_prompt)" || rc=$?
     expect_ok "$rc" "Author's corrections"
   else
-    ok "The author's corrections are already in the text: continuing with its checks."
+    ok "The author's corrections are already in the text: continuing with its checks (--force for a new round)."
   fi
   run_editorial_check
 }

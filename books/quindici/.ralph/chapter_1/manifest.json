@@ -560,6 +560,83 @@
       "status": "ok",
       "summary": "READER RE-SCORE overall 7,5/10 (was 7); 2 alta, 9 media, 1 bassa",
       "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-23T11:42:39+0100",
+      "phase": "adopt",
+      "status": "ok",
+      "summary": "adopted dossier_chapter_1.md, evidence_chapter_1.yaml, chapter_1.md",
+      "verdict": null
+    },
+    {
+      "at": "2026-12-23T11:46:22+0100",
+      "phase": "architect2",
+      "status": "ok",
+      "summary": "ARCHITECT2 DONE (52 claims cited; counterfactual: OMETTERE)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-23T11:55:22+0100",
+      "phase": "adversarial",
+      "status": "ok",
+      "summary": "ADVERSARIAL PASS (0 blocking, 7 advisory, 0 claims invalidated, 2 sources inaccessible)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-23T11:59:10+0100",
+      "phase": "editorial",
+      "status": "ok",
+      "summary": "AUTHOR'S CORRECTIONS DONE (changed P13, P44, P47, P51) (2857 -> 2874 words in the text, 9 notes)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-23T12:08:14+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 2 advisory, 0 claims invalidated, 2 sources inaccessible); closed findings kept 0, cut 0, regressed 0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-23T12:10:43+0100",
+      "phase": "editorial",
+      "status": "ok",
+      "summary": "AUTHOR'S CORRECTIONS DONE (changed nothing) (2874 -> 2874 words in the text, 9 notes)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-23T12:15:04+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 0 advisory, 0 claims invalidated, 1 sources inaccessible); closed findings kept 0, cut 0, regressed 0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-23T12:18:17+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=10.0/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-23T12:23:12+0100",
+      "phase": "reviewer_verify",
+      "status": "ok",
+      "summary": "REVIEWER VERIFY PASS 10/11 criteria met; for the last pass: fatti",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-23T12:27:02+0100",
+      "phase": "book_light",
+      "status": "ok",
+      "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-23T12:29:51+0100",
+      "phase": "reader",
+      "status": "ok",
+      "summary": "READER BLOCKING (overall 8,5/10; 2 alta, 8 media, 1 bassa; read by GPT 6.2 Sol)",
+      "verdict": "BLOCKING"
     }
   ],
   "lineage": [
@@ -597,82 +674,84 @@
       "at": "2026-12-11T10:16:45+0100",
       "by": "ratchet",
       "sha": "5615de7dcedb7b7092aa11c4c2f75e978c143ac0dc120264874489601572a887"
+    },
+    {
+      "at": "2026-12-23T11:42:39+0100",
+      "by": "author",
+      "sha": "a7d69b3ff17faff15f61229d52454553fe3ee026c612031b53d28dea201be55d"
+    },
+    {
+      "at": "2026-12-23T11:59:10+0100",
+      "by": "corrections",
+      "sha": "424477dad97cf60656709088cfde3e75ca79469ec266945bf786381ac39c43b7"
+    },
+    {
+      "at": "2026-12-23T12:10:43+0100",
+      "by": "corrections",
+      "sha": "b27417be72c61e0cc54022a1da36d2e58c9ceb002d4c25b3db229aec72429e5e"
     }
   ],
   "phases": {
     "adversarial": {
-      "at": "2026-12-09T19:58:05+0100",
+      "at": "2026-12-23T11:55:22+0100",
       "details": {
-        "advisory": 14,
-        "blocking": 5,
+        "advisory": 7,
+        "blocking": 0,
+        "findings": [],
         "inaccessible_sources": [
-          "C37, C38, C49: Elman 2013 non accessibile; 'funzionari della corte e delle province' non verificato",
-          "C38, C51: Chen, Kung e Ma 2016 non accessibile",
-          "C40, C41, C52, C53: Liu Haifeng 2007 non accessibile",
-          "C40: Goryeosa non consultato",
-          "C53: Dai Nam thuc luc non consultato",
-          "C10, C15, C16, C17, C33: Hunter 2017 e Confucius Beyond the Analects non accessibili",
-          "C16: Brooks 1998 non accessibile",
-          "C33: Loewe 2009 e 2011, il giudizio su Dong Zhongshu e Gongsun Hong non si trova nelle pagine aperte (scheda dell'editore senza abstract, documento del Collège de France su altro tema)",
-          "C13: edizione di Dingzhou 1997 non accessibile",
-          "C11, C12: edizioni di Anhui e Wangjiazui e Kongzi shilun verificati solo tramite Poli e Li 2024",
-          "C29: Fengsu tongyi, variante 'quindici' per l'età di Xunzi, non trovata"
+          "Not in the ledger, exam cell details: Miyazaki, China's Examination Hell, not accessible, so not verified",
+          "Not in the ledger, Hong Xiuquan's vision of Confucius punished: Taiping original not opened, known only at second hand"
         ],
-        "invalidated": [
-          "C37",
-          "C29",
-          "C10",
-          "C36",
-          "C55"
-        ],
-        "summary": "ADVERSARIAL BLOCKING (5 blocking, 14 advisory, 5 claims invalidated, 11 sources inaccessible)"
+        "invalidated": [],
+        "summary": "ADVERSARIAL PASS (0 blocking, 7 advisory, 0 claims invalidated, 2 sources inaccessible)"
       },
       "inputs": {
-        "chapter": "f95e348524325ac787cfe87c0ac9601f39b4f85ed457704e60ee72815ab3cc3a",
-        "dossier": "4a510214d445d893dfd4720e4b6cadb75d7c67bfa5be526eca4b4996ebd13360",
-        "evidence": "37aee75cd3724970733139466bc7fd103e7d3552205983c38208a34a5197d560",
-        "validata": "de9fcd296ead714563d470717759b1f95b9fae1c3d5cb2c7d8b5c691b7d45297"
+        "chapter": "a7d69b3ff17faff15f61229d52454553fe3ee026c612031b53d28dea201be55d",
+        "dossier": "c5f56690dc9dea9e4d5a7ebd3d5cc7551bfb1a3338d4d7ff0cdb8aba70ff50f5",
+        "evidence": "cb122c75310c677f69c5f8f8378a958e7a71b4a1e80e9f66cc6506c48a7ef3a9",
+        "validata": "85855ccd649b09442fe43bbd3a722d2bf92f27d1a91fa59c4456932ce7117d78"
       },
       "outputs": {
-        "adversarial": "ed3ec5412c00332dbda7674694deea4c1cd42e7fee17b379e1e3f1a8d98e6360"
+        "adversarial": "f2a820b5f1fc68259dec5972a4e45af174f2d463541211e88f314a151be2c5f1"
       },
       "status": "ok",
-      "verdict": "BLOCKING"
+      "verdict": "PASS"
     },
     "architect2": {
-      "at": "2026-12-09T19:20:53+0100",
+      "at": "2026-12-23T11:46:22+0100",
       "details": {
-        "summary": "ARCHITECT2 DONE (56 claims cited)"
+        "counterfactual": "OMETTERE",
+        "summary": "ARCHITECT2 DONE (52 claims cited; counterfactual: OMETTERE)"
       },
       "inputs": {
-        "dossier": "4a510214d445d893dfd4720e4b6cadb75d7c67bfa5be526eca4b4996ebd13360",
-        "evidence": "37aee75cd3724970733139466bc7fd103e7d3552205983c38208a34a5197d560",
+        "dossier": "c5f56690dc9dea9e4d5a7ebd3d5cc7551bfb1a3338d4d7ff0cdb8aba70ff50f5",
+        "evidence": "cb122c75310c677f69c5f8f8378a958e7a71b4a1e80e9f66cc6506c48a7ef3a9",
         "struttura": "ac4b17f1c3ab4037506b3fb4b6e6133ff10a34de3eb817fc34c954bfeeabd57d"
       },
       "outputs": {
-        "validata": "de9fcd296ead714563d470717759b1f95b9fae1c3d5cb2c7d8b5c691b7d45297"
+        "validata": "85855ccd649b09442fe43bbd3a722d2bf92f27d1a91fa59c4456932ce7117d78"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "book_light": {
-      "at": "2026-12-11T10:46:55+0100",
+      "at": "2026-12-23T12:27:02+0100",
       "details": {
         "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
         "unjustified": []
       },
       "inputs": {
-        "chapter": "5615de7dcedb7b7092aa11c4c2f75e978c143ac0dc120264874489601572a887"
+        "chapter": "b27417be72c61e0cc54022a1da36d2e58c9ceb002d4c25b3db229aec72429e5e"
       },
       "outputs": {
-        "book_note": "ee39d15a2695390882ccfe3e8622401549fc3ed94c7094ddc7ed215f65b7c7f6",
-        "ledger_entry": "fac9aafe113aff8bb939077d020486fd21603aafbf26713c8dcd02e3ba72bbf1"
+        "book_note": "103a78e9ba7686d2c443c1c1c10d03d6ad581ca3615ec620c0e59d8a97ce5093",
+        "ledger_entry": "cde384a0f68a12ac76e4d80942e9bf8e103bd22aa8cd0f5cebdb0cecc605c9b0"
       },
       "status": "ok",
       "verdict": "PASS"
     },
     "editor": {
-      "at": "2026-12-11T10:21:04+0100",
+      "at": "2026-12-23T12:18:17+0100",
       "details": {
         "gates": {
           "fabricated_quotes": 0,
@@ -688,165 +767,63 @@
         "summary": "EDITOR PASS score=10.0/10 gates=0"
       },
       "inputs": {
-        "adversarial": "ed3ec5412c00332dbda7674694deea4c1cd42e7fee17b379e1e3f1a8d98e6360",
-        "chapter": "5615de7dcedb7b7092aa11c4c2f75e978c143ac0dc120264874489601572a887",
+        "adversarial": "f2a820b5f1fc68259dec5972a4e45af174f2d463541211e88f314a151be2c5f1",
+        "chapter": "b27417be72c61e0cc54022a1da36d2e58c9ceb002d4c25b3db229aec72429e5e",
         "dossier": "c5f56690dc9dea9e4d5a7ebd3d5cc7551bfb1a3338d4d7ff0cdb8aba70ff50f5",
         "evidence": "cb122c75310c677f69c5f8f8378a958e7a71b4a1e80e9f66cc6506c48a7ef3a9",
-        "validata": "de9fcd296ead714563d470717759b1f95b9fae1c3d5cb2c7d8b5c691b7d45297"
+        "validata": "85855ccd649b09442fe43bbd3a722d2bf92f27d1a91fa59c4456932ce7117d78"
       },
       "outputs": {},
       "status": "ok",
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-11T08:45:59+0100",
+      "at": "2026-12-23T12:10:43+0100",
       "details": {
-        "notes": 41,
-        "summary": "EDITORIAL DONE (7777 -> 6475 words in the text, 41 notes)",
-        "words_after": 6475,
-        "words_before": 7777
+        "mode": "author",
+        "notes": 9,
+        "summary": "AUTHOR'S CORRECTIONS DONE (changed nothing) (2874 -> 2874 words in the text, 9 notes)",
+        "words_after": 2874,
+        "words_before": 2874
       },
       "inputs": {
         "dossier": "c5f56690dc9dea9e4d5a7ebd3d5cc7551bfb1a3338d4d7ff0cdb8aba70ff50f5",
         "evidence": "cb122c75310c677f69c5f8f8378a958e7a71b4a1e80e9f66cc6506c48a7ef3a9",
         "reader_review": "d3a5d3277eb2fa97850067e831c1096688189118f7caab1fc1aa04bde4885364",
-        "validata": "de9fcd296ead714563d470717759b1f95b9fae1c3d5cb2c7d8b5c691b7d45297"
+        "validata": "85855ccd649b09442fe43bbd3a722d2bf92f27d1a91fa59c4456932ce7117d78"
       },
       "outputs": {
-        "chapter": "549951ab02eb71e0658ac37ab9998528b1cddfacd659506437b38a73b29f0dce"
+        "chapter": "b27417be72c61e0cc54022a1da36d2e58c9ceb002d4c25b3db229aec72429e5e"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "editorial_check": {
-      "at": "2026-12-11T09:00:02+0100",
+      "at": "2026-12-23T12:15:04+0100",
       "details": {
-        "advisory": 6,
-        "blocking": 7,
-        "findings": [
-          {
-            "claim_ids": [
-              "C37",
-              "C49"
-            ],
-            "class": "manuscript_error",
-            "fix": "Togliere 'nella capitale' dalla frase sul 1904 (o indicare 'nello Henan' secondo il dossier): 'Era stata una sessione straordinaria, nel 1904: l'esame metropolitano a fine aprile, poi l'esame di palazzo, che assegnava il grado di *jinshi*.'",
-            "id": "B-01",
-            "paragraphs": [
-              "P05"
-            ],
-            "problem": "Fondendo due frasi del testo approvato, 'nella capitale' (che nel testo approvato e in C49 descriveva lo schema generale Ming-Qing) è stato spostato sulla sessione straordinaria del 1904 (jiachen enke). Come registra il dossier (SHADOW, C37/C49), nel 1904 l'esame metropolitano si tenne nella sala d'esame dello Henan (Kaifeng), non nella capitale Pechino, distrutta nel 1900; solo l'esame di palazzo si tenne nella capitale.",
-            "quote": "Era stata una sessione straordinaria, nel 1904: l'esame metropolitano nella capitale a fine aprile, poi l'esame di palazzo, che assegnava il grado di *jinshi*."
-          },
-          {
-            "claim_ids": [
-              "C48",
-              "C51",
-              "C52",
-              "C53"
-            ],
-            "class": "manuscript_error",
-            "fix": "Sostituire 'da cui tutto prende il nome' con una formulazione fedele al registro, ad esempio: 'Per vedere che cosa fece ciascuno, e che cosa resta dell'uomo al cui nome tanta parte di questa tradizione è stata legata, bisogna risalire all'indietro, un passaggio alla volta.'",
-            "id": "B-02",
-            "paragraphs": [
-              "P07"
-            ],
-            "problem": "Il nuovo paragrafo P07 afferma che dagli esami del 1905 ai Classici e alle mani intermedie 'tutto prende il nome' da Confucio, contraddicendo C48: né gli esami (keju), né i Classici, né i ru portavano il nome di Confucio in Asia orientale, e C48 vieta di affermare che il suo nome fosse associato a tutte queste istituzioni (l'associazione del nome è documentata solo in momenti precisi in C51-C53).",
-            "quote": "Per vedere che cosa fece ciascuno, e che cosa resta dell'uomo da cui tutto prende il nome, bisogna risalire all'indietro, un passaggio alla volta."
-          },
-          {
-            "claim_ids": [
-              "C55"
-            ],
-            "class": "manuscript_error",
-            "fix": "Ripristinare 'Più tardi' (o 'In seguito') al posto di 'Dopo Yongle': 'Più tardi si lasciò anche Zhang Qia per il *Chunqiu*, e per il *Liji* restò soltanto il commento di Chen Hao.'",
-            "id": "B-03",
-            "paragraphs": [
-              "P88"
-            ],
-            "problem": "Sostituisce 'più tardi' del testo approvato ('in seguito' in C55) con 'Dopo Yongle'. Nel Mingshi cap. 70 (verificato su zh.wikisource) il testo dice 其後 ('in seguito / dopo di ciò', dopo la promulgazione dei Daquan sotto Yongle), non che il cambiamento sia avvenuto dopo la fine del regno di Yongle.",
-            "quote": "Dopo Yongle si lasciò anche Zhang Qia per il *Chunqiu*, e per il *Liji* restò soltanto il commento di Chen Hao."
-          },
-          {
-            "claim_ids": [
-              "C08",
-              "C54"
-            ],
-            "class": "manuscript_error",
-            "fix": "Sostituire 'Le cariche più alte' con 'Le altre cariche della carriera': 'Le altre cariche della carriera compaiono invece in testi della scuola: la reggenza nel *Xunzi*, forse Zhongdu nel *Liji*.'",
-            "id": "B-04",
-            "paragraphs": [
-              "P48"
-            ],
-            "problem": "Subito dopo 'arrivò soltanto a sikou di Lu', classifica Zhongdu tra 'Le cariche più alte' rispetto al sikou. Nello Shiji 47 (verificato su zh.wikisource: 由中都宰為司空，由司空為大司寇) e nello stesso P47, il governo della città di Zhongdu è invece il gradino iniziale, inferiore sia a sikong sia a da sikou. Il testo approvato e C54 parlavano dell'ingrandimento della carriera ('Dove la carriera cresce'), non di Zhongdu come carica superiore al sikou.",
-            "quote": "Le cariche più alte compaiono invece in testi della scuola: la reggenza nel *Xunzi*, forse Zhongdu nel *Liji*."
-          },
-          {
-            "claim_ids": [
-              "C09"
-            ],
-            "class": "manuscript_error",
-            "fix": "Eliminare 'un testo': 'Nomi e parole, scrive poi, li ha presi tutti da ciò che indica con cinque caratteri, `論語弟子問`, e li ha messi in ordine.'",
-            "id": "B-05",
-            "paragraphs": [
-              "P51"
-            ],
-            "problem": "L'aggiunta di 'un testo' rispetto al testo approvato ('li ha presi tutti da 論語弟子問') pregiudica come opera unica la sequenza non punteggiata dello Shiji 67 (verificato su zh.wikisource), contraddicendo la seconda lettura tenuta aperta in C09 e nella stessa nota 27 (P108: due testi, il Lunyu e un testo detto Dizi wen).",
-            "quote": "Nomi e parole, scrive poi, li ha presi tutti da un testo che indica con cinque caratteri, `論語弟子問`, e li ha messi in ordine."
-          },
-          {
-            "claim_ids": [
-              "C21"
-            ],
-            "class": "manuscript_error",
-            "fix": "Ripristinare ', quando furono scritti,': 'I loro libri contro i *ru*, anonimi, ostili e a tratti calunniosi, documentano che, quando furono scritti, esisteva un bersaglio polemico riconoscibile chiamato con quel nome; una polemica, però, può caricare o rendere uniforme il proprio bersaglio, e non prova da sola che i *ru* fossero una comunità unitaria.[^36]'",
-            "id": "B-06",
-            "paragraphs": [
-              "P69"
-            ],
-            "problem": "Taglia la qualificazione temporale 'quando furono scritti' presente nel testo approvato e richiesta da C21 ('al tempo in cui i libri anti-ru furono composti'; datazione non fissata secondo Chris Fraser, SEP). Subito dopo le date di Mozi (470-390 a.C.), l'omissione lascia intendere che l'attestazione del bersaglio polemico valga per l'epoca stessa di Mozi.",
-            "quote": "I loro libri contro i *ru*, anonimi, ostili e a tratti calunniosi, documentano che esisteva un bersaglio polemico riconoscibile chiamato con quel nome; una polemica, però, può caricare o rendere uniforme il proprio bersaglio, e non prova da sola che i *ru* fossero una comunità unitaria.[^36]"
-          },
-          {
-            "claim_ids": [
-              "C21"
-            ],
-            "class": "manuscript_error",
-            "fix": "Distinguere i due gruppi nella nota: '[^36]: Nel *Mozi*, contro i *ru* è il capitolo 39 (*Fei ru*), l'unico conservato di due libri che possono raccogliere confutazioni standard da dibattito; i capitoli 25 (*Jie zang*) e 32 (*Fei yue*) trattano rispettivamente funerali e musica.'",
-            "id": "B-07",
-            "paragraphs": [
-              "P117"
-            ],
-            "problem": "La nota 36, agganciata ai 'libri contro i ru' di P69, accorpa il cap. 39 (Fei ru) ai capp. 25 (Jie zang) e 32 (Fei yue) ed estende a tutti l'osservazione sulle confutazioni standard da dibattito. Nella fonte originale (Chris Fraser, SEP, 'Mohism: Texts and Authorship') e in C21, i capp. 25 e 32 appartengono alle dieci triadi dottrinali (funerali e musica), mentre i libri anti-Ru sono due libri distinti (di cui sopravvive solo il cap. 39) ai quali soltanto Fraser riferisce 'stock rebuttals used in debates'.",
-            "quote": "I capitoli del *Mozi* sono il 39 (*Fei ru*), il 25 (*Jie zang*) e il 32 (*Fei yue*). Possono raccogliere confutazioni standard da dibattito."
-          }
-        ],
+        "advisory": 0,
+        "blocking": 0,
+        "findings": [],
         "inaccessible_sources": [
-          "C37, C49: scheda National Palace Museum sul jiachen enke (https://theme.npm.edu.tw/selection/Article.aspx?lang=2&sNo=04009322) non raggiungibile direttamente per timeout in questa esecuzione; il dato della sede dello Henan nel 1904 è comunque nel dossier [SHADOW] e confermato da fonti secondarie"
+          "Miyazaki, China's Examination Hell"
         ],
         "invalidated": [],
-        "locked_findings": {
-          "B-01": "kept",
-          "B-02": "kept",
-          "B-03": "kept",
-          "B-04": "kept",
-          "B-05": "kept"
-        },
-        "summary": "EDITORIAL CHECK BLOCKING (7 blocking, 6 advisory, 0 claims invalidated, 1 sources inaccessible); closed findings kept 5, cut 0, regressed 0"
+        "locked_findings": {},
+        "summary": "EDITORIAL CHECK PASS (0 blocking, 0 advisory, 0 claims invalidated, 1 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
       },
       "inputs": {
-        "approved_text": "c958c19dc78d1db0132d98234ad0710d06222ec4ed1c603b1d31c1a0a21e100d",
-        "chapter": "549951ab02eb71e0658ac37ab9998528b1cddfacd659506437b38a73b29f0dce",
+        "approved_text": "424477dad97cf60656709088cfde3e75ca79469ec266945bf786381ac39c43b7",
+        "chapter": "b27417be72c61e0cc54022a1da36d2e58c9ceb002d4c25b3db229aec72429e5e",
         "dossier": "c5f56690dc9dea9e4d5a7ebd3d5cc7551bfb1a3338d4d7ff0cdb8aba70ff50f5",
         "evidence": "cb122c75310c677f69c5f8f8378a958e7a71b4a1e80e9f66cc6506c48a7ef3a9",
-        "locked_findings": "7d69fd6e452b576bf5c83c30c9ec33afaad06f1dc4e75ce6f91cf6efecfdae72",
-        "validata": "de9fcd296ead714563d470717759b1f95b9fae1c3d5cb2c7d8b5c691b7d45297"
+        "locked_findings": "d193d21d66193801941ccb058307e26628dc543a888c3436db71722cfd9dbdab",
+        "validata": "85855ccd649b09442fe43bbd3a722d2bf92f27d1a91fa59c4456932ce7117d78"
       },
       "outputs": {
-        "editorial_check": "a657d85679b656ae63b97104aa476fe4b6189995045799fb77b69022cac24c74"
+        "editorial_check": "22c89329929aa17775d98a0ac5baaccf32fdfddfac0fad47e260f360e4953b37"
       },
       "status": "ok",
-      "verdict": "BLOCKING"
+      "verdict": "PASS"
     },
     "findings_extract": {
       "at": "2026-12-11T09:40:52+0100",
@@ -933,33 +910,33 @@
       "verdict": "DONE"
     },
     "reader": {
-      "at": "2026-12-11T09:38:13+0100",
+      "at": "2026-12-23T12:29:51+0100",
       "details": {
-        "blocking": 11,
+        "blocking": 10,
         "gravity": {
-          "alta": 1,
+          "alta": 2,
           "bassa": 1,
-          "media": 10
+          "media": 8
         },
         "invalidated": [],
         "scores": {
-          "chiarezza": 7.0,
-          "complessivo": 7.0,
-          "conclusione": 7.0,
-          "densita": 6.0,
-          "incipit": 8.0,
-          "persona": 6.0,
-          "ritmo": 6.0,
+          "chiarezza": 7.5,
+          "complessivo": 8.5,
+          "conclusione": 9.0,
+          "densita": 7.5,
+          "incipit": 9.0,
+          "persona": 9.0,
+          "ritmo": 8.0,
           "struttura": 7.0,
-          "voce": 8.0
+          "voce": 9.0
         },
-        "summary": "READER BLOCKING (overall 7/10; 1 alta, 10 media, 1 bassa)"
+        "summary": "READER BLOCKING (overall 8,5/10; 2 alta, 8 media, 1 bassa; read by GPT 6.2 Sol)"
       },
       "inputs": {
-        "chapter": "3877209e6c8e53db6212aadef5fc295f2dd2e02f19d51ff8a9d87386a5472c50"
+        "chapter": "b27417be72c61e0cc54022a1da36d2e58c9ceb002d4c25b3db229aec72429e5e"
       },
       "outputs": {
-        "reader_check": "63960d31a7ba490a174fb85bf2f2dcf93eac9a206ed1d7b1351445db335b0513"
+        "reader_check": "79349043446c96bff2eaf38cc060b72cb1aba6de136df6eed01b2570b7fecd65"
       },
       "status": "ok",
       "verdict": "BLOCKING"
@@ -1016,34 +993,38 @@
         "struttura": "ac4b17f1c3ab4037506b3fb4b6e6133ff10a34de3eb817fc34c954bfeeabd57d"
       },
       "outputs": {
-        "dossier": "4a510214d445d893dfd4720e4b6cadb75d7c67bfa5be526eca4b4996ebd13360",
-        "evidence": "37aee75cd3724970733139466bc7fd103e7d3552205983c38208a34a5197d560"
+        "dossier": "c5f56690dc9dea9e4d5a7ebd3d5cc7551bfb1a3338d4d7ff0cdb8aba70ff50f5",
+        "evidence": "cb122c75310c677f69c5f8f8378a958e7a71b4a1e80e9f66cc6506c48a7ef3a9"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "reviewer_verify": {
-      "at": "2026-12-11T10:37:31+0100",
+      "at": "2026-12-23T12:23:12+0100",
       "details": {
         "changed": false,
-        "scores": {
-          "concreteness_integrity": 9,
-          "factual_accuracy": 9,
-          "language_voice": 8,
-          "narrative_structure": 8,
-          "originality_contribution": 8,
-          "reader_alignment": 7
+        "criteria": {
+          "apertura": "soddisfatto",
+          "arco": "soddisfatto",
+          "concetti": "soddisfatto",
+          "contratto": "soddisfatto",
+          "controfattuale": "soddisfatto",
+          "fatti": "in_parte",
+          "identita": "soddisfatto",
+          "ironia": "soddisfatto",
+          "note": "soddisfatto",
+          "progresso": "soddisfatto",
+          "protagonista": "soddisfatto"
         },
-        "summary": "REVIEWER VERIFY PASS 49/60",
-        "total": 49
+        "summary": "REVIEWER VERIFY PASS 10/11 criteria met; for the last pass: fatti"
       },
       "inputs": {
-        "chapter": "5615de7dcedb7b7092aa11c4c2f75e978c143ac0dc120264874489601572a887",
+        "chapter": "b27417be72c61e0cc54022a1da36d2e58c9ceb002d4c25b3db229aec72429e5e",
         "evidence": "cb122c75310c677f69c5f8f8378a958e7a71b4a1e80e9f66cc6506c48a7ef3a9",
-        "validata": "de9fcd296ead714563d470717759b1f95b9fae1c3d5cb2c7d8b5c691b7d45297"
+        "validata": "85855ccd649b09442fe43bbd3a722d2bf92f27d1a91fa59c4456932ce7117d78"
       },
       "outputs": {
-        "review_verify": "11c85a708eeb1bd52482aa924eae1c6e62c19e4364516c28721697b48e10007e"
+        "review_verify": "e5461a2801b8702d9c156da63adbd1b081e874ea1485362276b22ff6d6124a5e"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -1091,11 +1072,13 @@
       "ff7b1904c9669385dfe0f6b3cb1339b932cdf96c288a01fb4ee0a7b7291602de",
       "890a8c6248be2de9c2ac9022fc73eacd1d6b8290957949b8cc1d6fa2f6723820",
       "adf855903e1bcfa34f3cbefabaa413a0701abb87b258b55aed299913943122e0",
-      "ed3ec5412c00332dbda7674694deea4c1cd42e7fee17b379e1e3f1a8d98e6360"
+      "ed3ec5412c00332dbda7674694deea4c1cd42e7fee17b379e1e3f1a8d98e6360",
+      "f2a820b5f1fc68259dec5972a4e45af174f2d463541211e88f314a151be2c5f1"
     ],
     "book_note": [
       "47287d5ad6240904d9e8bc84158381d958ec29c500bf905284f595c5f1d332ed",
-      "ee39d15a2695390882ccfe3e8622401549fc3ed94c7094ddc7ed215f65b7c7f6"
+      "ee39d15a2695390882ccfe3e8622401549fc3ed94c7094ddc7ed215f65b7c7f6",
+      "103a78e9ba7686d2c443c1c1c10d03d6ad581ca3615ec620c0e59d8a97ce5093"
     ],
     "chapter": [
       "067db4022a0681ab52201e9f4a6e27b964f2a0573d877dab1ffc8fee6d6d8ead",
@@ -1109,7 +1092,10 @@
       "274521f608af70db59e43f1c91c28c3373ede80eb4e0791cd1ddc9fe313c2478",
       "7c4dae979b6327751c6c9de2b64c0c7dec97783d867a1a617f52a40781306995",
       "f95e348524325ac787cfe87c0ac9601f39b4f85ed457704e60ee72815ab3cc3a",
-      "549951ab02eb71e0658ac37ab9998528b1cddfacd659506437b38a73b29f0dce"
+      "549951ab02eb71e0658ac37ab9998528b1cddfacd659506437b38a73b29f0dce",
+      "a7d69b3ff17faff15f61229d52454553fe3ee026c612031b53d28dea201be55d",
+      "424477dad97cf60656709088cfde3e75ca79469ec266945bf786381ac39c43b7",
+      "b27417be72c61e0cc54022a1da36d2e58c9ceb002d4c25b3db229aec72429e5e"
     ],
     "dossier": [
       "3f034d1d9966ac4a0c00fbee58e199b40382bbfbfd0e3c0e8a5b572736093ccd",
@@ -1135,7 +1121,9 @@
       "4043cdff53000421a22d104d3b053c1e284892a792f7691b96bf741687645de1"
     ],
     "editorial_check": [
-      "a657d85679b656ae63b97104aa476fe4b6189995045799fb77b69022cac24c74"
+      "a657d85679b656ae63b97104aa476fe4b6189995045799fb77b69022cac24c74",
+      "a2126a39351619505e033b7c6ec76ca34ef9039a0b43ace55d59f06bce57e043",
+      "22c89329929aa17775d98a0ac5baaccf32fdfddfac0fad47e260f360e4953b37"
     ],
     "evidence": [
       "7e616d0668070d692c04b117ef1e92b2788990d3e98f17dbd3fce6c5284793be",
@@ -1157,7 +1145,8 @@
     ],
     "ledger_entry": [
       "b97aca4caeb452c279f048e2a425572f331e883cabb9fcca529c6a50aefdf832",
-      "fac9aafe113aff8bb939077d020486fd21603aafbf26713c8dcd02e3ba72bbf1"
+      "fac9aafe113aff8bb939077d020486fd21603aafbf26713c8dcd02e3ba72bbf1",
+      "cde384a0f68a12ac76e4d80942e9bf8e103bd22aa8cd0f5cebdb0cecc605c9b0"
     ],
     "patch": [
       "60873f862b4f4503e962ce4ee2eeecfe444e8dcf3bf60e788744b0facd283136",
@@ -1175,14 +1164,16 @@
     ],
     "reader_check": [
       "d3a5d3277eb2fa97850067e831c1096688189118f7caab1fc1aa04bde4885364",
-      "63960d31a7ba490a174fb85bf2f2dcf93eac9a206ed1d7b1351445db335b0513"
+      "63960d31a7ba490a174fb85bf2f2dcf93eac9a206ed1d7b1351445db335b0513",
+      "79349043446c96bff2eaf38cc060b72cb1aba6de136df6eed01b2570b7fecd65"
     ],
     "reader_score": [
       "5ca2dfde61eaec3100adb508c4413d5f4acc29f3118e42a41f8086b008657555"
     ],
     "review_verify": [
       "7e64629c53328b622be969180face5198cb919825c1c99670178d6af43f63852",
-      "11c85a708eeb1bd52482aa924eae1c6e62c19e4364516c28721697b48e10007e"
+      "11c85a708eeb1bd52482aa924eae1c6e62c19e4364516c28721697b48e10007e",
+      "e5461a2801b8702d9c156da63adbd1b081e874ea1485362276b22ff6d6124a5e"
     ],
     "validata": [
       "c78dccbf3fb19c2bb6341cee31e4ed1d25b0a7ef4e77d3e27e49055a1dc5bd57",
@@ -1191,7 +1182,8 @@
       "aa751a1770dcb03c2beea553d1077878d04fd52b49f054436dce360cd760e94d",
       "0e359884a78c0a91a0bba34eaa31aeec7a9d15c1bc1bcb3c0d890a0000f8e08f",
       "8f99bc86a35e6bd557ab99e05b2d325c58f254ab3f627ad5649daf0f94912608",
-      "de9fcd296ead714563d470717759b1f95b9fae1c3d5cb2c7d8b5c691b7d45297"
+      "de9fcd296ead714563d470717759b1f95b9fae1c3d5cb2c7d8b5c691b7d45297",
+      "85855ccd649b09442fe43bbd3a722d2bf92f27d1a91fa59c4456932ce7117d78"
     ]
   },
   "schema_version": 1

@@ -482,9 +482,7 @@ class Book:
             if st != "RESEARCH_VALIDATED":
                 return False, f"validated struttura is {st}"
         if phase == "editorial" and self.author_text(ch, m):
-            if self.text_origin(ch) != "author":
-                return False, "the author's corrections were already applied to this text"
-            if not self.phase_passed(ch, "adversarial", m)[0]:
+            if not self.phase_passed(ch, "adversarial", m)[0] and not self.phase_passed(ch, "editorial_check", m)[0]:
                 return False, "the fact checker reads the author's text before the corrections (./ralph.sh N adversarial)"
             if self.artifact_hash(ch, "author_corrections") == "absent":
                 return False, f"missing input {self.paths(ch)['author_corrections'].name}"

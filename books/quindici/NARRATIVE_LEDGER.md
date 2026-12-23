@@ -8,7 +8,7 @@
 
 | # | Architettura usata | Apertura | Struttura temporale | Scala | Chiusura | Stato |
 |---|---|---|---|---|---|---|
-| 1 | Biografia retrospettiva, dall'istituzione all'uomo: sei paragrafi d'apertura senza titolo, poi nove sezioni titolate che risalgono uno strato di prove alla volta, con 41 note | Documento datato con la data in testa, un atto di Stato che chiude un'istituzione alla fine della seconda vita: «Il 2 settembre 1905 la corte Qing chiuse gli esami di Stato, la lunga scala di prove che sotto i Ming e i Qing portava fino al grado di *jinshi*.» | All'indietro, dal 1905 al 479 a.C., dichiarato in apertura («bisogna risalire all'indietro, un passaggio alla volta»); un'anticipazione dell'uomo nel sesto paragrafo (*Lunyu* 11.22); una deviazione laterale su Vietnam e Corea (958-1919) prima del salto ai Tang; l'ultima frase torna in avanti, dal 479 a.C. al 1905 | Un giorno (2 settembre 1905), circa ventiquattro secoli di seconda vita, quasi un millennio di esami in Corea e in Vietnam, una vita (552/551-479 a.C.) ridotta a pochi dati | In cerchio, sull'apertura e sul titolo: l'autoritratto attribuito («trasmetto e non creo»), poi chi trasmise dopo di lui fino alla corte del 1905: «Dopo di lui, a trasmettere furono altri: [...], fino alla corte che nel 1905 chiudeva gli esami e teneva i Classici.» | APPROVATO |
+| 1 | Racconto in avanti in due tempi, la vita e poi chi la adopera, con la cerniera «Qui la vita finisce»: quattro paragrafi d'apertura senza titolo, poi sette sezioni titolate, 9 note | Scena a metà della vita, senza data: un vecchio solo a una porta, descritto da un passante; al quarto paragrafo il paradosso del disoccupato che darà lavoro a milioni: «Alla porta orientale di Zheng c'era un vecchio fermo da solo.» | In avanti dalla nascita a oggi, dopo la scena d'apertura presa oltre i cinquantacinque anni; il ritmo segue il peso emotivo (quasi quattordici anni in una riga, il guado in una pagina); un salto di molti secoli fra l'imperatore Wu e la cella d'esame, raccontata al presente; tre sole date nel testo (479 a.C., 1905, 1966) | Una sera a un fiume, una vita, un'alba di capodanno, nove giorni in una cella, circa ventiquattro secoli di seconda vita | Su un'immagine e un paradosso, dopo una tomba vuota e una domanda a chi legge; il cane dell'apertura torna in due frasi: «Nessuno gli ha chiesto se fosse quella giusta.» | APPROVATO |
 | 2 | Biografia di un corpus: la vita dell'autore, poi la sorte dei suoi testi, con il soggetto delle frasi che a metà strada passa dall'uomo a chi ha in mano i testi; nove sezioni titolate, nessun paragrafo d'apertura fuori sezione, una cronologia in fondo, 27 note | Un oggetto descritto al presente, senza data: il modo in cui si cita Aristotele, che porta i numeri di pagina di un'edizione del 1831: «Chi cita Aristotele scrive un indirizzo.» | In avanti dal 384 a.C. al 1638, dopo l'apertura al presente; nella terza sezione salti in avanti al 1829-1856, al 1910 e al 2014-2015; un tratto parallelo locale (la via greca e la via siriaco-araba, dal 200 circa al 1198) che converge nel latino del XII e del XIII secolo; un passo indietro non segnalato, da Moerbeke al 1210; nell'ultimo paragrafo un inciso torna al 1210 e al 1255 | Una riga di citazione, una vita (384-322 a.C.) con il suo spazio, quasi venti secoli di trasmissione (322 a.C.-1638), quarantacinque anni di atti parigini (1210-1255) | Su un'autorità che dura, fuori dalla memoria postuma: la confutazione di una pagina che il lettore ha già letto, poi il suo limite e i testi ancora in aula: «Il trattato che lo contiene era stato vietato a Parigi nel 1210 e prescritto nel 1255; quando uscirono i *Discorsi*, nelle università Aristotele si insegnava e si commentava ancora, per lo più in latino.» | APPROVATO |
 | 3 | Inchiesta documentaria in cui una domanda ne apre un'altra: chi fu ucciso, perché, chi era, che cosa annunciava, chi decise dopo di lui, a chi fu imputata la morte; nove sezioni titolate, nessun paragrafo d'apertura fuori sezione, una cronologia in fondo, 59 note | Una testimonianza involontaria: un autore ostile che parla d'altro e si ferma a spiegare una parola; nessuna data piena, l'anno dell'incendio a metà della frase; al terzo paragrafo l'itinerario («Cominciamo da lui»): «Tacito sta raccontando l'incendio di Roma del 64 e i cristiani che Nerone fece punire, quando si ferma a spiegare una parola.» | Prima la morte (30 o 33) e il Tempio, poi un passo indietro dichiarato in Galilea («occorre lasciare Gerusalemme»), con la nascita in fondo alla sezione; poi in avanti da Paolo al 392; l'ultima sezione riparte dal Vangelo di Matteo (80-90) e arriva al 1965, per tre momenti dichiarati lontani fra loro | Una riga di Tacito, un'esecuzione, una vita quasi senza date, quasi quattro secoli di seconda vita (fino al 392), un'accusa seguita dall'80-90 al 1965 | Su un documento letto con le sue parole, senza commento e senza accostamento; il penultimo paragrafo risponde alla domanda della prima sezione, l'ultimo no: «Dice che quanto fu commesso nella passione «non può essere imputato né indistintamente a tutti gli Ebrei allora viventi, né agli Ebrei del nostro tempo».» | APPROVATO |
 | 6 | Inchiesta economica e tecnologica: la vita per atti di denaro e di giustizia, l'invenzione per oggetti, le conseguenze per stime, la fama per attestazioni posteriori; dieci sezioni titolate, nessun paragrafo d'apertura fuori sezione, 29 note | Il conto prima del documento: chi pagava chi, poi la fonte e la data della sentenza in subordinata nella seconda frase: «Due soci di Strasburgo, Andreas Dritzehn e Andreas Heilmann, si erano impegnati a pagare a Johannes Gutenberg 410 fiorini perché insegnasse loro tutti i suoi segreti e le sue invenzioni.» | In avanti dal 1439, dopo un solo passo indietro non dichiarato, in una frase, fino alla nascita (1398-1400 circa) e all'atto del 1420; una sezione all'indietro sui precedenti (868-1378, poi l'Europa dal 1423); un tratto parallelo locale dal 1457 al 1468 («due registri»); la diffusione (1459-1500), le conseguenze fino al 1530 e gli storici (1979-2006); la memoria dal 1474 al 1900 | Un'ora (6 novembre 1455, fra le undici e mezzogiorno), una vita per atti (1420-1468), cinque secoli di stampa in Asia orientale, ottant'anni di mercato (1450-1530, con stime fino al 1600 e, in nota, al 1800), quattro secoli di memoria | Su una misura della fama contro i documenti, poi un solo documento attribuito, senza elenco, che accosta il mito al pegno e torna al debitore del titolo: «La memoria successiva lo ha fatto inventore della stampa in assoluto, più di quanto permettano i precedenti asiatici e i documenti. In quelli di Magonza, per sua stessa dichiarazione, i suoi strumenti stavano in pegno a un creditore.» | APPROVATO |
@@ -483,204 +483,98 @@ Copiare questo blocco per ogni capitolo approvato.
 <!-- ralph:ledger:chapter_1 -->
 ## Capitolo 1 — Confucio. Il trasmettitore
 
+> Questa voce descrive il testo dell'autore del 23 dicembre 2026 e sostituisce per intero quella sulla versione a ritroso, del 1905 verso il 479 a.C. **I rinvii al capitolo 1 nelle voci 2, 3, 6 e 13 parlano di quella versione e non valgono più** (vedi «Collegamenti»).
+
 - **Architettura usata:**
-  - **La retrospettiva.** Biografia retrospettiva, come suggerisce `BOOK_ARCHITECTURE.md`. Si parte dall'istituzione che finisce, gli esami di Stato chiusi nel 1905, e si risale verso l'uomo. Ogni strato ha il suo tipo di prova, e scendendo la prova si fa più lontana dai fatti:
-    - un editto coevo;
-    - storie ufficiali compilate secoli dopo sugli archivi (*Mingshi*, *Yuanshi*, *Xin Tangshu*);
-    - le steli di Hanoi, un inviato Song presso i Goryeo, una cronaca vietnamita del 1479;
-    - lo *Shiji* quasi coevo per l'imperatore Wu, lo *Hanshu* per Gaozu;
-    - il primo biografo, le copie del *Lunyu* chiuse in tomba, i manoscritti di detti del 300 a.C. circa;
-    - i testi della scuola e dei suoi avversari;
-    - una cronaca di Lu, il *Zuozhuan*.
-
-    La distanza dal presente coincide con il cambio del tipo di prova.
-  - **La forma.** Sei paragrafi d'apertura senza titolo, poi nove sezioni titolate: «Chi scelse i libri», «Pietre e templi», «Il primo posto», «L'imperatore Wu e i letterati», «Gaozu a Lu», «Il primo biografo», «Il libro dei detti», «La scuola prima dell'impero», «L'uomo». In 41 note vanno fonti, capitoli delle storie, varianti, serie di cifre e omonimie sciolte (i due Gaozu, i tre Wu). È la forma di `STYLE_BIBLE.md` § Forma, la stessa del capitolo 13. Circa 6.530 parole di testo e 1.810 di note.
-  - **La linea.** È la più lontana dalla persona fra i capitoli scritti. Istituzioni, controllo e memoria hanno tutti un autore con nome: Zhu Xi, Xu Heng, il Segretariato e Renzong, Hongwu e Liu Ji, la corte di Yongle, la corte Qing, Gaozu, Sima Qian, la scuola. Alla persona la lega soltanto l'attribuzione, e anche quella è opera d'altri.
-  - **Che cosa ha cambiato il giro del lettore (11 dicembre, dopo il primo passaggio leggero):**
-    - la prima frase: la data gregoriana in testa, la corte come soggetto, «chiuse gli esami di Stato». La data cinese è uscita dal testo (in nota 2 resta l'anno *bingwu*). L'editto passa alla seconda frase, e il destino dei Classici entra nel primo paragrafo: «Ma nello stesso editto la corte tenne i libri da cui quegli esami avevano preso i temi: i Classici.»;
-    - la terna che divide proposta, ragioni e decisione è diventata un paragrafo a sé;
-    - «Chi scelse i libri» si apre sulle attribuzioni tradizionali dei libri del programma (*Lunyu*, *Daxue*, *Chunqiu*, *Mutamenti*), per legare subito il programma alle parole del maestro;
-    - i programmi Yuan e Ming sono alleggeriti, con il dettaglio in nota;
-    - «Pietre e templi» distingue le due prove descritte da Xu Jing;
-    - Gaozu entra come Liu Bang, «il bisnonno di Wu»;
-    - Dingzhou diventa il caso principale, e la differenza fra una raccolta di detti e una copia del *Lunyu* è detta già in «Il libro dei detti»;
-    - *junzi* ha uno spazio proprio; *ren* e *xiao* sono usciti dal testo;
-    - la morte viene prima dell'autoritratto di *Lunyu* 7.1, e l'ultima frase del capitolo è diventata quella che torna al 1905;
-    - spariscono «Il nome di Confucio la catena lo tocca in più di un punto», «bisogna passare dagli atti alle storie ufficiali» e la data dell'era Guangxu.
-- **Tipo di apertura:** documento datato, un atto di Stato che chiude un'istituzione alla fine della seconda vita.
-  - **Primo paragrafo:** la data, la corte, la chiusura degli esami con la scala dei gradi fino al *jinshi*; l'editto e il memoriale di «Yuan Shikai e altri», con la lacuna su chi fossero gli altri (in nota la risposta di Elman); i Classici che restano.
-  - **Secondo e terzo:** l'editto letto per quello che dice («Poi parla la corte, con la sua voce»), poi, in un paragrafo a sé, gli atti divisi fra chi li fece: «La proposta di accelerare era dei governatori. Le ragioni contro gli esami erano dei governatori e della corte insieme. La decisione era della corte.»
-  - **Quarto:** l'ultima sessione del 1904 e le stime di Elman.
-  - **Quinto:** il paradosso, detto una seconda volta («Gli esami finivano; i Classici restavano.»), l'ingresso di Confucio e la posta in gioco: «Fra lui e i regolamenti del 1905 c'erano molte mani».
-  - **Sesto:** il maestro all'opera come lo mostra il *Lunyu* (11.22: Zilu e Ran You), e la domanda «che aspetta in fondo alla risalita».
-  - **Eco con il capitolo 6, più stretta di prima.** Dopo il giro del lettore, la prima frase ha la data in testa, un'autorità come soggetto e lo stesso verbo della prima frase del 6, e l'atto arriva con «con»: «Il 2 settembre 1905 la corte Qing chiuse gli esami di Stato [...] Lo fece con un editto» contro «Il 12 dicembre 1439, a Strasburgo, il giudice Cune Nope chiuse con una sentenza una causa [...]». Nell'ordine del libro il capitolo 1 viene prima e tiene la sua forma: qui «chiuse» è il contenuto stesso dell'atto da cui parte la risalita. **Nel suo passaggio editoriale il capitolo 6 cambi la prima frase:** apra su chi pagava chi (i 410 fiorini per «tutti i suoi segreti»), dia la data dopo, e non usi il verbo «chiuse». Se il 6 non la cambia, si applichi al capitolo 1 la proposta C6 del Reviewer (`review_chapter_1_verifica.md`).
-  - **Prima frase:** «Il 2 settembre 1905 la corte Qing chiuse gli esami di Stato, la lunga scala di prove che sotto i Ming e i Qing portava fino al grado di *jinshi*.»
-- **Struttura temporale:** all'indietro, uno strato alla volta, dichiarata in apertura.
-  1. Il 1905 e il 1904.
-  2. Le attribuzioni tradizionali dei libri del programma; il programma dei Ming e dei Qing (*Mingshi*, terminato nel 1739; Hongwu e Liu Ji; Yongle).
-  3. Gli Yuan (1313-1315), Xu Heng sotto Qubilai, Zhu Xi (1130-1200) e i maestri dell'XI secolo.
-  4. I templi e le steli: gli Yuan (1306-1307, 1315), poi una deviazione laterale, non all'indietro, in Vietnam (esami dal 1075 al 1919, steli dal 1484, il tempio del 1070 descritto nel 1479) e in Corea (esami dal 958 al 1894, Xu Jing nel 1124).
-  5. Il salto dichiarato ai Tang («bisogna fare due salti insieme»): dal 619 al 739, con due notizie più vecchie (59 d.C., 246).
-  6. L'imperatore Wu (dal 135 a.C.; il 124 a.C.), con uno sguardo all'apparato nato dalle riforme del IV e del III secolo a.C. e ai due allievi di Xunzi.
-  7. Gaozu a Lu (inverno 196-195 a.C.) e il culto locale di oltre due secoli.
-  8. Sima Qian (circa 100-90 a.C.) e i testi più vecchi che ordina (*Mengzi*, *Mozi*, *Lüshi chunqiu*, *Xunzi*, *Liji*).
-  9. Il *Lunyu*: il catalogo dello *Hanshu*, le tombe del I secolo a.C., i manoscritti di detti del 300 a.C. circa.
-  10. La scuola prima dell'impero, dal 479 al III secolo a.C.
-  11. L'uomo: il *Zuozhuan*, Jiagu nel 500 a.C., la nascita nel 552 o nel 551, gli allievi dal 484 al 480, le parole attribuite, la morte nel 479 a.C.
-  12. Nell'ultima frase il tempo torna in avanti: l'elenco di chi trasmise va dalla scuola al 1905, nell'ordine inverso a quello della risalita. È l'unico movimento in avanti del capitolo, e chiude il cerchio sull'apertura.
-
-  Una sola anticipazione, in apertura: il passo del *Lunyu* che mostra il maestro con due allievi.
-- **Scala:**
-  - un giorno (2 settembre 1905);
-  - circa ventiquattro secoli di seconda vita (479 a.C.-1905), ripercorsi di nuovo in una sola frase alla fine;
-  - quasi un millennio di esami in Corea (958-1894) e in Vietnam (1075-1919);
-  - una vita (552/551-479 a.C.) ridotta ai pochi dati di una cronaca.
-- **Tipo di chiusura:** in cerchio, sull'apertura e sul titolo.
-  - **La sequenza:**
-    - la registrazione della morte nel *Zuozhuan* e l'elogio del duca come «testo attribuito, forse rielaborato»; il paragrafo finisce su «La data della morte è il dato più solido che si abbia della sua vita.», che fino al giro del lettore era l'ultima frase;
-    - l'autoritratto di *Lunyu* 7.1, «trasmetto e non creo», con due letture: «Può essere modestia retorica; può essere la descrizione di un programma.»;
-    - l'ultima frase, che elenca chi trasmise dopo di lui fino alla corte del 1905.
-  - **Che cosa fa:** riporta il lettore alla prima scena e al titolo. È il terzo elenco delle «mani» del capitolo, dopo il paragrafo della posta e la catena di «Chi scelse i libri», e la terza volta del paradosso dei Classici, dopo il primo e il quinto paragrafo. Il Reviewer la giudica costruita per l'effetto e propone di chiudere sul passo di 7.1 (C1), con una variante minima che tiene il ritorno al 1905. Nessun altro capitolo pilota chiude in cerchio sull'apertura. Come quella del 13, però, l'ultima frase sposta lo sguardo dal protagonista ad altri e accosta due fatti attestati («chiudeva gli esami e teneva i Classici»). La chiusa non misura più quanto si sa: lo fa il paragrafo prima.
-  - **Ultima frase:** «Dopo di lui, a trasmettere furono altri: i lignaggi che si contendevano il suo nome, chi raccolse i detti, il biografo, i commentatori, le corti che scelsero i testi e incisero i nomi dei promossi, fino alla corte che nel 1905 chiudeva gli esami e teneva i Classici.»
-- **Metafore e immagini ricorrenti:**
-  - la catena e gli anelli, una volta sola: «La catena che si comprime [...] ha dunque molti anelli, ciascuno con il suo soggetto». Qui l'immagine nasce ed è spiegata; il capitolo 13 la riprende nel titolo «Gli anelli» senza spiegarla di nuovo;
-  - le «mani», una volta, nel paragrafo che pone la posta: «Fra lui e i regolamenti del 1905 c'erano molte mani». Il capitolo 13 le usa due volte («non sempre per le stesse mani»; «non passarono per le stesse mani»). L'ultima frase ne è un terzo elenco, senza la parola;
-  - la risalita: «bisogna risalire all'indietro», «Risalendo ancora», «in fondo alla risalita»;
-  - la scala degli esami: «la lunga scala di prove» nella prima frase, «il gradino più alto di una scala»; da qui l'ambiguità di «sulla stessa scala» (proposta C3 del Reviewer);
-  - per il resto la prosa sta sui documenti e sugli oggetti: l'editto, le steli sul dorso di una tartaruga di pietra, la sala-tempio con i carri, le vesti e i vasi, le listelle di bambù, il *qilin*, la ciotola di riso e la zucca d'acqua di Yan Hui.
+  - **Due tempi.** Un uomo cerca per tutta la vita chi lo assuma; da morto lo adopera chiunque ne abbia bisogno. È la proposta di `BOOK_ARCHITECTURE.md` («Un uomo in cerca d'impiego, poi le mani che lo usano»). La biografia a ritroso, dall'istituzione all'uomo, è abbandonata.
+  - **La forma.** Quattro paragrafi d'apertura, poi «Il figlio del gigante», «Ottanta ballerine», «La strada», «Il cappello di Zilu», «Il cappello dell'imperatore», «La cella», «La tomba». 2.874 parole di testo e 9 note (`./ralph.sh 1 lint`).
+  - **La cerniera.** «Qui la vita finisce», nella quinta sezione. Da lì il soggetto passa agli allievi, a Liu Bang, ai candidati, a Hong Xiuquan, alle guardie rosse.
+  - **La linea.** Mostrata e mai enunciata. Suoi la scuola, il rito come programma, la parola *junzi*; degli altri il libro, il cerimoniale, le cattedre, il commento obbligatorio, l'esame.
+- **Tipo di apertura:** scena concreta, a metà della vita, senza data.
+  - Il protagonista arriva attraverso gli occhi di uno sconosciuto, che lo paragona a «un cane rimasto senza casa»; Zigong riferisce, e lui ride: «Quello è proprio vero.»
+  - Il quarto paragrafo dice che cosa cerca, salta avanti di duemila anni e chiude sul paradosso: «L'uomo che non trovava lavoro sarebbe diventato il più grande ufficio di collocamento della storia.»
+  - **Prima frase:** «Alla porta orientale di Zheng c'era un vecchio fermo da solo.»
+- **Struttura temporale:** in avanti, con una scena anticipata.
+  1. Zheng, dopo i cinquantacinque anni, e il salto ai milioni di candidati.
+  2. La nascita, le ciotole, i lavori umili, la scuola a trent'anni.
+  3. Jiagu, la carica, le ballerine, la carne che non arriva.
+  4. I quasi quattordici anni di viaggio, in una riga e in quattro episodi; poi la sera al guado, la scena più lunga della vita.
+  5. Il ritorno a sessantasette anni, le morti di Yan Hui, di Zilu e sua (479 a.C.), il lutto di Zigong, le strisce di bambù.
+  6. Il rogo dei libri, Liu Bang, il cerimoniale, il sacrificio a Lu, l'imperatore Wu in una frase.
+  7. Il salto agli «ultimi imperatori»: un giorno di Chen, al presente, con Zhu Xi richiamato da sei secoli prima; Hong Xiuquan; il 1905 e, sei anni dopo, la fine dell'impero.
+  8. Il novembre 1966 a Qufu, poi «oggi».
+- **Scala:** una sera sulla riva di un fiume; una vita; l'alba di un capodanno; nove giorni in una cella; circa ventiquattro secoli di seconda vita, per scene e non per tappe.
+- **Tipo di chiusura:** un'immagine e un paradosso.
+  - **La sequenza:** lo scavo davanti alla folla; dentro «non c'era niente. Terra.»; l'elenco di chi aveva preso da lui ciò che gli serviva (trono, stipendio, nemico); una domanda aperta su che cosa trasmettiamo noi; la statua e il cane.
+  - **Che cosa fa:** torna in cerchio al cane di Zheng, e tocca il titolo con «trasmetteva» e «trasmettiamo». La domanda è a chi legge; dopo l'immagine non viene nessuna morale.
+  - **Ultima frase:** «Nessuno gli ha chiesto se fosse quella giusta.»
+- **Metafore e immagini ricorrenti** (appartengono a questo capitolo):
+  - **la casa e l'impiego:** il cane senza casa, la carne aspettata «come si aspetta una telefonata», l'ufficio di collocamento, il cane che «ha trovato casa»;
+  - **il gesto del rito:** «Un passo avanti, un inchino, un passo indietro», identico nel gioco del bambino e nella fila dei generali;
+  - **il cappello:** la piuma di Zilu, il cordone riannodato fra le lame, il cappello in cui Liu Bang fa la pipì, «l'uomo dei cappelli» alla tomba;
+  - **la bomba** dentro la parola *junzi*, nella scuola e poi nella cella;
+  - **la riva del fiume** e le scarpe bagnate, che tornano nella domanda finale;
+  - **la scala** degli esami, una volta, tolta nel 1905.
 - **Espedienti e costruzioni usati più di una volta:**
-  - **La lacuna della fonte con la dislocazione («X, [la fonte] non lo dice»).**
-    - Nel testo sono cinque: «chi fossero gli altri, il testo non lo dice», seconda frase del capitolo; «quanto, Eno, che insiste sulla continuità, e lo storico Brian Lander, che segnala le modifiche fiscali, non lo dicono allo stesso modo», nata nel giro del lettore; «Che cosa significasse quel sacrificio, né lo *Shiji* né lo *Hanshu* lo dicono»; «Come e quando il *Lunyu* prese la forma che conosciamo, gli studiosi non l'hanno stabilito.»; «Chi lo facesse parlare, e con quanta fedeltà, i manoscritti non lo dicono.» In nota 12: «Da quando valesse l'uso, non lo dicono.»
-    - Nella forma diretta: «il testo non dice se il nome o il lignaggio»; «il motivo reale della partenza non si conosce»; «non si può dire»; «non si può separare».
-    - Il capitolo 6 la usa almeno cinque volte, il 13 quattro.
-  - **Le antitesi epistemiche («X, non Y»).**
-    - Nel testo: «Zhu Xi era il nome che ritornava più spesso, non l'intero programma.»; «Sono le cose che la biografia contiene, non eventi che essa provi.»; «un materiale discorde, non un vuoto»; «il più antico che si sia conservato, non necessariamente il primo che sia esistito»; «le varianti provano che esistevano versioni con lezioni diverse, non che il libro fosse ancora incompleto»; «un ruolo da maestro di cerimonie, non da ministro»; «provano gli atti; non provano che fossero eseguiti in ogni contea»; «I Tang, dunque, non cominciarono il legame [...]: cominciarono con una retrocessione»; «Non prova che ne avesse tremila.»
-    - Sulle cifre, in nota 4: «Sono ricostruzioni fatte su quote e registri, non conteggi». Il capitolo 13 ha «Sono stime, non misure», il 6 «nessuna è un conteggio».
-  - **La frase breve che attribuisce.** La terna, ora paragrafo a sé: «La proposta di accelerare era dei governatori. Le ragioni contro gli esami erano dei governatori e della corte insieme. La decisione era della corte.»; poi «per mano d'altri» e «Il giudizio è di Eno.» Il capitolo 13 ha «La decisione non fu sua.»
-  - **«Lo stesso» come richiamo.** Due forti: «è lo stesso Zilu che il *Zuozhuan* fa rifiutare la richiesta dei Ji, e lo stesso che il maestro, negli *Analecta*, voleva trattenere», che riporta al passo dell'apertura; «il capitolo 121 dello *Shiji*, lo stesso che racconta come la corte di Wu chiamò a sé i letterati». Nel primo paragrafo, «Ma nello stesso editto». Gli altri sono neutri («Lo stesso regolamento», «lo stesso *Hanshu*», «lo stesso compendio», «Nello stesso 1313», «gli stessi gesti», «Gli stessi testi», «allo stesso maestro»): circa venti «stesso» nel testo.
-  - **I cartelli di percorso con «bisogna».** Tre: «bisogna risalire all'indietro, un passaggio alla volta»; «bisogna fare due salti insieme»; «Prima di arrivarci bisogna fermarsi»; poi «Risalendo ancora si trova». Il «noi» del narratore compare una volta sola: «Prima, però, guardiamolo all'opera». Il capitolo 13 usa «Torniamo indietro» e «Saltiamo».
-  - **Il «dunque» che tira le somme**, otto volte: «ha dunque molti anelli»; «La cronaca descrive dunque»; «Il resoconto lega dunque»; «I Tang, dunque,»; «Il *sikou*, dunque,»; «Lo *Shiji* va dunque letto», e altre.
-  - **Più letture tenute aperte, e contate.** Tre letture del sacrificio di Gaozu. I «due ritratti» della scuola, che «non coincidono» e poi «Su un punto [...] concordano». Tre letture di `論語弟子問` (nota 27). Due versioni della partenza da Lu. Hunter contro Poli e Li. Due letture di «trasmetto e non creo».
-  - **L'inventario di ciò che resta dell'uomo.** «Dell'uomo, dietro la scuola, restano i pochi dati di una cronaca e le parole che molti testi gli attribuiscono, la cronaca compresa.» Il capitolo 6 ha «Della persona restano atti di denaro e di giustizia [...]. Dell'opera restano oggetti senza firma.»
-  - **L'accostamento senza commento** (§ Ironia):
-    - il *Lüshi chunqiu* gli fa incontrare «oltre ottanta sovrani» e dice che «arrivò soltanto a *sikou* di Lu»;
-    - «Gli esami finivano; i Classici restavano.»;
-    - il sacrificio di Gaozu e, il mese dopo, i custodi per la tomba del Primo Imperatore;
-    - Han Fei, l'avversario dei *ru*, allievo di Xunzi: «L'avversario, del resto, non era un estraneo»;
-    - l'ultima frase: la corte che «chiudeva gli esami e teneva i Classici».
-  - **Ripetizioni interne:**
-    - il paradosso dei Classici tre volte (primo paragrafo, quinto paragrafo, ultima frase; proposta C2 del Reviewer);
-    - tre elenchi delle «mani» (proposta C1);
-    - «che in Occidente si chiama», nel quinto e nel sesto paragrafo;
-    - «Le fonti e gli storici non dicono la stessa cosa» e, tre paragrafi dopo, «non lo dicono allo stesso modo»;
-    - i manoscritti del 300 a.C. presentati due volte come raccolte di detti e non copie del *Lunyu*;
-    - «il terzo Wu di questa storia» in nota 19, la formula che il capitolo 13 ha tolto nel suo passaggio editoriale («i due fili di questa storia»).
+  - **La frase secca in fondo al paragrafo**, in buona parte dei paragrafi: «Giocava al rito.»; «Per tre giorni a corte non si tenne udienza.»; «I suoi trasmettitori furono meno scrupolosi.»; «Alle autorità i pensatori piacciono di più quando hanno smesso di pensare.» Qui varia per bersaglio e per tono. È il tratto più facile da copiare male.
+  - **Il paragrafo di una riga:** «Non lo richiamò nessuno.»; «Viaggiò per quasi quattordici anni.»; «Per una volta le buone maniere avevano fermato le lance.»
+  - **La similitudine con «come»**, circa sette; due moderne (la telefonata, il marito in ritardo).
+  - **Il dubbio in una parola:** «dicono», «pare», «si dice», «si racconta», «La leggenda, che gli vuole bene, assicura», «a quanto si racconta».
+  - **«Possiamo immaginare»**, due volte: la madre sulla soglia, le pale che rallentano.
+  - **La ripetizione che conta:** «Arrivò [...]» per i tre allievi; «Il maestro disse. Il maestro disse.»; «poi altri tre, poi altri tre»; «Qualcuno [...] piange. Qualcuno [...] impazzisce.»
+  - **Il personaggio immaginario dichiarato**, una volta, al presente: «Mettiamo che si chiami Chen. Non è mai esistito, ma ce ne furono milioni come lui.»
+  - **L'«io» del narratore**, una volta, al guado: «la sceglierei qui». Il «noi» torna nella domanda finale.
+  - **Il dialogo raccontato**, senza virgolette, per tutto il capitolo.
+  - **L'elenco con l'uso di ciascuno**, una volta, in fondo: «un trono», «uno stipendio», «un nemico da frustare».
+  - **L'accostamento ironico:** la scuola che «formava insegnanti»; il pensatore messo al bando e poi reso obbligatorio; la carne aspettata dal ministro della giustizia.
 - **Concetti e fatti già spiegati al lettore:**
-  - **Gli esami di Stato.** La scala dei gradi fino al *jinshi*, i candidati stimati da Elman, l'ultima sessione (1904), l'editto del 1905.
-  - **Il programma.**
-    - Le attribuzioni tradizionali dei libri del programma (*Lunyu*, *Daxue*, *Chunqiu*, *Mutamenti*), che la critica moderna in gran parte respinge o mette in dubbio.
-    - I Quattro Libri e i Cinque Classici.
-    - Che cosa fece Zhu Xi (la sintesi, i Quattro Libri, i commenti) e che cosa non fece: farne la base di un programma d'esame.
-    - Il regolamento Yuan del 1313, quello Ming, i *Daquan* di Yongle.
-  - **Il culto.**
-    - Il tempio e i titoli di re Wenxuan (739, 1307).
-    - I nomi dei *jinshi* incisi su pietra, il Văn Miếu e le sue 82 steli.
-    - I «quattro associati», attestati in Cina dal 1267.
-    - Le due prove dei Goryeo descritte da Xu Jing (1124): una nel tempio, senza contenuto; l'altra con il contenuto, senza il tempio.
-    - La contesa Tang sul primo posto (624-657).
-  - **L'«ortodossia confuciana» degli Han**, scomposta in tre: il favore della corte, il reclutamento, l'apparato.
-    - Lo *Shiji* 121 e Gongsun Hong.
-    - I giudizi di Eno, Loewe e Hunter.
-    - L'apparato rimasto quello di Qin (Eno, Lander).
-    - Li Si e Han Fei allievi di Xunzi.
-  - **Gaozu a Lu** e le tre letture del sacrificio.
-  - **Il biografo.**
-    - Che cosa lo *Shiji* 47 contiene e che cosa prova.
-    - Il *sikou*, carica meglio attestata perché la confermano un nemico (*Mozi*) e un compendio che ridimensiona la carriera; le altre cariche, solo nei testi della scuola.
-    - L'elenco dei settantasette discepoli; la morte messa in scena.
-  - **La formazione del *Lunyu*.**
-    - Le versioni di Qi e di Lu; le copie in tomba (Dingzhou, 55 a.C.; Haihun; Lelang); il disaccordo fra Hunter e Poli e Li; i manoscritti di detti del 300 a.C. circa (*Zhongni yue*, *Kongzi yue*).
-    - Una raccolta di detti attribuiti non è una copia di un libro; le varianti di una copia datata provano che esistevano versioni diverse, non che il libro fosse incompleto.
-  - **Lo strumento che il libro dà al lettore:** «Di nessuna frase del *Lunyu* si può dire «Confucio disse» nel senso in cui si dice che l'editto del 1905 sospese gli esami.» Attribuire non è dire. Gli altri capitoli lo applichino senza spiegarlo di nuovo.
-  - **La conferma della fonte ostile.** Una notizia confermata da un avversario e da un compendio che ridimensiona pesa più di una notizia dei soli testi della scuola. È applicata qui per la prima volta. Il capitolo 3 (Gesù) ne avrà bisogno e non la rispieghi come principio.
-  - **La scuola prima dell'impero.** Le otto correnti dello *Han Feizi*, i moisti, Mencio e Xunzi sulla natura umana, i settanta e i tremila allievi.
-  - **L'uomo.**
-    - Il *Zuozhuan*: circa cinquantacinque menzioni, una ventina di «Zhongni disse».
-    - Jiagu (500 a.C.); la nascita nel 552 o nel 551.
-    - Gli allievi al lavoro: Ran Qiu, Zilu.
-    - *junzi*, dal rango all'ideale morale (Eno); *li*; *you jiao wu lei*.
-    - La morte nel 479.
-- **Fonti principali usate:**
-  - l'editto del 2 settembre 1905; Benjamin A. Elman (2013); Ting Chen, James Kai-sing Kung e Chicheng Ma (2016); il National Palace Museum di Taipei;
-  - le storie ufficiali: *Mingshi* (cap. 70), *Yuanshi* (capp. 22, 76, 81), *Song shi* (cap. 105), *Xin Tangshu* (cap. 15), *Hanshu* (capp. 1b, 6, 30); il *Wenxian tongkao* di Ma Duanlin (cap. 43);
-  - per Corea e Vietnam: Liu Haifeng (2007); Xu Jing, *Xuanhe fengshi Gaoli tujing* (cap. 40); il *Đại Việt sử ký toàn thư*;
-  - Sima Qian, *Shiji* (capp. 47, 67, 74, 121);
-  - Robert Eno (2010, e la sua traduzione degli *Analecta*), Michael Loewe, Michael Hunter, Brian Lander (2023); Mark Csikszentmihalyi (*Stanford Encyclopedia of Philosophy*, 2020, revisione 2024); la voce «Zhu Xi» della stessa enciclopedia (2015);
-  - Maddalena Poli e Yumeng Li, *Early China* 47 (2024); E. Bruce e A. Taeko Brooks (1998);
-  - i testi antichi: *Lunyu*, *Mengzi*, *Mozi*, *Xunzi*, *Han Feizi* (capp. 49-50), *Lüshi chunqiu*, *Huainanzi*, *Liji*, *Zuozhuan*, *Gongyang*, *Guliang*.
+  - **La vita:** il padre soldato e la madre; Lu, i signori in guerra, un re che regna «solo sulle cerimonie»; la scuola aperta; Jiagu; la carica; il viaggio; il ritorno; la morte.
+  - **L'insegnamento:** il rito come programma; *junzi*, da titolo di nascita a condotta; risposte diverse a persone diverse; perché restare fra gli uomini.
+  - **Il libro:** detti scritti da altri, su bambù, diventati i *Dialoghi* in qualche secolo, con parole che il maestro non disse.
+  - **Il patto con l'impero:** al sovrano l'obbedienza, ai letterati la pagina in cui deve meritarsela. Il cerimoniale di Shusun Tong, le cattedre di Wu.
+  - **Gli esami:** la cella, il tema, la forma e l'interpretazione prescritte, la bocciatura quasi certa, la promessa di ascesa.
+  - **Zhu Xi**, messo al bando e poi obbligatorio; **Hong Xiuquan** e la sua guerra; **le guardie rosse a Qufu**.
+  - **Che cosa questo testo non spiega più**, e che le altre voci gli attribuiscono: la conferma che viene da una fonte ostile, la catena delle responsabilità, la formazione del *Lunyu* attraverso i manoscritti, gli esami in Corea e in Vietnam (qui solo nominati), la discussione sull'ortodossia degli Han.
+- **Fonti principali usate:** Sima Qian, soprattutto per la vita, i letterati e Liu Bang; i *Dialoghi*; lo *Zuozhuan* (la morte di Zilu); Mencio; i *Detti familiari di Confucio*; Robert Eno; Zehao Zhou (2011), Sang Ye e Geremie Barmé per Qufu nel 1966. Stanno solo nelle note.
 - **Contributo al libro:**
-  - **La prova epistemica del pilota.** Una vita mal documentata, una seconda vita lunghissima e ben documentata. La distinzione fra documento, tradizione e ricostruzione non è spiegata: il lettore la sente cambiare mentre scende, da un editto coevo a una cronaca scritta un secolo e mezzo dopo la morte.
-  - **Gli strumenti, nell'ordine del libro.** È il primo capitolo, e il lettore impara qui ciò che gli altri applicano:
-    - attribuire non è dire;
-    - una catena ha anelli, ciascuno con il suo soggetto;
-    - una fonte ostile che conferma pesa;
-    - le storie ufficiali provano gli atti, non che fossero eseguiti;
-    - una raccolta di detti non è una copia del libro.
-  - **La linea più lontana dalla persona** fra i capitoli scritti. Istituzioni, controllo e memoria appartengono ad altri, con il loro nome e spesso con la ragione che dichiararono.
-  - **L'ingrandimento prima dell'impero.** La scuola fa crescere il maestro prima di ogni Stato: le cariche, i settanta e i tremila, le otto correnti che si contendono il nome. Contro il mito delle forze impersonali, una scuola con nomi; contro quello del genio, un maestro che dice di trasmettere.
-  - **L'«ortodossia» degli Han scomposta in tre**, con gli storici che non concordano.
-  - **La seconda vita fuori dalla Cina**: Corea e Vietnam, con fonti di peso diverso.
-  - **La forma.** È il solo capitolo retrospettivo del libro, e il solo del pilota che chiude in cerchio sulla scena d'apertura.
+  - **La misura della voce.** Una scena, un paradosso, il dubbio in due parole, il silenzio dopo i momenti alti. Se ne riprende la libertà, non la forma.
+  - **Un protagonista che ride di sé** e che sbaglia, aspetta, si offende, piange.
+  - **Le idee quando sopravvivono a chi le ha avute**, la funzione che `BOOK_ARCHITECTURE.md` gli assegna: lo stesso gesto e la stessa parola cambiano senso passando ad altri.
+  - **Un'istituzione vista dal basso**, dalla cella di chi verrà bocciato, con la crudeltà e la promessa insieme.
+  - **La domanda che apre il libro:** che cosa trasmettiamo quando ripetiamo le parole di qualcuno.
 - **Collegamenti con altri capitoli:**
-  - capitolo 6:
-    - l'apertura su un atto scritto datato, con la data in testa, un'autorità come soggetto e lo stesso verbo («chiuse»). **Nel suo passaggio editoriale il 6 cambi la prima frase**: apra su chi pagava chi (i 410 fiorini per «tutti i suoi segreti»), come la sua struttura validata già prevede, dia la data dopo e non usi «chiuse». Altrimenti, proposta C6 del Reviewer sul capitolo 1;
-    - l'inventario di ciò che resta della persona: qui «Dell'uomo, dietro la scuola, restano [...]», nel 6 «Della persona restano [...]. Dell'opera restano [...]». Nessun terzo capitolo lo usi;
-    - la Corea in due modi che non si sovrappongono: qui gli esami dei Goryeo e Xu Jing, là il *Jikji*;
-    - la lacuna della fonte e le antitesi epistemiche, che il 6 dirada nel suo passaggio editoriale;
-    - la chiusa: se l'autore accoglie la proposta C1 intera, il capitolo 1 finirà su due letture aperte, vicino al dibattito aperto con cui finisce il 6;
-  - capitolo 13:
-    - la catena e i suoi anelli: qui nasce ed è spiegata, contro un merito gonfiato (un programma d'esame detto «Confucio»); il 13 la usa contro una colpa gonfiata. Nessun terzo capitolo la usi;
-    - le «mani» e il passo per passo nel paragrafo che pone la posta: qui «molte mani [...] un passaggio alla volta», nel 13 «non sempre per le stesse mani [...] a ogni passo» (proposta 8 del Reviewer del 13);
-    - la frase che attribuisce la decisione: qui «La decisione era della corte.», nel 13 «La decisione non fu sua.» (proposta 10 del Reviewer del 13);
-    - l'ultima frase che passa dal protagonista ad altri e accosta due fatti: qui chi trasmise fino alla corte del 1905, nel 13 Otto Hahn;
-    - l'ultimo paragrafo che rompe la direzione del tempo: qui in avanti fino al 1905, nel 13 indietro al 1935;
-    - la forma con titoli e note;
-  - capitolo 2 (Aristotele): la biografia di un corpus. Il *Lunyu* ne è già un caso piccolo: recensioni, copie in tomba, datazioni contese. Il 2 non rispieghi che una copia datata fisicamente non data la formazione del testo, né la differenza fra una raccolta di detti e una copia del libro. È il prossimo capitolo nell'ordine del libro: non apra su un atto datato con la data in testa;
-  - capitolo 3 (Gesù): una vita raccontata per la prima volta secoli dopo, da dentro la tradizione, e la conferma che viene da una fonte ostile. Non riprenda l'inventario «Dell'uomo restano [...]»;
-  - capitolo 10 (Napoleone): istituzioni che sopravvivono a chi le firmò. Qui un'istituzione sopravvive a dinastie e si lega al nome di uno che non la firmò;
-  - capitolo 11 (Marx): un'idea e gli Stati che ne presero il nome. Qui l'«ortodossia confuciana» degli Han, che è una lettura degli storici;
-  - capitolo 0: Confucio è il caso estremo della visibilità storica, un nome rimasto su un'istituzione di cui non fu autore;
-  - capitolo 16: la linea più lontana dalla persona fra i capitoli pilota.
+  - **Vincoli caduti.** Il testo nuovo non ha più: l'atto datato in apertura, la catena e gli anelli, le «mani», i cartelli con «bisogna», il «dunque» che conclude, la lacuna della fonte dislocata, l'inventario «Dell'uomo restano», l'elenco di chi trasmise fino al 1905.
+  - **Capitolo 6 (Gutenberg), il primo da riscrivere:**
+    - la promessa di un rovesciamento in fondo all'apertura: lì «Teniamo a mente questo conto, perché cambierà segno»;
+    - la chiusa nella memoria postuma, con il monumento in patria e il ritorno al titolo. Il 6 chiuda altrove e senza ritorno in cerchio;
+    - un uomo che chiede denaro è vicino a un uomo che chiede un posto: resti sul debito e sul segreto, non sull'attesa di un protettore.
+  - **Capitolo 2 (Aristotele):**
+    - la vita, poi i testi in mano ad altri: serve un'altra cerniera;
+    - il rovesciamento dal divieto all'obbligo, lì titolo di sezione («Vietato, poi obbligatorio») e materia dell'ultima frase: può restare come fatto, non come battuta né come chiusa;
+    - gli appunti di scuola diventati libro per opera d'altri: non torni l'idea di un maestro che continua a parlare da morto.
+  - **Capitolo 3 (Gesù):**
+    - il protagonista presentato da un estraneo che lo liquida in poche parole, poi il salto alla moltitudine (2,27 miliardi);
+    - «prima lui, poi gli altri» come percorso, e i cristiani dalla pena alla fede prescritta;
+    - il maestro che non lascia scritti e non fonda una chiesa;
+    - la tomba vuota: qui è già un'immagine di chiusura, con un altro senso.
+  - **Capitolo 13 (Haber):**
+    - la fine dell'uomo annunciata prima di ciò che ne venne («Prima delle due eredità, la fine dell'uomo.»);
+    - dall'episodio alla moltitudine, in apertura («nutrire metà dell'umanità»);
+    - l'ultima sezione su un onore postumo nel luogo dell'uomo;
+    - la data come frase a sé in fondo alla scena («Era il 2 luglio 1909.», qui «Era il 479 avanti Cristo.»).
+  - **Capitolo 5 (Gengis Khan) e capitolo 11 (Marx):** «poi gli eredi» è lo stesso disegno in due tempi. Nell'11 gli eredi infedeli non siano la battuta.
+  - **Capitolo 14 (Hitler):** libri bruciati e studenti che distruggono sono già qui, in tono diverso.
+  - **Capitolo 0 e capitolo 16:** la domanda su che cosa trasmettiamo è posta qui. La conclusione la riprenda o la lasci, senza riformularla.
 - **Domande aperte:**
-  - **Correzioni del Reviewer prima della pubblicazione** (`review_chapter_1_verifica.md`):
-    - *tailao* invece di *taolao* (A1). Va corretto anche in C56, nel dossier e nella struttura validata, perché nessun altro capitolo riprenda la grafia sbagliata;
-    - il *Lunyu* come «il libro che gli attribuisce più parole» e fonte della «maggior parte» delle sue parole, che il registro non sostiene (A2);
-    - la scena del *qilin* presentata come scena della morte (A3);
-    - Zilu fra i discepoli dispersi dopo la morte del maestro, che il capitolo fa morire un anno prima di lui, e i due Wei (A5).
-  - **Precisione e lettura:** A4, A6-A8; B1-B6 (B2, Ran Qiu e Ran You, aspetta il Researcher).
-  - **La chiusa** (C1): chiudere sul passo di 7.1, o la variante minima «Dopo di lui, a trasmettere furono altri, fino alla corte che nel 1905 chiudeva gli esami e teneva i Classici.» Va decisa insieme a C2, il paradosso detto una volta sola. Decide l'autore.
-  - **La prima frase** (C6): solo se il passaggio editoriale del 6 non cambia la sua.
-  - **Formule da variare, proposte dai passaggi leggeri** (`book_review.md`):
-    - la seconda frase, perché il capitolo non si apra sulla lacuna dislocata;
-    - «quanto, Eno [...] e [...] Lander [...], non lo dicono allo stesso modo»;
-    - in nota 4, «non conteggi»;
-    - «che in Occidente si chiama», due volte;
-    - «di questa storia», in nota 19.
-  - **La lunghezza:** circa 6.530 parole di testo contro le 5.500 indicative; il lettore indicava come obiettivo circa 5.500 nel corpo.
+  - **Proposte del Reviewer all'autore** (`review_chapter_1_verifica.md`), nessuna bloccante: R1, il confronto con l'Europa «negli stessi anni»; R2, la statua di oggi, che è rifatta; R3, il tumulo «come pezzo forte»; R4, l'ordine fra la carica e Jiagu; R5, le frustate a Confucio nella visione di Hong; R6, «venuti [...] Venivano».
+  - **Per il registro delle prove:** C23 da allineare alla nota 3; mancano voci su Hong Xiuquan, sul bando di Zhu Xi, sulla morte di Zilu, sul viaggio e su Qufu.
+  - **Il lettore indipendente** non ha ancora letto questo testo.
 - **Storia delle revisioni:**
-  - 2026-12-09, Researcher, Architect fase 2 e Writer in sette giri (da 48 a 56 claim). L'Adversarial Reviewer dà BLOCKING nove volte. L'Editor boccia due volte: 6,67/10 con 8 cancelli, poi 3,33/10 con 16;
-  - 2026-12-11, estrazione dei 5 rilievi bloccanti dell'ultimo Adversarial. La revisione mirata a cricchetto corregge C10, C29, C36, C37 e C55 nel registro e chiude i 5 rilievi in un'iterazione (P03, P10, P11, P14, P39, P65);
-  - 2026-12-11, lettore indipendente sul testo chiuso dal cricchetto: BLOCKING (6/10; 3 rilievi di gravità alta, 9 media), in `reader_review_1.md`;
-  - 2026-12-11, passaggio editoriale (Writer):
-    - da 7.777 a 6.475 parole, 41 note, nove sezioni titolate;
-    - l'apertura arriva prima al paradosso e anticipa il maestro con un passo del *Lunyu*;
-    - spariscono il «qui» e «resta fuori»;
-    - la data gregoriana passa in testa alla prima frase;
-  - 2026-12-11, controllo delle regressioni: BLOCKING, con 7 rilievi, fra cui «nella capitale» per l'esame del 1904, «da cui tutto prende il nome», «Dopo Yongle» e «Le cariche più alte». I 5 rilievi chiusi prima restano tutti `kept`. Il cricchetto chiude i 7 in un'iterazione;
-  - 2026-12-11, Editor PASS (10/10, nessun cancello). Reviewer in sola verifica PASS (49/60), testo invariato. Book-level Reviewer, passaggio leggero: PASS, con una condizione per il passaggio editoriale del capitolo 6;
-  - 2026-12-11, lettore indipendente sul testo approvato: BLOCKING (7/10; 1 rilievo di gravità alta, 10 media, 1 bassa), in `reader_check_1.md`. Il cricchetto del lettore chiude gli 11 rilievi bloccanti in tre iterazioni (11 → 5 → 3 → 0): prima frase, attacco di «Chi scelse i libri», programmi Yuan e Ming, raccordo verso i Tang, apparato di Qin, Gaozu, tombe del *Lunyu*, numeri dei seguaci, *junzi*, ordine della chiusa;
-  - 2026-12-11, Editor PASS (10/10, nessun cancello). Reviewer in sola verifica PASS (49/60: 8, 8, 9, 7, 9, 8), testo invariato, proposte A1-A8, B1-B6 e C1-C6 all'autore in `review_chapter_1_verifica.md`;
-  - 2026-12-11, Book-level Reviewer, passaggio leggero sul testo del giro del lettore: PASS. La condizione sulla prima frase del capitolo 6 si fa più stretta, perché ora le due frasi hanno lo stesso verbo; cinque proposte all'autore e avvisi per la revisione globale (`book_review.md`).
+  - 2026-12-09 / 2026-12-11, versione a ritroso (circa 6.500 parole, 41 note), approvata e poi abbandonata;
+  - 2026-12-23, testo nuovo dell'autore (`adopt`); Architect fase 2 ne descrive il disegno, senza controfattuale per scelta dell'autore; Adversarial Reviewer PASS;
+  - 2026-12-23, correzioni dell'autore: quattro paragrafi (le lance, l'imperatore Wu, il bando di Zhu Xi, la scala), poi le note 3 e 9. Controllo editoriale PASS;
+  - 2026-12-23, Editor PASS; Reviewer in sola verifica PASS, 10 criteri su 11 soddisfatti e «fatti» in parte;
+  - 2026-12-23, Book-level Reviewer, passaggio leggero: PASS. Le somiglianze con i capitoli 2, 3, 6 e 13 si correggono in quei capitoli.
 <!-- /ralph:ledger:chapter_1 -->
 
 <!-- ralph:ledger:chapter_2 -->
