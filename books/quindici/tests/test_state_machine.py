@@ -104,7 +104,7 @@ class Pipeline(unittest.TestCase):
     def test_researcher_routes_to_claude_during_the_quota_deviation_and_agy_on_request(self):
         p = self.ralph("1", "researcher", "--dry-run")
         self.assertEqual(p.returncode, 0, p.out)
-        self.assertIn("Would invoke claude with Opus 5.5 (high)", p.out)
+        self.assertIn("Would invoke claude with Opus 5.6 (high)", p.out)
         p = self.ralph("1", "researcher", "--dry-run", "--phase-model", "researcher=gemini-4-hydrogen:medium")
         self.assertEqual(p.returncode, 0, p.out)
         self.assertIn("Would invoke agy with Gemini 4 Hydrogen (medium) as gemini-4-hydrogen-medium", p.out)
@@ -931,7 +931,7 @@ class Pipeline(unittest.TestCase):
     def test_adversarial_routes_to_claude_during_the_quota_deviation_and_agy_on_request(self):
         p = self.ralph("1", "adversarial", "--dry-run")
         self.assertEqual(p.returncode, 0, p.out)
-        self.assertIn("Would invoke claude with Opus 5.5 (high)", p.out)
+        self.assertIn("Would invoke claude with Opus 5.6 (high)", p.out)
         p = self.ralph("1", "adversarial", "--dry-run", "--phase-model", "adversarial=gemini-4-neon:xhigh")
         self.assertEqual(p.returncode, 0, p.out)
         self.assertIn("Would invoke agy with Gemini 4 Neon (xhigh) as gemini-4-neon-xhigh", p.out)

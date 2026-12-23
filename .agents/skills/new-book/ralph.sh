@@ -65,8 +65,8 @@ declare -A MODEL_TO_AGENT=(
 
 declare -A MODEL_TO_PROVIDER_MODEL=(
   [haiku]="haiku"
-  [sonnet]="claude-sonnet-5"
-  [opus]="opus"
+  [sonnet]="claude-sonnet-5-6"
+  [opus]="claude-opus-5-6"
   [gpt-5.6]="gpt-5.6"
   [gpt-5.6-sol]="gpt-5.6-sol"
   [gpt-5.5]="gpt-5.5"
@@ -74,8 +74,8 @@ declare -A MODEL_TO_PROVIDER_MODEL=(
 
 declare -A MODEL_TO_DISPLAY_NAME=(
   [haiku]="Haiku"
-  [sonnet]="Sonnet 5"
-  [opus]="Opus"
+  [sonnet]="Sonnet 5.6"
+  [opus]="Opus 5.6"
   [gemini-flash-3.8]="Gemini Flash 3.8"
   [gpt-5.6]="GPT 5.6"
   [gpt-5.6-sol]="GPT 5.6 Sol"
@@ -113,8 +113,8 @@ normalize_model_key() {
   raw="${raw// /}"
   case "$raw" in
     haiku|claude-haiku|claude-haiku-4-5|claude-haiku-4.5) echo "haiku" ;;
-    sonnet|claude-sonnet|claude-sonnet-4-6|claude-sonnet-4.6) echo "sonnet" ;;
-    opus|claude-opus|claude-opus-4-6|claude-opus-4.6) echo "opus" ;;
+    sonnet|claude-sonnet|claude-sonnet-5-6|claude-sonnet-5.6|claude-sonnet-5|claude-sonnet-4-6|claude-sonnet-4.6) echo "sonnet" ;;
+    opus|claude-opus|claude-opus-5-6|claude-opus-5.6|claude-opus-5-5|claude-opus-5.5|claude-opus-4-6|claude-opus-4.6) echo "opus" ;;
     gemini-flash-3.5|gemini3.5flash|gemini-3.5-flash|gemini_flash_3_5) echo "gemini-flash-3.5" ;;
     gemini-flash-3.8|gemini3.8flash|gemini-3.8-flash|gemini_flash_3_8) echo "gemini-flash-3.8" ;;
     gpt-5.4|gpt5.4|gpt54) echo "gpt-5.4" ;;
