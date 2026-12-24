@@ -1,50 +1,54 @@
-# Editorial check, chapter 3: regressions only
+# Controllo delle regressioni — Capitolo 3 (Gesù. Il predicatore di Galilea)
 
-**Verdict: PASS.** 0 BLOCKING, 0 ADVISORY.
+Esito: **PASS** — **0** regressioni bloccanti (`BLOCKING`), **0** note (`ADVISORY`).
 
-## What changed
+## Rilievi bloccati (`locked_findings.json`)
 
-I compared `chapter_3.md` with `.ralph/chapter_3/approved_text.md` using a line diff and a word diff, and confirmed that `.ralph/chapter_3/paragraphs.md` is the same text as the chapter. Six sentences differ, in five paragraphs. Every other paragraph is word for word the approved text, including the timeline (P70) and all 59 footnote definitions (P71-P129). Nothing was added, cut or moved into a note, and no number, quote or name changed.
+`locked_findings.json` non contiene rilievi bloccati (`"findings": []`): il testo approvato non ha richiesto una revisione mirata a cricchetto su rilievi P0 aperti.
 
-1. **P36, two sentences reworded (C33).**
-   - «A Gesù quell'attesa la attribuisce Marco, in una frase:» became «Marco attribuisce quell'attesa anche a Gesù, in una frase:». The expectation is still Mark's attribution, not a fact about Jesus. «Anche» refers to the first Christians, named in the sentence before.
-   - «Se le parole siano sue è discusso.» became «Gli studiosi discutono se le parole siano sue.» The saying is still disputed, and no majority is claimed for either side. The ledger gives the status as «contesa».
-2. **P52, sentence reworded (C67).** «Della lingua di Gesù sono rimaste nel greco di Marco poche parole.» became «Il greco di Marco conserva poche parole della lingua di Gesù.» The claim is the same and is still limited to Mark.
-3. **P57, sentence reworded (C70).** «Quanto grande, gli studiosi lo stimano da pochissimi dati:» became «Gli studiosi ne stimano il numero da pochissimi dati:». The figures are still estimates from very little data, the range is still 2 to 10% of the empire's population, and «secondo gli autori» is still there.
-4. **P62, sentence reworded (C71).** «Che cosa sarebbe accaduto senza Costantino, il modello non può dirlo.» became «Il modello non può dire come sarebbe andata senza Costantino.» The limit on the model is as firm as before. «E riguarda soltanto il numero dei cristiani» still has the model as its subject.
-5. **P64, clause reworded (C78).** «quanto fossero obbediti, famiglia per famiglia, è difficile saperlo» became «è difficile sapere quanto fossero obbediti, famiglia per famiglia». Only the word order changed.
+Per completezza si è controllato anche che il testo rivisto non reintroduca alcuno dei cinque problemi già chiusi nel registro delle prove (`invalidated_claims` in `locked_findings.json`: `C37`, `C47`, `C48`, `C72`, `C78`):
 
-None of the reworded sentences contains irony, a scene, a causal conclusion or a judgement of responsibility.
+- `C37` (assenza di scritti di Gesù; paragone con Socrate): assente dal testo.
+- `C47` (cifre della folla pasquale in Flavio Giuseppe): assente dal testo (`P31` dice soltanto «La città era piena»).
+- `C48` (crocifissione sotto Pilato e portata dei testimoni): invariato rispetto al testo approvato (`P04`, `P37`, `P38`), pienamente coerente con il registro.
+- `C72` (tolleranza prima del 313): `P62` e la nota `P72` (`[^5]`) riprendono parola per parola il testo approvato senza presentare l'accordo del 313 come primo atto di tolleranza né come «editto di Milano».
+- `C78` (leggi contro i sacrifici nel IV secolo): assente dal testo (la nota `P72` nomina solo la legge del 380 di Teodosio e dei suoi colleghi, `C77`).
 
-## Locked findings
+## Modifiche verificate rispetto al testo approvato
 
-| Finding | Claim | Status | Sentence of the new text that keeps the correction |
-|---|---|---|---|
-| B-01 | C78 | kept (last clause reordered) | P64: «Contro quelli c'erano già altre leggi. Nel 341 una ordinava di abolire «la follia dei sacrifici», ed entro il 356 altre due avevano chiuso i templi, vietato di entrarvi e stabilito la pena di morte per chi sacrificava.» and «Teodosio lo rinnovò e lo estese.» P70: «**391-392** Teodosio rinnova ed estende il divieto dei culti pagani.» P126 ([^56]) unchanged. |
-| B-02 | C72 | kept | P58: «La tolleranza non aspettò l'accordo di Milano. Secondo Lattanzio, autore cristiano vicino alla corte imperiale, Costantino appena preso il potere, nel 306, per prima cosa restituì i cristiani al loro culto; è probabile che la misura valesse soltanto nei territori che allora governava.» P120 ([^50]), with Gallienus, unchanged. |
-| B-03 | C07 | kept | P55: «I cristiani, rispose, non andavano ricercati; ma se erano denunciati e riconosciuti colpevoli andavano puniti, salvo chi negava di essere cristiano e lo dimostrava rendendo culto agli dèi.» P118 ([^48]), with the complete Latin, unchanged. |
-| B-04 | C33 | kept (reworded) | P36: «Gli studiosi discutono se le parole siano sue. Chi le ritiene di Gesù può far valere che una profezia non compiuta era imbarazzante […] Per il biblista John P. Meier è invece più probabile che vengano da un profeta cristiano della prima generazione». The near expectation still rests on Paul. P99 ([^29]) unchanged. |
-| B-05 | C36 | kept | P37: «L'origine della prima istruzione è discussa. Per John P. Meier è più probabile che venga da un gruppo di cristiani della prima generazione, contrari ad annunciare il vangelo ai non ebrei.» P100 ([^30]) unchanged. |
-| B-06 | C71 | kept (reworded) | P62: «Secondo lo storico Bart Ehrman la sua conversione può avere contribuito, ma nella curva della crescita non si vede uno scatto.» and «uno è proprio il punto d'arrivo: trenta milioni di cristiani nel 400, circa metà dell'impero. Il modello non può dire come sarebbe andata senza Costantino.» P124 ([^54]) unchanged. |
-| B-07 | C52 | kept | P13: «Pietro segue Gesù fin dentro il cortile del sommo sacerdote; il Vangelo di Giovanni vi fa entrare anche un altro discepolo. Per Martin nessuno di loro sarebbe stato ammesso agli interrogatori». |
+Il confronto integrale fra `approved_text.md` e `chapter_3.md` (note comprese) rileva dodici interventi locali. Nessuno introduce una regressione P0 né un problema P1–P3; diversi migliorano la precisione dell'attribuzione alle fonti:
 
-Eleven of the fourteen accepted passages in `locked_findings.json` appear verbatim in the new text. The other three (P36, P62, P64) differ only in the sentences listed above.
+1. **`P09` (`C82`) — Miglioramento:** «un fratello di Gesù che manda gente» → «un fratello di Gesù da cui arriva gente». Più fedele al greco di Galati 2,12 (`τινας ἀπὸ Ἰακώβου`, «alcuni da parte di Giacomo», già in `P07`), che non stabilisce se Giacomo li abbia inviati personalmente.
+2. **`P13` (`C22`) — Neutro:** «Ai suoi seguaci, in seguito» → «Ai suoi seguaci, col tempo». Ritocco lessicale privo di effetti fattuali; il dato sul battesimo e la protesta di Giovanni in Matteo 3,14 restano intatti.
+3. **`P18` (`C89`) — Miglioramento:** «In una c'è un uomo che prepara una grande cena» → «In una, che abbiamo da Luca, un uomo prepara una grande cena». Attribuisce esplicitamente la parabola a Luca 14,15-24 (dove risponde alla beatitudine sul regno di Dio al v. 15), distinguendola dalla versione divergente di Matteo 22,1-14.
+4. **`P33` (`C40`, `C44`) — Miglioramento:** «Nel Tempio, raccontano i Vangeli, Gesù rovesciò i tavoli dei cambiavalute. Citava il profeta Isaia: la casa di Dio sarà chiamata casa di preghiera «per tutte le nazioni».» → «Nel Tempio, scrive Marco, …». Corregge una leggera imprecisione del testo approvato: solo Marco 11,17 conserva «per tutte le nazioni» (`πᾶσιν τοῖς ἔθνεσιν`) accanto al rovesciamento dei tavoli dei cambiavalute (11,15).
+5. **`P42` (`C98`) — Taglio legittimo:** eliminato «e la spedirono a Gerusalemme» nella frase su Teuda («Arrivò prima la cavalleria, e a Teuda tagliarono la testa.»). Il taglio non rende fuorviante ciò che resta, confermato da Flavio Giuseppe (*Antichità giudaiche* XX.97-98).
+6. **`P45` (`C14`) — Taglio legittimo e selezione fedele:** «primo Cefa, poi i Dodici, poi più di cinquecento persone in una volta, poi Giacomo, poi tutti gli apostoli. In fondo aggiunge sé stesso.» → «primo Cefa, cioè Pietro, più avanti Giacomo, e in mezzo più di cinquecento persone in una volta. In fondo aggiunge sé stesso.». L'ordine di 1 Corinzi 15,5-8 è rispettato (Cefa al v. 5, oltre cinquecento al v. 6 fra Cefa e Giacomo, Giacomo al v. 7, Paolo per ultimo al v. 8), e «più avanti» / «in mezzo» non fanno credere che la lista contenga solo quattro voci.
+7. **`P46` (`C15`) — Taglio legittimo:** eliminata la frase «Che cosa si siano detti non lo scrive.» prima di «Possiamo immaginare che a raccontare, per una volta, fosse l'altro.». La frase che resta era già identica nel testo approvato e dichiara apertamente la congettura («Possiamo immaginare»), senza spacciare nulla per attestato né violare il cancello più stretto del capitolo.
+8. **`P48` (`C60`) — Miglioramento:** «Passarono quattordici anni e Paolo tornò a Gerusalemme, con Barnaba.» → «A Gerusalemme Paolo tornò dopo quattordici anni, con Barnaba.». Più vicino alla formulazione di Galati 2,1 (`διὰ δεκατεσσάρων ἐτῶν`) e meno esposto a legare i quattordici anni al paragrafo precedente su Antiochia.
+9. **Taglio dopo `P50` (`C05`) — Taglio legittimo:** rimosso il capoverso «Giacomo restò a Gerusalemme. Nel 62 un sommo sacerdote lo fece lapidare.». Nessun passo successivo dipende da questa notizia né diventa fuorviante per la sua assenza.
+10. **`P53` (`C63`, `C82`, `C83`) — Miglioramento:** «Per quella tavola aveva litigato con Cefa davanti a tutti.» → «Per la tavola di Antiochia aveva litigato con Cefa davanti a tutti.». Elimina l'ambiguità con la tavola di Corinto appena nominata in `P52`.
+11. **`P62` (`C74`, `C75`, `C106`) — Riordino neutro:** invertito l'ordine interno fra le due frasi su Costantino e Nicea e le due sull'accordo del 313 (`[^5]`) e sulla persecuzione precedente. Fatti, date, pronomi e numerazione delle note restano coerenti.
+12. **`P66` (`C75`, `C109`, `C110`) — Miglioramento:** «Molte chiese d'Oriente facevano ancora i conti con gli ebrei, e dovevano smettere.» → «Molte chiese d'Oriente la regolavano ancora sulla Pasqua degli ebrei, e dovevano smettere.». Rende trasparente e storicamente accurato il nodo del computo pasquale attestato dalla lettera sinodale di Nicea e dalla lettera di Costantino in Eusebio (*Vita di Costantino* III.18-19).
 
-## Sources checked
+## Regressioni (BLOCKING)
 
-- **C33:** Mark 9:1 and 1 Thessalonians 4:15-17, in an English translation (bible-api.com), not the SBL Greek text the ledger cites. Mark puts the saying in Jesus' mouth. Paul writes «we who are alive, who are left until the coming of the Lord». Both match P36.
-- **C67:** Mark 15:34 in the same translation, with 5:41, 7:34 and 14:36 for the other Aramaic words in Mark; Martin, lecture 13, transcript (Open Yale Courses): Jesus «spoke mainly Aramaic». Both match P52.
-- **C70 and C71:** Lucero, arXiv:2111.08833v1, full text. Section 2 takes 30 million Christians in 400 as one of the four input estimates, and the paper calls the data «at the most, rough estimates of four data points». The conclusion says the conversion «may have contributed to the growth» but «does not seem to have produced a noticeable impact in the growth pattern». For C70 the paper gives Stark's and Ehrman's figures.
-- **C78:** *Codex Theodosianus* XVI.10.10 and XVI.10.12, Latin text (The Latin Library): the dates, the ban on sacrifices and on entering temples, the domestic rites, and the treatment as *maiestas* match P64.
+Nessuna regressione bloccante.
 
-**Not reopened in this run:** Meier, *A Marginal Jew* (C33, C36), and O'Neill's review with the Harnack and MacMullen figures (C70). I do not count them as verified here. The sentences that rest on them are word for word the approved text, except that P36 and P57 have the rewordings described above.
+## Note (ADVISORY)
 
-For the other locked claims (C07, C36, C52, C72) the text is the accepted wording verbatim, so I did not reopen their sources.
+Nessuna nota.
 
-## BLOCKING findings
+## Fonti riaperte per le affermazioni modificate
 
-None.
-
-## ADVISORY notes
-
-None.
+- `C14`: 1 Corinzi 15,5-8 (SBLGNT) — ordine delle apparizioni.
+- `C15`: Galati 1,18-19 (SBLGNT) — visita di Paolo a Cefa e incontro con Giacomo.
+- `C22`: Matteo 3,14 (SBLGNT) — protesta di Giovanni al battesimo.
+- `C40`, `C44`: Marco 11,15-17 (SBLGNT) — rovesciamento dei tavoli dei cambiavalute e citazione di Isaia 56,7 con «πᾶσιν τοῖς ἔθνεσιν».
+- `C60`: Galati 2,1 (SBLGNT) — ritorno a Gerusalemme dopo quattordici anni.
+- `C75`: Lettera sinodale del Concilio di Nicea (325, trad. NPNF) — chiese d'Oriente che seguivano l'uso ebraico per la Pasqua.
+- `C82`: Galati 2,12 (SBLGNT) — «τινας ἀπὸ Ἰακώβου».
+- `C89`: Luca 14,15-16 (SBLGNT) — contesto sul regno di Dio e inizio della parabola della grande cena.
+- `C98`: Flavio Giuseppe, *Antichità giudaiche* XX.97-98 (trad. Whiston) — cavalleria di Fado e decapitazione di Teuda.
+- `C106`: Eusebio di Cesarea, *Vita di Costantino* III.15 (trad. NPNF) — ventesimo anno di regno, banchetto dei vescovi, guardie con spade sguainate.
+- `C109`, `C110`: Eusebio di Cesarea, *Vita di Costantino* III.18-19 (trad. NPNF) — lettera di Costantino sulla data comune della Pasqua, il computo ebraico e la formula «nulla in comune».

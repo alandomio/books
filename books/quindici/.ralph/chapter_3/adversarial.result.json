@@ -2,111 +2,62 @@
   "schema_version": 1,
   "chapter": "3",
   "phase": "adversarial",
-  "input_sha256": "d1a736c038185f3dcbf24a6384130515f075122ac549b12bc02b7431e200c60b",
-  "verdict": "BLOCKING",
-  "blocking": 4,
-  "advisory": 10,
+  "input_sha256": "e15a7f131675441bdbdf2ce150882774f48767872a92c1dd156cf23b6695a415",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 4,
   "findings_by_class": {
     "manuscript_error": 3,
-    "dossier_misreading": 6,
-    "inadequate_source": 1,
+    "dossier_misreading": 0,
+    "inadequate_source": 0,
     "inaccessible_source": 0,
-    "contested_interpretation": 4
+    "contested_interpretation": 1
   },
   "sources_checked": [
-    "C47: Josephus, War VI.423-425 in Greek (Perseus) and Whiston's English; the Greek contradicts the ledger",
-    "C42, C49: Josephus, War V.193-194 and II.75 in Greek; confirmed",
-    "C01, C02, C48: Tacitus, Annals XV.44 in Latin; C01 and C02 confirmed, C48 contradicted on Tacitus",
-    "C37, C20, C22, C25, C35, C45, C51, C52: Dale B. Martin, lecture 13, transcript; C37 contradicted on Socrates, the others confirmed",
-    "C66: Dale B. Martin, lecture 14, transcript; confirmed",
-    "C54: Humphreys and Waddington 1985, full article; dates confirmed, the ledger's limitation on the method contradicted",
-    "C45, C46: Paula Fredriksen, JSNT 37.3 (2015), PDF, pp. 312-323; confirmed",
-    "C45: Helen K. Bond 2024; confirmed",
-    "C32, C45, C51, C52: PBS Frontline, Crossan and White; confirmed except that the kingdom as already begun was not found in the Crossan section",
-    "C14, C44, C63, C64: SBL Greek New Testament, 1 Cor 15:3-8, Mark 11, Matt 21, Luke 19, John 2, Gal 2:11-14, Acts 11:19-20",
-    "C77, C78: Codex Theodosianus XVI.1.2 and XVI.10.2, 10.4, 10.7, 10.10, 10.12 in Latin; confirmed",
-    "C72, C73, C74: Lactantius, De mortibus persecutorum 24, 44, 48 in Latin; Eusebius, Life of Constantine I.28-31",
-    "C75: Eusebius, Life of Constantine III.18-19, Constantine's letter on Easter only",
-    "C39: Babylonian Talmud, Shabbat 31a (Sefaria)",
-    "C56: Melito, Peri Pascha 96, in a complete English translation; quotation confirmed"
+    "C05: Flavio Giuseppe, Antichità giudaiche XX.200 (lapidazione di Giacomo nel 62 sotto Anano)",
+    "C06: Flavio Giuseppe, Antichità giudaiche XVIII.116-119 (Giovanni Battista ucciso da Erode Antipa per timore di una rivolta)",
+    "C07: Plinio il Giovane, Epistulae X.96.3, 7-8 (perseverantes duci iussi, carmenque Christo quasi deo, tortura delle due ancillae dette ministrae)",
+    "C10: Filone di Alessandria, Legatio ad Gaium 299-305 (§ 302 sulla durezza e le esecuzioni senza processo di Pilato)",
+    "C14: Paolo, 1 Corinzi 15,3-8 SBLGNT (elenco delle apparizioni ricevuto da Paolo, da Cefa fino a se stesso)",
+    "C15: Paolo, Galati 1,18-19 SBLGNT (tre anni, quindici giorni con Cefa, Giacomo fratello del Signore)",
+    "C22: Marco 1,9 e Matteo 3,14 SBLGNT (battesimo di Gesù e protesta di Giovanni)",
+    "C24: Marco 6,3 SBLGNT (tekton, quattro fratelli con Giacomo primo della lista, sorelle)",
+    "C27: Ken Dark (2020), archeologia di Nazareth nel I secolo (strutture domestiche, cisterne e silos scavati nella roccia)",
+    "C36: John P. Meier, A Marginal Jew, vol. II, pp. 660-661 (storicità contesa della donna siro-fenicia, creazione della prima generazione cristiana)",
+    "C41: Flavio Giuseppe, Antichità giudaiche XV.380 e XX.219; Giovanni 2,20 (cantiere del Tempio di Erode dal 20-19 a.C. fino ad Albino)",
+    "C42/C94: Iscrizione della balaustra OGIS II n. 598 (testo greco integrale) e Flavio Giuseppe, Guerra giudaica V.193-194 (avvisi in greco e latino)",
+    "C44: Marco 11,15-17 SBLGNT (tavoli dei cambiavalute e Isaia 56,7 con 'per tutte le nazioni', assente in Matteo 21,13 e Luca 19,46)",
+    "C49/C51/C67: Marco 15,26-27, 34, 40 SBLGNT (titulus 'Il re dei Giudei', due banditi, grido aramaico Eloi Eloi lema sabachthani, Maria di Magdala)",
+    "C54: Colin J. Humphreys e W. G. Waddington (1985) e verifica autonoma del calendario giuliano (7 aprile 30 e 3 aprile 33 entrambi venerdì)",
+    "C56: Melitone di Sardi, Peri Pascha § 96 (testo greco: 'ὁ θεὸς πεφόνευται', 'ὑπὸ δεξιᾶς Ἰσραηλίτιδος')",
+    "C57: Concilio Vaticano II, Nostra aetate n. 4 (testo ufficiale italiano su vatican.va)",
+    "C60: Paolo, Galati 2,1-10 SBLGNT (quattordici anni, Tito greco non obbligato a circoncidersi, mano destra di comunione, ricordo dei poveri)",
+    "C63/C82/C83/C84: Paolo, Galati 2,11-21 SBLGNT (tinas apo Iakobou, ritiro di Cefa, rimprovero pubblico, Ioudaizein, assenza di detti di Gesù sulla tavola)",
+    "C64: Atti degli Apostoli 11,19-26 SBLGNT (esuli di Cipro e Cirene ad Antiochia, Christianous; verificata la variante testuale Hellenistas/Hellenas al v. 20)",
+    "C74: Lattanzio, De mortibus persecutorum 48 (accordo di Milano del 313, libertà ai cristiani e a tutti gli altri)",
+    "C75/C105/C106/C108: Eusebio di Cesarea, Vita Constantini III.6-8 e III.15.1-2 ed. Heikel (Nicea in Bitinia, più di 250 vescovi, guardie con spade sguainate, vescovi senza paura, immagine del regno di Cristo, sogno)",
+    "C77: Codex Theodosianus XVI.1.2 (editto del 27 febbraio 380 di Graziano, Valentiniano II e Teodosio)",
+    "C85/C86: Marco 2,15-20 SBLGNT (esattori e peccatori a tavola, digiuno dei discepoli di Giovanni e risposta sullo sposo)",
+    "C87: Matteo 11,18-19 SBLGNT ('mangione e beone, amico di esattori e peccatori')",
+    "C88: Marco 3,20-21 e 3,31-35 SBLGNT (hoi par' autou, exeste, madre e fratelli fuori, periblepsamenos)",
+    "C89: Luca 14,15-24 SBLGNT (parabola della grande cena, tre scuse, 'perché la mia casa si riempia')",
+    "C90/C91/C92/C93: Marco 7,24-30 SBLGNT (casa presso Tiro, donna siro-fenicia, cagnolini, briciole sotto la tavola, guarigione)",
+    "C96: Marco 14,54 e 14,66-72 SBLGNT (Pietro nel cortile del sommo sacerdote, serva, tre dinieghi fino a 'Non conosco quest'uomo')",
+    "C97: Marco 15,40 SBLGNT (donne che guardano da lontano, Maria di Magdala)",
+    "C98/C99: Flavio Giuseppe, Antichità giudaiche XX.97-98 (Teuda al Giordano) e XX.169-172 (l'Egiziano sul Monte degli Ulivi, 400 uccisi)",
+    "C100: Atti degli Apostoli 21,27-39 SBLGNT (accusa di avere introdotto greci nel luogo santo, arresto di Paolo scambiato per l'Egiziano)",
+    "C101/C102: Paolo, 1 Corinzi 11,20-26 SBLGNT ('uno ha fame e l'altro è ubriaco', 'ricevuto dal Signore', pane e calice)",
+    "C103/C104: Plinio il Giovane, Epistulae X.96.7 e X.96.9 (cibo promiscuum et innoxium, multi omnis aetatis, omnis ordinis, città, villaggi e campagne)",
+    "C107: Teodoreto di Cirro, Historia Ecclesiastica I.7 e I.11 ed. Parmentier (vescovi mutilati a Nicea, Pafnuzio, bacio delle ferite al banchetto)",
+    "C109/C110: Eusebio di Cesarea, Vita Constantini III.18-20 ed. Heikel e Teodoreto HE I.10 (lettera di Costantino sulla Pasqua, digiuno/banchetti, kyrioktonia, 'nulla in comune')"
   ],
   "inaccessible_sources": [
-    "C04: Olson and Schmidt not opened, so not verified",
-    "C35: Horbury on Sanders not opened, so not verified",
-    "C65: Fredriksen in JBL 134 not opened, so not verified",
-    "C21, C48: Dunn and Crossan read only as quoted in Wikipedia, not in the books",
-    "C56: Cohick's article and the Greek text of Melito not opened",
-    "C70, C71: Ehrman, Stark, Harnack and MacMullen known only through other authors",
-    "C08: epigraphic record HD004074 not read; dimensions and location seen only in an encyclopaedia entry"
+    "C28: studi originali di James F. Strange sulle stime demografiche di Nazareth non accessibili direttamente (nel registro citati solo tramite Wikipedia), non verificati",
+    "C32: E. P. Sanders (Jesus and Judaism, 1985), Dale B. Martin (Open Yale RLST 152) e John Dominic Crossan (PBS Frontline) non aperti integralmente, non verificati direttamente",
+    "C45: E. P. Sanders (Jesus and Judaism, 1985) e Helen K. Bond (2024) non aperti integralmente, non verificati direttamente",
+    "C46: Paula Fredriksen (JSNT 37.3, 2015; Jesus of Nazareth, King of the Jews, 1999) non aperta integralmente, non verificata direttamente",
+    "C52: Dale B. Martin (Open Yale RLST 152) e L. Michael White (PBS Frontline) sull'assenza di testimoni alle udienze non aperti integralmente, non verificati direttamente"
   ],
-  "invalidated_claims": [
-    {
-      "claim_id": "C47",
-      "reason": "The Greek of Josephus, War VI.424-425 gives 270 myriads, i.e. 2,700,000 persons, and 255,600 victims; 2,700,200 and 256,500 come from Whiston's translation."
-    },
-    {
-      "claim_id": "C48",
-      "reason": "In part: Tacitus, Annals XV.44, attests an execution under Pilate, not a crucifixion and not Jerusalem. The crucifixion under Pilate itself stands on the other sources."
-    },
-    {
-      "claim_id": "C37",
-      "reason": "In part: Martin says Socrates is known 'mainly' through Plato and Xenophon 'and a few other things', not only through disciples. The statement on the four Gospels stands."
-    }
-  ],
-  "findings": [
-    {
-      "id": "B-01",
-      "class": "dossier_misreading",
-      "claim_ids": [
-        "C47"
-      ],
-      "paragraphs": [
-        "P20",
-        "P86"
-      ],
-      "quote": "La cifra è ritenuta gonfiata, e quei duecento in coda le danno l'aria di un conto fatto bene.",
-      "problem": "The trailing 'two hundred' does not exist. The Greek of Josephus, War VI.425 reads 'μυριάδες ἑβδομήκοντα καὶ διακόσιαι': the feminine numeral agrees with 'myriads', so 270 myriads = 2,700,000 persons. 2,700,200 is a mistranslation by Whiston that the ledger followed, and the chapter builds a remark on it. The 256,500 victims in note 16 are also Whiston's figure; the printed Greek has 255,600.",
-      "fix": "Write 2,700,000 in P20 and remove the sentence on the two hundred; give 255,600 victims in note 16 (P86). A true remark is available: ten persons for each of 255,600 victims makes 2,556,000, not 2,700,000. Correct C47 from the Greek text."
-    },
-    {
-      "id": "B-02",
-      "class": "dossier_misreading",
-      "claim_ids": [
-        "C48",
-        "C02"
-      ],
-      "paragraphs": [
-        "P10"
-      ],
-      "quote": "Che Gesù sia stato crocifisso a Gerusalemme per ordine di Ponzio Pilato lo dicono i quattro Vangeli, e con loro Tacito e il testo tramandato di Giuseppe.",
-      "problem": "Tacitus, Annals XV.44, says only 'per procuratorem Pontium Pilatum supplicio adfectus': neither the cross nor Jerusalem. C02 and the chapter itself (P04, 'Mancano il genere di supplizio') say so. The passage of Josephus does not name Jerusalem either. The sentence credits the external witness with a confirmation he does not give.",
-      "fix": "State what each witness carries: the four Gospels the cross, Jerusalem and Pilate; the transmitted text of Josephus the cross and Pilate; Tacitus the execution under Pilate. Leave the rest of the paragraph. Correct C48 in the same way."
-    },
-    {
-      "id": "B-03",
-      "class": "dossier_misreading",
-      "claim_ids": [
-        "C37"
-      ],
-      "paragraphs": [
-        "P39"
-      ],
-      "quote": "Nei quattro Vangeli nessuno scritto gli è attribuito, e Martin lo accosta per questo a Socrate, che conosciamo soltanto attraverso i discepoli.",
-      "problem": "Martin, lecture 13, says 'mainly the things that either Plato, his disciple, said about him or Xenophon [...] and a few other things'. 'Soltanto' is the ledger's word, not his, and it is false: Aristophanes, not a disciple, portrayed Socrates in his lifetime.",
-      "fix": "Replace 'soltanto' with 'soprattutto'; correct the Socrates part of C37."
-    },
-    {
-      "id": "B-04",
-      "class": "dossier_misreading",
-      "claim_ids": [
-        "C54"
-      ],
-      "paragraphs": [
-        "P82"
-      ],
-      "quote": "Colin J. Humphreys e W. G. Waddington, «The Date of the Crucifixion» (1985), preferiscono il secondo; il loro calcolo assume la cronologia di Giovanni.",
-      "problem": "The article does the opposite: on 14 and 15 Nisan it says 'For generality at this stage we assume that both dates may be possible', computes the Fridays for both, rules out A.D. 27 and 34 on other evidence (Luke 3:1, Paul's conversion), and only then concludes for 14 Nisan. The note ascribes to the authors a circular argument they do not make.",
-      "fix": "Say that the calculation considers both the Synoptic and the Johannine chronology and that the authors conclude for the latter; they prefer 33 also because of the three Passovers in John. Correct the limitation in C54; its dates are confirmed."
-    }
-  ]
+  "invalidated_claims": [],
+  "findings": []
 }

@@ -1,0 +1,976 @@
+- claim_id: C82
+  claim: Nella Lettera ai Galati (2,12-13) Paolo scrive che, dopo l'arrivo ad Antiochia di alcuni «da
+    parte di Giacomo», Cefa si ritirò e si separò dai non ebrei «temendo quelli della circoncisione»,
+    che anche gli altri ebrei simularono con lui e che perfino Barnaba fu trascinato nella loro ipocrisia.
+  claim_type: citazione
+  sources:
+  - ref: 'Paolo, Lettera ai Galati, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes,
+      Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 48-55 d.C., pochi anni dopo l'episodio di Antiochia e circa 20-25 anni dopo
+      la morte di Gesù
+    independence: testimone diretto e parte in causa; lettera polemica scritta contro oppositori che chiedevano
+      la circoncisione ai Galati
+    locator: 'Gal 2,12-13: «πρὸ τοῦ γὰρ ἐλθεῖν τινας ἀπὸ Ἰακώβου μετὰ τῶν ἐθνῶν συνήσθιεν· ὅτε δὲ ἦλθον,
+      ὑπέστελλεν καὶ ἀφώριζεν ἑαυτόν, φοβούμενος τοὺς ἐκ περιτομῆς. καὶ συνυπεκρίθησαν αὐτῷ καὶ οἱ λοιποὶ
+      Ἰουδαῖοι, ὥστε καὶ Βαρναβᾶς συναπήχθη αὐτῶν τῇ ὑποκρίσει.»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la paura di Cefa e l'ipocrisia degli altri ebrei vanno sempre attribuite a Paolo («scrive
+    Paolo»); è documentato ciò che Paolo racconta, non il movente interiore di Cefa né la versione di
+    Giacomo o Barnaba
+  limitations: 'Letto direttamente: Galati 2,11-21 nel testo greco SBLGNT. Solo tramite altri: nulla. Fonte
+    di parte e ostile alla scelta di Cefa e degli uomini di Giacomo: parla Paolo, pochi anni dopo i fatti,
+    in una polemica contro i «giudaizzanti» in Galazia; non abbiamo la versione di Cefa, di Giacomo né
+    di Barnaba, e la lettera non dice che cosa chiedessero esattamente «quelli di Giacomo».'
+  supports_hypotheses:
+  - H3
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C83
+  claim: Nella Lettera ai Galati (2,11 e 2,14) Paolo dichiara di essersi opposto a Cefa «in faccia» e
+    di avergli parlato «davanti a tutti», contestandogli che, pur vivendo da pagano e non da ebreo, costringeva
+    i non ebrei a vivere da ebrei.
+  claim_type: citazione
+  sources:
+  - ref: 'Paolo, Lettera ai Galati, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes,
+      Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 48-55 d.C., pochi anni dopo l'episodio e circa 20-25 anni dopo la morte
+      di Gesù
+    independence: testimone diretto e parte in causa in una lettera polemica
+    locator: 'Gal 2,11 e 2,14: «κατὰ πρόσωπον αὐτῷ ἀντέστην, ὅτι κατεγνωσμένος ἦν» (2,11); «εἶπον τῷ Κηφᾷ
+      ἔμπροσθεν πάντων· Εἰ σὺ Ἰουδαῖος ὑπάρχων ἐθνικῶς καὶ οὐκ Ἰουδαϊκῶς ζῇς, πῶς τὰ ἔθνη ἀναγκάζεις
+      Ἰουδαΐζειν;» (2,14)'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: lo scontro pubblico ad Antiochia, come lo racconta uno dei due contendenti
+  limitations: 'Letto direttamente: Galati 2,11-14 nel testo greco SBLGNT. Solo tramite altri: nulla.
+    Parla Paolo, pochi anni dopo, difendendo la propria autorità contro avversari in Galazia; il tono
+    reale dello scontro e la replica di Cefa mancano nel testo.'
+  supports_hypotheses:
+  - H3
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C84
+  claim: Nel racconto della lite di Antiochia e nell'intera argomentazione che segue (Galati 2,14-21),
+    Paolo fonda la propria posizione sulla giustificazione per fede in Cristo e non per le opere della
+    Legge, senza riportare alcuna parola o regola del Gesù terreno sulla mensa comune.
+  claim_type: fatto
+  sources:
+  - ref: 'Paolo, Lettera ai Galati, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes,
+      Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 48-55 d.C., circa 20-25 anni dopo la morte di Gesù
+    independence: testimone diretto e parte in causa; quando dispone di un comando del Signore altrove
+      lo cita (cfr. 1 Cor 7,10; 9,14 in C13)
+    locator: 'Gal 2,14-21 (lettura integrale; nessun detto di Gesù citato; cfr. 2,16 «οὐ δικαιοῦται ἄνθρωπος
+      ἐξ ἔργων νόμου ἐὰν μὴ διὰ πίστεως Ἰησοῦ Χριστοῦ» e 2,21 «εἰ γὰρ διὰ νόμου δικαιοσύνη, ἄρα Χριστὸς
+      δωρεὰν ἀπέθανεν»)'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: silenzio verificato nel passo; mostra che in uno scontro decisivo Paolo non invoca
+    alcun detto di Gesù sulla tavola
+  limitations: 'Letto direttamente: Galati 2,11-21 nel testo greco SBLGNT. Solo tramite altri: nulla.
+    Dove termini esattamente il discorso diretto a Cefa in 2,14-21 è discusso; il silenzio è documentato
+    per questo testo e non dimostra di per sé ciò che Paolo ignorava, ma che non lo usò qui.'
+  supports_hypotheses:
+  - H3
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C85
+  claim: Il Vangelo di Marco (2,15-16) racconta che molti esattori e peccatori stavano a tavola con Gesù
+    e i suoi discepoli, e che gli scribi dei farisei, vedendolo mangiare con loro, chiesero ai discepoli
+    perché mangiasse con esattori e peccatori.
+  claim_type: fatto
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; usata da Matteo e da Luca, quindi non indipendente dai loro paralleli
+    locator: 'Mc 2,15-16: «καὶ πολλοὶ τελῶναι καὶ ἁμαρτωλοὶ συνανέκειντο τῷ Ἰησοῦ καὶ τοῖς μαθηταῖς αὐτοῦ...
+      καὶ οἱ γραμματεῖς τῶν Φαρισαίων ἰδόντες ὅτι ἐσθίει μετὰ τῶν ἁμαρτωλῶν καὶ τελωνῶν ἔλεγον τοῖς μαθηταῖς
+      αὐτοῦ· Ὅτι μετὰ τῶν τελωνῶν καὶ ἁμαρτωλῶν ἐσθίει;»'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: la compagnia a tavola che i Vangeli ricordano come tratto distintivo e scandaloso di
+    Gesù; gli «esattori» sono appaltatori di dazi e tributi (τελῶναι)
+  limitations: 'Letto direttamente: Marco 2,15-17 nel testo greco SBLGNT. Solo tramite altri: nulla. Racconto
+    scritto da un credente circa quarant''anni dopo i fatti; la figura polemica degli «scribi dei farisei»
+    riflette anche i conflitti delle comunità cristiane successive.'
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C86
+  claim: In Marco 2,18-20, a chi gli chiede perché i discepoli di Giovanni e quelli dei farisei digiunino
+    mentre i suoi non digiunano, Gesù risponde che gli invitati alle nozze non possono digiunare finché
+    lo sposo è con loro; il versetto 20 aggiunge che verranno giorni in cui lo sposo sarà tolto loro, e
+    allora digiuneranno.
+  claim_type: citazione
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; modello di Matteo e Luca nei passi paralleli
+    locator: 'Mc 2,18-20: «Διὰ τί οἱ μαθηταὶ Ἰωάννου καὶ οἱ μαθηταὶ τῶν Φαρισαίων νηστεύουσιν, οἱ δὲ σοὶ
+      μαθηταὶ οὐ νηστεύουσιν; καὶ εἶπεν αὐτοῖς ὁ Ἰησοῦς· Μὴ δύνανται οἱ υἱοὶ τοῦ νυμφῶνος ἐν ᾧ ὁ νυμφίος
+      μετʼ αὐτῶν ἐστιν νηστεύειν;... ἐλεύσονται δὲ ἡμέραι ὅταν ἀπαρθῇ ἀπʼ αὐτῶν ὁ νυμφίος, καὶ τότε νηστεύσουσιν
+      ἐν ἐκείνῃ τῇ ἡμέρᾳ.»'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: il contrasto fra il digiuno dei discepoli di Giovanni e i pasti di Gesù, con la metafora
+    delle nozze; da raccontare come tradizione evangelica
+  limitations: 'Letto direttamente: Marco 2,18-20 nel testo greco SBLGNT. Solo tramite altri: nulla. Testo
+    scritto circa quarant''anni dopo; Marco 2,18 nomina il digiuno dei discepoli di Giovanni (non di Giovanni
+    stesso), e il v. 20 riflette la pratica del digiuno già reintrodotta nella comunità post-pasquale.'
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C87
+  claim: Matteo 11,18-19 e Luca 7,33-34 contrappongono Giovanni, venuto senza mangiare né bere (in Luca
+    senza pane né vino), al «Figlio dell'uomo» venuto mangiando e bevendo, cui gli oppositori danno dell'«uomo
+    mangione e beone, amico di esattori e peccatori».
+  claim_type: citazione
+  sources:
+  - ref: 'Vangelo di Matteo, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 80-90 d.C., 50-60 anni dopo la morte di Gesù
+    independence: fonte cristiana; condivide il passo con Luca da una probabile fonte comune (Q, cfr.
+      C18), non è testimone indipendente da Luca
+    locator: 'Mt 11,18-19: «ἦλθεν γὰρ Ἰωάννης μήτε ἐσθίων μήτε πίνων, καὶ λέγουσιν· Δαιμόνιον ἔχει· ἦλθεν
+      ὁ υἱὸς τοῦ ἀνθρώπου ἐσθίων καὶ πίνων, καὶ λέγουσιν· Ἰδοὺ ἄνθρωπος φάγος καὶ οἰνοπότης, τελωνῶν φίλος
+      καὶ ἁμαρτωλῶν.»'
+  - ref: 'Vangelo di Luca, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 80-90 d.C., 50-60 anni dopo la morte di Gesù
+    independence: fonte cristiana; condivide il passo con Matteo da una probabile fonte comune (Q, cfr.
+      C18)
+    locator: 'Lc 7,33-34: «ἐλήλυθεν γὰρ Ἰωάννης ὁ βαπτιστὴς μὴ ἐσθίων ἄρτον μήτε πίνων οἶνον, καὶ λέγετε·
+      Δαιμόνιον ἔχει· ἐλήλυθεν ὁ υἱὸς τοῦ ἀνθρώπου ἐσθίων καὶ πίνων, καὶ λέγετε· Ἰδοὺ ἄνθρωπος φάγος καὶ
+      οἰνοπότης, φίλος τελωνῶν καὶ ἁμαρτωλῶν.»'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: l'insulto attestato nei Vangeli e il contrasto diretto con Giovanni; citare «mangione
+    e beone» come voce attribuita agli oppositori
+  limitations: 'Letto direttamente: Matteo 11,18-19 e Luca 7,33-34 nel testo greco SBLGNT. Solo tramite
+    altri: nulla. È una sola tradizione in due Vangeli (ipotesi Q, C18), scritta 50-60 anni dopo e messa
+    in bocca a Gesù stesso che riferisce le critiche altrui.'
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C88
+  claim: Marco 3,20-21 racconta che, mentre la folla impedisce perfino di mangiare, «i suoi» escono per
+    prenderlo, perché dicevano «È fuori di sé»; pochi versetti dopo (3,31-35) arrivano la madre e i fratelli
+    di Gesù e lo fanno chiamare da fuori.
+  claim_type: citazione
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; particolare omesso da Matteo e Luca, che riprendono solo l'arrivo di
+      madre e fratelli
+    locator: 'Mc 3,20-21 e 3,31: «καὶ ἀκούσαντες οἱ παρʼ αὐτοῦ ἐξῆλθον κρατῆσαι αὐτόν, ἔλεγον γὰρ ὅτι ἐξέστη.»
+      (3,21); «Καὶ ἔρχονται ἡ μήτηρ αὐτοῦ καὶ οἱ ἀδελφοὶ αὐτοῦ καὶ ἔξω στήκοντες ἀπέστειλαν πρὸς αὐτὸν
+      καλοῦντες αὐτόν.» (3,31)'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: dettaglio ruvido e imbarazzante per la comunità, conservato dal solo Marco; usare «i
+    suoi» piuttosto che «i parenti»
+  limitations: 'Letto direttamente: Marco 3,20-35 nel testo greco SBLGNT. Solo tramite altri: nulla. Il
+    greco dice «i suoi» (οἱ παρʼ αὐτοῦ) e solo al v. 31 nomina madre e fratelli; inoltre il soggetto di
+    ἔλεγον («dicevano») può riferirsi a «i suoi» oppure avere valore impersonale («si diceva»).'
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C89
+  claim: Nella parabola della grande cena di Luca 14,16-24 un uomo invita molti, che si scusano (uno ha
+    comprato un campo, uno cinque paia di buoi, uno ha preso moglie); adirato, il padrone manda il servo
+    nelle piazze e nei vicoli a chiamare poveri, storpi, ciechi e zoppi, e poi per le strade e le siepi
+    a costringerli a entrare «perché la mia casa si riempia». Matteo 22,1-14 trasmette una parabola diversa
+    (un re, le nozze del figlio, servi uccisi, la città bruciata).
+  claim_type: citazione
+  sources:
+  - ref: 'Vangelo di Luca, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 80-90 d.C., 50-60 anni dopo la morte di Gesù
+    independence: fonte cristiana; forma specifica di Luca, divergente da Matteo 22,1-14
+    locator: 'Lc 14,16-24: «Ἄνθρωπός τις ἐποίει δεῖπνον μέγα, καὶ ἐκάλεσεν πολλούς... Ἀγρὸν ἠγόρασα...
+      Ζεύγη βοῶν ἠγόρασα πέντε... Γυναῖκα ἔγημα... Ἔξελθε ταχέως εἰς τὰς πλατείας καὶ ῥύμας τῆς πόλεως,
+      καὶ τοὺς πτωχοὺς καὶ ἀναπείρους καὶ τυφλοὺς καὶ χωλοὺς εἰσάγαγε ὧδε... Ἔξελθε εἰς τὰς ὁδοὺς καὶ
+      φραγμοὺς καὶ ἀνάγκασον εἰσελθεῖν, ἵνα γεμισθῇ μου ὁ οἶκος»'
+  - ref: 'Vangelo di Matteo, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 80-90 d.C., 50-60 anni dopo la morte di Gesù
+    independence: fonte cristiana; versione parallela e fortemente rielaborata della stessa parabola
+    locator: 'Mt 22,2-10: «ἀνθρώπῳ βασιλεῖ, ὅστις ἐποίησεν γάμους τῷ υἱῷ αὐτοῦ... τοὺς δούλους αὐτοῦ ὕβρισαν
+      καὶ ἀπέκτειναν... τὴν πόλιν αὐτῶν ἐνέπρησεν... πορεύεσθε οὖν ἐπὶ τὰς διεξόδους τῶν ὁδῶν»'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: la parabola della tavola da riempire nella forma di Luca; non confonderla con la versione
+    violenta di Matteo 22
+  limitations: 'Letto direttamente: Luca 14,16-24 e Matteo 22,1-14 nel testo greco SBLGNT. Solo tramite
+    altri: nulla. Le forti divergenze tra Luca e Matteo mostrano la rielaborazione redazionale delle comunità;
+    in Luca l''invito si articola in due uscite del servo (prima poveri e infermi della città, poi gente
+    delle strade e siepi).'
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C90
+  claim: In Marco 7,24-26 Gesù va nel territorio di Tiro, entra in una casa e «non voleva che nessuno
+    lo sapesse, ma non poté restare nascosto»; subito una donna greca, siro-fenicia di origine, lo raggiunge
+    e gli chiede di scacciare un demonio dalla figlia.
+  claim_type: citazione
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; usata da Matteo (15,21-28), non indipendente da lui
+    locator: 'Mc 7,24-26: «ἀπῆλθεν εἰς τὰ ὅρια Τύρου. καὶ εἰσελθὼν εἰς οἰκίαν οὐδένα ἤθελεν γνῶναι, καὶ
+      οὐκ ἠδυνήθη λαθεῖν... ἡ δὲ γυνὴ ἦν Ἑλληνίς, Συροφοινίκισσα τῷ γένει· καὶ ἠρώτα αὐτὸν ἵνα τὸ δαιμόνιον
+      ἐκβάλῃ ἐκ τῆς θυγατρὸς αὐτῆς.»'
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: apertura della scena di Tiro come la racconta Marco; va tenuta come tradizione (cfr.
+    C36 sul dubbio storico)
+  limitations: 'Letto direttamente: Marco 7,24-30 nel testo greco SBLGNT. Solo tramite altri: nulla. Racconto
+    cristiano di circa quarant''anni dopo; la storicità dell''episodio è discussa (cfr. C36: per Meier
+    è più probabile un''origine nella prima generazione cristiana).'
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C91
+  claim: 'In Marco 7,27 Gesù risponde prima alla donna di Tiro con un rifiuto legato alla precedenza dei
+    figli: «Lascia prima che si sazino i figli, perché non è bene prendere il pane dei figli e gettarlo
+    ai cagnolini».'
+  claim_type: citazione
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; modello di Matteo 15,26
+    locator: 'Mc 7,27: «καὶ ἔλεγεν αὐτῇ· Ἄφες πρῶτον χορτασθῆναι τὰ τέκνα, οὐ γὰρ καλόν ἐστιν λαβεῖν τὸν
+      ἄρτον τῶν τέκνων καὶ τοῖς κυναρίοις βαλεῖν.»'
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: parole attestate in Marco per il rifiuto iniziale verso i non ebrei; da trattare come
+    tradizione evangelica (cfr. C36)
+  limitations: 'Letto direttamente: Marco 7,27 nel testo greco SBLGNT. Solo tramite altri: nulla. È documentato
+    il testo di Marco, non che le parole risalgano al Gesù storico (cfr. C36).'
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C92
+  claim: 'In Marco 7,28 la donna ribatte a Gesù: «Signore, anche i cagnolini sotto la tavola mangiano
+    delle briciole dei bambini».'
+  claim_type: citazione
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; modello di Matteo 15,27
+    locator: 'Mc 7,28: «ἡ δὲ ἀπεκρίθη καὶ λέγει αὐτῷ· Κύριε, καὶ τὰ κυνάρια ὑποκάτω τῆς τραπέζης ἐσθίουσιν
+      ἀπὸ τῶν ψιχίων τῶν παιδίων.»'
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: la replica della donna, che trasforma l'insulto in argomento restando sotto la tavola;
+    testo di Marco, da tenere come tradizione
+  limitations: 'Letto direttamente: Marco 7,28 nel testo greco SBLGNT. Solo tramite altri: nulla. Il greco
+    usa il partitivo ἀπὸ τῶν ψιχίων («delle briciole»); vale la stessa cautela sulla storicità dell''episodio
+    (C36).'
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C93
+  claim: 'In Marco 7,29-30 Gesù cede alla risposta della donna e le dice «Per questa parola va'': il demonio
+    è uscito da tua figlia»; tornata a casa, la donna trova la bambina adagiata sul letto e liberata dal
+    demonio.'
+  claim_type: citazione
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; modello di Matteo 15,28
+    locator: 'Mc 7,29-30: «καὶ εἶπεν αὐτῇ· Διὰ τοῦτον τὸν λόγον ὕπαγε, ἐξελήλυθεν ἐκ τῆς θυγατρός σου τὸ
+      δαιμόνιον. καὶ ἀπελθοῦσα εἰς τὸν οἶκον αὐτῆς εὗρεν τὸ παιδίον βεβλημένον ἐπὶ τὴν κλίνην καὶ τὸ δαιμόνιον
+      ἐξεληλυθός.»'
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: la resa di Gesù «per questa parola»; la guarigione si riferisce come racconto di Marco,
+    senza conferma né smentita
+  limitations: 'Letto direttamente: Marco 7,29-30 nel testo greco SBLGNT. Solo tramite altri: nulla. Racconto
+    di guarigione a distanza in un Vangelo scritto circa quarant''anni dopo; la storicità è contesa (C36)
+    e l''evento miracoloso resta fuori dal metodo storico (C20).'
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C94
+  claim: L'iscrizione greca della balaustra del Tempio di Gerusalemme (OGIS 598, rinvenuta nel 1871 e
+    conservata a Istanbul) vieta a ogni straniero di entrare oltre la balaustra e il recinto intorno al
+    santuario e avverte che chiunque sia sorpreso «sarà causa a se stesso della morte che ne seguirà».
+    Flavio Giuseppe conferma che le stele sulla balaustra erano in greco e in latino e minacciavano la
+    morte.
+  claim_type: citazione
+  sources:
+  - ref: Wilhelm Dittenberger, Orientis Graeci Inscriptiones Selectae (OGIS), vol. II, S. Hirzel, Lipsia,
+      1905 (Internet Archive, orientisgraeciin02dittuoft)
+    type: primaria
+    temporal_proximity: I secolo a.C. - I secolo d.C., coeva al Tempio di Erode
+    independence: epigrafe ufficiale del Tempio di Gerusalemme, indipendente dai Vangeli e da Giuseppe
+    locator: 'n. 598, pp. 294-295: «Μηθένα ἀλλογενῆ εἰσπορεύεσθαι ἐντὸς τοῦ περὶ τὸ ἱερὸν τρυφάκτου καὶ
+      περιβόλου· ὃς δʼ ἂν ληφθῇ, ἑαυτῶι αἴτιος ἔσται διὰ τὸ ἐξακολουθεῖν θάνατον.»'
+  - ref: K. C. Hanson e Douglas E. Oakman, "The Jerusalem Temple Warning Inscription" (trascrizione diplomatica
+      e traduzione di CIJ II.1400 / OGIS II.598, kchanson.com)
+    type: secondaria
+    temporal_proximity: edizione digitale contemporanea
+    independence: controllo epigrafico della trascrizione diplomatica riga per riga
+    locator: 'testo diplomatico (7 righe): «MHQENA ALLOGENH EISPOREUESQAI ENTOS TOU PERI TO IERON TRUFAKTOU
+      KAI PERIBOLOU OS D AN LHFQH EAUTWI AITIOS ESTAI DIA TO ECAKOLOUQEIN QANATON»'
+  - ref: Flavio Giuseppe, Guerra giudaica e Antichità giudaiche, testo greco a cura di Benedikt Niese,
+      Weidmann, Berlino, 1885-1895 (Perseus Digital Library)
+    type: primaria
+    temporal_proximity: circa 75-79 d.C. (Guerra) e 93-94 d.C. (Antichità)
+    independence: storico ebreo, sacerdote che conosceva il Tempio prima del 70
+    locator: 'BJ V.193-194 («δρύφακτος περιβέβλητο λίθινος... αἱ μὲν Ἑλληνικοῖς αἱ δὲ Ῥωμαϊκοῖς γράμμασιν
+      μηδένα ἀλλόφυλον ἐντὸς τοῦ ἁγίου παριέναι»); BJ VI.124-126; AJ XV.417 («ἑρκίον λιθίνου δρυφάκτου
+      γραφῇ κωλῦον εἰσιέναι τὸν ἀλλοεθνῆ θανατικῆς ἀπειλουμένης τῆς ζημίας»)'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la scritta reale del Tempio che tiene fuori gli stranieri; la formula greca è indiretta
+    e burocratica («sarà causa a se stesso della morte che ne seguirà»)
+  limitations: 'Letto direttamente: Dittenberger OGIS II n. 598 (pp. 294-295), trascrizione diplomatica
+    di K. C. Hanson, Giuseppe BJ V.193-194, VI.124-126 e AJ XV.417 nel greco di Niese. Solo tramite altri:
+    la scheda CIIP I.1 n. 2 e il secondo frammento trovato nel 1935 a Gerusalemme. Nessun esemplare latino
+    si è conservato: la presenza del latino è attestata solo da Giuseppe.'
+  supports_hypotheses:
+  - H1
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C95
+  claim: Nel testo greco del Vangelo di Marco la stessa parola, τράπεζα, designa sia la tavola sotto cui
+    i cagnolini mangiano le briciole (7,28) sia i tavoli dei cambiavalute rovesciati nel Tempio (11,15).
+  claim_type: fatto
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: verifica lessicale diretta sul testo greco di Marco
+    locator: 'Mc 7,28 («ὑποκάτω τῆς τραπέζης») e Mc 11,15 («τὰς τραπέζας τῶν κολλυβιστῶν... κατέστρεψεν»)'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: coincidenza lessicale verificata nel greco di Marco, da usare al massimo in mezza riga
+    senza forzarla in intenzione d'autore
+  limitations: 'Letto direttamente: Marco 7,28 e 11,15 nel testo greco SBLGNT. Solo tramite altri: nulla.
+    Τράπεζα è la parola greca corrente tanto per la tavola da mensa quanto per il banco dei cambiavalute:
+    è un fatto lessicale del testo greco, non una prova che Marco volesse creare un richiamo intenzionale.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C96
+  claim: Marco 14,54 e 14,66-72 racconta che Pietro segue Gesù da lontano fin nel cortile del sommo sacerdote
+    e si scalda al fuoco con gli inservienti; riconosciuto da una serva che lo guarda, nega prima dicendo
+    di non sapere né capire che cosa lei dica, poi nega una seconda volta, e alla terza, davanti ai presenti
+    che lo riconoscono come galileo, impreca e giura «Non conosco quest'uomo di cui parlate».
+  claim_type: citazione
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; modello di Matteo e Luca per il rinnegamento
+    locator: 'Mc 14,54 e 14,66-72: «συγκαθήμενος μετὰ τῶν ὑπηρετῶν καὶ θερμαινόμενος πρὸς τὸ φῶς» (14,54);
+      «μία τῶν παιδισκῶν τοῦ ἀρχιερέως... ἐμβλέψασα αὐτῷ λέγει» (14,66-67); «Οὔτε οἶδα οὔτε ἐπίσταμαι
+      σὺ τί λέγεις» (14,68); «ὁ δὲ πάλιν ἠρνεῖτο» (14,70); «ὁ δὲ ἤρξατο ἀναθεματίζειν καὶ ὀμνύναι ὅτι
+      Οὐκ οἶδα τὸν ἄνθρωπον τοῦτον ὃν λέγετε» (14,71)'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: scena chiave del motivo di Pietro che si tira indietro; da raccontare come tradizione
+    evangelica senza telescopiare il primo e il terzo diniego
+  limitations: 'Letto direttamente: Marco 14,54 e 14,66-72 nel testo greco SBLGNT. Solo tramite altri:
+    nulla. Testo scritto circa quarant''anni dopo da un credente; in Marco Pietro dice esplicitamente
+    di non conoscere «quest''uomo» al terzo diniego davanti ai presenti, non alla prima domanda della
+    serva.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C97
+  claim: Secondo Marco 15,40-41, alla crocifissione alcune donne guardavano da lontano, fra le quali Maria
+    di Magdala, Maria madre di Giacomo il minore e di Ioses, e Salome, che lo avevano seguito e servito
+    in Galilea, insieme a molte altre salite con lui a Gerusalemme.
+  claim_type: fatto
+  sources:
+  - ref: 'Vangelo di Marco, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 70 d.C., circa 40 anni dopo la morte di Gesù
+    independence: fonte cristiana; usata da Matteo e Luca
+    locator: 'Mc 15,40-41: «Ἦσαν δὲ καὶ γυναῖκες ἀπὸ μακρόθεν θεωροῦσαι, ἐν αἷς καὶ Μαρία ἡ Μαγδαληνὴ
+      καὶ Μαρία ἡ Ἰακώβου τοῦ μικροῦ καὶ Ἰωσῆτος μήτηρ καὶ Σαλώμη, αἳ ὅτε ἦν ἐν τῇ Γαλιλαίᾳ ἠκολούθουν
+      αὐτῷ καὶ διηκόνουν αὐτῷ, καὶ ἄλλαι πολλαὶ αἱ συναναβᾶσαι αὐτῷ εἰς Ἱεροσόλυμα.»'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: chi resta a guardare la croce da lontano, dopo la fuga dei discepoli; da tenere come
+    racconto evangelico
+  limitations: 'Letto direttamente: Marco 15,40-41 nel testo greco SBLGNT. Solo tramite altri: nulla.
+    Racconto cristiano scritto circa quarant''anni dopo; Giovanni 19,25 colloca invece alcune donne, fra
+    cui Maria di Magdala, proprio presso la croce.'
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C98
+  claim: Secondo Flavio Giuseppe (Antichità giudaiche XX.97-98), sotto il procuratore Fado (circa 44-46
+    d.C.) un uomo di nome Teuda si disse profeta e convinse una gran folla a seguirlo al Giordano promettendo
+    di dividere il fiume al suo comando; la cavalleria mandata da Fado uccise e catturò molti seguaci,
+    prese vivo Teuda, gli tagliò la testa e la portò a Gerusalemme.
+  claim_type: fatto
+  sources:
+  - ref: Flavio Giuseppe, Antichità giudaiche, libro XX, testo greco a cura di Benedikt Niese, Flavii
+      Iosephi Opera, vol. 4, Weidmann, Berlino, 1890 (Perseus Digital Library)
+    type: primaria
+    temporal_proximity: circa 93-94 d.C., circa 50 anni dopo i fatti
+    independence: storico ebreo filoromano, non cristiano e apertamente ostile ai profeti popolari («γόης»,
+      «ἠπάτησεν», «ἀφροσύνης»)
+    locator: 'AJ XX.97-98: «Φάδου δὲ τῆς Ἰουδαίας ἐπιτροπεύοντος γόης τις ἀνὴρ Θευδᾶς ὀνόματι πείθει τὸν
+      πλεῖστον ὄχλον... πρὸς τὸν Ἰορδάνην ποταμὸν αὐτῷ· προφήτης γὰρ ἔλεγεν εἶναι, καὶ προστάγματι τὸν
+      ποταμὸν σχίσας δίοδον ἔχειν ἔφη παρέξειν αὐτοῖς ῥᾳδίαν... αὐτὸν δὲ τὸν Θευδᾶν ζωγρήσαντες ἀποτέμνουσι
+      τὴν κεφαλὴν καὶ κομίζουσιν εἰς Ἱεροσόλυμα.»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: esempio di predicatore ebreo decapitato dai Romani il cui movimento si spense con lui
+  limitations: 'Letto direttamente: Flavio Giuseppe, AJ XX.97-98 nel greco di Niese. Solo tramite altri:
+    nulla. Fonte tarda e ostile: parla Giuseppe circa cinquant''anni dopo, contro un profeta popolare
+    che definisce «ciarlatano» (γόης) e «folle» (ἀφροσύνης). Atti 5,36-37 ricorda Teuda ma lo colloca
+    anacronisticamente prima di Giuda il Galileo (6 d.C.).'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C99
+  claim: Secondo Flavio Giuseppe (Antichità giudaiche XX.169-172), sotto il procuratore Felice (anni 50
+    d.C.) un uomo venuto dall'Egitto che si diceva profeta guidò una folla sul Monte degli Ulivi promettendo
+    che al suo comando sarebbero cadute le mura di Gerusalemme; i soldati di Felice uccisero quattrocento
+    dei suoi e ne catturarono duecento, mentre l'Egiziano fuggì e sparì. Nella Guerra giudaica (II.261-263)
+    lo stesso Giuseppe gli attribuisce invece circa trentamila seguaci e un tentativo armato di assalto,
+    senza parlare del crollo delle mura.
+  claim_type: fatto
+  sources:
+  - ref: Flavio Giuseppe, Antichità giudaiche, libro XX, testo greco a cura di Benedikt Niese, Flavii
+      Iosephi Opera, vol. 4, Weidmann, Berlino, 1890 (Perseus Digital Library)
+    type: primaria
+    temporal_proximity: circa 93-94 d.C., circa 35-40 anni dopo i fatti
+    independence: storico ebreo filoromano, non cristiano, ostile ai movimenti profetici popolari
+    locator: 'AJ XX.169-172: «ἀφικνεῖται δέ τις ἐξ Αἰγύπτου... προφήτης εἶναι λέγων... πρὸς ὄρος τὸ προσαγορευόμενον
+      ἐλαιῶν... ὡς κελεύσαντος αὐτοῦ πίπτοι τὰ τῶν Ἱεροσολυμιτῶν τείχη... καὶ τετρακοσίους μὲν αὐτῶν
+      ἀνεῖλεν, διακοσίους δὲ ζῶντας ἔλαβεν. ὁ δʼ Αἰγύπτιος αὐτὸς διαδρὰς ἐκ τῆς μάχης ἀφανὴς ἐγένετο.»'
+  - ref: Flavio Giuseppe, Guerra giudaica, libro II, testo greco a cura di Benedikt Niese, Flavii Iosephi
+      Opera, vol. 6, Weidmann, Berlino, 1895 (Perseus Digital Library)
+    type: primaria
+    temporal_proximity: circa 75-79 d.C., circa 20-25 anni dopo i fatti
+    independence: stesso autore delle Antichità, con tono ancora più ostile e cifre incompatibili
+    locator: 'BJ II.261-263: «ὁ Αἰγύπτιος ψευδοπροφήτης... ἄνθρωπος γόης... περὶ τρισμυρίους μὲν ἀθροίζει
+      τῶν ἠπατημένων... τὸν μὲν Αἰγύπτιον φυγεῖν μετʼ ὀλίγων»'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: secondo predicatore represso dai Romani; scrivere «centinaia» di uccisi (da AJ) evitando
+    le cifre incompatibili di Guerra (30.000) e Atti (4.000)
+  limitations: 'Letto direttamente: Flavio Giuseppe, AJ XX.169-172 e BJ II.261-263 nel greco di Niese.
+    Solo tramite altri: nulla. Fonte ostile: parla Giuseppe (20-40 anni dopo), definendo l''uomo «falso
+    profeta» e «ciarlatano» (ψευδοπροφήτης, γόης). Le due opere di Giuseppe si contraddicono su numeri
+    e piano d''azione, e Atti 21,38 parla di quattromila sicari.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C100
+  claim: Gli Atti degli Apostoli (21,27-39) raccontano che giudei d'Asia aizzano la folla contro Paolo
+    nel Tempio accusandolo di avere introdotto «dei greci nel Tempio» e profanato «questo luogo santo»
+    (pensando a Trofimo di Efeso); dopo che la folla lo ha trascinato fuori dal santuario, il tribuno
+    romano lo arresta e, sentendolo parlare greco, gli chiede se non sia quell'Egiziano che poco prima
+    aveva guidato nel deserto quattromila sicari.
+  claim_type: citazione
+  sources:
+  - ref: 'Atti degli Apostoli, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: fine del I secolo d.C., circa 30-40 anni dopo i fatti narrati
+    independence: fonte cristiana (stesso autore di Luca), apologetica verso Paolo e conciliante verso
+      l'autorità romana
+    locator: 'At 21,28-30 e 21,37-38: «ἔτι τε καὶ Ἕλληνας εἰσήγαγεν εἰς τὸ ἱερὸν καὶ κεκοίνωκεν τὸν ἅγιον
+      τόπον τοῦτον» (21,28); «εἷλκον αὐτὸν ἔξω τοῦ ἱεροῦ» (21,30); «Ἑλληνιστὶ γινώσκεις; οὐκ ἄρα σὺ εἶ
+      ὁ Αἰγύπτιος ὁ πρὸ τούτων τῶν ἡμερῶν ἀναστατώσας καὶ ἐξαγαγὼν εἰς τὴν ἔρημον τοὺς τετρακισχιλίους
+      ἄνδρας τῶν σικαρίων;» (21,37-38)'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: lo scambio di persona che mostra come apparivano questi predicatori agli occhi di un
+    ufficiale romano; non attribuire agli Atti la parola «balaustra», che nel testo non compare
+  limitations: 'Letto direttamente: Atti 21,27-39 nel testo greco SBLGNT. Solo tramite altri: nulla. Gli
+    Atti scrivono decenni dopo i fatti con intento apologetico; non nominano la balaustra di C42/C94
+    (parlano di «luogo santo», τὸν ἅγιον τόπον τοῦτον, e di «greci» al plurale, poi ricondotti al solo
+    Trofimo di Efeso al v. 29), e la cifra dei quattromila sicari diverge da Giuseppe (C99).'
+  supports_hypotheses:
+  - H4
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C101
+  claim: Nella Prima lettera ai Corinzi (11,20-22) Paolo rimprovera la comunità perché, quando si riunisce
+    per la «cena del Signore», ciascuno consuma prima la propria cena, così che «uno ha fame e l'altro
+    è ubriaco», umiliando chi non ha nulla.
+  claim_type: citazione
+  sources:
+  - ref: 'Paolo, Prima lettera ai Corinzi, in The Greek New Testament: SBL Edition, a cura di Michael
+      W. Holmes, Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 56 d.C., circa 23-26 anni dopo la morte di Gesù
+    independence: testimone diretto della vita delle comunità negli anni 50; lettera di rimprovero ai
+      Corinzi
+    locator: '1 Cor 11,20-22: «συνερχομένων οὖν ὑμῶν ἐπὶ τὸ αὐτὸ οὐκ ἔστιν κυριακὸν δεῖπνον φαγεῖν, ἕκαστος
+      γὰρ τὸ ἴδιον δεῖπνον προλαμβάνει ἐν τῷ φαγεῖν, καὶ ὃς μὲν πεινᾷ, ὃς δὲ μεθύει... καὶ καταισχύνετε
+      τοὺς μὴ ἔχοντας;»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la scena quotidiana e concreta della cena cristiana negli anni 50, finita male prima
+    ancora dei Vangeli
+  limitations: 'Letto direttamente: 1 Corinzi 11,17-22 nel testo greco SBLGNT. Solo tramite altri: nulla.
+    Paolo scrive in base a notizie ricevute (11,18 «ἀκούω»), con intento correttivo verso la comunità
+    di Corinto.'
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C102
+  claim: 'In 1 Corinzi 11,23-26 Paolo, per richiamare i Corinzi, ripete la formula che dichiara di avere
+    ricevuto «dal Signore» e di avere già trasmesso loro: nella notte in cui veniva consegnato, Gesù prese
+    il pane, rese grazie, lo spezzò e disse «Questo è il mio corpo per voi; fate questo in memoria di
+    me», e allo stesso modo il calice dopo cena, ripetendo il comando della memoria.'
+  claim_type: citazione
+  sources:
+  - ref: 'Paolo, Prima lettera ai Corinzi, in The Greek New Testament: SBL Edition, a cura di Michael
+      W. Holmes, Society of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: circa 56 d.C., circa 23-26 anni dopo la morte di Gesù
+    independence: testimone scritto più antico dell'ultima cena, anteriore ai Vangeli
+    locator: '1 Cor 11,23-25: «Ἐγὼ γὰρ παρέλαβον ἀπὸ τοῦ κυρίου, ὃ καὶ παρέδωκα ὑμῖν, ὅτι ὁ κύριος Ἰησοῦς
+      ἐν τῇ νυκτὶ ᾗ παρεδίδετο ἔλαβεν ἄρτον καὶ εὐχαριστήσας ἔκλασεν καὶ εἶπεν· Τοῦτό μού ἐστιν τὸ σῶμα
+      τὸ ὑπὲρ ὑμῶν· τοῦτο ποιεῖτε εἰς τὴν ἐμὴν ἀνάμνησιν. ὡσαύτως καὶ τὸ ποτήριον μετὰ τὸ δειπνῆσαι...
+      τοῦτο ποιεῖτε, ὁσάκις ἐὰν πίνητε, εἰς τὴν ἐμὴν ἀνάμνησιν.»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il racconto più antico della cena, nato in una lettera di rimprovero; non scrivere
+    che Paolo «ricopia» un testo scritto, ma che ripete ciò che dice di aver ricevuto dal Signore
+  limitations: 'Letto direttamente: 1 Corinzi 11,23-26 nel testo greco SBLGNT. Solo tramite altri: nulla.
+    I verbi παρέλαβον / παρέδωκα sono il lessico tecnico della trasmissione di una tradizione, ma Paolo
+    scrive letteralmente «ho ricevuto dal Signore» (ἀπὸ τοῦ κυρίου), senza menzionare intermediari né
+    un testo scritto.'
+  supports_hypotheses:
+  - H1
+  - H2
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C103
+  claim: In Epistulae X.96.7 Plinio il Giovane riferisce che gli ex cristiani da lui interrogati affermavano
+    di avere avuto l'abitudine, dopo l'assemblea prima dell'alba, di separarsi e poi riunirsi di nuovo
+    per prendere un cibo «comune e innocuo», aggiungendo di avere smesso anche quello dopo l'editto del
+    governatore contro le associazioni.
+  claim_type: citazione
+  sources:
+  - ref: Plinio il Giovane, Epistulae, libro X, testo latino (The Latin Library)
+    type: primaria
+    temporal_proximity: circa 112 d.C., circa 80 anni dopo la morte di Gesù
+    independence: governatore romano, funzionario ostile che riferisce a Traiano le deposizioni di ex
+      cristiani interrogati
+    locator: 'Ep. X.96.7: «Affirmabant autem... Quibus peractis morem sibi discedendi fuisse rursusque
+      coeundi ad capiendum cibum, promiscuum tamen et innoxium; quod ipsum facere desisse post edictum
+      meum, quo secundum mandata tua hetaerias esse vetueram.»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il pasto comune attestato da un governatore romano ostile come «comune e innocuo» (contro
+    le voci di delitti segreti)
+  limitations: 'Letto direttamente: Plinio, Epistulae X.96 integrale in latino su The Latin Library. Solo
+    tramite altri: nulla. Fonte ostile: parla un governatore romano circa ottant''anni dopo Gesù, riferendo
+    la deposizione di ex cristiani che avevano abiurato (X.96.6) e dichiaravano di avere ormai cessato
+    quel pasto dopo il divieto delle hetaeriae.'
+  supports_hypotheses:
+  - H1
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C104
+  claim: 'In Epistulae X.96.9 Plinio scrive a Traiano che la questione merita consultazione soprattutto
+    per il numero di chi rischia il processo: «molti infatti di ogni età, di ogni ceto, e di entrambi
+    i sessi vengono chiamati in pericolo e lo saranno», e il contagio della superstizione si è diffuso
+    non solo nelle città, ma anche nei villaggi e nelle campagne.'
+  claim_type: citazione
+  sources:
+  - ref: Plinio il Giovane, Epistulae, libro X, testo latino (The Latin Library)
+    type: primaria
+    temporal_proximity: circa 112 d.C., circa 80 anni dopo la morte di Gesù
+    independence: governatore romano ostile ai cristiani («superstitionis istius contagio»), testimone
+      diretto della sua provincia
+    locator: 'Ep. X.96.9: «Multi enim omnis aetatis, omnis ordinis, utriusque sexus etiam vocantur in
+      periculum et vocabuntur. Neque civitates tantum, sed vicos etiam atque agros superstitionis istius
+      contagio pervagata est»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la diffusione trasversale del cristianesimo in provincia, attestata da chi lo reprime
+  limitations: 'Letto direttamente: Plinio, Epistulae X.96 integrale in latino su The Latin Library. Solo
+    tramite altri: nulla. Fonte ostile (chiama la fede «superstitio prava et immodica» e «contagio»);
+    riguarda la sola provincia di Bitinia e Ponto e descrive in particolare la massa degli accusati (periclitantium
+    numerum), senza fornire cifre.'
+  supports_hypotheses:
+  - H6
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C105
+  claim: 'Nicea, scelta da Costantino per il concilio del 325, si trovava in Bitinia, la stessa provincia
+    governata da Plinio il Giovane due secoli prima: Eusebio la colloca «nella regione dei Bitini» e Plinio
+    nelle sue lettere a Traiano si occupa dei cantieri pubblici della città.'
+  claim_type: fatto
+  sources:
+  - ref: Eusebio di Cesarea, Vita Constantini, testo greco a cura di Ivar A. Heikel, Eusebius Werke, vol.
+      1, J. C. Hinrichs, Lipsia, 1902 (Open Greek and Latin / First1KGreek, tlg2018.tlg020)
+    type: primaria
+    temporal_proximity: circa 337-339 d.C., circa 12-14 anni dopo il concilio
+    independence: vescovo cristiano presente al concilio, panegirista di Costantino
+    locator: 'VC III.6.1: «ὥριστο δὲ καὶ πόλις ἐμπρέπουσα τῇ συνόδῳ, νίκης ἐπώνυμος, κατὰ τὸ Βιθυνῶν ἔθνος
+      ἡ Νίκαια.»'
+  - ref: Plinio il Giovane, Epistulae, libro X, testo latino (The Latin Library)
+    type: primaria
+    temporal_proximity: circa 110-112 d.C., coeva al governatorato di Bitinia e Ponto
+    independence: corrispondenza amministrativa romana, indipendente dalle fonti cristiane
+    locator: 'Ep. X.39.1 e X.39.4: «Theatrum, domine, Nicaeae maxima iam parte constructum... Iidem Nicaeenses
+      gymnasium incendio amissum ante adventum meum restituere coeperunt»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il legame geografico tra la provincia della repressione (112) e il luogo del concilio
+    imperiale (325)
+  limitations: 'Letto direttamente: Eusebio VC III.6 nel greco di Heikel e Plinio Ep. X.39-40 in latino
+    su The Latin Library. Solo tramite altri: nulla.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C106
+  claim: 'Eusebio (Vita di Costantino III.15.1-2) racconta che, nel ventesimo anno di regno, Costantino
+    invitò a banchetto tutti i vescovi del concilio di Nicea: guardie del corpo e soldati in armi presidiavano
+    l''ingresso del palazzo con le spade sguainate, i vescovi vi passavano in mezzo senza paura fino alle
+    sale interne, e lì alcuni si stendevano a mensa accanto all''imperatore, altri sui letti conviviali
+    ai due lati.'
+  claim_type: citazione
+  sources:
+  - ref: Eusebio di Cesarea, Vita Constantini, testo greco a cura di Ivar A. Heikel, Eusebius Werke, vol.
+      1, J. C. Hinrichs, Lipsia, 1902 (Open Greek and Latin / First1KGreek, tlg2018.tlg020)
+    type: primaria
+    temporal_proximity: circa 337-339 d.C., circa 12-14 anni dopo il banchetto del 325
+    independence: vescovo cristiano, testimone contemporaneo e dichiaratamente elogiatore di Costantino
+    locator: 'VC III.15.1-2: «Κατὰ τὸ αὐτὸ δὲ αὐτῷ καὶ τῆς βασιλείας εἰκοσαετὴς ἐπληροῦτο χρόνος... οὐδʼ
+      ἀπελείπετό τις ἐπισκόπων βασιλικῆς ἑστιάσεως... δορυφόροι μὲν γὰρ καὶ ὁπλῖται γυμναῖς ταῖς τῶν ξιφῶν
+      ἀκμαῖς ἐν κύκλῳ τὰ πρόθυρα τῶν βασιλείων ἐφρούρουν, μέσοι δὲ τούτων ἀδεεῖς οἱ τοῦ θεοῦ διέβαινον
+      ἄνθρωποι ἐνδοτάτω τε ἀνακτόρων ἐχώρουν. εἶτα οἱ μὲν αὐτῷ συνανεκλίνοντο, οἱ δʼ ἀμφὶ τὰς ἑκατέρωθεν
+      προσανεπαύοντο κλινάδας.»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la scena centrale del settimo beat, la tavola imperiale fra le spade sguainate
+  limitations: 'Letto direttamente: Eusebio VC III.15 nel greco di Heikel (con verifica del refuso OCR
+    κλινάδας). Solo tramite altri: nulla. Fonte panegirica: parla Eusebio, vescovo ammiratore di Costantino,
+    poco dopo la morte dell''imperatore; il tono è celebrativo e sottolinea il contrasto con le persecuzioni
+    appena finite.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C107
+  claim: Teodoreto di Cirro (Storia ecclesiastica I.7 e I.11 nell'ed. Parmentier, pari a I.6 e I.10 nella
+    numerazione NPNF) racconta che tra i vescovi riuniti a Nicea vi erano confessori mutilati nelle persecuzioni
+    — alcuni con l'occhio destro cavato, fra cui Pafnuzio d'Egitto — e che al banchetto Costantino accostò
+    le labbra alle loro ferite convinto di trarne benedizione con il bacio.
+  claim_type: citazione
+  sources:
+  - ref: Teodoreto di Cirro, Historia Ecclesiastica (Kirchengeschichte), testo greco a cura di Léon Parmentier,
+      GCS 19, J. C. Hinrichs, Lipsia, 1911 (Open Greek and Latin / First1KGreek, tlg4089.tlg003)
+    type: primaria
+    temporal_proximity: circa 449-450 d.C., circa 125 anni dopo il concilio di Nicea
+    independence: vescovo cristiano niceno, fonte tarda e apologetica, in polemica antiariana ed encomiastica
+      verso Costantino e i padri di Nicea
+    locator: 'HE I.7 («ἕτεροι δὲ ὀρωρυγμένους εἶχον τοὺς δεξιοὺς ὀφθαλμούς, ἄλλοι δὲ τὰς ἀγκύλας ἐκκεκομμένοι
+      τὰς δεξιάς· εἷς τούτων ἦν Παφνούτιος ὁ Αἰγύπτιος»); HE I.11 («θεασάμενος δέ τινας τοὺς δεξιοὺς ὀφθαλμοὺς
+      ἐκκεκομμένους καὶ μαθὼν ὡς τὸ περὶ τὴν εὐσέβειαν ἑδραῖον τοῦ πάθους ἐγένετο πρόξενον, τὰ χείλη τοῖς
+      τραύμασι προσενήνοχεν, ἑλκύσειν ἐκεῖθεν τῷ φιλήματι τὴν εὐλογίαν πιστεύων»)'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: aneddoto tardo da introdurre sempre come tradizione («si racconta»), mai come fatto
+    attestato dal testimone Eusebio
+  limitations: 'Letto direttamente: Teodoreto HE I.7 e I.11 nel greco di Parmentier. Solo tramite altri:
+    nulla. Fonte tarda e di parte: parla Teodoreto di Cirro circa 125 anni dopo Nicea, in chiave agiografica
+    ed encomiastica; Eusebio, presente al concilio e descrittore del banchetto (VC III.15), non menziona
+    né i vescovi mutilati né il bacio.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C108
+  claim: Descrivendo il banchetto di Costantino con i vescovi a Nicea, Eusebio (Vita di Costantino III.15.2)
+    scrive che «si sarebbe creduto di scorgere un'immagine del regno di Cristo, e che ciò che accadeva
+    fosse un sogno, non realtà».
+  claim_type: citazione
+  sources:
+  - ref: Eusebio di Cesarea, Vita Constantini, testo greco a cura di Ivar A. Heikel, Eusebius Werke, vol.
+      1, J. C. Hinrichs, Lipsia, 1902 (Open Greek and Latin / First1KGreek, tlg2018.tlg020)
+    type: primaria
+    temporal_proximity: circa 337-339 d.C., circa 12-14 anni dopo il banchetto del 325
+    independence: vescovo cristiano, testimone contemporaneo ed elogiatore di Costantino
+    locator: 'VC III.15.2: «Χριστοῦ βασιλείας ἔδοξεν ἄν τις φαντασιοῦσθαι εἰκόνα, ὄναρ τʼ εἶναι ἀλλʼ οὐχ
+      ὕπαρ τὸ γινόμενον.»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la frase che unisce il «regno» annunciato in Galilea al banchetto del palazzo imperiale;
+    attribuirla sempre a Eusebio
+  limitations: 'Letto direttamente: Eusebio VC III.15.2 nel greco di Heikel. Solo tramite altri: nulla.
+    Giudizio entusiastico di un panegirista cristiano di Costantino, scritto circa 12-14 anni dopo la
+    scena.'
+  supports_hypotheses:
+  - H1
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C109
+  claim: Nella lettera inviata alle chiese dopo Nicea (325), trasmessa da Eusebio (Vita di Costantino
+    III.17-20) e da Teodoreto (Storia ecclesiastica I.10), Costantino comunica che si è deciso di celebrare
+    la Pasqua in un unico giorno ovunque e dichiara «grave e sconveniente» che negli stessi giorni alcuni
+    osservino i digiuni mentre altri tengono banchetti.
+  claim_type: citazione
+  sources:
+  - ref: Eusebio di Cesarea, Vita Constantini, testo greco a cura di Ivar A. Heikel, Eusebius Werke, vol.
+      1, J. C. Hinrichs, Lipsia, 1902 (Open Greek and Latin / First1KGreek, tlg2018.tlg020)
+    type: primaria
+    temporal_proximity: lettera del 325 d.C., riportata da Eusebio nel 337-339 d.C.
+    independence: testo imperiale coevo, conservato da un vescovo fedele a Costantino
+    locator: 'VC III.18.1 e III.18.5: «ἔδοξε κοινῇ γνώμῃ καλῶς ἔχειν ἐπὶ μιᾶς ἡμέρας πάντας τοὺς ἁπανταχοῦ
+      ἐπιτελεῖν» (18.1); «ὅπως ἐστὶ δεινόν τε καὶ ἀπρεπὲς κατὰ τὰς αὐτὰς ἡμέρας ἑτέρους μὲν ταῖς νηστείαις
+      σχολάζειν, ἑτέρους δὲ συμπόσια συντελεῖν» (18.5)'
+  - ref: Teodoreto di Cirro, Historia Ecclesiastica (Kirchengeschichte), testo greco a cura di Léon Parmentier,
+      GCS 19, J. C. Hinrichs, Lipsia, 1911 (Open Greek and Latin / First1KGreek, tlg4089.tlg003)
+    type: primaria
+    temporal_proximity: lettera del 325 d.C., trascritta da Teodoreto circa 449-450 d.C.
+    independence: testimone parallelo del testo greco della lettera, utile per il controllo testuale su
+      Heikel
+    locator: 'HE I.10: «ὅπως ἐστὶ δεινόν τε καὶ ἀπρεπὲς κατὰ τὰς αὐτὰς ἡμέρας ἑτέρους μὲν ταῖς νηστείαις
+      σχολάζειν, ἑτέρους δὲ συμπόσια συντελεῖν»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il desiderio imperiale di uniformità liturgica espresso con il lessico del digiuno
+    e del banchetto (συμπόσια)
+  limitations: 'Letto direttamente: Eusebio VC III.17-20 nel greco di Heikel e Teodoreto HE I.10 nel greco
+    di Parmentier. Solo tramite altri: nulla. Lettera imperiale del 325 rivolta alle chiese assenti per
+    imporre l''uniformità decisa a Nicea contro le chiese orientali che calcolavano la Pasqua diversamente.'
+  supports_hypotheses:
+  - H3
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C110
+  claim: Nella stessa lettera del 325 (Eusebio, Vita di Costantino III.18-19; Teodoreto, Storia ecclesiastica
+    I.10) Costantino vieta di calcolare la Pasqua seguendo l'uso degli ebrei, che accusa di «uccisione
+    del Signore e parricidio» e chiama «popolo di parricidi e uccisori del Signore», intimando «non vi
+    sia per noi nulla in comune con l'odiosissima folla dei Giudei» e ribadendo che con loro non deve
+    esservi «nulla in comune».
+  claim_type: citazione
+  sources:
+  - ref: Eusebio di Cesarea, Vita Constantini, testo greco a cura di Ivar A. Heikel, Eusebius Werke, vol.
+      1, J. C. Hinrichs, Lipsia, 1902 (Open Greek and Latin / First1KGreek, tlg2018.tlg020)
+    type: primaria
+    temporal_proximity: lettera del 325 d.C. (circa 295 anni dopo la crocifissione), riportata nel 337-339
+      d.C.
+    independence: documento imperiale apertamente ostile agli ebrei, trasmesso da un vescovo cristiano
+    locator: 'VC III.18.2-3 e III.19.1: «μηδὲν ἔστω ἡμῖν κοινὸν μετὰ τοῦ ἐχθίστου τῶν Ἰουδαίων ὄχλου»
+      (18.2); «οἳ μετὰ τὴν κυριοκτονίαν τε καὶ πατροκτονίαν ἐκείνην» (18.3); «ὡς μηδὲν μετὰ τοῦ τῶν πατροκτόνων
+      τε καὶ κυριοκτόνων ἐκείνων ἔθνους εἶναι κοινόν» (19.1)'
+  - ref: Teodoreto di Cirro, Historia Ecclesiastica (Kirchengeschichte), testo greco a cura di Léon Parmentier,
+      GCS 19, J. C. Hinrichs, Lipsia, 1911 (Open Greek and Latin / First1KGreek, tlg4089.tlg003)
+    type: primaria
+    temporal_proximity: lettera del 325 d.C., trascritta circa 449-450 d.C.
+    independence: seconda trasmissione del testo greco della lettera imperiale
+    locator: 'HE I.10: «μηδὲν τοίνυν ἔστω ἡμῖν κοινὸν μετὰ τοῦ ἐχθίστου τῶν Ἰουδαίων ὄχλου... μετὰ τὴν
+      κυριοκτονίαν ἐκείνην... ὡς μηδὲν μετὰ τῶν πατροκτόνων τε καὶ κυριοκτόνων ἐκείνων εἶναι κοινόν»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la chiusa del capitolo; citare l'accusa e «nulla in comune» come parole ostili dell'imperatore
+    nel 325, dopo che il lettore conosce già la responsabilità romana di Pilato (C48, C51)
+  limitations: 'Letto direttamente: Eusebio VC III.18-19 nel greco di Heikel e Teodoreto HE I.10 nel greco
+    di Parmentier. Solo tramite altri: nulla. Fonte tarda e ostile: parla l''imperatore Costantino nel
+    325 (quasi tre secoli dopo la crocifissione), contro gli ebrei e contro i cristiani che ne seguivano
+    il computo pasquale; nel primo dei due passi (18.3) Teodoreto omette «τε καὶ πατροκτονίαν», ma entrambi
+    i testimoni conservano «πατροκτόνων τε καὶ κυριοκτόνων» in 19.1.'
+  supports_hypotheses:
+  - H3
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C111
+  claim: Le notizie su Teuda e sull'Egiziano vengono soprattutto da Flavio Giuseppe, che li descrive con
+    aperta ostilità come «ciarlatani» e «falsi profeti» accanto ad altri profeti del deserto sotto Felice
+    che promettevano «prodigi e segni» o «segni di liberazione»; gli Atti degli Apostoli li nominano ciascuno
+    in un solo versetto (5,36 per Teuda, collocato prima di Giuda il Galileo contro la cronologia di Giuseppe;
+    21,38 per l'Egiziano).
+  claim_type: fatto
+  sources:
+  - ref: Flavio Giuseppe, Guerra giudaica e Antichità giudaiche, testo greco a cura di Benedikt Niese,
+      Weidmann, Berlino, 1885-1895 (Perseus Digital Library)
+    type: primaria
+    temporal_proximity: circa 75-79 d.C. (Guerra) e 93-94 d.C. (Antichità), 20-50 anni dopo i fatti
+    independence: storico ebreo filoromano, ostile ai profeti popolari che riteneva corresponsabili della
+      rivolta contro Roma
+    locator: 'BJ II.259 («πλάνοι γὰρ ἄνθρωποι καὶ ἀπατεῶνες... προῆγον εἰς τὴν ἐρημίαν ὡς ἐκεῖ τοῦ θεοῦ
+      δείξοντος αὐτοῖς σημεῖα ἐλευθερίας»); BJ II.261 («ὁ Αἰγύπτιος ψευδοπροφήτης... ἄνθρωπος γόης»);
+      AJ XX.97 («γόης τις ἀνὴρ Θευδᾶς»); AJ XX.167-168 («οἱ δὲ γόητες καὶ ἀπατεῶνες ἄνθρωποι... δείξειν
+      γὰρ ἔφασαν ἐναργῆ τέρατα καὶ σημεῖα»)'
+  - ref: 'Atti degli Apostoli, in The Greek New Testament: SBL Edition, a cura di Michael W. Holmes, Society
+      of Biblical Literature / Logos Bible Software, 2010'
+    type: primaria
+    temporal_proximity: fine del I secolo d.C., circa 30-50 anni dopo i fatti
+    independence: fonte cristiana, indipendente da Giuseppe ma brevissima e cronologicamente divergente
+      su Teuda
+    locator: 'At 5,36-37 («πρὸ γὰρ τούτων τῶν ἡμερῶν ἀνέστη Θευδᾶς... ὡς τετρακοσίων· ὃς ἀνῃρέθη... μετὰ
+      τοῦτον ἀνέστη Ἰούδας ὁ Γαλιλαῖος»); At 21,38 («ὁ Αἰγύπτιος... τοὺς τετρακισχιλίους ἄνδρας τῶν σικαρίων»)'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: inquadra il peso e la parzialità delle poche righe su cui poggia il confronto con altri
+    predicatori del I secolo
+  limitations: 'Letto direttamente: Giuseppe BJ II.258-263, AJ XX.97-98 e 167-172 nel greco di Niese;
+    Atti 5,36-37 e 21,38 nel greco SBLGNT. Solo tramite altri: nulla. Giuseppe è ostile a tutti i profeti
+    popolari e usa l''espressione «segni di liberazione» (σημεῖα ἐλευθερίας) per gli anonimi profeti del
+    deserto sotto Felice, non specificamente per Teuda; negli Atti il discorso di Gamaliele colloca Teuda
+    prima di Giuda il Galileo (6 d.C.), in contrasto con Giuseppe (44-46 d.C.).'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C112
+  claim: 'Flavio Giuseppe (Guerra giudaica II.129-133) descrive i pasti comuni degli Esseni come un rito
+    riservato: dopo la purificazione entrano nel refettorio, dove «a nessuno di diversa dottrina è permesso
+    entrare», siedono in quiete, si cedono la parola a turno senza rumore così che a chi sta fuori il
+    loro silenzio appare un mistero tremendo; alla cena siedono con loro eventuali ospiti di passaggio.'
+  claim_type: citazione
+  sources:
+  - ref: Flavio Giuseppe, Guerra giudaica, libro II, testo greco a cura di Benedikt Niese, Flavii Iosephi
+      Opera, vol. 6, Weidmann, Berlino, 1895 (Perseus Digital Library)
+    type: primaria
+    temporal_proximity: circa 75-79 d.C., descrizione contemporanea di un gruppo attivo nel I secolo
+    independence: storico ebreo non cristiano, ammiratore degli Esseni (tono idealizzante, opposto a quello
+      usato per i profeti popolari)
+    locator: 'BJ II.129-133: «εἰς ἴδιον οἴκημα συνίασιν, ἔνθα μηδενὶ τῶν ἑτεροδόξων ἐπιτέτραπται παρελθεῖν·
+      αὐτοί τε καθαροὶ καθάπερ εἰς ἅγιόν τι τέμενος παραγίνονται τὸ δειπνητήριον. καὶ καθισάντων μεθʼ ἡσυχίας...
+      δειπνοῦσι δʼ ὁμοίως ὑποστρέψαντες συγκαθεζομένων τῶν ξένων, εἰ τύχοιεν αὐτοῖς παρόντες... τὰς δὲ λαλιὰς
+      ἐν τάξει παραχωροῦσιν ἀλλήλοις. καὶ τοῖς ἔξωθεν ὡς μυστήριόν τι φρικτὸν ἡ τῶν ἔνδον σιωπὴ καταφαίνεται»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'limite interno al controfattuale: anche gli Esseni avevano pasti comuni, ma chiusi
+    a chi era di altra dottrina (ἑτεροδόξων) e ordinati fino a sembrare silenziosi dall''esterno'
+  limitations: 'Letto direttamente: Flavio Giuseppe, BJ II.129-133 nel greco di Niese. Solo tramite altri:
+    nulla. Giuseppe descrive gli Esseni in modo idealizzante per un pubblico greco-romano; il testo non
+    dice «a porte chiuse» né che non parlassero mai, ma che escludevano chi era di altra dottrina (pur
+    ammettendo ospiti a cena) e parlavano a turno senza chiasso.'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato

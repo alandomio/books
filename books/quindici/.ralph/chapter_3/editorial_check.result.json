@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": "3",
   "phase": "editorial_check",
-  "input_sha256": "ca7a9614c5f3429096a238935ab39d907f0af02296f295527e24949b5b1cbb14",
+  "input_sha256": "647c891c28391d30180e718f072925851cc78ddaf45e83ca286b72958e084477",
   "verdict": "PASS",
   "blocking": 0,
   "advisory": 0,
@@ -14,22 +14,22 @@
     "contested_interpretation": 0
   },
   "sources_checked": [
-    "C33: Mark 9:1 and 1 Thessalonians 4:15-17 (English translation, not the SBL Greek text) against the reworded sentences of P36; Meier not reopened in this run",
-    "C67: Mark 15:34, 5:41, 7:34, 14:36 (English translation) and Martin, lecture 13 transcript, against P52",
-    "C70: Lucero, arXiv:2111.08833v1, for the Stark and Ehrman estimates, against P57; O'Neill's review (Harnack, MacMullen) not reopened in this run",
-    "C71: Lucero, arXiv:2111.08833v1, sections 1, 2 and 4, against P62",
-    "C78: Codex Theodosianus XVI.10.10 and XVI.10.12 (Latin text, The Latin Library) against P64"
+    "C14: 1 Corinzi 15,5-8 (SBLGNT) — ordine delle apparizioni: Cefa, i Dodici, oltre cinquecento fratelli in una volta, Giacomo, tutti gli apostoli, Paolo",
+    "C15: Galati 1,18-19 (SBLGNT) — visita di Paolo a Cefa a Gerusalemme dopo tre anni per quindici giorni",
+    "C22: Matteo 3,14 (SBLGNT) — protesta di Giovanni al battesimo di Gesù",
+    "C40: Marco 11,17 (SBLGNT) — citazione di Isaia 56,7 con «πᾶσιν τοῖς ἔθνεσιν» (per tutte le nazioni)",
+    "C44: Marco 11,15-17 (SBLGNT) — rovesciamento dei tavoli dei cambiavalute e citazione di Isaia nel solo Marco",
+    "C60: Galati 2,1 (SBLGNT) — ritorno di Paolo a Gerusalemme dopo quattordici anni con Barnaba e Tito",
+    "C75: Lettera sinodale del Concilio di Nicea (325, trad. NPNF) — chiese d'Oriente che regolavano la Pasqua sull'uso degli ebrei",
+    "C82: Galati 2,12 (SBLGNT) — arrivo di «τινας ἀπὸ Ἰακώβου» (alcuni da parte di Giacomo) ad Antiochia",
+    "C89: Luca 14,15-16 (SBLGNT) — parabola della grande cena in risposta alla beatitudine sul regno di Dio",
+    "C98: Flavio Giuseppe, Antichità giudaiche XX.97-98 (trad. Whiston) — cavalleria di Fado e decapitazione di Teuda",
+    "C106: Eusebio di Cesarea, Vita di Costantino III.15 (trad. NPNF) — ventesimo anno di regno, banchetto dei vescovi e guardie con spade sguainate",
+    "C109: Eusebio di Cesarea, Vita di Costantino III.18-19 (trad. NPNF) — lettera di Costantino sulla data comune della Pasqua",
+    "C110: Eusebio di Cesarea, Vita di Costantino III.18-19 (trad. NPNF) — divieto di seguire il computo pasquale degli ebrei e formula «nulla in comune»"
   ],
   "inaccessible_sources": [],
   "invalidated_claims": [],
-  "locked_findings": {
-    "B-01": "kept",
-    "B-02": "kept",
-    "B-03": "kept",
-    "B-04": "kept",
-    "B-05": "kept",
-    "B-06": "kept",
-    "B-07": "kept"
-  },
+  "locked_findings": {},
   "findings": []
 }

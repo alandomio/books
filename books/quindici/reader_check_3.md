@@ -1,115 +1,96 @@
 ## Giudizio d'insieme
 
-Il capitolo riesce a far leggere come un’indagine la vita di un uomo che ha lasciato poche tracce dirette. Una riga di Tacito, una scritta sulla croce e l’imbarazzo di un evangelista davanti al battesimo fanno capire, anche a chi apre il libro a questo capitolo, come si arrivi a una conclusione storica e perché su altri punti il giudizio resti sospeso. La prosa è più viva quando una scena o un oggetto porta il ragionamento. Il limite maggiore è la tenuta dell’arco biografico. Il dato mondiale dell’incipit fa attendere una spiegazione della diffusione del cristianesimo, la prima metà indaga soprattutto chi fosse Gesù e perché fu ucciso, e il finale apre la storia dell’accusa di deicidio. Il nesso fra queste domande si può ricostruire, ma il lettore deve farlo da sé proprio nei passaggi in cui cambiano i protagonisti e la scala del racconto.
+Il capitolo fa entrare il lettore nella storia attraverso una domanda che si capisce senza preparazione: chi può sedersi a tavola con chi? Da quella lite prende forma un Gesù che accetta inviti discutibili, risponde con battute, mette in difficoltà la propria famiglia e si lascia spiazzare da una donna. Le scene migliori fanno sentire il peso delle sue scelte prima di spiegarne le conseguenze. Dopo la croce, la tavola resta il filo che tiene insieme il capitolo, ma il lettore deve seguirlo attraverso molti nomi, date e cambi di luogo. Proprio nel finale, dove una questione di calendario diventa una forma di esclusione, un passaggio lasciato implicito rischia di attenuare la forza dell’ultima riga.
 
 ## Punteggi qualitativi
 
-- **Incipit e domanda centrale — 8/10.** La riga di Tacito aggancia subito, mentre il salto al 2020 lascia incerto quale domanda guiderà il capitolo.
-- **Struttura e orientamento — 6/10.** Il percorso dalla condanna alla Galilea ha una logica investigativa chiara. Dopo Paolo, il rapporto con la biografia si fa più difficile da seguire.
-- **Densità e selezione delle informazioni — 6/10.** Le prove concrete aiutano a ragionare, mentre alcune sequenze di studiosi, date e varianti chiedono più attenzione di quanta ne ripaghino.
-- **Ritmo — 7/10.** I tavoli rovesciati e il pasto interrotto rimettono in moto il racconto, che rallenta nelle rassegne delle fonti e delle leggi.
-- **Chiarezza per il non specialista — 7/10.** Funzionano le spiegazioni di termini come «sinottici» e *koinè*. Alcuni passaggi decisivi, come il significato politico di «messia» o la posta in gioco del pasto comune, restano impliciti.
-- **Voce e prosa — 8/10.** La voce è sobria e riconoscibile, soprattutto quando affida a una frase breve la conseguenza di ciò che si è appena letto.
-- **Presenza della persona — 6/10.** Gesù acquista consistenza nei gesti, nei luoghi e nei rapporti con chi lo segue. Il suo insegnamento arriva soprattutto attraverso il dibattito su come interpretarlo.
-- **Conclusione — 6/10.** L’ultima citazione ha forza, ma manca un ritorno alla domanda aperta dal cartello sulla croce.
-- **Complessivo — 7/10.** Una lettura autonoma che coinvolge nelle singole indagini e perde direzione quando deve legarle in una sola storia.
+- **Incipit e domanda centrale — 9/10.** Una cena interrotta mette subito in gioco qualcosa di concreto e fa venire voglia di sapere che cosa avrebbe fatto Gesù.
+- **Struttura e orientamento — 8/10.** Il ritorno ad Antiochia ripaga l’apertura. Alcuni salti temporali nella seconda parte obbligano a ricollocare persone ed eventi.
+- **Densità e selezione delle informazioni — 7/10.** I dettagli materiali danno corpo alle scene. Le sequenze di nomi e date competono per l’attenzione nei punti di raccordo.
+- **Ritmo — 8/10.** Dialoghi, battute e chiuse brevi sostengono la lettura. Il doppio episodio dei profeti rallenta la ripartenza dopo la croce.
+- **Chiarezza per il non specialista — 7/10.** Il pane, le briciole e la balaustra rendono visibili le regole di appartenenza. Il rapporto fra le due Pasque richiede più orientamento.
+- **Voce e prosa — 9/10.** L’ironia nasce dai gesti e dalle situazioni, come nelle scuse degli invitati alla grande cena.
+- **Presenza della persona — 8/10.** Gesù si impone attraverso le risposte, gli attriti e il grido finale. Dopo la sua morte, il legame con quelle scene diventa più intermittente.
+- **Conclusione — 9/10.** L’ultima riga fa rileggere il banchetto imperiale alla luce della cena di Gerusalemme.
+- **Complessivo — 8/10.** Il capitolo si legge autonomamente e lascia immagini che restano. Con pochi raccordi più chiari, il lettore potrebbe seguire fino a Nicea le conseguenze della domanda iniziale.
 
 ## Rilievi strutturati
 
-1. **Dove:** «Una riga di Tacito», «Fra quell'esecuzione e l'incendio erano passati poco più di trent'anni.»  
+1. **Dove:** *Spade sguainate*, «Restava il modo di fissare la data.»  
    **Gravità:** alta  
-   **Problema per il lettore:** Il salto ai 2,27 miliardi di cristiani fa leggere il capitolo come la promessa di spiegare una crescita. Quando il racconto torna a Pilato e alla condanna, il lettore può scambiare l’indagine su Gesù per un lungo antefatto, benché occupi il centro del capitolo.  
-   **Azione proposta:** Rendere esplicito, vicino al dato moderno, il rapporto fra la domanda sull’uomo condannato e quella su ciò che i suoi seguaci fecero del suo annuncio.  
-   **Da preservare:** Lo scarto fra lo spazio minimo che Tacito gli concede e la portata storica del movimento che ne prese il nome.
+   **Problema per il lettore:** «Facevano ancora i conti con gli ebrei» lascia implicito quale riferimento di calendario usassero le chiese d’Oriente. Si può arrivare all’ultima riga avendo colto l’ostilità di Costantino ma senza capire che cosa il suo ordine recidesse nel modo di celebrare la festa.  
+   **Azione proposta:** Chiarire in poche parole il rapporto tra il calcolo della Pasqua cristiana e la Pasqua ebraica, prima di introdurre l’accusa imperiale.  
+   **Da preservare:** L’accusa attribuita a chi la formula e il richiamo conclusivo alla cena di Gerusalemme.
 
-2. **Dove:** «L’imputazione», «Nel racconto di Matteo, scritto verso l'80-90».  
-   **Gravità:** alta  
-   **Problema per il lettore:** La successione di Matteo, Melitone e del concilio del 1965 può essere letta come una catena diretta e continua. Dopo aver seguito un’indagine sulla responsabilità della condanna, il lettore deve inoltre capire da sé che ora si sta seguendo la storia di un’accusa collettiva.  
-   **Azione proposta:** Presentare i tre testi come passaggi scelti nella storia dell’accusa e riallacciare la chiusa alla distinzione fra la decisione di Pilato e le responsabilità attribuite in seguito.  
-   **Da preservare:** La forza delle citazioni, la provenienza del passo da un solo Vangelo e la portata specificamente cattolica della dichiarazione del 1965.
-
-3. **Dove:** «Un accordo a Milano», «Due secoli dopo, i cristiani erano ancora una minoranza.»  
+2. **Dove:** *Cibo comune*, «Per quella tavola aveva litigato con Cefa davanti a tutti.»  
    **Gravità:** media  
-   **Problema per il lettore:** Dopo Plinio cambiano insieme il periodo, i protagonisti e la domanda. Per alcune pagine il lettore segue imperatori, concili e leggi prima di capire quale conseguenza della vicenda di Gesù stia osservando.  
-   **Azione proposta:** Orientare il passaggio già all’inizio della sezione attraverso il mutamento del rapporto fra le comunità cristiane e il potere romano. Usare quel rapporto per selezionare gli episodi della sezione.  
-   **Da preservare:** La distinzione fra la crescita numerica delle comunità e il cambiamento della loro posizione giuridica.
+   **Problema per il lettore:** «Quella tavola» sembra indicare la cena di Corinto appena descritta. Per ritrovare Antiochia occorre fermarsi, proprio nel punto in cui cambia il problema: a Corinto ci si siede insieme, ma qualcuno resta affamato.  
+   **Azione proposta:** Nominare Antiochia nel richiamo alla lite e rendere esplicito il passaggio dall’accesso alla tavola a ciò che succede una volta seduti.  
+   **Da preservare:** La concretezza del contrasto fra chi ha fame e chi si ubriaca, e il fatto che proprio da quella cena malriuscita emerga il ricordo delle parole di Gesù.
 
-4. **Dove:** «Il regno», «Per Sanders e per Martin, Gesù è un profeta ebreo».  
+3. **Dove:** *Cibo comune*, «Verso il 112 un governatore romano volle sapere»  
    **Gravità:** media  
-   **Problema per il lettore:** Si capisce che gli studiosi dissentono, ma si incontrano le loro interpretazioni prima di avere un’immagine concreta di ciò che un ascoltatore di Gesù poteva intendere per «regno». Il centro della sua predicazione prende così la forma di una disputa fra specialisti.  
-   **Azione proposta:** Anticipare il detto di Marco già citato nel paragrafo seguente e usarlo per introdurre le letture del regno imminente e del regno già cominciato. Tenere visibile il dubbio sull’attribuzione del detto.  
-   **Da preservare:** Le due letture del regno e il contrasto fra la relativa certezza del tema e l’incertezza del suo significato.
+   **Problema per il lettore:** Alla comparsa di Plinio, la vicenda può sembrare diventata una storia della diffusione del cristianesimo. Il pasto comune riappare due paragrafi dopo, quando il lettore ha già dovuto collocare un nuovo governatore, una provincia e un interrogatorio.  
+   **Azione proposta:** Portare prima in primo piano la riunione e il pasto, poi dare il contesto dell’indagine.  
+   **Da preservare:** Lo sguardo del governatore dall’esterno e il dettaglio delle due ministre di cui il racconto tace i nomi.
 
-5. **Dove:** «Un battesimo scomodo», «Gesù veniva da Nazareth.»  
+4. **Dove:** *La mano destra*, «Passarono quattordici anni e Paolo tornò a Gerusalemme»  
    **Gravità:** media  
-   **Problema per il lettore:** Proprio quando Gesù diventa riconoscibile come abitante di un villaggio, artigiano e membro di una famiglia, il testo passa presto alle cronologie della nascita e all’inventario dei reperti. Il seguito, comprese le donne, arriva in fondo alla sezione e resta appena intravisto.  
-   **Azione proposta:** Dare continuità al ritratto di Nazareth e dei villaggi fino alla formazione del seguito. Comprimere in nota le misure e le date di ritrovamento che interrompono questo percorso.  
-   **Da preservare:** Il mestiere con la sfumatura di *tekton*, il richiamo a Giacomo e la presenza di Maria di Magdala e delle altre donne.
+   **Problema per il lettore:** La frase precedente si chiude con la nascita del nome «cristiani» ad Antiochia. È facile contare i quattordici anni a partire da lì e perdere l’ordine dei viaggi di Paolo e dell’accordo che prepara la lite iniziale.  
+   **Azione proposta:** Legare l’intervallo al suo punto di partenza nella stessa frase, oppure sostituirlo con un’indicazione relativa al primo viaggio.  
+   **Da preservare:** Tito, che dà un interesse personale e immediato alla decisione sulla circoncisione.
 
-6. **Dove:** «Una riga di Tacito», «In quella riga c'è anche un errore, e riguarda un titolo.»  
+5. **Dove:** *La mano destra*, «Una quindicina d'anni dopo un certo Teuda si disse profeta»  
    **Gravità:** media  
-   **Problema per il lettore:** Le misure del blocco, il nome del direttore della missione, la trascrizione e gli estremi del governatorato si accumulano prima che emerga il valore della pietra per l’indagine. La domanda sulla condanna perde slancio.  
-   **Azione proposta:** Portare subito in primo piano la correzione del titolo di Pilato e trasferire in nota i dettagli del ritrovamento che servono a identificare il reperto.  
-   **Da preservare:** La fisicità della pietra e la possibilità di confrontare una testimonianza letteraria con un’iscrizione risalente al governatorato.
+   **Problema per il lettore:** Dopo il grido sulla croce e la frase «Di solito la storia si fermava lì», il lettore aspetta di sapere perché questa storia prosegua. Due profeti, due promesse e l’episodio dell’ufficiale rinviano quella risposta.  
+   **Azione proposta:** Ridurre uno dei due casi a un cenno e dare più spazio all’episodio che riporta in scena Paolo.  
+   **Da preservare:** Il destino che di solito attendeva questi movimenti e lo scambio di persona che mostra come apparissero agli occhi di un ufficiale romano.
 
-7. **Dove:** «Il cartello», «Che Gesù sia stato crocifisso a Gerusalemme per ordine di Ponzio Pilato».  
+6. **Dove:** *La mano destra*, «Invece dissero di averlo visto vivo.»  
    **Gravità:** media  
-   **Problema per il lettore:** Il paragrafo riprende Tacito e Giuseppe e introduce due giudizi di studiosi prima di arrivare alla scritta promessa dalla sezione precedente. Nel frattempo il consenso sull’esecuzione, l’identificazione del supplizio e la questione dell’accusa rischiano di fondersi.  
-   **Azione proposta:** Comprimere il riepilogo delle fonti, conservando ciò che ciascuna attesta, e raggiungere prima la scritta di Marco. Lasciare in nota i giudizi degli studiosi che ribadiscono il consenso.  
-   **Da preservare:** La convergenza di testimonianze con interessi diversi e i limiti di ciò che ciascuna permette di concludere.
+   **Problema per il lettore:** L’elenco mette sullo stesso piano figure già incontrate, un gruppo di centinaia di persone e categorie come «i Dodici» e «tutti gli apostoli». L’attenzione può andare alla distinzione fra i gruppi, mentre il racconto sta per affidarsi all’ultimo nome, Paolo.  
+   **Azione proposta:** Accorciare l’elenco, mettendo in risalto i nomi che hanno un seguito narrativo e la posizione finale di Paolo.  
+   **Da preservare:** La distinzione fra ciò che i seguaci dissero di avere visto e la rapidità con cui se ne convinsero.
 
-8. **Dove:** «I tavoli dei cambiavalute», «Ora leggiamo l'episodio, che esiste in quattro versioni.»  
+7. **Dove:** *Un mangione*, «Gesù era partito da lì, e annunciava che il regno di Dio era vicino.»  
    **Gravità:** media  
-   **Problema per il lettore:** Dopo aver seguito il gesto in Marco, il lettore deve tenere a mente quattro combinazioni di tempi, oggetti e parole. La differenza decisiva, cioè che Giovanni colloca l’episodio all’inizio dell’attività di Gesù, arriva in coda alla rassegna.  
-   **Azione proposta:** Tenere Marco come scena principale e mettere Giovanni a confronto diretto con lui. Abbreviare le varianti di Matteo e Luca in funzione del ragionamento sulla dipendenza da Marco.  
-   **Da preservare:** I tavoli rovesciati, le parole «per tutte le nazioni» e la distanza fra le due collocazioni dell’episodio.
+   **Problema per il lettore:** La prima spiegazione del regno riguarda il momento del suo arrivo, quando il lettore ha ancora poca idea di che cosa quella promessa significhi per chi ascolta Gesù. La grande cena offre più avanti un’immagine a cui aggrapparsi.  
+   **Azione proposta:** Far intuire già qui il rapporto fra l’annuncio e il modo in cui Gesù accoglie le persone, lasciando alla parabola il compito di mostrarlo.  
+   **Da preservare:** L’incertezza sul significato di «vicino» e il contrasto immediato con il digiuno di Giovanni.
 
-9. **Dove:** «I tavoli dei cambiavalute», «Paula Fredriksen riconosce che questa è l'opinione dei più».  
+8. **Dove:** *L'avviso e il cartello*, «Nel Tempio, raccontano i Vangeli, Gesù rovesciò i tavoli dei cambiavalute.»  
    **Gravità:** media  
-   **Problema per il lettore:** La distinzione fra il pericolo di un gesto e quello di un seguito è nitida. Rimane implicito il passaggio dall’acclamazione di un «messia» alla ragione per cui un prefetto romano poteva temere quella folla.  
-   **Azione proposta:** Chiarire la possibile lettura politica dell’acclamazione in quella circostanza e richiamare la scritta sulla croce, mantenendo il carattere ipotetico del collegamento.  
-   **Da preservare:** Le due ricostruzioni della condanna e la prudenza sul valore di una notizia antica attestata da più fonti.
+   **Problema per il lettore:** La successione fra l’avviso agli stranieri, i tavoli rovesciati e la citazione di Isaia suggerisce un legame. Chi incontra la scena per la prima volta può prendere quell’accostamento per una spiegazione diretta del gesto o dell’arresto.  
+   **Azione proposta:** Chiarire il rapporto fra la barriera appena descritta e le parole «per tutte le nazioni», mantenendo aperta la questione di che cosa abbia portato alla condanna.  
+   **Da preservare:** La forza dell’accostamento fra l’iscrizione e le parole di Isaia, insieme alla cautela sulle cause dell’arresto.
 
-10. **Dove:** «La tavola di Antiochia», «Nella lettera ai Galati Paolo racconta un secondo viaggio a Gerusalemme».  
-    **Gravità:** media  
-    **Problema per il lettore:** Dopo l’ingresso di Tito, «a lui e a Barnaba» richiede di tornare indietro per identificare Paolo. È anche facile leggere l’accordo come una divisione dei compiti e arrivare ad Antiochia senza aver chiaro perché sedersi allo stesso tavolo lo metta alla prova.  
-    **Azione proposta:** Esplicitare i soggetti dell’accordo e chiarire, prima della scena di Antiochia, che l’ammissione dei non ebrei lasciava aperta la convivenza quotidiana nelle comunità miste.  
-    **Da preservare:** La stretta di mano, il caso concreto di Tito e la differenza fra il racconto di Paolo e quello degli Atti.
+9. **Dove:** *Quelli di Giacomo*, «Fra quelli che mangiavano con tutti c'era Cefa, che noi chiamiamo Pietro.»  
+   **Gravità:** bassa  
+   **Problema per il lettore:** Il doppio nome è chiaro alla prima comparsa. Dopo diversi cambi di scena, il passaggio da Pietro nel cortile a Cefa nell’elenco delle apparizioni può ritardare il riconoscimento della stessa persona.  
+   **Azione proposta:** Scegliere una forma prevalente nella narrazione e conservare l’altra dove serve a spiegare come lo chiama Paolo.  
+   **Da preservare:** L’autorevolezza che gli viene dall’essere stato a tavola con Gesù e il contrasto con i suoi due arretramenti.
 
-11. **Dove:** «In greco», «Nel 70 i Romani distrussero il Tempio di Gerusalemme.»  
-    **Gravità:** media  
-    **Problema per il lettore:** Nello stesso paragrafo si passa da una tassa romana ai rapporti fra gruppi, poi alle parole di un vescovo. Il lettore fatica a capire come possano coesistere distinzioni già riconoscibili e una separazione priva di una data.  
-    **Azione proposta:** Distinguere il piano delle relazioni fra le comunità, quello delle categorie usate dai Romani e quello dei nomi usati da Ignazio. Presentare ciascun indizio per ciò che consente di osservare.  
-    **Da preservare:** La varietà dei percorsi e l’assenza di una data unica da memorizzare come spartiacque.
-
-12. **Dove:** «Un accordo a Milano», «Nel 325 Costantino convocò a Nicea i vescovi».  
-    **Gravità:** media  
-    **Problema per il lettore:** Il passaggio da Nicea all’elenco dei libri biblici, poi al modello matematico di crescita, apre due questioni laterali di seguito. Si perde il filo che portava dalla libertà di culto a una legge che imponeva una specifica fede cristiana.  
-    **Azione proposta:** Tenere di Nicea ciò che mostra il nuovo ruolo dell’imperatore nelle questioni interne alla Chiesa. Spostare in nota la precisazione sul canone e i dettagli del modello, lasciando nel racconto il limite delle stime demografiche.  
-    **Da preservare:** La differenza fra il ruolo pubblico di Costantino e l’effetto che gli si può attribuire sul numero dei cristiani.
-
-13. **Dove:** «I tavoli dei cambiavalute», «A Pasqua il luogo si riempiva.»  
+10. **Dove:** *La mano destra*, «Giacomo restò a Gerusalemme.»  
     **Gravità:** bassa  
-    **Problema per il lettore:** Il calcolo sui sacrifici interrompe l’avvicinamento alla scena per risolvere una discrepanza numerica che cambia poco la comprensione della folla.  
-    **Azione proposta:** Conservare nel corpo il quadro della festa affollata e trasferire in nota il conteggio e la discrepanza.  
-    **Da preservare:** La pressione della folla sul luogo in cui avviene il gesto.
+    **Problema per il lettore:** «Capitò ad Antiochia» ha appena chiuso il ritorno alla scena iniziale. La lapidazione apre per un istante una nuova storia, che finisce prima che se ne capisca il rapporto con la lite.  
+    **Azione proposta:** Tagliare il cenno alla morte o spostarlo accanto a un passaggio in cui la sorte di Giacomo abbia una funzione narrativa.  
+    **Da preservare:** La chiusa «Capitò ad Antiochia» e il peso di Giacomo nella comunità di Gerusalemme.
 
-14. **Dove:** «Cronologia», «6-4 a.C. circa», prima voce.  
+11. **Dove:** *Spade sguainate*, «Era il 325, e la città si chiamava Nicea.»  
     **Gravità:** bassa  
-    **Problema per il lettore:** La cronologia registra la nascita stimata e diversi sviluppi istituzionali, ma lascia fuori il battesimo, presentato come il primo punto fermo della vita di Gesù, e Melitone, su cui poggia il passaggio centrale della chiusa. Come strumento di consultazione, rispecchia solo in parte ciò che il racconto mette in rilievo.  
-    **Azione proposta:** Inserire entrambi gli snodi, collocando il battesimo in sequenza senza assegnargli un anno e recuperando spazio da una voce secondaria.  
-    **Da preservare:** Le indicazioni esplicite di stima, alternativa e ricostruzione già presenti nelle altre voci.
+    **Problema per il lettore:** In un solo paragrafo si accumulano l’accordo fra imperatori, la persecuzione, il numero dei vescovi, due motivi di disputa e l’anniversario di regno. L’ingresso fra le guardie, che rende visibile il cambiamento, arriva dopo molte informazioni da trattenere.  
+    **Azione proposta:** Comprimere i dati di cornice e tenere vicini il ricordo della persecuzione e il passaggio dei vescovi fra le spade.  
+    **Da preservare:** La ragione per cui Costantino li ha convocati e lo stupore di chi, dopo le persecuzioni, si ritrova alla tavola dell’imperatore.
 
 ## Da non toccare
 
-- «Tacito sta raccontando l'incendio di Roma del 64» e «Tacito era un senatore e scriveva verso il 116.» L’attacco passa con naturalezza dalla voce di un osservatore ostile a ciò che la sua testimonianza permette di sapere.
-- «Quattro racconti non sono quattro testimoni.» La frase dà al lettore uno strumento che può riusare. Le righe successive mostrano subito come applicarlo.
-- «Marco lo racconta in poche righe e senza spiegazioni.» Il confronto con Matteo trasforma l’imbarazzo per il battesimo in un ragionamento comprensibile e ne indica il limite.
-- «Paolo riporta anche una formula, e dice di averla ricevuta a sua volta.» Il paragrafo rende percepibile quanto presto circolasse quella convinzione e delimita con precisione il giudizio dello storico.
-- «L'accordo fu messo alla prova a tavola.» La scena fa vedere una frattura attraverso un gesto quotidiano. La frase finale conserva il punto di vista di Paolo e lascia aperto l’esito della lite.
-- «Il greco di Marco conserva poche parole della lingua di Gesù.» Le parole della croce fanno sentire il cambio di lingua nel momento in cui il capitolo lo spiega.
-- «Sono testi che dicono che cosa voleva l'imperatore». Il ritorno alla scala delle famiglie impedisce di leggere una legge come il resoconto di ciò che tutti facevano.
+- **«Finché non arrivarono quelli di Giacomo, ad Antiochia si mangiava insieme.»** La prima frase contiene già una consuetudine, una rottura e una domanda.
+- **«I suoi si preoccuparono.»** La famiglia rimasta fuori e le persone sedute intorno a Gesù danno forma a un conflitto che si capisce attraverso la disposizione dei corpi.
+- **«Lascia prima che si sazino i figli».** Nello scambio delle briciole la donna riprende l’immagine con cui Gesù l’ha respinta e la fa valere a proprio favore. L’anonimato della donna rende ancora più memorabile il rovesciamento.
+- **«Nel pomeriggio gridò.»** L’aramaico seguito dalla traduzione fa percepire una voce individuale nel momento in cui la scena potrebbe ridursi al suo significato religioso.
+- **«È il racconto più antico di quella sera, e lo dobbiamo a una cena finita male.»** La chiusa fa emergere il valore di una testimonianza dalla storia concreta che l’ha fatta scrivere.
+- **«La lettera partì.»** L’ultimo paragrafo lascia al lettore il tempo di collegare l’ordine di Costantino alla composizione della tavola di Gesù. La frase finale regge senza commento.
 
 ## Lunghezza
 
-Il testo narrativo è di circa **4.740 parole**. Con cronologia e note arriva a circa **6.670**. Un obiettivo di **4.050–4.250 parole per il testo narrativo** lascerebbe spazio ai chiarimenti nei passaggi decisivi e alleggerirebbe la lettura di circa 500–700 parole. La riduzione può venire soprattutto dalle varianti evangeliche minori, dai dettagli di reperto e dalle digressioni della sezione imperiale. Le scene e i passaggi in cui il lettore vede come si forma un giudizio storico meritano lo spazio che hanno.
+Circa **2.700 parole di testo**, quasi **2.900 con le note**. Un obiettivo di **2.450–2.500 parole di testo** darebbe più slancio alla lettura. Il taglio può concentrarsi sul doppio esempio dei profeti, sugli elenchi e sui dati di cornice a Nicea. Le scene centrali hanno spazio per respirare, e i raccordi sul calendario e sui viaggi di Paolo richiedono poche parole.

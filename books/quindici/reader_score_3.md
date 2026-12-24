@@ -1,102 +1,98 @@
 ## Giudizio d'insieme
 
-Il capitolo prende una riga di Tacito e ne ricava una storia leggibile anche da sola: quella di un predicatore ebreo di Galilea, del seguito che gli sopravvisse e del potere romano che finì per intervenire nelle dispute dei suoi seguaci. Funziona soprattutto quando una domanda storica prende corpo in una scena, come i tavoli rovesciati nel Tempio o il pasto interrotto ad Antiochia. Il lettore può seguire il ragionamento sulle fonti e capire dove cominciano le ipotesi, anche su materie che conosce soprattutto attraverso la tradizione religiosa. Il limite maggiore è la distribuzione dell’attenzione. Per incontrare l’artigiano di Nazareth si attraversano tre sezioni sulla sua morte, mentre la parte imperiale accumula dettagli che allentano il legame con la sua predicazione. La chiusa torna con forza alla croce attraverso la storia dell’accusa agli ebrei, lasciando al lettore il compito di ricomporre il percorso più ampio aperto da Tacito.
+Il capitolo fa entrare nella storia di Gesù da una tavola dove, a un certo punto, qualcuno smette di mangiare con gli altri. È un ingresso concreto per chi conosce appena il protagonista, e la domanda che ne nasce — con chi si può stare a tavola? — tiene insieme il predicatore, le liti dei suoi seguaci e il banchetto di un imperatore. Gesù si ricorda soprattutto quando risponde agli altri: sa far ridere, può essere duro e, davanti alla donna di Tiro, cede. Il limite maggiore si sente dopo la croce, quando il capitolo deve seguire insieme Paolo, la diffusione del movimento e il passaggio dai ricordi ai Vangeli. In quel tratto il lettore spende più attenzione a rimettere in fila nomi e spostamenti di quanta ne possa dedicare alla domanda che lo ha portato fin lì. Il finale ritrova la forza dell’apertura con una sola informazione, lasciata al lettore perché ne tragga il peso.
 
 ## Punteggi qualitativi
 
-- **Incipit e domanda centrale — 8/10.** La sproporzione fra la riga di Tacito e la diffusione del cristianesimo suscita curiosità, mentre la domanda guida emerge da più interrogativi successivi.
-- **Struttura e orientamento — 7/10.** Partire dalla morte crea tensione e i raccordi funzionano bene fino ad Antiochia. Più avanti, titoli e passaggi orientano con minore precisione.
-- **Densità e selezione delle informazioni — 6/10.** I dettagli materiali fanno vedere il mondo del capitolo. Nomi, date e divergenze secondarie talvolta reclamano la stessa attenzione dei passaggi decisivi.
-- **Ritmo — 7/10.** Le scene riavviano la lettura dopo i confronti fra fonti. La preparazione dell’episodio del Tempio e la sequenza delle leggi imperiali sono i tratti più lenti.
-- **Chiarezza per il non specialista — 8/10.** La spiegazione di «sinottici» e il conflitto a tavola rendono accessibili questioni complesse. Alcuni passaggi lasciano implicito quale gruppo o quale momento si stia descrivendo.
-- **Voce e prosa — 8/10.** La voce è sobria, riconoscibile e concreta. È particolarmente efficace quando la cautela nasce da ciò che si è appena letto o visto.
-- **Presenza della persona — 6/10.** L’artigiano, l’allievo di Giovanni e il predicatore dei villaggi emergono a tratti. Le parole e i gesti di Gesù occupano poco spazio rispetto alla discussione sulla loro attendibilità.
-- **Conclusione — 7/10.** Il ritorno all’accusa della croce dà forza all’ultima sezione. La citazione del 1965 chiude quel tema, mentre la domanda iniziale sulla trasformazione dell’annuncio resta senza un ultimo raccordo.
-- **Complessivo — 7/10.** Il capitolo ha scene memorabili e un metodo leggibile. Una selezione più stretta darebbe più risalto al predicatore e ai passaggi che legano la sua vicenda a quella del movimento.
+- **Incipit e domanda centrale — 9/10.** La prima frase crea subito un prima e un dopo. Resta implicito il passaggio dal gesto di Pietro all’obbligo denunciato da Paolo.
+- **Struttura e orientamento — 8/10.** Il ritorno ad Antiochia ripaga il salto iniziale. I passaggi fra le visite di Paolo e la nascita della comunità chiedono più orientamento.
+- **Densità e selezione delle informazioni — 7/10.** I dettagli materiali fanno vedere le scene. Alcuni nomi, date e precedenti si contendono lo spazio nei raccordi.
+- **Ritmo — 8/10.** Le battute brevi e le chiuse rilanciano la lettura. Dopo il grido sulla croce, il racconto tarda a ritrovare il proprio centro.
+- **Chiarezza per il non specialista — 7/10.** Le scene spiegano molto da sole. Alla prima comparsa del «regno di Dio» e nel passaggio fra le due Pasque manca un appiglio.
+- **Voce e prosa — 9/10.** L’ironia nasce dai gesti e dalle situazioni, dalle scuse per saltare la cena all’interesse personale di Tito.
+- **Presenza della persona — 8/10.** A tavola, in famiglia e a Tiro Gesù emerge da ciò che fa e dice. Nella seconda metà lo si ritrova soprattutto nelle parole che gli altri ricordano e ripetono.
+- **Conclusione — 9/10.** L’ultima frase riporta la decisione imperiale alla cena di Gerusalemme e lascia affiorare da sé la contraddizione.
+- **Complessivo — 8/10.** Il capitolo si legge da solo e lascia una domanda su cui tornare. I raccordi più densi fanno perdere slancio in alcuni snodi decisivi.
 
 ## Rilievi strutturati
 
-1. **Dove:** Passaggio da «Una riga di Tacito» a «Il cartello», «Tacito dice chi fece uccidere quell'uomo.»  
-   **Gravità:** alta  
-   **Problema per il lettore:** «Il motivo» fa prendere la scritta sulla croce per la spiegazione di ciò che indusse Pilato a intervenire. Quando entrano in gioco il gesto nel Tempio e la folla, il lettore può scambiarli per versioni rivali dell’accusa stessa.  
-   **Azione proposta:** Distinguere già nel raccordo il capo d’accusa riferito da Marco dalle circostanze che possono aver indotto Pilato a condannare Gesù.  
-   **Da preservare:** La forza del cartello e la lettura politica del titolo regale in una provincia romana.
+1. **Dove:** «Quelli di Giacomo», nello scontro a tavola, «Tu sei ebreo, gli disse».
+   **Gravità:** alta.
+   **Problema per il lettore:** Pietro si ritira, poi Paolo lo accusa di obbligare gli altri a vivere da ebrei. Il lettore vede la separazione, ma può scambiare l’«obbligo» per un ordine impartito fuori scena e perdere la posta della lite: a quali condizioni i non ebrei possono ancora sedersi alla stessa tavola?
+   **Azione proposta:** Rendere esplicita, accanto alla battuta, la pressione che il ritiro di Pietro e degli altri esercita su chi vuole continuare a mangiare con loro.
+   **Da preservare:** La battuta pubblica di Paolo, il peso dell’esempio di Pietro e l’incertezza su che cosa fossero venuti a dire gli uomini di Giacomo.
 
-2. **Dove:** Ultimo paragrafo di «L’imputazione», «Il 28 ottobre 1965 il Concilio Vaticano II promulgò una dichiarazione».  
-   **Gravità:** media  
-   **Problema per il lettore:** L’ultima parola spetta alla dichiarazione cattolica. Il lettore ha una chiusa per la storia dell’accusa collettiva, ma deve ricostruire da sé il legame fra il predicatore dell’incipit, il movimento e il potere romano.  
-   **Azione proposta:** Dopo la citazione, aggiungere un breve raccordo conclusivo alla domanda iniziale, richiamando una trasformazione già mostrata nel capitolo.  
-   **Da preservare:** Il perimetro cattolico della dichiarazione e il carattere episodico dei tre momenti scelti.
+2. **Dove:** «Un mangione», al passaggio da Giovanni alla predicazione di Gesù, «Gesù era partito da lì, e annunciava che il regno di Dio era vicino».
+   **Gravità:** media.
+   **Problema per il lettore:** La prima spiegazione del regno riguarda il momento del suo arrivo. Chi incontra qui l’espressione deve ancora capire che cosa c’entri con le persone che Gesù accetta a tavola e perché la cena raccontata poco dopo ne sia un’immagine.
+   **Azione proposta:** Dare al primo uso un appiglio ricavato dalla parabola imminente, collegando l’annuncio alla domanda su chi trova posto.
+   **Da preservare:** L’incertezza fra un regno atteso e uno già cominciato, insieme alla differenza immediatamente visibile fra Giovanni e Gesù.
 
-3. **Dove:** «Un battesimo scomodo», «Gesù veniva da Nazareth, un villaggio agricolo ebraico.»  
-   **Gravità:** media  
-   **Problema per il lettore:** È il primo punto in cui l’uomo acquista un mestiere, una famiglia e un luogo di provenienza. Fino a qui il lettore lo ha incontrato soprattutto come nome nelle fonti, imputato e protagonista di un episodio controverso.  
-   **Azione proposta:** Anticipare, subito dopo l’aggancio di Tacito, una breve identificazione del galileo. Lasciare alla sezione sul battesimo lo sviluppo del ritratto e il ritorno agli inizi della predicazione.  
-   **Da preservare:** L’apertura sulla morte e il valore concreto di *tekton*, con la cautela sulla traduzione «falegname».
+3. **Dove:** «L’avviso e il cartello», dopo l’iscrizione della balaustra, «Nel Tempio, scrive Marco, Gesù rovesciò i tavoli dei cambiavalute».
+   **Gravità:** media.
+   **Problema per il lettore:** L’avviso contro gli stranieri precede di un capoverso i tavoli rovesciati e le parole «per tutte le nazioni». La sequenza può far leggere il gesto come una risposta diretta alla balaustra, attribuendo a Gesù un’intenzione che il capitolo lascia implicita.
+   **Azione proposta:** Segnalare con un raccordo breve che l’accostamento riguarda l’accesso al Tempio, mantenendo aperta la motivazione del gesto.
+   **Da preservare:** L’urto fra l’avviso di morte e le parole di Isaia, oltre all’incertezza su ciò che portò all’arresto.
 
-4. **Dove:** «Il regno», «Anche sul regno che Gesù annunciava gli storici si dividono.»  
-   **Gravità:** media  
-   **Problema per il lettore:** L’ipotesi di un intervento divino imminente ha già una frase di Marco a cui appoggiarsi. L’idea di un regno già cominciato resta affidata a una definizione politica molto breve. La differenza fra le due letture si ricorda più facilmente come divergenza fra studiosi che come differenza in ciò che un ascoltatore avrebbe potuto intendere.  
-   **Azione proposta:** Avvicinare le due interpretazioni all’inizio della sezione e dare a ciascuna un appiglio concreto in un detto o in un gesto discusso nel capitolo. Accorpare il dibattito sull’attribuzione della frase di Marco.  
-   **Da preservare:** La distinzione fra la centralità del regno nella predicazione e l’incertezza sul suo significato.
+4. **Dove:** «La mano destra», subito dopo «Di solito la storia si fermava lì», «Una quindicina d’anni dopo un certo Teuda».
+   **Gravità:** media.
+   **Problema per il lettore:** Dopo il grido sulla croce, due nuovi predicatori, due promesse e due interventi militari ritardano la risposta alla domanda appena aperta: che cosa fecero i seguaci di Gesù?
+   **Azione proposta:** Accorciare il confronto, dando più spazio all’Egiziano, che torna nello scambio di persona con Paolo, e anticipare il ritorno ai discepoli.
+   **Da preservare:** La prospettiva romana, lo scambio di persona e la misura di quanto facilmente la storia di Gesù avrebbe potuto ridursi a poche righe.
 
-5. **Dove:** Apertura di «In greco», «Paolo non era il solo, e non era stato il primo.»  
-   **Gravità:** media  
-   **Problema per il lettore:** Il titolo promette un passaggio linguistico, ma l’argomento arriva dopo Cornelio, la comunità di Roma, i profeti e il dibattito su Paolo. Dopo il greco, la sezione passa alla separazione delle comunità e a Plinio. È difficile capire quale svolta tenere a mente.  
-   **Azione proposta:** Chiudere prima il ragionamento sull’apertura ai non ebrei e dare al passaggio linguistico una funzione esplicita nel racconto della diffusione. Segnalare con uno stacco il passaggio a come le comunità venivano riconosciute e classificate.  
-   **Da preservare:** Il ruolo dei predicatori anonimi e le parole aramaiche della croce conservate nel greco di Marco.
+5. **Dove:** «La mano destra», dopo l’elenco delle apparizioni tramandato da Paolo, «L’ultimo della lista era anche il meno prevedibile».
+   **Gravità:** media.
+   **Problema per il lettore:** Per cogliere il rovesciamento occorre risalire da «l’ultimo» a «sé stesso», ricordare che si tratta di Paolo e capire che «quella gente» indica proprio il gruppo di cui ora tramanda il racconto.
+   **Azione proposta:** Nominare Paolo all’inizio del passaggio e rendere immediato il legame fra la persecuzione e la visita a Pietro. Tenere l’appartenenza ai farisei in secondo piano.
+   **Da preservare:** La sorpresa del persecutore che entra nella storia che combatteva e i quindici giorni in cui il racconto lascia immaginare Pietro nel ruolo di chi ricorda.
 
-6. **Dove:** «In greco», «Nei rapporti fra le comunità il distacco fu graduale e disuguale».  
-   **Gravità:** media  
-   **Problema per il lettore:** Dopo aver visto ad Antiochia ebrei e non ebrei nella stessa comunità, si incontra una serie di distinzioni che cambiano soggetto: seguaci di Gesù provenienti da altri popoli, gruppi classificati dai Romani e identità rivendicate da un vescovo. Nel giro di poche righe, «separazione» può indicare ciascuna di queste cose.  
-   **Azione proposta:** Esplicitare chi viene distinto da chi in ciascun passaggio e ordinare il paragrafo per punto di osservazione: vita delle comunità, amministrazione romana, parole di Ignazio.  
-   **Da preservare:** L’idea che la separazione abbia tempi diversi e il limite di ciò che si può dedurre da una singola lettera.
+6. **Dove:** «La mano destra», tra le due visite di Paolo a Gerusalemme, «Ad Antiochia, nel frattempo, la tavola l’avevano apparecchiata degli sconosciuti».
+   **Gravità:** media.
+   **Problema per il lettore:** Il cambio di città e di protagonisti cade fra «dopo tre anni» e «dopo quattordici anni». Si può leggere la nascita della tavola di Antiochia come una tappa della missione di Paolo e perdere il fatto che l’iniziativa era partita da altri.
+   **Azione proposta:** Esplicitare il rapporto fra il passaggio su Antiochia e le visite di Paolo. Alleggerire le provenienze geografiche se ostacolano il ritorno alla domanda su chi possa entrare nella comunità.
+   **Da preservare:** L’iniziativa degli sconosciuti e la battuta «Capitò ad Antiochia», che chiude il giro aperto dall’incipit.
 
-7. **Dove:** Seconda metà di «Un accordo a Milano», «Nel 313 la libertà di culto era per i cristiani e per tutti gli altri.»  
-   **Gravità:** media  
-   **Problema per il lettore:** La legge del 380 e i divieti dei sacrifici rispondono a due domande diverse. La successione di imperatori, vescovi, date e sanzioni rende faticoso cogliere al primo passaggio la distinzione fra imporre una dottrina cristiana e restringere i culti antichi.  
-   **Azione proposta:** Dare una funzione distinta ai due passaggi, ridurre nomi e date nel corpo e trasferire in nota i provvedimenti intermedi. Tenere in primo piano un esempio della portata delle leggi, come l’ingresso del divieto nelle case.  
-   **Da preservare:** La distinzione fra prescrizione e osservanza effettiva, insieme alla concretezza di incenso, lumi e ghirlande.
+7. **Dove:** «Cibo comune», tra la cena di Corinto e il racconto di Plinio, «Nel 70, dopo una rivolta e un assedio».
+   **Gravità:** media.
+   **Problema per il lettore:** In poche righe cadono il Tempio e la balaustra, passano decenni e alcuni credenti scrivono la vita di Gesù. Chi ha incontrato Marco e Luca via via nelle scene può perdere il nesso fra quei racconti e il momento in cui vengono messi per iscritto.
+   **Azione proposta:** Richiamare qui i Vangeli già incontrati nel capitolo e dare più spazio al passaggio dalla memoria del predicatore alle domande delle comunità.
+   **Da preservare:** La scomparsa della balaustra, il cambio di lingua e il rovesciamento fra ciò che Gesù annunciava e ciò che i credenti annunciavano di lui.
 
-8. **Dove:** «I tavoli dei cambiavalute», «A Pasqua il luogo si riempiva.»  
-   **Gravità:** media  
-   **Problema per il lettore:** Proprio quando ci si aspetta di vedere Gesù entrare nel Tempio, il racconto chiede di seguire il calcolo degli animali sacrificati e di stabilire dove possa essersi prodotto un errore. Si trattiene più facilmente l’incongruenza aritmetica della pressione esercitata dalla folla.  
-   **Azione proposta:** Ridurre nel corpo il passaggio all’affollamento della festa e spostare in nota i numeri e il calcolo.  
-   **Da preservare:** La folla come elemento della ricostruzione alternativa dell’arresto e la spiegazione del lavoro dei cambiavalute come servizio del culto.
+8. **Dove:** «Spade sguainate», all’arrivo a Nicea, «Era il 325, e la città si chiamava Nicea».
+   **Gravità:** media.
+   **Problema per il lettore:** Prima di vedere i vescovi attraversare il palazzo, occorre assorbire la data, il numero degli invitati, due controversie, l’anniversario e l’accordo fra imperatori. Il contrasto con i cristiani interrogati da Plinio arriva con un capoverso di ritardo.
+   **Azione proposta:** Portare prima in primo piano l’invito imperiale e la presenza di chi aveva vissuto la persecuzione. Comprimere i dati di contorno e riprendere la questione della Pasqua quando Costantino scrive alle chiese.
+   **Da preservare:** Il salto dalla repressione all’ospitalità imperiale e il punto di vista partecipe di Eusebio.
 
-9. **Dove:** «Il cartello», «Del processo si sa molto meno di quanto i Vangeli raccontino.»  
-   **Gravità:** media  
-   **Problema per il lettore:** I dettagli su chi entra nel cortile e le valutazioni ravvicinate di Martin e White spostano l’attenzione sulle singole versioni. Il punto utile per proseguire è più semplice: essere nei pressi del luogo dell’interrogatorio e poterne riferire le parole sono due cose diverse.  
-   **Azione proposta:** Tenere un solo esempio del limite della testimonianza, accorpare le valutazioni degli studiosi e dare risalto alla frase sul possibile ruolo dei capi del Tempio.  
-   **Da preservare:** La cautela sui particolari del processo e il diverso grado di certezza sulla decisione di Pilato e sulla parte delle autorità del Tempio.
+9. **Dove:** «Spade sguainate», nella lettera di Costantino, «Restava il modo di fissare la data».
+   **Gravità:** media.
+   **Problema per il lettore:** La parola «Pasqua» ha già indicato la festa per cui Gesù sale a Gerusalemme. Qui occorre capire al volo che la disputa riguarda il rapporto fra il calendario della festa cristiana e quello della festa ebraica. Se il passaggio sfugge, «nulla in comune» resta un’ingiuria generica e perde il suo peso nella decisione.
+   **Azione proposta:** Esplicitare in una breve frase quale festa si sta datando e come alcune chiese si regolavano. Lasciare all’ultima riga la rivelazione su chi sedeva a quella cena.
+   **Da preservare:** L’attribuzione dell’accusa a Costantino, il suo precedente nella predicazione e la chiusa «A tavola erano tutti ebrei».
 
-10. **Dove:** «Una riga di Tacito», «Anche uno storico ebreo, e non cristiano, conosceva quell'uomo.»  
-    **Gravità:** bassa  
-    **Problema per il lettore:** Poco dopo, «un autore che credente non era» può essere inteso come un giudizio sulla religiosità di Giuseppe. Il ragionamento riguarda la professione di fede cristiana contenuta nel passo tramandato.  
-    **Azione proposta:** Specificare a quale fede si riferisce «credente» in quel punto.  
-    **Da preservare:** Il confronto fra la menzione incidentale di Giacomo e il passo più lungo, con il diverso grado di sicurezza attribuito ai due testi.
+10. **Dove:** «Quelli di Giacomo», quando gli altri seguono Pietro, «Gli altri ebrei gli andarono dietro».
+    **Gravità:** bassa.
+    **Problema per il lettore:** Barnaba entra mentre si stanno ancora fissando Cefa, Pietro e Giacomo, poco prima che compaia Paolo. Si capisce che perfino lui si ritira, ma il nome resta in sospeso fino alla visita a Gerusalemme.
+    **Azione proposta:** Valutare se identificarlo qui attraverso il suo rapporto con i non ebrei e introdurne il nome quando accompagna Paolo.
+    **Da preservare:** Il fatto che la ritirata coinvolga perfino qualcuno abituato a stare con i non ebrei.
 
-11. **Dove:** «La tavola di Antiochia», «Nella lettera ai Galati Paolo racconta un secondo viaggio a Gerusalemme».  
-    **Gravità:** bassa  
-    **Problema per il lettore:** «Quattordici anni dopo» sembra rimandare alla visita precedente, mentre poco prima è stata usata come riferimento la chiamata di Paolo. Per capire una scena il cui nodo è l’accordo su Tito, il lettore si trova a ricostruire un calendario.  
-    **Azione proposta:** Chiarire il punto di partenza del computo oppure tenere nel corpo la sola collocazione approssimativa alla fine degli anni Quaranta.  
-    **Da preservare:** Il carattere ricostruito della data e l’accordo reso visibile da Tito e dalla stretta di mano.
-
-12. **Dove:** «Cronologia», «**6-4 a.C. circa** Nascita di Gesù (stima).»  
-    **Gravità:** bassa  
-    **Problema per il lettore:** Come strumento di consultazione, la cronologia dà un posto alla nascita stimata e alla dichiarazione del 1965, ma lascia fuori il battesimo, indicato nel testo come primo punto biografico condiviso, e il passaggio intermedio rappresentato da Melitone.  
-    **Azione proposta:** Inserire il battesimo in ordine relativo, senza assegnargli un anno, e aggiungere la datazione approssimativa del testo di Melitone.  
-    **Da preservare:** Le indicazioni di stima e ricostruzione e la forma rapida da consultare.
+11. **Dove:** Nota 2, «Gli anni si ricavano dal governo di Pilato».
+    **Gravità:** bassa.
+    **Problema per il lettore:** I due venerdì e il criterio con cui sono stati ricavati aggiungono precisione, ma il lettore che apre la nota nel mezzo dell’arrivo a Gerusalemme deve poi riprendere il filo della scena.
+    **Azione proposta:** Conservare nel corpo la datazione approssimativa e tagliare la nota o limitarla al motivo essenziale dell’incertezza.
+    **Da preservare:** La cautela sulla data e la Pasqua come ragione della presenza di Gesù e della folla in città.
 
 ## Da non toccare
 
-- **«Tacito sta raccontando l'incendio di Roma del 64»** — L’incipit fa incontrare Gesù di sbieco, in una frase che serve a uno storico romano per spiegare il nome di altri. La brevità della menzione mette in moto il capitolo.
-- **«In una ricostruzione il pericolo è un gesto, nell'altra è un seguito.»** — La frase rende memorabile la differenza fra le due ipotesi e dà una ragione narrativa per tornare da Gerusalemme alla Galilea.
-- **«Marco lo racconta in poche righe e senza spiegazioni.»** — Il confronto sul battesimo fa capire il metodo attraverso la protesta di Giovanni in Matteo. L’imbarazzo dei narratori diventa leggibile nella scena.
-- **«Paolo riporta anche una formula, e dice di averla ricevuta a sua volta.»** — Il passaggio dà spazio alla precocità della convinzione dei discepoli e chiarisce con sobrietà fin dove arriva il lavoro dello storico.
-- **«L'accordo fu messo alla prova a tavola.»** — È la scena in cui l’apertura ai non ebrei assume la forma concreta di un posto a tavola. Il fatto che la lite resti senza esito raccontato conserva il punto di vista parziale di Paolo.
-- **«Verso il 112 Plinio il Giovane»** — La lettera fa vedere come la politica romana raggiungesse persone e comunità. L’inno prima dell’alba e le due schiave interrogate danno peso umano alla procedura.
+- **«Finché non arrivarono quelli di Giacomo»**. La prima frase fa nascere una domanda da un’abitudine interrotta. Il pane, le olive e chi arriva tardi dal lavoro danno subito un corpo alla comunità.
+- **«La voce girò.»** Il doppio rimprovero a chi mangia e a chi digiuna fa sorridere e restituisce il tono di un paese che commenta.
+- **«I suoi si preoccuparono.»** La madre e i fratelli fermi fuori dalla casa danno un costo personale alla famiglia che Gesù riconosce attorno a sé. Il richiamo a Giacomo rimane opportunamente ipotetico.
+- **«Arriva una donna del posto, una straniera.»** La scena di Tiro lascia alla donna la battuta che cambia l’esito. Va conservata anche la chiusa del commento, «Ma allora ci mise anche il rifiuto».
+- **«Nel pomeriggio gridò.»** L’aramaico seguito subito dalla traduzione restituisce una voce al condannato e lascia spazio alla domanda.
+- **«A Corinto, verso il 56, mangiavano tutti insieme, e andava male lo stesso.»** Il ritorno alla tavola apre un conflitto nuovo, visibile nella differenza fra chi mangia e chi guarda. Funziona anche il punto d’arrivo, «È il racconto più antico di quella sera».
+- **«Per esserne certo fece torturare due schiave.»** Il compito delle due donne nella comunità e l’assenza dei loro nomi bastano a dare peso al passaggio.
+- **«La lettera partì.»** Conservare l’intero capoverso finale e il suo punto fermo dopo «A tavola erano tutti ebrei».
 
 ## Lunghezza
 
-Circa **7.100 parole complessive**, di cui **5.150 di racconto** e **1.950 fra cronologia e note**. Il racconto potrebbe scendere a **4.400–4.600 parole**, concentrando i tagli sui confronti fra fonti che ripetono un punto già acquisito, sulle cifre della folla e sui provvedimenti imperiali intermedi. Il margine recuperato consentirebbe di anticipare il profilo del galileo e di dare più respiro al passaggio dalla sua predicazione a ciò che ne fecero i seguaci.
+Circa **2.700 parole di corpo**, **2.860 con titoli e note**. Un obiettivo di **2.500–2.550 parole di corpo** darebbe più slancio al tratto fra la croce e Antiochia e all’ingresso a Nicea. Il margine viene soprattutto dai precedenti romani, dagli indicatori cronologici ravvicinati e dai dati di contorno del banchetto. Le scene a tavola, la lite di famiglia e il dialogo di Tiro meritano lo spazio che hanno.

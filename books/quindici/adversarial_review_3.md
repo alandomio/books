@@ -1,138 +1,100 @@
-# Revisione avversariale — Capitolo 3: «Gesù. Il predicatore di Galilea» (seconda revisione completa)
+# Adversarial Review — Capitolo 3: «Gesù. Il predicatore di Galilea»
 
-**Esito:** `BLOCKING`
-**Testo esaminato:** `chapter_3.md`, sha256 `2f1177c9…aae51f898`, dopo la revisione mirata e il passaggio leggero
-**Rilievi:** `4` BLOCKING (`4` `dossier_misreading`), `10` ADVISORY (`3` `manuscript_error`, `2` `dossier_misreading`, `1` `inadequate_source`, `4` `contested_interpretation`)
-**Claim invalidati (smentiti dalla fonte originale):** `C37`, `C47`, `C48`
-
-Le tesi del capitolo reggono, e le sette correzioni della revisione precedente sono ancora nel testo. I quattro rilievi bloccanti riguardano frasi singole che fanno dire a una fonte ciò che la fonte non dice. Tutti nascono nel registro delle prove. Tre erano già stati segnalati dal Reviewer (F1, F2, F6): li ho ricontrollati sugli originali e li confermo. Il quarto, su Humphreys e Waddington, è nuovo: nella revisione precedente l'articolo non era accessibile.
+**Esito:** `PASS` (`blocking: 0`, `advisory: 4`, `invalidated_claims: 0`)
+**Testo controllato:** `chapter_3.md` (paragrafi `P01`–`P74` secondo `.ralph/chapter_3/paragraphs.md`, note incluse)
+**Criterio applicato:** controllo storico dei fatti essenziali, delle attribuzioni, delle citazioni letterali e dei nessi causali, con il cancello più stretto previsto per il capitolo 3 (`REG-15`, approvata dall'autore, sui limiti delle ricostruzioni; `REG-23`, delegata al coordinatore, sul rigore su fatti, attribuzioni e ironia).
 
 ---
 
 ## Verifica indipendente delle fonti originali
 
-### Aperte e controllate in questa revisione
-- **Giuseppe, *Guerra giudaica*, testo greco** (Perseus): VI.423-425 (`C47`, vedi B-01); II.75, circa duemila crocifissi da Varo (`C49` confermato); II.280, «non meno di trecento miriadi» (confermato); V.193-194, balaustra di tre cubiti con avvisi in greco e in latino (`C42` confermato). VI.9.3 anche nella versione di Whiston.
-- **Tacito, *Annales* XV.44** (The Latin Library) (`C01`, `C02` confermati; `C48`, vedi B-02).
-- **Dale B. Martin, RLST 152, lezione 13** (trascrizione Yale): Socrate (`C37`, vedi B-03); cartello e battesimo «certain historical events», processo, Tempio, nascita, Legge, fondatore, limite dello storico (`C20`, `C22`, `C25`, `C35`, `C45`, `C51`, `C52` confermati). **Lezione 14:** Gesù che predica il regno, Paolo che predica Gesù come re (`C66` confermato).
-- **Humphreys e Waddington, «The Date of the Crucifixion» (1985)**, sito ASA (`C54`: date confermate, metodo travisato, vedi B-04).
-- **Paula Fredriksen, «Arms and The Man» (2015)**, PDF, pp. 312-323: consenso quasi generale sulla scena del Tempio, attestazione multipla, Giovanni, silenzio di Paolo; la folla a p. 322, n. 12 (`C45`, `C46` confermati; vedi A-02).
-- **Helen K. Bond (2024)**: per Sanders il gesto indicava la distruzione (`C45` confermato).
-- **PBS Frontline**: Crossan su regno e Tempio, White su processo, cartello e Pilato (`C45`, `C51`, `C52` confermati; `C32`, vedi A-05).
-- ***The Greek New Testament: SBL Edition***: Mc 11,11-18; Mt 21,10-13; Lc 8,1 e 19,45-46; Gv 2,13-17 e 19,20; At 11,19-20; 1 Cor 15,3-8; Gal 2,11-14; 1 Ts 2,14-16 (`C14`, `C44`, `C63`, `C64`).
-- **Codex Theodosianus XVI.1.2 e XVI.10.2, 10.4, 10.7, 10.10, 10.12** (The Latin Library) (`C77`, `C78` confermati).
-- **Lattanzio, *De mortibus persecutorum* 24, 44, 48**, testo latino (`C72`, `C73`, `C74`). **Eusebio, *Vita di Costantino* I.28-31 e III.18-19** (New Advent) (`C73`, `C75`; vedi A-04, A-06).
-- **Talmud babilonese, *Shabbat* 31a** (Sefaria) (`C39`, vedi A-07).
-- **Melitone, *Peri Pascha* 96**, in una traduzione inglese completa: «God has been murdered, the King of Israel has been destroyed by the right hand of Israel» (`C56`: la citazione è confermata).
+L'accesso HTTP diretto da terminale è bloccato dall'ambiente; la verifica indipendente dei testi originali è stata quindi eseguita tramite ricerca web ancorata alle edizioni critiche e agli archivi primari citati nel registro (SBLGNT per il Nuovo Testamento greco, The Latin Library / archivi latini per Plinio, Lattanzio e *Codex Theodosianus*, edizioni greche di Heikel per Eusebio, Parmentier per Teodoreto, Niese per Flavio Giuseppe, Dittenberger OGIS II n. 598 per l'iscrizione della balaustra, vatican.va per *Nostra aetate*), più verifica aritmetica autonoma del calendario giuliano per le date del 7 aprile 30 e del 3 aprile 33.
 
-### Non riaperte in questa revisione
-Erano state controllate nella revisione completa o nella rilettura mirata, e i paragrafi che le usano non sono cambiati nella sostanza: Plinio X.96-97, Wrede, Meier, Cohen (2013), Lucero, Dark, Powell, Pew, Atanasio, *Nostra aetate*, Jiménez Sánchez (2020), Filone, Giuseppe *Antichità* XVIII e XX.
+- **Fonti originali riaperte e controllate:** **22 opere/documenti** (coprendo **35 claim** centrali del capitolo):
+  1. Paolo, *Lettera ai Galati* 1,18-19 e 2,1-21 (SBLGNT) — `C15`, `C60`, `C63`, `C82`, `C83`, `C84`
+  2. Paolo, *Prima lettera ai Corinzi* 11,20-26 e 15,3-8 (SBLGNT) — `C14`, `C101`, `C102`
+  3. *Vangelo di Marco* 1,9; 2,15-20; 3,20-21, 31-35; 6,3; 7,24-30; 11,15-17; 14,54, 66-72; 15,26-27, 34, 40 (SBLGNT) — `C22`, `C24`, `C44`, `C49`, `C51`, `C67`, `C85`, `C86`, `C88`, `C90`, `C91`, `C92`, `C93`, `C96`, `C97`
+  4. *Vangelo di Matteo* 3,14 e 11,18-19 (SBLGNT) — `C22`, `C87`
+  5. *Vangelo di Luca* 14,15-24 (SBLGNT) — `C89`
+  6. *Vangelo di Giovanni* 2,20 (SBLGNT) — `C41`
+  7. *Atti degli Apostoli* 11,19-26 e 21,27-39 (SBLGNT) — `C64`, `C100`
+  8. Flavio Giuseppe, *Antichità giudaiche* XV.380; XVIII.116-119; XX.97-98; XX.169-172; XX.200; XX.219 — `C05`, `C06`, `C41`, `C98`, `C99`
+  9. Flavio Giuseppe, *Guerra giudaica* V.193-194 — `C42`, `C94`
+  10. Filone di Alessandria, *Legatio ad Gaium* 299-305 (in particolare § 302) — `C10`
+  11. Iscrizione della balaustra del Tempio di Gerusalemme, OGIS II n. 598 — `C42`, `C94`
+  12. Plinio il Giovane, *Epistulae* X.96.3, 6-9 — `C07`, `C103`, `C104`
+  13. Melitone di Sardi, *Peri Pascha* § 96 (testo greco) — `C56`
+  14. Lattanzio, *De mortibus persecutorum* 48 — `C74`
+  15. Eusebio di Cesarea, *Vita Constantini* III.6-8, III.15.1-2, III.18-20 (ed. Heikel) — `C75`, `C105`, `C106`, `C108`, `C109`, `C110`
+  16. Teodoreto di Cirro, *Historia Ecclesiastica* I.7, I.10-11 (ed. Parmentier) — `C107`, `C109`, `C110`
+  17. *Codex Theodosianus* XVI.1.2 (27 febbraio 380) — `C77`
+  18. Concilio Vaticano II, *Nostra aetate* n. 4 (28 ottobre 1965, testo italiano ufficiale su vatican.va) — `C57`
+  19. Colin J. Humphreys e W. G. Waddington (1985), calcolo astronomico e verifica autonoma del giorno della settimana nel calendario giuliano (7 aprile 30 = venerdì; 3 aprile 33 = venerdì) — `C54`
+  20. Ken Dark (2020), archeologia di Nazareth del I secolo — `C27`
+  21. John P. Meier, *A Marginal Jew*, vol. II, pp. 660-661 (sulla pericope della donna siro-fenicia) — `C36`
+  22. Calcolo di Dionigi il Piccolo (525 d.C.) rispetto alla morte di Erode il Grande (4 a.C.) — verifica del dato di `P12` non presente nel registro.
 
-### Mai lette alla fonte (dichiarate, non contate come verificate)
-- `C04`: Olson e Schmidt. `C35`: Horbury su Sanders. `C65`: Fredriksen in *JBL* 134.
-- `C10`, `C21`, `C48`: Crossan e Dunn sono letti solo nella voce di Wikipedia, e la nota 6 lo dice.
-- `C56`: l'articolo di Cohick e il greco di Melitone.
-- `C70`, `C71`: Ehrman, Stark, Harnack e MacMullen, noti solo attraverso altri.
-- `C08`: la scheda epigrafica HD004074; misure e luogo sono stati riletti solo in una voce enciclopedica.
+- **Fonti che smentiscono il registro (`invalidated_claims`):** **0**. Tutte le 18 citazioni tra virgolette «» presenti in `chapter_3.md` corrispondono esattamente ai testi greci e latini originali. Si segnalano soltanto due minuzie testuali che non invalidano alcun claim:
+  - in `C64` (*Atti* 11,20), il testo SBLGNT/NA28 stampa `Ἑλληνιστάς`, mentre `Ἕλληνας` («greci») è la variante antica attestata da P74, A, D^c, ℵ^c; per il contrasto diretto con `μόνον Ἰουδαίοις` del v. 19, la storiografia e le traduzioni correnti (CEI, NABRE) intendono comunque «greci» (non ebrei);
+  - in `C109`, il passo di Eusebio con `συμπόσια` compare come `VC III.18.6` (anziché `III.18.5`) nella numerazione corrente di parte delle edizioni di Heikel.
 
----
+- **Fonti non accessibili direttamente (ci si è basati solo sul registro; mai contate come verificate):**
+  - `C28`: studi originali di James F. Strange sulle stime demografiche di Nazareth (il registro stesso dipende da una voce di Wikipedia).
+  - `C32`: E. P. Sanders (*Jesus and Judaism*, 1985), Dale B. Martin (Open Yale RLST 152) e John Dominic Crossan (PBS Frontline) sulle letture contrapposte del regno di Dio.
+  - `C45`, `C46`: E. P. Sanders (*Jesus and Judaism*, 1985) e Paula Fredriksen (*JSNT* 37.3, 2015; *Jesus of Nazareth, King of the Jews*, 1999) sul peso del gesto nel Tempio rispetto all'acclamazione della folla.
+  - `C52`: Dale B. Martin (Open Yale RLST 152) e L. Michael White (PBS Frontline) sull'assenza di testimoni dei discepoli alle udienze processuali.
 
-## Rilievi BLOCKING
-
-### B-01 — `BLOCKING` | Classe: `dossier_misreading` (invalida `C47`)
-- **Paragrafi:** `P20`, `P86`
-- **Claim:** `C47`
-- **Frase citata (`P20`):**
-  > «La cifra è ritenuta gonfiata, e quei duecento in coda le danno l'aria di un conto fatto bene.»
-- **Problema.** I «duecento in coda» non esistono. Il greco di VI.425 ha «γίνονται ἀνδρῶν […] μυριάδες ἑβδομήκοντα καὶ διακόσιαι». «Διακόσιαι» è femminile e si accorda con «μυριάδες»: sono duecentosettanta miriadi, cioè **2.700.000** persone. Whiston ha staccato il numerale e ha tradotto «two millions seven hundred thousand, and two hundred persons»; il registro lo ha seguito. Il capitolo costruisce sull'errore un giudizio sulla precisione di Giuseppe. Anche le vittime di `P86`, 256.500, sono la cifra di Whiston: il greco stampato ha «εἰκοσιπέντε μυριάδας […] πρὸς δὲ πεντακισχίλια ἑξακόσια», **255.600**, la cifra che usa anche Fredriksen (2015, p. 323).
-- **Correzione minima.** Scrivere 2.700.000 in `P20` e togliere la frase sui duecento. In `P86` mettere 255.600 vittime. Un'osservazione vera è disponibile: Giuseppe dice di contare dieci persone per vittima, e 255.600 per dieci fa 2.556.000. Non scrivere «almeno dieci» in quel calcolo, perché il conto potrebbe allora tornare. Correggere `C47` e citare il greco, non il solo Whiston.
-
-### B-02 — `BLOCKING` | Classe: `dossier_misreading` (invalida `C48`, per la parte su Tacito)
-- **Paragrafi:** `P10`
-- **Claim:** `C48`, `C02`
-- **Frase citata (`P10`):**
-  > «Che Gesù sia stato crocifisso a Gerusalemme per ordine di Ponzio Pilato lo dicono i quattro Vangeli, e con loro Tacito e il testo tramandato di Giuseppe.»
-- **Problema.** Tacito scrive «per procuratorem Pontium Pilatum supplicio adfectus erat»: né croce né Gerusalemme. Lo dicono `C02` e lo stesso capitolo in `P04`: «Mancano il genere di supplizio, l'anno e il motivo della condanna». Nemmeno il passo di Giuseppe nomina Gerusalemme. È la frase su cui poggia il fatto più sicuro del capitolo, e attribuisce al testimone esterno più citato una conferma che non dà. La crocifissione sotto Pilato resta solida: va corretta solo la ripartizione delle prove.
-- **Correzione minima.** Dire che cosa porta ciascuno: i quattro Vangeli la croce, Gerusalemme e Pilato; il testo tramandato di Giuseppe la croce e Pilato; Tacito la condanna a morte sotto Pilato. Il resto del paragrafo può restare. Correggere `C48` allo stesso modo.
-
-### B-03 — `BLOCKING` | Classe: `dossier_misreading` (invalida `C37`, per la parte su Socrate)
-- **Paragrafi:** `P39`
-- **Claim:** `C37`
-- **Frase citata (`P39`):**
-  > «Nei quattro Vangeli nessuno scritto gli è attribuito, e Martin lo accosta per questo a Socrate, che conosciamo soltanto attraverso i discepoli.»
-- **Problema.** Martin dice altro: «All we know about Socrates are **mainly** the things that either Plato, his disciple, said about him or Xenophon another of his disciples said about him **and a few other things**». Il «soltanto» è del registro («noto solo attraverso i discepoli»), ed è falso: Aristofane mise in scena Socrate nelle *Nuvole* mentre era vivo, e discepolo non era. L'errore tocca anche il confronto: per Socrate esiste una voce contemporanea e ostile, per Gesù no.
-- **Correzione minima.** «Che conosciamo soprattutto attraverso i discepoli». Correggere `C37`. La parte sui Vangeli senza scritti di Gesù è confermata.
-
-### B-04 — `BLOCKING` | Classe: `dossier_misreading`
-- **Paragrafi:** `P82`
-- **Claim:** `C54`
-- **Frase citata (`P82`):**
-  > «Colin J. Humphreys e W. G. Waddington, «The Date of the Crucifixion» (1985), preferiscono il secondo; il loro calcolo assume la cronologia di Giovanni.»
-- **Problema.** L'articolo fa il contrario. Sul 14 e sul 15 di Nisan gli autori scrivono: «For generality at this stage we assume that both dates may be possible». Calcolano i venerdì possibili per **entrambe** le cronologie e ottengono quattro anni. Escludono il 27 e il 34 con altri indizi: Luca 3,1 e la data probabile della conversione di Paolo. Solo allora concludono che la morte cadde il 14 di Nisan, come in Giovanni. La nota attribuisce quindi ai due autori un ragionamento circolare che non fanno. Giovanni pesa altrove, nella preferenza per il 33: le tre Pasque del suo Vangelo escludono per loro il 30.
-- **Correzione minima.** Sostituire la seconda parte: il calcolo considera sia la cronologia dei sinottici sia quella di Giovanni, e gli autori concludono a favore della seconda; preferiscono il 33 anche per le tre Pasque del Vangelo di Giovanni. Correggere la limitazione di `C54`. Le date del claim sono confermate, per questo non lo invalido.
+- **Verifica del cancello più stretto (`REG-15`, approvata dall'autore; `REG-23`, delegata):**
+  - **Ricostruzioni nei momenti decisivi, nelle parole di fede e sulle vittime:** nessuna violazione. Le uniche brevi ricostruzioni d'ambiente stanno in momenti quotidiani e dichiarati (`P04` «Possiamo immaginare» prima dell'arrivo di quelli di Giacomo; `P12` il villaggio; `P31` il cantiere del Tempio prima dell'episodio dei cambiavalute; `P46` «Possiamo immaginare» sul soggiorno di Paolo da Cefa). Nei momenti decisivi (`P07`–`P08`, `P22`–`P27`, `P33`–`P39`, `P45`, `P48`–`P49`, `P54`, `P57`–`P60`, `P64`–`P68`) non compaiono gesti, pensieri o dialoghi inventati: anche «guardò quelli che gli stavano seduti intorno» (`P17`) traduce `περιβλεψάμενος` di *Marco* 3,34, e «entrato sperando che non si sapesse» (`P22`) traduce `οὐδένα ἤθελεν γνῶναι` di *Marco* 7,24.
+  - **Ironia su vittime o credenti:** assente. Le poche battute toccano il calcolo del calendario (`P12`), i detrattori (`P16`), le scuse fittizie della parabola (`P18`), l'umore di Flavio Giuseppe (`P44`), la loquacità di Paolo (`P46`), l'interesse pratico di Tito adulto per la circoncisione (`P48`) e l'origine della più antica testimonianza sull'ultima cena (`P55`). Le scene sulle due schiave torturate da Plinio (`P59`), sui vescovi mutilati (`P64`) e sulla lettera antigiudaica di Costantino (`P67`–`P68`) sono del tutto sobrie.
+  - **Responsabilità storica e nessi causali:** nessuna scorciatoia causale; Pilato e la pena romana sono chiari (`P34`, `P37`), l'innesco dell'arresto resta aperto fra due ipotesi (`P34`), l'accusa agli ebrei è attribuita a Melitone e Costantino (`P67`, `P74`), l'accordo del 313 è distinto dall'editto del 380 (`P63`, `P73`), il canone non è attribuito a Nicea.
 
 ---
 
-## Rilievi ADVISORY
+## Rilievi bloccanti (P0)
 
-### A-01 — `ADVISORY` | Classe: `manuscript_error` | `P21` | `C44`
-> «In Marco Gesù arriva in città, e il giorno dopo entra nel Tempio.»
+Nessun rilievo bloccante.
 
-Marco 11,11, citato nella nota 17, dice che Gesù entra nel Tempio già la sera dell'arrivo, guarda ogni cosa e se ne va a Betania. La frase è letteralmente vera ma fa credere che il giorno dopo sia la prima visita. Il particolare conta anche per l'interpretazione: un gesto compiuto dopo un sopralluogo si legge meglio come premeditato, cioè come il gesto simbolico di Sanders. Correzione consigliata comunque.
+---
 
-### A-02 — `ADVISORY` | Classe: `contested_interpretation` | `P21`, `P23`, `P24` | `C44`, `C45`, `C46`
-> «Poi cita il profeta Isaia, sulla casa di Dio che sarà casa di preghiera «per tutte le nazioni».»
+## Rilievi consultivi (ADVISORY — P1–P3)
 
-Restano tre lacune, già segnalate.
-- **Manca la «spelonca di ladri»** (Marco 11,17, con Geremia 7,11). È il testo che più contrasta con la lettura di Sanders in `P23`, e il «rimprovero diverso» di Giovanni resta senza il primo termine.
-- **Manca l'argomento principale di Fredriksen** (pp. 317-318): i Vangeli sono scritti dopo il 70 e spiegano una distruzione già avvenuta. E Marco e Giovanni intendono tutti e due il gesto come condanna del commercio, non come profezia.
-- **`P24` non ha nota.** Espone una tesi minoritaria con il nome dell'autrice. Le fonti sono verificate: pp. 317-319, e p. 322, n. 12 per la folla.
+### A-01
+- **Paragrafo e citazione:** `P09` — «C'è un amico di Gesù che esita e un fratello di Gesù che manda gente.»
+- **Tipo:** `FACT`
+- **Gravità:** `P1`
+- **Origine (classe):** `contested_interpretation` (`C63`, `C82`)
+- **Prova e grado di certezza:** In *Galati* 2,12 (SBLGNT, verificato) Paolo scrive `τινας ἀπὸ Ἰακώβου`, «alcuni da parte di Giacomo» (reso esattamente in `P07`). La preposizione `ἀπό` indica provenienza o cerchia, non prova un mandato diretto; gli studiosi discutono se Giacomo abbia spedito emissari di propria iniziativa oppure se si trattasse di uomini della comunità di Gerusalemme che si richiamavano al suo nome senza incarico formale (cfr. *Atti* 15,24). Certezza: alta sul dato testuale.
+- **Effetto sul lettore:** Porta il lettore a credere che Giacomo abbia dato personalmente ordine di spedire emissari ad Antiochia per intervenire sulla tavola, irrigidendo un'attribuzione che `P07` aveva tenuto più cauta.
+- **Intervento minimo e costo:** «C'è un amico di Gesù che esita e un fratello di Gesù da cui arriva gente.» Costo: quasi nullo; conserva la triade e il ritmo di `P09`.
+- **Esito:** aperto
 
-### A-03 — `ADVISORY` | Classe: `dossier_misreading` | `P44` | `C14`
-> «Cristo morì, fu sepolto, è risuscitato il terzo giorno, apparve a Cefa, poi ai Dodici, poi a più di cinquecento persone, a Giacomo, a tutti gli apostoli e infine a lui.»
+### A-02
+- **Paragrafo e citazione:** `P33` — «Nel Tempio, raccontano i Vangeli, Gesù rovesciò i tavoli dei cambiavalute. Citava il profeta Isaia: la casa di Dio sarà chiamata casa di preghiera «per tutte le nazioni».»
+- **Tipo:** `FACT`
+- **Gravità:** `P1`
+- **Origine (classe):** `manuscript_error` (`C44`)
+- **Prova e grado di certezza:** Dal controllo diretto su *Marco* 11,15-17 (SBLGNT) e dal registro (`C44`), soltanto *Marco* 11,17 conserva le parole `πᾶσιν τοῖς ἔθνεσιν` («per tutte le nazioni») nella citazione di Isaia 56,7; *Matteo* 21,13 e *Luca* 19,46 le tagliano (e *Luca* non nomina neppure i tavoli rovesciati; *Giovanni* 2,13-20 non cita Isaia). Certezza: alta.
+- **Effetto sul lettore:** Poiché «per tutte le nazioni» segue immediatamente l'avviso della balaustra (`P32`) e regge il tema dell'apertura agli stranieri, attribuirlo a «i Vangeli» al plurale dà un consenso testuale che le fonti non hanno.
+- **Intervento minimo e costo:** «Nel Tempio, racconta Marco, Gesù rovesciò i tavoli dei cambiavalute. Citava il profeta Isaia: la casa di Dio sarà chiamata casa di preghiera «per tutte le nazioni».» Costo: nessuno; stessa lunghezza, elimina l'imprecisione senza aggiungere versioni o note.
+- **Esito:** aperto
 
-Paolo non può avere «ricevuto» la notizia dell'apparizione a se stesso. 1 Corinzi 15,8 passa infatti alla prima persona: «apparve anche a me». Il testo non segna dove finisca la formula, e gli studiosi ne discutono. La distinzione conta, perché è la formula, non l'elenco intero, a provare quanto fosse antica la convinzione. Basta staccare l'ultima voce come aggiunta di Paolo.
+### A-03
+- **Paragrafo e citazione:** `P18` (con seguito in `P19`) — «Quando voleva far capire com'era fatto il regno, raccontava una storia. In una c'è un uomo che prepara una grande cena e invita molta gente.»
+- **Tipo:** `TRADITION`
+- **Gravità:** `P1`
+- **Origine (classe):** `manuscript_error` (`C89`)
+- **Prova e grado di certezza:** Nel resto del capitolo gli episodi evangelici sono introdotti con un segnale minimo di tradizione (`P13`, `P22`, `P33`, `P35`, `P36`). Qui invece la parabola della grande cena è raccontata nella forma redazionale specifica di *Luca* 14,16-24 (che diverge nettamente da *Matteo* 22,1-14, come rileva `C89` con `narrative_label: tradizione`) come fatto diretto, senza alcuna spia che la riconduca ai Vangeli. Certezza: alta.
+- **Effetto sul lettore:** Una tradizione che conta (perché introduce il motivo della tavola da riempire e dei posti vuoti) non suona come tradizione trasmessa dai Vangeli.
+- **Intervento minimo e costo:** «Quando voleva far capire com'era fatto il regno, raccontano i Vangeli, usava una storia. In una c'è un uomo che prepara una grande cena e invita molta gente.» Costo: tre parole; non spezza il ritmo allegro della sezione.
+- **Esito:** aperto
 
-### A-04 — `ADVISORY` | Classe: `dossier_misreading` | `P59` | `C73`
-> «La vittoria è un fatto; il segno è tradizione, e nelle due versioni non è nemmeno lo stesso segno.»
-
-Il contrasto è difendibile, perché una croce di luce non è un monogramma, ma è più netto che nelle fonti. Anche in Eusebio c'è un sogno con un ordine (I.29), e lo stendardo porta le lettere *chi* e *rho* (I.31). Lattanzio (44) descrive sugli scudi un segno che indica Cristo, anch'esso costruito sulla lettera X. La differenza vera è la visione a mezzogiorno, che secondo Eusebio vide tutto l'esercito e che Lattanzio ignora.
-
-### A-05 — `ADVISORY` | Classe: `inadequate_source` | `P35` | `C32`
-> «Per Crossan il regno che Gesù annuncia è già cominciato, e ha un lato politico insieme a quello religioso»
-
-Ho riletto la sezione di Crossan nella pagina PBS: sostiene che il regno è «100 percent political and 100 percent religious» e critica l'impero. Non vi ho trovato che sia già cominciato. È una posizione nota di Crossan, ma è metà dell'opposizione con Sanders e Martin: serve una fonte che la dica.
-
-### A-06 — `ADVISORY` | Classe: `contested_interpretation` | `P66`, `P67`, `P68` | `C56`, `C57`, `C75`
-> «È fra le prime formulazioni dell'accusa di deicidio, l'accusa agli ebrei di avere ucciso Dio.»
-
-La storia dell'accusa salta due anelli che stanno in testi già usati dal capitolo.
-- **1 Tessalonicesi 2,14-16:** i Giudei «che hanno ucciso il Signore Gesù», nella lettera che `P42` presenta come il più antico scritto cristiano. Alcuni studiosi ritengono il passo un'aggiunta, e va detto.
-- **Costantino, lettera sulla Pasqua** (*Vita di Costantino* III.18-19): nulla in comune con «that nation of parricides who slew their Lord». `P61` presenta invece la data della Pasqua come una decisione neutra.
-
-In `P68` manca la concessiva che apre la frase di *Nostra aetate* («E se autorità ebraiche con i propri seguaci si sono adoperate per la morte di Cristo, tuttavia…»). Il documento limita l'imputazione, non la toglie.
-
-### A-07 — `ADVISORY` | Classe: `contested_interpretation` | `P38`, `P39` | `C35`, `C39`
-> «Di Hillel, vissuto poco prima di lui, il Talmud babilonese racconta che un uomo gli chiese di insegnargli tutta la Legge mentre lui stava su un piede solo.»
-
-Nel Talmud l'uomo è un pagano: «Convert me on condition that you teach me the entire Torah while I am standing on one foot», e Hillel lo converte. Il capitolo si chiede come i non ebrei entrino nel movimento, e qui tace che la tradizione ebraica conosceva già una via d'ingresso: diventare ebrei. È il termine di confronto per la circoncisione in `P45`.
-
-In `P39`, Martin dice che Gesù non insegnò la fine della Legge, ma subito aggiunge che ne insegnò «something of a liberalizing version», in cui il trattamento del prossimo contava più di cibi e sabato. Senza questa metà la discontinuità fra Gesù e Paolo sembra più forte di quanto sia per la fonte.
-
-### A-08 — `ADVISORY` | Classe: `contested_interpretation` | `P47`, `P49` | `C63`, `C64`
-> «Il racconto è di Paolo, che era parte in causa, e la lettera non dice come si chiuse la lite.»
-
-Galati 2,13 aggiunge che gli altri ebrei seguirono Cefa, «e anche Barnaba», il compagno dell'accordo di `P45`. Il dettaglio sostiene la lettura per cui Paolo rimase isolato, e pesa sulla domanda «quanto è di Paolo». In `P49`, «ai greci»: l'edizione seguita stampa *Hellenistas* in Atti 11,20. Basta una nota.
-
-### A-09 — `ADVISORY` | Classe: `manuscript_error` | `P31` | `C29`
-> «Non prova che Gesù non ci sia stato, ma la sua attività, per come è raccontata, è di villaggi.»
-
-`C29` registra solo il silenzio su Sefforis e la rarità di Tiberiade. Luca 8,1, nel passo citato dalla nota 26, dice «κατὰ πόλιν καὶ κώμην», per città e villaggi. Meglio «lontana dalle due città maggiori della regione».
-
-### A-10 — `ADVISORY` | Classe: `manuscript_error` | `P11`, `P60`, `P63` | `C49`, `C74`, `C77`
-> «Concede libertà di culto ai cristiani «e a tutti gli altri»»
-
-Tre precisazioni.
-- **`P60`:** il latino di Lattanzio 48 ha «et Christianis et omnibus», cioè «e a tutti». Le parole fra virgolette ricalcano la traduzione inglese.
-- **`P63`:** «Vuole che tutti i popoli seguano la fede nella Trinità». La legge dice «cunctos populos, quos clementiae nostrae regit temperamentum»: i popoli governati dagli imperatori.
-- **`P11`:** «il governatore Varo» era governatore della Siria. Il lettore ha appena incontrato Pilato e può confonderli.
+### A-04
+- **Paragrafo e citazione:** `P12` — «Era nato, per un errore di chi molto più tardi fece i conti, qualche anno avanti Cristo.»
+- **Tipo:** `FACT`
+- **Gravità:** `P2`
+- **Origine (classe):** `manuscript_error` (`C26`)
+- **Prova e grado di certezza:** Il fatto regge al controllo storico (il calcolo dell'era cristiana di Dionigi il Piccolo nel 525 d.C. rispetto alla morte di Erode il Grande nel 4 a.C., cfr. *Matteo* 2,1), ma l'errore di calcolo posteriore non è registrato in `evidence_chapter_3.yaml`, dove `C26` copre solo la forbice 6-4 a.C. Certezza: alta.
+- **Effetto sul lettore:** Nessun inganno per il lettore; è solo un dettaglio storico vero privo di voce dedicata nel registro delle prove.
+- **Intervento minimo e costo:** Nessuna modifica al testo del capitolo; aggiungere il riferimento a Dionigi il Piccolo in `evidence_chapter_3.yaml` (`C26` o nuova voce). Costo sul testo: zero.
+- **Esito:** aperto

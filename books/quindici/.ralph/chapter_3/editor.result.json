@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": "3",
   "phase": "editor",
-  "input_sha256": "862a6235e4afb7312ce1f312c013b9229498ab5fe6411422988a1ea50e77b608",
+  "input_sha256": "0b12aad52ac304c0362928282d92c4f4ae8698f09ec7ae49e678f516945e79dc",
   "verdict": "PASS",
   "factual_gates": {
     "unsupported_claims": 0,
@@ -18,55 +18,73 @@
       "id": "N1",
       "category": "factual",
       "score": 1,
-      "note": "Beat 1 dà Tacito (C01, C02) con autore, data (~116), interesse e ciò che la riga non contiene; la pietra di Cesarea e gli anni di Pilato (C08, C09); Giuseppe su Giacomo (C05) e il Testimonium con lo stato del testo, ritoccato secondo i più (C03, C04). I beat 6-7 danno le sette lettere di Paolo degli anni 50 (C11, C12) e, in beat 3, Marco ~70, Matteo/Luca ~80-90, Giovanni ~90-100 con la dipendenza da Marco (C16, C18)."
+      "note": "Ci sono tutti: predicatore ebreo di Nazareth in Galilea, artigiano, battezzato da Giovanni, annuncio del regno di Dio, croce a Gerusalemme sotto Pilato nel 30 o nel 33."
     },
     {
       "id": "N2",
       "category": "factual",
       "score": 1,
-      "note": "Beat 4 dà il battesimo (C22), Nazareth/famiglia/seguito senza cifra secca di abitanti (C24, C27, C28, C34) e la nascita come tradizione/stima (C25, C26); beat 5 il regno di Dio e l'attesa vicina (C31, C33); beat 3 le quattro versioni del Tempio con la tesi prevalente e il dissenso di Fredriksen (C44, C45, C46); beat 2 la crocifissione, il cartello e i limiti sul processo (C48, C49, C51, C52); la data come forbice 30/33 (C54, corretta dal ratchet su Humphreys-Waddington)."
+      "note": "«Decise Pilato», con la parte dei capi del Tempio data come forse; nell'ultima sezione l'accusa agli ebrei è «cresciuta negli anni, dopo la croce», con Melitone e Costantino."
     },
     {
       "id": "N3",
       "category": "factual",
       "score": 1,
-      "note": "Beat 6-7 danno Paolo da ciò che scrive di sé (C58, C59), i quindici giorni con Cefa (C15), l'accordo di Gerusalemme con il disaccordo Galati2/Atti15 (C60, C61, C62), Antiochia (C63), chi aprì ai non ebrei prima e accanto a Paolo (C64), il greco e la Settanta (C67), la distruzione del Tempio nel 70 e la separazione senza data (C68, C69)."
+      "note": "Si vedono il rifiuto e poi il cedimento a Tiro, gli esuli senza nome ad Antiochia, l'accordo fra Paolo, Giacomo, Cefa e Giovanni e la lite a tavola."
     },
     {
       "id": "N4",
       "category": "factual",
       "score": 1,
-      "note": "Beat 8-9 danno la forbice 2-10% e il modello su Costantino senza scatto (C70, C71), Galerio 311 (C72), il segno come tradizione (C73), la lettera di Licinio del 313 'e a tutti gli altri' (C74), Nicea 325 senza elenco e Atanasio 367 (C75, C76), la legge del 380 e i divieti 391/392 (C77, C78), i 2,27 miliardi/28,8% (C79), e Matteo 27,24-25, Melitone e Nostra aetate n.4 con le sue parole (C55, C56, C57)."
+      "note": "Plinio manda a morte, fra gli invitati c'è chi ha attraversato la persecuzione, Costantino riunisce i vescovi e li invita a cena."
     },
     {
       "id": "N5",
       "category": "understanding",
       "score": 1,
-      "note": "La struttura a inchiesta (esecuzione -> motivo -> chi era -> cosa annunciava -> chi decise dopo -> a chi fu imputata) mostra al lettore, senza dirglielo, cosa viene dalle fonti su Gesù, cosa dal giudaismo/Giovanni Battista, e cosa decisero i seguaci, Paolo, gli anonimi, gli evangelisti, i vescovi e gli imperatori (beat 6-8), senza quantificare 'quanto spetti a ciascuno'."
+      "note": "Di lui restano la tavola con esattori e peccatori e i tavoli del Tempio; degli altri sono l'apertura, i Vangeli, la divisione dei compiti e la lettera sulla Pasqua."
     },
     {
       "id": "N6",
       "category": "understanding",
       "score": 1,
-      "note": "Il battesimo scomodo mostra il criterio dell'imbarazzo al lavoro (beat 4); l'episodio del Tempio mostra la dipendenza di Matteo/Luca da Marco e il limite dell'attestazione multipla, con Sanders/Fredriksen in disaccordo esplicito (beat 3). La citazione di Martin ('non è qualcosa su cui gli storici possano pronunciarsi') dice perché il metodo registra la fede senza giudicarla (beat 6)."
+      "note": "Credenti che scrivono in greco decenni dopo; della resurrezione è data per sicura la loro convinzione, senza conferma né smentita."
     },
     {
       "id": "N7",
       "category": "understanding",
       "score": 1,
-      "note": "Ogni fonte è introdotta con chi è, quando scrive, quale interesse ha e da chi dipende (Tacito senatore ostile ~116; Giuseppe storico ebreo non cristiano; Paolo che non conobbe Gesù in vita ma parlò con Cefa; i Vangeli datati e la dipendenza di Matteo/Luca da Marco). Nessun confronto con Confucio/capitolo 1 è imposto nel testo, in linea con la struttura validata (C81: 'al massimo una frase, niente parallelo sviluppato'); gli elementi per il confronto ci sono comunque."
+      "note": "Antiochia, Gerusalemme, Corinto, la Bitinia e il palazzo di Nicea bastano per giudicare da sé, e il testo non tira il bilancio."
     },
     {
       "id": "N8",
-      "category": "understanding",
-      "score": 1,
-      "note": "'L'imputazione' separa con chiarezza la decisione storica (Pilato, con un ruolo possibile e discusso dei capi del Tempio), l'accusa dei testi cristiani successivi (Matteo, poi Melitone) e la dichiarazione del 1965, senza attribuire la morte a 'gli ebrei' e senza presentare Nostra aetate come una revoca o una riparazione ('non può essere imputato... indistintamente')."
+      "category": "narrative",
+      "score": null,
+      "note": "Riuscito. La prima frase mette subito la curiosità su quelli di Giacomo. Il diniego nel cortile richiama il Cefa che si tira indietro senza che il testo lo faccia notare, e il nome Pietro è già stato legato a Cefa."
     },
     {
       "id": "N9",
       "category": "narrative",
       "score": null,
-      "note": "L'inchiesta tiene la tensione di una domanda che ne apre un'altra, con le fonti che entrano una alla volta con il loro carattere (Tacito, la pietra, Giuseppe, Paolo, i Vangeli, gli imperatori). La distanza fra un condannato di provincia e una religione imperiale si sente dai documenti (il 28,8% accanto alla riga di Tacito; la legge del 380 e i suoi divieti) senza enfasi. Nessuna scena inventata; l'ironia è limitata a tre battute asciutte su titoli e cifre (il 'procurator' di Tacito corretto dalla pietra; il conto di Giuseppe che non torna; l'editto di Milano che non fu un editto né a Milano), assenti nei beat 2 e 9 e in ogni passaggio su morte, fede o persecuzione. La chiusa resta sulle sole parole di Nostra aetate, senza commento né ritorno all'apertura."
+      "note": "In buona parte riuscito: si sorride nella seconda, nella quinta e all'inizio della sesta sezione, e l'ultima frase è un fatto, non un verdetto. Due punti stonano: «Arrivò prima la cavalleria», battuta che cade su un massacro, e «buona per gli schiavi» nella scena della croce."
     }
+  ],
+  "notes": [
+    "Nessun P0. Le parole fra «» corrispondono alle fonti del registro. La revisione avversaria di questo testo ha 0 rilievi bloccanti. Quanto segue non blocca.",
+    "P1, sezione «Un mangione»: la risposta sul digiuno e le nozze, e la parabola della grande cena, sono tradizioni che contano e non suonano come tali (A-03). Riparazione minima: «rispose, raccontano i Vangeli,».",
+    "P1: «Nel Tempio, raccontano i Vangeli» regge anche «per tutte le nazioni», che ha solo Marco (A-02). Riparazione: «racconta Marco».",
+    "P1: «un fratello di Gesù che manda gente» dà per certo un mandato di Giacomo (A-01). Riparazione: «da cui arriva gente».",
+    "P1: «Di solito la storia si fermava lì» è più generale delle fonti: il movimento di Giovanni continuò dopo la sua morte (C80). Riparazione: «Spesso la storia si fermava lì».",
+    "P2: «come mai obblighi loro» ha l'antecedente lontano. Riparazione: «obblighi i non ebrei».",
+    "P2: «Passarono quattordici anni», subito dopo il paragrafo su Antiochia, si può contare da lì; in Galati 2,1 si conta dal racconto della visita precedente. Riparazione: «Quattordici anni dopo quella visita Paolo tornò a Gerusalemme».",
+    "P2: «Da dodici anni un accordo [...] lasciava ai cristiani» tace che in Oriente Licinio tornò a perseguitarli prima del 324. Il punto non è nel registro: da controllare sulle fonti. Riparazione: «Dodici anni prima un accordo fra imperatori aveva lasciato».",
+    "P2: «La festa di cui fissava il giorno ricorda la passione» tace la resurrezione. Riparazione: «ricorda la morte e la resurrezione di Gesù. Tutto era cominciato di sera, a Gerusalemme, con una cena».",
+    "P2: «per gente che in Galilea non aveva mai messo piede» è assoluto e non è nel registro. Riparazione: «per gente lontana dalla Galilea».",
+    "P2: l'errore di calcolo sull'anno di nascita è vero ma manca nel registro (A-04): basta aggiungerlo.",
+    "P2, tono, da guardare nella lettura prima dell'approvazione: «Arrivò prima la cavalleria» (riparazione: «Mandarono la cavalleria») e «La croce era una pena romana, buona per gli schiavi» (riparazione: «usata per gli schiavi»).",
+    "P3: «Marco non sa dirci il nome» attribuisce a Marco un'ignoranza che non si conosce: «non dice il nome».",
+    "Varietà: «non lo scrive / non li scrive» chiude tre paragrafi (la lite, i quindici giorni, le due schiave), sulla cadenza dei silenzi già frequente nei capitoli 1 e 6.",
+    "Varietà: «per una volta» è già nei capitoli 1 e 6; «Possiamo immaginare», due volte qui, è due volte anche nel capitolo 1.",
+    "Varietà: apertura su una scena anticipata, come in altri capitoli, con il motivo interno detto nella struttura. La chiusa passa per la lettera che parte ma finisce su un fatto, quindi non ripete la ricevuta del capitolo 6."
   ]
 }

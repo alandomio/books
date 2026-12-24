@@ -2,242 +2,134 @@
   "schema_version": 1,
   "chapter": "3",
   "phase": "book_light",
-  "input_sha256": "ecfddd7d51400c479f54fed2fea1e653e3d9a71dc3b1e4bf517109333694464f",
+  "input_sha256": "32eeb5799a075688fe4f5e207dc5c1ee4ee644db59ecda65bc3cae1e9f16ff63",
   "verdict": "PASS",
   "repetitions": [
     {
-      "kind": "opening",
-      "other_chapter": "2",
+      "kind": "structure",
+      "other_chapter": "1",
       "justified": true,
-      "justification": "Two consecutive chapters open on a line of text read closely (760b27-33; Annals XV.44). The type differs: there an object in the present tense, here a hostile author talking about something else, whose line already holds the safest fact of the life."
-    },
-    {
-      "kind": "opening",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "No paragraph outside a section, and the stakes given early with a figure: STYLE_BIBLE rules for the whole book."
+      "justification": "Lui e poi gli altri, con una frase di cerniera: «Qui la vita finisce» e «Di solito la storia si fermava lì.» Qui gli altri vengono anche prima, nella lite di Antiochia, e la vita è una risposta cercata. La cerniera dice il contrario di quella del capitolo 1: la storia doveva finire e non finì."
     },
     {
       "kind": "opening",
       "other_chapter": "1",
       "justified": true,
-      "justification": "New in the reader round: the itinerary told to the reader ('Cominciamo da lui [...] Solo dopo ci si può chiedere che cosa fecero del suo annuncio [...]'), close to ch. 1 'Per vedere che cosa fece ciascuno, e che cosa resta del maestro'. Asked by reader finding R-01 (high): after the 2.27 billion figure the inquiry on Jesus read as a preamble. It is not the form blocked in ch. 2: no 'domanda', no 'quanto [...] e quanto [...]', no list of trades, no 'mani'; it sits at paragraph three of six and explains an unusual order (death before life). Proposal L4 moves it further away."
-    },
-    {
-      "kind": "structure",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "A second inquiry: the architecture BOOK_ARCHITECTURE suggests for both. In ch. 6 each part has its own kind of evidence; here the same few sources return, questioned on different points."
-    },
-    {
-      "kind": "structure",
-      "other_chapter": "2",
-      "justified": true,
-      "justification": "A scale of about two millennia for the third chapter in a row, with the subject passing from the man to others. Imposed by the material; the continuous narrative stops in 392 and the order is different (death first, then life)."
-    },
-    {
-      "kind": "structure",
-      "other_chapter": "13",
-      "justified": true,
-      "justification": "A high moment first, then a step back to the life. The execution is what friends and enemies both attest; the step back goes to the baptism, and the birth now closes the section as tradition."
-    },
-    {
-      "kind": "structure",
-      "other_chapter": "13",
-      "justified": true,
-      "justification": "The last section restarts from an earlier date (Matthew, 80-90; in ch. 13, 1935). Here it is a whole thread going forward to 1965, introduced in its first paragraph, not a return in the last one."
-    },
-    {
-      "kind": "structure",
-      "other_chapter": "2",
-      "justified": true,
-      "justification": "The chronology at the end, in the same form. The chapter covers many centuries, STYLE_BIBLE allows it, and the order is that of the dates."
-    },
-    {
-      "kind": "structure",
-      "other_chapter": "2",
-      "justified": true,
-      "justification": "New in the reader round: a reversal told through dated acts ('un atto alla volta'), like 'Vietato, poi obbligatorio'. It is the story of the section, and reader finding R-03 asked to state it at the start. There books change place in a faculty; here people change place before the law, and someone loses (the ancient cults). Warning to ch. 4 not to repeat the form."
-    },
-    {
-      "kind": "ending",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "Closes on a document. In ch. 6 the deed is set against the fame; here the text is read in its own words, with no juxtaposition."
+      "justification": "Una scena anticipata e poi il passo indietro al paese d'origine, come nell'1 e nel 2. Qui il protagonista è già morto e a riportare indietro è una domanda; il racconto raggiunge quella scena a metà della quinta sezione, «Capitò ad Antiochia.», e va oltre. Il prossimo capitolo cominci in un altro modo."
     },
     {
       "kind": "ending",
       "other_chapter": "1",
       "justified": true,
-      "justification": "An institution, a full date and an act ('Il 28 ottobre 1965 il Concilio Vaticano II promulgò'; 'Il 2 settembre 1905 la corte Qing chiuse'). There it opens the chapter, here only the last paragraph."
-    },
-    {
-      "kind": "ending",
-      "other_chapter": "1",
-      "justified": true,
-      "justification": "New in the reader round: the penultimate paragraph answers the question of the first section ('A mandare a morte Gesù era stato Pilato'), while ch. 1 closes in a circle. Asked by reader finding R-02 (high): it separates a decision from a responsibility attributed later. It does not return to Tacitus or to the title, and the last sentence stays with the document."
-    },
-    {
-      "kind": "explanation",
-      "other_chapter": "1",
-      "justified": true,
-      "justification": "The hostile source that confirms, applied in half a sentence without explaining the principle again, as the ledger asked."
-    },
-    {
-      "kind": "explanation",
-      "other_chapter": "1",
-      "justified": true,
-      "justification": "Laws say what was wanted, not what was done: the same limit on another source, the Theodosian Code. Without it the reader would take the laws for facts."
-    },
-    {
-      "kind": "explanation",
-      "other_chapter": "1",
-      "justified": true,
-      "justification": "Who chose the books (Athanasius, 367). Now a single sentence that corrects a common error, Nicaea fixing the canon."
-    },
-    {
-      "kind": "explanation",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "A model that does not prove a cause. The flaw is a different one and had not been explained: one of the input data is the end point."
-    },
-    {
-      "kind": "explanation",
-      "other_chapter": "2",
-      "justified": true,
-      "justification": "The distance of a source in centuries (the Hillel story). Said once, on a single episode, and it changes the value of the comparison with Matthew."
-    },
-    {
-      "kind": "explanation",
-      "other_chapter": "1",
-      "justified": true,
-      "justification": "A teacher with no writings, known through his disciples. An echo of material; the comparison with Socrates is Martin's and carries his name, and the text does not compare founders."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "13",
-      "justified": true,
-      "justification": "The counterfactual and the limit of the evidence (without Constantine / without Haber). Direct form, no shared wording; the substance is the limit that closed finding B-06."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "13",
-      "justified": true,
-      "justification": "New in the reader round: the announced enumeration ('tre momenti [...] Il primo è'), also in ch. 1 and 2, and excluded by name in the validated structure. The announcement carries the information: three chosen texts, far apart, that do not say how one led to the next. Reader finding R-02 (high) asked for it, and the structure forbids suggesting a descent. Only half scanned: the other two moments arrive with their dates. Proposal L5 removes 'Il primo è'."
+      "justification": "Dopo i secoli l'ultimo paragrafo torna al protagonista: il cane che «ha trovato casa» e la cena di Gerusalemme. Là torna l'immagine d'apertura con un paradosso; qui torna un fatto della quarta sezione, richiamato dalla festa di cui parla la lettera del 325."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "New in the reader round: the cleft sentence that attributes ('A stabilire che cosa fosse permesso [...] erano comunque gli imperatori'; 'A mandare a morte Gesù era stato Pilato'), near 'a stabilirlo erano stati' and 'a trasmettere furono altri'. The second is the chapter's answer; the first separates the law from the number of Christians and replaces an indirect question. Proposal L6 rewrites the first."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "1",
-      "justified": true,
-      "justification": "New in the reader round: 'gli studiosi non lo raccontano allo stesso modo', near ch. 1 'non lo dicono allo stesso modo'. Not the dislocated gap: the subject comes first and the pronoun refers to the previous clause. The paragraph rests on that disagreement and the names follow at once (reader finding R-11). Proposal L7 changes the wording."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "New in the reader round: the limit of the evidence as 'dice [...] e non [...]' (ch. 6: 'dice che le due cose vanno insieme e non quale causi l'altra'); with it the limits of the evidence rise to nine, and 'non prova' is also in ch. 1 and 2. Reader finding R-11 asked exactly what each clue lets us observe; none is a dislocated gap. Nine is the maximum: the Reviewer's T4 removes one."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "New in the reader round: two poles and 'In mezzo' (Trajan / the law against sacrifices; in ch. 6 Strasbourg / Mainz). It orients the longest section, as reader finding R-03 asked; there it is the stakes of the chapter. The Reviewer's T1 removes 'In mezzo'."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "1",
-      "justified": true,
-      "justification": "New in the reader round: before and after set side by side ('Due secoli prima un governatore [...]; ora un imperatore'; 313 and 380), like 'Gli esami finivano; i Classici restavano'. They say what changes where there were only dates (reader findings R-03, R-12), and are not jokes. No more to be added in that section."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "2",
-      "justified": true,
-      "justification": "The source announced by its subject ('Di Pilato parlano altri due autori'; 'Di Giovanni parla anche Giuseppe'). No resumptive pronoun, and both start from someone already on stage."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "2",
-      "justified": true,
-      "justification": "The indirect question governing a sentence, down from three to two. The first is the one the structure allows; the second gives the degree of certainty on the Temple leaders' part, and the doubt must stay. Proposal L1 still open."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "'ci resta il racconto di un protagonista'. Not an inventory of the man, the forbidden form: it says who the witness of the next section is. Proposal L2 still open."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "2",
-      "justified": true,
-      "justification": "'E che cosa dice, la pietra? Dice [...]': the form STYLE_BIBLE gives as a model, answered at once. Explicit questions are down from three to two, and the other one carries the architecture."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "13",
-      "justified": true,
-      "justification": "Signposts: 'occorre lasciare Gerusalemme', 'serve un'idea del luogo', now also 'Cominciamo da lui' (ch. 13 'Torniamo indietro, all'uomo'). The first carries a question, the second puts the place before the fact, the third is the itinerary asked by the reader. Three is the limit; proposal L3 still open."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "1",
-      "justified": true,
-      "justification": "Versions counted and compared. It is the material of the chapter, and the numbers are those of the sources; one is gone, and the Temple episode is now a comparison between two."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "2",
-      "justified": true,
-      "justification": "'Che' clauses with the source at the end ('lo dicono i quattro Vangeli'). Who says it is the information. The new one replaces two named judgements moved to a note, as reader finding R-07 asked."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "The name that is not there, down to two, the limit set by the validated structure (Sepphoris; the ancient cults). Neither concerns the absence of the protagonist."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "A sum that does not add up in a source (255,600 by ten). The reader can redo the multiplication, and the result says what the figure is worth."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "13",
-      "justified": true,
-      "justification": "Estimates with their extremes and a status told with a pair ('La vittoria è un fatto; il segno è tradizione'). The first follows the rule on numbers, in its own form; the second does not concern a figure."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "2",
-      "justified": true,
-      "justification": "The opening with an interval of years, four times in one section. The section goes act by act, and the intervals say how fast the change was."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "Scholars without a name, twelve times. They state a consensus or a disagreement, and almost always the names follow at once, in the text or in a note."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "2",
-      "justified": true,
-      "justification": "The narrator's 'noi' and the recall of what the reader has already met. It is the voice of the book, the announced readings do arrive, and no recall uses 'lo stesso [...] che'."
+      "justification": "Un insulto della gente che definisce il protagonista: «un cane rimasto senza casa» e «Mangione e beone». Qui è attestato e dice che cosa faceva di insolito, mangiare con chi non avrebbe dovuto; sta nella seconda sezione e lui non risponde."
     },
     {
       "kind": "metaphor",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Il cane, che BOOK_ARCHITECTURE.md riserva a Confucio: il «cane senza casa» e i «cagnolini» di Tiro. Sono le parole di Marco, e senza di quelle la scena non esiste. Qui l'immagine è un rifiuto detto a un'altra persona, la sezione si intitola alle briciole e i cagnolini non tornano più."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "I seguaci del maestro ricevuti da un imperatore dopo una persecuzione, con il suo gesto rifatto nel palazzo: il capodanno di Liu Bang e la cena di Nicea. Là la scena è comica e sta a metà capitolo; qui è attestata da Eusebio, è il culmine, e la lettera che segue ne rovescia il senso."
+    },
+    {
+      "kind": "explanation",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "I discepoli si chiedono che cosa avrebbe detto il maestro, e qualche volta glielo fanno dire: i Dialoghi e i Vangeli. Là è una battuta in un paragrafo; qui è la domanda del capitolo, senza battuta e senza bilancio del maestro senza scritti, e il dubbio riguarda un episodio preciso, la donna di Tiro."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Il controfattuale con altri dello stesso mestiere: Deng Xi nell'1, Waldvogel nel 6, qui Teuda e l'Egiziano. C'è il motivo in più chiesto da REG-56: il confronto lo fa un personaggio, l'ufficiale che scambia Paolo per l'Egiziano. Poche frasi, nessuna domanda in fondo. Tre capitoli bastano."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Chi mette a morte un maestro ne prende l'opera: il codice di Deng Xi; la croce romana e il palazzo di Costantino. Là è una frase su un altro uomo; qui passano tre secoli e, come chiedeva il passaggio sul capitolo 1, il testo non ne fa una battuta né un rovesciamento annunciato."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Uomini noti solo attraverso chi li avversava: Deng Xi nell'1, i pescatori nel 2, qui Teuda, in «uno storico di malumore». È mezza frase e serve a dire quanto poco sarebbe rimasto di Gesù; non è il perno del capitolo né la sorpresa del finale."
+    },
+    {
+      "kind": "structure",
       "other_chapter": "2",
       "justified": true,
-      "justification": "The roads that 'non si divisero mai' (ch. 2 'le due vie'). It is Cohen's formula, attributed to him, used once."
+      "justification": "Una lite aperta nella prima pagina attraversa la vita, la morte e i secoli: il braccio del polpo e chi mangia con chi. Là si discute un fatto, il protagonista è una delle parti e la risposta arriva nell'ultima sezione. Qui si discute una regola, lui manca, chi avesse ragione non si sa, la lite è superata a metà capitolo e il finale rovescia la domanda invece di risolverla. Non torni in un terzo capitolo."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Ultima sezione lontana nel tempo e poi di nuovo lui, in una frase breve: «Lui scuote la testa, e intanto scrive tutto.» e «A tavola erano tutti ebrei.» Là è una scena immaginata con l'«io» del narratore; qui è un dato, senza scena, che risponde al «nulla in comune» della lettera."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Una persona senza nome tiene testa al grande uomo: i pescatori nel 2, i contadini al guado nell'1, la donna di Tiro. Aristotele e Confucio non cambiano idea; Gesù cede subito, ed è questo che la scena racconta."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "La gente senza nome: «Di loro non è rimasto un nome», «degli sconosciuti», «I loro nomi Plinio non li scrive.» Nel 2 è la scoperta finale; qui sono fatti di una riga, necessari a dire chi aprì la tavola di Antiochia e chi pagò in Bitinia, senza morale."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Dalla pena al favore del potere, per atti datati: i libri di Aristotele a Parigi, i cristiani da Plinio a Costantino. È la materia del capitolo, raccontata una volta sola e senza battuta come chiedeva il passaggio sul 2; l'obbligo vero, del 380, sta in nota."
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Il protagonista manca dalla scena d'apertura, dove altri agiscono per conto di qualcuno: il servo mandato dal padrone e quelli di Giacomo. Gutenberg manca perché si nasconde e il nome arriva in fondo alla sezione; qui è morto, e chi sia si sa nel secondo paragrafo."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Un documento vicino alla fine e una frase breve: la ricevuta con «Non mancava niente.» e la lettera con «A tavola erano tutti ebrei.» Come chiedeva il passaggio sul 6, il documento non è l'ultimo gesto e l'ultima frase non è negativa: è un fatto che risponde alla lettera."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Il silenzio delle carte, quasi con le stesse parole: «Il nome, Piccolomini non lo scrisse.» e «I loro nomi Plinio non li scrive.» Qui la risposta che nessuno ha scritto è il motore del capitolo, l'esito ignoto della lite è un dato necessario, e il nome taciuto è la sola cosa che si possa dire delle due schiave. Il silenzio sui quindici giorni da Cefa dichiara una ricostruzione, e può variare la forma (proposta L1)."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Un gesto rifatto da chi non aveva conosciuto il protagonista: lo strattone della fusione nel 6, l'inchino nell'1, il pasto a Corinto e in Bitinia. Qui il gesto è un rito attestato, cambia a ogni tappa e il testo non ripete una formula."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Prima un momento alto e poi il passo indietro alla nascita: Karlsruhe nel 1909 e Antiochia. Qui il passo indietro lo chiede la lite, che cerca una risposta nella vita di lui. Il capitolo 13 è da rifare (REG-14): tocca a lui cambiare disegno."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "L'ultimo paragrafo risale nel tempo: «bisogna tornare al 29 gennaio 1935» e la sera di Gerusalemme. Qui è mezza frase, senza cartello, portata dalla festa di cui la lettera fissa il giorno. Il capitolo 13 è da rifare (REG-14): tocca a lui finire altrove."
     }
   ]
 }

@@ -2,6 +2,24 @@
   "schema_version": 1,
   "chapter": "3",
   "phase": "editorial",
-  "input_sha256": "c8a8cf0cae89c08971a6e094ff76ab17c1733a20d252d5c62ed7dc57b7afe01d",
-  "verdict": "DONE"
+  "input_sha256": "f5bee0682afe265598095bfb7afdc301dcdc0ab1750d9ab1233c221b5a93b421",
+  "verdict": "DONE",
+  "outcomes": {
+    "A-01": "accettato: «da cui arriva gente»",
+    "A-02": "accettato: tavoli e citazione di Isaia attribuiti a Marco",
+    "A-03": "accettato: la parabola è detta di Luca («che abbiamo da Luca»)",
+    "A-04": "respinto: il fatto è giusto e il rilievo non chiede modifiche al testo; riguarda il registro delle prove",
+    "V3-01": "accettato: stessa correzione di A-01",
+    "R-01": "accettato: le chiese d'Oriente regolavano la data sulla Pasqua degli ebrei",
+    "R-02": "accettato: nominata Antiochia nel richiamo alla lite; il passaggio a chi è già seduto lo fa la scena di Corinto",
+    "R-03": "respinto: la prima frase su Plinio mette già davanti le riunioni dei cristiani, il pasto arriva subito dopo la preghiera",
+    "R-04": "accettato: i quattordici anni sono legati al ritorno di Paolo a Gerusalemme",
+    "R-05": "accettato in parte: accorciato Teuda; l'Egiziano resta perché serve allo scambio di persona con Paolo",
+    "R-06": "accettato: l'elenco tiene Cefa, i cinquecento, Giacomo e Paolo in fondo",
+    "R-07": "respinto: il contrasto a tavola con Giovanni segue subito e la parabola mostra il regno; una spiegazione anticipata la indebolirebbe",
+    "R-08": "respinto: le cause restano aperte con i due «forse»; spiegare l'accostamento con l'avviso lo spegnerebbe",
+    "R-09": "accettato: «Cefa, cioè Pietro» nell'elenco delle apparizioni",
+    "R-10": "accettato: tolto il cenno alla lapidazione, la sezione chiude su «Capitò ad Antiochia»",
+    "R-11": "accettato: stessi dati in altro ordine, la persecuzione sta ora accanto alle spade sguainate"
+  }
 }
