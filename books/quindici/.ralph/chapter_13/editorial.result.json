@@ -2,6 +2,27 @@
   "schema_version": 1,
   "chapter": "13",
   "phase": "editorial",
-  "input_sha256": "ba17d696efb0dbde01a4a0de2286d8a5dabee577c06a17a1983219454897d733",
-  "verdict": "DONE"
+  "input_sha256": "91206c9bf12c38154384f184597190a77de8564ea715b082ec1f482910ab8dde",
+  "verdict": "DONE",
+  "outcomes": {
+    "A-01": "accettato",
+    "A-02": "accettato",
+    "A-03": "respinto: la frase è vera così com'è, e la correzione porterebbe nel testo un numero nuovo",
+    "A-04": "accettato",
+    "V13-01": "accettato",
+    "V13-02": "accettato: soggetto anticipato, il verbo finale resta com'era",
+    "V13-03": "accettato",
+    "Lettore 1": "accettato",
+    "Lettore 2": "accettato",
+    "Lettore 3": "accettato in parte: via il nome di Kranz; Mittasch resta, perché torna come quello che era rimasto a guardare le gocce",
+    "Lettore 4": "accettato",
+    "Lettore 5": "accettato",
+    "Lettore 6": "accettato: tolto il dubbio ripetuto, il 1934 e le condoglianze dicono che il ricordo è tardo",
+    "Lettore 7": "respinto in parte: l'ordine resta, perché la sorte dei familiari risponde alla lettera sulla cittadinanza e la sezione chiude sulle ceneri; chiarito l'attacco sulla morte di Haber",
+    "Lettore 8": "accettato: episodio di Ostwald accorciato",
+    "Lettore 9": "accettato: episodio dell'oro accorciato",
+    "Lettore 10": "accettato",
+    "Lettore 11": "accettato",
+    "Lettore 12": "accettato"
+  }
 }

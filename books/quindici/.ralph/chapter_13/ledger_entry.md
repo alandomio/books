@@ -1,199 +1,112 @@
-| 13 | Narrazione parallela asimmetrica (il pane e il gas): quattro paragrafi d'apertura senza titolo, poi dieci sezioni titolate, 32 note | Scena datata costruita su un'assenza, con data e luogo in fondo al paragrafo: «Carl Bosch non vide l'ammoniaca.» | In avanti, con due passi indietro dichiarati. Il filo industriale arriva al 1923 prima del passo indietro sulla vita (1868-1911); il gas va dal 1914 al 1926; la fine dell'uomo (1933-1934) viene prima delle due continuazioni; il pane salta, dichiaratamente, al 1999-2011; il gas torna dal 1917 al 1941-1946; l'ultimo paragrafo risale dal dopoguerra al 1935, con un cartello («bisogna tornare») | Un giorno (2 luglio 1909), un pomeriggio (22 aprile 1915), una notte (1°-2 maggio 1915), una vita (1868-1934), un secolo d'industria | Su un'altra persona e su un atto di memoria contro un divieto: «Il discorso lo pronunciò Otto Hahn, lo stesso Hahn che era stato fra gli scienziati dei reparti speciali del gas.» | APPROVATO |
+| 13 | Una regola messa alla prova: un uomo divide la sua scienza fra la pace e la guerra, e i fatti la rimescolano. Un filo solo, nove sezioni titolate, nessun paragrafo d'apertura fuori sezione, nessuna cronologia, 2 note. Il controfattuale sta in un paragrafo della settima sezione, dentro la difesa di Haber al Reichstag, senza rivali e senza domanda | Scena datata attorno a una macchina che si rompe davanti a chi deve comprarla; il protagonista è nominato al secondo paragrafo: «Il bullone cedette mentre lo stringevano.» | In avanti dal 2 luglio 1909, con un passo indietro di due anni e nessun ritorno alla nascita; dopo il 1920 un salto al 1941, poi di nuovo il 1933; la morte nel 1934; l'ultima sezione è oggi, fino al luglio 2025 | Cinque ore in un laboratorio, una sera di vento, una notte, venticinque anni di una vita (1909-1934), poco più di un secolo di conseguenze | Su una persona viva e senza nome, in un campo vicino a Ypres; parole attestate, brevi, affermative, senza commento: «Ne trovo ogni anno.» | APPROVATO |
 
 ## Capitolo 13 — Haber. Il pane e il gas
 
+> Questa voce descrive il testo del 24 dicembre 2026, riscritto da capo, e sostituisce quella dell'11 dicembre. **I rinvii al capitolo 13 nelle voci 1, 2, 3 e 6 parlano del vecchio parallelo in dieci sezioni** (Bosch assente, «Gli anelli», «La commemorazione»). Le condizioni che quelle voci ponevano al capitolo da rifare sono rispettate, una a metà: l'elenco è in «Collegamenti».
+
 - **Architettura usata:**
-  - **Il parallelo.** Narrazione parallela, come suggerisce `BOOK_ARCHITECTURE.md`, ma asimmetrica:
-    - nel filo del pane Haber c'è all'inizio e poi ne esce: i contratti del 1908, la prova del 1909, i compensi per chilo dal 1913, la liquidazione del 1923;
-    - nel filo del gas manca all'inizio e ne diventa il centro: il comitato del settembre 1914 senza di lui, la proposta del cloro, Ypres, l'istituto militarizzato, la difesa del 1920-1923.
-  - **La forma.** Quattro paragrafi d'apertura senza titolo, poi dieci sezioni titolate: «L'azoto», «Dall'osmio al ferro», «Breslavia, Karlsruhe, Dahlem», «Il comitato e le bombole», «1° e 2 maggio 1915», «Salnitro e cloro», «Il premio, la difesa, l'oro», «Il pane senza di lui», «Gli anelli», «La commemorazione». In 32 note vanno fonti, pagine, serie di cifre, varianti e nomi secondari; dopo il giro del lettore anche i nomi dei processi di Frank e Caro e di Birkeland ed Eyde e la seconda serie di tonnellate. 3.488 parole di testo, note escluse (`./ralph.sh 13 lint`).
-  - **Che cosa ha cambiato il giro del lettore (11 dicembre, pomeriggio):**
-    - la fine dell'uomo (dimissioni, esilio, morte) non sta più nell'ultima sezione. Apre «Il pane senza di lui», prima delle due continuazioni, con il cartello «Prima delle due eredità, la fine dell'uomo.»;
-    - «La commemorazione» si apre su Hermann e sui parenti morti nella Shoah. Il ritorno al 1935 è segnalato: «per vederlo bisogna tornare al 29 gennaio 1935»;
-    - «Gli anelli» si apre sul tipo di legame («Il legame è istituzionale.»), glossa la Degesch, mette il ritiro di Haber prima del brevetto e scandisce a parte l'uso omicida: «L'uso per uccidere fu una decisione delle SS.»;
-    - «L'azoto» mette in testa il limite dei processi già in fabbrica, con i nomi in nota, spiega come funzionava il ciclo e dà a Le Rossignol le valvole a spillo;
-    - la biografia è più leggera e si allunga su Dahlem: la direzione fino al 1933, Sackur, la casa;
-    - su Clara Immerwahr il testo distingue tre specie di carte e dà il «concorso di ragioni» di Friedrich e Hoffmann;
-    - «Salnitro e cloro» mette prima il nesso fra nitrati ed esplosivi e nomina subito Bosch;
-    - i due conti europei sui costi dell'azoto hanno ciascuno il suo perimetro.
-- **Tipo di apertura:** scena datata costruita su un'assenza.
-  - **Primo paragrafo:** la scena; data e luogo arrivano solo alla fine («Era il 2 luglio 1909.»).
-  - **Secondo:** la lettera del 3 luglio alla BASF, letta nel testo con due brevi citazioni («prodotto ammoniaca liquida di continuo»; «era facile concludere che l'esperimento poteva essere ripetuto»). Segue una glossa: «Non un colpo riuscito una volta, dunque, ma una produzione che non si interrompeva e una prova che si poteva rifare.» Poi la lacuna sulle rese. Il passo pubblicato da Smil, e come è stato pubblicato, sono in nota 2.
-  - **Terzo:** la posta in gioco, prima dei dati. Ci sono le due affermazioni correnti, nutrire metà dell'umanità e Ypres; la frase di metodo «conta chi c'era e chi no, a ogni passo»; l'assenza di Bosch ripresa; «La BASF, invece, c'era già.»
-  - **Quarto:** i contratti del 6 marzo 1908 e il 40% a Le Rossignol.
-  - **Prima frase:** «Carl Bosch non vide l'ammoniaca.»
-- **Struttura temporale:** in avanti, con due passi indietro dichiarati.
-  1. La scena del 1909 e i contratti del 1908.
-  2. «L'azoto»: Crookes nel 1898; Le Chatelier nel 1901-1903; i processi già in fabbrica, con il 5% del 1913; Nernst fra il 1905 e il 1908; il ciclo del 1909, spiegato; il controfattuale delimitato.
-  3. «Dall'osmio al ferro»: Bosch, con la sua lezione del 1932; Mittasch; Oppau dal 9 settembre 1913; i compensi fino alla liquidazione del 1923.
-  4. Il primo passo indietro, dichiarato («Torniamo indietro»): la vita dal 1868 al 1911, chiusa su Dahlem (la direzione fino al 1933, Sackur nel dicembre 1914).
-  5. Il gas: dal settembre 1914 all'aprile 1915. Clara Immerwahr il 1°-2 maggio 1915, con la tradizione che arriva «più di quarant'anni dopo» e von Leitner nel 1993. I due fili nella guerra (1914-1918). Il dopoguerra (1919-1926).
-  6. «Il pane senza di lui»: prima la fine dell'uomo (30 aprile 1933, Cambridge, Basilea il 29 gennaio 1934), poi il salto dichiarato («Saltiamo allora gli ottant'anni») al 1999, al 2000-2008 e al 2011. In nota il 2021 e il 2024.
-  7. «Gli anelli»: dal 1917 al 1926, poi il 1941 e il 1946.
-  8. «La commemorazione»: Hermann dagli anni Trenta al 1946; l'intitolazione dopo la guerra. Poi il secondo passo indietro, segnalato da un cartello («per vederlo bisogna tornare al 29 gennaio 1935»), per finire sulla commemorazione.
-- **Scala:**
-  - un giorno (2 luglio 1909);
-  - un pomeriggio (22 aprile 1915);
-  - una notte (1°-2 maggio 1915);
-  - una vita (1868-1934);
-  - un secolo d'industria dell'azoto, in una sezione di numeri.
-- **Tipo di chiusura:** su un'altra persona e su un atto di memoria.
-  - **La sequenza:**
-    - Hermann fugge dalla Francia e nel 1941 arriva negli Stati Uniti;
-    - i parenti morti nella Shoah: Hildegard ad Auschwitz, Dieter Freyhahn a Dachau;
-    - il suicidio di Hermann nel 1946;
-    - l'istituto che dopo la guerra prende il nome di Haber, per iniziativa di Max von Laue;
-    - il ritorno al 29 gennaio 1935: Planck tiene la commemorazione vietata dal ministero di Rust, e il discorso lo pronuncia Otto Hahn.
-  - **Che cosa fa:** accosta due fatti attestati senza commento e torna alla domanda dell'apertura, chi c'era a ogni passo dei due fili. Non riepiloga e non torna alla scena iniziale. Le dimissioni e la morte non sono più nella sezione finale. Il ritorno al 1935 ha ora un cartello con «bisogna», nella forma del capitolo 1 (vedi i collegamenti).
-  - **Ultima frase:** «Il discorso lo pronunciò Otto Hahn, lo stesso Hahn che era stato fra gli scienziati dei reparti speciali del gas.»
-- **Metafore e immagini ricorrenti:**
-  - il pane e il gas, nel titolo, nel terzo paragrafo, in «Salnitro e cloro» e in «Il pane senza di lui»;
-  - «le due eredità», nata nel giro del lettore, nel cartello che apre «Il pane senza di lui». Viene dalla formulazione del rilievo R-02 del lettore («prima delle due eredità») e chiama eredità di Haber anche la catena dello Zyklon (proposta 1 del Reviewer);
-  - la catena e gli anelli, solo nel titolo «Gli anelli». La sezione si apre ora su «Il legame è istituzionale», che dice di che tipo è il legame e non spiega di nuovo l'immagine del capitolo 1;
-  - le «mani», due volte: «non sempre per le stesse mani» al terzo paragrafo, «non passarono per le stesse mani» in «Salnitro e cloro»;
-  - «filiera», una volta: «Il gas era un'altra filiera.»;
-  - per il resto, la prosa sta sugli oggetti: il bullone, le gocce, l'osmio, le valvole a spillo, il ferro, i *Bosch holes*, le bombole.
+  - **Una regola messa alla prova.** «In pace all'umanità, in guerra alla patria». Prima la guerra prende l'ammoniaca della pace, poi la pace adopera il gas della guerra, infine la patria gli chiede di cacciare i suoi, e la regola non dice che cosa fare.
+  - **Perché diverge da `BOOK_ARCHITECTURE.md`.** Lì si propongono «due fili che non si possono separare». L'Architect ha tenuto la seconda metà della frase: il filo è uno solo, e a promettere la separazione è Haber.
+  - **La forma.** «Il bullone», «Otto anni», «Ventimila prove», «Una regola corta», «Il vento», «La casa di Dahlem», «Un'arma umana», «L'esenzione», «Nel campo». 2.750 parole di testo e 2 note (`./ralph.sh 13 lint`); 59 paragrafi. La sezione più lunga è «Un'arma umana», la più corta «La casa di Dahlem».
+  - **La linea.** Mostrata e mai enunciata. Nel pane la sua parte si restringe: il banco con Le Rossignol, poi Bosch, Mittasch e la fabbrica. Nel gas entra tardi e si prende il centro: propone il cloro e la nube, dirige a Ypres, difende tutto dopo la guerra. Lo Zyklon B è di Heerdt, l'uso per uccidere delle SS.
+  - **Il controfattuale**, un paragrafo in «Un'arma umana»:
+    - l'argomento lo usa l'imputato: i francesi avevano cominciato per primi, «A decidere era Falkenhayn»;
+    - il narratore gli dà ragione «in parte»: l'ammoniaca «la cercavano in tanti», un gas letale Falkenhayn «lo voleva già»;
+    - si chiude su un fatto: «Ma la nube di Ypres la propose lui, a un comandante che non ci credeva.»;
+    - nessun rivale nominato, nessun «mettiamo che», nessuna domanda.
+- **Tipo di apertura:** scena datata, attorno a una macchina che non parte.
+  - Tre uomini della BASF sono venuti a vedere, il bullone cede, passano ore, uno riparte, poi cadono le gocce.
+  - Chi è chi si sa al secondo paragrafo. A che cosa serve l'ammoniaca si sa prima che la macchina la produca.
+  - La sezione finisce sulla domanda del capitolo, senza numeri: «chiunque poteva chiedersi a chi sarebbe andata».
+  - **Prima frase:** «Il bullone cedette mentre lo stringevano.»
+- **Struttura temporale:** in avanti, con un breve passo indietro e un salto nel futuro.
+  1. Karlsruhe, 2 luglio 1909.
+  2. Due anni prima, Amburgo; la cattedra, il contratto, il libro del 1905; Clara dal 1900 alla lettera del 23 aprile 1909.
+  3. Bosch, con un inciso all'indietro su Ostwald; i tubi, le prove, Oppau nel settembre 1913.
+  4. L'agosto del 1914, il comitato, l'esplosione del 17 dicembre, il cloro.
+  5. Ypres, dal 2 al 22 aprile 1915; il grado di capitano, con un inciso al 1892.
+  6. La notte del 1° maggio 1915; poi le testimonianze, fino a una lettera del 1934.
+  7. Il 1917, il Nobel del 1919, la difesa, l'oro, i mulini, lo Zyklon; il salto al settembre 1941.
+  8. Di nuovo l'aprile del 1933; Cambridge; un salto ai parenti uccisi; Basilea, 29 gennaio 1934; le ceneri, quattro anni dopo.
+  9. Oggi, poi il luglio del 2025.
+- **Scala:** cinque ore di gocce; una sera di vento; una notte in una casa; venticinque anni di una vita, senza infanzia; poco più di un secolo di conseguenze. È il capitolo che arriva più vicino al presente di chi legge.
+- **Tipo di chiusura:** una persona viva, in un campo.
+  - **La sequenza:** il cucchiaino diventato un fiume; metà dell'umanità, come stima; i proiettili che la terra restituisce; i contadini che li posano sul bordo; quello di Diksmuide, ustionato dall'iprite; le sue parole.
+  - **Che cosa fa:** pane e gas stanno nella stessa terra, e il testo non lo dice. Haber nell'ultima sezione non è nominato. Nessun ritorno a lui, nessun onore postumo, nessuna domanda, nessun conto fra vite salvate e perse.
+  - **Ultima frase:** «Ne trovo ogni anno.»
+- **Metafore e immagini ricorrenti** (appartengono a questo capitolo):
+  - **il pane e il gas**, mai messi in antitesi: «il pane fu soltanto pane»; il pane «dall'aria», l'oro «dal mare»;
+  - **le due stanze con una porta in mezzo**, per la regola; la porta «si apriva anche dall'altro lato»;
+  - **l'aria e il vento:** se ne tira fuori l'ammoniaca, ci si mette il cloro; in fondo resta la terra;
+  - **uscire:** Haber lascia una stanza prima dell'esplosione, la casa la sera dopo una morte, l'istituto nel 1933. Il testo non lo collega;
+  - **il cucchiaino**, all'inizio e in testa all'ultima sezione;
+  - **la spiga e la granata**, e i tubi che servono a tutte e due;
+  - **Hermann**, che trova la madre e poi ne porta le ceneri;
+  - **il ferro**, che inganna Ostwald e poi risolve il problema.
 - **Espedienti e costruzioni usati più di una volta:**
-  - **L'assenza, come attacco e come principio.**
-    - Sette occorrenze: «Carl Bosch non vide l'ammoniaca.»; «conta chi c'era e chi no, a ogni passo»; «Il 2 luglio 1909 mancava l'uomo che avrebbe dato il secondo nome al processo.»; «[...] Haber non c'era.»; il titolo «Il pane senza di lui»; «la sintesi dell'ammoniaca non passava più per lui»; «Haber era morto da più di sette anni.»
-    - È un'eco del capitolo 6 («Gutenberg non c'è»). Due capitoli la usano: non torni in un terzo.
-  - **«Lo stesso» come richiamo.**
-    - Le occorrenze: «lo stesso Haber» a Ypres; «Alwin Mittasch, lo stesso che il 2 luglio 1909 aveva assistito alla riuscita»; «Otto Hahn, lo stesso Hahn che [...]» nell'ultima frase, una frase dopo «Planck la tenne lo stesso». Il Reviewer conta sedici forme di «stesso» (erano quattordici).
-    - Negli altri capitoli: il capitolo 1 ha «lo stesso Zilu», il 6 «lo stesso Adolfo II» e «la stessa comunità nel cui refettorio [...]».
-  - **La frase breve che attribuisce.**
-    - Qui: «La decisione non fu sua.», dopo l'iprite; «L'uso per uccidere fu una decisione delle SS.», nuova, in testa al paragrafo dell'uso omicida; «In fabbrica il processo lo avevano portato Bosch e Mittasch; a Haber spettava un compenso per ogni chilo che ne usciva.»
-    - «La promessa del salnitro fu stretta da Bosch.» è diventata una frase scissa: «Fu Carl Bosch, [...] a stringere con lo Stato l'accordo».
-    - Il capitolo 1 ha «La decisione era della corte.»; il 6 «I segreti erano di Gutenberg [...]» e «Il denaro non è di Gelthus».
-  - **La lacuna della fonte con la dislocazione («X, [la fonte] non lo dice»).**
-    - Quattro: «Quanta ammoniaca, nel passo che se ne conosce, non lo dice»; «Un processo economicamente praticabile per farlo, però, Crookes non lo indicava.»; «Un movente solo, quelle carte non lo danno»; «Quante persone mangino grazie a essa, le tonnellate non lo dicono.» Della stessa famiglia: «Che cosa sarebbe accaduto senza Haber è una domanda a cui questi fatti non rispondono.»
-    - Il capitolo 1 ne ha cinque nel testo. Il 6 non ne ha nella versione del registro e una nel testo bloccato alle 14:22.
-  - **Lo statuto delle cifre («X, non Y»).**
-    - «Sono stime, non misure», che il passaggio leggero dell'11 dicembre ha lasciato al 13.
-    - Nuova: «Non è il bilancio del processo Haber-Bosch: sono cifre europee, del 2011». Intorno: «fanno due conti che non misurano la stessa cosa»; «le loro cifre non si mettono in fila con questa»; «Questa cifra misura l'arma nella guerra intera.»
-    - Il capitolo 1 ha «non conteggi» in nota 4; il 6 «è la sua richiesta, non una somma fissata dalla sentenza».
-  - **Le antitesi esplicative.** «Non un colpo riuscito una volta, dunque, ma una produzione che non si interrompeva e una prova che si poteva rifare.» (nuova); «Ne uscì, in laboratorio, una produzione continua. Non ne uscì ancora un'industria»; «È quello, e non l'osmio, il catalizzatore del processo industriale.»; «Il reattore, l'idrogeno e il ferro non sono l'apparato di Haber e Le Rossignol ingrandito: sono le risposte [...]»; «Fra il cloro di Ypres e lo Zyklon B non c'è una discendenza diretta: sono sostanze diverse» (nuova).
-  - **Il «dunque» che tira le somme**, due volte, entrambe nate nel giro del lettore: «Non un colpo riuscito una volta, dunque, ma [...]»; «La guerra, dunque, non la escludono.» Il capitolo 1 ne ha otto, il 6 tre. Nell'1 e nel 6 ce n'è uno che chiude un ragionamento con un'antitesi («I Tang, dunque, non cominciarono [...]: cominciarono con una retrocessione»; «[...], dunque, Magonza non porta l'idea di stampare [...]. Porta una combinazione»); qui la forma è la stessa, ma glossa due citazioni appena lette.
-  - **Il «noi» del narratore e i cartelli di percorso.**
-    - Con il «noi»: «Torniamo indietro»; «Sul perché, non proveremo a indovinare.»; «Saltiamo allora gli ottant'anni».
-    - Senza il «noi», nati nel giro del lettore: «Prima delle due eredità, la fine dell'uomo.» e «per vederlo bisogna tornare al 29 gennaio 1935». Il secondo ha la forma dei cartelli del capitolo 1: «Per vedere che cosa fece ciascuno [...] bisogna risalire all'indietro»; «Per leggerla bisogna fare due salti insieme».
-    - La coppia «L'azoto, prima di tutto.» / «Il gas, poi.» in «Salnitro e cloro».
-    - Il capitolo 6 usa «Teniamo a mente», «Fermiamoci», «Seguiamolo».
-  - **L'inventario delle carte, con l'anafora.** «Ci sono lettere di Clara [...]. Ci sono le lettere di altri [...]. E ci sono le carte che mancano [...]». È nato nel giro del lettore, che lo chiedeva (R-07). Non ha la forma «Del [...] restano» dei capitoli 1 e 6.
-  - **La domanda indiretta in testa alla frase.** «Quanti uomini morirono quel giorno non si sa con una cifra sola.»; «Perché si sia uccisa è un'altra questione.»; «Che cosa pensasse del gas dopo la guerra, Haber lo disse in pubblico.»; più quella del controfattuale.
-  - **Il contratto come prova del controllo.** I contratti del 1908, il 40% a Le Rossignol, i pfennig per chilo, la liquidazione del 1923. Il capitolo 6 ha i fiorini di Fust.
-  - **La stima data con il suo intervallo:** «Le stime vanno da alcune centinaia a circa 5.000 morti». Il 6 ha «le stime vanno da 4,88 milioni secondo De Vinne a più di 12 milioni [...]».
+  - **La data o l'ora in testa al paragrafo**, più che negli altri capitoli: «Nell'agosto del 1914», «Il 2 aprile 1915», «Il 22 aprile, verso sera», «La sera dopo», «Nel settembre del 1941», «Il 30 aprile». È il passo della cronaca.
+  - **La frase ellittica con «sì» o «no»**, tre volte: «Le altre no.»; «I suoi collaboratori no.»; «I proiettili sì.»
+  - **«Il gas, invece,»** in testa a un paragrafo, due volte.
+  - **Il richiamo di un personaggio con «quello che»**, due volte: «quello che non aveva aspettato»; «quello che era rimasto a guardare le gocce». È anche nell'1 e nel 6.
+  - **La battuta sui professori**, due volte: «Due professori, davanti a una sala piena di professori»; «Come complimento, da un professore, è piuttosto esplicito.» Nel 2 c'è la riunione di professori.
+  - **Lo stesso mezzo per due scopi**, tre volte: la spiga e la granata; «Dagli stessi tubi»; «Con la stessa posta».
+  - **La chiusa di paragrafo su una negazione**, circa sei su 59: «non successe niente»; «Le altre no.»; «lei non lo sapeva»; «non diceva niente». Nell'1 sono una dozzina, nel 6 una quindicina.
+  - **Il paragrafo di una riga**, cinque: «Il bullone cedette mentre lo stringevano.»; «Poi l'apparecchio si mise in moto, e non successe niente.»; «Cominciarono a cadere delle gocce.»; «Da Oppau uscivano concimi. Per meno di un anno il pane fu soltanto pane.»; «Le ricerche su quella sostanza furono interrotte. Le altre no.»
+  - **La cifra che pesa da sola:** diciassette milionesimi, ventimila prove, 5.730 bombole, dodici nomi. «Centocinquanta» torna tre volte, per il cloro, l'ammoniaca di oggi e i proiettili raccolti.
+  - **Il dubbio in una parola:** «si racconta» due volte, nello stesso punto; «si direbbe», «a quanto pare», «può darsi», «si stima» una.
+  - **Le similitudini** quasi mancano: una sola vera, il naufrago. Come nel 3.
+  - **Il narratore** non dice mai «io», non si rivolge al lettore e non fa domande.
+  - **Il tono** cambia tre volte: sorride fino a «Ventimila prove», tace da «Il vento» a «La casa di Dahlem», sorride di nuovo di Archimede e dell'oro, tace fino in fondo.
 - **Concetti e fatti già spiegati al lettore:**
-  - **L'azoto e i processi prima di Haber.**
-    - Che cosa vuol dire fissare l'azoto: l'azoto dell'aria non nutre i campi, serve azoto legato in composti, e l'ammoniaca è uno di quei composti (Crookes, 1898).
-    - Nel 1909 l'azoto si fissava già in fabbrica, ma poco e a caro prezzo. I processi di Frank e Caro e di Birkeland ed Eyde (nomi e cifre in nota 7) davano insieme circa il 5% del consumo mondiale nel 1913 e dipendevano dall'energia idroelettrica.
-    - Il tentativo di Le Chatelier (1901-1903).
-    - La disputa fra Haber e Nernst sulle rese all'equilibrio, e il contratto segreto di Nernst con la Griesheim-Elektron.
-  - **Come funzionava il ciclo di Karlsruhe**, spiegato qui per la prima volta fra i capitoli scritti. La pressione alta perché si forma più ammoniaca, il catalizzatore perché la reazione sia abbastanza rapida, il gas che non ha reagito rimandato sul catalizzatore. Le valvole a spillo di Le Rossignol.
-  - **Dal laboratorio alla fabbrica.**
-    - La differenza fra la prova di laboratorio del 1909 (osmio, circa 175 atmosfere, circa cinque ore) e il processo industriale: il reattore a doppia parete con i *Bosch holes*, l'idrogeno dal gas d'acqua, il catalizzatore di ferro di Mittasch (oltre 20.000 prove), Oppau dal 9 settembre 1913.
-    - Il legame economico di Haber con il processo: i contratti del 1908, i pfennig per chilo dal 1913, la riduzione del 1919, la liquidazione del 1923.
-    - Il *Salpeterversprechen* e Leuna. Dall'ammoniaca si ricavano i nitrati per gli esplosivi, e il blocco navale tagliava fuori il salnitro cileno. Nel 1917-1918 il processo Haber-Bosch dava circa il 40% dell'azoto tedesco.
-  - **La guerra chimica.**
-    - L'avvio, con Bauer, Falkenhayn e gli irritanti del 1914, distinto dalla proposta del cloro di Haber.
-    - Ypres, 22 aprile 1915, con la forbice dei morti: da alcune centinaia a circa 5.000.
-    - L'istituto di Dahlem trasformato in centro militare (fosgene, iprite); la morte di Sackur nel dicembre 1914; l'opposizione di Haber a Ludendorff sull'iprite nel 1917.
-    - Il peso del gas sui morti della prima guerra mondiale: circa 90.000, meno dell'1% dei caduti militari (Prentiss 1937, ripreso da Friedrich e James).
-  - **Il dopoguerra.**
-    - Il Nobel per il 1918, conferito nel 1919, e le proteste.
-    - La massima «in pace all'umanità, in guerra alla patria», con l'esempio di Archimede.
-    - La difesa del 1920-1923: la responsabilità giuridica scaricata su Falkenhayn, il gas difeso come arma «più umana».
-    - L'oro dal mare (1920-1926).
-    - Il Protocollo di Ginevra (1925, in vigore dal 1928), che vieta l'uso, non la produzione né lo stoccaggio.
-  - **Clara Immerwahr.**
-    - La storia della tradizione sul suicidio: le testimonianze dal 1957, «più di quarant'anni dopo»; von Leitner nel 1993.
-    - Tre specie di carte: le lettere di Clara, scritte prima; quelle di Edith Hahn e di Lise Meitner, scritte dopo; quelle che mancano.
-    - La conclusione di Friedrich e Hoffmann: un concorso di ragioni, la guerra compresa, non un solo movente.
-  - **La fine.** Le dimissioni del 30 aprile 1933, l'esilio, la morte a Basilea il 29 gennaio 1934. Hermann, la fuga e il suicidio nel 1946. I parenti morti nella Shoah.
-  - **I numeri del pane.**
-    - Le quote di popolazione nutrita: circa il 40% per Smil; il 44% nel 2000 e il 48% nel 2008 per Erisman e colleghi. Sono stime di modelli, non misure, e il testo dice che cosa calcolano.
-    - Le tonnellate di ammoniaca di Smil (1999) e quelle di azoto contenuto di USGS e FAO (in nota) non si mettono in fila.
-  - **L'azoto reattivo e i suoi costi.** Che cos'è, e perché nutre i campi e danneggia quando si disperde. I due conti dell'UE-27 (European Nitrogen Assessment, 2011), ciascuno con il suo perimetro: il beneficio diretto in agricoltura (10-100 miliardi di euro l'anno) e il danno di tutte le perdite (70-320 miliardi). Non sono il bilancio del processo Haber-Bosch.
-  - **La catena dello Zyklon.**
-    - Il tipo di legame: istituzionale, non una discendenza chimica dal cloro.
-    - Il TASCH; la Degesch, glossata; il ritiro di Haber nel 1920; lo Zyklon A; lo Zyklon B (Heerdt; brevetto depositato nel 1922, concesso nel 1926); Tesch.
-    - L'uso omicida, decisione delle SS: settembre 1941, Auschwitz I, Blocco 11. Il processo e l'esecuzione di Tesch nel 1946.
-    - Il capitolo 14 la dà per nota.
-- **Fonti principali usate:**
-  - Benjamin Johnson, *Making Ammonia* (2022);
-  - Bretislav Friedrich e Jeremiah James, «From Berlin-Dahlem to the Fronts of World War I» (2017);
-  - Bretislav Friedrich e Dieter Hoffmann su Clara Immerwahr (2016, 2017);
-  - Vaclav Smil, «Detonator of the population explosion», *Nature* (1999), e la Hignett Lecture (1999);
-  - le lezioni Nobel di Haber (2 giugno 1920) e di Bosch (21 maggio 1932), e la biografia della Fondazione Nobel (1966);
-  - il discorso di Crookes del 1898, nella citazione di Johnson;
-  - Haber, *Fünf Vorträge aus den Jahren 1920-1923* (1924);
-  - Werner Abelshauser e altri, *Die BASF* (2002);
-  - Erisman e colleghi (*Nature Geoscience*, 2008) e Ritchie (*Our World in Data*);
-  - Sutton e van Grinsven (European Nitrogen Assessment, 2011);
-  - USGS e FAO;
-  - per lo Zyklon il brevetto DE 438818, Stoltzenberg, Szöllösi-Janze e Hayes;
-  - per Ypres il Canadian War Museum, Visit Flanders Fields e l'Encyclopædia Britannica;
-  - per la famiglia le schede di Yad Vashem, del Leo Baeck Institute, del Davidson Institute e di Geni;
-  - per la commemorazione la documentazione della Max-Planck-Gesellschaft.
+  - **L'azoto:** perché serve alle piante e perché quello dell'aria non basta; il salnitro del Cile; che cosa faceva la macchina di Karlsruhe, con l'osmio, la pressione e il gas che rifà il giro.
+  - **Dal banco alla fabbrica:** il doppio tubo con i buchi, il ferro di Mittasch, Oppau dal settembre 1913.
+  - **Ammoniaca, nitrati, esplosivi:** la stessa materia per i campi e per le granate; il blocco navale; la promessa di Bosch.
+  - **La guerra chimica:** gli irritanti francesi e tedeschi del 1914, il comitato, la richiesta di Falkenhayn; il cloro dalle bombole; Ypres; l'iprite dal 1917; circa novantamila morti.
+  - **La regola di Haber** e la sua difesa: i francesi, Falkenhayn, l'arma «più umana», Archimede; la risposta di Einstein.
+  - **Clara Immerwahr:** il dottorato, la lettera del 1909, Sackur, la notte del 1° maggio. La protesta contro il gas è data come racconto tardo.
+  - **Lo Zyklon:** la disinfestazione, lo Zyklon A, lo Zyklon B di Heerdt; il primo uso per uccidere ad Auschwitz, settembre 1941. **Il capitolo 14 lo riceve come dato e non lo spiega di nuovo.**
+  - **La legge dell'aprile 1933** e l'esenzione per chi aveva fatto la guerra, in due frasi.
+  - **Il pane di oggi:** circa metà dell'umanità, come stima, con il modello spiegato in nota.
+  - **La raccolta dei proiettili** nei campi delle Fiandre.
+  - **Che cosa questo testo non spiega più**, e che la voce vecchia e le altre gli attribuiscono: Crookes, Le Chatelier, i processi di Frank e Caro e di Birkeland ed Eyde, i compensi per chilo, Leuna, Ludendorff, il Protocollo di Ginevra, i costi europei dell'azoto, il TASCH, la Degesch e Tesch per nome, von Leitner, la fuga e la morte di Hermann, la commemorazione del 1935, l'istituto intitolato a Haber. Chi ne ha bisogno li spieghi da sé.
+- **Fonti principali usate:** Benjamin Johnson, *Making Ammonia* (2022); Bretislav Friedrich e Jeremiah James (2017); Bretislav Friedrich e Dieter Hoffmann su Clara Immerwahr (2017); Friedrich, «Fritz Haber at One Hundred Fifty» (2019); Margit Szöllösi-Janze; le lezioni Nobel di Haber (1920) e di Bosch (1932); la dedica del libro del 1905; Henri Mordacq (1933); Plutarco, *Vita di Marcello*; lo United States Holocaust Memorial Museum; Vaclav Smil, USGS e *Our World in Data* per i numeri del pane; VRT NWS e *The World* per i proiettili. Nel testo compaiono solo Mordacq, Plutarco e la televisione locale; le note ricordano Mordacq e il modello.
 - **Contributo al libro:**
-  - **La prova morale e causale.** È il primo capitolo in cui la stessa persona sta all'origine di due conseguenze opposte. La sua parte si misura in direzioni contrarie negli stessi anni: nel pane si restringe dopo il 1909, nel gas si allarga dopo il settembre 1914.
-  - **Le distinzioni del metodo.** Tiene distinti contributo causale, merito, influenza e responsabilità, senza fare un bilancio fra i due fili.
-  - **Due attribuzioni smontate.** «Haber nutrì metà dell'umanità», con le stime e con chi le ha fatte. «Haber inventò il gas di Auschwitz», con gli anelli, i loro nomi e ora il tipo di legame detto in apertura di sezione.
-  - **La chimica resa leggibile.** Dopo il giro del lettore il capitolo spiega come funzionava il ciclo di Karlsruhe, e perché i processi già in fabbrica restavano piccoli. Il capitolo 6 fa lo stesso per la fusione dei caratteri; i due non si sovrappongono.
-  - **La forma.** È il solo capitolo pilota con un'architettura parallela per tutta la lunghezza.
+  - **Lo stesso uomo, il pane e il gas**, la funzione che `BOOK_ARCHITECTURE.md` gli assegna, raccontata attraverso la frase con cui lui credeva di tenerli separati.
+  - **Un protagonista che ha una responsabilità diretta per dei morti.** Quello che fece lui, quello che fecero altri con il suo lavoro e quello che nessuno gli può attribuire restano distinti.
+  - **Il «sarebbe successo lo stesso» visto come difesa.** Il libro esamina quell'ipotesi per ogni protagonista; qui la usa un imputato, e si vede che cosa non copre.
+  - **Una persona accanto a lui che ha un mestiere e lo perde**, prima di essere una morte.
+  - **La seconda vita arriva fino a un uomo di oggi**, che la trova arando.
 - **Collegamenti con altri capitoli:**
-  - capitolo 6:
-    - l'assenza come attacco («Gutenberg non c'è»);
-    - il contratto come prova del controllo (i fiorini di Fust, i marchi e i pfennig della BASF);
-    - il tratto parallelo locale («Due registri»);
-    - la memoria come ultima sezione;
-    - le stime con il loro intervallo;
-    - «conta chi»: nel 6 «conta chi parla», in «Il nome»; nel 13 «conta chi c'era e chi no, a ogni passo», nel paragrafo della posta. Se il 13 non accoglie la proposta 8 del suo Reviewer, la revisione globale ne lasci una;
-  - capitolo 1:
-    - la catena e i suoi anelli, ciascuno con il suo soggetto. Lì l'immagine serve contro un merito gonfiato (un programma d'esame chiamato «Confucio»), qui contro una colpa gonfiata;
-    - la frase che attribuisce la decisione: lì «La decisione era della corte.», qui «La decisione non fu sua.» e «L'uso per uccidere fu una decisione delle SS.»;
-    - l'ultima frase che passa dal protagonista ad altri e accosta due fatti: lì chi trasmise fino alla corte del 1905, qui Otto Hahn;
-    - l'ultimo paragrafo che rompe la direzione del tempo: lì in avanti fino al 1905, qui indietro al 1935. Ora con il cartello del capitolo 1 («bisogna tornare»), che la proposta L1 del passaggio leggero toglie;
-    - il «dunque» che conclude un'antitesi, ora in tutti e due;
-  - capitolo 14 (Hitler):
-    - qui lo sterminio non è raccontato. Il capitolo 14 riceve lo Zyklon B come anello tecnico già dato, con la data del primo uso omicida e la decisione delle SS;
-    - è un capitolo sulla responsabilità: la frase breve «La decisione fu di [...]» non vi diventi la cadenza fissa, dopo le tre del pilota;
-    - non ancori il primo paragrafo a una data piena senza dire perché, e non apra su un'assenza;
-  - capitolo 16: tre catene da confrontare:
-    - dalla prova del 1909 al 48%;
-    - dalla proposta del cloro ai morti di tutta la guerra;
-    - dallo Zyklon A all'uso delle SS.
+  - **Condizioni poste dagli altri capitoli, rispettate:**
+    - dal capitolo 1: nessuna fine annunciata, nessuna moltitudine in apertura, nessun onore postumo in fondo, nessuna pausa sui rivali, nessuna data come frase a sé;
+    - dal capitolo 2: l'ultimo paragrafo non risale nel tempo;
+    - dal capitolo 6: l'apertura non è su un'assenza; niente salto e ritorno per l'ultima scena; il denaro è un dettaglio; Nernst è un personaggio;
+    - dal capitolo 3: nessun ritorno alla nascita. **A metà:** un passo indietro dopo la prima scena c'è ancora, ma è di due anni.
+  - **Capitolo 2 (Aristotele), il più vicino per una scena.** «L'esenzione» finisce come «La morte e la vita, una settimana»: l'esilio, la morte entro un anno circa, il testamento, i resti della prima moglie accanto a lui. Vicine anche l'ultima parola data a gente che lavora, senza nome, e la battuta sui professori.
+  - **Capitolo 6 (Gutenberg), il più vicino per numero di echi:** la macchina mostrata a chi paga; l'invenzione che va avanti con lui vivo; lo stesso mezzo per scopi opposti; una persona accanto che ci rimette; un ex avversario che lo accoglie da vecchio.
+  - **Capitolo 1 (Confucio):** una formula del protagonista che cambia senso ogni volta che torna; i contadini che riprendono il lavoro.
+  - **Capitolo 3 (Gesù):** un racconto nato dopo, che la storia non può confermare; l'ultima sezione che torna in un luogo già visto; chi viene escluso perché ebreo.
+  - **Capitolo 14 (Hitler), il più esposto:**
+    - la legge del 1933, Auschwitz nel settembre 1941 e lo Zyklon B sono già qui, in poche righe;
+    - la difesa di chi dice che decideva un superiore è già qui: se serve là, abbia un'altra funzione;
+    - l'elenco asciutto dei parenti uccisi è già qui.
+  - **Capitolo 12 (Pasteur):** un esperimento davanti a testimoni, con l'attesa, è già questa apertura e in parte il 6. Anche la lite fra scienziati in pubblico è qui.
+  - **Capitolo 9 (Watt):** la macchina che si rompe e il socio da convincere sono ora in due capitoli.
+  - **Capitolo 8 (Newton):** la lite fra due grandi per una differenza minuscola, con la battuta sui professori.
+  - **Capitolo 15 (Turing):** uno scienziato in guerra, un lavoro di molti, una morte con ragioni discusse. Il modo di raccontare il dubbio su Clara non vi torni uguale.
+  - **Capitoli 7 (Colombo) e 10 (Napoleone):** i resti spostati dopo la morte sono già nel 2 e qui.
+  - **Capitolo 11 (Marx):** la moglie che paga il lavoro di lui è già qui.
+  - **Capitolo 0 e capitolo 16:** l'ammoniaca come lavoro di molti, e la nube come scelta di uno. «Eredità» non è una parola di questo testo.
 - **Domande aperte:**
-  - **Proposte del Reviewer da adottare prima della pubblicazione** (`review_chapter_13_verifica.md`):
-    - 1: «Prima delle due eredità, la fine dell'uomo.» chiama eredità di Haber anche la catena dello Zyklon, contro PRD § 7, e annuncia l'architettura. La proposta sposta la fine dell'uomo in coda a «Il premio, la difesa, l'oro»;
-    - 2: il paragrafo sulla famiglia segue ora lo Zyklon B ad Auschwitz;
-    - 3: «Era azoto per le munizioni» dice più del registro;
-    - 4 e 5: «non passarono per le stesse mani» e «Haber non c'era», due frasi che possono essere inesatte. Friedrich e James (pp. 29-30) danno Haber come consulente sulla crisi dei nitrati, e nel settembre 1914 poteva essere già consulente del ministero della Guerra;
-    - 6 [Researcher]: le rese del 2 luglio 1909, se Smil 2001 cita la lettera per esteso.
-  - **Per il Researcher:** Sackur nel registro (7); Haber e i nitrati nel 1914 (24); Le Rossignol, Nernst e Ostwald (25, 26); la cronologia di Tesch e la grafia di Dieter Freyhahn, forse *Freyhan* (27).
-  - **Formule:** la frase di metodo del terzo paragrafo (8); i due «dunque» che glossano (9, 10); le quattro avvertenze sui costi (14); «lo stesso Hahn» nell'ultima frase (18); il cartello «bisogna tornare» (L1 del passaggio leggero, in `book_review.md`).
-  - **La lunghezza:** 3.488 parole di testo, note escluse, contro le circa 6.500 indicative.
+  - **La lettura prima della chiusura** (REG-23): il capitolo aspetta l'autore. Da guardare con più attenzione il ricordo del preside su Clara, la chiusa su una persona viva e l'uscita della commemorazione del 1935.
+  - **Dal Reviewer** (`review_chapter_13_verifica.md`): V13-01, il cappotto «buttato via»; V13-02, «un gas che uccidesse Falkenhayn», che si legge al contrario; V13-03, le centocinquanta tonnellate, che comprendono anche altri ordigni.
+  - **Dal controllo dei fatti** (`adversarial_review_13.md`): A-01, il telegramma in mano a Clara; A-02, «I suoi collaboratori no.»; A-03, azoto o ammoniaca nei centocinquanta milioni; A-04, il brevetto dello Zyklon B, intestato alla società.
+  - **Dall'Editor:** l'ordine fra il ferro e le ventimila prove; Haber invitato a Cambridge, senza dire che ci andò; Einstein, che rispose anni dopo; il grado di maggiore negato agli ebrei, che manca nel registro delle prove.
+  - **Dal passaggio leggero** (`book_review.md`), due ritocchi facoltativi: L1, un professore di troppo; L2, il secondo «Il gas, invece,».
+  - **Il lettore indipendente** non ha ancora letto questo testo. I suoi giudizi sono della versione dell'11 dicembre.
 - **Storia delle revisioni:**
-  - 2026-12-10, Researcher e Architect fase 2. La struttura validata sceglie il parallelo asimmetrico e apre sulla scena di Karlsruhe invece che sulla lettera, per non avere tre capitoli pilota su tre aperti su un atto scritto datato. Poi Writer fase 1 e fase 2;
-  - 2026-12-10, Adversarial Reviewer BLOCKING. La revisione mirata a cricchetto converge a zero rilievi;
-  - 2026-12-10, Editor PASS. Reviewer in sola verifica PASS (49/60), con 21 proposte all'autore. Book-level Reviewer, passaggio leggero: PASS. Il capitolo è `APPROVED`;
-  - 2026-12-11, passaggio editoriale (Writer) su `reader_review_13.md`:
-    - il testo scende da 3.823 a circa 3.300 parole, con 32 note;
-    - la posta in gioco passa al terzo paragrafo, e il filo industriale viene prima della biografia;
-    - nasce la sezione «La commemorazione», e la chiusa passa da von Laue a Hahn;
-    - spariscono i cinque «qui», «i due fili di questa storia» e «Haber non vide la Germania di quegli anni»;
-  - 2026-12-11, controllo delle regressioni: BLOCKING, con 9 rilievi, quasi tutti sui localizzatori delle note nuove; gli 11 rilievi chiusi il 10 dicembre restano tutti `kept`. Il cricchetto converge in due iterazioni;
-  - 2026-12-11, Editor PASS. Reviewer in sola verifica PASS (51/60: 8, 8, 9, 9, 9, 8), testo invariato, 24 proposte all'autore. Book-level Reviewer, passaggio leggero: PASS, con avvisi per la revisione globale;
-  - 2026-12-11, lettore indipendente sul testo approvato: BLOCKING (7,5/10; 2 rilievi di gravità alta, 8 media, 2 bassa), in `reader_check_13.md`. Il cricchetto per il lettore chiude i 10 rilievi bloccanti in due iterazioni (10 → 7 → 0):
-    - la fine dell'uomo prima delle due continuazioni, e il ritorno al 1935 segnalato (R-02);
-    - il tipo di legame in testa a «Gli anelli», e l'uso omicida scandito a parte (R-01);
-    - la lettera del 3 luglio stretta sulla continuità, con il percorso della pubblicazione in nota (R-03);
-    - il limite dei processi già in fabbrica in testa, con i nomi in nota (R-04);
-    - il ciclo del gas spiegato, e le valvole di Le Rossignol (R-05);
-    - la biografia alleggerita e Dahlem allungata (R-06);
-    - le tre specie di carte su Clara Immerwahr (R-07);
-    - i nitrati per gli esplosivi in testa a «Salnitro e cloro» (R-08);
-    - una sola serie di tonnellate nel testo (R-09);
-    - il perimetro dei due conti europei (R-10);
-    - il testo sale da circa 3.300 a 3.488 parole, con 32 note;
-  - 2026-12-11, Editor PASS (10/10, nessun cancello). Reviewer in sola verifica PASS (50/60: 8, 8, 9, 9, 8, 8), testo invariato, 27 proposte all'autore in `review_chapter_13_verifica.md`;
-  - 2026-12-11, Book-level Reviewer, passaggio leggero sul testo del giro del lettore: PASS. Due cartelli nuovi prendono forme del capitolo 1 («bisogna tornare», «Prima delle due eredità»), e il «dunque» che glossa compare per la prima volta nel 13. Sono giustificati dalle richieste del lettore. La proposta L1 e le proposte 1, 9 e 10 del Reviewer li tolgono senza toccare un fatto (`book_review.md`).
+  - 2026-12-10 / 2026-12-11, narrazione parallela in dieci sezioni (3.488 parole, 32 note): aveva superato i controlli, poi è stata abbandonata (REG-14);
+  - 2026-12-24, nuova struttura validata (REG-69, REG-70); i dettagli che mancavano cercati alla fonte (REG-66), voci da C40 a C60 del registro delle prove;
+  - 2026-12-24, Writer fase 1 e fase 2: il testo è riscritto da capo, 2.750 parole;
+  - 2026-12-24, Adversarial Reviewer PASS, quattro rilievi non bloccanti; Editor PASS, nessun cancello violato; Reviewer in sola verifica PASS, 9 criteri su 11 soddisfatti, «fatti» e «controfattuale» in parte;
+  - 2026-12-24, Book-level Reviewer, primo passaggio leggero sul testo nuovo: PASS, ventidue somiglianze, tutte giustificate.

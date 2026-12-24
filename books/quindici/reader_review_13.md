@@ -1,102 +1,103 @@
-# Revisione del lettore: capitolo 13 (Haber)
-
-> Revisione indipendente scritta il 10 dicembre 2026 da Codex (gpt-6.2-sol, ragionamento high), che ha letto solo `chapter_13.md` nella versione APPROVED e il profilo del lettore (`PRD.md` § 2), senza dossier, registro delle prove o revisioni precedenti. È il piano del passaggio editoriale (`INSTRUCTION.md` § 3). Unica modifica rispetto all'originale: tolto il vocativo d'apertura del revisore.
-
 ## Giudizio d'insieme
 
-Il capitolo fa capire come una scoperta di laboratorio diventi un fatto storico attraverso il lavoro di molte persone, e restituisce a Haber la responsabilità delle scelte che furono sue. La scena di Karlsruhe apre una storia concreta, fatta di un bullone che cede, di una prova che riesce e di testimoni che arrivano o ripartono. La stessa precisione dà forza alle pagine sulla guerra e su Clara Immerwahr. Il limite maggiore è l'ordine in cui il lettore riceve le spiegazioni. Prima di capire perché l'ammoniaca conti per il pane, deve seguire una disputa sulle rese. Quando arriva agli effetti di lungo periodo, deve di nuovo orientarsi fra unità, stime e nomi prima di ritrovare la domanda del titolo. Haber emerge con più nettezza quando agisce, scrive o si difende. In diversi passaggi, quei gesti finiscono in secondo piano rispetto alla ricostruzione delle prove.
+Il capitolo funziona come lettura autonoma. Il bullone che cede mette subito in gioco qualcosa che può andare storto, il cucchiaino di ammoniaca dà una misura domestica a una scoperta enorme e l’ultimo agricoltore riporta la storia nel presente. Haber si ricorda soprattutto per le sue decisioni, dalla proposta di usare il cloro alle dimissioni quando dovrebbe licenziare i propri collaboratori. Si ricordano anche Bosch, alle prese con un tubo che scoppia, e Clara, che misura gli stessi otto anni del marito a partire da ciò che ha perso. Il limite maggiore emerge quando la narrazione chiede di ricostruire in poche righe chi abbia fatto che cosa e con quale responsabilità. Succede nella difesa di Haber e nella storia dello Zyklon, proprio dove una lettura veloce può cambiare il senso del racconto.
 
 ## Punteggi qualitativi
 
-| Aspetto | Voto | Motivo |
-|---|---:|---|
-| Incipit e domanda centrale | 7/10 | L'assenza di Bosch incuriosisce subito. La posta in gioco resta sospesa durante la verifica delle rese. |
-| Struttura e orientamento | 7/10 | Le sezioni distinguono laboratorio, fabbrica e guerra. I ritorni cronologici chiedono al lettore di rimontare la sequenza. |
-| Densità e selezione delle informazioni | 6/10 | Alcune cifre rendono visibile la scala. Altre documentano divergenze che incidono poco sulla comprensione del racconto. |
-| Ritmo | 6,5/10 | Karlsruhe, Ypres e Dahlem danno slancio. Le serie di dati e attribuzioni rallentano soprattutto l'apertura e le pagine sul pane. |
-| Chiarezza per il non specialista | 6,5/10 | Il passaggio dal laboratorio alla fabbrica è concreto. Il rapporto fra azoto atmosferico, ammoniaca e fertilità arriva tardi. |
-| Voce e prosa | 8/10 | La prosa è sobria e precisa, soprattutto quando lascia parlare una lettera, una scelta o un gesto. |
-| Presenza della persona | 7/10 | Haber si riconosce nella collaborazione con Le Rossignol, nelle difese pubbliche e nelle dimissioni. Il profilo biografico iniziale procede per schede. |
-| Conclusione | 6,5/10 | La commemorazione ha forza narrativa. L'ultima informazione sull'istituto lascia aperta la domanda che tiene insieme il capitolo. |
-| Complessivo | 7/10 | Il capitolo regge una lettura autonoma. Una gerarchia più netta fra racconto, spiegazione e documentazione renderebbe più visibile il suo argomento. |
+- **Incipit e domanda centrale — 9/10.** Il guasto crea attesa e le prime gocce fanno nascere la domanda su chi beneficerà della scoperta.
+- **Struttura e orientamento — 8/10.** La regola di Haber tiene insieme le svolte della biografia, mentre i salti di data nell’ultima parte richiedono qualche rilettura.
+- **Densità e selezione delle informazioni — 7/10.** I dati concreti fanno vedere la scena, ma alcuni nomi, antecedenti e dettagli tecnici occupano più spazio di quanto rendano.
+- **Ritmo — 8/10.** I tempi morti dell’esperimento e l’attesa del vento producono tensione. La discussione sulle testimonianze dopo la morte di Clara rallenta di colpo.
+- **Chiarezza per il non specialista — 7/10.** Il naufrago nell’acqua di mare rende intuitivo il problema dell’azoto, ma il passaggio dall’ammoniaca al concime e poi la distinzione dal cloro meritano un raccordo.
+- **Voce e prosa — 9/10.** Le immagini sono concrete e l’ironia sa dare carattere a una rivalità scientifica in poche parole.
+- **Presenza della persona — 8/10.** Haber prende forma attraverso la rivalità, l’ambizione, gli incarichi che accetta e quello a cui rinuncia. Clara acquista una voce propria nella lettera ad Abegg.
+- **Conclusione — 9/10.** Il ritorno ai campi affida a un gesto quotidiano il peso di una conseguenza che dura da più di un secolo.
+- **Complessivo — 8/10.** Una storia che si legge volentieri e lascia materia su cui ripensare, con alcuni snodi decisivi da rendere più limpidi.
 
 ## Rilievi strutturati
 
-1. **Dove:** «L'azoto», «Il problema che l'apparato di Karlsruhe risolveva, almeno in laboratorio».  
-   **Gravità:** alta.  
-   **Problema per il lettore:** Crookes annuncia che scarseggia l'azoto fissato e indica come risorsa l'azoto dell'aria. Senza una distinzione fra le due forme, la scarsità sembra contraddittoria e la goccia di ammoniaca dell'incipit resta scollegata dalla fame.  
-   **Azione proposta:** Alla prima occorrenza di «azoto fissato», distinguere l'azoto atmosferico dalle forme utilizzabili dalle colture e collegare in un passaggio l'ammoniaca ai fertilizzanti.  
-   **Da preservare:** La voce allarmata di Crookes e il fatto che indicasse una via di ricerca senza disporre di un processo economicamente praticabile.
+1. **Dove:** *Un'arma umana*, «In parte, però, Haber aveva ragione.»  
+   **Gravità:** alta  
+   **Problema per il lettore:** La frase sembra dare ragione a Haber anche sulla presunta umanità del gas, che è uno degli argomenti appena riportati. Il seguito discute invece quanto fosse sostituibile il suo contributo. Chi legge di seguito può attribuire al narratore un giudizio che il paragrafo non sostiene.  
+   **Azione proposta:** Precisare subito a quale argomento si concede qualcosa e distinguere la possibilità che altri arrivassero allo stesso risultato dalla decisione concreta presa da Haber a Ypres.  
+   **Da preservare:** La distinzione fra una ricerca che avrebbe potuto proseguire senza di lui e una proposta di cui fu personalmente responsabile.
 
-2. **Dove:** «Gli anelli», «Il gas, invece, ebbe un seguito che passò ancora per l'istituto di Haber.»  
-   **Gravità:** alta.  
-   **Problema per il lettore:** Dopo le pagine sul cloro al fronte, «il gas» sembra indicare la stessa arma. L'ingresso in una storia di fumiganti e il successivo arrivo ad Auschwitz incoraggiano così una lettura lineare della responsabilità di Haber, mentre i paragrafi successivi descrivono passaggi e decisioni distinti.  
-   **Azione proposta:** Segnalare subito il passaggio alla disinfestazione e scandire la sequenza per soggetto e azione, dalla ricerca a Dahlem allo sviluppo commerciale fino alla decisione delle SS.  
-   **Da preservare:** La continuità istituzionale, il ruolo assegnato a Heerdt e il dato temporale che separa la morte di Haber dall'uso omicida.
+2. **Dove:** *Un'arma umana*, «Haber fece nascere una società per la disinfestazione».  
+   **Gravità:** media  
+   **Problema per il lettore:** In poche righe si susseguono Haber, l’istituto, la società, due prodotti con quasi lo stesso nome, un altro chimico e Auschwitz. È facile ricordare un generico «il gas di Haber» e perdere i passaggi di mano.  
+   **Azione proposta:** Dare più risalto all’uscita di Haber dalla gestione e attribuire chiaramente lo Zyklon B a Heerdt prima del salto al 1941. Ridurre i dettagli del passaggio fra i due prodotti a quelli che servono per seguire le responsabilità.  
+   **Da preservare:** Il doppio uso della ricerca e la precisione con cui il capitolo distingue l’attività di Haber dall’impiego successivo del prodotto.
 
-3. **Dove:** Incipit, «È una lettera di lavoro, scritta a chi aveva un interesse a saperlo.»  
-   **Gravità:** media.  
-   **Problema per il lettore:** La lettera ribadisce la durata e la continuità della prova, poi il paragrafo si ferma su percentuali, rese orarie e conversioni. A questo punto il lettore sa quanto sia difficile attribuire una cifra all'esperimento, ma deve ancora capire perché quell'esperimento meriti la scena d'apertura.  
-   **Azione proposta:** Accorciare la citazione attorno alla continuità della produzione e alla possibilità di ripetere la prova. Riassumere in una frase il limite sulla resa di quel giorno e trasferire in nota il confronto fra le cifre, se serve a documentarlo.  
-   **Da preservare:** La voce di Haber nella lettera e la distinzione fra ciò che attesta la prova del 2 luglio e ciò che Haber riferì in seguito su altre condizioni.
+3. **Dove:** *Il bullone*, «A Karlsruhe, il 2 luglio 1909».  
+   **Gravità:** media  
+   **Problema per il lettore:** Prima di sapere a che cosa serva la macchina, occorre già tenere a mente cinque cognomi. Il nome di Kranz pesa quanto quelli di Bosch e Mittasch, che invece torneranno con un ruolo decisivo.  
+   **Azione proposta:** Presentare Kranz con la sua funzione e valutare se rimandare il nome di Mittasch al momento in cui torna in azione. Rendere subito riconoscibile Bosch attraverso la sua uscita di scena.  
+   **Da preservare:** Le valvole fatte a mano da Le Rossignol e il fatto che proprio Bosch se ne vada prima di vedere le gocce.
 
-4. **Dove:** «L'azoto», «Il rivale più vicino, però, lavorava sulla stessa reazione di Haber.»  
-   **Gravità:** media.  
-   **Problema per il lettore:** Il conflitto con Nernst ha una posta scientifica e una industriale. Il titolo del trattato, i due valori percentuali e l'intervallo preciso delle pressioni arrivano prima che si possa cogliere il dato decisivo, cioè che entrambe le rese erano minime.  
-   **Azione proposta:** Anticipare il significato della differenza, ridurre i valori a un ordine di grandezza e far seguire alla contestazione pubblica il contratto concorrente e la replica delle misure.  
-   **Da preservare:** La distinzione fra il disaccordo sperimentale e l'interesse industriale di Nernst, senza usare l'uno come spiegazione automatica dell'altro.
+4. **Dove:** *Il bullone*, «L'aria è fatta per quattro quinti di azoto.»  
+   **Gravità:** media  
+   **Problema per il lettore:** Si capisce perché alle piante serva una forma di azoto che possano assorbire. Quando esce l’ammoniaca, resta da capire in che senso quelle gocce siano un passo verso il concime. La spiegazione arriva più avanti, quando entrano in gioco anche gli esplosivi.  
+   **Azione proposta:** Esplicitare, alla prima comparsa dell’ammoniaca, che è una materia di partenza per ottenere concimi. La spiegazione dei nitrati può restare dove diventa importante per la guerra.  
+   **Da preservare:** L’immagine del naufrago e la distanza fra il cucchiaino di laboratorio e il sacco di concime.
 
-5. **Dove:** «Breslavia, Karlsruhe, Dahlem», «L'uomo che firmò la lettera del 3 luglio aveva quarant'anni.»  
-   **Gravità:** media.  
-   **Problema per il lettore:** Appena il capitolo ha indicato gli ostacoli che separano la prova dalla fabbrica, torna al 1868, ripercorre la carriera fino al 1911 e poi riapre la vicenda industriale dal 1909. Date di nomina e nomi di famiglia occupano buona parte della prima presentazione di Haber senza dargli la presenza che ha nella scena iniziale.  
-   **Azione proposta:** Portare il passaggio da Karlsruhe a Oppau subito dopo «L'azoto». Concentrare il ritratto biografico all'ingresso di Dahlem, con un ritorno al passato chiaramente segnalato e i dettagli che avranno un seguito nel capitolo.  
-   **Da preservare:** Le origini familiari, il riserbo sui motivi della conversione, la formazione scientifica di Clara e il passaggio a un istituto distinto dalla BASF.
+5. **Dove:** *Una regola corta*, «Il gas, invece, cominciò senza di lui.»  
+   **Gravità:** media  
+   **Problema per il lettore:** Il testo passa dagli esplosivi ricavati a partire dall’ammoniaca alle armi chimiche con il solo appoggio di «invece». Chi ricorda soprattutto il titolo può intendere il cloro di Ypres come un altro prodotto della fabbrica di Oppau.  
+   **Azione proposta:** Segnalare in una frase il passaggio dalla produzione di nitrati a un filone distinto della guerra, quello delle sostanze usate direttamente come armi.  
+   **Da preservare:** Il nesso biografico fra i due impegni di Haber e il suo ingresso in un programma già avviato.
 
-6. **Dove:** «Il comitato e le bombole», «Il 22 aprile 1915, alle 17 ora di Greenwich».  
-   **Gravità:** media.  
-   **Problema per il lettore:** Ora, toponimi, cifre, reparti e nomi di scienziati si addensano nel momento in cui servono soprattutto due coordinate, il ruolo di Haber sul campo e l'identità di chi subì l'attacco. Il rilievo isolato sulla promozione sposta poi l'attenzione sul grado.  
-   **Azione proposta:** Ridurre le coordinate operative e la lista dei nomi. Mettere in evidenza chi diresse l'operazione e chi fu colpito, conservando il richiamo a Otto Hahn che torna nella commemorazione.  
-   **Da preservare:** La presenza di Haber sul campo, la sua direzione tecnica e l'incertezza sul numero delle vittime.
+6. **Dove:** *La casa di Dahlem*, «Si racconta che Clara sia morta per protesta contro il gas.»  
+   **Gravità:** media  
+   **Problema per il lettore:** Dopo la scena del giardino e il racconto riferito da Meitner, arrivano la data di diffusione della versione della protesta, la lettera d’addio mancante e il ricordo tardivo del preside. La lettura si sposta dalla persona alla valutazione delle testimonianze.  
+   **Azione proposta:** Accorciare nel corpo del capitolo la discussione sul movente. Se si conserva l’episodio del telegramma, mantenere vicino al racconto l’indicazione che si tratta di un ricordo tardivo.  
+   **Da preservare:** La possibilità che il gas abbia avuto un peso insieme ad altre ragioni e la voce di Clara già affidata alla sua lettera.
 
-7. **Dove:** «1° e 2 maggio 1915», «Perché si sia uccisa è un'altra questione, e ha una storia propria.»  
-   **Gravità:** media.  
-   **Problema per il lettore:** Il paragrafo passa attraverso una lunga cronologia di testimonianze, biografie e studi. Quando si arriva alle lettere di Clara, è più facile ricordare la fortuna della tesi della protesta che capire che cosa consentono di dire le testimonianze vicine ai fatti.  
-   **Azione proposta:** Mettere al centro le lettere e il loro limite. Comprimere la fortuna postuma dell'interpretazione e selezionare i nomi necessari a distinguere documenti coevi e ricostruzioni tarde.  
-   **Da preservare:** La possibilità che la guerra chimica abbia avuto un peso e l'impossibilità di attribuire a Clara un movente unico.
+7. **Dove:** *L'esenzione*, «Hildegard, la figlia della sua sorellastra Frieda».  
+   **Gravità:** media  
+   **Problema per il lettore:** Dopo la lettera sulla cittadinanza, due nuovi nomi e due parentele portano la storia fino alla persecuzione dei familiari. Il paragrafo seguente torna alla morte di Haber nel 1934 con «Lui era morto». Si deve rimettere in ordine la sequenza proprio mentre il racconto arriva alla sepoltura.  
+   **Azione proposta:** Raccontare in successione l’uscita dalla Germania, la morte e la sepoltura di Haber. Collocare in un breve passaggio successivo il destino dei familiari.  
+   **Da preservare:** Il legame fra la preoccupazione espressa nella lettera e la sorte concreta della famiglia, oltre al ruolo di Hermann nel ricongiungere le ceneri dei genitori.
 
-8. **Dove:** «Il pane senza di lui», «Su questi numeri poggia l'affermazione che Haber avrebbe reso possibile nutrire metà dell'umanità.»  
-   **Gravità:** media.  
-   **Problema per il lettore:** «Questi numeri» rimanda alle tonnellate appena elencate e fa sembrare che i volumi di produzione dimostrino direttamente quante persone dipendano dai fertilizzanti. La differenza fra statistiche industriali e stime demografiche arriva solo dopo.  
-   **Azione proposta:** Presentare separatamente un dato che mostri la scala industriale e le stime che rispondono alla domanda demografica. Comprimere le serie espresse in unità diverse e dare precedenza alla spiegazione di come funziona la stima.  
-   **Da preservare:** Il carattere ipotetico del calcolo e l'attribuzione dell'effetto a un'industria sviluppata nel corso di un secolo.
+8. **Dove:** *Ventimila prove*, «Di ammoniaca promessa ne aveva già vista.»  
+   **Gravità:** media  
+   **Problema per il lettore:** Appena compare la sfida di trasformare l’apparecchio in una fabbrica, il racconto torna indietro di nove anni e introduce un altro chimico e un brevetto. Serve un momento per capire che quello del ferro è un antecedente e che la fabbrica deve ancora entrare in scena.  
+   **Azione proposta:** Comprimere l’episodio alle dimensioni necessarie per mostrare come Bosch smascherò il falso successo e preparare il ritorno del ferro nelle prove di Mittasch.  
+   **Da preservare:** La prontezza del giovane Bosch e il fatto che il materiale all’origine dell’equivoco diventi poi parte della soluzione.
 
-9. **Dove:** «Il pane senza di lui», «L'azoto di sintesi ha anche un costo, e c'è chi l'ha stimato.»  
-   **Gravità:** media.  
-   **Problema per il lettore:** Tre intervalli monetari, due perimetri e il termine «azoto reattivo» arrivano insieme. Il lettore può trattenere che i danni superano i benefici e perdere la distinzione fra il confronto esteso a tutti i settori e quello agricolo, dove gli intervalli si sovrappongono.  
-   **Azione proposta:** Spiegare in termini comuni che cosa comportano le perdite di azoto reattivo, scegliere un solo confronto per il corpo del testo e collocare in nota gli altri intervalli con i rispettivi perimetri.  
-   **Da preservare:** La scala europea delle stime, la loro incertezza e il fatto che il bilancio riguardi attività più ampie del solo processo Haber-Bosch.
+9. **Dove:** *Un'arma umana*, «Intanto la Germania doveva pagare le riparazioni».  
+   **Gravità:** media  
+   **Problema per il lettore:** Dopo la difesa di Haber e la replica di Einstein, l’oro dal mare apre una piccola storia con un nuovo problema, sei anni di ricerche e un fallimento. Il ritorno agli usi civili del gas arriva quando il filo della sezione si è allentato.  
+   **Azione proposta:** Ridurre l’episodio a un breve passaggio sul lavoro di Haber per la Germania sconfitta, mantenendolo legato alla sua idea di servizio.  
+   **Da preservare:** Il richiamo al pane ricavato dall’aria e la delusione di Haber quando deve rinunciare.
 
-10. **Dove:** Chiusura, «Dopo la guerra l'istituto di Dahlem, quello di cui Haber era stato il primo direttore».  
-    **Gravità:** media.  
-    **Problema per il lettore:** Dopo le dimissioni, l'esilio, la commemorazione e la dispersione della famiglia, l'ultima frase apre un nuovo episodio amministrativo. Il nome di Max von Laue riceve l'accento finale, mentre la relazione fra la persona e le eredità evocate dal titolo resta dispersa fra più sezioni.  
-    **Azione proposta:** Integrare l'intitolazione nella pagina sulla memoria di Dahlem e riservare la chiusa a un gesto già raccontato o a un breve ritorno alla diversa portata delle responsabilità di Haber nei due fili principali.  
-    **Da preservare:** La commemorazione tenuta da Planck malgrado il divieto e il ritorno di Hahn, che collega due momenti del racconto attraverso una persona.
+10. **Dove:** *Un'arma umana*, «In uno scritto di quegli anni chiamò a testimone Archimede».  
+    **Gravità:** bassa  
+    **Problema per il lettore:** La versione sulla morte di Archimede e l’ultima dimostrazione spostano l’attenzione sull’aneddoto antico. Si interrompe per un momento la lettura delle ragioni con cui Haber giustifica le proprie scelte.  
+    **Azione proposta:** Conservare il richiamo ad Archimede come parte dell’autodifesa e accorciare l’inciso sulla sua morte.  
+    **Da preservare:** Il fatto che sia Haber stesso a scegliersi un precedente per il servizio reso alla patria in guerra.
 
-11. **Dove:** «Dall'osmio al ferro», «Il legame di Haber con il processo, da quel momento, passò per i contratti».  
-    **Gravità:** bassa.  
-    **Problema per il lettore:** Marchi annui, compenso una tantum, percentuale dei profitti e pfennig al chilo formano un rendiconto proprio quando il passaggio alla produzione industriale ha appena trovato il suo punto d'arrivo.  
-    **Azione proposta:** Tenere nel testo il mutamento del ruolo di Haber e l'ingresso nel consiglio della BASF. Trasferire in nota il dettaglio delle formule di compenso.  
-    **Da preservare:** La differenza fra il legame economico di Haber con il processo e il lavoro di chi lo portò in fabbrica.
+11. **Dove:** *Ventimila prove*, «Alla fine funzionò un ferro poroso».  
+    **Gravità:** bassa  
+    **Problema per il lettore:** «Allumina» e «alcali» introducono due termini da decifrare nel momento in cui si vuole soprattutto sapere come finisce la ricerca del sostituto dell’osmio.  
+    **Azione proposta:** Comprimere la composizione del materiale lasciando in primo piano il ferro e il lavoro di selezione di Mittasch.  
+    **Da preservare:** Le oltre ventimila prove e la soddisfazione di ritrovare il ferro dopo l’episodio di Ostwald.
+
+12. **Dove:** *Nel campo*, «Nel luglio del 2025, vicino a Diksmuide, a nord di Ypres».  
+    **Gravità:** bassa  
+    **Problema per il lettore:** La provenienza tedesca del proiettile, con l’inciso sulla televisione locale, trattiene per un istante su un dettaglio che non cambia ciò che accade all’agricoltore.  
+    **Azione proposta:** Tagliare il dettaglio sulla provenienza del proiettile e la relativa attribuzione.  
+    **Da preservare:** Il gesto di tenere il proiettile contro la pancia e i tre giorni che passano prima che si vedano le ustioni.
 
 ## Da non toccare
 
-- «Carl Bosch non vide l'ammoniaca.» La frase d'apertura dà alla scoperta il tempo e l'imprevisto di un fatto accaduto.
-- «Che cosa sarebbe accaduto senza Haber è una domanda a cui questi fatti non rispondono.» Il paragrafo riconosce il contributo di Haber e lascia aperto il controfattuale dopo aver mostrato quanto lavoro fosse già in corso.
-- «Per la BASF il problema cominciava dove la lettera del 3 luglio finiva.» Il ritorno alla lettera rende immediata la differenza fra ripetere una prova e far funzionare un impianto.
-- «Dieci giorni dopo Ypres morì Clara Immerwahr.» La frase isolata dà peso alla vicinanza delle date e lascia alla sezione il compito di interrogare il nesso.
-- «Che cosa pensasse del gas dopo la guerra, Haber lo disse in pubblico.» La sua difesa restituisce una voce al personaggio e rende leggibile la distinzione fra responsabilità giuridica rivendicata e iniziativa documentata.
-- «Un anno dopo, il 29 gennaio 1935, Planck lo commemorò». Il divieto, il gesto di Planck e il ritorno di Hahn fanno rivivere la storia dell'istituto in una scena breve.
+- **«Il bullone cedette mentre lo stringevano.»** Il capitolo comincia con un’azione interrotta. Si vuole sapere se riusciranno a far partire la macchina prima ancora di sapere che cosa promette.
+- **«Cominciarono a cadere delle gocce.»** La brevità della frase ripaga l’attesa. Il cucchiaino delle righe successive dà al risultato una misura che si ricorda fino alla fine.
+- **«Il 23 aprile 1909, dieci settimane prima delle gocce».** La data riporta Clara dentro la storia della scoperta e la lettera dà agli «otto anni» il loro secondo significato.
+- **«Adesso doveva prendere un apparecchio che stava su un banco e farne una fabbrica.»** La sfida industriale prende la forma di un problema che si può visualizzare. La soluzione di Bosch ha il ritmo di una piccola storia.
+- **«Ha il pregio di essere corta.»** L’immagine delle due stanze e della porta rende leggibile la regola di Haber e prepara il suo ritorno nel resto del capitolo.
+- **«Un ufficiale francese, Henri Mordacq, li vide arrivare.»** Dopo l’attesa dal lato di Haber, il cambio di punto di vista porta il lettore fra gli uomini investiti dalla nube.
+- **«Una cosa così, raccontò, non gli era mai capitata.»** Le ultime parole dell’agricoltore fanno sentire quanto sia diventato ordinario trovare un proiettile mentre si lavora la terra.
 
 ## Lunghezza
 
-Circa **3.800 parole**. Un obiettivo di **3.200–3.300 parole** darebbe spazio alle spiegazioni necessarie riducendo i confronti numerici nell'incipit, nelle pagine sull'azoto e nel bilancio finale. I tagli possono concentrarsi sulle serie di cifre, sui dettagli contrattuali e sulle attribuzioni ripetute, salvando le scene, i passaggi di responsabilità e le incertezze che orientano davvero la lettura.
+Il capitolo conta circa **2.800 parole**, titoli e note compresi. Un obiettivo di **2.550–2.650 parole** darebbe più continuità alla lettura. Il margine viene soprattutto dagli antecedenti tecnici, dagli incisi di attribuzione e dalla discussione delle testimonianze sulla morte di Clara. Poche parole recuperate in quei punti bastano per chiarire i passaggi dall’ammoniaca al concime, dagli esplosivi alle armi chimiche e da Haber ai successivi impieghi dello Zyklon.

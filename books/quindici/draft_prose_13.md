@@ -1,123 +1,141 @@
 # Haber. Il pane e il gas
 
-Carl Bosch non vide l'ammoniaca. Era venuto anche lui, ma un bullone dell'apparato aveva ceduto, la prova era slittata di ore, e Bosch era ripartito prima che riuscisse. Lo raccontano Vaclav Smil e Benjamin Johnson. Alla riuscita assistettero, per la BASF, il chimico Alwin Mittasch e il capo meccanico Julius Kranz. Davanti a loro, nel laboratorio della Technische Hochschule di Karlsruhe, Fritz Haber e Robert Le Rossignol fecero funzionare per circa cinque ore, senza interruzione, un apparato a ciclo continuo: il gas circolava a circa 175 atmosfere su un catalizzatore di osmio, e dall'apparato gocciolava ammoniaca liquida. Era il 2 luglio 1909.
+## Il bullone
 
-Il giorno dopo Haber scrisse alla BASF. La lettera è conservata nell'archivio dell'azienda a Ludwigshafen, e Smil ne ha pubblicato un passo in inglese su *Nature*, nel 1999. Resa in italiano da quella versione, dice: «Ieri abbiamo cominciato a far funzionare il grande apparato per l'ammoniaca con circolazione del gas, in presenza del dottor [Alwin] Mittasch, e siamo riusciti a tenerlo in funzione per circa cinque ore senza interruzione. Per tutto questo tempo ha funzionato correttamente e ha prodotto ammoniaca liquida di continuo […] Tutte le parti dell'apparato erano a tenuta e funzionavano bene, cosicché era facile concludere che l'esperimento poteva essere ripetuto».
+Il bullone cedette mentre lo stringevano.
 
-È una lettera di lavoro, scritta a chi aveva un interesse a saperlo. Dice chi era presente per l'impresa, quanto è durata la prova, che l'apparato ha tenuto e che si può rifare. Dice «di continuo», non quanto. Le cifre sono venute dopo, e non concordano. Nella lezione per il Nobel, nel 1920, Haber parlò di circa il 5% di ammoniaca e di «alcuni grammi» l'ora per ogni centimetro cubo di camera riscaldata. Sintesi più recenti scrivono circa 80 grammi l'ora, altre circa 125 millilitri. Smil e Johnson si fermano al gocciolamento continuo e alle cinque ore. Nessuna di queste rese viene dalla lettera del 3 luglio: sono ricostruzioni fatte a distanza, e quale sia quella giusta non si può decidere.
+A Karlsruhe, il 2 luglio 1909, in un laboratorio del politecnico, c'erano tre uomini venuti apposta dalla BASF, la grande fabbrica di coloranti sul Reno, e un apparecchio che avrebbe dovuto convincerli. A mostrarglielo erano in due. Fritz Haber, il professore, aveva quarant'anni e un contratto con la ditta. Robert Le Rossignol, britannico, aveva costruito a mano le valvole. Prima che si potesse accendere qualunque cosa, un pezzo saltò, e bisognò ripararlo.
 
-Mittasch e Kranz non erano a Karlsruhe come ospiti. Da sedici mesi la BASF aveva un diritto su quello che stavano guardando. Il 6 marzo 1908 Haber aveva firmato con l'impresa di Ludwigshafen due contratti; la prova del 1909 si fece dunque su un processo che, prima ancora di funzionare, aveva già un acquirente. Johnson, che di quei contratti ricostruisce le cifre, registra anche un accordo separato: a Le Rossignol, Haber riconosceva il 40% dei profitti tecnici. Le Rossignol aveva fatto con lui le misure dell'anno prima e faceva con lui la prova di quel giorno. Che cosa dell'apparato si debba alle sue mani e che cosa a quelle di Haber è una distinzione che qui resta aperta; la sua quota, invece, è scritta in un accordo.
+Passarono ore. Doveva fare caldo, e in un laboratorio di luglio non c'è molto da fare, per un ospite, se non guardare gli altri che lavorano. Uno dei tre, Carl Bosch, a un certo punto ripartì. Rimasero il chimico, Alwin Mittasch, e il capo meccanico, Julius Kranz.
 
-Quel giorno, a Karlsruhe, c'era anche qualcosa che la fabbrica non avrebbe usato: l'osmio. E mancava l'uomo il cui nome il processo avrebbe portato accanto a quello di Haber.
+Poi l'apparecchio si mise in moto, e non successe niente.
 
-## L'azoto
+Quello che doveva succedere si spiega in poche righe. L'aria è fatta per quattro quinti di azoto. Le piante ne hanno bisogno per crescere, ma quello dell'aria non lo sanno prendere: ci stanno immerse e ne restano senza, come un naufrago con l'acqua di mare. L'azoto buono, quello da spargere sui campi, arrivava in gran parte per nave dai depositi di salnitro del Cile, e da una decina d'anni c'era chi annunciava che sarebbe finito, e con lui il pane. La macchina di Karlsruhe prendeva azoto e idrogeno, li spingeva a una pressione enorme su un metallo rovente e rarissimo, l'osmio, e provava a tenerli insieme. Se ci riusciva, usciva ammoniaca. Il gas che non si era combinato tornava indietro e rifaceva il giro.
 
-Il problema che l'apparato di Karlsruhe risolveva, almeno in laboratorio, era stato posto in pubblico undici anni prima. Nel 1898, a Bristol, William Crookes tenne il discorso presidenziale della British Association for the Advancement of Science e lo dedicò all'azoto fissato: era scarso, e la sua scarsità minacciava l'approvvigionamento di cibo. Due sue frasi, rese qui dall'inglese, danno il tono del discorso: «L'Inghilterra e tutte le nazioni civili corrono il pericolo mortale di non avere abbastanza da mangiare»; e «È attraverso il laboratorio che la fame potrà alla fine trasformarsi in abbondanza». La via d'uscita che Crookes indicava era la fissazione chimica dell'azoto dell'atmosfera. Un processo economicamente praticabile per farla, però, non lo indicava.
+Cominciarono a cadere delle gocce.
 
-Altri ci avevano già provato per la strada che poi fu quella di Haber, la sintesi diretta dell'ammoniaca. Nel 1901 Henry Le Chatelier si spinse fino a 100 bar e 600 °C, su ferro; un'esplosione distrusse l'apparato. Il brevetto francese che ne ricavò nel 1903 poggiava su dati sbagliati. Lo ricordò Haber stesso, nella lezione per il Nobel.
+Haber ne prese un campione e mostrò ai due della BASF che cos'era. Forse bastava il naso: l'ammoniaca sa di stalla chiusa, e chi l'ha sentita una volta non la confonde. Andò avanti per cinque ore. Ne veniva un cucchiaino ogni due o tre minuti, e veniva dall'aria.
 
-Intanto due processi diversi funzionavano già in fabbrica. Quello di Frank e Caro produceva calciocianammide a circa 1100 °C, ed era in produzione dal 1905. Quello di Birkeland ed Eyde fissava l'azoto in un arco elettrico fra 2000 e 3000 °C, dal 1904, e non andava oltre 16 grammi di azoto per ogni kilowattora. Nel 1913 il primo fissò 24.000 tonnellate di azoto, il secondo 15.000: il 3% e il 2% del consumo mondiale. Entrambi chiedevano molta energia a basso prezzo, e fuori dalle zone con energia idroelettrica i loro costi diventavano proibitivi. Per questo, scrive Johnson, non potevano crescere fino alla scala raggiunta poi dal processo Haber-Bosch. Nel 1909, dunque, l'azoto si fissava già in fabbrica, ma in quantità piccole e a caro prezzo.
+Non era ancora un sacco di concime. Ma la cosa che si cercava da anni adesso gocciolava in un recipiente, e chiunque poteva chiedersi a chi sarebbe andata.
 
-Il rivale più vicino, però, lavorava sulla stessa reazione di Haber. Nel 1905 Haber aveva pubblicato un libro, *Thermodynamik technischer Gasreaktionen*, sulla termodinamica delle reazioni fra gas nell'industria. Fra il 1905 e il 1908 discusse con Walther Nernst le costanti di equilibrio dell'ammoniaca: quanta se ne forma, a una data temperatura e a una data pressione, quando la reazione ha raggiunto l'equilibrio. Al congresso della Società Bunsen, nel maggio 1907, Nernst attaccò i dati di Haber. A 1000 °C lui dava lo 0,0031% di ammoniaca, Haber lo 0,0048%. Dal settembre 1906 Nernst aveva un contratto segreto con la Griesheim-Elektron: quando contestava in pubblico le misure del collega, lavorava già per un'impresa interessata alla stessa sintesi. Nel 1908 Haber e Le Rossignol rifecero le misure, a pressioni fra 22,35 e 30 atmosfere, e confermarono le proprie.
+## Otto anni
 
-Le cifre della disputa, millesimi di punto percentuale, dicono quanto poco ci fosse da prendere in quelle condizioni. La strada di Karlsruhe fu cambiarle: una pressione molto più alta, fino alle 175 atmosfere del 1909, un catalizzatore, e un ciclo in cui il gas continuava a circolare. Ne uscì, in laboratorio, una produzione continua. Non ne uscì ancora un'industria: l'acciaio capace di reggere, l'idrogeno in grandi quantità e un catalizzatore meno raro dell'osmio erano problemi che a Karlsruhe non erano stati risolti.
+Due anni prima, ad Amburgo, Haber si era sentito dire davanti a un congresso intero che i suoi numeri erano sbagliati.
 
-Che cosa sarebbe accaduto senza Haber è una domanda a cui questi fatti non rispondono. Mostrano che la via diretta era tentata da altri, da Le Chatelier prima e da Nernst con il suo contratto poi, e che i processi già in funzione restavano piccoli e legati all'energia. Non dicono chi sarebbe arrivato alla sintesi, né quando.
+A dirlo era Walther Nernst, uno dei chimici più celebri di Germania. La questione era quanta ammoniaca si formi, senza pressione, a mille gradi. Secondo Haber, su un milione di parti di gas, quarantotto. Secondo Nernst, trentuno. Due professori, davanti a una sala piena di professori, litigavano per diciassette milionesimi di quasi niente.
 
-## Breslavia, Karlsruhe, Dahlem
+Nernst non era imparziale: aveva in tasca un contratto con un'industria interessata alla stessa ammoniaca, e non lo disse. Però non era neanche uno sciocco. Una volta aveva già corretto Haber, e con ragione. E il consiglio di lavorare sotto pressione, dove quel quasi niente diventa qualcosa, era suo, ed era ottimo. Haber lo seguì, un po' per la scienza e un po', si direbbe, per la sala di Amburgo.
 
-L'uomo che firmò la lettera del 3 luglio aveva quarant'anni. Era nato a Breslavia il 9 dicembre 1868. Il padre, Siegfried Haber, commerciava in coloranti, e la famiglia era ebraica. La madre, Paula, morì il 31 dicembre, tre settimane dopo il parto. Il bambino crebbe presso parenti finché il padre non si risposò, con Hedwig Hamburger; da quel matrimonio nacquero tre sorellastre, Else, Helene e Frieda. Questi nomi vengono da schede biografiche e genealogiche più che dalle biografie scientifiche, ma uno, quello di Frieda, tornerà alla fine.
+Per la pressione ci volevano valvole che nessuno vendeva, e le fece Le Rossignol. Cinquant'anni dopo avrebbe riassunto così la ditta: Haber faceva la teoria, lui la meccanica, e Haber con le mani non era un granché. L'accordo privato fra i due gli riconosceva il quaranta per cento dei profitti tecnici. Come complimento, da un professore, è piuttosto esplicito.
 
-Nel 1892, a Jena, Haber si convertì al cristianesimo. Lo registra Johnson; la biografia della Fondazione Nobel non ne parla. Perché lo abbia fatto, qui non si suppone.
+In quegli anni, insomma, Haber aveva messo insieme parecchio. La cattedra era del 1906. Il contratto con la BASF, del 1908. E prima ancora, nel 1905, era venuto il libro importante, sulle reazioni dei gas, che si apriva con una dedica alla moglie: a Clara Haber, dottore, «in ringraziamento per la silenziosa collaborazione».
 
-Nel 1894 arrivò alla Technische Hochschule di Karlsruhe, e vi rimase fino al 1911. Fu abilitato nel 1896, divenne *extraordinarius* nel 1898 e professore ordinario intorno al 1905 secondo Johnson, nel 1906 secondo la Fondazione Nobel. Il libro sulle reazioni fra gas è del 1905: gli anni di Karlsruhe sono quelli della polemica con Nernst, dei contratti con la BASF e della prova del 1909.
+Il titolo se l'era guadagnato a Breslavia, in chimica, nel 1900, quando si chiamava ancora Clara Immerwahr. In quell'università era la prima donna ad averne uno. L'anno dopo aveva sposato Fritz, l'anno dopo ancora era nato Hermann, e di laboratorio, per lei, non ce n'era quasi più stato.
 
-Nel 1901 aveva sposato Clara Immerwahr. Era una chimica: nel 1900 aveva ottenuto il dottorato a Breslavia con Richard Abegg, la prima donna a conseguirlo in quell'università. Nel 1902 nacque il loro figlio, Hermann.
+Il 23 aprile 1909, dieci settimane prima delle gocce, scrisse a Richard Abegg, che era stato il suo professore. Quello che Fritz aveva guadagnato in quegli otto anni, gli diceva, lei lo aveva perso.
 
-Nel 1911 Haber lasciò Karlsruhe per Berlino. A Dahlem nasceva il Kaiser-Wilhelm-Institut für physikalische Chemie und Elektrochemie, l'istituto di chimica fisica ed elettrochimica, e lui ne fu il direttore fondatore. Fu quell'istituto, e non i laboratori della BASF, il luogo del suo lavoro negli anni della guerra.
+## Ventimila prove
 
-## Dall'osmio al ferro
+Alla BASF il cucchiaino toccò a Carl Bosch, quello che non aveva aspettato. Era un chimico che s'intendeva di metalli, e gli sarebbe servito.
 
-Per la BASF il problema cominciava dove la lettera del 3 luglio finiva. «Era facile concludere che l'esperimento poteva essere ripetuto» valeva per un apparato da laboratorio. Ripeterlo in un impianto era un'altra cosa, e lo fecero altri.
+Di ammoniaca promessa ne aveva già vista. Nove anni prima, appena assunto, gli avevano dato da controllare la scoperta di Wilhelm Ostwald, un'autorità, che sosteneva di averla ottenuta facendo passare i gas sul ferro. Bosch rifece la prova e trovò che l'ammoniaca c'era, sì, ma veniva dal ferro, dove un po' di azoto stava già prima di cominciare. Il brevetto di Ostwald cadde. Per un ragazzo al primo impiego è un modo di farsi notare.
 
-Carl Bosch lo raccontò nella sua lezione Nobel del 21 maggio 1932. Il primo ostacolo era l'acciaio. Alle condizioni della sintesi l'idrogeno rendeva fragili le pareti dei reattori. Bosch lo risolse con un reattore a doppia parete: una camicia interna e un mantello esterno forato, perché l'idrogeno passato attraverso la camicia potesse uscire. Quei fori presero il suo nome, *Bosch holes*. Il secondo ostacolo era l'idrogeno stesso, che serviva in quantità industriali: Bosch ne sviluppò la produzione dal gas d'acqua.
+Adesso doveva prendere un apparecchio che stava su un banco e farne una fabbrica. I primi due tubi d'acciaio resistettero ottanta ore, poi scoppiarono. L'idrogeno, a quel calore, entrava nel metallo e lo rendeva fragile. Bosch provò a infilare un tubo dentro l'altro: quello interno, di acciaio dolce, si prendeva l'idrogeno; quello esterno, robusto, reggeva la pressione. E perché l'idrogeno sfuggito al primo non rovinasse il secondo, il secondo lo fece bucherellare. Per impedire a un tubo di scoppiare, gli fece dei buchi. Funzionò.
 
-Il terzo era il catalizzatore. L'osmio della prova di Karlsruhe non poteva alimentare una fabbrica. Alwin Mittasch, lo stesso che il 2 luglio 1909 aveva assistito alla riuscita, condusse oltre 20.000 prove su 20-24 forni, finché arrivò a un catalizzatore di ferro attivato con allumina e alcali. È quello, e non l'osmio, il catalizzatore del processo industriale. Il reattore, l'idrogeno e il ferro non sono l'apparato di Haber e Le Rossignol ingrandito: sono le risposte a problemi che un apparato di laboratorio non aveva dovuto affrontare.
+Restava l'osmio. Al mondo ce n'era qualche decina di chili, e la BASF pensò perfino di comprarlo tutto; ma non si dà da mangiare a un continente con un metallo che sta in una cassa. A cercare un sostituto si mise Mittasch, quello che era rimasto a guardare le gocce. Provò una sostanza, poi un'altra, poi le miscele. Ne fece oltre ventimila, di prove. Alla fine funzionò un ferro poroso, con un po' di allumina e di alcali. Il ferro che aveva ingannato Ostwald, trattato con pazienza, era quello buono.
 
-Il 9 settembre 1913, a Oppau, entrò in funzione il primo impianto industriale di ammoniaca sintetica. Nel 1914 produceva circa 36.000 tonnellate l'anno di solfato d'ammonio, circa 8.000 tonnellate di azoto fissato.
+Nel settembre del 1913, a Oppau, vicino a Ludwigshafen, la fabbrica cominciò a produrre. Di Haber non aveva più bisogno. Lui del resto era a Berlino da due anni, nel quartiere di Dahlem, direttore di un istituto nuovo di zecca con la villa accanto.
 
-Il legame di Haber con il processo, da quel momento, passò per i contratti, e anche qui le cifre vengono da Johnson. Quelli del 6 marzo 1908 erano stati rinegoziati alla fine dello stesso anno: 23.000 marchi l'anno per dieci anni, 8.000 marchi in una volta per la sintesi diretta, il 10% dei profitti netti. Nel 1913 diventarono un compenso di 1-1,5 pfennig per ogni chilo di ammoniaca. Nel 1923 furono liquidati, e Haber entrò nel consiglio della BASF. Il processo portava il suo nome, e quello di Bosch; la fabbrica, i forni e il catalizzatore erano dell'impresa, e Haber ne riceveva una parte dei frutti, finché non la cedette.
+Da Oppau uscivano concimi. Per meno di un anno il pane fu soltanto pane.
 
-## Il comitato e le bombole
+## Una regola corta
 
-Nel settembre 1914, quando l'Alto Comando tedesco cominciò a cercare negli agenti chimici un'arma per la guerra di trincea, Haber non c'era. L'iniziativa fu di Max Bauer, dell'Alto Comando, e di Erich von Falkenhayn, e prese la forma di un comitato di cui Haber non faceva parte. Lo ricostruiscono Bretislav Friedrich e Jeremiah James, e Johnson concorda. Gli agenti chimici, in quei mesi, non erano una novità: nell'agosto 1914 i francesi avevano usato granate con sostanze irritanti, e irritanti avevano usato i tedeschi a Neuve-Chapelle e sul fronte orientale, presso Łódź. Non erano letali, e come arma fallirono.
+Haber aveva una regola, e la faceva valere per sé e per tutto l'istituto: «In pace all'umanità, in guerra alla patria».
 
-La proposta successiva fu di Haber. Propose il cloro, un gas letale, da liberare non con le granate ma aprendo bombole lungo la linea del fronte. E convinse i comandanti nelle Fiandre. Falkenhayn, secondo Friedrich e James, all'inizio era scettico. L'avvio della guerra chimica tedesca non fu di Haber; la forma letale, quella usata a Ypres, fu una sua proposta, e furono i suoi argomenti a farla accettare.
+Ha il pregio di essere corta. Taglia la vita di uno scienziato in due stanze, con una porta in mezzo, e lascia intendere che la porta chiuda bene.
 
-Il 22 aprile 1915, alle 17 ora di Greenwich, presso Langemarck e Gravenstafel, a nord di Ypres, reparti speciali di pionieri aprirono 5.730 bombole e rilasciarono circa 150 tonnellate di cloro su un fronte di circa sei chilometri. Haber era sul campo, e aveva la direzione tecnica dell'operazione. L'attacco colpì la 45ª divisione francese, algerina, e reparti territoriali francesi; accanto a loro stava la 1ª divisione canadese. Quei reparti speciali sarebbero diventati il *Pionierregiment 35*. Fra gli scienziati che ne fecero parte c'erano James Franck, Otto Hahn, Gustav Hertz e Hans Geiger.
+Nell'agosto del 1914 venne la guerra, e la patria chiese subito del salnitro. Le navi inglesi avevano chiuso la via del Cile, e il salnitro non serviva solo ai contadini. Una spiga e una granata, dal punto di vista della chimica, vogliono la stessa cosa: azoto già legato, pronto all'uso. Dall'ammoniaca si ricavano i nitrati; con i nitrati si concima un campo, oppure si fabbrica l'esplosivo che lo ara in un altro modo. Haber diventò consulente del ministero. Bosch promise allo Stato che Oppau avrebbe prodotto nitrati, e lo Stato mise i milioni. Dagli stessi tubi, con qualche impianto in più, usciva l'altra metà della regola.
 
-Haber non era capitano quando diresse l'attacco. Fu promosso capitano dopo.
+Il gas, invece, cominciò senza di lui. I primi furono i francesi, in agosto, con granate irritanti che non irritarono abbastanza. I tedeschi formarono un comitato di ufficiali, industriali e scienziati, e fra gli scienziati c'era Nernst, arrivato anche stavolta prima di Haber. Le loro polveri non fermarono nessuno. Erich von Falkenhayn, che comandava l'esercito, non voleva più far starnutire il nemico. Voleva qualcosa che lo mettesse fuori combattimento per sempre.
 
-Quanti uomini morirono quel giorno non si sa con una cifra sola. Friedrich e James riferiscono circa 1.000 morti e circa 5.000 feriti. Johnson scrive di «centinaia» di morti e di migliaia di feriti. I primi resoconti alleati, che l'Encyclopædia Britannica riporta, arrivano fino a circa 5.000 morti. Le cifre divergono perché per le prime ore dell'attacco mancano conteggi fatti sul posto che diano un numero univoco.
+A Dahlem si lavorava per la guerra anche nei laboratori. Il 17 dicembre Haber uscì da una stanza dove due suoi colleghi, Otto Sackur e Gerhard Just, stavano provando una sostanza per i proiettili. Poco dopo ci fu un'esplosione. Just ebbe la mano destra mutilata. Clara fu fra i primi ad accorrere, e si diede da fare per i feriti. Sackur lo conosceva da quando studiavano a Breslavia, erano amici. Morì davanti a lei.
 
-Fra il settembre 1914 e l'aprile 1915 la posizione di Haber in questa storia cambiò del tutto. Non era fra quelli che avevano deciso di portare la chimica nelle trincee. Fu lui a proporre la forma che uccideva, a convincere i comandanti che la dubitavano, e a dirigerla sul terreno.
+Le ricerche su quella sostanza furono interrotte. Le altre no.
 
-## Dal 1° al 3 maggio 1915
+Haber, che nel frattempo era entrato nel comitato, propose il cloro. È più pesante dell'aria, striscia sul terreno e scende dove il terreno scende, quindi nelle trincee. Avrebbe preferito spararlo con l'artiglieria, ma i proiettili scarseggiavano, e allora disse di lasciarlo uscire da bombole, aperte tutte insieme, con il vento a favore. Falkenhayn a una nube non credeva. Ci credettero due generali che stavano nelle Fiandre.
 
-Dieci giorni dopo Ypres morì Clara Immerwahr.
+## Il vento
 
-I fatti che le fonti attestano sono pochi e precisi. Il 1° maggio 1915 scrisse lettere d'addio. La mattina del 2 maggio si sparò nel giardino di casa, a Dahlem, con la pistola di servizio del marito. La trovò il figlio, Hermann. Il 3 maggio Haber partì per il fronte orientale.
+Ne interrarono 5.730, a circa un metro l'una dall'altra, su sei chilometri di fronte davanti a Ypres.
 
-Era la chimica che quindici anni prima aveva ottenuto il dottorato a Breslavia, la prima donna a riuscirci in quell'università.
+Il 2 aprile 1915, durante una prova, il cloro investì anche Haber, che ne restò intossicato in modo grave. Che cosa facesse, a quel punto, lo aveva provato.
 
-Perché si sia uccisa è un'altra questione, e ha una storia propria. Dal 1993, con la biografia che le dedicò Gerit von Leitner, e poi a teatro, si è affermata la lettura del suicidio come protesta contro la guerra chimica. Bretislav Friedrich e Dieter Hoffmann, nel 2016 e nel 2017, sono tornati alle lettere coeve, di Lise Meitner, di Edith Hahn e dei familiari, e hanno concluso che quelle fonti non provano quel movente. È una tradizione tarda, di quasi ottant'anni dopo. Con le fonti coeve disponibili, i motivi di Clara Immerwahr non si possono stabilire con certezza, e qui non se ne propone un altro.
+Si aspettava il vento. Doveva soffiare da nord, verso le linee francesi. Sette volte l'attacco fu rinviato.
 
-## Salnitro e cloro
+Il 22 aprile, verso sera, il vento era quello giusto. Haber era sul posto e dirigeva la parte tecnica. I soldati del genio aprirono le bombole. Uscirono centocinquanta tonnellate di cloro.
 
-Negli anni della guerra i due fili di questa storia attraversarono gli stessi mesi e gli stessi bisogni dello Stato tedesco, ma non passarono per le stesse mani.
+Dall'altra parte c'erano una divisione algerina e una di territoriali francesi, gli uomini più anziani.
 
-L'azoto, prima di tutto. Nel 1914 il blocco navale britannico tagliò fuori la Germania dal salnitro cileno. Lo Stato strinse allora con Bosch un accordo noto come *Salpeterversprechen*, la promessa del salnitro: prestiti statali per 35 milioni di marchi. Ne nacque un secondo impianto, a Leuna, presso Merseburg. Il cantiere si aprì nel maggio 1916, la produzione cominciò nell'aprile 1917. Nel 1917 e nel 1918 il processo Haber-Bosch dava 105.000 tonnellate di azoto l'anno, circa il 40% di tutto l'azoto tedesco. L'ammoniaca di sintesi serviva ai nitrati, e i nitrati agli esplosivi. Il patto con lo Stato fu stretto da Bosch.
+Un ufficiale francese, Henri Mordacq, li vide arrivare. Correvano a caso, senza armi, con il cappotto aperto o buttato via. Chiedevano acqua a gran voce. Sputavano sangue. Alcuni si rotolavano per terra, scrive, «facendo sforzi disperati per respirare».[^1]
 
-Il gas, poi. Haber trasformò il suo istituto di Dahlem in un centro di ricerca militare: Friedrich e James contano 10 dipartimenti e da 1.500 a 2.000 addetti. Vi si lavorò al fosgene, di cui la Germania produsse 18.100 tonnellate, e all'iprite. L'iprite fu usata per la prima volta dai tedeschi il 13 luglio 1917. Haber si era opposto a Ludendorff: temeva, scrivono Friedrich e James, la risposta degli Alleati. La decisione non fu sua. In questo filo Haber organizzò e diresse la parte tecnica e scientifica; l'impiego restava ai comandi, e almeno una volta andò contro il suo parere.
+Dei morti di quel giorno non c'è un conto sicuro. Forse furono mille, per alcuni molti di più.
 
-Le proporzioni contano, e Friedrich e James le danno riprendendo i dati di Prentiss, del 1937. In tutta la guerra il gas uccise circa 90.000 soldati e ne ferì 1,3 milioni, su almeno 10 milioni di caduti militari: meno dell'1% dei morti. Questa cifra misura l'arma nella guerra intera. Non cambia che cosa Haber avesse proposto nei mesi prima di Ypres e che cosa avesse diretto il 22 aprile.
+Il Kaiser promosse Haber. Era sergente maggiore, diventò capitano. A un professore, di solito, toccava il grado di maggiore, a meno che non fosse ebreo. Haber era nato in una famiglia ebraica di Breslavia, e nel 1892 si era convertito al cristianesimo. Erano passati ventitré anni, e l'esercito, a quanto pare, teneva ancora il conto.
 
-Nel 1917, dunque, a Leuna cominciava la produzione di ammoniaca destinata ai nitrati e a Dahlem si lavorava ai gas. L'ammoniaca veniva da un processo di cui Haber aveva fatto la prova di laboratorio, e da cui riceveva un compenso per ogni chilo. I gas si studiavano nel suo istituto, sotto la sua direzione.
+## La casa di Dahlem
 
-## Il premio, la difesa, l'oro
+La sera del 1° maggio, nella villa accanto all'istituto, si festeggiarono Ypres e la promozione.
 
-Nel novembre 1919 Haber ricevette il Nobel per la chimica del 1918, per la sintesi dell'ammoniaca. La scelta suscitò costernazione e le proteste di scienziati francesi e britannici, e ne seguì un isolamento accademico all'estero che durò a lungo. Haber tenne la sua lezione Nobel il 2 giugno 1920: è quella in cui ricordò il tentativo di Le Chatelier e diede la sua resa della prova del 1909.
+Nella notte Clara prese la pistola di servizio del marito, andò in giardino e si sparò. La trovò Hermann, che era ancora un ragazzo.
 
-A Haber si fa risalire una massima, *Im Frieden der Menschheit, im Kriege dem Vaterland*, «in pace all'umanità, in guerra alla patria». Friedrich e James la riportano rinviando a un testo di Haber del 1920 e a uno studio di Dieter Hoffmann del 2014, e precisano che Haber la riferiva all'atteggiamento di Archimede. Non indicano in quale occasione l'abbia pronunciata per la prima volta. Letta con il suo riferimento, non è uno slogan: è il modo in cui Haber descriveva un atteggiamento che attribuiva a uno scienziato antico.
+La sera dopo Haber partì per il fronte orientale. Quattro giorni più tardi la fisica Lise Meitner riferì in una lettera quello che si diceva: che avesse chiesto di rinviare, e che non glielo avessero permesso. Se fosse vero, aggiungeva, lei non lo sapeva.
 
-Che cosa pensasse del gas dopo la guerra, Haber lo disse in pubblico. Davanti alla commissione d'inchiesta del Reichstag, fra il 1920 e il 1923, e nelle conferenze che raccolse nel 1924 nelle *Fünf Vorträge aus den Jahren 1920-1923*, non mostrò pentimento. Scaricò su Falkenhayn la responsabilità giuridica dell'impiego, e difese il gas come un'arma psicologicamente efficace e più umana dell'artiglieria. La tesi su Falkenhayn era la sua difesa, e riguardava la responsabilità giuridica; la proposta del cloro, secondo Friedrich e James, era stata sua.
+Si racconta che Clara sia morta per protesta contro il gas. Lo si racconta da quando erano passati più di quarant'anni. Una lettera d'addio non è rimasta. C'è invece quella che il preside di Hermann scrisse nel 1934, per fargli le condoglianze: si ricordava di quando la signora era venuta da lui, con un telegramma appena arrivato dal fronte, ad annunciargli il successo di Ypres. Anche questo è un ricordo di molti anni dopo. Le ragioni possono essere state tante, tutte insieme, e il gas può essere fra queste. Quali, non lo sappiamo.
 
-Il 17 giugno 1925 fu firmato a Ginevra il Protocollo che vietava l'uso in guerra di gas asfissianti, tossici o simili, e dei mezzi batteriologici. Entrò in vigore l'8 febbraio 1928. Non vietava né la produzione né lo stoccaggio di quelle armi.
+## Un'arma umana
 
-Negli stessi anni, dal 1920 al 1926, Haber cercò di estrarre oro dall'acqua di mare. Lo scopo era pagare le riparazioni di guerra tedesche. Non ci riuscì, e il fallimento, secondo la biografia della Fondazione Nobel, lo depresse profondamente.
+La guerra durò altri tre anni e mezzo. L'istituto di Dahlem passò all'esercito e arrivò ad avere più di millecinquecento persone. Nel 1917 i tedeschi usarono per la prima volta l'iprite, che brucia la pelle e gli occhi e prende il nome proprio da Ypres. Ormai il gas lo usavano tutti. Uccise circa novantamila uomini, meno di uno su cento fra i caduti.
 
-## Il pane senza di lui
+Nel novembre del 1919, a guerra persa, da Stoccolma annunciarono che il premio Nobel per la chimica andava a Fritz Haber. Per l'ammoniaca, naturalmente. Molti scienziati francesi e inglesi protestarono. Lui, in quei mesi, temeva di finire accusato di crimini di guerra. Con la stessa posta potevano arrivargli un premio e un mandato di cattura.
 
-Dopo la liquidazione del 1923 la sintesi dell'ammoniaca non passa più per Haber. I numeri che seguono sono di fine Novecento e di questo secolo; gli ottant'anni fra Leuna e quei numeri non sono raccontati qui.
+Davanti a una commissione del Reichstag, il parlamento, si difese. I francesi avevano cominciato per primi. A decidere era Falkenhayn. E il gas, a conti fatti, era un'arma più umana delle granate. In uno scritto di quegli anni chiamò a testimone Archimede: ecco un grande scienziato che in pace aveva lavorato per tutti e in guerra per la sua città. Archimede, racconta Plutarco, fu ucciso da un soldato, a città ormai presa; una versione dice che voleva prima finire una dimostrazione. Come precedente si poteva trovare di meglio.
 
-Nel 1999, su *Nature*, Vaclav Smil chiamò il processo *Detonator of the population explosion*, il detonatore dell'esplosione demografica. Scriveva che il mondo produceva allora circa 130 milioni di tonnellate l'anno di ammoniaca, l'80% per i fertilizzanti. Le cifre più recenti si contano in un'altra unità, l'azoto contenuto, e non vanno messe in fila con quella come se misurassero una crescita. Secondo lo U.S. Geological Survey, nel 2023 la produzione mondiale di ammoniaca conteneva 152 milioni di tonnellate di azoto; per il 2024 le stime vanno da 150 a 156. Secondo la FAO, nel 2021 si sono prodotti 119 milioni di tonnellate di fertilizzanti azotati, il 56% dei 213 milioni di fertilizzanti inorganici, e se ne sono usati in agricoltura 109 milioni.
+In parte, però, Haber aveva ragione. L'ammoniaca la cercavano in tanti: senza di lui sarebbe probabilmente arrivata lo stesso, magari anni dopo e con un altro nome sul brevetto. E un gas che uccidesse Falkenhayn lo voleva già, e può darsi che qualcuno, prima o poi, glielo avrebbe procurato. Ma la nube di Ypres la propose lui, a un comandante che non ci credeva.
 
-Su questi numeri poggia l'affermazione che Haber avrebbe reso possibile nutrire metà dell'umanità. Le cifre che la sostengono sono tre. Smil, nel 1999, stimò che circa il 40% della popolazione mondiale dipendesse dai fertilizzanti azotati di sintesi. Jan Willem Erisman e i suoi colleghi, su *Nature Geoscience*, arrivarono al 44% per il 2000 e al 48% per il 2008; Hannah Ritchie le ha riprese su *Our World in Data*. Sono stime, non misure: modelli costruiti sulle rese agricole e sui fabbisogni di proteine, che calcolano quante persone non si potrebbero nutrire senza quell'azoto. Le differenze fra le tre cifre dipendono dall'anno e dai parametri dei modelli. E tutte riguardano un prodotto, i fertilizzanti azotati di sintesi, fabbricato da un'industria nel corso di un secolo, non il lavoro di un uomo.
+Albert Einstein era suo amico, e durante la guerra aveva avuto un ufficio nel suo istituto. Sull'arma umana la pensava diversamente. La guerra, disse, non si può umanizzare: «si può solo abolire».
 
-L'azoto di sintesi ha anche un costo, e c'è chi l'ha stimato. Mark Sutton e Hans van Grinsven, nella sintesi per i decisori dell'European Nitrogen Assessment del 2011, scrivono che l'attività umana nel suo insieme ha più che raddoppiato la fissazione globale di azoto reattivo. Per l'Unione europea a 27 stimano i danni ambientali e sanitari delle perdite di azoto reattivo fra 70 e 320 miliardi di euro l'anno. Per la sola agricoltura i danni, fra 20 e 150 miliardi, superano i benefici diretti, fra 10 e 100 miliardi. Sono cifre europee e del 2011, e il raddoppio della fissazione non è opera di un solo processo.
+Intanto la Germania doveva pagare le riparazioni, e il conto era in oro. Haber dall'aria aveva tirato fuori il pane; provò a tirare fuori l'oro dal mare. Ci lavorò sei anni, quasi in segreto. L'oro nel mare c'era davvero, come c'è ancora, ma talmente diluito che costava di più pescarlo. Era patriottismo da alchimista, e quando dovette rinunciare ci rimase molto male.
 
-## Gli anelli
+Il gas, invece, un impiego di pace lo aveva trovato. Già negli ultimi tempi della guerra le squadre di Haber andavano a gassare mulini e granai, contro i parassiti che mangiavano la farina. Non era cloro, era acido cianidrico, e funzionava. Era anche un buon modo di continuare, sotto un'altra etichetta, certe ricerche militari che i vincitori avevano vietato. La porta fra le due stanze si apriva anche dall'altro lato. Haber fece nascere una società per la disinfestazione e nel 1920 ne lasciò la gestione. Nel suo istituto fu messo a punto un prodotto che si chiamava Zyklon A. Qualche anno dopo la società ne ebbe uno diverso, più maneggevole, lo Zyklon B; lo brevettò un altro chimico, Walter Heerdt. Nei mulini proteggeva la farina.
 
-Il gas, invece, ebbe un seguito che passò ancora per l'istituto di Haber.
+Nel settembre del 1941, ad Auschwitz, le SS lo provarono su circa seicento prigionieri di guerra sovietici e duecentocinquanta detenuti polacchi malati. Li uccisero. Poi lo adottarono per lo sterminio degli ebrei. Haber era morto da più di sette anni.
 
-Fra il 1917 e il 1920 il Kaiser-Wilhelm-Institut di Dahlem lavorò con la Degesch a un fumigante a base di acido cianidrico, lo Zyklon A. Che l'istituto vi lavorasse lo attesta Johnson; il nome della Degesch e quelli dei suoi chimici vengono dalle schede dello United States Holocaust Memorial Museum. Negli anni Venti tre chimici della Degesch, Walter Heerdt, che nel 1926 ne ebbe il brevetto, Bruno Tesch e Gerhard Peters, svilupparono un prodotto successivo, lo Zyklon B, per la disinfestazione commerciale. Né Johnson né le schede del museo dicono quale fosse la parte personale di Haber nei rapporti con la Degesch, né se Heerdt, Tesch o Peters fossero passati per il suo istituto. Qui non lo si afferma e non lo si esclude.
+## L'esenzione
 
-Nel settembre 1941 le SS provarono lo Zyklon B per uccidere, ad Auschwitz I, nel Blocco 11, su prigionieri di guerra sovietici e su detenuti polacchi, e poi lo adottarono ad Auschwitz-Birkenau. Haber era morto da più di sette anni. Nel 1946 Bruno Tesch fu processato e giustiziato per aver fornito il gas alle SS.
+Nell'aprile del 1933 il governo di Hitler fece una legge per cacciare gli ebrei dagli impieghi pubblici. Haber, per la legge, era ebreo, ma aveva fatto la guerra, e chi l'aveva fatta poteva restare.
 
-Haber non vide la Germania di quegli anni. Il 30 aprile 1933, dopo le leggi razziali, mandò le sue dimissioni al ministro Bernhard Rust e a Max Planck: si rifiutava di licenziare i collaboratori ebrei. Riparò a Cambridge. Morì a Basilea il 29 gennaio 1934.
+I suoi collaboratori no. Fra i quarantanove pagati dall'istituto gli ebrei erano dodici, e a licenziarli doveva essere il direttore.
 
-Un anno dopo, il 29 gennaio 1935, Planck lo commemorò alla Harnack-Haus di Berlino. Il ministero di Rust aveva vietato la cerimonia, e Planck la tenne lo stesso. Il discorso lo pronunciò Otto Hahn, lo stesso Hahn che era stato fra gli scienziati dei reparti speciali del gas.
+La regola diceva che cosa si deve alla patria in guerra. Su una patria che in tempo di pace ti chiede dodici nomi non diceva niente.
 
-Nello stesso 1935 Hermann Haber, il figlio, emigrò negli Stati Uniti. Secondo le schede genealogiche e biografiche che ne hanno ricostruito la storia, discendenti della famiglia allargata di Haber, fra cui quelli della sorellastra Frieda Glücksmann, morirono nella Shoah, ad Auschwitz e a Dachau. Hermann si tolse la vita nel novembre 1946, a Watertown, nello Stato di New York.
+Il 30 aprile si dimise. Scrisse al ministro che nella scelta dei collaboratori era abituato a guardare soltanto le loro qualità professionali e il carattere, «senza chiedere della loro composizione razziale». Aveva sessantaquattro anni, era malato di cuore, e dirigeva quell'istituto dal primo giorno.
 
-Dopo la guerra l'istituto di Dahlem, quello di cui Haber era stato il primo direttore dal 1911 al 1933, prese il suo nome. L'iniziativa fu di Max von Laue.
+Lo invitò a Cambridge un chimico, Sir William Pope. In guerra Pope aveva messo a punto per gli inglesi un modo nuovo di fabbricare l'iprite. Avevano lavorato alla stessa cosa sui due lati del fronte. A lui Haber scrisse che cosa gli premeva ormai: non morire da cittadino tedesco, e non lasciare ai figli e ai nipoti una cittadinanza «di seconda classe».
+
+Hildegard, la figlia della sua sorellastra Frieda, fu uccisa ad Auschwitz con il marito e i figli. Dieter, il figlio della sorellastra Else, morì a Dachau nel 1945.
+
+Haber era morto molto prima, il 29 gennaio 1934, a Basilea, in viaggio. Dopo Clara si era risposato, ma nel testamento chiedeva di essere sepolto accanto a lei: a Dahlem, se si poteva, oppure altrove. A Dahlem non fu. L'esecutore era Hermann. Quattro anni dopo le ceneri di sua madre furono portate a Basilea, accanto a quelle di suo padre.
+
+## Nel campo
+
+Il cucchiaino di Karlsruhe, intanto, è diventato un fiume. Di ammoniaca oggi se ne producono ogni anno più di centocinquanta milioni di tonnellate, e la maggior parte finisce nei campi. Senza quei concimi, si stima, circa metà dell'umanità non avrebbe da mangiare.[^2] È opera di Bosch, di Mittasch e di un secolo di operai, di agronomi e di fabbriche. Costa molta energia, e una parte dell'azoto non si ferma nelle piante: scappa nell'aria e nell'acqua, e fa danni anche lì.
+
+I campi intorno a Ypres si coltivano come tutti gli altri, con una differenza. La terra continua a restituire proiettili della prima guerra mondiale. In Belgio se ne raccolgono più di centocinquanta tonnellate all'anno, e da fuori non si capisce quali siano pieni di esplosivo e quali di gas. Molti contadini ci hanno fatto l'abitudine: li prendono, li posano sul bordo e tornano a lavorare.
+
+Nel luglio del 2025, vicino a Diksmuide, a nord di Ypres, un agricoltore stava arando e ne trovò uno. Era tedesco, secondo la televisione locale. Lo raccolse e lo tenne un momento contro la pancia. Tre giorni dopo aveva la pelle bruciata, con le vesciche. Dentro c'era iprite, ancora buona dopo più di un secolo.
+
+Una cosa così, raccontò, non gli era mai capitata. I proiettili sì. «Ne trovo ogni anno.»
+
+[^1]: Mordacq, che era colonnello e comandava una brigata, pubblicò il suo racconto nel 1933.
+
+[^2]: Il conto più citato dice il 48 per cento, per il 2008. È il risultato di un modello: nessuno può misurare davvero quanta gente ci sarebbe con un'altra agricoltura.

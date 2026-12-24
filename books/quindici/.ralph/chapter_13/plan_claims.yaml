@@ -1,0 +1,422 @@
+- claim_id: C40
+  claim: "Nella dimostrazione del 2 luglio 1909 a Karlsruhe, ripartito l'apparato dopo la riparazione del bullone e la partenza di Carl Bosch, inizialmente non parve accadere nulla, poi comparvero gocce di liquido; Fritz Haber ne prelevò un campione e mostrò ai rappresentanti della BASF (Alwin Mittasch e Julius Kranz) che era ammoniaca."
+  claim_type: fatto
+  sources:
+    - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Cham: Springer, 2022 (Open Access, DOI 10.1007/978-3-030-85532-1)"
+      type: secondaria
+      temporal_proximity: "113 anni dopo (cita Haber 1909b, Mittasch 1951 p. 77 e Sheppard 2020 cap. 8)"
+      independence: "indipendente"
+      locator: "Cap. 12, pp. 151-152: «At first nothing appeared to happen–but then the drops of liquid began to appear. Haber took a sample and demonstrated to the representatives from BASF: it was ammonia.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per la sequenza del 2 luglio 1909 (attesa iniziale, prime gocce, campione mostrato a Mittasch e Kranz) senza inventare battute di dialogo."
+  limitations: "Letto direttamente: Benjamin Johnson, Making Ammonia (Springer, 2022), cap. 12, pp. 149-153 (PDF open access su MPG.PuRe). Solo tramite altri: la lettera di Haber del 3 luglio 1909 nell'archivio BASF (Haber 1909b), Alwin Mittasch (1951, p. 77, memoria scritta 42 anni dopo i fatti) e Sheppard (2020)."
+  supports_hypotheses: [H1, H2]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C41
+  claim: "Nella lettera alla BASF del 3 luglio 1909 Haber avrebbe scritto di aver fermato l'apparato dopo cinque ore per l'ora tarda e la stanchezza di tutti, non essendoci più nulla di nuovo da imparare proseguendo."
+  claim_type: citazione
+  sources:
+    - ref: "Vaclav Smil, Enriching the Earth: Fritz Haber, Carl Bosch, and the Transformation of World Food Production, Cambridge (MA): MIT Press, 2001 (confrontato con Vaclav Smil, Detonator of the population explosion, Nature 400, 29 luglio 1999, p. 415)"
+      type: secondaria
+      temporal_proximity: "92 anni dopo (traduzione inglese di lettera del 3 luglio 1909 nell'archivio BASF)"
+      independence: "deriva dalla lettera del 3 luglio 1909 nell'archivio BASF di Ludwigshafen"
+      locator: "Smil 2001, p. 81 (non aperto direttamente); in Smil 1999, Nature 400, p. 415 (letto direttamente), il passo presenta un'ellissi al posto di questa frase: «During this whole time it functioned correctly and produced liquid ammonia continuously … All parts of the apparatus were tight and functioned well, so it was easy to conclude that the experiment could be repeated.»"
+  confidence: bassa
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "Non usare nel testo del capitolo finché non viene aperto direttamente Smil 2001, p. 81, o il manoscritto tedesco del 3 luglio 1909 nell'archivio BASF."
+  limitations: "Letto direttamente: Vaclav Smil, Detonator of the population explosion, Nature 400 (29 luglio 1999), p. 415 (PDF su vaclavsmil.com), dove il motivo dello spegnimento è omesso tramite ellissi. Solo tramite altri: Vaclav Smil, Enriching the Earth (2001), p. 81, e il manoscritto tedesco della lettera del 3 luglio 1909 nell'archivio BASF di Ludwigshafen, che non è stato possibile aprire in testo integrale."
+  supports_hypotheses: [H1]
+  challenges_hypotheses: []
+  verification_status: da_verificare
+
+- claim_id: C42
+  claim: "Nell'edizione originale del 1905 di Thermodynamik technischer Gasreaktionen. Sieben Vorlesungen, Fritz Haber dedicò il volume alla moglie Clara Haber, Dr. phil., «zum Dank für stille Mitarbeit» («in ringraziamento per la silenziosa collaborazione»)."
+  claim_type: citazione
+  sources:
+    - ref: "Fritz Haber, Thermodynamik technischer Gasreaktionen. Sieben Vorlesungen, München und Berlin: R. Oldenbourg, 1905"
+      type: primaria
+      temporal_proximity: "coeva"
+      independence: "indipendente"
+      locator: "Pagina di dedica non numerata prima del Vorwort (scansione edizione 1905 su Internet Archive, thermodynamikte00habegoog): «Meiner lieben Frau / Clara Haber, / Dr. phil. / zum Dank für stille Mitarbeit / zugeeignet.»"
+    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Haber, nee Immerwahr (1870–1915): Life, Work and Legacy, Z. Anorg. Allg. Chem. 642 (2016), pp. 437-448; versione aggiornata in One Hundred Years of Chemical Warfare, Cham: Springer, 2017, pp. 45-67"
+      type: secondaria
+      temporal_proximity: "111-112 anni dopo"
+      independence: "indipendente"
+      locator: "ZAAC 2016, § 5, p. 441; Springer 2017, § 4, pp. 52-53 (citano la trad. inglese del 1908: «To my dear wife Clara Haber, Ph.D., in gratitude for her silent co-operation», precisando che i calcoli del libro furono affidati ad altri)."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare con le virgolette per «silenziosa collaborazione» (traduzione fedele di «stille Mitarbeit»); nella dedica originale il titolo riportato è «Dr. phil.» (il dottorato in chimica presso la Facoltà filosofica di Breslavia, cfr. C03)."
+  limitations: "Letto direttamente: edizione tedesca originale di F. Haber, Thermodynamik technischer Gasreaktionen (1905) su Internet Archive; Friedrich & Hoffmann, ZAAC 2016 p. 441 e Springer 2017 pp. 52-53. Solo tramite altri: nulla per la dedica (la traduzione inglese del 1908 di Arthur B. Lamb è citata tramite Friedrich & Hoffmann, i quali osservano che i calcoli del libro furono svolti da altri)."
+  supports_hypotheses: [H5]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C43
+  claim: "Il 23 aprile 1909 (dieci settimane prima della dimostrazione del 2 luglio 1909) Clara Haber scrisse al suo ex relatore di dottorato e confidente Richard Abegg che ciò che Fritz aveva guadagnato in quegli otto anni lei lo aveva perso, aggiungendo che quanto restava di lei la riempiva della più profonda insoddisfazione."
+  claim_type: citazione
+  sources:
+    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Haber, nee Immerwahr (1870–1915): Life, Work and Legacy, Z. Anorg. Allg. Chem. 642 (2016), pp. 437-448; versione aggiornata in One Hundred Years of Chemical Warfare, Cham: Springer, 2017, pp. 45-67 (citano Clara Haber a Richard Abegg, 23 aprile 1909, Archiv der Max-Planck-Gesellschaft, Haber-Sammlung Va Abt., Rep. 5, Nr. 812)"
+      type: secondaria
+      temporal_proximity: "107-108 anni dopo (traduce lettera primaria coeva del 23 aprile 1909)"
+      independence: "indipendente"
+      locator: "ZAAC 2016, § 1, p. 437 e § 6, p. 444; Springer 2017, § 1, p. 45: «On April 23, 1909, Clara Haber wrote to her PhD adviser and confidant, Richard Abegg, the following lines: \"What Fritz [Haber] has gained during these last eight years, I have lost, and what's left of me, fills me with the deepest dissatisfaction.\"»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare in parafrasi (come nel piano, senza virgolette testuali tedesche) per documentare la crisi di Clara nell'aprile 1909; il calcolo di dieci settimane esatte (70 giorni dal 23 aprile al 2 luglio 1909) è preciso."
+  limitations: "Letto direttamente: Bretislav Friedrich & Dieter Hoffmann, ZAAC 2016 pp. 437, 444 e Springer 2017 p. 45 (traduzione inglese accademica). Solo tramite altri: il manoscritto originale tedesco del 23 aprile 1909 (Archiv der Max-Planck-Gesellschaft, Haber-Sammlung Va Abt., Rep. 5, Nr. 812). Friedrich & Hoffmann (2016, p. 444) precisano inoltre che questa è l'unica lettera nota in cui Clara si sfoga contro Haber e il matrimonio, scritta su carta da lutto dopo una visita di Abegg a Karlsruhe."
+  supports_hypotheses: [H5]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C44
+  claim: "Otto Sackur era amico e compagno di studi (Kommilitone) di Clara Immerwahr a Breslavia (sotto lo stesso maestro Richard Abegg); dopo l'esplosione del 17 dicembre 1914 al KWI di Dahlem, Clara fu tra i primi a soccorrere i feriti e a coordinare i soccorsi, e Sackur morì sul colpo davanti ai suoi occhi."
+  claim_type: fatto
+  sources:
+    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Haber, nee Immerwahr (1870–1915): Life, Work and Legacy, Z. Anorg. Allg. Chem. 642 (2016), pp. 437-448; versione aggiornata in One Hundred Years of Chemical Warfare, Cham: Springer, 2017, pp. 45-67 (citano James et al. 2011 p. 27, Badino & Friedrich 2013 e la lettera di Clara Haber a Setsuro Tamaru del 15 gennaio 1915)"
+      type: secondaria
+      temporal_proximity: "102-103 anni dopo"
+      independence: "indipendente"
+      locator: "ZAAC 2016, § 6, p. 445: «Otto Sackur was Clara's friend and Kommilitone from Breslau. He died as a consequence of a laboratory accident in front of Clara's eyes. Among the first to attend to the injured, Clara proved capable of acting rationally in a situation drastic to the extreme and to coordinate attempts to help the injured.»; Springer 2017, § 2, pp. 49-50 e § 5, p. 59: «After Sackur's laboratory accident, Clara was among the first to attend to the injured. ... However, Sackur died on the spot, before her eyes; Clara was crushed by Sackur's death.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare accanto a C36 per il legame personale tra Clara e Sackur e la sua presenza immediata ai soccorsi."
+  limitations: "Letto direttamente: Friedrich & Hoffmann, ZAAC 2016 p. 445 e Springer 2017 pp. 49-50, 59 (PDF open access su MPG.PuRe). Solo tramite altri: la lettera manoscritta di Clara a Setsuro Tamaru del 15 gennaio 1915 (riprodotta in fotografia a p. 445 di ZAAC 2016 ma citata in inglese nel testo), James et al. (2011, p. 27) e Badino & Friedrich (2013)."
+  supports_hypotheses: [H5]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C45
+  claim: "Nel suo resoconto sull'attacco al cloro di Ypres del 22 aprile 1915 (pubblicato nel 1933 in Le Drame de l'Yser), l'ufficiale francese Henri Mordacq (allora colonnello della 90ª brigata, 45ª divisione, poi generale) descrisse la fuga disordinata di territoriali, tirailleurs, zuavi e artiglieri disarmati nei pressi di Boesinghe, che chiedevano acqua a gran voce, sputavano sangue e si rotolavano a terra cercando invano di respirare."
+  claim_type: citazione
+  sources:
+    - ref: "Wolfgang U. Eckart, The Soldier's Body in Gas Warfare, in B. Friedrich et al. (a cura di), One Hundred Years of Chemical Warfare: Research, Deployment, Consequences, Cham: Springer, 2017, pp. 215-227 (cita Rudolf Hanslian, Der deutsche Gasangriff bei Ypern am 22. April 1915, Berlin: Gasschutz und Luftschutz, 1934, p. 44)"
+      type: secondaria
+      temporal_proximity: "102 anni dopo i fatti (cita traduzione tedesca del 1934, 19 anni dopo i fatti, da memoria francese del 1933, 18 anni dopo)"
+      independence: "indipendente (mediazione tedesca di memoria di parte francese)"
+      locator: "pp. 217-218 e nota 5: «Men fleeing everywhere: infantry, Africans, riflemen, Zouaves (light infantry), artillerymen without weapons, deranged, coats off or open wide, neckbands torn off, ran like madmen into the unknown, screaming loudly for water, spitting blood; some rolled around on the ground and tried in vain to breathe.» (ted. in nota 5 da Hanslian 1934, p. 44: «verlangten laut schreiend nach Wasser, spuckten Blut, einige wälzten sich sogar am Boden und versuchten vergeblich, Luft zu schöpfen.»)"
+    - ref: "La Maison du Souvenir (Belgio), La guerre des gaz (riproduce l'estratto francese del generale Henri Mordacq)"
+      type: secondaria
+      temporal_proximity: "testimonianza di Mordacq pubblicata nel 1933 (18 anni dopo il 22 aprile 1915)"
+      independence: "riproduce il testo francese di Mordacq"
+      locator: "https://www.maisondusouvenir.be/guerre_gaz.php: «Partout, des fuyards territoriaux, tirailleurs, zouaves, artilleurs sans armes, hagards, la capote enlevée ou largement ouverte, la cravate arrachée, courant comme des fous, allant au hasard, demandant de l'eau à grand cris, crachant du sang, quelques-uns même roulant à terre en faisant des efforts désespérés pour respirer.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare attribuendo la scena allo sguardo di Mordacq; la pubblicazione tedesca di Hanslian già nel 1934 conferma che il passo proviene da Le Drame de l'Yser (1933), non dal volume del 1939."
+  limitations: "Letto direttamente: Wolfgang U. Eckart in One Hundred Years of Chemical Warfare (Springer, 2017, pp. 217-218 e nota 5, PDF open access su MPG.PuRe) e l'estratto francese su maisondusouvenir.be. Solo tramite altri: l'edizione originale francese di Henri Mordacq, Le Drame de l'Yser (1933), e Rudolf Hanslian (1934, p. 44). Fonte tarda e belligerante: parla il colonnello (poi generale) francese Henri Mordacq, comandante di brigata nella 45ª divisione sul lato alleato colpito dai tedeschi, che pubblica il racconto 18 anni dopo i fatti (1933) contro l'impiego tedesco del gas."
+  supports_hypotheses: [H3]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C46
+  claim: "La sera del 1° maggio 1915, nella villa direttoriale di Berlino-Dahlem, Fritz Haber tenne un ricevimento per festeggiare il «successo» dell'attacco al cloro di Ypres e la propria promozione al grado di capitano."
+  claim_type: fatto
+  sources:
+    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Haber, nee Immerwahr (1870–1915): Life, Work and Legacy, Z. Anorg. Allg. Chem. 642 (2016), pp. 437-448; versione aggiornata in One Hundred Years of Chemical Warfare, Cham: Springer, 2017, pp. 45-67"
+      type: secondaria
+      temporal_proximity: "101-102 anni dopo"
+      independence: "indipendente"
+      locator: "ZAAC 2016, § 5, p. 442: «Haber celebrated the \"success\" of the German chlorine cloud attack on April 22, 1915 at Ypres and his promotion to the rank of captain at a gathering in his directorial mansion in Dahlem. The gathering took place on May 1, 1915.»; Springer 2017, § 4, p. 54: «The gathering took place in the evening of May 1, 1915.»"
+    - ref: "Bretislav Friedrich, Fritz Haber at One Hundred Fifty: Evolving views of and on a German Jewish Patriot, Bunsen-Magazin 21(3), 2019, pp. 130-144 (manoscritto MPG.PuRe item_3040691)"
+      type: secondaria
+      temporal_proximity: "104 anni dopo"
+      independence: "stesso autore di Friedrich & Hoffmann 2016/2017"
+      locator: "ms. p. 20: «When Haber celebrated the \"success\" at Ypres – and his promotion to the rank of captain – at a gathering in his directorial mansion in Dahlem, Clara Haber committed suicide.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare come fatto di cornice della serata del 1° maggio 1915, senza ricostruire litigi o dialoghi non attestati."
+  limitations: "Letto direttamente: Friedrich & Hoffmann, ZAAC 2016 p. 442 e Springer 2017 p. 54; Friedrich 2019 ms. p. 20 (tutti PDF open access su MPG.PuRe). Solo tramite altri: le biografie e testimonianze d'archivio citate dagli autori (Szöllösi-Janze 1998, pp. 267, 330-332; Lütge 1958)."
+  supports_hypotheses: [H5]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C47
+  claim: "In una lettera a Edith Hahn del 6 maggio 1915, Lise Meitner riferì per sentito dire che Haber, pur dovendo partire per il fronte orientale la mattina del 2 maggio, restò fino a sera e avrebbe chiesto al comando militare di poter rinviare la partenza a causa della morte della moglie, ricevendo un rifiuto; Meitner stessa aggiunse però esplicitamente di non sapere se la notizia fosse vera."
+  claim_type: citazione
+  sources:
+    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Immerwahr: A Life in the Shadow of Fritz Haber, in One Hundred Years of Chemical Warfare, Cham: Springer, 2017, pp. 45-67 (citano Lise Meitner a Edith Hahn, 6 maggio 1915, Archiv der Max-Planck-Gesellschaft, Va Abt., Rep. 55, Hahn-Sammlung, Nr. 94, pubbl. in E. Henning, ZAAC 2016)"
+      type: secondaria
+      temporal_proximity: "102 anni dopo (traduce lettera primaria scritta 4 giorni dopo i fatti)"
+      independence: "indipendente"
+      locator: "Springer 2017, § 5, p. 60: «\"As you know, Haber was supposed to leave in the morning, but stayed until the evening, when he was [finally] forced to depart. I'm told that he inquired at the [military] headquarters whether, out of consideration for the unfortunate event, he could postpone his departure, but his request was denied\" (Meitner 1915). Although Lise Meitner qualified her statement by adding \"Whether it's true, I of course don't know,\" the passage nevertheless suggests that Haber was not as unfeeling a chemical warrior...» (cfr. ZAAC 2016, § 5, p. 443, che riassumeva la circostanza senza riportare la riserva di Meitner)."
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: "Non presentare il rifiuto del comando come fatto accertato in sé: riferirlo sempre come voce coeva raccolta quattro giorni dopo da Lise Meitner, che dichiarava di non poterla verificare."
+  limitations: "Letto direttamente: Friedrich & Hoffmann, Springer 2017 p. 60 e ZAAC 2016 p. 443 (PDF open access su MPG.PuRe). Solo tramite altri: l'originale tedesco della lettera di Lise Meitner a Edith Hahn del 6 maggio 1915 (Archiv MPG, Hahn-Sammlung Nr. 94; ed. Henning 2016). Il confronto tra ZAAC 2016 e Springer 2017 è decisivo: solo Springer 2017 cita il testo della lettera rivelando che si tratta di un «I'm told» esplicitamente qualificato da Meitner con «Whether it's true, I of course don't know»."
+  supports_hypotheses: [H5]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C48
+  claim: "Il 2 febbraio 1934, in una lettera di condoglianze a Hermann Haber dopo la morte di Fritz Haber, il preside della scuola di Hermann, Dr. Kremmer, ricordò che la madre di Hermann («Frau Mutter») era venuta da lui a riferire del successo del primo attacco col gas a Ypres subito dopo aver ricevuto un telegramma dal fronte."
+  claim_type: citazione
+  sources:
+    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Haber, nee Immerwahr (1870–1915): Life, Work and Legacy, Z. Anorg. Allg. Chem. 642 (2016), pp. 437-448; versione aggiornata in One Hundred Years of Chemical Warfare, Cham: Springer, 2017, pp. 45-67 (citano Dr. Kremmer a Hermann Haber, 2 febbraio 1934, Archiv der Max-Planck-Gesellschaft, Haber-Sammlung Va Abt., Rep. 5, Nr. 1222)"
+      type: secondaria
+      temporal_proximity: "101-102 anni dopo i fatti (cita lettera scritta 19 anni dopo Ypres)"
+      independence: "indipendente"
+      locator: "ZAAC 2016, § 6, p. 446 e rif. [52] p. 448; Springer 2017, § 5, p. 60 e bibl. p. 66: «Dr. Kremmer, the principal of Hermann Haber's school, described in his condolence letter to Hermann upon the death of Fritz Haber how Hermann's \"Frau Mutter\" came to him \"to report on the success of the first gas attack at Ypres right after receiving a telegram from the front about it\" (Kremmer 1934).»"
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "Usare esplicitando che si tratta di un ricordo in una lettera di condoglianze del 1934 (diciannove anni dopo i fatti), in contrasto con la narrazione tarda di Clara pacifista."
+  limitations: "Letto direttamente: Friedrich & Hoffmann, ZAAC 2016 pp. 446, 448 e Springer 2017 pp. 60, 66 (PDF open access su MPG.PuRe). Solo tramite altri: l'originale tedesco della lettera del 2 febbraio 1934 (Archiv MPG, Haber-Sammlung Va Abt., Rep. 5, Nr. 1222). Fonte tarda e occasionale: parla il preside scolastico Dr. Kremmer, diciannove anni dopo l'aprile 1915, in una lettera di condoglianze al figlio di Fritz e Clara quattro giorni dopo la morte del padre; nessun documento coevo del 1915 corrobora l'episodio."
+  supports_hypotheses: [H5]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C49
+  claim: "Nella Vita di Marcello (19,4-6), Plutarco riferisce tre versioni della morte di Archimede durante la presa romana di Siracusa (212 a.C.): secondo la prima un soldato romano lo uccise con la spada perché rifiutava di seguirlo da Marcello prima di completare una dimostrazione; secondo un'altra un romano gli si parò davanti già con la spada sguainata e lo trafisse ignorando la sua preghiera di attendere; secondo una terza dei soldati lo uccisero credendo che portasse oro nella cassetta dei suoi strumenti matematici."
+  claim_type: fatto
+  sources:
+    - ref: "Plutarco, Vite parallele, Vita di Marcello (Βίοι Παράλληλοι / Μάρκελλος), cap. 19,4-6"
+      type: primaria
+      temporal_proximity: "circa 300 anni dopo la presa di Siracusa del 212 a.C. (Plutarco visse ca. 46-120 d.C.)"
+      independence: "indipendente (raccoglie tre tradizioni anteriori divergenti)"
+      locator: "Vita Marcelli 19,4-6 (testo greco su Greek Wikisource): «ἄφνω δ' ἐπιστάντος αὐτῷ στρατιώτου καὶ κελεύοντος ἀκολουθεῖν πρὸς Μάρκελλον, οὐκ ἐβούλετο πρὶν ἢ τελέσαι τὸ πρόβλημα καὶ καταστῆσαι πρὸς τὴν ἀπόδειξιν· ὁ δ' ὀργισθεὶς καὶ σπασάμενος τὸ ξίφος ἀνεῖλεν αὐτόν» (19,4); «ἕτεροι μὲν οὖν λέγουσιν ἐπιστῆναι μὲν εὐθὺς ὡς ἀποκτενοῦντα ξιφήρη τὸν Ῥωμαῖον... τὸν δ' οὐ φροντίσαντα διαχρήσασθαι» (19,5); «καὶ τρίτος <δ'> ἐστὶ λόγος... στρατιῶται περιτυχόντες, καὶ χρυσίον ἐν τῷ τεύχει δόξαντες φέρειν, ἀπέκτειναν» (19,6)."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "Usare segnalando che è il racconto di Plutarco («racconta Plutarco»), come contrappunto al richiamo di Haber ad Archimede (C22)."
+  limitations: "Letto direttamente: Plutarco, Vita di Marcello 19,1-6 nel testo greco originale (Greek Wikisource). Solo tramite altri: nulla. Fonte tarda: Plutarco scrive circa tre secoli dopo il 212 a.C., riportando tre varianti divergenti (due con un singolo soldato romano, la terza con più soldati), pur dichiarando unanime (ὡμολόγηται) il dolore di Marcello e l'orrore verso l'uccisore (τὸν αὐτόχειρα)."
+  supports_hypotheses: [H3]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C50
+  claim: "Il progetto segreto e patriottico condotto da Haber tra il 1920 e il 1926 per estrarre oro dall'acqua di mare al fine di contribuire al pagamento delle riparazioni di guerra (denominate in 50.000 tonnellate d'oro) fu abbandonato perché la concentrazione di oro nell'acqua marina risultò troppo bassa."
+  claim_type: fatto
+  sources:
+    - ref: "Bretislav Friedrich, Fritz Haber at One Hundred Fifty: Evolving views of and on a German Jewish Patriot, Bunsen-Magazin 21(3), 2019, pp. 130-144 (manoscritto open access su MPG.PuRe item_3040691; cita Stoltzenberg 2004, pp. 241-249)"
+      type: secondaria
+      temporal_proximity: "93-99 anni dopo"
+      independence: "indipendente rispetto a Nobel Foundation 1966 (C25)"
+      locator: "ms. p. 25 (= p. 139 ed. a stampa): «Moreover, between 1920-1926, Haber toiled on the secret patriotic \"gold from seawater\" project – in an attempt to help to meet Germany's obligations under the Versaille treaty, namely the payment of war reparations, which were denominated in gold (fifty thousand tons of it). But the concentration of gold in seawater turned out to be too low and so the project had to be scrapped [Stoltzenberg 2004, pp. 241-249].»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare insieme a C25 per spiegare il motivo tecnico del fallimento (l'oro c'era, ma a concentrazione troppo bassa)."
+  limitations: "Letto direttamente: Bretislav Friedrich, Bunsen-Magazin 21(3), 2019, ms. p. 25 (PDF open access su MPG.PuRe). Solo tramite altri: Dietrich Stoltzenberg (2004, pp. 241-249) e le memorie analitiche originali di Haber e Jaenicke del 1926-1927."
+  supports_hypotheses: [H1]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C51
+  claim: "Già durante la Prima guerra mondiale — per contrastare la carestia aggravata dai parassiti in mulini e granai — Haber applicò le ricerche sui gas tossici alla disinfestazione chimica civile: le sue squadre organizzarono cicli regionali sistematici di fumigazione di mulini e granai in tutta la Germania."
+  claim_type: fatto
+  sources:
+    - ref: "Margit Szöllösi-Janze, The Scientist as Expert: Fritz Haber and German Chemical Warfare During the First World War and Beyond, in B. Friedrich et al. (a cura di), One Hundred Years of Chemical Warfare: Research, Deployment, Consequences, Cham: Springer, 2017, pp. 11-23 (Open Access su MPG.PuRe item_2400118; sintetizza Szöllösi-Janze 2001, European Review 9, pp. 97-108)"
+      type: secondaria
+      temporal_proximity: "99-100 anni dopo"
+      independence: "indipendente"
+      locator: "§ 8, p. 17: «Still during the war, Haber found immediate peacetime application of his poison-gas research in chemical pest control (for the following, see Szöllösi-Janze 2001). The German population suffered from famine as a consequence of the Allied blockade. Pests in countless mills and granaries aggravated the food situation further. With the help of his military personnel experienced in handling poisonous gases, Haber developed new methods for rooting out harmful pests. His teams organized systematic regional \"gassing cycles\" of mills and granaries and developed suitable operational techniques and systems to implement them all over the country.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per documentare l'impiego civile dei gas nella disinfestazione di mulini e granai (avviato già negli ultimi anni di guerra, cfr. TASCH in C26, e proseguito in pace)."
+  limitations: "Letto direttamente: Margit Szöllösi-Janze in One Hundred Years of Chemical Warfare (Springer, 2017), § 8, p. 17 (PDF open access su MPG.PuRe). Solo tramite altri: Margit Szöllösi-Janze, «Pesticides and War: The Case of Fritz Haber», European Review 9(1), 2001, pp. 97-108 (a pagamento su Cambridge Core, riassunto direttamente dalla stessa autrice nel capitolo 2017 qui letto)."
+  supports_hypotheses: [H4]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C52
+  claim: "Dalla fase finale della guerra e nel periodo di Weimar, Haber utilizzò la disinfestazione civile anche come copertura per proseguire clandestinamente le ricerche militari sui gas tossici vietate dai vincitori, trasferendo il reparto farmacologico del KWI alla Biologische Reichsanstalt für Land- und Forstwirtschaft con fondi segreti della Reichswehr."
+  claim_type: fatto
+  sources:
+    - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Cham: Springer, 2022 (Open Access su MPG.PuRe item_3291388)"
+      type: secondaria
+      temporal_proximity: "100+ anni dopo"
+      independence: "indipendente"
+      locator: "Cap. 8, p. 68: «During the war years, Haber committed his entire scientific effort to this work and continued it into the interwar period in clandestine fashion under the guise of extermination of vermin and pests (the claim was not wholly without legitimacy).»"
+    - ref: "Margit Szöllösi-Janze, The Scientist as Expert: Fritz Haber, in One Hundred Years of Chemical Warfare, Cham: Springer, 2017 (Open Access su MPG.PuRe item_2400118; cita Szöllösi-Janze 1998, pp. 452-467; 2001)"
+      type: secondaria
+      temporal_proximity: "98-99 anni dopo"
+      independence: "indipendente"
+      locator: "§ 8, p. 18: «Already in the final phase of the war, Haber pursued the idea to continue military poison gas research under the pretence of civilian pest control. ... He pulled off an ingenious coup when he succeeded in transferring his institute's pharmacological department to the unsuspected Biological Reich Institute for Agriculture and Forestry (Biologische Reichsanstalt für Land- und Forstwirtschaft). ... a top-secret transfer of considerable funds from the German military, the Reichswehr, to the Biological Reichsanstalt. These funds covered the running costs of its physiological laboratory, which developed and tested poison gases not only for pest control, but also for military purposes.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per documentare il doppio uso intenzionale (disinfestazione reale e copertura per ricerche militari clandestine)."
+  limitations: "Letto direttamente: Johnson (2022), p. 68, e Szöllösi-Janze (2017), p. 18 (entrambi PDF open access su MPG.PuRe). Solo tramite altri: i documenti d'archivio della Reichswehr e della Biologische Reichsanstalt citati in Szöllösi-Janze (1998, pp. 452-467; 2001)."
+  supports_hypotheses: [H4]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C53
+  claim: "In seguito alla legge dell'aprile 1933 sul servizio civile professionale, Haber si trovò nell'obbligo di licenziare tutti i collaboratori di origine ebraica del KWI, pari a dodici sui quarantanove pagati sui fondi dell'istituto."
+  claim_type: numero
+  sources:
+    - ref: "Bretislav Friedrich, Fritz Haber at One Hundred Fifty: Evolving views of and on a German Jewish Patriot, Bunsen-Magazin 21(3), 2019, pp. 130-144 (manoscritto open access su MPG.PuRe item_3040691; cita Szöllösi-Janze 1998, p. 651, e Friedrich et al. 2019)"
+      type: secondaria
+      temporal_proximity: "86 anni dopo"
+      independence: "indipendente"
+      locator: "ms. p. 26 (= pp. 139-140 ed. a stampa): «After the promulgation of the \"Law for the Restoration of the Professional Civil Service\" in April 1933, Haber found himself under the obligation to dismiss all his coworkers of Jewish descent (twelve out of forty nine paid from the funds of the KWI [Szöllösi-Janze 1998, p. 651; Friedrich et al. 2019]).»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare precisando che i 12 su 49 sono i collaboratori pagati sui fondi dell'istituto (esclusi quindi ospiti esterni o borsisti non retribuiti dal KWI)."
+  limitations: "Letto direttamente: Bretislav Friedrich, Bunsen-Magazin 21(3), 2019, ms. p. 26 (PDF open access su MPG.PuRe). Solo tramite altri: Margit Szöllösi-Janze (1998, p. 651), Friedrich et al. (2019) e gli elenchi del personale dell'Archiv MPG."
+  supports_hypotheses: [H1]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C54
+  claim: "Nella lettera di dimissioni inviata il 30 aprile 1933 al ministro Bernhard Rust, Fritz Haber scrisse che la sua tradizione in un ufficio scientifico esigeva che nella scelta dei collaboratori tenesse conto soltanto delle qualità professionali e caratteriali dei candidati, senza chiedere della loro costituzione razziale."
+  claim_type: citazione
+  sources:
+    - ref: "Bretislav Friedrich, Fritz Haber und der „Krieg der Chemiker“: Leben und Werk eines umstrittenen Wissenschaftlers (manoscritto open access in tedesco su MPG.PuRe item_2078543, file Friedrich-Phy1394_Haber.pdf)"
+      type: secondaria
+      temporal_proximity: "80+ anni dopo (riproduce il passo tedesco originale della lettera del 30 aprile 1933)"
+      independence: "indipendente"
+      locator: "righe 334-338: «In seinem am 30. April 1933 an Minister Rust gerichteten Abschiedsgesuch schrieb er, seine Tradition verlange von ihm in einem wissenschaftlichen Amt, „dass ich bei der Auswahl von Mitarbeitern nur die fachlichen und charakterlichen Eigenschaften der Bewerber berücksichtige, ohne nach ihrer rassenmäßigen Beschaffenheit zu fragen.“»"
+    - ref: "Bretislav Friedrich, Fritz Haber at One Hundred Fifty, Bunsen-Magazin 21(3), 2019 (manoscritto open access su MPG.PuRe item_3040691; cita Stoltzenberg 2004, p. 280)"
+      type: secondaria
+      temporal_proximity: "86 anni dopo"
+      independence: "stesso autore (traduzione inglese)"
+      locator: "ms. p. 27 (= p. 140 ed. a stampa): «He handed in his resignation on April 30, 1933 with these memorable words of protest [Stoltzenberg 2004, p. 280]: My sense of tradition requires of me that … I only choose staff members according to their professional abilities and character, without regard to their racial make-up.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per le parole delle dimissioni del 30 aprile 1933 (anche con citazione diretta fedele al tedesco «nur die fachlichen und charakterlichen Eigenschaften ... ohne nach ihrer rassenmäßigen Beschaffenheit zu fragen»); non inserire la frase spuria sulle «nonne»."
+  limitations: "Letto direttamente: Bretislav Friedrich, testo tedesco (MPG.PuRe item_2078543) e versione inglese in Bunsen-Magazin 21(3), 2019, ms. p. 27 (MPG.PuRe item_3040691). Solo tramite altri: l'originale d'archivio della lettera del 30 aprile 1933 nell'Archiv der Max-Planck-Gesellschaft e Stoltzenberg (2004, p. 280)."
+  supports_hypotheses: [H1]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C55
+  claim: "Ad accogliere Haber all'Università di Cambridge nel 1933 fu il chimico britannico Sir William Pope (1870-1939), che nella Prima guerra mondiale aveva lavorato per il servizio chimico militare britannico mettendo a punto una nuova sintesi efficiente dell'iprite."
+  claim_type: fatto
+  sources:
+    - ref: "Bretislav Friedrich, Fritz Haber at One Hundred Fifty, Bunsen-Magazin 21(3), 2019 (manoscritto open access su MPG.PuRe item_3040691)"
+      type: secondaria
+      temporal_proximity: "86-101 anni dopo"
+      independence: "indipendente"
+      locator: "ms. p. 27 (= p. 140 ed. a stampa): «Haber decided for Britain – and accepted an invitation from Sir William Pope (1870-1939) to join him at the University of Cambridge. Sir William worked for the British Chemical Warfare Service in World War One – for which he developed a new synthesis of mustard gas.»"
+    - ref: "Roy MacLeod, The Genie and the Bottle, e Ulf Schmidt, in B. Friedrich et al. (a cura di), One Hundred Years of Chemical Warfare, Cham: Springer, 2017 (Open Access su MPG.PuRe item_2400118)"
+      type: secondaria
+      temporal_proximity: "99 anni dopo"
+      independence: "indipendente"
+      locator: "MacLeod, p. 193: «by March 1918, the research group led by the young Lt. James B. Conant found an efficient process, sharing the credit with Sir William Pope's group at Cambridge, but producing mustard gas before the British.»; Schmidt, p. 92 nota 50 (elenca Sir William Pope tra i membri del Chemical Warfare Committee britannico)."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Precisare che Pope mise a punto una sintesi dell'iprite per i britannici (non che inventò l'iprite, già impiegata dai tedeschi dal luglio 1917, cfr. C19)."
+  limitations: "Letto direttamente: Friedrich (2019), ms. p. 27, e MacLeod / Schmidt in One Hundred Years of Chemical Warfare (2017), pp. 92, 193 (PDF open access su MPG.PuRe). Solo tramite altri: le carte d'archivio britanniche (TNA WO188/802) e gli studi sul Chemical Warfare Service citati da MacLeod (Whittemore 1975, Jones 1980)."
+  supports_hypotheses: [H1]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C56
+  claim: "In una lettera a Sir William Pope del 1933, Fritz Haber scrisse che i suoi obiettivi più importanti nella vita erano non morire da cittadino tedesco e non lasciare ai propri figli e nipoti il diritto di cittadinanza di seconda classe imposto loro dalle nuove leggi tedesche a causa dei nonni e bisnonni ebrei."
+  claim_type: citazione
+  sources:
+    - ref: "Bretislav Friedrich, Fritz Haber und der „Krieg der Chemiker“: Leben und Werk eines umstrittenen Wissenschaftlers (manoscritto open access in tedesco su MPG.PuRe item_2078543, file Friedrich-Phy1394_Haber.pdf)"
+      type: secondaria
+      temporal_proximity: "80+ anni dopo (riproduce il testo tedesco originale della lettera a Pope)"
+      independence: "indipendente"
+      locator: "righe 349-355: «Zuvor hatte er an Pope geschrieben: „Meine wichtigen Ziele im Leben sind nicht als deutscher Staatsbürger zu sterben und meinen Kindern und Enkeln nicht das Staatsbürgerschaftsrecht zweiter Klasse zu hinterlassen, das sie um ihrer jüdischen Grosseltern und Urgrosseltern willen und nach den jetzt geltenden deutschen Gesetzen hinzunehmen und zu ertragen haben. Das zweite woran mir gelegen ist, ist meine letzten Jahre in einem wissenschaftlichen Menschenkreise mit Ehren aber ohne schwere Pflichten zu verbringen.“»"
+    - ref: "Bretislav Friedrich, Fritz Haber at One Hundred Fifty, Bunsen-Magazin 21(3), 2019 (manoscritto open access su MPG.PuRe item_3040691; cita Charles 2005, p. 228)"
+      type: secondaria
+      temporal_proximity: "86 anni dopo"
+      independence: "stesso autore (traduzione inglese)"
+      locator: "ms. p. 28 (= p. 140 ed. a stampa): «From his hotel in Cambridge, Haber wrote to Pope the following lines [Charles 2005, p. 228]: My most important goals in life are that I not die as a German citizen and that I not bequeath to my children and grandchildren the civil rights of second-class citizenship, as German law now demands … The second thing that's important to me is to spend my last years in a scientific community, with honor but without heavy duties.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per la posizione di Haber nell'esilio del 1933, senza precisare il luogo esatto di stesura della lettera (vedi limitations)."
+  limitations: "Letto direttamente: Bretislav Friedrich, testo tedesco (MPG.PuRe item_2078543) e versione inglese in Bunsen-Magazin 21(3), 2019, ms. p. 28 (MPG.PuRe item_3040691). Solo tramite altri: il manoscritto della lettera a Pope e Charles (2005, p. 228). I due testi di Friedrich divergono leggermente sul momento della lettera: il testo tedesco scrive «Zuvor hatte er an Pope geschrieben» (prima dell'arrivo a Cambridge), quello del 2019 scrive «From his hotel in Cambridge»."
+  supports_hypotheses: [H1]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C57
+  claim: "Nel proprio testamento Fritz Haber espresse il desiderio di essere sepolto accanto alla prima moglie Clara — a Dahlem se possibile, o altrove «se impossibile o sgradevole» — e nominò esecutore testamentario il figlio Hermann; in esecuzione del testamento, quattro anni dopo la morte di Fritz, le ceneri di Clara furono traslate e risepolte accanto alle sue nel cimitero Hörnli di Basilea."
+  claim_type: fatto
+  sources:
+    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Haber, nee Immerwahr (1870–1915): Life, Work and Legacy, Z. Anorg. Allg. Chem. 642 (2016), pp. 437-448; versione aggiornata in One Hundred Years of Chemical Warfare, Cham: Springer, 2017, pp. 45-67"
+      type: secondaria
+      temporal_proximity: "78-83 anni dopo"
+      independence: "indipendente"
+      locator: "ZAAC 2016, § 5, p. 443 e Fig. 7; Springer 2017, p. 64, didascalia Fig. 3: «In his testament, Haber expressed his wish to be buried alongside his first wife Clara—in Dahlem if possible, or elsewhere \"if impossible or disagreeable.\" Haber's son Hermann became the will's executor. In accordance with this will, Clara's ashes were reburied beside Fritz Haber's in Basel.»"
+    - ref: "Bretislav Friedrich, Fritz Haber at One Hundred Fifty, Bunsen-Magazin 21(3), 2019 (manoscritto open access su MPG.PuRe item_3040691; cita Stoltzenberg 2004, p. 300)"
+      type: secondaria
+      temporal_proximity: "81-85 anni dopo"
+      independence: "stesso autore (aggiunge la distanza temporale da Stoltzenberg 2004)"
+      locator: "ms. p. 30: «In it, he expressed his wish to be buried alongside his first wife Clara [Stoltzenberg 2004, p. 300]. Haber died of a heart attack on January 29, 1934 during a stopover in Basel, Switzerland, and was buried there. In accordance with his will, Clara's ashes were reburied, four years later [Stoltzenberg 2004, p. 300], beside his.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per l'immagine finale della sezione 8, senza psicologizzare il gesto di Haber o di Hermann."
+  limitations: "Letto direttamente: Friedrich & Hoffmann, ZAAC 2016 p. 443 e Springer 2017 p. 64 (con fotografia della lapide al cimitero Hörnli di Basilea); Friedrich 2019 ms. p. 30 (PDF open access su MPG.PuRe). Solo tramite altri: il testo integrale del testamento e Stoltzenberg (2004, p. 300)."
+  supports_hypotheses: [H1, H5]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C58
+  claim: "Nel luglio 2025, nei pressi di Diksmuide (a nord di Ypres, nel Westhoek), un agricoltore trovò mentre arava un proiettile della Prima guerra mondiale carico al 100% di iprite (mosterdgas), lo raccolse e lo tenne brevemente contro l'addome; circa 72 ore dopo sviluppò forti irritazioni, vesciche e ustioni di secondo grado. Come riferito dalla stampa belga, molti agricoltori della zona sono abituati a posare i proiettili sul bordo del campo o della strada e continuare a lavorare; mentre VRT NWS non indica la nazionalità del proiettile, l'emittente regionale Focus-WTV lo identifica come un proiettile tedesco («een Duitse obus»)."
+  claim_type: fatto
+  sources:
+    - ref: "VRT NWS, Dovo roept op: \"Raap nooit zelf obus op\", nadat landbouwer uit Diksmuide brandwonden oploopt door mosterdgasbom, 16 luglio 2025"
+      type: primaria
+      temporal_proximity: "coeva (pubblicata il giorno del ritiro dell'ordigno da parte di DOVO, una settimana dopo il ritrovamento)"
+      independence: "indipendente"
+      locator: "https://www.vrt.be/vrtnws/nl/2025/07/16/dovo-roept-op-raap-nooit-zelf-obus-op-nadat-landbouwer-uit-d/: «Een landbouwer uit Diksmuide is zwaar verbrand geraakt aan zijn buik door een obus. ... vond de oorlogsbom vorige week op zijn veld tijdens het ploegen en hij raapte die op.»; «\"Het projectiel was geladen met 100 procent yperiet, ook gekend als mosterdgas\", vertelt adjudant Steven De Meulenaere van DOVO Compagnie Poelkapelle.»; «Veel boeren zijn er zo aan gewoon dat ze het projectiel gewoon even langs de kant leggen en weer verder werken.»; «\"In dit geval kreeg de landbouwer ongeveer 72 uur na de besmetting last van hevige irritatie en brandwonden\"»"
+    - ref: "Focus en WTV, \"Haal nooit zelf een obus uit de grond\": landbouwer loopt ernstige brandwonden op door yperiet in obus, luglio 2025"
+      type: primaria
+      temporal_proximity: "coeva (luglio 2025)"
+      independence: "indipendente (emittente regionale delle Fiandre Occidentali con interviste dirette all'agricoltore e all'aiutante Steven De Meulenaere di DOVO)"
+      locator: "https://www.focus-wtv.be/nieuws/haal-nooit-zelf-een-obus-uit-de-grond-landbouwer-loopt-ernstige-brandwonden-op-door-yperiet-in-obus: «Landbouwer Ward Vanthournout uit Diksmuide haalde vorige week een Duitse obus uit de grond tijdens het ploegen, niet zonder gevolgen.»; «Toch is Ward niet de enige landbouwer die een gevonden obus zelf uit de grond haalt en langs de kant van de weg zet om verder te werken.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per la scena di chiusura senza nominare l'agricoltore vivente (come previsto dal piano); scrivere che i contadini continuano «a lavorare» (non specificamente «ad arare») e non affermare che la nazionalità del proiettile sia ignota, poiché Focus-WTV lo qualifica come tedesco mentre VRT NWS tace sul punto."
+  limitations: "Letto direttamente: gli articoli completi in olandese di VRT NWS (16 luglio 2025) e Focus en WTV (luglio 2025). Solo tramite altri: il rapporto tecnico interno di DOVO sull'ordigno (non pubblico; resta quindi una discrepanza di dettaglio fra Focus-WTV, che parla di «Duitse obus», e VRT NWS, che non specifica la parte belligerante)."
+  supports_hypotheses: [H1, H3]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C59
+  claim: "Nell'articolo di VRT NWS del 16 luglio 2025 sull'incidente di Diksmuide, l'agricoltore dichiara di trovare proiettili del genere ogni anno, aggiungendo che però è la prima volta che gli capita un incidente simile."
+  claim_type: citazione
+  sources:
+    - ref: "VRT NWS, Dovo roept op: \"Raap nooit zelf obus op\", nadat landbouwer uit Diksmuide brandwonden oploopt door mosterdgasbom, 16 luglio 2025"
+      type: primaria
+      temporal_proximity: "coeva"
+      independence: "indipendente"
+      locator: "https://www.vrt.be/vrtnws/nl/2025/07/16/dovo-roept-op-raap-nooit-zelf-obus-op-nadat-landbouwer-uit-d/: «\"Ik vind elk jaar zo'n obussen\", vertelt de landbouwer. \"Het is wel de 1e keer dat mij dit overkomt.\"»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Parole attestate utilizzabili (tradotte fedelmente e senza nome dell'agricoltore) per la chiusura del capitolo."
+  limitations: "Letto direttamente: articolo integrale di VRT NWS del 16 luglio 2025 in lingua originale olandese. Solo tramite altri: nulla."
+  supports_hypotheses: [H1]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C60
+  claim: "Nelle campagne delle Fiandre attorno a Ypres (Ieper), gli agricoltori dissotterrano regolarmente residuati bellici della Prima guerra mondiale — fenomeno noto come «raccolto di ferro» (iron harvest) — e l'unità belga di sminamento DOVO rimuove in media oltre 150 tonnellate l'anno di ordigni inesplosi in Belgio, parte dei quali carichi di agenti chimici come fosgene e iprite."
+  claim_type: fatto
+  sources:
+    - ref: "Joshua Coe, 'Iron harvest:' A Belgian team unearths unexploded ammunition from WWI, The World (PRX), 4 agosto 2023"
+      type: primaria
+      temporal_proximity: "coeva al 2023 (reportage sul campo con la squadra DOVO nei pressi di Ieper il 1° agosto 2023)"
+      independence: "indipendente rispetto a VRT NWS e Focus-WTV (2025)"
+      locator: "https://theworld.org/stories/2023-08-04/iron-harvest-belgian-team-unearths-unexploded-ammunition-wwi: «Shells like the German one found in this field, along with hand grenades and bombs dropped by planes, are found across Belgium on a daily basis. Every year, the unit removes over 150 metric tons of unexploded ordnance on average. ... So frequent is this corroded, old ammunition found that the routine of clearing it from farmland has been dubbed the \"iron harvest.\" ... \"Most of the shells are filled with high explosive or with the toxic load,\" in other words, it's a chemical weapon, \"and it's not possible to tell on the outside,\" Poelmans said.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare come contesto o fonte di riserva sulla raccolta ricorrente di proiettili (anche chimici) nei campi delle Fiandre."
+  limitations: "Letto direttamente: articolo integrale di Joshua Coe su The World (PRX), 4 agosto 2023. Solo tramite altri: nulla."
+  supports_hypotheses: [H1, H3]
+  challenges_hypotheses: []
+  verification_status: verificato

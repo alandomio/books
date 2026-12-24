@@ -1,5 +1,5 @@
 - claim_id: C01
-  claim: "Fritz Haber nacque il 9 dicembre 1868 a Breslavia da Siegfried Haber, commerciante di coloranti di famiglia ebraica, e da Paula Haber, morta il 31 dicembre 1868 tre settimane dopo il parto; crebbe presso parenti fino alle seconde nozze del padre con Hedwig Hamburger (da cui nacquero le sorellastre Else, Helene e Frieda)."
+  claim: "Fritz Haber nacque il 9 dicembre 1868 a Breslavia da Siegfried Haber, commerciante di coloranti di famiglia ebraica, e da Paula Haber (ca. 1844-31 dicembre 1868), morta tre settimane dopo il parto; dopo circa sei anni il padre sposò Hedwig Hamburger, da cui nacquero le sorellastre Else, Helene e Frieda."
   claim_type: fatto
   sources:
     - ref: "Nobel Foundation, Fritz Haber – Biographical, in Nobel Lectures, Chemistry 1901–1921, Elsevier, 1966"
@@ -11,23 +11,23 @@
       type: secondaria
       temporal_proximity: "154 anni dopo"
       independence: "indipendente"
-      locator: "Cap. 10"
-    - ref: "Leo Baeck Institute / Davidson Institute / Geni (schede su Paula Haber e sorellastre Else, Helene, Frieda)"
+      locator: "Cap. 10, pp. 91-93"
+    - ref: "Leo Baeck Institute / Davidson Institute / Geni (schede su Paula Haber, Hedwig Hamburger e sorellastre Else, Helene, Frieda)"
       type: terziaria
       temporal_proximity: "150+ anni dopo"
       independence: "deriva da archivi anagrafici e biografie di Stoltzenberg/Szöllösi-Janze"
-      locator: "schede biografiche su Paula Haber (1844-1868)"
+      locator: "schede biografiche su Paula Haber (1844-1868) e Siegfried Haber (1841-1920)"
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
   narrative_usage: "Usare come fatto biografico documentato per il contesto d'origine."
-  limitations: "Le fonti C13 del notebook non nominano Paula Haber né le sorellastre; questi dettagli provengono dalle integrazioni web."
+  limitations: "Nobel Foundation (1966), Johnson (2022) e Science History Institute (2017) nel corpus C13 non nominano Paula Haber né le sorellastre; tali dettagli anagrafici provengono dalle integrazioni web."
   supports_hypotheses: [H1]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C02
-  claim: "Nel 1892 Haber si convertì al cristianesimo a Jena; dal 1894 al 1911 lavorò alla Technische Hochschule di Karlsruhe (abilitazione 1896, extraordinarius 1898, ordinario nel 1906) e nel 1905 pubblicò Thermodynamik technischer Gasreaktionen."
+  claim: "Nel 1892 Haber si convertì al cristianesimo a Jena; dal 1894 al 1911 lavorò alla Technische Hochschule di Karlsruhe (abilitazione 1896, extraordinarius 1898, professore ordinario nel 1906) e nel 1905 pubblicò Thermodynamik technischer Gasreaktionen."
   claim_type: fatto
   sources:
     - ref: "Nobel Foundation, Fritz Haber – Biographical, Elsevier, 1966"
@@ -48,37 +48,37 @@
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare come cronologia accademica e biografica documentata (ordinario nel 1906)."
-  limitations: "Johnson 2022 (p. 93) attesta l'abilitazione del 1896 e la nomina a extraordinarius del 1898, mentre a p. 106 (parlando del 1903) incorre in una svista riferendosi a quella nomina di cinque anni prima come 'full professor'; Nobel Foundation 1966 e Friedrich & Hoffmann 2017 (p. 50) concordano sul 1906 per l'ordinariato. Nobel Foundation 1966 omette la conversione del 1892 e l'extraordinariato del 1898."
+  narrative_usage: "Usare come cronologia accademica e biografica documentata (ordinario nel 1906, senza attribuire a Johnson un 'intorno al 1905')."
+  limitations: "Johnson (2022, p. 93) attesta la conversione del 1892, l'abilitazione del 1896 e la nomina a extraordinarius del 1898 senza dare l'anno dell'ordinariato, mentre a p. 106 (parlando del 1903) incorre in una svista riferendosi a quella nomina del 1898 come 'full professor five years earlier'; Nobel Foundation (1966) e Friedrich & Hoffmann (2017, p. 50) concordano sul 1906. Nobel Foundation (1966) omette la conversione del 1892 e l'extraordinariato del 1898."
   supports_hypotheses: [H1]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C03
-  claim: "Nel 1900 Clara Immerwahr conseguì il dottorato in chimica a Breslavia sotto Richard Abegg (prima donna a ottenere il Ph.D. in quell'università); nel 1901 sposò Fritz Haber e nel 1902 nacque il figlio Hermann."
+  claim: "Nel 1900 Clara Immerwahr conseguì il dottorato in chimica all'Università di Breslavia sotto Richard Abegg (prima donna a ottenere il Ph.D. in quell'ateneo); nel 1901 sposò Fritz Haber e nel 1902 nacque il loro figlio Hermann."
   claim_type: fatto
   sources:
     - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Springer, 2022"
       type: secondaria
       temporal_proximity: "121-122 anni dopo"
       independence: "indipendente"
-      locator: "Cap. 10"
-    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Haber, nee Immerwahr (1870–1915): Life, Work and Legacy, Zeitschrift für Anorganische und Allgemeine Chemie, 2016"
+      locator: "Cap. 10, Figg. 10.3-10.4"
+    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Immerwahr: A Life in the Shadow of Fritz Haber, in One Hundred Years of Chemical Warfare, Springer, 2017 (riproduce ZAAC 642, 2016, pp. 437-448)"
       type: secondaria
       temporal_proximity: "115-116 anni dopo"
       independence: "indipendente"
-      locator: "sezione biografica"
+      locator: "pp. 45-53"
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare come fatto documentato."
-  limitations: "Le fonti C13 del notebook non approfondiscono la rinuncia alla carriera dopo il matrimonio."
+  narrative_usage: "Usare come fatto biografico documentato."
+  limitations: "Le fonti C13 del notebook (Johnson 2022, Nobel Foundation 1966, Science History Institute 2017) non menzionano la nascita di Hermann nel 1902 né approfondiscono la rinuncia alla carriera dopo il matrimonio; tali dati provengono da Friedrich & Hoffmann (2016, 2017)."
   supports_hypotheses: [H5]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C04
-  claim: "Nel 1911 Haber divenne direttore fondatore del Kaiser-Wilhelm-Institut für physikalische Chemie und Elektrochemie a Berlino-Dahlem."
+  claim: "Nel 1911 Haber divenne direttore fondatore del Kaiser-Wilhelm-Institut für physikalische Chemie und Elektrochemie a Berlino-Dahlem, carica che mantenne fino al 1933."
   claim_type: data
   sources:
     - ref: "Bretislav Friedrich e Jeremiah James, From Berlin-Dahlem to the Fronts of World War I, in One Hundred Years of Chemical Warfare, Springer, 2017"
@@ -91,35 +91,40 @@
       temporal_proximity: "111 anni dopo"
       independence: "indipendente"
       locator: "Cap. 12"
+    - ref: "Nobel Foundation, Fritz Haber – Biographical, Elsevier, 1966"
+      type: secondaria
+      temporal_proximity: "55 anni dopo"
+      independence: "indipendente"
+      locator: "https://www.nobelprize.org/prizes/chemistry/1918/haber/biographical/"
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare come data e carica documentate."
-  limitations: "Nessuna limitazione rilevante."
+  narrative_usage: "Usare come date e carica istituzionale documentate."
+  limitations: "La residenza di famiglia annessa al complesso di Dahlem non è menzionata nelle fonti C13 ma è documentata in Friedrich & Hoffmann (2017, p. 54)."
   supports_hypotheses: [H1, H3]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C05
-  claim: "Nel discorso presidenziale alla British Association for the Advancement of Science a Bristol nel 1898, Sir William Crookes avvertì che la scarsità di azoto fissato minacciava l'approvvigionamento alimentare e invocò la fissazione chimica dell'azoto atmosferico."
+  claim: "Nel discorso presidenziale alla British Association for the Advancement of Science a Bristol nel 1898, Sir William Crookes avvertì che la scarsità di azoto fissato e l'esaurimento previsto dei giacimenti sudamericani minacciavano l'approvvigionamento alimentare e invocò la fissazione chimica dell'azoto atmosferico."
   claim_type: citazione
   sources:
-    - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Springer, 2022"
+    - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Springer, 2022 (cita Sir William Crookes, The Wheat Problem, 1898/1917, pp. 2-3, 37-38)"
       type: secondaria
-      temporal_proximity: "124 anni dopo (cita il testo originale di Crookes 1898/1917)"
+      temporal_proximity: "124 anni dopo (cita testo primario del 1898)"
       independence: "indipendente"
-      locator: "Cap. 4 e Cap. 6"
+      locator: "Cap. 4, pp. 43-46, e Capp. 5, 6, 10"
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare con citazione testuale documentata del discorso del 1898."
-  limitations: "Crookes non indicava ancora un processo chimico economicamente praticabile."
+  narrative_usage: "Usare con citazione testuale documentata del discorso di Bristol del 1898."
+  limitations: "Nel discorso del 1898 Crookes non indicava ancora un processo chimico economicamente praticabile."
   supports_hypotheses: [H2]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C06
-  claim: "Nel 1901 Henry Le Chatelier tentò la sintesi diretta dell'ammoniaca fino a 100 bar e 600 °C su ferro, ma un'esplosione distrusse l'apparato e il suo brevetto francese del 1903 si basò su dati errati (dettagli ricostruiti da Johnson 2022); nella lezione Nobel del 1920 Haber ricordò invece in termini generali solo che nel 1901 Le Chatelier aveva considerato temperatura e pressione, aveva abbandonato l'impresa dopo i primi insuccessi e aveva pubblicato le sue considerazioni in un oscuro brevetto francese sotto nome straniero."
+  claim: "Secondo la ricostruzione tecnica di Johnson (2022, p. 80), nel 1901 Henry Le Chatelier tentò la sintesi diretta dell'ammoniaca fino a 100 bar e 600 °C su ferro, ma un'esplosione distrusse l'apparato e il suo brevetto francese del 1903 si basò su dati errati; nella lezione Nobel del 2 giugno 1920 (p. 339), Haber ricordò invece in termini generali solo che nel 1901 Le Chatelier aveva considerato gli effetti di temperatura e pressione, aveva abbandonato i tentativi dopo i primi insuccessi e aveva pubblicato le sue riflessioni in un oscuro brevetto francese sotto nome straniero, senza menzionare 100 bar, 600 °C, ferro, esplosione o 1903."
   claim_type: fatto
   sources:
     - ref: "Fritz Haber, The synthesis of ammonia from its elements, Nobel Lecture, 2 giugno 1920"
@@ -135,60 +140,60 @@
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare distinguendo la ricostruzione tecnica di Johnson 2022 (100 bar, 600 °C, ferro, esplosione, 1903, dati errati) da ciò che Haber effettivamente ricordò nella lezione Nobel del 1920."
-  limitations: "Haber (1920, p. 339) non menziona 100 bar, 600 °C, ferro, esplosione, 1903 né dati errati; quei dettagli in Johnson (2022, p. 80) derivano da Le Chatelier (1936) e Mittasch (1951)."
+  narrative_usage: "Usare separando nettamente i dettagli tecnici ricostruiti da Johnson (2022, p. 80) da ciò che Haber effettivamente disse nella lezione Nobel del 1920 (p. 339)."
+  limitations: "Nella lezione Nobel del 1920 (p. 339) Haber non menziona 100 bar, 600 °C, ferro, esplosione, 1903 né dati errati; quei dettagli in Johnson (2022, p. 80) derivano da Le Chatelier (1936) e Mittasch (1951)."
   supports_hypotheses: [H2]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C07
-  claim: "Tra il 1905 e il 1908 Haber e Walther Nernst polemizzarono sulle costanti di equilibrio dell'ammoniaca: al congresso della Società Bunsen del maggio 1907 Nernst attaccò i dati di Haber (0,0031% contro 0,0048% a 1000 °C) pur avendo un contratto segreto con Griesheim-Elektron dal settembre 1906; nel 1908 Haber e Robert Le Rossignol a 22,35-30 atm confermarono le proprie misure."
+  claim: "Tra il 1905 e il 1908 Haber e Walther Nernst polemizzarono sulle costanti di equilibrio dell'ammoniaca: al 14° congresso della Società Bunsen ad Amburgo (9-12 maggio 1907) Nernst attaccò i dati di Haber (0,0031% contro lo 0,0048% rivisto da Haber e Le Rossignol a ~1000 °C) pur avendo un contratto segreto con la Griesheim-Elektron dal settembre 1906; nell'aprile 1908 Haber e Robert Le Rossignol, lavorando a 22,35-30 atm, confermarono le proprie misure del 1907."
   claim_type: fatto
   sources:
     - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Springer, 2022"
       type: secondaria
       temporal_proximity: "114-117 anni dopo"
       independence: "indipendente"
-      locator: "Cap. 6 e Cap. 11.1.1-11.1.6"
+      locator: "Cap. 6 e Cap. 11.1.1-11.1.6, pp. 124-144"
     - ref: "Fritz Haber, The synthesis of ammonia from its elements, Nobel Lecture, 2 giugno 1920"
       type: primaria
       temporal_proximity: "12-15 anni dopo"
       independence: "indipendente"
-      locator: "p. 336"
+      locator: "pp. 334-336"
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare per mostrare la dimensione scientifica collettiva e competitiva prima del 1909."
-  limitations: "Nessuna limitazione rilevante."
+  narrative_usage: "Usare insieme a C34 per mostrare sia il conflitto competitivo sia lo scambio epistemico con Nernst."
+  limitations: "Da leggere insieme a C34 sull'errore iniziale di Haber e van Oordt del 1905 (0,012%) e sul ruolo epistemico di Nernst."
   supports_hypotheses: [H2]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C08
-  claim: "I processi industriali alternativi Frank-Caro (calciocianammide, produzione dal 1905 a ~1100 °C; 24.000 t di N nel 1913, 3% mondiale) e Birkeland-Eyde (arco elettrico a 2000-3000 °C dal 1904, max 16 g N/kWh; 15.000 t di N nel 1913, 2% mondiale) avevano costi energetici proibitivi fuori dalle aree idroelettriche e non potevano scalare al livello di Haber-Bosch."
+  claim: "I processi industriali alternativi Frank-Caro (calciocianammide, esperimenti dal 1895-1898 con Fritz Rothe, produzione commerciale dal 1905 a ~1100 °C; 24.000 t di N nel 1913, 3% del consumo mondiale di 750.000 t) e Birkeland-Eyde (arco elettrico dal 1904 a 2000-3000 °C, con resa massima di 16 g N/kWh secondo Haber 1920, p. 331; 15.000 t di N nel 1913, 2% mondiale) avevano costi energetici proibitivi fuori dalle aree ricche di energia idroelettrica."
   claim_type: causalità
   sources:
     - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Springer, 2022"
       type: secondaria
       temporal_proximity: "109-118 anni dopo"
-      independence: "indipendente"
+      independence: "indipendente (per il 1913 cita L. F. Haber 1971, pp. 101-104)"
       locator: "Cap. 4 e Cap. 9, pp. 77-80, 89"
     - ref: "Fritz Haber, The synthesis of ammonia from its elements, Nobel Lecture, 2 giugno 1920"
       type: primaria
       temporal_proximity: "7-16 anni dopo"
       independence: "indipendente"
-      locator: "pp. 330-331"
+      locator: "pp. 330-332"
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare per rispondere al controfattuale sulle alternative coeve senza forzare conclusioni oltre le fonti; attribuire il limite di 16 g N/kWh a Haber (1920, p. 331) e le cifre di produzione del 1913 a Johnson (2022, Cap. 9, p. 89)."
-  limitations: "Le fonti C13 non riportano un valore unitario in kWh/kg N per Frank-Caro equivalente a quello di Birkeland-Eyde. In Johnson (2022) non compare il limite di 16 g N/kWh (che proviene esclusivamente da Haber 1920, p. 331); le produzioni del 1913 (24.000 t / 3% e 15.000 t / 2%) sono in Johnson (2022, Cap. 9, p. 89)."
+  narrative_usage: "Usare per il controfattuale sulle alternative coeve: attribuire il limite di 16 g N/kWh a Haber (1920, p. 331) e le produzioni mondiali del 1913 a Johnson (2022, Cap. 9, p. 89)."
+  limitations: "In Johnson (2022) non compare il dato di 16 g N/kWh (che proviene esclusivamente da Haber 1920, pp. 331-332); le produzioni del 1913 (24.000 t / 3% e 15.000 t / 2% su 750.000 t globali, contro 430.000 t dal Cile e 280.000 t da cokerie) sono in Johnson (2022, Cap. 9, p. 89). Le fonti C13 consultate non forniscono un valore unitario in kWh/kg N per Frank-Caro."
   supports_hypotheses: [H2]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C09
-  claim: "Il 6 marzo 1908 Haber firmò due accordi con la BASF (rinegoziati a fine 1908 in 23.000 marchi/anno per 10 anni, 8.000 marchi forfait per la sintesi diretta e 10% dei profitti netti; convertiti nel 1913 in 1-1,5 pfennig/kg di ammoniaca, ridotti nel 1919 a 0,8 pfennig/kg con pagamento differito per il timore di confisca per accuse di crimini di guerra, erosi dall'iperinflazione del 1923 fino a non valere quasi nulla e liquidati nel 1923 con un compenso una tantum e l'ingresso remunerato nel CdA BASF) e con accordo separato riconobbe a Robert Le Rossignol il 40% dei profitti da applicazioni tecniche."
+  claim: "Il 6 marzo 1908 Haber firmò due contratti con la BASF (uno con König per l'arco elettrico e uno per la sintesi diretta), rinegoziati a fine 1908 in 23.000 marchi/anno per 10 anni, 8.000 marchi una tantum per la sintesi diretta e 10% dei profitti netti (con accordo separato Haber riconobbe a Robert Le Rossignol il 40% dei profitti da applicazioni tecniche; nel novembre 1911 subentrò un accordo da 10.000 marchi/anno); nel 1913 il 10% fu convertito in 1-1,5 pfennig/kg di ammoniaca, ridotto nel 1919 a 0,8 pfennig/kg con pagamento differito per il timore di confisca per accuse di crimini di guerra, eroso dall'iperinflazione del 1923 fino a non valere quasi nulla e liquidato nel 1923 con un compenso una tantum e un seggio retribuito nel CdA BASF."
   claim_type: fatto
   sources:
     - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Springer, 2022"
@@ -199,26 +204,26 @@
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare per documentare il controllo ceduto alla BASF, la sequenza delle rinegoziazioni (1908, 1913, 1919 a 0,8 pfennig/kg, 1923) e il riconoscimento economico a Le Rossignol."
-  limitations: "La data del 6 marzo 1908 compare a p. 150; le cifre contrattuali di fine 1908, la quota del 40% di Le Rossignol, la conversione del 1913, la riduzione del 1919 a 0,8 pfennig/kg e la liquidazione del 1923 compaiono alle pp. 152-153. L'ammontare esatto della liquidazione una tantum del 1923 non è noto (p. 153)."
+  narrative_usage: "Usare per documentare il trasferimento del controllo alla BASF, la sequenza esatta delle rinegoziazioni (1908, 1911, 1913, 1919 a 0,8 pfennig/kg, 1923) e la quota del 40% di Le Rossignol."
+  limitations: "La firma del 6 marzo 1908 è a p. 150; tutte le cifre contrattuali di fine 1908, la quota del 40% di Le Rossignol, la conversione del 1913, la riduzione del 1919 a 0,8 pfennig/kg e la liquidazione del 1923 sono alle pp. 152-153. Johnson (p. 153) dichiara non noto l'importo esatto della liquidazione una tantum del 1923."
   supports_hypotheses: [H2]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C10
-  claim: "Il 2 luglio 1909 a Karlsruhe, davanti ad Alwin Mittasch e Julius Kranz della BASF (con Carl Bosch ripartito prima della riuscita dopo il cedimento di un bullone che ritardò la prova), Haber e Robert Le Rossignol fecero funzionare per circa 5 ore l'apparato a ciclo continuo (~175 atm, 600-900 °C, catalizzatore di osmio), producendo ammoniaca liquida; Haber ne riferì alla BASF il 3 luglio 1909."
+  claim: "Il 2 luglio 1909 a Karlsruhe, davanti ad Alwin Mittasch e al capo meccanico Julius Kranz della BASF (presente lo studente Paul Krassa; Carl Bosch era venuto ma ripartì per Ludwigshafen prima della riuscita dopo il cedimento di un bullone nel serraggio iniziale che ritardò la prova di ore), Haber e Robert Le Rossignol fecero funzionare per circa 5 ore ininterrotte l'apparato a ciclo continuo (~175 atm, 600-900 °C, catalizzatore di osmio), producendo ammoniaca liquida; Haber ne riferì alla BASF il 3 luglio 1909."
   claim_type: fatto
   sources:
-    - ref: "Fritz Haber, lettera alla BASF del 3 luglio 1909, archivio BASF Ludwigshafen, citata in Vaclav Smil, Detonator of the population explosion, Nature 400, 1999"
+    - ref: "Fritz Haber, lettera alla BASF del 3 luglio 1909, archivio BASF Ludwigshafen, citata in Vaclav Smil, Detonator of the population explosion, Nature 400, 1999, e in Vaclav Smil, Enriching the Earth, MIT Press, 2001"
       type: primaria
-      temporal_proximity: "1 giorno dopo (citata 90 anni dopo)"
+      temporal_proximity: "1 giorno dopo (citata 90-92 anni dopo)"
       independence: "indipendente"
-      locator: "Nature 400, 29 luglio 1999, p. 415"
+      locator: "Nature 400, 29 luglio 1999, p. 415; Enriching the Earth, 2001, p. 81"
     - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Springer, 2022"
       type: secondaria
       temporal_proximity: "113 anni dopo"
       independence: "indipendente"
-      locator: "Cap. 12, pp. 151-152 (e Cap. 11.1.6, p. 137 per le valvole a spillo di Le Rossignol)"
+      locator: "Cap. 12, pp. 151-152"
     - ref: "Fritz Haber, The synthesis of ammonia from its elements, Nobel Lecture, 2 giugno 1920"
       type: primaria
       temporal_proximity: "11 anni dopo"
@@ -227,21 +232,21 @@
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare per la scena documentata del 2 luglio 1909, citando alla lettera la lettera del 3 luglio 1909 e distinguendo ciò che attesta Smil (1999) da ciò che attesta Johnson (2022)."
-  limitations: "La lettera del 3 luglio 1909 (passo in Smil 1999, p. 415) nomina espressamente Mittasch; Smil (1999, p. 415) attesta il cedimento del bullone e la partenza di Bosch, ma non nomina mai Julius Kranz. Il cedimento del bullone, la partenza di Bosch e la presenza di Kranz sono attestati da Johnson (2022, Cap. 12, p. 151); il ruolo ingegneristico di Le Rossignol sulle valvole a spillo ad alta pressione è attestato da Johnson (2022, Cap. 11.1.6, p. 137)."
+  narrative_usage: "Usare per la scena documentata del 2 luglio 1909, distinguendo ciò che attesta Smil (1999/2001) da ciò che attesta Johnson (2022, Cap. 12, pp. 151-152)."
+  limitations: "Smil (1999, p. 415) attesta il cedimento del bullone, la partenza di Bosch, le 5 ore e Mittasch, ma non nomina Julius Kranz; la presenza di Julius Kranz e di Paul Krassa, il cedimento del bullone e la partenza di Bosch sono attestati in Johnson (2022, Cap. 12, p. 151). Il manoscritto tedesco integrale della lettera nell'archivio BASF non è stato consultato direttamente."
   supports_hypotheses: [H1, H2]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C11
-  claim: "Alla BASF, Carl Bosch risolse l'infragilimento da idrogeno con il reattore a doppia parete e i Bosch holes e sviluppò la produzione di idrogeno da gas d'acqua; Alwin Mittasch eseguì oltre 20.000 prove su 20-24 forni individuando il catalizzatore al ferro attivato con allumina e alcali."
+  claim: "Alla BASF, Carl Bosch risolse la produzione di idrogeno da gas d'acqua (water gas shift) e l'infragilimento dell'acciaio (dopo lo scoppio di due tubi Mannesmann a 80 ore) con il reattore a doppia parete dotato di fori di sfiato sul mantello esterno (Bosch holes, 1911); Alwin Mittasch eseguì oltre 20.000 prove (su fino a 20 forni secondo Johnson, 24 forni sperimentali secondo Bosch 1932) individuando il catalizzatore industriale al ferro poroso attivato con allumina e alcali."
   claim_type: attribuzione
   sources:
     - ref: "Carl Bosch, The development of the chemical high pressure method during the establishment of the new ammonia industry, Nobel Lecture, 21 maggio 1932"
       type: primaria
       temporal_proximity: "20-22 anni dopo"
       independence: "indipendente"
-      locator: "pp. 198-200, 208-209 (figg. pp. 203, 205)"
+      locator: "pp. 198-201, 206 (Fig. 11), 208-209"
     - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Springer, 2022"
       type: secondaria
       temporal_proximity: "110 anni dopo"
@@ -251,7 +256,7 @@
   historiographical_status: consenso
   narrative_label: documentato
   narrative_usage: "Usare per attribuire a Bosch e Mittasch il passaggio di scala industriale."
-  limitations: "In Bosch (1932), l'idrogeno dal gas d'acqua compare a p. 198, i 24 forni sperimentali e lo scoppio dei tubi Mannesmann alle pp. 199-201, e il reattore a doppia parete con mantello esterno forato alle pp. 208-209 (figg. alle pp. 203 e 205). La denominazione 'Bosch holes' proviene da Johnson (2022, Cap. 7, p. 60), non dal testo di Bosch."
+  limitations: "In Bosch (1932), l'idrogeno dal gas d'acqua è a p. 198, i 24 forni sperimentali e lo scoppio dei tubi Mannesmann dopo 80 ore alle pp. 199-201, la Fig. 11 ('Steel jacket with liner, 1911') a p. 206 e il reattore a doppia parete con mantello forato alle pp. 208-209. La denominazione 'Bosch holes' e la cifra 'up to 20 high pressure ovens' provengono da Johnson (2022, Cap. 7, pp. 60-63)."
   supports_hypotheses: [H2]
   challenges_hypotheses: []
   verification_status: verificato
@@ -268,19 +273,19 @@
     - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Springer, 2022"
       type: secondaria
       temporal_proximity: "109 anni dopo"
-      independence: "indipendente"
-      locator: "Cap. 7 e Cap. 9"
+      independence: "indipendente (cita L. F. Haber 1971, pp. 101-104)"
+      locator: "Cap. 7 e Cap. 9, p. 89"
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare come data e capacità iniziale documentate."
+  narrative_usage: "Usare come data di avvio e capacità iniziale documentate."
   limitations: "Nessuna limitazione rilevante."
   supports_hypotheses: [H2]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C13
-  claim: "Tagliata fuori dal salnitro cileno per il blocco britannico del 1914, la Germania strinse con Bosch tra fine 1914 e inizio 1915 il Salpeterversprechen (prestiti statali iniziali per 35 milioni di marchi e garanzie d'acquisto) per convertire ed espandere l'impianto esistente di Oppau alla produzione di nitrati sintetici; rivelatosi Oppau insufficiente e vulnerabile ai bombardamenti aerei francesi, un successivo accordo del 1916 finanziò la costruzione del secondo grande impianto a Leuna presso Merseburg (avviato nel maggio 1916, in produzione nell'aprile 1917), portando il processo Haber-Bosch a 105.000 t/anno di N nel 1917/1918 (~40% del totale tedesco)."
+  claim: "Tagliata fuori dal salnitro cileno dal blocco navale britannico del 1914, la Germania strinse con Carl Bosch tra fine 1914 e inizio 1915 il Salpeterversprechen (prestiti statali iniziali per 35 milioni di marchi e garanzie d'acquisto) per convertire ed espandere Oppau alla produzione di nitrati sintetici; rivelatosi Oppau insufficiente ed esposto ai bombardamenti aerei francesi, un successivo accordo del 1916 finanziò il secondo grande impianto a Leuna presso Merseburg (cantiere maggio 1916, produzione aprile 1917), portando il processo Haber-Bosch a 105.000 t/anno di N nel 1917/1918 (~40% della produzione tedesca totale di azoto)."
   claim_type: fatto
   sources:
     - ref: "Werner Abelshauser et al., Die BASF: Eine Unternehmensgeschichte, München: C.H. Beck, 2002 (ed. ingl. German Industry and Global Enterprise: BASF, Cambridge University Press, 2004)"
@@ -301,14 +306,14 @@
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare distinguendo le due fasi belliche: il Salpeterversprechen (1914-1915, 35 milioni di marchi) per convertire ed espandere Oppau ai nitrati, e la successiva decisione del 1916 per il secondo impianto a Leuna."
-  limitations: "Abelshauser et al. (2002/2004) è stato verificato tramite sintesi storiche web (non in testo integrale nel corpus C13); né Johnson (2022) né Friedrich & James (2017) citano il termine Salpeterversprechen o i 35 milioni di marchi, e Johnson Cap. 18 (p. 201) contiene un refuso isolato scrivendo 1913 per Leuna."
+  narrative_usage: "Usare distinguendo il Salpeterversprechen del 1914-1915 (35 milioni di marchi per convertire ed espandere Oppau ai nitrati) dal successivo accordo del 1916 per Leuna; non affermare che tutte le 105.000 t del 1917-1918 fossero destinate alle sole munizioni (C13 documenta lo scopo degli accordi e il totale prodotto)."
+  limitations: "Abelshauser et al. (2002/2004) non è stato consultato in testo integrale ma verificato tramite sintesi storiche web; né Johnson (2022) né Friedrich & James (2017) nel corpus C13 menzionano il termine Salpeterversprechen o i 35 milioni di marchi. Johnson Cap. 18 (p. 201) contiene un refuso isolato scrivendo 1913 per Leuna."
   supports_hypotheses: [H1, H2]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C14
-  claim: "La produzione mondiale di ammoniaca è passata da ~130 Mt/anno a fine anni Novanta (80% per fertilizzanti) a 152 Mt di contenuto di azoto nel 2023 e 150-156 Mt stimate nel 2024; nel 2021 sono stati prodotti 119 Mt di fertilizzanti azotati (56% dei 213 Mt di fertilizzanti inorganici) e usati 109 Mt in agricoltura."
+  claim: "La produzione mondiale di ammoniaca è passata da ~130 Mt/anno di ammoniaca lorda a fine anni Novanta (80% per fertilizzanti, Smil 1999) a 152 Mt di contenuto di azoto nel 2023, 156 Mt nel 2024 e 160 Mt stimate nel 2025 (USGS 2024-2026); per il 2021 la FAO (Brief 68, 2023) documenta 119 Mt di fertilizzanti azotati prodotti (56% dei 213 Mt di fertilizzanti inorganici) e 109 Mt usati in agricoltura (su 195 Mt totali: 109 N, 46 P2O5, 40 K2O)."
   claim_type: numero
   sources:
     - ref: "Vaclav Smil, Detonator of the population explosion, Nature 400, 29 luglio 1999"
@@ -316,27 +321,27 @@
       temporal_proximity: "coeva al 1999"
       independence: "indipendente"
       locator: "p. 415"
-    - ref: "FAO (G. Obli-Laryea e F. N. Tubiello), Inorganic fertilizers 2000–2021, FAOSTAT Analytical Brief 68, 2023"
+    - ref: "FAO (G. Obli-Laryea e F. N. Tubiello), Inorganic fertilizers 2000–2021, FAOSTAT Analytical Brief 68, luglio 2023"
       type: primaria
       temporal_proximity: "2 anni dopo il 2021"
       independence: "indipendente"
-      locator: "DOI: 10.4060/cc6823en"
-    - ref: "U.S. Geological Survey (USGS), Mineral Commodity Summaries: Nitrogen (Fixed)—Ammonia, 2024–2025"
+      locator: "DOI: 10.4060/cc6823en (sezioni global production e agricultural use)"
+    - ref: "U.S. Geological Survey (USGS), Mineral Commodity Summaries: Nitrogen (Fixed)—Ammonia, edizioni 2024, 2025 e 2026"
       type: primaria
-      temporal_proximity: "coeva al 2023-2024"
+      temporal_proximity: "coeva al 2023-2025"
       independence: "indipendente"
-      locator: "tabelle produzione mondiale 2023-2024"
+      locator: "tabelle World Production 2023-2025 (pubs.usgs.gov)"
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare distinguendo peso totale di ammoniaca (Smil) e peso di azoto contenuto (FAO, USGS)."
-  limitations: "Le unità di misura differiscono tra ammoniaca lorda (Smil) e azoto contenuto (FAO/USGS)."
+  narrative_usage: "Usare distinguendo peso totale di ammoniaca lorda (Smil 1999) e peso di azoto contenuto (FAO 2023, USGS 2024-2026) senza metterli in fila come se fossero la stessa unità."
+  limitations: "Le unità di misura differiscono fra ammoniaca lorda (Smil) e azoto contenuto (FAO/USGS); inoltre la produzione totale di ammoniaca (USGS) include usi industriali non agricoli oltre ai fertilizzanti (FAO)."
   supports_hypotheses: [H2]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C15
-  claim: "Secondo i modelli di Smil (1999) ed Erisman et al. (2008, ripreso da Ritchie 2017/2023), i fertilizzanti azotati sintetici rendono possibile nutrire circa il 40% della popolazione mondiale nel 1999, il 44% nel 2000 e il 48% nel 2008 (circa metà dell'umanità)."
+  claim: "Secondo i modelli nutrizionali di Smil (1999, 2004) ed Erisman et al. (2008, ripresi da Ritchie su Our World in Data insieme a Rosa & Gabrielli 2023), i fertilizzanti azotati sintetici rendono possibile nutrire circa il 40% della popolazione mondiale nel 1999-2000, il 44% nel 2000 e il 48% nel 2008 (circa metà dell'umanità, ~4 miliardi di persone nel 2019)."
   claim_type: numero
   sources:
     - ref: "Vaclav Smil, Long-Range Perspectives on Inorganic Fertilizers in Global Agriculture, Hignett Lecture, IFDC, 1999"
@@ -348,106 +353,106 @@
       type: secondaria
       temporal_proximity: "coeva al 2008"
       independence: "indipendente"
-      locator: "pp. 636-639"
-    - ref: "Hannah Ritchie, How many people does synthetic fertilizer feed?, Our World in Data, 2017 (agg. 2023)"
+      locator: "pp. 636-639 (verificato tramite abstract e ripresa in Ritchie)"
+    - ref: "Hannah Ritchie, How many people does synthetic fertilizer feed?, Our World in Data, 2017 (agg. 2023-2024)"
       type: terziaria
-      temporal_proximity: "9-15 anni dopo Erisman 2008"
-      independence: "deriva da Erisman et al. 2008 e Smil"
-      locator: "https://archive.ourworldindata.org/20261120-181028/how-many-people-does-synthetic-fertilizer-feed.html"
+      temporal_proximity: "9-16 anni dopo Erisman 2008"
+      independence: "deriva da Smil 2004, Erisman et al. 2008 e Rosa & Gabrielli 2023"
+      locator: "https://ourworldindata.org/how-many-people-does-synthetic-fertilizer-feed"
   confidence: alta
   historiographical_status: maggioritaria
   narrative_label: ricostruzione
-  narrative_usage: "Usare come ricostruzione modellistica dichiarata, precisando l'anno (48% nel 2008) e il carattere collettivo del risultato."
-  limitations: "È una stima controfattuale basata su modelli proteici e rese agricole, non una misura diretta."
+  narrative_usage: "Usare come ricostruzione modellistica dichiarata, precisando l'anno (48% nel 2008) e il carattere collettivo del risultato; integrare con i limiti causali in C39."
+  limitations: "È una stima controfattuale basata su modelli proteici e rese agricole, non una misura diretta; il PDF integrale a pagamento di Erisman et al. (2008) non è stato aperto direttamente ma verificato tramite abstract e Ritchie (Our World in Data)."
   supports_hypotheses: [H1, H2]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C16
-  claim: "L'attività umana ha più che raddoppiato la fissazione globale di azoto reattivo; nell'UE-27 i costi ambientali e sanitari complessivi di tutte le perdite di azoto reattivo (tutti i settori) sono stimati in 70-320 miliardi €/anno e superano i benefici economici diretti dell'azoto in agricoltura (10-100 miliardi €/anno); per la sola agricoltura i danni ambientali stimati (20-150 miliardi €/anno) sono messi a confronto con i benefici diretti dei fertilizzanti per gli agricoltori (10-100 miliardi €/anno), con ampi margini d'incertezza sovrapposti."
+  claim: "L'attività umana ha più che raddoppiato la fissazione globale di azoto reattivo (Nr); nell'UE-27 Sutton e van Grinsven (2011) stimano che i costi ambientali e sanitari complessivi di tutte le perdite di Nr (tutti i settori: 70-320 miliardi €/anno, di cui 75% inquinamento atmosferico e 60% salute umana) superino ('outweigh') i benefici economici diretti dell'azoto in agricoltura (10-100 miliardi €/anno); per la sola agricoltura i danni ambientali stimati (20-150 miliardi €/anno) sono messi a confronto con i benefici diretti per gli agricoltori (10-100 miliardi €/anno), con ampi margini d'incertezza sovrapposti."
   claim_type: numero
   sources:
     - ref: "Mark A. Sutton e Hans van Grinsven, Summary for policy makers, in The European Nitrogen Assessment, Cambridge University Press, 2011"
       type: secondaria
       temporal_proximity: "coeva al 2011"
       independence: "indipendente"
-      locator: "Summary for policy makers, Main messages e § 6, ¶¶ 51-52"
+      locator: "Summary for policy makers, Main messages, § 1 ¶ 1 e § 6 ¶¶ 51-52"
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare distinguendo fedelmente i costi complessivi di tutte le perdite di azoto nell'UE-27 (70-320 miliardi €/anno, che superano i benefici agricoli) dai danni della sola agricoltura (20-150 miliardi €/anno, messi a confronto con i benefici di 10-100 miliardi €/anno senza affermare che i primi superino i secondi)."
-  limitations: "Le stime economiche riguardano l'UE-27 al 2011 e presentano ampie forbici d'incertezza."
+  narrative_usage: "Usare distinguendo fedelmente il perimetro dei costi complessivi UE-27 di tutte le perdite di Nr (70-320 mld €/anno, che superano i benefici agricoli) dal confronto per la sola agricoltura (20-150 mld €/anno rispetto a 10-100 mld €/anno, senza scrivere 'superano')."
+  limitations: "Le stime riguardano l'UE-27 al 2011, includono ossidi di azoto da combustione fossile nel totale 70-320 mld e presentano ampie forbici d'incertezza."
   supports_hypotheses: [H2]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C17
-  claim: "L'iniziativa iniziale della guerra chimica tedesca partì da Max Bauer ed Erich von Falkenhayn (OHL) nel settembre 1914 con un comitato che non includeva Haber; falliti gli irritanti non letali (dopo gli usi francesi dell'agosto 1914 e tedeschi a Neuve-Chapelle e Łódź nel gennaio 1915), fu lo stesso Falkenhayn a decidere di passare ad agenti letali ('incapacitare permanentemente'), e Haber — entrato nel frattempo con Emil Fischer nel comitato di Falkenhayn — propose il cloro e, pur preferendo l'artiglieria, il rilascio a nube da bombole per risparmiare munizioni; Falkenhayn era scettico specificamente verso l'attacco a nube, che trovò sostegno nei generali von Deimling e Ilse nelle Fiandre."
+  claim: "I primi a impiegare agenti chimici nella Prima guerra mondiale furono i francesi nell'agosto 1914 (granate da fucile con bromoacetato di etile); sul lato tedesco l'iniziativa partì da Max Bauer ed Erich von Falkenhayn (OHL) nel settembre 1914 con un comitato (inclusi Nernst e Duisberg) che non includeva Haber. Falliti gli irritanti tedeschi a Neuve-Chapelle (settembre 1914, Ni-Stoff) e presso Łódź (gennaio 1915, T-Stoff), fu Falkenhayn stesso a decidere il passaggio ad agenti letali ('incapacitate permanently'); a quel fine Haber — entrato nel frattempo con Emil Fischer nel comitato di Falkenhayn — propose il cloro e, pur preferendo l'artiglieria, il rilascio a nube da bombole per risparmiare munizioni; Falkenhayn era scettico specificamente verso la nube da bombole, che trovò sostegno nei generali Berthold von Deimling ed Emil Ilse nelle Fiandre."
   claim_type: attribuzione
   sources:
-    - ref: "Bretislav Friedrich e Jeremiah James, From Berlin-Dahlem to the Fronts of World War I, Springer, 2017"
+    - ref: "Bretislav Friedrich e Jeremiah James, From Berlin-Dahlem to the Fronts of World War I, in One Hundred Years of Chemical Warfare, Springer, 2017"
       type: secondaria
       temporal_proximity: "102 anni dopo"
       independence: "indipendente"
-      locator: "pp. 25-27, § 1 (in particolare p. 26)"
+      locator: "pp. 25-27 (§ 1, in particolare p. 26) e p. 40 (uso francese agosto 1914)"
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare seguendo fedelmente Friedrich & James (2017, p. 26) senza attribuire a Johnson (2022) una corroborazione sul comitato Bauer/Falkenhayn."
-  limitations: "Benjamin Johnson (2022, Cap. 8, pp. 66-68) non menziona Max Bauer, Erich von Falkenhayn, il comitato del settembre 1914, Neuve-Chapelle, Łódź o le Fiandre, e per l'accenno a Haber e al cloro rinvia allo stesso Friedrich & James (2017)."
+  narrative_usage: "Usare seguendo fedelmente Friedrich & James (2017, pp. 25-27, 40) senza attribuire a Johnson (2022) una corroborazione indipendente sul comitato Bauer/Falkenhayn."
+  limitations: "Benjamin Johnson (2022, Cap. 8, pp. 66-68) non menziona Max Bauer, Erich von Falkenhayn, il comitato del settembre 1914, Neuve-Chapelle, Łódź o le Fiandre, e nel cenno a Haber e al cloro rinvia allo stesso Friedrich & James (2017)."
   supports_hypotheses: [H1]
   challenges_hypotheses: [H3]
   verification_status: verificato
 
 - claim_id: C18
-  claim: "Il 22 aprile 1915 alle 17:00 GMT presso Langemarck/Gravenstafel (Ypres), reparti speciali (poi Pionierregiment 35, con scienziati tra cui Franck, Hahn, Hertz e Geiger) sotto la direzione tecnica di Haber sul campo rilasciarono ~150 t di cloro da 5.730 bombole su un fronte di ~6 km contro la 45ª divisione francese (algerina) e territoriali francesi, affiancati dalla 1ª divisione canadese; Haber fu poi promosso capitano."
+  claim: "Dopo sette rinvii dovuti al vento (e una prova del 2 aprile 1915 in cui Haber e Max Bauer rimasero intossicati), il 22 aprile 1915 alle 17:00 GMT (18:00 CET) presso Langemarck/Gravenstafel (Ypres), sotto la direzione tecnica di Haber sul campo, reparti speciali del genio (poi Pionierregiment 35, con scienziati tra cui James Franck, Otto Hahn, Gustav Hertz e Hans Geiger) rilasciarono ~150 t di cloro da 5.730 bombole (1.600 grandi e 4.130 piccole) su un fronte di ~6 km contro la 45ª divisione francese (algerina) e l'87ª territoriale francese, affiancate dalla 1ª divisione canadese; dopo Ypres il Kaiser promosse Haber da sergente maggiore a capitano."
   claim_type: fatto
   sources:
     - ref: "Bretislav Friedrich e Jeremiah James, From Berlin-Dahlem to the Fronts of World War I, Springer, 2017"
       type: secondaria
       temporal_proximity: "102 anni dopo"
       independence: "indipendente"
-      locator: "pp. 27-32, §§ 2-3 (pp. 31-32 e Fig. 4 per Franck, Hahn, Hertz e Geiger)"
-    - ref: "Canadian War Museum / Visit Flanders Fields / schede sul Pionierregiment 35"
+      locator: "pp. 27-32, §§ 2-3 (p. 28 per Ypres, pp. 31-32 e Fig. 4 per Franck, Hahn, Hertz, Geiger e promozione)"
+    - ref: "Canadian War Museum / Veterans Affairs Canada / Encyclopædia Britannica (Second Battle of Ypres)"
       type: terziaria
       temporal_proximity: "100+ anni dopo"
       independence: "deriva da archivi militari alleati e tedeschi"
-      locator: "sezioni Second Battle of Ypres"
+      locator: "sezioni Second Battle of Ypres (45th Algerian, 87th Territorial, 1st Canadian)"
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare per l'attacco di Ypres e la presenza attiva di Haber sul campo."
-  limitations: "Il numero specifico Pionierregiment 35 e l'identificazione della 45ª divisione algerina e 1ª canadese integrano Friedrich & James 2017 con fonti militari."
+  narrative_usage: "Usare per la dinamica operativa dell'attacco di Ypres e la presenza attiva di Haber sul campo."
+  limitations: "Friedrich & James (2017, p. 28) parlano di posizioni francesi e britanniche; la sigla Pionierregiment 35 e l'identificazione puntuale di 45ª divisione algerina, 87ª territoriale e 1ª canadese provengono dalle fonti militari alleate (alcune stime militari indicano 150-170 t di cloro)."
   supports_hypotheses: [H1, H3]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C19
-  claim: "Haber militarizzò il KWI fino a 10 dipartimenti e 1.500-2.000 addetti sviluppando fosgene (18.100 t tedesche) e iprite (primo uso tedesco il 13 luglio 1917, nonostante Haber si fosse opposto a Ludendorff temendo la risposta alleata); nell'intera guerra il gas causò ~90.000 morti e 1,3 milioni di feriti su almeno 10 milioni di caduti militari (~0,9%)."
+  claim: "Dal febbraio 1916 il KWI lavorò quasi esclusivamente per l'esercito (dal 1917 Dipartimento A10 dello Stato Maggiore) crescendo fino a 10 dipartimenti e 1.500-2.000 addetti (in gran parte donne) e sviluppando fosgene (18.100 t tedesche su 99.500 t tedesche e 176.200 t fra Germania, Francia, Gran Bretagna e USA) e iprite (primo uso tedesco a Ypres il 13 luglio 1917); nell'intera Prima guerra mondiale le armi chimiche causarono ~90.000 morti e 1,3 milioni di feriti su almeno 10 milioni di caduti militari (~0,9%)."
   claim_type: numero
   sources:
     - ref: "Bretislav Friedrich e Jeremiah James, From Berlin-Dahlem to the Fronts of World War I, Springer, 2017"
       type: secondaria
-      temporal_proximity: "100-102 anni dopo (cita Prentiss 1937, p. 649)"
+      temporal_proximity: "100-102 anni dopo (cita Martinetz 1996, p. 120, e Prentiss 1937, p. 649)"
       independence: "indipendente"
-      locator: "pp. 33-42 (§§ 4-6, p. 40 per iprite 13 luglio 1917 e Ludendorff, e Tabella 2 a p. 41 per 18.100 t di fosgene)"
+      locator: "pp. 32-42 (§§ 4-6; p. 40 per iprite 13 luglio 1917; Tabella 2 e Prentiss a p. 41)"
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare per dare scala organizzativa del KWI e proporzionalità dei morti da gas nella Prima guerra mondiale."
-  limitations: "Nessuna limitazione rilevante."
+  narrative_usage: "Usare per dare la scala organizzativa del KWI militarizzato e la proporzionalità dei morti da gas nella Prima guerra mondiale; integrare con C38 per il dissenso tattico con Ludendorff e la quota dei proiettili chimici nel 1918."
+  limitations: "Le cifre di produzione in Tabella 2 (p. 41) derivano da Martinetz (1996) e il bilancio dei caduti da gas da Prentiss (1937, p. 649)."
   supports_hypotheses: [H3]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C20
-  claim: "Dopo il 1918, davanti alla commissione d'inchiesta del Reichstag (1920-1923) e nelle conferenze raccolte in Fünf Vorträge aus den Jahren 1920–1923 (1924), Haber non mostrò pentimento, scaricò su Falkenhayn la responsabilità giuridica e difese il gas come arma psicologicamente efficace e più umana dell'artiglieria."
+  claim: "Dopo il 1918, davanti alla commissione d'inchiesta del Reichstag (1920-1923) e nelle conferenze raccolte in Fünf Vorträge aus den Jahren 1920–1923 (1924), Haber non mostrò pentimento, scaricò su Falkenhayn ogni eventuale violazione del diritto internazionale e difese le armi chimiche come psicologicamente efficaci e più umane dell'artiglieria."
   claim_type: fatto
   sources:
     - ref: "Fritz Haber, Fünf Vorträge aus den Jahren 1920–1923, Berlino: Springer, 1924"
       type: primaria
       temporal_proximity: "1-6 anni dopo"
-      independence: "indipendente"
+      independence: "indipendente (verificato tramite citazioni in Friedrich & James 2017 e Johnson 2022)"
       locator: "Die Chemie im Kriege; Zur Geschichte des Gaskrieges"
     - ref: "Bretislav Friedrich e Jeremiah James, From Berlin-Dahlem to the Fronts of World War I, Springer, 2017"
       type: secondaria
@@ -462,32 +467,32 @@
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare per documentare la difesa pubblica di Haber nel dopoguerra."
-  limitations: "Nessuna limitazione rilevante."
+  narrative_usage: "Usare insieme a C38 (Convenzioni dell'Aia e posizione di Einstein) per documentare la difesa pubblica di Haber nel dopoguerra."
+  limitations: "Il volume originale in tedesco di Haber (1924) non è stato consultato direttamente in testo integrale, ma verificato tramite Friedrich & James (2017, pp. 40-41) e Johnson (2022, Cap. 8, pp. 67-68)."
   supports_hypotheses: [H3]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C21
-  claim: "Il 17 giugno 1925 fu firmato il Protocollo di Ginevra che vietava l'uso in guerra di gas asfissianti, tossici o analoghi e di armi batteriologiche (in vigore dall'8 febbraio 1928), senza però vietarne produzione o stoccaggio."
+  claim: "Il 17 giugno 1925 fu firmato il Protocollo di Ginevra (in vigore dall'8 febbraio 1928) che vietava l'uso in guerra di gas asfissianti, tossici o analoghi e di metodi batteriologici, senza vietarne sviluppo, produzione o stoccaggio."
   claim_type: data
   sources:
-    - ref: "UNODA / ICRC, Protocol for the Prohibition of the Use in War of Asphyxiating, Poisonous or Other Gases, and of Bacteriological Methods of Warfare, 17 giugno 1925"
+    - ref: "UNODA / ICRC / Avalon Project, Protocol for the Prohibition of the Use in War of Asphyxiating, Poisonous or Other Gases, and of Bacteriological Methods of Warfare, 17 giugno 1925"
       type: primaria
       temporal_proximity: "coeva"
       independence: "indipendente"
-      locator: "testo del trattato"
+      locator: "testo del trattato (17 giugno 1925; entrata in vigore 8 febbraio 1928)"
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare per le conseguenze giuridiche internazionali della guerra chimica."
-  limitations: "Assente nelle fonti C13 del notebook; verificato su fonti primarie web."
+  narrative_usage: "Usare per la reazione giuridica internazionale alla guerra chimica, segnalando il limite del divieto al solo uso."
+  limitations: "Assente nelle fonti C13 del notebook; verificato su fonti primarie web. Molti Stati ratificarono il protocollo con riserve di rappresaglia."
   supports_hypotheses: [H3]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C22
-  claim: "La massima 'Im Frieden der Menschheit, im Kriege dem Vaterland' ('In pace all'umanità, in guerra alla patria') è documentata in Friedrich & James (2017) e Friedrich & Hoffmann (2017) come il principio che Haber seguì personalmente e applicò all'intero suo istituto mobilitandolo per la guerra; nel testo del 1920 citato in nota 3, Haber richiamò l'atteggiamento di Archimede come modello normativo dello scienziato in pace e in guerra."
+  claim: "Friedrich e James (2017, pp. 29-30 e nota 3) e Friedrich e Hoffmann (2017, p. 54 e nota 9) documentano che Haber seguì personalmente e applicò all'intero KWI la massima 'Im Frieden der Menschheit, im Kriege dem Vaterland' ('In pace all'umanità, in guerra alla patria'), richiamando nel testo del 1920 citato in nota 3 l'esempio di Archimede come modello normativo dello scienziato in pace e in guerra."
   claim_type: citazione
   sources:
     - ref: "Bretislav Friedrich e Jeremiah James, From Berlin-Dahlem to the Fronts of World War I, Springer, 2017"
@@ -503,65 +508,65 @@
   confidence: media
   historiographical_status: maggioritaria
   narrative_label: documentato
-  narrative_usage: "Usare indicando che Haber adottò la massima per sé e per il KWI, richiamando Archimede nel 1920 come giustificazione del dovere patriottico dello scienziato in guerra."
-  limitations: "Il testo originale integrale di Haber (1920) non è stato aperto direttamente ma verificato tramite citazione in Friedrich & James (2017, pp. 29-30 e nota 3); Dieter Hoffmann (2014) è citato da Friedrich & James a p. 29 sull'entusiasmo bellico del 1914, non nella nota 3."
+  narrative_usage: "Usare mostrando che Haber adottò la massima per sé e per il KWI, invocando Archimede nel 1920 per giustificare il dovere patriottico dello scienziato in guerra."
+  limitations: "Il testo integrale di Haber (1920) non è stato aperto direttamente ma verificato tramite citazione in Friedrich & James (2017, pp. 29-30 e nota 3); nella nota 3 Friedrich & James citano solo Haber (1920), mentre Dieter Hoffmann (2014) compare a p. 29 e in bibliografia sull'entusiasmo bellico del 1914."
   supports_hypotheses: [H1, H3]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C23
-  claim: "Nella notte fra il 1° e il 2 maggio 1915 Clara Immerwahr si sparò nel giardino di casa a Dahlem con la pistola di servizio di Haber (trovata dal figlio Hermann); non sopravvivono lettere d'addio né fonti primarie familiari coeve che ne chiariscano il movente, e la sera dello stesso 2 maggio 1915 Haber partì per il fronte orientale. La lettura monocausale del suicidio come protesta pacifista contro la guerra chimica — già affiorata in testimonianze e biografie tra gli anni Cinquanta e Settanta (Hans Krassa 1957, James Franck 1958, Morris Goran 1967, Kurt Mendelssohn 1973) e consolidata pubblicamente nel 1993 da Gerit von Leitner — non è provata dalle lettere coeve del maggio 1915 (Edith Hahn, Lise Meitner) né dalle lettere precedenti di Clara (ad Abegg 1909 e Tamaru gennaio 1915) secondo Friedrich e Hoffmann (2016, 2017), che attribuiscono l'evento a un concorso di fattori (vita insoddisfacente, infedeltà di Haber, lutti per Abegg e Sackur, oltre alla guerra e alle perversioni della guerra chimica)."
+  claim: "Nella notte fra il 1° e il 2 maggio 1915 Clara Immerwahr si sparò nel giardino di casa a Dahlem con la pistola di servizio di Haber e fu trovata dal figlio Hermann; la sera dello stesso 2 maggio 1915 Haber partì per il fronte orientale. Secondo il censimento archivistico di Friedrich e Hoffmann (2016, 2017, pp. 54-63), non sopravvivono lettere d'addio né diari o lettere familiari coeve sul suicidio: le lettere coeve del maggio 1915 sono di Edith Hahn (5 maggio) e Lise Meitner (6 e 9 maggio), accanto a lettere anteriori di Clara (ad Abegg 1909, a Tamaru 15 gennaio 1915), mentre i ricordi familiari risalgono al 1957-1970. La lettura monocausale del suicidio come protesta pacifista — affiorata tra il 1957 e il 1973 (Krassa 1957, Franck 1958, Goran 1967, Mendelssohn 1973) e cristallizzata pubblicamente da Gerit von Leitner (1993) — non è provata dalle lettere coeve secondo Friedrich e Hoffmann, che attribuiscono l'evento a un 'catastrophic failure' dovuto a più fattori concorrenti (vita insoddisfacente, infedeltà di Haber, lutti per Abegg e Sackur, oltre alla guerra e alle perversioni della guerra chimica)."
   claim_type: interpretazione
   sources:
-    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Haber, nee Immerwahr (1870–1915): Life, Work and Legacy, ZAAC, 2016; e in One Hundred Years of Chemical Warfare, Springer, 2017"
+    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Immerwahr: A Life in the Shadow of Fritz Haber, in One Hundred Years of Chemical Warfare, Springer, 2017 (riproduce ZAAC 642, 2016, pp. 437-448)"
       type: secondaria
       temporal_proximity: "101-102 anni dopo"
-      independence: "indipendente (basato sulle lettere coeve di Edith Hahn del 5 maggio 1915 e Lise Meitner del 6 e 9 maggio 1915, lettere precedenti di Clara del 1909 e 15 gennaio 1915, e ricordi posteriori dei familiari raccolti tra il 1957 e il 1970)"
+      independence: "indipendente (basato su lettere coeve di Edith Hahn e Lise Meitner, lettere precedenti di Clara del 1909 e 1915, e testimonianze posteriori 1957-1970)"
       locator: "Springer 2017, pp. 54-63 e Table 1 p. 56"
-    - ref: "Science History Institute, Fritz Haber / Ryan Carty, Casualty of War (2012), Philadelphia"
+    - ref: "Science History Institute, Fritz Haber (2017) e Ryan Carty, Casualty of War, Distillations (6 luglio 2012)"
       type: terziaria
-      temporal_proximity: "ca. 97 anni dopo"
+      temporal_proximity: "97-102 anni dopo"
       independence: "deriva da letteratura secondaria"
-      locator: "https://www.sciencehistory.org/education/scientific-biographies / Casualty of War"
+      locator: "https://www.sciencehistory.org/education/scientific-biographies"
   confidence: alta
   historiographical_status: contesa
   narrative_label: tradizione
-  narrative_usage: "Distinguere i fatti attestati da Friedrich & Hoffmann (sparo nella notte fra 1° e 2 maggio 1915, partenza di Haber la sera del 2 maggio, assenza di lettere d'addio sopravvissute e di lettere familiari coeve) dalla lettura monocausale pacifista (affiorata tra gli anni 1950 e 1970 e cristallizzata da von Leitner nel 1993), riportando la conclusione multicausale degli autori."
-  limitations: "Non sopravvivono lettere d'addio né diari o corrispondenza coeva dei familiari sul suicidio; le lettere coeve del maggio 1915 disponibili sono quelle di Edith Hahn e Lise Meitner. L'articolo divulgativo dello Science History Institute ('Casualty of War', 2012) apre menzionando lettere d'addio del 1° maggio ma precisa subito che non sono sopravvissute."
+  narrative_usage: "Separare nettamente i fatti documentati (notte 1°-2 maggio 1915, partenza di Haber la sera del 2 maggio, assenza di lettere d'addio sopravvissute e di lettere familiari coeve secondo Friedrich & Hoffmann) dalla tradizione della protesta pacifista (1957-1973, poi von Leitner 1993) e riportare la conclusione multicausale di Friedrich & Hoffmann."
+  limitations: "Le fonti C13 del notebook non documentano la notte del 1°-2 maggio né Hermann; Science History Institute ('Casualty of War', 2012) apre menzionando lettere d'addio del 1° maggio precisando subito che non sono sopravvissute, mentre Friedrich & Hoffmann (2017, p. 55) attestano l'assenza di fonti primarie quali lettere d'addio."
   supports_hypotheses: [H5]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C24
-  claim: "Nel novembre 1919 Haber ricevette il Premio Nobel per la Chimica 1918 per la sintesi dell'ammoniaca; la scelta suscitò costernazione e proteste di scienziati francesi e britannici, oltre a un persistente isolamento accademico all'estero."
+  claim: "Il 13 novembre 1919 fu annunciato il conferimento a Haber del Premio Nobel per la Chimica 1918 per la sintesi dell'ammoniaca (cerimonia il 1° giugno 1920, lezione Nobel il 2 giugno 1920); la scelta suscitò forte costernazione e proteste di scienziati francesi e britannici."
   claim_type: fatto
   sources:
-    - ref: "Nobel Foundation, Fritz Haber – Biographical, Elsevier, 1966"
+    - ref: "Nobel Foundation, Fritz Haber – Biographical (Elsevier, 1966) e scheda ufficiale del Nobel Prize in Chemistry 1918"
       type: secondaria
       temporal_proximity: "47 anni dopo"
       independence: "indipendente"
       locator: "https://www.nobelprize.org/prizes/chemistry/1918/haber/biographical/"
-    - ref: "Science History Institute, Fritz Haber, Scientific Biographies, Philadelphia"
+    - ref: "Science History Institute, Fritz Haber, Scientific Biographies, Philadelphia, 2017"
       type: terziaria
-      temporal_proximity: "ca. 98 anni dopo"
+      temporal_proximity: "98 anni dopo"
       independence: "indipendente"
       locator: "https://www.sciencehistory.org/education/scientific-biographies"
-    - ref: "Fonti storiografiche sulle proteste alleate al Nobel 1918 (Davidson Institute, Smithsonian, SD Jewish World)"
-      type: terziaria
-      temporal_proximity: "100+ anni dopo"
-      independence: "deriva da storiografia su Haber (Stoltzenberg, Charles)"
-      locator: "sezioni sul Nobel 1918/1919"
+    - ref: "Fritz Haber, The synthesis of ammonia from its elements, Nobel Lecture, 2 giugno 1920"
+      type: primaria
+      temporal_proximity: "coeva"
+      independence: "indipendente"
+      locator: "p. 326 (data della lezione)"
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare come fatto documentato dell'ambivalenza dei contemporanei."
-  limitations: "Le fonti C13 registrano la 'great consternation' ma non elencano i singoli firmatari delle proteste alleate."
+  narrative_usage: "Usare come documento dell'ambivalenza dei contemporanei nel dopoguerra."
+  limitations: "Le fonti C13 registrano l'assegnazione del 1919, la data del 2 giugno 1920 e la 'great consternation' (Science History Institute), ma non riportano il giorno esatto dell'annuncio (13 novembre 1919), la data della cerimonia (1° giugno 1920) né l'elenco dei singoli firmatari delle proteste alleate (integrati da NobelPrize.org e Davidson Institute)."
   supports_hypotheses: [H1, H3]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C25
-  claim: "Dal 1920 al 1926 Haber condusse esperimenti per estrarre oro dall'acqua di mare al fine di pagare le riparazioni tedesche; il fallimento del progetto lo depresse profondamente."
+  claim: "Dal 1920 al 1926 Haber condusse esperimenti per estrarre oro dall'acqua di mare al fine di consentire alla Germania di pagare le riparazioni di guerra; il fallimento del progetto lo depresse profondamente, prima che tornasse a riorganizzare il KWI di Dahlem."
   claim_type: fatto
   sources:
     - ref: "Nobel Foundation, Fritz Haber – Biographical, Elsevier, 1966"
@@ -572,31 +577,31 @@
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare come progetto documentato del dopoguerra."
-  limitations: "Le fonti C13 non documentano in dettaglio le motivazioni psicologiche intime oltre al legame con le riparazioni."
+  narrative_usage: "Usare come progetto documentato del dopoguerra, senza psicologizzare oltre quanto attestato dalla fonte."
+  limitations: "Tra le fonti C13 consultate, solo Nobel Foundation (1966) tratta il progetto dell'oro dal mare."
   supports_hypotheses: [H1]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C26
-  claim: "Durante la Prima guerra mondiale Haber presiedette il TASCH (Technischer Ausschuss für Schädlingsbekämpfung, 1917-1919) e nel marzo 1919 promosse la nascita della Degesch (ritirandosi dalla gestione attiva nel 1920); nel dopoguerra il KWI proseguì ricerche sui cianuri sviluppando lo Zyklon A (cianoformiato di metile), e Bruno Tesch lavorò al KWI di Haber dal 1915 al marzo 1920 come suo assistente personale prima di passare alla Degesch. Negli anni Venti Walter Heerdt (brevetto tedesco DE 438818, depositato il 20 giugno 1922 e concesso il 27 dicembre 1926, assegnato alla Degesch) sviluppò lo Zyklon B (acido cianidrico liquido stabilizzato su supporto poroso solido) per la disinfestazione commerciale; Gerhard Peters (dottorato 1925) entrò nella Degesch solo nel 1928."
+  claim: "Durante la Prima guerra mondiale Haber presiedette il TASCH (Technischer Ausschuss für Schädlingsbekämpfung, 1917-1919) e nel marzo 1919 promosse la nascita della Degesch, ritirandosi dalla gestione attiva nel 1920; nel dopoguerra il KWI proseguì ricerche sui cianuri sviluppando lo Zyklon A (cianoformiato di metile), e Bruno Tesch lavorò al KWI dal 1915 al marzo 1920 come assistente personale di Haber prima di passare alla Degesch (e co-fondare Tesch & Stabenow nel 1924). Per la disinfestazione commerciale Walter Heerdt sviluppò alla Degesch lo Zyklon B (acido cianidrico liquido stabilizzato su supporto poroso solido; brevetto tedesco DE 438818 depositato il 20 giugno 1922 e concesso il 27 dicembre 1926); Gerhard Peters (n. 1900, dottorato 1925) entrò nella Degesch solo nel 1928."
   claim_type: fatto
   sources:
     - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Springer, 2022"
       type: secondaria
       temporal_proximity: "102 anni dopo"
       independence: "indipendente"
-      locator: "Cap. 8, p. 68"
+      locator: "Cap. 8, p. 68 (commento a Fig. 8.1)"
     - ref: "Deutsches Reichspatent DE 438818 (inventore Walter Heerdt, assegnato alla Degesch, depositato 20 giugno 1922, concesso 27 dicembre 1926)"
       type: primaria
       temporal_proximity: "coeva"
       independence: "indipendente"
-      locator: "DE 438818"
-    - ref: "Margit Szöllösi-Janze, Fritz Haber 1868–1934, C.H. Beck, 1998; Dietrich Stoltzenberg, Fritz Haber, 1994/2004; Peter Hayes, From Cooperation to Complicity, 2004"
+      locator: "DE 438818 C"
+    - ref: "Margit Szöllösi-Janze, Fritz Haber 1868–1934, C.H. Beck, 1998; Dietrich Stoltzenberg, Fritz Haber, 1994/2004; Peter Hayes, From Cooperation to Complicity, 2004; Jürgen Kalthoff e Martin Werner, Die Händler des Zyklon B, 1998"
       type: secondaria
       temporal_proximity: "75-85 anni dopo"
-      independence: "indipendente"
-      locator: "sezioni su TASCH, Degesch, Bruno Tesch e Gerhard Peters"
+      independence: "indipendente (verificate tramite sintesi storiche e documentazione aziendale)"
+      locator: "sezioni su TASCH, Degesch, Bruno Tesch, Walter Heerdt e Gerhard Peters"
     - ref: "United States Holocaust Memorial Museum (USHMM), Holocaust Encyclopedia"
       type: secondaria
       temporal_proximity: "75+ anni dopo"
@@ -605,32 +610,37 @@
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare per mostrare gli anelli reali tra KWI/TASCH/Degesch (presidenza Haber 1917-1920, Tesch assistente al KWI 1915-1920, brevetto DE 438818 di Heerdt 1922/1926, ingresso di Peters nel 1928) mantenendo netta la separazione causale e temporale dall'uso sterminazionista delle SS nel 1941."
-  limitations: "Johnson 2022 (p. 68) attesta solo la prosecuzione interbellica delle ricerche sui cianuri, lo Zyklon A e lo sviluppo successivo dello Zyklon B imprevisto da Haber; l'USHMM menziona la Degesch ma non Heerdt, Tesch, Peters, il brevetto 1926 o lo Zyklon A. I dettagli su TASCH, Degesch, Tesch al KWI e Peters provengono dalla documentazione brevettuale e dalla storiografia su Haber/Degussa verificata tramite sintesi web (non in testo integrale nel corpus C13)."
+  narrative_usage: "Usare per documentare gli anelli istituzionali e personali reali tra KWI, TASCH, Degesch, Tesch e il brevetto DE 438818 di Heerdt senza includere Gerhard Peters (entrato nel 1928) fra gli sviluppatori dello Zyklon B e senza attribuire tali nomi all'USHMM."
+  limitations: "Nel corpus C13 solo Johnson (2022, p. 68) menziona le ricerche interbelliche sui cianuri, lo Zyklon A e lo Zyklon B (non nominando Degesch, TASCH, Heerdt o Tesch); le voci Gassing Operations e Auschwitz dell'USHMM menzionano Degesch ma non nominano Heerdt, Tesch, Peters, il brevetto 1926 o lo Zyklon A. Le monografie di Szöllösi-Janze, Stoltzenberg, Hayes e Kalthoff & Werner non sono state aperte in testo integrale."
   supports_hypotheses: [H4]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C27
-  claim: "Nel settembre 1941 le SS testarono il Zyklon B per l'uccisione di massa ad Auschwitz I (Blocco 11) su prigionieri sovietici e detenuti polacchi, adottandolo poi ad Auschwitz-Birkenau; Bruno Tesch fu processato e giustiziato nel 1946 per aver fornito il gas alle SS."
+  claim: "Nel settembre 1941 (ca. 3 settembre) le SS testarono lo Zyklon B per l'uccisione di massa ad Auschwitz I (Blocco 11) su circa 600 prigionieri di guerra sovietici e 250 detenuti polacchi malati, adottandolo poi per lo sterminio ad Auschwitz-Birkenau; nel 1946 un tribunale militare britannico ad Amburgo condannò e giustiziò Bruno Tesch (maggio 1946) per aver fornito scientemente il gas alle SS."
   claim_type: fatto
   sources:
-    - ref: "United States Holocaust Memorial Museum (USHMM), Holocaust Encyclopedia: Zyklon B / Auschwitz"
+    - ref: "United States Holocaust Memorial Museum (USHMM), Holocaust Encyclopedia"
       type: secondaria
       temporal_proximity: "60+ anni dopo"
       independence: "indipendente (basato su documenti SS e processo di Amburgo 1946)"
-      locator: "voce Zyklon B"
+      locator: "voci Gassing Operations, Auschwitz e Zyklon B (encyclopedia.ushmm.org)"
+    - ref: "Auschwitz-Birkenau State Museum / Yad Vashem, documentazione sui primi esperimenti al Blocco 11 (settembre 1941)"
+      type: secondaria
+      temporal_proximity: "60+ anni dopo"
+      independence: "indipendente"
+      locator: "auschwitz.org / yadvashem.org"
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare solo come ultimo anello tecnico della catena, senza raccontare lo sterminio (riservato al cap. 14)."
-  limitations: "Assente nelle fonti C13 del notebook; verificato su USHMM."
+  narrative_usage: "Usare solo come ultimo anello della catena tecnica, scandendo la decisione delle SS a oltre sette anni dalla morte di Haber, senza raccontare lo sterminio (riservato al cap. 14)."
+  limitations: "Assente nelle fonti C13 del notebook; verificato su USHMM e Auschwitz-Birkenau State Museum."
   supports_hypotheses: [H4]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C28
-  claim: "Il 30 aprile 1933 Haber inviò le dimissioni al ministro Bernhard Rust e a Max Planck rifiutando di licenziare i collaboratori ebrei dopo le leggi razziali; riparato a Cambridge, morì il 29 gennaio 1934 a Basilea."
+  claim: "Dopo la legge nazista del 7 aprile 1933 sul ripristino del servizio civile professionale (Gesetz zur Wiederherstellung des Berufsbeamtentums), pur temporaneamente esentato come veterano della Prima guerra mondiale, Haber rifiutò di licenziare i collaboratori ebrei del KWI e il 30 aprile 1933 presentò le dimissioni con lettere al ministro Bernhard Rust e a Max Planck; riparato a Cambridge su invito di Sir William Pope, morì il 29 gennaio 1934 a Basilea (mentre valutava un incarico a Rehovot, in Palestina)."
   claim_type: fatto
   sources:
     - ref: "Nobel Foundation, Fritz Haber – Biographical, Elsevier, 1966"
@@ -638,34 +648,34 @@
       temporal_proximity: "32 anni dopo"
       independence: "indipendente"
       locator: "https://www.nobelprize.org/prizes/chemistry/1918/haber/biographical/"
-    - ref: "Science History Institute, Fritz Haber, Scientific Biographies, Philadelphia"
+    - ref: "Science History Institute, Fritz Haber, Scientific Biographies, Philadelphia, 2017"
       type: terziaria
-      temporal_proximity: "ca. 83 anni dopo"
+      temporal_proximity: "83 anni dopo"
       independence: "indipendente"
       locator: "https://www.sciencehistory.org/education/scientific-biographies"
-    - ref: "Max-Planck-Gesellschaft (MPG), Archivio KWG, scheda sulle dimissioni del 30 aprile 1933"
+    - ref: "Max-Planck-Gesellschaft (MPG), Archiv der Max-Planck-Gesellschaft, documentazione sulle dimissioni del 30 aprile 1933"
       type: secondaria
       temporal_proximity: "80+ anni dopo"
       independence: "indipendente (basata su archivio KWG)"
-      locator: "mpg.de scheda su Fritz Haber"
+      locator: "mpg.de (schede storiche su Fritz Haber)"
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
-  narrative_usage: "Usare come fatto documentato."
-  limitations: "La lettera a Rust del 30 aprile 1933 proviene dall'archivio MPG/web, non dalle fonti C13."
+  narrative_usage: "Usare indicando la legge del 7 aprile 1933 sul pubblico impiego (evitando il generico 'leggi razziali' che confonde con Norimberga 1935 o Italia 1938), la data del 30 aprile 1933, l'esilio a Cambridge e la morte a Basilea il 29 gennaio 1934."
+  limitations: "Le fonti C13 (Nobel Foundation 1966, Science History Institute 2017) attestano le dimissioni del 1933, Cambridge, Rehovot e la morte a Basilea il 29 gennaio 1934, ma non riportano la data del 30 aprile 1933, il titolo della legge del 7 aprile 1933 né i nomi di Rust e Planck (integrati da MPG/web)."
   supports_hypotheses: [H1]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C29
-  claim: "Il 29 gennaio 1935 Max Planck sfidò il divieto imposto dal ministero di Rust tenendo alla Harnack-Haus di Berlino una cerimonia commemorativa per Haber con un discorso di Otto Hahn; dopo la guerra l'istituto di Dahlem fu intitolato a Haber su iniziativa di Max von Laue."
+  claim: "Il 29 gennaio 1935 Max Planck sfidò il divieto del ministero di Bernhard Rust tenendo alla Harnack-Haus di Berlino-Dahlem una commemorazione privata per Haber con il discorso di Otto Hahn; dopo la guerra l'istituto di Dahlem fu intitolato a Fritz Haber su iniziativa di Max von Laue."
   claim_type: fatto
   sources:
-    - ref: "Max-Planck-Gesellschaft (MPG), scheda sulla commemorazione di Haber del 29 gennaio 1935 alla Harnack-Haus"
+    - ref: "Max-Planck-Gesellschaft (MPG), Archiv der Max-Planck-Gesellschaft, documentazione sulla commemorazione del 29 gennaio 1935 alla Harnack-Haus"
       type: secondaria
       temporal_proximity: "80+ anni dopo"
       independence: "indipendente (basata su archivio KWG)"
-      locator: "mpg.de"
+      locator: "mpg.de (schede su Fritz Haber e Max Planck)"
     - ref: "Nobel Foundation, Fritz Haber – Biographical, Elsevier, 1966"
       type: secondaria
       temporal_proximity: "31 anni dopo"
@@ -675,42 +685,47 @@
   historiographical_status: consenso
   narrative_label: documentato
   narrative_usage: "Usare per la dimensione della memoria in Germania."
-  limitations: "La cerimonia del 1935 proviene dalle integrazioni MPG/web; la ridenominazione dell'istituto è in Nobel Foundation 1966."
+  limitations: "La commemorazione del 29 gennaio 1935 proviene dalla documentazione MPG/web (non compare nelle fonti C13); la ridenominazione dell'istituto su iniziativa di Max von Laue è attestata da Nobel Foundation (1966)."
   supports_hypotheses: [H1]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C30
-  claim: "Membri della famiglia allargata di Haber (inclusi discendenti della sorellastra Frieda Glücksmann, come la figlia Hildegard ad Auschwitz, e Dieter Freyhahn, figlio della sorellastra Else, a Dachau) morirono nella Shoah; il figlio Hermann Haber visse in Francia negli anni Trenta e fuggì dalla Francia occupata via Marsiglia e Caraibi negli Stati Uniti nel 1941, dove si suicidò nel novembre 1946 a Watertown, New York."
+  claim: "Membri della famiglia allargata di Haber perirono nella Shoah: mentre la sorellastra Frieda Glücksmann riuscì a riparare in Palestina (morta a Gerusalemme nel 1946), sua figlia Hildegard Kuttner (nata Glücksmann, n. 1905) fu deportata e uccisa ad Auschwitz con il marito e i figli (Gedenkbuch: 2 marzo 1943), e Dieter Freyhahn (anche trascritto Freyhan), figlio della sorellastra Else Freyhahn (nata Haber), morì a Dachau nel 1945. Il figlio Hermann Haber visse in Francia negli anni Trenta, fuggì dalla Francia occupata via Marsiglia e Caraibi emigrando negli Stati Uniti nel 1941, e si suicidò nel novembre 1946 a Watertown, New York."
   claim_type: fatto
   sources:
     - ref: "Dietrich Stoltzenberg, Fritz Haber: Chemist, Nobel Laureate, German, Jew, Philadelphia: Chemical Heritage Press, 2004 (ed. orig. 1994); Margit Szöllösi-Janze, Fritz Haber 1868–1934, München: C.H. Beck, 1998"
       type: secondaria
       temporal_proximity: "48-60 anni dopo"
-      independence: "indipendente"
-      locator: "sezioni biografiche su Hermann Haber e la famiglia Haber"
-    - ref: "Yad Vashem / schede genealogiche sulla famiglia Haber (discendenti di Frieda Glücksmann ed Else Haber)"
+      independence: "indipendente (verificate tramite sintesi storiche web)"
+      locator: "sezioni biografiche su Hermann Haber e la famiglia allargata di Fritz Haber"
+    - ref: "Bundesarchiv Gedenkbuch / Yad Vashem / schede genealogiche (Hildegard Kuttner nata Glücksmann, Dieter Freyhahn/Freyhan, Hermann Haber)"
       type: terziaria
       temporal_proximity: "70+ anni dopo"
-      independence: "deriva da registri Yad Vashem e genealogia"
-      locator: "schede genealogiche famiglia Haber"
+      independence: "deriva da registri Gedenkbuch, Yad Vashem e genealogia"
+      locator: "voci su Hildegard Kuttner (Glücksmann) e Dieter Freyhahn"
   confidence: media
   historiographical_status: maggioritaria
   narrative_label: documentato
-  narrative_usage: "Usare senza generalizzare: citare solo che discendenti della famiglia allargata furono uccisi nei campi e che Hermann Haber visse in Francia, emigrò negli USA nel 1941 e si suicidò nel novembre 1946."
-  limitations: "Assente nelle fonti C13 del notebook; le biografie di Stoltzenberg e Szöllösi-Janze sono state verificate tramite sintesi web (non in testo integrale), e l'elenco completo di tutti i parenti uccisi non è disponibile con nomi e date individuali nel corpus."
+  narrative_usage: "Usare con sobrietà senza insinuare che i parenti siano morti per mano dello Zyklon B (le fonti non lo attestano); dare il 1941 (non 1935) per l'arrivo di Hermann negli USA."
+  limitations: "Assente nelle fonti C13 del notebook; le monografie di Stoltzenberg e Szöllösi-Janze e i fascicoli primari Gedenkbuch/Yad Vashem non sono stati consultati in originale ma tramite sintesi web. Per Hildegard Kuttner il Gedenkbuch indica il 2 marzo 1943 (alcune schede genealogiche riportano il 28 agosto 1941); per il nipote morto a Dachau nel 1945 ricorrono entrambe le grafie Freyhahn e Freyhan."
   supports_hypotheses: [H4]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C31
-  claim: "Sulla resa oraria della dimostrazione del 2 luglio 1909, il passo della lettera del 3 luglio 1909 pubblicato con omissis da Smil (1999, p. 415) attesta cinque ore ininterrotte di produzione continua di ammoniaca liquida senza indicare una cifra oraria, e Johnson (2022, pp. 151-152) riferisce gocce di liquido per diverse ore. Nella lezione Nobel (1920, p. 337) Haber cita ~5% di NH3 e 'several grams per hour per cubic centimetre' di camera riscaldata come parametri generali a 200 atm, senza riferirli alla prova del 2 luglio 1909. Le sintesi secondarie che riportano ~80 g/h oppure ~125 mL/h esprimono la stessa grandezza fisica in massa e volume, data la densità dell'ammoniaca liquida (~0,61-0,68 g/mL)."
+  claim: "Sulla resa della dimostrazione del 2 luglio 1909, il passo della lettera del 3 luglio 1909 pubblicato con ellissi da Smil (1999, Nature 400, p. 415) attesta ~5 ore di produzione continua di ammoniaca liquida senza dare una cifra oraria, ma il passo più esteso della stessa lettera pubblicato da Smil (2001, Enriching the Earth, p. 81) riporta la resa indicata da Haber: 2 cm³/minuto a regime, innalzabile a 2,5 cm³/minuto (cioè 120-150 mL/h, pari a ~77-82 g/h o ~80 g/h a regime, data la densità dell'ammoniaca liquida di ~0,61-0,68 g/mL). Le cifre ~80 g/h e ~120-125 mL/h nelle sintesi secondarie sono quindi fisicamente equivalenti; Johnson (2022, pp. 151-152) riferisce gocce per diverse ore senza cifra oraria, e nella lezione Nobel (1920, p. 337) Haber cita ~5% di NH3 e 'several grams per hour per cubic centimetre' come prestazioni generali a 200 atm senza riferirle al 2 luglio 1909."
   claim_type: numero
   sources:
-    - ref: "Vaclav Smil, Detonator of the population explosion, Nature 400, 1999"
+    - ref: "Vaclav Smil, Enriching the Earth: Fritz Haber, Carl Bosch, and the Transformation of World Food Production, Cambridge (MA): MIT Press, 2001"
       type: secondaria
-      temporal_proximity: "90 anni dopo"
-      independence: "indipendente (riproduce passo della lettera del 3 luglio 1909)"
+      temporal_proximity: "92 anni dopo (riproduce passo esteso della lettera del 3 luglio 1909)"
+      independence: "indipendente"
+      locator: "p. 81"
+    - ref: "Vaclav Smil, Detonator of the population explosion, Nature 400, 29 luglio 1999"
+      type: secondaria
+      temporal_proximity: "90 anni dopo (riproduce passo abbreviato con ellissi della lettera del 3 luglio 1909)"
+      independence: "deriva dalla stessa lettera del 3 luglio 1909 di Smil 2001"
       locator: "p. 415"
     - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Springer, 2022"
       type: secondaria
@@ -721,23 +736,18 @@
       type: primaria
       temporal_proximity: "11 anni dopo"
       independence: "indipendente"
-      locator: "pp. 337-338"
-    - ref: "Royal Society Publishing / sintesi secondarie sul 2 luglio 1909"
-      type: terziaria
-      temporal_proximity: "100+ anni dopo"
-      independence: "deriva da letteratura secondaria"
-      locator: "schede sul 2 luglio 1909"
-  confidence: media
-  historiographical_status: contesa
-  narrative_label: ricostruzione
-  narrative_usage: "Non contrapporre ~80 g/h e ~125 mL/h come cifre in conflitto (equivalenti per densità di NH3 liquida); precisare che i parametri della lezione Nobel 1920 (p. 337) sono requisiti generali a 200 atm e non la resa del 2 luglio 1909, e che l'assenza di una resa oraria nella lettera del 3 luglio riguarda il passo pubblicato da Smil (1999)."
-  limitations: "Il manoscritto integrale tedesco della lettera del 3 luglio 1909 nell'archivio BASF non è stato consultato direttamente: si dispone solo del brano tradotto con ellissi in Smil (1999, p. 415). Nessuna fonte C13 conferma una resa oraria di 80-90 g/h per la prova del 2 luglio."
-  supports_hypotheses: []
+      locator: "p. 337"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Non contrapporre ~80 g/h e ~120-125 mL/h come cifre in conflitto (equivalenti per densità dell'ammoniaca liquida); precisare che i 2 cm³/min (fino a 2,5 cm³/min) provengono dal passo esteso della lettera del 3 luglio 1909 pubblicato da Smil (2001, p. 81), tagliato invece in Smil (1999, p. 415), e che la lezione Nobel del 1920 (p. 337) non riguarda la prova del 2 luglio."
+  limitations: "Il manoscritto originale in tedesco della lettera del 3 luglio 1909 nell'archivio BASF di Ludwigshafen non è stato consultato direttamente: si dispone dei due estratti inglesi pubblicati da Smil (1999, p. 415, con ellissi; 2001, p. 81, con 2-2,5 cm³/min)."
+  supports_hypotheses: [H1, H2]
   challenges_hypotheses: []
   verification_status: verificato
 
 - claim_id: C32
-  claim: "Le stime delle vittime del 22 aprile 1915 a Ypres variano nelle fonti: Friedrich e James (2017) riferiscono ~1.000 morti e ~5.000 feriti, Johnson (2022) 'hundreds' di morti e migliaia di feriti, mentre stime alleate ed enciclopediche (Britannica) arrivano fino a ~5.000 morti."
+  claim: "Le stime delle vittime del 22 aprile 1915 a Ypres variano nelle fonti: Friedrich e James (2017, p. 28) riferiscono ~1.000 morti e ~5.000 feriti, Johnson (2022, Cap. 8) 'hundreds' di morti e migliaia di feriti, mentre stime alleate ed enciclopediche (Encyclopædia Britannica) arrivano fino a ~5.000 morti."
   claim_type: numero
   sources:
     - ref: "Bretislav Friedrich e Jeremiah James, From Berlin-Dahlem to the Fronts of World War I, Springer, 2017"
@@ -749,8 +759,8 @@
       type: secondaria
       temporal_proximity: "107 anni dopo"
       independence: "indipendente"
-      locator: "Cap. 8"
-    - ref: "Encyclopædia Britannica / MPG, Second Battle of Ypres"
+      locator: "Cap. 8, pp. 66-67"
+    - ref: "Encyclopædia Britannica, Second Battle of Ypres"
       type: terziaria
       temporal_proximity: "100+ anni dopo"
       independence: "deriva da stime militari alleate"
@@ -758,8 +768,577 @@
   confidence: media
   historiographical_status: contesa
   narrative_label: ricostruzione
-  narrative_usage: "Dare la forbice (da ~1.000 fino a ~5.000 morti nei primi resoconti alleati) spiegando perché le cifre divergono."
-  limitations: "Mancano conteggi primari univoci sul campo per le prime ore dell'attacco."
+  narrative_usage: "Dare la forbice (da alcune centinaia / ~1.000 fino a ~5.000 morti nei resoconti alleati) spiegando perché le fonti divergono."
+  limitations: "Le fonti consultate non dispongono di un conteggio primario univoco sul campo per le sole prime ore dell'attacco del 22 aprile 1915."
   supports_hypotheses: [H3]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C33
+  claim: "Nel 1900 Wilhelm Ostwald depositò a Lipsia una domanda di brevetto per la sintesi diretta dell'ammoniaca da N2 e H2 (1:3) sotto pressione a 250-300 °C su ferro e rame, descrivendo già il principio della circolazione continua con rimozione dell'ammoniaca e scambio termico; incaricato dalla BASF di verificare l'esperimento, il giovane Carl Bosch scoprì che l'ammoniaca rilevata da Ostwald proveniva da impurità di azoto già presenti nel catalizzatore di ferro, facendo cadere il brevetto."
+  claim_type: fatto
+  sources:
+    - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Springer, 2022 (cita Wilhelm Ostwald, Lebenslinien, 1927, pp. 284-285)"
+      type: secondaria
+      temporal_proximity: "122 anni dopo"
+      independence: "indipendente"
+      locator: "Cap. 6 (pp. 55-57), Cap. 9 (pp. 80-85), Cap. 12 (p. 152) e Cap. 17"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per mostrare che la ricetta concettuale del ciclo continuo preesisteva a Haber e che Carl Bosch era già sul problema dell'ammoniaca alla BASF nove anni prima della prova di Karlsruhe."
+  limitations: "Negli estratti di Johnson (2022) consultati nel corpus C13 viene indicato l'anno 1900 senza specificare il mese di marzo."
+  supports_hypotheses: [H2]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C34
+  claim: "Nel 1905 Haber e Gabriel van Oordt pubblicarono una concentrazione d'equilibrio di 0,012% Vol.-% di NH3 a 1023 °C e 1 atm, errata per eccesso di 3-4 volte (poi corretta da Haber e Le Rossignol a 0,0048% nel 1907); la critica di Walther Nernst basata sul suo teorema del calore e il suo suggerimento di lavorare sotto pressione (1906-1907) spinsero Haber a riprendere il problema dopo averlo accantonato, portando Johnson (2022) a giudicare la svolta scientifica opera di due uomini ('Historically, the scientific breakthrough is seen as the work of two men, Haber and Nernst'), pur documentando il ruolo interessato (tertius gaudens) di Nernst ad Amburgo per via del suo contratto segreto con Griesheim-Elektron."
+  claim_type: interpretazione
+  sources:
+    - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Springer, 2022"
+      type: secondaria
+      temporal_proximity: "115-117 anni dopo"
+      independence: "indipendente"
+      locator: "Prefazione (p. ix), Cap. 6 (pp. 56-57), Cap. 8 (p. 69), Cap. 11.1.1-11.1.6 (pp. 124-134) e Cap. 18 (Fig. 18.1)"
+    - ref: "Fritz Haber, The synthesis of ammonia from its elements, Nobel Lecture, 2 giugno 1920"
+      type: primaria
+      temporal_proximity: "15 anni dopo"
+      independence: "indipendente"
+      locator: "pp. 334-335"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: "Usare insieme a C07 per evitare di ridurre Nernst a un semplice rivale in conflitto d'interessi e restituirgli il peso epistemico nella nascita della sintesi."
+  limitations: "La valutazione di Nernst come co-protagonista della svolta scientifica è la tesi storiografica esplicita di Johnson (2022)."
+  supports_hypotheses: [H2]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C35
+  claim: "Robert Le Rossignol costruì da zero nella seconda metà del 1907 le valvole a spillo necessarie per dosare i gas nell'apparato a 30 atm (pubblicato nell'aprile 1908) e co-progettò con Haber l'apparato a ricircolo ad alta pressione del 1909; nella testimonianza tarda raccolta da Jaenicke (1959, citata da Johnson 2022, p. 137) Le Rossignol dichiarò: 'Haber was not good as experimentalist ... [he] did the theoretical side, and I did the engineering side.'"
+  claim_type: attribuzione
+  sources:
+    - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Springer, 2022 (cita Jaenicke 1959, Krassa 1966, Travis 1993a)"
+      type: secondaria
+      temporal_proximity: "113-115 anni dopo (cita testimonianza di Le Rossignol del 1959, ~50 anni dopo i fatti)"
+      independence: "indipendente"
+      locator: "Cap. 11.1.6 (p. 137) e Cap. 12 (pp. 150-152)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare precisando che le valvole a spillo furono costruite già nel 1907 per le prove a 30 atm (non solo nel 1909) e segnalando che la frase di Le Rossignol è una testimonianza retrospettiva del 1959."
+  limitations: "La citazione di Le Rossignol (Jaenicke 1959) è retrospettiva di cinquant'anni e proviene da una parte interessata; l'importanza ingegneristica di Le Rossignol è tuttavia confermata da Krassa (1966), Travis (1993a) e dalla quota del 40% accordatagli da Haber (C09)."
+  supports_hypotheses: [H2]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C36
+  claim: "Il 17 dicembre 1914, durante un esperimento bellico sul cloruro di cacodile al KWI di Berlino-Dahlem condotto da Haber con il suo vice Gerhard Just e il chimico Otto Sackur, un'esplosione ferì mortalmente Sackur e mutilò la mano destra di Just; Haber aveva lasciato la stanza poco prima e rimase illeso, interrompendo poi le ricerche sul cloruro di cacodile e sugli esplosivi all'istituto."
+  claim_type: fatto
+  sources:
+    - ref: "Bretislav Friedrich e Jeremiah James, From Berlin-Dahlem to the Fronts of World War I, in One Hundred Years of Chemical Warfare, Springer, 2017"
+      type: secondaria
+      temporal_proximity: "103 anni dopo"
+      independence: "indipendente"
+      locator: "p. 31, § 3"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per documentare l'avvio precoce dei lavori bellici al KWI nel 1914 e il lutto che pesò anche su Clara Immerwahr (C23)."
+  limitations: "Nessuna limitazione rilevante."
+  supports_hypotheses: [H3, H5]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C37
+  claim: "All'inizio della Prima guerra mondiale (agosto 1914) Haber entrò come consulente scientifico del Ministero della Guerra e collaborò con il Dipartimento delle Materie Prime (KRA) diretto da Walther Rathenau sui sostituti (Ersatz) e sulla crisi del salnitro; Friedrich e James (2017) e la Nobel Foundation (1966) riportano come tesi storiografica diffusa che senza il processo Haber-Bosch la Germania avrebbe esaurito le munizioni nel 1915, benché nel 1914-1916 (prima di Leuna nell'aprile 1917) abbiano concorso anche calciocianammide, ammoniaca da cokerie e scorte catturate."
+  claim_type: causalità
+  sources:
+    - ref: "Bretislav Friedrich e Jeremiah James, From Berlin-Dahlem to the Fronts of World War I, Springer, 2017 (cita Johnson 1990, p. 133)"
+      type: secondaria
+      temporal_proximity: "102-103 anni dopo"
+      independence: "indipendente"
+      locator: "pp. 29-30 e p. 42"
+    - ref: "Nobel Foundation, Fritz Haber – Biographical, Elsevier, 1966"
+      type: secondaria
+      temporal_proximity: "51 anni dopo"
+      independence: "indipendente"
+      locator: "https://www.nobelprize.org/prizes/chemistry/1918/haber/biographical/"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: "Usare per evitare una separazione troppo rigida delle 'mani' nell'agosto 1914 (Haber fu consultato anche sulla crisi dei nitrati prima di dedicarsi ai gas) e per presentare il controfattuale delle munizioni del 1915 come tesi storiografica con la relativa cautela."
+  limitations: "Il peso esatto delle singole fonti di azoto nel 1914-1916 (calciocianammide Frank-Caro, ammoniaca da cokeria, scorte di Anversa vs Oppau) non è quantificato anno per anno nelle fonti C13 consultate."
+  supports_hypotheses: [H1, H2]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C38
+  claim: "L'opposizione di Haber a Ludendorff sull'impiego dell'iprite nel 1917 ebbe natura tattico-temporale e non etica (riteneva l'iprite sensata solo se la Germania avesse potuto vincere entro un anno prima della rappresaglia alleata), mentre Haber stesso introdusse la tattica del Bunteschiessen (arsenidi 'spezza-maschere' Clark I e II seguiti da fosgene o iprite); all'Armistizio del 1918 i proiettili chimici rappresentavano ~50% del munizionamento d'artiglieria tedesco (35% francese, 25% britannico, 20% USA). Davanti al Reichstag (1920-1923) Haber appoggiò la propria difesa su una lettura formalistica delle Convenzioni dell'Aia (1899, 1907), in netto contrasto con il pacifismo dell'amico Albert Einstein ('Warfare cannot be humanized. It can only be abolished')."
+  claim_type: fatto
+  sources:
+    - ref: "Bretislav Friedrich e Jeremiah James, From Berlin-Dahlem to the Fronts of World War I, Springer, 2017 (citano Szöllösi-Janze 1998, p. 332, e Spiers 2016)"
+      type: secondaria
+      temporal_proximity: "99-100 anni dopo"
+      independence: "indipendente"
+      locator: "pp. 38, 40-41"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per impedire che il dissenso con Ludendorff sull'iprite sembri uno scrupolo morale, per contestualizzare il bilancio <1% dei morti da gas con il 50% dei proiettili nel 1918 e per dare il quadro giuridico dell'Aia."
+  limitations: "Friedrich & James (2017, p. 41) notano che Einstein aveva un ufficio nello stesso KWI di Haber durante la guerra senza che risultino critiche dirette coeve documentate nei loro testi consultati."
+  supports_hypotheses: [H3]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C39
+  claim: "Nel processo Haber-Bosch contemporaneo l'idrogeno è estratto principalmente da idrocarburi/gas naturale (il reforming del gas naturale scende vicino a 20 GJ/t NH3 nei migliori impianti contro una media globale di 40-45 GJ/t nel 1999 con idrocarburi pesanti e carbone), assorbendo l'1-2% della produzione mondiale di energia (Johnson 2022, p. 66). Sui modelli del 40-48% di popolazione nutrita (C15), Ritchie (Our World in Data) evidenzia due limiti causali: la difficoltà di isolare l'azoto sintetico da selezione genetica, irrigazione, meccanizzazione e gestione agricola, e l'alto peso di carne e bioenergia nei paesi ricchi; Smil (1999) evidenzia all'opposto la dipendenza quasi totale dai fertilizzanti sintetici in paesi poveri di terra coltivabile come Egitto (0,05 ha/ab.), Cina (0,11) e Indonesia (0,12)."
+  claim_type: causalità
+  sources:
+    - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Springer, 2022"
+      type: secondaria
+      temporal_proximity: "coeva al 2022"
+      independence: "indipendente"
+      locator: "Parte I, p. 66"
+    - ref: "Vaclav Smil, Detonator of the population explosion (Nature 400, 1999) e Long-Range Perspectives on Inorganic Fertilizers (Hignett Lecture, IFDC, 1999)"
+      type: secondaria
+      temporal_proximity: "coeva al 1999"
+      independence: "indipendente"
+      locator: "Nature p. 415; Hignett Lecture Fig. 7 e sezione energia"
+    - ref: "Hannah Ritchie, How many people does synthetic fertilizer feed?, Our World in Data, 2017 (agg. 2023-2024)"
+      type: terziaria
+      temporal_proximity: "coeva"
+      independence: "indipendente sui limiti causali (rielabora Smil ed Erisman)"
+      locator: "https://ourworldindata.org/how-many-people-does-synthetic-fertilizer-feed"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per spiegare il salto tecnologico dal carbone di Bosch al gas naturale, l'impronta energetica (1-2% globale) e le qualificazioni causali e geografiche della stima 'metà dell'umanità'."
+  limitations: "Le cifre su Cina, Egitto e Indonesia (superficie coltivabile pro capite) fotografano il 1999 (Smil) e la stima 1-2% dell'energia mondiale è un ordine di grandezza consolidato riportato da Johnson (2022, p. 66)."
+  supports_hypotheses: [H2]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C40
+  claim: "Nella dimostrazione del 2 luglio 1909 a Karlsruhe, ripartito l'apparato dopo la riparazione del bullone e la partenza di Carl Bosch, inizialmente non parve accadere nulla, poi comparvero gocce di liquido; Fritz Haber ne prelevò un campione e mostrò ai rappresentanti della BASF (Alwin Mittasch e Julius Kranz) che era ammoniaca."
+  claim_type: fatto
+  sources:
+    - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Cham: Springer, 2022 (Open Access, DOI 10.1007/978-3-030-85532-1)"
+      type: secondaria
+      temporal_proximity: "113 anni dopo (cita Haber 1909b, Mittasch 1951 p. 77 e Sheppard 2020 cap. 8)"
+      independence: "indipendente"
+      locator: "Cap. 12, pp. 151-152: «At first nothing appeared to happen–but then the drops of liquid began to appear. Haber took a sample and demonstrated to the representatives from BASF: it was ammonia.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per la sequenza del 2 luglio 1909 (attesa iniziale, prime gocce, campione mostrato a Mittasch e Kranz) senza inventare battute di dialogo."
+  limitations: "Letto direttamente: Benjamin Johnson, Making Ammonia (Springer, 2022), cap. 12, pp. 149-153 (PDF open access su MPG.PuRe). Solo tramite altri: la lettera di Haber del 3 luglio 1909 nell'archivio BASF (Haber 1909b), Alwin Mittasch (1951, p. 77, memoria scritta 42 anni dopo i fatti) e Sheppard (2020)."
+  supports_hypotheses: [H1, H2]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C41
+  claim: "Nella lettera alla BASF del 3 luglio 1909 Haber avrebbe scritto di aver fermato l'apparato dopo cinque ore per l'ora tarda e la stanchezza di tutti, non essendoci più nulla di nuovo da imparare proseguendo."
+  claim_type: citazione
+  sources:
+    - ref: "Vaclav Smil, Enriching the Earth: Fritz Haber, Carl Bosch, and the Transformation of World Food Production, Cambridge (MA): MIT Press, 2001 (confrontato con Vaclav Smil, Detonator of the population explosion, Nature 400, 29 luglio 1999, p. 415)"
+      type: secondaria
+      temporal_proximity: "92 anni dopo (traduzione inglese di lettera del 3 luglio 1909 nell'archivio BASF)"
+      independence: "deriva dalla lettera del 3 luglio 1909 nell'archivio BASF di Ludwigshafen"
+      locator: "Smil 2001, p. 81 (non aperto direttamente); in Smil 1999, Nature 400, p. 415 (letto direttamente), il passo presenta un'ellissi al posto di questa frase: «During this whole time it functioned correctly and produced liquid ammonia continuously … All parts of the apparatus were tight and functioned well, so it was easy to conclude that the experiment could be repeated.»"
+  confidence: bassa
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "Non usare nel testo del capitolo finché non viene aperto direttamente Smil 2001, p. 81, o il manoscritto tedesco del 3 luglio 1909 nell'archivio BASF."
+  limitations: "Letto direttamente: Vaclav Smil, Detonator of the population explosion, Nature 400 (29 luglio 1999), p. 415 (PDF su vaclavsmil.com), dove il motivo dello spegnimento è omesso tramite ellissi. Solo tramite altri: Vaclav Smil, Enriching the Earth (2001), p. 81, e il manoscritto tedesco della lettera del 3 luglio 1909 nell'archivio BASF di Ludwigshafen, che non è stato possibile aprire in testo integrale."
+  supports_hypotheses: [H1]
+  challenges_hypotheses: []
+  verification_status: da_verificare
+
+- claim_id: C42
+  claim: "Nell'edizione originale del 1905 di Thermodynamik technischer Gasreaktionen. Sieben Vorlesungen, Fritz Haber dedicò il volume alla moglie Clara Haber, Dr. phil., «zum Dank für stille Mitarbeit» («in ringraziamento per la silenziosa collaborazione»)."
+  claim_type: citazione
+  sources:
+    - ref: "Fritz Haber, Thermodynamik technischer Gasreaktionen. Sieben Vorlesungen, München und Berlin: R. Oldenbourg, 1905"
+      type: primaria
+      temporal_proximity: "coeva"
+      independence: "indipendente"
+      locator: "Pagina di dedica non numerata prima del Vorwort (scansione edizione 1905 su Internet Archive, thermodynamikte00habegoog): «Meiner lieben Frau / Clara Haber, / Dr. phil. / zum Dank für stille Mitarbeit / zugeeignet.»"
+    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Haber, nee Immerwahr (1870–1915): Life, Work and Legacy, Z. Anorg. Allg. Chem. 642 (2016), pp. 437-448; versione aggiornata in One Hundred Years of Chemical Warfare, Cham: Springer, 2017, pp. 45-67"
+      type: secondaria
+      temporal_proximity: "111-112 anni dopo"
+      independence: "indipendente"
+      locator: "ZAAC 2016, § 5, p. 441; Springer 2017, § 4, pp. 52-53 (citano la trad. inglese del 1908: «To my dear wife Clara Haber, Ph.D., in gratitude for her silent co-operation», precisando che i calcoli del libro furono affidati ad altri)."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare con le virgolette per «silenziosa collaborazione» (traduzione fedele di «stille Mitarbeit»); nella dedica originale il titolo riportato è «Dr. phil.» (il dottorato in chimica presso la Facoltà filosofica di Breslavia, cfr. C03)."
+  limitations: "Letto direttamente: edizione tedesca originale di F. Haber, Thermodynamik technischer Gasreaktionen (1905) su Internet Archive; Friedrich & Hoffmann, ZAAC 2016 p. 441 e Springer 2017 pp. 52-53. Solo tramite altri: nulla per la dedica (la traduzione inglese del 1908 di Arthur B. Lamb è citata tramite Friedrich & Hoffmann, i quali osservano che i calcoli del libro furono svolti da altri)."
+  supports_hypotheses: [H5]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C43
+  claim: "Il 23 aprile 1909 (dieci settimane prima della dimostrazione del 2 luglio 1909) Clara Haber scrisse al suo ex relatore di dottorato e confidente Richard Abegg che ciò che Fritz aveva guadagnato in quegli otto anni lei lo aveva perso, aggiungendo che quanto restava di lei la riempiva della più profonda insoddisfazione."
+  claim_type: citazione
+  sources:
+    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Haber, nee Immerwahr (1870–1915): Life, Work and Legacy, Z. Anorg. Allg. Chem. 642 (2016), pp. 437-448; versione aggiornata in One Hundred Years of Chemical Warfare, Cham: Springer, 2017, pp. 45-67 (citano Clara Haber a Richard Abegg, 23 aprile 1909, Archiv der Max-Planck-Gesellschaft, Haber-Sammlung Va Abt., Rep. 5, Nr. 812)"
+      type: secondaria
+      temporal_proximity: "107-108 anni dopo (traduce lettera primaria coeva del 23 aprile 1909)"
+      independence: "indipendente"
+      locator: "ZAAC 2016, § 1, p. 437 e § 6, p. 444; Springer 2017, § 1, p. 45: «On April 23, 1909, Clara Haber wrote to her PhD adviser and confidant, Richard Abegg, the following lines: \"What Fritz [Haber] has gained during these last eight years, I have lost, and what's left of me, fills me with the deepest dissatisfaction.\"»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare in parafrasi (come nel piano, senza virgolette testuali tedesche) per documentare la crisi di Clara nell'aprile 1909; il calcolo di dieci settimane esatte (70 giorni dal 23 aprile al 2 luglio 1909) è preciso."
+  limitations: "Letto direttamente: Bretislav Friedrich & Dieter Hoffmann, ZAAC 2016 pp. 437, 444 e Springer 2017 p. 45 (traduzione inglese accademica). Solo tramite altri: il manoscritto originale tedesco del 23 aprile 1909 (Archiv der Max-Planck-Gesellschaft, Haber-Sammlung Va Abt., Rep. 5, Nr. 812). Friedrich & Hoffmann (2016, p. 444) precisano inoltre che questa è l'unica lettera nota in cui Clara si sfoga contro Haber e il matrimonio, scritta su carta da lutto dopo una visita di Abegg a Karlsruhe."
+  supports_hypotheses: [H5]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C44
+  claim: "Otto Sackur era amico e compagno di studi (Kommilitone) di Clara Immerwahr a Breslavia (sotto lo stesso maestro Richard Abegg); dopo l'esplosione del 17 dicembre 1914 al KWI di Dahlem, Clara fu tra i primi a soccorrere i feriti e a coordinare i soccorsi, e Sackur morì sul colpo davanti ai suoi occhi."
+  claim_type: fatto
+  sources:
+    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Haber, nee Immerwahr (1870–1915): Life, Work and Legacy, Z. Anorg. Allg. Chem. 642 (2016), pp. 437-448; versione aggiornata in One Hundred Years of Chemical Warfare, Cham: Springer, 2017, pp. 45-67 (citano James et al. 2011 p. 27, Badino & Friedrich 2013 e la lettera di Clara Haber a Setsuro Tamaru del 15 gennaio 1915)"
+      type: secondaria
+      temporal_proximity: "102-103 anni dopo"
+      independence: "indipendente"
+      locator: "ZAAC 2016, § 6, p. 445: «Otto Sackur was Clara's friend and Kommilitone from Breslau. He died as a consequence of a laboratory accident in front of Clara's eyes. Among the first to attend to the injured, Clara proved capable of acting rationally in a situation drastic to the extreme and to coordinate attempts to help the injured.»; Springer 2017, § 2, pp. 49-50 e § 5, p. 59: «After Sackur's laboratory accident, Clara was among the first to attend to the injured. ... However, Sackur died on the spot, before her eyes; Clara was crushed by Sackur's death.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare accanto a C36 per il legame personale tra Clara e Sackur e la sua presenza immediata ai soccorsi."
+  limitations: "Letto direttamente: Friedrich & Hoffmann, ZAAC 2016 p. 445 e Springer 2017 pp. 49-50, 59 (PDF open access su MPG.PuRe). Solo tramite altri: la lettera manoscritta di Clara a Setsuro Tamaru del 15 gennaio 1915 (riprodotta in fotografia a p. 445 di ZAAC 2016 ma citata in inglese nel testo), James et al. (2011, p. 27) e Badino & Friedrich (2013)."
+  supports_hypotheses: [H5]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C45
+  claim: "Nel suo resoconto sull'attacco al cloro di Ypres del 22 aprile 1915 (pubblicato nel 1933 in Le Drame de l'Yser), l'ufficiale francese Henri Mordacq (allora colonnello della 90ª brigata, 45ª divisione, poi generale) descrisse la fuga disordinata di territoriali, tirailleurs, zuavi e artiglieri disarmati nei pressi di Boesinghe, che chiedevano acqua a gran voce, sputavano sangue e si rotolavano a terra cercando invano di respirare."
+  claim_type: citazione
+  sources:
+    - ref: "Wolfgang U. Eckart, The Soldier's Body in Gas Warfare, in B. Friedrich et al. (a cura di), One Hundred Years of Chemical Warfare: Research, Deployment, Consequences, Cham: Springer, 2017, pp. 215-227 (cita Rudolf Hanslian, Der deutsche Gasangriff bei Ypern am 22. April 1915, Berlin: Gasschutz und Luftschutz, 1934, p. 44)"
+      type: secondaria
+      temporal_proximity: "102 anni dopo i fatti (cita traduzione tedesca del 1934, 19 anni dopo i fatti, da memoria francese del 1933, 18 anni dopo)"
+      independence: "indipendente (mediazione tedesca di memoria di parte francese)"
+      locator: "pp. 217-218 e nota 5: «Men fleeing everywhere: infantry, Africans, riflemen, Zouaves (light infantry), artillerymen without weapons, deranged, coats off or open wide, neckbands torn off, ran like madmen into the unknown, screaming loudly for water, spitting blood; some rolled around on the ground and tried in vain to breathe.» (ted. in nota 5 da Hanslian 1934, p. 44: «verlangten laut schreiend nach Wasser, spuckten Blut, einige wälzten sich sogar am Boden und versuchten vergeblich, Luft zu schöpfen.»)"
+    - ref: "La Maison du Souvenir (Belgio), La guerre des gaz (riproduce l'estratto francese del generale Henri Mordacq)"
+      type: secondaria
+      temporal_proximity: "testimonianza di Mordacq pubblicata nel 1933 (18 anni dopo il 22 aprile 1915)"
+      independence: "riproduce il testo francese di Mordacq"
+      locator: "https://www.maisondusouvenir.be/guerre_gaz.php: «Partout, des fuyards territoriaux, tirailleurs, zouaves, artilleurs sans armes, hagards, la capote enlevée ou largement ouverte, la cravate arrachée, courant comme des fous, allant au hasard, demandant de l'eau à grand cris, crachant du sang, quelques-uns même roulant à terre en faisant des efforts désespérés pour respirer.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare attribuendo la scena allo sguardo di Mordacq; la pubblicazione tedesca di Hanslian già nel 1934 conferma che il passo proviene da Le Drame de l'Yser (1933), non dal volume del 1939."
+  limitations: "Letto direttamente: Wolfgang U. Eckart in One Hundred Years of Chemical Warfare (Springer, 2017, pp. 217-218 e nota 5, PDF open access su MPG.PuRe) e l'estratto francese su maisondusouvenir.be. Solo tramite altri: l'edizione originale francese di Henri Mordacq, Le Drame de l'Yser (1933), e Rudolf Hanslian (1934, p. 44). Fonte tarda e belligerante: parla il colonnello (poi generale) francese Henri Mordacq, comandante di brigata nella 45ª divisione sul lato alleato colpito dai tedeschi, che pubblica il racconto 18 anni dopo i fatti (1933) contro l'impiego tedesco del gas."
+  supports_hypotheses: [H3]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C46
+  claim: "La sera del 1° maggio 1915, nella villa direttoriale di Berlino-Dahlem, Fritz Haber tenne un ricevimento per festeggiare il «successo» dell'attacco al cloro di Ypres e la propria promozione al grado di capitano."
+  claim_type: fatto
+  sources:
+    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Haber, nee Immerwahr (1870–1915): Life, Work and Legacy, Z. Anorg. Allg. Chem. 642 (2016), pp. 437-448; versione aggiornata in One Hundred Years of Chemical Warfare, Cham: Springer, 2017, pp. 45-67"
+      type: secondaria
+      temporal_proximity: "101-102 anni dopo"
+      independence: "indipendente"
+      locator: "ZAAC 2016, § 5, p. 442: «Haber celebrated the \"success\" of the German chlorine cloud attack on April 22, 1915 at Ypres and his promotion to the rank of captain at a gathering in his directorial mansion in Dahlem. The gathering took place on May 1, 1915.»; Springer 2017, § 4, p. 54: «The gathering took place in the evening of May 1, 1915.»"
+    - ref: "Bretislav Friedrich, Fritz Haber at One Hundred Fifty: Evolving views of and on a German Jewish Patriot, Bunsen-Magazin 21(3), 2019, pp. 130-144 (manoscritto MPG.PuRe item_3040691)"
+      type: secondaria
+      temporal_proximity: "104 anni dopo"
+      independence: "stesso autore di Friedrich & Hoffmann 2016/2017"
+      locator: "ms. p. 20: «When Haber celebrated the \"success\" at Ypres – and his promotion to the rank of captain – at a gathering in his directorial mansion in Dahlem, Clara Haber committed suicide.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare come fatto di cornice della serata del 1° maggio 1915, senza ricostruire litigi o dialoghi non attestati."
+  limitations: "Letto direttamente: Friedrich & Hoffmann, ZAAC 2016 p. 442 e Springer 2017 p. 54; Friedrich 2019 ms. p. 20 (tutti PDF open access su MPG.PuRe). Solo tramite altri: le biografie e testimonianze d'archivio citate dagli autori (Szöllösi-Janze 1998, pp. 267, 330-332; Lütge 1958)."
+  supports_hypotheses: [H5]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C47
+  claim: "In una lettera a Edith Hahn del 6 maggio 1915, Lise Meitner riferì per sentito dire che Haber, pur dovendo partire per il fronte orientale la mattina del 2 maggio, restò fino a sera e avrebbe chiesto al comando militare di poter rinviare la partenza a causa della morte della moglie, ricevendo un rifiuto; Meitner stessa aggiunse però esplicitamente di non sapere se la notizia fosse vera."
+  claim_type: citazione
+  sources:
+    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Immerwahr: A Life in the Shadow of Fritz Haber, in One Hundred Years of Chemical Warfare, Cham: Springer, 2017, pp. 45-67 (citano Lise Meitner a Edith Hahn, 6 maggio 1915, Archiv der Max-Planck-Gesellschaft, Va Abt., Rep. 55, Hahn-Sammlung, Nr. 94, pubbl. in E. Henning, ZAAC 2016)"
+      type: secondaria
+      temporal_proximity: "102 anni dopo (traduce lettera primaria scritta 4 giorni dopo i fatti)"
+      independence: "indipendente"
+      locator: "Springer 2017, § 5, p. 60: «\"As you know, Haber was supposed to leave in the morning, but stayed until the evening, when he was [finally] forced to depart. I'm told that he inquired at the [military] headquarters whether, out of consideration for the unfortunate event, he could postpone his departure, but his request was denied\" (Meitner 1915). Although Lise Meitner qualified her statement by adding \"Whether it's true, I of course don't know,\" the passage nevertheless suggests that Haber was not as unfeeling a chemical warrior...» (cfr. ZAAC 2016, § 5, p. 443, che riassumeva la circostanza senza riportare la riserva di Meitner)."
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: "Non presentare il rifiuto del comando come fatto accertato in sé: riferirlo sempre come voce coeva raccolta quattro giorni dopo da Lise Meitner, che dichiarava di non poterla verificare."
+  limitations: "Letto direttamente: Friedrich & Hoffmann, Springer 2017 p. 60 e ZAAC 2016 p. 443 (PDF open access su MPG.PuRe). Solo tramite altri: l'originale tedesco della lettera di Lise Meitner a Edith Hahn del 6 maggio 1915 (Archiv MPG, Hahn-Sammlung Nr. 94; ed. Henning 2016). Il confronto tra ZAAC 2016 e Springer 2017 è decisivo: solo Springer 2017 cita il testo della lettera rivelando che si tratta di un «I'm told» esplicitamente qualificato da Meitner con «Whether it's true, I of course don't know»."
+  supports_hypotheses: [H5]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C48
+  claim: "Il 2 febbraio 1934, in una lettera di condoglianze a Hermann Haber dopo la morte di Fritz Haber, il preside della scuola di Hermann, Dr. Kremmer, ricordò che la madre di Hermann («Frau Mutter») era venuta da lui a riferire del successo del primo attacco col gas a Ypres subito dopo aver ricevuto un telegramma dal fronte."
+  claim_type: citazione
+  sources:
+    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Haber, nee Immerwahr (1870–1915): Life, Work and Legacy, Z. Anorg. Allg. Chem. 642 (2016), pp. 437-448; versione aggiornata in One Hundred Years of Chemical Warfare, Cham: Springer, 2017, pp. 45-67 (citano Dr. Kremmer a Hermann Haber, 2 febbraio 1934, Archiv der Max-Planck-Gesellschaft, Haber-Sammlung Va Abt., Rep. 5, Nr. 1222)"
+      type: secondaria
+      temporal_proximity: "101-102 anni dopo i fatti (cita lettera scritta 19 anni dopo Ypres)"
+      independence: "indipendente"
+      locator: "ZAAC 2016, § 6, p. 446 e rif. [52] p. 448; Springer 2017, § 5, p. 60 e bibl. p. 66: «Dr. Kremmer, the principal of Hermann Haber's school, described in his condolence letter to Hermann upon the death of Fritz Haber how Hermann's \"Frau Mutter\" came to him \"to report on the success of the first gas attack at Ypres right after receiving a telegram from the front about it\" (Kremmer 1934).»"
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "Usare esplicitando che si tratta di un ricordo in una lettera di condoglianze del 1934 (diciannove anni dopo i fatti), in contrasto con la narrazione tarda di Clara pacifista."
+  limitations: "Letto direttamente: Friedrich & Hoffmann, ZAAC 2016 pp. 446, 448 e Springer 2017 pp. 60, 66 (PDF open access su MPG.PuRe). Solo tramite altri: l'originale tedesco della lettera del 2 febbraio 1934 (Archiv MPG, Haber-Sammlung Va Abt., Rep. 5, Nr. 1222). Fonte tarda e occasionale: parla il preside scolastico Dr. Kremmer, diciannove anni dopo l'aprile 1915, in una lettera di condoglianze al figlio di Fritz e Clara quattro giorni dopo la morte del padre; nessun documento coevo del 1915 corrobora l'episodio."
+  supports_hypotheses: [H5]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C49
+  claim: "Nella Vita di Marcello (19,4-6), Plutarco riferisce tre versioni della morte di Archimede durante la presa romana di Siracusa (212 a.C.): secondo la prima un soldato romano lo uccise con la spada perché rifiutava di seguirlo da Marcello prima di completare una dimostrazione; secondo un'altra un romano gli si parò davanti già con la spada sguainata e lo trafisse ignorando la sua preghiera di attendere; secondo una terza dei soldati lo uccisero credendo che portasse oro nella cassetta dei suoi strumenti matematici."
+  claim_type: fatto
+  sources:
+    - ref: "Plutarco, Vite parallele, Vita di Marcello (Βίοι Παράλληλοι / Μάρκελλος), cap. 19,4-6"
+      type: primaria
+      temporal_proximity: "circa 300 anni dopo la presa di Siracusa del 212 a.C. (Plutarco visse ca. 46-120 d.C.)"
+      independence: "indipendente (raccoglie tre tradizioni anteriori divergenti)"
+      locator: "Vita Marcelli 19,4-6 (testo greco su Greek Wikisource): «ἄφνω δ' ἐπιστάντος αὐτῷ στρατιώτου καὶ κελεύοντος ἀκολουθεῖν πρὸς Μάρκελλον, οὐκ ἐβούλετο πρὶν ἢ τελέσαι τὸ πρόβλημα καὶ καταστῆσαι πρὸς τὴν ἀπόδειξιν· ὁ δ' ὀργισθεὶς καὶ σπασάμενος τὸ ξίφος ἀνεῖλεν αὐτόν» (19,4); «ἕτεροι μὲν οὖν λέγουσιν ἐπιστῆναι μὲν εὐθὺς ὡς ἀποκτενοῦντα ξιφήρη τὸν Ῥωμαῖον... τὸν δ' οὐ φροντίσαντα διαχρήσασθαι» (19,5); «καὶ τρίτος <δ'> ἐστὶ λόγος... στρατιῶται περιτυχόντες, καὶ χρυσίον ἐν τῷ τεύχει δόξαντες φέρειν, ἀπέκτειναν» (19,6)."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "Usare segnalando che è il racconto di Plutarco («racconta Plutarco»), come contrappunto al richiamo di Haber ad Archimede (C22)."
+  limitations: "Letto direttamente: Plutarco, Vita di Marcello 19,1-6 nel testo greco originale (Greek Wikisource). Solo tramite altri: nulla. Fonte tarda: Plutarco scrive circa tre secoli dopo il 212 a.C., riportando tre varianti divergenti (due con un singolo soldato romano, la terza con più soldati), pur dichiarando unanime (ὡμολόγηται) il dolore di Marcello e l'orrore verso l'uccisore (τὸν αὐτόχειρα)."
+  supports_hypotheses: [H3]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C50
+  claim: "Il progetto segreto e patriottico condotto da Haber tra il 1920 e il 1926 per estrarre oro dall'acqua di mare al fine di contribuire al pagamento delle riparazioni di guerra (denominate in 50.000 tonnellate d'oro) fu abbandonato perché la concentrazione di oro nell'acqua marina risultò troppo bassa."
+  claim_type: fatto
+  sources:
+    - ref: "Bretislav Friedrich, Fritz Haber at One Hundred Fifty: Evolving views of and on a German Jewish Patriot, Bunsen-Magazin 21(3), 2019, pp. 130-144 (manoscritto open access su MPG.PuRe item_3040691; cita Stoltzenberg 2004, pp. 241-249)"
+      type: secondaria
+      temporal_proximity: "93-99 anni dopo"
+      independence: "indipendente rispetto a Nobel Foundation 1966 (C25)"
+      locator: "ms. p. 25 (= p. 139 ed. a stampa): «Moreover, between 1920-1926, Haber toiled on the secret patriotic \"gold from seawater\" project – in an attempt to help to meet Germany's obligations under the Versaille treaty, namely the payment of war reparations, which were denominated in gold (fifty thousand tons of it). But the concentration of gold in seawater turned out to be too low and so the project had to be scrapped [Stoltzenberg 2004, pp. 241-249].»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare insieme a C25 per spiegare il motivo tecnico del fallimento (l'oro c'era, ma a concentrazione troppo bassa)."
+  limitations: "Letto direttamente: Bretislav Friedrich, Bunsen-Magazin 21(3), 2019, ms. p. 25 (PDF open access su MPG.PuRe). Solo tramite altri: Dietrich Stoltzenberg (2004, pp. 241-249) e le memorie analitiche originali di Haber e Jaenicke del 1926-1927."
+  supports_hypotheses: [H1]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C51
+  claim: "Già durante la Prima guerra mondiale — per contrastare la carestia aggravata dai parassiti in mulini e granai — Haber applicò le ricerche sui gas tossici alla disinfestazione chimica civile: le sue squadre organizzarono cicli regionali sistematici di fumigazione di mulini e granai in tutta la Germania."
+  claim_type: fatto
+  sources:
+    - ref: "Margit Szöllösi-Janze, The Scientist as Expert: Fritz Haber and German Chemical Warfare During the First World War and Beyond, in B. Friedrich et al. (a cura di), One Hundred Years of Chemical Warfare: Research, Deployment, Consequences, Cham: Springer, 2017, pp. 11-23 (Open Access su MPG.PuRe item_2400118; sintetizza Szöllösi-Janze 2001, European Review 9, pp. 97-108)"
+      type: secondaria
+      temporal_proximity: "99-100 anni dopo"
+      independence: "indipendente"
+      locator: "§ 8, p. 17: «Still during the war, Haber found immediate peacetime application of his poison-gas research in chemical pest control (for the following, see Szöllösi-Janze 2001). The German population suffered from famine as a consequence of the Allied blockade. Pests in countless mills and granaries aggravated the food situation further. With the help of his military personnel experienced in handling poisonous gases, Haber developed new methods for rooting out harmful pests. His teams organized systematic regional \"gassing cycles\" of mills and granaries and developed suitable operational techniques and systems to implement them all over the country.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per documentare l'impiego civile dei gas nella disinfestazione di mulini e granai (avviato già negli ultimi anni di guerra, cfr. TASCH in C26, e proseguito in pace)."
+  limitations: "Letto direttamente: Margit Szöllösi-Janze in One Hundred Years of Chemical Warfare (Springer, 2017), § 8, p. 17 (PDF open access su MPG.PuRe). Solo tramite altri: Margit Szöllösi-Janze, «Pesticides and War: The Case of Fritz Haber», European Review 9(1), 2001, pp. 97-108 (a pagamento su Cambridge Core, riassunto direttamente dalla stessa autrice nel capitolo 2017 qui letto)."
+  supports_hypotheses: [H4]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C52
+  claim: "Dalla fase finale della guerra e nel periodo di Weimar, Haber utilizzò la disinfestazione civile anche come copertura per proseguire clandestinamente le ricerche militari sui gas tossici vietate dai vincitori, trasferendo il reparto farmacologico del KWI alla Biologische Reichsanstalt für Land- und Forstwirtschaft con fondi segreti della Reichswehr."
+  claim_type: fatto
+  sources:
+    - ref: "Benjamin Johnson, Making Ammonia: Fritz Haber, Walther Nernst, and the Nature of Scientific Discovery, Cham: Springer, 2022 (Open Access su MPG.PuRe item_3291388)"
+      type: secondaria
+      temporal_proximity: "100+ anni dopo"
+      independence: "indipendente"
+      locator: "Cap. 8, p. 68: «During the war years, Haber committed his entire scientific effort to this work and continued it into the interwar period in clandestine fashion under the guise of extermination of vermin and pests (the claim was not wholly without legitimacy).»"
+    - ref: "Margit Szöllösi-Janze, The Scientist as Expert: Fritz Haber, in One Hundred Years of Chemical Warfare, Cham: Springer, 2017 (Open Access su MPG.PuRe item_2400118; cita Szöllösi-Janze 1998, pp. 452-467; 2001)"
+      type: secondaria
+      temporal_proximity: "98-99 anni dopo"
+      independence: "indipendente"
+      locator: "§ 8, p. 18: «Already in the final phase of the war, Haber pursued the idea to continue military poison gas research under the pretence of civilian pest control. ... He pulled off an ingenious coup when he succeeded in transferring his institute's pharmacological department to the unsuspected Biological Reich Institute for Agriculture and Forestry (Biologische Reichsanstalt für Land- und Forstwirtschaft). ... a top-secret transfer of considerable funds from the German military, the Reichswehr, to the Biological Reichsanstalt. These funds covered the running costs of its physiological laboratory, which developed and tested poison gases not only for pest control, but also for military purposes.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per documentare il doppio uso intenzionale (disinfestazione reale e copertura per ricerche militari clandestine)."
+  limitations: "Letto direttamente: Johnson (2022), p. 68, e Szöllösi-Janze (2017), p. 18 (entrambi PDF open access su MPG.PuRe). Solo tramite altri: i documenti d'archivio della Reichswehr e della Biologische Reichsanstalt citati in Szöllösi-Janze (1998, pp. 452-467; 2001)."
+  supports_hypotheses: [H4]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C53
+  claim: "In seguito alla legge dell'aprile 1933 sul servizio civile professionale, Haber si trovò nell'obbligo di licenziare tutti i collaboratori di origine ebraica del KWI, pari a dodici sui quarantanove pagati sui fondi dell'istituto."
+  claim_type: numero
+  sources:
+    - ref: "Bretislav Friedrich, Fritz Haber at One Hundred Fifty: Evolving views of and on a German Jewish Patriot, Bunsen-Magazin 21(3), 2019, pp. 130-144 (manoscritto open access su MPG.PuRe item_3040691; cita Szöllösi-Janze 1998, p. 651, e Friedrich et al. 2019)"
+      type: secondaria
+      temporal_proximity: "86 anni dopo"
+      independence: "indipendente"
+      locator: "ms. p. 26 (= pp. 139-140 ed. a stampa): «After the promulgation of the \"Law for the Restoration of the Professional Civil Service\" in April 1933, Haber found himself under the obligation to dismiss all his coworkers of Jewish descent (twelve out of forty nine paid from the funds of the KWI [Szöllösi-Janze 1998, p. 651; Friedrich et al. 2019]).»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare precisando che i 12 su 49 sono i collaboratori pagati sui fondi dell'istituto (esclusi quindi ospiti esterni o borsisti non retribuiti dal KWI)."
+  limitations: "Letto direttamente: Bretislav Friedrich, Bunsen-Magazin 21(3), 2019, ms. p. 26 (PDF open access su MPG.PuRe). Solo tramite altri: Margit Szöllösi-Janze (1998, p. 651), Friedrich et al. (2019) e gli elenchi del personale dell'Archiv MPG."
+  supports_hypotheses: [H1]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C54
+  claim: "Nella lettera di dimissioni inviata il 30 aprile 1933 al ministro Bernhard Rust, Fritz Haber scrisse che la sua tradizione in un ufficio scientifico esigeva che nella scelta dei collaboratori tenesse conto soltanto delle qualità professionali e caratteriali dei candidati, senza chiedere della loro costituzione razziale."
+  claim_type: citazione
+  sources:
+    - ref: "Bretislav Friedrich, Fritz Haber und der „Krieg der Chemiker“: Leben und Werk eines umstrittenen Wissenschaftlers (manoscritto open access in tedesco su MPG.PuRe item_2078543, file Friedrich-Phy1394_Haber.pdf)"
+      type: secondaria
+      temporal_proximity: "80+ anni dopo (riproduce il passo tedesco originale della lettera del 30 aprile 1933)"
+      independence: "indipendente"
+      locator: "righe 334-338: «In seinem am 30. April 1933 an Minister Rust gerichteten Abschiedsgesuch schrieb er, seine Tradition verlange von ihm in einem wissenschaftlichen Amt, „dass ich bei der Auswahl von Mitarbeitern nur die fachlichen und charakterlichen Eigenschaften der Bewerber berücksichtige, ohne nach ihrer rassenmäßigen Beschaffenheit zu fragen.“»"
+    - ref: "Bretislav Friedrich, Fritz Haber at One Hundred Fifty, Bunsen-Magazin 21(3), 2019 (manoscritto open access su MPG.PuRe item_3040691; cita Stoltzenberg 2004, p. 280)"
+      type: secondaria
+      temporal_proximity: "86 anni dopo"
+      independence: "stesso autore (traduzione inglese)"
+      locator: "ms. p. 27 (= p. 140 ed. a stampa): «He handed in his resignation on April 30, 1933 with these memorable words of protest [Stoltzenberg 2004, p. 280]: My sense of tradition requires of me that … I only choose staff members according to their professional abilities and character, without regard to their racial make-up.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per le parole delle dimissioni del 30 aprile 1933 (anche con citazione diretta fedele al tedesco «nur die fachlichen und charakterlichen Eigenschaften ... ohne nach ihrer rassenmäßigen Beschaffenheit zu fragen»); non inserire la frase spuria sulle «nonne»."
+  limitations: "Letto direttamente: Bretislav Friedrich, testo tedesco (MPG.PuRe item_2078543) e versione inglese in Bunsen-Magazin 21(3), 2019, ms. p. 27 (MPG.PuRe item_3040691). Solo tramite altri: l'originale d'archivio della lettera del 30 aprile 1933 nell'Archiv der Max-Planck-Gesellschaft e Stoltzenberg (2004, p. 280)."
+  supports_hypotheses: [H1]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C55
+  claim: "Ad accogliere Haber all'Università di Cambridge nel 1933 fu il chimico britannico Sir William Pope (1870-1939), che nella Prima guerra mondiale aveva lavorato per il servizio chimico militare britannico mettendo a punto una nuova sintesi efficiente dell'iprite."
+  claim_type: fatto
+  sources:
+    - ref: "Bretislav Friedrich, Fritz Haber at One Hundred Fifty, Bunsen-Magazin 21(3), 2019 (manoscritto open access su MPG.PuRe item_3040691)"
+      type: secondaria
+      temporal_proximity: "86-101 anni dopo"
+      independence: "indipendente"
+      locator: "ms. p. 27 (= p. 140 ed. a stampa): «Haber decided for Britain – and accepted an invitation from Sir William Pope (1870-1939) to join him at the University of Cambridge. Sir William worked for the British Chemical Warfare Service in World War One – for which he developed a new synthesis of mustard gas.»"
+    - ref: "Roy MacLeod, The Genie and the Bottle, e Ulf Schmidt, in B. Friedrich et al. (a cura di), One Hundred Years of Chemical Warfare, Cham: Springer, 2017 (Open Access su MPG.PuRe item_2400118)"
+      type: secondaria
+      temporal_proximity: "99 anni dopo"
+      independence: "indipendente"
+      locator: "MacLeod, p. 193: «by March 1918, the research group led by the young Lt. James B. Conant found an efficient process, sharing the credit with Sir William Pope's group at Cambridge, but producing mustard gas before the British.»; Schmidt, p. 92 nota 50 (elenca Sir William Pope tra i membri del Chemical Warfare Committee britannico)."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Precisare che Pope mise a punto una sintesi dell'iprite per i britannici (non che inventò l'iprite, già impiegata dai tedeschi dal luglio 1917, cfr. C19)."
+  limitations: "Letto direttamente: Friedrich (2019), ms. p. 27, e MacLeod / Schmidt in One Hundred Years of Chemical Warfare (2017), pp. 92, 193 (PDF open access su MPG.PuRe). Solo tramite altri: le carte d'archivio britanniche (TNA WO188/802) e gli studi sul Chemical Warfare Service citati da MacLeod (Whittemore 1975, Jones 1980)."
+  supports_hypotheses: [H1]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C56
+  claim: "In una lettera a Sir William Pope del 1933, Fritz Haber scrisse che i suoi obiettivi più importanti nella vita erano non morire da cittadino tedesco e non lasciare ai propri figli e nipoti il diritto di cittadinanza di seconda classe imposto loro dalle nuove leggi tedesche a causa dei nonni e bisnonni ebrei."
+  claim_type: citazione
+  sources:
+    - ref: "Bretislav Friedrich, Fritz Haber und der „Krieg der Chemiker“: Leben und Werk eines umstrittenen Wissenschaftlers (manoscritto open access in tedesco su MPG.PuRe item_2078543, file Friedrich-Phy1394_Haber.pdf)"
+      type: secondaria
+      temporal_proximity: "80+ anni dopo (riproduce il testo tedesco originale della lettera a Pope)"
+      independence: "indipendente"
+      locator: "righe 349-355: «Zuvor hatte er an Pope geschrieben: „Meine wichtigen Ziele im Leben sind nicht als deutscher Staatsbürger zu sterben und meinen Kindern und Enkeln nicht das Staatsbürgerschaftsrecht zweiter Klasse zu hinterlassen, das sie um ihrer jüdischen Grosseltern und Urgrosseltern willen und nach den jetzt geltenden deutschen Gesetzen hinzunehmen und zu ertragen haben. Das zweite woran mir gelegen ist, ist meine letzten Jahre in einem wissenschaftlichen Menschenkreise mit Ehren aber ohne schwere Pflichten zu verbringen.“»"
+    - ref: "Bretislav Friedrich, Fritz Haber at One Hundred Fifty, Bunsen-Magazin 21(3), 2019 (manoscritto open access su MPG.PuRe item_3040691; cita Charles 2005, p. 228)"
+      type: secondaria
+      temporal_proximity: "86 anni dopo"
+      independence: "stesso autore (traduzione inglese)"
+      locator: "ms. p. 28 (= p. 140 ed. a stampa): «From his hotel in Cambridge, Haber wrote to Pope the following lines [Charles 2005, p. 228]: My most important goals in life are that I not die as a German citizen and that I not bequeath to my children and grandchildren the civil rights of second-class citizenship, as German law now demands … The second thing that's important to me is to spend my last years in a scientific community, with honor but without heavy duties.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per la posizione di Haber nell'esilio del 1933, senza precisare il luogo esatto di stesura della lettera (vedi limitations)."
+  limitations: "Letto direttamente: Bretislav Friedrich, testo tedesco (MPG.PuRe item_2078543) e versione inglese in Bunsen-Magazin 21(3), 2019, ms. p. 28 (MPG.PuRe item_3040691). Solo tramite altri: il manoscritto della lettera a Pope e Charles (2005, p. 228). I due testi di Friedrich divergono leggermente sul momento della lettera: il testo tedesco scrive «Zuvor hatte er an Pope geschrieben» (prima dell'arrivo a Cambridge), quello del 2019 scrive «From his hotel in Cambridge»."
+  supports_hypotheses: [H1]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C57
+  claim: "Nel proprio testamento Fritz Haber espresse il desiderio di essere sepolto accanto alla prima moglie Clara — a Dahlem se possibile, o altrove «se impossibile o sgradevole» — e nominò esecutore testamentario il figlio Hermann; in esecuzione del testamento, quattro anni dopo la morte di Fritz, le ceneri di Clara furono traslate e risepolte accanto alle sue nel cimitero Hörnli di Basilea."
+  claim_type: fatto
+  sources:
+    - ref: "Bretislav Friedrich e Dieter Hoffmann, Clara Haber, nee Immerwahr (1870–1915): Life, Work and Legacy, Z. Anorg. Allg. Chem. 642 (2016), pp. 437-448; versione aggiornata in One Hundred Years of Chemical Warfare, Cham: Springer, 2017, pp. 45-67"
+      type: secondaria
+      temporal_proximity: "78-83 anni dopo"
+      independence: "indipendente"
+      locator: "ZAAC 2016, § 5, p. 443 e Fig. 7; Springer 2017, p. 64, didascalia Fig. 3: «In his testament, Haber expressed his wish to be buried alongside his first wife Clara—in Dahlem if possible, or elsewhere \"if impossible or disagreeable.\" Haber's son Hermann became the will's executor. In accordance with this will, Clara's ashes were reburied beside Fritz Haber's in Basel.»"
+    - ref: "Bretislav Friedrich, Fritz Haber at One Hundred Fifty, Bunsen-Magazin 21(3), 2019 (manoscritto open access su MPG.PuRe item_3040691; cita Stoltzenberg 2004, p. 300)"
+      type: secondaria
+      temporal_proximity: "81-85 anni dopo"
+      independence: "stesso autore (aggiunge la distanza temporale da Stoltzenberg 2004)"
+      locator: "ms. p. 30: «In it, he expressed his wish to be buried alongside his first wife Clara [Stoltzenberg 2004, p. 300]. Haber died of a heart attack on January 29, 1934 during a stopover in Basel, Switzerland, and was buried there. In accordance with his will, Clara's ashes were reburied, four years later [Stoltzenberg 2004, p. 300], beside his.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per l'immagine finale della sezione 8, senza psicologizzare il gesto di Haber o di Hermann."
+  limitations: "Letto direttamente: Friedrich & Hoffmann, ZAAC 2016 p. 443 e Springer 2017 p. 64 (con fotografia della lapide al cimitero Hörnli di Basilea); Friedrich 2019 ms. p. 30 (PDF open access su MPG.PuRe). Solo tramite altri: il testo integrale del testamento e Stoltzenberg (2004, p. 300)."
+  supports_hypotheses: [H1, H5]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C58
+  claim: "Nel luglio 2025, nei pressi di Diksmuide (a nord di Ypres, nel Westhoek), un agricoltore trovò mentre arava un proiettile della Prima guerra mondiale carico al 100% di iprite (mosterdgas), lo raccolse e lo tenne brevemente contro l'addome; circa 72 ore dopo sviluppò forti irritazioni, vesciche e ustioni di secondo grado. Come riferito dalla stampa belga, molti agricoltori della zona sono abituati a posare i proiettili sul bordo del campo o della strada e continuare a lavorare; mentre VRT NWS non indica la nazionalità del proiettile, l'emittente regionale Focus-WTV lo identifica come un proiettile tedesco («een Duitse obus»)."
+  claim_type: fatto
+  sources:
+    - ref: "VRT NWS, Dovo roept op: \"Raap nooit zelf obus op\", nadat landbouwer uit Diksmuide brandwonden oploopt door mosterdgasbom, 16 luglio 2025"
+      type: primaria
+      temporal_proximity: "coeva (pubblicata il giorno del ritiro dell'ordigno da parte di DOVO, una settimana dopo il ritrovamento)"
+      independence: "indipendente"
+      locator: "https://www.vrt.be/vrtnws/nl/2025/07/16/dovo-roept-op-raap-nooit-zelf-obus-op-nadat-landbouwer-uit-d/: «Een landbouwer uit Diksmuide is zwaar verbrand geraakt aan zijn buik door een obus. ... vond de oorlogsbom vorige week op zijn veld tijdens het ploegen en hij raapte die op.»; «\"Het projectiel was geladen met 100 procent yperiet, ook gekend als mosterdgas\", vertelt adjudant Steven De Meulenaere van DOVO Compagnie Poelkapelle.»; «Veel boeren zijn er zo aan gewoon dat ze het projectiel gewoon even langs de kant leggen en weer verder werken.»; «\"In dit geval kreeg de landbouwer ongeveer 72 uur na de besmetting last van hevige irritatie en brandwonden\"»"
+    - ref: "Focus en WTV, \"Haal nooit zelf een obus uit de grond\": landbouwer loopt ernstige brandwonden op door yperiet in obus, luglio 2025"
+      type: primaria
+      temporal_proximity: "coeva (luglio 2025)"
+      independence: "indipendente (emittente regionale delle Fiandre Occidentali con interviste dirette all'agricoltore e all'aiutante Steven De Meulenaere di DOVO)"
+      locator: "https://www.focus-wtv.be/nieuws/haal-nooit-zelf-een-obus-uit-de-grond-landbouwer-loopt-ernstige-brandwonden-op-door-yperiet-in-obus: «Landbouwer Ward Vanthournout uit Diksmuide haalde vorige week een Duitse obus uit de grond tijdens het ploegen, niet zonder gevolgen.»; «Toch is Ward niet de enige landbouwer die een gevonden obus zelf uit de grond haalt en langs de kant van de weg zet om verder te werken.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare per la scena di chiusura senza nominare l'agricoltore vivente (come previsto dal piano); scrivere che i contadini continuano «a lavorare» (non specificamente «ad arare») e non affermare che la nazionalità del proiettile sia ignota, poiché Focus-WTV lo qualifica come tedesco mentre VRT NWS tace sul punto."
+  limitations: "Letto direttamente: gli articoli completi in olandese di VRT NWS (16 luglio 2025) e Focus en WTV (luglio 2025). Solo tramite altri: il rapporto tecnico interno di DOVO sull'ordigno (non pubblico; resta quindi una discrepanza di dettaglio fra Focus-WTV, che parla di «Duitse obus», e VRT NWS, che non specifica la parte belligerante)."
+  supports_hypotheses: [H1, H3]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C59
+  claim: "Nell'articolo di VRT NWS del 16 luglio 2025 sull'incidente di Diksmuide, l'agricoltore dichiara di trovare proiettili del genere ogni anno, aggiungendo che però è la prima volta che gli capita un incidente simile."
+  claim_type: citazione
+  sources:
+    - ref: "VRT NWS, Dovo roept op: \"Raap nooit zelf obus op\", nadat landbouwer uit Diksmuide brandwonden oploopt door mosterdgasbom, 16 luglio 2025"
+      type: primaria
+      temporal_proximity: "coeva"
+      independence: "indipendente"
+      locator: "https://www.vrt.be/vrtnws/nl/2025/07/16/dovo-roept-op-raap-nooit-zelf-obus-op-nadat-landbouwer-uit-d/: «\"Ik vind elk jaar zo'n obussen\", vertelt de landbouwer. \"Het is wel de 1e keer dat mij dit overkomt.\"»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Parole attestate utilizzabili (tradotte fedelmente e senza nome dell'agricoltore) per la chiusura del capitolo."
+  limitations: "Letto direttamente: articolo integrale di VRT NWS del 16 luglio 2025 in lingua originale olandese. Solo tramite altri: nulla."
+  supports_hypotheses: [H1]
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C60
+  claim: "Nelle campagne delle Fiandre attorno a Ypres (Ieper), gli agricoltori dissotterrano regolarmente residuati bellici della Prima guerra mondiale — fenomeno noto come «raccolto di ferro» (iron harvest) — e l'unità belga di sminamento DOVO rimuove in media oltre 150 tonnellate l'anno di ordigni inesplosi in Belgio, parte dei quali carichi di agenti chimici come fosgene e iprite."
+  claim_type: fatto
+  sources:
+    - ref: "Joshua Coe, 'Iron harvest:' A Belgian team unearths unexploded ammunition from WWI, The World (PRX), 4 agosto 2023"
+      type: primaria
+      temporal_proximity: "coeva al 2023 (reportage sul campo con la squadra DOVO nei pressi di Ieper il 1° agosto 2023)"
+      independence: "indipendente rispetto a VRT NWS e Focus-WTV (2025)"
+      locator: "https://theworld.org/stories/2023-08-04/iron-harvest-belgian-team-unearths-unexploded-ammunition-wwi: «Shells like the German one found in this field, along with hand grenades and bombs dropped by planes, are found across Belgium on a daily basis. Every year, the unit removes over 150 metric tons of unexploded ordnance on average. ... So frequent is this corroded, old ammunition found that the routine of clearing it from farmland has been dubbed the \"iron harvest.\" ... \"Most of the shells are filled with high explosive or with the toxic load,\" in other words, it's a chemical weapon, \"and it's not possible to tell on the outside,\" Poelmans said.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "Usare come contesto o fonte di riserva sulla raccolta ricorrente di proiettili (anche chimici) nei campi delle Fiandre."
+  limitations: "Letto direttamente: articolo integrale di Joshua Coe su The World (PRX), 4 agosto 2023. Solo tramite altri: nulla."
+  supports_hypotheses: [H1, H3]
   challenges_hypotheses: []
   verification_status: verificato
