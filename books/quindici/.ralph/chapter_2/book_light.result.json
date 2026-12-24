@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": "2",
   "phase": "book_light",
-  "input_sha256": "0785cb265d55da8482fdf68b283f93c07b66c701a3b35d3c63f0fead240ba29c",
+  "input_sha256": "733030a4e46d490ccb01acec15ad3a6dda451de45c67c95e5c1fcfc83a92ac89",
   "verdict": "PASS",
   "repetitions": [
     {
@@ -27,7 +27,7 @@
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "La formula «L'uomo che non trovava lavoro sarebbe diventato il più grande ufficio di collocamento della storia» e «L'uomo della palla di bronzo era diventato un calendario» (vicina anche nel 6: «L'uomo che per quasi vent'anni [...] doveva mostrare i conti»). Qui la frase è necessaria: spiega i titoli delle sezioni e chiude il motivo del tempo assegnato, a fatto avvenuto e non come annuncio. La forma si può variare senza perdite (proposta L2)."
+      "justification": "La formula «L'uomo che non trovava lavoro sarebbe diventato [...]» e «L'uomo della palla di bronzo era diventato un calendario» (vicina anche nel 6: «L'uomo che per quasi vent'anni [...] doveva mostrare i conti»). Qui la frase è necessaria: fa capire i titoli delle sezioni e chiude il motivo del tempo assegnato, a fatto avvenuto e non come annuncio. La forma si può variare senza perdite (proposta L2)."
     },
     {
       "kind": "device",
@@ -45,7 +45,7 @@
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "Un maestro dissotterrato dall'autorità: la tomba di Confucio nel 1966, Amalrico di Bène nel 1210. Qui sono due frasi su un altro uomo, senza ironia e lontane dalla chiusa, e dicono quanto fosse serio il decreto che vietava Aristotele."
+      "justification": "Un maestro dissotterrato dall'autorità: la tomba di Confucio nel 1966, l'eretico di Parigi nel 1210. Qui sono due frasi su un altro uomo, senza nome, senza ironia e lontane dalla chiusa, e dicono quanto fosse serio il decreto che vietava Aristotele."
     },
     {
       "kind": "device",
@@ -57,7 +57,13 @@
       "kind": "explanation",
       "other_chapter": "1",
       "justified": true,
-      "justification": "Il libro del maestro fatto da altri: i Dialoghi e gli appunti di Aristotele messi in ordine. I due fatti sono diversi: là altri scrissero anche parole che il maestro non disse, qui le parole sono sue e altri decisero ordine e titoli. Senza questo il lettore non saprebbe che cosa legge."
+      "justification": "Il libro del maestro fatto da altri: i Dialoghi e gli appunti di Aristotele messi in ordine. I due fatti sono diversi: là altri scrissero anche parole che il maestro non disse, qui le parole sono sue e altri decisero l'ordine. Senza questo il lettore non saprebbe che cosa legge."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Una voce arrivata fino a noi grazie a chi la avversava: Deng Xi, noto da «gente che non lo poteva soffrire», e i pescatori, noti da «l'uomo convinto che sbagliassero». Nel capitolo 1 è un'avvertenza sulla fonte in una frase; qui è la scoperta finale, preparata dalla prima pagina, e dice il merito del protagonista. Non diventi il perno di un altro capitolo."
     },
     {
       "kind": "opening",
@@ -75,13 +81,25 @@
       "kind": "structure",
       "other_chapter": "6",
       "justified": true,
-      "justification": "Qualcosa che passa di mano in mano: il segreto e i rotoli. L'architettura del viaggio è stata abbandonata proprio per non ripetere il 6: ne restano tre paragrafi, necessari a dire perché leggiamo appunti e non i libri scritti per il pubblico."
+      "justification": "Qualcosa che passa di mano in mano: il segreto e i rotoli. L'architettura del viaggio è stata abbandonata proprio per non ripetere il 6: ne restano tre paragrafi, accorciati dall'ultima mano e necessari a dire perché leggiamo appunti e non i libri scritti per il pubblico."
     },
     {
       "kind": "device",
       "other_chapter": "6",
       "justified": true,
-      "justification": "Il documento che tace su una cosa: l'atto del 1455 e il testamento, «Dei libri non parla.» Come chiedeva il passaggio sul 6, resta il fatto in quattro parole, senza battuta, e subito dopo il testo torna alle ossa di Pizia."
+      "justification": "Il documento che tace su una cosa: l'atto del 1455 e la nomina del 1465, e qui il testamento, «Dei libri non parla.» Come chiedeva il passaggio sul 6, resta il fatto in quattro parole, senza battuta, e subito dopo il testo torna alle ossa di Pizia."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "L'elenco di ciò che manca, nei capitoli 1, 2 e 6: «Non lasciava un libro, né uno Stato, né una chiesa.», «non è rimasto un nome, né una barca», «non c'è un libro, né un foglio, né una goccia d'inchiostro». Qui sono due parole sui pescatori, e la frase seguente dice che cosa di loro è rimasto lo stesso, cioè la risposta del capitolo. Tre capitoli bastano."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Un ragazzo lontano e senza nome su cui si vede l'effetto dell'opera: quello che fonde lettere nel 6, Chen nell'1, il quindicenne di Parigi che su quel calendario «misurava l'inverno». Qui è mezza frase: dà un corpo al programma del 1255 e non apre una scena."
     },
     {
       "kind": "structure",
@@ -99,7 +117,7 @@
       "kind": "ending",
       "other_chapter": "13",
       "justified": true,
-      "justification": "L'ultimo paragrafo torna indietro nel tempo: la spiaggia di Lesbo e «bisogna tornare al 29 gennaio 1935». Qui il ritorno chiude la lite aperta nella prima pagina. Il capitolo 13 è da rifare (REG-14): tocca a lui finire altrove."
+      "justification": "L'ultimo paragrafo torna indietro nel tempo: la spiaggia di Lesbo e «bisogna tornare al 29 gennaio 1935». Qui il ritorno segue la risposta alla lite aperta nella prima pagina. Il capitolo 13 è da rifare (REG-14): tocca a lui finire altrove."
     }
   ]
 }

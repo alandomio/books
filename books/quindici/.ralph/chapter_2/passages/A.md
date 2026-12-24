@@ -1,0 +1,4 @@
+REPLACES: P57
+SEAM: P68: quando hanno smesso di accelerare. -> quando hanno smesso di accelerare. Il quanto dipende da forma, grandezza e materia: di due sassi tondi, uno dieci volte l'altro, il più pesante scende a circa una volta e mezza la velocità del più leggero.
+
+Galileo, però, scrive per vincere, e anche quella palla di cannone cade dentro un libro. In aria ha ragione lui: fra due palle così la differenza quasi non si vede. Un fisico di oggi, poi, si è preso la briga di rifare i conti della vecchia regola, e ha trovato che in acqua non è tutta da buttare: passato il primo tratto, di due sassi simili il più pesante va giù davvero più in fretta. Non dieci volte, però: la proporzione resta sbagliata.[^5] Forse Aristotele aveva visto qualcosa, dopotutto. Era uno che stava molto vicino alle barche, e dalle barche le cose non cadono, affondano.

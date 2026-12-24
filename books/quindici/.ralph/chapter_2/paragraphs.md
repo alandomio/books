@@ -139,13 +139,13 @@ In Europa lo avrebbero chiamato Avicenna, e tradotto, e studiato per secoli. Que
 A Parigi, nel 1210, un sinodo di vescovi fece dissotterrare e gettare fuori dalla terra consacrata un maestro morto da qualche anno, giudicato eretico. Dei suoi seguaci, dieci furono consegnati al braccio secolare.
 
 [P45]
-Lo stesso decreto si occupava di Aristotele. Era tornato da poco, in latino, tradotto un po' dal greco e un po' dall'arabo, e parlava di un mondo che andava avanti con ragioni sue, dal sasso che cade al pulcino nell'uovo. I suoi libri sulla natura, a Parigi, non si dovevano leggere, né in pubblico né in segreto. Pena, la scomunica.
+Lo stesso decreto si occupava di Aristotele. Era tornato da poco, in latino, tradotto un po' dal greco e un po' dall'arabo, e parlava di un mondo che andava avanti con ragioni sue, dal sasso che cade al moto del cielo. I suoi libri sulla natura, a Parigi, non si dovevano leggere, né in pubblico né in segreto. Pena, la scomunica.
 
 [P46]
 A Tolosa presero nota. Nel 1229 aprirono un'università, avevano bisogno di studenti e mandarono una circolare alle altre sedi. Qui, facevano sapere, i libri naturali proibiti a Parigi li può ascoltare chiunque voglia esplorare il seno della natura fino al midollo. Il divieto era diventato pubblicità gratuita.
 
 [P47]
-Il 19 marzo 1255 i maestri delle arti di Parigi si riunirono per affrontare quello che il loro verbale chiama un pericolo «nuovo e incalcolabile». Stavolta l'eresia non c'entrava. Certi professori correvano. Saltavano, tagliavano, e gli studenti si ritrovavano a primavera con un libro spiegato a metà. Si decise di fissare i tempi, uno per uno: chi voleva metterci di più era libero di farlo, di meno no. Il verbale tiene a precisare che nessuno fu contrario, e trattandosi di una riunione di professori si capisce la precisazione.
+Il 19 marzo 1255 i maestri delle arti di Parigi si riunirono per affrontare quello che il loro verbale chiama un pericolo «nuovo e incalcolabile». Stavolta l'eresia non c'entrava. Certi professori correvano. Saltavano, tagliavano, e gli studenti si ritrovavano a primavera con un libro spiegato a metà. Si decise di fissare i tempi, uno per uno: chi voleva metterci di più era libero di farlo; di regola, di meno no. Il verbale tiene a precisare che nessuno fu contrario, e trattandosi di una riunione di professori si capisce la precisazione.
 
 [P48]
 Si comincia a San Remigio, il primo di ottobre. L'anima dura fino all'Ascensione, gli animali fino a San Giovanni. Il senso e le cose sentite, sei settimane. Il sonno e la veglia, cinque. La memoria, due. La morte e la vita, una.
@@ -176,7 +176,7 @@ Simplicio si sente chiamato in causa, e difende il maestro. Certo che ha provato
 Il terzo, Sagredo, ha ascoltato con pazienza. «Ma io, signor Simplicio, che n'ho fatto la prova», comincia, e il tono è quello di chi torna dal mare. Una palla di cannone di cento libbre, di duecento, anche di più, e una palla di moschetto che ne pesa mezza. Si lasciano cadere insieme da duecento braccia. Quella grossa non arriva a terra prima dell'altra nemmeno di un palmo.
 
 [P57]
-Galileo, però, scrive per vincere, e anche quella palla di cannone cade dentro un libro. Un fisico di oggi, poi, si è preso la briga di rifare i conti della vecchia regola, e ha trovato che in acqua, presa alla buona, non funziona poi male: passato il primo tratto, il corpo più pesante va giù davvero più in fretta. Le dieci volte sono un altro discorso.[^5] Forse Aristotele aveva visto qualcosa, dopotutto. Era uno che stava molto vicino alle barche, e dalle barche le cose non cadono, affondano.
+Galileo, però, scrive per vincere, e anche quella palla di cannone cade dentro un libro. In aria ha ragione lui: fra due palle così la differenza quasi non si vede. Un fisico di oggi, poi, si è preso la briga di rifare i conti della vecchia regola, e ha trovato che in acqua non è tutta da buttare: passato il primo tratto, di due sassi simili il più pesante va giù davvero più in fretta. Non dieci volte, però: la proporzione resta sbagliata.[^5] Forse Aristotele aveva visto qualcosa, dopotutto. Era uno che stava molto vicino alle barche, e dalle barche le cose non cadono, affondano.
 
 [P58]
 A Simplicio questo avrebbe fatto piacere. Ma per saperlo sarebbe dovuto uscire di casa.
@@ -210,4 +210,4 @@ Me lo immagino ancora là, seduto su una barca tirata in secco, con il polpo che
 [^4]: L'episodio lo racconta Avicenna stesso, nell'autobiografia. Della propria bravura parla senza falsa modestia, il che rende più credibili le quaranta volte.
 
 [P68]
-[^5]: È Carlo Rovelli, in un articolo del 2015. Vale per i corpi che affondano in un fluido quando hanno smesso di accelerare.
+[^5]: È Carlo Rovelli, in un articolo del 2015. Vale per i corpi che affondano in un fluido quando hanno smesso di accelerare. Per la fisica, il quanto dipende da forma, grandezza e materia: di due sassi tondi della stessa pietra, uno di peso dieci volte l'altro, il più pesante scende a circa una volta e mezza la velocità del più leggero.

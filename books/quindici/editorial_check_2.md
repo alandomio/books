@@ -1,51 +1,46 @@
-# Controllo delle regressioni editoriali — Capitolo 2 (Aristotele. Il catalogo del mondo)
+# Controllo delle regressioni — Capitolo 2 (Aristotele. Il catalogo del mondo)
 
-**Esito:** PASS (0 rilievi BLOCKING, 1 rilievo ADVISORY P1, 0 claim invalidati)
+**Verdetto:** `PASS` (`0` BLOCKING, `1` ADVISORY).
 
-Confronto integrale tra `.ralph/chapter_2/approved_text.md` (testo approvato prima del passaggio editoriale) e `chapter_2.md` (`paragraphs.md`, P01–P68), verificando contro `evidence_chapter_2.yaml`, `dossier_chapter_2.md` e le fonti primarie/accademiche pertinenti ogni enunciato modificato nel passaggio editoriale.
+## Sintesi del confronto con il testo approvato
 
----
+Il confronto byte per byte fra il testo approvato (`.ralph/chapter_2/approved_text.md`) e il nuovo testo (`chapter_2.md`) mostra esclusivamente quattro modifiche locali, corrispondenti agli inserimenti elencati in `author_insertions_2.yaml`:
+- **P45** (`dal sasso che cade al moto del cielo` al posto di `dal sasso che cade al pulcino nell'uovo`, sistemazione approvata dall'autore in REG-67);
+- **P47** (`chi voleva metterci di più era libero di farlo; di regola, di meno no.`, aggiunta approvata dall'autore in REG-67);
+- **P57** (chiarimento su Galileo, aria, acqua, due sassi simili e proporzione delle dieci volte: l'intervento è stato approvato dall'autore in REG-67, con formulazione redatta dallo scrittore su delega REG-68);
+- **P68** (`[^5]`, precisazione sul rapporto di velocità terminale per due sassi tondi della stessa pietra: stesso intervento approvato dall'autore in REG-67, formulazione redatta dallo scrittore su delega REG-68).
 
-## 1. Stato dei rilievi bloccati (`locked_findings.json`)
+Nessun altro paragrafo o nota è cambiato. Tutti e quattro gli interventi eliminano imprecisioni del testo approvato senza introdurre regressioni P0.
 
-`.ralph/chapter_2/locked_findings.json` non contiene alcun rilievo bloccato aperto/chiuso sul testo approvato (`"findings": []`). I dodici claim precedentemente emendati nel registro delle prove (`C03`, `C04`, `C08`, `C14`, `C15`, `C17`, `C18`, `C21`, `C27`, `C31`, `C38`, `C39`) restano tutti coerenti nel nuovo testo senza alcuna regressione.
+## Esito dei rilievi bloccanti precedenti (`locked_findings.json`)
 
----
+In `.ralph/chapter_2/locked_findings.json` il campo `findings` è vuoto (`[]`): non vi sono rilievi bloccanti chiusi da revisione mirata sul testo approvato da verificare contro regressioni.
 
-## 2. Verifica delle modifiche del passaggio editoriale e fonti riaperte
+## Fonti originali riaperte e verificate
 
-Nel confronto parola per parola fra `approved_text.md` e `chapter_2.md` risultano 17 interventi locali (ritmo, tagli di nomi secondari, chiarimenti e spostamento della nota `[^2]`). Per ogni enunciato modificato sono state riaperte le fonti citate nel registro:
+Sono state riaperte e controllate direttamente **7** famiglie di fonti originali/primarie e tecnico-scientifiche per tutte le affermazioni modificate; **0** smentiscono il registro delle prove (`evidence_chapter_2.yaml`, inclusi `C61`–`C64`):
 
-- **P07 e P64 (`[^1]`, C18):** Il passaggio esplicita nel testo che «Nell'accoppiamento il maschio lo usa, certo: per tenersi stretto alla femmina. A generare non serve» e snellisce `[^1]`. Riscontrato direttamente su Aristotele, *De generatione animalium* I.15 (720b32–36, testo greco e trad. Peck) e *Historia animalium* V.6 (541b) / V.12 (544a): in *GA* I.15 Aristotele stesso riconosce l'inserimento del braccio durante l'accoppiamento «per tenersi legati» (*συμπλοκῆς χάριν*), negandone la funzione generativa. Nessuna regressione.
-- **P10, P27 e P65 (`[^2]`, C09, C10, C11, C44, C45, C47):** Il richiamo `[^2]` passa da P10 (aneddoto del puledro) a P27 (il testamento), e la nota mantiene l'attribuzione a Diogene Laerzio (oltre cinque secoli dopo) distinguendo la sostanziale autenticità del testamento dagli aneddoti («degli aneddoti si può sorridere e dubitare»). Nel testo restano tutti i marcatori di tradizione («dicono» in P10 e P25; «Si racconta» in P14 e P26). Nessuna qualificazione persa.
-- **P15 (C05):** «un tredicenne di nome Alessandro» → «suo figlio Alessandro, tredici anni, non ancora Magno». Corretto (343 a.C.).
-- **P20 (C24):** Aggiunta la glossa «cioè di decidere da sé che cosa fare» per la «facoltà di deliberare». Riscontrato su Aristotele, *Politica* I.13 (1260a12–14, *τὸ βουλευτικόν*, trad. Jowett): parafrasi chiara e fedele per il lettore non specialista.
-- **P25 (C08, C47):** Aggiunto «a.C.» a «323»; «un inno di quelli che si cantano agli dèi» → «un inno, e gli inni, secondo l'accusa, si cantano agli dèi». Riscontrato su Diogene Laerzio V.4–8 e Ateneo, *Deipnosophistae* XV.696a–b: la formulazione è anzi più precisa della precedente, perché qualificare il componimento per Ermia come peana/inno divino era proprio la tesi dell'accusa (mentre il testo è formalmente rivolto alla Virtù).
-- **P29–P30 (C50):** Unificata la clausola temporale («Quel giorno siano liberi Ticone, e Filone, e Olimpio, e il bambino di Olimpio») e separato P30 a capo. Riscontrato sul testo greco di Diogene Laerzio V.14–15 riportato in C50: più fedele all'originale greco (*ὅταν ἡ παῖς ἐκδοθῇ* regge tutti e quattro).
-- **P34 e P36 (C04, C14, C53):** Tagliati i nomi «Scepsi» e «Apellicone» («un uomo ricco, che amava i libri più della filosofia»), aggiunto «l'amico di Lesbo» per Teofrasto e «almeno quelli» per i libri calati in cantina. Riscontrato su Strabone XIII.1.54 (trad. Jones Loeb): i tagli non alterano alcun fatto essenziale e «almeno quelli» accresce la cautela rispetto a C16 e `[^3]`.
-- **P37 (C15):** «all'inizio con ogni probabilità diceva a che punto dello scaffale andare a cercare» → «all'inizio diceva forse soltanto che cosa veniva dopo, sullo scaffale o nel programma». Riscontrato su Cohen & Reeve, *Aristotle's Metaphysics* (SEP 2021): più accurato, perché la filologia discute proprio se *ta meta ta physika* indicasse l'ordine editoriale/di scaffale o quello didattico del programma.
-- **P40, P44, P47, P52, P53 (C54, C55, C57, C39, C22):** Tagli di alleggerimento («in Asia centrale», omesso «dalla prima parola all'ultima», omesso il nome «Amalrico di Bène», omesso «Volevano finire il corso prima degli altri», omesso «i commenti, e», omesso «a Leida»). Nessun taglio rende fuorviante ciò che resta.
-- **P45 (C30, C31, C33, C43, C55):** Aggiunto «, dal sasso che cade al pulcino nell'uovo» nel paragrafo sul decreto parigino del 1210. **Rilievo ADVISORY (P1): vedi A-01 sotto.**
-- **P57 (C23):** Aggiunte le precisazioni «presa alla buona», «passato il primo tratto» e «Le dieci volte sono un altro discorso». Riscontrato direttamente sul testo originale di Carlo Rovelli, *Aristotle's Physics: a Physicist's Look* (`arXiv:1312.4057` / *JAPA* 2015, § 3): in regime stazionario dopo il transitorio iniziale vale $v = c(W/\rho)^{1/2}$, quindi in un fluido il corpo più pesante affonda più in fretta ma senza proporzionalità lineare (manca la radice quadrata). Miglioramento fattuale rispetto al testo approvato.
-- **P59 (C18):** «trovato in un polpo» → «trovato su un polpo». Riscontrato direttamente sul testo integrale di Georges Cuvier, *Mémoire sur un ver parasite d'un nouveau genre (Hectocotylus octopodis)*, *Annales des sciences naturelles* 18 (1829), pp. 149–150 (Internet Archive): Cuvier stesso scrive «Il a trouvé ces vers sur l'espèce de Poulpe nommée Poulpe granuleux» e qualifica l'organismo come «parasite demi-extérieur» («de l'animal sur lequel il vit», con un esemplare fissato all'esterno di un braccio e quattro nell'imbuto). Inoltre armonizza con «addosso a dei polpi» due frasi prima (già presente nel testo approvato). Nessuna regressione.
+1. **C30, C31 (P45):** Dag Nikolaus Hasse, *Influence of Arabic and Islamic Philosophy on the Latin West* (SEP 2025) e cronologia delle traduzioni aristoteliche medievali — confermato che *Physica* (Giacomo da Venezia dal greco; Gerardo da Cremona dall'arabo, m. 1187) e *De caelo* (Gerardo da Cremona dall'arabo, m. 1187) erano già in latino prima del 1210, mentre il *De animalibus* (che contiene l'uovo di gallina) fu tradotto solo più tardi da Michele Scoto (ca. 1217–1220). Sostituire «al pulcino nell'uovo» con «al moto del cielo» corregge un anacronismo reale del testo approvato.
+2. **C33, C55 (P45):** *Chartularium Universitatis Parisiensis*, vol. 1, n. 11, p. 70 (Denifle & Chatelain 1889, scansione OCR Internet Archive) — verificato il testo latino del decreto sinodale del 1210 (`nec libri Aristotelis de naturali philosophia nec commenta legantur Parisius publice vel secreto, et hoc sub pena excommunicationis inhibemus`).
+3. **C36, C57 (P47):** *Chartularium Universitatis Parisiensis*, vol. 1, n. 246, pp. 277–279 (Denifle & Chatelain 1889, scansione OCR Internet Archive) — verificato il testo latino dello statuto parigino del 19 marzo 1255 (`Quilibet autem predictorum si per se legatur, non cum alio, poterit finiri in medietate temporis sue lecture pretaxati. In minori autem non licebit cuiquam predictos libros terminare. Plus tamen temporis licebit cuiquam apponere`). L'aggiunta «; di regola,» rende esatto il passo dando conto della deroga prevista per i corsi su un solo libro.
+4. **C21, C61 (P57):** Aristotele, *Fisica* IV.8 (`215a–216a`, trad. Hardie & Gaye 1930, MIT Classics) e *De caelo* I.6 (`273b29–274a3`) e IV.6 (`313a14–23`, trad. Stocks 1922, MIT Classics) — verificata la proporzionalità diretta fra peso e velocità (inversa fra peso e tempo, con esempio del doppio) e il ruolo della forma dei corpi in acqua.
+5. **C22, C58, C59, C64 (P57):** Galileo Galilei, *Discorsi e dimostrazioni matematiche intorno a due nuove scienze* (Leida, 1638, Giornata prima, pp. 62–75, trascrizione da scansione originale su `it.wikisource`) — verificati i passi di Simplicio («dieci volte», «Veggiamo il più grave»), Sagredo (palla d'artiglieria da 100–200 libbre e palla di moschetto da mezza libbra da 200 braccia, «non anticiperà di un palmo») e Salviati (differenza di «due dita» da 100 braccia, divario fortissimo in acqua a pp. 68–69, moto equabile/velocità terminale a p. 75).
+6. **C23, C62 (P57, P68):** Carlo Rovelli, *Aristotle's Physics: a Physicist's Look* (`arXiv:1312.4057v2`, testo integrale HTML) — verificata la prospettiva dichiaratamente anacronistica, il regime stazionario a velocità terminale nei fluidi (eqq. 4–13) e l'osservazione sulla radice quadrata mancante ($n = 1/2$).
+7. **C63 (P57, P68):** OpenStax *University Physics Vol. 1* § 6.4 (*Drag Force and Terminal Speed*, legge di Stokes), NASA Glenn Research Center (*Terminal Velocity*), sintesi di John Southard (MIT 12.090 § 3.9, *Settling of Spheres*) e verifica numerica diretta — confermato che in acqua, a regime quadratico, due sfere della stessa pietra con rapporto di peso 10:1 hanno rapporto di velocità terminali $10^{1/6} \approx 1{,}47$ (1,42–1,52 su ciottoli/sassi ordinari di 0,5–6,5 cm: «circa una volta e mezza» in P68 è fisicamente corretto e non attribuito impropriamente a Rovelli grazie all'attacco «Per la fisica,»).
 
----
-
-## 3. Rilievi BLOCKING (regressioni P0)
+## Regressioni (BLOCKING)
 
 Nessuna regressione P0 rilevata.
 
----
+## Note consultive (ADVISORY)
 
-## 4. Rilievi ADVISORY (P1–P3)
-
-### A-01 · C30, C31, C33, C43, C55 · manuscript_error · ADVISORY
-
-- **Paragrafo:** `P45`
-- **Citazione:** «Era tornato da poco, in latino, tradotto un po' dal greco e un po' dall'arabo, e parlava di un mondo che andava avanti con ragioni sue, dal sasso che cade al pulcino nell'uovo.»
+### A-01 · C63, C64 · manuscript_error · ADVISORY (P2)
+- **ID:** `A-01`
+- **Paragrafo:** `P57`
+- **Citazione:** «In aria ha ragione lui: fra due palle così la differenza quasi non si vede.»
 - **Tipo:** `FACT`
-- **Gravità:** `P1` (significativo, non bloccante)
-- **Prova e grado di certezza:** Alta. Nel 1210, quando il sinodo provinciale di Parigi vietò i *libri naturales* di Aristotele (`C33`, `C55`), erano già tradotti in latino *Fisica* (il sasso che cade), *De caelo*, *De generatione et corruptione*, *Meteorologica*, *De anima*, *Parva naturalia* e parte della *Metafisica* (Giacomo da Venezia, Gerardo da Cremona e traduttori del XII secolo; `C30`, `C31`). Il trattato zoologico *De animalibus* — che riuniva *Historia animalium*, *De partibus animalium* e *De generatione animalium* e conteneva l'osservazione del pulcino nell'uovo (`HA` VI.3, `C43`) — non era invece ancora stato tradotto in latino: la prima versione latina, eseguita dall'arabo a Toledo da Michele Scoto, è datata concordemente a circa il 1215–1220 (Bernard G. Dod, «Aristoteles Latinus», *The Cambridge History of Later Medieval Philosophy*, 1982, pp. 45–79; Aafke M. I. van Oppenraay, *Aristotle, De animalibus: Michael Scot's Arabic-Latin Translation*, Brill) e arrivò a Parigi solo successivamente (anni 1220–1230, entrando poi nello statuto del 1255).
-- **Conseguenza sul lettore:** Il lettore comune coglie correttamente l'idea di fondo (la filosofia naturale di Aristotele spiegava il mondo con leggi proprie, e questo allarmò il sinodo del 1210), ragione per cui il rilievo non è un falso sostanziale P0; tuttavia un lettore attento alla cronologia — o uno studioso di storia medievale — nota l'anacronismo di 5–10 anni sull'esempio specifico del pulcino nell'uovo, collocato dentro l'Aristotele già tradotto in latino nel 1210.
-- **Intervento minimo e costo:** Sostituire «al pulcino nell'uovo» con un esempio tratto dai *libri naturales* già in latino a Parigi nel 1210 e richiamati nel capitolo (P16 e P48), ad esempio: «dal sasso che cade al moto del cielo» oppure «dal sasso che cade ai sogni» (o «al sonno»). Costo: si perde il richiamo immediato all'uovo di P12, ma si conserva intatto il ritmo binario della frase e si richiama comunque un tema già presente nel testo («il cielo, i sogni» in P16; «Il sonno e la veglia» in P48) senza alcun anacronismo.
-- **Esito:** APERTO
+- **Gravità:** `P2`
+- **Prova e grado di certezza:** Verifica diretta su Galileo, *Discorsi* (1638, pp. 63, 65–66, 72; `C64`) e calcolo della caduta in aria con resistenza quadratica ($F_D = \frac{1}{2} C_D \rho A v^2$, OpenStax § 6.4; `C63`); certezza alta. Su altezze ordinarie (20–50 m) il divario tra una palla di cannone da 100 libbre in ferro e una palla di moschetto da mezza libbra in piombo è dell'ordine dei decimetri o di un metro (~0,01–0,03 s), praticamente impercettibile. Sull'altezza estrema appena nominata da Sagredo in P56 («duecento braccia», ~117 m), invece, la resistenza quadratica fa accumulare alla palla di moschetto circa 4 m di ritardo (~0,09 s): una differenza comunque trascurabile rispetto alle ~199 braccia previste dalla proporzione aristotelica, e in tempo quasi istantanea, ma visibile in metri (ben oltre «un palmo»).
+- **Che cosa induce il lettore a credere o sentire:** La frase precedente («anche quella palla di cannone cade dentro un libro») avvisa già che l'esperimento di Sagredo è polemica letteraria, quindi il lettore non viene fuorviato sul principio fisico né su chi abbia ragione in aria. Tuttavia, per prossimità con P56, un lettore attento alla fisica potrebbe intendere «fra due palle così» come riferito esattamente alla caduta da 200 braccia (~117 m), dove 4 m non sono propriamente invisibili.
+- **Intervento minimo e suo costo:** «In aria ha ragione lui: da una torre, fra due palle così la differenza quasi non si vede.» (in alternativa: lasciare invariato, poiché il contesto di P57 già ridimensiona l'iperbole di Sagredo). Costo: tre parole in più che attenuano di poco la secchezza dell'attacco.
+- **Esito:** `[aperto — proposta per l'autore]`
