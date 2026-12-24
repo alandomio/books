@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "chapter": "4",
+  "phase": "editorial",
+  "input_sha256": "49e789feba7a50e31af63a79147cfe0ddd17c591c794ea35d22fe3375196866c",
+  "verdict": "DONE",
+  "outcomes": {
+    "A-01": "accettato",
+    "A-02": "accettato: la tradizione regge ora tutta la notizia, unita alla prima menzione di Othman",
+    "Q4-V01": "accettato: copie ufficiali al posto di «una forma sola», unito alla prima menzione di Othman",
+    "R-01": "accettato: detto che cosa le tribù smettono di pagare; nel richiamo alla Mecca i ruoli sono distinti",
+    "R-02": "accettato: i tre nomi arrivano solo quando le tribù entrano nella vicenda; resta «per nome non ci sono». L'accusa era già attribuita ai vincitori",
+    "R-03": "accettato in parte: la proposta dice a chi è rivolta; la frase su sciiti e sunniti resta com'era, alla pari",
+    "R-04": "accettato in parte: cifre compresse in una riga; respinto il taglio dell'ultima frase, perché la prima volta è la sentenza e la seconda è ciò che accadde",
+    "R-05": "accettato: rottura della tregua e ingresso alla Mecca in due momenti",
+    "R-06": "accettato in parte: tolto l'annuncio e accorciata l'ipotesi; l'ordine resta, perché porta alla cassa comune",
+    "R-07": "accettato: il cenno al Corano sta con Othman, papiro e moneta sono vicini",
+    "R-08": "respinto: la struttura validata esclude il ritorno a Hudaybiyya e la spiegazione del richiamo; il finale non si tocca",
+    "R-09": "accettato: ragione del primo rifiuto più netta, e al-Akhnas richiamato come l'alleato",
+    "R-10": "accettato: Ayla spostata accanto alle rese a condizioni",
+    "R-11": "autore: tenere o togliere la nota sull'età di Aisha è una scelta di poetica, che la struttura validata chiede di segnalargli; nota lasciata"
+  }
+}

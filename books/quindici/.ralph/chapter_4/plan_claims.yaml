@@ -1,0 +1,508 @@
+- claim_id: C53
+  claim: Secondo un racconto anonimo e privo di isnad conservato nella Storia di al-Tabari (I 1202-1203;
+    non attribuito a Ibn Ishaq, il cui racconto termina subito prima), di ritorno da al-Ta'if verso la
+    Mecca Maometto incontrò un uomo della Mecca di passaggio e gli chiese di portare un messaggio; lo
+    mandò tre volte — con l'uomo che tornava ogni volta a riferire — da al-Akhnas ibn Shariq, da Suhayl
+    ibn Amr e da al-Mut'im ibn Adi con la domanda «mi dai la tua protezione finché io trasmetta il messaggio
+    del mio Signore?» (hal anta mujiri hatta uballigha risalata rabbi). In una glossa redazionale propria
+    a un verso di Hassan ibn Thabit, Ibn Hisham (I 381; anch'essa non di Ibn Ishaq) colloca invece la
+    sosta di Maometto al monte Hira e riferisce sinteticamente le tre richieste di protezione (jiwar)
+    senza il viandante meccano né la formula completa.
+  claim_type: attribuzione
+  sources:
+  - ref: Muhammad ibn Jarir al-Tabari, Ta'rikh al-rusul wa-l-muluk, a cura di Muhammad Abu al-Fadl Ibrahim,
+      Dar al-Ma'arif, Il Cairo, vol. II, p. 347 (= ed. M. J. de Goeje, Leida, I 1202-1203)
+    type: primaria
+    temporal_proximity: composto ca. 915-923 d.C. (circa 295-303 anni dopo il 619-620); racconto anonimo
+      privo di isnad
+    independence: cronaca universale islamica; qui al-Tabari inserisce una notizia anonima («e alcuni
+      riferiscono») distinta dallo strato di Ibn Ishaq che la precede e la segue
+    locator: 'vol. II, p. 347 (Leida I 1202-1203): «وَذَكَرَ بَعْضُهُمْ أَنَّ رَسُولَ اللَّهِ ص لَمَّا
+      انْصَرَفَ مِنَ الطَّائِفِ مُرِيدًا مَكَّةَ مَرَّ بِهِ بَعْضُ أَهْلِ مَكَّةَ، فَقَالَ لَهُ رَسُولُ
+      الله ص: هَلْ أَنْتَ مُبَلِّغٌ عَنِّي رِسَالَةً أُرْسِلُكَ بِهَا؟ قال: نعم، قال: ائت الاخنس ابن شَرِيقٍ،
+      فَقُلْ لَهُ: يَقُولُ لَكَ مُحَمَّدٌ: هَلْ أَنْتَ مُجِيرِي حَتَّى أُبَلِّغَ رِسَالَةَ رَبِّي؟» (ripetuto
+      per Suhayl ibn Amr e al-Mut''im ibn Adi dopo «تَعُودُ؟ قَالَ: نَعَمْ»)'
+  - ref: Abd al-Malik ibn Hisham, al-Sira al-nabawiyya, a cura di Mustafa al-Saqqa, Ibrahim al-Ibyari
+      e Abd al-Hafiz Shalabi, Il Cairo, vol. I, p. 381 (= ed. Wüstenfeld, p. 251)
+    type: primaria
+    temporal_proximity: Ibn Hisham m. ca. 833 d.C. (oltre 210 anni dopo il 619-620); glossa redazionale
+      propria senza isnad
+    independence: nota autonoma di Ibn Hisham («qala Ibn Hisham») aggiunta a commento di una poesia di
+      Hassan ibn Thabit, assente dal racconto di Ibn Ishaq sul ritorno da Ta'if (vol. I, p. 445)
+    locator: 'vol. I, p. 381: «قَالَ ابْنُ هِشَامٍ: وَأَمَّا قَوْلُهُ: "أَجَرْتَ رَسُولَ اللَّهِ مِنْهُمْ"،
+      فَإِنَّ رَسُولَ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَمَّا انْصَرَفَ عَنْ أَهْلِ الطَّائِفِ...
+      صَارَ إلَى حِرَاءٍ، ثُمَّ بَعَثَ إلَى الْأَخْنَسِ بْنِ شَرِيقٍ لِيُجِيرَهُ... فَبَعَثَ إلَى سُهَيْلِ
+      بْنِ عَمْرٍو... فَبَعَثَ إلَى الْمُطْعِمِ بْنِ عَدِيٍّ فَأَجَابَهُ إلَى ذَلِكَ»'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: scena d'apertura sul bisogno di protezione dopo la morte di Abu Talib e il rifiuto
+    di Ta'if; va presentata come tradizione e non va attribuita a Ibn Ishaq (né si deve mescolare il
+    monte Hira di Ibn Hisham con il dialogo di al-Tabari come se fossero un unico testo)
+  limitations: 'Letto direttamente: al-Tabari, Ta''rikh al-rusul wa-l-muluk, vol. II, pp. 346-348 (ed.
+    Ibrahim = Leida I 1202-1203) in arabo; Ibn Hisham, al-Sira al-nabawiyya, vol. I, pp. 381 e 442-445
+    (ed. al-Saqqa) in arabo. Solo tramite altri: nulla. Fonti islamiche tarde (IX-X secolo, fra due e
+    tre secoli dopo i fatti), scritte da credenti che esaltano la tenacia di Maometto e l''onore cavalleresco
+    di al-Mut''im contro l''ostilità meccana; in al-Tabari l''episodio è introdotto con «wa-dhakara ba''duhum»
+    senza catena di trasmissione e non appartiene a Ibn Ishaq (correggendo così l''attribuzione imprecisa
+    del registro C20); il dettaglio del monte Hira compare solo nella glossa di Ibn Hisham.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C54
+  claim: Nella stessa tradizione anonima riportata da al-Tabari (I 1203), la mattina seguente al-Mut'im
+    ibn Adi entrò armato nel santuario (al-masjid) insieme ai figli e ai figli di suo fratello (nipoti);
+    vedendolo, Abu Jahl gli chiese «sei garante o seguace?» (a-mujirun am mutabi'un?), al-Mut'im rispose
+    «anzi, garante» (bal mujirun), e Abu Jahl replicò «abbiamo protetto chi proteggi tu» (qad ajarna man
+    ajarta), consentendo così a Maometto di rientrare alla Mecca.
+  claim_type: citazione
+  sources:
+  - ref: Muhammad ibn Jarir al-Tabari, Ta'rikh al-rusul wa-l-muluk, a cura di Muhammad Abu al-Fadl Ibrahim,
+      Dar al-Ma'arif, Il Cairo, vol. II, pp. 347-348 (= ed. M. J. de Goeje, Leida, I 1203)
+    type: primaria
+    temporal_proximity: composto ca. 915-923 d.C. (circa 295-303 anni dopo il 619-620); notizia anonima
+      priva di isnad
+    independence: continuazione dello stesso racconto anonimo («wa-dhakara ba'duhum») in al-Tabari; assente
+      sia in Ibn Ishaq sia nella glossa di Ibn Hisham (I 381)
+    locator: 'vol. II, pp. 347-348 (Leida I 1203): «وَأَصْبَحَ الْمُطْعِمُ ابْنُ عَدِيٍّ قَدْ لَبِسَ سِلَاحَهُ
+      هُوَ وَبَنُوهُ وَبَنُو أَخِيهِ، فَدَخَلُوا الْمَسْجِدَ، فَلَمَّا رَآهُ أَبُو جَهْلٍ، قَالَ: أَمُجِيرٌ
+      أَمْ مُتَابِعٌ؟ قَالَ: بَلْ مُجِيرٌ، قَالَ: فَقَالَ: قَدْ أَجَرْنَا مَنْ أَجَرْتَ، فَدَخَلَ النبي
+      ص مَكَّةَ، وَأَقَامَ بِهَا»'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: battuta chiave del beat 1 sul funzionamento impersonale del jiwar meccano, che regge
+    anche senza adesione religiosa; da presentare come tradizione
+  limitations: 'Letto direttamente: al-Tabari, Ta''rikh al-rusul wa-l-muluk, vol. II, pp. 347-348 (ed.
+    Ibrahim = Leida I 1203) in arabo; verificata l''assenza del dialogo in Ibn Hisham, al-Sira al-nabawiyya,
+    vol. I, p. 381 (ed. al-Saqqa) in arabo. Solo tramite altri: nulla. Fonte islamica tarda (inizio X
+    secolo, circa tre secoli dopo il 619-620), anonima e priva di isnad, ostile ad Abu Jahl (rappresentato
+    nella tradizione islamica come l''avversario per eccellenza di Maometto alla Mecca) e favorevole
+    alla memoria di al-Mut''im ibn Adi.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C55
+  claim: Nella tradizione di Aisha trasmessa via Urwa e al-Zuhri in Sahih al-Bukhari (3905, parallelo
+    2297), Abu Bakr, protetto da Ibn al-Dughunna a condizione di pregare soltanto dentro la propria casa,
+    si costruì poi un luogo di preghiera (masjid) nel cortile antistante la casa (bi-fina' darihi) dove
+    pregava e recitava il Corano pubblicamente; era un uomo molto incline al pianto che non riusciva
+    a trattenere gli occhi/le lacrime quando recitava il Corano, e le donne e i figli dei politeisti gli
+    si accalcavano intorno guardandolo meravigliati, cosa che allarmò i notabili dei Quraysh e li indusse
+    a richiamare Ibn al-Dughunna perché Abu Bakr aveva oltrepassato la condizione pattuita.
+  claim_type: fatto
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab Manaqib al-Ansar (3905) e Kitab al-Kafala
+      (2297), testo arabo e traduzione inglese M. Muhsin Khan (consultati via hadith-api)
+    type: primaria
+    temporal_proximity: compilato ca. 846-870 d.C. (oltre 220 anni dopo il periodo meccano; catena risalente
+      ad al-Zuhri m. 742 ← Urwa m. ca. 712 ← Aisha m. 678)
+    independence: raccolta canonica sunnita; voce familiare di Aisha, figlia di Abu Bakr
+    locator: 'hadith 3905: «ثُمَّ بَدَا لأَبِي بَكْرٍ فَابْتَنَى مَسْجِدًا بِفِنَاءِ دَارِهِ وَكَانَ
+      يُصَلِّي فِيهِ وَيَقْرَأُ الْقُرْآنَ، فَيَنْقَذِفُ عَلَيْهِ نِسَاءُ الْمُشْرِكِينَ وَأَبْنَاؤُهُمْ،
+      وَهُمْ يَعْجَبُونَ مِنْهُ، وَيَنْظُرُونَ إِلَيْهِ، وَكَانَ أَبُو بَكْرٍ رَجُلاً بَكَّاءً، لاَ يَمْلِكُ
+      عَيْنَيْهِ إِذَا قَرَأَ الْقُرْآنَ، وَأَفْزَعَ ذَلِكَ أَشْرَافَ قُرَيْشٍ مِنَ الْمُشْرِكِينَ» (in
+      2297: «لاَ يَمْلِكُ دَمْعَهُ حِينَ يَقْرَأُ الْقُرْآنَ»)'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: mostra concretamente il limite della protezione privata e prepara il rovesciamento
+    di carattere di Abu Bakr nel 632; va mantenuto il dettaglio del cortile davanti a casa, che spiega
+    perché i notabili lo accusarono di aver violato il patto
+  limitations: 'Letto direttamente: Sahih al-Bukhari, hadith 3905 e 2297 in arabo originale e in traduzione
+    inglese. Solo tramite altri: nulla. Fonte canonica sunnita compilata nel IX secolo (oltre due secoli
+    dopo i fatti; nucleo ricondotto da studi isnad-cum-matn a Urwa alla fine del VII secolo) che parla
+    per bocca di Aisha, figlia di Abu Bakr, dunque fortemente encomiastica verso la pietà del padre e
+    polemica verso i «politeisti» dei Quraysh.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C56
+  claim: Nella recensione più nota dello scritto di Medina, trasmessa da Ibn Ishaq / Ibn Hisham, il testo
+    si apre con la formula «Nel nome di Dio, il Compassionevole, il Misericordioso» (bism Allah al-rahman
+    al-rahim) e definisce il documento «uno scritto da Maometto il profeta» (hadha kitab min Muhammad
+    al-nabi); nell'altra recensione principale, conservata da Abu Ubayd nel Kitab al-Amwal (via al-Zuhri),
+    la basmala iniziale manca e Maometto è designato fin dall'apertura come «il profeta, messaggero di
+    Dio» (Muhammad al-nabi rasul Allah).
+  claim_type: citazione
+  sources:
+  - ref: Ibn Ishaq / Abd al-Malik ibn Hisham, al-Sira al-nabawiyya, a cura di Mustafa al-Saqqa et al.,
+      vol. I, p. 501 (e a cura di Muhammad Muhyi al-Din Abd al-Hamid, Il Cairo, vol. II, p. 348)
+    type: primaria
+    temporal_proximity: testo attribuito al ca. 622-624, trasmesso da Ibn Ishaq (m. 767) nella revisione
+      di Ibn Hisham (m. ca. 833, circa 145-210 anni dopo)
+    independence: recensione principale della sira, senza isnad esplicito
+    locator: 'ed. al-Saqqa vol. I, p. 501 / ed. Abd al-Hamid vol. II, p. 348: «بِسْمِ اللَّهِ الرَّحْمَنِ
+      الرَّحِيمِ، هَذَا كِتَابٌ مِنْ مُحَمَّدٍ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، بَيْنَ الْمُؤْمِنِينَ
+      وَالْمُسْلِمِينَ مِنْ قُرَيْشٍ وَيَثْرِبَ»'
+  - ref: Abu Ubayd al-Qasim ibn Sallam, Kitab al-Amwal, a cura di Muhammad Khalil Harras, Dar al-Fikr,
+      Beirut, §§ 328 (p. 166) e 518 (p. 260)
+    type: primaria
+    temporal_proximity: Abu Ubayd m. 838 d.C., via al-Layth ibn Sa'd ← Uqayl ibn Khalid ← Ibn Shihab al-Zuhri
+      (m. 742, circa 120 anni dopo il 622)
+    independence: seconda recensione letteraria indipendente da Ibn Ishaq (ramo di al-Zuhri)
+    locator: '§ 518, p. 260: «هَذَا الْكِتَابُ مِنْ مُحَمَّدٍ النَّبِيِّ رَسُولِ اللَّهِ بَيْنَ الْمُؤْمِنِينَ
+      وَالْمُسْلِمِينَ قُرَيْشٍ وَأَهْلِ يَثْرِبَ» (e § 328, p. 166: «هَذَا كِتَابٌ مِنْ مُحَمَّدٍ النَّبِيِّ
+      رَسُولِ اللَّهِ»)'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: introduce la formula «il Compassionevole, il Misericordioso» e il titolo di profeta
+    in apertura dello scritto di Medina; è corretto qualificarla con «nella versione più nota» perché
+    in Abu Ubayd la basmala manca e compare già anche «messaggero di Dio»
+  limitations: 'Letto direttamente: Ibn Hisham, al-Sira al-nabawiyya, ed. al-Saqqa vol. I, p. 501 e ed.
+    Abd al-Hamid vol. II, p. 348 in arabo; Abu Ubayd, Kitab al-Amwal, ed. Harras, §§ 328 (p. 166) e 518
+    (p. 260) in arabo. Solo tramite altri: nulla. Non sopravvive alcun originale del VII secolo; le due
+    recensioni letterarie del IX secolo (che risalgono a trasmettitori dell''VIII secolo, Ibn Ishaq e
+    al-Zuhri) divergono proprio sulla basmala e sul titolo iniziale, e nella stessa recensione di Ibn
+    Hisham il titolo «rasul Allah» compare più avanti nel documento (clausole 42 e 47).'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C57
+  claim: Lo scritto di Medina, in entrambe le recensioni superstiti (Ibn Ishaq / Ibn Hisham e Abu Ubayd),
+    stabilisce in due clausole distinte che qualunque controversia o lite di cui si tema la rovina tra
+    i contraenti del patto va rimessa a Dio e a Maometto (in Ibn Hisham «a Dio e a Maometto» / «a Dio
+    e a Maometto messaggero di Dio»; in Abu Ubayd «a Dio e al Messaggero» / «a Dio e a Maometto il profeta»).
+  claim_type: citazione
+  sources:
+  - ref: Ibn Ishaq / Abd al-Malik ibn Hisham, al-Sira al-nabawiyya, a cura di Mustafa al-Saqqa et al.,
+      vol. I, pp. 502-504 (e a cura di M. M. Abd al-Hamid, vol. II, p. 350)
+    type: primaria
+    temporal_proximity: testo attribuito al ca. 622-624, trasmesso da Ibn Ishaq (m. 767) / Ibn Hisham
+      (m. ca. 833)
+    independence: recensione principale della sira
+    locator: 'ed. Abd al-Hamid vol. II, p. 350 (clausola 23): «وَإِنَّكُمْ مَهْمَا اخْتَلَفْتُمْ فِيهِ
+      مِنْ شَيْءٍ، فَإِنَّ مَرَدَّهُ إلَى اللَّهِ عَزَّ وَجَلَّ، وَإِلَى مُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ
+      وَسَلَّمَ»; (clausola 42): «وَإِنَّ مَا كَانَ بَيْنَ أَهْلِ هَذِهِ الصَّحِيفَةِ مِنْ حَدَثٍ أَوْ
+      اشْتِجَارٍ يُخَافُ فَسَادُهُ، فَإِنَّ مَرَدَّهُ إلَى اللَّهِ عَزَّ وَجَلَّ، وَإِلَى مُحَمَّدٍ رَسُولِ
+      اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ»'
+  - ref: Abu Ubayd al-Qasim ibn Sallam, Kitab al-Amwal, a cura di Muhammad Khalil Harras, Dar al-Fikr,
+      Beirut, § 518, p. 263
+    type: primaria
+    temporal_proximity: Abu Ubayd m. 838 d.C., via al-Zuhri (m. 742)
+    independence: seconda recensione letteraria indipendente da Ibn Ishaq
+    locator: '§ 518, p. 263: «وَأَنَّكُمْ مَا اخْتَلَفْتُمْ فِيهِ مِنْ شَيْءٍ فَإِنَّ حُكْمَهُ إلَى اللَّهِ
+      تَبَارَكَ وَتَعَالَى وَإِلَى الرَّسُولِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ» e «وَأَنَّهُ مَا كَانَ
+      بَيْنَ أَهْلِ هَذِهِ الصَّحِيفَةِ مِنْ حَدَثٍ يَخِيفُ فَسَادُهُ فَإِنَّ أَمْرَهُ إلَى اللَّهِ
+      وَإِلَى مُحَمَّدٍ النَّبِيِّ»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: mostra il ruolo di Maometto come arbitro supremo delle dispute interne all'oasi accanto
+    all'autonomia clanica sui riscatti e sul prezzo del sangue
+  limitations: 'Letto direttamente: Ibn Hisham, al-Sira al-nabawiyya, ed. al-Saqqa vol. I, p. 503 e ed.
+    Abd al-Hamid vol. II, p. 350 in arabo; Abu Ubayd, Kitab al-Amwal, ed. Harras, § 518, p. 263 in arabo.
+    Solo tramite altri: nulla. Trasmissione letteraria dell''VIII-IX secolo priva di originale del VII
+    secolo; le due clausole di arbitrato mostrano lievi varianti lessicali (maradduhu vs hukmuhu/amruhu;
+    Muhammad / rasul Allah / al-nabi) tra le due recensioni.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C58
+  claim: Secondo la Sira di Ibn Ishaq / Ibn Hisham, quando i Banu Qurayza si arresero a discrezione al
+    giudizio di Maometto (627), gli Aws — loro antichi alleati/protettori (mawali) — si alzarono di scatto
+    per intercedere presso Maometto ricordandogli la clemenza usata in precedenza verso i Banu Qaynuqa,
+    alleati dei loro fratelli Khazraj; Maometto domandò allora agli Aws se accettassero che a giudicare
+    fosse un uomo dei loro, essi risposero di sì, e Maometto designò Sa'd ibn Mu'adh (che gli Aws, portandolo
+    su un asino, implorarono lungo la strada di essere benevolo verso i suoi protetti).
+  claim_type: fatto
+  sources:
+  - ref: Ibn Ishaq / Abd al-Malik ibn Hisham, al-Sira al-nabawiyya, a cura di Mustafa al-Saqqa et al.,
+      vol. II, p. 240 (e riportata verbatim in al-Suhayli, al-Rawd al-unuf, vol. VI, p. 288)
+    type: primaria
+    temporal_proximity: Ibn Ishaq m. 767 (ca. 140 anni dopo il 627), redazione Ibn Hisham m. ca. 833 (ca.
+      206 anni dopo)
+    independence: racconto principale della sira sull'assedio dei Banu Qurayza
+    locator: 'vol. II, p. 240: «فَلَمَّا أَصْبَحُوا نَزَلُوا عَلَى حُكْمِ رَسُولِ اللَّهِ - صَلَّى اللَّهُ
+      عَلَيْهِ وَسَلَّمَ - فَتَوَاثَبَتْ الْأَوْسُ، فَقَالُوا: يَا رَسُولَ اللَّهِ، إنَّهُمْ مَوَالِينَا
+      دُونَ الْخَزْرَجِ، وَقَدْ فَعَلْتَ فِي مَوَالِي إخْوَانِنَا بِالْأَمْسِ مَا قَدْ عَلِمْتَ... قَالَ
+      رَسُولُ اللَّهِ: أَلَا تَرْضَوْنَ يَا مَعْشَرَ الْأَوْسِ أَنْ يَحْكُمَ فِيهِمْ رَجُلٌ مِنْكُمْ؟
+      قَالُوا: بَلَى؛ قَالَ: فَذَاكَ إلَى سَعْدِ بْنِ مُعَاذٍ»'
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab al-Jihad (3043) e Kitab al-Maghazi (4121),
+      testo arabo e traduzione inglese M. Muhsin Khan (consultati via hadith-api)
+    type: primaria
+    temporal_proximity: compilato ca. 846-870 d.C. (via Abu Sa'id al-Khudri)
+    independence: raccolta canonica di hadith indipendente dalla sira, che però non menziona l'intercessione
+      degli Aws
+    locator: 'hadith 4121: «نَزَلَ أَهْلُ قُرَيْظَةَ عَلَى حُكْمِ سَعْدِ بْنِ مُعَاذٍ، فَأَرْسَلَ النَّبِيُّ
+      صلى الله عليه وسلم إِلَى سَعْدٍ» (e analogo in 3043)'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: mostra il fallimento della vecchia alleanza clanica degli Aws nel salvare i Banu Qurayza,
+    preparando la nomina di Sa'd ibn Mu'adh
+  limitations: 'Letto direttamente: Ibn Hisham, al-Sira al-nabawiyya, vol. II, p. 240 (e al-Suhayli, al-Rawd
+    al-unuf, vol. VI, p. 288) in arabo; Sahih al-Bukhari, hadith 3043 e 4121 in arabo e inglese. Solo
+    tramite altri: nulla. Parlano soltanto fonti islamiche dei vincitori, scritte oltre un secolo e mezzo
+    dopo il 627 e ostili ai Banu Qurayza; manca qualsiasi voce ebraica coeva. Inoltre Sahih al-Bukhari
+    3043 e 4121 non riferisce l''intercessione degli Aws ma fa arrendere i Banu Qurayza direttamente al
+    giudizio di Sa''d ibn Mu''adh.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C59
+  claim: Nel lungo racconto di Hudaybiyya risalente a Urwa/al-Zuhri (Sahih al-Bukhari 2731), il mediatore
+    inviato dai Quraysh, Urwa ibn Mas'ud, dice in faccia a Maometto che, se la sorte volgesse al peggio,
+    «per Dio, io vedo volti e vedo un'accozzaglia di gente di varia provenienza (awshaban min al-nas)
+    che facilmente fuggirà e ti lascerà solo»; Abu Bakr lo insulta replicando che non fuggiranno mai,
+    e subito dopo Urwa osserva la devozione estrema dei compagni riferendo ai Quraysh di non aver visto
+    neppure Cesare, Cosroe o il Negus riveriti così.
+  claim_type: citazione
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab al-Shurut (2731, parallelo 2732), testo
+      arabo e traduzione inglese M. Muhsin Khan (consultati via hadith-api)
+    type: primaria
+    temporal_proximity: compilato ca. 846-870 d.C. (circa 220-240 anni dopo il 628; catena Ma'mar ← al-Zuhri
+      m. 742 ← Urwa m. ca. 712 ← al-Miswar ibn Makhrama e Marwan ibn al-Hakam)
+    independence: recensione di Urwa/al-Zuhri, la più antica stratificazione narrativa su Hudaybiyya
+    locator: 'hadith 2731: «فَقَالَ عُرْوَةُ عِنْدَ ذَلِكَ أَىْ مُحَمَّدُ، أَرَأَيْتَ إِنِ اسْتَأْصَلْتَ
+      أَمْرَ قَوْمِكَ هَلْ سَمِعْتَ بِأَحَدٍ مِنَ الْعَرَبِ اجْتَاحَ أَهْلَهُ قَبْلَكَ وَإِنْ تَكُنِ الأُخْرَى،
+      فَإِنِّي وَاللَّهِ لأَرَى وُجُوهًا، وَإِنِّي لأَرَى أَوْشَابًا مِنَ النَّاسِ خَلِيقًا أَنْ يَفِرُّوا
+      وَيَدَعُوكَ»'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: frase secca del negoziatore nemico che coglie dall'esterno la novità sociale della
+    comunità di Medina (gente di provenienze diverse, non un solo clan); da trattare come tradizione
+  limitations: 'Letto direttamente: Sahih al-Bukhari, hadith 2731 (e 2732) in arabo originale e traduzione
+    inglese. Solo tramite altri: nulla. Fonte canonica islamica del IX secolo (via Urwa/al-Zuhri, fine
+    VII-VIII secolo): la battuta di Urwa ibn Mas''ud, all''epoca emissario ostile dei Quraysh, funge nel
+    racconto credente da contrasto retorico per esaltare subito dopo la fedeltà dei compagni e il suo
+    stupore davanti a Maometto.'
+  supports_hypotheses:
+  - H2
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C60
+  claim: 'In Sahih al-Bukhari 2731 (via Urwa/al-Zuhri), quando Suhayl ibn Amr rifiuta di far scrivere nel
+    trattato di Hudaybiyya «Maometto messaggero di Dio» dicendo che, se lo riconoscessero tale, non gli
+    avrebbero impedito l''accesso alla Ka''ba né lo avrebbero combattuto, Maometto replica «Per Dio, io
+    sono davvero il messaggero di Dio anche se mi tacciate di menzogna [o: non mi credete]» (wa-Allahi
+    inni la-rasul Allah wa-in kadhdhabtumuni) e ordina allo scriba di scrivere «Muhammad figlio di Abdallah».'
+  claim_type: citazione
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab al-Shurut (2731, parallelo 2732), testo
+      arabo e traduzione inglese M. Muhsin Khan (consultati via hadith-api)
+    type: primaria
+    temporal_proximity: compilato ca. 846-870 d.C. (via al-Zuhri ← Urwa ← al-Miswar e Marwan, circa 60-85
+      anni dopo il 628 per lo strato di Urwa)
+    independence: stessa recensione di Urwa/al-Zuhri del claim C32
+    locator: 'hadith 2731: «فَقَالَ النَّبِيُّ صلى الله عليه وسلم "وَاللَّهِ إِنِّي لَرَسُولُ اللَّهِ
+      وَإِنْ كَذَّبْتُمُونِي. اكْتُبْ مُحَمَّدُ بْنُ عَبْدِ اللَّهِ"»'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: mostra il tono fermo ma pragmatico della rinuncia al titolo sulla pagina, dentro la
+    sola versione di Urwa/al-Zuhri (senza cancellazione da parte di Ali)
+  limitations: 'Letto direttamente: Sahih al-Bukhari, hadith 2731 (e 2732) in arabo originale e traduzione
+    inglese. Solo tramite altri: nulla. Fonte canonica islamica del IX secolo (via Urwa/al-Zuhri): discorso
+    diretto tramandato da credenti oltre due secoli dopo il 628, in cui la risposta riafferma la missione
+    profetica pur giustificando la concessione diplomatica ai Quraysh.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C61
+  claim: In Sahih al-Bukhari 2731 (via Urwa/al-Zuhri), all'arrivo di Abu Jandal in catene durante la stesura
+    del trattato di Hudaybiyya, dopo che Maometto obietta che lo scritto non è ancora concluso e Suhayl
+    minaccia di non fare alcuna pace, Maometto chiede due volte a Suhayl di lasciarglielo / esentarlo
+    dal patto («concedimelo», fa-ajizhu li; «sì, fallo», bala fa-f'al), e Suhayl rifiuta entrambe le volte
+    («non te lo concederò»; «non lo farò»); benché l'altro inviato meccano Mikraz ibn Hafs intervenga
+    dicendo «anzi, te lo concediamo noi» (bal qad ajaznahu laka), quella battuta resta senza effetto sulla
+    consegna e Abu Jandal viene comunque restituito ai Meccani.
+  claim_type: citazione
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab al-Shurut (2731, parallelo 2732), testo
+      arabo e traduzione inglese M. Muhsin Khan (consultati via hadith-api)
+    type: primaria
+    temporal_proximity: compilato ca. 846-870 d.C. (via al-Zuhri ← Urwa ← al-Miswar e Marwan)
+    independence: recensione di Urwa/al-Zuhri su Hudaybiyya
+    locator: 'hadith 2731: «فَقَالَ النَّبِيُّ صلى الله عليه وسلم "إِنَّا لَمْ نَقْضِ الْكِتَابَ بَعْدُ".
+      قَالَ فَوَاللَّهِ إِذًا لَمْ أُصَالِحْكَ عَلَى شَىْءٍ أَبَدًا. قَالَ النَّبِيُّ صلى الله عليه وسلم
+      "فَأَجِزْهُ لِي". قَالَ مَا أَنَا بِمُجِيزِهِ لَكَ. قَالَ "بَلَى، فَافْعَلْ". قَالَ مَا أَنَا بِفَاعِلٍ.
+      قَالَ مِكْرَزٌ بَلْ قَدْ أَجَزْنَاهُ لَكَ. قَالَ أَبُو جَنْدَلٍ أَىْ مَعْشَرَ الْمُسْلِمِينَ، أُرَدُّ
+      إِلَى الْمُشْرِكِينَ وَقَدْ جِئْتُ مُسْلِمًا»'
+  - ref: Ibn Hajar al-Asqalani, Fath al-Bari bi-sharh Sahih al-Bukhari, Kitab al-Shurut, commento a hadith
+      2731
+    type: secondaria
+    temporal_proximity: commentario del XV secolo (m. 1449) che collaziona le varianti manoscritte di
+      al-Bukhari e i paralleli di al-Waqidi e Ibn A'idh
+    independence: analisi filologica tradizionale del testo di al-Bukhari
+    locator: 'commento a «فأجزه لي» e «قال مكرز بل قد أجزناه لك»: registra la lezione prevalente con
+      zay (ajaza, esentare/concedere), la variante minoritaria di al-Humaydi con ra'' («فأجره», proteggere)
+      e le tradizioni di al-Waqidi e Ibn A''idh secondo cui Mikraz protesse Abu Jandal solo dalle percosse
+      del padre'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: la frase del piano regge nonostante la battuta di Mikraz, perché Suhayl rifiuta due
+    volte e Abu Jandal viene comunque riconsegnato; attenzione a non affermare che qui compaia la parola
+    araba jiwar, poiché il testo prevalente di al-Bukhari ha ajizhu (concedere/esentare), non ajirhu
+  limitations: 'Letto direttamente: Sahih al-Bukhari, hadith 2731 (e 2732) in arabo originale (notando
+    che la traduzione inglese di Muhsin Khan omette erroneamente lo scambio «fa-ajizhu li / ma ana bi-mujizihi
+    laka»); Ibn Hajar, Fath al-Bari su hadith 2731 in arabo. Solo tramite altri: i passi paralleli di
+    al-Waqidi e Ibn A''idh sulla tenda di Mikraz sono noti qui solo tramite la citazione di Ibn Hajar.
+    Fonte canonica islamica del IX secolo (via Urwa/al-Zuhri), che mette in rilievo la durezza di Suhayl
+    e il rispetto rigoroso del patto da parte di Maometto.'
+  supports_hypotheses:
+  - H3
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C62
+  claim: Secondo un racconto in prima persona attribuito a Suhayl ibn Amr e trasmesso da al-Waqidi (Maghazi,
+    II 846-847), ripreso poi da Ibn Sa'd (Tabaqat, VI 123) e da al-Hakim (Mustadrak, 5309), quando Maometto
+    entrò alla Mecca (630), Suhayl si rifugiò in casa e chiuse la porta dietro di sé, mandando il figlio
+    Abdallah ibn Suhayl (già musulmano) a chiedere per lui un jiwar («protezione», la stessa parola araba
+    del beat 1) da Maometto perché temeva di essere ucciso; Abdallah domandò «gli dai sicurezza (tu'amminuhu)?»
+    e Maometto rispose «Sì, è al sicuro con la sicurezza di Dio (amin bi-aman Allah), che esca pure».
+  claim_type: citazione
+  sources:
+  - ref: Muhammad ibn Umar al-Waqidi, Kitab al-Maghazi, vol. II, pp. 846-847 (sezione sulla conquista
+      della Mecca)
+    type: primaria
+    temporal_proximity: al-Waqidi m. 822 d.C. (circa 192 anni dopo il 630); catena mursal (interrotta)
+      via Musa ibn Muhammad ibn Ibrahim al-Taymi (m. 768) ← suo padre Muhammad ibn Ibrahim al-Taymi (m.
+      737, nato dopo la morte di Suhayl nel 639)
+    independence: unica fonte primaria indipendente dell'episodio; Ibn Sa'd e al-Hakim dipendono da essa
+    locator: 'vol. II, pp. 846-847: «فحدثني موسى بن محمد، عن أبيه، قال: قال سهيل بن عمرو: ولما دخل رسول
+      الله صلى الله عليه وسلم مكة وظهر، انقحمت بيتي وأغلقت علي بابي، وأرسلت إلى ابني عبد الله بن سهيل
+      أن اطلب لي جواراً من محمدٍ، وإني لا آمن أن أقتل... فذهب عبد الله بن سهيل إلى رسول الله صلى الله
+      عليه وسلم فقال: يا رسول الله، تؤمنه؟ فقال: نعم، هو آمنٌ بأمان الله، فليظهر!»'
+  - ref: Muhammad ibn Sa'd, Kitab al-Tabaqat al-Kubra, ed. al-Khanji, vol. VI, p. 123 (voce su Suhayl
+      ibn Amr)
+    type: primaria
+    temporal_proximity: Ibn Sa'd m. 845 d.C. (circa 215 anni dopo il 630); cita esplicitamente il proprio
+      maestro al-Waqidi («akhbarana Muhammad ibn Umar»)
+    independence: non indipendente (dipende direttamente da al-Waqidi)
+    locator: 'vol. VI, p. 123: «قال: أخبرنا محمد بن عمر قال: حدثني موسى بن محمد بن إبراهيم بن الحارث التيمي
+      عن أبيه قال: قال سهيل بن عمرو: لما دخل رسول الله ﷺ مكة اقتحمت بيتي، وغلقت علي بابي، وأرسلت إلى
+      ابني عبد الله بن سهيل أن اطلب لي جوارًا من محمد... قال: نعم، هو آمن بأمان الله فليظهر»'
+  - ref: al-Hakim al-Naysaburi, al-Mustadrak ala al-Sahihayn, ed. al-Risala, vol. VI, p. 289, n. 5309
+    type: primaria
+    temporal_proximity: al-Hakim m. 1014 d.C. (oltre 380 anni dopo il 630)
+    independence: non indipendente (deriva anch'esso da al-Waqidi, fuso per errore di trasmissione dopo
+      un hadith di Jabir su Badr)
+    locator: 'vol. VI, p. 289, n. 5309: «قال سهيل: ولما دخل رسول الله ﷺ مكة اقتحمت بيتي، وأغلقت علي بابي،
+      وأرسلت إلى ابني عبد الله: أن اطلب لي جوارًا من محمد، فإني لا آمن أن أقتل... قال: نعم، هو آمن بأمان
+      الله، فليظهر»'
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: scena di forte simmetria narrativa che chiude il motivo del jiwar con Suhayl (la parola
+    araba jiwaran è effettivamente usata nella richiesta di Suhayl, mentre nella risposta si passa ad
+    aman); va detta esplicitamente «si racconta» perché poggia su una sola tradizione tarda e mursal di
+    al-Waqidi
+  limitations: 'Letto direttamente: al-Waqidi, Kitab al-Maghazi (sezione sulla conquista della Mecca,
+    II 846-847) in arabo; Ibn Sa''d, al-Tabaqat al-Kubra, vol. VI, p. 123 in arabo; al-Hakim, al-Mustadrak,
+    vol. VI, p. 289, n. 5309 in arabo. Solo tramite altri: nulla. Tutte e tre le opere risalgono a un''unica
+    fonte tarda (al-Waqidi, m. 822, quasi due secoli dopo il 630) con catena interrotta (mursal: Muhammad
+    ibn Ibrahim al-Taymi non poté udire Suhayl ibn Amr); l''episodio ha una simmetria drammatica molto
+    marcata rispetto al rifiuto di Suhayl nel 619-620 e serve a esaltare la magnanimità di Maometto e
+    a introdurre la conversione e i cento cammelli di Suhayl.'
+  supports_hypotheses:
+  - H1
+  - H4
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+
+- claim_id: C63
+  claim: 'Nel capitolo sulla conquista del Fars del Kitab Futuh al-buldan di al-Baladhuri (de Goeje p.
+    390, § 966), una tradizione trasmessa da al-Fudayl ibn Zayd al-Raqashi (via Asim al-Ahwal) racconta
+    che, mentre i musulmani assediavano una fortezza, uno schiavo scrisse agli assediati un salvacondotto
+    (aman) e lo tirò loro dentro legato a una freccia a punta larga (mishqas); quando i musulmani dissero
+    «il suo salvacondotto non vale nulla», gli assediati risposero «noi non distinguiamo il libero dallo
+    schiavo», si scrisse al califfo Umar, e Umar rispose per iscritto «lo schiavo dei musulmani è uno
+    di loro: la sua protezione (dhimma) è la loro protezione». Nelle varianti parallele dello stesso trasmettitore
+    che precedono immediatamente (§§ 964-965), la fortezza è chiamata Shahriyaj (fortezza di Siraf, nel
+    Fars), manca la battuta degli assediati e Umar ordina che il salvacondotto dello schiavo musulmano
+    sia eseguito.'
+  claim_type: citazione
+  sources:
+  - ref: Ahmad ibn Yahya al-Baladhuri, Kitab Futuh al-buldan, a cura di Salah al-Din al-Munajjid, Maktabat
+      al-Nahda al-Misriyya, Il Cairo, vol. II, p. 481 (= ed. M. J. de Goeje, Leida, 1866, p. 390), §§
+      964-966
+    type: primaria
+    temporal_proximity: al-Baladhuri m. 892 d.C. (circa 250 anni dopo il califfato di Umar, 634-644);
+      catena fino ad Asim al-Ahwal (m. ca. 758-760) ← al-Fudayl ibn Zayd al-Raqashi
+    independence: cronaca giuridico-storica delle conquiste, indipendente dalla sira; i tre resoconti
+      (§§ 964-966) risalgono però tutti allo stesso singolo narratore (al-Fudayl ibn Zayd)
+    locator: 'ed. al-Munajjid vol. II, p. 481 (de Goeje p. 390), § 966: «حاصر المسلمون حصنا. فكتب عبد
+      أمانا ورمى به إليهم في مشقص. فقال المسلمون: ليس أمانه بشيء. فقال القوم: لسنا نعرف الحر من العبد.
+      فكتب بذلك إلى عمر. فكتب: إن عبد المسلمين منهم، ذمته ذمتهم.» (§ 964: «حاصرنا شهرياج شهرا جرارا...
+      إن العبد المسلم من المسلمين ذمته كذمتهم، فلينفذ أمانه»)'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: eccezionale eco del principio della Costituzione di Medina (dhimma data anche dall'ultimo)
+    applicato nell'impero delle conquiste; va detta «si racconta», seguendo il solo § 966 senza fondervi
+    il nome della fortezza dal § 964
+  limitations: 'Letto direttamente: al-Baladhuri, Kitab Futuh al-buldan, ed. al-Munajjid vol. II, p. 481
+    (= de Goeje p. 390), §§ 964-967 in arabo originale. Solo tramite altri: la traduzione inglese di Francis
+    Clark Murgotten (1924, pp. 134-135) non è stata aperta direttamente (si è letto l''originale arabo).
+    Fonte islamica tarda (IX secolo, circa due secoli e mezzo dopo gli eventi del Fars), trasmessa da un
+    unico testimone di parte musulmana (al-Fudayl ibn Zayd al-Raqashi) con chiaro valore di precedente
+    giuridico (fiqh) sulla validità dell''aman concesso da uno schiavo musulmano.'
+  supports_hypotheses:
+  - H2
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C64
+  claim: Il papiro bilingue greco-arabo PERF 558 (= SB VI 9576, Vienna, Österreichische Nationalbibliothek,
+    Inv. G 39726), datato 30 Pharmouthi della I indizione / Jumada I dell'anno 22 (25 aprile 643 d.C.),
+    è una ricevuta per 65 pecore emessa a Eracleopoli (Egitto) a nome dell'emiro Abdallah ibn Jabir ma
+    stesa da due scribi — in greco dal notaio Giovanni (Ioannes) e in arabo da Ibn Hadidu/Hadid — e non
+    firmata dall'emiro; la formula di precisazione «65 pecore, sessantacinque soltanto» (probat(a) 65,
+    hexekonta pente mona; resa da Grohmann «sixty-five and no more») compare solo nel testo greco, mentre
+    il testo arabo registra «cinquanta pecore da macello e quindici altre pecore».
+  claim_type: citazione
+  sources:
+  - ref: Papiro bilingue PERF 558 (= SB VI 9576, ÖNB Vienna Inv. G 39726), edizione paleografica greca
+      su MultiPal (https://www.multipal.fr/en/palaeography/documents/244/) e traduzione di A. Grohmann
+      su Islamic Awareness (https://www.islamic-awareness.org/history/islam/papyri/perf558)
+    type: primaria
+    temporal_proximity: 25 aprile 643 d.C. (11 anni dopo la morte di Maometto); documento amministrativo
+      originale coevo
+    independence: reperto documentario primario dell'Egitto post-conquista, indipendente dalla storiografia
+      letteraria islamica
+    locator: 'SB VI 9576, testo greco, rr. 1-4: «εν ονοματι του θεου αβδελλας αμιρας υμιν χριστοφορω (και)
+      θεοδωρακιω παγαρχ(οις) ηρακλεους / ελαβο(ν) παρ υμων λογω δαπα(νηματων) σαρακηνων μετα οντω(ν) μου
+      εν τ(η) ηρακλε(ους) προβ(ατα) ξε εξηκοντα / πεντε μ(ονα) και προς το δηλον ειναι πεποιημαι την παρουσ(αν)
+      αποδειξιν γραφεισα(ν) / δι εμου ιωαννου ν(ο)τ(αριου)...»; testo arabo, rr. 3-5: «خمسين شاة من الجزر
+      وخمس عشرة شاة اخرى... وكتبه ابن حديدو»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dettaglio concreto e asciutto sulla burocrazia fiscale bilingue del 643; non scrivere
+    che l'emiro «firma» il papiro né attribuire «sessantacinque soltanto / e non di più» anche alla sezione
+    araba
+  limitations: 'Letto direttamente: trascrizione greca di SB VI 9576 su MultiPal; traduzione inglese di
+    A. Grohmann su Islamic Awareness; trascrizione araba del recto (riportata su Wikipedia / Evidano dall''edizione
+    Grohmann-Demiri-Römer). Solo tramite altri: la collazione della parola abbreviata dopo «νοταρίου»
+    alla r. 4 del greco («diacono» nella traduzione di Grohmann su Islamic Awareness) non è stata verificata
+    sull''edizione a stampa di Grohmann (1932) o Demiri-Römer (2009). Documento fiscale coevo senza tendenza
+    narrativa, redatto per esigenze contabili tra l''amministrazione araba e i pagarchi cristiani di Eracleopoli.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato

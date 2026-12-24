@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "chapter": "4",
+  "phase": "adversarial",
+  "input_sha256": "0821160d124843f543564bd03d1562e4e6003b10a15a66dbc6069fd0eb4d5451",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 2,
+  "findings_by_class": {
+    "manuscript_error": 2,
+    "dossier_misreading": 0,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C04/C48/C64: Papiro bilingue PERF 558 (SB VI 9576, ÖNB Vienna) verificato direttamente su MultiPal (trascrizione greca) e Islamic Awareness (traduzione di Grohmann): confermati 25 aprile 643 / Jumada I 22 AH, 65 pecore, notaio greco Giovanni ('exekonta pente mona'), basmala araba e 'anno ventidue'",
+    "C06: Dracma arabo-sasanide di Bishapur 66 AH / 685-686 d.C. (British Museum) verificata direttamente su Islamic Awareness (Walker 1941, Gaube 1973, Johns 2003 pp. 426-427): confermati Fars, governatore zubayride, busto sasanide, altare del fuoco e legenda 'bism Allah Muhammad rasul Allah'",
+    "C08/C14/C15/C23/C38: Patricia Crone, 'What do we actually know about Mohammed?' (openDemocracy, 2008), riaperta integralmente: confermati ritardo fonti letterarie (750-800), autenticità sostanziale del patto di Yathrib, Dio creatore supremo noto ai meccani, assenza del nome su reperti datati fino agli anni 680",
+    "C11/C44/C51: Sahih al-Bukhari 4986 e 4987 verificati in arabo e inglese via hadith-api: confermati perdite a Yamama, raccolta di Abu Bakr e codificazione/rogo delle varianti attribuiti a Uthman",
+    "C17/C26/C28/C31/C35/C38/C50: Carlo Alfonso Nallino, 'Maometto' (Enciclopedia Italiana, Treccani, 1934), riaperto integralmente: confermati cronologia generale, 8 giugno 632, Badr ~300 uomini, Uhud, Hudaybiyya, Mecca 630",
+    "C18/C51/C55: Sahih al-Bukhari 2297 e 3905 verificati in arabo e inglese via hadith-api: confermati jiwar di Ibn al-Dughunna ad Abu Bakr, luogo di preghiera nel cortile davanti a casa, pianto, folla di donne e bambini, restituzione del patto e descrizione delle due harra di Medina",
+    "C20/C53/C54: al-Tabari, Ta'rikh al-rusul wa-l-muluk vol. II (= Leida I 1202-1203) riaperto direttamente in arabo su Wikisource araba: confermati racconto anonimo senza isnad ('wa-dhakara ba'duhum'), passante meccano, citazione 'hal anta mujiri hatta uballigha risalata rabbi', rifiuti di al-Akhnas e Suhayl, ingresso armato di Mut'im e dialogo con Abu Jahl; confermata la correzione di C20 già presente in C53",
+    "C21: Sahih al-Bukhari 3139 verificato in arabo e inglese via hadith-api: confermato il detto di Maometto sui prigionieri di Badr e su al-Mut'im ibn Adi",
+    "C29/C58: Sahih al-Bukhari 3043, 4121 e 4122 verificati in arabo e inglese via hadith-api: confermati arrivo di Sa'd ibn Mu'adh su un asino, verdetto sui Banu Qurayza, approvazione di Maometto e ferimento di Sa'd durante l'assedio di Medina (Fossato, hadith 4122)",
+    "C31/C32/C33/C34/C59/C60/C61: Sahih al-Bukhari 2731, 2732, 2700, 2699, 3184 e 4251 verificati in arabo e inglese via hadith-api: confermati la divergenza tra il ramo Urwa/al-Zuhri (2731, Suhayl, scriba anonimo, nessuna cancellazione) e il ramo al-Bara' (2699/3184/4251, Ali e cancellazione senza Suhayl), la battuta di Urwa ibn Mas'ud e l'insulto di Abu Bakr, le repliche letterali di Maometto, Abu Jandal in catene, la doppia richiesta 'fa-ajizhu li', le domande di Umar e il consiglio di Umm Salama",
+    "C36: Sahih al-Bukhari 3147 e 4330 verificati in arabo e inglese via hadith-api: confermati fino a 100 cammelli ai Quraysh, protesta letterale degli Ansar sulle spade grondanti sangue, tenda di cuoio e replica di Maometto",
+    "C38/C39: Sahih al-Bukhari 3668, 4455 e 6830 verificati in arabo e inglese via hadith-api: confermati racconto di Aisha, diniego di Umar, gesto e discorso letterale di Abu Bakr, Saqifa, assenza di Ali e ammissione di Umar sulla 'falta'",
+    "C42: Sahih al-Bukhari 1399, 1400 e 7284 verificati in arabo e inglese via hadith-api: confermati esitazione di Umar e citazione letterale di Abu Bakr sulla corda per cammelli ('iqal' in 7284)",
+    "C50: Sahih al-Bukhari 5133 e 5134 verificati in arabo e inglese via hadith-api: confermate le cifre 6 e 9 anni via Hisham ibn Urwa"
+  ],
+  "inaccessible_sources": [
+    "C07/C11/C14/C23: Stephen J. Shoemaker, Creating the Qur'an (2022) — monografia integrale non aperta direttamente (solo nel corpus NotebookLM)",
+    "C13/C37/C43: Fred M. Donner, The Early Islamic Conquests (1981) ed Elias Shoufani, Al-Riddah and the Muslim Conquest of Arabia (1973) — monografie integrali non accessibili, riscontrate solo tramite sintesi accademiche",
+    "C23/C24/C25/C56/C57: Michael Lecker, The 'Constitution of Medina' (2004) e Abu Ubayd, Kitab al-Amwal — edizioni critiche integrali non aperte direttamente (clausole di Ibn Hisham verificate tramite estratti arabi online)",
+    "C30/C44: W. N. Arafat (JRAS 1976) e M. J. Kister (JSAI 1986, 2002) — PDF integrali non accessibili, riscontrati tramite sintesi storiografiche",
+    "C39/C40: Wilferd Madelung, The Succession to Muhammad (1997) — monografia integrale non accessibile",
+    "C45/C46: Milka Levy-Rubin (2011), Albrecht Noth (1973/1994) e Richard W. Bulliet (1979) — monografie integrali non accessibili",
+    "C50: Joshua J. Little, The Hadith of 'A'isah's Marital Age (DPhil Oxford, 2022) — tesi PDF integrale non aperta direttamente (riscontrata tramite sintesi accademica)",
+    "C62: al-Waqidi, Kitab al-Maghazi (II 846-847) e Ibn Sa'd, al-Tabaqat al-Kubra (VI 123) — edizioni critiche a stampa non aperte integralmente (passo arabo verificato tramite citazione verbatim online)",
+    "C63: al-Baladhuri, Kitab Futuh al-buldan (de Goeje p. 390, §§ 964-966) — edizione a stampa integrale non aperta direttamente (passo arabo verificato verbatim online in Fath Fars)"
+  ],
+  "invalidated_claims": [],
+  "findings": []
+}

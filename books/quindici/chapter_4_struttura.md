@@ -1,175 +1,200 @@
-# Capitolo 4 — Struttura: "Maometto. Il profeta e lo Stato"
+# Capitolo 4 — Struttura: «Maometto. Il profeta e lo Stato»
 
-**Core question (da PRD.md § 4):** Come un mercante della Mecca diventa profeta, legislatore e capo di uno Stato, e quanto dell'espansione islamica appartiene a lui e quanto ai suoi successori?
-**Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato struttura:** SCAFFOLDED — ipotesi d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. Diventa RESEARCH_VALIDATED solo dopo l'Architect fase 2 (INSTRUCTION.md § Architect). Tesi, linea e beat sono ipotesi: il Researcher può smentirle.
-**Architettura suggerita (BOOK_ARCHITECTURE.md, non vincolante):** biografia politica: il capitolo segue la costruzione del potere (protezione, alleanze, accordi, guerra, successione) più che la vita privata o l'esperienza religiosa, che restano registrate come convinzioni; il punto di arrivo è il passaggio del potere ai successori.
-**Target indicativo:** circa 8000 parole
+**Stato struttura:** SCAFFOLDED
 
-## Pre-flight checks (Architect)
-- **Continuity check:** non applicabile all'impianto (`chapter_index.md` non esiste ancora). Alla revisione: lo stesso metro dei capitoli 1 e 3 (distanza delle fonti, peso dei trasmettitori). L'ipotesi d'impianto è un esito diverso sulla linea (una quota personale più alta fra i fondatori religiosi del libro), da confermare o correggere sul dossier.
-- **Glossary check:** non applicabile all'impianto (`NARRATIVE_GLOSSARY.md` non esiste ancora). Candidati: *sira*, *hadith*, *umma*, *egira*, *califfo*.
-- **Repertorio di metodo (PRD.md § 6):** portano il peso la **linea** (forse vicina alla persona per la parte di vita, lontana per l'espansione) e il **grado di certezza** (fonti biografiche a più di un secolo, testo sacro più vicino).
-- **Sovrapposizioni con altri capitoli:** la trasmissione araba di Aristotele è del capitolo 2: qui non si racconta. Le conquiste mongole di Baghdad (1258) sono del capitolo 5. Il confronto con Gesù è un rinvio di una frase, non un parallelo esteso. L'espansione araba dal 632 al 750 si racconta come seconda vita, non come epopea militare.
+**Che cos'è:** il piano prima della ricerca. Tutto ciò che segue è ipotesi, comprese le scene: vengono dalla conoscenza generale, nessuna fonte è stata aperta per questo piano, e il Researcher può smentirle. Sostituisce il piano dell'8 dicembre 2026, scritto prima della nuova voce (REG-71, delegata).
+
+**Domanda del capitolo (`PRD.md` § 4):** come un mercante della Mecca diventa profeta, legislatore e capo di uno Stato, e quanto dell'espansione islamica appartiene a lui e quanto ai suoi successori?
+
+**Funzione nel libro (`BOOK_ARCHITECTURE.md`):** un profeta che deve anche governare. Storia proposta: un uomo che tratta, perde, torna.
+
+## Pre-flight checks
+
+- **Rispetto al piano vecchio cadono:** le 8.000 parole, la rassegna delle date, il confronto con Confucio e Gesù, la cifra dei musulmani di oggi, il beat sulla legge e sulle raccolte di detti. Resta la domanda: che cosa c'era quando morì, e che cosa fecero gli altri.
+- **Condizioni poste dal registro narrativo e da `book_review.md`:**
+  - non aprire sulla lite degli eredi per poi tornare alla vita (è il 3);
+  - non aprire con una frase da sola, a scena già cominciata, seguita da un passo indietro (1, 2, 3 e 13);
+  - non finire tornando a lui (1, 2 e 3): il racconto finisce dove la storia è arrivata;
+  - nessun confronto fra fondatori; nessuna comunità che si riunisce a mangiare;
+  - nel controfattuale, nessun quarto rivale dello stesso mestiere (REG-56 chiede un motivo in più già al terzo);
+  - il silenzio delle carte non diventi una cadenza; niente elenco «non un libro, né uno Stato»; niente formula «L'uomo che […] sarebbe diventato»; niente ultima frase breve e negativa.
+- **Risposta di questo piano:** il racconto va sempre in avanti e comincia dove comincia la vicenda. Nessuna scena anticipata, nessun ritorno alla nascita: chi è lui, e da dove viene, si dice strada facendo.
+- **Echi da sorvegliare:**
+  - con il **capitolo 1**: un uomo fermo fuori da una città, che nessuno vuole. È il rischio maggiore dell'apertura proposta. Là cerca un impiego e ci ride sopra. Qui rischia la vita, è davanti a casa sua, si sa subito chi è, e la scena è in mano a chi deve rispondere. Se l'eco resta forte, si passa all'opzione B;
+  - con il **capitolo 13**: là una regola che non regge. Qui una serie di patti, ognuno con un garante diverso;
+  - con il **capitolo 6**: l'avversario che poi lo aiuta (là un paragrafo) e un documento vicino alla fine. Una ricevuta in chiusa è già sua;
+  - con il **capitolo 3**: chi sta dentro e chi resta fuori, ebrei compresi. Là è una lettera, qui sono persone uccise. Nessun richiamo fra i due testi.
+- **Che cosa il lettore ha già:** di Baghdad una frase nel 2. L'impero cristiano d'Oriente non è spiegato da nessuna parte. Se servono strumenti per leggere fonti scritte da credenti, si danno qui, in due parole.
+- **Termini candidati per il glossario:** *umma*, *egira*, *califfo*, *dhimma* (protezione). Nel testo al massimo due, e solo se fanno qualcosa. Nomi nelle grafie italiane correnti, senza diacritici.
+- **Regole più strette per questo capitolo:**
+  - ricostruzioni plausibili ammesse, tranne nei momenti decisivi, nelle parole di fede e su chi soffre (REG-15);
+  - fatti e attribuzioni tutti attestati o detti tradizione, e lettura dell'autore prima della chiusura (REG-23, delegata).
 
 ## Ipotesi di lavoro [HYPOTHESIS]
-Ipotesi: Maometto fu in vita profeta, legislatore e capo politico e militare di una comunità che divenne Stato, e questo renderebbe la sua quota personale la più alta fra i fondatori religiosi del libro; l'impero dall'Iberia all'Indo, il testo coranico fissato e la legge religiosa sistematizzata sarebbero invece opera dei successori nel secolo e mezzo che seguì.
 
-**Domanda di ricerca:** quali istituzioni, regole e alleanze esistevano sotto l'autorità di Maometto alla sua morte nel 632, secondo fonti datate e valutate per distanza, e che cosa fu costruito dopo dai califfi, dalle dinastie e dai giuristi?
+**In una frase:** un uomo che nella sua città nessuno vuole più proteggere costruisce una protezione che vale per chiunque entri nel patto; quando muore, bisogna decidere chi la garantisce.
 
-**Che cosa la smentirebbe o la correggerebbe:**
-- Un giudizio degli studiosi che tolga antichità o affidabilità alla "Costituzione di Medina" e al nucleo della sira: il ruolo di legislatore e capo politico in vita diventerebbe ricostruzione, e la quota personale andrebbe dichiarata con più cautela.
-- Prove (manoscritti datati, fonti non musulmane) che il testo coranico avesse già forma fissata prima di Uthman, o al contrario che si sia stabilizzato più tardi: cambia la collocazione del testo rispetto alla data del 632.
-- Prove che l'autorità effettiva in Arabia nel 632 fosse molto più ristretta di quella tradizionale (ambascerie formali più che controllo): la "unificazione araba" in vita si ridimensionerebbe e la linea si sposterebbe verso Abu Bakr e la Ridda.
+**La domanda che il lettore dovrebbe avere dalla prima pagina:** chi risponde di te, quando chi rispondeva per te è morto?
+
+- **H1, la protezione.** Alla Mecca la vita di un uomo valeva quanto il clan disposto a vendicarlo. Persa quella protezione, Maometto deve cercarla presso altri. Il suo potere nasce così, da patti successivi, prima che dalle armi.
+- **H2, lo scritto di Medina.** Il documento detto «Costituzione di Medina» sposta la garanzia dal clan alla comunità: la protezione data dal più piccolo dei credenti impegna tutti. Sarebbe la risposta a ciò che gli era mancato, e il suo atto politico più personale.
+- **H3, governare costa.** Ogni patto gli chiede qualcosa: una guerra, un'esclusione, una rinuncia. A Hudaybiyya (628) rinuncerebbe perfino al proprio titolo sulla pagina, e i suoi non lo capirebbero.
+- **H4, un avversario come filo.** Suhayl ibn Amr, notabile della Mecca, comparirebbe a ogni svolta: rifiuta la protezione, è prigioniero a Badr, tratta a Hudaybiyya, riceve doni dopo la resa della Mecca, tiene ferma la città alla morte del profeta. Se regge, il lettore vede il potere di Maometto dagli occhi di chi gli stava di fronte.
+- **H5, la cesura.** Alla morte (632) una parte delle tribù considera il patto finito, perché stretto con lui. A trasformarlo in uno Stato che gli sopravvive sarebbero i successori, con una guerra; loro anche le conquiste, il libro in forma unica, il calendario.
+
+**Domanda di ricerca:** con quali patti, attestati da chi e quando, Maometto costruì la sua autorità fra la perdita della protezione alla Mecca e il 632, e che cosa di quei patti restò valido dopo di lui, per opera di chi?
+
+**Che cosa le smentirebbe o le correggerebbe:**
+- **H1:** l'episodio delle tre richieste è tardo o isolato, oppure la «protezione» dei clan è una ricostruzione degli studiosi più che un istituto attestato.
+- **H2:** lo scritto è composto di più documenti di anni diversi, o la frase sul più piccolo dei credenti ha un altro senso, o ripete un uso già corrente. In quel caso non prova una novità sua.
+- **H3:** le versioni di Hudaybiyya divergono proprio sul titolo cancellato, oppure la scena è modellata su un episodio più tardo (Siffin, 657).
+- **H4:** le apparizioni di Suhayl vengono da fonti diverse e tarde, o hanno l'aria di una storia esemplare con la profezia che si avvera. Se ne cadono più di due, il filo si abbandona.
+- **H5:** molte tribù della guerra del 632-633 non si erano mai sottomesse, e quindi non «uscirono» da niente; oppure le spedizioni verso nord del 629-632 mostrano che l'espansione era già un progetto suo. La cesura sarebbe allora più graduale.
+
+**Se il disegno cade:** senza Suhayl reggono i tre scritti (Medina, Hudaybiyya, Siffin). Senza gli scritti resta la linea dei fatti: l'uomo cacciato che torna nella sua città otto anni dopo, e la mattina dopo la sua morte.
 
 ## Grado di certezza
-La biografia di Maometto è nota in dettaglio, ma da fonti scritte più di un secolo dopo la sua morte; il Corano, fissato in forma scritta entro una ventina d'anni dalla morte, è il testo più vicino. Gli storici discutono quanto della biografia tradizionale si possa considerare storico.
-- **Documentato (nel senso del consenso degli storici):** l'esistenza e la predicazione alla Mecca; l'egira a Medina (622, inizio del calendario islamico); il ruolo di capo della comunità di Medina (la "Costituzione di Medina", considerata antica da molti studiosi); la presa della Mecca (630); la morte (632); l'unificazione di gran parte dell'Arabia sotto la sua autorità o in alleanza con essa. Fonti non musulmane coeve o quasi (la *Doctrina Iacobi*, circa 634; cronache siriache degli anni 630-640, da verificare) confermano un profeta arabo.
-- **Tradizione:** gli episodi della biografia di Ibn Ishaq (morto 767), giunta nella revisione di Ibn Hisham (morto 833), cioè 135-200 anni dopo; la prima rivelazione nella grotta di Hira; molti detti (hadith), raccolti nelle grandi collezioni del IX secolo; il viaggio notturno.
-- **Ricostruzione:** la data di nascita (circa 570); gli anni di commerciante; il contenuto della prima predicazione; il rapporto fra la redazione del Corano sotto Uthman (circa 650) e le versioni precedenti (manoscritti di Birmingham e di Sana'a, datazioni al radiocarbonio discusse); le tesi revisioniste (Crone e Cook, *Hagarism*, 1977) e la loro ricezione.
+
+Attese prima della ricerca; ogni voce è da verificare.
+
+- **Documentato, probabilmente:** un capo arabo di nome Maometto, noto a fonti non musulmane entro pochi anni o decenni dalla morte; l'egira del 622 come inizio del conto degli anni, già in uso in papiri degli anni 640; il nucleo del Corano, vicino alla persona; lo scritto di Medina, che molti studiosi ritengono antico anche se arriva in opere più tarde; le grandi linee (Medina, guerra con la Mecca, resa della città nel 630, morte nel 632).
+- **Tradizione:** quasi tutte le scene. La vita di Ibn Ishaq (morto nel 767) si legge nella revisione di Ibn Hisham (morto verso l'833); al-Waqidi, al-Bukhari e al-Tabari scrivono fra IX e X secolo. Chi racconta è credente, sa come è finita, e spesso discende da qualcuno che c'era.
+- **Ricostruzione:** la nascita verso il 570; gli anni da mercante; che cosa fosse la Mecca come città e come mercato; quanto del territorio arabo obbedisse davvero nel 632.
+- **Nel testo:** il lettore lo sente una volta presto e in due parole («lo raccontarono i suoi, più di un secolo dopo»), poi solo dove conta.
 
 ## Aperture possibili
-Opzioni, non obblighi. Tipo suggerito per questo capitolo: **la scena datata**, scelta perché qui la data stessa è un atto politico.
-- **Opzione A, la partenza:** settembre 622: un uomo di poco più di cinquant'anni e il suo compagno Abu Bakr lasciano la Mecca di notte e raggiungono Yathrib (Medina) dopo alcune centinaia di chilometri di pista (distanza da verificare, in linea d'aria e lungo la via carovaniera). **Grado di certezza:** la partenza è documentata come fatto (l'egira fonda il calendario); i dettagli del viaggio (la grotta di Thawr, il ragno e la colomba) sono tradizione e il testo lo dice. **Perché può funzionare:** in quel passaggio il predicatore diventa capo di una comunità che avrà leggi, alleanze, un esercito; ed è anche il punto da cui gli storici contano, ma il calendario stesso è una decisione del secondo califfo, Umar, non sua: la scena contiene già la distinzione fra persona e successori.
-- **Opzione B, il documento:** la "Costituzione di Medina", l'accordo fra i credenti e le tribù di Yathrib, come primo documento di un potere politico. **Grado di certezza:** documento antico secondo molti studiosi, datazione discussa: va detto.
-- **Opzione C, l'ingresso nella Mecca:** gennaio 630, l'ingresso nella Mecca e la distruzione degli idoli della Kaaba. Documentata come evento, con dettagli di tradizione: più adatta al punto culminante della vita politica che all'apertura.
-- Se il dossier non permette una scena, si apre sul documento, sulla tradizione o sulla lacuna.
+
+Opzioni, non obblighi.
+
+- **A, tre richieste (proposta).** Verso il 619-620, dopo la morte dello zio Abu Talib che lo proteggeva, Maometto torna da Ta'if, dove lo hanno respinto. È davanti alla Mecca, casa sua, e non può entrarci senza qualcuno che risponda per lui. Manda a chiederlo a tre uomini. Il primo si scusa: è solo un alleato, e un alleato non può proteggere. Il secondo, Suhayl, dice che il suo clan non lo fa. Il terzo, Mut'im ibn Adi, che non crede a una parola di quello che lui predica, dice di sì e lo accompagna in armi con i figli.
+  - **Perché può funzionare:** mostra la regola del mondo mentre qualcuno la usa. Apre la domanda, porta in scena l'avversario, e da lì si va soltanto avanti.
+  - **Certezza:** tradizione, da dire. **Rischio:** l'eco con la porta di Zheng (capitolo 1).
+- **B, la regola del mondo.** Come si resta vivi in una città senza re e senza guardie: un caso concreto di vendetta o di protezione, poi lui, a cui muore il protettore. Più lenta, più lontana dagli altri capitoli.
+- **C, lo scritto.** Le prime righe del documento di Medina, con i clan che si impegnano a pagare insieme il prezzo del sangue. Solida, ma comincia da una carta e non da una persona.
+- **Sconsigliate come apertura:** Hudaybiyya, che è il centro e costringerebbe a un passo indietro; la fuga del 622, che il lettore si aspetta; la grotta della rivelazione, che è parola di fede e momento decisivo.
 
 ## Persona e seconda vita
-- **Della persona:**
-  - Nascita alla Mecca, circa 570 (ricostruzione); orfano, cresciuto dal nonno e dallo zio Abu Talib.
-  - Commerciante; matrimonio con Khadija (tradizione per i dettagli).
-  - Prima rivelazione verso il 610 (tradizione); predicazione monoteista alla Mecca e ostilità dei Quraysh.
-  - Egira a Medina (622); capo della comunità; la "Costituzione di Medina".
-  - Battaglie di Badr (624), Uhud (625), del Fossato (627); tregua di Hudaybiyya (628).
-  - Presa della Mecca (630); morte a Medina (8 giugno 632).
-  - Quota personale ipotizzata: profeta, origine del testo sacro, legislatore, capo politico e militare in vita.
-- **Della seconda vita (scuole, Stati, chiese, collaboratori, successori):**
-  - Abu Bakr, primo califfo (632-634): guerre della Ridda contro le tribù che si staccano e contro i profeti rivali (Musaylima, battaglia di Yamama, 632-633).
-  - Umar (634-644): conquiste di Siria, Iraq, Egitto; calendario dall'egira (circa 638).
-  - Uthman (644-656): redazione ufficiale del Corano (circa 650).
-  - La prima guerra civile e la frattura fra sunniti e sciiti (656-661; Karbala 680).
-  - Gli Omayyadi: espansione fino all'Iberia (711) e all'Indo (711-712); gli Abbasidi (750).
-  - Raccolte di hadith (al-Bukhari, morto 870) e scuole giuridiche (VIII-IX secolo): la sharia come sistema è dei giuristi.
-  - La scala oggi: circa 2,0 miliardi di musulmani nel 2020, circa il 26% della popolazione mondiale (da verificare, Pew).
-- **Ipotesi sulla linea [HYPOTHESIS]:** potrebbe cadere vicina alla persona per tutto ciò che accadde entro il 632, forse la più vicina fra i fondatori religiosi del libro: secondo le fonti, Maometto fece da sé la comunità, la legge di base, lo Stato e l'unificazione araba. Si allontanerebbe bruscamente dopo la sua morte: l'impero, il testo canonico, la legge sistematica e le divisioni interne sembrano dei successori, con nomi e date. Il dossier verifica se il 632 regge come cerniera o se la cesura è più graduale (il testo coranico, per esempio, ha contenuto attribuito a lui e redazione ufficiale dei successori). La linea emerge dove il materiale lo permette; la biografia politica può mostrarla nel passaggio del potere, senza un paragrafo finale obbligato.
-  Dimensioni da verificare nel dossier (categorie di analisi per il dossier, non sezioni della prosa):
-  - **Origine:** la predicazione monoteista alla Mecca e il testo recitato che diventerà il Corano; da misurare che cosa riprenda dall'ambiente arabo e dalle tradizioni monoteiste note in Arabia.
-  - **Realizzazione:** in vita ci si aspetta una comunità con accordi scritti (la "Costituzione di Medina"), un esercito, la presa della Mecca: la parte più personale, se le fonti reggono.
-  - **Diffusione:** in Arabia in vita, per conquista o alleanza; oltre l'Arabia solo con i successori (dal 636).
-  - **Controllo:** diretto fino al 632; poi nessun successore designato (versioni sunnita e sciita) e il controllo passa ai califfi.
-  - **Conseguenze:** califfato, conquiste, conversione lenta, frattura fra sunniti e sciiti, legge sistematizzata dai giuristi.
-  - **Memoria:** la sira e gli hadith, fissati fra VIII e IX secolo; qui la memoria è anche la fonte principale sulla vita, ed è questo il problema di metodo del capitolo.
+
+- **Della persona, che cosa cercare:** che cosa voleva (essere ascoltato alla Mecca, poi un posto dove i suoi fossero al sicuro, poi tornare); che cosa poteva scegliere; dove, secondo le fonti stesse, sbagliò o cedette; chi gli teneva testa (Suhayl, Omar, la moglie Umm Salama).
+- **Della seconda vita:** Abu Bakr e la guerra con le tribù; Omar, le conquiste e il calendario; Othman e il testo unico del Corano; Ali, Muawiya e l'accordo di Siffin; il nome del profeta sulle monete.
+
+### Ipotesi sulla linea [HYPOTHESIS]
+
+Sarebbe molto vicina alla persona fino al 632, e si allontanerebbe dopo, ma non di colpo.
+
+- **Origine:** la predicazione è sua, in un'Arabia dove un Dio unico era già noto a molti, ebrei e cristiani compresi.
+- **Realizzazione:** in gran parte sua, e insieme di chi lo accolse: senza gli abitanti di Medina non ci sarebbe stato un luogo.
+- **Diffusione:** in Arabia, in vita, per accordi, guerre e convenienza; fuori dall'Arabia con i successori, salvo capire che cosa fossero le spedizioni verso nord.
+- **Controllo:** suo, ma contrattato di continuo; dopo il 632 conteso subito.
+- **Conseguenze:** impero, conversioni lente, divisione fra i credenti. Volute da lui solo in parte, e in che parte non è detto che si possa sapere.
+- **Memoria:** fissata da credenti, generazioni dopo, dentro liti politiche che lui non vide. Può avere ritoccato proprio le scene che qui servono.
+
+## Il mondo senza di lui [HYPOTHESIS]
+
+**Che cosa c'era prima.** Regni e confederazioni che avevano già unito pezzi d'Arabia: Himyar nel sud, con sovrani legati al giudaismo e poi il re cristiano Abraha; Kinda nel centro; i re arabi al servizio di Persia e di Bisanzio. Un monoteismo diffuso. Due imperi che fra il 602 e il 628 si logorano in guerra.
+
+**Chi altro poteva.** L'alternativa da cercare è politica, non un altro profeta: un'altra unità delle tribù, attorno a un re, a un santuario o a un bottino. Gli altri profeti di quegli anni (Musaylima e gli altri) entrano solo se servono alla vicenda del 632, come avversari in azione. Le fonti su di loro sono ostili, e che fossero indipendenti da lui è da vedere.
+
+**Domande per il Researcher:**
+1. **Sostituibilità:** perché le unioni precedenti si sciolsero, e che cosa cercavano? Qualcuna, verso il 600, stava ricrescendo? Le incursioni di tribù come gli Shayban contro la Persia indebolita erano cominciate prima dell'accordo con Medina, e in modo indipendente?
+2. **Sopravvivenza:** che cosa mostrano i documenti più vicini (papiri, iscrizioni, monete, cronache non musulmane) dell'ordine nato a Medina nei primi trent'anni dopo la sua morte?
+3. **Specificità:** che cosa, nello scritto di Medina e nel Corano, lega persone di clan diversi in un modo che i patti tribali noti non facevano? «Niente che si possa dimostrare» è una risposta buona.
+
+**Sospetto da mettere alla prova:** che le tribù avrebbero comunque attaccato due imperi stanchi, e che sarebbe mancato ciò che le tenne insieme dopo il bottino. È plausibile, comodo, e per ora non ha prove. Se nel testo entri qualcosa, e in che forma, lo decide la fase 2.
 
 ## Punti contesi
-Ogni punto si usa solo nella forma che il dossier conferma.
-1. **Le fonti biografiche.** Ibn Ishaq (morto 767) via Ibn Hisham (morto 833): 135-200 anni dopo. Posizioni: affidabilità di massima (Watt), scetticismo forte (Crone e Cook 1977; Wansbrough), posizioni intermedie oggi prevalenti (Motzki, Görke, Schoeler sulle catene di trasmissione). *Il capitolo* presenta la biografia come tradizione antica, distinguendo il nucleo condiviso dai dettagli.
-2. **Il Corano fissato.** Tradizione: raccolta sotto Abu Bakr, redazione ufficiale sotto Uthman (circa 650). Manoscritti antichi (Birmingham, Sana'a) con datazioni al radiocarbonio discusse. *Il capitolo* dice ciò che è datato e ciò che è tradizione, senza entrare in controversie testuali tecniche.
-3. **Il controfattuale.** Forse il meno sostituibile fra i fondatori religiosi: nessun predicatore coevo con un progetto comparabile; Musaylima e gli altri "profeti" della Ridda furono sconfitti. *Il capitolo* lo usa per collocare la linea, se il dossier lo sostiene.
-4. **"L'Islam si diffuse con la spada".** Attribuzione corrente semplificata: le conquiste furono militari e dei successori; la conversione delle popolazioni conquistate fu lenta (in Iran ed Egitto maggioranze musulmane forse solo dal IX-X secolo; Bulliet, *Conversion to Islam in the Medieval Period*, 1979). Se il dossier lo conferma, *il capitolo* separa conquista politica e conversione religiosa; non serve costruirlo come smentita.
-5. **La scala.** "Oltre un quarto della popolazione mondiale": circa 2,0 miliardi (26%) nel 2020, cifra da verificare sulla fonte (Pew). Una volta sola, con la fonte.
 
-## NUF — Narrative Utility Functions
-```
-utility(factual) [BLOCCANTE]: Le date della vita politica (622, 624, 625, 627, 628, 630, 8 giugno 632) e le fonti con la loro distanza (Ibn Ishaq morto 767, Ibn Hisham morto 833; Doctrina Iacobi circa 634; la "Costituzione di Medina" con lo stato della discussione sulla datazione) sono citate con fonte → score += 1
+1. **Quanto valgono le fonti sulla vita.** Dalla fiducia di massima (Watt) allo scetticismo forte (Crone e Cook, Wansbrough), alle posizioni che isolano un nucleo antico (Motzki, Schoeler, Görke). Il capitolo racconta le scene come tradizione e tiene i nomi degli studiosi fuori dal testo.
+2. **Lo scritto di Medina.** Uno o più documenti, di quali anni, e chi sono gli ebrei che nomina. Le tre tribù maggiori non vi compaiono per nome: da capire.
+3. **Le tribù ebraiche di Medina e i Banu Qurayza (627).** Le fonti musulmane parlano di uomini uccisi a centinaia, di donne e bambini ridotti in schiavitù. Gli studiosi discutono numeri, ragioni e responsabilità. **Il capitolo non lo può tacere,** non lo addolcisce con l'uso dei tempi e non ne fa un simbolo dei secoli dopo.
+4. **Hudaybiyya.** Chi cancella il titolo, e se lo si cancella: Ibn Ishaq e al-Bukhari non raccontano allo stesso modo. Quale dei due episodi, Hudaybiyya o Siffin, ha influenzato il racconto dell'altro.
+5. **La successione.** Che cosa dicono sunniti e sciiti sulla volontà di Maometto riguardo ad Ali. Il testo riporta le due convinzioni in una frase, senza scegliere.
+6. **La guerra del 632-633.** Rivolta contro la fede, rifiuto di un tributo o prima conquista di tribù mai sottomesse.
+7. **Conquista e conversione.** Le conquiste furono guerre; la conversione dei conquistati sarebbe stata lenta, di secoli. Non serve costruirla come smentita di un luogo comune.
+8. **Aisha.** La tradizione sull'età al matrimonio (sei e nove anni nelle raccolte canoniche) è discussa, anche nella sua origine. Il piano non le assegna una scena. Tacere del tutto è una scelta che il lettore può notare: la fase 2 la prende in modo esplicito e la segnala nella consegna.
+9. **Il Corano scritto.** Che cosa era fissato prima di Othman, e che cosa si può datare. Solo quanto serve a dire che cosa è vicino a lui e che cosa no.
 
-utility(factual) [BLOCCANTE]: Le date della seconda vita (Ridda 632-633, calendario dall'egira circa 638, redazione di Uthman circa 650, conquiste 636-651, guerra civile 656-661, Karbala 680, Iberia e Indo 711-712, Abbasidi 750, al-Bukhari morto 870) sono citate con fonte → score += 1
+## NUF — Che cosa il lettore porta via
 
-utility(understanding) [BLOCCANTE]: Il lettore può distinguere ciò che Maometto costruì in vita da ciò che trovò già esistente alla Mecca e a Medina e da ciò che fecero i compagni, i califfi, le dinastie e i giuristi dopo il 632 → score += 1
+utility(factual) [BLOCCANTE]: Il lettore sa chi era Maometto prima di avere un potere, perché dovette lasciare la Mecca e dove andò.
 
-utility(understanding) [BLOCCANTE]: Il lettore sa che cosa della vita di Maometto è documentato, tradizione o ricostruzione, e capisce perché una biografia dettagliata può essere tarda mentre il testo sacro è più vicino alla persona → score += 1
+utility(factual) [BLOCCANTE]: Il lettore sa come governò a Medina, compresa la sorte dei Banu Qurayza, e in che modo tornò alla Mecca.
 
-utility(understanding) [BLOCCANTE]: Il lettore può applicare lo stesso metro dei capitoli 1 e 3 (distanza delle fonti, peso dei trasmettitori) e dire da sé in che cosa il caso di Maometto differisce, senza che il testo gli imponga una graduatoria → score += 1
+utility(factual) [BLOCCANTE]: Il lettore sa che cosa accadde alla sua morte, chi prese decisioni al suo posto e chi guidò le conquiste fuori dall'Arabia.
 
-utility(narrative) [QUALITATIVO, non bloccante]: la traiettoria politica fra il 622 e il 630, da fuggiasco a signore della città che lo aveva cacciato, ha la tensione di una presa del potere; va resa con i fatti delle fonti, senza descrivere il volto o i pensieri del profeta.
-```
+utility(understanding) [BLOCCANTE]: Il lettore sa dire che cosa fece lui e che cosa fecero gli altri nel suo nome, dovunque la ricerca metta il confine.
 
-## BEAT LIST (proposta per l'Architect fase 2, non vincolante)
-Numero, ordine e proporzione dei beat sono una proposta coerente con l'architettura suggerita; l'Architect fase 2 li ridisegna dal dossier. I tag [VITA] e [SECONDA VITA] indicano la dimensione analitica prevalente, non un ordine: vita e seconda vita possono alternarsi, procedere in parallelo o all'indietro.
+utility(understanding) [BLOCCANTE]: Il lettore capisce che le scene della vita vengono da credenti che scrissero molto dopo, e distingue ciò che è solido da ciò che si tramanda.
 
-Qui il filo è il potere: chi lo concede, come si costruisce, come passa di mano. Il testo coranico e la legge sono trattati insieme, come costruzione testuale e giuridica dei successori, distinta dalla costruzione dell'impero.
+utility(understanding) [BLOCCANTE]: Il lettore capisce, da una situazione concreta, che cosa teneva insieme le persone in quell'Arabia e che cosa cambiò, o non cambiò, con lui.
 
-### Beat 1 — "Di notte, verso nord"
-**Core question:** Perché un uomo di cinquant'anni lascia la sua città di notte, e che cosa trova all'arrivo?
-**Tag:** [ALL] [VITA]
-**Target:** 1.000 parole
-**Funzione:** l'egira come atto politico: un predicatore senza protezione cerca un luogo dove essere capo; il calendario di Umar come primo segno della seconda vita.
-**Key facts da cercare (Researcher):**
-- Data e distanza dell'egira; la grotta di Thawr nella tradizione.
-- Yathrib/Medina nel 622: tribù arabe ed ebraiche, oasi, agricoltura.
-- La decisione di Umar di contare gli anni dall'egira (circa 638).
+utility(narrative) [QUALITATIVO]: Il lettore vuole sapere come andrà a finire fra Maometto e chi gli ha detto di no, e si ricorda di almeno un avversario.
 
-### Beat 2 — "Un mercante della Mecca"
-**Core question:** Che città era la Mecca, chi vi teneva il potere, e chi era Maometto prima della predicazione?
-**Tag:** [ALL] [VITA]
-**Target:** 1.000 parole
-**Funzione:** ritorno indietro alla città che lo respinse: il potere dei Quraysh, la predicazione come conflitto politico oltre che religioso; le fonti tarde dichiarate con il metro dei capitoli 1 e 3.
-**Key facts da cercare (Researcher):**
-- La Mecca nel VI secolo: Kaaba, Quraysh, commercio (con la discussione di Crone, *Meccan Trade*, 1987).
-- Ibn Ishaq e Ibn Hisham: date, metodo, distanza; le fonti non musulmane più antiche.
-- La prima rivelazione (tradizione) e la prima predicazione.
+utility(narrative) [QUALITATIVO]: Si sorride delle trattative, dei notabili e del potere, mai della fede né di chi soffre; l'ultima pagina lascia una domanda.
 
-### Beat 3 — "Il capo di Medina"
-**Core question:** Con quali accordi e quali regole un profeta diventa capo di una comunità politica?
-**Tag:** [ALL] [VITA]
-**Target:** 1.200 parole
-**Funzione:** le istituzioni di Medina sul documento; i rapporti con le tribù ebraiche nella versione delle fonti e nella discussione storica.
-**Key facts da cercare (Researcher):**
-- La "Costituzione di Medina": contenuto, datazione, giudizio degli studiosi.
-- I rapporti con le tribù ebraiche di Medina (Banu Qurayza, 627): versione delle fonti e discussione storica.
+## BEAT LIST
 
-### Beat 4 — "Guerra e tregua"
-**Core question:** Come la comunità di Medina vince la guerra con la Mecca, e con quali mezzi oltre alle armi?
-**Tag:** [ALL] [VITA]
-**Target:** 1.200 parole
-**Funzione:** la sequenza militare e diplomatica, con i numeri delle fonti come numeri delle fonti, fino all'ingresso nella Mecca (630); la violenza raccontata senza censura e senza sensazionalismo.
-**Key facts da cercare (Researcher):**
-- Badr (624), Uhud (625), Fossato (627), Hudaybiyya (628): numeri delle fonti come numeri delle fonti.
-- Presa della Mecca (630) e distruzione degli idoli.
-- Il contesto: guerre bizantino-sasanidi (602-628).
+Proposta per la fase 2: sette beat, sempre in avanti. Il 5 e il 6 si possono fondere. Ogni scena è tradizione salvo prova contraria.
 
-### Beat 5 — "Che cosa c'era il giorno della morte"
-**Core question:** Che cosa era davvero sotto la sua autorità nel 632, e che cosa rischiò di sparire subito dopo?
-**Tag:** [ALL] [VITA] [SECONDA VITA]
-**Target:** 1.200 parole
-**Funzione:** il bilancio politico al 632 e la crisi della successione nello stesso movimento: assenza di un successore designato, la Ridda, Musaylima.
-**Key facts da cercare (Researcher):**
-- Estensione dell'autorità in Arabia nel 632 (ambascerie, alleanze): che cosa era davvero sotto controllo.
-- Morte a Medina (632) e assenza di un successore designato (versione sunnita e sciita).
-- Abu Bakr e le guerre della Ridda (632-633); Musaylima e la battaglia di Yamama.
+1. **Tre richieste.** Maometto fuori dalla Mecca, due no e un sì. Lui vuole rientrare vivo; i notabili vogliono non averci a che fare. Cambia questo: è a casa, ma in prestito. Chi è (l'orfano, il mercante, il matrimonio con Khadija, la predicazione che infastidisce) entra a pezzi, dentro la scena.
+2. **Lo scritto.** A Yathrib, che diventerà Medina, i clan si sono ammazzati fra loro e cercano qualcuno di fuori che faccia da arbitro. Lui cerca un luogo. Il patto, la partenza del 622, il documento: la protezione del più piccolo impegna tutti. Cambia questo: chi non trovava un garante lo diventa.
+3. **Il prezzo.** Badr, con Suhayl prigioniero e Omar che vorrebbe cavargli i denti perché non parli più in pubblico. Uhud, una sconfitta. L'assedio, poi i Banu Qurayza. Cambia questo: si vede che cosa succede a chi viene messo fuori dal patto. **Il tono sorride su Suhayl e si spegne del tutto sui Qurayza.** Nessuna ricostruzione su di loro.
+4. **Il titolo (centro del capitolo).** Hudaybiyya, 628. È partito per un pellegrinaggio e viene fermato. Suhayl tratta per la Mecca e non accetta «messaggero di Dio»: se lo credessi, non ti avrei combattuto. Si scrive solo il nome del padre. Arriva in catene il figlio di Suhayl, che chiede asilo, e il patto obbliga a restituirlo. Omar protesta. Lui ordina di chiudere il rito e nessuno si alza; Umm Salama gli consiglia di uscire e cominciare da solo, senza dire niente. Cambia questo: ha ceduto su tutto, e ha un accordo.
+5. **Il ritorno.** La Mecca si arrende nel 630 quasi senza combattere. I nemici di ieri, Suhayl compreso, ricevono cammelli, e i compagni di Medina protestano. Le tribù mandano delegazioni. Cambia questo: tutti hanno un patto con lui. Poi, nel 632, muore.
+6. **Con chi era il patto?** La mattina dopo. Chi comanda si decide in fretta, con il corpo non ancora sepolto. Molte tribù smettono di pagare: l'accordo era con lui. Alla Mecca, si racconta, a tenere ferma la gente è Suhayl. Abu Bakr fa la guerra, e dalla guerra si esce verso nord, contro due imperi stremati. Le città si arrendono firmando a loro volta un patto di protezione, a pagamento.
+7. **Il titolo, di nuovo.** Siffin, 657. Due eserciti di credenti, un accordo da scrivere, e la controparte che non accetta il titolo di Ali, «comandante dei credenti». Secondo la tradizione Ali si ricorda di Hudaybiyya, dove a scrivere era lui. Alcuni dei suoi se ne vanno: il giudizio, dicono, è solo di Dio. Il racconto si ferma dove la storia è arrivata.
 
-### Beat 6 — "Dall'Iberia all'Indo"
-**Core question:** Chi costruì l'impero, e quanto tempo ci volle perché i conquistati diventassero musulmani?
-**Tag:** [ALL] [SECONDA VITA]
-**Target:** 1.300 parole
-**Funzione:** la seconda vita come storia di Stati: conquiste con le date, conversione con le sue curve, fratture interne.
-**Key facts da cercare (Researcher):**
-- Cronologia delle conquiste: Siria (636), Iraq (636-637), Egitto (639-642), Persia (642-651), Iberia (711), Sind (711-712).
-- Bulliet (1979): curve di conversione; tassazione dei non musulmani (jizya).
-- Prima guerra civile, Karbala (680), Omayyadi e Abbasidi.
+**Motivi possibili:** chi risponde per chi; il nome e il titolo sulla pagina; Suhayl. Tre bastano.
 
-### Beat 7 — "Il libro e la legge"
-**Core question:** Chi fissò il testo e chi costruì la legge, e che cosa di entrambi risale a lui?
-**Tag:** [ALL] [SECONDA VITA]
-**Target:** 1.100 parole
-**Funzione:** la costruzione testuale e giuridica dei successori: la raccolta del Corano, gli hadith, le scuole; la scala di oggi una volta, con la fonte. Il capitolo può finire su una data o su un documento, senza verdetto riassuntivo.
-**Key facts da cercare (Researcher):**
-- La raccolta del Corano dopo Yamama (tradizione) e la redazione di Uthman (circa 650); manoscritti di Birmingham e Sana'a.
-- Al-Bukhari (morto 870) e le raccolte di hadith; le quattro scuole giuridiche sunnite e le loro date.
-- Numero di musulmani nel 2020 (Pew) e distribuzione (maggioranza in Asia, non nel mondo arabo).
+**Da tenere fuori, salvo sorprese:** la sequenza delle battaglie con le cifre, il viaggio notturno, la grotta con il ragno e la colomba, l'elenco delle conquiste, le scuole giuridiche, le raccolte di detti, la Baghdad dei traduttori, la cifra dei fedeli di oggi.
 
 ## REVIEWER READINESS NOTES
-- **Tension points:** (1) le fonti dettagliate e tarde contro il desiderio di raccontare; (2) il profeta che diventa capo militare: violenza documentata nelle fonti stesse, da raccontare senza censura e senza sensazionalismo; (3) la morte senza successore designato, che apre la frattura più lunga dell'Islam.
-- **Catene da rendere esplicite:** ostilità alla Mecca → egira → comunità-Stato a Medina → unificazione araba → crisi della Ridda → coesione sotto Abu Bakr → conquiste dei successori → impero → lenta conversione → legge sistematizzata dai giuristi.
-- **Guardie di proporzionalità:** il libro misura effetti storici, mai la verità di una fede: la rivelazione è registrata come convinzione, né affermata né negata. Nessuna raffigurazione del volto del profeta nelle scene (scelta di rispetto e di coerenza con le fonti, che non lo descrivono in modo affidabile). La violenza delle campagne va proporzionata a quella del contesto (guerre bizantino-sasanidi 602-628), senza usarla per assolvere né per accusare. Le tesi revisioniste si nominano come posizioni accademiche, non come "verità nascoste".
+
+- **Dove può rompersi:**
+  - il filo di Suhayl è bello, e proprio per questo sospetto. Alla frase di Omar sui denti la tradizione fa seguire una profezia che si avvera nel 632. Se si usa, si dice che è tradizione, e la profezia non si fa passare per un fatto;
+  - il parallelo fra Hudaybiyya e Siffin può essere stato costruito dopo;
+  - la struttura per patti può far sembrare tutto negoziato: guerre, uccisioni e schiavitù devono pesare quanto hanno pesato.
+- **Successioni che non sono cause:** la perdita della protezione e la partenza; Hudaybiyya e la resa della Mecca; la guerra fra gli imperi e il successo delle conquiste. Contribuiscono; nessuna basta da sola.
+- **Fede:** la rivelazione si riporta come convinzione sua e dei suoi, senza conferma e senza smentita. Nessuna descrizione del volto, nessun pensiero attribuito a lui, nessuna parola sua fuori da quelle tramandate, e dette tali.
+- **Ironia:** su chi tratta, su chi cambia parte al momento giusto, sul potere. Mai sui credenti, sui Qurayza, sul figlio in catene.
+- **Responsabilità:** dire che i successori fecero le conquiste non assolve e non accusa nessuno. Quello che ordinò lui resta suo.
+- **Presente:** nessun rinvio all'attualità politica, nessuna difesa e nessun processo.
 
 ## RESEARCHER BRIEF
-- **Web search terms:** "Ibn Ishaq Ibn Hisham sira reliability", "Constitution of Medina dating", "Doctrina Iacobi prophet 634", "earliest non-Muslim sources Muhammad Hoyland Seeing Islam", "Birmingham Quran manuscript radiocarbon", "Sana'a palimpsest", "Uthmanic codex 650", "Ridda wars Musaylima Yamama", "Bulliet conversion curve", "Pew Muslims 2020 world population".
-- **Documenti da prioritizzare:** Hoyland, *Seeing Islam as Others Saw It* (1997); Donner, *Muhammad and the Believers* (2010); Watt, *Muhammad at Mecca* e *Muhammad at Medina*; Motzki (a cura di), *The Biography of Muhammad: The Issue of the Sources* (2000); Crone e Cook, *Hagarism* (1977) come posizione; Kennedy, *The Great Arab Conquests* (2007); Bulliet (1979); per l'Italia, gli studi di Alessandro Bausani e la sua traduzione del Corano.
-- **Fatti, date, numeri:** circa 570, 610, 622, 624, 625, 627, 628, 630, 632; 632-633, 636-651, 650, 656-661, 680, 711-712, 750; date di morte di Ibn Ishaq, Ibn Hisham, al-Bukhari; distanza Mecca-Medina; musulmani nel 2020 (da verificare).
-- Oltre al dossier, scrivere `evidence_chapter_4.yaml` (INSTRUCTION.md § Researcher): ogni claim materiale con fonti, prossimità temporale, indipendenza, confidenza, etichetta per il lettore (documentato/tradizione/ricostruzione) e quali ipotesi di questa struttura sostiene o smentisce.
+
+Il corpus del libro è debole su questo capitolo (`INSTRUCTION.md` § 1): si integra con fonti web e si dichiara in testa al dossier.
+
+**Prima di tutto, le sei verifiche da cui dipende il disegno:**
+1. Le tre richieste al ritorno da Ta'if: testo, fonte più antica, catena; se Suhayl è davvero il secondo e che cosa risponde ciascuno.
+2. Tutte le apparizioni di Suhayl ibn Amr (Ta'if, Badr, Hudaybiyya, i doni del 630, la Mecca nel 632, la morte in Siria): per ciascuna fonte, data e interesse di chi racconta.
+3. Lo scritto di Medina: testo della clausola sulla protezione (*dhimma*, *yujiru … adnahum*), datazione, unità, precedenti negli usi tribali.
+4. Hudaybiyya nelle diverse versioni: il titolo, chi scrive, il figlio di Suhayl, le condizioni, il consiglio di Umm Salama.
+5. Siffin: il testo dell'accordo, il titolo di Ali, il richiamo a Hudaybiyya, e quale racconto dipende dall'altro.
+6. Le ragioni delle tribù nel 632: la tesi del patto personale, chi la sostiene, chi la contesta, e su quali testi.
+
+**Poi:**
+- i Banu Qurayza: versioni, numeri come numeri delle fonti, chi decide, discussione degli studiosi;
+- la morte e la nomina di Abu Bakr; le versioni sunnita e sciita;
+- le spedizioni verso nord del 629-632, e che cosa si può dire del loro scopo;
+- due o tre patti di resa di città, e quanto sono autentici;
+- il titolo «messaggero di Dio» sulle monete della fine del VII secolo: la più antica datata, chi la coniò, contro chi. Può servire alla chiusa;
+- le tre domande sul mondo senza di lui;
+- la discussione sull'età di Aisha, in breve;
+- dettagli concreti per le scene: come si dava protezione in pubblico, che cosa si scriveva e su che cosa, l'oasi di Medina, la strada fra le due città.
+
+**Fonti da cui partire:** Ibn Ishaq e Ibn Hisham (trad. Guillaume), al-Waqidi (trad. Faizer), al-Bukhari, al-Tabari (trad. SUNY); Abu Ubayd per lo scritto di Medina; Sebeos, la *Doctrina Iacobi*, Tommaso il presbitero. Lecker sulla «Costituzione di Medina»; Watt; Donner; Hoyland; Crone; Kister e Arafat sui Qurayza; Hinds sull'accordo di Siffin; Robin sull'Arabia preislamica; Motzki e Schoeler sulle fonti; l'*Encyclopaedia of Islam*. Titoli, anni e pagine vanno controllati.
+
+**Termini di ricerca:** "Suhayl ibn Amr Quraysh", "jiwar Mut'im ibn Adi return from Ta'if", "Constitution of Medina dhimma adnahum", "Hudaybiyya treaty versions Rasul Allah erased", "Siffin arbitration agreement Hinds", "ridda causes personal treaty Muhammad", "Banu Qurayza Kister Arafat", "Arabia before Islam Himyar Kinda Abraha inscription", "earliest coin Muhammad rasul Allah".
+
+**Regole:** ogni aneddoto è etichettato come tradizione, con la distanza della fonte; quando due versioni divergono si riportano entrambe; se un'ipotesi cade, lo si scrive in testa alla sezione «Ipotesi della struttura». Oltre al dossier, `evidence_chapter_4.yaml` nel formato di `INSTRUCTION.md` § 3.
 
 ## TARGET
-- **Word count:** circa 8000 parole (indicativo)
-- **Apertura:** come opzione, due uomini che lasciano la Mecca di notte nel 622 per una pista di alcune centinaia di chilometri, con il fatto (la partenza da cui si contano gli anni, per decisione di Umar) distinto subito dai dettagli che la tradizione vi ha aggiunto.
-- **Chiusura:** naturale, decisa dall'Architect fase 2 e dal Writer; nessuna sintesi imposta, nessuna frase memorabile per effetto. Può lasciare aperto quanto del testo coranico fissato risalga alla persona, se il dossier non permette di dirlo.
+
+- **Lunghezza:** decide la storia; 2.500-4.000 parole come orientamento (REG-22, delegata).
+- **Apertura:** proposta A, con B pronta se l'eco del capitolo 1 è troppo forte.
+- **Centro:** Hudaybiyya.
+- **Chiusa, due possibilità:**
+  - l'accordo di Siffin, con chi se ne va;
+  - pochi decenni dopo, le parole cancellate a Hudaybiyya coniate sulle monete di chi si contendeva il potere. È la strada con le prove più vicine ai fatti, se il Researcher la conferma.
+  - In entrambi i casi: nessun ritorno a una scena con lui, nessuna spiegazione del richiamo, nessun verdetto. L'ultima frase la trova il Writer.
+- **Passaggio a mano:** superati i controlli, il capitolo aspetta la lettura dell'autore (REG-23, delegata).

@@ -1,0 +1,2194 @@
+- claim_id: C01
+  claim: La Doctrina Iacobi nuper baptizati, dialogo polemico greco redatto intorno al 634 d.C. (durante
+    le prime incursioni arabe in Palestina), riferisce che «è apparso un falso profeta tra i Saraceni»
+    che proclama l'avvento dell'Unto, e lo respinge affermando che i profeti non vengono «con spada e
+    carro»; il testo non nomina Maometto per nome e sembra presentarlo ancora vivo mentre guida le incursioni.
+  claim_type: citazione
+  sources:
+  - ref: Patricia Crone, "What do we actually know about Mohammed?", openDemocracy, 2008 (senza numerazione
+      di pagina nel PDF del corpus C4)
+    type: secondaria
+    temporal_proximity: sintesi contemporanea (su testo greco del 632-634 d.C., 0-2 anni dalla data tradizionale
+      della morte di Maometto)
+    independence: analisi di una fonte cristiana greca esterna, indipendente dalla tradizione islamica
+    locator: sezione introduttiva, paragrafo sul testo greco del 632-634 d.C.
+  - ref: Robert G. Hoyland, Seeing Islam as Others Saw It. A Survey and Evaluation of Christian, Jewish
+      and Zoroastrian Writings on Early Islam, Darwin Press, Princeton, 1997
+    type: secondaria
+    temporal_proximity: sintesi contemporanea su fonte primaria del luglio 634 d.C.
+    independence: analisi indipendente della fonte greca (Doctrina Iacobi V.16)
+    locator: sezione sulla Doctrina Iacobi (datazione ca. luglio 634)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: più antica testimonianza esterna riconducibile al movimento di Maometto, a due anni
+    dalla data tradizionale della morte; da usare con cautela perché non contiene il nome e lo descrive
+    come ancora attivo
+  limitations: La Doctrina Iacobi non fa il nome di Maometto e suggerisce che fosse vivo nel 634, in tensione
+    con la data tradizionale della morte (8 giugno 632); il testo greco non è stato letto integralmente
+    nell'originale ma tramite Crone (2008) e Hoyland (1997).
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+- claim_id: C02
+  claim: Un frammento di cronaca siriaca attribuito a Tommaso il presbitero (composto intorno al 640 d.C.)
+    registra per il 4 febbraio 634 (anno 945 dei Greci) una battaglia a est di Gaza tra i Romani (Bizantini)
+    e «gli Arabi (tayyaye) di Mhmt».
+  claim_type: citazione
+  sources:
+  - ref: Robert G. Hoyland, Seeing Islam as Others Saw It. A Survey and Evaluation of Christian, Jewish
+      and Zoroastrian Writings on Early Islam, Darwin Press, Princeton, 1997
+    type: secondaria
+    temporal_proximity: sintesi contemporanea su cronaca siriaca del ca. 640 d.C. (circa 8 anni dopo il
+      632)
+    independence: fonte cristiana siriaca indipendente dalla tradizione islamica
+    locator: voce su Thomas the Presbyter / Chronicle of 640 (battaglia del 4 febbraio 634, tayyaye d-Mhmt)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: prima menzione databile per nome (Mhmt) in una fonte esterna, a meno di un decennio
+    dal 632; collega il nome alle operazioni militari in Palestina
+  limitations: Non descrive la vita né la predicazione di Maometto, e non chiarisce se l'autore lo ritenga
+    vivo o morto nel 634; la cronaca è stata consultata tramite Hoyland (1997), non nell'edizione siriaca
+    di Brooks.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+- claim_id: C03
+  claim: La Storia armena attribuita al vescovo Sebeos (composta poco dopo il 661 d.C.) identifica Maometto
+    («Mahmet») per nome come mercante che predicò agli Ismaeliti il Dio di Abramo e una legge morale e
+    li guidò a rivendicare la terra promessa ad Abramo.
+  claim_type: fatto
+  sources:
+  - ref: Patricia Crone, "What do we actually know about Mohammed?", openDemocracy, 2008
+    type: secondaria
+    temporal_proximity: sintesi contemporanea su cronaca armena scritta poco dopo il 661 d.C. (circa 30
+      anni dopo il 632)
+    independence: fonte cristiana armena indipendente dalla tradizione narrativa islamica
+    locator: sezione sulle prime fonti non musulmane ("an Armenian document probably written shortly after
+      661")
+  - ref: Robert G. Hoyland, Seeing Islam as Others Saw It, Darwin Press, Princeton, 1997
+    type: secondaria
+    temporal_proximity: sintesi contemporanea su fonte del ca. 661 d.C.
+    independence: analisi indipendente della cronaca di Sebeos
+    locator: voce su Sebeos (History of Heraclius)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: primo resoconto esterno con nome, mestiere (mercante) e contenuto monoteistico della
+    predicazione, a circa trent'anni dalla morte
+  limitations: Scritto circa tre decenni dopo il 632 da un osservatore armeno lontano dall'Hijaz, probabilmente
+    sulla base di racconti di prigionieri o informatori; testo consultato tramite Crone (2008) e Hoyland
+    (1997).
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C04
+  claim: Il papiro bilingue greco-arabo PERF 558 (da Eracleopoli, Egitto), datato a Jumada I dell'anno
+    22 dell'Egira (25 aprile 643 d.C., 30 Pharmouthi della prima indizione), è una ricevuta dell'emiro
+    Abdallah ibn Jabir per 65 pecore consegnate alle sue truppe; usa già la formula «nel nome di Dio,
+    il Compassionevole, il Misericordioso», il calendario dell'Egira («anno ventidue») e chiama gli Arabi
+    in greco «Magaritai» (da muhajirun, emigranti), senza nominare Maometto.
+  claim_type: fatto
+  sources:
+  - ref: Papiro PERF 558 (Papyrus Erzherzog Rainer 558, Österreichische Nationalbibliothek, Vienna), edizione
+      e traduzione riportate su Islamic Awareness, "PERF No. 558 - One Of The Earliest Bilingual Papyrus
+      From 22 AH / 643 CE" (https://www.islamic-awareness.org/history/islam/papyri/perf558)
+    type: primaria
+    temporal_proximity: 25 aprile 643 d.C. (11 anni dopo il 632)
+    independence: documento amministrativo originale coevo, indipendente dalla storiografia letteraria
+    locator: Recto e Verso di PERF 558 (Jumada I 22 AH / 30 Pharmouthi, 65 pecore, Magarites)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: prova materiale che undici anni dopo la morte l'era dell'Egira, la basmala e un apparato
+    fiscale bilingue erano già operativi fuori dall'Arabia
+  limitations: Il documento non cita Maometto né il Corano; la datazione dell'era è indicata semplicemente
+    come «anno ventidue» senza la parola «Egira».
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C05
+  claim: L'iscrizione rupestre di Zuhayr (vicino ad al-Ula, Arabia Saudita nord-occidentale) recita in
+    arabo «Nel nome di Dio. Io, Zuhayr, ho scritto [questo] al tempo in cui morì Umar, nell'anno ventiquattro»
+    (24 AH / 644-645 d.C.); è una delle più antiche iscrizioni islamiche datate con certezza e conferma
+    sia l'uso dell'era dell'Egira sia la data della morte del secondo califfo Umar.
+  claim_type: citazione
+  sources:
+  - ref: Ali Ibrahim Ghabban e Robert G. Hoyland, "The inscription of Zuhayr, the oldest Islamic inscription
+      (24 AH/AD 644-645), the rise of the Arabic script and the nature of the early Islamic state", Arabian
+      Archaeology and Epigraphy, vol. 19, n. 2, 2008, pp. 210-237
+    type: secondaria
+    temporal_proximity: edizione epigrafica contemporanea su graffito coevo del 24 AH / 644-645 d.C. (12-13
+      anni dopo il 632)
+    independence: testimonianza epigrafica originale, indipendente dalle cronache tarde
+    locator: trascrizione e traduzione dell'iscrizione di Zuhayr (24 AH)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: conferma materiale precocissima della cronologia dell'Egira e del califfato di Umar,
+    senza ancora alcuna formula su Maometto
+  limitations: Graffito privato di un viaggiatore; le fonti epigrafiche esaminate (Ghabban-Hoyland 2008,
+    Johns 2003, Shoemaker 2022) mostrano che il nome di Maometto non compare in alcuna iscrizione datata
+    degli anni 640-670.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C06
+  claim: La più antica moneta datata recante il nome di Maometto e il titolo «messaggero di Dio» (bism
+    Allah Muhammad rasul Allah sul margine del dritto) è una dracma d'argento di tipo arabo-sasanide coniata
+    a Bishapur (Fars, Iran) nel 66 AH (685-686 d.C., ripetuta nel 67 AH) dal governatore Abd al-Malik
+    ibn Abdallah ibn Amir, fedele al califfo rivale meccano Abdallah ibn al-Zubayr durante la seconda
+    guerra civile contro gli Omayyadi; il campo mostra ancora un busto sasanide sul dritto e un altare
+    del fuoco zoroastriano sul rovescio, con scritte in medio-persiano.
+  claim_type: fatto
+  sources:
+  - ref: 'Jeremy Johns, "Archaeology and the History of Early Islam: The First Seventy Years", Journal
+      of the Economic and Social History of the Orient (JESHO), vol. 46, n. 4, 2003, pp. 411-436'
+    type: secondaria
+    temporal_proximity: studio moderno su moneta originale del 66 AH / 685-686 d.C. (53-54 anni dopo il
+      632)
+    independence: reperto numismatico primario (esemplare al British Museum, Londra)
+    locator: pp. 426-427
+  - ref: Dracma arabo-sasanide di Abd al-Malik ibn Abdallah, Bishapur 66 AH (British Museum; catalogo
+      J. Walker, A Catalogue of the Muhammadan Coins in the British Museum, vol. I, 1941, p. 97; H. Gaube,
+      Arabosasanidische Numismatik, 1973, p. 62), scheda su Islamic Awareness (https://www.islamic-awareness.org/history/islam/coins/drachm1)
+    type: primaria
+    temporal_proximity: 66 AH / 685-686 d.C.
+    independence: moneta originale del British Museum
+    locator: dritto, margine del dritto e rovescio della dracma di Bishapur 66 AH
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'possibile chiusura di forte impatto fattuale: le parole «Muhammad rasul Allah» entrano
+    nella moneta pubblica mezzo secolo dopo la morte, coniate in una guerra civile tra musulmani su un
+    conio ancora persiano'
+  limitations: Nelle fonti epigrafiche e numismatiche consultate (Crone 2008, Shoemaker 2022, Johns 2003)
+    non compare alcuna moneta, papiro o iscrizione datata con il nome di Maometto anteriore al 66 AH;
+    ciò dimostra il momento in cui il titolo entra nella propaganda pubblica di Stato, non che Maometto
+    fosse ignoto prima.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C07
+  claim: Dopo aver prevalso nella guerra civile contro Ibn al-Zubayr (692), il califfo omayyade Abd al-Malik
+    ibn Marwan (685-705) rese pubbliche e imperiali le formule islamiche e il nome di Maometto nelle iscrizioni
+    monumentali della Cupola della Roccia a Gerusalemme (datate 72 AH / 691-692 d.C.) e nella riforma
+    monetaria del 77 AH (696-697 d.C.), che introdusse i primi dinari d'oro puramente epigrafici senza
+    figure.
+  claim_type: data
+  sources:
+  - ref: Stephen J. Shoemaker, Creating the Qur'an. A Historical-Critical Study, University of California
+      Press, Oakland, 2022
+    type: secondaria
+    temporal_proximity: studio contemporaneo su monumenti e monete del 691-697 d.C. (59-65 anni dopo il
+      632)
+    independence: analisi basata su epigrafia e numismatica coeva
+    locator: Cap. 2, pp. 41, 64-67
+  - ref: 'Jeremy Johns, "Archaeology and the History of Early Islam: The First Seventy Years", JESHO,
+      vol. 46, n. 4, 2003, pp. 411-436'
+    type: secondaria
+    temporal_proximity: studio contemporaneo su reperti del 72-77 AH
+    independence: analisi indipendente di archeologia e numismatica omayyade
+    locator: sezione sulle riforme di Abd al-Malik (Cupola della Roccia 72 AH e riforma monetaria 77 AH)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: mostra il consolidamento istituzionale e simbolico dello Stato islamico a sessant'anni
+    dalla morte di Maometto
+  limitations: Le iscrizioni della Cupola della Roccia contengono varianti rispetto al testo coranico
+    canonico (Shoemaker 2022, cap. 2); la data 72 AH si riferisce verosimilmente all'inizio o al completamento
+    dell'edificio, discusso dagli storici dell'arte.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C08
+  claim: 'Le fonti narrative islamiche superstiti sulla vita di Maometto sono tarde rispetto ai fatti:
+    la biografia di Ibn Ishaq (m. 767 o 768) si legge nella revisione di Ibn Hisham (m. ca. 833); al-Waqidi
+    muore nell''822, al-Bukhari nell''870, al-Tabari nel 923 — cioè fra uno e tre secoli dopo il 632.'
+  claim_type: data
+  sources:
+  - ref: Andreas Görke, Harald Motzki e Gregor Schoeler, "First Century Sources for the Life of Muhammad?
+      A Debate", Der Islam, vol. 89, n. 2, 2012, pp. 2-59
+    type: secondaria
+    temporal_proximity: studio accademico contemporaneo
+    independence: sintesi metodologica basata sui testi arabi originali
+    locator: Sez. I, pp. 2-3; Sez. II, pp. 13-21
+  - ref: Patricia Crone, "What do we actually know about Mohammed?", openDemocracy, 2008
+    type: secondaria
+    temporal_proximity: sintesi contemporanea
+    independence: prospettiva critica indipendente
+    locator: paragrafo iniziale sulle fonti letterarie musulmane (750-800 d.C.)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: necessario per spiegare al lettore in due parole perché quasi tutte le scene della
+    vita vengono da credenti che scrissero generazioni dopo
+  limitations: La data di compilazione dei libri superstiti non implica automaticamente che tutto il loro
+    contenuto sia stato inventato in quella data; proprio su questo verte il dibattito metodologico del
+    claim C09.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C09
+  claim: 'Gli studiosi moderni si dividono sul valore storico delle fonti narrative islamiche: una corrente
+    scettica (Crone 2008; Shoemaker 2022) le considera largamente inaffidabili e plasmate da dibattiti
+    posteriori; la scuola dell''analisi isnad-cum-matn (Görke, Motzki e Schoeler 2012) sostiene invece
+    che confrontando catene di trasmissione e testi indipendenti si può risalire a nuclei della fine del
+    VII secolo, in particolare agli insegnamenti di Urwa ibn al-Zubayr (m. ca. 712) e di al-Zuhri (m.
+    742).'
+  claim_type: interpretazione
+  sources:
+  - ref: Andreas Görke, Harald Motzki e Gregor Schoeler, "First Century Sources for the Life of Muhammad?
+      A Debate", Der Islam, vol. 89, n. 2, 2012, pp. 2-59
+    type: secondaria
+    temporal_proximity: dibattito storiografico contemporaneo
+    independence: risposta diretta allo scetticismo di Shoemaker
+    locator: Sez. I-III, pp. 2-55
+  - ref: Stephen J. Shoemaker, Creating the Qur'an. A Historical-Critical Study, University of California
+      Press, Oakland, 2022
+    type: secondaria
+    temporal_proximity: monografia contemporanea
+    independence: posizione scettica critica verso Motzki e al-Zuhri
+    locator: Cap. 1-2, pp. 17-39, 48, 57-59
+  - ref: Patricia Crone, "What do we actually know about Mohammed?", openDemocracy, 2008
+    type: secondaria
+    temporal_proximity: saggio contemporaneo
+    independence: voce scettica indipendente
+    locator: sezione sulle fonti narrative e sulle poche certezze
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: 'sfondo metodologico per il capitolo: i nomi degli studiosi restano fuori dal testo,
+    ma le scene si raccontano come tradizione'
+  limitations: Anche per la scuola isnad-cum-matn, risalire a Urwa (m. ca. 712) significa comunque trovarsi
+    a circa 60-80 anni dagli eventi e non elimina rielaborazioni orali, familiari o politiche.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C10
+  claim: Due fogli pergamenacei del Corano conservati all'Università di Birmingham (Mingana Islamic Arabic
+    1572a, parte delle Sure 18-20) sono stati datati al radiocarbonio a Oxford tra il 568 e il 645 d.C.
+    (probabilità 95,4%); tuttavia il radiocarbonio data la morte dell'animale e non la scrittura dell'inchiostro,
+    e studi paleografici (Alba Fedeli, citata da Shoemaker 2022) collegano i fogli al codice parigino
+    BnF 328c, ipotizzando una copia più tarda della pergamena.
+  claim_type: data
+  sources:
+  - ref: University of Birmingham, "Birmingham Qur'an manuscript dated among the oldest in the world",
+      comunicato stampa, 22 luglio 2015
+    type: secondaria
+    temporal_proximity: risultato di laboratorio moderno su manoscritto del VII secolo
+    independence: analisi radiometrica dell'Università di Oxford e dichiarazioni di David Thomas e Susan
+      Worrall
+    locator: comunicato stampa 22 luglio 2015 (568-645 d.C., 95,4%, Sure 18-20)
+  - ref: Stephen J. Shoemaker, Creating the Qur'an. A Historical-Critical Study, University of California
+      Press, Oakland, 2022
+    type: secondaria
+    temporal_proximity: critica accademica contemporanea
+    independence: analisi critica che cita Alba Fedeli (2015) e calibrazione IntCal 20 (578-646 d.C.)
+    locator: Cap. 3, pp. 71-87, in particolare pp. 80-81
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: mostra che i più antichi testimoni materiali del Corano sono molto vicini alla prima
+    generazione, ma senza chiudere il dibattito sulla data esatta della copia
+  limitations: Il radiocarbonio non data la scrittura né dimostra da solo la stabilità dell'intero testo
+    canonico; la tesi di Shoemaker che sposta la scrittura di MS PaB all'inizio dell'VIII secolo è minoritaria
+    rispetto agli studi che datano i primi manoscritti hijazi alla seconda metà del VII secolo.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C11
+  claim: Secondo la tradizione islamica canonica (Sahih al-Bukhari 4986 e 4987), dopo le perdite subite
+    tra i memorizzatori del Corano nella battaglia di Yamama (632), Abu Bakr incaricò Zayd ibn Thabit
+    di raccogliere il testo da steli di palma, pietre sottili e dalla memoria degli uomini, e intorno
+    al 650 il terzo califfo Uthman ne fece redigere copie ufficiali ordinando di bruciare le versioni
+    divergenti; storici scettici come Shoemaker (2022) contestano invece che Uthman disponesse dell'apparato
+    imperiale necessario e collocano la vera standardizzazione sotto il califfo Abd al-Malik e il governatore
+    al-Hajjaj (ca. 694-714), richiamando testimonianze cristiane (Leone III, al-Kindi).
+  claim_type: attribuzione
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab Fada'il al-Qur'an, trad. inglese M.
+      Muhsin Khan (consultato via hadith-api/eng-bukhari)
+    type: primaria
+    temporal_proximity: ca. 846-870 d.C. (oltre 200 anni dopo i fatti)
+    independence: raccolta canonica sunnita di hadith (via al-Zuhri)
+    locator: hadith 4986 (raccolta di Abu Bakr e Zayd ibn Thabit) e 4987 (codificazione di Uthman)
+  - ref: Stephen J. Shoemaker, Creating the Qur'an. A Historical-Critical Study, University of California
+      Press, Oakland, 2022
+    type: secondaria
+    temporal_proximity: monografia contemporanea
+    independence: prospettiva revisionista/critica basata anche su fonti cristiane (Giovanni Damasceno
+      ca. 730, Lettera di Leone III)
+    locator: Cap. 1-2, pp. 24-28, 40-59; Conclusioni, pp. 256-265
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: il libro unico e canonizzato non nasce dalle mani di Maometto vivo, ma per iniziativa
+    dei successori (Uthman nella tradizione e nella maggioranza degli studiosi; Abd al-Malik e al-Hajjaj
+    per la corrente scettica)
+  limitations: Tra gli specialisti occidentali la maggioranza continua ad accettare una raccolta uthmanica
+    intorno al 650 (con ulteriori interventi ortografici sotto al-Hajjaj), mentre Shoemaker (2022) difende
+    una canonizzazione più tarda; entrambi concordano però che Maometto non lasciò un codice chiuso e
+    unico.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C12
+  claim: 'Nell''Arabia preislamica erano già esistiti regni e confederazioni capaci di unificare ampie
+    regioni sotto segni monoteisti: il regno di Himyar nello Yemen, con sovrani legati al giudaismo (fino
+    al re Yusuf Dhu Nuwas, ca. 522-525) e poi il re cristiano di origine aksumita Abraha (ca. 533-565),
+    attestato nelle iscrizioni sabaiche della diga di Ma''rib (CIH 541, 548 d.C.) e di Murayghan (Ry 506,
+    552 d.C.), oltre alla confederazione centrale dei Kinda (crollata nel VI secolo) e agli Stati clienti
+    dei Ghassanidi (per Bisanzio) e dei Lakhmidi di al-Hira (per la Persia).'
+  claim_type: fatto
+  sources:
+  - ref: Iscrizioni sabaiche monumentali CIH 541 (diga di Ma'rib, 548 d.C.) e Ry 506 (Bi'r Murayghan,
+      552 d.C.), analizzate in Christian J. Robin (studi epigrafici su Himyar e Abraha)
+    type: primaria
+    temporal_proximity: 548 e 552 d.C. (circa 60-80 anni prima dell'Egira, coeve ai regni sudarabici)
+    independence: documenti epigrafici originali in sabaico, del tutto indipendenti dalla tradizione islamica
+    locator: CIH 541 (riparazione diga di Ma'rib e delegazioni imperiali, 548 d.C.) e Ry 506 (campagna
+      di Abraha contro Ma'add, 552 d.C.)
+  - ref: Stelios Michalopoulos, Alireza Naghavi e Giovanni Prarolo, "Trade and Geography in the Origins
+      and Spread of Islam", working paper, settembre 2012
+    type: secondaria
+    temporal_proximity: studio economico-storico contemporaneo
+    independence: sintesi della letteratura su Himyariti, Ghassanidi e Lakhmidi
+    locator: Sez. 2.1, p. 1
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'smonta l''idea di un''Arabia immobile e isolata prima del 610: il monoteismo e i tentativi
+    di unificazione politica esistevano già, ma erano crollati nel corso del VI secolo'
+  limitations: Le iscrizioni di Abraha documentano la sua proiezione militare in Arabia centrale, ma non
+    provano un controllo amministrativo duraturo sull'Hijaz; i testi di Christian Robin sono stati verificati
+    tramite riassunti accademici, non letti integralmente nell'originale francese.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C13
+  claim: Intorno al 602 d.C. lo scià sasanide Cosroe II abolì la dinastia cliente dei Lakhmidi di al-Hira,
+    e fra il 602 e il 628 l'Impero bizantino e l'Impero sasanide si logorarono nella loro guerra più lunga
+    e distruttiva; già prima della morte di Maometto, il clan dei Banu Shayban (della confederazione dei
+    Bakr ibn Wa'il) sconfisse forze sasanidi nella battaglia di Dhu Qar (ca. 604-611), e il capo shaybanita
+    al-Muthanna ibn Haritha condusse incursioni indipendenti nell'Iraq sasanide prima di unirsi agli eserciti
+    di Medina.
+  claim_type: fatto
+  sources:
+  - ref: Fred M. Donner, The Early Islamic Conquests, Princeton University Press, Princeton, 1981 (verificato
+      tramite sintesi storiografiche su Dhu Qar, Banu Shayban e al-Muthanna)
+    type: secondaria
+    temporal_proximity: studio accademico moderno su eventi del 602-633 d.C.
+    independence: ricostruzione basata su fonti arabe (al-Tabari) e cronache bizantino-sasanidi
+    locator: analisi della frontiera mesopotamica (abolizione dei Lakhmidi 602, Dhu Qar, al-Muthanna ibn
+      Haritha)
+  - ref: Stelios Michalopoulos, Alireza Naghavi e Giovanni Prarolo, "Trade and Geography in the Origins
+      and Spread of Islam", working paper, settembre 2012
+    type: secondaria
+    temporal_proximity: studio contemporaneo
+    independence: sintesi del contesto geopolitico bizantino-persiano
+    locator: Sez. 2.1, p. 1 (disintegrazione di Himyariti, Ghassanidi e Lakhmidi; guerre persiano-bizantine)
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'elemento decisivo per il «mondo senza di lui»: il crollo degli Stati cuscinetto, il
+    logoramento dei due imperi e le incursioni arabe in Iraq erano in atto indipendentemente da Medina'
+  limitations: La data precisa di Dhu Qar (tra il 604 e il 611) e l'entità effettiva delle truppe persiane
+    coinvolte derivano da tradizioni arabe tarde (ayyam al-Arab) soggette ad amplificazione epica; la
+    tempistica esatta del primo accordo di al-Muthanna con Medina/Abu Bakr presenta varianti nelle fonti.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+- claim_id: C14
+  claim: 'La natura della Mecca preislamica è oggetto di forte dissenso storiografico: la visione classica
+    (Nallino 1934; Watt; ripresa in Michalopoulos et al. 2012) la descrive come un ricco centro carovaniero
+    dominato dall''oligarchia mercantile dei Quraysh e meta di un grande pellegrinaggio alla Ka''ba; Patricia
+    Crone (2008) ridimensiona quel commercio a prodotti pastorali come pelli, cuoio e lana, e Stephen
+    Shoemaker (2022) propone un piccolo villaggio arido di circa 500 abitanti (ca. 130 maschi adulti liberi),
+    privo di un ruolo nei traffici internazionali delle spezie.'
+  claim_type: interpretazione
+  sources:
+  - ref: Carlo Alfonso Nallino, "Maometto", Enciclopedia Italiana, Istituto della Enciclopedia Italiana,
+      Roma, 1934
+    type: secondaria
+    temporal_proximity: sintesi accademica del 1934
+    independence: storiografia islamistica classica
+    locator: Sez. 1 ("Il periodo meccano")
+  - ref: Patricia Crone, "What do we actually know about Mohammed?", openDemocracy, 2008
+    type: secondaria
+    temporal_proximity: saggio contemporaneo
+    independence: critica revisionista al commercio meccano (riprende Meccan Trade, 1987)
+    locator: sezione "A question of geography" e seguenti
+  - ref: Stephen J. Shoemaker, Creating the Qur'an. A Historical-Critical Study, University of California
+      Press, Oakland, 2022
+    type: secondaria
+    temporal_proximity: monografia contemporanea
+    independence: revisione radicale basata su ecologia e critica a Lammens e Watt
+    locator: Cap. 4, pp. 95-116; Cap. 5, pp. 117-146 (ca. 500 abitanti, 60-70 mm di pioggia annua)
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: 'impedisce di dipingere la Mecca come una metropoli mercantile certa: conviene descriverla
+    sobriamente come città carovaniera e di santuario, senza cifre o miti delle spezie'
+  limitations: Nessuna fonte esterna coeva menziona la Mecca prima delle conquiste islamiche (Crone 2008)
+    e mancano scavi archeologici estensivi nel sito antico.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C15
+  claim: Secondo Crone (2008), il Corano presuppone un uditorio già familiare con il monoteismo e con
+    figure bibliche — inclusi gli oppositori identificati con i Quraysh, che riconoscevano un Dio creatore
+    supremo accanto a divinità minori — smentendo l'immagine di un'Arabia completamente ignara del monoteismo;
+    nello stesso senso, la letteratura epigrafica sudarabica (Robin) attesta una forte diffusione del
+    monoteismo giudaico e cristiano nella penisola già dal IV-VI secolo.
+  claim_type: interpretazione
+  sources:
+  - ref: Patricia Crone, "What do we actually know about Mohammed?", openDemocracy, 2008
+    type: secondaria
+    temporal_proximity: saggio contemporaneo basato su analisi interna del testo coranico
+    independence: analisi indipendente dalla tradizione esegetica islamica
+    locator: sezione sul contesto religioso degli oppositori coranici
+  - ref: Carlo Alfonso Nallino, "Maometto", Enciclopedia Italiana, 1934
+    type: secondaria
+    temporal_proximity: sintesi del 1934
+    independence: storiografia classica (nota contatti con cristiani di passaggio e schiavi abissini/siropalestinesi)
+    locator: Sez. 1 ("Il periodo meccano")
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: serve a collocare la predicazione di Maometto in un'Arabia che conosceva già il Dio
+    unico, evitando lo stereotipo di un'isola pagana isolata
+  limitations: La natura esatta della religione dei «politeisti» (mushrikun) del Corano — se monoteisti
+    «associatori» o pagani influenzati dal monoteismo — resta discussa.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C16
+  claim: Per ridurre le razzie beduine (ghazw) contro le carovane, la tradizione attribuisce ai mercanti
+    meccani patti commerciali e di scorta chiamati ilaf e khafara; secondo il modello economico-istituzionale
+    di Michalopoulos, Naghavi e Prarolo (2012), tali accordi tribali restavano effimeri e instabili, mentre
+    gli accordi di Maometto aggiunsero un meccanismo vincolante fondato sul divieto di razzia tra credenti,
+    sulla redistribuzione fiscale (zakat) e sulla sanzione contro la defezione (ridda).
+  claim_type: interpretazione
+  sources:
+  - ref: Stelios Michalopoulos, Alireza Naghavi e Giovanni Prarolo, "Trade and Geography in the Origins
+      and Spread of Islam", working paper, settembre 2012
+    type: secondaria
+    temporal_proximity: studio economico-storico contemporaneo
+    independence: modellizzazione economica su dati storici e letteratura islamistica
+    locator: Sez. 2.1 e 3.4 (patti di ilaf e khafara, zakat e ridda come commitment device)
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: fornisce una risposta analitica alla domanda sulla specificità dei patti di Maometto
+    rispetto agli accordi tribali precedenti
+  limitations: Si tratta di una ricostruzione analitica basata su fonti letterarie islamiche posteriori
+    sugli ilaf; non sopravvivono testi originali coevi di trattati tribali preislamici per un confronto
+    diretto.
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C17
+  claim: La nascita di Maometto è collocata tradizionalmente intorno al 570 d.C. (Nallino 1934 indica
+    il decennio 570-580 e critica la data esatta del 20 aprile 571) nei Banu Hashim, un ramo modesto dei
+    Quraysh; la tradizione lo ricorda orfano cresciuto dallo zio Abu Talib, attivo nel commercio carovaniero,
+    sposato con la ricca vedova Khadija e impegnato nella predicazione monoteista alla Mecca dall'età
+    di circa quarant'anni (ca. 610).
+  claim_type: data
+  sources:
+  - ref: Carlo Alfonso Nallino, "Maometto", Enciclopedia Italiana, 1934
+    type: secondaria
+    temporal_proximity: sintesi accademica del 1934 su tradizione dell'VIII-IX secolo
+    independence: storiografia classica
+    locator: incipit e Sez. 1 ("Il periodo meccano")
+  - ref: J. M. Rodwell (trad.) e D. S. Margoliouth (intr.), The Koran, J. M. Dent / E. P. Dutton, Londra-New
+      York, 1909
+    type: secondaria
+    temporal_proximity: sintesi del 1909
+    independence: introduzione basata sulla sira classica
+    locator: Introduction (cronologia del periodo meccano)
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: dati biografici essenziali da introdurre sobriamente strada facendo, senza mai dare
+    l'anno 570 come certo
+  limitations: Nelle fonti del VII secolo consultate (Doctrina Iacobi, Tommaso il presbitero, Sebeos,
+    PERF 558, iscrizione di Zuhayr) non compaiono notizie sulla nascita o sugli anni giovanili; il sincronismo
+    tradizionale con l'«anno dell'elefante» (spedizione di Abraha, epigraficamente datata al 552) crea
+    una nota discrepanza cronologica.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C18
+  claim: Alla Mecca la sicurezza personale dipendeva dall'istituto tribale della protezione (jiwar), che
+    consentiva a un notabile o a un clan di garantire l'incolumità di un protetto; il funzionamento concreto
+    di questo istituto è attestato indipendentemente dall'episodio di Maometto nel racconto della protezione
+    concessa da Ibn al-Dughunna ad Abu Bakr (Sahih al-Bukhari 2297 e 3905; Ibn Ishaq / al-Zuhri, analizzato
+    in Görke-Motzki-Schoeler 2012), dove i notabili dei Quraysh non poterono respingere il jiwar ma imposero
+    limiti alla recitazione pubblica del Corano finché Abu Bakr non restituì formalmente la protezione.
+  claim_type: fatto
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab al-Kafala (2297) e Kitab Manaqib al-Ansar
+      (3905), trad. inglese M. Muhsin Khan (consultato via hadith-api/eng-bukhari)
+    type: primaria
+    temporal_proximity: ca. 846-870 d.C. (tradizione risalente a al-Zuhri ← Urwa ← Aisha secondo Görke-Motzki-Schoeler
+      2012)
+    independence: catena di trasmissione (Urwa/al-Zuhri) distinta dalla storia delle tre richieste di
+      Ta'if
+    locator: hadith 2297 e 3905 (protezione di Ibn al-Dughunna ad Abu Bakr)
+  - ref: Andreas Görke, Harald Motzki e Gregor Schoeler, "First Century Sources for the Life of Muhammad?
+      A Debate", Der Islam, vol. 89, n. 2, 2012, pp. 2-59
+    type: secondaria
+    temporal_proximity: analisi critica contemporanea
+    independence: confronto tra le recensioni di al-Zuhri e Ibn Ishaq
+    locator: Sez. II, pp. 13-17
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: dimostra che il jiwar non è una costruzione moderna né un unicum legato solo a Maometto,
+    ma una regola sociale viva nelle tradizioni più antiche (Urwa/al-Zuhri)
+  limitations: Resta una tradizione islamica trasmessa a distanza di generazioni (risalente secondo Görke
+    almeno ad al-Zuhri/Urwa), non un atto giuridico coevo.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C19
+  claim: Dopo la morte dello zio protettore Abu Talib e della moglie Khadija (ca. 619), Maometto si recò
+    ad al-Ta'if (a circa 80 km a est della Mecca, oltre 1.600 m di quota) per chiedere sostegno ai capi
+    dei Thaqif, ma ne fu respinto con ostilità.
+  claim_type: fatto
+  sources:
+  - ref: Carlo Alfonso Nallino, "Maometto", Enciclopedia Italiana, 1934
+    type: secondaria
+    temporal_proximity: sintesi del 1934 su tradizione dell'VIII-IX secolo
+    independence: storiografia classica (Ibn Ishaq / al-Tabari)
+    locator: Sez. 1 ("Il periodo meccano")
+  - ref: J. M. Rodwell (trad.) e D. S. Margoliouth (intr.), The Koran, 1909
+    type: secondaria
+    temporal_proximity: sintesi del 1909
+    independence: basata sulla sira classica
+    locator: Introduction (data 620 d.C.) e nota 8 a Sura XLVI
+  - ref: Stephen J. Shoemaker, Creating the Qur'an, University of California Press, 2022
+    type: secondaria
+    temporal_proximity: dato geografico moderno
+    independence: dato topografico su al-Ta'if (>1.600 m, ~80 km a est)
+    locator: Cap. 4
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: 'antefatto immediato della scena d''apertura proposta: mostra il momento di massima
+    vulnerabilità politica di Maometto'
+  limitations: Episodio attestato solo nelle biografie islamiche tarde (Ibn Ishaq, al-Tabari, Ibn Sa'd);
+    l'anno oscilla tra il 619 e il 620.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C20
+  claim: 'Secondo Ibn Ishaq (via Ibn Hisham) e al-Tabari (Vol. VI), al ritorno da al-Ta''if Maometto sostò
+    al monte Hira fuori dalla Mecca non potendo rientrare senza protezione (jiwar) e mandò a chiederla
+    a tre notabili: al-Akhnas ibn Shariq rifiutò dicendo che un alleato (halif) non può dare protezione
+    contro uomini di sangue puro; Suhayl ibn Amr rifiutò dicendo che i Banu Amir ibn Lu''ayy non danno
+    protezione contro i Banu Ka''b; infine al-Mut''im ibn Adi (dei Banu Nawfal), pur non aderendo alla
+    sua fede, accettò, fece armare figli e nipoti intorno alla Ka''ba e scortò Maometto in città proclamando
+    pubblicamente il proprio jiwar.'
+  claim_type: attribuzione
+  sources:
+  - ref: Ibn Ishaq / Ibn Hisham, Sirat Rasul Allah, trad. inglese Alfred Guillaume, The Life of Muhammad,
+      Oxford University Press, Londra, 1955 (verificato tramite citazioni accademiche della sezione sul
+      ritorno da Ta'if)
+    type: primaria
+    temporal_proximity: Ibn Ishaq m. 767 (ca. 145 anni dopo), redazione di Ibn Hisham m. ca. 833 (ca.
+      210 anni dopo)
+    independence: fonte narrativa principale della sira
+    locator: sezione sul ritorno da al-Ta'if e protezione di Mut'im ibn Adi
+  - ref: Muhammad ibn Jarir al-Tabari, The History of al-Tabari, Vol. VI, Muhammad at Mecca, trad. W.
+      Montgomery Watt e M. V. McDonald, SUNY Press, Albany, 1988
+    type: primaria
+    temporal_proximity: al-Tabari m. 923 (ca. 300 anni dopo); deriva qui dallo strato di Ibn Ishaq
+    independence: dipende da Ibn Ishaq (non è una fonte indipendente rispetto alla sira)
+    locator: sezione sul ritorno da al-Ta'if (al-Akhnas, Suhayl ibn Amr, Mut'im ibn Adi)
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: 'scena d''apertura proposta (opzione A): va presentata esplicitamente come tradizione,
+    perché proviene da un singolo filone narrativo della sira dell''VIII secolo'
+  limitations: L'episodio delle tre richieste non compare nelle fonti del corpus C4 né in Sahih al-Bukhari
+    (nelle sezioni verificate sul ritorno da Ta'if); al-Tabari riprende la narrazione di Ibn Ishaq, quindi
+    non costituisce una seconda fonte indipendente. Le pagine esatte delle diverse ristampe di Guillaume
+    (170-171 / 192-194) variano e non sono state lette sull'edizione cartacea.
+  supports_hypotheses:
+  - H1
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C21
+  claim: Sahih al-Bukhari (hadith 3139, trasmesso da Jubayr ibn Mut'im, figlio di al-Mut'im ibn Adi) conserva
+    un detto secondo cui Maometto, parlando dei prigionieri meccani catturati a Badr (624), affermò che
+    se al-Mut'im ibn Adi fosse stato ancora vivo e avesse interceduto per loro, li avrebbe liberati per
+    amor suo.
+  claim_type: citazione
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab Fard al-Khumus, trad. inglese M. Muhsin
+      Khan (consultato via hadith-api/eng-bukhari)
+    type: primaria
+    temporal_proximity: ca. 846-870 d.C. (risalente nella catena a Jubayr ibn Mut'im, figlio del protettore)
+    independence: tradizione hadith indipendente dal racconto narrativo continuo di Ibn Ishaq su Ta'if
+    locator: hadith 3139
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: conferma indiretta e indipendente del debito di gratitudine verso al-Mut'im ibn Adi,
+    un pagano che aveva protetto Maometto
+  limitations: La trasmissione risale al figlio stesso di al-Mut'im (Jubayr), che aveva interesse familiare
+    a preservare il prestigio del padre; non nomina esplicitamente Ta'if né Suhayl.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C22
+  claim: Le tribù arabe dell'oasi di Yathrib (Aws e Khazraj), logorate da faide culminate nella battaglia
+    di Bu'ath, invitarono Maometto come arbitro e guida attraverso i patti di al-Aqaba (tradizionalmente
+    621 e 622); nell'estate-autunno del 622 Maometto e i suoi seguaci emigrarono a Yathrib (Egira), poi
+    detta Medina («la città»).
+  claim_type: fatto
+  sources:
+  - ref: Carlo Alfonso Nallino, "Maometto", Enciclopedia Italiana, 1934
+    type: secondaria
+    temporal_proximity: sintesi del 1934 su tradizione dell'VIII-IX secolo
+    independence: storiografia classica
+    locator: Sez. 1-2 ("Il periodo meccano" e "Il periodo medinese")
+  - ref: Andreas Görke, Harald Motzki e Gregor Schoeler, "First Century Sources for the Life of Muhammad?
+      A Debate", Der Islam, vol. 89, n. 2, 2012, pp. 2-59
+    type: secondaria
+    temporal_proximity: analisi critica contemporanea (ricostruisce un nucleo dell'egira risalente a Urwa
+      ibn al-Zubayr, m. ca. 712)
+    independence: analisi isnad-cum-matn che segnala anche il riconoscimento di un nucleo di Urwa da parte
+      di Shoemaker
+    locator: Sez. II, pp. 13-21
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'passaggio dalla Mecca a Medina: l''egira del 622 è confermata indirettamente come
+    spartiacque cronologico dal papiro PERF 558 del 643 (C04), mentre i dettagli di Bu''ath e Aqaba sono
+    tradizione'
+  limitations: Il fatto dell'emigrazione a Yathrib intorno al 622 gode di consenso quasi unanime; i dettagli
+    precisi dei giuramenti di al-Aqaba e del numero dei partecipanti sono tradizione della sira.
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C23
+  claim: Il documento noto come «Costituzione di Medina» (Kitab al-Umma o Sahifa), conservato in due recensioni
+    principali — in Ibn Ishaq / Ibn Hisham (Sirat Rasul Allah, trad. Guillaume pp. 231-233) e in Abu Ubayd
+    al-Qasim ibn Sallam (Kitab al-Amwal, IX sec.) — è giudicato largamente autentico e risalente all'epoca
+    di Maometto dalla vasta maggioranza degli studiosi, inclusi critici scettici come Patricia Crone (2008)
+    e Stephen Shoemaker (2022).
+  claim_type: fatto
+  sources:
+  - ref: Patricia Crone, "What do we actually know about Mohammed?", openDemocracy, 2008
+    type: secondaria
+    temporal_proximity: saggio contemporaneo su testo trasmesso dalla metà dell'VIII secolo
+    independence: valutazione indipendente di una storica scettica
+    locator: sezione sull'accordo di Yathrib ("good reasons to accept as broadly authentic")
+  - ref: Stephen J. Shoemaker, Creating the Qur'an. A Historical-Critical Study, University of California
+      Press, Oakland, 2022
+    type: secondaria
+    temporal_proximity: monografia contemporanea
+    independence: valutazione scettica che riconosce il testo come eccezione scritta autentica
+    locator: Cap. 5, pp. 130-131; Cap. 6, pp. 171-172, 201 (cita Ibn Ishaq e Kitab al-Amwal di Abu Ubayd)
+  - ref: Michael Lecker, The "Constitution of Medina". Muhammad's First Legal Document, Darwin Press,
+      Princeton, 2004
+    type: secondaria
+    temporal_proximity: edizione critica e commentario moderno
+    independence: studio filologico integrale delle recensioni arabe
+    locator: introduzione e analisi delle recensioni di Ibn Ishaq e Abu Ubayd
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: è il testo politico più vicino alla persona di Maometto, accettato anche da chi dubita
+    del resto della biografia
+  limitations: Non esiste alcun manoscritto coevo del VII secolo; il testo è noto solo da citazioni in
+    opere letterarie dell'VIII-IX secolo (Ibn Ishaq, Abu Ubayd) che presentano varianti testuali.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C24
+  claim: Nella Costituzione di Medina (clausola 15 nella numerazione standard di Hamidullah/Watt), il
+    testo recita «wa-inna dhimmat Allah wahida, yujiru 'alayhim adnahum» («la protezione di Dio è una
+    sola; anche il più piccolo/umile tra loro può concedere protezione a nome di tutti»); la clausola
+    trasferisce la facoltà di concedere protezione (jiwar) dai soli capi clanici a ogni membro della comunità
+    (umma), pur mantenendo attivi i clan per il pagamento del prezzo del sangue (diya) e il riscatto dei
+    prigionieri secondo l'uso precedente.
+  claim_type: citazione
+  sources:
+  - ref: Ibn Ishaq / Ibn Hisham, Sirat Rasul Allah, trad. inglese Alfred Guillaume, The Life of Muhammad,
+      Oxford University Press, 1955 (clausola 15 della Costituzione di Medina)
+    type: primaria
+    temporal_proximity: testo attribuito al 622-624 ca., trasmesso in Ibn Ishaq (m. 767) / Ibn Hisham
+      (m. ca. 833)
+    independence: fonte primaria più completa del documento
+    locator: pp. 231-233 (clausola 15, dhimmat Allah wahida yujiru 'alayhim adnahum)
+  - ref: Michael Lecker, The "Constitution of Medina". Muhammad's First Legal Document, Darwin Press,
+      Princeton, 2004
+    type: secondaria
+    temporal_proximity: analisi filologica contemporanea
+    independence: commento lessicografico su dhimma, yujiru e adnahum nel diritto consuetudinario preislamico
+    locator: commento alla clausola sulla dhimma e adnahum (confronto con il jiwar meccano)
+  - ref: Carlo Alfonso Nallino, "Maometto", Enciclopedia Italiana, 1934
+    type: secondaria
+    temporal_proximity: sintesi del 1934
+    independence: analisi indipendente (nota che l'organismo tribale sussiste in sottordine)
+    locator: Sez. 2 ("Il periodo medinese")
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'cuore dell''ipotesi H2: mostra sia la novità (protezione comunitaria data anche dall''ultimo
+    dei credenti) sia il limite (i clan non scompaiono, continuano a pagare il prezzo del sangue)'
+  limitations: Lecker (2004) evidenzia che la formula adatta meccanismi preislamici di jiwar e hilf anziché
+    abolire di colpo il sistema clanico; tradurre il documento come «costituzione di uno Stato moderno»
+    sarebbe anacronistico.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C25
+  claim: 'Sull''unità, sulla datazione e sui destinatari ebrei della Costituzione di Medina gli studiosi
+    divergono: R. B. Serjeant la scompose in otto documenti distinti di anni diversi, W. M. Watt ipotizzò
+    strati successivi, mentre Michael Lecker (2004) la ritiene un unico documento originario in due parti
+    (credenti ed ebrei) redatto poco dopo il 622; inoltre nel testo non compaiono per nome le tre principali
+    tribù ebraiche di Medina (Banu Qaynuqa, Banu Nadir, Banu Qurayza), che secondo Lecker avevano accordi
+    separati mentre il Kitab riguardava gruppi ebraici clienti dei clan arabi medinesi, e le recensioni
+    divergono tra «una comunità insieme ai credenti» (umma ma''a al-mu''minin, Ibn Ishaq) e «una comunità
+    parte dei credenti» (umma min al-mu''minin, Abu Ubayd).'
+  claim_type: interpretazione
+  sources:
+  - ref: Michael Lecker, The "Constitution of Medina". Muhammad's First Legal Document, Darwin Press,
+      Princeton, 2004
+    type: secondaria
+    temporal_proximity: monografia accademica contemporanea
+    independence: analisi critica a confronto con Watt, Wellhausen e Serjeant
+    locator: sezione sull'unità del documento, sulle tre tribù ebraiche assenti e sul confronto Ibn Ishaq
+      vs Abu Ubayd
+  - ref: Stephen J. Shoemaker, Creating the Qur'an, University of California Press, 2022
+    type: secondaria
+    temporal_proximity: monografia contemporanea
+    independence: sintesi indipendente (richiama l'interpretazione di Fred Donner sull'Umma Document)
+    locator: Cap. 5, pp. 130-131; Cap. 6, pp. 171-172
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: 'corregge letture troppo semplici di H2: il patto includeva gruppi ebraici legati ai
+    clan medinesi, ma l''assenza delle tre tribù maggiori e le varianti tra Ibn Ishaq e Abu Ubayd restano
+    dibattute'
+  limitations: Non è possibile verificare se i nomi di Qaynuqa, Nadir e Qurayza mancassero fin dall'origine
+    (tesi Lecker) o siano stati espunti dopo la loro eliminazione (ipotesi Watt).
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C26
+  claim: Nel marzo 624 (2° anno dell'Egira), circa 300 musulmani guidati da Maometto sconfissero ai pozzi
+    di Badr (circa 150 km a sud-ovest di Medina) una forza meccana accorsa a proteggere una carovana dei
+    Quraysh (circa 80 morti in totale secondo Nallino 1934); la vittoria consolidò l'autorità di Maometto
+    a Medina e fu seguita dall'espulsione della prima tribù ebraica (Banu Qaynuqa).
+  claim_type: fatto
+  sources:
+  - ref: Carlo Alfonso Nallino, "Maometto", Enciclopedia Italiana, 1934
+    type: secondaria
+    temporal_proximity: sintesi del 1934 su tradizione classica
+    independence: storiografia islamistica classica
+    locator: Sez. 2 ("Il periodo medinese")
+  - ref: Andreas Görke, Harald Motzki e Gregor Schoeler, "First Century Sources for the Life of Muhammad?
+      A Debate", Der Islam, vol. 89, n. 2, 2012, pp. 2-59
+    type: secondaria
+    temporal_proximity: studio contemporaneo che attesta tradizioni su Badr risalenti a Urwa ibn al-Zubayr
+      (m. ca. 712)
+    independence: analisi isnad-cum-matn
+    locator: Sez. II, p. 12
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: primo scontro campale decisivo tra Medina e Mecca; le cifre esatte dei combattenti
+    e dei caduti sono tradizione
+  limitations: Le cifre precise (300 o 313-319 musulmani contro 950-1.000 meccani) variano nelle fonti
+    della sira (Nallino 1934; Rodwell/Margoliouth 1909).
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C27
+  claim: 'Secondo Ibn Ishaq / Ibn Hisham (trad. Guillaume, p. 312) e al-Tabari, tra i prigionieri meccani
+    di Badr vi era Suhayl ibn Amr, noto oratore dei Quraysh; Umar ibn al-Khattab chiese a Maometto il
+    permesso di strappargli i due denti incisivi inferiori perché non potesse più parlare in pubblico
+    contro di lui, ma Maometto rifiutò («non lo mutilerò, affinché Dio non mutili me anche se sono un
+    profeta») e aggiunse una profezia: forse un giorno Suhayl avrebbe preso una posizione che avrebbe
+    reso felice Umar.'
+  claim_type: citazione
+  sources:
+  - ref: Ibn Ishaq / Ibn Hisham, Sirat Rasul Allah, trad. inglese Alfred Guillaume, The Life of Muhammad,
+      Oxford University Press, 1955
+    type: primaria
+    temporal_proximity: Ibn Ishaq m. 767 (ca. 143 anni dopo Badr), redazione Ibn Hisham m. ca. 833
+    independence: fonte biografica della sira
+    locator: p. 312 (cattura di Suhayl ibn Amr a Badr e scambio tra Umar e Maometto)
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: scena viva e ironica, ma chiaramente modellata come profezia ex eventu in vista del
+    discorso di Suhayl alla Mecca nel 632 (C41); va detta tradizione e la profezia non va mai presentata
+    come fatto
+  limitations: L'episodio non è attestato nelle raccolte canoniche controllate (Sahih al-Bukhari) né nelle
+    fonti del corpus C4; la struttura narrativa «rifiuto della mutilazione + profezia che si avvera nel
+    632» ha forti tratti agiografici e redentivi costruiti a posteriori.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C28
+  claim: Nel marzo 625 (3° anno dell'Egira) i Meccani inflissero ai musulmani una seria sconfitta alle
+    falde del monte Uhud (dove si diffuse la voce che Maometto fosse morto), ma si ritirarono senza assaltare
+    Medina; pochi mesi dopo Maometto assediò ed espulse la seconda tribù ebraica, i Banu al-Nadir, confiscandone
+    armi e terre.
+  claim_type: fatto
+  sources:
+  - ref: Carlo Alfonso Nallino, "Maometto", Enciclopedia Italiana, 1934
+    type: secondaria
+    temporal_proximity: sintesi del 1934 su sira classica
+    independence: storiografia islamistica classica
+    locator: Sez. 2 ("Il periodo medinese")
+  - ref: J. M. Rodwell (trad.) e D. S. Margoliouth (intr.), The Koran, 1909
+    type: secondaria
+    temporal_proximity: sintesi del 1909
+    independence: basata sulla sira e sul commento a Sura LIX
+    locator: Introduction e nota a Sura LIX (Banu Nadhir, a tre miglia da Medina)
+  - ref: Andreas Görke, Harald Motzki e Gregor Schoeler, "First Century Sources for the Life of Muhammad?
+      A Debate", Der Islam, vol. 89, n. 2, 2012, pp. 2-59
+    type: secondaria
+    temporal_proximity: studio contemporaneo che attesta tradizioni su Uhud risalenti a Urwa
+    independence: analisi isnad-cum-matn
+    locator: Sez. II, p. 12
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: mostra che Maometto subì sconfitte militari gravi e che l'esclusione delle tribù ebraiche
+    di Medina avvenne in tre tappe successive (Qaynuqa 624, Nadir 625, Qurayza 627)
+  limitations: I dettagli tattici di Uhud e i moventi attribuiti ai Banu al-Nadir provengono esclusivamente
+    da fonti narrative islamiche posteriori.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C29
+  claim: Nella primavera del 627 (5° anno dell'Egira), dopo che una coalizione guidata dai Meccani ebbe
+    assediato invano Medina (battaglia del Fossato / Khandaq), Maometto assediò per circa venticinque
+    giorni l'ultima grande tribù ebraica dell'oasi, i Banu Qurayza, accusati di intelligenza con gli assedianti;
+    dopo la resa a discrezione, l'arbitro Sa'd ibn Mu'adh (capo degli Aws, loro antichi alleati, ferito
+    al Fossato) stabilì che gli uomini adulti fossero uccisi e donne e bambini ridotti in schiavitù, verdetto
+    che Maometto approvò («hai giudicato secondo il giudizio di Dio / del Re», Sahih al-Bukhari 3043 e
+    4121).
+  claim_type: fatto
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab al-Jihad (3043) e Kitab al-Maghazi (4121),
+      trad. inglese M. Muhsin Khan (consultato via hadith-api/eng-bukhari)
+    type: primaria
+    temporal_proximity: ca. 846-870 d.C. (narrato da Abu Sa'id al-Khudri)
+    independence: raccolta canonica di hadith distinta dalla sira di Ibn Ishaq
+    locator: hadith 3043 e 4121 (arrivo di Sa'd ibn Mu'adh su un asino, verdetto e approvazione di Maometto)
+  - ref: Carlo Alfonso Nallino, "Maometto", Enciclopedia Italiana, 1934
+    type: secondaria
+    temporal_proximity: sintesi del 1934 su Ibn Ishaq e al-Waqidi
+    independence: storiografia classica
+    locator: Sez. 2 ("Il periodo medinese")
+  - ref: 'M. J. Kister, "The Massacre of the Banu Qurayza: A Re-examination of a Tradition", Jerusalem
+      Studies in Arabic and Islam, vol. 8, 1986, pp. 61-96'
+    type: secondaria
+    temporal_proximity: studio accademico moderno
+    independence: esame critico delle fonti islamiche precoci
+    locator: analisi dell'assedio, dell'arbitrato di Sa'd ibn Mu'adh e della responsabilità
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: 'punto decisivo che non può essere taciuto né attenuato: mostra il prezzo estremo dell''esclusione
+    dal patto; nessuna invenzione né ironia su chi soffre'
+  limitations: Le fonti islamiche stesse sono l'unica base documentaria sull'evento; la responsabilità
+    dell'esecuzione resta pienamente in capo a Maometto che la approvò e la fece eseguire, benché la tradizione
+    attribuisca la sentenza formale a Sa'd ibn Mu'adh.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C30
+  claim: Le fonti islamiche divergono sul numero degli uomini dei Banu Qurayza messi a morte nel 627 (cifre
+    comprese tra 400, 600-700 e 800-900 in Ibn Ishaq, al-Waqidi e al-Tabari); tra gli studiosi moderni,
+    W. N. Arafat (1976) ha messo in dubbio la storicità del massacro di massa ritenendolo esagerato o
+    costruito su modelli tardi, mentre M. J. Kister (1986) ha confutato Arafat difendendo la storicità
+    sostanziale dell'episodio pur rilevando incertezze su cifre e dettagli.
+  claim_type: numero
+  sources:
+  - ref: W. N. Arafat, "New Light on the Story of Banu Qurayza and the Jews of Medina", Journal of the
+      Royal Asiatic Society, n. 2, 1976, pp. 100-107
+    type: secondaria
+    temporal_proximity: articolo accademico del 1976
+    independence: posizione scettica sulla storicità e sui numeri
+    locator: pp. 100-107 (critica alle cifre 400-900 e alle fonti di Ibn Ishaq)
+  - ref: 'M. J. Kister, "The Massacre of the Banu Qurayza: A Re-examination of a Tradition", Jerusalem
+      Studies in Arabic and Islam, vol. 8, 1986, pp. 61-96'
+    type: secondaria
+    temporal_proximity: articolo accademico del 1986
+    independence: confutazione filologica di Arafat
+    locator: pp. 61-96 (confronto tra le cifre e difesa della storicità dell'episodio)
+  - ref: Carlo Alfonso Nallino, "Maometto", Enciclopedia Italiana, 1934
+    type: secondaria
+    temporal_proximity: sintesi del 1934
+    independence: sintesi classica (riporta 600-900 decapitati)
+    locator: Sez. 2 ("Il periodo medinese")
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: se si citano cifre, dirle sempre come cifre delle fonti («centinaia», «fra seicento
+    e novecento secondo le fonti»), mai come conteggio accertato
+  limitations: Nelle fonti esterne del VII secolo esaminate (Doctrina Iacobi, Tommaso il presbitero,
+    Sebeos) non vi sono notizie sui Banu Qurayza, e le sole cifre provengono dalla storiografia islamica
+    (Ibn Ishaq, al-Waqidi, al-Tabari); Arafat (1976) rappresenta una posizione minoritaria, mentre la
+    maggioranza segue Kister (1986) sulla storicità dell'eccidio riconoscendo l'incertezza numerica.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C31
+  claim: Nel febbraio-marzo 628 (fine del 6° anno dell'Egira; Dhu al-Qa'da nella maggioranza delle fonti,
+    Ramadan/Shawwal in Hisham ibn Urwa), Maometto mosse verso la Mecca con circa 1.400-1.500 seguaci per
+    compiere il pellegrinaggio minore (umra); fermato ai confini del territorio sacro, ad al-Hudaybiyya,
+    concluse con il negoziatore meccano Suhayl ibn Amr una tregua (decennale secondo Nallino e Ibn Ishaq)
+    che rinviava il pellegrinaggio all'anno seguente per tre giorni, con armi nel fodero, e impegnava
+    i musulmani a restituire i fuggiaschi meccani passati a Medina senza reciprocità.
+  claim_type: fatto
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab al-Shurut (2731, 2732) e Kitab al-Sulh
+      (2700), trad. inglese M. Muhsin Khan (consultato via hadith-api/eng-bukhari)
+    type: primaria
+    temporal_proximity: ca. 846-870 d.C. (2731/2732 via al-Zuhri ← Urwa ← al-Miswar ibn Makhrama e Marwan
+      ibn al-Hakam)
+    independence: recensione di Urwa ibn al-Zubayr (m. ca. 712), la più antica ricostruita da Görke (2000)
+    locator: hadith 2700, 2731 e 2732
+  - ref: Carlo Alfonso Nallino, "Maometto", Enciclopedia Italiana, 1934
+    type: secondaria
+    temporal_proximity: sintesi del 1934
+    independence: sintesi classica
+    locator: Sez. 2 ("Il periodo medinese")
+  - ref: 'Andreas Görke, "The Historical Tradition about al-Hudaybiya: A Study of ''Urwa b. al-Zubayr''s
+      Account", in Harald Motzki (a cura di), The Biography of Muhammad. The Issue of the Sources, Brill,
+      Leida, 2000, pp. 240-275'
+    type: secondaria
+    temporal_proximity: studio isnad-cum-matn contemporaneo
+    independence: analisi indipendente delle versioni di Hudaybiyya (riassunta anche in Görke-Motzki-Schoeler
+      2012, p. 36)
+    locator: pp. 240-275 (datazione e nucleo di Urwa)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'perno del capitolo (beat 4): le condizioni asimmetriche del trattato sono il nucleo
+    più solido dell''episodio nella tradizione più antica'
+  limitations: Le fonti divergono sul mese esatto (Dhu al-Qa'da vs Ramadan/Shawwal, Görke-Motzki-Schoeler
+    2012, p. 36) e su singoli dettagli della stesura (vedi C32).
+  supports_hypotheses:
+  - H3
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C32
+  claim: 'Le fonti canoniche divergono su chi scrisse e se qualcuno cancellò il titolo «messaggero di
+    Dio» (Rasul Allah) a Hudaybiyya: nella lunga narrazione di al-Miswar ibn Makhrama e Marwan via Urwa/al-Zuhri
+    (Sahih al-Bukhari 2731), Suhayl ibn Amr contesta sia la formula «il Compassionevole» sia «Muhammad,
+    messaggero di Dio» («se sapessimo che sei il messaggero di Dio non ti avremmo impedito la Ka''ba né
+    combattuto; scrivi Muhammad figlio di Abdallah»), ma lo scriba resta senza nome e Maometto ordina
+    semplicemente di scrivere «Muhammad figlio di Abdallah» senza alcuna scena di cancellazione; nella
+    tradizione kufana di al-Bara'' ibn Azib (Sahih al-Bukhari 2699, 3184, 4251), invece, lo scriba è Ali
+    ibn Abi Talib, che si rifiuta per rispetto di cancellare «messaggero di Dio», inducendo Maometto a
+    prendere il foglio e cancellarlo di propria mano (3184) o a scriverlo egli stesso (2699, 4251), senza
+    però nominare Suhayl.'
+  claim_type: citazione
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab al-Shurut (2731), Kitab al-Sulh (2699),
+      Kitab al-Jizya (3184) e Kitab al-Maghazi (4251), trad. inglese M. Muhsin Khan (consultato via hadith-api/eng-bukhari)
+    type: primaria
+    temporal_proximity: ca. 846-870 d.C. (confronto diretto tra il ramo Urwa/al-Zuhri in 2731 e il ramo
+      al-Bara' ibn Azib in 2699, 3184 e 4251)
+    independence: due tradizioni indipendenti all'interno della stessa raccolta canonica
+    locator: hadith 2731 vs hadith 2699, 3184, 4251
+  - ref: Ibn Ishaq / Ibn Hisham, Sirat Rasul Allah, trad. inglese Alfred Guillaume, The Life of Muhammad,
+      Oxford University Press, 1955
+    type: primaria
+    temporal_proximity: Ibn Ishaq m. 767, Ibn Hisham m. ca. 833
+    independence: narrazione composita della sira (nomina sia Suhayl sia Ali)
+    locator: p. 504 (stesura del trattato di Hudaybiyya)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'scoperta cruciale per H3: la rinuncia al titolo «messaggero di Dio» sta già nello
+    strato di Urwa (Bukhari 2731), mentre il gesto drammatico di Ali che rifiuta di cancellarlo appartiene
+    a una versione distinta (al-Bara'' ibn Azib) fortemente risonante con Siffin (C47)'
+  limitations: In Sahih al-Bukhari 2731 lo scriba non è nominato e non compare alcuna cancellazione; in
+    2699, 3184 e 4251 non compare il nome di Suhayl (solo «la gente della Mecca» / «gli infedeli»). Combinare
+    le due versioni come un'unica scena certa sarebbe un errore di fonte.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses:
+  - H3
+  verification_status: verificato
+- claim_id: C33
+  claim: Nella recensione di Urwa/al-Zuhri (Sahih al-Bukhari 2731 e 2700), mentre il trattato di Hudaybiyya
+    viene concluso, il figlio di Suhayl ibn Amr, Abu Jandal, arriva dalla valle della Mecca saltellando
+    in catene e chiedendo asilo ai musulmani; Suhayl pretende la sua consegna immediata come prima applicazione
+    del patto, Maometto acconsente pur non essendo ancora finita la stesura, e Umar ibn al-Khattab protesta
+    con Maometto e poi con Abu Bakr («non sei davvero il messaggero di Dio? perché umiliarci nella nostra
+    religione?»).
+  claim_type: citazione
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab al-Shurut (2731) e Kitab al-Sulh (2700),
+      trad. inglese M. Muhsin Khan (consultato via hadith-api/eng-bukhari)
+    type: primaria
+    temporal_proximity: ca. 846-870 d.C. (ramo Urwa/al-Zuhri ← al-Miswar e Marwan)
+    independence: tradizione primaria di Urwa, confermata sul dettaglio di Abu Jandal in catene anche
+      da al-Bara' (2700)
+    locator: hadith 2731 e 2700
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: scena potentissima del costo umano e politico del patto; da trattare con tono severo,
+    senza ironia sul figlio in catene
+  limitations: Proviene dalla tradizione narrativa su Hudaybiyya (Urwa/al-Zuhri, fine VII-VIII secolo);
+    i dialoghi diretti sono ricostruzione orale tramandata.
+  supports_hypotheses:
+  - H3
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C34
+  claim: 'Nella stessa recensione di Sahih al-Bukhari 2731, concluso il trattato di Hudaybiyya, Maometto
+    ordina tre volte ai compagni di sgozzare gli animali sacrificali e radersi il capo per chiudere il
+    rito, ma nessuno si alza; entrato turbato dalla moglie Umm Salama, riceve il consiglio di uscire senza
+    rivolgere parola a nessuno, sacrificare la propria vittima e chiamare il proprio barbiere: appena
+    lo vedono fare così, i compagni si alzano subito e lo imitano.'
+  claim_type: fatto
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab al-Shurut, trad. inglese M. Muhsin Khan
+      (consultato via hadith-api/eng-bukhari)
+    type: primaria
+    temporal_proximity: ca. 846-870 d.C. (ramo Urwa/al-Zuhri ← al-Miswar e Marwan)
+    independence: tradizione primaria attestata nello strato di Urwa/al-Zuhri
+    locator: hadith 2731 (consiglio di Umm Salama)
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: 'dettaglio umano straordinario: mostra un capo a cui i suoi non obbediscono subito,
+    e una moglie che gli dà una soluzione politica concreta'
+  limitations: Episodio di tradizione orale/biografica, non verificabile in fonti esterne.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C35
+  claim: Nel gennaio 630 (Ramadan dell'8° anno dell'Egira), dichiarata rotta la tregua di Hudaybiyya,
+    Maometto marciò sulla Mecca ed entrò nella città quasi senza combattimento, purificando la Ka'ba dagli
+    idoli, vietando il saccheggio e concedendo un'amnistia quasi generale ai notabili dei Quraysh.
+  claim_type: fatto
+  sources:
+  - ref: Carlo Alfonso Nallino, "Maometto", Enciclopedia Italiana, 1934
+    type: secondaria
+    temporal_proximity: sintesi del 1934 su tradizione classica
+    independence: storiografia islamistica classica
+    locator: Sez. 2 ("Il periodo medinese")
+  - ref: J. M. Rodwell (trad.) e D. S. Margoliouth (intr.), The Koran, 1909
+    type: secondaria
+    temporal_proximity: sintesi del 1909
+    independence: basata sulla sira classica
+    locator: Introduction (ingresso alla Mecca, 8 AH / 630 d.C.)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la resa negoziata della Mecca nel 630 chiude il cerchio iniziato con la cacciata e
+    la ricerca di protezione dieci anni prima
+  limitations: L'assenza quasi totale di combattimento e i dettagli dell'amnistia derivano dalla tradizione
+    islamica; il testo non deve trasformare la successione Hudaybiyya -> presa della Mecca in una causalità
+    meccanica unica.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C36
+  claim: Dopo la battaglia di Hunayn (630), Maometto distribuì grandi doni del bottino — fino a 100 cammelli
+    a testa — ai notabili meccani convertiti di recente («coloro i cui cuori vanno riconciliati», al-mu'allafa
+    qulubuhum), escludendo gli Ansar di Medina; secondo Sahih al-Bukhari (3147 e 4330), gli Ansar protestarono
+    («le nostre spade grondano ancora sangue!»), e Maometto li radunò da soli in una tenda di cuoio placandoli
+    con la scelta tra greggi e cammelli o tornare a casa con il Profeta; Ibn Ishaq, al-Waqidi e al-Tabari
+    includono Suhayl ibn Amr tra i destinatari dei 100 cammelli.
+  claim_type: fatto
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab Fard al-Khumus (3147) e Kitab al-Maghazi
+      (4330), trad. inglese M. Muhsin Khan (consultato via hadith-api/eng-bukhari)
+    type: primaria
+    temporal_proximity: ca. 846-870 d.C. (narrato da Anas ibn Malik in 3147 e da Abdallah ibn Zayd in
+      4330)
+    independence: due tradizioni canoniche indipendenti sulla distribuzione dei 100 cammelli e sulla protesta
+      degli Ansar
+    locator: hadith 3147 (100 cammelli ai Quraysh, tenda di cuoio) e 4330 (mu'allafa qulubuhum)
+  - ref: Ibn Ishaq / Ibn Hisham, Sirat Rasul Allah (e al-Tabari / al-Waqidi), lista dei destinatari di
+      Hunayn / al-Ji'rana
+    type: primaria
+    temporal_proximity: VIII-IX secolo
+    independence: elenchi della sira e dei maghazi che nominano Suhayl ibn Amr tra i beneficiari
+    locator: sezione sulla spartizione del bottino di Hunayn a al-Ji'rana
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: 'esempio vivido di pragmatismo politico: comprare la lealtà dei vecchi nemici meccani
+    rischiando di scontentare i vecchi alleati di Medina'
+  limitations: In Sahih al-Bukhari 3147 e 4330 si citano i 100 cammelli dati ai Quraysh senza nominare
+    Suhayl ibn Amr; il nome di Suhayl tra i destinatari viene dalle liste della sira e dei maghazi (Ibn
+    Ishaq, al-Waqidi).
+  supports_hypotheses:
+  - H3
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C37
+  claim: 'Tra il 629 e il 632 Maometto avviò tre iniziative militari e diplomatiche verso la frontiera
+    settentrionale bizantina: la spedizione di Mu''ta (settembre 629, respinta in Transgiordania da forze
+    bizantino-ghassanidi con la morte dei tre comandanti designati), la marcia di Tabuk (autunno 630,
+    guidata da Maometto in persona, che concluse patti di protezione e tributo/jizya con Yuhanna ibn Ru''ba
+    di Ayla e con Jarba e Adhruh) e la spedizione affidata a Usama ibn Zayd verso la Siria meridionale
+    (maggio-giugno 632, fatta partire da Abu Bakr subito dopo la morte del Profeta).'
+  claim_type: fatto
+  sources:
+  - ref: Carlo Alfonso Nallino, "Maometto", Enciclopedia Italiana, 1934
+    type: secondaria
+    temporal_proximity: sintesi del 1934 su tradizione classica
+    independence: storiografia classica (cita Mu'ta 629 e la spedizione verso la Palestina del 632)
+    locator: Sez. 2 ("Il periodo medinese")
+  - ref: Fred M. Donner, The Early Islamic Conquests, Princeton University Press, Princeton, 1981
+    type: secondaria
+    temporal_proximity: studio accademico moderno
+    independence: analisi strategica e diplomatica di Mu'ta, Tabuk, Ayla e Usama ibn Zayd
+    locator: analisi delle campagne settentrionali del 629-632 e dei trattati di Ayla, Jarba e Adhruh
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: 'corregge una lettura troppo netta di H5: lo sguardo verso la frontiera siriana e i
+    primi patti di tributo/protezione con comunità cristiane cominciano già negli ultimi tre anni di vita
+    di Maometto, pur senza che le fonti provino un piano imperiale di conquista di Bisanzio e Persia'
+  limitations: 'Gli scopi esatti di queste campagne sono discussi dagli storici: controllo delle rotte
+    carovaniere e sottomissione delle tribù arabe di frontiera (Donner 1981) oppure spinta escatologica
+    verso la Palestina/Gerusalemme (Shoemaker).'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+- claim_id: C38
+  claim: 'Maometto morì a Medina nel giugno 632 (tradizionalmente lunedì 8 giugno 632 / 12 Rabi'' I dell''11°
+    anno dell''Egira; alcune fonti calcolano il 7 giugno); secondo Sahih al-Bukhari 3668 (narrato da Aisha),
+    mentre Umar negava che fosse morto, Abu Bakr scoprì il volto del defunto, lo baciò e pronunciò in
+    pubblico la frase: «Chi adorava Maometto sappia che Maometto è morto; ma chi adorava Dio sappia che
+    Dio è vivo e non muore mai».'
+  claim_type: citazione
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab Fada'il Ashab al-Nabi, trad. inglese
+      M. Muhsin Khan (consultato via hadith-api/eng-bukhari)
+    type: primaria
+    temporal_proximity: ca. 846-870 d.C. (via al-Zuhri / Aisha)
+    independence: tradizione canonica sunnita sulla morte e sul discorso di Abu Bakr
+    locator: hadith 3668
+  - ref: Carlo Alfonso Nallino, "Maometto", Enciclopedia Italiana, 1934
+    type: secondaria
+    temporal_proximity: sintesi del 1934
+    independence: storiografia classica (8 giugno 632)
+    locator: incipit e Sez. 2
+  - ref: Patricia Crone, "What do we actually know about Mohammed?", openDemocracy, 2008
+    type: secondaria
+    temporal_proximity: saggio contemporaneo
+    independence: nota che la Doctrina Iacobi del 632-634 non permette di escludere del tutto uno slittamento
+      di 2-3 anni della morte
+    locator: paragrafo sul testo greco del 632-634
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: la data del 632 è lo spartiacque tradizionale (con il dubbio marginale di 2-3 anni
+    segnalato da Crone/Shoemaker alla luce delle fonti esterne); il discorso di Abu Bakr è tradizione
+  limitations: La data esatta del giorno (7 o 8 giugno 632) è tradizionale e messa leggermente in discussione
+    da Crone (2008) e Shoemaker sulla base della Doctrina Iacobi (C01); le parole esatte di Abu Bakr sono
+    tradizione orale/letteraria.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C39
+  claim: Mentre il corpo di Maometto era ancora insepolto (preparato da Ali e dai Banu Hashim), gli Ansar
+    si riunirono sotto la tettoia (Saqifa) dei Banu Sa'ida attorno a Sa'd ibn Ubada proponendo «un emiro
+    da noi e un emiro da voi»; Abu Bakr, Umar e Abu Ubayda ibn al-Jarrah vi accorsero e ottennero il giuramento
+    di fedeltà (bay'a) per Abu Bakr, mentre Ali e al-Zubayr restarono assenti; in Sahih al-Bukhari 6830
+    lo stesso Umar, anni dopo, ammette che l'elezione di Abu Bakr fu una «falta» (un atto improvviso e
+    non preparato), «ma Dio ci salvò dal suo male».
+  claim_type: fatto
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab al-Hudud (6830) e Kitab Fada'il Ashab
+      al-Nabi (3668), trad. inglese M. Muhsin Khan (consultato via hadith-api/eng-bukhari)
+    type: primaria
+    temporal_proximity: 'ca. 846-870 d.C. (6830: discorso di Umar riferito da Ibn Abbas)'
+    independence: fonte canonica sunnita che conserva un'ammissione politicamente imbarazzante (la falta
+      e il dissenso di Ali e al-Zubayr)
+    locator: hadith 6830 (falta; assenza e opposizione di Ali e al-Zubayr) e 3668 (Saqifa e formula dei
+      due emiri)
+  - ref: Wilferd Madelung, The Succession to Muhammad. A Study of the Early Caliphate, Cambridge University
+      Press, Cambridge, 1997
+    type: secondaria
+    temporal_proximity: monografia accademica moderna
+    independence: analisi critica delle fonti sunnite e sciite sulla Saqifa e sul corpo insepolto
+    locator: capitolo su Saqifa e l'elezione di Abu Bakr
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'mostra che alla morte di Maometto non esisteva una regola istituzionale condivisa
+    di successione: il potere si decise in fretta e nel dissenso prima ancora della sepoltura'
+  limitations: I discorsi precisi pronunciati alla Saqifa derivano da tradizioni posteriori attraversate
+    dalle polemiche tra sunniti, sciiti e kharigiti; tuttavia il carattere imbarazzante della parola falta
+    e dell'assenza di Ali in Sahih al-Bukhari ne rafforza la solidità storica.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C40
+  claim: 'Sulla volontà di Maometto riguardo alla successione divergono radicalmente le due grandi tradizioni
+    islamiche: i sunniti ritengono che Maometto non abbia designato alcun successore politico (pur avendo
+    incaricato Abu Bakr di guidare la preghiera durante l''ultima malattia); gli sciiti ritengono invece
+    che abbia designato il cugino e genero Ali ibn Abi Talib, in particolare nell''episodio di Ghadir
+    Khumm (marzo 632), interpretando il termine mawla come «guida/signore» anziché «amico/alleato».'
+  claim_type: interpretazione
+  sources:
+  - ref: Wilferd Madelung, The Succession to Muhammad. A Study of the Early Caliphate, Cambridge University
+      Press, Cambridge, 1997
+    type: secondaria
+    temporal_proximity: monografia accademica moderna
+    independence: studio critico comparato delle argomentazioni sunnite e sciite (incluso Ghadir Khumm
+      e diritti dell'Ahl al-Bayt)
+    locator: introduzione e capitolo sulla successione (Ghadir Khumm, posizione sunnita vs sciita)
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: riportare le due convinzioni religiose in modo asciutto e simmetrico, senza scegliere
+    né giudicare
+  limitations: Lo storico registra le due convinzioni consolidate nelle tradizioni sunnita e sciita; le
+    fonti esterne e materiali più vicine al 632 consultate (Doctrina Iacobi, Tommaso il presbitero, PERF
+    558, iscrizione di Zuhayr) non menzionano la successione del 632.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C41
+  claim: Secondo tradizioni conservate nella recensione di Ibn Hisham, in Ibn Sa'd (Tabaqat) e in al-Tabari
+    (Vol. X), quando giunse alla Mecca la notizia della morte di Maometto (632), molti meccani vacillarono
+    e il giovane governatore Attab ibn Asid si nascose; Suhayl ibn Amr prese la parola davanti ai Quraysh
+    esortandoli a non essere «gli ultimi ad accettare l'Islam e i primi ad apostatare» e minacciando di
+    tagliare la testa a chi avesse defezionato, tenendo ferma la città. Più tardi Suhayl si trasferì in
+    Siria, dove secondo Ibn Sa'd morì nella peste di Amwas (18 AH / 639 d.C.).
+  claim_type: citazione
+  sources:
+  - ref: Ibn Ishaq / Ibn Hisham, Sirat Rasul Allah (redazione di Ibn Hisham, sezione sulla morte del Profeta),
+      e al-Tabari, The History of al-Tabari, Vol. X, The Conquest of Arabia, trad. Fred M. Donner, SUNY
+      Press, 1993
+    type: primaria
+    temporal_proximity: IX-X secolo (circa 200-290 anni dopo il 632)
+    independence: tradizioni della sira/ridda che collegano l'episodio alla profezia di Badr (C27)
+    locator: sezione sugli eventi alla Mecca alla morte del Profeta (Attab ibn Asid e discorso di Suhayl
+      ibn Amr)
+  - ref: Ibn Sa'd, Kitab al-Tabaqat al-Kubra (biografia di Suhayl ibn Amr, morte nella peste di Amwas
+      18 AH / 639 d.C.)
+    type: primaria
+    temporal_proximity: Ibn Sa'd m. 845 (circa 206 anni dopo il 639)
+    independence: dizionario biografico dei Compagni
+    locator: voce su Suhayl ibn Amr (discorso del 632 e morte ad Amwas 639)
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: 'anello più fragile del filo narrativo H4: il discorso di Suhayl ricalca strutturalmente
+    quello di Abu Bakr a Medina e serve chiaramente a «far avverare» la profezia di Badr sui denti (C27);
+    se usato, va qualificato esplicitamente come tradizione tarda/esemplare'
+  limitations: Non compare nei testi del corpus C4 né in Sahih al-Bukhari (nella sezione controllata sulla
+    morte del Profeta, hadith 3668); la forte simmetria con il discorso di Abu Bakr e con la profezia
+    di Badr indica un probabile rimaneggiamento edificante.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C42
+  claim: 'Alla morte di Maometto (632), numerose tribù arabe rifiutarono di continuare a versare la zakat
+    a Medina pur dichiarandosi disposte a mantenere la preghiera, sostenendo che i patti stipulati erano
+    personali con il Profeta; in Sahih al-Bukhari 7284 (e 1399-1400), Umar esita inizialmente a combattere
+    chi professa la fede, ma Abu Bakr replica: «Per Dio, combatterò chiunque separi la preghiera dalla
+    zakat; se mi rifiuteranno anche solo una corda per legare i cammelli (iqal) che consegnavano al Messaggero
+    di Dio, li combatterò per questo».'
+  claim_type: citazione
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab al-I'tisam (7284) e Kitab al-Zakat (1399-1400),
+      trad. inglese M. Muhsin Khan (consultato via hadith-api/eng-bukhari)
+    type: primaria
+    temporal_proximity: ca. 846-870 d.C. (narrato da Abu Hurayra)
+    independence: raccolta canonica di hadith sulla decisione di combattere nella ridda
+    locator: hadith 7284 (dibattito tra Umar e Abu Bakr, formula della corda del cammello)
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: 'documento più vivido della svolta istituzionale del 632: Abu Bakr trasforma l''obbedienza
+    personale al profeta in un obbligo fiscale permanente verso lo Stato di Medina'
+  limitations: Riporta il punto di vista medinese vincente, non la voce diretta delle tribù ribelli; la
+    natura delle rivolte del 632-633 fu più complessa del solo rifiuto fiscale (vedi C43 e C44).
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C43
+  claim: 'Gli storici moderni (in particolare Elias Shoufani 1973 e Fred Donner 1981) contestano la rappresentazione
+    tradizionale delle guerre della ridda (632-633) come semplice «apostasia» generalizzata: oltre alle
+    tribù che consideravano sciolto un patto personale con Maometto e rifiutavano la zakat, vaste aree
+    dell''Arabia centrale, orientale e meridionale non erano mai state stabilmente sottomesse a Medina
+    prima del 632, sicché le campagne di Abu Bakr costituirono in larga misura la prima vera conquista
+    unificatrice della penisola arabica.'
+  claim_type: interpretazione
+  sources:
+  - ref: Elias Shoufani, Al-Riddah and the Muslim Conquest of Arabia, University of Toronto Press, Toronto,
+      1973
+    type: secondaria
+    temporal_proximity: monografia accademica moderna
+    independence: analisi critica della composizione tribale e geografica della ridda
+    locator: tesi centrale sulla conquista dell'Arabia e sulle tribù mai sottomesse
+  - ref: Fred M. Donner, The Early Islamic Conquests, Princeton University Press, Princeton, 1981
+    type: secondaria
+    temporal_proximity: monografia accademica moderna
+    independence: analisi politica e militare indipendente
+    locator: capitolo sulle guerre della ridda e la consolidazione dell'autorità di Medina
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'corregge H5: non si può dire che «tutta l''Arabia si era sottomessa a Maometto e poi
+    uscì dal patto»; la sottomissione del 632 era parziale e fu completata con le armi dai successori'
+  limitations: Le fonti primarie sulla ridda (soprattutto Sayf ibn Umar e altri in al-Tabari Vol. X) sono
+    tarde e spesso contraddittorie sull'estensione esatta dell'autorità di Medina nel 632.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+- claim_id: C44
+  claim: Tra i movimenti rivali del 632-633 figurano capi profetici regionali come Musaylima ibn Habib
+    dei Banu Hanifa nella fertile Yamama (Arabia centrale, sconfitto a fatica da Khalid ibn al-Walid nel
+    dicembre 632 nella sanguinosa battaglia di al-Yamama), Tulayha ibn Khuwaylid tra i Banu Asad e al-Aswad
+    al-Ansi nello Yemen; secondo studi critici (M. J. Kister), Musaylima guidava un movimento religioso-politico
+    autonomo che usava forme di prosa rimata (saj') affini, ma poiché le sole fonti superstiti sono islamiche
+    e ostili («Musaylima il bugiardo»), è difficile stabilire quanto fosse indipendente da Maometto.
+  claim_type: fatto
+  sources:
+  - ref: M. J. Kister, "The Struggle against Musaylima and the Conquest of Yamama", Jerusalem Studies
+      in Arabic and Islam, vol. 27, 2002, pp. 1-56
+    type: secondaria
+    temporal_proximity: studio accademico moderno su tradizioni dell'VIII-X secolo
+    independence: analisi critica delle fonti ostili su Musaylima e Banu Hanifa
+    locator: analisi di Musaylima, Banu Hanifa e battaglia di al-Yamama
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab Fada'il al-Qur'an, trad. inglese M.
+      Muhsin Khan (consultato via hadith-api/eng-bukhari)
+    type: primaria
+    temporal_proximity: ca. 846-870 d.C.
+    independence: conferma indiretta della gravità delle perdite musulmane a Yamama (causa della raccolta
+      del Corano)
+    locator: hadith 4986 (gravi perdite tra i memorizzatori a Yamama)
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: mostra l'alternativa coeva in azione nella crisi del 632, senza farne un quarto «rivale
+    dello stesso mestiere» nel controfattuale
+  limitations: Tutte le notizie su Musaylima, Tulayha e al-Aswad provengono dai vincitori musulmani; non
+    sopravvivono testi diretti delle loro comunità.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C45
+  claim: Le conquiste fuori dall'Arabia (Siria-Palestina, Iraq, Egitto, Iran) furono guidate dai successori
+    di Maometto — in particolare sotto i califfi Abu Bakr (632-634), Umar (634-644) e Uthman (644-656)
+    — e si accompagnavano a trattati locali di resa (sulh / aman) con città come Damasco e Gerusalemme,
+    che garantivano incolumità, beni e chiese in cambio del pagamento di tributi (jizya/kharaj); secondo
+    Albrecht Noth (1973) e Milka Levy-Rubin (2011), i testi dettagliati e restrittivi come il cosiddetto
+    «Patto di Umar» (Shurut Umar) non sono trascrizioni letterali del VII secolo, ma cristallizzazioni
+    giuridiche posteriori che rielaborarono i patti di resa originari e modelli amministrativi bizantino-sasanidi.
+  claim_type: interpretazione
+  sources:
+  - ref: Milka Levy-Rubin, Non-Muslims in the Early Islamic Empire. From Surrender to Coexistence, Cambridge
+      University Press, Cambridge, 2011
+    type: secondaria
+    temporal_proximity: monografia accademica contemporanea
+    independence: analisi comparata dei trattati di resa (Damasco, Gerusalemme) e dell'evoluzione del
+      Patto di Umar
+    locator: analisi dei primi trattati di resa (sulh/aman) vs Shurut Umar
+  - ref: Albrecht Noth, Quellenkritische Studien zu Themen, Formen und Tendenzen frühislamischer Geschichtsüberlieferung,
+      Bonn, 1973 (trad. ingl. The Early Arabic Historical Tradition, Darwin Press, 1994)
+    type: secondaria
+    temporal_proximity: studio critico fondamentale del 1973
+    independence: analisi form-critica dei topoi nei trattati di conquista
+    locator: sezione sui trattati di resa (Verträge)
+  - ref: Stephen J. Shoemaker, Creating the Qur'an, University of California Press, 2022
+    type: secondaria
+    temporal_proximity: monografia contemporanea
+    independence: cronologia dei primi quattro califfi (Abu Bakr 632-634, Umar 634-644, Uthman 644-656,
+      Ali)
+    locator: Cap. 1, pp. 17-24
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'collega il filo dei patti di protezione alle conquiste: le città si arrendono con
+    accordi di sicurezza e tributo, ma i testi dettagliati giunti a noi sono rielaborazioni successive'
+  limitations: Nessun trattato di resa cittadino del 635-642 sopravvive in copia originale del VII secolo;
+    l'autenticità riguarda il nucleo di scambio protezione/tributo, non la formulazione letterale delle
+    cronache del IX secolo.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C46
+  claim: 'Le conquiste arabe del VII secolo furono operazioni militari e politiche, non conversioni di
+    massa immediate: secondo lo studio quantitativo di Richard Bulliet (1979) basato su dati genealogici
+    e biografici, il passaggio delle popolazioni conquistate all''Islam fu lento e durò secoli, raggiungendo
+    maggioranze in Iran, Siria ed Egitto solo tra IX e XI secolo (e più tardi in alcune aree).'
+  claim_type: interpretazione
+  sources:
+  - ref: Richard W. Bulliet, Conversion to Islam in the Medieval Period. An Essay in Quantitative History,
+      Harvard University Press, Cambridge MA, 1979
+    type: secondaria
+    temporal_proximity: monografia quantitativa del 1979 su dizionari biografici medievali
+    independence: analisi onomastico-genealogica indipendente dalle cronache di conquista
+    locator: analisi della curva di conversione in Iran, Iraq, Siria ed Egitto
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: ricostruzione
+  narrative_usage: distingue la velocità della conquista imperiale dalla lentezza plurisecolare della
+    conversione religiosa
+  limitations: Le curve di Bulliet si basano soprattutto su elenchi di dotti urbani (ulama) e offrono
+    stime di tendenza, non censimenti demografici esatti.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C47
+  claim: Nell'accordo di arbitrato dopo la battaglia di Siffin (Safar 37 AH / fine luglio-inizio agosto
+    657 d.C.) fra il quarto califfo Ali ibn Abi Talib e il governatore omayyade di Siria Mu'awiya ibn
+    Abi Sufyan — conservato in due versioni principali analizzate da Martin Hinds (1972), un Documento
+    A più arcaico (Abu Mikhnaf / al-Tabari / Nasr ibn Muzahim) e un Documento B rielaborato più tardi
+    (al-Sha'bi) — la parte siriana (Amr ibn al-As) rifiutò di lasciare nel preambolo il titolo di Ali
+    «comandante dei credenti» (Amir al-Mu'minin) con l'argomento «se ti riconoscessimo tale non ti combatteremmo»,
+    imponendo il solo nome «Ali ibn Abi Talib»; la tradizione fa richiamare ad Ali (o a Ibn Abbas) il
+    precedente di Hudaybiyya, ma parte dei sostenitori di Ali se ne andò al grido «il giudizio spetta
+    solo a Dio» (i kharigiti).
+  claim_type: fatto
+  sources:
+  - ref: Martin Hinds, "The Siffin Arbitration Agreement", Journal of Semitic Studies, vol. 17, n. 1,
+      1972, pp. 93-129
+    type: secondaria
+    temporal_proximity: studio critico di riferimento sulle recensioni arabe del documento del 657 (al-Tabari,
+      Nasr ibn Muzahim, Ibn Sa'd)
+    independence: analisi testuale indipendente di Document A e Document B
+    locator: pp. 93-129 (Document A vs Document B, datazione 37 AH / 657, omissione di Amir al-Mu'minin)
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: 'possibile chiusura del capitolo (beat 7), ma da usare con consapevolezza critica:
+    il parallelo verbale tra la cancellazione di Rasul Allah a Hudaybiyya (C32) e quella di Amir al-Mu''minin
+    a Siffin è probabilmente stato modellato o rafforzato tipologicamente nella storiografia successiva'
+  limitations: Hinds (1972) dimostra che il testo dell'accordo circolò in almeno due versioni divergenti
+    e che il Documento B fu rimodellato in senso ideologico posteriore; il parallelo esplicito con Hudaybiyya
+    (soprattutto il rifiuto di Ali di cancellare Rasul Allah in Bukhari 2699/3184 e l'invocazione di Hudaybiyya
+    a Siffin) porta evidenti segni di costruzione tipologica retrospettiva a difesa del compromesso di
+    Ali.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses:
+  - H3
+  verification_status: verificato
+- claim_id: C48
+  claim: La tradizione attribuisce al secondo califfo Umar ibn al-Khattab (intorno al 17 AH / 638 d.C.)
+    l'istituzione formale del calendario lunare dell'Egira a partire dal 622 per esigenze amministrative
+    e fiscali; i documenti materiali confermano che il computo degli anni dall'Egira era effettivamente
+    già in uso nell'amministrazione nel 22 AH / aprile 643 (PERF 558, C04) e nell'epigrafia privata nel
+    24 AH / 644-645 (iscrizione di Zuhayr, C05).
+  claim_type: data
+  sources:
+  - ref: Papiro PERF 558 (22 AH / 25 aprile 643 d.C., https://www.islamic-awareness.org/history/islam/papyri/perf558)
+    type: primaria
+    temporal_proximity: 11 anni dopo la morte di Maometto
+    independence: documento fiscale coevo che attesta l'anno 22
+    locator: Recto, riga finale araba ("Jumada al-ula sanat ithnatayn wa-'ishrin")
+  - ref: Ali Ibrahim Ghabban e Robert G. Hoyland, "The inscription of Zuhayr...", Arabian Archaeology
+      and Epigraphy, vol. 19, n. 2, 2008, pp. 210-237
+    type: secondaria
+    temporal_proximity: edizione epigrafica moderna su iscrizione del 24 AH / 644-645 d.C.
+    independence: conferma indipendente del computo dell'Egira sotto/alla morte di Umar
+    locator: iscrizione di Zuhayr (24 AH)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: prova solida di un'istituzione creata dai successori (Umar nella tradizione) e attestata
+    materialmente entro undici anni dalla morte di Maometto
+  limitations: L'attribuzione della scelta dell'anno 17 AH specificamente a Umar viene dalla tradizione
+    storica; i reperti provano solo che l'era era già in uso nel 22 AH (643).
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C49
+  claim: Secondo l'economista e storico istituzionale Timur Kuran (2004), le istituzioni economiche e
+    giuridiche islamiche classiche (diritto ereditario coranico con 2/3 riservati ai parenti e 1/3 disponibile,
+    partnership commerciali mudaraba prive di personalità giuridica d'impresa, fondazioni pie waqf assenti
+    nel Corano e nate circa un secolo dopo) non erano compiute alla morte di Maometto né entro il 661,
+    ma si consolidarono nei tre secoli successivi fino intorno all'anno 1000.
+  claim_type: interpretazione
+  sources:
+  - ref: 'Timur Kuran, "Why the Middle East is Economically Underdeveloped: Historical Mechanisms of Institutional
+      Stagnation", Journal of Economic Perspectives, vol. 18, n. 3, estate 2004, pp. 71-90'
+    type: secondaria
+    temporal_proximity: articolo accademico contemporaneo (fonte C4 del corpus)
+    independence: analisi di storia economica e giuridica comparata
+    locator: pp. 71-75, 79, 82-86
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'dato di sfondo per tracciare la linea della «seconda vita»: gran parte dell''edificio
+    giuridico e istituzionale islamico nacque nei secoli dopo Maometto'
+  limitations: La tesi di Kuran sul ruolo causale di queste istituzioni nella «stagnazione relativa» del
+    Medio Oriente dopo il 1000 è dibattuta dagli storici economici; resta invece non controversa la cronologia
+    post-profetica del waqf e del diritto classico.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C50
+  claim: Le raccolte canoniche sunnite (Sahih al-Bukhari 5133 e 5134, Kitab al-Nikah) riportano, attraverso
+    Hisham ibn Urwa da suo padre Urwa da Aisha, che Maometto sposò Aisha quando lei aveva sei anni, consumò
+    il matrimonio quando ne aveva nove e rimase con lei nove anni fino alla morte; una recente ricerca
+    storico-critica (Joshua Little, tesi di dottorato a Oxford 2022, condotta con metodo isnad-cum-matn)
+    sostiene tuttavia che quasi tutte le versioni risalgono a un solo anello comune — Hisham ibn Urwa
+    (m. 763-765) dopo il suo trasferimento in Iraq — e rifletterebbero contesti polemici iracheni dell'VIII
+    secolo più che un ricordo storico diretto di Aisha.
+  claim_type: attribuzione
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab al-Nikah, trad. inglese M. Muhsin Khan
+      (consultato via hadith-api/eng-bukhari)
+    type: primaria
+    temporal_proximity: ca. 846-870 d.C. (via Hisham ibn Urwa, m. 763-765)
+    independence: raccolta canonica sunnita di hadith
+    locator: hadith 5133 e 5134
+  - ref: Joshua J. Little, The Hadith of 'A'isah's Marital Age. A Study in the Evolution of Early Islamic
+      Historical Memory, DPhil thesis, University of Oxford, 2022
+    type: secondaria
+    temporal_proximity: ricerca dottorale contemporanea (isnad-cum-matn)
+    independence: analisi critica indipendente delle catene di trasmissione
+    locator: conclusioni sul common link (Hisham ibn Urwa in Iraq)
+  - ref: Carlo Alfonso Nallino, "Maometto", Enciclopedia Italiana, 1934
+    type: secondaria
+    temporal_proximity: sintesi del 1934 (fonte C4; definisce Aisha «la più giovane» delle mogli, m. 678,
+      senza indicare l'età al matrimonio)
+    independence: storiografia classica
+    locator: Sez. 2 ("Il periodo medinese")
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: 'punto sensibile segnalato nella struttura: la tradizione dei 6/9 anni è canonica ma
+    la sua origine storica è oggi fortemente discussa; se la fase 2 decide di lasciarla fuori, la scelta
+    va motivata esplicitamente'
+  limitations: Nessuna fonte del corpus C4 riporta l'età di Aisha al matrimonio; la tesi di Little (2022)
+    è recente e oggetto di discussione tra specialisti di hadith, ma dimostra che la cifra poggia in ultima
+    analisi su un'unica linea di trasmissione dell'VIII secolo.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C51
+  claim: Le fonti islamiche descrivono l'oasi di Yathrib/Medina non come una città compatta cinta da mura,
+    ma come un insieme di insediamenti, palmeti e case-torre fortificate in pietra (utum / atam) distribuiti
+    tra due distese di basalto vulcanico (harra), a circa 400-450 km a nord della Mecca; per i supporti
+    di scrittura dell'Hijaz del VII secolo, Sahih al-Bukhari 4986 menziona steli di palma ('usub), pietre
+    bianche sottili (likhaf) e la memoria degli uomini (altre versioni aggiungono scapole animali e ritagli
+    di pelle/pergamena).
+  claim_type: fatto
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab Fada'il al-Qur'an, trad. inglese M.
+      Muhsin Khan (consultato via hadith-api/eng-bukhari)
+    type: primaria
+    temporal_proximity: ca. 846-870 d.C.
+    independence: tradizione canonica sui supporti materiali della prima raccolta del Corano
+    locator: hadith 4986 (steli di palma e pietre bianche sottili)
+  - ref: Michael Lecker, The "Constitution of Medina" (2004) e studi topografici su Yathrib/Medina (verificati
+      tramite sintesi su utum/atam e harra)
+    type: secondaria
+    temporal_proximity: ricerca storica e topografica moderna
+    independence: ricostruzione topografica basata su fonti arabe antiche e geografia dell'Hijaz
+    locator: descrizione dei forti utum/atam e dei campi vulcanici harra di Yathrib
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: ricostruzione
+  narrative_usage: 'dettagli concreti per [SHADOW]: spiegano fisicamente come vivevano i clan a Yathrib
+    (torri fortificate separate) e quanto fosse scarso il supporto scritto nell''Hijaz'
+  limitations: I dettagli sui supporti di scrittura di Bukhari 4986 sono tradizione del IX secolo riferita
+    al 632; Shoemaker (2022, cap. 5) sottolinea comunque il carattere prevalentemente orale e poco alfabetizzato
+    dell'Hijaz del VII secolo.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C52
+  claim: Secondo il rapporto del Pew Research Center (2025, basato su oltre 2.700 fonti in 201 paesi e
+    territori), i musulmani nel mondo erano 2.022.590.000 nel 2020 (il 25,6% della popolazione mondiale,
+    in crescita dai 1.675.800.000 del 2010), con il 58,7% in Asia-Pacifico (primo paese l'Indonesia con
+    238,99 milioni) e solo il 20,5% in Medio Oriente e Nord Africa.
+  claim_type: numero
+  sources:
+  - ref: Conrad Hackett, Marcin Stonawski, Yunping Tong, Stephanie Kramer, Anne Shi e Dalia Fahmy, "How
+      the Global Religious Landscape Changed From 2010 to 2020", Pew Research Center, 9 giugno 2025, DOI
+      10.58094/fj71-ny11
+    type: secondaria
+    temporal_proximity: rapporto demografico contemporaneo (fonte C4 del corpus)
+    independence: stima demografica globale basata su censimenti e indagini in 201 paesi
+    locator: tabelle demografiche globali e regionali 2010-2020 (musulmani 2020)
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dato verificato di contesto del corpus C4, che la struttura fase 1 sceglie però di
+    tenere fuori dal testo narrativo del capitolo
+  limitations: Dato demografico contemporaneo; non ha valore causale diretto rispetto alla vita storica
+    di Maometto.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C53
+  claim: Secondo un racconto anonimo e privo di isnad conservato nella Storia di al-Tabari (I 1202-1203;
+    non attribuito a Ibn Ishaq, il cui racconto termina subito prima), di ritorno da al-Ta'if verso la
+    Mecca Maometto incontrò un uomo della Mecca di passaggio e gli chiese di portare un messaggio; lo
+    mandò tre volte — con l'uomo che tornava ogni volta a riferire — da al-Akhnas ibn Shariq, da Suhayl
+    ibn Amr e da al-Mut'im ibn Adi con la domanda «mi dai la tua protezione finché io trasmetta il messaggio
+    del mio Signore?» (hal anta mujiri hatta uballigha risalata rabbi). In una glossa redazionale propria
+    a un verso di Hassan ibn Thabit, Ibn Hisham (I 381; anch'essa non di Ibn Ishaq) colloca invece la
+    sosta di Maometto al monte Hira e riferisce sinteticamente le tre richieste di protezione (jiwar)
+    senza il viandante meccano né la formula completa.
+  claim_type: attribuzione
+  sources:
+  - ref: Muhammad ibn Jarir al-Tabari, Ta'rikh al-rusul wa-l-muluk, a cura di Muhammad Abu al-Fadl Ibrahim,
+      Dar al-Ma'arif, Il Cairo, vol. II, p. 347 (= ed. M. J. de Goeje, Leida, I 1202-1203)
+    type: primaria
+    temporal_proximity: composto ca. 915-923 d.C. (circa 295-303 anni dopo il 619-620); racconto anonimo
+      privo di isnad
+    independence: cronaca universale islamica; qui al-Tabari inserisce una notizia anonima («e alcuni
+      riferiscono») distinta dallo strato di Ibn Ishaq che la precede e la segue
+    locator: 'vol. II, p. 347 (Leida I 1202-1203): «وَذَكَرَ بَعْضُهُمْ أَنَّ رَسُولَ اللَّهِ ص لَمَّا
+      انْصَرَفَ مِنَ الطَّائِفِ مُرِيدًا مَكَّةَ مَرَّ بِهِ بَعْضُ أَهْلِ مَكَّةَ، فَقَالَ لَهُ رَسُولُ
+      الله ص: هَلْ أَنْتَ مُبَلِّغٌ عَنِّي رِسَالَةً أُرْسِلُكَ بِهَا؟ قال: نعم، قال: ائت الاخنس ابن شَرِيقٍ،
+      فَقُلْ لَهُ: يَقُولُ لَكَ مُحَمَّدٌ: هَلْ أَنْتَ مُجِيرِي حَتَّى أُبَلِّغَ رِسَالَةَ رَبِّي؟» (ripetuto
+      per Suhayl ibn Amr e al-Mut''im ibn Adi dopo «تَعُودُ؟ قَالَ: نَعَمْ»)'
+  - ref: Abd al-Malik ibn Hisham, al-Sira al-nabawiyya, a cura di Mustafa al-Saqqa, Ibrahim al-Ibyari
+      e Abd al-Hafiz Shalabi, Il Cairo, vol. I, p. 381 (= ed. Wüstenfeld, p. 251)
+    type: primaria
+    temporal_proximity: Ibn Hisham m. ca. 833 d.C. (oltre 210 anni dopo il 619-620); glossa redazionale
+      propria senza isnad
+    independence: nota autonoma di Ibn Hisham («qala Ibn Hisham») aggiunta a commento di una poesia di
+      Hassan ibn Thabit, assente dal racconto di Ibn Ishaq sul ritorno da Ta'if (vol. I, p. 445)
+    locator: 'vol. I, p. 381: «قَالَ ابْنُ هِشَامٍ: وَأَمَّا قَوْلُهُ: "أَجَرْتَ رَسُولَ اللَّهِ مِنْهُمْ"،
+      فَإِنَّ رَسُولَ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَمَّا انْصَرَفَ عَنْ أَهْلِ الطَّائِفِ...
+      صَارَ إلَى حِرَاءٍ، ثُمَّ بَعَثَ إلَى الْأَخْنَسِ بْنِ شَرِيقٍ لِيُجِيرَهُ... فَبَعَثَ إلَى سُهَيْلِ
+      بْنِ عَمْرٍو... فَبَعَثَ إلَى الْمُطْعِمِ بْنِ عَدِيٍّ فَأَجَابَهُ إلَى ذَلِكَ»'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: scena d'apertura sul bisogno di protezione dopo la morte di Abu Talib e il rifiuto
+    di Ta'if; va presentata come tradizione e non va attribuita a Ibn Ishaq (né si deve mescolare il
+    monte Hira di Ibn Hisham con il dialogo di al-Tabari come se fossero un unico testo)
+  limitations: 'Letto direttamente: al-Tabari, Ta''rikh al-rusul wa-l-muluk, vol. II, pp. 346-348 (ed.
+    Ibrahim = Leida I 1202-1203) in arabo; Ibn Hisham, al-Sira al-nabawiyya, vol. I, pp. 381 e 442-445
+    (ed. al-Saqqa) in arabo. Solo tramite altri: nulla. Fonti islamiche tarde (IX-X secolo, fra due e
+    tre secoli dopo i fatti), scritte da credenti che esaltano la tenacia di Maometto e l''onore cavalleresco
+    di al-Mut''im contro l''ostilità meccana; in al-Tabari l''episodio è introdotto con «wa-dhakara ba''duhum»
+    senza catena di trasmissione e non appartiene a Ibn Ishaq (correggendo così l''attribuzione imprecisa
+    del registro C20); il dettaglio del monte Hira compare solo nella glossa di Ibn Hisham.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C54
+  claim: Nella stessa tradizione anonima riportata da al-Tabari (I 1203), la mattina seguente al-Mut'im
+    ibn Adi entrò armato nel santuario (al-masjid) insieme ai figli e ai figli di suo fratello (nipoti);
+    vedendolo, Abu Jahl gli chiese «sei garante o seguace?» (a-mujirun am mutabi'un?), al-Mut'im rispose
+    «anzi, garante» (bal mujirun), e Abu Jahl replicò «abbiamo protetto chi proteggi tu» (qad ajarna man
+    ajarta), consentendo così a Maometto di rientrare alla Mecca.
+  claim_type: citazione
+  sources:
+  - ref: Muhammad ibn Jarir al-Tabari, Ta'rikh al-rusul wa-l-muluk, a cura di Muhammad Abu al-Fadl Ibrahim,
+      Dar al-Ma'arif, Il Cairo, vol. II, pp. 347-348 (= ed. M. J. de Goeje, Leida, I 1203)
+    type: primaria
+    temporal_proximity: composto ca. 915-923 d.C. (circa 295-303 anni dopo il 619-620); notizia anonima
+      priva di isnad
+    independence: continuazione dello stesso racconto anonimo («wa-dhakara ba'duhum») in al-Tabari; assente
+      sia in Ibn Ishaq sia nella glossa di Ibn Hisham (I 381)
+    locator: 'vol. II, pp. 347-348 (Leida I 1203): «وَأَصْبَحَ الْمُطْعِمُ ابْنُ عَدِيٍّ قَدْ لَبِسَ سِلَاحَهُ
+      هُوَ وَبَنُوهُ وَبَنُو أَخِيهِ، فَدَخَلُوا الْمَسْجِدَ، فَلَمَّا رَآهُ أَبُو جَهْلٍ، قَالَ: أَمُجِيرٌ
+      أَمْ مُتَابِعٌ؟ قَالَ: بَلْ مُجِيرٌ، قَالَ: فَقَالَ: قَدْ أَجَرْنَا مَنْ أَجَرْتَ، فَدَخَلَ النبي
+      ص مَكَّةَ، وَأَقَامَ بِهَا»'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: battuta chiave del beat 1 sul funzionamento impersonale del jiwar meccano, che regge
+    anche senza adesione religiosa; da presentare come tradizione
+  limitations: 'Letto direttamente: al-Tabari, Ta''rikh al-rusul wa-l-muluk, vol. II, pp. 347-348 (ed.
+    Ibrahim = Leida I 1203) in arabo; verificata l''assenza del dialogo in Ibn Hisham, al-Sira al-nabawiyya,
+    vol. I, p. 381 (ed. al-Saqqa) in arabo. Solo tramite altri: nulla. Fonte islamica tarda (inizio X
+    secolo, circa tre secoli dopo il 619-620), anonima e priva di isnad, ostile ad Abu Jahl (rappresentato
+    nella tradizione islamica come l''avversario per eccellenza di Maometto alla Mecca) e favorevole
+    alla memoria di al-Mut''im ibn Adi.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C55
+  claim: Nella tradizione di Aisha trasmessa via Urwa e al-Zuhri in Sahih al-Bukhari (3905, parallelo
+    2297), Abu Bakr, protetto da Ibn al-Dughunna a condizione di pregare soltanto dentro la propria casa,
+    si costruì poi un luogo di preghiera (masjid) nel cortile antistante la casa (bi-fina' darihi) dove
+    pregava e recitava il Corano pubblicamente; era un uomo molto incline al pianto che non riusciva
+    a trattenere gli occhi/le lacrime quando recitava il Corano, e le donne e i figli dei politeisti gli
+    si accalcavano intorno guardandolo meravigliati, cosa che allarmò i notabili dei Quraysh e li indusse
+    a richiamare Ibn al-Dughunna perché Abu Bakr aveva oltrepassato la condizione pattuita.
+  claim_type: fatto
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab Manaqib al-Ansar (3905) e Kitab al-Kafala
+      (2297), testo arabo e traduzione inglese M. Muhsin Khan (consultati via hadith-api)
+    type: primaria
+    temporal_proximity: compilato ca. 846-870 d.C. (oltre 220 anni dopo il periodo meccano; catena risalente
+      ad al-Zuhri m. 742 ← Urwa m. ca. 712 ← Aisha m. 678)
+    independence: raccolta canonica sunnita; voce familiare di Aisha, figlia di Abu Bakr
+    locator: 'hadith 3905: «ثُمَّ بَدَا لأَبِي بَكْرٍ فَابْتَنَى مَسْجِدًا بِفِنَاءِ دَارِهِ وَكَانَ
+      يُصَلِّي فِيهِ وَيَقْرَأُ الْقُرْآنَ، فَيَنْقَذِفُ عَلَيْهِ نِسَاءُ الْمُشْرِكِينَ وَأَبْنَاؤُهُمْ،
+      وَهُمْ يَعْجَبُونَ مِنْهُ، وَيَنْظُرُونَ إِلَيْهِ، وَكَانَ أَبُو بَكْرٍ رَجُلاً بَكَّاءً، لاَ يَمْلِكُ
+      عَيْنَيْهِ إِذَا قَرَأَ الْقُرْآنَ، وَأَفْزَعَ ذَلِكَ أَشْرَافَ قُرَيْشٍ مِنَ الْمُشْرِكِينَ» (in
+      2297: «لاَ يَمْلِكُ دَمْعَهُ حِينَ يَقْرَأُ الْقُرْآنَ»)'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: mostra concretamente il limite della protezione privata e prepara il rovesciamento
+    di carattere di Abu Bakr nel 632; va mantenuto il dettaglio del cortile davanti a casa, che spiega
+    perché i notabili lo accusarono di aver violato il patto
+  limitations: 'Letto direttamente: Sahih al-Bukhari, hadith 3905 e 2297 in arabo originale e in traduzione
+    inglese. Solo tramite altri: nulla. Fonte canonica sunnita compilata nel IX secolo (oltre due secoli
+    dopo i fatti; nucleo ricondotto da studi isnad-cum-matn a Urwa alla fine del VII secolo) che parla
+    per bocca di Aisha, figlia di Abu Bakr, dunque fortemente encomiastica verso la pietà del padre e
+    polemica verso i «politeisti» dei Quraysh.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C56
+  claim: Nella recensione più nota dello scritto di Medina, trasmessa da Ibn Ishaq / Ibn Hisham, il testo
+    si apre con la formula «Nel nome di Dio, il Compassionevole, il Misericordioso» (bism Allah al-rahman
+    al-rahim) e definisce il documento «uno scritto da Maometto il profeta» (hadha kitab min Muhammad
+    al-nabi); nell'altra recensione principale, conservata da Abu Ubayd nel Kitab al-Amwal (via al-Zuhri),
+    la basmala iniziale manca e Maometto è designato fin dall'apertura come «il profeta, messaggero di
+    Dio» (Muhammad al-nabi rasul Allah).
+  claim_type: citazione
+  sources:
+  - ref: Ibn Ishaq / Abd al-Malik ibn Hisham, al-Sira al-nabawiyya, a cura di Mustafa al-Saqqa et al.,
+      vol. I, p. 501 (e a cura di Muhammad Muhyi al-Din Abd al-Hamid, Il Cairo, vol. II, p. 348)
+    type: primaria
+    temporal_proximity: testo attribuito al ca. 622-624, trasmesso da Ibn Ishaq (m. 767) nella revisione
+      di Ibn Hisham (m. ca. 833, circa 145-210 anni dopo)
+    independence: recensione principale della sira, senza isnad esplicito
+    locator: 'ed. al-Saqqa vol. I, p. 501 / ed. Abd al-Hamid vol. II, p. 348: «بِسْمِ اللَّهِ الرَّحْمَنِ
+      الرَّحِيمِ، هَذَا كِتَابٌ مِنْ مُحَمَّدٍ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، بَيْنَ الْمُؤْمِنِينَ
+      وَالْمُسْلِمِينَ مِنْ قُرَيْشٍ وَيَثْرِبَ»'
+  - ref: Abu Ubayd al-Qasim ibn Sallam, Kitab al-Amwal, a cura di Muhammad Khalil Harras, Dar al-Fikr,
+      Beirut, §§ 328 (p. 166) e 518 (p. 260)
+    type: primaria
+    temporal_proximity: Abu Ubayd m. 838 d.C., via al-Layth ibn Sa'd ← Uqayl ibn Khalid ← Ibn Shihab al-Zuhri
+      (m. 742, circa 120 anni dopo il 622)
+    independence: seconda recensione letteraria indipendente da Ibn Ishaq (ramo di al-Zuhri)
+    locator: '§ 518, p. 260: «هَذَا الْكِتَابُ مِنْ مُحَمَّدٍ النَّبِيِّ رَسُولِ اللَّهِ بَيْنَ الْمُؤْمِنِينَ
+      وَالْمُسْلِمِينَ قُرَيْشٍ وَأَهْلِ يَثْرِبَ» (e § 328, p. 166: «هَذَا كِتَابٌ مِنْ مُحَمَّدٍ النَّبِيِّ
+      رَسُولِ اللَّهِ»)'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: introduce la formula «il Compassionevole, il Misericordioso» e il titolo di profeta
+    in apertura dello scritto di Medina; è corretto qualificarla con «nella versione più nota» perché
+    in Abu Ubayd la basmala manca e compare già anche «messaggero di Dio»
+  limitations: 'Letto direttamente: Ibn Hisham, al-Sira al-nabawiyya, ed. al-Saqqa vol. I, p. 501 e ed.
+    Abd al-Hamid vol. II, p. 348 in arabo; Abu Ubayd, Kitab al-Amwal, ed. Harras, §§ 328 (p. 166) e 518
+    (p. 260) in arabo. Solo tramite altri: nulla. Non sopravvive alcun originale del VII secolo; le due
+    recensioni letterarie del IX secolo (che risalgono a trasmettitori dell''VIII secolo, Ibn Ishaq e
+    al-Zuhri) divergono proprio sulla basmala e sul titolo iniziale, e nella stessa recensione di Ibn
+    Hisham il titolo «rasul Allah» compare più avanti nel documento (clausole 42 e 47).'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C57
+  claim: Lo scritto di Medina, in entrambe le recensioni superstiti (Ibn Ishaq / Ibn Hisham e Abu Ubayd),
+    stabilisce in due clausole distinte che qualunque controversia o lite di cui si tema la rovina tra
+    i contraenti del patto va rimessa a Dio e a Maometto (in Ibn Hisham «a Dio e a Maometto» / «a Dio
+    e a Maometto messaggero di Dio»; in Abu Ubayd «a Dio e al Messaggero» / «a Dio e a Maometto il profeta»).
+  claim_type: citazione
+  sources:
+  - ref: Ibn Ishaq / Abd al-Malik ibn Hisham, al-Sira al-nabawiyya, a cura di Mustafa al-Saqqa et al.,
+      vol. I, pp. 502-504 (e a cura di M. M. Abd al-Hamid, vol. II, p. 350)
+    type: primaria
+    temporal_proximity: testo attribuito al ca. 622-624, trasmesso da Ibn Ishaq (m. 767) / Ibn Hisham
+      (m. ca. 833)
+    independence: recensione principale della sira
+    locator: 'ed. Abd al-Hamid vol. II, p. 350 (clausola 23): «وَإِنَّكُمْ مَهْمَا اخْتَلَفْتُمْ فِيهِ
+      مِنْ شَيْءٍ، فَإِنَّ مَرَدَّهُ إلَى اللَّهِ عَزَّ وَجَلَّ، وَإِلَى مُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ
+      وَسَلَّمَ»; (clausola 42): «وَإِنَّ مَا كَانَ بَيْنَ أَهْلِ هَذِهِ الصَّحِيفَةِ مِنْ حَدَثٍ أَوْ
+      اشْتِجَارٍ يُخَافُ فَسَادُهُ، فَإِنَّ مَرَدَّهُ إلَى اللَّهِ عَزَّ وَجَلَّ، وَإِلَى مُحَمَّدٍ رَسُولِ
+      اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ»'
+  - ref: Abu Ubayd al-Qasim ibn Sallam, Kitab al-Amwal, a cura di Muhammad Khalil Harras, Dar al-Fikr,
+      Beirut, § 518, p. 263
+    type: primaria
+    temporal_proximity: Abu Ubayd m. 838 d.C., via al-Zuhri (m. 742)
+    independence: seconda recensione letteraria indipendente da Ibn Ishaq
+    locator: '§ 518, p. 263: «وَأَنَّكُمْ مَا اخْتَلَفْتُمْ فِيهِ مِنْ شَيْءٍ فَإِنَّ حُكْمَهُ إلَى اللَّهِ
+      تَبَارَكَ وَتَعَالَى وَإِلَى الرَّسُولِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ» e «وَأَنَّهُ مَا كَانَ
+      بَيْنَ أَهْلِ هَذِهِ الصَّحِيفَةِ مِنْ حَدَثٍ يَخِيفُ فَسَادُهُ فَإِنَّ أَمْرَهُ إلَى اللَّهِ
+      وَإِلَى مُحَمَّدٍ النَّبِيِّ»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: mostra il ruolo di Maometto come arbitro supremo delle dispute interne all'oasi accanto
+    all'autonomia clanica sui riscatti e sul prezzo del sangue
+  limitations: 'Letto direttamente: Ibn Hisham, al-Sira al-nabawiyya, ed. al-Saqqa vol. I, p. 503 e ed.
+    Abd al-Hamid vol. II, p. 350 in arabo; Abu Ubayd, Kitab al-Amwal, ed. Harras, § 518, p. 263 in arabo.
+    Solo tramite altri: nulla. Trasmissione letteraria dell''VIII-IX secolo priva di originale del VII
+    secolo; le due clausole di arbitrato mostrano lievi varianti lessicali (maradduhu vs hukmuhu/amruhu;
+    Muhammad / rasul Allah / al-nabi) tra le due recensioni.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C58
+  claim: Secondo la Sira di Ibn Ishaq / Ibn Hisham, quando i Banu Qurayza si arresero a discrezione al
+    giudizio di Maometto (627), gli Aws — loro antichi alleati/protettori (mawali) — si alzarono di scatto
+    per intercedere presso Maometto ricordandogli la clemenza usata in precedenza verso i Banu Qaynuqa,
+    alleati dei loro fratelli Khazraj; Maometto domandò allora agli Aws se accettassero che a giudicare
+    fosse un uomo dei loro, essi risposero di sì, e Maometto designò Sa'd ibn Mu'adh (che gli Aws, portandolo
+    su un asino, implorarono lungo la strada di essere benevolo verso i suoi protetti).
+  claim_type: fatto
+  sources:
+  - ref: Ibn Ishaq / Abd al-Malik ibn Hisham, al-Sira al-nabawiyya, a cura di Mustafa al-Saqqa et al.,
+      vol. II, p. 240 (e riportata verbatim in al-Suhayli, al-Rawd al-unuf, vol. VI, p. 288)
+    type: primaria
+    temporal_proximity: Ibn Ishaq m. 767 (ca. 140 anni dopo il 627), redazione Ibn Hisham m. ca. 833 (ca.
+      206 anni dopo)
+    independence: racconto principale della sira sull'assedio dei Banu Qurayza
+    locator: 'vol. II, p. 240: «فَلَمَّا أَصْبَحُوا نَزَلُوا عَلَى حُكْمِ رَسُولِ اللَّهِ - صَلَّى اللَّهُ
+      عَلَيْهِ وَسَلَّمَ - فَتَوَاثَبَتْ الْأَوْسُ، فَقَالُوا: يَا رَسُولَ اللَّهِ، إنَّهُمْ مَوَالِينَا
+      دُونَ الْخَزْرَجِ، وَقَدْ فَعَلْتَ فِي مَوَالِي إخْوَانِنَا بِالْأَمْسِ مَا قَدْ عَلِمْتَ... قَالَ
+      رَسُولُ اللَّهِ: أَلَا تَرْضَوْنَ يَا مَعْشَرَ الْأَوْسِ أَنْ يَحْكُمَ فِيهِمْ رَجُلٌ مِنْكُمْ؟
+      قَالُوا: بَلَى؛ قَالَ: فَذَاكَ إلَى سَعْدِ بْنِ مُعَاذٍ»'
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab al-Jihad (3043) e Kitab al-Maghazi (4121),
+      testo arabo e traduzione inglese M. Muhsin Khan (consultati via hadith-api)
+    type: primaria
+    temporal_proximity: compilato ca. 846-870 d.C. (via Abu Sa'id al-Khudri)
+    independence: raccolta canonica di hadith indipendente dalla sira, che però non menziona l'intercessione
+      degli Aws
+    locator: 'hadith 4121: «نَزَلَ أَهْلُ قُرَيْظَةَ عَلَى حُكْمِ سَعْدِ بْنِ مُعَاذٍ، فَأَرْسَلَ النَّبِيُّ
+      صلى الله عليه وسلم إِلَى سَعْدٍ» (e analogo in 3043)'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: mostra il fallimento della vecchia alleanza clanica degli Aws nel salvare i Banu Qurayza,
+    preparando la nomina di Sa'd ibn Mu'adh
+  limitations: 'Letto direttamente: Ibn Hisham, al-Sira al-nabawiyya, vol. II, p. 240 (e al-Suhayli, al-Rawd
+    al-unuf, vol. VI, p. 288) in arabo; Sahih al-Bukhari, hadith 3043 e 4121 in arabo e inglese. Solo
+    tramite altri: nulla. Parlano soltanto fonti islamiche dei vincitori, scritte oltre un secolo e mezzo
+    dopo il 627 e ostili ai Banu Qurayza; manca qualsiasi voce ebraica coeva. Inoltre Sahih al-Bukhari
+    3043 e 4121 non riferisce l''intercessione degli Aws ma fa arrendere i Banu Qurayza direttamente al
+    giudizio di Sa''d ibn Mu''adh.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C59
+  claim: Nel lungo racconto di Hudaybiyya risalente a Urwa/al-Zuhri (Sahih al-Bukhari 2731), il mediatore
+    inviato dai Quraysh, Urwa ibn Mas'ud, dice in faccia a Maometto che, se la sorte volgesse al peggio,
+    «per Dio, io vedo volti e vedo un'accozzaglia di gente di varia provenienza (awshaban min al-nas)
+    che facilmente fuggirà e ti lascerà solo»; Abu Bakr lo insulta replicando che non fuggiranno mai,
+    e subito dopo Urwa osserva la devozione estrema dei compagni riferendo ai Quraysh di non aver visto
+    neppure Cesare, Cosroe o il Negus riveriti così.
+  claim_type: citazione
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab al-Shurut (2731, parallelo 2732), testo
+      arabo e traduzione inglese M. Muhsin Khan (consultati via hadith-api)
+    type: primaria
+    temporal_proximity: compilato ca. 846-870 d.C. (circa 220-240 anni dopo il 628; catena Ma'mar ← al-Zuhri
+      m. 742 ← Urwa m. ca. 712 ← al-Miswar ibn Makhrama e Marwan ibn al-Hakam)
+    independence: recensione di Urwa/al-Zuhri, la più antica stratificazione narrativa su Hudaybiyya
+    locator: 'hadith 2731: «فَقَالَ عُرْوَةُ عِنْدَ ذَلِكَ أَىْ مُحَمَّدُ، أَرَأَيْتَ إِنِ اسْتَأْصَلْتَ
+      أَمْرَ قَوْمِكَ هَلْ سَمِعْتَ بِأَحَدٍ مِنَ الْعَرَبِ اجْتَاحَ أَهْلَهُ قَبْلَكَ وَإِنْ تَكُنِ الأُخْرَى،
+      فَإِنِّي وَاللَّهِ لأَرَى وُجُوهًا، وَإِنِّي لأَرَى أَوْشَابًا مِنَ النَّاسِ خَلِيقًا أَنْ يَفِرُّوا
+      وَيَدَعُوكَ»'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: frase secca del negoziatore nemico che coglie dall'esterno la novità sociale della
+    comunità di Medina (gente di provenienze diverse, non un solo clan); da trattare come tradizione
+  limitations: 'Letto direttamente: Sahih al-Bukhari, hadith 2731 (e 2732) in arabo originale e traduzione
+    inglese. Solo tramite altri: nulla. Fonte canonica islamica del IX secolo (via Urwa/al-Zuhri, fine
+    VII-VIII secolo): la battuta di Urwa ibn Mas''ud, all''epoca emissario ostile dei Quraysh, funge nel
+    racconto credente da contrasto retorico per esaltare subito dopo la fedeltà dei compagni e il suo
+    stupore davanti a Maometto.'
+  supports_hypotheses:
+  - H2
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C60
+  claim: 'In Sahih al-Bukhari 2731 (via Urwa/al-Zuhri), quando Suhayl ibn Amr rifiuta di far scrivere nel
+    trattato di Hudaybiyya «Maometto messaggero di Dio» dicendo che, se lo riconoscessero tale, non gli
+    avrebbero impedito l''accesso alla Ka''ba né lo avrebbero combattuto, Maometto replica «Per Dio, io
+    sono davvero il messaggero di Dio anche se mi tacciate di menzogna [o: non mi credete]» (wa-Allahi
+    inni la-rasul Allah wa-in kadhdhabtumuni) e ordina allo scriba di scrivere «Muhammad figlio di Abdallah».'
+  claim_type: citazione
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab al-Shurut (2731, parallelo 2732), testo
+      arabo e traduzione inglese M. Muhsin Khan (consultati via hadith-api)
+    type: primaria
+    temporal_proximity: compilato ca. 846-870 d.C. (via al-Zuhri ← Urwa ← al-Miswar e Marwan, circa 60-85
+      anni dopo il 628 per lo strato di Urwa)
+    independence: stessa recensione di Urwa/al-Zuhri del claim C32
+    locator: 'hadith 2731: «فَقَالَ النَّبِيُّ صلى الله عليه وسلم "وَاللَّهِ إِنِّي لَرَسُولُ اللَّهِ
+      وَإِنْ كَذَّبْتُمُونِي. اكْتُبْ مُحَمَّدُ بْنُ عَبْدِ اللَّهِ"»'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: mostra il tono fermo ma pragmatico della rinuncia al titolo sulla pagina, dentro la
+    sola versione di Urwa/al-Zuhri (senza cancellazione da parte di Ali)
+  limitations: 'Letto direttamente: Sahih al-Bukhari, hadith 2731 (e 2732) in arabo originale e traduzione
+    inglese. Solo tramite altri: nulla. Fonte canonica islamica del IX secolo (via Urwa/al-Zuhri): discorso
+    diretto tramandato da credenti oltre due secoli dopo il 628, in cui la risposta riafferma la missione
+    profetica pur giustificando la concessione diplomatica ai Quraysh.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C61
+  claim: In Sahih al-Bukhari 2731 (via Urwa/al-Zuhri), all'arrivo di Abu Jandal in catene durante la stesura
+    del trattato di Hudaybiyya, dopo che Maometto obietta che lo scritto non è ancora concluso e Suhayl
+    minaccia di non fare alcuna pace, Maometto chiede due volte a Suhayl di lasciarglielo / esentarlo
+    dal patto («concedimelo», fa-ajizhu li; «sì, fallo», bala fa-f'al), e Suhayl rifiuta entrambe le volte
+    («non te lo concederò»; «non lo farò»); benché l'altro inviato meccano Mikraz ibn Hafs intervenga
+    dicendo «anzi, te lo concediamo noi» (bal qad ajaznahu laka), quella battuta resta senza effetto sulla
+    consegna e Abu Jandal viene comunque restituito ai Meccani.
+  claim_type: citazione
+  sources:
+  - ref: Muhammad ibn Isma'il al-Bukhari, Sahih al-Bukhari, Kitab al-Shurut (2731, parallelo 2732), testo
+      arabo e traduzione inglese M. Muhsin Khan (consultati via hadith-api)
+    type: primaria
+    temporal_proximity: compilato ca. 846-870 d.C. (via al-Zuhri ← Urwa ← al-Miswar e Marwan)
+    independence: recensione di Urwa/al-Zuhri su Hudaybiyya
+    locator: 'hadith 2731: «فَقَالَ النَّبِيُّ صلى الله عليه وسلم "إِنَّا لَمْ نَقْضِ الْكِتَابَ بَعْدُ".
+      قَالَ فَوَاللَّهِ إِذًا لَمْ أُصَالِحْكَ عَلَى شَىْءٍ أَبَدًا. قَالَ النَّبِيُّ صلى الله عليه وسلم
+      "فَأَجِزْهُ لِي". قَالَ مَا أَنَا بِمُجِيزِهِ لَكَ. قَالَ "بَلَى، فَافْعَلْ". قَالَ مَا أَنَا بِفَاعِلٍ.
+      قَالَ مِكْرَزٌ بَلْ قَدْ أَجَزْنَاهُ لَكَ. قَالَ أَبُو جَنْدَلٍ أَىْ مَعْشَرَ الْمُسْلِمِينَ، أُرَدُّ
+      إِلَى الْمُشْرِكِينَ وَقَدْ جِئْتُ مُسْلِمًا»'
+  - ref: Ibn Hajar al-Asqalani, Fath al-Bari bi-sharh Sahih al-Bukhari, Kitab al-Shurut, commento a hadith
+      2731
+    type: secondaria
+    temporal_proximity: commentario del XV secolo (m. 1449) che collaziona le varianti manoscritte di
+      al-Bukhari e i paralleli di al-Waqidi e Ibn A'idh
+    independence: analisi filologica tradizionale del testo di al-Bukhari
+    locator: 'commento a «فأجزه لي» e «قال مكرز بل قد أجزناه لك»: registra la lezione prevalente con
+      zay (ajaza, esentare/concedere), la variante minoritaria di al-Humaydi con ra'' («فأجره», proteggere)
+      e le tradizioni di al-Waqidi e Ibn A''idh secondo cui Mikraz protesse Abu Jandal solo dalle percosse
+      del padre'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: la frase del piano regge nonostante la battuta di Mikraz, perché Suhayl rifiuta due
+    volte e Abu Jandal viene comunque riconsegnato; attenzione a non affermare che qui compaia la parola
+    araba jiwar, poiché il testo prevalente di al-Bukhari ha ajizhu (concedere/esentare), non ajirhu
+  limitations: 'Letto direttamente: Sahih al-Bukhari, hadith 2731 (e 2732) in arabo originale (notando
+    che la traduzione inglese di Muhsin Khan omette erroneamente lo scambio «fa-ajizhu li / ma ana bi-mujizihi
+    laka»); Ibn Hajar, Fath al-Bari su hadith 2731 in arabo. Solo tramite altri: i passi paralleli di
+    al-Waqidi e Ibn A''idh sulla tenda di Mikraz sono noti qui solo tramite la citazione di Ibn Hajar.
+    Fonte canonica islamica del IX secolo (via Urwa/al-Zuhri), che mette in rilievo la durezza di Suhayl
+    e il rispetto rigoroso del patto da parte di Maometto.'
+  supports_hypotheses:
+  - H3
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C62
+  claim: Secondo un racconto in prima persona attribuito a Suhayl ibn Amr e trasmesso da al-Waqidi (Maghazi,
+    II 846-847), ripreso poi da Ibn Sa'd (Tabaqat, VI 123) e da al-Hakim (Mustadrak, 5309), quando Maometto
+    entrò alla Mecca (630), Suhayl si rifugiò in casa e chiuse la porta dietro di sé, mandando il figlio
+    Abdallah ibn Suhayl (già musulmano) a chiedere per lui un jiwar («protezione», la stessa parola araba
+    del beat 1) da Maometto perché temeva di essere ucciso; Abdallah domandò «gli dai sicurezza (tu'amminuhu)?»
+    e Maometto rispose «Sì, è al sicuro con la sicurezza di Dio (amin bi-aman Allah), che esca pure».
+  claim_type: citazione
+  sources:
+  - ref: Muhammad ibn Umar al-Waqidi, Kitab al-Maghazi, vol. II, pp. 846-847 (sezione sulla conquista
+      della Mecca)
+    type: primaria
+    temporal_proximity: al-Waqidi m. 822 d.C. (circa 192 anni dopo il 630); catena mursal (interrotta)
+      via Musa ibn Muhammad ibn Ibrahim al-Taymi (m. 768) ← suo padre Muhammad ibn Ibrahim al-Taymi (m.
+      737, nato dopo la morte di Suhayl nel 639)
+    independence: unica fonte primaria indipendente dell'episodio; Ibn Sa'd e al-Hakim dipendono da essa
+    locator: 'vol. II, pp. 846-847: «فحدثني موسى بن محمد، عن أبيه، قال: قال سهيل بن عمرو: ولما دخل رسول
+      الله صلى الله عليه وسلم مكة وظهر، انقحمت بيتي وأغلقت علي بابي، وأرسلت إلى ابني عبد الله بن سهيل
+      أن اطلب لي جواراً من محمدٍ، وإني لا آمن أن أقتل... فذهب عبد الله بن سهيل إلى رسول الله صلى الله
+      عليه وسلم فقال: يا رسول الله، تؤمنه؟ فقال: نعم، هو آمنٌ بأمان الله، فليظهر!»'
+  - ref: Muhammad ibn Sa'd, Kitab al-Tabaqat al-Kubra, ed. al-Khanji, vol. VI, p. 123 (voce su Suhayl
+      ibn Amr)
+    type: primaria
+    temporal_proximity: Ibn Sa'd m. 845 d.C. (circa 215 anni dopo il 630); cita esplicitamente il proprio
+      maestro al-Waqidi («akhbarana Muhammad ibn Umar»)
+    independence: non indipendente (dipende direttamente da al-Waqidi)
+    locator: 'vol. VI, p. 123: «قال: أخبرنا محمد بن عمر قال: حدثني موسى بن محمد بن إبراهيم بن الحارث التيمي
+      عن أبيه قال: قال سهيل بن عمرو: لما دخل رسول الله ﷺ مكة اقتحمت بيتي، وغلقت علي بابي، وأرسلت إلى
+      ابني عبد الله بن سهيل أن اطلب لي جوارًا من محمد... قال: نعم، هو آمن بأمان الله فليظهر»'
+  - ref: al-Hakim al-Naysaburi, al-Mustadrak ala al-Sahihayn, ed. al-Risala, vol. VI, p. 289, n. 5309
+    type: primaria
+    temporal_proximity: al-Hakim m. 1014 d.C. (oltre 380 anni dopo il 630)
+    independence: non indipendente (deriva anch'esso da al-Waqidi, fuso per errore di trasmissione dopo
+      un hadith di Jabir su Badr)
+    locator: 'vol. VI, p. 289, n. 5309: «قال سهيل: ولما دخل رسول الله ﷺ مكة اقتحمت بيتي، وأغلقت علي بابي،
+      وأرسلت إلى ابني عبد الله: أن اطلب لي جوارًا من محمد، فإني لا آمن أن أقتل... قال: نعم، هو آمن بأمان
+      الله، فليظهر»'
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: scena di forte simmetria narrativa che chiude il motivo del jiwar con Suhayl (la parola
+    araba jiwaran è effettivamente usata nella richiesta di Suhayl, mentre nella risposta si passa ad
+    aman); va detta esplicitamente «si racconta» perché poggia su una sola tradizione tarda e mursal di
+    al-Waqidi
+  limitations: 'Letto direttamente: al-Waqidi, Kitab al-Maghazi (sezione sulla conquista della Mecca,
+    II 846-847) in arabo; Ibn Sa''d, al-Tabaqat al-Kubra, vol. VI, p. 123 in arabo; al-Hakim, al-Mustadrak,
+    vol. VI, p. 289, n. 5309 in arabo. Solo tramite altri: nulla. Tutte e tre le opere risalgono a un''unica
+    fonte tarda (al-Waqidi, m. 822, quasi due secoli dopo il 630) con catena interrotta (mursal: Muhammad
+    ibn Ibrahim al-Taymi non poté udire Suhayl ibn Amr); l''episodio ha una simmetria drammatica molto
+    marcata rispetto al rifiuto di Suhayl nel 619-620 e serve a esaltare la magnanimità di Maometto e
+    a introdurre la conversione e i cento cammelli di Suhayl.'
+  supports_hypotheses:
+  - H1
+  - H4
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+
+- claim_id: C63
+  claim: 'Nel capitolo sulla conquista del Fars del Kitab Futuh al-buldan di al-Baladhuri (de Goeje p.
+    390, § 966), una tradizione trasmessa da al-Fudayl ibn Zayd al-Raqashi (via Asim al-Ahwal) racconta
+    che, mentre i musulmani assediavano una fortezza, uno schiavo scrisse agli assediati un salvacondotto
+    (aman) e lo tirò loro dentro legato a una freccia a punta larga (mishqas); quando i musulmani dissero
+    «il suo salvacondotto non vale nulla», gli assediati risposero «noi non distinguiamo il libero dallo
+    schiavo», si scrisse al califfo Umar, e Umar rispose per iscritto «lo schiavo dei musulmani è uno
+    di loro: la sua protezione (dhimma) è la loro protezione». Nelle varianti parallele dello stesso trasmettitore
+    che precedono immediatamente (§§ 964-965), la fortezza è chiamata Shahriyaj (fortezza di Siraf, nel
+    Fars), manca la battuta degli assediati e Umar ordina che il salvacondotto dello schiavo musulmano
+    sia eseguito.'
+  claim_type: citazione
+  sources:
+  - ref: Ahmad ibn Yahya al-Baladhuri, Kitab Futuh al-buldan, a cura di Salah al-Din al-Munajjid, Maktabat
+      al-Nahda al-Misriyya, Il Cairo, vol. II, p. 481 (= ed. M. J. de Goeje, Leida, 1866, p. 390), §§
+      964-966
+    type: primaria
+    temporal_proximity: al-Baladhuri m. 892 d.C. (circa 250 anni dopo il califfato di Umar, 634-644);
+      catena fino ad Asim al-Ahwal (m. ca. 758-760) ← al-Fudayl ibn Zayd al-Raqashi
+    independence: cronaca giuridico-storica delle conquiste, indipendente dalla sira; i tre resoconti
+      (§§ 964-966) risalgono però tutti allo stesso singolo narratore (al-Fudayl ibn Zayd)
+    locator: 'ed. al-Munajjid vol. II, p. 481 (de Goeje p. 390), § 966: «حاصر المسلمون حصنا. فكتب عبد
+      أمانا ورمى به إليهم في مشقص. فقال المسلمون: ليس أمانه بشيء. فقال القوم: لسنا نعرف الحر من العبد.
+      فكتب بذلك إلى عمر. فكتب: إن عبد المسلمين منهم، ذمته ذمتهم.» (§ 964: «حاصرنا شهرياج شهرا جرارا...
+      إن العبد المسلم من المسلمين ذمته كذمتهم، فلينفذ أمانه»)'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: eccezionale eco del principio della Costituzione di Medina (dhimma data anche dall'ultimo)
+    applicato nell'impero delle conquiste; va detta «si racconta», seguendo il solo § 966 senza fondervi
+    il nome della fortezza dal § 964
+  limitations: 'Letto direttamente: al-Baladhuri, Kitab Futuh al-buldan, ed. al-Munajjid vol. II, p. 481
+    (= de Goeje p. 390), §§ 964-967 in arabo originale. Solo tramite altri: la traduzione inglese di Francis
+    Clark Murgotten (1924, pp. 134-135) non è stata aperta direttamente (si è letto l''originale arabo).
+    Fonte islamica tarda (IX secolo, circa due secoli e mezzo dopo gli eventi del Fars), trasmessa da un
+    unico testimone di parte musulmana (al-Fudayl ibn Zayd al-Raqashi) con chiaro valore di precedente
+    giuridico (fiqh) sulla validità dell''aman concesso da uno schiavo musulmano.'
+  supports_hypotheses:
+  - H2
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C64
+  claim: Il papiro bilingue greco-arabo PERF 558 (= SB VI 9576, Vienna, Österreichische Nationalbibliothek,
+    Inv. G 39726), datato 30 Pharmouthi della I indizione / Jumada I dell'anno 22 (25 aprile 643 d.C.),
+    è una ricevuta per 65 pecore emessa a Eracleopoli (Egitto) a nome dell'emiro Abdallah ibn Jabir ma
+    stesa da due scribi — in greco dal notaio Giovanni (Ioannes) e in arabo da Ibn Hadidu/Hadid — e non
+    firmata dall'emiro; la formula di precisazione «65 pecore, sessantacinque soltanto» (probat(a) 65,
+    hexekonta pente mona; resa da Grohmann «sixty-five and no more») compare solo nel testo greco, mentre
+    il testo arabo registra «cinquanta pecore da macello e quindici altre pecore».
+  claim_type: citazione
+  sources:
+  - ref: Papiro bilingue PERF 558 (= SB VI 9576, ÖNB Vienna Inv. G 39726), edizione paleografica greca
+      su MultiPal (https://www.multipal.fr/en/palaeography/documents/244/) e traduzione di A. Grohmann
+      su Islamic Awareness (https://www.islamic-awareness.org/history/islam/papyri/perf558)
+    type: primaria
+    temporal_proximity: 25 aprile 643 d.C. (11 anni dopo la morte di Maometto); documento amministrativo
+      originale coevo
+    independence: reperto documentario primario dell'Egitto post-conquista, indipendente dalla storiografia
+      letteraria islamica
+    locator: 'SB VI 9576, testo greco, rr. 1-4: «εν ονοματι του θεου αβδελλας αμιρας υμιν χριστοφορω (και)
+      θεοδωρακιω παγαρχ(οις) ηρακλεους / ελαβο(ν) παρ υμων λογω δαπα(νηματων) σαρακηνων μετα οντω(ν) μου
+      εν τ(η) ηρακλε(ους) προβ(ατα) ξε εξηκοντα / πεντε μ(ονα) και προς το δηλον ειναι πεποιημαι την παρουσ(αν)
+      αποδειξιν γραφεισα(ν) / δι εμου ιωαννου ν(ο)τ(αριου)...»; testo arabo, rr. 3-5: «خمسين شاة من الجزر
+      وخمس عشرة شاة اخرى... وكتبه ابن حديدو»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dettaglio concreto e asciutto sulla burocrazia fiscale bilingue del 643; non scrivere
+    che l'emiro «firma» il papiro né attribuire «sessantacinque soltanto / e non di più» anche alla sezione
+    araba
+  limitations: 'Letto direttamente: trascrizione greca di SB VI 9576 su MultiPal; traduzione inglese di
+    A. Grohmann su Islamic Awareness; trascrizione araba del recto (riportata su Wikipedia / Evidano dall''edizione
+    Grohmann-Demiri-Römer). Solo tramite altri: la collazione della parola abbreviata dopo «νοταρίου»
+    alla r. 4 del greco («diacono» nella traduzione di Grohmann su Islamic Awareness) non è stata verificata
+    sull''edizione a stampa di Grohmann (1932) o Demiri-Römer (2009). Documento fiscale coevo senza tendenza
+    narrativa, redatto per esigenze contabili tra l''amministrazione araba e i pagarchi cristiani di Eracleopoli.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato

@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "chapter": "4",
+  "phase": "book_light",
+  "input_sha256": "4a6bfcfd29fdb18a087c03d03995d7cdb80c7b6885c4d72698382fa32e8e6523",
+  "verdict": "PASS",
+  "repetitions": [
+    {
+      "kind": "opening",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Un uomo fuori da una città, respinto da chi conta, e un passante che porta parole: la porta di Zheng e le case della Mecca. Là il passante descrive un disoccupato e la scena è comica; qui porta una richiesta da cui dipende una vita, la scena sta nelle case di chi deve rispondere e il protagonista non si vede."
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Il protagonista manca dalla prima scena e un altro gira per conto suo, come il servo di Gutenberg e, nel 3, quelli di Giacomo. Gutenberg manca perché si nasconde, Gesù perché è morto; qui l'assenza è il problema stesso, non può entrare in città, e il nome arriva alla seconda frase. Tre capitoli bastano."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "3",
+      "justified": true,
+      "justification": "Un incaricato fa il giro e riceve scuse una dopo l'altra: gli invitati alla cena e i notabili della Mecca. Là è una parabola e nessuno viene; qui il terzo dice di sì ed è quello che non crede. I due rifiuti servono alla storia, perché il patto di Medina toglie proprio quelle condizioni."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Lui e poi gli altri, come nell'1 e nel 3. Qui la morte è nella settima sezione su otto, senza frase di cerniera, e gli altri occupano poco più di un quarto del testo: rispondono alla domanda della prima pagina, se il patto era con lui."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Una regola corta, citata, messa alla prova dai fatti: «In pace all'umanità, in guerra alla patria» e «La protezione di Dio è una sola». Eco prevista dalla struttura validata: la regola di Haber è personale e non regge; questa è di tutti, si cita una volta sola e regge quando la mette alla prova uno schiavo."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Un privilegio di nascita aperto a chiunque e ritrovato più tardi in uno senza nome: junzi e il candidato Chen, il garante e lo schiavo. Là è un'idea morale e Chen viene bocciato; qui è una clausola, che la risposta di Omar applica, senza un'immagine che torna."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Un accordo e la morte di uno di quelli che l'avevano stretto: gli eredi di Dritzehn e le tribù. Nel 6 è un episodio chiuso da un giudice; qui è la domanda del capitolo e la decide una guerra."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Una sezione fredda in cui la voce smette di sorridere: gli schiavi nel 2, Ypres e Clara nel 13, qui i Qurayza. Lo impongono la materia e il cancello più stretto (REG-23); qui manca la frase finale che giudica, presente nel 2."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Dei morti a carico del protagonista e un altro che formalmente decide: Falkenhayn e Sa'd. Haber usa quel nome per difendersi; qui nessuno si difende, e il testo dice che Maometto approvò e fece eseguire. È un fatto che il capitolo non può tacere."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "3",
+      "justified": true,
+      "justification": "Gli eredi in lite senza una parola di lui che chiuda la questione: Antiochia e la tettoia di Medina, sunniti e sciiti. Nel 3 è l'apertura e il motore; qui, come chiedeva il passaggio sul 3, non apre: sono due paragrafi al loro posto nel tempo, con i due modi di vedere alla pari."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Lo stesso mezzo per due parti opposte: i manifesti stampati «Per tutti e due.», il perdono e la protesta «con le stesse lettere»; anche nel 13 e nell'1. È la somiglianza più pesante. Nel 6 è una battuta sull'indifferenza di uno strumento; qui le parole contano, sono quelle tolte dal foglio a Hudaybiyya, e l'ultima frase completa quel motivo con un fatto documentato. Un quinto capitolo non lo usi."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Una ricevuta nell'ultima sezione, con una data e un uomo di legge che controlla. Eco prevista dalla struttura validata: nel 6 è l'ultimo gesto, qui viene prima della moneta e mostra una delle formule tolte da Suhayl."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "3",
+      "justified": true,
+      "justification": "Un fatto breve e affermativo, senza commento: «A tavola erano tutti ebrei.» e, nel 13, «Ne trovo ogni anno.» Nel 3 si torna a lui, nel 13 parla un vivo, qui resta un oggetto. La forma è in tre capitoli: il 5 finisca in un altro modo."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Il nome del morto serve a chi ne ha bisogno: trono, stipendio, nemico nell'1; i due califfi qui. Nell'1 il testo lo dice con un elenco e una domanda al lettore; qui si vede su due monete e nessuno lo spiega."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "3",
+      "justified": true,
+      "justification": "La lettera di un sovrano, citata in poche parole, che dice chi sta dentro: Costantino e Omar. Il senso è opposto, Costantino esclude e Omar include, e quella di Omar non chiude il capitolo."
+    },
+    {
+      "kind": "explanation",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Il libro messo insieme dopo la morte, e i libri bruciati: i Dialoghi, i Vangeli nel 3, gli appunti nel 2, il Corano di Othman. Sono due frasi, dette tradizione, necessarie a distinguere l'opera dei successori; il discorso su che cosa il maestro abbia detto davvero non si riapre."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Quasi la stessa battuta: «La leggenda, che gli vuole bene, assicura» e «Gli volevano bene, e si sente.» Qui accompagna un'informazione che il lettore deve avere, chi scrisse e quando, e prepara il credito dato a Mut'im, che credente non era: nell'1 colora un solo aneddoto, qui dice come leggere tutte le scene della vita. Si può togliere senza perdere niente (proposta L1)."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Una notizia conservata da chi non era dalla sua parte: i pescatori nel 2, Deng Xi nell'1, qui Mut'im. Nel 2 è la scoperta finale; qui è una frase, e il caso è diverso, perché i credenti rendono onore a uno di fuori. Dei Qurayza si dice invece che un'altra voce non c'è."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Il documento che tace su una cosa: «La parola stampare non c'è.», «Dei libri non parla.» nel 2, i silenzi del 3, qui «per nome non ci sono». Una volta sola, senza battuta, su un punto discusso fra gli studiosi, e prepara la sezione sui Qurayza."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Un nome o un titolo che manca dalla pagina: il Salterio firmato da altri e «messaggero di Dio». A Gutenberg succede senza che sia presente; qui glielo tolgono davanti, lui accetta e quelle parole ricompaiono altrove. È il motivo che regge la seconda metà del capitolo."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Il prima e il dopo di un uomo in una frase sola, in fondo a una scena: «L'uomo che non trovava lavoro sarebbe diventato», con forme simili nel 2 e nel 6; qui «un uomo che una volta [...] aveva dovuto farsi prestare un garante». Il soggetto è la Mecca, e la frase dice che cosa la tregua gli ha dato, dopo che ha ceduto su tutto. Il registro sconsigliava un quarto uso: si può accorciare (proposta L2)."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "La costruzione «non [...], né [...]»: «non è rimasto un nome, né una barca», e nell'1 e nel 6 in forma più lunga; qui «non serviva più il sangue giusto, né un seguito di nipoti armati». Non elenca ciò che manca: ritira una per una le condizioni della prima scena. È la quarta presenza e si può variare (proposta L3)."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "3",
+      "justified": true,
+      "justification": "Un protagonista che cede e una donna che vede più chiaro: la straniera di Tiro e Umm Salama. Là è una sconosciuta che lo contraddice; qui è la moglie che gli dice come uscirne, e lui esegue senza parlare. È attestato, e mostra quanto costa farsi obbedire."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Un rito fatto da tutti insieme rimette ordine: il capodanno di Liu Bang e la rasatura a Hudaybiyya. Là si obbedisce per paura ed è comico; qui l'ordine fallisce tre volte e funziona l'esempio."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Una cosa addosso a un personaggio gli dà il titolo della sezione e torna come battuta: il cappello di Zilu e i denti di Suhayl. Zilu muore con il suo cappello; a Suhayl i denti restano, e con quella bocca detta il trattato: il dettaglio fa avanzare la trama."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Il documento troppo preciso che fa sospettare chi lo scrive: «nessuno fu contrario» e «sessantacinque soltanto». È una frase, rende umano il solo testo del tempo messo in scena e si ride dei soldati, non della fede."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Lo schiavo che da fuori non si distingue da un libero: i corpi nella pagina della Politica e la freccia nel Fars. Aristotele lo vede e tira dritto; gli assediati lo dicono e il califfo dà loro ragione. L'episodio è la prova del patto, e nessuno dei due testi segnala l'incontro."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Il controfattuale nella stessa forma: una concessione, poi un fatto che la limita. Nel 13 l'argomento lo usa un imputato; qui impedisce di leggere le conquiste come un miracolo o un piano. Non c'è un rivale come nell'1, nel 3 e nel 6, quindi il motivo in più di REG-56 non serve, e non c'è domanda in fondo."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "chapter": "4",
+  "phase": "editor",
+  "input_sha256": "d90c25ece6ef7cee12502b0e24353e1ae4b572df94cce03219491fa5fd859dba",
+  "verdict": "PASS",
+  "factual_gates": {
+    "unsupported_claims": 0,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 0,
+    "misleading_attributions": 0,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 0
+  },
+  "nufs": [
+    {
+      "id": "N1",
+      "category": "factual",
+      "score": 1,
+      "note": "Orfano cresciuto da Abu Talib, mercante, marito di Khadija, predicatore di un Dio solo; morti zio e moglie, cacciato da Ta'if, rientra solo con la garanzia di Mut'im, poi nel 622 va a Yathrib che cerca un arbitro. P3: il legame fra la protezione in prestito e la partenza resta da ricavare al lettore."
+    },
+    {
+      "id": "N2",
+      "category": "factual",
+      "score": 1,
+      "note": "Uomini uccisi, donne e bambini schiavi, Maometto approva e fa eseguire: detto senza ambiguità. P1 (A-01 del controllo dei fatti, aperto): «che nell'assedio era stato ferito» si può leggere come l'assedio dei Qurayza; correzione minima «che nell'assedio di Medina era stato ferito». P3: l'intercessione degli Aws viene dalla sira e non da Bukhari 3043/4121 (C58); la copre la frase sui libri dei credenti."
+    },
+    {
+      "id": "N3",
+      "category": "factual",
+      "score": 1,
+      "note": "Le concessioni di Hudaybiyya si vedono una per una (le due formule, le condizioni, Abu Jandal), e meno di due anni dopo entra alla Mecca quasi senza combattere. P2, da conoscenza del controllore e non dal registro: alla domanda di Omar, Bukhari 2731 fa rispondere Maometto, mentre nel testo la risposta manca e il lettore può pensare che abbia taciuto."
+    },
+    {
+      "id": "N4",
+      "category": "factual",
+      "score": 1,
+      "note": "Saqifa, Ali assente, sunniti e sciiti alla pari; Abu Bakr combatte le tribù; le conquiste sono dei successori."
+    },
+    {
+      "id": "N5",
+      "category": "understanding",
+      "score": 1,
+      "note": "La protezione si capisce da casi concreti (tre richieste, Abu Bakr, Abu Jandal, Suhayl, lo schiavo) e lo scritto di Medina mostra che cosa cambia e che cosa resta ai clan. P1: «Bastava essere dentro il patto», seguito dagli ebrei «nel patto», lascia credere che chiunque vi fosse compreso potesse garantire per tutti; la clausola parla dei credenti e la posizione degli ebrei è discussa (C24, C25). Correzione minima: «Bastava essere uno dei credenti del patto»."
+    },
+    {
+      "id": "N6",
+      "category": "understanding",
+      "score": 1,
+      "note": "Distinti: l'ordine di eseguire la sentenza e le concessioni sono suoi; guerra alle tribù, conquiste, libro unico, calendario e monete sono di altri. P1 (A-02, aperto): la prima frase sul Corano in una forma sola suona come fatto documentato; correzione minima «Pochi anni dopo, secondo la tradizione, anche il Corano ebbe una forma sola: fu Othman...»."
+    },
+    {
+      "id": "N7",
+      "category": "understanding",
+      "score": 1,
+      "note": "«Libri scritti da credenti, più di un secolo dopo» contro il papiro e la moneta, introdotti come cose che nessuno ha dovuto tramandare. Note [^1] e [^2] coerenti con il grado di certezza."
+    },
+    {
+      "id": "N8",
+      "category": "narrative",
+      "score": null,
+      "note": "Suhayl torna cinque volte con tratti riconoscibili (oratore, denti, foglio, porta, cammelli); «il Compassionevole» ricompare sul papiro e «messaggero di Dio» sulla moneta senza spiegazioni, e il lettore può riconoscerle da sé. Avvisi di varietà, non bloccanti: titoli con un numero («Venticinque giorni», «Sessantacinque pecore», e «Ottanta ballerine» nel capitolo 1); chiusa su un fatto breve e affermativo come nel capitolo 3; «per nome non ci sono» a fine sezione ricorda «Dei libri non parla» del capitolo 2; ricevuta vicino alla fine come nel 6, eco prevista dalla struttura."
+    },
+    {
+      "id": "N9",
+      "category": "narrative",
+      "score": null,
+      "note": "L'ironia va soprattutto su notabili, trattative e potere; con i Qurayza e Abu Jandal tace, e non tocca la fede. La chiusa lascia aperto chi risponda nel nome del morto. Da guardare nella lettura finale, P3: le battute su figure venerate o convertiti («era quasi sempre energica», «foglio compreso», «le conversioni furono svelte») e il pensiero attribuito al notaio sulle pecore che con i soldati aumentano, fuori dai momenti decisivi."
+    }
+  ]
+}
