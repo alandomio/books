@@ -89,5 +89,5 @@ La prefazione racconta come il libro è stato fatto e dichiara il patto con il l
 - **Filo conduttore:** la persona e la seconda vita (§ 4.1, § 6).
 - **Nemico:** entrambi i miti (genio solitario e forze impersonali); la linea si sposta di capitolo in capitolo, e dove si sposta lo dice la ricerca.
 - **Figure delicate:** Gesù, Maometto, Haber e Hitler hanno il cancello sui fatti più stretto e la lettura dell'autore prima di considerare chiuso il capitolo (REG-23; per Gesù e Maometto anche REG-15). Hitler non è un omaggio: § 7.
-- **Riscrittura (23 dicembre 2026):** il Confucio che l'autore ha fatto revisionare diventa il capitolo 1 (REG-13); Gutenberg è il primo capitolo rifatto nella nuova voce; Aristotele è partito (REG-64), Gesù e Haber seguono (REG-14, REG-65). La ricerca già fatta resta valida.
+- **Riscrittura (23 dicembre 2026):** il Confucio che l'autore ha fatto revisionare diventa il capitolo 1 (REG-13); Gutenberg è il primo capitolo rifatto nella nuova voce; Aristotele è scritto (REG-64); seguono Gesù, Haber e tutti gli altri (REG-69, REG-70). La ricerca già fatta resta valida.
 - **Corpus:** il notebook NotebookLM con le fonti del libro (141 fonti, `INSTRUCTION.md` § 1) è pronto; la copertura è debole per i capitoli 2, 4, 5 e 8, che il Researcher integra con fonti web.

@@ -77,9 +77,13 @@ except ImportError:  # pragma: no cover - reported at runtime
 
 SCHEMA_VERSION = 1
 PILOT_CHAPTERS = ("1", "6", "13")
-# A chapter the author started with a decision of its own opens alone, before the pilot review (delegated, REG-65). The row must
-# be APPROVATA DALL'AUTORE and its scope must be that one chapter.
-CHAPTER_STARTS = {"2": "REG-64"}
+# Chapters the author started with a decision in the register open on it, without the pilot review (delegated, REG-65, REG-70).
+# The row must be APPROVATA DALL'AUTORE and carry exactly this scope. It opens the writing: it approves no text.
+CHAPTER_STARTS = {"2": ("REG-64", "Capitolo 2"),
+                  **{c: ("REG-69", "Capitoli restanti") for c in ["0", "3", "4", "5", "16", "prefazione"]
+                     + [str(n) for n in range(7, 16) if n != 13]}}
+# These speak of the others, so they wait until every other chapter has a text.
+LAST_CHAPTERS = ("0", "16", "prefazione")
 # Jesus, Muhammad, Haber, Hitler: the author reads the text before it counts as approved (delegated, REG-23).
 AUTHOR_READS = ("3", "4", "13", "14")
 RELEASE_ORDER = ["prefazione"] + [str(n) for n in range(17)]
@@ -2238,10 +2242,13 @@ class Book:
     def pilot_check(self, ch: str) -> tuple[bool, str]:
         if ch in PILOT_CHAPTERS:
             return True, "pilot chapter"
-        start = CHAPTER_STARTS.get(ch)
-        if start and any(r["id"] == start and r["status"] == "APPROVATA DALL'AUTORE" and r["scope"] == f"Capitolo {ch}"
+        start, scope = CHAPTER_STARTS.get(ch, (None, None))
+        if start and any(r["id"] == start and r["status"] == "APPROVATA DALL'AUTORE" and r["scope"] == scope
                          for r in self.register_rows()):
-            return True, f"started by {start}; the pilot review is still due for the others"
+            missing = [str(n) for n in range(1, 16) if not self.paths(str(n))["chapter"].is_file()]
+            if ch in LAST_CHAPTERS and missing:
+                return False, f"it is written last: no text yet for chapters {', '.join(missing)}"
+            return True, f"started by {start}, which approves no text"
         p = self.root / "PILOT_REVIEW.md"
         if not p.is_file():
             return False, "PILOT_REVIEW.md missing: the author's comparative review of the pilot is required"

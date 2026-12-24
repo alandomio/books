@@ -4,9 +4,9 @@
 
 ## 0. ORDINE DI LAVORO
 
-1. Confucio (1) è il testo che l'autore ha fatto revisionare e ha adottato (REG-13). Gutenberg (6) è il primo capitolo rifatto nella nuova voce. Aristotele (2) è partito (REG-64). Gesù (3) e Haber (13) seguono (REG-14, REG-65); poi gli altri; introduzione, conclusione e prefazione per ultime.
+1. Confucio (1) è il testo che l'autore ha fatto revisionare e ha adottato (REG-13). Gutenberg (6) è il primo capitolo rifatto nella nuova voce. Aristotele (2) è scritto (REG-64). Seguono Gesù (3) e Haber (13), poi i dieci mai scritti nell'ordine del libro (REG-69, REG-70); introduzione, conclusione e prefazione per ultime.
 2. La ricerca già fatta resta valida: si rifà la struttura dal registro delle prove, non il registro.
-3. `ralph.sh` blocca i capitoli diversi da 1, 6 e 13, tranne il 2 (REG-65), finché `PILOT_REVIEW.md` non riporta l'autorizzazione dell'autore con le impronte (`./ralph.sh pilot_status`) dei testi attuali.
+3. `ralph.sh` apre un capitolo diverso da 1, 6 e 13 solo su una decisione dell'autore nel registro (REG-64 per il 2, REG-69 per gli altri), oppure su `PILOT_REVIEW.md` con le impronte (`./ralph.sh pilot_status`) dei testi attuali. Aprire non vuol dire approvare: l'autore legge dopo. Introduzione, conclusione e prefazione aspettano che gli altri quindici abbiano un testo.
 
 ## 1. METADATA & VISION
 - **Title:** Quindici

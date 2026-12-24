@@ -6,7 +6,7 @@ I capitoli 2, 3 e 13 si riscrivono: i rilievi sul loro testo attuale non sono qu
 
 | Capitolo | Testo | Proposta | Perché | Esito |
 |---|---|---|---|---|
-| 1 | «In Europa, negli stessi anni, i posti si ereditavano o si compravano.» | «In Europa, per secoli, …» | La Prussia esaminava i funzionari già dal 1770. È il punto più serio. | APERTA |
+| 1 | «In Europa, negli stessi anni, i posti si ereditavano o si compravano.» | «In Europa, per secoli, …» | La Prussia esaminava i funzionari già dal 1770. È il punto più serio. | APPLICATA: 24/12/2026, con le parole di REG-73 |
 | 1 | «Oggi la statua è tornata al suo posto.» | «Oggi la statua, rifatta, è tornata al suo posto.» | Quella vecchia è stata bruciata poco prima. | APERTA |
 | 1 | «Il tumulo grande lo lasciarono come pezzo forte.» | «Il tumulo grande era il pezzo forte.» | Fu aperto negli stessi giorni degli altri. | APERTA |
 | 1 | «Erano studenti, duecento circa, venuti da Pechino. Venivano…» | «Erano studenti di Pechino, duecento circa. Venivano…» | Verbo ripetuto. | APERTA |

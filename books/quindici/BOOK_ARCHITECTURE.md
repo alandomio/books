@@ -34,4 +34,4 @@
 
 ## Ordine di scrittura
 
-Confucio, poi Gutenberg come primo capitolo riscritto nella nuova voce. Aristotele, Gesù e Haber si rifanno (REG-14) dopo che l'autore ha letto Gutenberg (REG-30); poi gli altri. Introduzione, conclusione e prefazione per ultime.
+Confucio, poi Gutenberg come primo capitolo riscritto nella nuova voce. Poi Aristotele, Gesù e Haber (REG-14), e gli altri nell'ordine del libro, senza fermarsi fra uno e l'altro (REG-69). Introduzione, conclusione e prefazione per ultime.

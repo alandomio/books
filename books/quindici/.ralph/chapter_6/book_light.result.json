@@ -2,14 +2,14 @@
   "schema_version": 1,
   "chapter": "6",
   "phase": "book_light",
-  "input_sha256": "7fa196e6cdac7c53d090e67d0936143bd99650e71d5fb4e240c01c29ed86eef4",
+  "input_sha256": "3a80d15efd15e84ae8f5560dc6c6ccdcba01528dec8e705c6a1a804ae2671828",
   "verdict": "PASS",
   "repetitions": [
     {
       "kind": "structure",
       "other_chapter": "1",
       "justified": true,
-      "justification": "L'uomo, poi quelli che adoperano la sua opera. Qui l'ordine è rovesciato: diffusione e fama sono raccontate prima della morte, perché cominciarono con Gutenberg vivo, e manca la cerniera fra vita e posteri («Qui la vita finisce»)."
+      "justification": "L'uomo, poi quelli che adoperano la sua opera. Qui l'ordine è rovesciato: la diffusione è raccontata prima della morte, perché cominciò con Gutenberg vivo, e manca la cerniera fra vita e posteri («Qui la vita finisce»)."
     },
     {
       "kind": "opening",
@@ -33,61 +33,97 @@
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "La statua e un volto che nessuno conosce. Qui sta nella penultima sezione e non in chiusa, completa il motivo del fondere e la gara per il merito, e subito dopo il racconto torna all'uomo vivo."
+      "justification": "Il controfattuale con un rivale dello stesso mestiere e una domanda in fondo: Deng Xi e Procopio Waldvogel. Le domande sono diverse: là due idee di uomo a confronto, con un rivale che aveva una scuola piena; qui quanto fosse vicina la stampa in altre mani, la domanda che BOOK_ARCHITECTURE.md assegna al capitolo, con un rivale che ha metallo e segreto e nessun libro. I due testi sono approvati parola per parola (REG-61). Un terzo rivale chiede un motivo in più (REG-56)."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "La chiusa di paragrafo su una negazione o un silenzio, circa sedici volte su 71. In una storia di segreti il silenzio delle carte è materia del racconto; la quantità va però sfoltita nell'ultima mano, a cominciare dalla proposta R13 del Reviewer."
+      "justification": "Lo stesso servizio reso alle due parti: Deng Xi consiglia chi vende e chi compra il corpo; Fust e Schöffer stampano i manifesti «Per tutti e due.» Là è la furbizia di un uomo; qui è una proprietà della macchina, preparata dalle lettere che possono dire «il contrario» e ripresa con il perdono e la protesta."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "La chiusa di paragrafo su una negazione o un silenzio, circa quindici volte su 72. In una storia di segreti il silenzio delle carte è materia del racconto; la quantità resta alta e si può sfoltire con la proposta L2 della nota."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "La formula «L'uomo che [...]», nei capitoli 1 (l'ufficio di collocamento), 2 (il calendario) e 6 («doveva mostrare i conti»). Negli altri due dice che cosa il protagonista diventò da morto; qui che cosa gli tocca fare da vivo quel giorno, ed è la svolta del capitolo. La forma si può variare senza perdite (proposta L1)."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "L'elenco di ciò che manca, «non [...], né [...], né [...]», nei capitoli 1, 2 e 6. Qui l'elenco è la prova: un libro, un foglio e l'inchiostro sono ciò che una stamperia avrebbe lasciato, e la loro assenza decide quanto si può concedere a Waldvogel. Tre capitoli bastano."
     },
     {
       "kind": "opening",
-      "other_chapter": "13",
+      "other_chapter": "2",
       "justified": true,
-      "justification": "Una scena datata costruita su un'assenza: i quattro pezzi spariti e «Carl Bosch non vide l'ammoniaca.» Qui la cosa che manca è la trama del capitolo. Il capitolo 13 è da rifare: tocca a lui cambiare apertura."
-    },
-    {
-      "kind": "structure",
-      "other_chapter": "13",
-      "justified": true,
-      "justification": "La corsa in avanti e il ritorno per l'ultima scena: «Ma sto correndo troppo» e «bisogna tornare al 29 gennaio 1935». Qui il ritorno a un uomo ancora vivo regge l'intero disegno. Deve cambiare il capitolo 13."
-    },
-    {
-      "kind": "ending",
-      "other_chapter": "13",
-      "justified": true,
-      "justification": "L'ultimo atto lo compie un altro dopo la morte del protagonista: Humery e Otto Hahn. Qui è un controllo di attrezzi, senza onori né memoria, e chiude la storia del segreto. Deve cambiare il capitolo 13, che già non doveva finire sulla commemorazione."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "13",
-      "justified": true,
-      "justification": "L'invenzione che va avanti senza l'inventore ancora vivo: «un mondo senza di lui c'era già» e la sezione «Il pane senza di lui». Qui è il solo controfattuale, in un paragrafo, e nasce dal Salterio firmato da altri. Deve cambiare il capitolo 13."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "13",
-      "justified": true,
-      "justification": "Il contratto e la somma di denaro come misura di chi comanda. Per il capitolo 6 è la funzione assegnata da BOOK_ARCHITECTURE.md, l'invenzione vista dal lato dei debiti; nel 13, da rifare, resti un dettaglio."
+      "justification": "Il nome del protagonista arriva in fondo alla prima sezione: «Lo straniero si chiamava Aristotele» e «Si chiamava Johannes Gutenberg.» Là i pescatori non sanno con chi parlano; qui è lui che non vuole farsi trovare, e il segreto è il tema del capitolo."
     },
     {
       "kind": "structure",
       "other_chapter": "2",
       "justified": true,
-      "justification": "Qualcosa che passa di mano in mano: il segreto e i testi di Aristotele. Qui viaggia un mestiere, portato da persone in fuga, e il passaggio regge il conflitto fra chi paga e chi nasconde. Il capitolo 2 è da rifare e deve trovare un'altra forma."
+      "justification": "La corsa nei secoli e il ritorno all'uomo vivo, con il narratore che dice «io»: «Me lo immagino ancora là» e «Ma sto correndo troppo». Là è un paragrafo dichiarato immaginato; qui è un'intera sezione di fatti, che racconta gli ultimi tre anni e la ricevuta e regge il disegno del capitolo."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Qualcosa che passa di mano in mano: i rotoli e il segreto. Nel capitolo 2 occupa tre paragrafi; qui regge il conflitto fra chi paga e chi nasconde, e a viaggiare è un mestiere portato da persone in fuga."
     },
     {
       "kind": "device",
       "other_chapter": "2",
       "justified": true,
-      "justification": "Il documento che dice tutto tranne una cosa: l'atto del 1455 che non dice chi si tenne le lettere e il testamento, «Dei libri, invece, nessuna parola.» Qui il non detto è il tema del capitolo; nel 2, da rifare, resti il fatto senza la battuta."
+      "justification": "Il documento che tace su una cosa: «Dei libri non parla.» e l'atto del 1455, la nomina del 1465 («La parola stampare non c'è.»). Qui il non detto è il tema del capitolo; il 2 ha tenuto il fatto senza la battuta."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Un ragazzo lontano su cui si vede l'effetto dell'opera: il quindicenne di Parigi, e Chen nel capitolo 1. Là subiscono un programma di studi; qui il ragazzo fa una cosa con le mani, in una frase sola, e non sa di dovere niente a nessuno: è la prova che il segreto è uscito."
     },
     {
       "kind": "ending",
       "other_chapter": "3",
       "justified": true,
-      "justification": "La fine su un documento: la ricevuta di Humery e Nostra aetate. Qui è un foglio controllato e firmato in scena da una persona, non un testo citato. Il capitolo 3 è da rifare: tocca a lui cambiare chiusa."
+      "justification": "La fine su un documento: Nostra aetate e la ricevuta di Humery. Qui è un foglio controllato e firmato in scena da una persona, non un testo citato. Il capitolo 3 è da rifare (REG-14): tocca a lui cambiare chiusa."
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Una scena datata costruita su un'assenza: «Carl Bosch non vide l'ammoniaca.» e i quattro pezzi spariti. Qui la cosa che manca è la trama del capitolo. Il capitolo 13 è da rifare (REG-14): tocca a lui cambiare apertura."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "La corsa in avanti e il ritorno per l'ultima scena: «bisogna tornare al 29 gennaio 1935» e «Ma sto correndo troppo». Qui il ritorno a un uomo ancora vivo regge l'intero disegno. Il capitolo 13 è da rifare (REG-14) e deve cambiare."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "L'ultimo atto lo compie un altro dopo la morte del protagonista: Otto Hahn e Humery. Qui è un controllo di attrezzi, senza onori né memoria, e chiude la storia del segreto. Il capitolo 13 è da rifare (REG-14) e deve cambiare."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "L'invenzione che va avanti senza l'inventore ancora vivo: la sezione «Il pane senza di lui» e «Un mondo senza il suo nome, dunque, c'era già». Qui è metà del controfattuale e serve a distinguere la stampa che gli sopravvive dalla stampa che nasce senza di lui (REG-18). Il capitolo 13 è da rifare (REG-14) e deve cambiare."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Il contratto e la somma di denaro come misura di chi comanda. Per il capitolo 6 è la funzione assegnata da BOOK_ARCHITECTURE.md, l'invenzione vista dal lato dei debiti; nel 13, da rifare (REG-14), resti un dettaglio."
     }
   ]
 }

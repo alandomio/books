@@ -2,51 +2,40 @@
   "schema_version": 1,
   "chapter": "6",
   "phase": "adversarial",
-  "input_sha256": "e4d6ff320b443246e57d43e43b0fbbd4edf351195ed398a88bb79775125f864a",
-  "verdict": "BLOCKING",
-  "blocking": 1,
-  "advisory": 4,
+  "input_sha256": "71442241adb36135ffe841c6d3cea95fb9d50e25a029178ca2b068427b541c42",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 6,
   "findings_by_class": {
-    "manuscript_error": 4,
+    "manuscript_error": 3,
     "dossier_misreading": 0,
-    "inadequate_source": 1,
+    "inadequate_source": 3,
     "inaccessible_source": 0,
     "contested_interpretation": 0
   },
   "sources_checked": [
-    "C02, C03, C06, C10, C11: Karl Schorbach, Die urkundlichen Nachrichten über Johann Gutenberg (Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg, 1900, archive.org) — verificati gli atti originali: Helbelingzoll 12 marzo 1444 (Nr. XIV), processo di Strasburgo 1439 (pp. 198-208), strumento Helmasperger 6 novembre 1455 (Nr. XX, pp. 256-260), decreto di Adolfo II di Nassau del 17 gennaio 1465 (Nr. XXV, pp. 290-291) e ricevuta di Konrad Humery del 26 febbraio 1468 (Nr. XXVII, pp. 301-303).",
-    "C02, C03, C04, C05, C06, C08, C09, C10, C11, C21, C29: Theodore Low De Vinne, The Invention of Printing (1876, archive.org) — verificati Strasburgo 1434 e 1439 (pp. 378-399), Gelthus 1448 (pp. 403-404), Fust e Helmasperger 1455 (pp. 418-432), nota su Keffer (p. 437 n. 2 e p. 495), sacco di Magonza 1462 (pp. 438-440), decreto 1465 e Humery 1468 (pp. 440-443), Salterio 1457 (pp. 458-460), Sweynheym e Pannartz (pp. 500-502), Tritemio (pp. 473-477) e Coster/Junius (pp. 331-332).",
-    "C05, C06: SUB Göttingen, Das Helmaspergersche Notariatsinstrument (gutenbergdigital.de, notar_1.htm e notar_2.htm) — verificati contesto critico, giuramento dei 1.550 fiorini e assenza di decisione finale sullo scioglimento della società.",
-    "C21 (e P59 fuori registro): Antonius van der Linde, Gutenberg: Geschichte und Erdichtung (1878, archive.org, p. 58) e Jakob Franck, ADB vol. 15 (1882, de.wikisource.org) — verificata l'iscrizione latina originale dell'esemplare parigino del Tractatus rationis et conscientiae di Matteo di Cracovia (Hos duos sexternos accomodauit mihi Henrycus Keppfer de Moguncia...), che smentisce la traduzione errata di Bernard (1853) ripresa da De Vinne (1876, p. 437 n. 2).",
-    "C30, C31, C32, C33, C34, C35, C36, C37, C38, C39, C45, C46: Pierre-Henri Requin, Documents inédits sur les origines de la typographie (Bulletin historique et philologique, 1890, archive.org) — letti direttamente in latino gli atti notarili di Avignone nn. 1, 2, 3, 4, 13, 15, 16, 17, 22 e 23 su Procopio Waldvogel.",
-    "C43, C44: Theodor von Liebenau, Ueberblick über die Geschichte der Buchdruckerei der Stadt Luzern (1900, archive.org, pp. 8-9 e p. 61 n. 3) — verificati cittadinanza lucernese di Waldvogel (1439) e natura congetturale del contatto con Jörg Dritzehn e Heilmann.",
-    "C36, C37, C40, C46: Antonius van der Linde, voce Waldvogel, Prokop (ADB vol. 40, 1896, de.wikisource.org) — verificata l'analisi degli atti di Avignone.",
-    "C37, C41: John Henry Hessels, voce Typography (Encyclopaedia Britannica 11a ed., 1911, en.wikisource.org) — verificata la sintesi degli atti di Avignone.",
-    "C07: Enea Silvio Piccolomini, Epistola a Juan de Carvajal (12 marzo 1455) — verificato il testo latino (De viro illo mirabili apud Francfordiam viso... absque berillo) tramite trascrizioni accademiche online.",
-    "C08: Colophon latino del Salterio di Magonza (14 agosto 1457) — verificato il testo originale con il refuso spalmorum tramite Wikisource / Printing History.",
-    "C21: Giovanni Andrea Bussi, supplica per Sweynheym e Pannartz a papa Sisto IV (marzo 1472) — verificato il passo latino originale (12.475 codici; domus nostra satis magna plena est quinternionum, inanis rerum necessariarum)."
+    "C02: Schorbach 1900 Nr. XIV (pp. 239-240, Helbelingzoll 12 marzo 1444) e De Vinne 1876 p. 379 (lettera di rilascio di M. Nicolaus del 12 marzo 1434, 310 fiorini)",
+    "C03: Schorbach 1900 Nr. XI (pp. 195-214, verbali originali tedeschi 1439 di Sahspach, Barbel von Zabern, Beildeck, Stocker, Eckhart, Reimboldt, Hans Niger, Anthony Heilmann, Hans Dunne, sentenza di Cune Nope del 12 dicembre 1439 e incendio 1793/1870) e De Vinne 1876 pp. 381-389, 397-398",
+    "C04: Schorbach 1900 Nr. XVI (p. 244, atto del 6 ottobre 1448: achtelhalben/achtehalben gulden = 7,5 fiorini, dettaglio non citato nel capitolo) e De Vinne 1876 p. 403 (8,5 fiorini)",
+    "C05: Schorbach 1900 Nr. XX (pp. 256-260, atto Helmasperger 6 novembre 1455, Z. 23-47), SUB Goettingen gutenbergdigital.de (2000) e De Vinne 1876 pp. 425-430",
+    "C06: Schorbach 1900 Nr. XX (pp. 256-261, atto Helmasperger Z. 1-77: giovedi 6 novembre 1455 verificato su calendario giuliano, Convent-Stube vs Refender, Gunther/Keffer/Bechtolff, giuramento 1.550 fiorini e negazione nit, Peter Gernsheim chierico) e SUB Goettingen gutenbergdigital.de (2000)",
+    "C08: De Vinne 1876 p. 459 (colophon del Salterio di Magonza 14 agosto 1457 e nota sul refuso spalmorum)",
+    "C09: De Vinne 1876 pp. 438-440 (sacco di Magonza 27-28 ottobre 1462, ~500 morti, mercato del bestiame, casa di Fust incendiata)",
+    "C10: Schorbach 1900 Nr. XXV (pp. 290-292, decreto di Adolfo II di Nassau del 17 gennaio 1465, 20 Malter di grano e 2 Fuder di vino, nota 3 sulla formula verkeuffe ader verschengke) e De Vinne 1876 pp. 440-441",
+    "C11: Schorbach 1900 Nr. XXVII (pp. 96, 302-304, ricevuta di Dr. jur. Konrad Humery del 26 febbraio 1468) e De Vinne 1876 pp. 431, 442-443",
+    "C13-C14: Rangel & Alabert 2010 (arXiv:1002.0140, PDF integrale: metodo stabilito entro il 1470, analisi su microfilm di Siviglia, matrici multiple per a e i, costruzione quite evolved)",
+    "C21: De Vinne 1876 pp. 493-501 e Schorbach 1900 p. 309 n. 2 (nota manoscritta su Heinrich Keffer/Keppfer nell'esemplare parigino del Tractatus rationis et conscientiae: verifica dell'inserimento in P59, REG-72)",
+    "C29: De Vinne 1876 pp. 330-343 (leggenda di Coster in Hadrianus Junius, notte di Natale e ladro Johann) e pp. 474-476 (Tritemio, Annales Hirsaugienses ~1514, trent'anni prima, Fust suocero e primo inventore)",
+    "C30-C32, C34-C38: Requin 1890 (Bulletin historique et philologique, atti latini di Avignone nn. 1, 13, 15, 17, 22, 23 su Waldvogel, Vitalis e Davin di Caderousse)",
+    "C40-C46: van der Linde ADB 1896, Hessels EB1911 (Typography e Gutenberg), Liebenau 1900 (Lucerna, pp. 8-9) e Hartwig/Schorbach/Labande 1900 su Waldvogel"
   ],
   "inaccessible_sources": [
-    "C01, C03, C11, C17, C21: Seymour de Ricci, voce Gutenberg, Johann (Enciclopedia Italiana, 1933) — non aperta direttamente, quindi non contata come verificata.",
-    "C16: Library of Congress / Gutenberg-Museum e Rangel & Alabert (2010) — documenti integrali non aperti direttamente, quindi non contati come verificati.",
-    "C18, C20: Republic of Korea, Jikji UNESCO Memory of the World Nomination Form (2001) e British Library Or.8210/P.2 (Sutra del Diamante, 868) — testi integrali non aperti direttamente, quindi non contati come verificati.",
-    "C22, C23, C27: Jeremiah E. Dittmar, Ideas, Technology, and Economic Change (draft 2009) e Jared Rubin, Printing and Protestants (MPRA 34294, 2012) — working paper integrali nel corpus NotebookLM non aperti direttamente, quindi non contati come verificati.",
-    "C17: Gesamtkatalog der Wiegendrucke (GW 6555, GW 6556) / Scheide Library (Princeton) sulle indulgenze di Cipro — non aperti direttamente, quindi non contati come verificati."
+    "C01, C03, C11, C17: Seymour de Ricci, voce Gutenberg, Enciclopedia Italiana (1933) non aperta direttamente",
+    "C07: Martin Davies, The Library (1996) e scheda Open University (HTTP 403) sulla lettera di Piccolomini del 12 marzo 1455 non aperte direttamente (estratto latino confrontato solo tramite citazioni web secondarie)",
+    "C16, C17: schede dirette GW 6555/6556, ISTC e Library of Congress non aperte direttamente (verificate solo tramite sintesi web)",
+    "C18, C20, C25: British Library Or.8210/P.2 (Sutra del Diamante 868), Shen Kuo (Mengxi bitan) e PDF integrale UNESCO Memory of the World Nomination Form per il Jikji (2001) non aperti direttamente",
+    "C21, C22, C23, C24, C27: Dittmar (2009/2011), Rubin (2012 MPRA / 2014 REStat, HTTP 404/403), Baten & van Zanden (2007), Dittmar & Seabold (2019) e testo integrale della supplica di Bussi (1472) non aperti direttamente"
   ],
   "invalidated_claims": [],
-  "findings": [
-    {
-      "id": "B-01",
-      "kind": "FACT",
-      "severity": "P0",
-      "class": "inadequate_source",
-      "claim_ids": [],
-      "paragraphs": [
-        "P59"
-      ],
-      "quote": "Il mestiere lo aveva imparato bene, il resto anche. A Parigi c'è un trattatello uscito forse dai torchi di Gutenberg, e una nota avverte che un Heinrich Keffer di Magonza, con ogni probabilità lui, lo ha lasciato in pegno per dodici giorni. Non era più passato a riprenderlo.",
-      "problem": "Rovescia il senso della nota manoscritta coeva conservata nell'esemplare della Bibliothèque nationale de France del Tractatus rationis et conscientiae di Matteo di Cracovia: il testo latino («Hos duos sexternos accomodauit mihi Henrycus Keppfer de Moguncia, numquam reuenit ut reacciperetur...», documentato in van der Linde, Gutenberg, 1878, p. 58, e Madden, Lettres d'un bibliographe, III, p. 69) attesta che Keffer prestò due fascicoli di sei fogli (duos sexternos) al proprietario, non che impegnò il libro per dodici giorni. Il passo dipende dalla nota di De Vinne (1876, p. 437 n. 2), che copiò la celebre traduzione errata di Auguste Bernard (1853: «douze jours» per duos sextenos e «mis en gage» per accomodavit), costruendoci sopra l'accostamento ai debiti di Gutenberg («il resto anche»).",
-      "fix": "Il mestiere lo aveva imparato bene. A Parigi c'è un trattatello uscito forse dai torchi di Gutenberg, e una nota avverte che un Heinrich Keffer di Magonza, con ogni probabilità lui, ne aveva prestati i due fascicoli al proprietario e non era più passato a riprenderseli."
-    }
-  ]
+  "findings": []
 }

@@ -1,119 +1,83 @@
-# Controllo editoriale delle regressioni — Capitolo 1 (Confucio. Il trasmettitore)
+# Controllo delle regressioni — Capitolo 1 (Confucio. Il trasmettitore)
 
-- **Ruolo:** Adversarial Reviewer (controllo delle regressioni dopo inserimento)
-- **Verdetto:** `PASS` — **0 rilievi bloccanti (P0)**, **1 nota consultiva (A-01, P2)**, **0 claim invalidati**
-- **Confronto:** testo approvato prima dell'inserimento (`.ralph/chapter_1/approved_text.md`, adottato dall'autore in REG-13) rispetto al testo attuale (`chapter_1.md`, con l'inserimento di `## L'altro maestro`, approvato dall'autore in REG-61 ed eseguito dal programma senza riscrittura secondo REG-63).
-- **Fonti riaperte direttamente (REG-60):** 25 fonti primarie e secondarie riaperte in questa sessione (testi cinesi su `zh.wikisource.org`, voci della *Stanford Encyclopedia of Philosophy* su `plato.stanford.edu`, PDF di Selbitschka 2018); **0 fonti hanno smentito il registro** (`evidence_chapter_1.yaml`). Nessuna modifica è stata apportata a `chapter_1.md`; l'unica nota consultiva è una proposta per l'autore (REG-63).
+Controllo editoriale sul testo di `chapter_1.md` rispetto ad `approved_text.md`, a `author_corrections_1.md`, a `author_insertions_1.yaml`, a `locked_findings.json`, a `evidence_chapter_1.yaml`, a `dossier_chapter_1.md` e alle fonti originali riaperte.
 
----
-
-## 1. Verifica delle correzioni di `author_corrections_1.md`
-
-- **P13** (approvata dall'autore, REG-13): **eseguita** — tolta «Deve essergli sembrata la prova che aveva ragione su tutto.»; il paragrafo termina su «Per una volta le buone maniere avevano fermato le lance.»
-- **P44** (approvata dall'autore, REG-13): **eseguita** — aggiunta la frase sull'imperatore Wu («Ci vollero però più di sessant'anni, e un altro imperatore, Wu, perché i classici dei letterati avessero cattedre e allievi a spese dello Stato.»), lasciando invariato il resto del paragrafo.
-- **P47** (approvata dall'autore, REG-13): **eseguita** — «metteva al bando il suo insegnamento come falsa dottrina. Un secolo più tardi l'avevano reso obbligatorio.»
-- **P51** (approvata dall'autore, REG-13): **eseguita** — attenuato il nesso causale mantenendo la metafora della scala («Sei anni dopo cadde anche l'impero. Si era retto a lungo anche su una scala, e quando la tolsero molti non ebbero più motivo di guardare in su.»).
-- **Note finali 1–9 (`P65–P73`)** (istruzione del coordinatore, REG-29): **eseguita** — presenti nove note brevi in fondo al capitolo con richiami numerati in ordine (`[^1]`–`[^9]`).
-- **Secondo giro, nota 3 (`P67`)** (istruzione del coordinatore, REG-29): **eseguita** — «non la carne, ma i quindici anni, l'età in cui si cominciava a studiare.»
-- **Secondo giro, nota 9 (`P73`)** (istruzione del coordinatore, REG-29): **eseguita** — titolo completo «Commemorating Confucius in 1966-67».
-- **Null'altro cambiato?** **Confermato** (`diff -u` fra `approved_text.md` e `chapter_1.md`): nessuna parola del testo approvato è mutata; l'unica aggiunta è la sezione `## L'altro maestro` (`P52–P57`), inserita dopo `P51` secondo `author_insertions_1.yaml` (testo approvato dall'autore in REG-61, inserimento esatto del programma secondo REG-63).
+- **Verdetto:** PASS (0 rilievi bloccanti P0; 2 note consultive P2; 0 claim invalidati).
+- **Fonti riaperte direttamente:** 16 nuclei documentari/bibliografici; **0** smentiscono `evidence_chapter_1.yaml`. Una fonte citata in nota (tesi di dottorato di Zehao Zhou, 2011) non è stata aperta nel PDF integrale ed è registrata fra le fonti non accessibili integralmente; i fatti modificati in P60 sono verificati in modo indipendente nella fonte parallela aperta direttamente (Sang Ye e Geremie R. Barmé, *China Heritage Quarterly* n. 20, 2009).
 
 ---
 
-## 2. Risposte ai «Punti da controllare» (`author_corrections_1.md`)
+## 1. Verifica delle correzioni di `author_corrections_1.md` e delle modifiche di `author_insertions_1.yaml`
 
-Tutti i 15 punti ricadono in paragrafi identici parola per parola ad `approved_text.md` (già vagliati); nessuno introduce una regressione né un P0 bloccante. I ritocchi non bloccanti proposti dalla redazione restano elencati in `CORREZIONI_APERTE.md` (REG-33).
+Il capitolo è il testo rivisto fornito e adottato dall'autore (REG-12, REG-13), con le quattro correzioni approvate dall'autore (REG-13), le nove note finali decise dal coordinatore e redatte dalla redazione (REG-29), il passaggio «L'altro maestro» approvato dall'autore (REG-61, già presente identico in `approved_text.md`) e le due sostituzioni di `author_insertions_1.yaml` approvate dall'autore (REG-73) e inserite dal programma (REG-63).
 
-1. **«A trent'anni cominciò a insegnare» (`P09`):** **non verificabile** come data certa d'inizio della scuola (ricostruzione cronologica tradizionale). *Lunyu* 2.4 (`三十而立`, «a trent'anni ero saldo», riaperto, C27) non parla di insegnamento; *Shiji* 47 (riaperto) pone `魯昭公之二十年，而孔子蓋年三十矣` dopo aver indicato genericamente che i discepoli aumentavano gradualmente (`弟子稍益進焉`). Approssimazione tradizionale ammessa; non è P0.
-2. **Il maschio zoppo «che per i riti degli antenati non bastava» (`P05`, nota 2 `P66`):** **vero come tradizione** per le nove figlie e il figlio zoppo Meng Pi (*Kongzi jiayu* vol. 9, *Benxing jie*, riaperto: `雖有九女，是無子。其妾生孟皮，孟皮一字伯尼，有跛足`); **non verificabile testualmente** nel passo stesso il riferimento esplicito ai riti degli antenati, che è la spiegazione rituale corrente della norma sulla successione sacrificale. La nota 2 dichiara esplicitamente «È tradizione, non anagrafe»; non è P0.
-3. **«lo dissero i gesuiti, duemila anni più tardi», e il motivo ironico della latinizzazione (`P05`):** **vero** per l'origine gesuitica della latinizzazione *Confucius* da *Kongfuzi* tra fine XVI e XVII secolo (*Confucius Sinarum Philosophus*, 1687; C20, circa 2.000–2.100 anni dopo); la chiusa («perché un sapiente senza nome latino, a Roma, non si sapeva dove metterlo») è **interpretazione/battuta ironica** ammessa da `STYLE_BIBLE.md`. Non è P0.
-4. **«prese chiunque»; il fascio di carne secca (*Dialoghi* 7.7) (`P09`, nota 3 `P67`):** **vero come tradizione testuale**, con lettura sociale contesa. *Lunyu* 7.7 (`自行束脩以上，吾未嘗無誨焉`, riaperto, C23) e 15.39 (`有教無類`, C23) sostengono la formulazione tradizionale; la nota 3 segnala la glossa antica alternativa (*shuxiu* = quindici anni, età d'inizio degli studi). La storiografia recente discute se l'accesso riguardasse solo gli *shi* o anche i popolani (Pines 2017, C73); posizione aperta, non P0.
-5. **Le risposte a Zilu e a Ran You (*Dialoghi* 11.22) (`P11`):** **vero** (come tradizione). *Lunyu* 11.22 (11.21 su Wikisource, riaperto, C24) riporta esattamente la doppia domanda (`聞斯行諸？`), le due risposte opposte e la spiegazione a Gongxi Hua (`求也退，故進之；由也兼人，故退之`). Nessun errore.
-6. **Jiagu, le ottanta danzatrici, i cavalli: varianti e successione (`P12–P16`, nota 4 `P68`):** **vero** per la successione Jiagu (500 a.C., Ding 10, `孔丘相` nel *Zuozhuan* Ding 10, riaperto, C03) → dono di Qi (496 a.C., Ding 14: 80 fanciulle danzatrici `女子好者八十人` e 120 cavalli `文馬三十駟`, trenta quadrighe, *Shiji* 47, riaperto, C06, C08). La nota 4 espone correttamente la divergenza fra *Lunyu* 18.4, *Mengzi* 6B6 e la fusione dello *Shiji* 47 (tutti riaperti). Unica lieve inversione interna allo *Shiji* 47: in *Shiji* 47 la nomina a *da sikou* (`由司空為大司寇`) precede Jiagu, mentre `P14` colloca «Diventò ministro della giustizia» dopo Jiagu (già identico in `approved_text.md` e già in `CORREZIONI_APERTE.md`, proposta della redazione, REG-33). Non è P0.
-7. **Kuang, Song, Nanzi, Chen e Cai, il guado (*Dialoghi* 18.6): ordine e contenuto (`P19–P27`, nota 5 `P69`):** **vero nel contenuto** (Kuang, l'albero abbattuto da Huan Tui a Song, Nanzi dietro la tenda e il giuramento a Wei, la fame e il canto fra Chen e Cai, l'incontro al guado corrispondono a *Shiji* 47 e *Lunyu* 18.6, entrambi riaperti); **ordine diverso** da *Shiji* 47 (che dispone Kuang → Wei/Nanzi → Song → Zheng → guado → Chen e Cai, mentre i *Dialoghi* non danno una sequenza cronologica). Il testo non rivendica una cronologia stretta dei viaggi, del resto non accertabile; non è P0.
-8. **La morte di Zilu e il cordone del cappello; il lutto di Zigong, sei anni in tutto (`P31`, `P34`, nota 6 `P70`):** **vero** (come cronaca/tradizione). *Zuozhuan* Ai 15 (480 a.C., riaperto, C25) racconta il colpo che taglia il cordone (`斷纓`), la battuta (`君子死，冠不免`), la morte mentre lo riannoda (`結纓而死`) e la previsione di Confucio (`由也死矣`). Il lutto di sei anni di Zigong (tre anni comuni più tre da solo nella capanna sulla tomba) è in *Mengzi* 3A4 (`獨居三年`, riaperto, C10) e *Shiji* 47 (`凡六年`, riaperto). Nessun errore.
-9. **Il rogo dei libri, i letterati seppelliti, «quattro anni dopo la sua morte» (`P37`, nota 7 `P71`):** **vero come racconto dello *Shiji*** (con «si racconta» e nota 7 su Robert Eno, C30) e **vero (arrotondato)** per la fine dei Qin: *Shiji* 6 (riaperto) registra oltre 460 `諸生` uccisi a Xianyang nel 212 a.C., la morte del Primo Imperatore nell'estate del 210 a.C. (`七月丙寅，始皇崩於沙丘平臺`) e la fine della dinastia con la resa di Ziying tra fine 207 e inizio 206 a.C. (circa 3,5–4 anni dopo). Nessun errore.
-10. **Liu Bang, il cappello, Shusun Tong, il sacrificio a Lu (`P38–P43`, nota 8 `P72`):** **vero** come tradizione dello *Shiji* e dello *Hanshu* (dichiarata in nota 8). *Shiji* 97 (`輒解其冠，溲溺其中`), *Shiji* 99 (`拔劍擊柱`, `難與進取，可與守成`, `為綿蕞野外，習之月餘`, `吾乃今日知為皇帝之貴也`), *Shiji* 47 e *Hanshu* 1b (`過魯，以大牢祠孔子`, inverno 196–195 a.C., C56) — tutti riaperti direttamente. Nessun errore.
-11. **La cella, i giorni di prova, «centinaia di migliaia di caratteri»; il confronto con l'Europa (`P46–P49`):**
-    - **Vero** per cella, due assi mobili, perquisizioni, tre sessioni da tre giorni e «centinaia di migliaia di caratteri» (~400.000 caratteri nei Quattro Libri e Cinque Classici secondo Miyazaki, *China's Examination Hell*, ed Elman 2000; non presenti nel registro e non aperti integralmente in questa sessione).
-    - **Falso / impreciso** il sincronismo «In Europa, negli stessi anni, i posti si ereditavano o si compravano» (`P49`), se riferito agli «stessi anni» di Chen «sotto gli ultimi imperatori» (XIX secolo): la Prussia esaminava i funzionari già dal 1770, e nell'Ottocento nacquero concorsi pubblici anche in Francia e Gran Bretagna (Northcote-Trevelyan, 1854–1870). Regge invece «per secoli» (fino al XVIII secolo). **Non è una regressione e non si riapre come P0** perché identico parola per parola in `approved_text.md` e già primo punto aperto in `CORREZIONI_APERTE.md` (proposta della redazione, REG-33: «In Europa, per secoli, …»).
-12. **Zhu Xi: «sei secoli prima»; il bando e «un secolo più tardi» (`P47`):** **vero**. Zhu Xi (1130–1200, C36, SEP «Zhu Xi» riaperta) visse sei-sette secoli prima dell'Ottocento tardo-Qing; *Song shi* 429 (riaperto) attesta il bando come «falsa dottrina» (`偽學`, proscrizione dell'era Qingyuan, 1196–1202, in vigore alla morte nel 1200); *Yuanshi* 81 (riaperto, C36) data l'adozione negli esami Yuan al 1313 (113 anni dopo la morte: «un secolo più tardi»). Nessun errore.
-13. **Hong Xiuquan: ordine di esami, malattia, visioni e opuscolo; «la guerra che ne seguì»; le vittime (`P50`):** **vero** nella sequenza e negli ordini di grandezza (fuori registro; verificato tramite ricerca bibliografica su storiografia Taiping / Spence, *God's Chinese Son*, non aperto integralmente): terzo fallimento e malattia con visioni nel 1837 (l'opuscolo di Liang Fa, ricevuto nel 1836, fu letto dopo il quarto fallimento nel 1843), autoidentificazione come fratello minore di Gesù e distruzione delle tavolette, ribellione Taiping 1850/1851–1864 (~14 anni) e almeno 20 milioni di vittime. Precisazione minore già in `CORREZIONI_APERTE.md` (proposta della redazione, REG-33): il particolare di Confucio frustato appartiene alle rielaborazioni successive di Hong. Non è P0.
-14. **Qufu, novembre 1966: chi arrivò, quanti erano, le statue, la tomba vuota, i discendenti sepolti (`P58–P61`, nota 9 `P73`):** **vero** nel quadro storico (fuori registro; verificato tramite ricerca bibliografica su Zehao Zhou 2011 e Sang Ye & Geremie Barmé, «Commemorating Confucius in 1966-67», *China Heritage Quarterly* n. 20, 2009; testi integrali non accessibili direttamente per errore certificato SSL / accesso tesi): circa duecento guardie rosse della Beijing Normal University (scuola per insegnanti) giunsero a Qufu nel novembre 1966, spezzarono le steli, aprirono le statue trovandovi testi antichi nascosti, bruciarono la statua del tempio, scavarono il bosco funerario dei Kong (oltre 70 generazioni) e il tumulo di Confucio trovando solo terra gialla. Due ritocchi minori sono già in `CORREZIONI_APERTE.md` (proposta della redazione, REG-33): il tumulo grande fu aperto negli stessi giorni degli altri (non «lasciato come pezzo forte») e la statua attuale è rifatta. Non è P0.
-15. **«il più grande ufficio di collocamento della storia» (`P04`):** **paradosso voluto (I)**, coerente con C38, C40 e C41 e richiamato da `STYLE_BIBLE.md` come tratto distintivo della voce del capitolo. Non verificabile come dato letterale, legittimo come immagine; non è P0.
+- **P13** (correzione approvata dall'autore, REG-13): **fatta** — rimossa la frase «Deve essergli sembrata la prova che aveva ragione su tutto.»; il paragrafo chiude su «Per una volta le buone maniere avevano fermato le lance.»
+- **P44** (correzione approvata dall'autore, REG-13): **fatta** — aggiunta la frase breve sull'imperatore Wu («Ci vollero però più di sessant'anni, e un altro imperatore, Wu, perché i classici dei letterati avessero cattedre e allievi a spese dello Stato.»); il resto del paragrafo è invariato.
+- **P47** (correzione approvata dall'autore, REG-13): **fatta** — «il suo insegnamento come falsa dottrina» e accordo «l'avevano reso obbligatorio» applicati esattamente.
+- **P51** (correzione approvata dall'autore, REG-13): **fatta** — mantenuta l'immagine della scala e introdotto «anche» («Si era retto a lungo anche su una scala...»), evitando di presentare l'abolizione degli esami come causa unica della caduta dell'impero.
+- **Note finali P65–P73** (decisione delegata di coordinatore e redazione, REG-29): **fatte** — nove note brevi in fondo al capitolo con richiami numerati nell'ordine d'uso.
+- **Secondo giro, nota 3 (P67)** (istruzione redazionale sul secondo giro): **fatta** — corretto in «non la carne, ma i quindici anni, l'età in cui si cominciava a studiare.»
+- **Secondo giro, nota 9 (P73)** (istruzione redazionale sul secondo giro): **fatta** — titolo completo «Commemorating Confucius in 1966-67» presente.
+- **Confronto completo `approved_text.md` vs `chapter_1.md`**: **null'altro è cambiato** all'infuori delle due sostituzioni esatte di `author_insertions_1.yaml` approvate dall'autore (REG-73) e applicate dal programma (REG-63):
+  - **P49** (REG-73): «In Europa, negli stessi anni, i posti si ereditavano o si compravano.» → «In Europa, per secoli, i posti si erano ereditati o comprati.» (**verificata, migliora l'esattezza cronologica**, nessuna regressione).
+  - **P60** (REG-73): «Scavarono a lungo, e possiamo immaginare il momento in cui le pale rallentano...» → «Scavarono per due giorni, poi usarono la dinamite; possiamo immaginare il momento in cui la polvere ricade...» (**verificata su Sang Ye e Barmé 2009**, nessuna regressione).
 
 ---
 
-## 3. Controllo del passaggio inserito `## L'altro maestro` (`P52–P57`)
+## 2. Risposte ai 15 «Punti da controllare» di `author_corrections_1.md`
 
-Inserito parola per parola dal programma (REG-63) secondo il testo approvato dall'autore (REG-61, `author_insertions_1.yaml`). I claim corrispondenti (`C57–C82`) sono stati verificati riaprendo direttamente le fonti originali:
+Nessuno dei 15 punti costituisce un errore di fatto bloccante (P0) né una regressione rispetto ad `approved_text.md`.
 
-- **`P53`** (`C57`, `C59`): l'arco cronologico («Fino a qualche anno prima che Confucio si perdesse davanti alla porta orientale») regge sulle fonti — Deng Xi fu ucciso nel 501 a.C. (*Zuozhuan* Ding 9, riaperto), mentre lo *Shiji* 47 (riaperto) colloca l'arrivo di Confucio a Zheng subito dopo la morte del duca Ding (495 a.C.), circa 6–9 anni dopo. Tariffe (`大獄一衣，小獄襦袴`) e folla innumerevole di allievi (`不可勝數`) corrispondono alla lettera a *Lüshi chunqiu* 18.4 (`Li wei`, riaperto). Sulla portata del soggetto «La storia» in `P55` rispetto a `P53–P54`, vedi nota consultiva `A-01` (`P2`).
-- **`P54`** (`C58`): l'aneddoto del ricco annegato nel fiume in piena e delle due risposte simmetriche (`安之。人必莫之賣矣` / `安之。此必無所更買矣`) è esplicitamente dichiarato come racconto tramandato («Si racconta che») e fedele a *Lüshi chunqiu* 18.4 e a Chris Fraser (SEP 2024, riaperti).
-- **`P55`** (`C59`, `C60`, `C62`): datazione del *Lüshi chunqiu* a oltre due secoli dopo (`維秦八年`, 239 a.C., *Lüshi chunqiu* 12 `Xu yi`, riaperto: >260 anni dopo il 501 a.C.); conflitto fra le fonti su chi volle morto Deng Xi (Si Chuan nel *Zuozhuan* Ding 9 contro Zichan in *Lüshi chunqiu* 18.4, *Liezi* 6 e *Xunzi* 28, tutti riaperti, benché Zichan fosse morto nel 522 a.C. per *Zuozhuan* Zhao 20, riaperto); adozione del codice su bambù nella fonte più antica (`鄭駟歂殺鄧析．而用其竹刑`, *Zuozhuan* Ding 9, riaperto); congettura finale correttamente qualificata con «forse».
-- **`P56`** (`C34`, `C80–C82`): controfattuale dichiarato («Mettiamo che», «Magari», «Forse», «Non è detto»), coerente con le riforme amministrative negli Stati combattenti (C34) e con le prove scritte per scribi documentate in *Hanshu* 30 (riaperto), nel listello 191 di Shuihudi (riaperto) e nei listelli di Zhangjiashan (Selbitschka 2018, PDF riaperto), senza confondere quella prova di mestiere ereditaria con un concorso aperto.
-- **`P57`** (`C61`, `C65`, `C66`, `C71–C73`): «Può darsi che Deng Xi volesse davvero leggi migliori» rispecchia fedelmente l'ipotesi prudente di Chris Fraser (SEP 2024, riaperta: *«may in fact have been a well-intentioned legal reformer»*); «Confucio voleva che di cause non ce ne fossero» rispecchia *Lunyu* 12.13 (`必也使無訟乎`, riaperto) e 2.3 (riaperto); «Che un uomo debba vincere sé stesso, a quanto pare, stava già in un libro antico, e a dirlo era proprio Confucio» rispecchia *Zuozhuan* Zhao 12 (`仲尼曰．古也有志．克己復禮．仁也`, riaperto) confrontato con *Lunyu* 12.1 (riaperto), con la dovuta cautela («a quanto pare»); la domanda finale lascia aperto il controfattuale, coerente con il criterio approvato dall'autore (REG-17).
-
----
-
-## 4. Stato dei rilievi bloccati (`locked_findings.json`)
-
-`.ralph/chapter_1/locked_findings.json` non contiene rilievi bloccati (`findings: []`). Nessuno dei dieci claim storicamente invalidati nelle revisioni precedenti (`C08, C09, C10, C27, C29, C33, C36, C37, C53, C55`) è riemerso in forma erronea in `chapter_1.md`.
-
----
-
-## 5. Rilievi bloccanti (BLOCKING — P0)
-
-Nessuno.
+1. **«A trent'anni cominciò a insegnare» (P09): la data è più precisa di quanto le fonti permettano?** — **Non verificabile** come data certa d'inizio dell'insegnamento (semplificazione tradizionale ammessa dal contratto, non P0). *Fonti:* nel registro C27 cita *Lunyu* 2.4 (`三十而立`, «a trent'anni stavo saldo»); controllato lo *Shiji* 47 (`魯昭公之二十年，而孔子蓋年三十矣`), Sima Qian fissa verso i trent'anni la maturità pubblica e il colloquio con il duca Jing di Qi, non l'apertura formale della scuola (alcuni giovani si avvicinano già intorno ai diciassette anni). La tradizione biografica collega l'inizio dell'insegnamento ai trent'anni di *Lunyu* 2.4.
+2. **Il maschio zoppo «che per i riti degli antenati non bastava» (P05, P66).** — **Vero come tradizione** (e dichiarato tale con «dicono» in P05 e con la nota 2 in P66). *Fonti:* *Kongzi jiayu*, cap. 39 (*Benxing jie* `本姓解`, controllato direttamente): Shuliang He ebbe nove figlie dalla moglie (`雖有九女，是無子`) e da una concubina il figlio Mengpi (`孟皮`), affetto da un'infermità al piede (`有足病`) che gli impediva di assumere la successione rituale. Nel registro C18 ricorda che il *Jiayu* è fissato in una forma legata al III sec. d.C. (Wang Su), con paralleli anteriori a Shuanggudui (165 a.C.).
+3. **«lo dissero i gesuiti, duemila anni più tardi», e il motivo ironico della latinizzazione (P05).** — **Vero** nei fatti (con cifra arrotondata e battuta ironica ammesse dal contratto). *Fonti:* C20 cita Lionel M. Jensen (*Manufacturing Confucianism*, 1997, `da_verificare` nel registro); confermato dalle fonti storiche (Matteo Ricci, fine XVI sec.; *Confucius Sinarum Philosophus*, Parigi 1687, curato dai gesuiti): la latinizzazione di *Kongfuzi* (`孔夫子`) in *Confucius* risale tra fine Cinquecento e Seicento (~2.050–2.150 anni dopo la vita di Confucio). La chiusa su Roma è un'interpretazione ironica (`I`), non un asserto fattuale.
+4. **«prese chiunque»; il fascio di carne secca (*Dialoghi* 7.7) (P09, P67).** — **Vero come tradizione testuale, conteso come ricostruzione storica** (già in `approved_text.md`, nessun P0). *Fonti:* C23 cita *Lunyu* 7.7 (`自行束脩以上`, il fascio di carne secca *shuxiu*) e *Lunyu* 15.39 (`有教無類`, «nell'insegnamento non ci sono categorie»); la nota 3 (P67) riporta esattamente la glossa antica di Zheng Xuan (`謂年十五以上也`, i quindici anni, età d'inizio dello studio). Nel registro C73 (Yuri Pines, 2017, pp. 174–175) osserva però che la carne secca era un dono rituale fra *shi* (bassa nobiltà) e contesta che la scuola fosse aperta a contadini e artigiani, mentre *Lunyu* 15.39 resta l'appiglio della lettura universalistica.
+5. **Le risposte a Zilu e a Ran You (*Dialoghi* 11.22) (P11).** — **Vero** (come aneddoto tramandato nei *Dialoghi*). *Fonti:* C24 e testo diretto di *Lunyu* 11.22 (`先進`): alla stessa domanda (`聞斯行諸？`), Confucio frena Zilu (perché ha padre e fratelli) e incoraggia Ran You, spiegando poi a Gongxi Hua (`求也退，故進之；由也兼人，故退之`). Parafrasi fedele.
+6. **Jiagu, le ottanta danzatrici, i cavalli: varianti fra le fonti, e se le danzatrici arrivano dopo Jiagu (P12–P16, P68).** — **Vero come tradizione dello *Shiji* 47** (con le cautele «Si racconta», «La leggenda» e la nota 4 sulle varianti). *Fonti:* Jiagu è nel 500 a.C. (C03 *Zuozhuan* Ding 10, assistente rituale *xiang*; C08 *Shiji* 47); la carica di *sikou* è attestata da più fonti indipendenti (C04, C06, C54); il dono di Qi (`選齊國中女子好者八十人……文馬三十駟`: 80 donne e 30 quadrighe = 120 cavalli) è collocato dallo *Shiji* 47 nel 14° anno del duca Ding (497/496 a.C.), quindi effettivamente **dopo** Jiagu. Le varianti sulle dimissioni (*Lunyu* 18.4 le danzatrici, *Mengzi* 6B6 la carne del sacrificio, *Shiji* 47 entrambe) sono registrate in C06 e rese esattamente in nota 4 (P68).
+7. **Kuang, Song, Nanzi, Chen e Cai, il guado (*Dialoghi* 18.6): ordine e contenuto degli episodi (P19–P27, P69).** — **Contenuto vero (come tradizione); ordine scambiato fra Song e Nanzi rispetto allo *Shiji* 47** (già in `approved_text.md`, non è un P0 né una regressione). *Fonti:* controllato sullo *Shiji* 47 (`孔子世家`) e *Lunyu* (9.5, 6.28, 7.23, 15.2, 18.6): tutti i contenuti (scambio con Yang Hu a Kuang, albero abbattuto da Huan Tui a Song, udienza con Nanzi dietro la tenda e giuramento di Confucio, fame fra Chen e Cai, dialogo del guado con Changju e Jieni) sono fedeli ai testi. Nello *Shiji* 47 l'ordine è Kuang → Wei/Nanzi → Song → Chen e Cai → guado, mentre P19–P20 mettono Song prima di Nanzi; non vi è legame causale fra i due episodi e l'itinerario intero è una ricostruzione tarda dello *Shiji* (C08).
+8. **La morte di Zilu e il cordone del cappello; il lutto di Zigong, sei anni in tutto (P31, P34, P70).** — **Vero** (come testimonianza dello *Zuozhuan* e tradizione di *Mengzi*). *Fonti:* C25 e *Zuozhuan*, Ai 15 (480 a.C., controllato direttamente): durante la rivolta a Wei il colpo taglia il cordone del cappello e Zilu dice `君子死，冠不免` («un gentiluomo muore senza perdere il cappello»), morendo mentre lo riannoda (`結纓而死`). C10 e *Mengzi* 3A4: tre anni comuni di lutto (`三年之外`), più altri tre anni di Zigong da solo nella capanna presso la tomba (`獨居三年`), sei anni in tutto.
+9. **Il rogo dei libri, i letterati seppelliti, «quattro anni dopo la sua morte» (P37, P71).** — **Vero** (come racconto dello *Shiji* con la cautela dichiarata, e datazione esatta). *Fonti:* C30 (*Shiji* 6 e 87) per rogo (213 a.C.) e uccisione di oltre 460 *zhusheng* (212 a.C.), con nota 7 (P71) che riporta Robert Eno (2010, p. 1: se avvenne, piuttosto *fangshi*, maghi e ciarlatani). Qin Shi Huang morì nel 210 a.C. e la dinastia Qin cadde nel 206 a.C.: esattamente quattro anni dopo.
+10. **Liu Bang, il cappello, Shusun Tong, il sacrificio a Lu (P38–P43, P72).** — **Vero** (come tradizione dello *Shiji* e dello *Hanshu*, dichiarata in nota 8). *Fonti:* controllato sullo *Shiji* 97 (*Li Sheng Lu Jia liezhuan*: `解其冠，溺其中`, il cappello dei confuciani), sullo *Shiji* 99 (*Liu Jing Shusun Tong liezhuan*: spade nelle colonne `拔劍擊柱`, Shusun Tong `儒者難與進取，可與守成`, prove nel campo per oltre un mese con corde e ciuffi d'erba `綿蕞`, cerimonia di capodanno del 200 a.C. e `吾乃今日知為皇帝之貴也`) e in C56 (*Shiji* 47 e *Hanshu* 1b: sacrificio a Lu con il *taolao* — bue, pecora e maiale — nell'inverno 196–195 a.C.).
+11. **La cella, i giorni di prova, «centinaia di migliaia di caratteri»; il confronto con l'Europa (P46, P47, P49).** — **Vero** (inclusa la nuova formulazione di P49 approvata dall'autore, REG-73). *Fonti:* C38–C39 (Elman 2013; Nanchino oltre 20.000 celle) e letteratura specialistica aperta (Benjamin A. Elman, *A Cultural History of Civil Examinations in Late Imperial China*, 2000; Ichisada Miyazaki, *China's Examination Hell*): tre sessioni di tre giorni e due notti in celle minuscole con due assi; il canone dei Quattro Libri e Cinque Classici conta 431.286 caratteri («centinaia di migliaia»). In P49, la correzione approvata dall'autore (REG-73) — «In Europa, per secoli, i posti si erano ereditati o comprati» — elimina l'imprecisione cronologica rispetto all'Ottocento e riflette esattamente la plurisecolare venalità ed ereditarietà delle cariche nell'Europa d'Antico Regime (Francia, Spagna, Gran Bretagna).
+12. **Zhu Xi: «sei secoli prima»; il bando e «un secolo più tardi» (P47).** — **Vero**. *Fonti:* C36 (*Yuanshi* 81; SEP «Zhu Xi», 2025) e fonti sul bando Qingyuan (`慶元黨禁`): nel 1196 la corte Song del Sud mise al bando la dottrina di Zhu Xi come «falsa dottrina» (`偽學`, *weixue*); Zhu Xi morì nel 1200 mentre il bando era in vigore; nel 1313 (113 anni dopo, «un secolo più tardi») gli Yuan resero i suoi commenti ai Quattro Libri obbligatori agli esami. Rispetto alla scena ambientata «sotto gli ultimi imperatori» (XIX secolo), Zhu Xi risale a sei secoli prima.
+13. **Hong Xiuquan: l'ordine di esami, malattia, visioni e opuscolo; «la guerra che ne seguì»; le vittime (P50).** — **Vero nella sostanza** (con compressione narrativa ammessa, già in `approved_text.md`, non P0). *Fonti:* storiografia standard sulla rivolta Taiping: terzo fallimento agli esami nel 1837 → malattia e visioni celesti → quarto fallimento nel 1843 → lettura dell'opuscolo missionario di Liang Fa (*Quanshi liangyan*, consegnatogli già nel 1836 ma letto attentamente solo nel 1843) → distruzione delle tavolette confuciane. L'episodio della fustigazione di Confucio proviene dai resoconti Taiping posteriori delle visioni; la guerra (1850/51–1864) durò circa 14 anni e le stime storiche indicano almeno 20 milioni di vittime.
+14. **Qufu, novembre 1966: chi arrivò, quanti erano, le statue, la tomba vuota, i discendenti sepolti (P58–P61, P73).** — **Vero** (inclusa la modifica in P60 approvata dall'autore, REG-73). *Fonti:* Sang Ye e Geremie R. Barmé, «Commemorating Confucius in 1966-67», *China Heritage Quarterly* n. 20 (dicembre 2009), verificato direttamente, e riferimenti bibliografici a Zehao Zhou (tesi University of Maryland, 2011, PDF integrale non aperto): nel novembre 1966 arrivarono a Qufu oltre 200 Guardie rosse della Beijing Normal University guidate da Tan Houlan; le statue del tempio furono abbattute e «sventrate» (`开膛剖腹`), con estrazione di libri antichi riposti all'interno; il cimitero Kong ospita oltre settanta generazioni di discendenti; sulla tomba di Confucio il primo giorno il tumulo fu spianato, il secondo giorno fu scavata una trincea profonda tre metri, e al terzo giorno usarono la dinamite (conferma esatta di P60); della tomba di Confucio, a differenza di quelle recenti dei discendenti Ming-Qing, si ricorda l'assenza di resti ossei integri e la sola terra gialla («a quanto si racconta»).
+15. **«il più grande ufficio di collocamento della storia» (P04): paradosso voluto, da tenere.** — **Vero come paradosso (`I`)**, non è un errore di fatto; coerente con il contratto (`STYLE_BIBLE.md`) e ancorato al sistema degli esami imperiali in Cina, Corea e Vietnam (C35–C41).
 
 ---
 
-## 6. Note consultive (ADVISORY — P1–P3)
+## 3. Stato dei rilievi bloccati (`locked_findings.json`)
 
-### A-01 · C57, C58, C62 · manuscript_error · ADVISORY
-- **ID:** `A-01`
-- **Paragrafo:** `P55`
-- **Citazione:** «La storia ci arriva da gente che non lo poteva soffrire e scriveva più di due secoli dopo.»
-- **Tipo:** `TRADITION`
+`locked_findings.json` contiene **0 rilievi bloccati** (`"findings": []`). Non vi è quindi alcun rilievo bloccato da valutare come mantenuto, tagliato o regredito.
+
+I dieci claim storicamente invalidati elencati in `locked_findings.json` (`C08`, `C09`, `C10`, `C27`, `C29`, `C33`, `C36`, `C37`, `C53`, `C55`) risultano tutti già corretti e `verificato` in `evidence_chapter_1.yaml`, e nessuna formulazione di `chapter_1.md` (incluse le due modifiche di REG-73 e la sezione «L'altro maestro» di REG-61) ne reintroduce le versioni invalidate.
+
+---
+
+## 4. Rilievi bloccanti (BLOCKING — P0)
+
+Nessuna regressione bloccante.
+
+---
+
+## 5. Note consultive (ADVISORY — P1–P3)
+
+Le due nuove formulazioni approvate dall'autore (REG-73) in P49 e P60 reggono al controllo sulle fonti esterne ma non hanno ancora una voce dedicata in `evidence_chapter_1.yaml`. Come da regola del controllo («se un'affermazione manca dal registro ma regge alle fonti, è al più P2, da aggiungere al registro»), si segnalano due note P2 che non richiedono alcuna modifica alla prosa del capitolo.
+
+### A-01 · nuovo claim da registrare · inadequate_source · ADVISORY (P2)
+- **Paragrafo e citazione minima:** `P49` — «In Europa, per secoli, i posti si erano ereditati o comprati.»
+- **Tipo:** `FACT`
 - **Gravità:** `P2`
-- **Prova e grado di certezza:** *Lüshi chunqiu* 18.4 (`Li wei`, riaperto su `zh.wikisource.org`) e Chris Fraser, «Deng Xi's Exploits», *Stanford Encyclopedia of Philosophy* (rev. 2024, riaperta): sia le tariffe in vesti e l'insegnare a vincere le cause (`P53`) sia l'aneddoto dell'annegato (`P54`) provengono dallo stesso capitolo ostile compilato oltre 260 anni dopo il 501 a.C. (certezza: alta).
-- **Conseguenza sul lettore:** «La storia» al singolare, subito dopo l'episodio del ricco annegato di `P54`, può far pensare che solo quell'aneddoto venga da fonti ostili e tarde, lasciando invece intendere che le tariffe in vesti e l'insegnare «a vincere le cause» di `P53` (dove «dicono» è collocato solo sul numero degli allievi) siano dati certi. `P57` («Può darsi che Deng Xi volesse davvero leggi migliori») attenua il rischio, ma l'attacco di `P55` rimane un po' stretto.
-- **Intervento minimo e costo:** sostituire «La storia ci arriva» con «Tutto questo ci arriva» (oppure «Quel ritratto ci arriva»). Costo: nullo su immagine, ritmo e misura; non aggiunge cautele né note, ma chiarisce che il ritratto ostile copre l'intero `P53–P54`.
-- **Esito:** *(aperto — proposta per l'autore)*
+- **Prova e grado di certezza:** Certezza alta. La formulazione approvata dall'autore (REG-73) corregge la precedente («negli stessi anni», imprecisa rispetto all'Ottocento) e trova conferma nella storiografia comparata sulla venalità ed ereditarietà degli uffici nell'Europa moderna (*vénalité des offices* / *paulette* in Francia, vendita di cariche e brevetti in Spagna e Gran Bretagna) rispetto al sistema *keju* (es. Benjamin A. Elman, *A Cultural History of Civil Examinations in Late Imperial China*, 2000). L'asserto manca tuttavia di una voce nel registro `evidence_chapter_1.yaml`.
+- **Conseguenza sul lettore:** Nessuna distorsione; il lettore coglie correttamente il contrasto strutturale fra Europa d'Antico Regime e Cina imperiale senza cadere nell'anacronismo sull'Ottocento.
+- **Intervento minimo e costo:** Nessuna modifica a `chapter_1.md`; aggiungere una voce dedicata in `evidence_chapter_1.yaml` al prossimo aggiornamento del registro. Costo sulla prosa: nullo.
+- **Esito:** Aperto (proposta per la fase successiva o per l'autore).
 
----
-
-## 7. Fonti riaperte e fonti non accessibili integralmente (REG-60)
-
-**Fonti riaperte direttamente in questa sessione (25, 0 smentite del registro):**
-1. *Lüshi chunqiu* 18.4 (`Li wei`, `zh.wikisource.org`) — C57, C58, C59
-2. *Lüshi chunqiu* 12 (`Xu yi`, `zh.wikisource.org`) — C62
-3. *Zuozhuan* Ding 9 e Ding 10 (`zh.wikisource.org`) — C03, C59, C60
-4. *Zuozhuan* Zhao 6, 12, 20, 29 (`zh.wikisource.org`) — C59, C63, C64, C66
-5. *Zuozhuan* Ai 15 (`zh.wikisource.org`) — C25
-6. *Liezi* 6 (`Li ming`, `zh.wikisource.org`) — C59
-7. *Xunzi* 6 (`Fei shier zi`, `zh.wikisource.org`) — C61
-8. *Xunzi* 28 (`Youzuo`, `zh.wikisource.org`) — C54, C59
-9. *Lunyu* 2.3, 2.4 (`zh.wikisource.org`) — C27, C65
-10. *Lunyu* 7.7 (`zh.wikisource.org`) — C23
-11. *Lunyu* 11.22 (11.21 Wikisource, `zh.wikisource.org`) — C24
-12. *Lunyu* 12.1, 12.13 (`zh.wikisource.org`) — C65, C66
-13. *Lunyu* 18.4, 18.6 (`zh.wikisource.org`) — C06, nota 5
-14. *Mengzi* 3A4 e 6B6 (`zh.wikisource.org`) — C06, C10
-15. *Shiji* 47 (`zh.wikisource.org`) — C01, C03, C06, C08, C27, C56
-16. *Shiji* 6 (`zh.wikisource.org`) — C30
-17. *Shiji* 97 e 99 (`zh.wikisource.org`) — P38–P42, nota 8
-18. *Kongzi jiayu* vol. 9 (*Benxing jie*, `zh.wikisource.org`) — P05, nota 2
-19. *Hanshu* 1b e 30 (`zh.wikisource.org`) — C56, C80
-20. *Shuihudi*, tomba 11, *Neishi za*, listello 191 (`zh.wikisource.org`) — C82
-21. *Song shi* 429 (`zh.wikisource.org`) — P47 (bando *weixue* di Zhu Xi)
-22. *Yuanshi* 81 (`zh.wikisource.org`) — C36
-23. Editto imperiale Qing del 2 settembre 1905 (`停罷科舉詔`, `zh.wikisource.org`) — C37
-24. *Stanford Encyclopedia of Philosophy*: Chris Fraser «Deng Xi's Exploits» e «School of Names» § 3 (2024), Mark Csikszentmihalyi «Confucius» (2024), «Zhu Xi» (2025) (`plato.stanford.edu`) — C08, C36, C57–C62
-25. Armin Selbitschka, «"I Write Therefore I Am": Scribes, Literacy, and Identity in Early China», *HJAS* 78.2 (2018), PDF (`urbandharma.org/pdf8/I_Write.pdf`, pp. 10–17) — C81, C82
-
-**Fonti non accessibili integralmente in questa sessione (tutte relative a passaggi invariati di `approved_text.md`):**
-- Ichisada Miyazaki, *China's Examination Hell* (celle, nove giorni di prova, ~400.000 caratteri)
-- Jonathan Spence, *God's Chinese Son* (1996, sequenza biografica di Hong Xiuquan)
-- Zehao Zhou, *The Anti-Confucian Campaign during the Cultural Revolution, August 1966–January 1967*, tesi PhD Univ. of Maryland (2011)
-- Sang Ye e Geremie R. Barmé, «Commemorating Confucius in 1966-67», *China Heritage Quarterly* 20 (2009) (errore di verifica certificato SSL sul server remoto)
+### A-02 · nuovo claim da registrare · inadequate_source · ADVISORY (P2)
+- **Paragrafo e citazione minima:** `P60` (con `P73`) — «Scavarono per due giorni, poi usarono la dinamite»
+- **Tipo:** `FACT`
+- **Gravità:** `P2`
+- **Prova e grado di certezza:** Certezza alta per la sequenza di scavo e dinamite, verificata direttamente in Sang Ye e Geremie R. Barmé, «Commemorating Confucius in 1966-67», *China Heritage Quarterly* n. 20 (dicembre 2009): primo giorno spianamento del tumulo, secondo giorno trincea profonda tre metri, terzo giorno ricorso alla dinamite. La tesi di Zehao Zhou (University of Maryland, 2011) citata nella nota 9 (`P73`) non è stata aperta nel PDF integrale; inoltre l'intero episodio di Qufu 1966 (`P58`–`P61`, `P73`) non ha ancora una voce in `evidence_chapter_1.yaml`.
+- **Conseguenza sul lettore:** Nessuna distorsione; la ricostruzione immaginativa successiva («possiamo immaginare il momento in cui la polvere ricade...») è esplicitamente dichiarata e pienamente conforme al contratto (`STYLE_BIBLE.md`).
+- **Intervento minimo e costo:** Nessuna modifica a `chapter_1.md`; aggiungere a `evidence_chapter_1.yaml` una voce dedicata allo scavo di Qufu del novembre 1966 con il locator esatto di Sang Ye e Barmé (2009) e, se disponibile, il controllo diretto del PDF di Zehao Zhou (2011). Costo sulla prosa: nullo.
+- **Esito:** Aperto (proposta per la fase successiva o per l'autore).

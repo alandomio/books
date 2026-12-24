@@ -2,32 +2,23 @@
   "schema_version": 1,
   "chapter": "6",
   "phase": "editorial_check",
-  "input_sha256": "f634becfb2701de00a992458ef3cb3547ebb0354149d86606dad3f23804cd8ae",
+  "input_sha256": "969633243768da3e8fd460260274a0945a9bf8ddd4af0c2e58c6852e715151ef",
   "verdict": "PASS",
   "blocking": 0,
-  "advisory": 2,
+  "advisory": 1,
   "findings_by_class": {
-    "manuscript_error": 2,
+    "manuscript_error": 0,
     "dossier_misreading": 0,
-    "inadequate_source": 0,
+    "inadequate_source": 1,
     "inaccessible_source": 0,
     "contested_interpretation": 0
   },
   "sources_checked": [
-    "C30, C31, C32, C33, C34, C35, C36, C37, C38, C39, C45, C46: Pierre-Henri Requin, Documents inédits sur les origines de la typographie (Bulletin historique et philologique, 1890, pp. 288-289, 330-350, archive.org) — letti il commento e tutti i 23 atti notarili latini di Avignone (1444-1446) e verificata l'assenza di menzioni di libri, carta, pergamena, inchiostro, torchio, stampa e Gutenberg.",
-    "C34, C36, C39, C46: Pierre-Henri Requin, La question de l'imprimerie à Avignon en 1444 et en 1446 (Marsiglia 1902, archive.org) — verificate la lettura quadraginta octo littere gravate in ferro e le riserve sui risultati pratici.",
-    "C36, C37, C40, C46: Antonius van der Linde, voce Waldvogel, Prokop (ADB vol. 40, 1896, pp. 725-728, de.wikisource.org) — letta integralmente.",
-    "C42: E. Gordon Duff, Early Printed Books (Londra 1893, cap. V, gutenberg.org) — verificato il passo su Avignone e l'ipotesi di stampigliatura di lettere intagliate.",
-    "C42, C46: Otto Hartwig, Festschrift zum fünfhundertjährigen Geburtstage von Johann Gutenberg (1900, pp. 16-19, archive.org) — verificati i passi su Waldvogel, legature e lettere singole impresse direttamente.",
-    "C43, C44: Theodor von Liebenau, Ueberblick über die Geschichte der Buchdruckerei der Stadt Luzern (Lucerna 1900, pp. 8-9 e p. 61 n. 3, archive.org) — verificate la cittadinanza lucernese del 1439 e la natura congetturale del legame a Lucerna con Jörg Dritzehen e «Johann Heilmann».",
-    "C21, C29: Theodore Low De Vinne, The Invention of Printing (New York 1876, archive.org) — verificati Subiaco e Sweynheym e Pannartz (pp. 86, 501), Tritemio su Schöffer (p. 475) e Hadrianus Junius (Batavia) sul furto di Natale a Haarlem (pp. 331-332)."
+    "P59 (fuori registro, connesso a C06/C21): nota latina manoscritta nell'esemplare BnF (Parigi, Rés. D-7225, ISTC im00367000, Hain *5803) del Tractatus racionis et conscientiae di Matteo da Cracovia («Hos duos sexternos accomidauit mihi henrycus Keppfer de moguncia, numquam reuenit, ut reacciperetur etc.») tramite E. Gordon Duff (Early Printed Books), schede BnF/ISTC e letteratura bibliografica (uni-heidelberg.de), confrontata con De Vinne (1876, cap. XXII, «put this book in pledge for twelve days»)",
+    "C06: atto Helmasperger del 6 novembre 1455 (SUB Göttingen) sul ruolo di Heinrich Keffer come diner vnd knecht di Gutenberg",
+    "C21: attività tipografica successiva di Heinrich Keffer a Norimberga (c. 1469-1473, con Johann Sensenschmidt)"
   ],
-  "inaccessible_sources": [
-    "C44: Thomas Freivogel, Waldvogel, Procopius, Dizionario storico della Svizzera (hls-dhs-dss.ch, 2013) — HTTP 403 Forbidden, non verificata direttamente.",
-    "C43, C44: Fritz Blaser, Luzerner Buchdruckerlexikon, Teil I (1929, e-periodica.ch) — non aperta direttamente.",
-    "C37, C41, C42, C45, C46: John Henry Hessels (EB1911 Typography, sottopagine djvu), Lucien Febvre e Henri-Jean Martin (The Coming of the Book), Wilhelm Ludwig Schreiber e Léon-Honoré Labande (Festschrift 1900) — non aperti direttamente in questa verifica.",
-    "C21: testo latino primario della supplica di Giovanni Andrea Bussi a Sisto IV (marzo 1472) — non aperto direttamente in questa verifica."
-  ],
+  "inaccessible_sources": [],
   "invalidated_claims": [],
   "locked_findings": {},
   "findings": []

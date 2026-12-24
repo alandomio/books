@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": "1",
   "phase": "editor",
-  "input_sha256": "a527b34f88907751f59f3c06669a305d6ac6196acec08995031f4f0471eeebb5",
+  "input_sha256": "716f0042face8d880ca50eff5373a7e4bb2e5659069334f52bfd9156494c099e",
   "verdict": "PASS",
   "factual_gates": {
     "unsupported_claims": 0,
@@ -18,43 +18,43 @@
       "id": "N1",
       "category": "factual",
       "score": 1,
-      "note": "Si ricevono povertà, scuola a Lu, carica breve, quasi quattordici anni senza un principe che lo assumesse, ritorno a sessantasette anni e morte nel 479 a.C."
+      "note": "Si ricevono la povertà da ragazzo, la scuola nello Stato di Lu, la carica breve, quasi quattordici anni di viaggio senza un principe che lo assumesse, il ritorno a sessantasette anni e la morte nel 479 a.C. P1, non blocca: «nessuno lo avrebbe assunto» è più netto delle fonti, perché Mencio 5B4 e Shiji 47 gli danno un servizio e uno stipendio a Wei (da conoscenza mia, fonte non riaperta in questo controllo); ritocco minimo: «nessuno lo avrebbe assunto davvero». P1: in «Studiava la sera, chiunque avesse qualcosa da insegnargli» manca una parola: «con chiunque avesse». P2: «Diventò ministro della giustizia» suggerisce una nomina dopo Jiagu; «Era ministro della giustizia»."
     },
     {
       "id": "N2",
       "category": "factual",
       "score": 1,
-      "note": "Si vede chi fece il seguito: allievi e trascrittori, la corte di Liu Bang e poi Wu, Zhu Xi reso obbligatorio dopo la morte, esami aboliti nel 1905."
+      "note": "Si vede che il seguito lo fecero altri: allievi e trascrittori, la corte di Liu Bang e poi Wu, il commento di Zhu Xi reso obbligatorio dopo la sua morte, gli esami aboliti nel 1905. P1, non blocca: «E cominciarono a scriverlo» dà per certo che i primi redattori fossero gli allievi diretti (C11); «E qualcuno cominciò a scriverlo»."
     },
     {
       "id": "N3",
       "category": "understanding",
       "score": 1,
-      "note": "Voleva un ordine del rito e un principe che ascoltasse; insegnava a tutti che junzi si diventa e a misurarsi sulla persona; il costo è il posto perso, i pericoli, la fame, l'insulto e la scelta di restare fra gli uomini."
+      "note": "Si sa dire che cosa voleva (un ordine fondato sul rito e un principe che ascoltasse), che cosa insegnava (junzi si diventa, una risposta diversa a seconda di chi chiede) e che cosa gli costò continuare: il posto, i pericoli, la fame, lo scherno e la scelta di restare fra gli uomini. P2: «Fino ad allora voleva dire figlio di principe» è assoluto su un punto discusso (C26, C72); «Di norma voleva dire»."
     },
     {
       "id": "N4",
       "category": "understanding",
       "score": 1,
-      "note": "La cerniera «Qui la vita finisce», il patto fra imperatore e letterati, «trono, stipendio, nemico» e la domanda finale separano l'uomo dagli usi del nome e lasciano il giudizio al lettore."
+      "note": "La cerniera «Qui la vita finisce», il patto fra imperatore e letterati, la serie trono, stipendio e nemico e la domanda finale separano l'uomo dagli usi del suo nome e lasciano il giudizio al lettore. P2: i libri nelle statue erano depositi rituali, non nascondigli («vi aveva chiuso»). P2: la statua è stata bruciata poche righe prima di «è tornata al suo posto» («la statua, rifatta, è tornata»)."
     },
     {
       "id": "N5",
       "category": "understanding",
       "score": 1,
-      "note": "Si capisce che cosa chiedevano (sviluppare una riga nella forma e secondo l'interpretazione prescritte, non dire che cosa se ne pensa) e che cosa promettevano (il figlio del contadino poteva superare quello del ministro). Stanno insieme la «macchina crudele» e la promessa mantenuta."
+      "note": "Si vede che cosa gli esami chiedevano (sviluppare una riga nella forma e secondo l'interpretazione prescritte, senza dire che cosa se ne pensa) e che cosa promettevano (il figlio del contadino poteva superare quello del ministro). La «macchina crudele» e la promessa stanno insieme. La frase sull'Europa, «per secoli, i posti si erano ereditati o comprati», toglie l'anacronismo di prima."
     },
     {
       "id": "N6",
       "category": "narrative",
       "score": null,
-      "note": "Riuscita: la casa passa dal cane di Zheng all'ufficio di collocamento e al cane che ha trovato casa; il gesto del rito torna identico dal bambino ai generali; il cappello va da Zilu ragazzo al cordone, allo scherno di Liu Bang e all'omaggio alla tomba. La sera al guado è dichiarata la pagina da salvare e ritorna nella domanda finale."
+      "note": "Riuscita: la casa passa dal cane di Zheng all'ufficio di collocamento e al cane che ha trovato casa; il gesto del rito torna identico dal bambino ai generali; il cappello va da Zilu allo scherno di Liu Bang e all'omaggio alla tomba. La sera al guado resta e ritorna nella domanda finale. Varietà, solo avviso: restano somiglianze con il capitolo 2 già segnate nel registro narrativo (estraneo senza nome, scuola che rende obbligatorio, maestro dissotterrato); le due frasi cambiate non ne aggiungono."
     },
     {
       "id": "N7",
       "category": "narrative",
       "score": null,
-      "note": "Riuscita: si sorride spesso (carne e telefonata, Nanzi, cappelli) e l'ironia si ritira davanti a Yan Hui, Zilu e alle vittime. La domanda sta nel penultimo paragrafo e l'ultima riga, un paradosso, la tiene aperta senza morale."
+      "note": "Riuscita: si sorride spesso (la carne e la telefonata, Nanzi, i cappelli) e l'ironia si ritira davanti a Yan Hui, Zilu e alle vittime. L'ultima riga è un paradosso senza morale; il penultimo paragrafo formula la domanda in modo un po' esplicito, ma la lascia aperta."
     }
   ]
 }

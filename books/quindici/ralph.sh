@@ -851,7 +851,7 @@ require_ready() {
   $DRY_RUN && return 0
   require_register
   if ! st pilot-check "$CHAPTER"; then
-    err "Chapter ${CHAPTER}: production is blocked until the author records the pilot review (PILOT_REVIEW.md)."
+    err "Chapter ${CHAPTER}: production is blocked (the reason is above): it opens on a decision of the author in the register, or on PILOT_REVIEW.md."
     exit 1
   fi
   if ! st ready "$CHAPTER" "$phase"; then
@@ -2326,6 +2326,10 @@ rests on an abstract, or on a source read only through others.
 ENDCF
 }
 
+# A brief with the line "**Tipo:** CHIARIMENTO" asks for a clearer version of a paragraph, not for a counterfactual: no
+# analysis, only the sources, the version and its fact check (delegated, REG-68).
+is_clarification() { grep -q '^\*\*Tipo:\*\* CHIARIMENTO' "$PASSAGES_BRIEF" 2>/dev/null; }
+
 passages_analysis_prompt() {
   cat <<ENDPROMPT
 You are THE CHAPTER ARCHITECT for this book project. You do not write prose for the chapter: you write the counterfactual
@@ -2372,7 +2376,7 @@ make sure that everything they rest on has a source someone has read. You write 
 
 ## Read These Files
 1. Read ${PASSAGES_BRIEF} — what the author asks, and what this round must settle
-2. Read ${PASSAGES_DIR}/analysis.md — the analysis: what it marks "fuori registro" is your work
+$(if is_clarification; then echo "2. Read ${CHAPTER_FILE} — the paragraph the brief names, as it stands. There is no analysis in this round: the brief says what to settle"; else echo "2. Read ${PASSAGES_DIR}/analysis.md — the analysis: what it marks \"fuori registro\" is your work"; fi)
 $(file_exists "${PASSAGES_DIR}/facts.md" && echo "3. Read ${PASSAGES_DIR}/facts.md — what the present versions state outside the ledger")
 4. Read ${EVIDENCE} — the ledger, for its format and for what it already carries: leave it as it is
 
@@ -2390,8 +2394,8 @@ $(file_exists "${PASSAGES_DIR}/facts.md" && echo "3. Read ${PASSAGES_DIR}/facts.
 Write ${PASSAGES_DIR}/claims.yaml: a YAML list in exactly the format of the ledger, every field filled, with claim ids that
 continue after its highest one. One claim per thing a reader may be told. In locator the place and the words, in the
 original where you read it. In limitations start with "Letto direttamente:" and "Solo tramite altri:".
-Where your reading contradicts ${PASSAGES_DIR}/analysis.md, or a point there leans on something unread, correct that line
-in it with the smallest change, and put the new claim ids in place of "fuori registro". Leave the rest of it as it is.
+$(is_clarification || echo "Where your reading contradicts ${PASSAGES_DIR}/analysis.md, or a point there leans on something unread, correct that line
+in it with the smallest change, and put the new claim ids in place of \"fuori registro\". Leave the rest of it as it is.")
 Write no other file.
 ENDPROMPT
 }
@@ -2406,8 +2410,9 @@ finished. You write only those. The chapter does not change.
 1. Read ${PASSAGES_BRIEF} — what the author asks: the versions, their places, the limits
 2. Read ${CHAPTER_FILE} — the whole chapter, for its voice, its motifs and its ending; ${PARAGRAPHS} numbers its paragraphs
 3. Read ${STYLE_BIBLE} — the voice and the contract with the reader
-4. Read ${PASSAGES_DIR}/analysis.md — the analysis. The passage goes where it leads and is no surer than it is; it may
-   end on an open question. It is not a summary of it: one thought, told as this chapter tells things
+$(if is_clarification; then echo "4. This round makes a paragraph clearer. Change only what the brief says is unclear and keep every other word: you owe the
+   reader one plain distinction, not an explanation. No surer than the sources are"; else echo "4. Read ${PASSAGES_DIR}/analysis.md — the analysis. The passage goes where it leads and is no surer than it is; it may
+   end on an open question. It is not a summary of it: one thought, told as this chapter tells things"; fi)
 5. Read ${EVIDENCE}, ${DOSSIER} and ${PASSAGES_DIR}/claims.yaml, if it exists — the facts; the last holds the sources read for this passage
 $([[ -d "${PASSAGES_DIR}/bozza1" ]] && echo "6. Read ${PASSAGES_DIR}/bozza1 — earlier drafts, written towards a conclusion fixed beforehand. Keep an image or a line only if it survives the analysis; owe them nothing else.")
 $(file_exists "${PASSAGES_DIR}/check.md" && echo "7. Read ${PASSAGES_DIR}/check.md — the fact check of your earlier versions, in the same folder. Repair what it found with the smallest change and leave every other word of them as it is.")
@@ -2427,10 +2432,10 @@ ENDPROMPT
 passages_check_prompt() {
   cat <<ENDPROMPT
 You are THE ADVERSARIAL REVIEWER for this book project: the historical fact checker. You do not judge or edit prose.
-You check a counterfactual analysis and the versions of a passage written from it. The chapter itself is already checked.
+$(is_clarification && echo "You check a clearer version of one paragraph." || echo "You check a counterfactual analysis and the versions of a passage written from it.") The chapter itself is already checked.
 
 ## Read These Files
-1. Read in ${PASSAGES_DIR}: analysis.md; every version (A.md, B.md, as many as there are, or those the brief names for
+1. Read in ${PASSAGES_DIR}: $(is_clarification || echo "analysis.md; ")every version (A.md, B.md, as many as there are, or those the brief names for
    this round); facts.md, the writer's own list of supports; claims.yaml, if it exists, the entries for the ledger: open
    their sources again and check that they say what the claim says, and that what was only read through others is declared. Leave the folders bozza1 and stesura1 alone: earlier drafts
 2. Read ${PASSAGES_BRIEF} — what the author asked; ${CHAPTER_FILE} — the chapter each passage enters
@@ -2440,14 +2445,15 @@ $(blocking_rule)
 
 Check each version on its own: its facts, its chronology, how it represents other schools or people, what it credits to
 the person and what to later interpreters, whether an outcome that never happened is told as certain, and whether it
-contradicts the chapter. A passage that claims more than the analysis allows is a finding. In the analysis, look above
-all for a rival, a predecessor or a source it missed that would change its answer, and for the three questions mixed up:
-$(counterfactual_rule)
+contradicts the chapter.
+$(if is_clarification; then echo "Then read the version as someone who knows nothing of the subject: if they would still take away something false, that is a finding.
+A passage that claims more than its sources allow is a finding too."; else echo "A passage that claims more than the analysis allows is a finding. In the analysis, look above
+all for a rival, a predecessor or a source it missed that would change its answer, and for the three questions mixed up:"; counterfactual_rule; fi)
 For what the writer lists as outside the ledger, open a source yourself and name it.
 
 ## Output: Write ${PASSAGES_DIR}/check.md
-First line: BLOCKING: followed by the number of P0 findings over all files, as a digit. Then one section for the analysis
-and one per version, with the findings, and the sources you opened. ${FINDING_FORMAT}
+First line: BLOCKING: followed by the number of P0 findings over all files, as a digit. Then $(is_clarification || echo "one section for the analysis
+and ")one section per version, with the findings, and the sources you opened. ${FINDING_FORMAT}
 No finding is a good result. Write no other file.
 ENDPROMPT
 }
@@ -2466,12 +2472,13 @@ run_passages() {
   CURRENT_CHAPTER="$CHAPTER"; CURRENT_RESULT=""; CURRENT_INPUT_SHA=""
   local step model prompt rc log_file
   for step in passages_analysis passages_sources passages_write passages_check; do
+    if [[ "$step" == "passages_analysis" ]] && is_clarification; then continue; fi
     if [[ "$step" == "passages_analysis" ]]; then model="architect"; prompt="$(passages_analysis_prompt)"
     elif [[ "$step" == "passages_write" ]]; then
-      file_exists "${PASSAGES_DIR}/analysis.md" || $DRY_RUN || { err "No analysis was written: no version without it."; exit 1; }
+      is_clarification || file_exists "${PASSAGES_DIR}/analysis.md" || $DRY_RUN || { err "No analysis was written: no version without it."; exit 1; }
       model="writer1"; prompt="$(passages_write_prompt)"
     elif [[ "$step" == "passages_sources" ]]; then
-      file_exists "${PASSAGES_DIR}/analysis.md" || $DRY_RUN || { err "No analysis was written: no version without it."; exit 1; }
+      is_clarification || file_exists "${PASSAGES_DIR}/analysis.md" || $DRY_RUN || { err "No analysis was written: no version without it."; exit 1; }
       model="researcher"; prompt="$(passages_sources_prompt)"
     else model="adversarial"; prompt="$(passages_check_prompt)"; $DRY_RUN || rm -f "${PASSAGES_DIR}/check.md"; fi
     log_file=$(log_run "$step"); CURRENT_PHASE="$step"; rc=0
@@ -2815,6 +2822,17 @@ echo -e "${BOLD}Ralph Loop V6 — Quindici (book-local pipeline)${NC}"
 echo -e "  Chapter: ${BOLD}${CHAPTER}${NC} | Phase: ${BOLD}${PHASE}${NC}${FORCE_STR}${DRYRUN_STR}"
 echo -e "  Models: ${DIM}$(phase_selector_summary "$PHASE")${NC}"
 echo ""
+
+# One run at a time. The agents inherit this lock, so a run that was stopped keeps it while an agent of it still works: a new
+# run started then would be read, and judged, together with the old one.
+if ! $DRY_RUN && [[ ! "$PHASE" =~ ^(status|lint|registro|pilot_status|adopt|author_ok)$ ]] && command -v flock > /dev/null; then
+  mkdir -p "$LOG_DIR"
+  exec 9>> "${LOG_DIR}/.run.lock"
+  flock -w "${RALPH_LOCK_WAIT:-180}" 9 || {   # helper servers may outlive their agent by a few seconds
+    err "Another run, or an agent left over from a stopped one, is still working on this book: wait for it to end. Who holds ${LOG_DIR##*/}/.run.lock: $(fuser "${LOG_DIR}/.run.lock" 2>/dev/null | xargs || true)"
+    exit 1
+  }
+fi
 
 case "$PHASE" in
   all)         run_full_pipeline ;;

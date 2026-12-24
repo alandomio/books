@@ -1,11 +1,8 @@
-# Capitolo 1: le parole approvate dall'autore (REG-61). Le inserisce il programma, per sostituzione esatta.
-sources: .ralph/chapter_1/passages/claims.yaml
+# Capitolo 1: le due frasi che l'autore ha chiesto di correggere (REG-73), parola per parola. Il passaggio di REG-61 è già nel testo.
 edits:
-- decision: REG-61
-  find: Gli esami furono aboliti nel 1905, con un editto di poche righe. Sei anni dopo cadde anche l'impero. Si era retto a lungo anche su una scala, e quando la tolsero molti non ebbero più motivo di guardare in su.
-  where: after
-  passage: .ralph/chapter_1/passages/A2.md
-- decision: REG-61
-  file: validata
-  find: '**Controfattuale:** OMETTERE — solo per ora. Era una proposta del coordinatore (REG-31), registrata per errore come scelta dell''autore, che invece vuole leggerne due versioni (REG-17, `author_passages_1.md`): decide lui.'
-  replace: '**Controfattuale:** INTEGRARE — la storia dà un''alternativa vera, Deng Xi: «L''altro maestro», dopo la fine degli esami, con le parole approvate (REG-61).'
+- decision: REG-73
+  find: In Europa, negli stessi anni, i posti si ereditavano o si compravano.
+  replace: In Europa, per secoli, i posti si erano ereditati o comprati.
+- decision: REG-73
+  find: Scavarono a lungo, e possiamo immaginare il momento in cui le pale rallentano e tutti si sporgono per vedere finalmente com'era fatto, l'uomo a cui davano la colpa di duemila anni.
+  replace: Scavarono per due giorni, poi usarono la dinamite; possiamo immaginare il momento in cui la polvere ricade e tutti si sporgono per vedere finalmente com'era fatto, l'uomo a cui davano la colpa di duemila anni.

@@ -156,6 +156,35 @@ class Pipeline(unittest.TestCase):
         self.set_scenario({"passages_write": {"touch_chapter": True}})
         self.assertIn("changed chapter_1.md", self.ralph("1", "passages", "--force").out)
 
+    def test_one_run_at_a_time(self):
+        import fcntl
+        import unittest.mock
+        logs = self.file(".ralph_logs")
+        logs.mkdir(exist_ok=True)
+        with open(logs / ".run.lock", "a") as held:
+            fcntl.flock(held, fcntl.LOCK_EX)
+            with unittest.mock.patch.dict(os.environ, {"RALPH_LOCK_WAIT": "1"}):
+                p = self.ralph("1", "researcher")
+            self.assertNotEqual(p.returncode, 0)
+            self.assertIn("Another run", p.out)
+            self.assertEqual(self.calls("researcher"), [])
+            self.assertEqual(self.ralph("1", "status").returncode, 0, "reading the state needs no lock")
+        self.assertEqual(self.ralph("1", "researcher").returncode, 0)
+
+    def test_a_clarification_needs_no_counterfactual_analysis(self):
+        self.author_text()
+        self.file("author_passages_1.md").write_text("# Un paragrafo\n\n**Tipo:** CHIARIMENTO\n")
+        p = self.ralph("1", "passages")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertEqual(self.calls("passages_analysis"), [])
+        for phase in ("passages_sources", "passages_write", "passages_check"):
+            prompt = self.calls(phase)[-1]["prompt"]
+            self.assertNotIn("analysis.md", prompt, phase)
+            self.assertNotIn("counterfactual analysis", prompt, phase)
+            self.assertNotIn("three questions", prompt, phase)
+        self.assertIn("keep every other word", self.calls("passages_write")[-1]["prompt"])
+        self.assertEqual(self.file("chapter_1.md").read_text(), self.AUTHOR)
+
     def test_the_sources_of_a_trial_passage_stay_out_of_the_ledger(self):
         self.author_text()
         self.file("author_passages_1.md").write_text("# Una versione\n")
@@ -1289,7 +1318,12 @@ class Pipeline(unittest.TestCase):
         self.assertIn("as gemini-4-hydrogen-medium", p.out)
 
     # ── P1.11 preface voice, P1.12 pilot gate ──────────────────────────────
+    def without_the_start_of_the_others(self):
+        reg = self.file("REGISTRO_DECISIONI.md")
+        reg.write_text("\n".join(x for x in reg.read_text().split("\n") if not x.startswith("| REG-69 ")))
+
     def test_pilot_gate_and_preface_voice(self):
+        self.without_the_start_of_the_others()
         p = self.ralph("3", "researcher")
         self.assertNotEqual(p.returncode, 0)
         self.assertIn("pilot", p.out)
@@ -1343,6 +1377,14 @@ class Pipeline(unittest.TestCase):
 
     def test_a_chapter_the_author_started_opens_alone(self):
         book = rs.Book(self.dir)
+        for ch in ("2", "3", "4", "5", "15"):
+            self.assertTrue(book.pilot_check(ch)[0], ch)
+        for ch in ("0", "16", "prefazione"):
+            self.assertIn("written last", book.pilot_check(ch)[1])
+        for n in range(1, 16):
+            self.file(f"chapter_{n}.md").write_text("Testo.\n")
+        self.assertTrue(book.pilot_check("0")[0])
+        self.without_the_start_of_the_others()
         self.assertTrue(book.pilot_check("2")[0])
         for ch in ("3", "4", "5", "0", "prefazione"):
             self.assertFalse(book.pilot_check(ch)[0], ch)

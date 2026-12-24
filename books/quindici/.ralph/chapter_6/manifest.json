@@ -609,8 +609,58 @@
       "status": "ok",
       "summary": "EDITORIAL CHECK PASS (0 blocking, 2 advisory, 0 claims invalidated, 4 sources inaccessible); closed findings kept 0, cut 0, regressed 0",
       "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-24T07:47:37+0100",
+      "phase": "insert",
+      "status": "ok",
+      "summary": "INSERTION DONE (1 exact edits; 3696 -> 3694 words in the text)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-24T08:00:08+0100",
+      "phase": "adversarial",
+      "status": "ok",
+      "summary": "ADVERSARIAL PASS (0 blocking, 6 advisory, 0 claims invalidated, 5 sources inaccessible)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-24T08:09:27+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 1 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 0, cut 0, regressed 0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-24T08:13:43+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=10.0/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-24T08:17:23+0100",
+      "phase": "reviewer_verify",
+      "status": "ok",
+      "summary": "REVIEWER VERIFY PASS 9/11 criteria met; for the last pass: fatti, concetti",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-24T08:22:14+0100",
+      "phase": "book_light",
+      "status": "ok",
+      "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-24T08:24:43+0100",
+      "phase": "reader",
+      "status": "ok",
+      "summary": "READER BLOCKING (overall 8/10; 1 alta, 7 media, 2 bassa; read by GPT 6.2 Sol)",
+      "verdict": "BLOCKING"
     }
   ],
+  "inserted_spec": "5a361f3fa66cfc26f29a6e3987568d72d6fcbe127f8dab051db42db4f73efc8c",
   "lineage": [
     {
       "at": "2026-12-23T13:08:12+0100",
@@ -626,50 +676,41 @@
       "at": "2026-12-23T18:36:53+0100",
       "by": "inserted",
       "sha": "3d7d29eaf8ef5a433eb4a128d0d4c072e00af342e38412b8f38ceff4911e3c89"
+    },
+    {
+      "at": "2026-12-24T07:47:37+0100",
+      "by": "inserted",
+      "sha": "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c"
     }
   ],
   "phases": {
     "adversarial": {
-      "at": "2026-12-23T18:50:47+0100",
+      "at": "2026-12-24T08:00:08+0100",
       "details": {
-        "advisory": 4,
-        "blocking": 1,
-        "findings": [
-          {
-            "claim_ids": [],
-            "class": "inadequate_source",
-            "fix": "Il mestiere lo aveva imparato bene. A Parigi c'è un trattatello uscito forse dai torchi di Gutenberg, e una nota avverte che un Heinrich Keffer di Magonza, con ogni probabilità lui, ne aveva prestati i due fascicoli al proprietario e non era più passato a riprenderseli.",
-            "id": "B-01",
-            "kind": "FACT",
-            "paragraphs": [
-              "P59"
-            ],
-            "problem": "Rovescia il senso della nota manoscritta coeva conservata nell'esemplare della Bibliothèque nationale de France del Tractatus rationis et conscientiae di Matteo di Cracovia: il testo latino («Hos duos sexternos accomodauit mihi Henrycus Keppfer de Moguncia, numquam reuenit ut reacciperetur...», documentato in van der Linde, Gutenberg, 1878, p. 58, e Madden, Lettres d'un bibliographe, III, p. 69) attesta che Keffer prestò due fascicoli di sei fogli (duos sexternos) al proprietario, non che impegnò il libro per dodici giorni. Il passo dipende dalla nota di De Vinne (1876, p. 437 n. 2), che copiò la celebre traduzione errata di Auguste Bernard (1853: «douze jours» per duos sextenos e «mis en gage» per accomodavit), costruendoci sopra l'accostamento ai debiti di Gutenberg («il resto anche»).",
-            "quote": "Il mestiere lo aveva imparato bene, il resto anche. A Parigi c'è un trattatello uscito forse dai torchi di Gutenberg, e una nota avverte che un Heinrich Keffer di Magonza, con ogni probabilità lui, lo ha lasciato in pegno per dodici giorni. Non era più passato a riprenderlo.",
-            "severity": "P0"
-          }
-        ],
+        "advisory": 6,
+        "blocking": 0,
+        "findings": [],
         "inaccessible_sources": [
-          "C01, C03, C11, C17, C21: Seymour de Ricci, voce Gutenberg, Johann (Enciclopedia Italiana, 1933) — non aperta direttamente, quindi non contata come verificata.",
-          "C16: Library of Congress / Gutenberg-Museum e Rangel & Alabert (2010) — documenti integrali non aperti direttamente, quindi non contati come verificati.",
-          "C18, C20: Republic of Korea, Jikji UNESCO Memory of the World Nomination Form (2001) e British Library Or.8210/P.2 (Sutra del Diamante, 868) — testi integrali non aperti direttamente, quindi non contati come verificati.",
-          "C22, C23, C27: Jeremiah E. Dittmar, Ideas, Technology, and Economic Change (draft 2009) e Jared Rubin, Printing and Protestants (MPRA 34294, 2012) — working paper integrali nel corpus NotebookLM non aperti direttamente, quindi non contati come verificati.",
-          "C17: Gesamtkatalog der Wiegendrucke (GW 6555, GW 6556) / Scheide Library (Princeton) sulle indulgenze di Cipro — non aperti direttamente, quindi non contati come verificati."
+          "C01, C03, C11, C17: Seymour de Ricci, voce Gutenberg, Enciclopedia Italiana (1933) non aperta direttamente",
+          "C07: Martin Davies, The Library (1996) e scheda Open University (HTTP 403) sulla lettera di Piccolomini del 12 marzo 1455 non aperte direttamente (estratto latino confrontato solo tramite citazioni web secondarie)",
+          "C16, C17: schede dirette GW 6555/6556, ISTC e Library of Congress non aperte direttamente (verificate solo tramite sintesi web)",
+          "C18, C20, C25: British Library Or.8210/P.2 (Sutra del Diamante 868), Shen Kuo (Mengxi bitan) e PDF integrale UNESCO Memory of the World Nomination Form per il Jikji (2001) non aperti direttamente",
+          "C21, C22, C23, C24, C27: Dittmar (2009/2011), Rubin (2012 MPRA / 2014 REStat, HTTP 404/403), Baten & van Zanden (2007), Dittmar & Seabold (2019) e testo integrale della supplica di Bussi (1472) non aperti direttamente"
         ],
         "invalidated": [],
-        "summary": "ADVERSARIAL BLOCKING (1 blocking, 4 advisory, 0 claims invalidated, 5 sources inaccessible)"
+        "summary": "ADVERSARIAL PASS (0 blocking, 6 advisory, 0 claims invalidated, 5 sources inaccessible)"
       },
       "inputs": {
-        "chapter": "3d7d29eaf8ef5a433eb4a128d0d4c072e00af342e38412b8f38ceff4911e3c89",
+        "chapter": "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c",
         "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
         "evidence": "2c72542ed4e15b9f53f1287bb4929ebf8b3c39a212100c48163e94a5c516e6fb",
         "validata": "53c3e5c36f25a2bc4bde7e254f3722df6451685a8f21f3e456c41f44c7491839"
       },
       "outputs": {
-        "adversarial": "611cff10fa9cbaccda325dc67c61ae368ebb03bb19a434b4e14f9a7d65ea0efe"
+        "adversarial": "a96936bf962a196a324e94019ec94371973280d41657518ea5cb5e89d5b2ce15"
       },
       "status": "ok",
-      "verdict": "BLOCKING"
+      "verdict": "PASS"
     },
     "architect2": {
       "at": "2026-12-23T12:40:08+0100",
@@ -689,23 +730,23 @@
       "verdict": "DONE"
     },
     "book_light": {
-      "at": "2026-12-23T13:31:29+0100",
+      "at": "2026-12-24T08:22:14+0100",
       "details": {
         "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
         "unjustified": []
       },
       "inputs": {
-        "chapter": "8cd7a1bec418c2935b815f5e937cffed0de87369be099112980f9f2ca54b9a86"
+        "chapter": "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c"
       },
       "outputs": {
-        "book_note": "78259495e04861756c103c8d83b375119b76488405ca6d69ce2533bb1457c1ce",
-        "ledger_entry": "4aee0c414ea51ce907797d841ff4982f12c884669a5bf9778718721959809531"
+        "book_note": "0e0ae22bcacfef5ad4a5ccdd291f038d24025ed6a27229e52212f5e31296d4b5",
+        "ledger_entry": "a5f1c9d6a077d149efc89575218724743829fc79caa7c4c30b01abe6b776a0ff"
       },
       "status": "ok",
       "verdict": "PASS"
     },
     "editor": {
-      "at": "2026-12-23T13:20:14+0100",
+      "at": "2026-12-24T08:13:43+0100",
       "details": {
         "gates": {
           "fabricated_quotes": 0,
@@ -721,23 +762,23 @@
         "summary": "EDITOR PASS score=10.0/10 gates=0"
       },
       "inputs": {
-        "adversarial": "1bdbf59b3cbaf18ffc3d800af22c00d495b9c985767f0b99b005912340506843",
-        "chapter": "8cd7a1bec418c2935b815f5e937cffed0de87369be099112980f9f2ca54b9a86",
+        "adversarial": "a96936bf962a196a324e94019ec94371973280d41657518ea5cb5e89d5b2ce15",
+        "chapter": "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c",
         "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
-        "evidence": "f9ca63b6f8deee4ded0b421d4638a09ef508a23e699788412c5b709978aed7c3",
-        "validata": "dc8274baa952684e447a7f67d58526961ba7b904ad302b766fd8690faa97864c"
+        "evidence": "2c72542ed4e15b9f53f1287bb4929ebf8b3c39a212100c48163e94a5c516e6fb",
+        "validata": "53c3e5c36f25a2bc4bde7e254f3722df6451685a8f21f3e456c41f44c7491839"
       },
       "outputs": {},
       "status": "ok",
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-23T18:36:53+0100",
+      "at": "2026-12-24T07:47:37+0100",
       "details": {
         "mode": "insert",
-        "summary": "INSERTION DONE (8 exact edits; 3699 -> 3696 words in the text)",
-        "words_after": 3696,
-        "words_before": 3699
+        "summary": "INSERTION DONE (1 exact edits; 3696 -> 3694 words in the text)",
+        "words_after": 3694,
+        "words_before": 3696
       },
       "inputs": {
         "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
@@ -746,37 +787,32 @@
         "validata": "53c3e5c36f25a2bc4bde7e254f3722df6451685a8f21f3e456c41f44c7491839"
       },
       "outputs": {
-        "chapter": "3d7d29eaf8ef5a433eb4a128d0d4c072e00af342e38412b8f38ceff4911e3c89"
+        "chapter": "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "editorial_check": {
-      "at": "2026-12-23T19:12:04+0100",
+      "at": "2026-12-24T08:09:27+0100",
       "details": {
-        "advisory": 2,
+        "advisory": 1,
         "blocking": 0,
         "findings": [],
-        "inaccessible_sources": [
-          "C44: Thomas Freivogel, Waldvogel, Procopius, Dizionario storico della Svizzera (hls-dhs-dss.ch, 2013) — HTTP 403 Forbidden, non verificata direttamente.",
-          "C43, C44: Fritz Blaser, Luzerner Buchdruckerlexikon, Teil I (1929, e-periodica.ch) — non aperta direttamente.",
-          "C37, C41, C42, C45, C46: John Henry Hessels (EB1911 Typography, sottopagine djvu), Lucien Febvre e Henri-Jean Martin (The Coming of the Book), Wilhelm Ludwig Schreiber e Léon-Honoré Labande (Festschrift 1900) — non aperti direttamente in questa verifica.",
-          "C21: testo latino primario della supplica di Giovanni Andrea Bussi a Sisto IV (marzo 1472) — non aperto direttamente in questa verifica."
-        ],
+        "inaccessible_sources": [],
         "invalidated": [],
         "locked_findings": {},
-        "summary": "EDITORIAL CHECK PASS (0 blocking, 2 advisory, 0 claims invalidated, 4 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
+        "summary": "EDITORIAL CHECK PASS (0 blocking, 1 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
       },
       "inputs": {
-        "approved_text": "2c251ebae54bfa1770b7381a0ffb157939f30d8d240cdacc4e227069955d5f6c",
-        "chapter": "3d7d29eaf8ef5a433eb4a128d0d4c072e00af342e38412b8f38ceff4911e3c89",
+        "approved_text": "3d7d29eaf8ef5a433eb4a128d0d4c072e00af342e38412b8f38ceff4911e3c89",
+        "chapter": "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c",
         "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
         "evidence": "2c72542ed4e15b9f53f1287bb4929ebf8b3c39a212100c48163e94a5c516e6fb",
-        "locked_findings": "401c56065564ae99cfa1460bd1c43886f8cf089fb21721372a224d4e941b758c",
+        "locked_findings": "2ff2a7603a4465a94d408584d6b18a863276cd79a00dd2e626e7c0f0e66369a3",
         "validata": "53c3e5c36f25a2bc4bde7e254f3722df6451685a8f21f3e456c41f44c7491839"
       },
       "outputs": {
-        "editorial_check": "6da4faa3909b0028750e570df2329d8357a535840bd8751aba3b6f76e6b18db6"
+        "editorial_check": "6d328f20fe82dddd60ec6762f63382f50071d90608b0bcdb3d3ee53954c8bd69"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -866,17 +902,17 @@
       "verdict": "DONE"
     },
     "reader": {
-      "at": "2026-12-23T13:34:27+0100",
+      "at": "2026-12-24T08:24:43+0100",
       "details": {
-        "blocking": 9,
+        "blocking": 8,
         "gravity": {
-          "alta": 2,
+          "alta": 1,
           "bassa": 2,
           "media": 7
         },
         "invalidated": [],
         "scores": {
-          "chiarezza": 7.0,
+          "chiarezza": 8.0,
           "complessivo": 8.0,
           "conclusione": 9.0,
           "densita": 7.0,
@@ -886,13 +922,13 @@
           "struttura": 7.0,
           "voce": 9.0
         },
-        "summary": "READER BLOCKING (overall 8/10; 2 alta, 7 media, 2 bassa; read by GPT 6.2 Sol)"
+        "summary": "READER BLOCKING (overall 8/10; 1 alta, 7 media, 2 bassa; read by GPT 6.2 Sol)"
       },
       "inputs": {
-        "chapter": "8cd7a1bec418c2935b815f5e937cffed0de87369be099112980f9f2ca54b9a86"
+        "chapter": "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c"
       },
       "outputs": {
-        "reader_check": "5bfd7302c21e1752b552db5f544d824819ccfbeaea15988431ff39fefe332aeb"
+        "reader_check": "e743ed89a88b532569493e58afb904010e7dbf4fefacab8c9bafafd48dfc0080"
       },
       "status": "ok",
       "verdict": "BLOCKING"
@@ -986,27 +1022,31 @@
       "verdict": "PASS"
     },
     "reviewer_verify": {
-      "at": "2026-12-11T15:51:15+0100",
+      "at": "2026-12-24T08:17:23+0100",
       "details": {
         "changed": false,
-        "scores": {
-          "concreteness_integrity": 9,
-          "factual_accuracy": 9,
-          "language_voice": 8,
-          "narrative_structure": 8,
-          "originality_contribution": 8,
-          "reader_alignment": 8
+        "criteria": {
+          "apertura": "soddisfatto",
+          "arco": "soddisfatto",
+          "concetti": "in_parte",
+          "contratto": "soddisfatto",
+          "controfattuale": "soddisfatto",
+          "fatti": "in_parte",
+          "identita": "soddisfatto",
+          "ironia": "soddisfatto",
+          "note": "soddisfatto",
+          "progresso": "soddisfatto",
+          "protagonista": "soddisfatto"
         },
-        "summary": "REVIEWER VERIFY PASS 50/60",
-        "total": 50
+        "summary": "REVIEWER VERIFY PASS 9/11 criteria met; for the last pass: fatti, concetti"
       },
       "inputs": {
-        "chapter": "d5a62c70a8df25b53923e9e8d06f6491afc61355cc0922c38a683a5759d90056",
-        "evidence": "f9ca63b6f8deee4ded0b421d4638a09ef508a23e699788412c5b709978aed7c3",
-        "validata": "4192d6d789c999ebde87325a410cfb17a07a1183e96a7af323398d0a19b363ce"
+        "chapter": "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c",
+        "evidence": "2c72542ed4e15b9f53f1287bb4929ebf8b3c39a212100c48163e94a5c516e6fb",
+        "validata": "53c3e5c36f25a2bc4bde7e254f3722df6451685a8f21f3e456c41f44c7491839"
       },
       "outputs": {
-        "review_verify": "7863e1647e20c121fb0b0cf48b0a9f010e2ba11d0e09674de135a9be2563c59b"
+        "review_verify": "e4ebb83c7201b9deb30494e649d531ac5b14b3f8fa75c0c008fc27fd4657aa28"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -1050,7 +1090,8 @@
       "34a1a1dc5c9578cfadb8776c1ac2c96090aba2a9842831908b5e3cebdab942c8",
       "c0c682e0a9e002b7592dcfdcca921a0dd55f5b3facd17db04b8e45147bceb36a",
       "1bdbf59b3cbaf18ffc3d800af22c00d495b9c985767f0b99b005912340506843",
-      "611cff10fa9cbaccda325dc67c61ae368ebb03bb19a434b4e14f9a7d65ea0efe"
+      "611cff10fa9cbaccda325dc67c61ae368ebb03bb19a434b4e14f9a7d65ea0efe",
+      "a96936bf962a196a324e94019ec94371973280d41657518ea5cb5e89d5b2ce15"
     ],
     "book_note": [
       "af4bbe15f7af5736435915064854ed982e909d309745e4aa393ab7474fcb92ed",
@@ -1058,7 +1099,8 @@
       "93cc528477307efe47fd91e480b9cde5594f6a37df8978c1d3bfe6daa3870274",
       "bbd641549ae780f0319bcd96aba7561d3d6f167c8af4ecc85f27234fa49c4153",
       "a30827a10a9b160d4a5557e3f61760f573a00a907433200c0395d14af3cfd0ca",
-      "78259495e04861756c103c8d83b375119b76488405ca6d69ce2533bb1457c1ce"
+      "78259495e04861756c103c8d83b375119b76488405ca6d69ce2533bb1457c1ce",
+      "0e0ae22bcacfef5ad4a5ccdd291f038d24025ed6a27229e52212f5e31296d4b5"
     ],
     "chapter": [
       "42be92b7ed7c8529915da34859d311b1941e5b105da987117350f5a06f9a03a1",
@@ -1070,7 +1112,8 @@
       "1f0e7d029937e3e48f79a8e464e0b7b8387f3ed6f3698b61057f5bb0474adeee",
       "8cd7a1bec418c2935b815f5e937cffed0de87369be099112980f9f2ca54b9a86",
       "2c251ebae54bfa1770b7381a0ffb157939f30d8d240cdacc4e227069955d5f6c",
-      "3d7d29eaf8ef5a433eb4a128d0d4c072e00af342e38412b8f38ceff4911e3c89"
+      "3d7d29eaf8ef5a433eb4a128d0d4c072e00af342e38412b8f38ceff4911e3c89",
+      "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c"
     ],
     "dossier": [
       "c1bb0bcdcfc37da7f52960d7c69d59b20ddcd99b6a804427b687472dbe82112b",
@@ -1091,7 +1134,8 @@
       "849f4bba42b800b82da0033fb18c866524fc6fd0f64500928a54d13e9b3c394a",
       "209eae1261c441be21010a2ca27661eaea75587625b8f6638306a13e150e8904",
       "0f3310fc2c8f01c416aa08692fe51b8b88b8792f1c4812bed798fa1acc74818a",
-      "6da4faa3909b0028750e570df2329d8357a535840bd8751aba3b6f76e6b18db6"
+      "6da4faa3909b0028750e570df2329d8357a535840bd8751aba3b6f76e6b18db6",
+      "6d328f20fe82dddd60ec6762f63382f50071d90608b0bcdb3d3ee53954c8bd69"
     ],
     "evidence": [
       "2052482e06429f0c63b4ba52793be82fc5fa966ed85adae6f781da9e92f883bd",
@@ -1112,7 +1156,8 @@
       "38edf22d26b04751f883b1eb7c74c8df9ccf58eea0ebbfa5d14c199be96810ab",
       "c07ce389bce60c8ad71d46e6ce52cb620f35bf62bc4b431003b96c116e461536",
       "14d9db0ac801b5c998b68854d638e4f9bdf4ee94fa35306c1b94f84329fd1112",
-      "4aee0c414ea51ce907797d841ff4982f12c884669a5bf9778718721959809531"
+      "4aee0c414ea51ce907797d841ff4982f12c884669a5bf9778718721959809531",
+      "a5f1c9d6a077d149efc89575218724743829fc79caa7c4c30b01abe6b776a0ff"
     ],
     "patch": [
       "a627b43ff6b50c5db901e98d9caa721787b2221aeeb00690bc0e6b03edcbb595",
@@ -1142,7 +1187,8 @@
       "842251063062afb14731c919db4c914a2befbbf5d84914ec0832789e407696d8",
       "554dec17d6fc167524578463a9efdd4235ea3b68c51131e101741ace89c3f15c",
       "cff0a966750cda6b326273490589230d78ba228cbe2d6d03051704bcdc819b92",
-      "5bfd7302c21e1752b552db5f544d824819ccfbeaea15988431ff39fefe332aeb"
+      "5bfd7302c21e1752b552db5f544d824819ccfbeaea15988431ff39fefe332aeb",
+      "e743ed89a88b532569493e58afb904010e7dbf4fefacab8c9bafafd48dfc0080"
     ],
     "reader_score": [
       "4bc2cf7ac1162c4aa9d9588c0ae6953f9d294e77df05c9acb4a2089ca49df450",
@@ -1157,7 +1203,8 @@
       "c867f9175d3ce0b25529db806fbc055f1876a3769a616f7cf201bdd34922d910",
       "9c0ed090bbff2a2ff37178df661bd3ab2a437f8ce1a44f858f725a4615ff4353",
       "c111529bacc402562fd131bf7860c704e1a97367bd35745e019a37d6547464f2",
-      "7863e1647e20c121fb0b0cf48b0a9f010e2ba11d0e09674de135a9be2563c59b"
+      "7863e1647e20c121fb0b0cf48b0a9f010e2ba11d0e09674de135a9be2563c59b",
+      "e4ebb83c7201b9deb30494e649d531ac5b14b3f8fa75c0c008fc27fd4657aa28"
     ],
     "validata": [
       "db99b703bfd8c399dde04770f376e7b9a530f276399bd5db45862d0181003f8b",

@@ -107,6 +107,18 @@ Uno dei bocciati, un maestro di campagna del Sud che si chiamava Hong Xiuquan, d
 
 Gli esami furono aboliti nel 1905, con un editto di poche righe. Sei anni dopo cadde anche l'impero. Si era retto a lungo anche su una scala, e quando la tolsero molti non ebbero più motivo di guardare in su.
 
+## L'altro maestro
+
+Fino a qualche anno prima che Confucio si perdesse davanti alla porta orientale, a Zheng aveva fatto scuola un altro. Si chiamava Deng Xi e insegnava a vincere le cause. Voleva una veste per un processo grosso, giacca e calzoni per uno piccolo. Confucio si accontentava della carne secca, ma gli allievi di Deng Xi, dicono, non si riusciva a contarli.
+
+Si racconta che un ricco annegò nel fiume in piena e che un tale ripescò il corpo. Per restituirlo chiedeva troppo, e la famiglia andò da Deng Xi. State tranquilli, disse lui: a chi altro può venderlo? Allora ci andò anche quello che aveva il corpo. Sta' tranquillo, gli disse: da chi altro possono comprarlo?
+
+La storia ci arriva da gente che non lo poteva soffrire e scriveva più di due secoli dopo. Finì ucciso, e le fonti non sono d'accordo su chi lo volle morto. La più antica aggiunge che chi lo uccise adottò il codice scritto da Deng Xi. Quando arrivò Confucio, in cerca di ascolto, forse in città si giudicava ancora secondo quelle leggi.
+
+Mettiamo che dei due maestri fosse mancato Confucio. Gli Stati in guerra avrebbero cercato lo stesso uomini capaci di tenere un registro e di riscuotere una tassa, e qualcuno glieli avrebbe preparati. Magari in una scuola come quella di Zheng. Forse sarebbe arrivato perfino un esame, su altri libri. Non è detto che avrebbe funzionato peggio.
+
+Può darsi che Deng Xi volesse davvero leggi migliori. Confucio voleva che di cause non ce ne fossero, e contava su uomini migliori. Che un uomo debba vincere sé stesso, a quanto pare, stava già in un libro antico, e a dirlo era proprio Confucio. Se lui non fosse nato, qualcun altro ci avrebbe aperto sopra una scuola?
+
 ## La tomba
 Nel novembre del 1966 arrivarono a Qufu, la città del maestro, le guardie rosse. Erano studenti, duecento circa, venuti da Pechino. Venivano da una scuola che formava insegnanti.
 

@@ -152,7 +152,7 @@ Arriva il tema. È una riga del maestro. Chen la conosce, le conosce tutte, ne h
 Chen verrà bocciato. Succede quasi a tutti. Tornerà fra tre anni, e poi ancora, e un giorno nella cella accanto potrebbe sedersi suo figlio.
 
 [P49]
-Eppure quella macchina crudele manteneva una promessa. Il figlio di un contadino, in teoria, e qualche volta in pratica, poteva superare il figlio di un ministro perché aveva studiato di più. In Europa, negli stessi anni, i posti si ereditavano o si compravano. Dentro la cella, schiacciata dai regolamenti, c'era ancora la bomba del vecchio maestro: junzi si diventa.
+Eppure quella macchina crudele manteneva una promessa. Il figlio di un contadino, in teoria, e qualche volta in pratica, poteva superare il figlio di un ministro perché aveva studiato di più. In Europa, per secoli, i posti si erano ereditati o comprati. Dentro la cella, schiacciata dai regolamenti, c'era ancora la bomba del vecchio maestro: junzi si diventa.
 
 [P50]
 Uno dei bocciati, un maestro di campagna del Sud che si chiamava Hong Xiuquan, dopo il terzo fallimento si ammalò. Delirò per giorni e vide il cielo, e in cielo un vecchio dalla barba d'oro, e Confucio, trascinato davanti a lui e preso a frustate per aver insegnato male. Quando guarì ritentò l'esame. Bocciato di nuovo. Allora lesse un opuscolo di missionari, concluse di essere il fratello minore di Gesù e fece a pezzi le tavolette del maestro. La guerra che ne seguì durò quattordici anni e uccise almeno venti milioni di persone.
@@ -186,7 +186,7 @@ Nel novembre del 1966 arrivarono a Qufu, la città del maestro, le guardie rosse
 Spezzarono le steli. Sfondarono il ventre delle statue e ne tirarono fuori i libri antichi che qualcuno, secoli prima, vi aveva nascosto. Trascinarono per le strade il Confucio del tempio, con un cartello addosso, e lo bruciarono. Poi andarono al bosco dove riposa la famiglia Kong, oltre settanta generazioni, e cominciarono a scavare.
 
 [P60]
-Il tumulo grande lo lasciarono come pezzo forte. C'era la folla. Scavarono a lungo, e possiamo immaginare il momento in cui le pale rallentano e tutti si sporgono per vedere finalmente com'era fatto, l'uomo a cui davano la colpa di duemila anni.
+Il tumulo grande lo lasciarono come pezzo forte. C'era la folla. Scavarono per due giorni, poi usarono la dinamite; possiamo immaginare il momento in cui la polvere ricade e tutti si sporgono per vedere finalmente com'era fatto, l'uomo a cui davano la colpa di duemila anni.
 
 [P61]
 Dentro, a quanto si racconta, non c'era niente. Terra.[^9]
