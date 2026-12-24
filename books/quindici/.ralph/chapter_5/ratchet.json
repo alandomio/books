@@ -1,0 +1,545 @@
+{
+  "schema_version": 1,
+  "status": "converged",
+  "base_chapter": "6344508e05c5d1be561e5befee56394632f37a58009448872c8d2f17d6f15e0e",
+  "chapter_sha": "e2a90e30da700d0e443e0988c3fd92557549d6a424b18349c6ce35c819110c09",
+  "review_at": "2026-12-24T17:56:31+0100",
+  "started": "2026-12-24T17:56:31+0100",
+  "review": "adversarial",
+  "segments": [
+    {
+      "id": "P01",
+      "text": "# Gengis Khan. Il sistema della steppa",
+      "locked": true
+    },
+    {
+      "id": "P02",
+      "text": "## Il pesce",
+      "locked": true
+    },
+    {
+      "id": "P03",
+      "text": "Pescavano in quattro sull'alto Onon, con gli aghi da cucito piegati a fare da amo, e quel giorno abboccò un pesce lucido. Lo tirarono su Temujin e suo fratello Khasar. Gli altri due, Begter e Belgutei, figli dello stesso padre e di un'altra madre, glielo strapparono di mano. Giorni prima era successo con un'allodola.",
+      "locked": true
+    },
+    {
+      "id": "P04",
+      "text": "A casa, cioè in una tenda di feltro con dentro due donne e troppi ragazzi, un pesce contava. Il padre era morto. I parenti avevano levato il campo portandosi via la gente, e la madre, Hoelun, aveva afferrato lo stendardo, li aveva inseguiti a cavallo e ne aveva riportati indietro la metà. Poi se n'erano andati anche quelli. Da allora lei scavava radici con un bastone appuntito, raccoglieva mele selvatiche e cipolle, e teneva il conto di chi aveva mangiato.",
+      "locked": true
+    },
+    {
+      "id": "P05",
+      "text": "Temujin e Khasar entrarono a protestare. Hoelun disse di smetterla. Fuori avevano dei nemici, dentro erano in pochi: «Non abbiamo altro amico che la nostra ombra». I due non volevano sentir parlare di ombre. Ci hanno preso l'allodola, dissero, adesso il pesce. Come possiamo vivere insieme a loro? Buttarono di lato il feltro della porta e uscirono.",
+      "locked": true
+    },
+    {
+      "id": "P06",
+      "text": "Begter stava seduto su un'altura a guardare i cavalli. Li vide arrivare con gli archi, Temujin da dietro, Khasar davanti. Chiese che risparmiassero Belgutei. Poi incrociò le gambe e aspettò.",
+      "locked": true
+    },
+    {
+      "id": "P07",
+      "text": "Tirarono tutti e due.",
+      "locked": true
+    },
+    {
+      "id": "P08",
+      "text": "La madre capì appena li vide in faccia. Li coprì di insulti, una belva dopo l'altra: la pantera, il leone, il lupo, il cane che morde la propria placenta. Erano pochi, e adesso erano uno di meno.",
+      "locked": true
+    },
+    {
+      "id": "P09",
+      "text": "Temujin era un ragazzo. Una trentina d'anni più tardi sarebbe stato Gengis Khan. Questa storia non la mise in giro un nemico: sta nel libro della sua famiglia, la *Storia segreta dei Mongoli*, scritto per i parenti nei decenni dopo la sua morte. Di solito, quando una famiglia arriva al potere, un fratello ucciso per un pesce sparisce dai ricordi. Loro lo misero quasi all'inizio.[^1]",
+      "locked": true
+    },
+    {
+      "id": "P10",
+      "text": "## Lana",
+      "locked": true
+    },
+    {
+      "id": "P11",
+      "text": "I parenti che li avevano abbandonati tornarono a vedere come cresceva il ragazzo, e lo portarono via. Gli chiusero il collo in una tavola di legno e lo passarono di tenda in tenda, una notte per ciascuna. Una sera di festa lo affidarono a un giovanotto di poca forza. Temujin gli diede la tavola in testa, corse al fiume e si stese nell'acqua sulla schiena, con il legno che galleggiava e la faccia fuori.",
+      "locked": true
+    },
+    {
+      "id": "P12",
+      "text": "C'era la luna. Uno di quelli che lo cercavano, Sorqan Shira, gli passò accanto e lo vide. Gli disse di stare giù e tirò dritto. Agli altri suggerì di guardare meglio dove avevano già guardato.",
+      "locked": true
+    },
+    {
+      "id": "P13",
+      "text": "Sarebbe stata una buona azione perfetta, di quelle che non costano niente, se il ragazzo non si fosse presentato poco dopo nella sua tenda. L'aveva trovata nel buio, seguendo il rumore del bastone che sbatteva il latte di giumenta. Sorqan Shira avrebbe voluto mandarlo via: non ti avevo detto di andare da tua madre? Furono i suoi figli a opporsi. Se lo sparviero insegue un passero, dissero, il cespuglio lo salva; e tu parli così a uno che è venuto da noi? Bruciarono la tavola nel fuoco e nascosero Temujin dietro la tenda, in un carro pieno di lana.",
+      "locked": true
+    },
+    {
+      "id": "P14",
+      "text": "Al terzo giorno arrivarono a frugare. Guardarono sotto i letti, poi salirono sul carro e cominciarono a buttare giù la lana. Erano quasi in fondo. Con questo caldo, disse Sorqan Shira, chi resisterebbe lì sotto? Era un'osservazione di buon senso, e si era d'estate. Scesero.",
+      "locked": true
+    },
+    {
+      "id": "P15",
+      "text": "Appena furono lontani Sorqan Shira ritrovò la voce. Per poco non ci facevi volare via come cenere, disse al ragazzo. Gli diede una giumenta senza sella, un agnello cotto, un arco e due frecce, cioè il necessario per andarsene e niente che invogliasse a restare.",
+      "locked": true
+    },
+    {
+      "id": "P16",
+      "text": "Anni dopo Temujin aveva una moglie, Borte, qualche compagno e qualche cavallo. Un'alba, una vecchia serva sentì tremare la terra. Arrivavano i Merkit, e avevano la memoria lunga: Hoelun, prima di essere la madre di Temujin, era stata portata via a uno di loro. Saltarono tutti in sella. Per Borte un cavallo non c'era.",
+      "locked": true
+    },
+    {
+      "id": "P17",
+      "text": "La serva la nascose in un carro chiuso e si avviò. L'asse si spezzò. I cavalieri si fermarono: che cosa porti?",
+      "locked": true
+    },
+    {
+      "id": "P18",
+      "text": "Lana, disse la vecchia.",
+      "locked": true
+    },
+    {
+      "id": "P19",
+      "text": "Smontarono e guardarono dentro.",
+      "locked": true
+    },
+    {
+      "id": "P20",
+      "text": "Per riprenderla Temujin chiese aiuto a due uomini più forti di lui. Uno era Toghrul, un re della steppa che era stato amico di suo padre. L'altro era Jamukha, il suo fratello giurato. Attaccarono di notte, e lui corse in mezzo alla gente in fuga chiamandola per nome, finché lei riconobbe la voce. I Merkit, intanto, l'avevano data a uno dei loro.",
+      "locked": true
+    },
+    {
+      "id": "P21",
+      "text": "Nacque un bambino, Jochi. Una cronaca persiana assicura che Borte lo aspettasse già prima di quell'alba.[^2] Temujin lo tenne come il primo dei suoi figli.",
+      "locked": true
+    },
+    {
+      "id": "P22",
+      "text": "## Il perno",
+      "locked": true
+    },
+    {
+      "id": "P23",
+      "text": "Nel 1202 vinse i Tatari. Avevano ucciso degli antenati, e i conti con loro erano aperti da generazioni.",
+      "locked": true
+    },
+    {
+      "id": "P24",
+      "text": "I parenti si riunirono in una tenda, senza estranei, per decidere che cosa fare dei prigionieri. Il perno che tiene la ruota di un carro attaccata all'asse sta a un metro da terra, circa. Decisero di uccidere tutti i maschi più alti del perno. Gli altri li avrebbero divisi fra loro come schiavi.",
+      "locked": true
+    },
+    {
+      "id": "P25",
+      "text": "All'uscita un tataro, Yeke Cheren, chiese a Belgutei che cosa avessero deciso. Belgutei glielo disse.",
+      "locked": true
+    },
+    {
+      "id": "P26",
+      "text": "I Tatari si barricarono. Ciascuno si mise un coltello nella manica. Ne uccisero molti, prima di essere uccisi. Poi i maschi furono misurati. Le donne rimasero vive, e i bambini piccoli.",
+      "locked": true
+    },
+    {
+      "id": "P27",
+      "text": "Temujin prese in moglie una figlia di Yeke Cheren. Lei gli parlò di una sorella più grande, Yisui. La cercarono, la trovarono in un bosco, e prese in moglie anche lei.",
+      "locked": true
+    },
+    {
+      "id": "P28",
+      "text": "Un giorno bevevano insieme, lui e le due sorelle, con molta gente intorno. Yisui sospirò. Lui la sentì. Ordinò che tutti i presenti si dividessero in gruppi, ognuno con la sua famiglia.",
+      "locked": true
+    },
+    {
+      "id": "P29",
+      "text": "Avanzò un giovane. Era lo sposo di Yisui. Era scappato, e aveva creduto che in mezzo a tanti nessuno lo avrebbe notato.",
+      "locked": true
+    },
+    {
+      "id": "P30",
+      "text": "Quelli come lui, disse Temujin, li abbiamo già misurati al perno.",
+      "locked": true
+    },
+    {
+      "id": "P31",
+      "text": "Lo uccisero subito.",
+      "locked": true
+    },
+    {
+      "id": "P32",
+      "text": "## Sotto la stessa coperta",
+      "locked": true
+    },
+    {
+      "id": "P33",
+      "text": "Presi uno per uno, gli uomini li misurava in un altro modo. Dopo una battaglia chiese ai prigionieri chi di loro, dall'alto di una cresta, gli avesse colpito al collo il cavallo. Un arciere si fece avanti: io. A Temujin piacque che non l'avesse nascosto. Lo chiamò Jebe, freccia, e gli diede un comando. Pochi hanno fatto carriera tirando al cavallo del capo.",
+      "locked": true
+    },
+    {
+      "id": "P34",
+      "text": "Quello che si era scelto prima di tutti era Jamukha. A undici anni si erano scambiati un ossicino di capriolo e uno di rame, e ci avevano giocato sul ghiaccio dell'Onon. Da grandi, ritrovata Borte, se lo giurarono di nuovo. Si scambiarono cinture d'oro e cavalli, fecero festa, e la notte dormirono loro due soli sotto la stessa coperta. Durò un anno e mezzo.",
+      "locked": true
+    },
+    {
+      "id": "P35",
+      "text": "Una sera, mentre spostavano il campo, Jamukha disse una cosa sui pascoli. Se ci mettiamo vicino al monte stanno bene quelli dei cavalli, se ci mettiamo vicino al fiume quelli delle pecore. Temujin non capì. Rimase indietro e andò a chiedere a sua madre. Prima che Hoelun potesse aprire bocca rispose Borte: di Jamukha dicono che si stanca presto degli amici, e adesso si è stancato di noi. Non montiamo le tende, andiamocene stanotte.",
+      "locked": true
+    },
+    {
+      "id": "P36",
+      "text": "Viaggiarono fino all'alba. L'amicizia più bella della steppa era finita su una frase intorno alle pecore, e può anche darsi che Jamukha stesse parlando di pecore.",
+      "locked": true
+    },
+    {
+      "id": "P37",
+      "text": "Nel 1201 quelli che di Temujin non volevano saperne elessero lui, Jamukha, khan di tutti. Un capo solo, la steppa lo stava già cercando; altri ci avevano provato prima, e a sud gli imperatori Jin, padroni della Cina del nord, si davano da fare perché nessuno ci riuscisse. Per un momento quel capo fu lui. Avesse vinto, forse la sua alleanza si sarebbe sciolta alla prima estate, forse avrebbe retto.",
+      "locked": true
+    },
+    {
+      "id": "P38",
+      "text": "Perse, e poi continuò a perdere. Alla fine gli erano rimasti cinque compagni, sui monti, e quei cinque lo legarono e lo consegnarono. Si aspettavano un premio. Ma sui servi che consegnano il padrone Temujin aveva un'idea precisa: chi l'ha fatto una volta sa come si fa. Li fece uccidere davanti a Jamukha, con i loro figli.",
+      "locked": true
+    },
+    {
+      "id": "P39",
+      "text": "A lui, invece, propose di ricominciare. Torniamo insieme, disse, come le due stanghe di un carro.",
+      "locked": true
+    },
+    {
+      "id": "P40",
+      "text": "No, disse Jamukha. Ormai il mondo è tuo. Sarei un pidocchio nel tuo colletto, una spina nel risvolto della veste. Poi gli spiegò perché era andata così. Tu avevi una madre saggia, dei fratelli, dei compagni coraggiosi. Io ho perso i genitori da piccolo, fratelli non ne avevo, i compagni li hai visti, e mia moglie parla troppo.",
+      "locked": true
+    },
+    {
+      "id": "P41",
+      "text": "Nel libro della famiglia, insomma, il vinto analizza la sconfitta con grande lucidità, e arriva alla conclusione che alla famiglia piaceva di più.",
+      "locked": true
+    },
+    {
+      "id": "P42",
+      "text": "Chiese di morire senza che si versasse il suo sangue, e fu accontentato. Era il solo fratello che Temujin si fosse scelto da sé.",
+      "locked": true
+    },
+    {
+      "id": "P43",
+      "text": "## Il cammello bianco",
+      "locked": true
+    },
+    {
+      "id": "P44",
+      "text": "Nel 1206, alle sorgenti dell'Onon, sotto uno stendardo bianco a nove code, un'assemblea di tutta la steppa gli diede il nome nuovo: Gengis Khan. Il fiume era quello del pesce.",
+      "locked": true
+    },
+    {
+      "id": "P45",
+      "text": "Contare la gente per dieci, per cento e per mille era un'usanza vecchia di secoli. Lui la adoperò per smontare i nemici. I popoli vinti finirono a pezzi dentro unità di mille, mescolati, e a comandarli mise un po' chi voleva: un pastore, un carpentiere, Sorqan Shira, quello della lana. Chi si era alleato in tempo e aveva sposato una sua figlia, invece, si tenne la sua gente tutta intera. Conveniva molto essere un genero. I figli dei comandanti entrarono nella guardia del khan, diecimila uomini, con un rango superiore a quello di chi, fuori, ne comandava mille. Per i ragazzi era un onore; per i padri, un motivo di riflettere prima di farsi venire delle idee.",
+      "locked": true
+    },
+    {
+      "id": "P46",
+      "text": "Restava la famiglia, che ebbe quasi la metà di tutto. Fra la madre e il fratello più piccolo ne toccarono diecimila. Hoelun, che era partita dalle radici, trovò che fossero pochi, e tacque.",
+      "locked": true
+    },
+    {
+      "id": "P47",
+      "text": "Non tacque a lungo. Uno sciamano molto ascoltato andò a riferire un messaggio del Cielo: una volta avrebbe regnato Temujin, un'altra Khasar. Khasar era quello dell'altra freccia. Il khan montò a cavallo la notte stessa e andò ad arrestarlo.",
+      "locked": true
+    },
+    {
+      "id": "P48",
+      "text": "Qualcuno avvertì la madre. Hoelun attaccò un cammello bianco a un carro nero, viaggiò fino al mattino e arrivò con il sole. Trovò Khasar con le maniche legate, senza cappello e senza cintura, e Gengis Khan che lo interrogava. Scese, furiosa. Slegò Khasar con le sue mani. Poi si sedette per terra a gambe incrociate, si aprì la veste, tirò fuori i seni e se li posò sulle ginocchia. Li vedete? disse. È il latte che avete bevuto tutti e due. Che cosa ha fatto Khasar?",
+      "locked": true
+    },
+    {
+      "id": "P49",
+      "text": "Il signore della steppa, diecimila guardie, ebbe paura. Lo dice il libro, e glielo fa ammettere: mi sono spaventato, e mi sono vergognato. Ritiriamoci, ordinò, come si ordina a un esercito, e si ritirò.",
+      "locked": true
+    },
+    {
+      "id": "P50",
+      "text": "Più tardi, senza dirle niente, tolse a Khasar gran parte della sua gente. Di quattromila gliene lasciò millequattrocento.",
+      "locked": true
+    },
+    {
+      "id": "P51",
+      "text": "Quando Hoelun lo venne a sapere, invecchiò di colpo.",
+      "locked": true
+    },
+    {
+      "id": "P52",
+      "text": "## Madre Terra è larga",
+      "locked": true
+    },
+    {
+      "id": "P53",
+      "text": "Poi la guerra uscì dalla steppa. Toccò ai Tangut, a sud del deserto, che si piegarono e promisero un tributo. Dal 1211 toccò ai Jin; nel 1215 cadde la loro capitale, dove oggi c'è Pechino, e fu saccheggiata. Non faceva tutto lui. La guerra in Cina la lasciò a Muqali, uno di quelli scelti, e a prendersi un regno intero nel cuore dell'Asia mandò Jebe, quello del cavallo. Così arrivò ad avere per vicino lo scià di Corasmia, padrone di Samarcanda, e gli mandò una carovana. Un governatore dello scià massacrò i mercanti. Gengis Khan mandò degli ambasciatori a chiedere conto, e lo scià li fece ammazzare.",
+      "locked": true
+    },
+    {
+      "id": "P54",
+      "text": "Era il 1219, e si preparava la partenza. Quello che successe allora in una tenda lo racconta soltanto il libro della famiglia. C'erano i fratelli, i figli, i vecchi compagni. Parlò Yisui, la moglie tatara. Tu vai a passare monti alti e fiumi larghi, disse, e chi nasce non dura. «Quando il tuo corpo, come un grande vecchio albero, cadrà», a chi lascerai la tua gente?",
+      "locked": true
+    },
+    {
+      "id": "P55",
+      "text": "Ci avevano pensato tutti. Dirlo era un altro mestiere.",
+      "locked": true
+    },
+    {
+      "id": "P56",
+      "text": "Ha ragione, disse lui. Non me l'avete chiesto voi fratelli, non me l'avete chiesto voi figli. E io dormivo, come se la morte non dovesse prendermi. Si girò verso Jochi: sei il maggiore, parla.",
+      "locked": true
+    },
+    {
+      "id": "P57",
+      "text": "Jochi non fece in tempo. Chagatai, il secondo, si mise in mezzo. Se fai parlare lui, vuol dire che lasci tutto a lui? E dovremmo farci comandare da «questo bastardo dei Merkit»?",
+      "locked": true
+    },
+    {
+      "id": "P58",
+      "text": "Jochi si alzò e lo prese per il colletto. L'altro prese lui. Erano due uomini fatti, padri di figli grandi, con migliaia di persone ai loro ordini, e i compagni del padre li tiravano per le braccia per staccarli. Gengis Khan stava seduto. Non diceva una parola.",
+      "locked": true
+    },
+    {
+      "id": "P59",
+      "text": "Parlò un consigliere, Koko Chos, che era stato messo accanto proprio a Chagatai. Parlò di Borte. Prima che voi nasceste, disse, il cielo girava, tutti erano in guerra con tutti, nessuno dormiva nel suo letto. Vostra madre la presero allora. Non fu lei a volerlo. Non scappava di casa, non andava da un altro uomo. Vi ha tirati su insieme, e ha avuto fame perché mangiaste voi. E tu parli così da gelarle il cuore. Non siete usciti, tutti e due, dallo stesso ventre caldo?",
+      "locked": true
+    },
+    {
+      "id": "P60",
+      "text": "Solo allora il padre aprì bocca. Come puoi dire questo di Jochi? Jochi è il primo dei miei figli. Non dirlo più.",
+      "locked": true
+    },
+    {
+      "id": "P61",
+      "text": "Chagatai si calmò, quasi sorrise. Trovò anche una via d'uscita: i più grandi siamo Jochi e io, serviremo il padre insieme; e per dopo c'è Ogodei, che è uno tranquillo. Jochi disse che andava bene. Insieme, ripeté anche lui.",
+      "locked": true
+    },
+    {
+      "id": "P62",
+      "text": "Insieme? disse Gengis Khan. E perché arrivare a tanto? Madre Terra è larga, e ha molti fiumi e molte acque. Allargheremo i pascoli, darò a ciascuno il suo, e vi separerò.",
+      "locked": true
+    },
+    {
+      "id": "P63",
+      "text": "Restava da sentire l'erede. Ogodei rispose che avrebbe fatto il possibile. Dei discendenti, però, non garantiva: potevano nascergliene di così scarsi che, avvolti nell'erba fresca, un bue non li avrebbe mangiati. Il padre trovò l'immagine di suo gusto, la ripeté tale e quale e aggiunse che, in quel caso, fra tutti i suoi discendenti uno buono si sarebbe pur trovato.",
+      "locked": true
+    },
+    {
+      "id": "P64",
+      "text": "Poi partirono per la guerra, tutti insieme.",
+      "locked": true
+    },
+    {
+      "id": "P65",
+      "text": "## Una medicina",
+      "locked": true
+    },
+    {
+      "id": "P66",
+      "text": "Dietro alla guerra, a un anno o due di distanza, viaggiava un monaco. Si chiamava Qiu Chuji, era un maestro taoista, aveva settantadue anni. Gengis Khan lo aveva mandato a chiamare dalla Cina, e la strada per raggiungerlo si allungava, perché il khan intanto andava avanti a conquistare. Un discepolo teneva il diario.",
+      "locked": true
+    },
+    {
+      "id": "P67",
+      "text": "A nord della frontiera cinese passarono per un campo di battaglia «coperto di ossa umane sbiancate». Arrivarono a Samarcanda alla fine del 1221. L'acqua, scrive il discepolo, correva nei canali fino alle case. Prima della guerra ci vivevano più di centomila famiglie. Ne era rimasta la quarta parte.",
+      "locked": true
+    },
+    {
+      "id": "P68",
+      "text": "Samarcanda l'aveva presa Gengis Khan di persona. Nishapur la prese Tolui, il figlio più giovane. A Urgench mandò Jochi e Chagatai, che sotto le mura ricominciarono a litigare, finché il comando passò a Ogodei. Davanti a Bamiyan una freccia uccise un ragazzo, figlio di Chagatai, e Gengis Khan, che era il nonno, ordinò che in quella valle non restasse vivo niente. A Nishapur era morto un genero. Le cronache spiegano così le due stragi, con il lutto. Ma le città che resistevano, o che si ribellavano, facevano quella fine anche quando in famiglia non era morto nessuno.",
+      "locked": true
+    },
+    {
+      "id": "P69",
+      "text": "A Mosul uno storico, Ibn al-Athir, ascoltava i profughi. Per anni non se la sentì di scriverne. Quando cominciò, scrisse che avrebbe voluto non essere mai nato.",
+      "locked": true
+    },
+    {
+      "id": "P70",
+      "text": "Il monaco arrivò all'accampamento, fra le montagne dell'Hindu Kush, nel maggio del 1222. Era in viaggio da due anni. Gengis Khan lo fece accomodare e gli chiese subito quello che voleva sapere: «Hai una medicina dell'immortalità?»",
+      "locked": true
+    },
+    {
+      "id": "P71",
+      "text": "«Ci sono mezzi per preservare la vita», rispose Qiu Chuji, «ma nessuna medicina per l'immortalità».",
+      "locked": true
+    },
+    {
+      "id": "P72",
+      "text": "L'interprete tradusse. Il khan lo lodò per la franchezza, e gli fece piantare una tenda vicino alla sua.",
+      "locked": true
+    },
+    {
+      "id": "P73",
+      "text": "Presero l'abitudine di parlare. L'inverno passò, e in marzo, a caccia, Gengis Khan tirò a un grosso cinghiale; il cavallo inciampò e lui finì per terra, davanti alla bestia, che per qualche ragione rimase a guardarlo. Il monaco andò a trovarlo. Alla tua età, gli disse, dovresti cacciare meno. Consiglio eccellente, rispose lui; solo che noi Mongoli impariamo a cavalcare e a tirare da bambini, e smettere così, di colpo, non è facile. Comunque ci avrebbe pensato. Per due mesi, annota il discepolo, non andò a caccia.",
+      "locked": true
+    },
+    {
+      "id": "P74",
+      "text": "Qiu Chuji ripartì in primavera. Non volle bestiame; accettò un decreto con il sigillo che liberava dalle imposte i maestri del Tao. Alla morte non c'era rimedio. Alle tasse, per i taoisti, sì.[^3]",
+      "locked": true
+    },
+    {
+      "id": "P75",
+      "text": "Nell'inverno del 1226 Gengis Khan era di nuovo in marcia contro i Tangut, che gli avevano negato dei soldati. Si fermò a cacciare asini selvatici. Il cavallo si spaventò, e lui cadde.",
+      "locked": true
+    },
+    {
+      "id": "P76",
+      "text": "La mattina dopo fu Yisui a uscire e a parlare ai comandanti. Il khan aveva passato la notte con la febbre, disse, decidessero loro il da farsi. Gli consigliarono di tornare a casa e di riprendere la guerra quando fosse guarito. I Tangut avrebbero detto che era scappato, rispose. Andò avanti.",
+      "locked": true
+    },
+    {
+      "id": "P77",
+      "text": "Morì nell'agosto del 1227. Di che cosa, non si sa. Dei Tangut, si racconta, volle lo sterminio, e volle che a ogni pasto qualcuno ripetesse che non c'erano più. Gran parte di quelli rimasti la diede a Yisui.",
+      "locked": true
+    },
+    {
+      "id": "P78",
+      "text": "## Genero",
+      "locked": true
+    },
+    {
+      "id": "P79",
+      "text": "Jochi era morto qualche mese prima di lui. Tolui tenne la casa per due anni, e nel 1229 fu eletto Ogodei, come d'accordo.",
+      "locked": true
+    },
+    {
+      "id": "P80",
+      "text": "Le conquiste più grandi vennero dopo. Ogodei finì di prendersi la Cina del nord. Batu, figlio di Jochi, sottomise i principi russi e si spinse fino in Ungheria. Hulegu, figlio di Tolui, prese Baghdad e fece uccidere il califfo; suo fratello Kublai prese la Cina del sud. Quando si racconta che Gengis Khan galoppò dal Pacifico al Danubio, si mette in conto al nonno il lavoro dei nipoti.",
+      "locked": true
+    },
+    {
+      "id": "P81",
+      "text": "In famiglia, intanto, si andava avanti come si era cominciato. Nel 1251 il potere passò a un altro figlio di Tolui, Mongke, che per stare tranquillo fece giustiziare i capi che stavano con il ramo di Ogodei e ne disperse i principi. La storia dell'erba e del bue, a quel punto, gli tornava molto comoda. C'è chi sospetta che nella tenda del 1219 di buoi non avesse parlato nessuno, e che ce li abbia fatti entrare più tardi il ramo di Mongke, quando il libro era ormai in mano sua.[^4]",
+      "locked": true
+    },
+    {
+      "id": "P82",
+      "text": "Verso il 1260 Kublai combatteva contro un fratello, e Hulegu contro un cugino. A dividerli c'era mezza Asia, e la trovarono stretta.",
+      "locked": true
+    },
+    {
+      "id": "P83",
+      "text": "L'impero si spezzò in quattro. Il cognome tenne meglio. Che a regnare dovesse essere una stirpe sola era un'idea antica, l'avevano avuta già i Turchi secoli prima; ma adesso la stirpe era quella, e per generazioni, in mezza Asia, chi non discendeva da Gengis Khan di padre in figlio poteva avere tutto tranne il titolo di khan.",
+      "locked": true
+    },
+    {
+      "id": "P84",
+      "text": "Se ne accorse Tamerlano. Verso il 1370, in Asia centrale, aveva un esercito, aveva vinto i rivali e faceva paura a chiunque. Veniva però dalla famiglia sbagliata. Si cercò una principessa del sangue giusto e la sposò. Poi si cercò un khan, uno vero, con gli antenati in regola, lo mise sul trono e fece battere le monete con quel nome. Quando il khan morì, mise al suo posto il figlio. I decreti uscivano in nome del khan, le guerre le decideva Tamerlano, e non risulta che il khan avesse obiezioni.",
+      "locked": true
+    },
+    {
+      "id": "P85",
+      "text": "Per sé tenne un titolo più modesto, *güregen*, e ci teneva moltissimo. Combatté dall'Anatolia a Delhi, e dappertutto si faceva chiamare genero: di un suocero morto da un secolo e mezzo.",
+      "locked": true
+    },
+    {
+      "id": "P86",
+      "text": "## Cosmo",
+      "locked": true
+    },
+    {
+      "id": "P87",
+      "text": "Nel 1925 il governo comunista della Mongolia abolì i nomi di clan, anche per farla finita con quella nobiltà. Per settant'anni ognuno ebbe il suo nome e quello del padre. Poi il comunismo finì, gli omonimi non si contavano più, e una legge ordinò che ciascuno si riprendesse il nome degli antenati. Verso il 2004 serviva per la carta d'identità. Moltissimi non avevano idea di quale fosse.",
+      "locked": true
+    },
+    {
+      "id": "P88",
+      "text": "Andarono a chiedere al direttore della biblioteca di Stato, il linguista Serjee, che aveva girato per gli archivi e messo insieme un elenco di 1.260 nomi. Lui li metteva in guardia. Parecchi di quelli autentici volevano dire «Ladro», oppure «Famiglia dei sette ubriachi». Uno passa la vita a domandarsi da chi discende, e poi c'è il rischio che glielo dicano.",
+      "locked": true
+    },
+    {
+      "id": "P89",
+      "text": "A chi non trovava niente, o trovava i sette ubriachi, Serjee consigliava di avere coraggio e di inventarsene uno. Oggi sembrerà nuovo, diceva, ma fra cinquant'anni sarà vecchio.",
+      "locked": true
+    },
+    {
+      "id": "P90",
+      "text": "Una quantità enorme di gente preferì andare sul sicuro e scrisse Borjigin, il clan di Gengis Khan. Entrare nella famiglia compilando un modulo: nemmeno Tamerlano ci aveva pensato. Una madre di trent'anni, Ganaa, che in casa ne aveva discusso e poi aveva scelto il nome del villaggio dei suoi, faceva notare un inconveniente: i cognomi servivano a non confondersi, e se tutti prendono lo stesso ci si confonde come prima.",
+      "locked": true
+    },
+    {
+      "id": "P91",
+      "text": "Dovette scegliere anche Gurragchaa. Scelse Sansar, che vuol dire Cosmo. Nel marzo del 1981 era stato il primo mongolo a salirci, con una navicella sovietica, e per quasi otto giorni aveva girato intorno alla Terra, un giro ogni ora e mezza, più di cento giri, mentre sotto passavano, una volta o l'altra, la steppa e il deserto, Samarcanda, Pechino, il Danubio, le città illuminate di gente che dormiva, e poi l'oceano, che da lassù dura una mezz'ora, e poi di nuovo la steppa.",
+      "locked": true
+    },
+    {
+      "id": "P92",
+      "text": "[^1]: L'originale mongolo è perduto. Il libro si è salvato perché più tardi, in Cina, qualcuno lo trascrisse suono per suono con i caratteri cinesi. Quasi tutto quello che si racconta della giovinezza di Temujin viene da lì.",
+      "locked": true
+    },
+    {
+      "id": "P93",
+      "text": "[^2]: È la cronaca di Rashid al-Din, scritta verso il 1307 per i discendenti di Gengis Khan che regnavano in Persia. Lì i Merkit consegnano Borte a Toghrul, che la tratta come una nuora e la rimanda a casa.",
+      "locked": true
+    },
+    {
+      "id": "P94",
+      "text": "[^3]: Il diario del discepolo, Li Zhichang, uscì nel 1228, un anno dopo la morte di Gengis Khan. È scritto per far fare bella figura al maestro, ma la strada l'autore l'aveva fatta davvero.",
+      "locked": true
+    },
+    {
+      "id": "P95",
+      "text": "[^4]: Che Jochi e Chagatai non si sopportassero lo racconta anche Rashid al-Din. Le pagine della lite, però, diversi studiosi le ritengono ritoccate.",
+      "locked": true
+    }
+  ],
+  "findings": {
+    "B-01": {
+      "claim_ids": [
+        "C36"
+      ],
+      "class": "inadequate_source",
+      "fix": "Sostituire «fece uccidere gran parte dei principi discesi da Ogodei» con «fece giustiziare i capi che stavano con il ramo di Ogodei e ne disperse i principi».",
+      "id": "B-01",
+      "kind": "FACT",
+      "paragraphs": [
+        "P81"
+      ],
+      "problem": "Contro Rashid al-Din (trad. Boyle 1971, pp. 212-217) e Juvayni (trad. Boyle 1958, vol. II, pp. 582-592), Mongke nel 1251 non fece uccidere gran parte dei principi discesi da Ogodei: i 77 giustiziati erano emiri e comandanti che avevano appoggiato la congiura (oltre a funzionari come Qadaq e Cinqai e alla reggente Oghul Qaimish), mentre i principi ogodeidi furono in larga parte risparmiati ed esiliati o confinati (Shiremun e Naqu inviati in Cina, Khwaja sul Selenga, i figli di Koten, Qadan e Melik dotati di ordo). Anche May (2008) non menziona alcuna strage di principi e Bechtel (2021, § 3.5) conferma che Shiremun, Quca e Naqu evitarono le esecuzioni.",
+      "quote": "Nel 1251 il potere passò a un altro figlio di Tolui, Mongke, che per stare tranquillo fece uccidere gran parte dei principi discesi da Ogodei.",
+      "severity": "P0",
+      "status": "closed",
+      "review_section": "### `B-01` — Epurazione di Möngke del 1251: esecuzione di «gran parte dei principi discesi da Ogodei»\n\n- **Paragrafo:** `P81`\n- **Citazione minima:** «Nel 1251 il potere passò a un altro figlio di Tolui, Mongke, che per stare tranquillo fece uccidere gran parte dei principi discesi da Ogodei.»\n- **Tipo:** `FACT`\n- **Gravità:** `P0` (`BLOCKING`)\n- **Claim coinvolti:** `C36` (invalidato)\n- **Classe di origine:** `inadequate_source`\n- **Prova e grado di certezza (alta):**\n  - **Rashīd al-Dīn**, *The Successors of Genghis Khan* (trad. Boyle 1971, pp. 212–217), riferisce che i **77** messi a morte pubblicamente nel 1251 erano **emiri e comandanti** che avevano spinto i principi alla rivolta (insieme a Qadaq, Činqai, Eljigitei e l'*idi-qut* uiguro). Quanto ai principi maschi discesi da Ögödei, Möngke invocò il rispetto dei vincoli di sangue (*«respect the claims of kinship and consanguinity»*, p. 216): **Shiremun** e **Naqu** furono inviati in campagna/esilio in Cina (*Khitai*), **Khwaja/Quča** fu esentato e confinato sul Selenga, e i **figli di Köten**, **Qadaghan Oghul (Qadan)** e **Melik Oghul** furono risparmiati ricevendo ciascuno un *ordo* di Ögödei (p. 217). Delle figure del ramo ögödeide, l'esecuzione immediata colpì la reggente **Oghul Qaimish** (vedova di Güyük, annegata) e (secondo Juvaynī) la madre di Shiremun; i principi gengiskhanidi giustiziati nel 1251–1252 (Büri, Yesü Möngke) erano del ramo di Ča'adai, mentre Shiremun fu eliminato solo anni dopo.\n  - **Juvaynī**, *The History of the World-Conqueror* (trad. Boyle 1958, vol. II, pp. 582–592), conferma integralmente la stessa distinzione fra emiri giustiziati e principi ögödeidi risparmiati ed esiliati.\n  - **Timothy May (2008)**, citato in `C36`, non menziona alcuna strage né esecuzione di principi.\n  - **Michael J. Bechtel (2021)**, citato in `C36`, usa nel § 4.7 una formula generica (*«entire lines of Ögödei's descendants were executed»*) che contraddice il suo stesso § 3.5 (*«Shiremün was exiled. Quča was exiled to Korea... and Naqu was sent on a campaign... All three somehow avoided the executions that Möngke handed out liberally»*) e non regge contro le cronache primarie.\n- **Effetto sul lettore:** il lettore viene indotto a credere che Möngke abbia sterminato fisicamente quasi tutti i discendenti maschi di Ögödei nel 1251, alterando la portata della sua responsabilità storica e oscurando come i principi ögödeidi (inclusi i rami di Köten, Qadan, Melik e il nipote Kaidu) siano sopravvissuti e dispersi, non sterminati in massa.\n- **Intervento minimo:** sostituire «fece uccidere gran parte dei principi discesi da Ogodei» con «fece giustiziare i capi che stavano con il ramo di Ogodei e ne disperse i principi». **Costo:** cinque parole in più; conserva intatti il ritmo, l'ironia di «per stare tranquillo» e l'aggancio immediato alla frase sull'erba e sul bue.\n- **Esito:** Aperto.\n\n---",
+      "closed_in": 1
+    }
+  },
+  "invalidated_open": [],
+  "iterations": [
+    {
+      "n": 1,
+      "open_before": 1,
+      "open_after": 0,
+      "accepted": [
+        {
+          "unit": "U1",
+          "findings": [
+            "B-01"
+          ],
+          "paragraphs": [
+            "P81"
+          ]
+        }
+      ],
+      "rejected": [],
+      "at": "2026-12-24T18:04:36+0100",
+      "notes_dropped": [],
+      "notes": "# Revisione mirata a cricchetto — Capitolo 5 (iterazione 1)\n\n## Unità `U1` (`P81`)\n\n### Verifica indipendente delle fonti\nPer verificare il testo proposto di `P81` sono state riaperte direttamente le fonti primarie citate in `C36`:\n1. **Rashīd al-Dīn Hamadānī, *The Successors of Genghis Khan*** (trad. John Andrew Boyle, Columbia University Press, 1971, pp. 212–217, consultato nel testo integrale su Archive.org `Boyle1971RashidAlDin`): conferma che nel 1251 Möngke fece giustiziare pubblicamente **77 persone** fra emiri e istigatori della ribellione (tra cui i due figli di Eljigitei, poi lo stesso Eljigitei, Qadaq, Činqai e l'*idi-qut* uiguro, oltre alla reggente Oghul Qaimish, annegata nel feltro, e al principe ča'adaide Büri), mentre invocò il rispetto dei vincoli di sangue (*«respect the claims of kinship and consanguinity»*, p. 216) verso i principi maschi ögödeidi, inviando Shiremün e Naqu in campagna/esilio in *Khitai* (Cina), confinando Khwaja sul Selenga e assegnando ai figli di Köten, a Qadaghan Oghul e a Melik Oghul ciascuno un *ordo* di Ögödei (p. 217).\n2. **ʿAṭā-Malik Juvaynī, *The History of the World-Conqueror*** (trad. John Andrew Boyle, Manchester University Press, 1958, vol. II, pp. 588–592, consultato nel testo integrale su Archive.org `historyoftheworl011648mbp`): conferma la stessa distinzione fra esecuzione immediata degli emiri e *noyan* ribelli (e punizione di Oghul Qaimish e Qadaqach dopo processo) e clemenza/dispersione dei principi maschi (Shiremün, Naqu e Yesün-Toqa inviati in Manzi/Cina; Khwaja confinato nella regione di Solangai/Selenga; p. 592 n. 138 riporta l'esilio/prigionia presso gli eserciti anche nello *Yuanshi*).\n3. **Storia segreta dei Mongoli § 255** (trad. Igor de Rachewiltz) e dibattito filologico sull'interpolazione toluide (`C03`, `C22`, `C23`): confermano il motivo dell'erba fresca e del bue e il sospetto di interventi redazionali filotoluidi nei §§ 254–255.\n\n### Esito dei rilievi dell'unità\n- **`B-01` — CHIUSO (`closed`):** la frase precedente («fece uccidere gran parte dei principi discesi da Ogodei») è sostituita con «fece giustiziare i capi che stavano con il ramo di Ogodei e ne disperse i principi». Il testo proposto risolve integralmente la falsità sostanziale segnalata in `B-01`, rispecchia la distinzione attestata da Rashīd al-Dīn e Juvaynī fra esecuzione degli emiri/comandanti/capi schierati con il ramo ögödeide e dispersione (esilio, campagne, confino e ripartizione in *ordo* separati) dei principi maschi ögödeidi, e ristabilisce la corretta portata della responsabilità storica di Möngke (`PRD.md` § 7).\n\n### Controllo di eventuali nuovi P0 e note\n- **Nuovi rilievi bloccanti (`P0`):** nessuno (`[]`).\n  - L'anno (`1251`), l'identità di Möngke («un altro figlio di Tolui», in continuità con `P80`), il richiamo al passo dell'erba e del bue e la menzione del sospetto di ritocco toluide del libro reggono al controllo.\n  - La locuzione «per stare tranquillo» è un inciso ironico del narratore (interpretazione) coerente con il contesto della congiura e del consolidamento del potere di Möngke.\n- **Note rimosse (`notes_dropped`):** nessuna (`[]`). Il richiamo `[^4]` resta intatto e coerente con il paragrafo."
+    }
+  ],
+  "invalidated_left": [],
+  "researched": [
+    "B-01"
+  ],
+  "extra_researched": [],
+  "research": [
+    {
+      "iteration": 1,
+      "at": "2026-12-24T18:01:10+0100",
+      "changed": [
+        "C36"
+      ],
+      "added": [],
+      "second_pass": []
+    }
+  ]
+}

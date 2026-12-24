@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "chapter": "5",
+  "phase": "editorial",
+  "input_sha256": "643f9d621067e633fa04bf4f4c8d684783115d52d313c0a8f43aa04724890846",
+  "verdict": "DONE",
+  "outcomes": {
+    "A-01": "accettato: i vinti al posto dei prigionieri",
+    "A-02": "accettato: ammazzato il capo dell'ambasciata, non tutti",
+    "A-03": "accettato: una fetta enorme della gente al posto della proporzione",
+    "A-04": "accettato: quel capo sembrò lui",
+    "A-05": "accettato: i Tangut rimasti andarono a Yisui, senza dire che li diede lui",
+    "V5-01": "accettato: proclamato Gengis Khan; resta il fiume del pesce",
+    "V5-02": "accettato: rimase fuori un giovane, così non sembra farsi avanti da sé",
+    "R-01": "accettato: si dice che si contano anche le famiglie; la guardia ha un paragrafo suo",
+    "R-02": "accettato: detto che nessuno sa di chi fosse figlio Jochi, prima della cronaca persiana; il riconoscimento chiude il paragrafo",
+    "R-03": "accettato: segnalato il ritorno all'anno prima dei Tatari, e che a eleggere Jamukha è un'alleanza dei nemici di Temujin",
+    "R-04": "accettato: tolto il nome di Muqali; confine, carovana e ambasciatori in un paragrafo proprio",
+    "R-05": "accettato: tolta Nishapur; restano la lite sotto Urgench e il lutto di Bamiyan. Tolui è presentato dove serve, in Genero",
+    "R-06": "accettato in parte: tolto il nome di Batu, detto che nel 1251 il potere cambia ramo e di chi era la battuta sul bue; le conquiste restano, perché la struttura validata le chiede",
+    "R-07": "accettato: morte e sorte dei Tangut in due paragrafi, ordine tramandato distinto dai superstiti",
+    "R-08": "accettato: di Ganaa resta l'osservazione",
+    "R-09": "accettato: Belgutei richiamato come fratello di Begter",
+    "R-10": "accettato in parte: «un certo» lo segnala come persona nuova; respinta la ragione anticipata, perché spiegherebbe la chiusa"
+  }
+}

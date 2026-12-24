@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "chapter": "5",
+  "phase": "editor",
+  "input_sha256": "5a78ea0e4d45d55905992491c817d06b031b719112845dfce658797de22a1057",
+  "verdict": "PASS",
+  "factual_gates": {
+    "unsupported_claims": 0,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 0,
+    "misleading_attributions": 0,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 0
+  },
+  "nufs": [
+    {
+      "id": "N1",
+      "category": "factual",
+      "score": 1,
+      "note": "Si porta via l'origine (padre morto, abbandono, fame), il 1206 alle sorgenti dell'Onon e i vinti spezzati nelle unità di mille. Di come vinse si vedono Tatari e Jamukha; non che Toghrul gli divenne nemico. Non blocca. P1: «chiese ai prigionieri» (Jebe si presenta da sé, SH §§ 146-147), meglio «chiese ai vinti». P1: «sta a un metro da terra, circa» è una misura che le fonti non danno, ed è alta per il mozzo di un carro; meglio «arriva sì e no all'altezza di un bambino piccolo». P1: «che ebbe quasi la metà di tutto» è un conto del dossier; meglio «una fetta enorme di tutto»."
+    },
+    {
+      "id": "N2",
+      "category": "factual",
+      "score": 1,
+      "note": "Tangut, Jin e Corasmia, Samarcanda, Nishapur, Bamiyan, lo sterminio voluto per i Tangut, la morte nell'agosto 1227. Non blocca. P2: «Gran parte di quelli rimasti la diede a Yisui»; in SH § 268 avviene dopo la morte, meglio «andò a Yisui». P2: «li fece ammazzare» segue SH § 254, altre fonti dicono ucciso il solo capo. P2: in «Ne uccisero molti» il «ne» non ha antecedente."
+    },
+    {
+      "id": "N3",
+      "category": "factual",
+      "score": 1,
+      "note": "Russia, Ungheria, Baghdad e Cina del sud sono date ai nipoti per nome, con le guerre verso il 1260 e la frase sul lavoro messo in conto al nonno."
+    },
+    {
+      "id": "N4",
+      "category": "understanding",
+      "score": 1,
+      "note": "Già pronti: le unità per dieci, cento e mille, la stirpe unica, un capo che la steppa cercava. Suoi: l'uso delle unità per smontare i nemici e i generi lasciati interi. Degli eredi: le conquiste più grandi e le purghe. P1: «Per un momento quel capo fu lui» (lo elesse una coalizione), meglio «sembrò lui»."
+    },
+    {
+      "id": "N5",
+      "category": "understanding",
+      "score": 1,
+      "note": "Il libro della famiglia è dichiarato nella prima sezione e nella nota 1; il sospetto sul ritocco, con chi ci guadagnava, è nella sezione «Genero» e nella nota 4."
+    },
+    {
+      "id": "N6",
+      "category": "understanding",
+      "score": 1,
+      "note": "Jebe, Muqali, Sorqan Shira e i generi da una parte; madre, Khasar, figli e nipoti dall'altra, con le purghe di famiglia dopo la sua morte. Degli uomini scelti dopo il 1227 non si dice nulla. P1: «Avanzò un giovane» contraddice SH § 156, dove lo sposo di Yisui resta in disparte da tutti i gruppi e viene interrogato; meglio «Un giovane rimase fuori da tutti i gruppi»."
+    },
+    {
+      "id": "N7",
+      "category": "narrative",
+      "score": null,
+      "note": "Riuscito. Hoelun resta più di tutti, poi Borte, Yisui e Jamukha. «Come possiamo vivere insieme a loro?» e «Insieme?... vi separerò» si riconoscono senza commento. Avvisi di varietà: «quello dell'altra freccia», «quello della lana», «quello del cavallo» (formula già segnata nel 13); «Alle tasse, per i taoisti, sì» (la frase ellittica con «sì» è nel 13); Jamukha è il quarto rivale in un controfattuale, scelta motivata nella struttura validata."
+    },
+    {
+      "id": "N8",
+      "category": "narrative",
+      "score": null,
+      "note": "Riuscito. Si ride di generi, decreti, cognomi e successione; la strage dei Tatari e la lite su Jochi restano senza battute. L'ultima frase è larga e non conclude. Avvisi: molte sezioni e molti capoversi chiudono su una battuta o su una frase brevissima, e il lettore comincia ad aspettarla; la chiusa su una persona viva richiama il 13. P2: «Parecchi di quelli autentici volevano dire» dà una frequenza che la fonte non dà (li cita come esempi)."
+    }
+  ]
+}

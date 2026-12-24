@@ -1,0 +1,1706 @@
+- claim_id: C01
+  claim: "L'anno di nascita di Temüjin (Gengis Khan) non è attestato concordemente dalle fonti: Rashīd al-Dīn (Jāmiʿ al-tawārīkh) e i dati di Zhao Hong (Meng-Da Beilu, 1221) indicano il 1155 (Anno del Maiale), lo Yuanshi il 1162 (data più diffusa nella storiografia corrente) e alcuni sinologi come Paul Pelliot propongono il 1167 (Anno del Maiale successivo)."
+  claim_type: data
+  sources:
+    - ref: "Rashīd al-Dīn Hamadānī, Jāmiʿ al-tawārīkh (Compendium of Chronicles), ca. 1307, trad. Wheeler M. Thackston, Harvard University, 1998"
+      type: primaria
+      temporal_proximity: "circa 80 anni dopo la morte di Gengis Khan"
+      independence: "cronaca persiana ilkhanide basata su archivi mongoli (Altan Debter)"
+      locator: "sezione sulla nascita di Chinggis Khan (Anno del Maiale, 1155)"
+    - ref: "Paul Ratchnevsky, Genghis Khan: His Life and Legacy, Blackwell, Oxford, 1991"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "confronto critico tra Yuanshi (1162), Rashīd al-Dīn/Zhao Hong (1155) e ipotesi Pelliot (1167)"
+      locator: "cap. 1, discussione sulla data di nascita di Temüjin"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "da presentare come data incerta (intorno al 1162 secondo la cronologia più diffusa, ma con alternative 1155 e 1167)"
+  limitations: "Nessun documento coevo alla nascita esiste; la Storia segreta dei Mongoli non indica l'anno di nascita di Temüjin."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C02
+  claim: "La Storia segreta dei Mongoli, unica cronaca mongola interna del XIII secolo, reca un colofone (§ 282) che la dice completata nell'Anno del Topo durante una Grande Assemblea sul fiume Kelüren: gli studiosi la datano al 1228 (de Rachewiltz), al 1240 (datazione tradizionale) o al 1252 sotto Möngke (Christopher Atwood)."
+  claim_type: data
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (1–25 anni dopo il 1227 a seconda della datazione)"
+      independence: "unica fonte narrativa mongola interna del XIII secolo"
+      locator: "Introduction, pp. viii–ix, e § 282 (colofone)"
+    - ref: "Christopher P. Atwood, 'The Date of the Secret History of the Mongols Reconsidered', Journal of Song-Yuan Studies, 2007; e The Secret History of the Mongols, Penguin Classics, 2023"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "rilettura critica indipendente del colofone e degli anacronismi interni"
+      locator: "tesi sulla datazione al 1252 sotto Möngke"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: "il testo del XIII secolo è documentato; la datazione esatta è discussa tra 1228, 1240 e 1252 e va resa in due parole come libro di famiglia scritto nei decenni dopo la morte"
+  limitations: "L'originale in scrittura uiguro-mongola è perduto; il testo sopravvive solo in trascrizione fonetica e glossa cinese dell'epoca Ming (Yuan chao bi shi)."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H1
+    - H3
+  verification_status: verificato
+
+- claim_id: C03
+  claim: "La Storia segreta dei Mongoli pervenutaci è stata rielaborata e interpolata in epoca toluide (sotto Möngke e soprattutto Qubilai, 1260–1294), con inserimenti favorevoli alla casa di Tolui e la sostituzione del titolo Qan con Qa'an verso il 1266 (tranne una svista nel § 255), oltre all'aggiunta di due capitoli finali in epoca Ming dopo il 1369."
+  claim_type: interpretazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: secondaria
+      temporal_proximity: "apparato critico moderno su fonte del XIII secolo"
+      independence: "analisi filologica del testo mongolo-cinese"
+      locator: "Introduction, pp. x–xi"
+    - ref: "Michael J. Bechtel, From Collective Sovereignty to Autocracy: The Evolution of the Mongol Empire, 1227–1251, PhD Dissertation, University of Chicago, 2021"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "analisi indipendente della stratificazione politica del testo"
+      locator: "§ 1.4.1, § 2.1.2, § 2.3.1"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: ricostruzione
+  narrative_usage: "essenziale per valutare i passi dinastici (soprattutto §§ 254–255) come testo rielaborato nell'interesse dei vincitori"
+  limitations: "Non sempre è possibile separare con certezza assoluta il nucleo originario dalle aggiunte toluide, perché non esistono manoscritti anteriori all'edizione Ming."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H3
+  verification_status: verificato
+
+- claim_id: C04
+  claim: "La Storia segreta conserva episodi scomodi per il fondatore (l'uccisione del fratellastro Bekter, Börte lasciata senza cavallo, il sospetto su Qasar) perché fu composta per la cerchia interna della famiglia regnante (Altan Uruq) secondo l'etica realistica dell'epica orale della steppa, non come agiografia esterna."
+  claim_type: interpretazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: secondaria
+      temporal_proximity: "apparato critico moderno"
+      independence: "analisi filologico-letteraria"
+      locator: "Introduction, pp. xvi–xvii"
+    - ref: "Paul Ratchnevsky, Genghis Khan: His Life and Legacy, Blackwell, Oxford, 1991"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "analisi storica indipendente"
+      locator: "sezione sulla giovinezza di Temüjin e la funzione della Storia segreta"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "spiega perché il libro di famiglia racconti anche episodi che una dinastia di solito tace, senza trasformare tali episodi in cronaca documentaria verificata"
+  limitations: "L'identità dell'autore resta ignota (de Rachewiltz propone Ögödei stesso o la sua cerchia; altri Šigi Qutuqu)."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H1
+  verification_status: verificato
+
+- claim_id: C05
+  claim: "Dopo la sconfitta di Temüjin contro Jamuqa a Dalan Baljut (ca. 1187), la Storia segreta tace per circa un decennio fino al 1196; l'inviato cinese Song Zhao Hong, nel Meng-Da Beilu (1221), riferisce invece che Temüjin trascorse anni in prigionia o servitù presso la dinastia Jin."
+  claim_type: fatto
+  sources:
+    - ref: "Zhao Hong, Meng-Da Beilu (Resoconto completo dei Mongoli-Tatari), 1221, citato in Paul Ratchnevsky, Genghis Khan: His Life and Legacy, Blackwell, Oxford, 1991"
+      type: primaria
+      temporal_proximity: "coeva (scritto nel 1221, sei anni prima della morte di Gengis Khan)"
+      independence: "fonte diplomatica cinese Song indipendente dalle fonti mongole"
+      locator: "notizia sulla prigionia giovanile presso i Jin (discussa nella biografia di Ratchnevsky)"
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "citabile in una frase come possibile spiegazione della lacuna di un decennio su cui tacciono la Storia segreta e Rashīd al-Dīn"
+  limitations: "Il Meng-Da Beilu non è stato letto integralmente nell'originale ma tramite sintesi storiografiche; né la Storia segreta (de Rachewiltz 2015) né Rashīd al-Dīn nei passi verificati confermano la prigionia presso i Jin."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C06
+  claim: "Nella Storia segreta (§§ 19–22), l'antenata Alan Qo'a mostra ai suoi cinque figli che una freccia sola si spezza mentre un fascio di cinque resiste, e risponde ai sospetti dei due figli maggiori sulla paternità dei tre minori nati dopo la morte del marito affermando che sono 'figli del Cielo', concepiti da un 'uomo giallo splendente' entrato dal foro del fumo della tenda e uscito su un raggio di sole o di luna 'in forma di cane giallo'."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "XIII secolo (mito genealogico dinastico)"
+      independence: "tradizione mitica interna al clan Borjigin"
+      locator: "§§ 19–22"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "leggenda genealogica interna alla Storia segreta; prepara il motivo dell'unità fra fratelli e della paternità incerta"
+  limitations: "È un mito di fondazione dinastica, non un fatto storico."
+  supports_hypotheses:
+    - H1
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C07
+  claim: "Nella Storia segreta (§§ 70–74), dopo la morte di Yisügei, le mogli di Ambaqai Qa'an escludono Hö'elün dal sacrificio primaverile agli antenati e inducono i Tayiči'ut ad abbandonare madri e figli spostando il campo; Hö'elün afferra lo stendardo e cavalca da sola riportando indietro metà della gente, che però poco dopo riparte dietro ai Tayiči'ut."
+  claim_type: fatto
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "circa 55–80 anni dopo i presunti fatti giovanili (anni 1170)"
+      independence: "unica fonte primaria dell'episodio nel corpus e nelle fonti verificate"
+      locator: "§§ 70–74"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "raccontabile come tradizione della Storia segreta sull'isolamento iniziale della famiglia; non verificabile da fonti indipendenti"
+  limitations: "L'episodio segue moduli epici e nessuna fonte indipendente dalla Storia segreta verificata in questa ricerca lo conferma nei dettagli."
+  supports_hypotheses:
+    - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C08
+  claim: "Nella Storia segreta (§§ 74–78), lungo l'alto Onan la famiglia sopravvive di mele e ciliegie selvatiche, radici scavate con un bastone di abete rosso e piccoli pesci pescati con aghi piegati; quando i fratellastri Bekter e Belgütei strappano a Temüjin e Qasar un leucisco lucido (dopo un'allodola), Hö'elün li ammonisce PRIMA dell'omicidio (§ 76: 'Non abbiamo altro amico che la nostra ombra, né altra frusta che la coda del nostro cavallo', citando i cinque figli di Alan Qo'a); Temüjin e Qasar uccidono comunque Bekter a colpi di freccia mentre custodisce nove cavalli castrati (Bekter chiede di risparmiare Belgütei e si siede a gambe incrociate, § 77), e DOPO l'omicidio (§ 78) Hö'elün li investe con una tirata feroce paragonandoli a belve."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "circa 55–80 anni dopo i presunti fatti"
+      independence: "unica fonte narrativa dettagliata dell'episodio"
+      locator: "§§ 74–78"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "tradizione celebre del libro di famiglia; va rispettato l'ordine esatto del testo (l'ammonimento dell'ombra e di Alan Qo'a precede l'omicidio, § 76; l'invettiva delle belve lo segue, § 78)"
+  limitations: "Attestato solo nella Storia segreta; non prova una catena causale meccanica tra infanzia e costruzione dell'impero."
+  supports_hypotheses:
+    - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C09
+  claim: "Nella Storia segreta (§§ 79–87), Temüjin catturato dai Tayiči'ut con una gogna di legno (buqa'u) al collo colpisce il giovane custode durante una festa sull'Onan e si nasconde disteso supino nel fiume con il solo viso emerso; Sorqan Šira dei Suldus lo vede al chiaro di luna, non lo denuncia e svia gli inseguitori; poi Temüjin raggiunge la sua tenda guidato dal rumore della zangola del kumis, i figli Čimbai e Čila'un bruciano la gogna e lo nascondono in un carro carico di lana, dove Sorqan Šira dissuade i cercatori esclamando che con quel caldo nessuno resisterebbe lì sotto, per poi lasciarlo fuggire su una giumenta sterile con un agnello cotto, latte, un arco e due frecce (senza sella né acciarino)."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "circa 50–75 anni dopo i presunti fatti"
+      independence: "tradizione interna della Storia segreta (poi confermata nella ricompensa a Sorqan Šira del § 219)"
+      locator: "§§ 79–87, § 219"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "episodio chiave della tradizione su un estraneo appartenente ai nemici che salva Temüjin; contiene dettagli materiali precisi ma anche segni miracolosi (§ 80)"
+  limitations: "I §§ 79–80 contengono elementi chiaramente leggendari (nove giorni nel bosco, sella che cade da sola, roccia bianca caduta dal cielo a bloccare il passaggio)."
+  supports_hypotheses:
+    - H1
+    - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C10
+  claim: "Nella Storia segreta (§§ 98–113), durante il raid all'alba dei Tre Merkit sulla scarpata di Bürgi per vendicare il ratto di Hö'elün, tutti fuggono a cavallo ma 'non rimase nessun cavallo per Lady Börte' (§ 98); nascosta in un carro nero il cui asse si spezza, Börte è catturata e affidata a Čilger Bökö; Temüjin chiede aiuto a To'oril Ong Qan (in cambio di una pelliccia di zibellino nero) e all'anda Jamuqa e la recupera di notte lungo il Selengge (§ 110). I §§ 98–113 della Storia segreta (ed. de Rachewiltz 2015) non menzionano la nascita di Jochi né il significato del suo nome."
+  claim_type: fatto
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "circa 45–70 anni dopo i presunti fatti"
+      independence: "tradizione della Storia segreta"
+      locator: "§§ 98–113"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "episodio narrabile come tradizione; non attribuire ai §§ 98–113 della Storia segreta la nascita di Jochi o l'etimologia 'ospite', che provengono da altre fonti e tradizioni"
+  limitations: "Nella Storia segreta (de Rachewiltz 2015) l'unico collegamento esplicito tra la prigionia merkit di Börte e Jochi compare molto dopo, nell'insulto di Ča'adai al § 254."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses:
+    - H3
+  verification_status: verificato
+
+- claim_id: C11
+  claim: "Nel Jāmiʿ al-tawārīkh (ca. 1307), Rashīd al-Dīn racconta il rapimento di Börte in modo divergente dalla Storia segreta: sostiene che Börte fosse già incinta quando fu presa dai Merkit, che costoro la inviassero a Ong Qan il quale la trattò con rispetto come una nuora e la restituì a Temüjin, e che Jochi (nome connesso al mongolo per 'ospite/visitatore') nacque al ritorno; Temüjin lo riconobbe comunque come primogenito, ma Jochi morì nel 1227 prima del padre."
+  claim_type: attribuzione
+  sources:
+    - ref: "Rashīd al-Dīn Hamadānī, Jāmiʿ al-tawārīkh (Compendium of Chronicles), ca. 1307, trad. Wheeler M. Thackston, Harvard University, 1998"
+      type: primaria
+      temporal_proximity: "circa 80 anni dopo il 1227"
+      independence: "tradizione persiana ilkhanide basata su archivi ufficiali mongoli (Altan Debter), indipendente dalla redazione della Storia segreta"
+      locator: "sezione sul ratto di Börte e sulla nascita e morte di Jochi"
+    - ref: "Encyclopaedia Iranica, voce 'Jochi' / sintesi accademiche su Rashīd al-Dīn"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "analisi storiografica delle divergenze tra Storia segreta e Rashīd al-Dīn"
+      locator: "iranicaonline.org, voce su Jochi"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "mostra che le fonti dinastiche divergevano già nel XIV secolo sulla paternità di Jochi e che Rashīd al-Dīn attenuava lo scandalo; il capitolo non decide di chi fosse figlio Jochi"
+  limitations: "La traduzione di Thackston non è stata letta direttamente pagina per pagina ma verificata tramite sintesi accademiche concordanti; la paternità biologica di Jochi è storicamente inconoscibile."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H3
+  verification_status: verificato
+
+- claim_id: C12
+  claim: "Nella Storia segreta, Temüjin applica una regola coerente sulla lealtà: dopo la battaglia di Köyiten perdona e promuove l'arciere Jirqo'adai — ribattezzandolo Jebe ('freccia') — perché ammette apertamente di aver colpito al collo il suo cavallo da guerra (§ 147), e premia Naya'a che aveva liberato il proprio signore tayiči'ut Tarqutai Kiriltuq invece di consegnarglielo (§§ 149, 220)."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "circa 25–50 anni dopo i fatti (ca. 1201)"
+      independence: "tradizione epica della Storia segreta"
+      locator: "§§ 147, 149, 220"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "esemplari della regola sulla fedeltà che la tradizione attribuisce a Činggis; Jebe e Naya'a furono comandanti storici reali del 1206"
+  limitations: "I dialoghi sono letterari ed epici; riflettono l'ideologia politica della corte di Ögödei/Toluidi almeno quanto gli eventi reali."
+  supports_hypotheses:
+    - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C13
+  claim: "Nella Storia segreta (§§ 200–201), quando cinque compagni catturano il rivale fuggiasco Jamuqa sui monti Tanglu e lo consegnano a Činggis, questi li fa giustiziare fino alla discendenza davanti a Jamuqa stesso per aver alzato la mano sul proprio signore legittimo; offre poi a Jamuqa di tornare uniti come 'le due stanghe di un carro', ma Jamuqa rifiuta ('sarei un pidocchio nel tuo colletto') e chiede di morire senza spargimento di sangue."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "circa 25–50 anni dopo i fatti (ca. 1205)"
+      independence: "tradizione della Storia segreta"
+      locator: "§§ 200–201"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "scena emblematica dell'etica della lealtà e della chiusura del duello con l'anda rivale Jamuqa; da narrare come tradizione"
+  limitations: "L'intera scena del dialogo finale fra Jamuqa e Činggis è fortemente stilizzata e priva di conferme esterne indipendenti."
+  supports_hypotheses:
+    - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C14
+  claim: "Nell'autunno del 1202 (Anno del Cane), sconfitti i quattro gruppi tatari a Dalan Nemürges, Činggis e i parenti decidono nel consiglio di vendicare gli antenati uccisi dai Tatari 'misurandoli al perno della ruota di un carro' (uccidendo tutti i maschi più alti e riducendo in schiavitù il resto); avvertiti dalla fuga di notizie di Belgütei, i Tatari combattono con coltelli nascosti nella manica prima di essere sterminati (Storia segreta §§ 153–154)."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "circa 25–50 anni dopo il 1202"
+      independence: "fonte mongola interna (non ha interesse ad attenuare la vendetta sui Tatari)"
+      locator: "§§ 153–154"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "episodio di violenza centrale della fase di unificazione della steppa; la misura del perno (stimata dagli storici intorno a 90–105 cm) va resa con sobrietà"
+  limitations: "Nessuna fonte fornisce il numero degli uccisi né dei sopravvissuti; molti Tatari (bambini maschi, donne e singoli capi come Šigi Qutuqu, adottato da bambino) sopravvissero e furono assorbiti nei ranghi mongoli."
+  supports_hypotheses:
+    - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C15
+  claim: "Dopo lo sterminio dei Tatari del 1202, Činggis sposa la tatara Yisügen (figlia di Yeke Čeren) e su indicazione di lei la sorella maggiore Yisüi (§ 155); durante un banchetto successivo un sospiro di Yisüi insospettisce Činggis, che fa separare i presenti per gruppi familiari, scopre tra gli estranei il precedente sposo di Yisüi rimasto nascosto e lo fa giustiziare immediatamente richiamando la misura del perno del carro (§ 156)."
+  claim_type: fatto
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "circa 25–50 anni dopo il 1202"
+      independence: "fonte narrativa della Storia segreta"
+      locator: "§§ 155–156"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "introduce Yisüi come donna presa dopo una strage del suo popolo, senza mai chiamare amore ciò che la fonte non chiama tale"
+  limitations: "Episodio noto dalla Storia segreta; i dettagli drammatici del banchetto sono di natura narrativa/tradizionale."
+  supports_hypotheses:
+    - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C16
+  claim: "Nell'Anno della Tigre (1206), in una grande assemblea (quriltai) alle sorgenti del fiume Onan sotto lo stendardo bianco a nove code, Temüjin fu proclamato Činggis Qan e riorganizzò la popolazione nomade unificata in novantacinque unità decimali di mille (mingghan, esclusi i Popoli della Foresta)."
+  claim_type: data
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "circa 22–46 anni dopo il 1206"
+      independence: "fonte mongola primaria"
+      locator: "§ 202"
+    - ref: "Timothy May, 'The Mongol Empire in World History', World History Connected, vol. 5, n. 2, 2008"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "storiografia accademica indipendente"
+      locator: "sezione 'The Rise of the Mongols'"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "data cardine dell'unificazione della steppa e della nascita dello Yeke Mongol Ulus"
+  limitations: "Il numero 95 (e l'elenco nominativo dei comandanti) proviene dalla Storia segreta § 202; la forza effettiva di ogni mingghan variava e non corrispondeva sempre a 1.000 uomini esatti."
+  supports_hypotheses:
+    - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C17
+  claim: "Nel 1206 Činggis Qan ampliò la propria guardia personale (keshig) da 150 a 10.000 uomini (1.000 guardie notturne, 1.000 portatori di faretra, 8.000 guardie diurne) arruolando obbligatoriamente i figli dei comandanti di 10.000, 1.000, 100 e 10 (ciascuno con compagni e un fratello minore) e conferendo alle guardie un rango superiore ai comandanti esterni di mille."
+  claim_type: numero
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "circa 22–46 anni dopo il 1206"
+      independence: "fonte mongola primaria"
+      locator: "§§ 224–234"
+    - ref: "Michael J. Bechtel, From Collective Sovereignty to Autocracy: The Evolution of the Mongol Empire, 1227–1251, PhD Dissertation, University of Chicago, 2021"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "analisi istituzionale moderna"
+      locator: "sezione sull'organizzazione del keshig e dello Yeke Mongol Ulus"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "mostra il doppio volto della guardia: massimo onore e vivaio amministrativo, ma insieme pegno/ostaggio di fedeltà delle famiglie dei comandanti"
+  limitations: "Le cifre (10.000 guardie, quote di compagni) sono normative nella Storia segreta."
+  supports_hypotheses:
+    - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C18
+  claim: "Tra i 95 comandanti di mille del 1206 figurano molti compagni personali non imparentati (nökör) ed ex nemici (Bo'orču all'ala destra, Muqali all'ala sinistra con titolo di gui ong, Naya'a al centro, Jebe, Sübe'etei, Sorqan Šira, Šigi Qutuqu, il pastore Degei, il carpentiere Güčügür, Mulqalqu ex-Jamuqa), ma diversi popoli alleati sottomessi volontariamente e guidati da generi imperiali (güregen) conservarono unità omogenee: 3.000 Onggirat (Alči Güregen), 2.000 Ikires (Butu Güregen), 5.000 Önggüt (Alaquš Digit Quri Güregen), oltre a unità coese di Uru'ud, Mangghud e Ba'arin."
+  claim_type: fatto
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "circa 22–46 anni dopo il 1206"
+      independence: "fonte primaria dell'elenco del 1206"
+      locator: "§§ 202–223"
+    - ref: "Anne F. Broadbridge, Women and the Making of the Mongol Empire, Cambridge University Press, Cambridge, 2018"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "studio specialistico sulle reti matrimoniali e sui güregen"
+      locator: "analisi dell'esercito del 1206 e dei consorti imperiali (güregen)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "corregge l'idea semplificata che il 1206 abbia sciolto tutte le tribù: i nemici vinti furono smembrati e mescolati, mentre alleati e generi mantennero i propri contingenti"
+  limitations: "Broadbridge (2018) è stata consultata tramite sintesi accademiche, mentre i dati sui 95 comandanti e sui güregen sono stati verificati direttamente nella Storia segreta (de Rachewiltz 2015)."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H2
+  verification_status: verificato
+
+- claim_id: C19
+  claim: "Nel 1206 Činggis Qan affidò al fratello adottivo tataro Šigi Qutuqu (riconosciuto come 'sesto fratello minore') il potere giudiziario supremo e il compito di trascrivere le ripartizioni dei popoli e le sentenze in un 'registro azzurro su carta bianca' inalterabile (§ 203), e concesse l'esenzione fino a nove crimini a compagni chiave come Šigi Qutuqu, Bo'orču e Jelme (§§ 203, 205, 211)."
+  claim_type: fatto
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "circa 22–46 anni dopo il 1206"
+      independence: "fonte mongola primaria"
+      locator: "§§ 203, 205, 211"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "mostra la combinazione di parentela fittizia ('fratello minore' adottato tra i nemici Tatari) e istituzioni scritte embrionali"
+  limitations: "Nessun frammento materiale del 'registro azzurro' (Kökö Debter) è sopravvissuto."
+  supports_hypotheses:
+    - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C20
+  claim: "Nella Storia segreta (§ 242), Činggis Qan assegna direttamente alla propria famiglia ristretta 44.500 sudditi: 10.000 alla madre Hö'elün insieme al fratello minore Otčigin (e la madre si ritenne insoddisfatta, pur tacendo), 9.000 a Jochi, 8.000 a Ča'adai, 5.000 a Ögödei, 5.000 a Tolui, 4.000 a Qasar, 2.000 ad Alčidai e 1.500 a Belgütei. In seguito (§ 244), su sospetto dello sciamano Teb Tenggeri arresta Qasar, è fermato dalla madre che scopre entrambi i seni, ma riduce di nascosto la quota di Qasar a 1.400 persone."
+  claim_type: numero
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "circa 20–45 anni dopo gli eventi"
+      independence: "fonte mongola primaria"
+      locator: "§§ 242–244"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "prova decisiva contro la formula 'fedeltà al posto del sangue': madre, fratelli e figli ricevettero fin dall'inizio quasi metà della forza militare-demografica, e la famiglia restò al centro del potere e dei sospetti"
+  limitations: "Le cifre riflettono l'assetto tramandato dalla Storia segreta; il gesto drammatico di Hö'elün nel § 244 ha tratti epici ma la drastica riduzione dell'appannaggio di Qasar è ritenuta storicamente fondata."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H2
+  verification_status: verificato
+
+- claim_id: C21
+  claim: "David Sneath (The Headless State, 2007) contesta che la steppa pre-gengiskhanide fosse una società di 'tribù' egualitarie di sangue, descrivendola invece come un insieme di ordini aristocratici e divisioni amministrative decimali già antiche; storici come Peter B. Golden, Lhamsuren Munkh-Erdene e Christopher P. Atwood replicano che Sneath sottovaluta il peso reale di lignaggi, parentela e idiomi clanici (obog) nelle fonti medievali, dove parentela e amministrazione coesistevano."
+  claim_type: interpretazione
+  sources:
+    - ref: "David Sneath, The Headless State: Aristocratic Orders, Kinship Society, and the Misrepresentation of Nomadic Inner Asia, Columbia University Press, New York, 2007"
+      type: secondaria
+      temporal_proximity: "studio moderno"
+      independence: "tesi antropologico-storica revisionista"
+      locator: "tesi centrale su aristocratic orders e critica del tribalismo"
+    - ref: "Peter B. Golden, recensione/critica a The Headless State (Journal of Asian Studies / Cambridge); Christopher P. Atwood, studi su appannaggi e mingghan; Michael J. Bechtel, From Collective Sovereignty to Autocracy, 2021"
+      type: secondaria
+      temporal_proximity: "dibattito accademico 2007–2021"
+      independence: "risposte indipendenti di storici e mongolisti"
+      locator: "dibattito su Sneath; Bechtel 2021 § 1.1 e § 1.3.1 sulle quattro caratteristiche di Sneath"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "impedisce di ridurre la steppa prima del 1206 a semplici 'tribù di sangue' primitive e di presentare le unità decimali come un'invenzione di Gengis Khan"
+  limitations: "Il libro di Sneath e le recensioni di Golden e Atwood non sono stati letti integralmente ma tramite Bechtel (2021) e sintesi accademiche."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H2
+  verification_status: verificato
+
+- claim_id: C22
+  claim: "Nella Storia segreta (§§ 254–255), prima della campagna di Corasmia (1219), Yisüi Qatun chiede a Činggis: 'Quando il tuo corpo, come un grande vecchio albero, cadrà... come la pietra di base di un pilastro, crollerà, a chi lascerai il tuo popolo...?' Interpellato per primo Jochi, Ča'adai lo chiama 'questo bastardo dei Merkit'; i due si afferrano per il colletto mentre Činggis tace, poi su proposta di Ča'adai si accordano su Ögödei, e il padre ammette che i discendenti di Ögödei potrebbero riuscire così male da non essere mangiati da un bue avvolti nell'erba né da un cane avvolti nel grasso."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "circa 10–35 anni dopo il 1219 (ma con probabili interpolazioni posteriori)"
+      independence: "unica fonte narrativa con questa scena specifica"
+      locator: "§§ 254–255"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "scena drammatica celebre, utilizzabile al centro del capitolo solo qualificandola come tradizione del libro di famiglia; confermata la presenza della metafora del 'grande vecchio albero'"
+  limitations: "Assente in Juvaynī; la clausola sui discendenti di Ögödei 'rifiutati dal bue e dal cane' e l'anomalia Qan/Qa'an nel § 255 fanno sospettare a molti storici un'interpolazione toluide degli anni 1250–1260."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses:
+    - H3
+  verification_status: verificato
+
+- claim_id: C23
+  claim: "Storici come de Rachewiltz (2015), Atwood (2007/2023) e Bechtel (2021) sospettano interpolazioni filotoluidi nei §§ 254–255 della Storia segreta per legittimare l'esclusione dei Jochidi e poi degli Ögödeidi. Tra le cronache persiane, la grave rivalità tra Jochi e Ča'adai all'assedio di Urgench (1221) — risolta con l'affidamento del comando unico a Ögödei — è attestata da Rashīd al-Dīn (Jāmiʿ al-tawārīkh, biografie di Jochi e Ča'adai, ripreso da Bartol'd e Bechtel 2021; nella Storia segreta § 258 Ögödei riceve il comando sui tre fratelli). Al contrario, Juvaynī (Tārīkh-i Jahāngushā, trad. Boyle 1958, vol. I, cap. XIX, pp. 123–128, n. 4 a p. 124; cf. Bechtel 2021, p. 74, n. 36) non colloca Jochi di persona a Urgench (facendogli solo inviare rinforzi da Jand) e non riferisce alcuna lite fra fratelli; Juvaynī riporta invece la designazione di Ögödei nel 1227 con dichiarazioni scritte dei figli (cap. XXIX, pp. 180–185), senza contenere la scena della domanda di Yisüi del 1219."
+  claim_type: attribuzione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: secondaria
+      temporal_proximity: "apparato critico moderno"
+      independence: "analisi filologica"
+      locator: "Introduction, pp. x–xi; §§ 254–255, 258–260"
+    - ref: "Michael J. Bechtel, From Collective Sovereignty to Autocracy: The Evolution of the Mongol Empire, 1227–1251, PhD Dissertation, University of Chicago, 2021"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "analisi indipendente della successione 1227–1229 e della campagna di Corasmia"
+      locator: "§ 1.4.1 (p. 40, n. 50), § 2.2.1 (pp. 68–69, 73–75, n. 36 a p. 74), § 2.2.2 (p. 78), § 2.3.1"
+    - ref: "ʿAṭā-Malik Juvaynī, Tārīkh-i Jahāngushā (The History of the World-Conqueror), ca. 1260, trad. John Andrew Boyle, Manchester University Press, 1958"
+      type: primaria
+      temporal_proximity: "circa 33 anni dopo il 1227"
+      independence: "cronaca persiana al servizio dei Toluidi, indipendente dalla Storia segreta"
+      locator: "vol. I, cap. XIX, pp. 123–128 (spec. p. 124 e n. 4 di Boyle); cap. XXIX, pp. 178–186 (spec. pp. 180–185)"
+    - ref: "Rashīd al-Dīn Hamadānī, Jāmiʿ al-tawārīkh (Compendium of Chronicles), ca. 1307, trad. Wheeler M. Thackston, Harvard University, 1998"
+      type: primaria
+      temporal_proximity: "circa 80 anni dopo il 1227"
+      independence: "cronaca persiana ilkhanide basata su archivi mongoli (Altan Debter), divergente da Juvaynī sulla presenza di Jochi a Urgench"
+      locator: "biografie di Jochi e Ča'adai (assedio di Urgench/Khwārazm e comando affidato a Ögödei), citate in Bechtel 2021, pp. 68–69, 74"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "ricostruzione critica solida sulla stratificazione toluide dei §§ 254–255 e sulla divergenza fra i cronisti persiani: la rivalità di Urgench è narrata da Rashīd al-Dīn (non da Juvaynī, che omette Jochi a Urgench), mentre la scena di Yisüi del 1219 compare solo nella Storia segreta; inoltre Jochi morì nel 1227 prima del padre"
+  limitations: "Verificati direttamente: Juvaynī, The History of the World-Conqueror (trad. Boyle 1958, vol. I, cap. XIX pp. 123–128 e cap. XXIX pp. 178–186), Bechtel (2021) e de Rachewiltz (2015, edizione breve). Non letti integralmente nell'originale ma verificati tramite Bechtel (2021) e Bartol'd: Rashīd al-Dīn (Jāmiʿ al-tawārīkh, trad. Thackston 1998) e gli studi di Atwood (2007/2023)."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H3
+  verification_status: verificato
+
+- claim_id: C24
+  claim: "Tra il 1205 e il 1218 le forze di Gengis Khan sottomisero a tributo il regno tangut di Xi Xia (campagne del 1205, 1207 e 1209–1210), invasero l'Impero Jin nella Cina settentrionale dal 1211 prendendo Zhongdu (Pechino) nel 1215, e conquistarono il khanato dei Qara Khitai nel 1218; dal 1217 al 1223 la guerra contro i Jin fu guidata dal generale Muqali e la conquista dei Qara Khitai fu condotta dal generale Jebe."
+  claim_type: data
+  sources:
+    - ref: "Timothy May, 'The Mongol Empire in World History', World History Connected, vol. 5, n. 2, 2008"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi accademica"
+      locator: "sezione sulle conquiste di Chinggis Khan"
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "XIII secolo"
+      independence: "fonte mongola"
+      locator: "§§ 247–253 (campagne Jin e Xi Xia) e § 202 (Jebe contro Güčülük)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "mostra la scala delle campagne prima della Corasmia e il fatto che generali nominabili (Muqali, Jebe) conducevano già fronti interi mentre Gengis era vivo"
+  limitations: "La dinastia Jin non cadde sotto Gengis Khan ma solo nel 1234 sotto Ögödei."
+  supports_hypotheses:
+    - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C25
+  claim: "La guerra contro l'Impero Corasmio (1219–1221) scoppiò dopo il massacro di una carovana commerciale mongola a Otrar (1218) da parte del governatore Inalchuq e l'uccisione degli inviati mongoli da parte dello scià Muhammad II."
+  claim_type: causalità
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "XIII secolo (cita l'uccisione di Uquna e dei 100 inviati)"
+      independence: "fonte mongola"
+      locator: "§ 254"
+    - ref: "ʿAṭā-Malik Juvaynī, The History of the World-Conqueror, ca. 1260, trad. John Andrew Boyle, 1958; e Ibn al-Athīr, al-Kāmil fī al-taʾrīkh, 617 AH"
+      type: primaria
+      temporal_proximity: "coeva (Ibn al-Athīr) e 35–40 anni dopo (Juvaynī)"
+      independence: "fonti islamiche indipendenti dalla Storia segreta"
+      locator: "resoconto dell'incidente di Otrar (1218)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "casus belli documentato della campagna occidentale del 1219–1221"
+  limitations: "Le cifre dei mercanti uccisi a Otrar variano tra le fonti (100 nella Storia segreta, 450 in Juvaynī)."
+  supports_hypotheses:
+    - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C26
+  claim: "Nella campagna di Corasmia (1219–1221) i comandi furono ripartiti tra il khan e i figli: Otrar (1219–1220) fu presa da Ča'adai e Ögödei; Bukhara (febbraio 1220), Samarcanda (marzo 1220) e Bamiyan (1221) da Gengis Khan in persona; Urgench (aprile 1221) da Jochi, Ča'adai e Ögödei; Merv (febbraio 1221) e Nishapur (aprile 1221) da Tolui. Le cronache legano lo sterminio di Bamiyan all'uccisione del nipote Mutugen (figlio di Ča'adai) e la distruzione di Nishapur alla morte del genero Toqučar (novembre 1220)."
+  claim_type: attribuzione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "XIII secolo"
+      independence: "fonte mongola primaria"
+      locator: "§§ 257–264 (comandi di Tolui, Jochi, Ča'adai, Ögödei)"
+    - ref: "ʿAṭā-Malik Juvaynī, The History of the World-Conqueror, ca. 1260, trad. John Andrew Boyle, 1958"
+      type: primaria
+      temporal_proximity: "circa 40 anni dopo i fatti"
+      independence: "fonte persiana indipendente"
+      locator: "capitoli su Otrar, Bukhara, Samarcanda, Urgench, Merv, Nishapur e Bamiyan"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "permette di attribuire ogni città al comandante reale (Tolui a Merv e Nishapur, Gengis a Bukhara, Samarcanda e Bamiyan) senza confondere i lutti familiari con l'unica causa della violenza bellica"
+  limitations: "Le ragioni familiari (Mutugen, Toqučar) sono motivazioni enfatizzate dai cronisti entro una dottrina generale di guerra punitiva contro le città resistenti o ribelli."
+  supports_hypotheses:
+    - H4
+  challenges_hypotheses:
+    - H4
+  verification_status: verificato
+
+- claim_id: C27
+  claim: "Lo storico arabo coevo Ibn al-Athīr (1160–1233), scrivendo a Mosul nell'anno 617 AH (1220–1221) sulla base dei profughi, definì l'invasione mongola 'la più grande catastrofe e la più tremenda calamità' dalla creazione di Adamo, confessando di aver esitato per anni prima di narrarla ('avrebbe voluto che mia madre non mi avesse partorito') e paragonandola a Gog e Magog."
+  claim_type: citazione
+  sources:
+    - ref: "ʿIzz al-Dīn Ibn al-Athīr, al-Kāmil fī al-taʾrīkh (The Chronicle of Ibn al-Athir for the Crusading Period), anno 617 AH / 1220–1221, trad. inglese D. S. Richards / E. G. Browne (Fordham Internet Medieval Sourcebook)"
+      type: primaria
+      temporal_proximity: "coeva (scritta tra il 1220 e il 1231, durante e subito dopo l'invasione)"
+      independence: "testimonianza islamica coeva del tutto indipendente dalle corti mongole"
+      locator: "sezione 'On the Tatars', anno 617 AH"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "prova coeva dello shock traumatico causato dalle campagne del 1219–1221 ancora vivente Gengis Khan"
+  limitations: "Ibn al-Athīr non fu testimone oculare in Corasmia ma raccolse resoconti di profughi a Mosul; il tono apocalittico riflette lo spavento coevo."
+  supports_hypotheses:
+    - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C28
+  claim: "I cronisti medievali riferiscono cifre enormi per i massacri in Corasmia — 700.000 uccisi a Merv secondo Ibn al-Athīr, 1.300.000 secondo Juvaynī, 1.747.000 a Nishapur secondo cronache persiane successive — che gli storici moderni considerano cifre di cronaca iperboliche e demograficamente impossibili per città medievali."
+  claim_type: numero
+  sources:
+    - ref: "ʿAṭā-Malik Juvaynī, The History of the World-Conqueror, trad. Boyle, 1958; e Ibn al-Athīr, al-Kāmil fī al-taʾrīkh, 617 AH"
+      type: primaria
+      temporal_proximity: "coeva (Ibn al-Athīr) e ca. 40 anni dopo (Juvaynī)"
+      independence: "due cronache indipendenti con cifre molto divergenti già per la stessa città (Merv)"
+      locator: "resoconti della caduta di Merv e Nishapur (1221)"
+    - ref: "Timothy May, 'The Mongol Empire in World History', World History Connected, vol. 5, n. 2, 2008"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "valutazione critica moderna"
+      locator: "discussione sulle distruzioni della guerra totale mongola"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "nel testo non si danno le cifre di cronaca come vere; servono semmai a mostrare la differenza tra iperbole cronachistica e testimonianza oculare (come Li Zhichang)"
+  limitations: "Le cifre reali delle vittime di Merv e Nishapur non sono calcolabili; gli stragi di massa furono reali ma l'ordine di grandezza dei cronisti eccede la popolazione verosimile delle città."
+  supports_hypotheses:
+    - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C29
+  claim: "Convocato da Gengis Khan con decreto del 15 maggio 1219, il maestro taoista settantaduenne Qiu Chuji (Changchun, n. 1148) partì dalla Cina nella primavera del 1220 (lasciando Pechino il 18 maggio 1220) con il discepolo Li Zhichang, impiegando circa due anni per raggiungere l'accampamento del khan nell'Hindu Kush il 16 maggio 1222."
+  claim_type: data
+  sources:
+    - ref: "Li Zhichang, Changchun Zhenren Xiyou ji (pref. Sun Xi 1228), trad. inglese Emil Bretschneider, Mediaeval Researches from Eastern Asiatic Sources, vol. I, Londra, 1888, pp. 35–108 (consultata via Silk Road Seattle, University of Washington)"
+      type: primaria
+      temporal_proximity: "coeva (diario di viaggio del 1220–1223 pubblicato nel 1228)"
+      independence: "testimonianza oculare cinese taoista indipendente dalle cronache mongole e islamiche"
+      locator: "pp. 39–40, 85–86 (depts.washington.edu/silkroad/texts/changchun.html)"
+    - ref: "Arthur Waley (trad.), The Travels of an Alchemist: The Journey of the Taoist Ch'ang-Ch'un from China to the Hindukush at the Summons of Chingiz Khan, Routledge, Londra, 1931"
+      type: primaria
+      temporal_proximity: "traduzione critica di testo del 1228"
+      independence: "traduzione moderna dello stesso diario primario"
+      locator: "cronologia del viaggio 1220–1223"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "fornisce il testimone oculare più diretto dell'impero durante la vita di Gengis Khan"
+  limitations: "Il diario riflette la prospettiva agiografica taoista dei discepoli di Qiu Chuji nell'enfatizzare il prestigio del maestro, ma le date e le osservazioni di viaggio sono ampiamente confermate."
+  supports_hypotheses:
+    - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C30
+  claim: "Lungo il viaggio verso ovest, Li Zhichang annotò nel febbraio 1221 (a nord della frontiera cinese, presso Fuzhou) 'un campo di battaglia coperto di ossa umane sbiancate' e, giunto a Samarcanda il 3 dicembre 1221, riferì che prima della conquista mongola la città contava 'più di centomila famiglie', ma dopo l'occupazione 'ne era rimasta soltanto la quarta parte', con le proprietà gestite sotto controllo mongolo e affiancate da coloni cinesi, khitan e tangut."
+  claim_type: citazione
+  sources:
+    - ref: "Li Zhichang, Changchun Zhenren Xiyou ji (1228), trad. inglese Emil Bretschneider, Mediaeval Researches from Eastern Asiatic Sources, vol. I, Londra, 1888, pp. 35–108"
+      type: primaria
+      temporal_proximity: "coeva (osservazione oculare 1221, pubblicata nel 1228)"
+      independence: "testimonianza oculare indipendente"
+      locator: "p. 46 (bleached human bones) e sezione su Samarcanda, dicembre 1221 (depts.washington.edu/silkroad/texts/changchun.html)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "modo sobrio, oculare e non iperbolico per mostrare le conseguenze concrete delle guerre di Gengis Khan in Cina del nord e in Corasmia"
+  limitations: "La cifra di 'oltre centomila famiglie' prima della conquista è una stima locale raccolta dal viaggiatore, ma la proporzione di un quarto superstite documenta direttamente lo spopolamento visibile nel 1221."
+  supports_hypotheses:
+    - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C31
+  claim: "Al loro primo incontro nell'Hindu Kush (16 maggio 1222), Gengis Khan chiese a Qiu Chuji: 'Uomo santo, sei venuto da molto lontano. Hai una medicina dell'immortalità?'; il maestro rispose: 'Ci sono mezzi per preservare la vita, ma nessuna medicina per l'immortalità', e il khan lo lodò per la sua sincerità e franchezza. Prima della partenza (aprile 1223), Qiu Chuji rifiutò i doni di bestiame e ottenne un decreto col sigillo imperiale che esentava dalle tasse tutti i maestri/seguaci del Tao."
+  claim_type: citazione
+  sources:
+    - ref: "Li Zhichang, Changchun Zhenren Xiyou ji (1228), trad. inglese Emil Bretschneider, Mediaeval Researches from Eastern Asiatic Sources, vol. I, Londra, 1888, pp. 35–108"
+      type: primaria
+      temporal_proximity: "coeva (testimone oculare presente alla spedizione, pubblicato nel 1228)"
+      independence: "fonte taoista cinese coeva"
+      locator: "p. 86 (dialogo sull'immortalità) e sezione aprile 1223 (decreto di esenzione fiscale)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "scena umana e ironica di grande forza: il conquistatore che chiede la medicina per non morire e accetta il no schietto del vecchio monaco"
+  limitations: "Le parole esatte sono mediate dalla traduzione cinese-mongola dell'interprete e dal resoconto del discepolo Li Zhichang."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C32
+  claim: "Nell'autunno 1226 Gengis Khan lanciò la campagna finale contro i Tangut (Xi Xia) portando con sé Yisüi Qatun; durante una caccia agli asini selvatici ad Arbuqa nell'inverno 1226 cadde dal cavallo Josotu Boro e si ammalò di febbre (§ 265), ma rifiutò di ritirarsi; morì nell'agosto 1227 (data tradizionale 18 agosto 1227). La Storia segreta (§ 268) gli attribuisce l'ordine di ricordare a ogni pasto lo sterminio dei Tangut ('Maimed and tamed, they are no more') e l'assegnazione a Yisüi di gran parte del popolo tangut."
+  claim_type: data
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "circa 1–25 anni dopo il 1227"
+      independence: "fonte mongola primaria"
+      locator: "§§ 265–268"
+    - ref: "Michael J. Bechtel, From Collective Sovereignty to Autocracy: The Evolution of the Mongol Empire, 1227–1251, PhD Dissertation, University of Chicago, 2021"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi basata su Yuanshi e fonti persiane"
+      locator: "§ 1.1 e § 2.2.2 (data 18 agosto 1227)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "documentata la campagna del 1226–1227 e la morte nell'agosto 1227; la presenza di Yisüi, la caduta da cavallo e l'ordine sui Tangut appartengono alla narrazione della Storia segreta"
+  limitations: "L'ordine sui Tangut nel § 268 è riportato solo dalla tradizione mongola; la causa medica esatta della morte resta sconosciuta."
+  supports_hypotheses:
+    - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C33
+  claim: "La causa medica esatta della morte di Gengis Khan (1227) e il luogo della sua sepoltura sono ignoti: la tradizione lo colloca nell'area sacra del monte Burkhan Khaldun, mentre il massacro di tutti gli incontrati lungo il corteo funebre (Marco Polo) e l'uccisione/evirazione per mano di una principessa tangut prigioniera (Erdeni-yin Tobči di Sagang Sechen, 1662) sono leggende tarde; ipotesi mediche moderne come la peste bubbonica (Galassi et al. 2021) restano congetture non verificabili."
+  claim_type: fatto
+  sources:
+    - ref: "Marco Polo, Il Milione (fine XIII secolo); Sagang Sechen, Erdeni-yin Tobči (1662)"
+      type: primaria
+      temporal_proximity: "circa 70 anni dopo (Marco Polo) e 435 anni dopo (Sagang Sechen)"
+      independence: "tradizioni tarde indipendenti tra loro"
+      locator: "capitolo sulla sepoltura dei gran khan (Marco Polo); racconto della principessa tangut Gürbeljin-goa (Erdeni-yin Tobči)"
+    - ref: "Francesco M. Galassi, Elena Varotto et al., studio clinico-storico sulla morte di Gengis Khan, International Journal of Infectious Diseases, 2021"
+      type: secondaria
+      temporal_proximity: "studio moderno"
+      independence: "ipotesi paleopatologica basata su fonti secondarie"
+      locator: "ipotesi sulla peste bubbonica durante la campagna del 1227"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "la tomba non trovata resta al massimo mezza frase, mai un'immagine finale; le leggende della principessa e delle scorte uccise non vanno usate come fatti"
+  limitations: "Senza il ritrovamento e l'analisi dei resti, né la causa di morte né il sito esatto della sepoltura possono essere accertati."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C34
+  claim: "Dopo la morte di Gengis Khan (agosto 1227), il figlio minore Tolui assunse la reggenza per due anni come custode del focolare paterno per convocare il quriltai a Köde'e Aral sul fiume Kerulen; dopo quasi 18 mesi di trattative e divisioni fra fazioni, nell'agosto 1229 fu eletto Ögödei (r. 1229–1241) nel nuovo ufficio di Qa'an."
+  claim_type: data
+  sources:
+    - ref: "Michael J. Bechtel, From Collective Sovereignty to Autocracy: The Evolution of the Mongol Empire, 1227–1251, PhD Dissertation, University of Chicago, 2021"
+      type: secondaria
+      temporal_proximity: "studio moderno su Storia segreta, Juvaynī, Rashīd al-Dīn e Yuanshi"
+      independence: "ricostruzione istituzionale moderna"
+      locator: "§ 1.1, § 2.2.2, § 2.3.1"
+    - ref: "Timothy May, 'The Mongol Empire in World History', World History Connected, vol. 5, n. 2, 2008"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi indipendente"
+      locator: "sezione sui successori di Chinggis Khan"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "risponde alla domanda su chi tenne insieme l'impero nei due anni senza khan dopo il 1227"
+  limitations: "Le fonti persiane, cinesi e mongole divergono sull'intensità della candidatura di Tolui al quriltai del 1228–1229."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C35
+  claim: "Tra la morte di Ögödei (11 dicembre 1241) e l'elezione di Möngke (1251), l'Impero mongolo fu governato per oltre otto anni su dieci da due vedove reggenti: Töregene Qatun (1242–1246), che assicurò l'elezione del figlio Güyük (r. 1246–1248), e Oghul Qaimish (1248–1251). Già sotto Güyük fu processato e giustiziato Temüge Otčigin, fratello minore di Gengis Khan."
+  claim_type: fatto
+  sources:
+    - ref: "Michael J. Bechtel, From Collective Sovereignty to Autocracy: The Evolution of the Mongol Empire, 1227–1251, PhD Dissertation, University of Chicago, 2021"
+      type: secondaria
+      temporal_proximity: "studio moderno"
+      independence: "analisi basata su Juvaynī, Rashīd al-Dīn e Yuanshi"
+      locator: "§ 3.1–3.6 (Töregene, Güyük, esecuzione di Otčigin, Oghul Qaimish)"
+    - ref: "Timothy May, 'The Mongol Empire in World History', World History Connected, vol. 5, n. 2, 2008"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi indipendente"
+      locator: "sezione su Ögödei, Güyük e le reggenze"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "mostra il peso decisivo delle donne nella continuità dinastica e l'inizio precoce delle esecuzioni dentro la famiglia imperiale"
+  limitations: "Le fonti persiane e cinesi sono fortemente ostili alle reggenti donne; Bechtel (2021) rilegge la politica di Töregene in chiave istituzionale (sovranità collettiva)."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C36
+  claim: "Nel 1251 Möngke (figlio di Tolui) fu eletto Qa'an con l'appoggio determinante del cugino Batu (figlio di Jochi) in un quriltai boicottato da Ögödeidi e Ča'adaidi. Scoperta una congiura, nel 1251–1252 Möngke condusse una vasta epurazione che colpì con esecuzioni soprattutto i capi militari, gli emiri e i funzionari legati al ramo di Ögödei e ai ribelli (77 giustiziati pubblicamente secondo Rashīd al-Dīn, oltre a Qadaq, Činqai, Eljigitei e all'idi-qut uiguro), insieme alla reggente Oghul Qaimish (vedova di Güyük, annegata secondo Rashīd al-Dīn), alla madre di Shiremün, Qadaqach, e a principi del ramo di Ča'adai (Büri e Yesü Möngke). Al contrario, secondo Rashīd al-Dīn e Juvaynī i principi maschi discesi da Ögödei non furono sterminati in massa nel 1251 ma in larga parte risparmiati e dispersi: Shiremün e Naqu furono inviati in campagna/esilio in Cina (Shiremün fu poi fatto annegare anni dopo durante la campagna contro i Song), Khwaja/Quča fu esentato e confinato (sul Selenga secondo Rashīd al-Dīn; in Solangai/Selenga secondo Juvaynī), e i figli di Köten, Qadaghan Oghul (Qadan) e Melik Oghul furono risparmiati e dotati di ordo di Ögödei. Sul piano interpretativo, Timothy May (2008) parla in una sola frase di un colpo di stato ('coup') senza menzionare epurazioni o esecuzioni, mentre Michael Bechtel (2021, §§ 3.5, 4.7) conferma l'esilio di Shiremün, Quča e Naqu e legge la repressione come eliminazione selettiva degli oppositori attivi."
+  claim_type: fatto
+  sources:
+    - ref: "Rashīd al-Dīn Hamadānī, Jāmiʿ al-tawārīkh (The Successors of Genghis Khan), ca. 1307, trad. John Andrew Boyle, Columbia University Press, New York–Londra, 1971"
+      type: primaria
+      temporal_proximity: "circa 55 anni dopo i fatti del 1251–1252"
+      independence: "cronaca persiana ilkhanide (dipendente in parte da Juvaynī ma con aggiunte da archivi mongoli su Oghul Qaimish, i 77 giustiziati, i figli di Köten e la sorte successiva di Shiremün)"
+      locator: "pp. 20–22 (figli di Köten risparmiati; Shiremün portato in Khitai da Qubilai e fatto annegare anni dopo nella campagna contro Nangiyas/Song); pp. 212–217 (77 emiri e istigatori giustiziati, Büri, Qadaq, Oghul Qaimish annegata nel feltro, Činqai, idi-qut; p. 216 'respect the claims of kinship and consanguinity': Shiremün e Naqu inviati in Khitai, Khwaja confinato sul Selenga; p. 217 figli di Köten, Qadaghan Oghul e Melik Oghul dotati ciascuno di un ordo di Ögödei); sezione sui figli di Ča'adai (esecuzione di Yesü Möngke su yarligh di Möngke)"
+    - ref: "ʿAṭā-Malik Juvaynī, Tārīkh-i Jahāngushā (The History of the World-Conqueror), ca. 1260, trad. John Andrew Boyle, vol. II, Manchester University Press, Manchester, 1958"
+      type: primaria
+      temporal_proximity: "coeva (scritta circa 9 anni dopo i fatti da funzionario al servizio dei Toluidi)"
+      independence: "cronaca persiana primaria coeva, fonte anteriore a Rashīd al-Dīn"
+      locator: "vol. II, pp. 582–595 (pp. 582–590 esecuzione degli emiri e comandanti Elchitei, Taunal, Qadaq, Činqai, Eljigitei, idi-qut e altri noyans; p. 588 Ghaimish Khatun e Qadaqach punite dopo processo e confessione, Yesü e Büri inviati a Batu; pp. 590–592 clemenza verso i principi e invio di Shiremün, Naqu e Yesün-Toqa in Manzi/Cina, Khwaja a Solangai/Selenga; pp. 594–595 Qadaghan Oghul e Melik Oghul dotati di ordo, truppe e yurt)"
+    - ref: "Michael J. Bechtel, From Collective Sovereignty to Autocracy: The Evolution of the Mongol Empire, 1227–1251, PhD Dissertation, University of Chicago, 2021"
+      type: secondaria
+      temporal_proximity: "studio moderno"
+      independence: "analisi revisionista delle fonti persiane e cinesi"
+      locator: "§ 3.5 (esecuzione di Činqai e Oghul Qaimiš; esilio/campagna di Shiremün, Quča e Naqu: 'All three somehow avoided the executions that Möngke handed out liberally'); § 4.7 (discussione contro l'etichetta di 'Toluid coup' e conferma di molti amministratori ögödeidi)"
+    - ref: "Timothy May, 'The Mongol Empire in World History', World History Connected, vol. 5, n. 2, 2008"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi accademica"
+      locator: "sezione 'Brief History' (una frase sul 'coup' del 1250–1251; silenzio su epurazioni ed esecuzioni)"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: "è solidamente documentato nelle cronache primarie (Rashīd al-Dīn e Juvaynī) che nel 1251–1252 Möngke fece giustiziare gli emiri, i comandanti e i funzionari schierati con il ramo di Ögödei (oltre alla reggente Oghul Qaimish e a principi ča'adaidi), mentre risparmiò e disperse gran parte dei principi maschi ögödeidi; le fonti primarie verificate non sostengono invece uno sterminio o uccisione di gran parte dei principi discesi da Ögödei nel 1251. L'interpretazione politica dell'epurazione (colpo di stato dinastico vs repressione selettiva degli oppositori) resta discussa."
+  limitations: "Letti direttamente: Rashīd al-Dīn (trad. Boyle 1971, pp. 20–22, 212–217 e sezione sui figli di Ča'adai), Juvaynī (trad. Boyle 1958, vol. II, pp. 582–595), Bechtel (2021, §§ 3.5 e 4.7 via corpus NotebookLM) e May (2008 via corpus NotebookLM). Non letto direttamente nell'originale: Yuanshi (noto solo tramite le note di Boyle in Juvaynī vol. II, p. 592 n. 138, e tramite Bechtel). Sia Juvaynī sia Rashīd al-Dīn scrivevano nell'orbita toluide/ilkhanide e avevano interesse a enfatizzare la clemenza di Möngke verso il sangue reale; i due testi differiscono inoltre sull'ampiezza del resoconto relativo a Oghul Qaimish (Juvaynī p. 588 accenna sinteticamente alla punizione dopo processo e confessione senza narrare l'annegamento nel feltro riferito da Rashīd al-Dīn p. 215) e sul luogo di confino di Khwaja/Quča (Solangai/Selenga). Nel § 4.7 Bechtel usa una formula generica ('entire lines of Ögödei's descendants were executed') che contraddice il suo stesso § 3.5 e non trova riscontro nei nomi attestati da Rashīd al-Dīn e Juvaynī (inoltre menziona Köten come risparmiato nel 1251 nonostante ne avesse già segnalato la morte nel § 3.3, laddove Rashīd al-Dīn pp. 20 e 217 parla dei figli di Köten). Timothy May (2008) non menziona alcuna epurazione o esecuzione di principi."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C37
+  claim: "Le conquiste che portarono l'Impero mongolo alla sua massima estensione appartengono in larga misura ai figli e ai nipoti dopo il 1227: il completamento della conquista della Cina Jin (1234, sotto Ögödei); la conquista dei principati russi e l'invasione di Polonia e Ungheria (1236–1242, Batu e Sübe'etei); la distruzione degli Ismailiti (1256) e il sacco di Baghdad con l'uccisione del califfo abbaside (1258, Hülegü); la conquista della Cina Song meridionale e il consolidamento della dinastia Yuan (1279, Qubilai)."
+  claim_type: attribuzione
+  sources:
+    - ref: "Timothy May, 'The Mongol Empire in World History', World History Connected, vol. 5, n. 2, 2008"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi accademica"
+      locator: "sezioni su Ögödei, Möngke, Hülegü e Qubilai"
+    - ref: "Michael J. Bechtel, From Collective Sovereignty to Autocracy: The Evolution of the Mongol Empire, 1227–1251, PhD Dissertation, University of Chicago, 2021"
+      type: secondaria
+      temporal_proximity: "studio moderno"
+      independence: "analisi indipendente delle campagne 1229–1251"
+      locator: "§ 2 e § 4 (caduta dei Jin 1234, campagna qipčaq 1236–1242)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "fissa la linea di attribuzione: Baghdad è di Hülegü, la Russia e l'Ungheria di Batu e Sübe'etei, la Cina Song di Qubilai, non del nonno"
+  limitations: "I successori operarono comunque mediante l'apparato militare e la legittimità lasciati da Gengis Khan."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C38
+  claim: "Sul ritiro mongolo dall'Ungheria nel 1242 (dopo la battaglia di Muhi del 1241), József Laszlovszky, Stephen Pow e colleghi (2018) respingono le spiegazioni monocausali (compresa la sola notizia della morte di Ögödei riportata da Giovanni di Pian del Carpine o il solo fattore climatico di Büntgen e Di Cosmo), evidenziando danni fortemente disomogenei (stime di perdite dal 10–15% al 50% senza dati sufficienti) e il peso concreto della resistenza locale ungherese e delle difficoltà militari mongole."
+  claim_type: causalità
+  sources:
+    - ref: "József Laszlovszky, Stephen Pow, Beatrix F. Romhányi, László Ferenczi e Zsolt Pinke, 'Contextualizing the Mongol Invasion of Hungary in 1241–42: Short- and Long-Term Perspectives', Hungarian Historical Review, vol. 7, n. 3, 2018, pp. 419–450"
+      type: secondaria
+      temporal_proximity: "studio archeologico-storico moderno"
+      independence: "sintesi multidisciplinare indipendente"
+      locator: "pp. 419–450"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "vieta di presentare la morte di Ögödei nel dicembre 1241 come causa unica e certa del ritiro dall'Europa"
+  limitations: "Il dibattito storiografico sul ritiro del 1242 resta aperto tra cause politiche, logistiche, climatiche e militari."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C39
+  claim: "Dopo la morte di Möngke (1259), l'Impero mongolo unitario si dissolse in guerre civili tra discendenti di Gengis Khan: la guerra fra i fratelli Qubilai e Ariq Böke (1260–1264/65) in Oriente e la guerra aperta fra i cugini Berke (Orda d'Oro, convertito all'Islam) e Hülegü (Ilkhanato) nel 1262, culminata nella sconfitta di Hülegü sul fiume Terek; l'impero si divise stabilmente in quattro grandi potentati (Yuan, Ilkhanato, Khanato Chagatai, Orda d'Oro)."
+  claim_type: fatto
+  sources:
+    - ref: "Timothy May, 'The Mongol Empire in World History', World History Connected, vol. 5, n. 2, 2008"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi accademica"
+      locator: "sezione 'The Dissolution of the Empire'"
+    - ref: "sintesi storiografica sulla guerra Berke–Hülegü (1262, fiume Terek)"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "basata su Rashīd al-Dīn e cronache mamelucche"
+      locator: "guerra Berke–Hülegü, inverno 1262, battaglia del Terek"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "mostra la durata reale dell'unità imperiale (~32–33 anni dopo il 1227) e la guerra fratricida tra i rami della famiglia"
+  limitations: "Negli estratti di May (2008) nel corpus è nominata la guerra civile tra Hülegü e l'Orda d'Oro senza il nome proprio Berke, integrato dal web."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C40
+  claim: "Secondo Michael Bechtel (2021), la crisi del 1227–1251 nacque dal conflitto strutturale tra la 'sovranità collettiva' nomadica (espressa dal quriltai e dalla redistribuzione diretta del bottino agli stakeholder) e le esigenze dell'apparato burocratico sedentario (Yelü Chucai, Maḥmūd Yalavač, Činqai) necessario a tassare regolarmente la Cina Jin e l'Asia centrale, spingendo l'ufficio del Qa'an verso l'autocrazia e gli altri rami verso ulus regionali autonomi."
+  claim_type: interpretazione
+  sources:
+    - ref: "Michael J. Bechtel, From Collective Sovereignty to Autocracy: The Evolution of the Mongol Empire, 1227–1251, PhD Dissertation, University of Chicago, 2021"
+      type: secondaria
+      temporal_proximity: "studio moderno"
+      independence: "tesi interpretativa istituzionale"
+      locator: "§ 1.1, § 4.1–4.8, § 5"
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "spiega perché l'impero sopravvisse al 1227 ma si frammentò verso il 1260, andando oltre una spiegazione puramente psicologica o caratteriale"
+  limitations: "È la tesi di una dissertazione specialistica (in dialogo con Sneath e Hope), non un consenso unanime."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C41
+  claim: "Il 'principio gengiskhanide' — secondo cui solo un discendente diretto in linea maschile di Gengis Khan (Altan Uruq) poteva assumere legittimamente il titolo di khan — si impose per secoli in mezza Asia, ma non era privo di precedenti nella steppa: negli antichi imperi turchi (Göktürk, VI–VIII secolo) solo il clan reale sacro degli Ashina poteva portare il titolo di khagan, e comandanti militari reali governavano dietro un sovrano Ashina."
+  claim_type: fatto
+  sources:
+    - ref: "Timothy May, 'The Mongol Empire in World History', World History Connected, vol. 5, n. 2, 2008"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "storiografia mongolista"
+      locator: "sezione sulla legittimità gengiskhanide e la successione"
+    - ref: "Beatrice Forbes Manz, The Rise and Rule of Tamerlane, Cambridge University Press, Cambridge, 1989"
+      type: secondaria
+      temporal_proximity: "monografia moderna"
+      independence: "studio specialistico sulla legittimità turco-mongola e sul precedente Ashina"
+      locator: "discussione del principio gengiskhanide e della tradizione steppica"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "conferma la forza duratura del titolo di sangue ma corregge H5: la sacralizzazione di una stirpe sovrana aveva precedenti turchi (Ashina), e la novità gengiskhanide fu la sua portata e durata eurasiatica"
+  limitations: "La monografia di Manz (1989) è stata consultata tramite sintesi accademiche, non pagina per pagina."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses:
+    - H5
+  verification_status: verificato
+
+- claim_id: C42
+  claim: "Tamerlano (Timur, 1336–1405), del clan Barlas, non era discendente di Gengis Khan e non assunse mai il titolo di khan nonostante le sue vaste conquiste: sposò la principessa gengiskhanide Saray Mulk Khanum per fregiarsi del titolo di güregen ('genero') e governò col titolo di Amīr mantenendo sul trono khan fantoccio chagatai come Soyurghatmish (dal 1370) e poi suo figlio Mahmud, nel cui nome venivano emessi decreti e coniate monete."
+  claim_type: fatto
+  sources:
+    - ref: "Beatrice Forbes Manz, The Rise and Rule of Tamerlane, Cambridge University Press, Cambridge, 1989"
+      type: secondaria
+      temporal_proximity: "monografia moderna basata su fonti timuridiche e numismatiche coeve"
+      independence: "riferimento accademico standard su Timur"
+      locator: "analisi dei titoli Amīr, Güregen e dei khan fantoccio Soyurghatmish e Mahmud"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "esempio potentissimo e ironico della seconda vita del sangue: il padrone militare dell'Asia centrale che si firma 'genero' e tiene in casa un discendente vero"
+  limitations: "Timur combinò la legittimità steppica gengiskhanide con la legittimazione islamica (Ghazi / spada dell'Islam)."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C43
+  claim: "Nell'ottobre 1575 lo zar Ivan IV il Terribile compì una formale abdicazione e mise sul trono come 'Gran Principe di tutta la Rus'' Simeon Bekbulatovič (nato Sain-Bulat), nobile tataro battezzato, ex khan di Qasim e discendente diretto di Gengis Khan (via Jochi), ritirandosi come 'Ivan di Mosca' fino all'autunno 1576 quando lo retrocesse a Tver'. Gli storici dibattono il significato del gesto: eco della sovranità steppica e del khan fantoccio gengiskhanide (Donald Ostrowski 1998; Charles Halperin) contro stratagemma fiscale per confiscare terre della Chiesa (Giles Fletcher) o manovra politica interna."
+  claim_type: fatto
+  sources:
+    - ref: "Donald Ostrowski, Muscovy and the Mongols: Cross-Cultural Influences on the Steppe Frontier, 1304–1589, Cambridge University Press, Cambridge, 1998"
+      type: secondaria
+      temporal_proximity: "monografia moderna"
+      independence: "studio specialistico sulle istituzioni moscovito-mongole"
+      locator: "analisi dell'episodio di Simeon Bekbulatovič (1575–1576)"
+    - ref: "Charles J. Halperin, studi sulla Rus' moscovita e l'eredità mongola"
+      type: secondaria
+      temporal_proximity: "studi moderni"
+      independence: "analisi indipendente della validità giuridica degli atti sotto Simeon"
+      locator: "discussione sul regno nominale di Simeon Bekbulatovič"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: "il fatto del 1575–1576 e l'ascendenza gengiskhanide di Simeon sono documentati; le ragioni di Ivan IV restano discusse e non vanno ridotte a una sola"
+  limitations: "Ostrowski (1998) e Halperin sono stati consultati tramite sintesi accademiche, non letti integralmente."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C44
+  claim: "Nel 2003 Zerjal e colleghi individuarono uno 'star-cluster' del cromosoma Y (aplogruppo C*(xC3c)) presente in circa l'8% degli uomini di 16 popolazioni asiatiche (~0,5% dei maschi mondiali, circa 16 milioni) con antenato comune stimato a circa 1.000 anni fa (IC 95%: 700–1.300), proponendo come ipotesi la discendenza da Gengis Khan e dai suoi stretti parenti maschi ma riconoscendo esplicitamente che senza i resti di Gengis Khan la tesi non è provabile e che la stima temporale precede di diverse generazioni la sua nascita."
+  claim_type: numero
+  sources:
+    - ref: "Tatiana Zerjal, Yali Xue, Giorgio Bertorelle, R. Spencer Wells, Chris Tyler-Smith et al., 'The Genetic Legacy of the Mongols', The American Journal of Human Genetics, vol. 72, 2003, pp. 717–721"
+      type: primaria
+      temporal_proximity: "studio genetico contemporaneo (2003)"
+      independence: "fonte scientifica originaria dell'ipotesi"
+      locator: "pp. 717–721"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "usabile solo segnalando nella stessa frase che era un'ipotesi non provabile senza i resti del khan e che studi successivi l'hanno corretta"
+  limitations: "Lo studio usava 32 marcatori del cromosoma Y su popolazioni viventi, senza DNA antico né confronto diretto con resti accertati di Gengis Khan."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H5
+  verification_status: verificato
+
+- claim_id: C45
+  claim: "Studi genetici successivi hanno fortemente ridimensionato e poi smentito l'attribuzione diretta dello star-cluster a Gengis Khan: Balaresque et al. (2015) individuarono 11 cluster di discesa in Asia ribadendo che servirebbe DNA antico; Lkhagvasuren et al. (2016) trovarono aplogruppi diversi (tra cui R1b) in tombe d'élite medievali a Tavan Tolgoi; e Wei et al. (2018), sequenziando l'intero cromosoma Y del cluster (C2b1a3a1-F3796), lo hanno ridatato a 2.500–2.800 anni fa, riconducendolo a popolazioni mongoliche ordinarie anteriori a Gengis Khan."
+  claim_type: fatto
+  sources:
+    - ref: "Patricia Balaresque, Nicolas Poulet, Sylvain Cussat-Blanc, Patrice Gerard, Lluis Quintana-Murci, Evelyne Heyer e Mark A. Jobling, 'Y-chromosome descent clusters and male differential reproductive success: young lineage expansions dominate Asian pastoral nomadic populations', European Journal of Human Genetics, vol. 23, 2015, pp. 1413–1422"
+      type: primaria
+      temporal_proximity: "studio genetico del 2015"
+      independence: "analisi indipendente su 5.321 cromosomi Y di 127 popolazioni"
+      locator: "pp. 1413–1422 (Tabella 2 e discussione sull'assenza di aDNA)"
+    - ref: "Lan-Hai Wei, Hui Li et al., 'Whole-sequence analysis indicates that the Y chromosome C2*-Star Cluster traces back to ordinary Mongols, rather than Genghis Khan', European Journal of Human Genetics, vol. 26, n. 2, 2018, pp. 230–237"
+      type: primaria
+      temporal_proximity: "studio genetico del 2018"
+      independence: "sequenziamento completo indipendente dello star-cluster"
+      locator: "pp. 230–237"
+    - ref: "G. Lkhagvasuren et al., 'Molecular Genealogy of a Mongol Queen's Family and Her Possible Kinship with Genghis Khan', PLOS ONE, 2016"
+      type: primaria
+      temporal_proximity: "studio di DNA antico del 2016"
+      independence: "scavo archeogenetico di Tavan Tolgoi"
+      locator: "PLOS ONE 2016 (sepolture d'élite di Tavan Tolgoi)"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: "essenziale per non ripetere il mito divulgativo dei '16 milioni di discendenti diretti di Gengis Khan'"
+  limitations: "Balaresque et al. (2015) è stato letto tramite il corpus C5; Wei et al. (2018) e Lkhagvasuren et al. (2016) tramite sintesi scientifiche PubMed/EJHG."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H5
+  verification_status: verificato
+
+- claim_id: C46
+  claim: "In Mongolia il regime comunista abolì i nomi di clan ereditari (ovog) nel 1925 per spezzare l'aristocrazia; una legge del 1997 (dopo un primo decreto del 1991) ne rese obbligatorio il ripristino e la registrazione esplose nel 2000–2004 per le nuove carte d'identità nazionali (oltre il 90% dei circa 2,5 milioni di cittadini entro l'ottobre 2004). Avendo perso traccia dei vecchi lignaggi, una quota enorme di cittadini scelse Borjigin, il clan di Gengis Khan, che divenne di gran lunga il cognome più diffuso del Paese."
+  claim_type: fatto
+  sources:
+    - ref: "Mark Magnier, 'Identity Issues in Mongolia', Los Angeles Times, 23 ottobre 2004"
+      type: primaria
+      temporal_proximity: "reportage coevo sul posto (Ulaanbaatar, ottobre 2004)"
+      independence: "fonte giornalistica diretta, verificata integralmente"
+      locator: "latimes.com/archives/la-xpm-2004-oct-23-fg-names23-story.html"
+    - ref: "John Pomfret, 'Restoring Their Good Names: After Nearly 80 Years, Mongolians Reclaim Identities—and a Past', The Washington Post, 10 luglio 2000"
+      type: primaria
+      temporal_proximity: "reportage coevo (luglio 2000)"
+      independence: "fonte giornalistica indipendente da Magnier 2004"
+      locator: "The Washington Post, 10 luglio 2000"
+    - ref: "Anonimo, 'In Search of Sacred Names', Mongolia Today, issue 5, ca. 2000–2001 (archiviato 7 giugno 2007)"
+      type: primaria
+      temporal_proximity: "reportage coevo mongolo (2000–2001)"
+      independence: "fonte locale indipendente"
+      locator: "web.archive.org/web/20070607003052/http://www.mongoliatoday.com/issue/5/names.html"
+    - ref: "Christopher P. Atwood, Encyclopedia of Mongolia and the Mongol Empire, Facts on File, New York, 2004"
+      type: terziaria
+      temporal_proximity: "enciclopedia accademica del 2004"
+      independence: "riferimento accademico sull'uso dei nomi clanici mongoli"
+      locator: "pp. 45, 398"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "conferma la chiusa proposta sullo sportello/scelta del cognome in Mongolia; evitare però di citare una percentuale secca (60% o 80%) come dato censuario ufficiale, perché le stime giornalistiche divergono (60%, 80% iniziale di Serjee, ~700.000 registrati)"
+  limitations: "Nessuna tabella pubblica certificata dell'Ufficio Statistico Nazionale mongolo (1212.mn) consultata in questa ricerca fornisce una percentuale ufficiale univoca per Borjigin."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C47
+  claim: "Durante la registrazione dei nuovi cognomi in Mongolia (2000–2004), il primo e unico cosmonauta mongolo Jügderdemidiin Gürragchaa (volo Soyuz 39 del marzo 1981, poi ministro della Difesa) scelse ufficialmente come nome di famiglia Sansar ('Cosmo' / 'Spazio'), mentre il linguista e direttore della Biblioteca Centrale Zhambaldorjiin Serjee (che ritrovò negli archivi il proprio clan Besud) pubblicò una guida con 1.260 nomi clanici avvertendo che molti antichi soprannomi di villaggio significavano 'Ladro' o 'Famiglia dei sette ubriachi'."
+  claim_type: fatto
+  sources:
+    - ref: "Mark Magnier, 'Identity Issues in Mongolia', Los Angeles Times, 23 ottobre 2004"
+      type: primaria
+      temporal_proximity: "reportage coevo sul posto (2004)"
+      independence: "intervista diretta a Serjee e notizie su Gürragchaa"
+      locator: "latimes.com/archives/la-xpm-2004-oct-23-fg-names23-story.html"
+    - ref: "John Pomfret, 'Restoring Their Good Names', The Washington Post, 10 luglio 2000"
+      type: primaria
+      temporal_proximity: "reportage coevo (2000)"
+      independence: "fonte giornalistica indipendente"
+      locator: "The Washington Post, 10 luglio 2000"
+    - ref: "Anonimo, 'In Search of Sacred Names', Mongolia Today, issue 5, ca. 2000–2001"
+      type: primaria
+      temporal_proximity: "reportage locale coevo"
+      independence: "fonte locale indipendente"
+      locator: "web.archive.org/web/20070607003052/http://www.mongoliatoday.com/issue/5/names.html"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "dettaglio vero e divertente, confermato da tre testate indipendenti, ideale come contrappunto umano nella chiusa sulla scelta degli antenati"
+  limitations: "Le fonti sono giornalistiche (non atti anagrafici diretti), ma concordanti e coeve ai fatti."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C48
+  claim: "Le stime globali dei morti attribuiti alle conquiste mongole (30–60 milioni: Colin McEvedy e Richard Jones 1978, R. J. Rummel 1994 ~30 milioni, Matthew White 2012 30–40 milioni, riprese da Julia Pongratz et al. 2011 con ~40 milioni nel modello sul riassorbimento di ~700 milioni di tonnellate di carbonio) coprono oltre un secolo di guerre e dominazione in tutta l'Eurasia; nessuna delle fonti demografiche e storiche consultate (McEvedy e Jones 1978, Rummel 1994, White 2012, Pongratz et al. 2011, Durand 1960, May 2008, Torres-Gaviria 2023) fornisce una stima affidabile isolata per i soli anni 1206–1227."
+  claim_type: numero
+  sources:
+    - ref: "Colin McEvedy e Richard Jones, Atlas of World Population History, Penguin, 1978; R. J. Rummel, Death by Government, 1994; Matthew White, The Great Big Book of Horrible Things / Atrocities, Norton, 2012"
+      type: terziaria
+      temporal_proximity: "compilazioni demografiche moderne"
+      independence: "compilazioni che in larga parte dipendono dagli stessi censimenti cinesi Song/Jin/Yuan"
+      locator: "stime sulle conquiste mongole (XIII–XIV secolo)"
+    - ref: "Julia Pongratz, Ken Caldeira, Christian H. Reick e Martin Claussen, 'Coupled climate–carbon simulations indicate minor global effects of wars and epidemics on atmospheric CO2 between AD 800 and 1850', The Holocene, vol. 21, n. 5, 2011, pp. 843–851"
+      type: secondaria
+      temporal_proximity: "studio climatico del 2011"
+      independence: "modello climatico che adotta in ingresso stime demografiche storiche preesistenti (~40 milioni)"
+      locator: "pp. 843–851"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "non attribuire mai 30–60 milioni a Gengis Khan né inventare una cifra per il 1206–1227"
+  limitations: "Le compilazioni non sono indipendenti tra loro ma rielaborano le stesse discrepanze censuarie medievali."
+  supports_hypotheses:
+    - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C49
+  claim: "Demografi storici ed economisti come John D. Durand (1960), Kent Deng e Timothy Guinnane mostrano che il calo registrato tra i censimenti cinesi Song/Jin (~100–120 milioni) e i primi censimenti Yuan (~60 milioni) misura famiglie registrate a fini fiscali, non conteggi di morti: confonde mortalità bellica, carestie, epidemie, migrazioni di profughi, evasione fiscale e collasso amministrativo."
+  claim_type: interpretazione
+  sources:
+    - ref: "John D. Durand, 'The Population Statistics of China, A.D. 2–1953', Population Studies, vol. 13, n. 3, 1960, pp. 209–256"
+      type: secondaria
+      temporal_proximity: "studio demografico classico"
+      independence: "analisi tecnica dei censimenti dinastici cinesi"
+      locator: "sezione sul passaggio Song/Jin–Yuan"
+    - ref: "Kent Deng (studi sulla demografia storica cinese) e Timothy Guinnane (critiche ai dataset demografici premoderni)"
+      type: secondaria
+      temporal_proximity: "studi demografico-economici moderni"
+      independence: "critica metodologica indipendente"
+      locator: "critica all'uso dei registri fiscali cinesi come censimenti di mortalità"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: ricostruzione
+  narrative_usage: "chiarisce al lettore perché i numeri delle cronache e dei vecchi censimenti non sono conteggi di cadaveri, senza attenuare la realtà delle stragi"
+  limitations: "Questi studi sono stati verificati tramite sintesi storiografiche, non letti integralmente."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C50
+  claim: "David Morgan (1986) ha contestato l'esistenza di una 'Grande Yassa' come codice di leggi scritto promulgato da Gengis Khan nel 1206, sostenendo che yasaq designava singoli decreti e comandi; Igor de Rachewiltz (1993) e Denise Aigle hanno sfumato la tesi riconoscendo un insieme vincolante di ordinanze imperiali poi mitizzato in epoca ilkhanide, ma concordando sull'assenza di un codice sistematico sopravvissuto."
+  claim_type: interpretazione
+  sources:
+    - ref: "David Morgan, 'The \"Great Yāsā of Chingiz Khān\" and Mongol Law in the Īlkhānate', Bulletin of the School of Oriental and African Studies, vol. 49, n. 1, 1986, pp. 163–176; e The Mongols, Blackwell, 1986"
+      type: secondaria
+      temporal_proximity: "studio moderno"
+      independence: "critica documentaria indipendente"
+      locator: "BSOAS 49(1), 1986"
+    - ref: "Igor de Rachewiltz, 'Some Reflections on Činggis Qan's ǰasaγ', East Asian History, 1993; Denise Aigle, 'Mongolian Law versus Islamic Law: Between Myth and Reality'"
+      type: secondaria
+      temporal_proximity: "studi moderni"
+      independence: "repliche specialistiche indipendenti"
+      locator: "discussione su jasaq/yasaq e mito ilkhanide"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "conferma che la 'Yassa' come codice scritto resta fuori dal capitolo (o va citata al massimo come oggetto discusso, non come codice certo)"
+  limitations: "Nessuna copia originale della presunta Grande Yassa è mai stata trovata."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C51
+  claim: "Gli effetti economici di lungo periodo dell'Impero mongolo sono interpretati in modi opposti: Timothy May (2008) evidenzia la Pax Mongolica (sicurezza carovaniera, calo dei costi di trasporto, scambio di tecniche e merci; Jonathan Bloom 1999 nota il miglioramento della carta in Iran nel XIII secolo e il fallito tentativo mongolo di cartamoneta del 1294), mentre Rafael Felipe Torres-Gaviria (2023) stima con modelli econometrici che la devastazione mongola depresse la crescita demografica ed economica dei territori conquistati fino al 1700, favorendo indirettamente l'Europa occidentale."
+  claim_type: interpretazione
+  sources:
+    - ref: "Timothy May, 'The Mongol Empire in World History', World History Connected, vol. 5, n. 2, 2008"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "storiografia globale"
+      locator: "sezione 'The Pax Mongolica'"
+    - ref: "Jonathan M. Bloom, 'Revolution by the Ream: A History of Paper', Saudi Aramco World, vol. 50, n. 3, maggio/giugno 1999"
+      type: secondaria
+      temporal_proximity: "articolo divulgativo-accademico"
+      independence: "storia della carta in Iran"
+      locator: "sezione sull'Iran del XIII secolo e la cartamoneta del 1294"
+    - ref: "Rafael Felipe Torres-Gaviria, Horsemen of the Apocalypse: The Mongol Empire and the Great Divergence, slide di presentazione, Universidad de los Andes, settembre 2023"
+      type: secondaria
+      temporal_proximity: "working paper / slide del 2023"
+      independence: "analisi econometrica indipendente (HYDE 3.2, RDD spaziale)"
+      locator: "tabelle RDD locali 1200–1700 e meccanismi violenza/commercio"
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "contesto per la dimensione 'conseguenze' della linea; il capitolo non ha bisogno di mettere in scena il dibattito 'flagello vs fondatore del mondo moderno'"
+  limitations: "Torres-Gaviria (2023) è una presentazione/working paper basata su stime macro-storiche (HYDE 3.2) e non un consenso consolidato."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C52
+  claim: "Lo studio di DNA antico di Spyrou et al. (2022) su individui sepolti con lapidi datate 1338–1339 a Kara-Djigach e Burana (Kirghizistan) identifica il progenitore genetico della Peste Nera (Yersinia pestis) nella regione del Tian Shan oltre un secolo dopo la morte di Gengis Khan, collegandone la diffusione alle reti commerciali trans-asiatiche del XIV secolo senza attribuirla a Gengis Khan."
+  claim_type: fatto
+  sources:
+    - ref: "Maria A. Spyrou, Lyazzat Musralina, Guido A. Gnecchi Ruscone, Philip Slavin, Johannes Krause et al., 'The source of the Black Death in fourteenth-century central Eurasia', Nature, 15 giugno 2022, DOI: 10.1038/s41586-022-04800-3"
+      type: primaria
+      temporal_proximity: "studio archeogenetico del 2022 su campioni del 1338–1339"
+      independence: "analisi genomica indipendente"
+      locator: "campioni BSK001/003 di Kara-Djigach e discussione delle reti commerciali"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "conferma che la Peste Nera è un fenomeno del XIV secolo estraneo alla vita di Gengis Khan (1162?–1227) e resta fuori dal capitolo"
+  limitations: "Le modalità precise di trasmissione dal Tian Shan a Caffa (1346) restano oggetto di ricerca."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C53
+  claim: "Prima di Temüjin la steppa eurasiatica aveva conosciuto una lunga serie di imperi nomadi (Xiongnu, Turchi/Göktürk, Uiguri, Khitan/Liao) e, nella prima metà del XII secolo, una confederazione mongola (Khamag Mongol) guidata dal bisnonno Qabul Khan (ca. 1130–1148) e poi da Ambaqai Khan (catturato dai Tatari e giustiziato dai Jin); la dinastia Jurchen Jin praticava sistematicamente il divide et impera tra i gruppi della steppa per impedire un'unificazione a nord."
+  claim_type: fatto
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "XIII secolo"
+      independence: "tradizione mongola su Qabul e Ambaqai"
+      locator: "§§ 48–53 (Qabul Qa'an e cattura di Ambaqai)"
+    - ref: "Paul Ratchnevsky, Genghis Khan: His Life and Legacy, 1991; e Timothy May, 'The Mongol Empire in World History', 2008"
+      type: secondaria
+      temporal_proximity: "sintesi moderne"
+      independence: "storiografia indipendente basata anche su fonti cinesi Jin"
+      locator: "sezioni sulla steppa pre-1206 e politica Jin"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "contesto essenziale per 'il mondo senza di lui': l'unificazione della steppa aveva precedenti e un oppositore esterno preciso (i Jin)"
+  limitations: "Le date precise di Qabul e Ambaqai sono approssimative."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C54
+  claim: "Intorno al 1200 esistevano nella steppa altri candidati a un primato confederale: To'oril Ong Qan dei Kereit (già premiato dai Jin col titolo di Wang nel 1196 dopo la vittoria congiunta sui Tatari, in cui Temüjin ricevette un titolo minore, ča'ut quri), Tayang Qan dei Naiman (il potentato più strutturato a ovest) e Jamuqa (eletto Gür Qan da una coalizione rivale nel 1201). Tuttavia nessuno di essi era indipendente dalla vicenda di Temüjin, i loro obiettivi sembrano limitati al primato nella steppa, e la maggior parte delle notizie su di loro proviene dal libro del vincitore (la Storia segreta)."
+  claim_type: fatto
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "circa 25–50 anni dopo il 1196–1204"
+      independence: "fonte del vincitore (Storia segreta)"
+      locator: "§§ 134, 141, 189–196"
+    - ref: "Paul Ratchnevsky, Genghis Khan: His Life and Legacy, Blackwell, Oxford, 1991"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "integra fonti cinesi (titolo Jin del 1196) e persiane"
+      locator: "capitoli sui Kereit, Naiman e Jamuqa (1196–1204)"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "materia per l'analisi del controfattuale (sostituibilità): un'egemonia della steppa era plausibile intorno al 1200, ma non è dimostrabile che altri avrebbero costruito un impero transcontinentale"
+  limitations: "Mancano fonti interne dei Kereit, dei Naiman o della coalizione di Jamuqa: conosciamo le loro intenzioni quasi soltanto attraverso chi li sconfisse."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C55
+  claim: "Lo studio dendrocronologico di Neil Pederson et al. (2014, PNAS) su alberi della Mongolia centrale (monti Khangai) identifica un eccezionale quindicennio caldo e umido ('Mongol Pluvial') tra il 1211 e il 1225, che avrebbe accresciuto la produttività dei pascoli e il surplus di cavalli. Tuttavia questo pluviale inizia cinque anni DOPO l'unificazione della Mongolia (1206), riflette un'area regionale specifica e non spiega da solo le scelte politiche e militari di espansione."
+  claim_type: causalità
+  sources:
+    - ref: "Neil Pederson, Amy E. Hessl, Nachin Baatarbileg, Kevin J. Anchukaitis e Nicola Di Cosmo, 'Pluvials, droughts, the Mongol Empire, and modern Mongolia', Proceedings of the National Academy of Sciences (PNAS), vol. 111, n. 12, 2014, pp. 4375–4379"
+      type: primaria
+      temporal_proximity: "studio paleoclimatico del 2014 su serie arboree millenarie"
+      independence: "dati fisici dendrocronologici indipendenti dalle cronache"
+      locator: "PNAS 111(12), pp. 4375–4379"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "utile solo per evitare determinismi climatici: il clima favorevole del 1211–1225 può aver fornito energia materiale alle prime guerre esterne, ma non spiega il 1206 né sostituisce l'agenzia umana"
+  limitations: "La ricostruzione spiega circa il 56% della variabilità idrica locale dei monti Khangai e non è estendibile automaticamente all'intera steppa eurasiatica."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C56
+  claim: "L'Impero mongolo non si sciolse alla morte di Gengis Khan (1227) perché Tolui gestì la reggenza (1227–1229) convocando il quriltai, gli atti scritti dei figli legittimarono Ögödei e le rendite delle terre sedentarie (Cina Jin, Asia centrale) crearono un interesse condiviso alla redistribuzione tramite il nuovo ufficio del Qa'an; l'unità durò tuttavia solo fino al 1259–1260 (~32 anni), mentre la specificità rispetto agli imperi precedenti della steppa (Xiongnu, Göktürk, Uiguri, Khitan) risiede soprattutto nella scala e nella combinazione di smembramento dei vinti, alleanze matrimoniali (güregen) e durata trans-eurasiatica della legittimità gengiskhanide."
+  claim_type: interpretazione
+  sources:
+    - ref: "Michael J. Bechtel, From Collective Sovereignty to Autocracy: The Evolution of the Mongol Empire, 1227–1251, PhD Dissertation, University of Chicago, 2021"
+      type: secondaria
+      temporal_proximity: "studio moderno"
+      independence: "analisi istituzionale della sopravvivenza 1227–1251 e del passaggio al Qa'an"
+      locator: "§ 1.1, § 2.2.2, § 2.3.1, § 5"
+    - ref: "Timothy May, 'The Mongol Empire in World History', World History Connected, vol. 5, n. 2, 2008"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi comparata sull'Impero mongolo nella storia mondiale"
+      locator: "sezioni 'The Rise of the Mongols' e 'The Dissolution of the Empire'"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "risponde alle domande su sopravvivenza e specificità del 'mondo senza di lui' senza attribuire tutto a un genio solitario né a forze impersonali"
+  limitations: "Separare esattamente il contributo personale di Gengis Khan da quello dei suoi comandanti, delle donne della corte e dei successori resta un esercizio interpretativo."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C57
+  claim: "Nella Storia segreta dei Mongoli (§ 77), dopo che la madre Hö'elün li ha rimproverati per il litigio sul pesce strappato da Bekter e Belgütei (§ 76), sia Temüjin sia Qasar — scontenti delle parole della madre — ribattono insieme che i fratellastri avevano già strappato loro un'allodola colpita con una freccia a punta arrotondata e ora un altro bottino, chiedono «come possiamo vivere insieme a loro?» («How can we live together with them?» / «How can we live together?»), spalancano la porta di feltro della tenda ed escono per andare a tendere l'agguato a Bekter."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (ca. 1228–1252, circa 55–80 anni dopo i presunti fatti giovanili degli anni 1170)"
+      independence: "unica fonte narrativa mongola interna sull'episodio"
+      locator: "§ 77, pp. 19–20: «Thereupon, Temüjin and Qasar, displeased with their mother's words, said, 'Once, lately, a lark we shot with a knob-headed arrow, they snatched it away from us, just like that. And now, again, they have snatched something the same way. How can we live together with them?' So saying they flung open the felt door and went out.»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo medio-mongolo"
+      locator: "§ 77, p. 22: «Then when both Temüjin and Qasar spake, not loving [the word of their mother], having said, \"One time, lately, they so wrested from [us] a lark which we had shot with a bone-tipped arrow. Now again they have so wrested [from us]. How can we live together?,\" casting aside the [felt] door [of the tent], they went out and departed.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "battuta chiave della prima scena e del motivo sullo spazio per due; va attribuita a entrambi i fratelli (Temüjin e Qasar), non al solo Temüjin, e resa come tradizione del libro di famiglia"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 77 in de Rachewiltz/Street (2015, pp. 19–20) e Cleaves (1982, p. 22). Solo tramite altri: nulla. Fonte dinastica interna della casa di Gengis Khan, composta decenni dopo la presunta infanzia (1228–1252, poi ritoccata sotto i Toluidi e conservata in trascrizione Ming) e senza conferme esterne; la frase è pronunciata insieme da Temüjin e Qasar prima di uscire dalla tenda."
+  supports_hypotheses:
+    - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C58
+  claim: "Nella Storia segreta dei Mongoli (§ 85), quando il fuggitivo Temüjin entra nella tenda di Sorqan Šira dei Suldus, questi vorrebbe rimandarlo via ricordandogli di andare a cercare madre e fratelli minori, ma i suoi due figli Čimbai e Čila'un si oppongono dicendo: «Quando uno sparviero spinge un passero a rifugiarsi in un cespuglio, il cespuglio gli salva la vita. Come puoi parlargli così, ora che è venuto da noi?» («When a sparrow-hawk causes a sparrow to take shelter into a bush, the bush saves its life»); scontenti del padre, spezzano e bruciano la gogna di legno e nascondono Temüjin nel carro di lana."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (circa 50–75 anni dopo i presunti fatti)"
+      independence: "tradizione interna della Storia segreta"
+      locator: "§ 85, pp. 23–24: «When he entered the tent, Sorqan Šira said, 'Didn't I tell you to go and look for your mother and younger brothers? Why did you come here?' But his two sons Čimbai and Čila'un said, 'When a sparrow-hawk causes a sparrow to take shelter into a bush, the bush saves its life. How can you speak to him in this way, now that he has come to us?'»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 85, p. 28: «When his two sons Čimbai and Čila'un spake, saying, \"If a turumtai make a little bird to take refuge in a bush, the bush saveth it. Now why sayest thou so unto that one which is come unto us?,\" not loving the word of their father they removed his buqa'u, burned [it] in the fire...»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "proverbio epico della tradizione sull'ospitalità e sul rifugio offerto dai figli di un nemico; da raccontare come episodio del libro di famiglia"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 85 in de Rachewiltz/Street (2015, pp. 23–24) e Cleaves (1982, p. 28). Solo tramite altri: nulla. Cronaca dinastica composta decenni dopo gli eventi nella cerchia della famiglia imperiale (che esalta anche la fedeltà originaria della famiglia di Sorqan Šira e Čila'un, poi premiati nel 1206); priva di verifiche indipendenti."
+  supports_hypotheses:
+    - H1
+    - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C59
+  claim: "Nella Storia segreta dei Mongoli (§ 101), durante l'incursione dei Merkit, la vecchia serva Qo'aqčin (al servizio di Hö'elün, § 98) nasconde Lady Börte in un carro nero coperto; dopo che l'asse si spezza, i soldati merkit sopraggiungono e le chiedono «Che cosa porti in questo carro?», e Qo'aqčin risponde «Porto lana» («I am carrying wool»); gli anziani ordinano ai più giovani di smontare e guardare dentro, scoprendo Börte."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (circa 45–70 anni dopo i presunti fatti)"
+      independence: "tradizione interna della Storia segreta"
+      locator: "§ 101, p. 30: «'What are you carrying in this cart?', they said. Old Qo'aqčin said, 'I am carrying wool.' The elders of the soldiers said to their younger brothers and sons, 'Dismount and have a look!' The younger brothers and sons dismounted and, having taken off the door of the closed cart, sure enough they found a lady sitting inside.»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 101, p. 35: «\"What art thou carrying in this cart?\" When Old Woman Qo'aqčin spake, she said, \"I am carrying wool.\" When the elder brethren of those soldiers spake, they said unto their younger brethren and sons, \"Light off and see [ye what it is]!\"»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "crea il richiamo narrativo con il carro di lana di Sorqan Šira (§ 86); resta episodio della tradizione narrativa della Storia segreta (divergente dal resoconto di Rashīd al-Dīn sul ratto di Börte, C11)"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli §§ 98–101 in de Rachewiltz/Street (2015, pp. 29–30) e Cleaves (1982, p. 35). Solo tramite altri: nulla. Racconto epico-dinastico redatto decenni dopo i fatti dalla casa di Gengis Khan; il dettaglio del carro di lana è attestato solo nella Storia segreta."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C60
+  claim: "Nella Storia segreta dei Mongoli (§§ 116–117), Temüjin e Jamuqa si erano giurati fratellanza (anda) una prima volta quando Temüjin aveva undici anni, scambiandosi un astragalo (ossicino) di capriolo e un astragalo di rame/ottone e giocando agli ossicini sul ghiaccio del fiume Onon (§ 116); dopo la campagna contro i Merkit e il recupero di Börte, rinnovano il patto nella valle di Qorqonaq scambiandosi cinture d'oro e cavalli del bottino, festeggiano e la notte dormono insieme, loro due soli sotto la stessa coperta (§ 117)."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (circa 40–65 anni dopo i presunti fatti)"
+      independence: "tradizione interna della Storia segreta"
+      locator: "§ 116, p. 41: «Earlier, when they had first become sworn friends, Temüjin was eleven years old. Jamuqa had given Temüjin a roebuck knucklebone, Temüjin in return had given him a copper knucklebone, and so they had become sworn friends. Having declared themselves sworn friends, they had played knucklebones together on the ice of the Onan River.»; § 117, p. 42: «they enjoyed themselves revelling and feasting, and at night they slept together, the two of them alone under their blanket.»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 116, p. 49: «at the moment when Temüjin was eleven years old, Jamuqa giving unto Temüjin a roebuck knucklebone — Temüjin's brass knucklebone [being given unto Jamuqa] — together becoming anda, at the moment when they were playing at knucklebone on the ice of the Onan [River]»; § 117, p. 50: «and, at night, in their covering they passed the night together alone.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "immagini concrete dell'amicizia giurata (anda) prima della rottura con Jamuqa; da rendere come tradizione della Storia segreta"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli §§ 116–117 in de Rachewiltz/Street (2015, pp. 41–42) e Cleaves (1982, pp. 49–50). Solo tramite altri: nulla. Racconto della cronaca del vincitore composto decenni dopo i fatti; enfatizza l'intimità del patto anda anche per rendere poi più grave l'infedeltà attribuita a Jamuqa."
+  supports_hypotheses:
+    - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C61
+  claim: "Nella Storia segreta dei Mongoli (§ 118), dopo un anno e mezzo di convivenza nella valle di Qorqonaq, durante lo spostamento del campo Jamuqa rivolge a Temüjin parole enigmatiche sul campeggiare presso il monte per i mandriani di cavalli o presso il fiume per i pastori di pecore; Temüjin, non capendo, chiede alla madre Hö'elün, ma prima che questa parli interviene Lady Börte dicendo che si dice che l'anda Jamuqa si stanchi facilmente degli amici, che ora si è stancato di loro, che quelle parole nascondono un'allusione contro di loro e che conviene separarsi subito continuando a marciare di notte senza accamparsi."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (circa 40–65 anni dopo i presunti fatti)"
+      independence: "tradizione interna della Storia segreta"
+      locator: "§ 118, pp. 42–43: «Before Mother Hö'elün could utter a sound, Lady Börte said, 'Sworn friend Jamuqa, so they say, grows easily tired of his friends. Now the time has come when he has grown tired of us. The words which sworn friend Jamuqa has spoken just now are, therefore, words alluding to us. Let us not pitch camp, but while we are on the move, let us separate completely from him and move further on, travelling at night!'»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 118, p. 51: «At the moment when Mother Hö'elün had not yet uttered [aught], when Börte Üjin spake, she said, \"Anda Jamuqa is said [to be] one who easily becometh weary. Now the time is come when he becometh weary of us. The words which Anda Jamuqa hath said a little while ago are words which, then, cover a plot against us. Let us not pitch. While we continue in this movement, let us, separating ourselves well, move, then, travelling at night.\"»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "mostra Börte come consigliera lucida e la rottura fra i due anda come momento tramandato dalla fonte del vincitore, che attribuisce l'ostilità latente a Jamuqa"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 118 in de Rachewiltz/Street (2015, pp. 42–43) e Cleaves (1982, p. 51). Solo tramite altri: nulla. Fonte del vincitore composta decenni dopo la rottura (ca. 1180s), ostile a Jamuqa e intesa a giustificare la separazione di Temüjin come prudenza difensiva suggerita da Börte."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C62
+  claim: "Nella Storia segreta dei Mongoli (§ 201), prima di chiedere di essere ucciso senza spargimento di sangue, Jamuqa spiega la propria sconfitta a Činggis dicendogli: «Tu, amico giurato, avevi una madre saggia. Sei nato eroe, e poiché avevi fratelli minori, compagni valorosi e settantatré cavalli castrati, tu mi hai superato. Quanto a me, ho perso i genitori da piccolo e non avevo fratelli minori; mia moglie è una chiacchierona, i miei compagni indegni di fiducia»."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (circa 25–50 anni dopo i fatti del ca. 1205)"
+      independence: "tradizione della Storia segreta (discorso messo in bocca al vinto dal vincitore)"
+      locator: "§ 201, p. 124: «You, sworn friend, had a wise mother. You were born a hero, and as you had younger brothers, valiant companions and seventy-three geldings, you, my sworn friend, excelled me. As for me, I lost my parents when I was small and had no younger brothers. My wife is a prattler, my companions untrustworthy. Because of this I was excelled by my sworn friend, whose destiny was ordained by Heaven.»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 201, pp. 139–140: «[Mine] anda hath a wise mother. Being born a külüg by birth, he hath skilful younger brethren. As he was at [the side of] his valiant companions and with his seventy and three geldings, [I] have been excelled by [mine] anda. As for me, being bereaved, [whilst yet] little, of mother and father, [I was] without younger brethren. My wife [is] a babbler. [I] had companions [which were] unworthy of confidence.»"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "esempio lampante di come la cronaca dinastica metta in bocca al rivale sconfitto l'elogio della famiglia e del destino celeste del vincitore; da qualificare chiaramente come voce del libro di famiglia"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 201 in de Rachewiltz/Street (2015, p. 124) e Cleaves (1982, pp. 139–140, n. 40). Solo tramite altri: nulla. Discorso letterario fortemente stilizzato composto decenni dopo la morte di Jamuqa dalla cerchia del vincitore (e volto a legittimarne la supremazia). Come rileva Cleaves (p. 139, n. 40, citando Pelliot e Hambis), l'affermazione di Jamuqa di non avere fratelli minori contraddice in apparenza §§ 128–129, dove compare un «fratello minore» (de'ü) Taičar, forse un cugino o parente cadetto."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C63
+  claim: "Nella Storia segreta dei Mongoli (§ 244), quando Hö'elün arriva all'alba sul carro nero trainato da un cammello bianco mentre Činggis sta interrogando il fratello Qasar con le maniche legate e senza cappello né cintura, Činggis resta sorpreso dal suo arrivo e «ebbe paura di lei» («became afraid of her»); dopo l'invettiva della madre che scopre entrambi i seni, Činggis la calma e ammette apertamente: «Ho avuto paura dell'ira di mia madre e mi sono davvero spaventato; e ho provato vergogna e mi sono davvero confuso»."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (circa 20–45 anni dopo gli eventi successivi al 1206)"
+      independence: "fonte mongola interna"
+      locator: "§ 244, pp. 159–160: «Činggis Qa'an, surprised by the mother descending upon him, became afraid of her.» ... «After Činggis Qa'an had at last calmed the mother, he said, 'I was afraid of mother getting so angry and really became frightened; and I felt shame and was really abashed.' And saying, 'Let us withdraw!', he withdrew and returned home.»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 244, pp. 177–178: «being come unto by the mother, Činggis Qahan was terrified and was afraid of the mother.» ... «Činggis Qahan spake, saying, \"Suffering the fact that mother was wroth, and being afraid, [I] have been afraid. And being ashamed, I have been ashamed,\"»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "scena potente e ironica sul limite del potere davanti alla madre; va narrata come episodio della Storia segreta"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 244 in de Rachewiltz/Street (2015, pp. 159–160) e Cleaves (1982, pp. 177–178). Solo tramite altri: nulla. Racconto epico-dinastico redatto decenni dopo gli eventi nella cerchia della famiglia imperiale (con forte ostilità verso lo sciamano Teb Tenggeri dei Qongqotan, la cui eliminazione segue nei §§ 245–246)."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H2
+  verification_status: verificato
+
+- claim_id: C64
+  claim: "Nella Storia segreta dei Mongoli (§ 244), dopo essersi ritirato davanti alla madre, Činggis sottrae di nascosto gran parte dei sudditi di Qasar lasciandogliene solo 1.400 (rispetto ai 4.000 assegnati al § 242); quando Hö'elün lo viene a sapere, il pensiero di ciò «la fece rapidamente declinare / invecchiare di colpo» («made her go quickly into decline» / «in that thought went straightway [unto old age]», locuzione idiomatica che indica il rapido declino verso la morte)."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (circa 20–45 anni dopo i fatti)"
+      independence: "fonte mongola interna"
+      locator: "§ 244, p. 160: «But, without letting the mother know, he stealthily took away the subjects of Qasar and let Qasar have only one thousand four hundred people. That is how, when the mother learned this, the thought of it made her go quickly into decline.»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 244, p. 178 e n. 50: «Such [was] the manner in which the mother, [thus] knowing [it], in that thought went straightway [unto old age].» (n. 50: «I.e., She died soon after.»)"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "chiude l'arco di Hö'elün con sobrietà: l'invecchiamento improvviso è la resa letterale dell'espressione mongola per il rapido declino nella cronaca di famiglia"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 244 in de Rachewiltz/Street (2015, p. 160) e Cleaves (1982, p. 178). Solo tramite altri: nulla. Fonte dinastica del XIII secolo priva di conferma esterna indipendente sulla causa psicologica del declino di Hö'elün."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H2
+  verification_status: verificato
+
+- claim_id: C65
+  claim: "Nella Storia segreta dei Mongoli (§ 254), dopo che Yisüi Qatun gli ha chiesto a chi lascerà il popolo quando il suo corpo cadrà come un grande vecchio albero, Činggis approva il consiglio della moglie («anche se è solo una donna, le parole di Yisüi sono più giuste del giusto») e ammette che nessuno — né figli, né fratelli, né Bo'orču o Muqali — glielo aveva mai ricordato: «Ho dimenticato, come se non dovessi seguire gli antenati; ho dormito, come se la morte non dovesse prendermi»."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (10–35 anni dopo il 1219, ma sospettato di rielaborazione toluide degli anni 1250–1260)"
+      independence: "unica fonte narrativa con questa scena del 1219 (assente in Juvaynī)"
+      locator: "§ 254, p. 172: «'Even though she is only a woman, Yisüi's words are more right than right. No matter who — younger brothers and sons, and you Bo'orču, Muqali and others — no one has advised me like this. And also / I forgot, / As if I would not follow the forefathers; / I slept, / As if I would not be caught by death.'»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 254, p. 191: «I also was forgetting [it] as if [I] would not follow the forefathers. [I] was sleeping as if [I] would not be seized upon by death.»"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "avvia la scena culminante del 1219 come tradizione del libro di famiglia, da non dare come verbale documentato (v. C03, C22, C23)"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 254 in de Rachewiltz/Street (2015, p. 172) e Cleaves (1982, p. 191). Solo tramite altri: nulla. La scena del 1219 è attestata solo nella Storia segreta (assente in Juvaynī) e i §§ 254–255 sono ritenuti da vari studiosi (de Rachewiltz, Atwood, Bechtel: C03, C23) rielaborati o interpolati in epoca toluide (anni 1250–1260) a sostegno dell'esclusione dei rami di Jochi e Ögödei."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses:
+    - H3
+  verification_status: verificato
+
+- claim_id: C66
+  claim: "Nella Storia segreta dei Mongoli (§ 254), mentre Jochi e Ča'adai si tengono per il colletto trattenuti da Bo'orču e Muqali e Činggis resta seduto senza dire parola, interviene Kökö Čos (il consigliere assegnato a Ča'adai al § 243) in difesa di Börte: ricorda che la madre fu rapita in un tempo di guerra generale, che «non fu per suo desiderio», non fuggiva da casa né amava un altro, e rimprovera Ča'adai di inasprire l'affetto materno chiedendogli: «Uscendo dal caldo ventre, non siete forse nati dallo stesso grembo? Non siete venuti fuori da un unico utero?»."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (10–35 anni dopo il 1219, possibile strato rielaborato toluide)"
+      independence: "unica fonte narrativa con questo discorso"
+      locator: "§ 254, pp. 173–174: «At such time your mother was abducted. / It was not her wish: / It happened at a time / When men met, weapons in hand. / She was not running away from her home ... She was not in love with someone else ... From the warm womb, coming forth / Suddenly, were you two / Not born from the same belly? / From the hot womb, coming forth / Abruptly, were you two / Not issued from a single womb?» (cfr. § 243, p. 158 per la nomina di Kökö Čos a consigliere di Ča'adai)"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 254, pp. 192–193: «At such a time, She did not desire [it]. ... From the warm [womb] / Suddenly [issuing] were ye [— thou and Joči —] not born from the [self]same belly? / From the hot [womb] / Suddenly [springing] are ye [— thou and Joči —] not issued from an only womb?»"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "voce che difende Börte e richiama i due fratelli alla madre comune nella scena del 1219; va presentata come tradizione della Storia segreta"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli §§ 243 e 254 in de Rachewiltz/Street (2015, pp. 158, 173–175) e Cleaves (1982, pp. 192–193). Solo tramite altri: nulla. Discorso altamente poetico-epico attestato solo nella Storia segreta, dentro una sezione (§§ 254–255) sospettata di ritocchi dinastici toluide contro Jochidi e Ögödeidi."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses:
+    - H3
+  verification_status: verificato
+
+- claim_id: C67
+  claim: "Nella Storia segreta dei Mongoli (§ 255), solo dopo la lunga replica di Kökö Čos in difesa di Börte, Činggis rompe il silenzio e rimprovera Ča'adai dicendo: «Come puoi parlare così di Jochi? Non è forse Jochi il primo [il maggiore] dei miei figli? In futuro non parlare più così!» (dopo aver già aperto la consultazione al § 254 chiamando Jochi «il maggiore dei miei figli»)."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (10–35 anni dopo il 1219, possibile rielaborazione toluide)"
+      independence: "unica fonte narrativa con questa battuta (che reca il titolo arcaico «Činggis Qan» rimasto non aggiornato a «Qa'an», cfr. C03)"
+      locator: "§ 255, p. 175: «Thereupon, Činggis Qan said to Ča'adai, 'How can you speak thus about Joči? Isn't Joči the eldest of my sons? In future do not talk like that!'» (cfr. § 254, p. 172: «'The eldest of my sons is Joči. What do you, Joči, say? Speak up!'»)"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 255, p. 194: «Then, when Činggis Qan spake, he made a decree, saying, \"How say ye so [concerning] Joči? The eldest of my sons, is it not Joči? [Here]after say [ye] not so.\"»"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "mostra il riconoscimento formale di Jochi da parte del padre e il suo silenzio prolungato prima di intervenire; da narrare come tradizione della Storia segreta"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli §§ 254–255 in de Rachewiltz/Street (2015, pp. 172, 175) e Cleaves (1982, p. 194). Solo tramite altri: nulla. Passo appartenente alla scena dinastica del 1219 presente solo nella Storia segreta; la forma «Činggis Qan» (invece di Qa'an) è anzi uno degli indizi filologici della stratificazione redazionale del testo (C03)."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses:
+    - H3
+  verification_status: verificato
+
+- claim_id: C68
+  claim: "Nella Storia segreta dei Mongoli (§ 255), dopo il rimprovero del padre, Ča'adai e poi Jochi dichiarano che essi — i due figli maggiori — coopereranno insieme per servire il padre il Qan (non Ögödei) e propongono entrambi di accordarsi su Ögödei come successore; Činggis replica respingendo l'idea che restino insieme: «Perché mai dovreste spingervi a cooperare insieme? Madre Terra è larga: i suoi fiumi e le sue acque sono molti. Allargando i pascoli/domini che si possono facilmente dividere, faremo governare a ciascuno un proprio dominio e vi separeremo»."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (10–35 anni dopo il 1219, possibile rielaborazione toluide)"
+      independence: "unica fonte narrativa con questa battuta"
+      locator: "§ 255, p. 176: «The eldest sons are Joči and I. We shall, in cooperation with each other, serve our father the Qan. ... But it is Ögödei among us who is steady and reliable: let us, therefore, agree on Ögödei.» ... «Ča'adai and I shall, in cooperation with each other, serve the Qan. Let us agree on Ögödei.» ... «Činggis Qa'an declared as follows: 'Why should you two go so far as to cooperate with each other? Mother Earth is wide: its rivers and waters are many. Extending the camps that can be easily divided, We shall make each of you rule over a domain and We shall separate you.'»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 255, p. 195: «We shall, associating ourselves, give [our] might unto the father the Qan. ... Ögödei is honest. Let us say Ögödei.» ... «\"[To go] so far as to associate yourselves, what is it? Mother Earth is broad. The rivers and waters are many. Making broad the encampments [which are] like [such as easily] separate themselves and making [you each] to rule over a realm, we shall separate you\"»"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "fulcro del culmine del capitolo e del motivo sullo spazio per due; correggere il piano originario dove i due promettevano di servire Ögödei insieme (nel testo promettono di servire insieme il padre il Qan e propongono Ögödei come erede); non presentare la frase come causa delle conquiste"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 255 in de Rachewiltz/Street (2015, p. 176) e Cleaves (1982, p. 195). Solo tramite altri: nulla. Scena dinastica attestata solo nella Storia segreta, verosimilmente redatta o rimaneggiata a posteriori per giustificare la separazione territoriale degli ulus di Jochi e Ča'adai e l'esclusione di entrambi dal trono supremo."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses:
+    - H3
+  verification_status: verificato
+
+- claim_id: C69
+  claim: "Nella Storia segreta dei Mongoli (§ 255), interpellato dal padre dopo l'accordo tra Ča'adai e Jochi, Ögödei risponde che non può dirsi incapace e che «certo proverà secondo le proprie capacità» («I will certainly try according to my ability»); subito dopo è lo stesso Ögödei a pronunciare per primo il proverbio sui propri discendenti eventualmente così inetti che, avvolti nell'erba fresca, un bue non li mangerebbe e, avvolti nel grasso, un cane non li mangerebbe, formula poi ripetuta da Činggis Qa'an alla fine del paragrafo aggiungendo se non potrà nascere almeno un buono tra i propri discendenti."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (con forte sospetto di interpolazione toluide degli anni 1250–1260)"
+      independence: "unica fonte narrativa con questo scambio"
+      locator: "§ 255, pp. 176–178: «Ögödei said, 'When my father the Qa'an, favouring me, tells me to speak, what am I to say? How can I say that I am not able to do so? I shall say that I will certainly try according to my ability. Later, if perchance some among my descendants will be born so worthless that / Even if one wrapped them in fresh grass, / They would not be eaten by an ox; / Even if one wrapped them in fat, / They would not be eaten by a dog, / will they not \"miss the elk breadthwise just as the rat lengthwise?\"'» ... «Činggis Qa'an approved ... 'Supposing that the descendants of Ögödei are all born so worthless that / Even if one wrapped them in fresh grass, / They would not be eaten by an ox; / Even if one wrapped them in fat, / They would not be eaten by a dog, / is it possible that among my descendants not even a single one will be born who is good?'»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 255, pp. 196–197: «I shall say, \"I shall be diligent according to [mine] ability.\" Long [here]after, indeed, if, among my seed, there be born [those so void of valour that], If one wrap [them] in green grass, They will not be eaten by an ox; If one wrap [them] in fat, They will not be eaten by a dog...» (ripetuto da Činggis Qahan a p. 197)"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "integra C22 chiarendo che nel § 255 è Ögödei a promettere di provarci e a pronunciare per primo il proverbio del bue, poi ripreso dal padre; snodo cruciale per il sospetto toluide della sezione 8 (C23)"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 255 in de Rachewiltz/Street (2015, pp. 176–178) e Cleaves (1982, pp. 196–197). Solo tramite altri: nulla. Proprio la clausola sui discendenti indegni di Ögödei (e il rinvio finale a «uno buono» tra i discendenti di Činggis) è il punto più fortemente sospettato dagli storici di interpolazione toluide sotto Möngke o Qubilai (anni 1251–1266) contro la casa di Ögödei (C03, C23)."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses:
+    - H3
+  verification_status: verificato
+
+- claim_id: C70
+  claim: "Nel diario di viaggio Changchun Zhenren Xiyou ji (1228), il discepolo Li Zhichang registra che l'8 del secondo mese del 1223 (11 marzo 1223), cacciando alle pendici del monte orientale, Gengis Khan tirò a un grande cinghiale, il cavallo inciampò ed egli cadde di sella mentre il cinghiale rimase fermo senza avanzare; saputolo, il maestro taoista Qiu Chuji lo ammonì che la Via del Cielo ama la vita, che la sua età era ormai avanzata e doveva cacciare meno (la caduta era un monito del Cielo, l'arresto del cinghiale la sua protezione). Il khan rispose che il consiglio dell'Immortale era ottimo, pur aggiungendo che i Mongoli, addestrati fin da piccoli a cavalcare e tirare d'arco, non potevano smettere di colpo; promise tuttavia di tenere le parole nel cuore e, per due mesi dopo quell'episodio, non uscì a caccia."
+  claim_type: citazione
+  sources:
+    - ref: "Li Zhichang, Changchun Zhenren Xiyou ji (Viaggio in Occidente del Maestro Changchun), prefazione di Sun Xi 1228, testo cinese classico, juan xia (Wikisource cinese)"
+      type: primaria
+      temporal_proximity: "coeva (diario del 1220–1223, redatto e pubblicato nel 1228, cinque anni dopo l'episodio)"
+      independence: "testimonianza cinese taoista indipendente dalle cronache mongole e islamiche"
+      locator: "juan xia, 8º giorno del 2º mese (11 marzo 1223): «八日，上獵東山下，射一大豕，馬踣失馭，豕傍立不敢前，左右進馬，遂罷獵還行宫。師聞之，入諫曰：「天道好生，今聖壽已高，宜少出獵，墜馬，天戒也。豕不敢前，天護之也。」上曰：「朕已深省，神仙勸我良是。我蒙古人，騎射少所習，未能遽已。雖然，神仙之言在衷焉。」上顧謂吉息利答剌汗曰：「但神仙勸我語，以後都依也。」自後兩月不出獵。»"
+    - ref: "Arthur Waley (trad.), The Travels of an Alchemist: The Journey of the Taoist Ch'ang-Ch'un from China to the Hindukush at the Summons of Chingiz Khan, George Routledge & Sons, Londra, 1931"
+      type: primaria
+      temporal_proximity: "traduzione critica integrale del testo del 1228"
+      independence: "traduzione moderna completa (a differenza di Bretschneider 1888, che omise il dialogo)"
+      locator: "pp. 117–118: «On the eighth (March 11th) the Khan went hunting in the mountains to the east. He shot a boar; but at this moment his horse tumbled and he fell to the ground. Instead of rushing upon him, the boar stood perfectly still, apparently afraid to approach. ... The Khan was now well on in years and should go hunting as seldom as possible. ... \"I know quite well\", replied the Emperor, \"that your advice is extremely good. But unfortunately we Mongols are brought up from childhood to shoot arrows and ride. Such a habit is not easy to lay aside. However, this time I have taken your words to heart.\" ... It was indeed two months before he again went hunting.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "scena umana e ironica (il conquistatore che loda il consiglio e regge due mesi) che prepara per contrasto la caduta del 1226; fonte coeva, tenendo conto del filtro agiografico del discepolo"
+  limitations: "Letto direttamente: Li Zhichang, Changchun Zhenren Xiyou ji, juan xia nell'originale cinese classico (zh.wikisource.org); traduzione integrale di Arthur Waley (1931, pp. 117–118); verificato anche Emil Bretschneider (1888, Silk Road Seattle), che però taglia esplicitamente il dialogo tra il maestro e il khan. Solo tramite altri: nulla. Fonte coeva (1228) ma scritta da un discepolo taoista (Li Zhichang) per celebrare l'ascendente morale del maestro Qiu Chuji sul sovrano; inoltre Qiu Chuji lasciò il campo il 10 del terzo mese (circa un mese dopo l'episodio), sicché la notizia dell'astensione dalla caccia per due mesi riflette informazioni giunte in seguito."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C71
+  claim: "Nella Storia segreta dei Mongoli (§ 265), dopo che Gengis Khan è caduto dal cavallo Josotu Boro durante la caccia agli asini selvatici ad Arbuqa nell'inverno 1226 e ha passato la notte dolorante a Čo'orqat, il mattino seguente è Yisüi Qatun ad avvertire i principi e i comandanti dicendo: «Principi e comandanti, consultatevi sul da farsi: il Qa'an ha passato la notte con il corpo ardente di febbre»."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (1–25 anni dopo il 1227, nel capitolo finale § 265)"
+      independence: "fonte mongola interna"
+      locator: "§ 265, p. 186: «He spent that night there and the following morning Yisüi Qatun said, 'Princes and commanders, consult each other on what to do: the Qa'an has spent the night, his body hot with fever.'»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 265, p. 204: «As he passed that night, when, on the morrow, Yesüi Qadun spake, she said, \"Princes and chiefs, talk [ye] unto one another. The Qahan, at night, hath passed the night, [his] flesh [being] hot.\"»"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "chiude il motivo ricorrente di Yisüi (un sospiro, una domanda, un annuncio); va raccontato come tradizione della Storia segreta senza fare della caduta o della febbre la causa medica certa della morte (C32, C33)"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 265 in de Rachewiltz/Street (2015, p. 186) e Cleaves (1982, p. 204). Solo tramite altri: nulla. La scena della caduta e l'annuncio di Yisüi appartengono alla sola narrazione della Storia segreta (capitolo 12, databile agli anni dopo il 1227 e soggetto a rimaneggiamenti successivi); nessuna fonte medica coeva accerta l'eziologia della malattia mortale."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C72
+  claim: "Nell'ottobre 2004, intervistato a Ulaanbaatar dal Los Angeles Times sulla scelta dei nuovi cognomi in Mongolia, il linguista e direttore della Biblioteca Centrale di Stato Serjee esorta i cittadini che non trovano o non gradiscono il vecchio nome clanico a inventarsene uno: «Siate fantasiosi, siate coraggiosi. Inventatevi il vostro nome. Oggi potranno sembrare nuovi, ma fra cinquant'anni saranno vecchi»."
+  claim_type: citazione
+  sources:
+    - ref: "Mark Magnier, 'Identity Issues in Mongolia', Los Angeles Times, 23 ottobre 2004"
+      type: primaria
+      temporal_proximity: "reportage coevo sul posto (Ulaanbaatar, ottobre 2004)"
+      independence: "intervista diretta rilasciata da Serjee al corrispondente del Los Angeles Times"
+      locator: "latimes.com/archives/la-xpm-2004-oct-23-fg-names23-story.html: «\"Be imaginative, be brave,\" he said. \"Make up your own name. They may be new now, but in 50 years they'll be old.\"»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "battuta autentica e ironica sulla fabbricazione delle tradizioni familiari nella chiusura mongola del 2004"
+  limitations: "Letto direttamente: Mark Magnier, 'Identity Issues in Mongolia', Los Angeles Times, 23 ottobre 2004 (testo integrale). Solo tramite altri: nulla. Dichiarazione giornalistica raccolta in traduzione inglese dal mongolo dal corrispondente sul posto."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C73
+  claim: "Nello stesso reportage del Los Angeles Times (23 ottobre 2004), Ganaa, una madre trentenne la cui famiglia aveva inizialmente preso in considerazione Borjigin prima di scegliere Aldar (dal villaggio degli antenati), osserva che sembra che metà della popolazione porti il nome di Gengis Khan e commenta: «È un bene che stiamo adottando i cognomi, perché c'è stata molta confusione. Ma con tutti che scelgono il nome di Gengis, anche questo crea confusione»."
+  claim_type: citazione
+  sources:
+    - ref: "Mark Magnier, 'Identity Issues in Mongolia', Los Angeles Times, 23 ottobre 2004"
+      type: primaria
+      temporal_proximity: "reportage coevo sul posto (Ulaanbaatar, ottobre 2004)"
+      independence: "intervista diretta raccolta dal corrispondente"
+      locator: "latimes.com/archives/la-xpm-2004-oct-23-fg-names23-story.html: «\"It seems like half the population is named after Genghis,\" said Ganaa, a 30-year-old mother whose family initially considered Borjigin before settling on Aldar, after their ancestral village. \"It's good we're adopting surnames, because there's been lots of confusion. But with everyone choosing Genghis' name, that's also confusing.\"»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "voce concreta e ironica sul paradosso della corsa al cognome Borjigin, senza trasformare l'impressione («sembra metà della popolazione») in dato statistico (v. C46)"
+  limitations: "Letto direttamente: Mark Magnier, 'Identity Issues in Mongolia', Los Angeles Times, 23 ottobre 2004 (testo integrale). Solo tramite altri: nulla. Testimonianza giornalistica di una singola intervistata tradotta dal mongolo; la sua frase «half the population» è un'impressione colloquiale, non una percentuale censuaria."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C74
+  claim: "Il volo spaziale sovietico-mongolo Soyuz 39 (programma Intercosmos, COSPAR 1981-029A), con a bordo il comandante Vladimir Džanibekov e il cosmonauta-ricercatore Jügderdemidiin Gürragchaa — primo cittadino della Mongolia nello spazio — fu lanciato da Baikonur il 22 marzo 1981 (14:58:55 UTC), si agganciò alla stazione orbitale Saljut 6 e rientrò il 30 marzo 1981 (11:40:58 UTC) dopo 7 giorni, 20 ore e 42–43 minuti (188 ore e 42–43 minuti, quasi otto giorni), compiendo 124 orbite intorno alla Terra (oltre cento giri) a una quota operativa agganciata di circa 335–349 km."
+  claim_type: numero
+  sources:
+    - ref: "Bette R. Janson e Eleanor H. Ritchie, Astronautics and Aeronautics, 1979–1984: A Chronology, NASA SP-4024, National Aeronautics and Space Administration, Washington, D.C., 1990"
+      type: primaria
+      temporal_proximity: "cronologia istituzionale NASA compilata su dispacci TASS e stampa coevi del marzo–maggio 1981"
+      independence: "pubblicazione ufficiale NASA"
+      locator: "p. 261 (March 22, 1981): «The Soviet Union launched Soyuz 39 from the Baykonur cosmodrome at 5:59 p.m. Moscow time to link with the orbiting Salyut 6 / Soyuz T-4 complex. ... The crew of Soyuz 39 were veteran cosmonaut Vladimir Dzhanibekov as commander and the first citizen of Mongolia to fly in space, Jugderdemidyn Gurragcha, as researcher and '101st spaceman of the world.'»"
+    - ref: "David S. F. Portree, Mir Hardware Heritage, NASA Reference Publication 1357, National Aeronautics and Space Administration, marzo 1995"
+      type: secondaria
+      temporal_proximity: "rapporto storico ufficiale NASA (1995)"
+      independence: "sintesi istituzionale NASA sui programmi Saljut/Mir"
+      locator: "p. 32: «Soyuz 39 March 22-30, 1981 / Vladimir Dzhanibekov, Judgerdemidiyin Gurragcha/Mongolia / Crew code name — Pamir / Intercosmos mission to Salyut 6.»; p. 88: «March 28-29 were largely devoted to studies of Mongolia from space.»"
+    - ref: "U.S. Senate Committee on Commerce, Science, and Transportation (Congressional Research Service), Soviet Space Programs: 1981–87, Part 1: Piloted Space Activities, Launch Vehicles, Launch Sites, and Tracking Support, Washington, D.C., maggio 1988"
+      type: secondaria
+      temporal_proximity: "rapporto ufficiale del Congresso USA (1988)"
+      independence: "compilazione tecnica indipendente su dati ufficiali di volo"
+      locator: "Table 3, p. 21: «03/22/81 | 03/30/81 | 8 days | Int'l visiting crew (Mongolia)»; Table 22, p. 208: «1981: March 22 | Soyuz 39 | Dzhanibekov (2), Gurragcha (Mongolia) | Ship duration (Hr:Min): 188:43 | Crew duration: Same»"
+    - ref: "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), Harvard-Smithsonian Center for Astrophysics (planet4589.org); e Joachim Becker, Spacefacts, 'Spaceflight mission report: Soyuz 39' (spacefacts.de)"
+      type: terziaria
+      temporal_proximity: "banche dati astronautiche specialistiche moderne"
+      independence: "GCAT (parametri orbitali ufficiali di lancio e orbita) e Spacefacts (tabella tecnica dei voli con equipaggio)"
+      locator: "GCAT satcat.tsv, S12366 / 1981-029A: «Soyuz-39 | Soyuz 7K-T No. 55 | 1981 Mar 22 | DK S10382 | 335 x 349 km | 51.63°»; spacefacts.de/mission/english/soyuz-39.htm: «Launch date: 22.03.1981 14:58:55.413 UTC | Landing date: 30.03.1981 11:40:58 UTC | Duration: 7d 20h 42m 03s | Orbits: 124»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "sostiene pienamente la chiusa («quasi otto giorni», «più di cento volte il giro della Terra»); formula prudente e impeccabile perché le fonti ufficiali NASA/CRS certificano date e durata (188h 42–43m) e i parametri orbitali GCAT confermano l'ordine delle ~124 rivoluzioni indicate da Spacefacts"
+  limitations: "Letto direttamente: NASA SP-4024 (1990, pp. 261, 276); NASA RP-1357 (1995, pp. 32, 88, 181); U.S. Senate/CRS Soviet Space Programs: 1981–87, Part 1 (1988, pp. 21, 208); Jonathan McDowell GCAT satcat.tsv (1981-029A); Joachim Becker Spacefacts (soyuz-39.htm); Mark Wade Encyclopedia Astronautica (soyuz39.html: 7.86 days). Solo tramite altri: nulla. Le fonti ufficiali NASA e CRS riportano le date (22–30 marzo 1981) e la durata (188h 43m, quasi 8 giorni) senza stampare il conteggio esplicito delle orbite; il numero esatto di 124 orbite proviene dal database specialistico Spacefacts ed è fisicamente coerente con 188h 42m sull'orbita di Saljut 6 (335×349 km, periodo ~91,2 minuti ≈ 124 giri)."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato

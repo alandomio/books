@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "chapter": "5",
+  "phase": "adversarial",
+  "input_sha256": "25e08421d78850d3ff1e18d679e361f308537c1e791d8518cde117fb3921c2e8",
+  "verdict": "BLOCKING",
+  "blocking": 1,
+  "advisory": 5,
+  "findings_by_class": {
+    "manuscript_error": 3,
+    "dossier_misreading": 1,
+    "inadequate_source": 2,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C07, C08, C57: Storia segreta dei Mongoli §§ 70-78 (de Rachewiltz 2015, pp. 18-21) — verificati Hoelun con lo stendardo, pesca con aghi piegati, allodola e leucisco, citazione dell'ombra prima dell'omicidio, battuta di Temujin e Khasar, uccisione di Begter e invettiva delle belve",
+    "C09, C58: Storia segreta dei Mongoli §§ 79-87 (de Rachewiltz 2015, pp. 21-25) — verificati gogna, fiume, Sorqan Shira, zangola del kumis, proverbio dello sparviero e del passero, carro di lana e fuga",
+    "C10, C59: Storia segreta dei Mongoli §§ 98-113 (de Rachewiltz 2015, pp. 29-37) — verificati assenza del cavallo per Borte, carro rotto, risposta 'Lana', intervento di Toghrul e Jamukha, assenza della nascita di Jochi nei §§ 98-113",
+    "C12: Storia segreta dei Mongoli §§ 146-147 (de Rachewiltz 2015, pp. 64-65) — verificato episodio di Jebe: viene volontariamente a sottomettersi con Sorqan Shira il giorno dopo la sconfitta dei Tayici'ut, non è un prigioniero",
+    "C13, C60, C61, C62: Storia segreta dei Mongoli §§ 116-118 e 200-201 (de Rachewiltz 2015, pp. 41-43, 123-125) — verificati ossicini sull'Onon, stessa coperta, pascoli e intervento di Borte, consegna da parte dei cinque compagni, discorso finale e morte senza spargimento di sangue di Jamukha",
+    "C14, C15: Storia segreta dei Mongoli §§ 153-156 (de Rachewiltz 2015, pp. 71-74) — verificati misura al perno, fuga di notizie di Belgutei, coltelli nella manica, sorelle tatare e sospiro di Yisui",
+    "C16, C17, C18, C20, C63, C64: Storia segreta dei Mongoli §§ 202, 228, 242-244 (de Rachewiltz 2015, pp. 126-127, 148, 157-160) — verificati 1206, 95 mingghan, rango del keshig superiore ai comandanti esterni di mille, quote familiari di 44.500 (senza il rapporto 'quasi metà' del dossier), intervento di Hoelun col cammello bianco, riduzione a 1.400 di Khasar e declino della madre",
+    "C22, C65, C66, C67, C68, C69: Storia segreta dei Mongoli §§ 254-255 (de Rachewiltz 2015, pp. 171-178) — verificati metafora del grande vecchio albero, 'bastardo dei Merkit', difesa di Borte da parte di Koko Chos, riconoscimento di Jochi, promessa di servire il padre, 'Madre Terra è larga' e immagine del bue e dell'erba",
+    "C25: Juvayni, The History of the World-Conqueror (trad. Boyle 1958, vol. I, pp. 77-81) e Storia segreta § 254 (de Rachewiltz 2015, p. 171) — Juvayni p. 80 non riporta l'uccisione dell'ambasciata dopo Otrar; la Storia segreta § 254 fonde carovana e inviati in cento inviati con Uquna",
+    "C26: Juvayni, The History of the World-Conqueror (trad. Boyle 1958, vol. I, pp. 132-133) — verificati morte del nipote (figlio di Chagatai) a Bamiyan e morte del genero Toquchar a Nishapur",
+    "C27: Ibn al-Athir, al-Kamil fi al-ta'rikh, anno 617 AH (Fordham Internet Medieval Sourcebook) — verificati l'esitazione pluriennale a scrivere e l'invocazione di non essere mai nato",
+    "C29, C30, C31, C70: Li Zhichang, Changchun Zhenren Xiyou ji (1228), trad. Bretschneider (1888, pp. 46, 77-79, 86) e originale cinese classico juan xia (Wikisource) — verificati campo di ossa sbiancate, canali d'acqua e un quarto delle oltre centomila famiglie a Samarcanda, dialogo sulla medicina dell'immortalità, caduta davanti al cinghiale dell'11 marzo 1223, due mesi senza caccia e decreto di esenzione fiscale",
+    "C32, C71: Storia segreta dei Mongoli §§ 265-268 (de Rachewiltz 2015, pp. 186-189; Cleaves 1982, pp. 207-209) — verificati caccia agli asini selvatici ad Arbuqa, annuncio di Yisui sulla febbre, ordine sui Tangut ai pasti, e che i Tangut furono dati a Yisui dopo la morte del khan",
+    "C36: Rashid al-Din, The Successors of Genghis Khan (trad. Boyle 1971, pp. 210-217), Juvayni, The History of the World-Conqueror (trad. Boyle 1958, vol. II, pp. 580-592), Bechtel (2021, §§ 3.5 e 4.7 nel corpus NotebookLM) e May (2008, nel corpus NotebookLM) — smentiscono lo sterminio di gran parte dei principi discesi da Ogodei nel 1251: i 77 giustiziati sono emiri e comandanti, mentre Shiremun, Naqu, Khwaja, i figli di Koten, Qadan e Melik furono risparmiati ed esiliati o dotati di ordo",
+    "C54: Storia segreta dei Mongoli § 141 (de Rachewiltz 2015, pp. 59-60) — verificata l'elezione di Jamukha a gur qan nel 1201 da parte di una coalizione rivale",
+    "C46, C47, C72, C73: Mark Magnier, 'Identity Issues in Mongolia', Los Angeles Times, 23 ottobre 2004 (testo integrale) — verificati Serjee, 'Thief', 'Family of Seven Drunks', '50 years', Borjigin, Ganaa e Gurragchaa 'Cosmos'",
+    "C74: Joachim Becker, Spacefacts, 'Spaceflight mission report: Soyuz 39' — verificati lancio 22 marzo 1981, durata 7g 20h 42m, 124 orbite e inclinazione 51,68°"
+  ],
+  "inaccessible_sources": [
+    "C11: Rashid al-Din, Jami' al-tawarikh (trad. Wheeler M. Thackston, 1998) — sezione sulla gravidanza di Borte e consegna a Ong Qan non accessibile direttamente nel testo integrale (il volume Boyle 1971 copre solo i Successori dal 1227)",
+    "C25: al-Nasawi, Sirat al-Sultan Jalal al-Din (e parte narrativa di Ibn al-Athir sull'ambasciata di Ibn Kafraj Bughra) — non accessibili nel testo integrale in questa verifica",
+    "C42: Beatrice Forbes Manz, The Rise and Rule of Tamerlane (1989) — monografia sotto copyright non accessibile pagina per pagina",
+    "C47: John Pomfret, 'Restoring Their Good Names', The Washington Post, 10 luglio 2000 — testo integrale non accessibile (dato di 1.260 nomi verificato solo tramite estratti web)"
+  ],
+  "invalidated_claims": [
+    {
+      "claim_id": "C36",
+      "reason": "Le fonti primarie dell'epurazione del 1251 (Rashid al-Din, trad. Boyle 1971, pp. 212-217; Juvayni, trad. Boyle 1958, vol. II, pp. 582-592) attestano che i 77 giustiziati furono emiri e comandanti ribelli, mentre i principi discesi da Ogodei (Shiremun, Naqu, Khwaja, i figli di Koten, Qadan e Melik) furono in larga parte risparmiati per rispetto del sangue e mandati in esilio/campagna o dotati di ordo (Shiremun fu ucciso solo anni dopo; nel 1251-1252 fu annegata la reggente Oghul Qaimish). Inoltre Timothy May (2008) non parla di alcuna strage di principi e lo stesso Bechtel (2021) nel § 3.5 afferma che Shiremun, Quca e Naqu evitarono tutti le esecuzioni, smentendo la formula di C36 ('sterminò gran parte dei principi della casa di Ögödei')."
+    }
+  ],
+  "findings": [
+    {
+      "id": "B-01",
+      "kind": "FACT",
+      "severity": "P0",
+      "class": "inadequate_source",
+      "claim_ids": [
+        "C36"
+      ],
+      "paragraphs": [
+        "P81"
+      ],
+      "quote": "Nel 1251 il potere passò a un altro figlio di Tolui, Mongke, che per stare tranquillo fece uccidere gran parte dei principi discesi da Ogodei.",
+      "problem": "Contro Rashid al-Din (trad. Boyle 1971, pp. 212-217) e Juvayni (trad. Boyle 1958, vol. II, pp. 582-592), Mongke nel 1251 non fece uccidere gran parte dei principi discesi da Ogodei: i 77 giustiziati erano emiri e comandanti che avevano appoggiato la congiura (oltre a funzionari come Qadaq e Cinqai e alla reggente Oghul Qaimish), mentre i principi ogodeidi furono in larga parte risparmiati ed esiliati o confinati (Shiremun e Naqu inviati in Cina, Khwaja sul Selenga, i figli di Koten, Qadan e Melik dotati di ordo). Anche May (2008) non menziona alcuna strage di principi e Bechtel (2021, § 3.5) conferma che Shiremun, Quca e Naqu evitarono le esecuzioni.",
+      "fix": "Sostituire «fece uccidere gran parte dei principi discesi da Ogodei» con «fece giustiziare i capi che stavano con il ramo di Ogodei e ne disperse i principi»."
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+- claim_id: C57
+  claim: "Nella Storia segreta dei Mongoli (§ 77), dopo che la madre Hö'elün li ha rimproverati per il litigio sul pesce strappato da Bekter e Belgütei (§ 76), sia Temüjin sia Qasar — scontenti delle parole della madre — ribattono insieme che i fratellastri avevano già strappato loro un'allodola colpita con una freccia a punta arrotondata e ora un altro bottino, chiedono «come possiamo vivere insieme a loro?» («How can we live together with them?» / «How can we live together?»), spalancano la porta di feltro della tenda ed escono per andare a tendere l'agguato a Bekter."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (ca. 1228–1252, circa 55–80 anni dopo i presunti fatti giovanili degli anni 1170)"
+      independence: "unica fonte narrativa mongola interna sull'episodio"
+      locator: "§ 77, pp. 19–20: «Thereupon, Temüjin and Qasar, displeased with their mother's words, said, 'Once, lately, a lark we shot with a knob-headed arrow, they snatched it away from us, just like that. And now, again, they have snatched something the same way. How can we live together with them?' So saying they flung open the felt door and went out.»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo medio-mongolo"
+      locator: "§ 77, p. 22: «Then when both Temüjin and Qasar spake, not loving [the word of their mother], having said, \"One time, lately, they so wrested from [us] a lark which we had shot with a bone-tipped arrow. Now again they have so wrested [from us]. How can we live together?,\" casting aside the [felt] door [of the tent], they went out and departed.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "battuta chiave della prima scena e del motivo sullo spazio per due; va attribuita a entrambi i fratelli (Temüjin e Qasar), non al solo Temüjin, e resa come tradizione del libro di famiglia"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 77 in de Rachewiltz/Street (2015, pp. 19–20) e Cleaves (1982, p. 22). Solo tramite altri: nulla. Fonte dinastica interna della casa di Gengis Khan, composta decenni dopo la presunta infanzia (1228–1252, poi ritoccata sotto i Toluidi e conservata in trascrizione Ming) e senza conferme esterne; la frase è pronunciata insieme da Temüjin e Qasar prima di uscire dalla tenda."
+  supports_hypotheses:
+    - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C58
+  claim: "Nella Storia segreta dei Mongoli (§ 85), quando il fuggitivo Temüjin entra nella tenda di Sorqan Šira dei Suldus, questi vorrebbe rimandarlo via ricordandogli di andare a cercare madre e fratelli minori, ma i suoi due figli Čimbai e Čila'un si oppongono dicendo: «Quando uno sparviero spinge un passero a rifugiarsi in un cespuglio, il cespuglio gli salva la vita. Come puoi parlargli così, ora che è venuto da noi?» («When a sparrow-hawk causes a sparrow to take shelter into a bush, the bush saves its life»); scontenti del padre, spezzano e bruciano la gogna di legno e nascondono Temüjin nel carro di lana."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (circa 50–75 anni dopo i presunti fatti)"
+      independence: "tradizione interna della Storia segreta"
+      locator: "§ 85, pp. 23–24: «When he entered the tent, Sorqan Šira said, 'Didn't I tell you to go and look for your mother and younger brothers? Why did you come here?' But his two sons Čimbai and Čila'un said, 'When a sparrow-hawk causes a sparrow to take shelter into a bush, the bush saves its life. How can you speak to him in this way, now that he has come to us?'»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 85, p. 28: «When his two sons Čimbai and Čila'un spake, saying, \"If a turumtai make a little bird to take refuge in a bush, the bush saveth it. Now why sayest thou so unto that one which is come unto us?,\" not loving the word of their father they removed his buqa'u, burned [it] in the fire...»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "proverbio epico della tradizione sull'ospitalità e sul rifugio offerto dai figli di un nemico; da raccontare come episodio del libro di famiglia"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 85 in de Rachewiltz/Street (2015, pp. 23–24) e Cleaves (1982, p. 28). Solo tramite altri: nulla. Cronaca dinastica composta decenni dopo gli eventi nella cerchia della famiglia imperiale (che esalta anche la fedeltà originaria della famiglia di Sorqan Šira e Čila'un, poi premiati nel 1206); priva di verifiche indipendenti."
+  supports_hypotheses:
+    - H1
+    - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C59
+  claim: "Nella Storia segreta dei Mongoli (§ 101), durante l'incursione dei Merkit, la vecchia serva Qo'aqčin (al servizio di Hö'elün, § 98) nasconde Lady Börte in un carro nero coperto; dopo che l'asse si spezza, i soldati merkit sopraggiungono e le chiedono «Che cosa porti in questo carro?», e Qo'aqčin risponde «Porto lana» («I am carrying wool»); gli anziani ordinano ai più giovani di smontare e guardare dentro, scoprendo Börte."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (circa 45–70 anni dopo i presunti fatti)"
+      independence: "tradizione interna della Storia segreta"
+      locator: "§ 101, p. 30: «'What are you carrying in this cart?', they said. Old Qo'aqčin said, 'I am carrying wool.' The elders of the soldiers said to their younger brothers and sons, 'Dismount and have a look!' The younger brothers and sons dismounted and, having taken off the door of the closed cart, sure enough they found a lady sitting inside.»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 101, p. 35: «\"What art thou carrying in this cart?\" When Old Woman Qo'aqčin spake, she said, \"I am carrying wool.\" When the elder brethren of those soldiers spake, they said unto their younger brethren and sons, \"Light off and see [ye what it is]!\"»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "crea il richiamo narrativo con il carro di lana di Sorqan Šira (§ 86); resta episodio della tradizione narrativa della Storia segreta (divergente dal resoconto di Rashīd al-Dīn sul ratto di Börte, C11)"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli §§ 98–101 in de Rachewiltz/Street (2015, pp. 29–30) e Cleaves (1982, p. 35). Solo tramite altri: nulla. Racconto epico-dinastico redatto decenni dopo i fatti dalla casa di Gengis Khan; il dettaglio del carro di lana è attestato solo nella Storia segreta."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C60
+  claim: "Nella Storia segreta dei Mongoli (§§ 116–117), Temüjin e Jamuqa si erano giurati fratellanza (anda) una prima volta quando Temüjin aveva undici anni, scambiandosi un astragalo (ossicino) di capriolo e un astragalo di rame/ottone e giocando agli ossicini sul ghiaccio del fiume Onon (§ 116); dopo la campagna contro i Merkit e il recupero di Börte, rinnovano il patto nella valle di Qorqonaq scambiandosi cinture d'oro e cavalli del bottino, festeggiano e la notte dormono insieme, loro due soli sotto la stessa coperta (§ 117)."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (circa 40–65 anni dopo i presunti fatti)"
+      independence: "tradizione interna della Storia segreta"
+      locator: "§ 116, p. 41: «Earlier, when they had first become sworn friends, Temüjin was eleven years old. Jamuqa had given Temüjin a roebuck knucklebone, Temüjin in return had given him a copper knucklebone, and so they had become sworn friends. Having declared themselves sworn friends, they had played knucklebones together on the ice of the Onan River.»; § 117, p. 42: «they enjoyed themselves revelling and feasting, and at night they slept together, the two of them alone under their blanket.»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 116, p. 49: «at the moment when Temüjin was eleven years old, Jamuqa giving unto Temüjin a roebuck knucklebone — Temüjin's brass knucklebone [being given unto Jamuqa] — together becoming anda, at the moment when they were playing at knucklebone on the ice of the Onan [River]»; § 117, p. 50: «and, at night, in their covering they passed the night together alone.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "immagini concrete dell'amicizia giurata (anda) prima della rottura con Jamuqa; da rendere come tradizione della Storia segreta"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli §§ 116–117 in de Rachewiltz/Street (2015, pp. 41–42) e Cleaves (1982, pp. 49–50). Solo tramite altri: nulla. Racconto della cronaca del vincitore composto decenni dopo i fatti; enfatizza l'intimità del patto anda anche per rendere poi più grave l'infedeltà attribuita a Jamuqa."
+  supports_hypotheses:
+    - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C61
+  claim: "Nella Storia segreta dei Mongoli (§ 118), dopo un anno e mezzo di convivenza nella valle di Qorqonaq, durante lo spostamento del campo Jamuqa rivolge a Temüjin parole enigmatiche sul campeggiare presso il monte per i mandriani di cavalli o presso il fiume per i pastori di pecore; Temüjin, non capendo, chiede alla madre Hö'elün, ma prima che questa parli interviene Lady Börte dicendo che si dice che l'anda Jamuqa si stanchi facilmente degli amici, che ora si è stancato di loro, che quelle parole nascondono un'allusione contro di loro e che conviene separarsi subito continuando a marciare di notte senza accamparsi."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (circa 40–65 anni dopo i presunti fatti)"
+      independence: "tradizione interna della Storia segreta"
+      locator: "§ 118, pp. 42–43: «Before Mother Hö'elün could utter a sound, Lady Börte said, 'Sworn friend Jamuqa, so they say, grows easily tired of his friends. Now the time has come when he has grown tired of us. The words which sworn friend Jamuqa has spoken just now are, therefore, words alluding to us. Let us not pitch camp, but while we are on the move, let us separate completely from him and move further on, travelling at night!'»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 118, p. 51: «At the moment when Mother Hö'elün had not yet uttered [aught], when Börte Üjin spake, she said, \"Anda Jamuqa is said [to be] one who easily becometh weary. Now the time is come when he becometh weary of us. The words which Anda Jamuqa hath said a little while ago are words which, then, cover a plot against us. Let us not pitch. While we continue in this movement, let us, separating ourselves well, move, then, travelling at night.\"»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "mostra Börte come consigliera lucida e la rottura fra i due anda come momento tramandato dalla fonte del vincitore, che attribuisce l'ostilità latente a Jamuqa"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 118 in de Rachewiltz/Street (2015, pp. 42–43) e Cleaves (1982, p. 51). Solo tramite altri: nulla. Fonte del vincitore composta decenni dopo la rottura (ca. 1180s), ostile a Jamuqa e intesa a giustificare la separazione di Temüjin come prudenza difensiva suggerita da Börte."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C62
+  claim: "Nella Storia segreta dei Mongoli (§ 201), prima di chiedere di essere ucciso senza spargimento di sangue, Jamuqa spiega la propria sconfitta a Činggis dicendogli: «Tu, amico giurato, avevi una madre saggia. Sei nato eroe, e poiché avevi fratelli minori, compagni valorosi e settantatré cavalli castrati, tu mi hai superato. Quanto a me, ho perso i genitori da piccolo e non avevo fratelli minori; mia moglie è una chiacchierona, i miei compagni indegni di fiducia»."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (circa 25–50 anni dopo i fatti del ca. 1205)"
+      independence: "tradizione della Storia segreta (discorso messo in bocca al vinto dal vincitore)"
+      locator: "§ 201, p. 124: «You, sworn friend, had a wise mother. You were born a hero, and as you had younger brothers, valiant companions and seventy-three geldings, you, my sworn friend, excelled me. As for me, I lost my parents when I was small and had no younger brothers. My wife is a prattler, my companions untrustworthy. Because of this I was excelled by my sworn friend, whose destiny was ordained by Heaven.»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 201, pp. 139–140: «[Mine] anda hath a wise mother. Being born a külüg by birth, he hath skilful younger brethren. As he was at [the side of] his valiant companions and with his seventy and three geldings, [I] have been excelled by [mine] anda. As for me, being bereaved, [whilst yet] little, of mother and father, [I was] without younger brethren. My wife [is] a babbler. [I] had companions [which were] unworthy of confidence.»"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "esempio lampante di come la cronaca dinastica metta in bocca al rivale sconfitto l'elogio della famiglia e del destino celeste del vincitore; da qualificare chiaramente come voce del libro di famiglia"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 201 in de Rachewiltz/Street (2015, p. 124) e Cleaves (1982, pp. 139–140, n. 40). Solo tramite altri: nulla. Discorso letterario fortemente stilizzato composto decenni dopo la morte di Jamuqa dalla cerchia del vincitore (e volto a legittimarne la supremazia). Come rileva Cleaves (p. 139, n. 40, citando Pelliot e Hambis), l'affermazione di Jamuqa di non avere fratelli minori contraddice in apparenza §§ 128–129, dove compare un «fratello minore» (de'ü) Taičar, forse un cugino o parente cadetto."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C63
+  claim: "Nella Storia segreta dei Mongoli (§ 244), quando Hö'elün arriva all'alba sul carro nero trainato da un cammello bianco mentre Činggis sta interrogando il fratello Qasar con le maniche legate e senza cappello né cintura, Činggis resta sorpreso dal suo arrivo e «ebbe paura di lei» («became afraid of her»); dopo l'invettiva della madre che scopre entrambi i seni, Činggis la calma e ammette apertamente: «Ho avuto paura dell'ira di mia madre e mi sono davvero spaventato; e ho provato vergogna e mi sono davvero confuso»."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (circa 20–45 anni dopo gli eventi successivi al 1206)"
+      independence: "fonte mongola interna"
+      locator: "§ 244, pp. 159–160: «Činggis Qa'an, surprised by the mother descending upon him, became afraid of her.» ... «After Činggis Qa'an had at last calmed the mother, he said, 'I was afraid of mother getting so angry and really became frightened; and I felt shame and was really abashed.' And saying, 'Let us withdraw!', he withdrew and returned home.»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 244, pp. 177–178: «being come unto by the mother, Činggis Qahan was terrified and was afraid of the mother.» ... «Činggis Qahan spake, saying, \"Suffering the fact that mother was wroth, and being afraid, [I] have been afraid. And being ashamed, I have been ashamed,\"»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "scena potente e ironica sul limite del potere davanti alla madre; va narrata come episodio della Storia segreta"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 244 in de Rachewiltz/Street (2015, pp. 159–160) e Cleaves (1982, pp. 177–178). Solo tramite altri: nulla. Racconto epico-dinastico redatto decenni dopo gli eventi nella cerchia della famiglia imperiale (con forte ostilità verso lo sciamano Teb Tenggeri dei Qongqotan, la cui eliminazione segue nei §§ 245–246)."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H2
+  verification_status: verificato
+
+- claim_id: C64
+  claim: "Nella Storia segreta dei Mongoli (§ 244), dopo essersi ritirato davanti alla madre, Činggis sottrae di nascosto gran parte dei sudditi di Qasar lasciandogliene solo 1.400 (rispetto ai 4.000 assegnati al § 242); quando Hö'elün lo viene a sapere, il pensiero di ciò «la fece rapidamente declinare / invecchiare di colpo» («made her go quickly into decline» / «in that thought went straightway [unto old age]», locuzione idiomatica che indica il rapido declino verso la morte)."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (circa 20–45 anni dopo i fatti)"
+      independence: "fonte mongola interna"
+      locator: "§ 244, p. 160: «But, without letting the mother know, he stealthily took away the subjects of Qasar and let Qasar have only one thousand four hundred people. That is how, when the mother learned this, the thought of it made her go quickly into decline.»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 244, p. 178 e n. 50: «Such [was] the manner in which the mother, [thus] knowing [it], in that thought went straightway [unto old age].» (n. 50: «I.e., She died soon after.»)"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "chiude l'arco di Hö'elün con sobrietà: l'invecchiamento improvviso è la resa letterale dell'espressione mongola per il rapido declino nella cronaca di famiglia"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 244 in de Rachewiltz/Street (2015, p. 160) e Cleaves (1982, p. 178). Solo tramite altri: nulla. Fonte dinastica del XIII secolo priva di conferma esterna indipendente sulla causa psicologica del declino di Hö'elün."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H2
+  verification_status: verificato
+
+- claim_id: C65
+  claim: "Nella Storia segreta dei Mongoli (§ 254), dopo che Yisüi Qatun gli ha chiesto a chi lascerà il popolo quando il suo corpo cadrà come un grande vecchio albero, Činggis approva il consiglio della moglie («anche se è solo una donna, le parole di Yisüi sono più giuste del giusto») e ammette che nessuno — né figli, né fratelli, né Bo'orču o Muqali — glielo aveva mai ricordato: «Ho dimenticato, come se non dovessi seguire gli antenati; ho dormito, come se la morte non dovesse prendermi»."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (10–35 anni dopo il 1219, ma sospettato di rielaborazione toluide degli anni 1250–1260)"
+      independence: "unica fonte narrativa con questa scena del 1219 (assente in Juvaynī)"
+      locator: "§ 254, p. 172: «'Even though she is only a woman, Yisüi's words are more right than right. No matter who — younger brothers and sons, and you Bo'orču, Muqali and others — no one has advised me like this. And also / I forgot, / As if I would not follow the forefathers; / I slept, / As if I would not be caught by death.'»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 254, p. 191: «I also was forgetting [it] as if [I] would not follow the forefathers. [I] was sleeping as if [I] would not be seized upon by death.»"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "avvia la scena culminante del 1219 come tradizione del libro di famiglia, da non dare come verbale documentato (v. C03, C22, C23)"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 254 in de Rachewiltz/Street (2015, p. 172) e Cleaves (1982, p. 191). Solo tramite altri: nulla. La scena del 1219 è attestata solo nella Storia segreta (assente in Juvaynī) e i §§ 254–255 sono ritenuti da vari studiosi (de Rachewiltz, Atwood, Bechtel: C03, C23) rielaborati o interpolati in epoca toluide (anni 1250–1260) a sostegno dell'esclusione dei rami di Jochi e Ögödei."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses:
+    - H3
+  verification_status: verificato
+
+- claim_id: C66
+  claim: "Nella Storia segreta dei Mongoli (§ 254), mentre Jochi e Ča'adai si tengono per il colletto trattenuti da Bo'orču e Muqali e Činggis resta seduto senza dire parola, interviene Kökö Čos (il consigliere assegnato a Ča'adai al § 243) in difesa di Börte: ricorda che la madre fu rapita in un tempo di guerra generale, che «non fu per suo desiderio», non fuggiva da casa né amava un altro, e rimprovera Ča'adai di inasprire l'affetto materno chiedendogli: «Uscendo dal caldo ventre, non siete forse nati dallo stesso grembo? Non siete venuti fuori da un unico utero?»."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (10–35 anni dopo il 1219, possibile strato rielaborato toluide)"
+      independence: "unica fonte narrativa con questo discorso"
+      locator: "§ 254, pp. 173–174: «At such time your mother was abducted. / It was not her wish: / It happened at a time / When men met, weapons in hand. / She was not running away from her home ... She was not in love with someone else ... From the warm womb, coming forth / Suddenly, were you two / Not born from the same belly? / From the hot womb, coming forth / Abruptly, were you two / Not issued from a single womb?» (cfr. § 243, p. 158 per la nomina di Kökö Čos a consigliere di Ča'adai)"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 254, pp. 192–193: «At such a time, She did not desire [it]. ... From the warm [womb] / Suddenly [issuing] were ye [— thou and Joči —] not born from the [self]same belly? / From the hot [womb] / Suddenly [springing] are ye [— thou and Joči —] not issued from an only womb?»"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "voce che difende Börte e richiama i due fratelli alla madre comune nella scena del 1219; va presentata come tradizione della Storia segreta"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli §§ 243 e 254 in de Rachewiltz/Street (2015, pp. 158, 173–175) e Cleaves (1982, pp. 192–193). Solo tramite altri: nulla. Discorso altamente poetico-epico attestato solo nella Storia segreta, dentro una sezione (§§ 254–255) sospettata di ritocchi dinastici toluide contro Jochidi e Ögödeidi."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses:
+    - H3
+  verification_status: verificato
+
+- claim_id: C67
+  claim: "Nella Storia segreta dei Mongoli (§ 255), solo dopo la lunga replica di Kökö Čos in difesa di Börte, Činggis rompe il silenzio e rimprovera Ča'adai dicendo: «Come puoi parlare così di Jochi? Non è forse Jochi il primo [il maggiore] dei miei figli? In futuro non parlare più così!» (dopo aver già aperto la consultazione al § 254 chiamando Jochi «il maggiore dei miei figli»)."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (10–35 anni dopo il 1219, possibile rielaborazione toluide)"
+      independence: "unica fonte narrativa con questa battuta (che reca il titolo arcaico «Činggis Qan» rimasto non aggiornato a «Qa'an», cfr. C03)"
+      locator: "§ 255, p. 175: «Thereupon, Činggis Qan said to Ča'adai, 'How can you speak thus about Joči? Isn't Joči the eldest of my sons? In future do not talk like that!'» (cfr. § 254, p. 172: «'The eldest of my sons is Joči. What do you, Joči, say? Speak up!'»)"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 255, p. 194: «Then, when Činggis Qan spake, he made a decree, saying, \"How say ye so [concerning] Joči? The eldest of my sons, is it not Joči? [Here]after say [ye] not so.\"»"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "mostra il riconoscimento formale di Jochi da parte del padre e il suo silenzio prolungato prima di intervenire; da narrare come tradizione della Storia segreta"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli §§ 254–255 in de Rachewiltz/Street (2015, pp. 172, 175) e Cleaves (1982, p. 194). Solo tramite altri: nulla. Passo appartenente alla scena dinastica del 1219 presente solo nella Storia segreta; la forma «Činggis Qan» (invece di Qa'an) è anzi uno degli indizi filologici della stratificazione redazionale del testo (C03)."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses:
+    - H3
+  verification_status: verificato
+
+- claim_id: C68
+  claim: "Nella Storia segreta dei Mongoli (§ 255), dopo il rimprovero del padre, Ča'adai e poi Jochi dichiarano che essi — i due figli maggiori — coopereranno insieme per servire il padre il Qan (non Ögödei) e propongono entrambi di accordarsi su Ögödei come successore; Činggis replica respingendo l'idea che restino insieme: «Perché mai dovreste spingervi a cooperare insieme? Madre Terra è larga: i suoi fiumi e le sue acque sono molti. Allargando i pascoli/domini che si possono facilmente dividere, faremo governare a ciascuno un proprio dominio e vi separeremo»."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (10–35 anni dopo il 1219, possibile rielaborazione toluide)"
+      independence: "unica fonte narrativa con questa battuta"
+      locator: "§ 255, p. 176: «The eldest sons are Joči and I. We shall, in cooperation with each other, serve our father the Qan. ... But it is Ögödei among us who is steady and reliable: let us, therefore, agree on Ögödei.» ... «Ča'adai and I shall, in cooperation with each other, serve the Qan. Let us agree on Ögödei.» ... «Činggis Qa'an declared as follows: 'Why should you two go so far as to cooperate with each other? Mother Earth is wide: its rivers and waters are many. Extending the camps that can be easily divided, We shall make each of you rule over a domain and We shall separate you.'»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 255, p. 195: «We shall, associating ourselves, give [our] might unto the father the Qan. ... Ögödei is honest. Let us say Ögödei.» ... «\"[To go] so far as to associate yourselves, what is it? Mother Earth is broad. The rivers and waters are many. Making broad the encampments [which are] like [such as easily] separate themselves and making [you each] to rule over a realm, we shall separate you\"»"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "fulcro del culmine del capitolo e del motivo sullo spazio per due; correggere il piano originario dove i due promettevano di servire Ögödei insieme (nel testo promettono di servire insieme il padre il Qan e propongono Ögödei come erede); non presentare la frase come causa delle conquiste"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 255 in de Rachewiltz/Street (2015, p. 176) e Cleaves (1982, p. 195). Solo tramite altri: nulla. Scena dinastica attestata solo nella Storia segreta, verosimilmente redatta o rimaneggiata a posteriori per giustificare la separazione territoriale degli ulus di Jochi e Ča'adai e l'esclusione di entrambi dal trono supremo."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses:
+    - H3
+  verification_status: verificato
+
+- claim_id: C69
+  claim: "Nella Storia segreta dei Mongoli (§ 255), interpellato dal padre dopo l'accordo tra Ča'adai e Jochi, Ögödei risponde che non può dirsi incapace e che «certo proverà secondo le proprie capacità» («I will certainly try according to my ability»); subito dopo è lo stesso Ögödei a pronunciare per primo il proverbio sui propri discendenti eventualmente così inetti che, avvolti nell'erba fresca, un bue non li mangerebbe e, avvolti nel grasso, un cane non li mangerebbe, formula poi ripetuta da Činggis Qa'an alla fine del paragrafo aggiungendo se non potrà nascere almeno un buono tra i propri discendenti."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (con forte sospetto di interpolazione toluide degli anni 1250–1260)"
+      independence: "unica fonte narrativa con questo scambio"
+      locator: "§ 255, pp. 176–178: «Ögödei said, 'When my father the Qa'an, favouring me, tells me to speak, what am I to say? How can I say that I am not able to do so? I shall say that I will certainly try according to my ability. Later, if perchance some among my descendants will be born so worthless that / Even if one wrapped them in fresh grass, / They would not be eaten by an ox; / Even if one wrapped them in fat, / They would not be eaten by a dog, / will they not \"miss the elk breadthwise just as the rat lengthwise?\"'» ... «Činggis Qa'an approved ... 'Supposing that the descendants of Ögödei are all born so worthless that / Even if one wrapped them in fresh grass, / They would not be eaten by an ox; / Even if one wrapped them in fat, / They would not be eaten by a dog, / is it possible that among my descendants not even a single one will be born who is good?'»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 255, pp. 196–197: «I shall say, \"I shall be diligent according to [mine] ability.\" Long [here]after, indeed, if, among my seed, there be born [those so void of valour that], If one wrap [them] in green grass, They will not be eaten by an ox; If one wrap [them] in fat, They will not be eaten by a dog...» (ripetuto da Činggis Qahan a p. 197)"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "integra C22 chiarendo che nel § 255 è Ögödei a promettere di provarci e a pronunciare per primo il proverbio del bue, poi ripreso dal padre; snodo cruciale per il sospetto toluide della sezione 8 (C23)"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 255 in de Rachewiltz/Street (2015, pp. 176–178) e Cleaves (1982, pp. 196–197). Solo tramite altri: nulla. Proprio la clausola sui discendenti indegni di Ögödei (e il rinvio finale a «uno buono» tra i discendenti di Činggis) è il punto più fortemente sospettato dagli storici di interpolazione toluide sotto Möngke o Qubilai (anni 1251–1266) contro la casa di Ögödei (C03, C23)."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses:
+    - H3
+  verification_status: verificato
+
+- claim_id: C70
+  claim: "Nel diario di viaggio Changchun Zhenren Xiyou ji (1228), il discepolo Li Zhichang registra che l'8 del secondo mese del 1223 (11 marzo 1223), cacciando alle pendici del monte orientale, Gengis Khan tirò a un grande cinghiale, il cavallo inciampò ed egli cadde di sella mentre il cinghiale rimase fermo senza avanzare; saputolo, il maestro taoista Qiu Chuji lo ammonì che la Via del Cielo ama la vita, che la sua età era ormai avanzata e doveva cacciare meno (la caduta era un monito del Cielo, l'arresto del cinghiale la sua protezione). Il khan rispose che il consiglio dell'Immortale era ottimo, pur aggiungendo che i Mongoli, addestrati fin da piccoli a cavalcare e tirare d'arco, non potevano smettere di colpo; promise tuttavia di tenere le parole nel cuore e, per due mesi dopo quell'episodio, non uscì a caccia."
+  claim_type: citazione
+  sources:
+    - ref: "Li Zhichang, Changchun Zhenren Xiyou ji (Viaggio in Occidente del Maestro Changchun), prefazione di Sun Xi 1228, testo cinese classico, juan xia (Wikisource cinese)"
+      type: primaria
+      temporal_proximity: "coeva (diario del 1220–1223, redatto e pubblicato nel 1228, cinque anni dopo l'episodio)"
+      independence: "testimonianza cinese taoista indipendente dalle cronache mongole e islamiche"
+      locator: "juan xia, 8º giorno del 2º mese (11 marzo 1223): «八日，上獵東山下，射一大豕，馬踣失馭，豕傍立不敢前，左右進馬，遂罷獵還行宫。師聞之，入諫曰：「天道好生，今聖壽已高，宜少出獵，墜馬，天戒也。豕不敢前，天護之也。」上曰：「朕已深省，神仙勸我良是。我蒙古人，騎射少所習，未能遽已。雖然，神仙之言在衷焉。」上顧謂吉息利答剌汗曰：「但神仙勸我語，以後都依也。」自後兩月不出獵。»"
+    - ref: "Arthur Waley (trad.), The Travels of an Alchemist: The Journey of the Taoist Ch'ang-Ch'un from China to the Hindukush at the Summons of Chingiz Khan, George Routledge & Sons, Londra, 1931"
+      type: primaria
+      temporal_proximity: "traduzione critica integrale del testo del 1228"
+      independence: "traduzione moderna completa (a differenza di Bretschneider 1888, che omise il dialogo)"
+      locator: "pp. 117–118: «On the eighth (March 11th) the Khan went hunting in the mountains to the east. He shot a boar; but at this moment his horse tumbled and he fell to the ground. Instead of rushing upon him, the boar stood perfectly still, apparently afraid to approach. ... The Khan was now well on in years and should go hunting as seldom as possible. ... \"I know quite well\", replied the Emperor, \"that your advice is extremely good. But unfortunately we Mongols are brought up from childhood to shoot arrows and ride. Such a habit is not easy to lay aside. However, this time I have taken your words to heart.\" ... It was indeed two months before he again went hunting.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "scena umana e ironica (il conquistatore che loda il consiglio e regge due mesi) che prepara per contrasto la caduta del 1226; fonte coeva, tenendo conto del filtro agiografico del discepolo"
+  limitations: "Letto direttamente: Li Zhichang, Changchun Zhenren Xiyou ji, juan xia nell'originale cinese classico (zh.wikisource.org); traduzione integrale di Arthur Waley (1931, pp. 117–118); verificato anche Emil Bretschneider (1888, Silk Road Seattle), che però taglia esplicitamente il dialogo tra il maestro e il khan. Solo tramite altri: nulla. Fonte coeva (1228) ma scritta da un discepolo taoista (Li Zhichang) per celebrare l'ascendente morale del maestro Qiu Chuji sul sovrano; inoltre Qiu Chuji lasciò il campo il 10 del terzo mese (circa un mese dopo l'episodio), sicché la notizia dell'astensione dalla caccia per due mesi riflette informazioni giunte in seguito."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C71
+  claim: "Nella Storia segreta dei Mongoli (§ 265), dopo che Gengis Khan è caduto dal cavallo Josotu Boro durante la caccia agli asini selvatici ad Arbuqa nell'inverno 1226 e ha passato la notte dolorante a Čo'orqat, il mattino seguente è Yisüi Qatun ad avvertire i principi e i comandanti dicendo: «Principi e comandanti, consultatevi sul da farsi: il Qa'an ha passato la notte con il corpo ardente di febbre»."
+  claim_type: citazione
+  sources:
+    - ref: "Igor de Rachewiltz (trad.), The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, shorter version ed. John C. Street, Western Washington University — Western CEDAR, 2015"
+      type: primaria
+      temporal_proximity: "testo del XIII secolo (1–25 anni dopo il 1227, nel capitolo finale § 265)"
+      independence: "fonte mongola interna"
+      locator: "§ 265, p. 186: «He spent that night there and the following morning Yisüi Qatun said, 'Princes and commanders, consult each other on what to do: the Qa'an has spent the night, his body hot with fever.'»"
+    - ref: "Francis Woodman Cleaves (trad.), The Secret History of the Mongols, Harvard University Press, Cambridge (MA), 1982"
+      type: primaria
+      temporal_proximity: "traduzione filologica letterale del testo del XIII secolo"
+      independence: "traduzione accademica indipendente dello stesso testo"
+      locator: "§ 265, p. 204: «As he passed that night, when, on the morrow, Yesüi Qadun spake, she said, \"Princes and chiefs, talk [ye] unto one another. The Qahan, at night, hath passed the night, [his] flesh [being] hot.\"»"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "chiude il motivo ricorrente di Yisüi (un sospiro, una domanda, un annuncio); va raccontato come tradizione della Storia segreta senza fare della caduta o della febbre la causa medica certa della morte (C32, C33)"
+  limitations: "Letto direttamente: Storia segreta dei Mongoli § 265 in de Rachewiltz/Street (2015, p. 186) e Cleaves (1982, p. 204). Solo tramite altri: nulla. La scena della caduta e l'annuncio di Yisüi appartengono alla sola narrazione della Storia segreta (capitolo 12, databile agli anni dopo il 1227 e soggetto a rimaneggiamenti successivi); nessuna fonte medica coeva accerta l'eziologia della malattia mortale."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C72
+  claim: "Nell'ottobre 2004, intervistato a Ulaanbaatar dal Los Angeles Times sulla scelta dei nuovi cognomi in Mongolia, il linguista e direttore della Biblioteca Centrale di Stato Serjee esorta i cittadini che non trovano o non gradiscono il vecchio nome clanico a inventarsene uno: «Siate fantasiosi, siate coraggiosi. Inventatevi il vostro nome. Oggi potranno sembrare nuovi, ma fra cinquant'anni saranno vecchi»."
+  claim_type: citazione
+  sources:
+    - ref: "Mark Magnier, 'Identity Issues in Mongolia', Los Angeles Times, 23 ottobre 2004"
+      type: primaria
+      temporal_proximity: "reportage coevo sul posto (Ulaanbaatar, ottobre 2004)"
+      independence: "intervista diretta rilasciata da Serjee al corrispondente del Los Angeles Times"
+      locator: "latimes.com/archives/la-xpm-2004-oct-23-fg-names23-story.html: «\"Be imaginative, be brave,\" he said. \"Make up your own name. They may be new now, but in 50 years they'll be old.\"»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "battuta autentica e ironica sulla fabbricazione delle tradizioni familiari nella chiusura mongola del 2004"
+  limitations: "Letto direttamente: Mark Magnier, 'Identity Issues in Mongolia', Los Angeles Times, 23 ottobre 2004 (testo integrale). Solo tramite altri: nulla. Dichiarazione giornalistica raccolta in traduzione inglese dal mongolo dal corrispondente sul posto."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C73
+  claim: "Nello stesso reportage del Los Angeles Times (23 ottobre 2004), Ganaa, una madre trentenne la cui famiglia aveva inizialmente preso in considerazione Borjigin prima di scegliere Aldar (dal villaggio degli antenati), osserva che sembra che metà della popolazione porti il nome di Gengis Khan e commenta: «È un bene che stiamo adottando i cognomi, perché c'è stata molta confusione. Ma con tutti che scelgono il nome di Gengis, anche questo crea confusione»."
+  claim_type: citazione
+  sources:
+    - ref: "Mark Magnier, 'Identity Issues in Mongolia', Los Angeles Times, 23 ottobre 2004"
+      type: primaria
+      temporal_proximity: "reportage coevo sul posto (Ulaanbaatar, ottobre 2004)"
+      independence: "intervista diretta raccolta dal corrispondente"
+      locator: "latimes.com/archives/la-xpm-2004-oct-23-fg-names23-story.html: «\"It seems like half the population is named after Genghis,\" said Ganaa, a 30-year-old mother whose family initially considered Borjigin before settling on Aldar, after their ancestral village. \"It's good we're adopting surnames, because there's been lots of confusion. But with everyone choosing Genghis' name, that's also confusing.\"»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "voce concreta e ironica sul paradosso della corsa al cognome Borjigin, senza trasformare l'impressione («sembra metà della popolazione») in dato statistico (v. C46)"
+  limitations: "Letto direttamente: Mark Magnier, 'Identity Issues in Mongolia', Los Angeles Times, 23 ottobre 2004 (testo integrale). Solo tramite altri: nulla. Testimonianza giornalistica di una singola intervistata tradotta dal mongolo; la sua frase «half the population» è un'impressione colloquiale, non una percentuale censuaria."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C74
+  claim: "Il volo spaziale sovietico-mongolo Soyuz 39 (programma Intercosmos, COSPAR 1981-029A), con a bordo il comandante Vladimir Džanibekov e il cosmonauta-ricercatore Jügderdemidiin Gürragchaa — primo cittadino della Mongolia nello spazio — fu lanciato da Baikonur il 22 marzo 1981 (14:58:55 UTC), si agganciò alla stazione orbitale Saljut 6 e rientrò il 30 marzo 1981 (11:40:58 UTC) dopo 7 giorni, 20 ore e 42–43 minuti (188 ore e 42–43 minuti, quasi otto giorni), compiendo 124 orbite intorno alla Terra (oltre cento giri) a una quota operativa agganciata di circa 335–349 km."
+  claim_type: numero
+  sources:
+    - ref: "Bette R. Janson e Eleanor H. Ritchie, Astronautics and Aeronautics, 1979–1984: A Chronology, NASA SP-4024, National Aeronautics and Space Administration, Washington, D.C., 1990"
+      type: primaria
+      temporal_proximity: "cronologia istituzionale NASA compilata su dispacci TASS e stampa coevi del marzo–maggio 1981"
+      independence: "pubblicazione ufficiale NASA"
+      locator: "p. 261 (March 22, 1981): «The Soviet Union launched Soyuz 39 from the Baykonur cosmodrome at 5:59 p.m. Moscow time to link with the orbiting Salyut 6 / Soyuz T-4 complex. ... The crew of Soyuz 39 were veteran cosmonaut Vladimir Dzhanibekov as commander and the first citizen of Mongolia to fly in space, Jugderdemidyn Gurragcha, as researcher and '101st spaceman of the world.'»"
+    - ref: "David S. F. Portree, Mir Hardware Heritage, NASA Reference Publication 1357, National Aeronautics and Space Administration, marzo 1995"
+      type: secondaria
+      temporal_proximity: "rapporto storico ufficiale NASA (1995)"
+      independence: "sintesi istituzionale NASA sui programmi Saljut/Mir"
+      locator: "p. 32: «Soyuz 39 March 22-30, 1981 / Vladimir Dzhanibekov, Judgerdemidiyin Gurragcha/Mongolia / Crew code name — Pamir / Intercosmos mission to Salyut 6.»; p. 88: «March 28-29 were largely devoted to studies of Mongolia from space.»"
+    - ref: "U.S. Senate Committee on Commerce, Science, and Transportation (Congressional Research Service), Soviet Space Programs: 1981–87, Part 1: Piloted Space Activities, Launch Vehicles, Launch Sites, and Tracking Support, Washington, D.C., maggio 1988"
+      type: secondaria
+      temporal_proximity: "rapporto ufficiale del Congresso USA (1988)"
+      independence: "compilazione tecnica indipendente su dati ufficiali di volo"
+      locator: "Table 3, p. 21: «03/22/81 | 03/30/81 | 8 days | Int'l visiting crew (Mongolia)»; Table 22, p. 208: «1981: March 22 | Soyuz 39 | Dzhanibekov (2), Gurragcha (Mongolia) | Ship duration (Hr:Min): 188:43 | Crew duration: Same»"
+    - ref: "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), Harvard-Smithsonian Center for Astrophysics (planet4589.org); e Joachim Becker, Spacefacts, 'Spaceflight mission report: Soyuz 39' (spacefacts.de)"
+      type: terziaria
+      temporal_proximity: "banche dati astronautiche specialistiche moderne"
+      independence: "GCAT (parametri orbitali ufficiali di lancio e orbita) e Spacefacts (tabella tecnica dei voli con equipaggio)"
+      locator: "GCAT satcat.tsv, S12366 / 1981-029A: «Soyuz-39 | Soyuz 7K-T No. 55 | 1981 Mar 22 | DK S10382 | 335 x 349 km | 51.63°»; spacefacts.de/mission/english/soyuz-39.htm: «Launch date: 22.03.1981 14:58:55.413 UTC | Landing date: 30.03.1981 11:40:58 UTC | Duration: 7d 20h 42m 03s | Orbits: 124»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "sostiene pienamente la chiusa («quasi otto giorni», «più di cento volte il giro della Terra»); formula prudente e impeccabile perché le fonti ufficiali NASA/CRS certificano date e durata (188h 42–43m) e i parametri orbitali GCAT confermano l'ordine delle ~124 rivoluzioni indicate da Spacefacts"
+  limitations: "Letto direttamente: NASA SP-4024 (1990, pp. 261, 276); NASA RP-1357 (1995, pp. 32, 88, 181); U.S. Senate/CRS Soviet Space Programs: 1981–87, Part 1 (1988, pp. 21, 208); Jonathan McDowell GCAT satcat.tsv (1981-029A); Joachim Becker Spacefacts (soyuz-39.htm); Mark Wade Encyclopedia Astronautica (soyuz39.html: 7.86 days). Solo tramite altri: nulla. Le fonti ufficiali NASA e CRS riportano le date (22–30 marzo 1981) e la durata (188h 43m, quasi 8 giorni) senza stampare il conteggio esplicito delle orbite; il numero esatto di 124 orbite proviene dal database specialistico Spacefacts ed è fisicamente coerente con 188h 42m sull'orbita di Saljut 6 (335×349 km, periodo ~91,2 minuti ≈ 124 giri)."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato

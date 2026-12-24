@@ -1,0 +1,38 @@
+{
+  "iteration": 1,
+  "units": [
+    {
+      "unit": "U1",
+      "findings": [
+        {
+          "id": "B-01",
+          "class": "inadequate_source",
+          "claim_ids": [
+            "C36"
+          ],
+          "quote": "Nel 1251 il potere passò a un altro figlio di Tolui, Mongke, che per stare tranquillo fece uccidere gran parte dei principi discesi da Ogodei.",
+          "problem": "Contro Rashid al-Din (trad. Boyle 1971, pp. 212-217) e Juvayni (trad. Boyle 1958, vol. II, pp. 582-592), Mongke nel 1251 non fece uccidere gran parte dei principi discesi da Ogodei: i 77 giustiziati erano emiri e comandanti che avevano appoggiato la congiura (oltre a funzionari come Qadaq e Cinqai e alla reggente Oghul Qaimish), mentre i principi ogodeidi furono in larga parte risparmiati ed esiliati o confinati (Shiremun e Naqu inviati in Cina, Khwaja sul Selenga, i figli di Koten, Qadan e Melik dotati di ordo). Anche May (2008) non menziona alcuna strage di principi e Bechtel (2021, § 3.5) conferma che Shiremun, Quca e Naqu evitarono le esecuzioni.",
+          "fix": "Sostituire «fece uccidere gran parte dei principi discesi da Ogodei» con «fece giustiziare i capi che stavano con il ramo di Ogodei e ne disperse i principi».",
+          "review_section": "### `B-01` — Epurazione di Möngke del 1251: esecuzione di «gran parte dei principi discesi da Ogodei»\n\n- **Paragrafo:** `P81`\n- **Citazione minima:** «Nel 1251 il potere passò a un altro figlio di Tolui, Mongke, che per stare tranquillo fece uccidere gran parte dei principi discesi da Ogodei.»\n- **Tipo:** `FACT`\n- **Gravità:** `P0` (`BLOCKING`)\n- **Claim coinvolti:** `C36` (invalidato)\n- **Classe di origine:** `inadequate_source`\n- **Prova e grado di certezza (alta):**\n  - **Rashīd al-Dīn**, *The Successors of Genghis Khan* (trad. Boyle 1971, pp. 212–217), riferisce che i **77** messi a morte pubblicamente nel 1251 erano **emiri e comandanti** che avevano spinto i principi alla rivolta (insieme a Qadaq, Činqai, Eljigitei e l'*idi-qut* uiguro). Quanto ai principi maschi discesi da Ögödei, Möngke invocò il rispetto dei vincoli di sangue (*«respect the claims of kinship and consanguinity»*, p. 216): **Shiremun** e **Naqu** furono inviati in campagna/esilio in Cina (*Khitai*), **Khwaja/Quča** fu esentato e confinato sul Selenga, e i **figli di Köten**, **Qadaghan Oghul (Qadan)** e **Melik Oghul** furono risparmiati ricevendo ciascuno un *ordo* di Ögödei (p. 217). Delle figure del ramo ögödeide, l'esecuzione immediata colpì la reggente **Oghul Qaimish** (vedova di Güyük, annegata) e (secondo Juvaynī) la madre di Shiremun; i principi gengiskhanidi giustiziati nel 1251–1252 (Büri, Yesü Möngke) erano del ramo di Ča'adai, mentre Shiremun fu eliminato solo anni dopo.\n  - **Juvaynī**, *The History of the World-Conqueror* (trad. Boyle 1958, vol. II, pp. 582–592), conferma integralmente la stessa distinzione fra emiri giustiziati e principi ögödeidi risparmiati ed esiliati.\n  - **Timothy May (2008)**, citato in `C36`, non menziona alcuna strage né esecuzione di principi.\n  - **Michael J. Bechtel (2021)**, citato in `C36`, usa nel § 4.7 una formula generica (*«entire lines of Ögödei's descendants were executed»*) che contraddice il suo stesso § 3.5 (*«Shiremün was exiled. Quča was exiled to Korea... and Naqu was sent on a campaign... All three somehow avoided the executions that Möngke handed out liberally»*) e non regge contro le cronache primarie.\n- **Effetto sul lettore:** il lettore viene indotto a credere che Möngke abbia sterminato fisicamente quasi tutti i discendenti maschi di Ögödei nel 1251, alterando la portata della sua responsabilità storica e oscurando come i principi ögödeidi (inclusi i rami di Köten, Qadan, Melik e il nipote Kaidu) siano sopravvissuti e dispersi, non sterminati in massa.\n- **Intervento minimo:** sostituire «fece uccidere gran parte dei principi discesi da Ogodei» con «fece giustiziare i capi che stavano con il ramo di Ogodei e ne disperse i principi». **Costo:** cinque parole in più; conserva intatti il ritmo, l'ironia di «per stare tranquillo» e l'aggancio immediato alla frase sull'erba e sul bue.\n- **Esito:** Aperto.\n\n---"
+        }
+      ],
+      "rejected_before": [],
+      "paragraphs": [
+        {
+          "id": "P81",
+          "current": "In famiglia, intanto, si andava avanti come si era cominciato. Nel 1251 il potere passò a un altro figlio di Tolui, Mongke, che per stare tranquillo fece uccidere gran parte dei principi discesi da Ogodei. La storia dell'erba e del bue, a quel punto, gli tornava molto comoda. C'è chi sospetta che nella tenda del 1219 di buoi non avesse parlato nessuno, e che ce li abbia fatti entrare più tardi il ramo di Mongke, quando il libro era ormai in mano sua.[^4]",
+          "proposed": "In famiglia, intanto, si andava avanti come si era cominciato. Nel 1251 il potere passò a un altro figlio di Tolui, Mongke, che per stare tranquillo fece giustiziare i capi che stavano con il ramo di Ogodei e ne disperse i principi. La storia dell'erba e del bue, a quel punto, gli tornava molto comoda. C'è chi sospetta che nella tenda del 1219 di buoi non avesse parlato nessuno, e che ce li abbia fatti entrare più tardi il ramo di Mongke, quando il libro era ormai in mano sua.[^4]"
+        }
+      ],
+      "context_before": {
+        "id": "P80",
+        "text": "Le conquiste più grandi vennero dopo. Ogodei finì di prendersi la Cina del nord. Batu, figlio di Jochi, sottomise i principi russi e si spinse fino in Ungheria. Hulegu, figlio di Tolui, prese Baghdad e fece uccidere il califfo; suo fratello Kublai prese la Cina del sud. Quando si racconta che Gengis Khan galoppò dal Pacifico al Danubio, si mette in conto al nonno il lavoro dei nipoti."
+      },
+      "context_after": {
+        "id": "P82",
+        "text": "Verso il 1260 Kublai combatteva contro un fratello, e Hulegu contro un cugino. A dividerli c'era mezza Asia, e la trovarono stretta."
+      }
+    }
+  ],
+  "notes_dropped": []
+}

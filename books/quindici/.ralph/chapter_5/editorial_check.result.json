@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "chapter": "5",
+  "phase": "editorial_check",
+  "input_sha256": "56d94fc97aad5d14d1442da3fd76d05b350d64a16e4c5c956794875c8a1a5fb4",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 1,
+  "findings_by_class": {
+    "manuscript_error": 0,
+    "dossier_misreading": 0,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C12: Igor de Rachewiltz (trad.), The Secret History of the Mongols (ed. Street, 2015), § 147, pp. 64-65 — verificato che Jebe si presentò con Sorqan Šira tra i Tayiči'ut vinti, non come prigioniero (P33).",
+    "C14: Igor de Rachewiltz (trad.), The Secret History of the Mongols (ed. Street, 2015), § 154, pp. 72-73 — verificati il colloquio tra Yeke Čeren e Belgütei e le gravi perdite inflitte dai Tatari coi coltelli nella manica (P25, P26).",
+    "C15: Igor de Rachewiltz (trad.), The Secret History of the Mongols (ed. Street, 2015), § 156, pp. 74-75 — verificato che lo sposo di Yisüi rimase in disparte fuori dai gruppi familiari (P29).",
+    "C16: Igor de Rachewiltz (trad.), The Secret History of the Mongols (ed. Street, 2015), § 202, pp. 125-126 — verificati la proclamazione del 1206 alle sorgenti dell'Onon e l'inquadramento dei popoli delle tende di feltro in unità di mille (P44, P45).",
+    "C20: Igor de Rachewiltz (trad.), The Secret History of the Mongols (ed. Street, 2015), § 242, p. 157 — verificata l'assegnazione di «ten thousand people» alla madre Hö'elün e a Otčigin insieme (P47).",
+    "C25: ʿAṭā-Malik Juvaynī, The History of the World-Conqueror (trad. Boyle 1958, vol. I, pp. 79-80) e W. Barthold, Turkestan Down to the Mongol Invasion (§ 430, su al-Nasawi e Ibn al-Athīr XII, 242) — verificata l'esecuzione del capo dell'ambasciata Ibn Kafraj Bughra e la rasatura della barba ai due compagni (P55; nota advisory A-01 per aggiornare C25).",
+    "C32: Igor de Rachewiltz (trad.), The Secret History of the Mongols (ed. Street, 2015), § 268, p. 189 — verificato che dopo la morte del khan gran parte del popolo tangut fu assegnata a Yisüi Qatun (P80).",
+    "C36: Rashīd al-Dīn, The Successors of Genghis Khan (trad. Boyle 1971, p. 212) — verificata l'esecuzione dei 77 emiri e istigatori della congiura del 1251 e il mantenimento integrale della correzione B-01 in P84.",
+    "C54: Igor de Rachewiltz (trad.), The Secret History of the Mongols (ed. Street, 2015), § 141, pp. 58-59 — verificata l'elezione di Jamuqa da parte della coalizione nel 1201, anno prima della vittoria sui Tatari del 1202 (P37).",
+    "C69: Igor de Rachewiltz (trad.), The Secret History of the Mongols (ed. Street, 2015), § 255, pp. 176-178 — verificato che la battuta sui discendenti rifiutati dal bue è pronunciata da Ögödei e ripresa dal padre (P65, P84).",
+    "C73: Mark Magnier, 'Identity Issues in Mongolia', Los Angeles Times, 23 ottobre 2004 — verificata l'intervista a Ganaa, madre trentenne, e il riferimento al cosmonauta Gurragchaa (P93, P94)."
+  ],
+  "inaccessible_sources": [],
+  "invalidated_claims": [],
+  "locked_findings": {
+    "B-01": "kept"
+  },
+  "findings": []
+}

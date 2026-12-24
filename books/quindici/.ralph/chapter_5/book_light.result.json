@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "chapter": "5",
+  "phase": "book_light",
+  "input_sha256": "33917356508d10f459e116d63cc27ea4fad5e8d2cddbc75dd67f1c625080828f",
+  "verdict": "PASS",
+  "repetitions": [
+    {
+      "kind": "opening",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Una riva e del pesce: i pescatori di Lesbo e i quattro fratelli sull'Onon. Eco prevista dalla struttura validata: là il polpo è un oggetto di studio e si discute, qui il pesce è la cena e per il pesce si uccide."
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "La prima sezione finisce dicendo chi racconta e che cosa sorprende nel suo racconto: i credenti che lodano uno che non crede, la famiglia che conserva il fratricidio. Nel 4 la sorpresa fa onore a chi scrive, qui lo accusa; il lettore ne ha bisogno, perché il libro della famiglia torna con Jamukha e con la tenda del 1219."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "L'infanzia di un orfano povero con una madre sola. Nell'1 è un ritratto dopo la prima scena; qui la fame è la causa della prima scena e la madre resta un personaggio fino al 1206 e oltre."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Lui e poi gli altri, come nell'1, nel 3, nel 4 e nel 13. Qui dopo la morte resta circa un quinto del testo e la lite degli eredi è già avvenuta con lui presente; le due sezioni finali rispondono alla domanda della prima, quanto spazio ci vuole per stare in due."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "Racconto sempre in avanti, con la morte nella settima sezione. Il 4 comincia da un uomo maturo e si ferma pochi decenni dopo la morte; questo comincia da un ragazzo e arriva a oggi. È l'ordine più semplice per una vita con tanti nomi, e il registro chiedeva di non aprire con una scena anticipata."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "3",
+      "justified": true,
+      "justification": "La somiglianza più profonda: chi può stare con chi, dalla prima pagina, e il mondo diviso perché la convivenza non riesce («si erano divisi il mondo in due»; «Madre Terra è larga [...] e vi separerò»). Nel 3 la divisione è una svista in un paragrafo e la domanda riguarda un uomo che non c'è più; qui è la decisione di un padre presente, è il culmine, e tiene il capitolo lontano dal disegno dell'1. Nessuno dei due testi segnala l'incontro."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "Una sezione fredda, come anche nel 2 e nel 13, e con il 4 anche il fatto: uomini uccisi dopo la sconfitta, donne e bambini presi. Il registro chiedeva un'altra forma e c'è: nel 4 un assedio, un giudice e una sentenza; qui una misura, il perno, che torna su un uomo solo. È un fatto che il capitolo non può tacere."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "La scelta di un successore con una lite, come nel 4 e, fra gli eredi, nel 3. Nel 4 lui è morto e decide un'assemblea; qui è seduto lì e tace, ed è il suo silenzio che conta."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "A salvarlo è uno della parte avversa, che poi viene ricordato: Mut'im e Sorqan Shira. Eco prevista dalla struttura validata: Mut'im applica un'usanza in pubblico e in armi, Sorqan Shira ha paura e lo convincono i figli."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "3",
+      "justified": true,
+      "justification": "I parenti di sangue e quelli scelti: «Mia madre e i miei fratelli, disse, sono questi» e «il solo fratello che Temujin si fosse scelto da sé». Nel 3 è una risposta di una riga e vince la famiglia scelta; qui è il tema del capitolo e il fratello scelto muore."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "Una donna che vede più chiaro e lui che cede: Umm Salama, nel 3 la straniera di Tiro, qui Borte, Hoelun e Yisui. È attestato, e qui le donne sono la spina del racconto; con Hoelun il gesto si rovescia, perché lui cede e poi di nascosto fa come voleva."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Un rivale nel controfattuale, come nell'1, nel 3 e nel 6: è il quarto, e il registro lo sconsigliava. Il motivo in più chiesto da REG-56 è in REG-78, decisione delegata alla redazione: Jamukha è il fratello giurato e senza di lui la sezione non esiste. Il confronto dura poche frasi, non finisce su una domanda e il racconto riparte subito. Un quinto capitolo non lo usi."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Uno sconfitto che conosciamo dai libri di chi gli era contro: Deng Xi, i pescatori nel 2, i Qurayza nel 4, qui Jamukha. Qui il narratore ne ride, perché il vinto spiega da sé che la famiglia era migliore, e così prepara il sospetto sulla scena del 1219."
+    },
+    {
+      "kind": "explanation",
+      "other_chapter": "3",
+      "justified": true,
+      "justification": "Una scena forse aggiunta più tardi da chi ne aveva bisogno: le briciole nel 3, i detti di Confucio nell'1, qui l'erba e il bue. Nel 3 il dubbio segue la scena; qui arriva due sezioni dopo, quando si vede chi ci guadagna, e fa parte della trama."
+    },
+    {
+      "kind": "explanation",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "Le conquiste sono dei successori. Nel 4 è un paragrafo di passaggio; qui è un fatto che il lettore deve portarsi via e corregge un'idea molto diffusa su Gengis Khan."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "La divisione dopo la vittoria e qualcuno che la trova ingiusta: i Medinesi e Hoelun. Qui non si dividono cammelli ma persone, chi protesta è la madre, e il suo silenzio prepara la scena del cammello bianco."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Il sapiente e il sovrano: Confucio che cerca un principe, Qiu Chuji. È il rovescio: qui è il sovrano che manda a chiamare il sapiente, si sente dire di no, lo loda e per due mesi segue il consiglio."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Un massacro attraverso un testimone e poche parole citate: Mordacq a Ypres, qui il discepolo del monaco e Ibn al-Athir. È il modo più onesto di raccontarlo; là il testimone vede l'attacco, qui arriva dopo e conta chi è rimasto."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "L'ultima sezione ai giorni nostri, in quella terra, con una persona viva. Eco prevista dalla struttura validata: là un ferito senza nome e quattro parole, qui un nome scelto e una frase di una settantina di parole, come chiedeva il registro dopo tre finali brevi. Due capitoli bastano."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Un governo comunista contro una stirpe nell'ultima sezione, e un ritorno al luogo dell'inizio, che è anche nel 2. Nell'1 è la scena culminante, con la dinamite; qui è mezza frase che spiega perché nessuno sa più il proprio nome, e la steppa torna come uno dei luoghi che passano, senza scena e senza di lui."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Il nome del morto serve ai vivi: trono, stipendio e nemico nell'1, i due califfi nel 4, qui Tamerlano e i Borjigin. Qui non si adopera una dottrina ma una parentela: uno la ottiene sposandosi, gli altri con un documento, ed è la risposta alla domanda su chi è della famiglia."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Quasi la stessa battuta: «ci fu un modulo da compilare, e serviva ad andare in paradiso» e «Entrare nella famiglia compilando un modulo: nemmeno Tamerlano ci aveva pensato». Il bersaglio è diverso: là le indulgenze, qui Tamerlano, che per la stessa cosa aveva dovuto sposarsi; la frase lega le ultime due sezioni. La parola in comune si può cambiare senza perdere la battuta (proposta L2)."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Due battute vicine sulla carriera fatta a spese di un superiore: «Per un ragazzo al primo impiego è un modo di farsi notare» e «Pochi hanno fatto carriera tirando al cavallo del capo». Qui dice quanto fosse insolito quel criterio di scelta, subito dopo il perno, dove le persone si misurano in massa. La scena lo mostra già e la frase si può togliere (proposta L3)."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Il richiamo di un personaggio con «quello che» o «quello di», due volte nel 13 e anche nel 6; qui quattro. Con tanti nomi mongoli il lettore ha bisogno di un appiglio, e «quello dell'altra freccia» riporta in scena Begter senza nominarlo. Due su quattro si possono variare (proposta L1)."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "La frase ellittica con «sì»: «I proiettili sì.» e «Alle tasse, per i taoisti, sì.» Qui è una volta sola, su un bersaglio diverso, e chiude la visita del monaco legando la domanda sull'immortalità al decreto."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "Le stesse parole, «il sangue giusto»: nel 4 non serve più, qui torna indispensabile con la principessa di Tamerlano. Il rovesciamento è il contributo del capitolo al libro e nessuno dei due testi lo fa notare."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Un'usanza vecchia adoperata per una cosa nuova: junzi nell'1, la protezione nel 4, qui il conto per dieci, cento e mille. È la risposta onesta a che cosa fu suo e che cosa trovò già pronto; qui è una frase, senza un'immagine che torna."
+    }
+  ]
+}
