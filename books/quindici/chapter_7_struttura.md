@@ -1,199 +1,226 @@
-# Capitolo 7 — Struttura: "Colombo. L'errore che unì due mondi"
+# Capitolo 7 — Struttura: «Colombo. L'errore che unì due mondi»
 
-**Core question (da PRD.md § 4):** Come un calcolo sbagliato e una corona disposta a rischiare mettono in contatto due emisferi, e chi pagò il prezzo di quel contatto?
-**Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato struttura:** SCAFFOLDED — ipotesi d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. Diventa RESEARCH_VALIDATED solo dopo l'Architect fase 2 (INSTRUCTION.md § Architect). Tesi, linea e beat sono ipotesi: il Researcher può smentirle.
-**Architettura suggerita (BOOK_ARCHITECTURE.md, non vincolante):** cronologia delle conseguenze: il capitolo avanza per date, dal calcolo sbagliato ai secoli della memoria, e a ogni tappa chiede quanta parte della conseguenza appartenga ancora a Colombo e quanta ad altri.
-**Target indicativo:** circa 6500 parole
+**Stato struttura:** SCAFFOLDED
 
-## Pre-flight checks (Architect)
+**Che cos'è:** il piano prima della ricerca. Tutto ciò che segue è ipotesi, comprese le scene, le date e le cifre: vengono dalla conoscenza generale, nessuna fonte è stata aperta per questo piano, e il Researcher può smentirle. Sostituisce il piano dell'8 dicembre 2026, scritto prima della nuova voce (REG-71, delegata).
 
-- **Continuity check:** non applicabile all'impianto: `chapter_index.md` non esiste ancora.
-- **Glossary check:** non applicabile all'impianto: `NARRATIVE_GLOSSARY.md` non esiste ancora.
-- **Repertorio di metodo (PRD.md § 6):** qui pesa soprattutto **la linea**, perché Colombo è il caso in cui l'effetto è enorme e la persona sembra sostituibile nel giro di pochi anni (Cabral, 1500). Il **grado di certezza** conta per il diario di bordo, che conosciamo solo nel riassunto di Bartolomé de las Casas.
-- **Sovrapposizioni con altri capitoli:** Gutenberg (cap. 6) ha già raccontato la stampa: qui entra solo la lettera di Colombo del 1493, stampata e diffusa in tutta Europa, come esempio. Gengis Khan (cap. 5) ha già raccontato le epidemie della peste nera: qui le epidemie americane si raccontano con le loro cifre senza rifare il confronto. La conquista di Messico e Perù (Cortés, Pizarro) è seconda vita, non va raccontata per esteso.
+**Domanda del capitolo (`PRD.md` § 4):** come un calcolo sbagliato e una corona disposta a rischiare mettono in contatto due emisferi, e chi pagò il prezzo di quel contatto?
+
+**Funzione nel libro (`BOOK_ARCHITECTURE.md`):** un errore che non volle mai ammettere. Storia proposta: la rotta, l'arrivo, chi c'era già.
+
+## Pre-flight checks
+
+- **Rispetto al piano vecchio cadono:** le 6.500 parole, la cronologia delle conseguenze con una tappa per data, l'apertura sulle postille ai libri di Siviglia, il beat sullo scambio di piante e animali, la rassegna della memoria (1828, 1892, 2020). Resta la domanda su quali conseguenze dipendano da lui e quali da altri.
+- **Condizioni poste dal registro narrativo e da `book_review.md`:**
+  - l'uomo respinto da chi può aiutarlo è già nell'1 e nel 4: gli anni di anticamera a Lisbona e in Castiglia stanno in due righe;
+  - l'errore scritto da chi lo fa, e scoperto dai posteri, è il 2: qui serve un altro perno;
+  - i concorrenti nel controfattuale sono in tre capitoli, più Jamukha nel 5: qui ci vuole un'altra soluzione;
+  - i resti spostati dopo la morte sono nel 2 e nel 13: le ossa di Colombo restano fuori;
+  - lo stesso mezzo per due nemici è in quattro capitoli;
+  - le stime della popolazione non si introducono con «le stime vanno da A a B», che è una formula già usata nel libro.
+- **Risposta di questo piano: i conti che non tornano.** Il perno non è l'errore, è che cosa fa Colombo ogni volta che il mondo lo smentisce. Non rifà il conto: corregge il mondo. Prima una cifra, poi una stella, poi un'isola, poi la forma della Terra. In mezzo c'è l'oro, che ha promesso e non trova, e quella correzione la pagano le persone.
+- **Tempo:** sempre in avanti, dal settembre 1492. Comincia in mare, senza passo indietro: genovese, contratto e calcolo entrano in poche righe dentro la scena. Sempre in avanti vanno già il 4 e il 5; aprono su una scena e poi tornano indietro l'1, il 2, il 3, il 6 e il 13.
+- **Echi da sorvegliare:**
+  - con il **capitolo 6**, che lo precede, il più delicato: là c'è già un notaio che raccoglie un giuramento, con i testimoni e l'ora. Qui il notaio va di nave in nave, e si giura sulla geografia. La scena sta al passato, senza orologio e senza elenco di presenti. Anche il segreto è là: il doppio conto è una bugia di bordo, non una merce;
+  - con il **capitolo 2**: gente del posto che ne sa di più. Là la notizia si salva perché lui la scrive; qui chi sa è a bordo, e deve giurare il contrario o vederlo giurare;
+  - con il **capitolo 5**: la Terra larga, il giro del pianeta, un nome scelto da vivi di oggi. Qui la Terra è troppo piccola. Nessuna vista dall'alto e nessuna scena sui cognomi. Il Gran Khan che Colombo cerca è un richiamo naturale, e basta mezza frase;
+  - con il **capitolo 1**: un vuoto dove si credeva di trovare qualcosa, vicino alla fine. Là è una tomba e si sorride; qui sarebbe un'isola, e non si sorride;
+  - con il **capitolo 13**: la promessa che si scontra con i conti, e la sezione fredda in mezzo.
+- **Da non usare in chiusa:** la frase breve e affermativa (3, 4, 13), la frase breve e negativa (1, 6), il ritorno a lui (1, 2, 3), una persona del Novecento che riassume tutto (5, 13).
+- **Da avvertire più avanti:**
+  - la peste nera nel 5 non c'è, contro quanto diceva il piano vecchio: le epidemie entrano nel libro da qui, e una riga deve dire perché le stesse malattie uccidono gli uni e non gli altri. Il **12** la riceve;
+  - l'**8**: la Luna e la forma della Terra sono qui in chiave comica;
+  - il **10**: un governatore richiamato e un'isola lontana. Se serve, trovi un altro taglio;
+  - il **14**: nessun ponte e nessun confronto fra i due testi.
+- **Termini candidati per il glossario:** taino, cacicco. Nel testo non ne servono altri. Nomi in grafia italiana corrente: Colombo, Hispaniola, Guanahaní.
+- **Voce:** la materia regge il sorriso fino al giuramento e di nuovo sulla pera e sulla Luna. In mezzo il narratore tace. L'«io» può tornare, le similitudini anche.
 
 ## Ipotesi di lavoro [HYPOTHESIS]
 
-Ipotesi: Colombo partì perché aveva sbagliato le misure del mondo e perché una corona appena uscita dalla guerra di Granada era disposta a rischiare poco per guadagnare molto; il contatto fra i due emisferi sarebbe arrivato comunque entro pochi anni, ma la forma che prese nei Caraibi, fra oro, tributo e lavoro forzato, porta il suo nome e in parte la sua firma.
+**In una frase:** un uomo ha sbagliato la misura del mondo e, ogni volta che il mondo non torna, corregge il mondo; quando a non tornare è l'oro, il conto lo pagano quelli che c'erano già.
 
-**Domanda di ricerca:** Quali conseguenze del 1492 dipendono da decisioni documentate di Colombo e dei suoi fratelli, e quali sarebbero arrivate con altri navigatori, altre corone e altri agenti (conquistatori, mercanti, microbi)?
+**La domanda che il lettore dovrebbe avere dalla prima pagina:** dove siamo, e chi ha il diritto di dirlo?
 
-**Che cosa la smentirebbe o la correggerebbe:**
-- Fonti che mostrino che il sistema del tributo dell'oro e della schiavitù dei taíno fu imposto dalla corona o da altri coloni più che proposto e praticato dai Colombo, o che l'inchiesta Bobadilla fu soprattutto una manovra politica con accuse poco attendibili.
-- Una ricostruzione delle rotte e delle intenzioni portoghesi e inglesi che renda meno probabile un contatto entro il 1500-1510 senza il viaggio del 1492, rafforzando la non sostituibilità di Colombo.
-- Stime demografiche e cronologie che spostino il crollo dei taíno prima o dopo gli anni del governo dei Colombo, cambiando il peso della loro responsabilità.
+- **H1, l'errore fece partire il viaggio.** Con le misure giuste nessuno sarebbe salpato: fra le Canarie e il Giappone c'era una distanza che nessuna nave del tempo poteva coprire. Gli esperti che dissero di no avevano ragione. La corona accettò perché rischiava poco.
+- **H2, correggere il mondo.** Lo stesso comportamento torna in episodi lontani: due conti delle leghe, uno per sé e uno per l'equipaggio (settembre 1492); gli aghi delle bussole che non segnano più il nord, e la colpa data alla stella; Cuba dichiarata terraferma per giuramento (giugno 1494); la Terra a forma di pera (1498); la longitudine calcolata con un'eclissi, e sbagliata di nuovo dalla parte che gli conviene (1504).
+- **H3, qualcuno sapeva.** Fra le persone prese a Guanahaní nell'ottobre 1492 c'era il giovane battezzato poi Diego Colón, con il nome di un figlio dell'Ammiraglio. Tornò come interprete e nel 1494 era a bordo lungo la costa di Cuba, i cui abitanti dicevano che era un'isola.
+- **H4, l'oro promesso.** Nel 1493 Colombo promise ai sovrani tutto l'oro che volevano e schiavi a richiesta. L'oro era poco. Il tributo imposto a testa e le navi cariche di prigionieri sarebbero il modo di far quadrare quella promessa. Nello stesso oggetto ci sarebbe tutto l'arco: il sonaglio regalato nel 1492 diventa la misura dell'oro da consegnare ogni tre mesi.
+- **H5, quello che sapeva fare.** Sbagliò la distanza e indovinò il vento: scese alle Canarie per andare e risalì verso nord per tornare. La rotta di andata e ritorno sarebbe il suo contributo più solido, e il meno ricordato.
+- **H6, l'errore gli sopravvive.** Restano il nome di Indie, il nome dato agli abitanti e un'isola che nessuno sa più indicare con certezza, perché in una ventina d'anni chi la chiamava Guanahaní fu portato via.
+
+**Domanda di ricerca:** nelle fonti, che cosa fece Colombo quando i fatti smentivano le sue previsioni, chi ne portò le conseguenze fra il 1492 e il 1500, e quali decisioni furono sue, quali dei fratelli, dei coloni e della corona?
+
+**Che cosa le smentirebbe o le correggerebbe:**
+- **H1:** il contratto del 1492 non nomina le Indie, e c'è chi ha sostenuto che cercasse isole nell'oceano. Oppure il calcolo era un argomento di vendita, e lui contava su altri indizi. Oppure la corona decise per la concorrenza con il Portogallo, e l'errore pesò poco.
+- **H2:** è la più esposta, perché è la più bella. Il doppio conto può essere un malinteso di Las Casas sulle unità di misura. La stella polare si muove davvero. Il giuramento può essere un normale atto di possesso. Nel 1498 scrisse di un «altro mondo» sconosciuto agli antichi: allora qualcosa aveva ammesso. Se cadono due episodi su cinque la serie si accorcia; se ne cadono tre, il perno si cambia.
+- **H3:** l'interprete del 1494 può non essere il prigioniero del 1492; può non essere documentato a bordo il giorno del giuramento; gli abitanti possono aver dato risposte incerte.
+- **H4:** di ridurre gli abitanti al servizio il diario parla già nei primi tre giorni, prima che l'oro mancasse. Allora la schiavitù non fu un rimedio, fu nel programma. Oppure tributo e prigionieri furono decisi in gran parte da altri.
+- **H5:** i venti erano già noti ai portoghesi, e lui applicò un sapere comune.
+- **H6:** l'isola non si riconosce perché il diario è perduto e ambiguo, e la deportazione non c'entra. Oppure gli storici sono ormai d'accordo su una.
+
+**Se il disegno cade:** senza H2 resta il contratto. Un uomo si fa promettere titoli su terre che non esistono, le trova, e passa la vita a esigerli, mentre altri pagano. Senza H3 il secondo personaggio è Guacanagarí, il cacicco che gli salvò il carico nel naufragio di Natale del 1492 e che, secondo Las Casas, finì sui monti, in rovina.
 
 ## Grado di certezza
 
-Colombo è uno dei personaggi meglio documentati del libro per gli anni dal 1492, e uno dei peggio documentati prima. Le carte sono molte, ma quasi tutte passate per mani interessate: il figlio, i frati, gli avvocati degli eredi.
+Attese prima della ricerca; ogni voce è da verificare.
 
-- **Documentato:** le *Capitulaciones* di Santa Fe (17 aprile 1492) e i privilegi; la partenza da Palos (3 agosto 1492); l'arrivo a Guanahaní (12 ottobre 1492); la lettera a Luis de Santángel (1493) e le sue edizioni a stampa; i quattro viaggi; l'inchiesta di Francisco de Bobadilla e l'arresto (1500), con l'atto ritrovato da Isabel Aguirre nell'archivio di Simancas e pubblicato con Consuelo Varela nel 2006; la morte a Valladolid (20 maggio 1506). L'origine genovese è attestata da atti notarili genovesi e savonesi (documento Assereto, 1479).
-- **Tradizione:** gran parte della giovinezza; la storia del pilota sconosciuto che gli avrebbe rivelato la rotta; le scene di ammutinamento drammatizzate; la versione della vita scritta dal figlio Hernando (pubblicata a Venezia nel 1571 in traduzione italiana), che difende il padre e i suoi diritti.
-- **Ricostruzione:** il testo del diario del primo viaggio (perduto; lo conosciamo dall'estratto di Las Casas); l'isola esatta dello sbarco; la popolazione taína di Hispaniola nel 1492; il calcolo esatto con cui Colombo ridusse la distanza fra Canarie e Asia.
+- **Documentato, probabilmente:** il contratto del 17 aprile 1492; le date dei quattro viaggi; la lettera a stampa del 1493; il verbale del giuramento di Cuba, 12 giugno 1494; la lettera del 1498 sulla forma della Terra; l'inchiesta di Francisco de Bobadilla e l'arresto nel 1500; la morte a Valladolid il 20 maggio 1506. L'origine genovese, dagli atti notarili.
+- **Tradizione:** quasi tutto prima del 1476; la notte della luce sul mare; il quasi ammutinamento; le catene tenute per scelta; l'eclissi che spaventa la Giamaica. Vengono dal figlio Hernando, da Las Casas, da compagni di viaggio e da lui stesso.
+- **Ricostruzione:** il diario del primo viaggio, perduto e noto attraverso il riassunto di Las Casas, che in alcuni punti dice di copiare le sue parole; quale isola fosse Guanahaní; quanti fossero gli abitanti di Hispaniola.
+- **Nel testo:** si dice una volta, presto e in una riga, che il diario lo leggiamo nella copia abbreviata di un frate che ammirava l'Ammiraglio e detestava quello che aveva combinato. Poi solo dove conta.
 
 ## Aperture possibili
 
-Le aperture sono opzioni, non un obbligo. Se il dossier non permette una scena, si apre sul documento, sulla tradizione o sulla lacuna.
+Opzioni, non obblighi.
 
-1. **Il documento annotato.** Le letture di Colombo conservate alla Biblioteca Colombina di Siviglia (d'Ailly, *Imago Mundi*; Marco Polo; Pio II), con le postille che restringono il mondo e allungano l'Asia. Il primo anello della cronologia è un errore scritto a margine. **Grado di certezza:** i volumi annotati sono documento; l'attribuzione delle singole postille e la loro data vanno verificate (alcune potrebbero essere del fratello Bartolomeo: da verificare).
-2. **La scena datata.** Santo Domingo, agosto-ottobre 1500. Francisco de Bobadilla, inviato dei sovrani con pieni poteri, sbarca, vede impiccati spagnoli ribelli, prende la casa e le carte dell'Ammiraglio, apre un'inchiesta con decine di testimoni e rimanda in Spagna Colombo e i suoi fratelli in catene. Colombo rifiuta di farsi togliere i ceppi durante la traversata. **Grado di certezza:** documentato (inchiesta di Bobadilla pubblicata da Varela, 2006; lettere di Colombo). Il dettaglio delle catene tenute per scelta viene dal figlio Hernando e da Las Casas: tradizione vicina, da dichiarare. Contiene il problema del capitolo: l'uomo che ha "scoperto", la corona che si riprende ciò che gli aveva concesso, la colonia dove la violenza è già un sistema; il primo tribunale su Colombo è dei suoi contemporanei. In un'architettura cronologica funziona come anticipazione, da usare solo se l'Architect fase 2 lo ritiene utile.
-3. **La fonte problematica.** La notte fra l'11 e il 12 ottobre 1492, la luce che Colombo dice di aver visto alle dieci di sera e la ricompensa che si attribuì al posto del marinaio di vedetta (Rodrigo de Triana). Documentata solo nel diario come lo riassume Las Casas: utile proprio per mostrare il problema della fonte.
+- **A, i due conti (proposta).** Domenica 9 settembre 1492 sparisce l'ultima isola delle Canarie. Colombo decide di segnare meno leghe di quante ne crede fatte, perché la gente non si spaventi se il viaggio è lungo. Il giorno dopo sessanta per lui, quarantotto per loro. Il conto falso, a quanto pare, era il più vicino al vero.
+  - **Perché può funzionare:** lui è in scena, agisce, mente e sbaglia nello stesso gesto. La domanda «dove siamo» è già lì, il lettore sorride, e da lì si va soltanto avanti.
+  - **Certezza:** diario riassunto; il senso del doppio conto è discusso. **Rischi:** una spiegazione di miglia e gradi nella prima pagina; il tono da furbo simpatico, che dopo si paga.
+- **B, il notaio.** La costa sud di Cuba, 12 giugno 1494. Un notaio passa di caravella in caravella e fa giurare a tutti che quella è terraferma. Chi dirà il contrario pagherà una multa e perderà la lingua. È la scena più forte, e per questo conviene tenerla al centro. Se apre, chiede un passo indietro, che è già in cinque capitoli, e mette un notaio subito dopo il 6.
+- **C, l'ambasciata.** Novembre 1492: a Cuba manda a cercare il Gran Khan due uomini, uno dei quali sa l'ebraico, il caldeo e un po' d'arabo. Trovano un villaggio ospitale e gente che aspira il fumo di certe foglie. Allegra, ma l'arrivo resterebbe alle spalle.
+- **Sconsigliate:** Santa Fe e le gemme della regina; l'alba del 12 ottobre vista dalla nave, che è l'inizio che tutti si aspettano; le catene del 1500; una statua di oggi.
 
 ## Persona e seconda vita
 
-- **Della persona:**
-  - Nato a Genova nel 1451; lana e commercio; navigazioni in Mediterraneo e Atlantico; Lisbona dagli anni 1470; matrimonio con Felipa Moniz e soggiorno a Porto Santo.
-  - Il progetto delle Indie per ponente: letture (Pierre d'Ailly, *Imago Mundi*; Marco Polo; Toscanelli), il calcolo di un mondo più piccolo e di un'Asia più lunga.
-  - Rifiuto del Portogallo (1484-1485), anni alla corte castigliana, commissione di Talavera; *Capitulaciones* di Santa Fe (17 aprile 1492).
-  - Primo viaggio (1492-1493); secondo viaggio con 17 navi (1493); governo di Hispaniola, tributo dell'oro, schiavitù dei taíno inviati in Spagna; terzo viaggio e arresto (1498-1500); quarto viaggio (1502-1504); morte (1506).
-- **Della seconda vita (corona, conquistatori, Stati, Chiesa, storiografia):**
-  - Bolla *Inter caetera* (1493) e trattato di Tordesillas (1494): la divisione del mondo è opera di papa e sovrani.
-  - Altre rotte: Caboto (1497), da Gama (1497-1499), Cabral in Brasile (22 aprile 1500), Vespucci e il nome "America" (Waldseemüller, 1507).
-  - Encomienda, Leggi di Burgos (1512), Montesinos (1511) e Las Casas; Cortés (1519-1521), Pizarro (1532-1533).
-  - Lo scambio colombiano (Crosby, *The Columbian Exchange*, 1972; Nunn e Qian, 2010): mais, patata, pomodoro, cavallo, frumento, vaiolo, morbillo; argento di Potosí; tratta atlantica.
-  - I *pleitos colombinos* degli eredi contro la corona (dal 1508); il culto ottocentesco (1892, quarto centenario; Columbus Day); le statue abbattute dal 2020.
-- **Ipotesi sulla linea [HYPOTHESIS]:** l'ipotesi è che la linea cada a metà strada, e il dossier deve dire se e perché proprio lì. Il contatto in sé sembra il risultato meno personale del libro: con Dias (1488), Caboto (1497), da Gama (1497-1499) e Cabral (1500) l'Atlantico si stava aprendo, e nella revisione della scelta dei personaggi Colombo è stato giudicato fra i più sostituibili; senza di lui sarebbe cambiato forse soprattutto l'ordine fra Portogallo e Castiglia. Ma la sequenza concreta, Caraibi prima di Brasile, Castiglia prima di Portogallo, oro e tributo prima della piantagione, sembra sua e dei suoi fratelli per gli otto anni del governo di Hispaniola. Gli effetti di lungo periodo (scambio colombiano, tratta atlantica, imperi) apparterrebbero a corone, conquistatori, mercanti, microbi. Sarebbe una linea vicina alla persona per otto anni, poi lontana; la cronologia del capitolo serve a vedere in quale momento si allontana.
-  Dimensioni da verificare nel dossier (categorie d'analisi per il dossier, non sezioni della prosa):
-  - **Origine:** ci aspettiamo un progetto personale fondato su un errore di misura, debitore di letture e di una cultura nautica portoghese condivisa.
-  - **Realizzazione:** ci aspettiamo un'impresa resa possibile da altri (corona, Santángel, armatori di Palos, i Pinzón); da misurare quanto fosse sua la conduzione del primo viaggio.
-  - **Diffusione:** ci aspettiamo che la notizia del 1493 si sia diffusa con la stampa e che le rotte successive siano state aperte da altri, in parte indipendentemente.
-  - **Controllo:** ci aspettiamo un controllo diretto forte sugli anni di Hispaniola (1493-1500), poi perso con l'arresto e mai recuperato.
-  - **Conseguenze:** ci aspettiamo conseguenze immediate (tributo, schiavitù, crollo demografico prima del vaiolo) più vicine a lui e conseguenze di lungo periodo (scambio colombiano, argento, tratta) lontane.
-  - **Memoria:** ci aspettiamo una memoria costruita a strati (il figlio, gli eredi in tribunale, Irving, il 1892, le statue dal 2020), spesso più netta dei fatti.
+- **Della persona, che cosa cercare:** che cosa voleva (titoli per sé e per i figli, oro, arrivare in Asia, pagare con quell'oro la riconquista di Gerusalemme); che cosa poteva scegliere (rifare il conto dopo Cuba; non imporre il tributo; ascoltare chi abitava lì); dove sbagliò; che cosa sapeva fare davvero, cioè portare una nave. E i tratti piccoli: il premio per il primo avvistamento, promesso al marinaio di vedetta e riscosso da lui.
+- **Chi gli sta accanto:** l'interprete Diego Colón; Juan de la Cosa, che giurò nel 1494 e che nel 1500 disegnò Cuba come un'isola, se la carta e l'uomo sono quelli; Michele da Cuneo, savonese, testimone che racconta senza vergogna; Guacanagarí; Bobadilla.
+- **Della seconda vita:** le altre rotte (da Gama nel 1498, Cabral nel 1500); il nome America (1507), e chi l'aveva proposto che pochi anni dopo sembra ripensarci, senza che nessuno lo segua; la causa degli eredi contro la corona; il governo degli altri a Hispaniola; la deportazione degli abitanti delle Bahamas; la tratta dall'Africa; la parola «indiani».
+
+### Ipotesi sulla linea [HYPOTHESIS]
+
+Vicina alla persona per il viaggio del 1492 e per il governo di Hispaniola fino al 1500; lontana per il resto. L'ipotesi scomoda è che i suoi atti più personali siano due, di segno opposto: una rotta e un tributo.
+
+- **Origine:** il progetto e l'errore sembrano suoi; le letture, i venti e l'arte del navigare vengono da altri, soprattutto dai portoghesi.
+- **Realizzazione:** la corona, i prestiti, le navi di Palos e i Pinzón resero possibile il viaggio; da misurare quanto fosse sua la condotta in mare.
+- **Diffusione:** la lettera del 1493 corse con la stampa; le rotte successive furono aperte da altri, alcuni partiti per conto loro.
+- **Controllo:** forte e contestato fra il 1493 e il 1500, spesso delegato ai fratelli; perso con l'arresto.
+- **Conseguenze:** prigionieri venduti, tributo, fughe e fame vicini a lui; epidemie, conquista del continente, tratta africana e scambio di piante e animali sempre più lontani.
+- **Memoria:** contesa dal figlio, dai tribunali, dai frati; poi un nome che passa a un altro, e una parola sbagliata che resta.
+
+## Il mondo senza di lui [HYPOTHESIS]
+
+**Che cosa c'era prima.** Navigatori portoghesi che da decenni scendevano lungo l'Africa e conoscevano i venti; isole atlantiche già occupate, con schiavi e zucchero; nel 1488 il passaggio a sud dell'Africa. E un contatto antico, quello dei norreni verso il Mille, che non cambiò quasi niente: arrivare non basta.
+
+**Chi altro poteva.** Cabral toccò il Brasile nell'aprile del 1500 andando in India per l'altra strada. Caboto arrivò a nord nel 1497, ma sapeva di Colombo, e quindi non è indipendente. Su viaggi precedenti da Bristol ci sono indizi da verificare. Cercavano cose diverse: Cabral le spezie vere, Caboto la stessa Asia, i pescatori il merluzzo.
+
+**Domande per il Researcher:**
+1. **Sostituibilità:** senza il viaggio del 1492, quanto è solido dire che il contatto sarebbe arrivato entro pochi anni? La rotta larga di Cabral dipendeva in qualche modo dalle notizie di Colombo o dal trattato del 1494? Chi lo sostiene, e chi no?
+2. **Specificità:** che cosa sarebbe cambiato se fosse cominciato dal Brasile, con i portoghesi, e non dai Caraibi con la Castiglia? Quanto del modello di Hispaniola (tributo, lavoro assegnato, prigionieri venduti) era già stato provato alle Canarie e in Africa?
+3. **Sopravvivenza:** dopo l'arresto del 1500, che cosa del suo sistema rimase, che cosa cambiò e che cosa peggiorò?
+
+**Sospetto da mettere alla prova:** che il contatto fosse vicino comunque, e che anche le epidemie sarebbero arrivate con chiunque; di suo resterebbero il quando, il dove e il come dei primi otto anni. È comodo, perché può diventare un'assoluzione. Le epidemie inevitabili non rendono inevitabile il tributo.
+
+**Nel testo:** nessun rivale chiamato per il confronto. Cabral, se serve, è un fatto della trama: nel 1500 uno che andava davvero in India urta per strada la terra che Colombo si rifiuta di riconoscere. Una o due frasi, senza «mettiamo che» e senza domanda. Decide la fase 2.
 
 ## Punti contesi
 
-1. **"Colombo dimostrò che la Terra era rotonda."** Falso: la sfericità era nota ai dotti almeno da Aristotele, ed Eratostene ne aveva misurato la circonferenza. La disputa del 1486-1491 riguardava la dimensione del globo e la distanza dell'Asia, e i critici di Colombo avevano ragione. **Uso nel capitolo:** se serve, entra come parte della memoria, con l'origine ottocentesca del mito (Washington Irving, 1828), non come smentita isolata.
-2. **Il calcolo sbagliato.** Colombo usò il grado di al-Farghani in miglia romane più corte e allungò l'Asia di Marino di Tiro: stimò circa 2.400 miglia nautiche dalle Canarie al Giappone contro una distanza reale molto maggiore (ordine di grandezza da verificare). **Il capitolo deve** dare le cifre del dossier; se il dossier lo conferma, l'errore appare come condizione del viaggio, non come incidente.
-3. **Controfattuale Cabral.** Cabral toccò il Brasile il 22 aprile 1500 seguendo la *volta do mar* verso l'India, indipendentemente da Colombo; con le altre navigazioni il contatto era probabilmente inevitabile entro il 1500-1510. Replica: lo scambio colombiano è fra i tre o quattro effetti più grandi del libro chiunque l'avesse avviato, e la concatenazione specifica resta sua. **Il capitolo deve** mettere le due posizioni l'una accanto all'altra.
-4. **Quanti erano i taíno e come morirono.** Le stime per Hispaniola nel 1492 vanno da poche centinaia di migliaia a diversi milioni (Cook e Borah alti; Massimo Livi Bacci, "Return to Hispaniola", 2003, bassi); il vaiolo arriva nel 1518-1519, quindi il crollo precedente si deve a guerra, lavoro forzato, fame e disgregazione (Livi Bacci). **Il capitolo deve** dare la forbice e non attribuire tutto alle epidemie.
-5. **Responsabilità personale.** Colombo propose e praticò la schiavitù dei taíno e il tributo dell'oro; la corona ne limitò in parte l'uso. La reputazione di crudeltà del governo dei Colombo è documentata anche dagli spagnoli (inchiesta Bobadilla), non solo dai critici moderni. **Il capitolo deve** citare le fonti coeve, non i giudizi del 2020.
-6. **Origine.** Le ipotesi non genovesi (catalana, galiziana, portoghese, ebraica) circolano anche in documentari recenti; gli atti notarili genovesi restano la prova. **Il capitolo deve** liquidarle in due frasi, con la fonte.
+1. **Il doppio conto.** Inganno, prudenza o equivoco di chi riassume sulle leghe? E il conto falso era davvero il più esatto?
+2. **Il calcolo.** Grado troppo corto, Asia troppo lunga: circa 2.400 miglia nautiche previste fra Canarie e Giappone contro più di 10.000. Cifre da controllare. Nel testo al massimo due numeri.
+3. **Il giuramento.** Che cosa dice esattamente il verbale: le pene, chi giurò, se l'idea fu di Colombo, se fosse una pratica usuale. Quanto mancava alla punta occidentale dell'isola.
+4. **Ammise mai?** La lettera del 1498 parla di un «altro mondo»; quelle successive lo rimettono vicino all'Asia. **Se ammise a metà, il testo lo dice:** «non ammise mai» non può restare per comodità.
+5. **Juan de la Cosa.** Se quello del 1494, quello della *Santa María* e quello della carta sono la stessa persona, e se la carta è del 1500.
+6. **L'interprete.** Chi era, quante volte compare, che cosa gli accadde dopo. Il sospetto che le fonti fondano più persone.
+7. **Il tributo.** Quantità, età, scadenza, anno, contrassegno al collo; che cosa accadeva a chi non lo versava. **Le mani tagliate** circolano ovunque come pena ordinata da lui: chi lo scrive, e di che cosa parla davvero?
+8. **I prigionieri del 1495.** Circa milleseicento radunati, circa cinquecento imbarcati, molti morti in viaggio: da verificare con Michele da Cuneo e Las Casas. Che cosa rispose la corona, e quando.
+9. **Quanti erano, e di che cosa morirono.** Le stime per Hispaniola vanno da decine di migliaia a milioni. Il vaiolo è di solito datato al 1518, ma c'è chi vede malattie già dal secondo viaggio. **Il testo dice che il crollo cominciò con guerra, fame e lavoro forzato, se la ricerca lo conferma, e non usa la cifra più alta né la più bassa come se fosse certa.**
+10. **«Estinti».** I taino come popolo organizzato scompaiono presto dalle carte, ma i discendenti ci sono, e molti si dicono tali. **La parola non si usa.**
+11. **Bobadilla.** Inchiesta seria o resa dei conti? I testimoni erano coloni, spesso nemici dei Colombo, e le vittime che stavano loro a cuore erano quasi sempre spagnole.
+12. **L'eclissi del 1504.** La raccontano il figlio e un compagno. E la longitudine: se davvero ne ricavò un valore, e di quanto sbagliava.
+13. **Guanahaní.** Le candidate, il grado di accordo, l'isola ribattezzata San Salvador nel Novecento. Quando e da chi le Bahamas furono svuotate, e quanto fossero vuote davvero verso il 1513.
+14. **La Terra piatta, le gemme della regina, la morte in miseria.** Tre leggende. Nessun obbligo di smontarle: entrano solo se una fa sorridere al posto giusto, in mezza frase.
+15. **Le origini non genovesi.** Fuori, oppure mezza riga in nota.
 
-## NUF — Narrative Utility Functions
+## NUF — Che cosa il lettore porta via
 
-```
-utility(factual) [BLOCCANTE]: Le date e i documenti della cronologia di base sono presenti con fonte: Capitulaciones (17 aprile 1492), Guanahaní (12 ottobre 1492), lettera del 1493 e sue edizioni, inchiesta Bobadilla e arresto (1500), morte (20 maggio 1506) → score += 1
+utility(factual) [BLOCCANTE]: Il lettore sa chi era Colombo, che cosa cercava, dove arrivò nel 1492 e che cosa sostenne in seguito su quel luogo.
 
-utility(factual) [BLOCCANTE]: La forbice delle stime sulla popolazione taína di Hispaniola e la cronologia delle cause del crollo rispetto all'arrivo del vaiolo (1518-1519) sono date con fonte (Livi Bacci, Cook e Borah) → score += 1
+utility(factual) [BLOCCANTE]: Il lettore sa che cosa accadde agli abitanti delle isole negli anni del suo governo e in quelli subito dopo, e quanto sono sicuri i numeri.
 
-utility(factual) [BLOCCANTE]: Le altre navigazioni atlantiche del periodo (Dias 1488, Caboto 1497, da Gama 1497-1499, Cabral 22 aprile 1500) sono presenti con date e fonte → score += 1
+utility(factual) [BLOCCANTE]: Il lettore sa perché fu arrestato, come finì la sua vita e quali altri navigatori attraversavano gli oceani negli stessi anni.
 
-utility(understanding) [BLOCCANTE]: Il lettore può distinguere ciò che dipende da decisioni di Colombo e dei suoi fratelli da ciò che dipende da chi venne prima (cultura nautica portoghese, cosmografi), da chi lo rese possibile (corona, finanziatori, equipaggi) e da chi venne dopo (navigatori, conquistatori, mercanti, microbi) → score += 1
+utility(understanding) [BLOCCANTE]: Il lettore sa dire che cosa decise Colombo, che cosa trovò già pronto e che cosa fecero la corona, i coloni e chi venne dopo, dovunque la ricerca metta il confine.
 
-utility(understanding) [BLOCCANTE]: Il lettore può distinguere che cosa sappiamo di Colombo da documenti, che cosa da tradizione (il figlio, Las Casas) e che cosa da ricostruzione (il diario perduto, le stime demografiche), e perché le fonti sono quasi tutte passate per mani interessate → score += 1
+utility(understanding) [BLOCCANTE]: Il lettore capisce in che cosa consisteva l'errore e che parte ebbe nel viaggio, senza bisogno di una lezione di geografia.
 
-utility(narrative) [QUALITATIVO, non bloccante]: La cronologia lascia percepire il disagio fra l'uomo che si sente defraudato dai suoi sovrani e la catastrofe demografica che il suo governo contribuì ad avviare, senza assolverlo né trasformarlo in un'etichetta.
-```
+utility(understanding) [BLOCCANTE]: Il lettore capisce, da situazioni concrete, che le isole erano abitate da persone che sapevano dove si trovavano, e che cosa si fece di quel sapere.
 
-## BEAT LIST (proposta per l'Architect fase 2, non vincolante)
+utility(narrative) [QUALITATIVO]: Il lettore si chiede che cosa inventerà la prossima volta per avere ragione, e a un certo punto smette di trovarlo divertente.
 
-Numero, ordine e proporzione dei beat sono una proposta coerente con l'architettura suggerita; l'Architect fase 2 li ridisegna dal dossier. I tag [VITA] e [SECONDA VITA] indicano la dimensione analitica prevalente, non un ordine: vita e seconda vita possono alternarsi, procedere in parallelo o all'indietro.
+utility(narrative) [QUALITATIVO]: Si sorride dei conti, dei titoli e delle ambasciate, mai di chi è catturato, tassato o deportato; l'ultima pagina lascia una domanda.
 
-### Beat 1 — "Un mondo più piccolo" (fino al 1492)
-**Core question:** Da dove veniva l'idea delle Indie per ponente, perché era sbagliata, e perché una corona la comprò?
-**Tag:** [GENERAL] [VITA]
-**Target:** 950-1.050 parole
-**Funzione:** Fissare il primo anello: un errore di misura e un contratto che crea diritti e conseguenze per decenni.
-**Key facts da cercare (Researcher):**
-- Origine genovese (atti notarili), anni portoghesi, Porto Santo.
-- Le letture annotate (d'Ailly, Polo, Pio II) conservate alla Biblioteca Colombina di Siviglia; la lettera di Toscanelli.
-- Le cifre del calcolo: grado di al-Farghani, miglio romano, distanza stimata e reale.
-- Testo delle *Capitulaciones*: titoli, decima, giurisdizione; costo della spedizione e chi lo coprì (Santángel, armatori di Palos, i Pinzón).
-- Il contesto: caduta di Granada (2 gennaio 1492), editto di espulsione degli ebrei (31 marzo 1492).
+## BEAT LIST
 
-### Beat 2 — "12 ottobre 1492, e la notizia"
-**Core question:** Che cosa vide Colombo a Guanahaní, e come la notizia del contatto arrivò in Europa?
-**Tag:** [ALL] [VITA]
-**Target:** 650-750 parole
-**Funzione:** Raccontare il contatto attraverso le fonti che lo filtrano (estratto di Las Casas, lettera a stampa); prima conseguenza: la notizia.
-**Key facts da cercare (Researcher):**
-- 12 ottobre 1492; descrizione dei taíno nel diario (estratto di Las Casas) e nella lettera del 1493.
-- Edizioni a stampa della lettera del 1493: numero, città, lingue.
-- La luce della notte dell'11 ottobre e la ricompensa (fonte e attendibilità).
+Proposta per la fase 2: otto beat, sempre in avanti. Il 5 e il 6 si possono fondere, il 7 può ridursi a un passaggio. I titoli sono segnaposto.
 
-### Beat 3 — "1493-1494: dividere il mondo"
-**Core question:** Che cosa fecero il papa e i sovrani della notizia, e con quale progetto partì il secondo viaggio?
-**Tag:** [ALL] [SECONDA VITA]
-**Target:** 600-700 parole
-**Funzione:** Mostrare la prima conseguenza che non è più di Colombo: la spartizione giuridica del mondo.
-**Key facts da cercare (Researcher):**
-- *Inter caetera* (1493) e Tordesillas (1494): contenuto essenziale.
-- Secondo viaggio (17 navi): uomini, animali, piante portati; La Navidad e la sua fine; La Isabela.
+1. **Due conti.** Settembre 1492, in mare. Lui vuole arrivare senza che lo fermino; gli altri, una novantina, vogliono poter tornare. Le sessanta leghe e le quarantotto; gli aghi che si spostano, e la spiegazione che a spostarsi è la stella. In poche righe il genovese, il contratto che lo fa ammiraglio e viceré di quello che troverà, il calcolo che gli esperti avevano respinto con ragione. Cambia questo: a bordo uno solo sa dove sono, e si sbaglia. **Tono lieve.**
+2. **Sonagli.** La luce nella notte e il premio che si prende lui. Guanahaní: perline, berretti, sonagli da falconeria, che piacciono più di tutto. Nel diario, subito, la frase su quanto sarebbero buoni servitori. Due giorni dopo prende a bordo sette persone perché imparino la lingua. Poi Cuba, che per lui è la Cina, e l'ambasciata al Gran Khan. Cambia questo: è arrivato in Asia, e porta con sé qualcuno che sa di non esserci. **Si ride dell'ambasciata, non della cattura.**
+3. **Davanti al notaio (centro del capitolo).** Un passaggio svelto: la lettera che promette oro e schiavi a volontà, i sovrani, diciassette navi, il forte lasciato a Natale trovato bruciato. L'interprete ora si chiama Diego Colón. Poi la costa di Cuba, che non finisce. Gli abitanti dicono che è un'isola; un erudito a bordo, pare, è d'accordo con loro. Colombo manda il notaio di nave in nave: tutti giurano che è terraferma, sotto pena della lingua. Giura anche Juan de la Cosa. Cambia questo: l'errore non è più suo, è un obbligo per gli altri. **La pagina più comica, che finisce fredda.**
+4. **La misura.** Hispaniola, 1495-1496. L'oro promesso non c'è. I prigionieri radunati, quelli scelti per le navi, quelli morti in mare. Poi il tributo: ogni tre mesi un sonaglio pieno di polvere d'oro, per ogni persona dai quattordici anni in su, e un contrassegno da portare al collo. Gente che lascia i campi e fugge sui monti, e la fame. Cambia questo: la cosa regalata sulla spiaggia adesso misura un debito. Il testo mostra l'oggetto e non lo commenta. **Nessuna ironia, nessun gesto o pensiero ricostruito per le vittime, soggetti e verbi chiari: chi ordinò, chi eseguì.**
+5. **La pera.** Nel maggio 1498 un portoghese arriva nell'India vera. In agosto Colombo è davanti a una massa d'acqua dolce che nessuna isola può produrre. Capisce che è un continente, scrive di un altro mondo, e per farlo stare nei conti cambia la forma della Terra: una pera, o un seno di donna, e in cima il Paradiso terrestre. Cambia questo: per un momento ha ragione, e la spiegazione se la porta via. **Visionario e buffo insieme; lui ci crede, e il testo lo rispetta.**
+6. **Millecinquecento.** Tre fatti in un anno. Cabral, diretto in India, urta il Brasile. Juan de la Cosa disegna il mondo nuovo, e Cuba è un'isola; la lingua, a quanto risulta, la conservò. Bobadilla sbarca a Santo Domingo, vede degli spagnoli impiccati, interroga i coloni e rimanda in Spagna Colombo in ceppi. Lui i ceppi vuole tenerli. Cambia questo: il mondo va avanti senza il suo permesso. **L'inchiesta conta soprattutto i torti fatti agli spagnoli: si dice, una volta.**
+7. **La Luna.** Giamaica, 1504, le navi marce, gli abitanti stanchi di sfamare gli stranieri. Un almanacco annuncia un'eclissi, lui la minaccia come castigo, e quella volta i conti tornano al minuto. La adopera anche per misurare quanto è lontano da casa, e sbaglia di migliaia di chilometri, verso l'Asia. Due anni dopo muore, non povero, chiedendo i suoi titoli. In due frasi il nome che va a un altro. Cambia questo: ha avuto ragione su tutto il cielo e ancora torto sulla Terra. **Si sorride di lui, non di chi ebbe paura.**
+8. **L'isola.** Quello che gli altri continuarono: le miniere, il lavoro assegnato, le malattie. Mancano braccia, e dal 1509 circa le navi vanno a prenderne alle Bahamas, le isole del primo sbarco. In pochi anni non resta quasi nessuno. Le braccia si cercheranno in Africa. Intanto di Guanahaní si perde il posto: gli studiosi ne hanno proposte parecchie, un'isola ha ottenuto il nome per legge, e su quella i monumenti allo sbarco sono più d'uno, in punti diversi. Cambia questo: la domanda del primo giorno, dove siamo, non ha più nessuno a cui rivolgersi.
 
-### Beat 4 — "1494-1500: oro e tributo"
-**Core question:** Che cosa fecero i Colombo nel governo di Hispaniola, e perché i sovrani li rimandarono in Spagna in catene?
-**Tag:** [ALL] [VITA]
-**Target:** 1.050-1.150 parole
-**Funzione:** Il tratto in cui la linea è più vicina alla persona: decisioni documentate, conseguenze immediate, primo giudizio dei contemporanei.
-**Key facts da cercare (Researcher):**
-- Tributo dell'oro (quantità per persona, età, cadenza); schiavi inviati a Siviglia nel 1495 (numero).
-- La reazione di Isabella alla vendita degli schiavi (fonte e data).
-- Inchiesta Bobadilla: data d'arrivo, numero di testimoni, accuse principali (pubblicazione Varela 2006).
-- Le lettere di Colombo dalla prigionia (alla nutrice del principe Juan); il destino dei fratelli Bartolomeo e Diego.
+**Motivi possibili:** i conti corretti; il sonaglio; la lingua (l'interprete, le persone prese perché imparino a parlare, la pena per chi parla). Bastano questi tre, e il testo non li indica.
 
-### Beat 5 — "1500: Cabral"
-**Core question:** Chi altro stava aprendo l'Atlantico, e che cosa sarebbe cambiato se Colombo non fosse partito?
-**Tag:** [ALL] [SECONDA VITA]
-**Target:** 550-650 parole
-**Funzione:** Mettere alla prova la sostituibilità con le date degli altri; il controfattuale si espone, non si risolve.
-**Key facts da cercare (Researcher):**
-- Dias 1488, Caboto 1497, da Gama 1497-1499, Cabral 22 aprile 1500; la *volta do mar*.
-- Vespucci e Waldseemüller (1507): il nome del continente.
+**Nomi da portare in scena, non di più:** l'interprete, Juan de la Cosa, Michele da Cuneo se serve un testimone, Guacanagarí, Bobadilla. I sovrani restano sullo sfondo.
 
-### Beat 6 — "1502-1536: leggi, conquiste, avvocati"
-**Core question:** Mentre Colombo muore reclamando i suoi diritti, chi prende in mano le conseguenze?
-**Tag:** [ALL] [SECONDA VITA]
-**Target:** 900-1.000 parole
-**Funzione:** Alternare l'ultima parte della vita (quarto viaggio, morte) e le istituzioni che nascono senza di lui.
-**Key facts da cercare (Researcher):**
-- Quarto viaggio (1502-1504); morte a Valladolid (20 maggio 1506).
-- Encomienda, Montesinos (1511), Leggi di Burgos (1512), Las Casas.
-- Vaiolo (1518-1519); Cortés (1519-1521), Pizarro (1532-1533), solo come cronologia.
-- *Pleitos colombinos* (1508-1536) e che cosa ottennero gli eredi.
-
-### Beat 7 — "Il lungo periodo: quello che viaggiò"
-**Core question:** Che cosa attraversò l'Atlantico nei due sensi dopo il 1492, e quanto di questo è ancora "di Colombo"?
-**Tag:** [ALL] [SECONDA VITA]
-**Target:** 950-1.050 parole
-**Funzione:** Allargare la scala: le conseguenze più grandi sono anche le più lontane dalla persona.
-**Key facts da cercare (Researcher):**
-- Lo scambio colombiano: piante, animali, malattie (Crosby 1972; Nunn e Qian 2010).
-- Stime di popolazione per Hispaniola (Livi Bacci 2003; Cook e Borah) e per le Americhe.
-- Argento americano e prezzi europei; inizio della tratta atlantica verso i Caraibi.
-
-### Beat 8 — "1828, 1892, 2020"
-**Core question:** Come Colombo è stato ricordato e giudicato nei secoli, e chi ha costruito le sue immagini?
-**Tag:** [ALL] [SECONDA VITA]
-**Target:** 550-650 parole
-**Funzione:** Chiudere la cronologia sulla memoria, senza commento d'attualità.
-**Key facts da cercare (Researcher):**
-- Washington Irving (1828) e il mito della Terra piatta; il 1892; il Columbus Day (1937).
-- Storia delle ossa (Siviglia, Santo Domingo, analisi del DNA del 2006).
-- Le controversie dal 1992 in poi e la rimozione di statue (dati verificabili, senza commenti d'attualità).
+**Da tenere fuori, salvo sorprese:** gli anni a corte, la commissione degli esperti come scena, l'uovo, le tre caravelle descritte, Tordesillas oltre una riga, Cortés e Pizarro, patate e pomodori, l'argento, le ossa, la causa degli eredi oltre una frase, il Columbus Day, le statue abbattute.
 
 ## REVIEWER READINESS NOTES
 
-- **Tension points:**
-  1. L'errore che rende possibile il viaggio: aveva ragione chi non lo voleva finanziare (beat 1).
-  2. Il primo processo a Colombo lo fanno i suoi sovrani, nel 1500 (beat 4).
-  3. La sostituibilità: Cabral arriva in Brasile da solo otto anni dopo (beat 5).
-- **Catene da rendere esplicite (se il dossier le conferma):**
-  - errore di misura → progetto credibile solo per chi accetta l'errore → corona che rischia poco dopo Granada → viaggio.
-  - promessa d'oro alla corona → tributo per persona ai taíno → fuga, ribellione, fame → crollo demografico prima del vaiolo.
-  - contatto → scambio colombiano → patata e mais in Eurasia e Africa, vaiolo nelle Americhe, argento in Europa e Cina.
-- **Guardie di proporzionalità:** né agiografia (lo scopritore) né processo anacronistico (il genocida come etichetta). Il capitolo misura con le fonti coeve: le accuse dell'inchiesta Bobadilla, le denunce di Montesinos e Las Casas, la politica della corona. Le epidemie non vanno usate per assolvere (arrivano dopo), la violenza non va usata per spiegare tutto (le epidemie restano la causa maggiore nel lungo periodo). Le stime di popolazione sempre come forbice. La linea emerge lungo la cronologia, dove il materiale lo consente, non in un paragrafo finale obbligato.
+- **Dove può rompersi:**
+  - la serie delle correzioni è una scala perfetta, e le scale perfette sono sospette. Ogni episodio deve reggere da solo, con la sua spiegazione meno divertente messa accanto. Se è un disegno del narratore e non di Colombo, meglio tre episodi che cinque;
+  - raccontata cinque volte con lo stesso passo diventa lo schema che `STYLE_BIBLE.md` chiede di evitare. Cambi ogni volta chi reagisce: l'equipaggio, una stella, un notaio, i sovrani, un disegnatore;
+  - il tono può rendere simpatico l'uomo del tributo. Il passaggio dal beat 3 al beat 4 è il punto più difficile del capitolo;
+  - l'interprete attira invenzioni. Di lui si sa poco: nessun pensiero, nessuna battuta, nessuno sguardo significativo. La sua presenza basta.
+- **Successioni che non sono cause:** l'errore e la catastrofe; il 1492 e la tratta africana, che era già cominciata verso l'Europa e le isole; il tributo e tutto il crollo della popolazione; la deportazione e l'incertezza su Guanahaní.
+- **Responsabilità:** i molti che fecero altrettanto o peggio non alleggeriscono ciò che ordinò lui; ciò che ordinò lui non lo rende autore di tre secoli. Le epidemie non assolvono e la violenza non spiega tutto. Le parole di condanna vengono dai contemporanei, non dal narratore.
+- **Violenza sessuale:** Michele da Cuneo racconta lo stupro di una prigioniera che, scrive, gli aveva dato l'Ammiraglio. Se entra, una frase asciutta che dice che cosa fu, senza la sua voce e senza particolari. Se non serve alla storia, non entra.
+- **Merito:** era un navigatore molto bravo, e il testo lo mostra. Il merito in mare non pesa sul giudizio a terra, né il contrario.
+- **Ironia:** sui conti, sui titoli, sulla burocrazia che certifica un continente, sui monumenti in concorrenza. Mai sulla credulità degli abitanti: i sonagli piacevano anche ai falconieri europei.
+- **Presente:** nessun commento alle polemiche di oggi, nessun verdetto.
 
 ## RESEARCHER BRIEF
 
-- **Web search terms:** "Capitulaciones de Santa Fe texto 1492", "Consuelo Varela pesquisa Bobadilla 2006 La caída de Cristóbal Colón", "Columbus calculation al-Farghani Roman mile", "Columbus diario Las Casas abstract reliability", "Livi Bacci Return to Hispaniola 2003", "Cook Borah Hispaniola population estimate", "Crosby Columbian Exchange 1972", "Nunn Qian Columbian Exchange 2010", "Cabral Brasil 22 abril 1500 volta do mar", "Washington Irving flat earth myth Columbus", "pleitos colombinos", "Cristoforo Colombo documento Assereto 1479".
-- **Documenti da privilegiare:** Consuelo Varela (edizioni dei testi colombiani e dell'inchiesta Bobadilla); Felipe Fernández-Armesto, *Columbus* (1991); William D. Phillips e Carla Rahn Phillips, *The Worlds of Christopher Columbus* (1992); Massimo Livi Bacci, *Conquista* (2005) e l'articolo del 2003 su Hispaniola; Alfred Crosby (1972); Bartolomé de las Casas, *Historia de las Indias*; Hernando Colón, *Historie* (1571); Archivo General de Indias e Archivo de Simancas.
-- **Fatti specifici da cercare:** costo totale del primo viaggio e quote dei finanziatori; equipaggi e navi del primo e del secondo viaggio; quota di tributo d'oro per persona e per trimestre; numero di schiavi taíno inviati nel 1495; data e luogo della morte e storia delle ossa (Siviglia, Santo Domingo, analisi del DNA del 2006).
-- Oltre al dossier, scrivere `evidence_chapter_7.yaml` (INSTRUCTION.md § Researcher): ogni claim materiale con fonti, prossimità temporale, indipendenza, confidenza, etichetta per il lettore (documentato/tradizione/ricostruzione) e quali ipotesi di questa struttura sostiene o smentisce.
+Si parte dal notebook del libro, dalle fonti con il prefisso C7, poi il web.
+
+**Prima di tutto, le sette verifiche da cui dipende il disegno:**
+1. **Il doppio conto e la stella:** testo del diario per il 9, 10, 13, 17 e 30 settembre 1492; la spiegazione per errore di unità; quale dei due conti fosse più esatto.
+2. **Il giuramento:** il verbale del notaio Fernand Pérez de Luna, 12 giugno 1494, nelle edizioni a stampa: testo, pene, nomi, luogo. Che cosa scrivono Bernáldez, Las Casas, Hernando e Michele da Cuneo, compreso l'erudito che non era d'accordo.
+3. **L'interprete Diego Colón:** ogni attestazione dal 1492 in poi, con la fonte; se era a Cuba nel giugno e nel luglio 1494, e il discorso del vecchio cacicco che avrebbe tradotto in quei giorni; che ne fu di lui.
+4. **Il sonaglio:** le attestazioni del 1492 (12 ottobre, 26 dicembre) e quelle del tributo; chi lo racconta, in quale anno, con quali pene; quanto oro conteneva.
+5. **La carta di Juan de la Cosa:** data, Cuba isola, identità dell'uomo.
+6. **La lettera del 1498** e le successive: le parole sull'altro mondo, sulla pera, sul Paradiso; che cosa credeva alla fine.
+7. **Guanahaní e le Bahamas:** cronologia della deportazione, cifre e loro fonte, il viaggio di Ponce de León nel 1513, l'archeologia recente, le isole candidate, il cambio di nome dell'isola di Watling, quanti monumenti e dove.
+
+**Poi:**
+- il calcolo della distanza, il contratto, il costo del primo viaggio e chi lo pagò, le ragioni del sì;
+- la rotta e i venti: che cosa era già noto e che cosa fu suo;
+- la lettera del 1493: le promesse di oro e di schiavi, parola per parola; la proposta del gennaio 1494 di pagare il bestiame con schiavi; gli ordini della corona del 1495 e del 1500;
+- i prigionieri del febbraio 1495: numeri, morti, vendita, testimoni;
+- popolazione di Hispaniola: Rosenblat, Cook e Borah, Livi Bacci, gli studi genetici recenti, il conteggio del 1514; la cronologia delle malattie e la discussione sul secondo viaggio;
+- l'inchiesta di Bobadilla nell'edizione di Consuelo Varela e Isabel Aguirre: testimoni, accuse, che cosa dicono degli abitanti, le riserve degli studiosi;
+- l'eclissi del 29 febbraio 1504: almanacco, racconti, valore della longitudine nel *Libro delle profezie*;
+- il nome America nel 1507 e il ripensamento di Waldseemüller nella carta del 1513;
+- le tre domande sul mondo senza di lui, con i precedenti alle Canarie e il contatto norreno;
+- dettagli concreti per le scene: com'è un sonaglio da falconeria, come si contavano le leghe, quanta gente su ogni nave, il colore dell'acqua a sud di Cuba, come si prestava un giuramento a bordo.
+
+**Riserva per la chiusa, da verificare solo se avanza tempo:** la squadra di cricket delle Indie Occidentali in India nell'inverno 1958-59, e Rohan Kanhai, discendente di lavoratori indiani portati in Guyana, che giocò a Calcutta. Servono: il punteggio, la data, il porto da cui partirono i suoi antenati. È una cosa sola con l'errore, ma somiglia alle chiuse del 5 e del 13.
+
+**Fonti da cui partire:** il *Diario* nell'edizione di Dunn e Kelley; Consuelo Varela e Juan Gil, *Textos y documentos completos*; Hernando Colón, *Historie*; Bartolomé de las Casas, *Historia de las Indias*; Andrés Bernáldez; Michele da Cuneo; Pietro Martire d'Anghiera; Navarrete. Felipe Fernández-Armesto; William e Carla Phillips; Consuelo Varela, *La caída de Cristóbal Colón* (2006); David Henige sul diario; Nicolás Wey Gómez; Valerie Flint; Massimo Livi Bacci, *Conquista*; Noble David Cook; Kathleen Deagan e José María Cruxent su La Isabela; William Keegan sui lucayos; Andrés Reséndez sulla schiavitù. Titoli, anni e pagine vanno controllati.
+
+**Termini di ricerca:** "Columbus Diario double reckoning leagues Las Casas transcription Henige", "Pérez de Luna juramento Cuba tierra firme 12 junio 1494", "Diego Colón Taíno interpreter Guanahaní", "hawk's bell gold tribute Hispaniola 1495 Hernando Colón", "Juan de la Cosa map 1500 Cuba island identity", "Columbus 1498 letter pear shape otro mundo", "Columbus Jamaica eclipse 1504 longitude Libro de las profecías", "Bobadilla pesquisa Simancas Varela Aguirre", "Livi Bacci Return to Hispaniola", "Lucayan depopulation radiocarbon Ponce de León 1513", "Guanahani landfall Watling Island renamed San Salvador", "Waldseemüller 1513 Terre Nove Columbus inscription", "Cabral 1500 volta do mar intentional debate".
+
+**Regole:** ogni aneddoto è etichettato come tradizione, con la distanza della fonte e l'interesse di chi racconta; le parole del diario distinguono fra riassunto e citazione di Las Casas; di ogni ordine si dice chi lo diede; se un'ipotesi cade, lo si scrive in testa alla sezione «Ipotesi della struttura». Oltre al dossier, `evidence_chapter_7.yaml` nel formato di `INSTRUCTION.md` § 3.
 
 ## TARGET
 
-- **Word count:** circa 6500 parole (indicativo)
-- **Apertura:** un'opzione è aprire sulle postille di Colombo ai libri della Biblioteca Colombina, dove il mondo si restringe a margine della pagina; la scena di Bobadilla nel 1500 resta disponibile come anticipazione.
-- **Chiusura:** naturale, decisa dall'Architect fase 2 e dal Writer; nessuna sintesi imposta, nessuna frase memorabile per effetto. La fine può lasciare aperto quanto i giudizi dei posteri ripetano, o correggano, quello dei contemporanei.
+- **Lunghezza:** decide la storia; 2.500-4.000 parole come orientamento (REG-22, delegata).
+- **Apertura:** proposta A. Se il doppio conto è un equivoco di chi riassume, si apre sull'ambasciata al Gran Khan, e l'arrivo entra da lì.
+- **Centro:** il giuramento, e subito dopo il tributo.
+- **Chiusa, tre possibilità:**
+  - l'isola che non si sa più quale sia, con i monumenti in punti diversi e nessuno del posto a cui chiedere. È la strada che risponde alla prima pagina senza tornare a lui. Regge solo se la deportazione è documentata; il nesso con l'incertezza si dice per quello che è. Al posto della frase secca, una frase larga o una domanda;
+  - la parola rimasta: Indie, indiani, un nome dato per sbaglio a milioni di persone e mai ritirato. Rischio: somiglia ai nomi del 5;
+  - la partita di Calcutta, se la ricerca la conferma e se la fase 2 accetta una terza chiusa su una persona recente.
+  - In tutti i casi: nessuna tomba, nessuna statua, nessuna vista dall'alto, nessun verdetto, nessuna spiegazione del richiamo. L'ultima riga la trova il Writer.

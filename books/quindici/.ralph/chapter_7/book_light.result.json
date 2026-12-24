@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "chapter": "7",
+  "phase": "book_light",
+  "input_sha256": "21346a46ce1d957fb941c59063c4d631ab9950c6bbbc9f0cdbddfc34bf7d57c5",
+  "verdict": "PASS",
+  "repetitions": [
+    {
+      "kind": "opening",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Un forestiero, sulla riva, fa domande a gente che il posto lo conosce, e prende nota: i pescatori di Lesbo; gli uomini di Guanahaní. Eco prevista dalla struttura validata, e rovesciata. Aristotele capisce benissimo e dà torto; Colombo dà ragione a una cosa che nessuno gli ha detto. E chi risponde, qui, è a bordo perché l'hanno preso."
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Un'indicazione data dalla gente del posto: il passante di Zheng e il guado; Cubanacan. Nell'1 l'indicazione serve a trovare un uomo, e il guado è una presa in giro. Qui è giusta e viene capita al contrario: è la domanda del capitolo, e torna nell'ultima riga."
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Il protagonista presentato a scena avviata, con la provenienza e i quarant'anni: «un signore di Magonza sulla quarantina»; «un genovese di una quarantina d'anni». Sono le età vere, in mezza riga. Qui il nome non è tenuto in sospeso e la frase serve a spiegare il conto sbagliato. La formula però è ormai in quattro capitoli: l'8 la eviti."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Chi ha la verità a pochi passi e non va a vedere: Simplicio, con i sassi in cortile; Colombo, che volta le prue «a poche decine di miglia» dalla punta di Cuba. Il registro chiedeva un altro perno e c'è: conta che cosa fa Colombo delle risposte che riceve (REG-81, delegata alla redazione). Nel 2 l'errore non costa niente a nessuno. Qui prima minaccia una lingua, poi diventa un tributo."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "5",
+      "justified": true,
+      "justification": "Un oggetto comune diventa una misura imposta alle persone, in una sezione fredda che ne porta il nome, e torna una seconda volta in una riga: «Il perno»; «La misura». È la somiglianza più profonda nel corpo del capitolo. Nel 5 il perno compare già come condanna. Qui il sonaglio è stato un regalo, un affare e una burla, e il lettore ci ha riso: il rovesciamento è la spina del capitolo, e il fatto è attestato."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "Si sorride, poi una sezione tace: i Qurayza, gli schiavi di Aristotele, il perno, Ypres; il tributo. Il fatto lo impone, e chi ordinò è il protagonista. Qui il freddo nasce dalle stesse cose che facevano ridere, e torna nell'ultima sezione, quando lui è morto. È il quinto capitolo con questo passaggio: il lettore comincia ad aspettarselo."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Il passo della cronaca: in avanti, per nove sezioni come il 5 e il 13, con la data in testa al paragrafo (tredici volte su 68, e cinque sezioni cominciano così). Quattro viaggi e un governo si perdono, senza date. E ogni risposta scartata ha un seguito, che si capisce solo se l'ordine è quello vero. L'8 cerchi un altro passo."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Un'impresa a credito con una promessa troppo grande: la Bibbia e Fust; l'oro, Gerusalemme e i sovrani da ripagare. Nel 6 il debito è la trama. Qui sono due frasi all'inizio e una al centro, dove spiega perché Colombo rifiuta il pane. Nessun creditore in scena."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Lui e poi gli altri, con una frase che fa da passaggio: «Qui la vita finisce»; «Di solito la storia si fermava lì.»; «Con lui non finì niente.» Dopo la morte resta circa un decimo del testo, e non è fortuna postuma: è quello che lui aveva cominciato, in mano ad altri, compreso suo figlio. Senza, il lettore metterebbe tutto in conto a uno solo."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Un notaio, un giuramento e dei testimoni: il refettorio di Magonza; le caravelle davanti a Cuba. Poi un'inchiesta con una fila di testimoni: Strasburgo; Santo Domingo. Eco prevista. Nel 6 si giura su una somma, e manca chi dovrebbe esserci. Qui si giura sulla geografia, e chi c'è non può dire di no. I testimoni di Strasburgo non sanno o non vogliono dire; questi dicono molto, e d'altro."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "La bocca di chi parla, minacciata, e poi la battuta su quello che è rimasto al suo posto: «I denti li aveva tutti.»; «La lingua la conservò.» La minaccia è attestata in tutti e due. Nel 4 Maometto la rifiuta, qui è Colombo a ordinarla. La battuta chiude il conto aperto in «Terraferma»: chi aveva giurato disegna Cuba come un'isola. La forma però è la stessa: L1."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "5",
+      "justified": true,
+      "justification": "Un vecchio parla della morte a un conquistatore, che ne è contento, e qualcuno traduce: «L'interprete tradusse.»; «Diego Colón tradusse anche questo.» Qiu Chuji è stato mandato a chiamare, risponde a una domanda e ne esce con un'esenzione. Il cacicco viene da sé e non ottiene niente. Qui chi traduce è il secondo personaggio, e i due posti per le anime tornano, in fondo, come un'esca."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "3",
+      "justified": true,
+      "justification": "Una persona senza potere dice al protagonista la cosa giusta: la straniera di Tiro, Umm Salama; il vecchio, Guarionex. È il rovescio. Là lui cede, ed è la sorpresa della scena. Qui ascolta, risponde con cortesia e va avanti: «Rifiutò il pane.»"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Il controfattuale concesso a metà: la cosa grande sarebbe venuta lo stesso, il torto no. «Ma la nube di Ypres la propose lui»; «un sonaglio pieno d'oro ogni tre mesi non era scritto nei venti». È la risposta che le prove consentono (REG-80, delegata alla redazione), ed è attaccata a uno sbarco vero. Nessuna domanda, nessun «mettiamo che». Con il 4 sono tre: bastano."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Un altro nome accanto al suo nel controfattuale: Waldvogel, Deng Xi, Teuda, Jamukha; Cabral. Il registro non voleva un quinto rivale. Cabral non è un rivale a confronto: cercava l'India, toccò il Brasile e ripartì, e il testo non lo pesa contro Colombo. Serve a mostrare che in quell'oceano ormai si andava e si veniva. La condizione regge nella sostanza."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Il documento che tace la cosa principale: «La parola stampare non c'è.»; «L'Asia non la nominava nessuno, forse per educazione.» Una volta sola, e il lettore ne ha bisogno: il contratto promette titoli e un decimo per terre che nessuno sa quali siano. Nel 6 il silenzio nasconde un merito, qui una scommessa."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Quasi le stesse parole: «Non mancava niente.», ultima frase del capitolo che si legge subito prima; «all'inventario non mancava uno spillo». Il particolare è nel diario e pesa: dice che gente era quella che poi pagherà il tributo. Là l'inventario è la risposta del capitolo, qui è un dettaglio di passaggio. Basta cambiare verbo: L2."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Quasi le stesse parole: «Avevano ragione i pescatori.»; «Avevano ragione loro.» Corregge l'idea più diffusa su Colombo, e al rovescio del 2: là i dotti hanno torto, qui hanno ragione. Ma nel 2 quella frase è la soluzione del capitolo, e conviene lasciargliela: L3."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "5",
+      "justified": true,
+      "justification": "Il richiamo di un personaggio con una cosa che ha fatto: «quello della lana»; «il cartografo del giuramento», «il cacicco che a Natale aveva mandato le canoe», «quello che il nome lo aveva ricevuto in Spagna». Fra una comparsa e l'altra passano pagine e anni. E i due Diego Colón vanno distinti, altrimenti l'ultima frase non si capisce."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Il paragrafo che finisce su una negazione: circa tredici su 68. Nel 6 sono una quindicina su 72, nell'1 una dozzina su 63. Qui i no sono di persone: chi non torna, chi non sale a bordo, chi non viene ascoltato. Non è il silenzio delle carte, che è del 3 e del 6. La quantità resta alta."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "La battuta sui nomi: «E si chiamava Johann, naturalmente.»; i troppi Borjigin; «in famiglia, di nomi, non si sprecavano». Fissa un'omonimia che il lettore deve ricordare per tutto il capitolo: alla fine un Diego Colón governa le razzie e l'altro viene da una di quelle isole."
+    },
+    {
+      "kind": "metaphor",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Una cosa che torna e ogni volta vuol dire altro: il passo del rito, la protezione, il cucchiaino; il sonaglio. È la spina del capitolo, e il testo non la spiega: la richiama appena in «Millecinquecento». Ma ce n'è una in tutti e otto i capitoli scritti. È diventata la tecnica del libro, e l'8 può farne a meno."
+    },
+    {
+      "kind": "metaphor",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Il pane e l'oro: Haber, che dall'aria tira fuori il pane e nel mare cerca l'oro; Guarionex, che offre il pane a chi vuole l'oro. Sono fatti attestati, e in tutti e due c'è un debito di mezzo. Nel 13 è patriottismo da alchimista; qui è una scelta, e la pagano altri. Fra i due passano cinque capitoli e nessuno dei due testi lo fa notare."
+    },
+    {
+      "kind": "explanation",
+      "other_chapter": "5",
+      "justified": true,
+      "justification": "L'originale perduto e la copia che si è salvata: il libro mongolo, il patto di Medina, i verbali di Strasburgo; il diario di Colombo. Mezza riga, e il lettore deve saperlo. Serve anche a presentare Las Casas, che accompagna il racconto fino all'ultimo paragrafo."
+    },
+    {
+      "kind": "explanation",
+      "other_chapter": "3",
+      "justified": true,
+      "justification": "Parole forse messe in bocca a qualcuno da chi le ha tramandate: le briciole, i Dialoghi, l'erba e il bue; il vecchio dopo la messa. Sta nell'unica nota, e parla di traduzione, che è la materia del capitolo: fra il vecchio e noi ci sono un interprete, un umanista e un frate."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "La chiusa più vicina: su un'isola, uno che sa e uno che scrive, un incontro immaginato e il gesto della prima scena che torna (come il ritorno all'immagine d'apertura è anche nell'1). Eco prevista dalla struttura validata e rovesciata: nel 2 la risposta si è salvata perché chi la negava la mise per iscritto, e si sorride; qui di quella risposta non resta traccia, l'isola non si sa più quale sia, e il capitolo finisce sulla risposta che manca. Diversa anche la forma: una domanda al condizionale, senza scena."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Una domanda verso la fine: «Resta da capire che cosa trasmettiamo noi»; «Che cosa gli mancava?»; «da che parte indicò?» E una cosa che nessuno ha chiesto a chi poteva saperla. È il primo capitolo che finisce su una domanda, prevista dalla struttura validata. Riguarda un gesto e non un'idea, non dice «noi», e il testo evita «nessuno gli chiese», che è la fine dell'1. Una volta basta."
+    }
+  ]
+}

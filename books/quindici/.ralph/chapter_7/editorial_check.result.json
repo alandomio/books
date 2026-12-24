@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "chapter": "7",
+  "phase": "editorial_check",
+  "input_sha256": "8ade0e79cb156a26e08fac9574c1755b888b330a60b15739ae2830c27ea428f6",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 1,
+  "findings_by_class": {
+    "manuscript_error": 0,
+    "dossier_misreading": 1,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C05: finanziamento del 1492 (Luis de Santángel 1.140.000 maravedí; prestiti privati tramite Gianotto Berardi per 500.000 maravedí e mercanti italiani; M. Mahn-Lot, DBI 27, Treccani, 1982) — conferma P06",
+    "C14: Diario del 26 dicembre 1492 e Bartolomé de las Casas, Historia de las Indias, I, 60 — conferma conservazione integrale di B-01 in P17",
+    "C18: atto notarile di Fernán Pérez de Luna (12 giugno 1494) in M. Fernández de Navarrete, Colección de los viajes y descubrimientos, vol. II (via Biblioteca Virtual Miguel de Cervantes: «poniéndoles pena de 10.000 maravedís... e cortada la lengua; y si fuese grumete ó persona de tal suerte, que le darian ciento azotes y le cortarian la lengua») — verificato P29 (nota consultiva A-01, P2)",
+    "C19: M. Mahn-Lot, «Colombo, Cristoforo», DBI 27, Treccani, 1982 — conferma la funzione giuridico-pratica del giuramento di Cuba del 1494 in P32",
+    "C21: Bartolomé de las Casas e Pietro Martire d'Anghiera (riscontro via Real Academia de la Historia e sintesi critiche) — conferma il matrimonio dell'interprete Diego Colón con la sorella di Guarionex in P45",
+    "C25: Bartolomé de las Casas, Historia de las Indias, I, 105-106 e Brevísima relación — conferma l'imposizione del tributo nel 1495 (P42) e la testimonianza sulla morte di Guacanagarí sui monti (P50)",
+    "C33: Bartolomé de las Casas, Historia de las Indias, I, 178 — conferma conservazione integrale di B-02 in P60",
+    "C49: Martin Waldseemüller, Universalis Cosmographia (1507) e Tabula Terre Nove (1513, iscrizione latina su Colombo) — conferma P70 dopo il taglio di nome e data",
+    "C57: Diario de a bordo del primer viaje (28-30 ottobre 1492, estratto di Las Casas, Wikisource) — conferma che Colombo pensava al Gran Khan già dal 28 ottobre (P05)",
+    "C60: Diario de a bordo del primer viaje (6 novembre 1492, estratto di Las Casas, Wikisource) — conferma che i due spagnoli furono presi sottobraccio e fatti sedere su due sedie (P11)",
+    "C64: Pietro Martire d'Anghiera (voce Treccani) e Las Casas, Historia de las Indias, I, 96 — conferma il ruolo di umanista di corte (P79) e la data/luogo cubani del 7 luglio 1494 (P35)"
+  ],
+  "inaccessible_sources": [],
+  "invalidated_claims": [],
+  "locked_findings": {
+    "B-01": "kept",
+    "B-02": "kept"
+  },
+  "findings": []
+}

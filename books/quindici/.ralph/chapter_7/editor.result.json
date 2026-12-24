@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "chapter": "7",
+  "phase": "editor",
+  "input_sha256": "dbf9a86a959d94f4d9bdf25ade2155ad75243d4b44cc9619fa22efe745ca55e2",
+  "verdict": "PASS",
+  "factual_gates": {
+    "unsupported_claims": 0,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 0,
+    "misleading_attributions": 0,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 0
+  },
+  "nufs": [
+    {
+      "id": "N1",
+      "category": "factual",
+      "score": 1,
+      "note": "L'Asia cercata dalla parte sbagliata, i 4.400 chilometri contro 19.600, gli esperti che avevano ragione e il sì dopo Granada per una scommessa che costava poco: tutto esplicito. P1, non blocca (A-01 dell'Adversarial, le fonti non concordano sulle quote): «metà del denaro la anticipava un loro funzionario, l'altra metà Colombo se la fece prestare». Riparazione: «il grosso del denaro lo anticipava un loro funzionario, una parte Colombo se la fece prestare». P2: in «San Salvador, che era il nome scelto da lui», «lui» si può leggere come Las Casas. Riparazione: «scelto da Colombo»."
+    },
+    {
+      "id": "N2",
+      "category": "factual",
+      "score": 1,
+      "note": "La proposta del gennaio 1494, la retata e l'imbarco del febbraio 1495 con i circa duecento morti, il tributo del sonaglio, la fuga sui monti, la fame e i cani di Bartolomeo. P1, non blocca (A-02 dell'Adversarial): la fine di Guacanagarí sui monti viene da Las Casas, in un testo tardo, e suona come dato accertato. Riparazione: «Morì lì, scrive Las Casas, senza più niente.»"
+    },
+    {
+      "id": "N3",
+      "category": "factual",
+      "score": 1,
+      "note": "Bobadilla, i ferri, il governo dato a un altro; poi il sistema di Ovando, il calo da sessantamila a ventiseimila, il re che autorizza le razzie e Diego Colón figlio governatore dal 1509. P2 (A-03 dell'Adversarial): «attraversò l'arcipelago e trovò una vecchia» si può leggere come il bilancio di tutte le isole; la frase dopo lo corregge. Riparazione: «attraversò l'arcipelago quasi vuoto e su un'isola trovò una vecchia»."
+    },
+    {
+      "id": "N4",
+      "category": "understanding",
+      "score": 1,
+      "note": "Suoi l'errore, le catture e il tributo; già pronti la manovra portoghese dei venti e il precedente delle Canarie; di altri il lavoro forzato ridotto a sistema, le razzie alle Bahamas e il nome America. Cabral, dato come ipotesi, separa il contatto dal tributo."
+    },
+    {
+      "id": "N5",
+      "category": "understanding",
+      "score": 1,
+      "note": "Casi concreti con i loro effetti: gli esperti inascoltati, Cuba isola che diventa terraferma giurata sotto pena della lingua, l'abate lasciato a terra, la pera, i nove giorni fino al mare seguiti dal Gange, il campo di pane rifiutato."
+    },
+    {
+      "id": "N6",
+      "category": "understanding",
+      "score": 1,
+      "note": "Conoscenze (Cubanacan, l'isola, il mare a nove giorni), interessi (tornare a Guanahaní, il notabile che scende di notte, il sonaglio) e proposte (il campo di Guarionex, le parole del vecchio). P2, da verificare e mettere nel registro: «un frate che conosceva la lingua delle isole» non è nelle prove lette e non ho potuto stabilire quanto Las Casas la conoscesse. Riparazione prudente: «un frate che nelle isole era vissuto a lungo». P2: «Diego Colón ebbe in moglie una sua sorella», dopo che il testo ha presentato tre Diego Colón. Riparazione: «L'interprete, Diego Colón, ebbe in moglie una sua sorella»."
+    },
+    {
+      "id": "N7",
+      "category": "narrative",
+      "score": null,
+      "note": "Riuscito: il sonaglio passa da regalo a scambio, a imbroglio creduto, a misura del tributo e a mezza misura, e pesa di più senza spiegazioni; restano Diego Colón, Guacanagarí e Guarionex. P3: nella settima sezione «un sonaglio pieno d'oro ogni tre mesi non era scritto nei venti» richiama il motivo un po' apertamente."
+    },
+    {
+      "id": "N8",
+      "category": "narrative",
+      "score": null,
+      "note": "Riuscito: si ride di chi capisce male e del potere; la sezione del tributo è asciutta, senza ironia; l'ultima pagina chiude con una domanda concreta e senza morale. Varietà, soli avvisi: «Avevano ragione loro.» richiama «Avevano ragione i pescatori.» del capitolo 2; «non mancava uno spillo» sfiora la chiusa del 6, «Non mancava niente.»; il notaio con il giuramento torna dopo il 6; il richiamo «quello che il nome lo aveva ricevuto» e la frase secca in fondo al paragrafo sono abitudini già segnate nel ledger. La chiusa in domanda non ripete quelle dei capitoli precedenti."
+    }
+  ]
+}

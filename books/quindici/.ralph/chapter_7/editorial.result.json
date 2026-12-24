@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "chapter": "7",
+  "phase": "editorial",
+  "input_sha256": "418390c96d208ffe9fbcea2b7bd4fb7d4cd4a1d470f9a4b41398353f71ebbaff",
+  "verdict": "DONE",
+  "outcomes": {
+    "A-01": "accettato",
+    "A-02": "accettato",
+    "A-03": "respinto: P2, la frase breve è più forte e quella seguente la corregge già",
+    "V7-01": "accettato",
+    "V7-02": "accettato",
+    "R-01": "accettato",
+    "R-02": "accettato",
+    "R-03": "accettato",
+    "R-04": "accettato",
+    "R-05": "accettato",
+    "R-06": "accettato",
+    "R-07": "accettato",
+    "R-08": "accettato",
+    "R-09": "accettato",
+    "R-10": "accettato"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "iteration": 1,
+  "units": [
+    {
+      "unit": "U1",
+      "findings": [
+        {
+          "id": "B-01",
+          "class": "manuscript_error",
+          "claim_ids": [
+            "C14"
+          ],
+          "quote": "Gli uomini tenevano alti dei pezzi d'oro e gridavano: «Chuq chuq!» Volevano un sonaglio, di quelli che si legano alla zampa dei falchi, e ne facevano il verso perché non ci fossero equivoci. E non ce ne furono.",
+          "problem": "Il capitolo afferma come fatto che gli isolani imitassero il suono del sonaglio ('ne facevano il verso'), ma il Diario del 26 dicembre 1492 non dice questo ('diciendo chuq chuq por cascabeles'), C14 non lo afferma e lo stesso Bartolome de las Casas nella Historia de las Indias (Libro I, cap. 60) traduce esplicitamente la parola taino 'Chuque, chuque cascabeles' come 'Toma, y daca cascabeles' ('prendi e dammi sonagli').",
+          "fix": "Sostituire 'e ne facevano il verso perché non ci fossero equivoci. E non ce ne furono.' con 'nella loro lingua voleva dire «prendi e dammi». Di equivoci non ce ne furono.'",
+          "review_section": "### B-01 — «Chuq chuq!» interpretato come verso del sonaglio invece che come parola taíno («prendi e dammi»)\n- **Paragrafo:** `P17`\n- **Citazione minima:** «Gli uomini tenevano alti dei pezzi d'oro e gridavano: «Chuq chuq!» Volevano un sonaglio, di quelli che si legano alla zampa dei falchi, e ne facevano il verso perché non ci fossero equivoci. E non ce ne furono.»\n- **Tipo:** `FACT`\n- **Gravità:** `P0`\n- **Origine dell'errore (classe):** `manuscript_error`\n- **Claim coinvolti:** `C14`\n- **Prova e certezza:** Alta. Nel *Diario* del 26 dicembre 1492 (estratto di Las Casas) il testo dice solo «mostraban los pedazos de oro, diciendo chuq chuq por cascabeles, que están en puntos de se tornar locos por ellos», senza alcun accenno a un'onomatopea. Nella *Historia de las Indias* (Libro I, cap. 60), lo stesso Bartolomé de las Casas — l'unico autore primario che glossa l'espressione, vissuto a Hispaniola dal 1502 — la traduce esplicitamente come formula taíno di scambio: «levantaban los pedazos de oro diciendo: «Chuque, chuque cascabeles,» que quiere decir: «Toma, y daca cascabeles.»» Anche `C14` nel registro delle prove riporta soltanto il grido `'Chuq chuq'` senza dire che imitassero il suono del sonaglio.\n- **Conseguenza sul lettore:** Altera il significato della fonte primaria e trasforma un'espressione linguistica taíno («prendi e dammi») in una pantomima sonora («ne facevano il verso»), per di più in un capitolo imperniato proprio sulla lingua degli isolani e sui fraintendimenti europei.\n- **Intervento minimo e costo:** Sostituire «e ne facevano il verso perché non ci fossero equivoci. E non ce ne furono.» con «nella loro lingua voleva dire «prendi e dammi». Di equivoci non ce ne furono.» (o ««prendi e dammi», spiegherà poi Las Casas. Di equivoci non ce ne furono.»). Costo minimo: conserva il titolo di sezione `## Chuq chuq`, l'immagine, la battuta finale e il ritmo, rafforzando anzi il motivo della lingua.\n- **Esito:** *(aperto)*"
+        }
+      ],
+      "rejected_before": [],
+      "paragraphs": [
+        {
+          "id": "P17",
+          "current": "Il cacicco del luogo, Guacanagarí, mandò tutte le canoe che aveva. Scaricarono in poche ore, e all'inventario non mancava uno spillo. La mattina dopo venne lui stesso, quasi in lacrime, a consolare l'Ammiraglio. Mentre parlavano si avvicinò un'altra canoa. Gli uomini tenevano alti dei pezzi d'oro e gridavano: «Chuq chuq!» Volevano un sonaglio, di quelli che si legano alla zampa dei falchi, e ne facevano il verso perché non ci fossero equivoci. E non ce ne furono.",
+          "proposed": "Il cacicco del luogo, Guacanagarí, mandò tutte le canoe che aveva. Scaricarono in poche ore, e all'inventario non mancava uno spillo. La mattina dopo venne lui stesso, quasi in lacrime, a consolare l'Ammiraglio. Mentre parlavano si avvicinò un'altra canoa. Gli uomini tenevano alti dei pezzi d'oro e gridavano: «Chuq chuq!» Nella loro lingua, spiega Las Casas, voleva dire «prendi e dammi». Quello che chiedevano era un sonaglio, di quelli che si legano alla zampa dei falchi. Di equivoci non ce ne furono."
+        }
+      ],
+      "context_before": {
+        "id": "P16",
+        "text": "La notte di Natale il mare era calmo, a bordo della *Santa María* dormivano tutti e al timone c'era un mozzo. La nave si posò su una secca, piano, davanti a un'isola che Colombo aveva chiamato Hispaniola, e non si mosse più."
+      },
+      "context_after": {
+        "id": "P18",
+        "text": "Colombo si consolò molto. Aveva perso una nave e trovato un posto dove l'oro veniva a cercarti in canoa. Con il legno del relitto fece costruire un forte, ci lasciò trentanove uomini e scrisse che, con quello che avrebbero raccolto, entro tre anni i sovrani avrebbero potuto riprendersi Gerusalemme."
+      }
+    },
+    {
+      "unit": "U2",
+      "findings": [
+        {
+          "id": "B-02",
+          "class": "dossier_misreading",
+          "claim_ids": [
+            "C33"
+          ],
+          "quote": "La prima cosa che vide furono degli spagnoli impiccati. Ne contò sette. Altri aspettavano il turno.",
+          "problem": "Secondo la fonte primaria (Bartolome de las Casas, Historia de las Indias, Libro I, cap. 178, seguita da Varela e Aguirre 2006), entrando nel porto di Santo Domingo il 23 agosto 1500 Bobadilla vide due forche con due spagnoli appena impiccati, non sette; sette erano gli spagnoli impiccati quella settimana secondo quanto gli era stato appena riferito dalla canoa uscita incontro alle caravelle (con altri cinque in attesa in carcere). C33 fonde i due fatti in 'trovando sette spagnoli impiccati', portando P60 a fargliene contare sette a vista.",
+          "fix": "Sostituire con: 'La prima cosa che vide, entrando in porto, furono due spagnoli impiccati. Quella settimana ne avevano già impiccati sette, gli dissero; altri aspettavano il turno.'",
+          "review_section": "### B-02 — Bobadilla a Santo Domingo vide due impiccati, non «Ne contò sette»\n- **Paragrafo:** `P60`\n- **Citazione minima:** «La prima cosa che vide furono degli spagnoli impiccati. Ne contò sette. Altri aspettavano il turno.»\n- **Tipo:** `FACT`\n- **Gravità:** `P0`\n- **Origine dell'errore (classe):** `dossier_misreading`\n- **Claim coinvolti:** `C33` *(invalidato)*\n- **Prova e certezza:** Alta. La fonte primaria sull'arrivo di Francisco de Bobadilla il 23 agosto 1500 — Bartolomé de las Casas, *Historia de las Indias*, Libro I, cap. 178 (seguita da Consuelo Varela e Isabel Aguirre 2006) — distingue nettamente due momenti: prima, quando le caravelle *La Gorda* e *El Antigua* erano ancora a una lega al largo, una canoa uscita da terra riferì che «aquella semana habian ahorcado siete hombres españoles, y que en la fortaleza de aquí estaban presos otros cinco para los ahorcar»; poi, tre o quattro ore dopo, entrando nel fiume e nel porto di Santo Domingo, «luego parecieron dos horcas, la una desta parte del rio... y la otra de la otra banda... en las cuales estaban dos hombres cristianos ahorcados, frescos de pocos dias». `C33` nel registro comprime i due dati in «trovando sette spagnoli impiccati», e `P60` trasforma la compressione in una scena visiva smentita dalla fonte («La prima cosa che vide furono degli spagnoli impiccati. Ne contò sette.»).\n- **Conseguenza sul lettore:** Consegna come fatto oculare una ricostruzione che contraddice ciò che la fonte attesta che Bobadilla vide entrando in porto (due impiccati freschi su due forche, contro sette impiccati nel corso di quella settimana).\n- **Intervento minimo e costo:** Sostituire «La prima cosa che vide furono degli spagnoli impiccati. Ne contò sette. Altri aspettavano il turno.» con «La prima cosa che vide, entrando in porto, furono due spagnoli impiccati. Quella settimana ne avevano già impiccati sette, gli dissero; altri aspettavano il turno.» Costo quasi nullo: mantiene asciuttezza, ritmo e impatto, restando fedele alla fonte.\n- **Esito:** *(aperto)*\n\n---"
+        }
+      ],
+      "rejected_before": [],
+      "paragraphs": [
+        {
+          "id": "P60",
+          "current": "In agosto sbarcò a Santo Domingo Francisco de Bobadilla, mandato dai sovrani a vedere che cosa stessero combinando i Colombo. La prima cosa che vide furono degli spagnoli impiccati. Ne contò sette. Altri aspettavano il turno.",
+          "proposed": "In agosto arrivò a Santo Domingo Francisco de Bobadilla, mandato dai sovrani a vedere che cosa stessero combinando i Colombo. Era ancora al largo quando una canoa portò le notizie: quella settimana avevano impiccato sette spagnoli, e altri cinque aspettavano il turno. Entrando in porto vide due forche, e due impiccati ancora appesi."
+        }
+      ],
+      "context_before": {
+        "id": "P59",
+        "text": "Quell'anno Juan de la Cosa, il cartografo del giuramento, firmò una grande carta del mondo. Ci mise Cuba, e intorno a Cuba, da ogni parte, ci mise il mare. La lingua la conservò."
+      },
+      "context_after": {
+        "id": "P61",
+        "text": "Aprì un'inchiesta e ascoltò ventitré testimoni. Raccontarono che l'Ammiraglio e i suoi fratelli affamavano gli spagnoli, frustavano gli spagnoli e impiccavano gli spagnoli. Saltarono fuori anche i cani e le aste degli schiavi, un po' di passaggio. Qualcuno rinfacciò a Colombo di avere punito dei bravi coloni solo perché maltrattavano gli indiani. I testimoni erano tutti spagnoli. Di isolani non ne fu sentito uno, e sì che un interprete c'era."
+      }
+    }
+  ],
+  "notes_dropped": []
+}

@@ -1,0 +1,441 @@
+- claim_id: C55
+  claim: "Nella Lettera a Luis de Santángel datata 15 febbraio 1493 (stampata a Barcellona nella primavera 1493), Cristoforo Colombo riferisce che al suo arrivo a Cuba (da lui chiamata «la isla Juana») pensò dapprima che fosse la terraferma del Catai, ma aggiunse poi di aver compreso chiaramente da altri indiani che già aveva preso a bordo che quella terra era un'isola («Yo entendía harto de otros indios, que ia tenía tomados, cómo continuamente esta tierra era isla»), giudicandola più grande di Inghilterra e Scozia insieme."
+  claim_type: citazione
+  sources:
+    - ref: "Cristoforo Colombo, Carta de Colón al escribano de ración (Luis de Santángel), datata 15 febbraio 1493 (edizione a stampa di Barcellona, 1493, trascrizione integrale su Wikisource)"
+      type: primaria
+      temporal_proximity: "coeva (febbraio–aprile 1493)"
+      independence: "documento diretto di Colombo, indipendente dal riassunto di Las Casas del Diario"
+      locator: "ed. a stampa Barcellona 1493: «Quando yo llegué a la Juana seguí io la costa della al poniente, y la fallé tan grande que pensé que sería tierra firme, la prouincia de Catayo. [...] Yo entendía harto de otros idios [indios], que ia tenía tomados, cómo continuamente esta tierra era isla, e así seguí la costa della al oriente ciento i siete leguas fasta donde fazía fin»; e oltre: «por la isla Iuana, según el qual camino puedo decir que esta isla es maior que Inglaterra y Escocia iuntas [...] según pude entender destos indios que yo tengo, los quales saben todos las yslas»"
+    - ref: "Julius E. Olson e Edward Gaylord Bourne (a cura di), The Northmen, Columbus, and Cabot, 985–1503, Charles Scribner's Sons, New York, 1906"
+      type: primaria
+      temporal_proximity: "traduzione integrale del 1906 sulla stampa di Barcellona del 1493"
+      independence: "traduzione critica di controllo della stessa lettera"
+      locator: "Letter from Columbus to Luis de Santangel, pp. 264 e 268: «I understood sufficiently from other Indians whom I had already taken, that this land, in its continuousness, was an island»; «according to what may be understood from the Indians with me, who know all the islands»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "fatto decisivo che smentisce il luogo comune secondo cui Colombo non ammise mai l'insularità di Cuba: nel febbraio 1493 la mise nero su bianco attribuendo la notizia agli indiani che aveva preso a bordo"
+  limitations: "Letto direttamente: testo spagnolo dell'edizione a stampa di Barcellona (1493) e traduzione integrale in Olson e Bourne (1906, pp. 263–272). Solo tramite altri: nulla. La stampa del 1493 è la versione pubblica rivolta alla corte e ai lettori europei (Colombo è parte in causa e presenta la propria spedizione in luce favorevole); nel Diario del novembre 1492 continuava invece a oscillare verso l'ipotesi della terraferma, cui tornò rigidamente nel giugno 1494 (C18)."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses:
+    - H2
+  verification_status: verificato
+
+- claim_id: C56
+  claim: "Il 28 ottobre 1492, approdato sulla costa nord-orientale di Cuba, Colombo annotò — secondo l'estratto del Diario — che gli indiani presi a Guanahaní e imbarcati con lui gli dissero a segni che l'isola aveva dieci grandi fiumi e che con le loro canoe non riuscivano a girarle intorno in venti giorni."
+  claim_type: fatto
+  sources:
+    - ref: "Cristoforo Colombo, Diario de a bordo del primer viaje (estratto di Bartolomé de las Casas), 28 ottobre 1492 (testo spagnolo integrale, Wikisource)"
+      type: primaria
+      temporal_proximity: "estratto compilato ca. 40–60 anni dopo da copia del diario del 1492"
+      independence: "unica fonte testuale superstite del diario del primo viaggio"
+      locator: "Domingo, 28 de octubre: «llena es de muchas aguas, según pudo entender de los indios que consigo lleva, que tomó en la isla de Guanahaní, los cuales le dicen por señas que hay diez ríos grandes y que con sus canoas no la pueden cercar en veinte días»"
+    - ref: "Julius E. Olson e Edward Gaylord Bourne (a cura di), The Northmen, Columbus, and Cabot, 985–1503, Charles Scribner's Sons, New York, 1906"
+      type: primaria
+      temporal_proximity: "traduzione integrale del 1906 dell'estratto di Las Casas"
+      independence: "traduzione inglese di riscontro"
+      locator: "Journal of the First Voyage, Sunday, 28th of October, p. 131: «These said by signs that there are ten great rivers, and that they cannot go round the island in twenty days»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "mostra fin dal primo giorno a Cuba che gli uomini di Guanahaní conoscevano la natura insulare e la vastità di Cuba; ricordare che la misura era riferita alle loro canoe («con sus canoas»)"
+  limitations: "Letto direttamente: Diario (28 ottobre 1492) nel testo spagnolo dell'estratto di Las Casas e nella traduzione di Olson e Bourne (1906, p. 131). Solo tramite altri: nulla. La traduzione di Olson e Bourne omette «con sus canoas», presente nell'originale spagnolo; il passo è un riassunto in terza persona compilato da Las Casas decenni dopo su copia del diario perduto, e registra ciò che Colombo credette di capire a segni."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C57
+  claim: "Il 30 ottobre 1492 gli indiani di Guanahaní imbarcati sulla Pinta riferirono che oltre il Capo di Palmas c'era un fiume e da lì quattro giornate fino a «Cuba»; il capitano Martín Alonso Pinzón capì che Cuba fosse una città su una grande terraferma il cui re era in guerra con il Gran Khan (da loro chiamato «Cami»/«Khamí»), confermando così la convinzione che Colombo già nutriva (dal 28 ottobre aveva creduto di capire che lì arrivassero grandi navi del Gran Khan). Decenni dopo Bartolomé de las Casas spiegò il fraintendimento: gli indiani non indicavano una città né il Gran Khan, ma la provincia centrale e aurifera di Cubanacan, da «Cuba» e «nacan» («in mezzo»)."
+  claim_type: fatto
+  sources:
+    - ref: "Cristoforo Colombo, Diario de a bordo del primer viaje (estratto di Bartolomé de las Casas), 28 e 30 ottobre 1492 (testo spagnolo integrale, Wikisource)"
+      type: primaria
+      temporal_proximity: "estratto compilato ca. 40–60 anni dopo da copia del diario del 1492"
+      independence: "fonte primaria dell'episodio di bordo del 28 e 30 ottobre 1492"
+      locator: "28 de octubre: «entendía el Almirante que allí venían naos del Gran Can, y grandes»; 30 de octubre: «Los indios que iban en la carabela Pinta dijeron que detrás de aquel cabo había un río y del río a Cuba había cuatro jornadas; y dijo el capitán de la Pinta que entendía que esta Cuba era ciudad y que aquella tierra era tierra firme muy grande que va mucho al Norte, y que el rey de aquella tierra tenía guerra con el Gran Can, al cual ellos llamaban Cami, y a su tierra o ciudad Faba, y otros muchos nombres»"
+    - ref: "Bartolomé de las Casas, Historia de las Indias, Libro I, cap. 44 (ed. Madrid 1875, Project Gutenberg #49298)"
+      type: primaria
+      temporal_proximity: "composta ca. 1527–1561 (35–65 anni dopo i fatti), da autore che visse a Cuba"
+      independence: "rielaborazione del Diario con spiegazione etimologica e geografica personale di Las Casas su Cubanacan"
+      locator: "Libro I, cap. XLIV: «Como el Almirante oyó lo que decia Martin Alonso, que conformaba con lo que él sentia ó entendia de los que llevaba tambien en su nao [...] confirmóse más su opinion»; e oltre: «aquella Cuba no era la isla toda, que así se llama, ni era ciudad, como Martin Alonso creia, sino una provincia que se llama Cubanacan, cuasi en medio de Cuba, porque nacan quiere decir, en la lengua destas islas, medio ó en medio [...] señalábanles la provincia de Cubanacan, donde hallarian las minas de oro que deseaban, ellos entendíanlo muy al revés, y aplicaban lo que hablaban del Gran Khan»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "scena chiave di apertura sui fraintendimenti: distinguere con precisione fra ciò che registra il Diario del 30 ottobre (gli indiani parlano di «Cuba» e «Cami», Pinzón intende città/terraferma/Gran Khan, confermando Colombo che già cercava il Gran Khan dal 28) e la spiegazione successiva di Las Casas su «Cubanacan»"
+  limitations: "Letto direttamente: Diario (28 e 30 ottobre 1492) in spagnolo e in Olson e Bourne (1906, pp. 131, 133–134); Las Casas, Historia de las Indias, Libro I, cap. 44 (ed. spagnola integrale). Solo tramite altri: nulla. La parola «Cubanacan» e la sua etimologia («nacan» = in mezzo) non compaiono nel Diario del 30 ottobre ma sono la spiegazione retrospettiva di Las Casas (scritta 35–65 anni dopo, da testimone che aveva vissuto a Cuba ed era polemico verso la cupidigia dell'oro degli spagnoli)."
+  supports_hypotheses:
+    - H2
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C58
+  claim: "Il 30 ottobre 1492, quando Colombo decise di inviare un presente e la lettera dei Re Cattolici al presunto sovrano dell'entroterra cubano (pensando inizialmente di mandare un marinaio che aveva svolto simili incarichi in Guinea), alcuni degli indiani di Guanahaní imbarcati con lui si offrirono di accompagnare la missione a patto di essere poi riportati alla loro terra/isola."
+  claim_type: fatto
+  sources:
+    - ref: "Cristoforo Colombo, Diario de a bordo del primer viaje (estratto di Bartolomé de las Casas), 30 ottobre 1492 (testo spagnolo integrale, Wikisource)"
+      type: primaria
+      temporal_proximity: "estratto compilato ca. 40–60 anni dopo da copia del diario del 1492"
+      independence: "fonte primaria del diario di bordo"
+      locator: "Martes, 30 de octubre: «Determinó el Almirante de llegar a aquel río y enviar un presente al rey de la tierra y enviarle la carta de los reyes, y para ella tenía un marinero que había andado en Guinea en lo mismo, y ciertos indios de Guanahaní que querían ir con él, con que después los tornasen a su tierra»"
+    - ref: "Bartolomé de las Casas, Historia de las Indias, Libro I, cap. 44 (Project Gutenberg #49298)"
+      type: primaria
+      temporal_proximity: "composta ca. 1527–1561 (35–65 anni dopo)"
+      independence: "parafrasi di Las Casas dallo stesso passo del Diario"
+      locator: "Libro I, cap. XLIV: «y ciertos de los de la dicha isla de Guanahaní, que á ir con él y acompañarle se ofrecian, con que despues, diz que, los tornasen á su isla»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "dettaglio fortissimo che apre il motivo dell'isola perduta e dimostra che gli uomini presi a Guanahaní negoziavano attivamente per tornare a casa"
+  limitations: "Letto direttamente: Diario (30 ottobre 1492) in spagnolo e in Olson e Bourne (1906, p. 134); Las Casas, Historia de las Indias, Libro I, cap. 44. Solo tramite altri: nulla. La traduzione di Olson e Bourne (p. 134: «wished to go with him, and afterwards to return to their homes») attenua la clausola condizionale spagnola «con que después los tornasen a su tierra / á su isla». La spedizione fu poi rinviata per il vento contrario (31 ottobre) e partì il 2 novembre con Rodrigo de Jerez e Luis de Torres (C13, C59)."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C59
+  claim: "Il 2 novembre 1492, insieme ai due spagnoli Rodrigo de Jerez (di Ayamonte) e Luis de Torres (ex ebreo che conosceva ebraico, caldeo e un po' d'arabo), Colombo mandò nell'entroterra di Cuba due indiani: uno di quelli che aveva preso a Guanahaní e uno degli abitanti delle case presso il fiume (Río de Mares)."
+  claim_type: fatto
+  sources:
+    - ref: "Cristoforo Colombo, Diario de a bordo del primer viaje (estratto di Bartolomé de las Casas), 2 novembre 1492 (testo spagnolo integrale, Wikisource)"
+      type: primaria
+      temporal_proximity: "estratto compilato ca. 40–60 anni dopo da copia del diario del 1492"
+      independence: "fonte primaria dell'invio dell'ambasciata"
+      locator: "Viernes, 2 de noviembre: «Acordó el Almirante enviar dos hombres españoles: el uno se llamaba Rodrigo de Jerez, que vivía en Ayamonte, y el otro era un Luis de Torres, que había vivido con el Adelantado de Murcia y había sido judío, y sabía dice que hebraico y caldeo y aun algo arábigo; y con éstos envió dos indios, uno de los que consigo traía de Guanahaní y el otro de aquellas casas que en el río estaban poblados»"
+    - ref: "Bartolomé de las Casas, Historia de las Indias, Libro I, cap. 45 (Project Gutenberg #49298)"
+      type: primaria
+      temporal_proximity: "composta ca. 1527–1561 (35–65 anni dopo)"
+      independence: "riprende fedelmente il passo del Diario"
+      locator: "Libro I, cap. XLV: «Con estos invió dos indios, uno de los que traia consigo de Guanahaní, el otro de aquellas casas que estaban en aquel rio pobladas»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "completa C13 precisando che la delegazione era composta da quattro persone (due spagnoli e due indigeni); non identificare l'uomo di Guanahaní con Diego Colón, perché il testo non ne fa il nome"
+  limitations: "Letto direttamente: Diario (2 novembre 1492) in spagnolo e in Olson e Bourne (1906, p. 136); Las Casas, Historia de las Indias, Libro I, cap. 45. Solo tramite altri: nulla. Il Diario del 2 novembre non dichiara esplicitamente se Rodrigo de Jerez fosse il marinaio già stato in Guinea menzionato il 30 ottobre, né fornisce i nomi dei due indiani."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C60
+  claim: "Rientrati nella notte del 5 novembre (registrazione del 6 novembre 1492), gli inviati riferirono che nel villaggio di circa cinquanta case i notabili li avevano fatti sedere su due sedie nella casa principale mentre tutti si sedevano intorno a terra; l'indiano che viaggiava con loro (identificato da Las Casas nella Historia come l'uomo di Guanahaní) parlò alla gente raccontando come vivevano i cristiani e che erano buona gente; poi uscirono gli uomini ed entrarono le donne, che si sedettero intorno baciando loro mani e piedi e tastandoli per vedere se fossero di carne e d'ossa come loro."
+  claim_type: fatto
+  sources:
+    - ref: "Cristoforo Colombo, Diario de a bordo del primer viaje (estratto di Bartolomé de las Casas), 6 novembre 1492 (testo spagnolo integrale, Wikisource)"
+      type: primaria
+      temporal_proximity: "estratto compilato ca. 40–60 anni dopo da copia del diario del 1492"
+      independence: "resoconto primario riferito da Jerez e Torres a Colombo"
+      locator: "Martes, 6 de noviembre: «en llegando los llevaron de brazos los más honrados del pueblo a la casa principal, y diéronles dos sillas en que se asentaron, y ellos todos se asentaron en el suelo en derredor de ellos. El indio que con ellos iba les notificó la manera de vivir de los cristianos y cómo eran buena gente. Después, saliéronse los hombres y entraron las mujeres, y sentáronse de la misma manera en derredor de ellos, besándoles las manos y los pies, atentándolos si eran de carne y de hueso como ellos»"
+    - ref: "Bartolomé de las Casas, Historia de las Indias, Libro I, cap. 46 (Project Gutenberg #49298)"
+      type: primaria
+      temporal_proximity: "composta ca. 1527–1561 (35–65 anni dopo)"
+      independence: "rielaborazione del Diario in cui Las Casas esplicita che a parlare fu l'uomo di Guanahaní"
+      locator: "Libro I, cap. XLVI: «diéronles dos sillas en que se asentaron, y todos cuantos cupieron en la casa se asentaron en cuclillas alrededor dellos; el indio que llevaban de Guanahaní, les contó la manera de vivir de los cristianos, segun que habian esperimentado, y cómo no hacian mal á nadie ni tomaban lo ajeno, ántes daban de lo que traian suyo. Desde á un rato, saliéronse todos los hombres y entraron todas las mujeres [...] y todas las que podian los tentaban y palpaban si eran de carne y de hueso como ellos»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "scena concreta e vivida dell'ambasciata mancata al Gran Khan; mantenere la cautela sul fatto che non sappiamo il nome dell'uomo di Guanahaní"
+  limitations: "Letto direttamente: Diario (6 novembre 1492) in spagnolo e in Olson e Bourne (1906, p. 140); Las Casas, Historia de las Indias, Libro I, cap. 46. Solo tramite altri: nulla. Il resoconto è mediato tre volte (racconto orale di Jerez e Torres a Colombo, annotazione di Colombo, estratto di Las Casas); nel Diario compare «El indio que con ellos iba» senza specificare quale dei due, mentre nella Historia (I, 46) Las Casas precisa «el indio que llevaban de Guanahaní»."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C61
+  claim: "Di ritorno dal villaggio cubano con Jerez e Torres (6 novembre 1492), salì alle navi un notabile del luogo insieme al figlio e a un suo uomo; Colombo li accolse con onore e pensò di portarli con sé dai Re Cattolici, ma nella notte scura il notabile — forse per paura — volle scendere a terra; poiché la nave era tirata in secco per la carenatura, Colombo non volle irritarlo e lo lasciò andare sulla promessa che sarebbe tornato all'alba, ma non tornò mai più."
+  claim_type: fatto
+  sources:
+    - ref: "Cristoforo Colombo, Diario de a bordo del primer viaje (estratto di Bartolomé de las Casas), 6 novembre 1492 (testo spagnolo integrale, Wikisource)"
+      type: primaria
+      temporal_proximity: "estratto compilato ca. 40–60 anni dopo da copia del diario del 1492"
+      independence: "unica fonte primaria dell'episodio"
+      locator: "Martes, 6 de noviembre: «Vino empero, con ellos, un principal del pueblo y un su hijo y un hombre suyo. Habló con ellos el Almirante, hízoles mucha honra [...] pensó de traerlos a los Reyes, y dice que no supo qué se le antojó; parece que de miedo, y de noche oscuro quisose ir a tierra. Y el Almirante dice que porque tenía la nao en seco en tierra, no le queriendo enojar, le dejó ir, diciendo que en amaneciendo tornaría; el cual nunca tornó»"
+    - ref: "Bartolomé de las Casas, Historia de las Indias, Libro I, cap. 46 (Project Gutenberg #49298)"
+      type: primaria
+      temporal_proximity: "composta ca. 1527–1561 (35–65 anni dopo)"
+      independence: "riprende l'episodio dal Diario aggiungendo il commento personale «y hízolo como discreto»"
+      locator: "Libro I, cap. XLVI: «vino, empero, un principal, como señor, y un hijo suyo y otro con ellos [...] Quisiérale el Almirante traer á los Reyes [...] súpitamente se quiso de noche salir á tierra; el cual, diz que, no se quiso detener por que tenia la nao en monte [...] dijo que tornaria en la mañana, pero nunca más tornó, y hízolo como discreto»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "chiusa incisiva del primo beat che introduce l'ombra dietro la commedia dell'ambasciata: Colombo voleva già portarli in Spagna e li lascia scendere solo perché la nave è in secco"
+  limitations: "Letto direttamente: Diario (6 novembre 1492) in spagnolo e in Olson e Bourne (1906, p. 141); Las Casas, Historia de las Indias, Libro I, cap. 46. Solo tramite altri: nulla. Nell'originale spagnolo del Diario e di Las Casas il soggetto della partenza notturna è al singolare (il notabile, ovviamente accompagnato dal figlio e dal suo uomo), mentre la traduzione di Olson e Bourne (p. 141) rende i pronomi al plurale («they wanted to land... they never came back»)."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C62
+  claim: "Nella Historia de las Indias (Libro I, cap. 60), Bartolomé de las Casas racconta — precisando che il fatto avvenne non nel primo ma nel secondo viaggio, quando Colombo tornò a popolare Hispaniola — l'aneddoto di un indigeno che raccolse mezzo marco d'oro (25 castellanos o pesos) avvolto in foglie o cotone per ottenere un sonaglio: tenendo l'oro nella sinistra, stese la destra dicendo «daca el cascabel» («dammi il sonaglio»), e appena lo ebbe in mano lasciò cadere l'oro e fuggì «come un cavallo», voltandosi più volte indietro nel timore di essere inseguito per aver imbrogliato lo spagnolo."
+  claim_type: fatto
+  sources:
+    - ref: "Bartolomé de las Casas, Historia de las Indias, Libro I, cap. 60 (ed. Madrid 1875, Project Gutenberg #49298)"
+      type: primaria
+      temporal_proximity: "composta ca. 1527–1561 (35–65 anni dopo il secondo viaggio, cui Las Casas non partecipò)"
+      independence: "unica fonte narrativa nota dell'aneddoto, inserito come digressione nel racconto del 26 dicembre 1492"
+      locator: "Libro I, cap. LX: «Y aunque aquí ni en este tiempo acaeció lo que contaré, porque fué despues, cuando el Almirante vino el siguiente viaje á esta isla poblar [...] hasta medio marco de oro, que contiene 25 castellanos ó pesos de oro [...] teniendo en la mano izquierda su oro, no queriéndolo primero dar, dice: «daca el cascabel,» extendiendo la derecha; dánselo, y, cogido, suelta su medio marco de oro, y vuelve las espaldas y dá á huir como un caballo, volviendo muchas veces la cabeza atras; temiendo si iban tras él, por haber engañado al que le dió el cascabel por medio marco de oro»"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "aneddoto efficacissimo per il secondo passaggio del motivo del sonaglio; va presentato esplicitamente come racconto tramandato da Las Casas («racconta Las Casas»)"
+  limitations: "Letto direttamente: Las Casas, Historia de las Indias, Libro I, cap. 60 (originale spagnolo). Solo tramite altri: nulla. Fonte tarda (Las Casas arrivò a Hispaniola solo nel 1502 e scrisse la Historia fra il 1527 e il 1561): non nomina alcun testimone oculare e usa l'aneddoto in chiave morale e ironica per illustrare l'ingenuità degli indigeni e l'avidità degli spagnoli."
+  supports_hypotheses:
+    - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C63
+  claim: "Secondo Bartolomé de las Casas (Historia de las Indias, Libro I, cap. 95), nel giugno 1494 lungo la costa meridionale di Cuba Colombo fece trattenere a bordo un indiano del posto (chiedendogli tramite l'interprete di mostrare la rotta e rispondere a domande, con la promessa di rimandarlo poi a casa), e quell'uomo gli certificò che Cuba era un'isola circondata dal mare."
+  claim_type: fatto
+  sources:
+    - ref: "Bartolomé de las Casas, Historia de las Indias, Libro I, cap. 95 (ed. Madrid 1875, Project Gutenberg #50351)"
+      type: primaria
+      temporal_proximity: "composta ca. 1527–1561 (35–65 anni dopo il 1494), basata sul diario perduto del secondo viaggio e su memorie colombine"
+      independence: "fonte narrativa principale per questa dichiarazione specifica dell'indigeno trattenuto a bordo"
+      locator: "Libro I, cap. XCV: «hizo detener un indio, rogándole á él y á ellos, por la lengua, que lo tuviesen por bien hasta que les mostrase el camino y le preguntasen algunas cosas, y que despues le dejarian volver á su casa; los cuales, aunque con alguna tristeza, mostraron tenerlo por bueno, pues podian juzgar, que si no quisieran poco les aprovechara. Este le certificó que Cuba era isla que la mar cercaba»"
+    - ref: "Pietro Martire d'Anghiera, De Orbe Novo, Decade I, Libro III (trad. Francis Augustus MacNutt, G. P. Putnam's Sons, New York, 1912, Project Gutenberg #12425)"
+      type: primaria
+      temporal_proximity: "composta dal 1494 su racconti dei reduci del secondo viaggio"
+      independence: "fonte coeva indipendente di segno opposto: riferisce che lungo la costa meridionale di Cuba gli informatori locali dissero invece che la terra non aveva fine / non era un'isola"
+      locator: "Decade I, Book III: «When our sailors questioned them concerning the size of the land, they answered that it had no end towards the west»; e poco oltre: «Their king, and a number of wise men who accompanied him, made known by signs that this land was not an island»"
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "utilizzabile nella scena di Cuba del giugno 1494 attribuendolo esplicitamente a Las Casas («secondo Las Casas»), senza farne una prova notarile coeva, poiché Pietro Martire riferisce testimonianze di segno opposto lungo la stessa costa"
+  limitations: "Letto direttamente: Las Casas, Historia de las Indias, Libro I, cap. 95 (originale spagnolo); Pietro Martire d'Anghiera, De Orbe Novo, Decade I, Libro III (trad. integrale MacNutt 1912). Solo tramite altri: nulla. Las Casas scrive decenni dopo il 1494 (da testi oggi perduti) e nella frase immediatamente successiva scarta lui stesso come «fábula» un'altra notizia attribuita allo stesso informatore (un re che parlava solo a segni); inoltre il più coevo Pietro Martire (che raccoglieva notizie dalla cerchia colombiana, interessata a sostenere la tesi della terraferma) riporta che gli abitanti negarono fosse un'isola."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C64
+  claim: "Secondo la tradizione narrata da Pietro Martire d'Anghiera (De Orbe Novo, I, 3) e ripresa da Bartolomé de las Casas (Historia de las Indias, I, 96, che cita espressamente Hernando Colón e Pietro Martire), il 7 luglio 1494 sulla costa meridionale di Cuba, durante la messa celebrata a terra, si presentò un anziano notabile locale (un ottuagenario venerabile secondo Pietro Martire; «un Cacique ó señor viejo» secondo Las Casas), offrì a Colombo frutta indigena (in un cesto secondo Pietro Martire; in una zucca/hibuera secondo Las Casas) e sedette accanto a lui per rivolgergli un discorso tradotto da Diego Colón."
+  claim_type: fatto
+  sources:
+    - ref: "Pietro Martire d'Anghiera, De Orbe Novo, Decade I, Libro III (trad. Francis Augustus MacNutt, New York, 1912, Project Gutenberg #12425)"
+      type: primaria
+      temporal_proximity: "composta negli anni 1494–1500 a corte, da interviste a reduci e a Colombo"
+      independence: "prima testimonianza scritta nota dell'episodio (umanista favorevole all'impresa ma incline alla stilizzazione classica del «buon selvaggio»)"
+      locator: "Decade I, Book III: «While assisting at Mass one day, Columbus beheld a man eighty years old, who seemed respectable though he wore no clothes, coming towards him, accompanied by a number of his people. [...] Then he presented the Admiral with a basket he was carrying, which was filled with native fruits, and finally sitting beside him, made the following speech which was interpreted by Diego Columbus»"
+    - ref: "Bartolomé de las Casas, Historia de las Indias, Libro I, cap. 96 (ed. Madrid 1875, Project Gutenberg #50351)"
+      type: primaria
+      temporal_proximity: "composta ca. 1527–1561 (35–65 anni dopo), dichiaratamente tratta da Hernando Colón e Pietro Martire"
+      independence: "sintesi tarda non indipendente, ma fonte della data esatta (7 luglio 1494) e del titolo di cacicco (da Hernando Colón)"
+      locator: "Libro I, cap. XCVI: «En 7 de Julio, salió el Almirante á tierra por oir Misa, y estándola oyendo, llegó un Cacique ó señor viejo [...] ofreciéndole una calabaza de las que llaman hibueras por aquellas islas, que sirven de escudillas, llena de cierta fruta de la tierra, asentóse cabe el Almirante en coclillas»; e in chiusura: «todo esto en sentencia saqué, de lo que escribe D. Hernando Colon, hijo del dicho primer Almirante, y de las Décadas de Pedro Mártir»"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "scena di cornice da trattare come tradizione («si racconta»): notare che il «cesto di frutta» viene da Pietro Martire mentre «7 luglio 1494», «vecchio cacicco» e «calabaza» vengono da Las Casas (via Hernando Colón)"
+  limitations: "Letto direttamente: Pietro Martire, De Orbe Novo, I, 3 (trad. integrale MacNutt 1912); Las Casas, Historia de las Indias, I, 96 (originale spagnolo). Solo tramite altri: le Historie di Hernando Colón, citate da Las Casas come propria fonte insieme a Pietro Martire. Nessun atto o diario coevo del 1494 superstite conferma l'episodio; Pietro Martire lo colloca senza data e non chiama l'ottuagenario «cacique», mentre Las Casas fonde esplicitamente Hernando Colón e Pietro Martire decenni dopo."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C65
+  claim: "Nello stesso racconto tramandato da Pietro Martire d'Anghiera (I, 3) e Bartolomé de las Casas (I, 96), l'anziano rivolge a Colombo, tramite Diego Colón, un ammonimento: sei venuto con grande potere in queste terre e hai messo gran paura nelle genti; dopo la morte le anime vanno in due luoghi, uno tenebroso e terribile per chi fa del male agli uomini, l'altro lieto e buono per chi ama la pace e la quiete; perciò, se sai di dover morire e di ricevere il premio secondo le tue opere, non far male a chi non te ne fa."
+  claim_type: citazione
+  sources:
+    - ref: "Pietro Martire d'Anghiera, De Orbe Novo, Decade I, Libro III (trad. Francis Augustus MacNutt, New York, 1912, Project Gutenberg #12425)"
+      type: primaria
+      temporal_proximity: "composta ca. 1494–1500"
+      independence: "prima versione scritta del discorso, fortemente rielaborata in latino umanistico"
+      locator: "Decade I, Book III: «It is reported to us that you have visited all these countries, which were formerly unknown to you, and have inspired the inhabitants with great fear. Now I tell and warn you, since you should know this, that the soul, when it quits the body, follows one of two courses; the first is dark and dreadful, and is reserved for the enemies and the tyrants of the human race; joyous and delectable is the second, which is reserved for those who during their lives have promoted the peace and tranquillity of others. If, therefore, you are a mortal, and believe that each one will meet the fate he deserves, you will harm no one.»"
+    - ref: "Bartolomé de las Casas, Historia de las Indias, Libro I, cap. 96 (ed. Madrid 1875, Project Gutenberg #50351)"
+      type: primaria
+      temporal_proximity: "composta ca. 1527–1561, tratta da Hernando Colón e Pietro Martire"
+      independence: "versione castigliana dipendente dalle due fonti citate"
+      locator: "Libro I, cap. XCVI: «Tú has venido con gran poder á estas tierras que nunca tú ántes viste, y, con tu venida, en todos los pueblos y gentes dellas has puesto gran temor, hágote saber, que, segun lo que acá sentimos, dos lugares hay en la otra vida donde van las ánimas de los cuerpos salidas, uno malo y lleno de tinieblas, guardado para los que turban y hacen mal al linaje de los hombres; otro lugar es alegre y bueno, donde se han de aposentar los que, miéntras acá vivieren, aman la paz y quietud de las gentes, y por tanto, si tú sientes que has de morir, y que á cada uno, segun lo que acá hiciere acullá le debe de responder el premio, no harás mal ni daño á quien contra tí mal ó daño no cometiere»"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "discorso celeberrimo, da rendere come tradizione («si racconta») e senza spacciarlo per trascrizione stenografica di parole taíno"
+  limitations: "Letto direttamente: Pietro Martire, De Orbe Novo, I, 3 (trad. integrale MacNutt 1912); Las Casas, Historia de las Indias, I, 96 (originale spagnolo). Solo tramite altri: le Historie di Hernando Colón, citate da Las Casas. Il discorso passa attraverso traduzione orale (Diego Colón), resoconto europeo, retorica umanistica latina di Pietro Martire (ispirata al topos classico dell'età dell'oro e del filosofo naturale) e teologia morale di Las Casas."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C66
+  claim: "Nella stessa tradizione di Pietro Martire (I, 3) e Las Casas (I, 96), Colombo risponde all'anziano dicendosi lieto di sapere che anche loro conoscono la sorte delle anime dopo la morte, e afferma di essere stato mandato dai potenti Re di Castiglia per prendere possesso di quelle terre (in Pietro Martire), per frenare o combattere i cannibali/caribi e i malvagi, e per onorare e difendere i buoni affinché tutti vivano in pace."
+  claim_type: citazione
+  sources:
+    - ref: "Pietro Martire d'Anghiera, De Orbe Novo, Decade I, Libro III (trad. Francis Augustus MacNutt, New York, 1912, Project Gutenberg #12425)"
+      type: primaria
+      temporal_proximity: "composta ca. 1494–1500"
+      independence: "prima versione scritta della replica di Colombo"
+      locator: "Decade I, Book III: «He then informed the old man that he had been sent thither by the King and Queen of Spain to take possession of those countries hitherto unknown to the outside world, and that, moreover, he would make war upon the cannibals and all the natives guilty of crimes, punishing them according to their deserts. As for the innocent, he would protect and honour them because of their virtues.»"
+    - ref: "Bartolomé de las Casas, Historia de las Indias, Libro I, cap. 96 (ed. Madrid 1875, Project Gutenberg #50351)"
+      type: primaria
+      temporal_proximity: "composta ca. 1527–1561, tratta da Hernando Colón e Pietro Martire"
+      independence: "versione castigliana dipendente da Hernando Colón e Pietro Martire"
+      locator: "Libro I, cap. XCVI: «le hacia saber que él era enviado por unos Reyes grandes, ricos y poderosos, sus señores [...] no para otro fin, sino para saber si algunos hobiese que hiciesen mal á otros, como habia oido decir que habia por estas mares algunas gentes que llaman caníbales ó caribes [...] para los refrenar é impedir que no lo hiciesen, y á los buenos honrarlos y defenderlos, y trabajar que todos viviesen, sin perjuicio de otros, pacíficos»"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "chiude il dialogo del 7 luglio 1494 come tradizione, creando contrasto silenzioso con ciò che avverrà a Hispaniola pochi mesi dopo senza bisogno di commento"
+  limitations: "Letto direttamente: Pietro Martire, De Orbe Novo, I, 3 (trad. integrale MacNutt 1912); Las Casas, Historia de las Indias, I, 96 (originale spagnolo). Solo tramite altri: le Historie di Hernando Colón, citate da Las Casas. La risposta riflette la linea apologetica di Colombo e della sua cerchia (difesa degli innocenti contro i Caribi); in Pietro Martire include esplicitamente la presa di possesso delle terre per i Re di Spagna."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C67
+  claim: "Secondo Bartolomé de las Casas (Historia de las Indias, Libro I, cap. 105), di fronte all'impossibilità di raccogliere il tributo trimestrale del sonaglio d'oro del 1495, il cacicco Guarionex (signore della Vega Real) propose più volte a Colombo di coltivare con la sua gente per il Re di Castiglia un immenso campo di pane (un «conuco», piantagione di manioca/cazabí) da un mare all'altro — dalla Isabela fino a Santo Domingo, circa 55 leghe — purché non gli chiedesse oro, perché i suoi sudditi non sapevano estrarlo; è lo stesso Las Casas ad aggiungere per inciso che un tale raccolto di pane avrebbe sfamato tutta la Castiglia per dieci anni."
+  claim_type: fatto
+  sources:
+    - ref: "Bartolomé de las Casas, Historia de las Indias, Libro I, cap. 105 (ed. Madrid 1875, Project Gutenberg #50351)"
+      type: primaria
+      temporal_proximity: "composta ca. 1527–1561 (35–65 anni dopo il 1495, prima dell'arrivo di Las Casas nel 1502)"
+      independence: "unica fonte narrativa nota della proposta specifica di Guarionex"
+      locator: "Libro I, cap. CV: «Por esta razon el rey Guarionex, señor de la gran vega, dijo muchas veces al Almirante, que si queria que hiciese un conuco, que era labranza de pan, para el Rey de Castilla, tan grande que durase ó llegase desde la Isabela hasta Sancto Domingo, que es de mar á mar, y hay de camino, buenas, 55 leguas, (y esto era tanto, que se mantuviera, cuanto al pan, diez años toda Castilla), que él la haría con su gente, con que no le pidiese oro porque sus vasallos cogerlo no sabian»"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "dettaglio potente che mostra come i capi taíno avessero proposte razionali proprie; attribuire chiaramente a Las Casas la stima iperbolica («da sfamare la Castiglia per dieci anni»), che nel testo originale è una sua parentesi esplicativa e non parole di Guarionex"
+  limitations: "Letto direttamente: Las Casas, Historia de las Indias, Libro I, cap. 105 (originale spagnolo). Solo tramite altri: nulla. Fonte tarda (35–65 anni dopo) e fortemente schierata in difesa dei Taíno contro il tributo spagnolo; Las Casas usa inoltre il riferimento geografico posteriore «desde la Isabela hasta Sancto Domingo» (città fondata solo nel 1496–1498) e introduce lui stesso tra parentesi il calcolo sui dieci anni di pane per la Castiglia."
+  supports_hypotheses:
+    - H3
+    - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C68
+  claim: "In Historia de las Indias (Libro I, cap. 105), Bartolomé de las Casas spiega il rifiuto di Colombo verso la proposta di Guarionex con il bisogno di ripagare le grandi spese sostenute dai Re di Castiglia, di zittire i detrattori vicini alla corte e con la sua condizione di «uomo straniero e solo» («como hombre extranjero y sólo, como él decia, desfavorecido») il cui credito dipendeva unicamente dalle ricchezze inviate in Spagna — oltre che con la sua ignoranza del diritto — sicché non si curò dei campi offerti ma solo del sonaglio d'oro che aveva imposto."
+  claim_type: interpretazione
+  sources:
+    - ref: "Bartolomé de las Casas, Historia de las Indias, Libro I, cap. 105 (ed. Madrid 1875, Project Gutenberg #50351)"
+      type: primaria
+      temporal_proximity: "composta ca. 1527–1561 (35–65 anni dopo il 1495)"
+      independence: "interpretazione di Las Casas sui moventi di Colombo, con richiamo diretto all'autodefinizione dell'Ammiraglio («como él decia, desfavorecido»)"
+      locator: "Libro I, cap. CV: «Pero el Almirante, con el gran deseo que tenia de dar provecho á los reyes de Castilla para recompensar los grandes gastos que hasta entónces habian hecho y hacian [...] y por refrenar los murmuradores [...] y como hombre extranjero y sólo (como él decia, desfavorecido), y que no parecia depender todo su favor sino de las riquezas que á los Reyes destas tierras les proviniesen [...] así que no curaba de lo que Guarionex le importunaba y de las labranzas que ofrecia, sino del cascabel de oro que impuesto habia»"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "spiega la pressione politica ed economica dietro l'ostinazione di Colombo sul sonaglio d'oro, senza assolverlo né ridurlo a pura crudeltà irrazionale"
+  limitations: "Letto direttamente: Las Casas, Historia de las Indias, Libro I, cap. 105 (originale spagnolo). Solo tramite altri: nulla. Si tratta di un'analisi retrospettiva dei moventi di Colombo scritta da Las Casas decenni dopo (che altrove difende la buona fede personale dell'Ammiraglio pur condannandone duramente gli ordini e la «ceguedad é ignorancia del derecho»)."
+  supports_hypotheses:
+    - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C69
+  claim: "Nella Lettera del Quarto Viaggio (Lettera Rarissima, Giamaica, 7 luglio 1503), Colombo riferisce che lungo la costa dell'America centrale gli abitanti gli parlarono della provincia di Ciguare, posta a nove giornate di cammino per terra verso ponente, circondata o bagnata dal mare («la mar boxa á Ciguare»), annotando che quelle terre stanno rispetto a Veragua «come Tortosa rispetto a Fuenterrabía, o Pisa rispetto a Venezia» (cioè sul mare opposto, dall'altra parte dell'istmo), e aggiungendo che sempre secondo loro da lì il fiume Gange distava dieci giornate."
+  claim_type: citazione
+  sources:
+    - ref: "Cristoforo Colombo, Carta del cuarto viaje / Lettera Rarissima (Giamaica, 7 luglio 1503), in Martín Fernández de Navarrete, Colección de los viages y descubrimientos que hicieron por mar los españoles, Tomo I, Madrid, 1825"
+      type: primaria
+      temporal_proximity: "coeva (7 luglio 1503)"
+      independence: "testo originale spagnolo della lettera diretta di Colombo ai Re Cattolici"
+      locator: "Tomo I, pp. 447–448: «de la provincia de Ciguare, que según ellos, es descrita nueve jornadas de andadura por tierra al Poniente [...] También dicen que la mar boxa á Ciguare, y de allí á 10 jornadas es el rio de Gangues. Parece que estas tierras están con Veragua, como Tortosa con Fuenterabia, ó Pisa con Venecia»"
+    - ref: "Julius E. Olson e Edward Gaylord Bourne (a cura di), The Northmen, Columbus, and Cabot, 985–1503, Charles Scribner's Sons, New York, 1906"
+      type: primaria
+      temporal_proximity: "traduzione integrale del 1906 della stessa lettera del 1503"
+      independence: "traduzione inglese di controllo"
+      locator: "Letter of Columbus on the Fourth Voyage, pp. 394–395: «Ciguare, which according to their account, is nine days journey across the country westward [...] They also say that the sea surrounds Ciguare, and that at ten days' journey from thence is the river Ganges; these lands appear to hold the same relation to Veragua, as Tortosa to Fontarabia, or Pisa to Venice»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "mostra insieme un'informazione geografica reale ricevuta dai locali (l'altro mare, il Pacifico, a nove giornate di cammino attraverso l'istmo) e l'immediata sovrapposizione asiatica di Colombo (il Gange a dieci giornate); non parlare di «oltre i monti», assente nel testo"
+  limitations: "Letto direttamente: Lettera del Quarto Viaggio (7 luglio 1503) in spagnolo (Navarrete, Colección, vol. I, pp. 447–448) e in inglese (Olson e Bourne 1906, pp. 394–395). Solo tramite altri: nulla. La lettera è scritta da Colombo in condizioni disperate (naufrago in Giamaica) per persuadere i sovrani del valore asiatico e aurifero delle sue scoperte; il testo non nomina montagne tra Veragua e l'altro mare, ma parla di «nueve jornadas de andadura por tierra al Poniente»."
+  supports_hypotheses:
+    - H2
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C70
+  claim: "Nel 1508 il governatore di Hispaniola Nicolás de Ovando (Comendador Mayor) incaricò il capitano galiziano Sebastián de Ocampo (già venuto nelle Indie con Colombo nel secondo viaggio) di circumnavigare Cuba con due navi per accertare finalmente se fosse isola o terraferma; Ocampo costeggiò l'isola da nord a ovest, carenò nel porto poi detto de Carenas (L'Avana), doppiò il capo di San Antonio, rientrò lungo la costa sud e dopo circa otto mesi portò a Ovando la certezza che Cuba era un'isola."
+  claim_type: fatto
+  sources:
+    - ref: "Bartolomé de las Casas, Historia de las Indias, Libro II, cap. 41 (ed. Madrid 1875, Project Gutenberg #53171)"
+      type: primaria
+      temporal_proximity: "composta ca. 1527–1561 (20–50 anni dopo, da testimone residente a Hispaniola dal 1502 e poi tra i primi spagnoli a Cuba)"
+      independence: "fonte narrativa primaria principale sulla spedizione di Ocampo"
+      locator: "Libro II, cap. XLI: «Acordó tambien por este tiempo, que era el año de 508, el Comendador Mayor, enviar á descubrir del todo á la isla de Cuba, porque hasta entónces no se sabia si era isla ó tierra firme [...] envió por Capitan á un hidalgo gallego, llamado Sebastian de Campo [...] Partió este Sebastian de Campo con dos navíos, y en cada uno sólos marineros [...] la rodeó toda [...] doblando el dicho cabo [...] De allí se vino costeando la isla, y trujo al Comendador las nuevas de ser isla; en lo cual gastó, sino me he olvidado, ocho meses»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "chiude definitivamente, due anni dopo la morte di Colombo, il filo narrativo sull'insularità di Cuba"
+  limitations: "Letto direttamente: Las Casas, Historia de las Indias, Libro II, cap. 41 (originale spagnolo). Solo tramite altri: nulla. Las Casas scrive il cognome «Sebastian de Campo» (nella storiografia moderna Sebastián de Ocampo) e precisa «sino me he olvidado» riguardo alla durata di otto mesi; alcuni storici estendono il viaggio al 1508–1509."
+  supports_hypotheses:
+    - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C71
+  claim: "Nella Historia de las Indias (Libro II, cap. 43), Bartolomé de las Casas riferisce — segnalandolo espressamente come voce raccolta («Díjose», «segun se dijo») — che i primi spagnoli giunti con due navi alle Bahamas per deportarne gli abitanti verso Hispaniola dissero ai Lucayos che venivano dall'isola dove le anime dei loro padri, parenti e cari riposavano in pace e letizia, e che se volevano rivederli le navi ve li avrebbero portati; con quell'inganno uomini e donne salirono a bordo, per ritrovarsi invece alle miniere di Hispaniola."
+  claim_type: fatto
+  sources:
+    - ref: "Bartolomé de las Casas, Historia de las Indias, Libro II, cap. 43 (ed. Madrid 1875, Project Gutenberg #53171)"
+      type: primaria
+      temporal_proximity: "composta ca. 1527–1561 (ca. 20–50 anni dopo le razzie del 1509–1513, contemporanee alla permanenza di Las Casas a Hispaniola)"
+      independence: "fonte narrativa spagnola principale sull'inganno delle anime dei morti"
+      locator: "Libro II, cap. XLIII: «Díjose, que, al principio, los primeros nuestros que á esta vendimia llegaron, en estas islas de los Lucayos [...] llegados dos navíos á ellas [...] dijéronles que iban desta isla Española, donde las ánimas de sus padres y parientes, y de los que bien querian, estaban en holganza, y que si querian venir á vellos, que en aquellos navíos los traerian [...] Así que, con éstas persuasiones y malvadas palabras, los primeros que allí fueron, segun se dijo, engañaron aquellas inocentísimas gentes, á que se dejasen meter en los navíos, hombres y mujeres»"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "scena potentissima da presentare esplicitamente come tradizione («si racconta»), esattamente come fa lo stesso Las Casas («Díjose», «segun se dijo»)"
+  limitations: "Letto direttamente: Las Casas, Historia de las Indias, Libro II, cap. 43 (originale spagnolo). Solo tramite altri: nulla. Las Casas visse a Hispaniola negli anni delle deportazioni ma non partecipò alle razzie nelle Bahamas e presenta espressamente l'episodio come notizia riferita («Díjose», «segun se dijo»), in un capitolo di durissima denuncia contro i razziatori spagnoli e la licenza concessa da Ferdinando d'Aragona."
+  supports_hypotheses:
+    - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C72
+  claim: "Bartolomé de las Casas salpò da Sanlúcar il 13 febbraio 1502 con la grande flotta di 32 navi del nuovo governatore Nicolás de Ovando (Comendador de Lares) e sbarcò a Santo Domingo, a Hispaniola, il 15 aprile 1502, come egli stesso attesta in prima persona nella Historia de las Indias (Libro II, cap. 3)."
+  claim_type: data
+  sources:
+    - ref: "Bartolomé de las Casas, Historia de las Indias, Libro II, cap. 3 (ed. Madrid 1875, Project Gutenberg #53171)"
+      type: primaria
+      temporal_proximity: "autobiografica (composta ca. 1527–1561 su esperienza diretta del 1502)"
+      independence: "testimonianza diretta in prima persona dell'autore sul proprio sbarco a Hispaniola"
+      locator: "Libro II, cap. III: «Partió de Sant Lúcar á 13 dias de Febrero, primer domingo de Cuaresma, entrante año de 1502. [...] Llegó á esta isla, y entró en este puerto de Sancto Domingo, á 15 dias de Abril [...] Yo lo oí por mis oidos mismos, porque yo vine aquel viaje con el Comendador de Lares á esta isla»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "ancora cronologico essenziale per la chiusa: poiché Las Casas arrivò a Hispaniola nel 1502, l'interprete Diego Colón era ancora vivo sull'isola negli anni 1500 per poter vivere «molti anni conversando con noi»"
+  limitations: "Letto direttamente: Las Casas, Historia de las Indias, Libro II, cap. 3 (originale spagnolo). Solo tramite altri: nulla. Testimonianza autobiografica diretta dell'autore, coerente con la biografia consolidata di Las Casas."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C73
+  claim: "Nella Historia de las Indias (Libro I, cap. 94), Bartolomé de las Casas identifica (con la cautela «á lo que yo creo» riferita alla sua presenza nel maggio 1494) l'interprete portato da Guanahaní in Castiglia e riportato indietro con «un Diego Colon», aggiungendo che «dopo visse in quest'isola [Hispaniola] molti anni conversando con noi» («el cual, despues vivió en esta isla muchos años conversando con nosotros»). In tutti e cinque i tomi della Historia de las Indias Las Casas non riferisce altrove alcuna conversazione avuta con lui."
+  claim_type: citazione
+  sources:
+    - ref: "Bartolomé de las Casas, Historia de las Indias, Libro I, cap. 94 (ed. Madrid 1875, Project Gutenberg #50351), con spoglio integrale dei 5 tomi (Project Gutenberg #49298, #50351, #53171, #56283, #53131)"
+      type: primaria
+      temporal_proximity: "testimonianza personale di Las Casas (residente a Hispaniola dal 1502), composta ca. 1527–1561"
+      independence: "unica fonte che attesta la lunga permanenza dell'interprete Diego Colón a Hispaniola dopo il 1502"
+      locator: "Libro I, cap. XCIV: «Y porque los indios que llevaba el Almirante consigo (que era, á lo que yo creo, un Diego Colon, de los que el viaje primero habia tomado en la isla de Guanahaní y lo habia llevado á Castilla y vuelto, el cual, despues vivió en esta isla muchos años conversando con nosotros), hacian mucho caso señalando hácia la parte donde estaba la isla Jamáica»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "integra e corregge il limite di C21 (mostrando che l'interprete sopravvisse fino agli anni di Las Casas a Hispaniola, dopo il 1502) e regge pienamente la chiusa: Las Casas non trascrive mai altrove quelle conversazioni; non attribuirgli però un anno preciso di morte né un dialogo documentato"
+  limitations: "Letto direttamente: Las Casas, Historia de las Indias, Libro I, cap. 94 e spoglio integrale di tutti e 5 i tomi (Libri I–III, PG #49298, #50351, #53171, #56283, #53131). Solo tramite altri: nulla. Nello spagnolo del Cinquecento «conversando con nosotros» indica anzitutto il vivere e trattare abitualmente insieme (dal latino conversari), non necessariamente un colloquio specifico trascritto; oltre a I, 94 e I, 96 (discorso del 7 luglio 1494), nei 5 tomi compare solo un fugace riferimento in I, 119 ai «pueblos del Cacique que tenia por nombre Diego Colon» (ca. 1497), senza chiarire se sia la stessa persona e senza alcun discorso riportato."
+  supports_hypotheses:
+    - H3
+    - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C74
+  claim: "Con carta regia data a Santarém il 3 marzo 1486, re Giovanni II del Portogallo concesse a Fernão Dulmo (cavaliere della casa reale e capitano sull'isola Terceira nelle Azzorre) la capitania ereditaria di una grande isola, isole o terraferma per costa che si presumeva essere la leggendaria isola delle Sette Città, da cercare a proprie spese; con contratto del 12 luglio 1486 (confermato dal re il 24 luglio e integrato il 4 agosto 1486) Dulmo associò João Afonso do Estreito di Madera per armare due caravelle provviste per sei mesi in partenza da Terceira nel marzo 1487 (con un cavaliere tedesco a bordo), ma non rimane alcuna notizia di risultati o di terre raggiunte."
+  claim_type: fatto
+  sources:
+    - ref: "Carta regia di D. João II del 3 marzo 1486 (Santarém), inserita nella conferma regia del 24 luglio 1486 del contratto fra Fernão Dulmo e João Afonso do Estreito (Lisbona, 12 luglio 1486), e carta regia del 4 agosto 1486 (Chancellaria de D. João II, liv. 4, fl. 89 v. e 101 v.; liv. 19, fl. 87 v.), in José Ramos-Coelho (a cura di), Alguns documentos do Archivo Nacional da Torre do Tombo ácerca das navegações e conquistas portuguezas, Imprensa Nacional, Lisboa, 1892"
+      type: primaria
+      temporal_proximity: "coeva (3 marzo, 12 luglio, 24 luglio e 4 agosto 1486)"
+      independence: "atti originali della cancelleria regia portoghese indipendenti da Colombo"
+      locator: "pp. 58–62: «veo ora a nós, e nos dise como elle nos queria dar achada huiia gramde ylha ou ylhas ou terra firme per costa, que se presume seer a ylha das Sete Gidades, e esto todo aa sua propia custa e despesa [...] Dada em a nossa villa de Samtarem a tres dias do mes de Março, anno [...] de mil iiijº lxxxbj (1486)»; contratto 12 luglio / conferma 24 luglio 1486: «arme duas caravellas [...] per todo o mes de Março primeiro que vem de mil e iiijº lxxxbij (1487) annos na ylha Terçeira dos Açores [...] E quamto he ao cavalleiro allemam, que em companhia d elles ha de hir»; carta 4 agosto 1486: «provida para seis mezes»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "solo per l'analisi del mondo senza di lui (non nel testo narrativo): documenta l'esistenza di tentativi portoghesi verso ovest dalle Azzorre prima del 1492, ma privi di esito noto (anche perché partire dalle Azzorre portava contro i venti occidentali)"
+  limitations: "Letto direttamente: trascrizione integrale dei documenti della Torre do Tombo (3 marzo, 12 luglio, 24 luglio e 4 agosto 1486) in Ramos-Coelho (1892, pp. 58–62). Solo tramite altri: nulla. I documenti attestano l'autorizzazione e il contratto per la partenza prevista nel marzo 1487, ma non provano che la spedizione sia effettivamente salpata né tantomeno che abbia raggiunto terre a occidente."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato

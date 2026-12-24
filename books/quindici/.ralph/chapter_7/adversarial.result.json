@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "chapter": "7",
+  "phase": "adversarial",
+  "input_sha256": "31d95741369d1d4f820e1347522a13542bd78270fb53bb32a4f25a321d3dd992",
+  "verdict": "BLOCKING",
+  "blocking": 2,
+  "advisory": 3,
+  "findings_by_class": {
+    "manuscript_error": 1,
+    "dossier_misreading": 2,
+    "inadequate_source": 2,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C01, C03, C04, C05, C19, C35, C38: Marianne Mahn-Lot, 'Colombo, Cristoforo', Dizionario Biografico degli Italiani, vol. 27, Treccani, 1982 (testo integrale online); verifica delle quote di finanziamento (1M+1M in Mahn-Lot), delle Capitolazioni, del giuramento di Cuba e della perdita del governo nel 1500",
+    "C04: Capitulaciones de Santa Fe (17 aprile 1492, trascrizione registro Archivo de la Corona de Aragón, Wikisource); verificati titoli, decimo e formula 'islas y tierras firmes' senza menzione dell'Asia",
+    "C02, C11, C12, C14, C15, C27, C29, C35, C69: Julius E. Olson & Edward Gaylord Bourne (a cura di), The Northmen, Columbus, and Cabot, 985-1503 (1906, Project Gutenberg #18571); verificati passi del Diario, 'another world' (p. 352 n. 2), Lettera alla nutrice (p. 381) e Lettera del Quarto Viaggio (pp. 394-398, Ciguare, Pisa/Venezia, Gange, Alfragano)",
+    "C10, C11, C12, C13, C14, C56, C57, C58, C59, C60, C61: Cristoforo Colombo / Bartolomé de las Casas, Diario de a bordo del primer viaje (testo spagnolo integrale, Wikisource); verificati 11-14 ottobre, 28 e 30 ottobre, 2 e 6 novembre, 25-26 dicembre 1492 e 2 gennaio 1493",
+    "C05, C10, C14, C25, C33, C35, C46, C57, C58, C61, C62, C63, C64, C65, C66, C67, C68, C70, C71, C72, C73: Bartolomé de las Casas, Historia de las Indias, Tomi I-III (Project Gutenberg #49298, #50351, #53171); verificati I.34 (medio cuento), I.39 (Triana e 10.000 maravedi), I.44-46 (Cubanacan e ambasciata), I.60 ('Chuque, chuque cascabeles' = 'Toma, y daca', smentisce P17; aneddoto del cavallo), I.94-96 (Diego Colon 'conversando con nosotros', Cuba isola, vecchio cacicco del 7 luglio 1494), I.102, I.105-106 e I.114 (tributo, Guarionex, assenza di Guacanagari in I.105-106), I.178-181 (Bobadilla: due forche con due impiccati visti in porto e sette impiccati quella settimana riferiti dalla canoa, smentisce C33/P60; cuoco Espinosa), II.3 (sbarco 15 aprile 1502), II.41 (Ocampo 1508), II.43-45 (Lucayos, inganno delle anime, 40.000)",
+    "C21, C22, C63, C64, C65, C66: Pietro Martire d'Anghiera, De Orbe Novo, Decade I, Libri III-IV (trad. MacNutt 1912, Project Gutenberg #12425); verificati Diego Colon interprete di Guanahani, incomprensione linguistica a ovest di Cuba, discorso dell'ottuagenario con cesto di frutta e matrimonio con la sorella di Guarionex",
+    "C16, C17, C18, C20, C23, C24, C25, C28, C37, C49, C55: riscontro su estratti testuali letterali a stampa/web di Carta a Luis de Santangel (1493), Memorial de Antonio de Torres (30 gennaio 1494), atto notarile di Fernan Perez de Luna (12 giugno 1494, Navarrete II), lettera di Michele da Cuneo (1495), cedole reali del 12 e 16 aprile 1495, Relacion del tercer viaje (1498), Libro de las profecias (1504), Brevisima relacion di Las Casas (1552) e iscrizione della Tabula Terre Nove di Waldseemuller (1513)"
+  ],
+  "inaccessible_sources": [
+    "C25, C33, C34: Consuelo Varela, 'La vida en la colonia durante el virreinato colombino' (Huelva, 2006; PDF UNIA non recuperabile direttamente) e C. Varela / I. Aguirre, La caida de Cristobal Colon (2006), non aperti in testo integrale",
+    "C25, C35, C36: Hernando Colon, Historie / Historia del Almirante, testo integrale non aperto direttamente",
+    "C32, C52: Jose Luis Ferreira, 'The Discovery of Brazil', Encyclopaedia of Portuguese Expansion (2009), URL diretto non raggiungibile (404)",
+    "C39, C42: Massimo Livi Bacci, La catastrofe non era un destino (2006), Alexander Koch et al., Quaternary Science Reviews 207 (2019), e Repartimiento del 1514, non aperti in testo integrale",
+    "C47, C48: William F. Keegan, The People Who Discovered Columbus (1992) e Antonio de Herrera, Historia general (1601), non aperti in testo integrale",
+    "C02, C05, C30, C48: Samuel Eliot Morison, Admiral of the Ocean Sea (1942) e Alice Bache Gould, Nueva lista documentada (1984), non aperti in testo integrale"
+  ],
+  "invalidated_claims": [
+    {
+      "claim_id": "C33",
+      "reason": "La fonte primaria sull'arrivo di Francisco de Bobadilla il 23 agosto 1500 (Bartolome de las Casas, Historia de las Indias, Libro I, cap. 178, seguita da Varela e Aguirre 2006) distingue nettamente tra i due spagnoli impiccati visti su due forche all'ingresso del porto di Santo Domingo ('dos horcas... en las cuales estaban dos hombres cristianos ahorcados, frescos de pocos dias') e i sette spagnoli impiccati quella settimana di cui Bobadilla fu informato prima di entrare in porto dalla canoa uscita incontro alle caravelle (con altri cinque prigionieri in carcere). C33 comprime i due dati in 'trovando sette spagnoli impiccati', inducendo P60 a scrivere 'La prima cosa che vide furono degli spagnoli impiccati. Ne conto sette.'"
+    }
+  ],
+  "findings": [
+    {
+      "id": "B-01",
+      "kind": "FACT",
+      "severity": "P0",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C14"
+      ],
+      "paragraphs": [
+        "P17"
+      ],
+      "quote": "Gli uomini tenevano alti dei pezzi d'oro e gridavano: «Chuq chuq!» Volevano un sonaglio, di quelli che si legano alla zampa dei falchi, e ne facevano il verso perché non ci fossero equivoci. E non ce ne furono.",
+      "problem": "Il capitolo afferma come fatto che gli isolani imitassero il suono del sonaglio ('ne facevano il verso'), ma il Diario del 26 dicembre 1492 non dice questo ('diciendo chuq chuq por cascabeles'), C14 non lo afferma e lo stesso Bartolome de las Casas nella Historia de las Indias (Libro I, cap. 60) traduce esplicitamente la parola taino 'Chuque, chuque cascabeles' come 'Toma, y daca cascabeles' ('prendi e dammi sonagli').",
+      "fix": "Sostituire 'e ne facevano il verso perché non ci fossero equivoci. E non ce ne furono.' con 'nella loro lingua voleva dire «prendi e dammi». Di equivoci non ce ne furono.'"
+    },
+    {
+      "id": "B-02",
+      "kind": "FACT",
+      "severity": "P0",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C33"
+      ],
+      "paragraphs": [
+        "P60"
+      ],
+      "quote": "La prima cosa che vide furono degli spagnoli impiccati. Ne contò sette. Altri aspettavano il turno.",
+      "problem": "Secondo la fonte primaria (Bartolome de las Casas, Historia de las Indias, Libro I, cap. 178, seguita da Varela e Aguirre 2006), entrando nel porto di Santo Domingo il 23 agosto 1500 Bobadilla vide due forche con due spagnoli appena impiccati, non sette; sette erano gli spagnoli impiccati quella settimana secondo quanto gli era stato appena riferito dalla canoa uscita incontro alle caravelle (con altri cinque in attesa in carcere). C33 fonde i due fatti in 'trovando sette spagnoli impiccati', portando P60 a fargliene contare sette a vista.",
+      "fix": "Sostituire con: 'La prima cosa che vide, entrando in porto, furono due spagnoli impiccati. Quella settimana ne avevano già impiccati sette, gli dissero; altri aspettavano il turno.'"
+    }
+  ]
+}

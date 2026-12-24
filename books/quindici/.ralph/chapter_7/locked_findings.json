@@ -1,0 +1,35 @@
+{
+  "approved_sha": "65327886f206ba4ecdf27ef85509f113582f5f11d398d6ca91da5c0eca464f04",
+  "approved_words": 3371,
+  "findings": [
+    {
+      "id": "B-01",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C14"
+      ],
+      "quote": "Gli uomini tenevano alti dei pezzi d'oro e gridavano: «Chuq chuq!» Volevano un sonaglio, di quelli che si legano alla zampa dei falchi, e ne facevano il verso perché non ci fossero equivoci. E non ce ne furono.",
+      "problem": "Il capitolo afferma come fatto che gli isolani imitassero il suono del sonaglio ('ne facevano il verso'), ma il Diario del 26 dicembre 1492 non dice questo ('diciendo chuq chuq por cascabeles'), C14 non lo afferma e lo stesso Bartolome de las Casas nella Historia de las Indias (Libro I, cap. 60) traduce esplicitamente la parola taino 'Chuque, chuque cascabeles' come 'Toma, y daca cascabeles' ('prendi e dammi sonagli').",
+      "fix": "Sostituire 'e ne facevano il verso perché non ci fossero equivoci. E non ce ne furono.' con 'nella loro lingua voleva dire «prendi e dammi». Di equivoci non ce ne furono.'",
+      "accepted_text": [
+        "Il cacicco del luogo, Guacanagarí, mandò tutte le canoe che aveva. Scaricarono in poche ore, e all'inventario non mancava uno spillo. La mattina dopo venne lui stesso, quasi in lacrime, a consolare l'Ammiraglio. Mentre parlavano si avvicinò un'altra canoa. Gli uomini tenevano alti dei pezzi d'oro e gridavano: «Chuq chuq!» Nella loro lingua, spiega Las Casas, voleva dire «prendi e dammi». Quello che chiedevano era un sonaglio, di quelli che si legano alla zampa dei falchi. Di equivoci non ce ne furono."
+      ]
+    },
+    {
+      "id": "B-02",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C33"
+      ],
+      "quote": "La prima cosa che vide furono degli spagnoli impiccati. Ne contò sette. Altri aspettavano il turno.",
+      "problem": "Secondo la fonte primaria (Bartolome de las Casas, Historia de las Indias, Libro I, cap. 178, seguita da Varela e Aguirre 2006), entrando nel porto di Santo Domingo il 23 agosto 1500 Bobadilla vide due forche con due spagnoli appena impiccati, non sette; sette erano gli spagnoli impiccati quella settimana secondo quanto gli era stato appena riferito dalla canoa uscita incontro alle caravelle (con altri cinque in attesa in carcere). C33 fonde i due fatti in 'trovando sette spagnoli impiccati', portando P60 a fargliene contare sette a vista.",
+      "fix": "Sostituire con: 'La prima cosa che vide, entrando in porto, furono due spagnoli impiccati. Quella settimana ne avevano già impiccati sette, gli dissero; altri aspettavano il turno.'",
+      "accepted_text": [
+        "In agosto arrivò a Santo Domingo Francisco de Bobadilla, mandato dai sovrani a vedere che cosa stessero combinando i Colombo. Era ancora al largo quando una canoa portò le notizie: quella settimana avevano impiccato sette spagnoli, e altri cinque aspettavano il turno. Entrando in porto vide due forche, e due impiccati ancora appesi."
+      ]
+    }
+  ],
+  "invalidated_claims": [
+    "C33"
+  ]
+}
