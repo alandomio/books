@@ -1229,6 +1229,17 @@ ENDPROMPT
 }
 
 # ─── ADVERSARIAL REVIEWER ──────────────────────────────────────────────────
+# The Editor may find a false statement on a text the targeted revision has cleared: a new fact check (--force) then
+# judges those objections at their sources, and what it confirms goes through the targeted revision (delegated, REG-74).
+feedback_note() {
+  file_exists "$FEEDBACK" || return 0
+  cat <<ENDPROMPT
+6. Read ${FEEDBACK} — the Editor's objections to this very text, which an earlier fact check had let through. Open the
+   sources of each factual one yourself, whatever the ledger or that check says, and judge it on its merits: a finding of
+   yours if the sources confirm it, a sentence in the review saying why not if they do not. You are not bound to agree.
+ENDPROMPT
+}
+
 run_adversarial() {
   divider "🗡️  ADVERSARIAL REVIEWER — Chapter ${CHAPTER}"
 
@@ -1260,6 +1271,7 @@ successors) and causal links.
 4. Read ${PRD} — section 7 (causal contribution, merit, influence, responsibility are distinct)
 5. Read ${INSTRUCTION} — section 3, Adversarial Reviewer; ${STYLE_BIBLE} — the contract and the five types of content
 
+$(feedback_note)
 $(blocking_rule)
 
 $(inserted_note)

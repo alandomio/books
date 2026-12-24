@@ -447,6 +447,14 @@ class Pipeline(unittest.TestCase):
         self.assertIn("feedback_chapter_1.md", self.calls("writer1")[1]["prompt"])
         self.assertFalse(self.file("feedback_chapter_1.md").exists())
 
+    def test_a_new_fact_check_reads_the_editors_objections(self):
+        self.approve()
+        self.assertNotIn("feedback_chapter_1.md", self.calls("adversarial")[0]["prompt"])
+        self.file("feedback_chapter_1.md").write_text("# Feedback\n\nUna frase falsa.\n")
+        p = self.ralph("1", "adversarial", "--force")
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertIn("feedback_chapter_1.md", self.calls("adversarial")[-1]["prompt"])
+
     # ── P0.6 artifacts ─────────────────────────────────────────────────────
     def test_claimed_but_unwritten_or_stale_artifact_rejected(self):
         self.set_scenario({"writer1": {"files": {"draft": None}}})
