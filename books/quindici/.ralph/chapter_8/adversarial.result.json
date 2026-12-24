@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "chapter": "8",
+  "phase": "adversarial",
+  "input_sha256": "a4784aa866a16720ed24b7181f0224db4bf3bea9626c6bf9d998bcb981997498",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 6,
+  "findings_by_class": {
+    "manuscript_error": 3,
+    "dossier_misreading": 3,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C03: Isaac Newton, Of Colours, CUL MS Add. 3975 §§ 58-62 (The Newton Project NATP00004) e immagine autografa NATP00004-18.png; verificati testo del bodkin, cerchi bianchi/scuri/colorati, prova alla luce e al buio, occhio di profilo, mano con dita che reggono il punteruolo e lettere a-f, r, s, t, v",
+    "C02: Isaac Newton, Fitzwilliam Notebook 1662 (The Newton Project ALCH00069); verificati i 57 peccati (48 prima di Whitsunday + 9 dopo), la citazione letterale sulla minaccia ai coniugi Smith e la Nota editoriale 1 (tutte e tre le pagine dell'elenco sono interamente in stenografia di Shelton; rilievo consultivo A-05)",
+    "C07: Isaac Newton, lettera a Henry Oldenburg del 18 novembre 1676 O.S. (The Newton Project NATP00273); verificata la citazione letterale 'a man must either resolve to put out nothing new or to become a slave to defend it'",
+    "C52: Isaac Newton, CUL MS Add. 3968 f. 106r-v (The Newton Project NATP00353); verificato il conto retrospettivo '17 or 18 months' e il richiamo alle proposizioni 1 e 11 del dicembre 1679",
+    "C36: Isaac Newton, testo/bozza di An Account of the Book entituled Commercium Epistolicum 1715 (The Newton Project NATP00370); verificate le formule 'witness in his own cause' e 'second Inventors have no right'",
+    "C14, C49: Abraham de Moivre, Memorandums relating to Sir Isaac Newton, novembre 1727 (Univ. of Chicago Ms. 1075.7, The Newton Project OTHE00034); verificati visita di Halley del 1684, dialogo sull'ellisse, foglio smarrito, errore sugli assi/diametri coniugati e 'negligent stroke with his pen' datato 1673",
+    "C16, C23: Humphrey Newton, Two letters to John Conduitt, 17 gennaio e 17 febbraio 1727/8 O.S. (Keynes Ms. 135, The Newton Project THEM00033); verificati pasti intatti, fornaci alchemiche sei settimane in primavera/autunno nel giardino privato e risata unica con rimando a Stukeley; verificata l'assenza dell'aneddoto sulla ghiaia (rilievo consultivo A-01)",
+    "C16, C39: William Stukeley, Memoirs of Sir Isaac Newton's Life 1752 (Royal Society MS/142, The Newton Project OTHE00001); verificati tè a Kensington il 15 aprile 1726 O.S. ('only he, & myself'), mela senza caduta in testa, racconto di 'Dr. Newton' su Euclide (ff. 54v-55r) e inserzione sui diagrammi con un bastone sulla ghiaia dei fellows' gardens (f. 57v; rilievi consultivi A-01 e A-06)",
+    "C26: William Chaloner, lettera a Isaac Newton da Newgate, marzo 1698/9 O.S. (TNA MINT 15/17/205, The Newton Project MINT00918); verificata parola per parola la supplica citata in P53",
+    "C10, C53: Robert Hooke, An Attempt to Prove the Motion of the Earth from Observations 1674 (Internet Archive); verificate pp. 27-28 ('explain a System of the World... three Suppositions... attraction or gravitating power')",
+    "C17, C19, C20, C21, C22, C53, C55, C56: Isaac Newton, Principia 1a ed. 1687 (Project Gutenberg #28233), 3a ed. 1726 (Internet Archive A297190) e trad. Motte/Chittenden 1846 (Internet Archive); verificati assenza della palla di piombo/polvere da sparo in Def. V del 1687 (aggiunta nel 1713/1726; rilievo consultivo A-02), unica menzione di Hooke nel 1687 (I.4 Scholium), Libro III Prop. 4 (caduta della Luna 1 min = sasso 1 sec) e Prop. 6 (pendoli 11 piedi, 9 sostanze), General Scholium ('I frame no hypotheses'), e sostituzione dello Scholium a II.Lemma II tra 1687 ('Vir Clarissimus' Leibniz) e 1726 (Collins 1672 e trattato 1671, zero Leibniz)",
+    "C11, C13, C18, C19, C50, C51: W. W. Rouse Ball, An Essay on Newton's 'Principia' 1893 (Internet Archive, Appendici A e B); verificate lettere di Hooke (17 gen. 1680), Newton (3 dic. 1680, 20 giu. 1686, 27 lug. 1686) e Halley (29 giu. 1686 sui 40 scellini e 5 lug. 1687 su fine stampa e prezzi 6s/9s)",
+    "C17, C54: Thomas Birch, The History of the Royal Society of London vol. IV 1757 (Internet Archive); verificata p. 545 (Consiglio del 6 luglio 1687 O.S.: 50+20 copie della History of Fishes a Halley, presenza di Hooke, offerta in pesci per gli arretrati e richiesta di sei mesi per pensarci)",
+    "C57: Edmond Halley, Astronomical Tables 1752 (Internet Archive); verificati passi latino e inglese su fine 1758/inizio 1759 e 'candid posterity... first discovered by an Englishman'",
+    "C44, C45, C59: Jerome Lalande, Bibliographie astronomique 1803 (Internet Archive); verificate pp. 676-680 (150 anni, sei mesi dalla mattina alla sera anche a tavola, malattia, 600 giorni, novembre 1758, 25 dicembre 1758, soppressione del nome di Lepaute nel libro di Clairaut, morti di Halley 1742, Clairaut 1765 e Lepaute 6 dicembre 1788)",
+    "C01, C05, C06, C07, C15, C22, C27, C31, C41, C42: George E. Smith ('Isaac Newton', SEP 2007/2008) e Andrew Janiak ('Newton's Philosophy', SEP 2021) aperti integralmente; verificato in Smith § 1.2 'nine-folio-page manuscript' per De Motu (rilievo consultivo A-04) e in Janiak le obiezioni di Huygens/Leibniz e il commentario analitico di du Chatelet del 1759"
+  ],
+  "inaccessible_sources": [
+    "C01, C02, C05, C08, C19, C23, C24, C25, C28, C30, C38, C40, C48: Richard S. Westfall, Never at Rest (1980) e I. Bernard Cohen, Introduction to Newton's Principia (1971) non aperti integralmente (passo su Clarissimus Hookius riscontrato solo via citazione secondaria)",
+    "C09, C29, C41: Rob Iliffe, Priest of Nature (2017) e William Whiston, Memoirs (1749-1750) non aperti integralmente",
+    "C10, C11, C12, C19, C22, C47: Michael Nauenberg, Physics in Perspective 7 (2005) non aperto direttamente (presente nel corpus NotebookLM)",
+    "C08, C32: H. W. Turnbull (a cura di), The Correspondence of Isaac Newton voll. I-III (1959-1961) non aperti integralmente (lettera a Hooke del 5 feb. 1675/6 ed Epistola posterior del 24 ott. 1676 riscontrate tramite estratti testuali web)",
+    "C25, C26: serie archivistica completa TNA MINT 15/17 (aperta solo MINT 15/17/205 su Chaloner) e Thomas Levenson, Newton and the Counterfeiter (2009) non aperti integralmente",
+    "C31, C33, C34, C35, C36: A. Rupert Hall, Philosophers at War (1980), Journal Book Royal Society mar.-apr. 1712 e manoscritti londinesi di Leibniz ott. 1676 (ed. Gerhardt) non aperti integralmente",
+    "C37: Maria Rosa Antognazza, Leibniz: An Intellectual Biography (2009) non aperta integralmente",
+    "C39, C40: John Conduitt (Keynes MS 130.4), Robert Greene (1727), Voltaire (1727), Henry Pemberton (1728), R. G. Keesing (1998) e Patricia Fara (2002, 2021) non aperti integralmente",
+    "C42, C45: Emilie du Chatelet (Principes mathematiques 1759), Judith P. Zinsser (2006) e Alexis-Claude Clairaut (Theorie du mouvement des cometes 1760, HTTP 503 su Archive.org) non aperti integralmente",
+    "C51: J. Edleston, Correspondence of Sir Isaac Newton and Professor Cotes (1850, HTTP 503 su Archive.org) non aperto direttamente (estratto della lettera del 3 dic. 1680 confermato in Rouse Ball 1893)",
+    "C58, C59: J.-J. Dortous de Mairan (1747) e J.-P. Grandjean de Fouchy (1768) non aperti direttamente (date di morte confermate in Lalande 1803)"
+  ],
+  "invalidated_claims": [],
+  "findings": []
+}

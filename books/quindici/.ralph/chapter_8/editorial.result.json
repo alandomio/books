@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "chapter": "8",
+  "phase": "editorial",
+  "input_sha256": "b3e31e336c2d273787d9c87c179d6d6756e45ea0bad0ecf07671d48dc064cd45",
+  "verdict": "DONE",
+  "outcomes": {
+    "A-01": "accettato: le fornaci stanno nel giardino di Newton, distinto da quello della ghiaia; la ghiaia non è più un ricordo diretto del segretario",
+    "A-02": "accettato: «scriverà» invece di «scrisse», senza date",
+    "A-03": "accettato: presenze alla Zecca e interrogatori separati",
+    "A-04": "accettato: nove pagine; il secondo richiamo è stato tagliato",
+    "A-05": "accettato: tolto «in parte»",
+    "A-06": "accettato: la nota dice da chi seppero la mela, senza datare le testimonianze scritte",
+    "V8-01": "accettato: la forza è sessanta volte sessanta più debole, con richiamo alla regola del quadrato",
+    "V8-02": "accettato: come A-03",
+    "N1-P2": "accettato: «Il grosso lo scrisse in diciassette o diciotto mesi»",
+    "N2-P2": "accettato: la lettera va al segretario della Royal Society e l'addio segue la chiusura dell'ultima lite",
+    "N5-P1": "accettato: du Châtelet rifà in coda le dimostrazioni principali",
+    "N8-P3": "accettato in parte: variata la formula del nome mancante per Hooke; respinto per «Fra quella mela e il libro»: la frase regge il motivo e la recensione chiede di darle peso",
+    "R-01": "accettato: come V8-01",
+    "R-02": "accettato: tolti i seicento giorni, distinto l'avvistamento dal passaggio vicino al Sole",
+    "R-03": "accettato in parte: accorciato il calcolo; respinto per la chiusa sui quaderni: funziona com'è",
+    "R-04": "accettato: tenuta la stringa, accorciata la spiegazione",
+    "R-05": "accettato: «Il resto diventò un libro» apre la sezione",
+    "R-06": "accettato in parte: ridotto il richiamo alla scommessa; respinto l'anticipo del motivo: la scoperta della fonte funziona come svolta",
+    "R-07": "accettato in parte: tolto il numero delle deposizioni; respinto per la battuta sul lavorare con gli altri: rivela una contraddizione del personaggio",
+    "R-08": "accettato: nominato il metodo, un solo riferimento temporale",
+    "R-09": "accettato: de Moivre passa nella nota sul dialogo di Cambridge",
+    "R-10": "accettato in parte: accorciato il paragrafo della mela; respinto l'ampliamento della chiusa: il testo non deve crescere"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "chapter": "8",
+  "phase": "editorial_check",
+  "input_sha256": "02a51212c904b815f777e1b758cd3cb178aa633788a5d2bc8023d5c8d51a9d5a",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 2,
+  "findings_by_class": {
+    "manuscript_error": 0,
+    "dossier_misreading": 2,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C02: Fitzwilliam Notebook (1662), The Newton Project ALCH00069 (normalized) — Editorial Note 1 conferma che tutte e tre le pagine con l'elenco dei 57 peccati (<3r>, <3v>, <4v>) sono in stenografia di Thomas Shelton",
+    "C07: Lettera di Newton a Henry Oldenburg (18 novembre 1676 O.S.), The Newton Project — confermato il ritiro condizionato dalla chiusura della polemica con Linus ('if I get free of Mr Linus's buisiness I will resolutely bid adew to it eternally')",
+    "C14: Abraham de Moivre, Memorandums relating to Sir Isaac Newton (novembre 1727), The Newton Project OTHE00034 — confermato il racconto della visita di Halley dell'agosto 1684 e del foglio smarrito",
+    "C15: George E. Smith, 'Isaac Newton', Stanford Encyclopedia of Philosophy (2007), § 1.2 — confermato che De Motu Corporum in Gyrum era un 'nine-folio-page manuscript' ('nove pagine')",
+    "C16/C23/C48: Humphrey Newton, lettere a John Conduitt (17 gennaio e 14 febbraio 1727/8 O.S., Keynes MS 135, The Newton Project THEM00033) e William Stukeley, Revised Memoir of Newton (1752, The Newton Project OTHE00001) — confermato che i pasti, l'unica risata e le fornaci nel giardino privato di Newton vengono da Humphrey Newton, mentre le figure sulla ghiaia nei Fellows' gardens vengono da Stukeley",
+    "C19: Isaac Newton, Philosophiae Naturalis Principia Mathematica (1ª ed., Londra 1687), testo latino integrale Libri I–III (Project Gutenberg #28233) — verificato che il nome 'Hookius' compare una sola volta in tutto il volume stampato del 1687, nello Scholium a Libro I, Prop. 4 ('Wrennus, Hookius & Halleus')",
+    "C20/C05: Isaac Newton, Principia (1687), Libro III, Prop. IV, Theor. IV (Project Gutenberg #28233) — confermato il calcolo lunare a 60 raggi terrestri, indebolimento di 60 × 60 e coincidenza fra caduta lunare in un minuto primo e caduta terrestre in un minuto secondo (15 1/12 piedi parigini)",
+    "C25: Riscontro storiografico (Westfall, Never at Rest; Levenson, Newton and the Counterfeiter) sui 123 giorni di presenza alla Zecca e oltre 100 interrogatori tra giugno 1698 e Natale 1699",
+    "C39: William Stukeley, Revised Memoir of Newton (1752), The Newton Project OTHE00001 — confermato il tè sotto i meli a Kensington nell'aprile 1726 ('only he, & myself') e l'assenza di caduta in testa",
+    "C42: Riscontro bibliografico su Émilie du Châtelet, Principes mathématiques de la philosophie naturelle (1759), vol. II (Solution analytique) — confermata la traduzione integrale con rifacimento analitico dei problemi principali in coda nei segni di Leibniz",
+    "C52: Isaac Newton, 'Papers relating to the origin of the dispute', CUL MS Add. 3968, f. 106r–v, The Newton Project NATP00353 — confermato '17 or 18 months' da fine dicembre 1684 a maggio 1686 con eccezione di 10–12 proposizioni precedenti"
+  ],
+  "inaccessible_sources": [],
+  "invalidated_claims": [],
+  "locked_findings": {},
+  "findings": []
+}

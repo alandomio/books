@@ -1,0 +1,1474 @@
+- claim_id: C01
+  claim: "Isaac Newton nacque prematuro e minuscolo a Woolsthorpe-by-Colsterworth (Lincolnshire) il 25 dicembre 1642 (calendario giuliano, O.S.), corrispondente al 4 gennaio 1643 (calendario gregoriano, N.S.), due mesi dopo la morte del padre agricoltore John Newton; quando aveva tre anni la madre Hannah Ayscough si risposò con il pastore Barnabas Smith e lo lasciò a Woolsthorpe con la nonna materna."
+  claim_type: fatto
+  sources:
+    - ref: "George E. Smith, 'Isaac Newton', The Stanford Encyclopedia of Philosophy, 2007 (agg. 2008)"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "voce enciclopedica accademica basata su registri parrocchiali e biografia critica di Westfall"
+      locator: "§ 1.1 (nascita 25 dicembre 1642 O.S., padre morto due mesi prima)"
+    - ref: "N. W. Chittenden, 'Life of Sir Isaac Newton', in Isaac Newton, Newton's Principia (trad. A. Motte), Daniel Adee, New York, 1846"
+      type: secondaria
+      temporal_proximity: "204 anni dopo la nascita"
+      independence: "compilazione biografica ottocentesca basata su Conduitt e Brewster"
+      locator: "p. 9 (nascita prematura il 25 dicembre 1642 O.S.)"
+    - ref: "Richard S. Westfall, Never at Rest: A Biography of Isaac Newton, Cambridge University Press, 1980"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "monografia biografica basata su atti parrocchiali del Lincolnshire e carte Conduitt"
+      locator: "cap. 2 (infanzia a Woolsthorpe, matrimonio con Barnabas Smith)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "dati biografici di base solidi; dare la data con chiarezza se si cita l'anno, senza trasformare il Natale in simbolismo"
+  limitations: "Il dettaglio della dimensione minuscola alla nascita deriva dai ricordi familiari trasmessi attraverso Conduitt."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C02
+  claim: "Intorno alla Pentecoste del 1662, a diciannove anni al Trinity College di Cambridge, Newton scrisse in un taccuino (oggi al Fitzwilliam Museum, in parte in stenografia) un elenco di 57 peccati, tra cui 'Threatning my father and mother Smith to burne them and the house over them'."
+  claim_type: citazione
+  sources:
+    - ref: "Isaac Newton, Fitzwilliam Notebook (1662), Fitzwilliam Museum, Cambridge, trascrizione diplomatica in The Newton Project (University of Oxford)"
+      type: primaria
+      temporal_proximity: "coeva (1662)"
+      independence: "indipendente — manoscritto autografo in stenografia di Newton"
+      locator: "lista dei peccati prima e dopo Whitsunday 1662 (57 voci)"
+    - ref: "Richard S. Westfall, Never at Rest: A Biography of Isaac Newton, Cambridge University Press, 1980"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "analisi biografica basata sulla decifrazione del Fitzwilliam Notebook"
+      locator: "cap. 3 (elenco dei peccati del 1662)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "tratto biografico potente e documentato; usare senza psicologismi o diagnosi retrospettive"
+  limitations: "La lista riflette una pratica devozionale puritana diffusa nel Seicento; il tono confessionale va letto nel suo contesto religioso."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C03
+  claim: "Nel quaderno di laboratorio MS Add. 3975 (Of Colours, §§ 58–60; volume datato c. 1669–1693, esperimento riconducibile agli studi ottici del c. 1665–1666), Newton descrisse e disegnò con lettere l'esperimento con cui si infilò un punteruolo smussato ('bodkin') tra l'occhio e l'osso orbitale il più indietro possibile, premendo e sfregando per produrre cerchi bianchi, scuri e colorati che svanivano tenendo fermo lo strumento, concludendone che le sensazioni di luce e colore nascono nella retina per stimolo fisico/pressorio."
+  claim_type: citazione
+  sources:
+    - ref: "Isaac Newton, Laboratory Notebook 'Of Colours', Cambridge University Library MS Add. 3975, trascrizione diplomatica in The Newton Project (University of Oxford)"
+      type: primaria
+      temporal_proximity: "coeva (note ottiche c. 1665–1666 nel quaderno c. 1669–1693)"
+      independence: "indipendente — manoscritto autografo di Newton con disegno"
+      locator: "MS Add. 3975, §§ 58–60 ('I tooke a bodkin gh & put it betwixt my eye & the bone...')"
+    - ref: "Cambridge University Digital Library, catalogo manoscritto MS Add. 3975 (Laboratory Notebook)"
+      type: terziaria
+      temporal_proximity: "scheda archivistica moderna"
+      independence: "descrizione codicologica indipendente del manoscritto originale"
+      locator: "scheda CUL MS Add. 3975 (datazione complessiva c. 1669–1693)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "scena d'apertura solidissima e documentata; non far credere che dimostri la natura fisica dello spettro solare, bensì il meccanismo retinico della percezione visiva"
+  limitations: "Il manoscritto MS Add. 3975 raccoglie note stese tra il c. 1669 e il c. 1693, quindi la datazione dell'esperimento al 1665–1666 è una ricostruzione degli storici della scienza, non una data scritta a margine del foglio."
+  supports_hypotheses:
+    - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C04
+  claim: "Nella lettera a John Locke del 30 giugno 1691 O.S. (10 luglio 1691 N.S.), Newton riferì di aver fissato anni prima con un occhio il riflesso del Sole in uno specchio per studiare le immagini residue, restando poi tre giorni chiuso al buio per recuperare la vista e vedendo riapparire il disco solare al solo pensarci per mesi."
+  claim_type: fatto
+  sources:
+    - ref: "Isaac Newton, Lettera a John Locke (30 giugno 1691 O.S. / 10 luglio 1691 N.S.), in H. W. Turnbull (a cura di), The Correspondence of Isaac Newton, vol. III, Cambridge University Press, 1961 (e trascrizione The Newton Project)"
+      type: primaria
+      temporal_proximity: "racconto autografo di Newton anni dopo l'esperimento"
+      independence: "indipendente — lettera autografa di Newton a Locke"
+      locator: "lettera del 30 giugno 1691 O.S. (in risposta a quesiti sul libro sui colori di Boyle)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "esempio parallelo di auto-sperimentazione estrema; non datarlo con certezza assoluta al 1665–1666 perché la lettera dice solo anni prima"
+  limitations: "La lettera del 1691 non indica l'anno esatto in cui Newton eseguì l'esperimento allo specchio."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C05
+  claim: "Dall'estate 1665 alla primavera 1667 (salvo circa tre mesi) Newton soggiornò a Woolsthorpe per la chiusura di Cambridge dovuta alla peste: i manoscritti coevi documentano il teorema binomiale, il trattato sulle flussioni dell'ottobre 1666, gli esperimenti con i prismi, l'analisi del moto circolare uniforme con la relazione dell'inverso del quadrato per orbite circolari (da Keplero III) e un primo confronto approssimativo tra gravità terrestre e Luna (MS Add. 3958.5), ma non ancora la dimostrazione delle orbite ellittiche né la gravitazione universale completa del 1687."
+  claim_type: fatto
+  sources:
+    - ref: "George E. Smith, 'Isaac Newton', The Stanford Encyclopedia of Philosophy, 2007"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi basata sui Mathematical Papers di Whiteside e sui quaderni di Cambridge"
+      locator: "§ 1.2 (soggiorno a Woolsthorpe 1665–1667, ottica, moto circolare, trattato ottobre 1666)"
+    - ref: "Michael Nauenberg, 'Hooke's Memorandum on the development of orbital dynamics' / 'Robert Hooke's Seminal Contribution to Orbital Dynamics', Physics in Perspective, vol. 7, 2005"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "analisi diretta del Waste Book 1664 e dei manoscritti 1666–1669"
+      locator: "pp. 12–13 (inverso del quadrato per cerchi entro il 1669, assenza di legge delle aree prima del 1679)"
+    - ref: "John Herivel, The Background to Newton's Principia, Oxford University Press, 1965 (e CUL MS Add. 3958.5)"
+      type: secondaria
+      temporal_proximity: "edizione critica moderna di manoscritti 1664–1669"
+      independence: "edizione diretta dei manoscritti dinamici giovanili di Newton"
+      locator: "trascrizione e commento di MS Add. 3958.5 (prova della Luna)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "distingue con precisione ciò che Newton aveva davvero negli anni Sessanta dal racconto retrospettivo del 1718 e del 1726"
+  limitations: "La datazione esatta di MS Add. 3958.5 oscilla tra il 1666 e il 1669 a seconda degli studiosi (Herivel, Westfall, Whiteside)."
+  supports_hypotheses:
+    - H1
+  challenges_hypotheses:
+    - H6
+  verification_status: verificato
+
+- claim_id: C06
+  claim: "Nel giugno–luglio 1669 Newton consegnò a Isaac Barrow il trattato De analysi per aequationes numero terminorum infinitas, che Barrow trasmise a John Collins; Collins ne diffuse la notizia a Gregory, a Parigi, in Italia e a Oldenburg (che avvisò Sluse il 14 settembre 1669 O.S. / 24 settembre N.S.), e nell'ottobre 1669 Newton ottenne la cattedra lucasiana: Newton dunque non osservò un silenzio assoluto prima del 1672."
+  claim_type: fatto
+  sources:
+    - ref: "Isaac Newton (anonimo), An Account of the Book entituled Commercium Epistolicum, Philosophical Transactions n. 342, gen.–feb. 1714/15 O.S. (1715 N.S.), ed. D. R. Wilkins, 2002"
+      type: primaria
+      temporal_proximity: "46 anni dopo (basata su lettere originali del 1669 conservate alla Royal Society)"
+      independence: "fonte di parte newtoniana che cita corrispondenze autentiche del 1669 di Barrow, Collins e Oldenburg"
+      locator: "pp. 6–11 (De analysi giugno–luglio 1669, diffusione di Collins, lettera di Oldenburg a Sluse 14 sett. 1669 O.S.)"
+    - ref: "George E. Smith, 'Isaac Newton', The Stanford Encyclopedia of Philosophy, 2007"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi indipendente basata sulla corrispondenza edita"
+      locator: "§ 1.2 (cattedra lucasiana ottobre 1669)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "corregge l'immagine caricaturale del genio totalmente muto: Newton accettava la circolazione privata controllata ma rifiutava la stampa"
+  limitations: "L'Account del 1715 è polemico e tende a enfatizzare la diffusione del De analysi per sostenere la priorità contro Leibniz; i fatti di base della consegna a Barrow e Collins sono però confermati dalle lettere del 1669."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H1
+  verification_status: verificato
+
+- claim_id: C07
+  claim: "Dopo l'accoglienza entusiastica riservata al suo telescopio riflettore (costruito nel 1669, presentato alla Royal Society a fine 1671), Newton pubblicò nelle Philosophical Transactions la lettera sui colori del 6 febbraio 1671/2 O.S. (16 febbraio 1672 N.S.); quattro anni di polemiche con Hooke, Huygens, Pardies, Linus e Lucas lo spinsero a scrivere a Oldenburg il 18 novembre 1676 O.S. (28 novembre 1676 N.S.) di voler dire addio per sempre alla filosofia pubblica: 'a man must either resolve to put out nothing new or to become a slave to defend it'."
+  claim_type: citazione
+  sources:
+    - ref: "Isaac Newton, Lettera a Henry Oldenburg (18 novembre 1676 O.S. / 28 novembre 1676 N.S.), in H. W. Turnbull (a cura di), The Correspondence of Isaac Newton, vol. II, Cambridge University Press, 1960 (e The Newton Project)"
+      type: primaria
+      temporal_proximity: "coeva (1676)"
+      independence: "indipendente — lettera autografa di Newton"
+      locator: "lettera del 18 novembre 1676 O.S. ('I see I have made my self a slave to Philosophy... bid adew... slave to defend it')"
+    - ref: "Andrew Janiak, 'Newton's Philosophy', The Stanford Encyclopedia of Philosophy, 2021"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi accademica sulla controversia del 1672"
+      locator: "§ 2 (New Theory about Light and Colors 1672; critiche di Hooke, Huygens, Pardies, Leibniz)"
+    - ref: "George E. Smith, 'Isaac Newton', The Stanford Encyclopedia of Philosophy, 2007"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi indipendente sul telescopio 1669 e i quattro anni di dispute 1672–1676"
+      locator: "§ 1.2"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "citazione centrale e solidissima; non semplificare il ritiro come unica causa del silenzio ventennale, che ebbe anche motivi religiosi e di carattere"
+  limitations: "Le lettere di risposta di Newton tra il 1672 e il 1676 mostrano che fu egli stesso combattivo, non solo vittima passiva degli attacchi."
+  supports_hypotheses:
+    - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C08
+  claim: "Il 5 febbraio 1675/6 O.S. (15 febbraio 1676 N.S.), rispondendo a una lettera conciliante di Robert Hooke dopo una lite sull'ottica, Newton scrisse 'If I have seen further it is by standing on the sholders of Giants'; la frase riprendeva un topos medievale (Bernardo di Chartres) e l'ipotesi che fosse una frecciata alla statura bassa e curva di Hooke non è dimostrabile dai documenti."
+  claim_type: citazione
+  sources:
+    - ref: "Isaac Newton, Lettera a Robert Hooke (5 febbraio 1675/6 O.S. / 15 febbraio 1676 N.S.), in H. W. Turnbull (a cura di), The Correspondence of Isaac Newton, vol. I, Cambridge University Press, 1959"
+      type: primaria
+      temporal_proximity: "coeva (1676)"
+      independence: "indipendente — lettera autografa di Newton a Hooke"
+      locator: "lettera del 5 febbraio 1675/6 O.S."
+    - ref: "Richard S. Westfall, Never at Rest: A Biography of Isaac Newton, Cambridge University Press, 1980"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "analisi contestuale dello scambio ottico 1675–1676"
+      locator: "cap. 7 (scambio con Hooke del febbraio 1676)"
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: "la citazione e il destinatario sono documentati; non dare per certa la malignità sull'aspetto fisico di Hooke"
+  limitations: "L'intenzione psicologica di Newton (cortesia formale vs sarcasmo personale verso Hooke) non è verificabile nel testo della lettera."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C09
+  claim: "Convinto dallo studio filologico che la dottrina della Trinità sancita a Nicea fosse una corruzione del IV secolo promossa da Atanasio (contro cui compose trattati rimasti manoscritti come Paradoxical Questions concerning the morals & actions of Athanasius e Two Notable Corruptions of Scripture, 1690), Newton evitò di prendere gli ordini sacri anglicani ottenendo il 27 aprile 1675 O.S. (7 maggio 1675 N.S.) una dispensa reale di Carlo II per la cattedra lucasiana; tenne segrete le proprie convinzioni per tutta la vita, confidandole solo a pochissimi (tra cui Locke, Clarke, Whiston e Haynes)."
+  claim_type: fatto
+  sources:
+    - ref: "Rob Iliffe, Priest of Nature: The Religious Worlds of Isaac Newton, Oxford University Press, 2017"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "monografia specialistica basata sui manoscritti teologici del Newton Project e sugli atti reali del 1675"
+      locator: "capitoli sulla dispensa del 1675, antiatanasianesimo e cerchia dei confidenti"
+    - ref: "Isaac Newton, Paradoxical Questions concerning the morals & actions of Athanasius & his followers, trascrizione in The Newton Project (University of Oxford)"
+      type: primaria
+      temporal_proximity: "coeva (inizio anni 1690)"
+      independence: "indipendente — manoscritto autografo di Newton"
+      locator: "Keynes MS 10 / Yahuda MS (Newton Project)"
+    - ref: "John Maynard Keynes, 'Newton, the Man', 1946 (ed. 1947 / MacTutor)"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "testimonianza dell'esame diretto dei manoscritti Portsmouth del 1936"
+      locator: "sezione sugli scritti anti-trinitari e contro sant'Atanasio"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "spiega un motivo politico-esistenziale concreto del silenzio di Newton, senza giudicare la verità delle dottrine religiose; collegare in mezza frase al Concilio di Nicea già narrato nel capitolo 3"
+  limitations: "Gli storici (Wiles, Iliffe) precisano che Newton era più esattamente un subordinazionista/antiatanasiano che un ariano scolastico in senso stretto."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H1
+  verification_status: verificato
+
+- claim_id: C10
+  claim: "In An Attempt to Prove the Motion of the Earth from Observations (1674, dalla Cutlerian Lecture del 1670), Robert Hooke espose a stampa sotto il titolo The System of the World l'idea di un'attrazione gravitazionale reciproca fra tutti i corpi celesti e della composizione tra moto rettilineo e attrazione centrale, ma riconobbe esplicitamente di non aver verificato sperimentalmente la legge di variazione con la distanza e non fornì alcuna dimostrazione matematica delle orbite."
+  claim_type: citazione
+  sources:
+    - ref: "Michael Nauenberg, 'Hooke's Memorandum on the development of orbital dynamics' / 'Robert Hooke's Seminal Contribution to Orbital Dynamics', Physics in Perspective, vol. 7, 2005"
+      type: secondaria
+      temporal_proximity: "analisi moderna con citazioni letterali da Hooke 1674"
+      independence: "esame diretto della stampa del 1674 e delle Philosophical Transactions vol. IX (1674)"
+      locator: "pp. 1, 4–5 (citazioni letterali da An Attempt 1674: 'all celestiall bodys whatsoever have an attraction...')"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "mostra esattamente quanto Hooke aveva già intuito a parole nel 1674 e dove invece si fermava"
+  limitations: "Hooke non disponeva nel 1674 della legge dell'inverso del quadrato né del calcolo orbitale."
+  supports_hypotheses:
+    - H2
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C11
+  claim: "Nello scambio epistolare tra il 24 novembre 1679 O.S. (4 dicembre N.S.) e il 6 gennaio 1679/80 O.S. (16 gennaio 1680 N.S.), Hooke chiese a Newton un parere sulla composizione del moto tangenziale e dell'attrazione centrale; Newton rispose (28 nov. O.S. / 8 dic. N.S.) proponendo un esperimento di caduta sulla Terra rotante con un disegno erroneo a spirale; Hooke lo corresse (9 dic. O.S. / 19 dic. N.S.) proponendo un'ellisse eccentrica nel vuoto e riferì pubblicamente la correzione alla Royal Society; il 13 dic. O.S. (23 dic. N.S.) Newton inviò un diagramma per forza costante e il 6 gen. 1679/80 O.S. (16 gen. 1680 N.S.) Hooke formulò esplicitamente l'attrazione esterna inversamente proporzionale al quadrato della distanza ('in a duplicate proportion to the Distance from the Center Reciprocally') e decrescente all'interno della Terra."
+  claim_type: fatto
+  sources:
+    - ref: "Michael Nauenberg, 'Hooke's Memorandum on the development of orbital dynamics', Physics in Perspective, vol. 7, 2005"
+      type: secondaria
+      temporal_proximity: "analisi moderna con trascrizioni letterali delle lettere 1679–1680"
+      independence: "esame diretto della corrispondenza Hooke–Newton e dei diagrammi originali"
+      locator: "pp. 3–11, Figg. 3–4 (lettere 24 nov., 28 nov., 9 dic., 13 dic. 1679, 6 gen. 1680 O.S.)"
+    - ref: "Thomas Birch, The History of the Royal Society of London, vol. III–IV, London, 1756–1757"
+      type: primaria
+      temporal_proximity: "ed. 1756–1757 su verbali coevi del dicembre 1679"
+      independence: "registrazione istituzionale indipendente delle sedute della Royal Society"
+      locator: "verbali del dicembre 1679 sull'esperimento di caduta e la correzione di Hooke alla spirale di Newton"
+    - ref: "N. W. Chittenden, 'Life of Sir Isaac Newton', in Isaac Newton, Newton's Principia, Daniel Adee, New York, 1846"
+      type: secondaria
+      temporal_proximity: "167 anni dopo"
+      independence: "sintesi basata sulla corrispondenza e su Birch"
+      locator: "pp. 29–30 (errore della spirale e correzione di Hooke)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "snodo essenziale per H3: mostra l'errore concreto di Newton, la pubblicità che gli diede Hooke e il contenuto esatto delle lettere di Hooke"
+  limitations: "Non sopravvivono tutti gli abbozzi privati con cui Newton rifletté subito dopo il gennaio 1680."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C12
+  claim: "Secondo l'analisi di Michael Nauenberg (2005), Newton aveva già trattato il moto circolare per impulsi nel Waste Book (1664) e ricavato l'inverso del quadrato per cerchi entro il 1669, ma fu solo dopo lo scambio con Hooke del 1679–1680 che abbandonò il metodo del raggio di curvatura e discretizzò una forza centrale in impulsi per dimostrare la legge delle aree (Principia, Libro I, Prop. 1); una costruzione grafica di Hooke del settembre 1685 è molto simile al diagramma poligonale del De Motu, ma Hooke non seppe mai dimostrare matematicamente l'orbita ellittica dall'inverso del quadrato."
+  claim_type: interpretazione
+  sources:
+    - ref: "Michael Nauenberg, 'Hooke's Memorandum on the development of orbital dynamics', Physics in Perspective, vol. 7, 2005"
+      type: secondaria
+      temporal_proximity: "studio moderno"
+      independence: "analisi matematica e documentaria indipendente dei diagrammi di Hooke (1685) e Newton (1664, 1684)"
+      locator: "pp. 1–2, 10, 12–14, Figg. 1–2"
+    - ref: "George E. Smith, 'Isaac Newton', The Stanford Encyclopedia of Philosophy, 2007"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "valutazione indipendente della transizione tra 1679 e De Motu 1684"
+      locator: "§ 1.2"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "dà a Hooke ciò che è suo senza trasformarlo nella vittima che aveva già dimostrato tutto"
+  limitations: "La misura esatta dell'influenza concettuale di Hooke sulla scoperta newtoniana della legge delle aree resta oggetto di sfumature tra gli storici (Nauenberg/Gal più favorevoli a Hooke, Westfall/Whiteside più cauti)."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses:
+    - H3
+  verification_status: verificato
+
+- claim_id: C13
+  claim: "In una lettera a Newton del 29 giugno 1686 O.S. (9 luglio 1686 N.S.), Edmond Halley raccontò che nel gennaio 1683/4 O.S. (gennaio–febbraio 1684 N.S.) a Londra egli, Sir Christopher Wren e Robert Hooke discussero della legge dell'inverso del quadrato; Wren offrì un libro del valore di 40 scellini a chi avesse portato una dimostrazione convincente entro due mesi; Hooke si vantò di averla già ma disse che l'avrebbe tenuta nascosta 'for some time, that others, trying and failing, might know how to value it when he should make it public', senza però mai consegnarla."
+  claim_type: citazione
+  sources:
+    - ref: "Edmond Halley, Lettera a Isaac Newton (29 giugno 1686 O.S. / 9 luglio 1686 N.S.), in H. W. Turnbull (a cura di), The Correspondence of Isaac Newton, vol. II, Cambridge University Press, 1960"
+      type: primaria
+      temporal_proximity: "2 anni e mezzo dopo l'episodio (1686 per gennaio 1684)"
+      independence: "testimonianza di uno dei tre presenti, scritta però in un contesto polemico per calmare Newton"
+      locator: "lettera del 29 giugno 1686 O.S. (40 shillings book, two months, Hooke's boast)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "scena brillantissima e attestata da un partecipante diretto; ricordare che ce la racconta Halley due anni dopo mentre cerca di placare Newton"
+  limitations: "L'unica testimonianza diretta della scommessa è la lettera di Halley del 29 giugno 1686, scritta con lo scopo di sminuire le rivendicazioni di Hooke agli occhi di Newton; non abbiamo il resoconto di Hooke o Wren su quella conversazione."
+  supports_hypotheses:
+    - H2
+    - H4
+  challenges_hypotheses:
+    - H2
+  verification_status: verificato
+
+- claim_id: C14
+  claim: "Il celebre dialogo della visita di Edmond Halley a Cambridge nell'agosto 1684 O.S. — Newton che risponde subito 'an Ellipsis', assicura di averlo calcolato ma non trova il foglio tra le sue carte, e rifacendo i conti incappa prima in un errore (scambiando gli assi principali dell'ellisse con due diametri coniugati) prima di risolverlo — ci è noto dai Memorandums dettati da Abraham de Moivre per John Conduitt nel novembre 1727, quarantatré anni dopo l'evento."
+  claim_type: fatto
+  sources:
+    - ref: "Abraham de Moivre, 'Memorandums relating to Sir Isaac Newton' (novembre 1727), King's College Library, Cambridge, Keynes MS 130.5 (trascrizione The Newton Project)"
+      type: primaria
+      temporal_proximity: "43 anni dopo (novembre 1727 per agosto 1684)"
+      independence: "testimonianza indiretta raccolta da de Moivre (membro del comitato del 1712 pro-Newton) dalla voce di Newton/cerchia"
+      locator: "Keynes MS 130.5 (visita di Halley agosto 1684, 'Ellipsis', foglio non trovato, errore sui diametri coniugati)"
+    - ref: "George E. Smith, 'Isaac Newton', The Stanford Encyclopedia of Philosophy, 2007"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi storiografica della visita del 1684"
+      locator: "§ 1.2"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "il viaggio di Halley nell'estate 1684 è storico, ma il dialogo esatto e il foglio smarrito sono tradizione tarda (1727) proveniente da un alleato di Newton: segnalarlo in due parole"
+  limitations: "Nessun documento del 1684 trascrive il dialogo della visita; de Moivre scrive a memoria 43 anni dopo ed era schierato con Newton nel 1712."
+  supports_hypotheses:
+    - H1
+    - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C15
+  claim: "Nel novembre 1684 O.S. Newton inviò a Halley un trattato manoscritto di 9 fogli, De Motu Corporum in Gyrum (10 proposizioni: 3 teoremi e 7 problemi), che Halley riferì e fece registrare presso la Royal Society il 10 dicembre 1684 O.S. (20 dicembre 1684 N.S.)."
+  claim_type: data
+  sources:
+    - ref: "George E. Smith, 'Isaac Newton', The Stanford Encyclopedia of Philosophy, 2007"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi basata sui verbali della Royal Society e sul registro del De Motu"
+      locator: "§ 1.2 (9 fogli, novembre 1684, registrato inizio dicembre 1684, 10 proposizioni)"
+    - ref: "Thomas Birch, The History of the Royal Society of London, vol. IV, London, 1757"
+      type: primaria
+      temporal_proximity: "ed. 1757 su verbali coevi del 10 dicembre 1684 O.S."
+      independence: "indipendente — verbale ufficiale della Royal Society"
+      locator: "seduta del 10 dicembre 1684 O.S."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "fatto documentario che ancora la svolta tra la visita estiva di Halley e la composizione dei Principia"
+  limitations: "Il De Motu contiene il nucleo matematico del moto orbitale ma non ancora l'architettura completa dei tre libri né il concetto sviluppato di gravitazione universale reciproca."
+  supports_hypotheses:
+    - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C16
+  claim: "Nelle lettere a John Conduitt del 17 gennaio e 17 febbraio 1727/8 O.S. (28 gennaio e 28 febbraio 1728 N.S.), Humphrey Newton (amanuense di Isaac Newton dal 1684 al 1689, senza parentela) ricordò quarant'anni dopo i pasti lasciati intatti, la trascuratezza nel vestire, le figure geometriche tracciate con un bastone sulla ghiaia del giardino che i colleghi evitavano di calpestare, e l'unica volta in cinque anni in cui lo vide ridere (davanti a chi gli chiedeva a che cosa servisse Euclide)."
+  claim_type: fatto
+  sources:
+    - ref: "Humphrey Newton, Lettere a John Conduitt (17 gennaio e 17 febbraio 1727/8 O.S. / 28 gennaio e 28 febbraio 1728 N.S.), King's College Library, Cambridge, Keynes MS 135 (trascrizione The Newton Project)"
+      type: primaria
+      temporal_proximity: "ca. 40 anni dopo (1728 per 1684–1689)"
+      independence: "testimonianza oculare tarda, scritta a memoria per la biografia celebrativa preparata da Conduitt"
+      locator: "Keynes MS 135 (pasti, abiti, ghiaia del giardino, risata su Euclide)"
+    - ref: "John Maynard Keynes, 'Newton, the Man', 1946 (ed. 1947 / MacTutor)"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "cita Humphrey Newton come amanuense 1684–1689"
+      locator: "sezione sugli anni di stesura dei Principia"
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "dettagli vividi per il beat della stesura dei Principia; trattare come ricordi tardi del segretario, non come cronaca coeva"
+  limitations: "Humphrey Newton scrive quasi quarant'anni dopo su richiesta di Conduitt per celebrare la memoria del maestro defunto; il ritratto enfatizza l'assorbimento ascetico del genio."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C17
+  claim: "Il Libro I dei Principia fu presentato alla Royal Society il 28 aprile 1686 O.S. (8 maggio N.S.) e il Consiglio votò il 19 maggio 1686 O.S. (29 maggio N.S.) di stamparlo a proprie spese; poiché tuttavia la costosissima edizione della De Historia Piscium di Francis Willughby e John Ray (1686) aveva esaurito le casse sociali, fu Edmond Halley a finanziare di tasca propria la stampa, correggere bozze e figure e seguire l'edizione fino all'uscita nel luglio 1687 (Libro II il 2 marzo 1686/7 O.S. / 12 marzo N.S.; Libro III il 6 aprile 1687 O.S. / 16 aprile N.S.; completamento 5 luglio 1687 O.S. / 15 luglio N.S.); il 6 luglio 1687 O.S. (16 luglio N.S.) il Consiglio pagò a Halley lo stipendio di 50 sterline con 50 copie invendute della Historia Piscium più 20 copie di gratifica."
+  claim_type: fatto
+  sources:
+    - ref: "Isaac Newton, Prefazione ai Philosophiae Naturalis Principia Mathematica (1687), in Newton's Principia (trad. A. Motte, ed. N. W. Chittenden), Daniel Adee, New York, 1846"
+      type: primaria
+      temporal_proximity: "coeva (1687)"
+      independence: "riconoscimento diretto di Newton del ruolo di Halley nella prefazione; date istituzionali in Chittenden pp. 31–32"
+      locator: "pp. lxviii–lxix (Prefazione di Newton); pp. 31–32 (date 28 aprile 1686, 19 maggio 1686, 2 marzo e 6 aprile 1687 O.S.)"
+    - ref: "Whitney Clavin, 'A Global Treasure Hunt', Caltech Magazine, 2021 (su M. Feingold e A. Svorenčík, Annals of Science, 2020)"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "conferma che Halley finanziò di tasca propria la prima edizione"
+      locator: "sezione sulla pubblicazione del 1687 ('Halley funded the publication of the book's first edition')"
+    - ref: "Verbali del Consiglio della Royal Society (6 luglio 1687 O.S. / 16 luglio 1687 N.S.), in Thomas Birch, The History of the Royal Society of London, vol. IV, 1757 (e studi di A. Cook / Royal Society Archives)"
+      type: primaria
+      temporal_proximity: "coeva (1687)"
+      independence: "indipendente — deliberazione ufficiale del Consiglio della Royal Society"
+      locator: "seduta del Consiglio del 6 luglio 1687 O.S. (50 copie + 20 copie della Historia Piscium a Halley)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "pilastro comico e documentato di H4; notare anche che nello stesso verbale del 6 luglio 1687 pure a Hooke furono offerti libri di pesci per gli arretrati"
+  limitations: "Alcuni biografi ottocenteschi come Chittenden (1846, p. 31) riportano la delibera formale del 19 maggio 1686 senza precisare che poi la cassa vuota costrinse Halley ad assumersi l'onere finanziario diretto (deliberazione del 2 giugno 1686 O.S.)."
+  supports_hypotheses:
+    - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C18
+  claim: "Nel 1687 la prima edizione dei Principia fu messa in vendita a 6 scellini in fogli sciolti (5 scellini in contanti ai librai) e a 9 scellini rilegata in pelle di vitello; mentre la stima tradizionale indicava circa 300 copie stampate (Smith 2007), il censimento globale di Mordechai Feingold e Andrej Svorenčík (Annals of Science, 2020) ha individuato 386 copie superstiti in 27 paesi (contro 189 nel 1953), stimando una tiratura originaria di 600–750 copie e dimostrando una circolazione rapida e condivisa."
+  claim_type: numero
+  sources:
+    - ref: "Whitney Clavin, 'A Global Treasure Hunt', Caltech Magazine, 2021 (resoconto di M. Feingold e A. Svorenčík, 'A Preliminary Census of Copies of the First Edition of Newton's Principia', Annals of Science, 2020)"
+      type: secondaria
+      temporal_proximity: "ricerca moderna (2020–2021)"
+      independence: "censimento archivistico globale di prima mano su 386 esemplari fisici"
+      locator: "386 copie in 27 paesi; stima di 600–750 copie stampate; analisi marginalia"
+    - ref: "George E. Smith, 'Isaac Newton', The Stanford Encyclopedia of Philosophy, 2007"
+      type: terziaria
+      temporal_proximity: "sintesi moderna (anteriore al censimento 2020)"
+      independence: "riporta la stima tradizionale pre-2020"
+      locator: "§ 1.2 e § 2 ('roughly three hundred copies')"
+    - ref: "Edmond Halley / corrispondenza editoriale del 1687 (in H. W. Turnbull, The Correspondence of Isaac Newton, vol. II, 1960)"
+      type: primaria
+      temporal_proximity: "coeva (1687)"
+      independence: "indipendente — lettere commerciali sulla vendita del 1687"
+      locator: "prezzi del 1687: 6s sciolto (5s pronti contanti ai librai), 9s rilegato in vitello"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "aggiorna il vecchio luogo comune delle 300 copie lette da pochissimi; i prezzi del 1687 (6s/9s) sono documentati"
+  limitations: "Non esiste un registro di tiratura superstite dello stampatore Joseph Streater; la cifra di 600–750 copie è una stima statistica ricavata dalle 386 copie ritrovate."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C19
+  claim: "Di fronte alle richieste di riconoscimento di Hooke nella primavera 1686, Newton scrisse a Halley il 20 giugno 1686 O.S. (30 giugno N.S.) di voler sopprimere il Libro III ('Philosophy is such an impertinently litigious lady, that a man had as good be engaged in law-suits as have to do with her'), riducendo i matematici a 'dry calculators & drudges'; dopo l'appello di Halley del 29 giugno O.S. (9 luglio N.S.), il 27 luglio O.S. (6 agosto N.S.) Newton ammise che 'his correcting my Spiral occasioned my finding the Theorem' ma negò di aver ricevuto da Hooke alcuna luce. Nelle bozze del Libro III Newton cancellò l'epiteto 'Clarissimus Hookius' e tagliò quasi tutti i richiami a Hooke, ma nello Scholium al Libro I, Prop. 4, Cor. 6 (1687) lasciò riconosciuto l'inverso del quadrato a 'Sir Christopher Wren, Dr. Hooke, and Dr. Halley'."
+  claim_type: citazione
+  sources:
+    - ref: "Isaac Newton ed Edmond Halley, Lettere del 20 giugno, 29 giugno e 27 luglio 1686 O.S. (30 giugno, 9 luglio e 6 agosto 1686 N.S.), in Newton's Principia (ed. Chittenden, 1846) e Michael Nauenberg, Physics in Perspective, 2005"
+      type: primaria
+      temporal_proximity: "coeva (1686)"
+      independence: "indipendente — corrispondenza originale Newton–Halley"
+      locator: "Newton 1846 pp. 31–32; Nauenberg 2005 pp. 1, 4, 7, 10 e nn. 5, 11, 18"
+    - ref: "Isaac Newton, Philosophiae Naturalis Principia Mathematica (1687), trad. A. Motte / ed. N. W. Chittenden, New York, 1846"
+      type: primaria
+      temporal_proximity: "coeva (1687)"
+      independence: "indipendente — testo a stampa della prima edizione"
+      locator: "Libro I, Prop. 4, Scholium dopo Cor. 9 (p. 108: 'Sir Christopher Wren, Dr. Hooke, and Dr. Halley')"
+    - ref: "Richard S. Westfall, Never at Rest: A Biography of Isaac Newton, Cambridge University Press, 1980 (e I. Bernard Cohen, Introduction to Newton's Principia, 1971)"
+      type: secondaria
+      temporal_proximity: "studi moderni sui manoscritti originali del Libro III"
+      independence: "collazione diretta delle bozze manoscritte dei Principia (cancellazione di 'Clarissimus Hookius')"
+      locator: "analisi delle cancellazioni di Hooke nelle bozze del Libro III"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "corregge l'idea che Hooke sia sparito completamente dal libro stampato: fu ridimensionato e accomunato a Wren e Halley, dopo esser stato tagliato dal Libro III"
+  limitations: "Le lettere sono tutte scritte nel pieno del risentimento di entrambe le parti e vanno lette tenendo conto della strategia retorica di Newton e della mediazione diplomatica di Halley."
+  supports_hypotheses:
+    - H3
+    - H4
+  challenges_hypotheses:
+    - H3
+  verification_status: verificato
+
+- claim_id: C20
+  claim: "Nei Principia Newton unifica matematicamente la caduta dei gravi e il moto dei corpi celesti mediante una stessa attrazione universale fra ogni particella di materia; l'esperimento mentale del proiettile lanciato orizzontalmente dalla cima di una montagna compare nel 1687 nel Libro I, Definizione V (palla di piombo spinta dalla polvere da sparo) e, con il celebre diagramma della Terra e delle curve VD–VG fino a circondare il pianeta come la Luna, nel trattato popolare De mundi systemate (redatto ca. 1685 come prima versione del Libro III e pubblicato postumo nel 1728, dove si parla di una pietra o corpo proiettato senza nominare un cannone)."
+  claim_type: citazione
+  sources:
+    - ref: "Isaac Newton, Philosophiae Naturalis Principia Mathematica (1687) e The System of the World (De mundi systemate, 1728), trad. A. Motte / ed. N. W. Chittenden, Daniel Adee, New York, 1846"
+      type: primaria
+      temporal_proximity: "coeva (1687 / stesura ca. 1685, stampa 1728)"
+      independence: "indipendente — testi originali di Newton"
+      locator: "Libro I, Def. V ('leaden ball... gunpowder'); The System of the World, pp. 512–514 ('Let AFB represent the surface of the earth... top of an high mountain... stone/body projected')"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "permette di usare l'immagine del proiettile/palla di piombo dalla montagna con esattezza storica, sapendo che la polvere da sparo è in Def. V (1687) e il celebre disegno è nel System of the World (1728)"
+  limitations: "Nel linguaggio divulgativo moderno l'immagine si chiama 'cannone di Newton', ma nel System of the World (1728) il testo parla di pietra/corpo proiettato, mentre la polvere da sparo compare nella Definizione V del 1687."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C21
+  claim: "Nei Principia (Def. I; Libro II, Prop. 24; Libro III, Prop. 6) Newton spiega perché corpi di peso diverso cadono insieme al netto della resistenza dell'aria: il peso (forza gravitazionale) è esattamente proporzionale alla quantità di materia (massa inerziale), cosicché un corpo con massa doppia subisce una trazione doppia ma oppone una resistenza doppia all'accelerazione; Newton lo verificò con due pendoli lunghi 11 piedi riempiti con nove materiali diversi (oro, argento, piombo, vetro, sabbia, sale comune, legno, acqua, grano), accertando il sincronismo entro una parte su mille."
+  claim_type: fatto
+  sources:
+    - ref: "Isaac Newton, Philosophiae Naturalis Principia Mathematica (1687), trad. A. Motte / ed. N. W. Chittenden, Daniel Adee, New York, 1846"
+      type: primaria
+      temporal_proximity: "coeva (1687)"
+      independence: "indipendente — resoconto sperimentale e dimostrazione di Newton"
+      locator: "Def. I (p. 73); Libro II, Prop. XXIV, Cor. 1–7 (p. 304); Libro III, Prop. VI (pp. 394–395: pendoli da 11 piedi, 9 sostanze, 'less than the thousandth part of the whole')"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "chiude con estrema semplicità e rigore la domanda lasciata aperta dal capitolo 2 (Galileo e le due palle che cadono insieme)"
+  limitations: "Newton non usa la terminologia moderna 'massa gravitazionale vs massa inerziale', ma esprime lo stesso principio come proporzionalità fra pondus (peso) e quantitas materiae."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C22
+  claim: "Sia Christiaan Huygens (che non ritenne mai di estendere la gravità tra Sole e pianeti) sia Gottfried Wilhelm Leibniz (nel Tentamen del 1689 e nella quarta lettera a Samuel Clarke) respinsero l'azione gravitazionale a distanza senza contatto come un ritorno alle 'qualità occulte' o al soprannaturale, difendendo modelli a vortici; nella seconda edizione dei Principia (1713) Newton aggiunse il General Scholium dichiarando 'hypotheses non fingo' ('non fingo ipotesi' non dedotte dai fenomeni)."
+  claim_type: citazione
+  sources:
+    - ref: "Andrew Janiak, 'Newton's Philosophy', The Stanford Encyclopedia of Philosophy, 2021"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "analisi filosofica di Principia 1713, Tentamen 1689 e carteggio Leibniz–Clarke"
+      locator: "§§ 4 e 6 (citazione Leibniz L 4:45 'supernatural thing'; significato di 'hypotheses non fingo')"
+    - ref: "Isaac Newton, General Scholium (2ª ed. 1713), in Newton's Principia (trad. Motte / ed. Chittenden), New York, 1846"
+      type: primaria
+      temporal_proximity: "coeva (1713)"
+      independence: "indipendente — testo originale di Newton"
+      locator: "pp. 503–508 ('I frame no hypotheses', pp. 506–507)"
+    - ref: "Michael Nauenberg, 'Hooke's Memorandum on the development of orbital dynamics', Physics in Perspective, vol. 7, 2005"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "cita le obiezioni testuali di Huygens e Leibniz"
+      locator: "pp. 2–3"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "cruciale per 'Il mondo senza di lui': mostra che Huygens e Leibniz non volevano la risposta di Newton neppure dopo averla letta"
+  limitations: "Come precisa Janiak (2021), 'hypotheses non fingo' non vietava a Newton di avanzare congetture (come nelle Queries dell'Opticks), ma di spacciarle per dimostrate dai fenomeni."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C23
+  claim: "Per decenni Newton praticò seriamente l'alchimia (chymistry), lavorando nelle fornaci del giardino al Trinity anche sei settimane in primavera e sei in autunno negli anni dei Principia e lasciando un vasto corpus manoscritto (tra cui Praxis negli anni 1690; Keynes stimò almeno 100.000 parole di alchimia, gli studi catalografici moderni oltre un milione tra appunti e trascrizioni); che l'alchimia lo abbia aiutato a concepire forze attive a distanza è una ricostruzione storiografica (Dobbs, Westfall), non un nesso dichiarato nei Principia."
+  claim_type: fatto
+  sources:
+    - ref: "John Maynard Keynes, 'Newton, the Man', 1946 (ed. 1947 / MacTutor)"
+      type: secondaria
+      temporal_proximity: "esame diretto dei manoscritti Portsmouth (1936)"
+      independence: "prima ricognizione moderna del fondo alchemico"
+      locator: "sezione sull'alchimia (sei settimane primavera/autunno; 'at least 100,000 words')"
+    - ref: "George E. Smith, 'Isaac Newton', The Stanford Encyclopedia of Philosophy, 2007"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi basata sugli studi di Dobbs, Westfall e Newman"
+      locator: "introduzione e §§ 1.3–1.4 (chymistry, trattato Praxis, parità d'impegno con fisica e matematica)"
+    - ref: "Richard S. Westfall, Never at Rest: A Biography of Isaac Newton, Cambridge University Press, 1980 (e B. J. T. Dobbs, The Janus Faces of Genius, 1991)"
+      type: secondaria
+      temporal_proximity: "studi moderni"
+      independence: "catalogazione e interpretazione dei manoscritti alchemici"
+      locator: "capitoli sulla chymistry e principi attivi"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: "presentare l'alchimia come lavoro serio e continuativo, mai come macchietta; tenere distinto il fatto dei manoscritti dalla ricostruzione del suo peso sulla gravità"
+  limitations: "Le stime del numero di parole variano a seconda che si contino solo i testi originali di Newton o anche le copie e gli estratti da autori alchemici."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C24
+  claim: "Nel settembre 1693, dopo il raffreddamento/rottura con Nicolas Fatio de Duillier, Newton scrisse a Samuel Pepys il 13 settembre 1693 O.S. (23 settembre N.S.) confessando di non aver mangiato né dormito bene negli ultimi dodici mesi e di non avere più la precedente 'consistency of mind', e a John Locke il 16 settembre 1693 O.S. (26 settembre N.S.) accusandolo di aver cercato di 'embroil me with women, and by other means'; nessuna diagnosi medica retrospettiva (mercurio, autismo, ecc.) è provata dai documenti."
+  claim_type: citazione
+  sources:
+    - ref: "Isaac Newton, Lettere a Samuel Pepys (13 settembre 1693 O.S. / 23 sett. N.S.) e a John Locke (16 settembre 1693 O.S. / 26 sett. N.S.), in H. W. Turnbull (a cura di), The Correspondence of Isaac Newton, vol. III, Cambridge University Press, 1961 (e The Newton Project)"
+      type: primaria
+      temporal_proximity: "coeva (settembre 1693)"
+      independence: "indipendente — lettere autografe di Newton"
+      locator: "lettere del 13 e 16 settembre 1693 O.S."
+    - ref: "Richard S. Westfall, Never at Rest: A Biography of Isaac Newton, Cambridge University Press, 1980"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "analisi biografica della crisi del 1693 e del rapporto con Fatio de Duillier"
+      locator: "cap. 12 (crisi del 1693)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "raccontare solo ciò che Newton scrisse, senza ironia e senza diagnosi cliniche retrospettive o speculazioni sentimentali date per fatti"
+  limitations: "Le cause esatte della crisi del 1693 (esaurimento, insonnia, intossicazione chimica, stress emotivo per Fatio) restano oggetto di ipotesi non verificabili."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C25
+  claim: "Nominato Warden of the Mint il 19 marzo 1695/6 O.S. (29 marzo 1696 N.S.) e promosso Master of the Mint il 25 dicembre 1699 O.S. (4 gennaio 1700 N.S., con reddito di 1.200–1.500 sterline annue), Newton ottenne la nomina a Justice of the Peace e tra il giugno 1698 e il Natale 1699 si recò alla Zecca 123 giorni, conducendo oltre 100 interrogatori e raccogliendo circa 200 deposizioni (TNA MINT 15/17) tramite una rete di informatori, fino a ottenere la condanna capitale di circa 28 falsari (reato allora punito per legge come alto tradimento)."
+  claim_type: numero
+  sources:
+    - ref: "The National Archives (UK), serie TNA MINT 15/17 (Depositions, informations and examinations before Isaac Newton, 1698–1706)"
+      type: primaria
+      temporal_proximity: "coeva (1698–1706)"
+      independence: "indipendente — verbali d'archivio autografi e firmati da Newton"
+      locator: "TNA MINT 15/17"
+    - ref: "Thomas Levenson, Newton and the Counterfeiter: The Unknown Detective Career of the World's Greatest Scientist, Houghton Mifflin Harcourt, 2009"
+      type: secondaria
+      temporal_proximity: "studio moderno"
+      independence: "ricostruzione d'archivio basata su MINT 15/17 e carte del Tesoro"
+      locator: "capitoli sugli anni 1696–1699 (123 giorni, >100 interrogatori, ~200 deposizioni, ~28 condanne)"
+    - ref: "Richard S. Westfall, Never at Rest: A Biography of Isaac Newton, Cambridge University Press, 1980 (e N. W. Chittenden, 1846, p. 44)"
+      type: secondaria
+      temporal_proximity: "sintesi moderna / ottocentesca"
+      independence: "conferma date, cariche e reddito di £1.200–1.500 annue come Master"
+      locator: "Westfall cap. 13; Chittenden 1846 p. 44"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "mostra un Newton capace di organizzare e collaborare benissimo quando è lui a comandare, separando il suo zelo personale dalla severità della legge inglese sull'alto tradimento"
+  limitations: "Non tutti i verbali di interrogatorio dell'epoca sono sopravvissuti integralmente; la cifra di ~28 falsari condannati a morte è il conteggio dagli atti processuali superstiti."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C26
+  claim: "Il falsario William Chaloner, che nel 1697 aveva attaccato e schernito la Zecca davanti al Parlamento con pamphlet, fu incastrato dalle indagini di Newton e condannato a morte all'Old Bailey nel marzo 1699; da Newgate supplicò Newton per lettera ('O Dear Sr do this mercifull deed O my offending you has brought this upon me... no body can save me but you', TNA MINT 15/17/205), ma Newton non intervenne e Chaloner fu impiccato, sventrato e squartato a Tyburn il 22 marzo 1698/9 O.S. (1 aprile 1699 N.S.)."
+  claim_type: citazione
+  sources:
+    - ref: "William Chaloner, Lettera a Isaac Newton da Newgate (marzo 1698/9 O.S.), The National Archives (UK), TNA MINT 15/17/205 (trascrizione The Newton Project)"
+      type: primaria
+      temporal_proximity: "coeva (marzo 1699)"
+      independence: "indipendente — lettera autografa di Chaloner conservata tra le carte di Newton"
+      locator: "TNA MINT 15/17/205 ('O Dear Sr do this mercifull deed...')"
+    - ref: "Thomas Levenson, Newton and the Counterfeiter, Houghton Mifflin Harcourt, 2009"
+      type: secondaria
+      temporal_proximity: "studio moderno"
+      independence: "ricostruzione del processo all'Old Bailey e dell'esecuzione a Tyburn del 22 marzo 1698/9 O.S."
+      locator: "capitoli su Chaloner (1697–1699) ed esecuzione del 22 marzo 1699 O.S."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "se il beat della Zecca entra nel capitolo, lasciare parlare la lettera da sola, senza alcuna ironia davanti alla forca"
+  limitations: "Le lettere di Chaloner miravano disperatamente a ottenere la grazia e negavano colpe che numerose testimonianze d'archivio confermavano."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C27
+  claim: "Robert Hooke morì il 3 marzo 1702/3 O.S. (14 marzo 1703 N.S.); il 30 novembre 1703 O.S. (11 dicembre 1703 N.S.) Newton fu eletto Presidente della Royal Society (carica tenuta fino alla morte), nel febbraio 1703/4 O.S. (febbraio 1704 N.S.) pubblicò finalmente Opticks (con due trattati sul calcolo in appendice) e nel 1705 fu nominato cavaliere dalla regina Anna."
+  claim_type: data
+  sources:
+    - ref: "George E. Smith, 'Isaac Newton', The Stanford Encyclopedia of Philosophy, 2007"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi cronologica istituzionale"
+      locator: "§§ 1.3–1.4 (Presidenza Royal Society 1703, Opticks 1704, cavalierato 1705)"
+    - ref: "N. W. Chittenden, 'Life of Sir Isaac Newton', in Newton's Principia, Daniel Adee, New York, 1846"
+      type: secondaria
+      temporal_proximity: "sintesi ottocentesca"
+      independence: "conferma presidenza Royal Society 1703, Opticks 1704 e cavalierato 1705"
+      locator: "p. 46"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "successione cronologica reale, ma non affermare come fatto certo che Newton aspettasse unicamente la morte di Hooke per stampare Opticks"
+  limitations: "La vicinanza temporale tra la morte di Hooke e la pubblicazione di Opticks è suggestiva ma non dimostra un nesso causale unico."
+  supports_hypotheses:
+    - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C28
+  claim: "Non sopravvive alcun ritratto contemporaneo autenticato di Robert Hooke; l'accusa moderna secondo cui Newton lo avrebbe fatto distruggere o sparire al trasloco della Royal Society è priva di prove documentarie negli archivi della Royal Society e nelle biografie critiche esaminate (Westfall 1980), e il presunto ritratto annunciato da Lisa Jardine nel 2003 fu identificato da William B. Jensen come Jan Baptist van Helmont."
+  claim_type: fatto
+  sources:
+    - ref: "Lisa Jardine, The Curious Life of Robert Hooke, HarperCollins, 2003 (e smentita di William B. Jensen sul ritratto al Natural History Museum = Jan Baptist van Helmont)"
+      type: secondaria
+      temporal_proximity: "dibattito storiografico 2003–2004"
+      independence: "verifica iconografica indipendente"
+      locator: "dibattito sul presunto ritratto di Hooke al Natural History Museum"
+    - ref: "Royal Society Archives / Richard S. Westfall, Never at Rest, Cambridge University Press, 1980"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "verifica sull'assenza di prove di distruzione dolosa da parte di Newton"
+      locator: "assenza di attestazione di un ritratto di Hooke distrutto da Newton negli inventari della Royal Society"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "tenere fuori o citare esplicitamente come voce moderna senza prove"
+  limitations: "La documentazione iconografica seicentesca della Royal Society è incompleta, ma nessun documento controllato negli inventari della Società o in Westfall (1980) attribuisce a Newton la distruzione di un ritratto di Hooke."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C29
+  claim: "William Whiston, scelto da Newton come successore alla cattedra lucasiana, professò apertamente convinzioni antitrinitarie/ariane e fu espulso da Cambridge il 30 ottobre 1710 O.S. (10 novembre 1710 N.S.); Newton non lo difese e nel 1720 bloccò la sua elezione alla Royal Society; nelle sue Memoirs (1749) Whiston descrisse Newton come dotato del temperamento 'the most fearful, cautious, and suspicious... that I ever knew'."
+  claim_type: citazione
+  sources:
+    - ref: "William Whiston, Memoirs of the Life and Writings of Mr. William Whiston, London, 1749–1750"
+      type: primaria
+      temporal_proximity: "29–39 anni dopo gli eventi (1749 per 1710 e 1720)"
+      independence: "testimonianza diretta di Whiston, segnata però dal risentimento per il mancato sostegno e l'esclusione del 1720"
+      locator: "passi sull'espulsione 1710, l'esclusione dalla Royal Society 1720 e il giudizio sul temperamento di Newton"
+    - ref: "Rob Iliffe, Priest of Nature: The Religious Worlds of Isaac Newton, Oxford University Press, 2017"
+      type: secondaria
+      temporal_proximity: "studio moderno"
+      independence: "verifica archivistica dell'espulsione del 30 ottobre 1710 O.S. e del contesto religioso"
+      locator: "capitolo sul caso Whiston (1710)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "mostra concretamente che cosa Newton rischiava se avesse pubblicato le proprie tesi sulla Trinità; il giudizio psicologico di Whiston va contestualizzato come testimonianza di un ex protetto ferito"
+  limitations: "Whiston scrive quasi trent'anni dopo con aperta amarezza personale verso Newton; l'espulsione del 1710 e il blocco del 1720 sono però fatti confermati."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H1
+  verification_status: verificato
+
+- claim_id: C30
+  claim: "Avendo bisogno delle osservazioni stellari e lunari dell'Astronomo Reale John Flamsteed, Newton e Edmond Halley scavalcarono l'opposizione di Flamsteed e fecero stampare nel 1712 un'edizione non autorizzata di 400 copie della Historia Coelestis curata da Halley; riottenutone il controllo, Flamsteed recuperò e bruciò circa 300 copie a Greenwich definendo il rogo 'a sacrifice to Heavenly Truth'."
+  claim_type: citazione
+  sources:
+    - ref: "John Flamsteed, diario e carte autobiografiche (ed. F. Baily, An Account of the Revd. John Flamsteed, London, 1835 / Royal Museums Greenwich)"
+      type: primaria
+      temporal_proximity: "coeva (1712–1716)"
+      independence: "testimonianza diretta della parte lesa (Flamsteed)"
+      locator: "resoconto del rogo delle ~300 copie su 400 ('a sacrifice to Heavenly Truth')"
+    - ref: "Richard S. Westfall, Never at Rest: A Biography of Isaac Newton, Cambridge University Press, 1980"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "ricostruzione equilibrata basata sui verbali dei Visitors di Greenwich e sulla corrispondenza"
+      locator: "cap. 14 (lite con Flamsteed e ruolo di Halley nel 1712)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "utile in un passaggio breve per evitare di dipingere Halley come un santo neutrale e per mostrare il potere esercitato da Newton dopo il 1703"
+  limitations: "Anche Flamsteed aveva trattenuto a lungo dati finanziati dalla Corona, rendendo la lite aspra da entrambe le parti."
+  supports_hypotheses: []
+  challenges_hypotheses:
+    - H4
+  verification_status: verificato
+
+- claim_id: C31
+  claim: "Il calcolo infinitesimale nacque due volte indipendentemente: Newton elaborò il metodo delle flussioni nel 1665–1666 (trattato dell'ottobre 1666, De analysi 1669, Methodus fluxionum 1671, pubblicato a stampa solo dal 1704 in appendice a Opticks); Gottfried Wilhelm Leibniz sviluppò il calcolo differenziale e integrale (notazioni dx e ∫) a Parigi nell'ottobre–novembre 1675 e lo pubblicò per primo negli Acta Eruditorum nell'ottobre 1684 (Nova methodus) e nel 1686, risultando storicamente molto più influente."
+  claim_type: fatto
+  sources:
+    - ref: "George E. Smith, 'Isaac Newton', The Stanford Encyclopedia of Philosophy, 2007"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi del consenso storico moderno"
+      locator: "introduzione e § 1.4 ('most of a decade before Leibniz did so independently, and ultimately more influentially')"
+    - ref: "A. Rupert Hall, Philosophers at War: The Quarrel between Newton and Leibniz, Cambridge University Press, 1980"
+      type: secondaria
+      temporal_proximity: "monografia moderna"
+      independence: "analisi indipendente dei quaderni parigini di Leibniz del 1675 e dei manoscritti newtoniani"
+      locator: "capp. 2–4 (cronologia 1665–1666, Parigi ottobre–novembre 1675, pubblicazione 1684)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "pilastro di H5 e del mondo senza di lui: è il caso raro in cui la scoperta indipendente avvenne davvero"
+  limitations: "Sebbene l'indipendenza sia consenso moderno consolidato, Newton e i suoi sostenitori la negarono per tutta la vita."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C32
+  claim: "Nell'Epistola prior (13 giugno 1676 O.S. / 23 giugno N.S.) e nell'Epistola posterior (24 ottobre 1676 O.S. / 3 novembre N.S.), scritte a Oldenburg per Leibniz, Newton descrisse serie e teorema binomiale ma nascose il nucleo del calcolo in un anagramma di frequenze letterali — '6accdae13eff7i3l9n4o4qrr4s8t12ux' ('Data aequatione quotcunque fluentes quantitates involvente, fluxiones invenire; et vice versa'); anche decifrarlo non avrebbe rivelato il metodo, e la lettera giunse a Leibniz solo nel giugno 1677."
+  claim_type: citazione
+  sources:
+    - ref: "Isaac Newton, Epistola prior (13 giugno 1676 O.S.) ed Epistola posterior (24 ottobre 1676 O.S.), in H. W. Turnbull (a cura di), The Correspondence of Isaac Newton, vol. II, Cambridge University Press, 1960"
+      type: primaria
+      temporal_proximity: "coeva (1676)"
+      independence: "indipendente — lettere originali di Newton"
+      locator: "Epistola posterior del 24 ottobre 1676 O.S. (anagramma e scioglimento)"
+    - ref: "Isaac Newton (anonimo), An Account of the Book entituled Commercium Epistolicum, 1715 (ed. D. R. Wilkins, 2002)"
+      type: primaria
+      temporal_proximity: "39 anni dopo"
+      independence: "resoconto autografo di Newton sulle lettere del 1676"
+      locator: "pp. 21–22 (Epistola prior, Epistola posterior e scioglimento dell'anagramma)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "esempio comico di 'parlare tacendo'; spiegare l'anagramma in fretta (per non interferire con i cifrari del capitolo 15) e chiarire che decifrarlo non avrebbe dato il metodo"
+  limitations: "Nell'Account del 1715 l'anagramma è citato in forma abbreviata ('5 a cc d æ 10 e ff h, &c.'); la stringa completa e corretta della lettera del 1676 è '6accdae13eff7i3l9n4o4qrr4s8t12ux'."
+  supports_hypotheses:
+    - H1
+    - H5
+  challenges_hypotheses:
+    - H1
+  verification_status: verificato
+
+- claim_id: C33
+  claim: "Nell'ottobre 1676, transitando per Londra da Parigi verso Hannover, Leibniz consultò presso John Collins la Historiola e copiò estratti del De analysi (1669) di Newton; l'analisi ottocentesca (Gerhardt) e moderna (Hall 1980) dei suoi appunti mostra che egli si concentrò sulle serie infinite e li trascrisse usando la propria notazione differenziale già sviluppata a Parigi nel novembre 1675."
+  claim_type: fatto
+  sources:
+    - ref: "A. Rupert Hall, Philosophers at War: The Quarrel between Newton and Leibniz, Cambridge University Press, 1980"
+      type: secondaria
+      temporal_proximity: "monografia moderna"
+      independence: "analisi paleografica e matematica indipendente degli estratti di Leibniz (ed. Gerhardt)"
+      locator: "capp. 3–4 (visita londinese ottobre 1676, estratti da Collins e De analysi)"
+    - ref: "Gottfried Wilhelm Leibniz, appunti manoscritti da De analysi (ottobre 1676), editi in C. I. Gerhardt (1855) e nella Akademie-Ausgabe"
+      type: primaria
+      temporal_proximity: "coeva (ottobre 1676)"
+      independence: "indipendente — manoscritto autografo di Leibniz"
+      locator: "estratti londinesi dell'ottobre 1676 dal De analysi di Newton"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "risponde alla potenziale smentita di H5: Leibniz vide davvero carte di Newton nel 1676, ma un anno dopo aver già inventato il proprio calcolo a Parigi"
+  limitations: "La circostanza reale della visita del 1676 diede comunque ai newtoniani nel 1712 un appiglio documentario plausibile per sospettare il plagio."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C34
+  claim: "Anche Leibniz ricorse ad attacchi anonimi e manipolazioni nella guerra del calcolo: pubblicò anonimamente negli Acta Eruditorum (gennaio 1705) una recensione al De quadratura di Newton insinuando plagio, fece circolare da Vienna il foglio volante anonimo Charta Volans (29 luglio 1713 N.S.) spacciando una lettera di Johann Bernoulli per il parere di un matematico neutrale, e ritoccò almeno una data nei propri manoscritti da 1675 a 1673 per retrodatare i propri risultati."
+  claim_type: fatto
+  sources:
+    - ref: "A. Rupert Hall, Philosophers at War: The Quarrel between Newton and Leibniz, Cambridge University Press, 1980"
+      type: secondaria
+      temporal_proximity: "monografia moderna"
+      independence: "analisi archivistica indipendente delle manovre di entrambi gli schieramenti"
+      locator: "capp. 6–9 (recensione 1705, Charta Volans 29 luglio 1713, alterazione di data 1675→1673)"
+    - ref: "Isaac Newton (anonimo), An Account of the Book entituled Commercium Epistolicum, 1715 (ed. D. R. Wilkins, 2002)"
+      type: primaria
+      temporal_proximity: "coeva (1715)"
+      independence: "denuncia di parte confermata dagli studi moderni sulla recensione del gennaio 1705"
+      locator: "pp. 8, 34 (recensione anonima Acta Eruditorum gennaio 1705)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "essenziale per non fare di Leibniz una vittima innocente: entrambi bararono usando l'anonimato e ritoccando i documenti"
+  limitations: "L'alterazione della data (1675→1673) non inficia la reale scoperta parigina del 1675, ma documenta la malafede tattica di Leibniz sotto pressione polemica."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses:
+    - H5
+  verification_status: verificato
+
+- claim_id: C35
+  claim: "In risposta all'appello di Leibniz contro l'accusa di plagio di John Keill (1708), la Royal Society presieduta da Newton nominò il 6 marzo 1711/12 O.S. (17 marzo 1712 N.S.) un comitato di 6 membri (John Arbuthnot, Abraham Hill, Edmond Halley, William Jones, John Machin, Robert Burnet), allargato il 20 marzo O.S. (John Robartes), il 27 marzo O.S. (Friedrich Bonet) e il 17 aprile O.S. (Abraham de Moivre, Francis Aston, Brook Taylor) fino a 11 membri; appena 7 giorni dopo le ultime nomine (49 giorni in tutto), il 24 aprile 1712 O.S. (5 maggio 1712 N.S.), il comitato consegnò il rapporto favorevole a Newton (stampato come Commercium Epistolicum a fine 1712/inizio 1713), le cui bozze e note furono in gran parte scritte dallo stesso Newton."
+  claim_type: fatto
+  sources:
+    - ref: "Verbali del Consiglio della Royal Society (6 marzo, 20 marzo, 27 marzo, 17 aprile, 24 aprile 1712 O.S.) e bozze autografe di Newton del Commercium Epistolicum (CUL / The Newton Project)"
+      type: primaria
+      temporal_proximity: "coeva (marzo–aprile 1712)"
+      independence: "indipendente — verbali istituzionali e manoscritti autografi di Newton"
+      locator: "Journal Book Royal Society mar.–apr. 1712 O.S.; bozze autografe di Newton nel Newton Project"
+    - ref: "A. Rupert Hall, Philosophers at War: The Quarrel between Newton and Leibniz, Cambridge University Press, 1980"
+      type: secondaria
+      temporal_proximity: "monografia moderna"
+      independence: "ricostruzione documentaria completa del comitato e del ruolo autoriale di Newton"
+      locator: "cap. 8 (composizione degli 11 membri, tempi di lavoro, redazione newtoniana del rapporto)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "culmine comico del capitolo: sedere contemporaneamente sul trono del presidente, tra gli accusatori e alla scrivania del relatore"
+  limitations: "Il comitato aveva effettivamente esaminato lettere originali autentiche del 1669–1677, ma selezionate e chiosate unilateralmente senza ascoltare Leibniz."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses:
+    - H4
+  verification_status: verificato
+
+- claim_id: C36
+  claim: "Nel numero 342 delle Philosophical Transactions (gennaio–febbraio 1714/15 O.S. = 1715 N.S., pp. 173–224), Newton pubblicò anonimamente An Account of the Book entituled Commercium Epistolicum, recensendo in terza persona il proprio rapporto con le frasi 'no Man is a Witness in his own Cause' (p. 11) e 'second Inventors have no Right' (p. 25); anche dopo la morte di Leibniz (14 novembre 1716 N.S.) Newton proseguì la polemica inserendo l'anonima prefazione Ad Lectorem nella seconda edizione del Commercium Epistolicum (1722)."
+  claim_type: citazione
+  sources:
+    - ref: "Isaac Newton (anonimo), An Account of the Book entituled Commercium Epistolicum, Philosophical Transactions n. 342, gen.–feb. 1714/15 O.S. (1715 N.S.), pp. 173–224 (ed. D. R. Wilkins, 2002)"
+      type: primaria
+      temporal_proximity: "coeva (1715)"
+      independence: "indipendente — testo a stampa di Newton"
+      locator: "p. 11 ('no Man is a Witness in his own Cause'); p. 25 ('second Inventors have no Right')"
+    - ref: "A. Rupert Hall, Philosophers at War: The Quarrel between Newton and Leibniz, Cambridge University Press, 1980"
+      type: secondaria
+      temporal_proximity: "monografia moderna"
+      independence: "analisi della seconda edizione del 1722 e dell'Ad Lectorem"
+      locator: "capp. 9–10 (Account 1715, edizione 1722 e Ad Lectorem)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "la frase 'no Man is a Witness in his own Cause' scritta anonimamente da Newton in causa propria è una delle ironie più alte dell'intera storia"
+  limitations: "L'attribuzione a Newton dell'Account del 1715 e dell'Ad Lectorem del 1722 è provata dalle bozze manoscritte autografe conservate a Cambridge."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C37
+  claim: "Gottfried Wilhelm Leibniz morì a Hannover il 14 novembre 1716 N.S. (3 novembre O.S.), caduto in disgrazia presso la corte di Giorgio I, e fu sepolto modestamente nella Neustädter Kirche con la tomba rimasta senza lapide per decenni; il racconto diffuso secondo cui l'unico accompagnatore presente al funerale fu il suo segretario Johann Georg von Eckhart è una tradizione biografica."
+  claim_type: fatto
+  sources:
+    - ref: "Maria Rosa Antognazza, Leibniz: An Intellectual Biography, Cambridge University Press, 2009 (e studi biografici hannoveriani su Leibniz 1716)"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "biografia critica basata sugli archivi di Hannover"
+      locator: "sezione sulla morte (14 novembre 1716 N.S.) e sepoltura alla Neustädter Kirche"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "la morte nel novembre 1716 e l'isolamento a corte sono documentati; la sepoltura 'quasi da solo' con il solo Eckhart va trattata come tradizione"
+  limitations: "Il resoconto della solitudine totale al funerale deriva soprattutto da testimonianze indirette e polemiche successive sulla freddezza della corte di Hannover."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C38
+  claim: "Intorno al 1718, mentre redigeva note per Pierre Des Maizeaux nel clima della disputa sul calcolo, Newton scrisse il celebre memorandum sugli anni della peste (CUL MS Add. 3968.41, fol. 85r): 'All this was in the two plague years of 1665 and 1666. For in those days I was in the prime of my age for invention & minded Mathematicks & Philosophy more than at any time since', aggiungendo che il confronto tra la Luna e la gravità terrestre 'answered pretty nearly'."
+  claim_type: citazione
+  sources:
+    - ref: "Isaac Newton, Memorandum autobiografico (bozza per Pierre Des Maizeaux, ca. 1718), Cambridge University Library MS Add. 3968.41, fol. 85r (trascrizione The Newton Project)"
+      type: primaria
+      temporal_proximity: "52 anni dopo il 1666 (scritto ca. 1718)"
+      independence: "indipendente — manoscritto autografo di Newton in età avanzata"
+      locator: "MS Add. 3968.41, fol. 85r ('two plague years of 1665 and 1666... prime of my age for invention... answered pretty nearly')"
+    - ref: "Richard S. Westfall, Never at Rest: A Biography of Isaac Newton, Cambridge University Press, 1980"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "confronto critico tra il memorandum del 1718 e i manoscritti autentici del 1665–1669"
+      locator: "cap. 5 (analisi dell'annus mirabilis e del memorandum Des Maizeaux)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "mostra la distanza temporale (oltre mezzo secolo) e il contesto polemico in cui Newton costruì il mito unitario del 1665–1666"
+  limitations: "Il memorandum è autografo e autentico come documento del 1718, ma retrospettivo e semplificato rispetto alla cronologia effettiva dei manoscritti 1665–1684."
+  supports_hypotheses:
+    - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C39
+  claim: "La storia della mela ci giunge da testimonianze del 1726–1728 che risalgono tutte a Newton ormai ottuagenario o alla sua cerchia: William Stukeley (Memoirs, 1752) racconta che il pomeriggio del 15 aprile 1726 O.S. (26 aprile 1726 N.S.) a Kensington, 'the weather being warm, we went into the garden, & drank thea under the shade of some appletrees, only he, & myself', e Newton gli disse che la nozione di gravitazione gli era venuta 'occasion'd by the fall of an apple, as he sat in a contemplative mood'; lo stesso episodio fu annotato da John Conduitt (Keynes MS 130.4, 1726–1727), stampato da Robert Greene (1727, 'a pomo' da Martin Folkes) e diffuso in Europa da Voltaire (1727, udito dalla nipote Catherine Barton), mentre Henry Pemberton (1728) raccontò il giardino del 1666 senza menzionare alcuna mela; nessuna di queste fonti dice che la mela gli cadde in testa."
+  claim_type: citazione
+  sources:
+    - ref: "William Stukeley, Memoirs of Sir Isaac Newton's Life (manoscritto 1752, Royal Society MS/142; ed. A. Hastings White, London, 1936)"
+      type: primaria
+      temporal_proximity: "60 anni dopo il 1666 (conversazione 15 aprile 1726 O.S., stesura 1752)"
+      independence: "testimonianza diretta della conversazione del 1726 con Newton ottantatreenne"
+      locator: "sezione sul 15 aprile 1726 a Orbel's Buildings, Kensington ('only he, & myself... fall of an apple')"
+    - ref: "John Conduitt, Memorandum biografico (1726–1727), King's College Library, Cambridge, Keynes MS 130.4; Robert Greene, Principles (1727); Voltaire, An Essay upon the Civil Wars of France... and upon the Epick Poetry (1727); Henry Pemberton, A View of Sir Isaac Newton's Philosophy (1728)"
+      type: primaria
+      temporal_proximity: "60–62 anni dopo il 1666 (1726–1728)"
+      independence: "quattro testimoni della cerchia di Newton nel 1726–1728 (tutti risalenti allo stesso Newton vecchio o a Catherine Barton)"
+      locator: "Keynes MS 130.4; Greene 1727 appendice; Voltaire 1727; Pemberton 1728 prefazione"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "l'incontro a Kensington è documentato dal ricordo di Stukeley, ma la mela del 1666 è una tradizione raccontata da un uomo di 83 anni sessant'anni dopo; nessuna fonte citata dice che gli cadde in testa"
+  limitations: "Stukeley redasse la bella copia dei suoi Memoirs solo nel 1752 (26 anni dopo il tè a Kensington), pur basandosi su appunti precedenti."
+  supports_hypotheses:
+    - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C40
+  claim: "Né i quaderni di Newton del 1665–1669 esaminati attraverso Smith (2007) e Westfall (1980), né il De Motu (1684), né i Principia (1687), né l'Account anonimo (1715), né il memorandum del ~1718 per Des Maizeaux menzionano una mela; storici come Patricia Fara (2002, 2021) e Richard Westfall (1980) interpretano il racconto del 1726 come una memoria selezionata e coltivata da Newton negli ultimi anni per fissare l'immagine del genio solitario, senza Hooke, Halley né Leibniz, ma l'intenzione strategica resta un'interpretazione non dimostrabile documentalmente."
+  claim_type: interpretazione
+  sources:
+    - ref: "Patricia Fara, Newton: The Making of Genius, Macmillan, 2002 (e Life After Gravity: Isaac Newton's London Career, Oxford University Press, 2021)"
+      type: secondaria
+      temporal_proximity: "studi moderni"
+      independence: "analisi storiografica indipendente sulla costruzione del mito newtoniano"
+      locator: "capitoli sulla genesi e funzione culturale della mela"
+    - ref: "R. G. Keesing, 'The History of Newton's Apple Tree', Contemporary Physics, vol. 39, n. 5, 1998, pp. 377–391"
+      type: secondaria
+      temporal_proximity: "studio moderno"
+      independence: "ricognizione cronologica delle fonti primarie della mela (Stukeley, Conduitt, Greene/Folkes, Voltaire)"
+      locator: "pp. 377–391"
+    - ref: "Richard S. Westfall, Never at Rest, Cambridge University Press, 1980 (e George E. Smith, SEP 2007)"
+      type: secondaria
+      temporal_proximity: "studi moderni"
+      independence: "verifica dell'assenza della mela nei quaderni 1665–1669, De Motu 1684, Principia 1687 e memorandum 1718"
+      locator: "Westfall cap. 5; Smith 2007 §§ 1.2–1.4"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "consente di far notare chi manca nel giardino di Kensington senza affermare come fatto certo che Newton abbia inventato la mela per dolo"
+  limitations: "Il silenzio dei testi controllati prima del 1726 non esclude che Newton avesse davvero osservato una mela a Woolsthorpe, né prova l'intenzione deliberata di ingannare."
+  supports_hypotheses:
+    - H6
+  challenges_hypotheses:
+    - H6
+  verification_status: verificato
+
+- claim_id: C41
+  claim: "Newton morì il 20 marzo 1726/7 O.S. (31 marzo 1727 N.S.) a 84 anni, rifiutando sul letto di morte i sacramenti anglicani (circostanza poi smussata da John Conduitt); le sue carte alchemiche e teologiche, chiuse in una cassa nel 1696 e passate alla nipote Catherine Barton e ai conti di Portsmouth, furono esaminate con imbarazzo dal vescovo Horsley e minimizzate da David Brewster, restituite da Cambridge alla famiglia nel 1872–1888 (che trattenne le carte scientifiche) e vendute all'asta da Sotheby's nel 1936, quando John Maynard Keynes ne rivelò la portata definendo Newton 'the last of the magicians'."
+  claim_type: fatto
+  sources:
+    - ref: "George E. Smith, 'Isaac Newton', The Stanford Encyclopedia of Philosophy, 2007"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi sulla morte (20 marzo 1727 O.S.) e storia della collezione Portsmouth (1872–1888, 1936, studi dagli anni 1970)"
+      locator: "§ 1.4"
+    - ref: "John Maynard Keynes, 'Newton, the Man', 1946 (ed. 1947 / MacTutor)"
+      type: primaria
+      temporal_proximity: "10 anni dopo l'asta del 1936"
+      independence: "testimonianza diretta di uno dei principali acquirenti e lettori del 1936"
+      locator: "cassa del 1696, Horsley, Brewster, asta del 1936, 'the last of the magicians'"
+    - ref: "Rob Iliffe, Priest of Nature: The Religious Worlds of Isaac Newton, Oxford University Press, 2017"
+      type: secondaria
+      temporal_proximity: "studio moderno"
+      independence: "ricostruzione del rifiuto dei sacramenti e gestione di Conduitt"
+      locator: "epilogo sulla morte di Newton (marzo 1727)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "morte e destino delle carte Portsmouth documentati; il rifiuto dei sacramenti va trattato sobriamente senza trasformarlo in gesto teatrale (le parole di Keynes restano fuori dal testo secondo la struttura)"
+  limitations: "Sul letto di morte le testimonianze sono mediate dai familiari (Conduitt) interessati a proteggere la reputazione ortodossa di Newton."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C42
+  claim: "Émilie du Châtelet nelle Institutions de physique (1740, 2ª ed. 1742) combinò la fisica newtoniana con principi leibniziano-wolffiani, e realizzò poi l'unica traduzione francese integrale dei Principia corredata da un commentario analitico (con l'assistenza di Clairaut) che riscriveva le dimostrazioni geometriche di Newton nel linguaggio dell'analisi leibniziana; morì il 10 settembre 1749 (N.S.) a 42 anni pochi giorni dopo il parto, prima di vedere l'opera stampata (edizione provvisoria 1756, edizione completa 1759)."
+  claim_type: fatto
+  sources:
+    - ref: "Andrew Janiak, 'Newton's Philosophy', The Stanford Encyclopedia of Philosophy, 2021"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "analisi filosofica di Institutions de physique (1740/1742) e della traduzione con commentario analitico (1759)"
+      locator: "sezione su Émilie Du Châtelet e ricezione settecentesca"
+    - ref: "Joel Mokyr, 'The Market for Ideas and the Origins of Economic Growth in Eighteenth Century Europe', 2006"
+      type: secondaria
+      temporal_proximity: "sintesi moderna"
+      independence: "ruolo di Mme du Châtelet tra i 'Newtoniani' diffusori"
+      locator: "pp. 6–8"
+    - ref: "Judith P. Zinsser, Emilie Du Chatelet: Daring Genius of the Enlightenment, Viking, 2006"
+      type: secondaria
+      temporal_proximity: "biografia moderna"
+      independence: "documentazione biografica sulla lavorazione del 1749, morte il 10 settembre 1749 e tirature 1756/1759"
+      locator: "capitoli sulla traduzione dei Principia e sugli ultimi mesi del 1749"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "raccontare il lavoro concreto di du Châtelet — la scrivania dove Newton e Leibniz stanno insieme — senza retorica di riscatto"
+  limitations: "Il commentario analitico fu rivisto e portato a stampa dopo la sua morte con l'intervento di Clairaut."
+  supports_hypotheses:
+    - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C43
+  claim: "Sul Continente la meccanica newtoniana fu sviluppata nella notazione differenziale di Leibniz (dx, ∫) da Bernoulli, Clairaut, d'Alembert, Euler e Lagrange; fu Leonhard Euler (Découverte d'un nouveau principe de mécanique, 1750, pubbl. 1752) a formulare la seconda legge del moto nella forma analitica moderna F = ma. Niccolò Guicciardini (1989) mostra che il ritardo britannico di fine Settecento non dipese soltanto dai puntini flussionali (Maclaurin, Taylor e Stirling furono eccellenti nel primo Settecento) ma anche dall'isolamento istituzionale e geometrico; nel 1812 a Cambridge Charles Babbage, John Herschel e George Peacock fondarono la Analytical Society per introdurre il calcolo continentale ('the principles of pure D-ism in opposition to the Dot-age of the University')."
+  claim_type: fatto
+  sources:
+    - ref: "Leonhard Euler, 'Découverte d'un nouveau principe de mécanique', Mémoires de l'Académie des Sciences de Berlin, vol. 6 (1750), pubblicato 1752, pp. 185–217"
+      type: primaria
+      temporal_proximity: "coeva (1750/1752)"
+      independence: "indipendente — memoria originale di Euler con la formulazione analitica F = ma"
+      locator: "pp. 185–217"
+    - ref: "Niccolò Guicciardini, The Development of Newtonian Calculus in Britain, 1700–1800, Cambridge University Press, 1989"
+      type: secondaria
+      temporal_proximity: "monografia moderna"
+      independence: "studio specialistico sul calcolo britannico del Settecento e sullo scisma"
+      locator: "analisi di Maclaurin, Taylor, Stirling e delle cause istituzionali e notazionali del ritardo britannico"
+    - ref: "Charles Babbage, Passages from the Life of a Philosopher, London, 1864 (e archivi della Analytical Society, Cambridge, 1812)"
+      type: primaria
+      temporal_proximity: "52 anni dopo il 1812 (1864)"
+      independence: "testimonianza diretta di uno dei fondatori sul motto 'pure D-ism in opposition to the Dot-age of the University'"
+      locator: "capitolo su Cambridge e la Analytical Society (1812)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "fatto potente sia per H5/H7 sia per la terza domanda sul mondo senza di lui; evitare di ridurre il ritardo inglese alla sola notazione"
+  limitations: "La battuta 'D-ism vs Dot-age' ci viene dalle memorie tarde di Babbage (1864), ma l'esistenza e il programma riformatore della Analytical Society del 1812 sono pienamente documentati."
+  supports_hypotheses:
+    - H5
+    - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C44
+  claim: "Per prevedere il ritorno della cometa osservata nel 1682 (annunciato da Halley per il 1758) includendo le perturbazioni di Giove e Saturno su 150 anni, dal 1757 Alexis-Claude Clairaut, Jérôme Lalande e Nicole-Reine Lepaute calcolarono insieme per oltre sei mesi dalla mattina alla sera, 'quelquefois même à table' (Lalande, Bibliographie astronomique, 1803, p. 676); il 14 novembre 1758 (N.S.) Clairaut annunciò all'Académie des Sciences un ritardo di oltre 600 giorni e il perielio a metà aprile 1759 (±1 mese); avvistata il 25 dicembre 1758 da Johann Georg Palitzsch, la cometa passò al perielio il 13 marzo 1759 (31–33 giorni prima di metà aprile, al margine esatto della previsione)."
+  claim_type: citazione
+  sources:
+    - ref: "Jérôme Lalande, Bibliographie astronomique; avec l'histoire de l'astronomie depuis 1781 jusqu'à 1802, Imprimerie de la République, Paris, 1803"
+      type: primaria
+      temporal_proximity: "45 anni dopo il 1758 (ma già anticipata in note di Lalande del 1759 e 1774)"
+      independence: "testimonianza diretta di uno dei tre calcolatori"
+      locator: "p. 676 (necrologio di Lepaute: 'pendant plus de six mois nous calculâmes depuis le matin jusqu'au soir, quelquefois même à table...')"
+    - ref: "George E. Smith, 'Isaac Newton', The Stanford Encyclopedia of Philosophy, 2007"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "conferma indipendente dell'importanza della predizione di Clairaut sul ritorno della cometa di Halley"
+      locator: "§ 2 (apogeo lunare 1749 e predizione del mese di ritorno della cometa di Halley 1758–1759)"
+    - ref: "Académie Royale des Sciences, verbali del 14 novembre 1758 (N.S.) e osservazione di Johann Georg Palitzsch (25 dicembre 1758) / effemeridi del passaggio al perielio (13 marzo 1759)"
+      type: primaria
+      temporal_proximity: "coeva (1758–1759)"
+      independence: "indipendente — annuncio accademico e osservazioni astronomiche coeve"
+      locator: "seduta dell'Académie 14 novembre 1758; avvistamento 25 dicembre 1758; perielio 13 marzo 1759"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "scena finale straordinaria di lavoro collettivo; ricordare che i dettagli quotidiani (sei mesi, pasti a tavola) vengono dal racconto di Lalande"
+  limitations: "La divisione quotidiana del lavoro tra i tre e l'episodio dei calcoli a tavola riposano sulla testimonianza di Lalande, che era però partecipante diretto."
+  supports_hypotheses:
+    - H7
+  challenges_hypotheses:
+    - H7
+  verification_status: verificato
+
+- claim_id: C45
+  claim: "Dopo aver elogiato Nicole-Reine Lepaute nel 1758–1759, nella Théorie du mouvement des comètes (1760) Alexis-Claude Clairaut omise il riconoscimento al suo lavoro; nella Bibliographie astronomique (1803) Jérôme Lalande sostenne che senza Lepaute non avrebbero mai osato intraprendere i calcoli e attribuì l'omissione di Clairaut alla pressione di una 'femme jalouse' (Mlle Goulier)."
+  claim_type: fatto
+  sources:
+    - ref: "Alexis-Claude Clairaut, Théorie du mouvement des comètes, Michel Lambert, Paris, 1760"
+      type: primaria
+      temporal_proximity: "coeva (1760)"
+      independence: "indipendente — testo a stampa che documenta l'assenza del nome di Lepaute"
+      locator: "prefazione e corpo del volume (1760)"
+    - ref: "Jérôme Lalande, Bibliographie astronomique, Paris, 1803"
+      type: primaria
+      temporal_proximity: "43 anni dopo il 1760"
+      independence: "testimonianza diretta ma unilaterale di Lalande sul movente privato di Clairaut"
+      locator: "pp. 676 ss. (omissione nel 1760 e riferimento alla 'femme jalouse')"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: "l'omissione del nome di Lepaute nel 1760 è un dato documentato (da dare come dato, non come morale); il movente della gelosia viene solo da Lalande e va detto tale se citato"
+  limitations: "Non esiste una spiegazione scritta di Clairaut o di Lepaute sul motivo della rimozione del ringraziamento nel 1760; la versione della 'femme jalouse' è solo di Lalande."
+  supports_hypotheses:
+    - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C46
+  claim: "Secondo Joel Mokyr (2006), i 'Newtoniani' (s'Gravesande, Desaguliers, du Châtelet) diffusero le idee di Newton nel mercato intellettuale illuminista, ma nel Settecento l'impatto produttivo diretto della scienza sulla crescita economica fu modesto e tardivo; la macchina a vapore atmosferica dipese dalla nozione e dalla pompa del vuoto, dai costi relativi di lavoro ed energia in Gran Bretagna (Allen) e dai perfezionamenti sperimentali di Smeaton e Watt, non dalla meccanica di Newton."
+  claim_type: causalità
+  sources:
+    - ref: "Joel Mokyr, 'The Market for Ideas and the Origins of Economic Growth in Eighteenth Century Europe', Tijdschrift voor Sociale en Economische Geschiedenis, 2006"
+      type: secondaria
+      temporal_proximity: "studio moderno"
+      independence: "analisi economico-storica indipendente del rapporto tra Illuminismo, newtonianesimo e tecnologia"
+      locator: "pp. 4–8, 29–32 (i 'Newtoniani', Desaguliers, 'disappointing and much delayed', pompa a vuoto e Allen)"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "fissa il confine con il capitolo 9 (Watt): la macchina a vapore non discende dalla meccanica di Newton"
+  limitations: "Mokyr riconosce comunque un contributo culturale indiretto del metodo sperimentale settecentesco al clima dell'Illuminismo industriale."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C47
+  claim: "Sul mondo senza Newton: per il calcolo infinitesimale la sostituibilità è provata storicamente dalla scoperta indipendente di Leibniz (1675, pubblicata 1684); per la gravitazione universale e le orbite nel 1684, l'inverso del quadrato per cerchi era già noto a Wren, Halley e Hooke (da Keplero III e Huygens), ma nessuno possedeva la dimostrazione delle ellissi né l'unificazione tra gravità terrestre e celeste fra ogni particella di materia, che Huygens e Leibniz rifiutarono anche dopo aver letto i Principia."
+  claim_type: interpretazione
+  sources:
+    - ref: "George E. Smith, 'Isaac Newton', The Stanford Encyclopedia of Philosophy, 2007"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "sintesi indipendente sull'indipendenza di Leibniz e sull'opposizione di Huygens e Leibniz"
+      locator: "introduzione e §§ 1.2, 2"
+    - ref: "Andrew Janiak, 'Newton's Philosophy', The Stanford Encyclopedia of Philosophy, 2021"
+      type: terziaria
+      temporal_proximity: "sintesi moderna"
+      independence: "analisi del rifiuto meccanicista di Huygens e Leibniz"
+      locator: "§§ 4 e 6"
+    - ref: "Michael Nauenberg, 'Hooke's Memorandum on the development of orbital dynamics', Physics in Perspective, vol. 7, 2005"
+      type: secondaria
+      temporal_proximity: "studio moderno"
+      independence: "valutazione dello stato effettivo della dinamica orbitale nel 1679–1685"
+      locator: "pp. 1–14"
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: "base fattuale per le tre domande (Sopravvivenza, Sostituibilità, Specificità) della fase 2, senza formulare controfattuali speculativi"
+  limitations: "Leibniz (1689) e i Bernoulli lavorarono sulle orbite dopo aver letto i Principia, quindi non offrono una prova indipendente di quanto tempo sarebbe servito senza Newton."
+  supports_hypotheses:
+    - H2
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C48
+  claim: "Dettagli materiali del contesto inglese di Newton: un bodkin seicentesco era uno strumento smussato di metallo, argento o avorio (10–15 cm) per nastri o capelli; Newton occupò dal 1667 al 1695 le stanze al primo piano della Staircase E nella Great Court del Trinity College, accanto al Great Gate, con giardino recintato e fornaci in mattoni; negli anni 1680 la diligenza Londra–Cambridge (50–55 miglia) impiegava una lunga giornata estiva di 12–15 ore (ca. 4:00–19:00); 40 scellini (2 sterline) corrispondevano a circa 40 giornate di paga di un bracciante (1s–1s 6d/giorno) e bastavano per oltre quattro copie rilegate dei Principia (9 scellini l'una)."
+  claim_type: numero
+  sources:
+    - ref: "Trinity College Archives / Richard S. Westfall, Never at Rest, Cambridge University Press, 1980"
+      type: secondaria
+      temporal_proximity: "studi moderni su piante e registri del Trinity College"
+      independence: "documentazione architettonica e biografica delle stanze di Newton (Staircase E, giardino, fornaci)"
+      locator: "cap. 6 (stanze al Trinity College accanto al Great Gate, giardino e laboratorio)"
+    - ref: "Capturing Cambridge / studi sui trasporti inglesi del XVII secolo (servizi di diligenza Cambridge–Londra 1650–1690)"
+      type: terziaria
+      temporal_proximity: "sintesi storica moderna"
+      independence: "ricostruzione dagli orari delle locande di Cambridge e Londra"
+      locator: "rotta Londra–Cambridge (50–55 miglia, partenza ~4:00, arrivo ~19:00)"
+    - ref: "The National Archives Currency Converter / Bank of England / MeasuringWorth (salari e prezzi degli anni 1680)"
+      type: terziaria
+      temporal_proximity: "banche dati storico-economiche moderne"
+      independence: "serie storiche dei salari giornalieri inglesi del tardo Seicento"
+      locator: "conversione 40 scellini (£2) vs paga giornaliera bracciante (1s–1s 6d) e prezzo Principia (9s)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "dettagli concreti sicuri per radicare fisicamente le scene di Cambridge, Londra 1684 e il laboratorio del Trinity"
+  limitations: "I tempi di viaggio in diligenza variavano sensibilmente tra estate (una lunga giornata) e inverno (fango e piene fino a più giorni); i salari variavano fra Londra e provincia."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C49
+  claim: "Nei Memorandums dettati da Abraham de Moivre a John Conduitt nel novembre 1727 (University of Chicago Library, Ms. 1075.7, f. 2r, di mano di Conduitt) e ripresi negli appunti di Conduitt sulla lite con Hooke (Keynes Ms. 130.13, ff. 1–2), la spirale disegnata da Newton nella lettera a Hooke del 1679 (erroneamente datata «1673» nei due manoscritti) fu giustificata come «a negligent stroke with his pen» che Hooke avrebbe frainteso come una spirale; si tratta tuttavia di una versione tarda e di parte, contraddetta dalla lettera dello stesso Newton a Halley del 27 luglio 1686 (C19)."
+  claim_type: citazione
+  sources:
+    - ref: "Abraham de Moivre, 'Memorandums relating to Sir Isaac Newton given me by Mr Abraham Demoivre in November 1727' (di mano di John Conduitt), University of Chicago Library, Joseph Halle Schaffner Collection, Ms. 1075.7, trascrizione in The Newton Project (OTHE00034)"
+      type: primaria
+      temporal_proximity: "48 anni dopo il 1679 (novembre 1727)"
+      independence: "testimonianza tarda e di parte pro-Newton (de Moivre fu membro del comitato del 1712; Conduitt era il marito della nipote Catherine Barton), ostile a Robert Hooke (morto nel 1703)"
+      locator: "f. 2r: «In 1673 Dr Hook writt to him to send him something new for the transactions [...] & having described a curve with his hand to represent the motion of a falling body, he drew a negligent stroke with his pen, from whence Dr Hook took occasion to imagine that he meant the Curve would be a Spiral»"
+    - ref: "John Conduitt, 'Notes on Newton's dispute with Robert Hooke', King's College Library, Cambridge, Keynes Ms. 130.13, trascrizione in The Newton Project (THEM00175)"
+      type: primaria
+      temporal_proximity: "ca. 48–49 anni dopo il 1679 (1727–1728)"
+      independence: "appunti di parte del nipote acquisito di Newton, dipendenti dal testo di de Moivre e scritti per difendere Newton contro Hooke"
+      locator: "ff. 1–2: «In 1673 Dr Hook wrote to him [...] & having described a curve with his hand to represent the motion of a falling body he drew a negligent stroke with his pen from whence Dr Hook took occasion to imagine that he meant the curve would be a spiral»"
+    - ref: "David Brewster, Memoirs of the Life, Writings, and Discoveries of Sir Isaac Newton, vol. I, Edinburgh, 1855, trascrizione in The Newton Project (OTHE00128)"
+      type: secondaria
+      temporal_proximity: "176 anni dopo il 1679"
+      independence: "biografia ottocentesca pur favorevole a Newton, che però confuta esplicitamente questa scusa confrontandola con la lettera del 27 luglio 1686"
+      locator: "cap. XII, p. 292: «The above extraordinary story of Hooke's having considered a negligent stroke of Newton's pen as a spiral [...] could not have been given on Newton's authority, but must have been invented by an enemy of Hooke's [...] In the preceding extract, the date 1673 is obviously erroneous»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: "esempio lampante di difesa retrospettiva prodotta dalla cerchia e dalla famiglia di Newton dopo la sua morte; non darlo mai per vero, ma attribuirlo a de Moivre e alla famiglia"
+  limitations: "Letto direttamente: trascrizioni integrali di de Moivre/Conduitt (Ms. 1075.7, Newton Project OTHE00034), John Conduitt (Keynes Ms. 130.13, Newton Project THEM00175) e David Brewster (Memoirs, vol. I, 1855, cap. XII, p. 292, OTHE00128). Solo tramite altri: nulla. Chi parla è Abraham de Moivre (alleato di Newton nel comitato del 1712), trascritto e ripreso da John Conduitt (familiare e curatore della memoria di Newton), 48 anni dopo i fatti e contro Robert Hooke (morto nel 1703); entrambi sbagliano perfino l'anno («1673» invece di 1679) e sono smentiti dalla lettera dello stesso Newton a Halley del 27 luglio 1686 (C19)."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C50
+  claim: "Nella lettera a Isaac Newton del 17 gennaio 1679/80 O.S. (27 gennaio 1680 N.S.), dopo aver riferito il successo degli esperimenti sulla caduta dei gravi, Robert Hooke chiese esplicitamente a Newton di determinare matematicamente quale curva non circolare né concentrica risultasse da una forza attrattiva centrale inversamente proporzionale al quadrato della distanza, e quali ne fossero le proprietà."
+  claim_type: citazione
+  sources:
+    - ref: "Robert Hooke, Lettera a Isaac Newton (17 gennaio 1679/80 O.S. / 27 gennaio 1680 N.S.), testo integrale in W. W. Rouse Ball, An Essay on Newton's 'Principia', Macmillan and Co., London–New York, 1893"
+      type: primaria
+      temporal_proximity: "coeva (17 gennaio 1679/80 O.S.)"
+      independence: "lettera originale di Hooke a Newton, stampata in appendice documentaria"
+      locator: "Appendix A.6, p. 149: «It now remaines to know the proprietys of a curve line (not circular nor concentricall) made by a centrall attractive power which makes the velocitys of descent from the tangent line or equall straight motion at all distances in a duplicate proportion to the distances reciprocally taken. I doubt not that by your excellent method you will easily find out what that curve must be, and its proprietys, and suggest a physicall reason of this proportion. If you have had any time to consider of this matter, a word or two of your thoughts of it will be very gratefull to the Society (where it has been debated)»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "mostra la domanda precisa posta da Hooke a Newton nel gennaio 1680, distinguendo l'intuizione fisica dalla dimostrazione matematica che Hooke riconosceva di non saper fare da solo"
+  limitations: "Letto direttamente: testo integrale della lettera di Hooke del 17 gennaio 1679/80 O.S. in W. W. Rouse Ball, An Essay on Newton's 'Principia' (1893, Appendix A.6, p. 149). Solo tramite altri: nulla (l'edizione critica in H. W. Turnbull, The Correspondence of Isaac Newton, vol. II, non era aperta integralmente, ma il testo originale è identico a quello edito da Rouse Ball). Da notare che nella formulazione di Hooke compare l'espressione fisicamente imprecisa «velocitys of descent» in luogo dell'accelerazione."
+  supports_hypotheses:
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C51
+  claim: "Newton non rispose alla domanda posta da Hooke il 17 gennaio 1679/80 O.S. sulla curva delle orbite; quando tornò a scrivergli il 3 dicembre 1680 O.S. (13 dicembre 1680 N.S.), lo fece per un affare del tutto diverso (trasmettere la richiesta del medico lucchese Domenico Gasparini di dedicare alla Royal Society un trattato sull'uso della corteccia peruviana nelle febbri), limitandosi in chiusura a ringraziarlo brevemente per le prove dell'esperimento sulla caduta dei gravi."
+  claim_type: citazione
+  sources:
+    - ref: "Isaac Newton, Lettera a Robert Hooke (3 dicembre 1680 O.S. / 13 dicembre 1680 N.S.), testo integrale in J. Edleston (a cura di), Correspondence of Sir Isaac Newton and Professor Cotes, John W. Parker / John Deighton, London–Cambridge, 1850"
+      type: primaria
+      temporal_proximity: "coeva (3 dicembre 1680 O.S.)"
+      independence: "lettera autografa di Newton conservata negli archivi e stampata integralmente in appendice"
+      locator: "Appendix, No. XVIII, pp. 263–264: «One Dominico Casparini an Italian Doctor of Physick of the City of Lucca has composed a Treatise of the Method of administring the Cortex Peruviana in Fevers [...] For the trials you made of an Experiment suggested by me about falling bodies, I am indebted to you thanks which I thought to have returned by word of mouth, but not having yet the Opportunity must be content to do it by Letter &c. Trinity College Decemb. 3d 1680.»"
+    - ref: "W. W. Rouse Ball, An Essay on Newton's 'Principia', Macmillan and Co., London–New York, 1893"
+      type: primaria
+      temporal_proximity: "ristampa parziale da Edleston 1850 della lettera coeva del 3 dicembre 1680 O.S."
+      independence: "edizione documentaria che conferma l'assenza di qualsiasi risposta di Newton sul problema della curva tra gennaio e dicembre 1680"
+      locator: "Appendix A.7, p. 150: «On Dec. 3, 1680, at the end of a letter to Hooke on another subject, Newton says: For the trials you made of an experiment suggested by me about falling bodies, I am indebted to you thanks...»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "dimostra con precisione il silenzio selettivo di Newton: non smise di scrivere a Hooke in assoluto, ma non rispose mai alla sua domanda sulla curva orbitale"
+  limitations: "Letto direttamente: testo integrale della lettera di Newton a Hooke del 3 dicembre 1680 O.S. in J. Edleston, Correspondence of Sir Isaac Newton and Professor Cotes (1850, pp. 263–264) e Appendix A.7 in W. W. Rouse Ball (1893, p. 150). Solo tramite altri: nulla. La prova del silenzio tra il 17 gennaio e il 3 dicembre 1680 poggia sull'assenza di lettere intermedie nella corrispondenza superstite e sulla chiusura stessa della lettera del 3 dicembre, in cui Newton ringrazia per la prima volta degli esperimenti del gennaio precedente."
+  supports_hypotheses:
+    - H1
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C52
+  claim: "In due appunti autografi degli anni 1710 (CUL MS Add. 3968, f. 106r–v, e CUL MS Add. 9597/2/18/79–80, poi ripresi da John Conduitt in Keynes Ms. 130.13), Newton affermò di aver scritto i Principia in «17 or 18 months», dalla fine del dicembre 1684 fino all'invio del manoscritto alla Royal Society nella primavera/maggio 1686 (a eccezione di circa 10–12 proposizioni già composte prima); il calcolo è però retrospettivo e autodifensivo, poiché nell'aprile–maggio 1686 fu consegnato alla Royal Society soltanto il Libro I, mentre i Libri II e III furono presentati nel marzo e aprile 1687 (C17)."
+  claim_type: citazione
+  sources:
+    - ref: "Isaac Newton, 'Papers relating to the origin of the dispute', Cambridge University Library, MS Add. 3968, ff. 97r–112v, trascrizione in The Newton Project (NATP00353)"
+      type: primaria
+      temporal_proximity: "ca. 25–30 anni dopo il 1686 (anni 1710)"
+      independence: "manoscritto autografo di Newton, scritto però nel pieno della disputa con Leibniz e per scusare gli errori della prima edizione"
+      locator: "f. 106r–v: «For I wrote it in 17 or 18 months, beginning in the end of December 1684 & sending it to the R. Society in May 1686: excepting that about ten or twelve of the Propositions were composed before, vizt the 1st & 11th in December 1679, the 6th 7th 8th 9th 10th 12th, 13th 17th Lib. I & the 1, 2, 3 & 4 Lib. II, in June & July 1684.»"
+    - ref: "Isaac Newton, 'Notes on the Newton/Cotes correspondence of 1710', Cambridge University Library, MS Add. 9597/2/18/79–80, trascrizione in The Newton Project (NATP00283)"
+      type: primaria
+      temporal_proximity: "ca. 25–30 anni dopo il 1686 (dopo il 1710)"
+      independence: "manoscritto autografo di Newton con esplicito scopo apologetico rispetto agli errori della prima edizione"
+      locator: "MS Add. 9597/2/18/79–80: «The Book of Principles was writ in about 17 or 18 months, whereof about two months were taken up with journeys, & the Manuscript was sent to the Royal Society in Spring 1686; & the shortness of the time in which I wrote it, makes me not ashamed of having committed some faults»"
+    - ref: "John Conduitt, 'Notes on Newton's dispute with Robert Hooke', King's College Library, Cambridge, Keynes Ms. 130.13, trascrizione in The Newton Project (THEM00175)"
+      type: primaria
+      temporal_proximity: "ca. 41 anni dopo il 1686 (1727–1728)"
+      independence: "dipende direttamente dagli appunti di Newton contro Leibniz"
+      locator: "f. 4: «Sir Isaac Newton says in one of his papers relating to Leibnitz that he wrote the Principia in 17 or 18 months beginning the end of December 1684 – & sending it to the Society in May – 1686»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "usare la cifra «diciassette o diciotto mesi» segnalando che è il conto dato da Newton stesso più tardi, senza presentarla come cronologia neutra dell'intera stampa del 1687"
+  limitations: "Letto direttamente: trascrizioni integrali di Newton, MS Add. 3968 (Newton Project NATP00353), Newton, MS Add. 9597/2/18/79–80 (NATP00283) e Conduitt, Keynes Ms. 130.13 (THEM00175). Solo tramite altri: nulla. Chi parla è lo stesso Newton circa trent'anni dopo gli eventi, in carte polemiche legate alla lite con Leibniz e alla difesa dagli errori della prima edizione: la sua data finale (maggio 1686) corrisponde in realtà alla consegna del solo Libro I (28 aprile 1686 O.S., C17), mentre i Libri II e III furono consegnati nel marzo e aprile 1687."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C53
+  claim: "In An Attempt to Prove the Motion of the Earth from Observations (London, 1674, pp. 27–28), Robert Hooke promise esplicitamente a stampa di spiegare in seguito «a System of the World» basato sulle tre supposizioni dell'attrazione reciproca e del moto rettilineo curvato; nei Principia del 1687, il Libro III che Newton minacciò di sopprimere reca il titolo De Mundi Systemate. Liber Tertius."
+  claim_type: citazione
+  sources:
+    - ref: "Robert Hooke, An Attempt to Prove the Motion of the Earth from Observations, Printed by T. R. for John Martyn, Printer to the Royal Society, London, 1674 (scansione originale Internet Archive)"
+      type: primaria
+      temporal_proximity: "coeva (1674; dedica da Gresham College datata 25 marzo 1674)"
+      independence: "indipendente — stampa originale di Hooke"
+      locator: "pp. 27–28: «At which time also I shall explain a System of the World differing in many particulars from any yet known, answering in all things to the common Rules of Mechanical Motions: This depends upon three Suppositions. First, That all Caelestial Bodies whatsoever, have an attraction or gravitating power towards their own Centers...»"
+    - ref: "Isaac Newton, Philosophiæ Naturalis Principia Mathematica, Jussu Societatis Regiæ ac Typis Josephi Streater, Londini, 1687 (scansione originale Internet Archive e trascrizione Project Gutenberg #28233)"
+      type: primaria
+      temporal_proximity: "coeva (1687)"
+      independence: "indipendente — prima edizione a stampa dei Principia"
+      locator: "apertura del Libro III: «De Mundi Systemate / LIBER TERTIUS [...] Superest ut ex iisdem principiis doceamus constitutionem Systematis Mundani.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "rende tangibile la risonanza polemica del titolo del Libro III nel 1686: Hooke aveva promesso a stampa un 'System of the World' dodici anni prima, senza però darne la matematica"
+  limitations: "Letto direttamente: stampa originale di Hooke, An Attempt to Prove the Motion of the Earth from Observations (1674, pp. 27–28, Internet Archive) e testo latino originale di Newton, Principia (1687, Libro III, Project Gutenberg #28233 e scansione Internet Archive). Solo tramite altri: nulla. La coincidenza dell'espressione «sistema del mondo» (già tradizionale da Galileo in poi) non implica di per sé che Newton abbia scelto il titolo per provocare Hooke, ma spiega perché Hooke rivendicasse quel terreno."
+  supports_hypotheses:
+    - H2
+    - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C54
+  claim: "Nella seduta del Consiglio della Royal Society del 6 luglio 1687 O.S. (16 luglio 1687 N.S.), in cui Robert Hooke era uno dei cinque membri presenti, dopo aver deliberato di pagare Halley in copie della History of Fishes il Consiglio mise ai voti e approvò di saldare allo stesso modo gli arretrati dovuti a Hooke da una delibera del 16 giugno 1686; Hooke chiese sei mesi di tempo per decidere se accettare quel pagamento."
+  claim_type: citazione
+  sources:
+    - ref: "Thomas Birch, The History of the Royal Society of London, vol. IV, A. Millar, London, 1757 (edizione dei verbali originali della Royal Society, scansione Internet Archive)"
+      type: primaria
+      temporal_proximity: "ed. 1757 trascritta dai verbali coevi del 6 luglio 1687 O.S."
+      independence: "indipendente — trascrizione del verbale ufficiale del Consiglio della Royal Society"
+      locator: "vol. IV, p. 545 (July 6, 1687): «July 6, at a meeting of the Council were present Sir John Hoskyns vice-president, Mr. Hill, Dr. Aglionby, Mr. Lodwick, Mr. Hooke. [...] The question being put, whether Mr. Hooke should have the arrears, due to him by a former order of June 16, 1686, paid him in like manner in copies of the History of Fishes, it was ballotted and allowed: only Mr. Hooke desired six months time to consider of the acceptance of such payment.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "dettaglio comico solidissimo e autentico: precisare che l'offerta a Hooke riguardava i suoi arretrati e che egli chiese «sei mesi» per pensarci"
+  limitations: "Letto direttamente: Thomas Birch, The History of the Royal Society of London, vol. IV (1757), p. 545 (Internet Archive). Solo tramite altri: nulla (il manoscritto d'archivio CMO/2/73 è la fonte da cui Birch trascrive il verbale del 6 luglio 1687). Il verbale non registra se Hooke abbia poi accettato o rifiutato le copie allo scadere dei sei mesi."
+  supports_hypotheses:
+    - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C55
+  claim: "Nella prima edizione dei Principia (1687, Libro II, Sez. II, Lemma II, Scholium, pp. 253–254), Newton ricordò lo scambio epistolare avuto dieci anni prima con il «Geometra peritissimo G. G. Leibnitio», riferendo che «rescripsit Vir Clarissimus se quoq; in ejusmodi methodum incidisse» e che questi gli aveva comunicato un metodo che differiva dal suo quasi solo nelle parole e nei segni."
+  claim_type: citazione
+  sources:
+    - ref: "Isaac Newton, Philosophiæ Naturalis Principia Mathematica, Jussu Societatis Regiæ ac Typis Josephi Streater, Londini, 1687 (scansione originale Internet Archive e trascrizione Project Gutenberg #28233)"
+      type: primaria
+      temporal_proximity: "coeva (1687)"
+      independence: "indipendente — prima edizione a stampa dei Principia"
+      locator: "Libro II, Sez. II, Lemma II, Scholium, pp. 253–254: «In literis quæ mihi cum Geometra peritissimo G. G. Leibnitio annis abhinc decem intercedebant, cum significarem me compotem esse methodi determinandi Maximas & Minimas [...] rescripsit Vir Clarissimus se quoq; in ejusmodi methodum incidisse, & methodum suam communicavit a mea vix abludentem præterquam in verborum & notarum formulis. Utriusq; fundamentum continetur in hoc Lemmate.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "contrasta efficacemente con la guerra del 1712 e con la soppressione del passo nel 1726, richiamando il motivo del 'Clarissimus' tolto a Hooke"
+  limitations: "Letto direttamente: testo latino originale di Newton, Principia (1687), Libro II, Sez. II, Lemma II, Scholium, pp. 253–254 (scansione Internet Archive e Project Gutenberg #28233). Solo tramite altri: nulla. Nel 1713–1715 Newton avrebbe poi reinterpretato retroattivamente quel passo sostenendo di non avervi mai riconosciuto a Leibniz una scoperta indipendente, ma solo il fatto che Leibniz avesse scritto di esservi giunto."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C56
+  claim: "Nella terza edizione dei Principia (Editio tertia aucta & emendata, Londra, W. & J. Innys, 1726, curata da Henry Pemberton), lo Scholium al Libro II, Lemma II (p. 246) fu interamente sostituito con il richiamo alla lettera di Newton a John Collins del 10 dicembre 1672 e al trattato del 1671, eliminando del tutto il nome di Leibniz; il volume (prefazione datata 12 gennaio 1725/6 O.S., privilegio regio del 25 marzo 1726 O.S.) era già stampato e fu donato a nome di Newton alla Royal Society il 31 marzo 1726 O.S. (11 aprile 1726 N.S.), quindici giorni prima del tè sotto i meli con Stukeley (15 aprile 1726 O.S., C39)."
+  claim_type: fatto
+  sources:
+    - ref: "Isaac Newton, Philosophiæ Naturalis Principia Mathematica. Editio tertia aucta & emendata, Apud Guil. & Joh. Innys, Londini, 1726 (scansione originale Biblioteca de la Universidad de Sevilla su Internet Archive, A297190; riscontrata sulla ristampa letterale di W. Thomson e H. Blackburn, Glasgow, 1871)"
+      type: primaria
+      temporal_proximity: "coeva (marzo 1726)"
+      independence: "indipendente — stampa originale della terza edizione"
+      locator: "Privilegio regio (prel.): «Given at Our Court at St. James's, the twenty fifth Day of March, 1726»; Auctoris Præfatio in Editionem Tertiam: «Dabam Londini Jan. 12. 1725-6»; Libro II, Lemma II, Scholium, p. 246: «In epistola quadam ad D. J. Collinium nostratem 10 Decem. 1672 data [...] Et hæc ultima verba spectant ad tractatum quem anno 1671 de his rebus scripseram. Methodi verò hujus generalis fundamentum continetur in lemmate præcedente.» (nessuna occorrenza di Leibniz)"
+    - ref: "Royal Society Journal Book (31 marzo 1726 O.S. / 11 aprile 1726 N.S.), trascritto in J. Edleston (a cura di), Correspondence of Sir Isaac Newton and Professor Cotes, London–Cambridge, 1850"
+      type: primaria
+      temporal_proximity: "coeva (verbale del 31 marzo 1726 O.S., edito nel 1850)"
+      independence: "indipendente — verbale istituzionale della Royal Society che fissa la disponibilità del volume prima del 15 aprile 1726 O.S."
+      locator: "Synoptical View, nota 194, pp. lxxix–lxxx: «March 31, 1726. Mr Folkes in the name of the President gave the Society a Book richly bound in morocco leather as a present for the Library, entitled Philosophiae Naturalis Principia Mathematica, printed at London 1726.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "conferma sia la completa scomparsa del nome di Leibniz dallo scolio del 1726 sia l'ordine cronologico del beat 8 (uscita della terza edizione a fine marzo, tè a Kensington il 15 aprile O.S.); tenere la successione come accostamento, mai come causa"
+  limitations: "Letto direttamente: stampa originale della terza edizione dei Principia (Londra 1726, Internet Archive A297190, privilegio regio, prefazione e p. 246), ristampa letterale di Thomson e Blackburn (1871) ed estratto del Journal Book del 31 marzo 1726 O.S. in J. Edleston (1850, pp. lxxix–lxxx). Solo tramite altri: nulla. La vicinanza di quindici giorni tra la presentazione alla Royal Society (31 marzo O.S.) e l'incontro con Stukeley (15 aprile O.S.) è cronologica e non prova un nesso intenzionale diretto."
+  supports_hypotheses:
+    - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C57
+  claim: "Nella versione ampliata del proprio studio sulle comete (De Motu Cometarum in Orbibus Ellipticis, stampata nel 1717–1719 e pubblicata postuma nelle Tabulae Astronomicae del 1749 e nella traduzione inglese Astronomical Tables del 1752 — frase assente nella prima Synopsis del 1705), Edmond Halley aggiornò la previsione del ritorno della cometa alla fine del 1758 o inizio del 1759 e aggiunse che, se fosse tornata secondo quanto predetto, i posteri imparziali non avrebbero negato che ciò era stato scoperto per primo da un inglese."
+  claim_type: citazione
+  sources:
+    - ref: "Edmond Halley, Tabulæ Astronomicæ. Accedunt de usu tabularum præcepta, Apud Gulielmum Innys, Londini, 1749 (scansione originale Internet Archive, bub_gb_Uz7_mL9DbyAC)"
+      type: primaria
+      temporal_proximity: "testo preparato ca. 1717–1719, pubblicato postumo nel 1749 (7 anni dopo la morte di Halley)"
+      independence: "indipendente — edizione originale latina postuma di Halley"
+      locator: "De Motu Cometarum in Orbibus Ellipticis, sigg. Rrrr–Ssss: «probabile sit reditum ejus non nisi post Periodum longiorem 76 & amplius annorum, circa finem anni 1758 vel initium proximi, futurum [...] Quocirca si secundum prædicta nostra redierit iterum circa annum 1758, hoc primum ab Homine Anglo inventum fuisse non inficiabitur æqua Posteritas.»"
+    - ref: "Edmond Halley, Astronomical Tables with Precepts both in English and Latin, Printed for William Innys, London, 1752 (scansione originale Internet Archive, astronomicaltabl00hall)"
+      type: primaria
+      temporal_proximity: "traduzione inglese coeva (1752) dell'edizione postuma del 1749"
+      independence: "edizione bilingue di controllo (contiene sia il testo inglese sia il latino)"
+      locator: "Preface (storia della stampa 1717–1719) e sezione inglese corrispondente a sigg. Rrrr–Ssss: «Wherefore if according to what we have already said it should return again about the year 1758, candid posterity will not refuse to acknowledge that this was first discovered by an Englishman.»"
+    - ref: "Edmond Halley, A Synopsis of the Astronomy of Comets, London, 1705 (scansione originale Internet Archive, synopsisofastron00hall)"
+      type: primaria
+      temporal_proximity: "coeva (1705)"
+      independence: "prima edizione della Synopsis, utile per verificare che il passo sull'inglese fu aggiunto nella redazione successiva"
+      locator: "sezione sulla cometa del 1682: «Hence I dare venture to foretell, That it will return again in the Year 1758.» (assente il riferimento all'inglese)"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "restituisce il tono fiero e non supplice di Halley («i posteri imparziali non negheranno che fu scoperto per primo da un inglese»); ricordare che il passo apparve postumo nelle Tabulae del 1749/1752"
+  limitations: "Letto direttamente: Halley, Tabulæ Astronomicæ (1749), Astronomical Tables (1752, inglese e latino) e A Synopsis of the Astronomy of Comets (1705) su Internet Archive. Solo tramite altri: nulla. La prima Synopsis del 1705 prevedeva genericamente il 1758 senza la celebre frase sull'inglese, aggiunta nella redazione ampliata stampata nel 1717–1719 ma messa in commercio solo dopo la morte di Halley."
+  supports_hypotheses:
+    - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C58
+  claim: "Edmond Halley morì nel gennaio 1742 (14 gennaio 1741/2 O.S. / 25 gennaio 1742 N.S.), sedici anni prima del ritorno previsto della cometa nel 1758–1759."
+  claim_type: data
+  sources:
+    - ref: "Jean-Jacques Dortous de Mairan, 'Éloge de M. Halley', in Éloges des académiciens de l'Académie royale des sciences, morts dans les années 1741, 1742, & 1743, Durand, Paris, 1747 (scansione originale Internet Archive, bub_gb_FDo8eobJsRQC)"
+      type: primaria
+      temporal_proximity: "letto nel 1742, pubblicato nel 1747 (5 anni dopo la morte)"
+      independence: "elogio ufficiale dell'Académie royale des sciences di Parigi"
+      locator: "Table: «Éloge de M. Halley [...] Né le 8 Novembre 1656, mort le 25 Janvier 1742» (calendario gregoriano N.S. = 14 gennaio 1741/2 O.S.)"
+    - ref: "The Gentleman's Magazine, vol. 12, n. 1, gennaio 1742, London (scansione originale Internet Archive, sim_gentlemans-magazine_1742-01_12_1)"
+      type: primaria
+      temporal_proximity: "coeva (gennaio 1742)"
+      independence: "periodico londinese coevo, indipendente dall'Académie di Parigi"
+      locator: "rubrica necrologica di gennaio 1742: «Dr Edmund Halley, Astronomy Professor to his Majesty»"
+    - ref: "Jérôme Lalande, Bibliographie astronomique; avec l'histoire de l'astronomie depuis 1781 jusqu'à 1802, Imprimerie de la République, Paris, an XI (1803) (scansione originale Internet Archive, bibliographieast00lala)"
+      type: primaria
+      temporal_proximity: "61 anni dopo (1803)"
+      independence: "conferma dell'anno di morte in un'opera astronomica francese indipendente"
+      locator: "Histoire abrégée de l'astronomie: «Halley était mort en 1742.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "ancora con certezza che Halley era già morto da sedici anni quando Clairaut, Lalande e Lepaute avviarono i calcoli per il ritorno della cometa"
+  limitations: "Letto direttamente: Mairan, Éloges des académiciens (1747, Table), The Gentleman's Magazine (vol. 12, gennaio 1742) e Lalande, Bibliographie astronomique (1803). Solo tramite altri: nulla. Il Gentleman's Magazine del gennaio 1742 riporta con lievi inesattezze giornalistiche il 13 gennaio O.S. e l'età di 82 anni anziché il 14 gennaio 1741/2 O.S. (25 gennaio 1742 N.S.) a 85 anni."
+  supports_hypotheses:
+    - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C59
+  claim: "Quando Jérôme Lalande pubblicò nella Bibliographie astronomique (1803, pp. 676–680) il proprio ricordo dei calcoli della cometa e dell'apporto di Nicole-Reine Lepaute («M.me Lepaute nous fut d'un si grand secours, que nous n'aurions point osé sans elle entreprendre cet énorme travail»), i suoi due compagni di lavoro erano entrambi morti da anni: Alexis-Claude Clairaut era morto a Parigi il 17 maggio 1765, e Nicole-Reine Lepaute il 6 dicembre 1788."
+  claim_type: data
+  sources:
+    - ref: "Jean-Paul Grandjean de Fouchy, 'Éloge de M. Clairaut' (letto il 13 novembre 1765), in Histoire de l'Académie royale des sciences, année 1765, Imprimerie royale, Paris, 1768, Hist., pp. 144–159 (trascrizione integrale su clairaut.com)"
+      type: primaria
+      temporal_proximity: "coeva (letto 6 mesi dopo la morte, pubblicato 1768)"
+      independence: "elogio ufficiale del segretario perpetuo dell'Académie royale des sciences"
+      locator: "p. 158: «et la promptitude de cette maladie ne laissa bientôt aucun lieu aux secours de l'art, et il mourut le 17 mai de cette année [1765], âgé de cinquante-deux ans.»"
+    - ref: "Jérôme Lalande, Bibliographie astronomique; avec l'histoire de l'astronomie depuis 1781 jusqu'à 1802, Imprimerie de la République, Paris, an XI (1803) (scansione originale Internet Archive, bibliographieast00lala)"
+      type: primaria
+      temporal_proximity: "15 anni dopo la morte di Lepaute (1788) e 38 anni dopo quella di Clairaut (1765)"
+      independence: "testimonianza diretta del terzo componente del gruppo di calcolo del 1757–1758"
+      locator: "Histoire abrégée de l'astronomie (anno 1788), pp. 676–680: «M.me Lepaute, que nous perdîmes le 6 décembre» (p. 676); «M.me Lepaute nous fut d'un si grand secours, que nous n'aurions point osé sans elle entreprendre cet énorme travail, où il fallait calculer pour tous les degrés, et pour 150 ans, les distances et les forces de chacune des deux planètes par rapport à la comète» (p. 677); «pendant plus de six mois nous calculâmes depuis le matin jusqu'au soir, quelquefois même à table» (p. 678); «une fièvre putride l'enleva, le 6 décembre, à sa famille, à ses amis et aux sciences» (p. 680); Table des auteurs: «Clairaut [...] mort en 1765.»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "conferma le parole esatte di Lalande su Lepaute e il fatto che nel 1803 egli era l'ultimo sopravvissuto dei tre calcolatori del 1757–1758"
+  limitations: "Letto direttamente: Grandjean de Fouchy, 'Éloge de M. Clairaut' (1765/1768, trascrizione integrale) e Jérôme Lalande, Bibliographie astronomique (1803, pp. 676–680 e Table des auteurs, Internet Archive). Solo tramite altri: nulla. Da notare che nella stessa p. 677 della Bibliographie astronomique (1803), Lalande ricorda di aver già reso giustizia a Lepaute nel 1759 («Je lui ai rendu justice, à cet égard, dans ma Théorie des comètes, p. 110»); il necrologio del 1803, composto da Lalande ormai settantenne e unico sopravvissuto dei tre, è però il testo più ampio in cui torna pubblicamente sull'episodio."
+  supports_hypotheses:
+    - H7
+  challenges_hypotheses: []
+  verification_status: verificato

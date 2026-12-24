@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "chapter": "8",
+  "phase": "editor",
+  "input_sha256": "f3f08e2ae9dbd27494f5dfe990b81203da4494e1df89da928d7ac8e15755f992",
+  "verdict": "PASS",
+  "factual_gates": {
+    "unsupported_claims": 0,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 0,
+    "misleading_attributions": 0,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 0
+  },
+  "nufs": [
+    {
+      "id": "N1",
+      "category": "factual",
+      "score": 1,
+      "note": "La domanda di agosto, il foglio che non si trova (dato come racconto di de Moivre), i nove fogli, il ritorno di Halley, la stampa pagata di tasca sua, le bozze, la crisi sul terzo libro e il compenso in pesci: tutto esplicito. P1, non blocca (A-01 dell'Adversarial): la ghiaia sta nel giardino dei colleghi, le fornaci in quello di Newton. Riparazione: «Nel suo giardino, accanto alle camere, c'erano le fornaci.» P2: «Ci vollero diciassette o diciotto mesi» vale per il conto di Newton, mentre dai nove fogli al terzo libro passa più di due anni. Riparazione: «Il grosso lo scrisse in diciassette o diciotto mesi, dirà più tardi Newton». P2 (A-04): «nove fogli» sono nove pagine in folio."
+    },
+    {
+      "id": "N2",
+      "category": "factual",
+      "score": 1,
+      "note": "Con Hooke: la spirale, la domanda sulla curva rimasta senza risposta, la richiesta di riconoscimento, la riga tirata. Con Leibniz: l'anagramma, le due scoperte indipendenti, le recensioni anonime di entrambi, il comitato del 1712 con le bozze in gran parte di mano di Newton e la recensione anonima scritta da lui. P2: la lettera del novembre 1676 andò al segretario della Royal Society e annunciava l'addio a condizione di chiudere l'ultima disputa. Riparazione: «scrisse al segretario della Royal Society che, sbrigata l'ultima lite, con la filosofia avrebbe chiuso»."
+    },
+    {
+      "id": "N3",
+      "category": "factual",
+      "score": 1,
+      "note": "Il tè a Kensington, Newton a ottantatré anni che racconta la mela a Stukeley, sessant'anni dopo, e la precisazione che in testa non gli cadde. P2 (A-06), nella terza nota: Stukeley stese il suo racconto nel 1752. Riparazione: «La raccolsero fra il 1726 e il 1728 il marito della nipote, Stukeley (che la mise in bella copia più tardi) e un paio di altri.»"
+    },
+    {
+      "id": "N4",
+      "category": "understanding",
+      "score": 1,
+      "note": "La palla dal monte spiega senza formule in che senso la Luna cade; il carro vuoto e il carro carico, poi le due scatole, spiegano i due sassi. P1, non blocca e non è nell'Adversarial: dopo «È sessanta volte più lontana» la frase «la forza, laggiù, è indebolita proprio di quel tanto» si legge come sessanta volte più debole, mentre lo è tremilaseicento volte (la regola del quadrato detta poco prima). Riparazione: «è indebolita proprio di sessanta volte sessanta». P2 (A-02): la palla di piombo con la polvere da sparo entra nei Principia con la seconda edizione; il testo non dà la data."
+    },
+    {
+      "id": "N5",
+      "category": "understanding",
+      "score": 1,
+      "note": "La legge del quadrato l'avevano anche Wren, Halley e Hooke, l'idea della linea piegata la scrive Hooke, il calcolo lo trova anche Leibniz; sue la curva, la prova e la forza unica; di altri la stampa, la traduzione e la cometa. P1, non blocca e non è nell'Adversarial: «le dimostrazioni di Newton [...] le riscrisse» fa credere che du Châtelet abbia rifatto in calcolo tutta la traduzione; la traduzione segue Newton e il rifacimento analitico, a parte, riguarda i problemi principali. Riparazione: «e siccome le dimostrazioni di Newton erano fatte di linee e triangoli, alla maniera antica, in coda rifece le principali nei segni che i lettori del Continente conoscevano»."
+    },
+    {
+      "id": "N6",
+      "category": "understanding",
+      "score": 1,
+      "note": "Dagli episodi si vede: taciuto, il calcolo resta nei quaderni; annunciato a metà nell'anagramma, dice che sa fare ma non come; la prova nascosta di Hooke non vale niente; stampato, il libro si può discutere e rifiutare; pubblicato per primo, il segno di Leibniz è quello che si usa. P1, non blocca (A-03): «centoventitré giorni a interrogare» fonde presenze e interrogatori. Riparazione: «andò alla Zecca centoventitré giorni, e tenne più di cento interrogatori». P2 (A-05): l'elenco dei peccati è tutto in stenografia; basta togliere «in parte»."
+    },
+    {
+      "id": "N7",
+      "category": "narrative",
+      "score": null,
+      "note": "Riuscito: si ride del punteruolo smussato, della gioia di Hooke, dei merluzzi e dei sei mesi per pensarci; la meraviglia sta nella palla che cade sempre e nell'oro che va insieme al grano, senza battute dentro. Il dubbio sul vicino di stanza viene dal contrasto fra le liti comiche e la lettera di Chaloner, lasciata senza ironia."
+    },
+    {
+      "id": "N8",
+      "category": "narrative",
+      "score": null,
+      "note": "Riuscito: nel giardino si sente chi manca e il vecchio Lalande rimette una persona che mancava. P3: «Fra quella mela e il libro passarono vent'anni, e parecchia gente.» lo dice un po' prima che il lettore lo veda da sé. Varietà, soli avvisi: apertura senza data e senza nome, col nome al quarto paragrafo, come nei capitoli 1 e 2; chiusa su una scena immaginata dal narratore («Io me li vedo»), vicina a «Me lo immagino ancora là» del 2 e all'incontro immaginato che chiude il 7; l'immagine finale di gente intorno ai piatti sfiora la tavola del 3; molte chiuse di paragrafo su una negazione o un'assenza, abitudine già segnata per 1, 6 e 7; il nome che «non c'è» torna tre volte con parole quasi uguali (Hooke, Leibniz, Lepaute), motivo voluto ma ormai udibile."
+    }
+  ]
+}

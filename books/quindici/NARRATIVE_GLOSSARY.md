@@ -13,3 +13,8 @@ Corpus Aristotelicum — la raccolta dei testi conservati sotto il nome di Arist
 Peripatetici — i membri della scuola di Aristotele, dal nome del ginnasio ateniese di Apollo Licio dove ebbe sede il Liceo.
 meteco — straniero residente ad Atene senza diritto di cittadinanza, e per questo senza diritto di possedere immobili in città.
 <!-- /ralph:glossary:chapter_2 -->
+
+<!-- ralph:glossary:chapter_8 -->
+Gravitazione universale — ogni pezzetto di materia attira ogni altro, con una forza che cala con il quadrato della distanza: la stessa fa cadere i sassi e piega l'orbita della Luna.
+Calcolo — il modo di trattare le cose che cambiano di continuo, trovato da Newton e da Leibniz ciascuno per proprio conto; si usano ancora i segni di Leibniz.
+<!-- /ralph:glossary:chapter_8 -->
