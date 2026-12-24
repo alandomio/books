@@ -1,188 +1,272 @@
-# Capitolo 11 — Struttura: "Marx. Il critico e i suoi eredi"
+# Capitolo 11 — Struttura: «Marx. Il critico e i suoi eredi»
 
-**Core question (da PRD.md § 4):** Quanto del "marxismo" che ha governato un terzo del mondo era in Marx, e quanto in Engels, Kautsky, Lenin, Stalin e Mao?
-**Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato struttura:** SCAFFOLDED — ipotesi d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. Diventa RESEARCH_VALIDATED solo dopo l'Architect fase 2 (INSTRUCTION.md § Architect). Tesi, linea e beat sono ipotesi: il Researcher può smentirle.
-**Architettura suggerita (BOOK_ARCHITECTURE.md, non vincolante):** biografia di un'idea: la protagonista è la critica del capitalismo, seguita da dove nasce (Hegel, l'economia politica inglese, Manchester) ai testi di Marx, poi alle mani di Engels, dei partiti e degli Stati; la vita dell'uomo entra in quanto spiega come l'idea prese forma e chi poté controllarla.
-**Target indicativo:** circa 7500 parole
+**Stato struttura:** SCAFFOLDED
 
-## Pre-flight checks (Architect)
+**Che cos'è:** il piano prima della ricerca. Tutto ciò che segue è ipotesi, comprese le scene, le date, le cifre e le frasi citate: vengono dalla conoscenza generale, nessuna fonte è stata aperta per questo piano, e il Researcher può smentirle. Sostituisce il piano dell'8 dicembre 2026, scritto prima della nuova voce (REG-71, delegata).
 
-- **Continuity check:** non applicabile all'impianto: `chapter_index.md` non esiste ancora.
-- **Glossary check:** non applicabile all'impianto: `NARRATIVE_GLOSSARY.md` non esiste ancora.
-- **Repertorio di metodo (PRD.md § 6):** l'ipotesi è che qui porti il peso la **seconda vita**. Marx è il caso in cui la vita è ben documentata (lettere, manoscritti, edizioni) ma la seconda vita sembra enormemente più grande della persona: partiti, Stati, eserciti, censure e canoni costruiti da altri. La **linea** potrebbe dover essere tracciata più di una volta, per l'analisi del capitalismo e per i regimi del XX secolo: dove cada in ciascun caso lo dice il dossier. Il **grado di certezza** è alto quasi ovunque; il punto delicato è l'attribuzione dei testi (che cosa scrisse Marx, che cosa Engels, che cosa gli editori).
-- **Sovrapposizioni con altri capitoli:** la rivoluzione industriale come fatto tecnico è del capitolo 9 (Watt): qui entra solo come paesaggio sociale (Manchester, le fabbriche di Engels). Lo Stato amministrativo moderno è del capitolo 10 (Napoleone). Il totalitarismo come esperienza di guerra e sterminio è del capitolo 14 (Hitler): il capitolo non fa paragoni fra regimi, che resterebbero senza dossier comune. Mao entra qui solo come erede che si dichiara marxista, non con una storia della Cina del Novecento (il capitolo 1, Confucio, racconta la campagna contro Confucio del 1973-74: qui non si ripete).
+**Domanda del capitolo (`PRD.md` § 4):** quanto del «marxismo» che ha governato un terzo del mondo era in Marx, e quanto in Engels, Kautsky, Lenin, Stalin e Mao?
+
+**Funzione nel libro (`BOOK_ARCHITECTURE.md`):** il padre che non riconobbe i figli. Storia proposta: una casa piena di debiti e di carte, poi gli eredi.
+
+## Pre-flight checks
+
+- **Rispetto al piano vecchio cadono:** le 7.500 parole, la biografia di un'idea tappa per tappa, l'apertura su una pagina del *Capitale*, la sfilata da Engels a Mao, le formule attribuite a torto messe in elenco, lo Stato sociale. Restano Engels curatore, il dubbio su che cosa sia di chi, le due letture opposte di Marx, i morti dati con una forbice.
+- **Della proposta di `BOOK_ARCHITECTURE.md`:**
+  - «una casa piena di debiti e di carte» resta. Le carte pesano più dei debiti;
+  - «poi gli eredi» cambia: non una successione di nomi, ma una domanda sola, chi sa leggere quelle carte;
+  - «il padre che non riconobbe i figli» va verificato. Marx disse, pare, di non essere marxista, ma negli stessi mesi aiutò dei marxisti a scriversi il programma.
+- **Condizioni poste dal registro narrativo e da `book_review.md`:**
+  - dall'1: «poi gli eredi» non sia il disegno, e gli eredi infedeli non siano la battuta. Qui l'erede che cambia tutto è il più fedele;
+  - dall'1 e dal 3: la domanda «che cosa avrebbe detto lui?» sarebbe alla terza volta. Qui glielo chiedono da vivo, e lui risponde;
+  - dal 2: il pensatore diventato materia d'esame c'è già in due capitoli. Niente scuole di partito;
+  - dal 3, dal 4 e dal 5: gli eredi in lite sono in tre capitoli. Qui non litigano in scena;
+  - dal 6: debiti, pegni e un amico che paga; il banco dei pegni è già una scena. Qui al banco non si va: si vede chi resta a casa perché il cappotto è là, e il pegno serve a spiegare un'idea;
+  - dal 13: la moglie che paga il lavoro di lui. Jenny non è una seconda Clara: ha una voce sua, ironica, e una parte nel lavoro;
+  - dall'8: le recensioni anonime degli amici e il funerale con poca gente. Le prime restano fuori, del secondo si dice mezza frase o niente;
+  - la sezione fredda a metà strada è in sei capitoli. Qui il freddo sta vicino alla fine, e lo chiedono dei villaggi veri;
+  - il rivale messo a confronto è in quattro capitoli (1, 3, 5 e 6), «sarebbe venuto lo stesso, ma» in tre (4, 7 e 13): serve un'altra forma;
+  - in chiusa sono già usati quanto basta la domanda, il ritorno alla prima scena, la persona di oggi, la frase negativa, la frase breve affermativa, la scena immaginata, la frase lunghissima, l'ultima frase che risale nel tempo.
+- **Il capitolo più vicino per disegno è l'8, e va detto subito.** Anche là c'è un libro che non esce e un amico che ci mette soldi e pazienza. La differenza da difendere: Newton ha già il risultato e lo trattiene; Marx annuncia un libro che non c'è ancora, e tutti gli credono, l'amico per primo. Là tirarlo fuori è un bene per tutti; qui finirlo al posto suo ha un prezzo. **Se nella ricerca Engels diventa «quello che gli strappa il libro», è di nuovo Halley e la scena va ripensata.**
+- **I capitoli 9 e 10 hanno solo un piano prima della ricerca.** Il confronto va rifatto quando ci sono i testi. Per ora:
+  - il 9 è costruito su una coppia, il prudente e l'audace, e ha undici anni di ritardi in una pagina. Marx ed Engels non siano il pessimista e l'ottimista: la loro è un'amicizia a carico, e i ritardi sono la trama;
+  - il 10 fa scrivere male Napoleone e finisce su un uomo che copia a mano il suo testamento. Qui la calligrafia regge tutta la storia: **se uno dei due deve rinunciarci, rinunci il 10,** dove è un dettaglio;
+  - il 10 mette vicini due fatti dello stesso giorno e tace. Qui la tentazione è il 1938 (nono beat): in fila, senza farlo notare.
+- **Che cosa ha di suo:** un'amicizia lunga quarant'anni, che al libro manca. Un'opera che non finisce. Un protagonista che risponde per lettera a chi vuole usare il suo nome. E la seconda vita vista da chi di mestiere legge la sua calligrafia.
+- **Tempo:** in avanti, dal 1852 circa al 1938. L'antefatto non è un ritorno alla nascita: è quello che la polizia sa già di lui. Il testo non arriva a oggi.
+- **Echi da sorvegliare:**
+  - con il **capitolo 1**: un uomo visto da un estraneo, in apertura. Qui l'estraneo è pagato per guardare, il nome si dice subito, e il giudizio alla fine è mezzo ammirato. Il posto di lavoro negato nel 1862 è un altro disoccupato: due righe;
+  - con il **capitolo 2**: carte lasciate in disordine e messe in ordine da altri. Le mani qui sono due paia, non una sfilata;
+  - con il **capitolo 7**: il freddo di un ordine applicato ai villaggi;
+  - con il **capitolo 9**: una cosa che torna e cambia senso. Il cappotto compare due volte, vicine, e poi una riga: non è un motivo.
+- **Da avvertire più avanti:**
+  - il **12**: i quaderni letti dopo la morte saranno al terzo giro, dopo l'8 e questo;
+  - il **14**: nessun paragone fra regimi, neppure involontario, qui né là. L'arresto con una confessione estorta è qui;
+  - il **15**: «decifrare», «codice» e «chiave» sono parole sue. Qui la calligrafia si legge;
+  - lo **0** e il **16**: un «-ismo» è il caso più scoperto di un nome solo per il lavoro di molti. Si può richiamare.
+- **Termini candidati per il glossario:** «comune contadina» (il villaggio russo che ha la terra insieme), da non confondere con la Comune di Parigi. «Plusvalore» solo se, dopo averlo spiegato, serve ancora la parola.
+- **Voce:** comica nelle promesse, affettuosa con Engels, chiara e senza scherzi quando si spiega l'idea, asciutta alla fine.
 
 ## Ipotesi di lavoro [HYPOTHESIS]
 
-Ipotesi: Marx scrisse una critica del capitalismo e un programma politico, ma il "marxismo" come dottrina compiuta, come partito e come Stato fu costruito dopo di lui da Engels, dalla socialdemocrazia tedesca, da Lenin, da Stalin e da Mao, e la linea fra la persona e la seconda vita passa in punti diversi per l'analisi e per i regimi.
+**In una frase:** un uomo riempie una casa di carte che non smette mai di correggere, e chi le eredita ha bisogno che siano finite.
 
-**Domanda di ricerca:** Quali elementi del "marxismo" dei partiti e degli Stati del Novecento si trovano nei testi che Marx pubblicò o lasciò, quali entrano con le edizioni e le sistemazioni di Engels, e quali con Kautsky, Lenin, Stalin e Mao?
+**La domanda che il lettore dovrebbe avere dalla prima pagina:** che cosa c'è scritto, lì?
 
-**Che cosa la smentirebbe o la correggerebbe:**
-- Se la filologia della MEGA² mostrasse interventi di Engels minimi sui libri II e III del *Capitale*, il peso di Engels andrebbe spostato dal testo alla sistemazione divulgativa (*Anti-Dühring*, *Utopia e scienza*); se li mostrasse più pesanti del previsto, la linea fra Marx ed Engels passerebbe dentro il *Capitale* stesso.
-- Se nei testi di Marx (lettere, *La guerra civile in Francia*, *Critica del programma di Gotha*) emergessero indicazioni istituzionali precise sul potere dopo la rivoluzione, l'idea di una "teoria senza istituzioni" andrebbe corretta, in un senso o nell'altro (per esempio la Comune come modello elettivo e revocabile).
-- Se la storiografia mostrasse che Lenin ricavò il partito d'avanguardia da passi espliciti di Marx, e non soprattutto da Kautsky e dalla tradizione rivoluzionaria russa, la linea per i regimi si avvicinerebbe alla persona.
+- **H1, quasi finito.** Marx annuncia il suo libro per quasi quarant'anni. Nel 1845 prende un anticipo; nel 1851 scrive che gli mancano cinque settimane; il primo volume esce nel 1867; gli altri mai, da vivo. Non è pigrizia: a ogni obiezione riapre tutto, impara un'altra lingua, ordina altri libri. L'unica cosa consegnata quasi in tempo, il *Manifesto*, gliel'hanno strappata con un ultimatum.
+- **H2, chi paga l'attesa.** La pagano gli altri. Engels torna per quasi vent'anni nell'ufficio che detesta. Jenny copia in bella le sue pagine e tiene lontani i creditori. Helene Demuth, la domestica, ha un figlio di cui nessuno nomina il padre. Dei figli di Jenny ne muoiono quattro.
+- **H3, l'idea.** La domanda del *Capitale* si può dire con un cappotto: come fa una cosa che tiene caldo a diventare un prezzo, e dove finisce chi l'ha cucita? La risposta poggia su rapporti stampati dallo Stato britannico, che pubblicava le prove contro le proprie fabbriche.
+- **H4, due domande dalla Russia.** Nel 1874-75 Marx legge Bakunin, che chiede chi controllerà quelli che governano in nome degli operai, e gli risponde in margine con una battuta. Nel 1881 Vera Zasulich gli chiede se il villaggio russo deve per forza sparire, e lui si tormenta: quattro stesure, poi una lettera brevissima. Prese insieme dicono dove finiva la sua attenzione: preso dal dubbio sulla storia, tranquillo sul potere.
+- **H5, l'erede fedele.** Il «marxismo» comincia con un atto d'amore. Engels è l'unico che sa leggere quelle pagine, dà loro undici anni, le completa, e intanto spiega tutto in opuscoli chiari e brevi. La gente legge gli opuscoli.
+- **H6, chi sa leggere.** Nel Novecento lo Stato che porta il nome di Marx ha accanto un uomo che Marx lo legge parola per parola, David Riazanov. Prima gli dà un palazzo, poi lo arresta, poi lo fucila. Per governare, il testo intero non serviva.
+- **H7, fuori dalla porta.** Marx vive a Londra per più di trent'anni, nel Paese che gli fornisce quasi tutti gli esempi. Lì il movimento operaio cresce, ottiene parecchio, e quasi non si accorge di lui.
+
+**Domanda di ricerca:** nelle carte e nelle lettere, che cosa Marx considerava finito e che cosa no; che cosa rispose a chi gli chiese se valeva anche altrove e chi avrebbe comandato; e chi, dopo di lui, chiuse ciò che era aperto?
+
+**Che cosa le smentirebbe o le correggerebbe:**
+- **H1:** può darsi che il libro non finisse per malattia, miseria e politica, e lo scrupolo c'entri poco. Oppure che non finisse perché un conto non tornava, e lui lo sapesse.
+- **H2:** la miseria dopo il 1856 potrebbe essere in buona parte cattiva amministrazione: con quello che mandava Engels, un operaio avrebbe vissuto bene.
+- **H4, la più esposta, perché è la più comoda.** La lettera a Zasulich potrebbe non essere stata né nascosta né dimenticata. Soprattutto, **nel 1882 Marx ed Engels scrissero qualcosa di simile nella prefazione alla nuova edizione russa del *Manifesto*:** chi voleva saperlo poteva leggerlo. In quel caso la risposta perduta è un episodio, non il cuore. E le note su Bakunin potrebbero contenere risposte vere, non solo battute.
+- **H5:** se i manoscritti pubblicati nell'edizione critica mostrano interventi minimi, Engels è un copista eroico e il passaggio alla dottrina va cercato nei partiti. Se Marx aveva letto e approvato gli opuscoli dell'amico, distinguere i due diventa più difficile.
+- **H6:** Riazanov potrebbe essere caduto per i suoi rapporti con i menscevichi e per la sua lingua lunga, non per ciò che pubblicava. Il testo non può dire che morì perché leggeva Marx.
+- **H7:** Eleanor Marx organizzò operai veri, e l'Internazionale nacque a Londra con dei sindacalisti inglesi. «Quasi non si accorge» va provato.
+- **Contro tutto il disegno:** se nei testi di Marx ci sono indicazioni precise sul potere dopo la rivoluzione, «le carte erano aperte» è una scusa. Vale nei due sensi: un partito unico, oppure delegati eletti e revocabili, come nelle pagine sulla Comune.
+
+**Se il disegno cade:** senza H4 il culmine passa al pacco aperto da Engels, e il capitolo diventa la storia di un'amicizia che finisce un libro. Senza H6 la seconda vita si ferma al 1917, con un titolo di giornale italiano. Se cade anche la calligrafia, resta la casa: chi ci viveva, chi pagava, che cosa ne uscì.
 
 ## Grado di certezza
 
-Marx è uno dei personaggi meglio documentati del libro: lettere, quaderni di estratti, manoscritti, articoli di giornale, rapporti di polizia, testimonianze di familiari e visitatori. Il problema non è sapere che cosa accadde, ma sapere di chi è un testo: due dei tre libri del *Capitale* furono pubblicati da Engels dopo la morte di Marx, e molti testi oggi letti come centrali (i *Manoscritti economico-filosofici* del 1844, l'*Ideologia tedesca*, i *Grundrisse*) furono pubblicati solo nel XX secolo.
+Attese prima della ricerca; ogni voce è da verificare. La vita è documentatissima, quasi settimana per settimana. Il dubbio non è che cosa accadde, ma di chi è una pagina.
 
-- **Documentato:** nascita a Treviri nel 1818; studi a Bonn e Berlino, dottorato a Jena (1841); *Rheinische Zeitung* (1842-43); Parigi e incontro con Engels (1844); *Manifesto del Partito comunista* (febbraio 1848, Londra); esilio a Londra dal 1849; corrispondenze per il *New-York Daily Tribune* (1852-1862); Prima Internazionale (1864); *Il Capitale*, libro I (Amburgo, 1867); *Critica del programma di Gotha* (1875); morte a Londra il 14 marzo 1883; funerale a Highgate con circa una decina di presenti (numero da verificare); libri II (1885) e III (1894) curati da Engels.
-- **Tradizione:** la frase "tutto ciò che so è che io non sono marxista", riferita da Engels in una lettera del 1882 o 1890 (da verificare la data e il contesto: si riferiva ai "marxisti" francesi); l'immagine di Marx al suo posto fisso nella sala di lettura del British Museum (il posto preciso è leggenda di guida turistica, da verificare).
-- **Ricostruzione:** il peso reale di Engels nella stesura e nell'interpretazione del *Capitale* II-III (dibattito filologico sulla MEGA²); la paternità di Marx del figlio di Helene Demuth, Frederick (1851), ricostruita da una lettera di Louise Freyberger del 1898 la cui autenticità è stata discussa (da verificare lo stato del dibattito).
+- **Documentato, probabilmente:** il rapporto dell'agente prussiano; l'ultimatum per il *Manifesto* e il foglio superstite della minuta; le lettere a Engels su cinque settimane, cappotto, abiti da riscattare; la domanda di lavoro alle ferrovie; Mary Anne Walkley nel *Capitale*; il parere del censore russo; le note su Bakunin; la lettera di Zasulich, le stesure e la risposta; la lettera di Engels a Bebel dopo la morte; l'arresto e la fucilazione di Riazanov; la vendita delle carte.
+- **Tradizione:** la notte dei lampioni rotti in Tottenham Court Road; l'arresto al banco dei pegni con l'argenteria della moglie; la madre che avrebbe preferito che il capitale lo facesse; i sigari non ripagati; le ultime parole; il posto fisso in biblioteca; il *Capitale* dedicato a Darwin; Riazanov che dice a Stalin di lasciar perdere la teoria.
+- **Riferito da altri, con interesse:** «io non sono marxista» (Engels, più volte, negli anni dopo); il padre del figlio di Helene Demuth (una lettera del 1898, arrivata in copia, che racconta una confessione di Engels morente).
+- **Ricostruzione, discussa:** quanto Engels abbia cambiato i volumi postumi; il peso di Marx nelle scelte di Lenin; i morti delle carestie.
+- **Nel testo:** il lettore deve sapere che la paternità è probabile e non provata, e che la frase sul non essere marxista la riferisce Engels. Il resto si dice in due parole.
 
 ## Aperture possibili
 
-Sono opzioni, non un obbligo: l'Architect fase 2 sceglie in base al dossier. Se il dossier non permette una scena, si apre sul documento, sulla tradizione o sulla lacuna.
+Opzioni, non obblighi.
 
-1. **Il documento: una pagina del libro I del *Capitale*.** Un passo in cui Marx cita i rapporti degli ispettori di fabbrica britannici, i *Blue Books* (per esempio il caso della modista Mary Anne Walkley, 1863; da verificare che sia nel libro I e in quale forma). Si parte dalla pagina stampata e si risale a chi l'ha scritta, con quali fonti e con quali soldi. **Grado di certezza:** documentato (il testo è lì); il caso preciso va confermato dal Researcher. **Perché contiene il problema:** l'idea che diventerà dottrina di Stato è, in partenza, un'analisi costruita su documenti prodotti da uno Stato liberale.
-2. **La scena ricostruita: la sala di lettura del British Museum** (aperta nel 1857), un giorno degli anni Sessanta dell'Ottocento. Un esule tedesco fra i quarantacinque e i cinquant'anni, con i foruncoli che gli impediscono di sedersi (la carbuncolosi, documentata nelle lettere, comincia verso il 1863), copia a mano i *Blue Books*: ore di lavoro dei bambini, incidenti, salari. A casa, a Kentish Town (Grafton Terrace, poi Modena Villas dal 1864; la famiglia ha lasciato Soho nel 1856), i debiti si accumulano e le lettere a Engels chiedono soldi. **Grado di certezza:** la sala di lettura e l'uso dei *Blue Books* sono documentati (il libro I del *Capitale* li cita in massa); la scena di un giorno preciso è ricostruzione e il testo lo dice. **Perché contiene il problema:** l'uomo che passerà per il profeta di Stati onnipotenti lavora su documenti di uno Stato liberale, con i soldi di un industriale (Engels), per un libro di economia che pochissimi leggeranno in vita sua.
-3. **Il cimitero di Highgate, 17 marzo 1883:** Engels pronuncia il discorso funebre davanti a pochi presenti e dice che il nome di Marx "vivrà nei secoli". È la nascita della seconda vita; adatta se l'Architect fase 2 sceglie di raccontare l'idea a partire dal momento in cui il suo autore smette di controllarla.
+- **A, la sedia (proposta).** Soho, 1852 o 1853. Un agente della polizia prussiana riesce a entrare nelle due stanze di Karl Marx, che secondo i suoi superiori prepara la rovina dei troni d'Europa. Fa quello per cui è pagato, un inventario: niente di intero, un dito di polvere, un tavolo solo per i manoscritti, i giocattoli, il cucito e le tazze sbeccate. Una sedia ha tre gambe. Sull'altra i bambini giocano a cucinare, e gliela offrono così com'è: chi si siede rischia i pantaloni. Poi il padrone di casa gli dà del tabacco e comincia a parlare, e l'agente ammette che la conversazione vale il disagio. Sul tavolo ci sono i fogli, e su quelli il rapporto non dice niente. L'agente lavora per il ministero dell'Interno di Berlino. Il ministro è il fratellastro della signora Marx.
+  - **Perché può funzionare:** è comica, è vera, lui è in scena con il suo nome, la moglie e i bambini ci sono. La domanda del capitolo sta sul tavolo.
+  - **Certezza:** il rapporto fu pubblicato negli anni Venti del Novecento. **Rischi:** chi lo scrisse e a quale polizia tedesca arrivò: **se non arrivò a Berlino, il cognato cade o si dice in un altro modo;** la miseria come pittoresco; un estraneo che descrive il protagonista, come nell'1.
+- **B, il cappotto.** Febbraio 1852: Marx scrive a Engels che non può più uscire, perché i suoi cappotti sono al banco dei pegni. Fuori c'è la biblioteca con il libro da finire. Apre benissimo sull'idea, ma i debiti in prima riga sono il capitolo 6. Meglio al terzo beat.
+- **C, l'ultimatum.** Bruxelles, gennaio 1848: arriva una lettera da Londra, se il manifesto non è lì entro il primo febbraio si prenderanno provvedimenti contro il cittadino Marx. Comica e rapida. Funziona se la A non regge.
+- **D, quattro stesure.** Marzo 1881, una scrivania, una domanda a cui bastava un sì o un no. È il culmine: aprirci lo brucia.
+- **Sconsigliate:** Treviri; lo spettro che si aggira; lui solo in biblioteca; il cimitero; una statua che cade.
 
 ## Persona e seconda vita
 
-- **Della persona:**
-  - La critica della filosofia hegeliana e della religione (1843-44) e il passaggio al materialismo storico (*Tesi su Feuerbach*, 1845).
-  - Il *Manifesto* (1848), scritto con Engels ma nella stesura finale di Marx: lotta di classe, globalizzazione del capitale, programma in dieci punti.
-  - L'analisi del capitalismo come sistema: plusvalore, accumulazione, crisi, nel libro I del *Capitale* (1867), l'unico pubblicato da lui.
-  - Il giornalismo politico: le corrispondenze per il *Tribune*, *Il 18 brumaio di Luigi Bonaparte* (1852), *La guerra civile in Francia* sulla Comune (1871).
-  - L'organizzazione: la Lega dei comunisti, la Prima Internazionale (1864-1876) e la rottura con Bakunin (1872).
-  - La formula "dittatura del proletariato", usata da Marx poche volte e senza un modello istituzionale (*Critica del programma di Gotha*, 1875).
-- **Della seconda vita (scuole, partiti, Stati, collaboratori, successori):**
-  - **Engels (1820-1895):** il finanziamento per vent'anni dalla ditta Ermen & Engels di Manchester; la curatela dei libri II (1885) e III (1894); l'*Anti-Dühring* (1878) e *L'evoluzione del socialismo dall'utopia alla scienza* (1880), che fanno di Marx un sistema; l'espressione "socialismo scientifico" la rese corrente lui (Proudhon l'aveva già usata nel 1840 e Marx la usa nel 1874-75); "materialismo dialettico" invece non è né di Marx né di Engels: viene da Joseph Dietzgen (1887) e la rese corrente Plechanov (1891).
-  - **Kautsky e la Seconda Internazionale (1889):** il programma di Erfurt della SPD (1891), il marxismo come ortodossia di partito. (La formula nota è di Engels, nella prefazione inglese del 1886: il *Capitale* come "la Bibbia della classe operaia".)
-  - **Bernstein e il revisionismo (1899):** prima grande eresia, e strada verso la socialdemocrazia riformista.
-  - **Lenin:** il partito di rivoluzionari di professione (*Che fare?*, 1902), il colpo d'ottobre 1917, la dittatura del partito; l'idea che la rivoluzione possa partire dal paese più arretrato, contraria alle attese di Marx.
-  - **Stalin:** il "marxismo-leninismo" codificato (*Breve corso*, 1938), il "socialismo in un solo paese", la collettivizzazione, il Gulag.
-  - **Mao:** la rivoluzione contadina, la Repubblica popolare (1949), il Grande balzo in avanti (1958-1962).
-  - **Lo Stato sociale europeo:** in parte reazione al movimento operaio organizzato nel nome di Marx (le assicurazioni sociali di Bismarck, 1883-1889, nate anche per togliere terreno alla SPD); in parte opera di liberali e cristiani sociali. Il nesso va argomentato, non dato.
-- **Ipotesi sulla linea [HYPOTHESIS]:** per l'analisi del capitalismo la linea passerebbe vicino alla persona: il libro I del *Capitale* è suo, parola per parola, e l'idea che l'economia abbia una storia e delle classi sembra il suo contributo riconoscibile. Per il "marxismo" come dottrina la linea passerebbe già a metà, fra Marx ed Engels. Per i regimi del Novecento passerebbe lontanissima: il partito d'avanguardia, la pianificazione centrale, il culto del capo, la polizia politica non risultano in nessun testo di Marx e appaiono costruzioni di Lenin, Stalin e Mao, che usarono il suo nome come fonte di legittimità. L'ipotesi ha anche un rovescio da verificare: Marx non ha scritto il Gulag, ma potrebbe aver lasciato una teoria senza istituzioni per limitare il potere di chi parla a nome del proletariato; se il dossier lo conferma, quel vuoto è un fatto, non un'accusa. Con Gesù e Confucio sarebbe uno dei casi in cui la seconda vita pesa più della persona; a differenza loro, qui la persona è documentata giorno per giorno, e la distanza si può misurare testo per testo.
+- **Della persona, che cosa cercare:** che cosa voleva (capire come funziona, e che servisse a rovesciarlo); che cosa poteva scegliere (un impiego; pubblicare quello che c'era; dire a Engels a che punto stava; prendere sul serio Bakunin); dove sbagliò (sulla scadenza, sempre; forse sulla domanda che gli sembrò sciocca).
+- **I tratti piccoli:** la calligrafia; i sigari cattivi; i foruncoli; Shakespeare recitato in casa; le storie inventate per le figlie durante le passeggiate; il gioco di società in cui, al motto preferito, risponde «dubitare di tutto» e, al vizio più odioso, «il servilismo».
+- **Il lato che non fa sorridere:** la crudeltà con gli avversari; nelle lettere private, insulti razzisti e antiebraici, lui che veniva da una famiglia di rabbini.
+- **Chi gli sta accanto:**
+  - **Friedrich Engels,** il secondo personaggio: industriale, buon cavaliere, buona cantina, due vite in due case a Manchester. Manda banconote tagliate a metà in due buste, perché nessuno le rubi. Vive da secondo violino e dice che gli va bene così;
+  - **Jenny von Westphalen,** baronessa, che scrive lettere più divertenti di quelle del marito, è la prima a leggere tutto e spesso l'unica a riuscirci;
+  - **Helene Demuth,** che governa la casa, batte Marx a scacchi e, dopo, aiuta Engels a mettere ordine fra le carte. Suo figlio Frederick, dato a balia, diventa operaio meccanico a Londra;
+  - **Edgar,** il figlio maschio, morto a otto anni nel 1855.
+- **Chi c'era già:** cartisti, cooperatori, socialisti francesi, un movimento operaio intero; gli economisti inglesi, da cui prende la domanda sul lavoro e il valore; Hegel, che nel testo può restare un nome o sparire.
+- **Della seconda vita:** Engels al tavolo; **Vera Zasulich,** che tre anni prima di scrivergli aveva sparato a un governatore ed era stata assolta; **David Riazanov,** dal 1911 al 1938. Lenin, Stalin e Mao entrano per ciò che fanno, non per ciò che teorizzano.
 
-  Dimensioni da verificare nel dossier (categorie di analisi per il dossier e per `evidence_chapter_11.yaml`, non sezioni della prosa):
-  - **Origine:** l'analisi nasce dall'incrocio di Hegel, dell'economia politica inglese, del socialismo francese e dell'esperienza di Engels a Manchester; da misurare che cosa è sintesi e che cosa è nuovo.
-  - **Realizzazione:** ci aspettiamo che Marx abbia portato a termine poco di sistematico (il *Manifesto*, il libro I) e che il resto lo abbiano completato editori ed eredi.
-  - **Diffusione:** lenta in vita (traduzione russa del 1872 prima di quella inglese del 1887), poi rapida attraverso partiti di massa e Stati.
-  - **Controllo:** Marx controllò i propri testi fino al 1883 e solo in parte il movimento (Internazionale, rottura con Bakunin); dopo la morte, nessuno; da verificare quanto controllò Engels fino al 1895.
-  - **Conseguenze:** movimento operaio, socialdemocrazia, regimi marxisti-leninisti, pressione verso lo Stato sociale: ci aspettiamo nessi di forza molto diversa, da separare caso per caso.
-  - **Memoria:** icona di Stati, poi bersaglio della loro caduta, poi riletto come uomo dell'Ottocento (Sperber, Stedman Jones); da verificare come le edizioni (MEGA²) abbiano cambiato l'immagine.
+### Ipotesi sulla linea [HYPOTHESIS]
+
+Vicina alla persona per l'analisi, lontana per la dottrina, lontanissima per gli Stati. L'ipotesi scomoda è che in un punto torni vicina: lui non disegnò quel potere, ma non volle nemmeno dire che cosa lo avrebbe fermato, e qualcuno glielo aveva chiesto.
+
+- **Origine:** la domanda è degli economisti inglesi, i materiali sono dello Stato britannico, la prima descrizione delle fabbriche è di Engels; sua sembra la risposta che tiene insieme tutto.
+- **Realizzazione:** sua per un volume su tre; di Engels per gli altri due, su manoscritti di lui.
+- **Diffusione:** lenta e quasi nulla da vivo, salvo dove nessuno se l'aspettava; poi attraverso gli opuscoli di Engels e i partiti; infine per ordine di Stati.
+- **Controllo:** forte sulle proprie pagine, debole sul movimento, nullo dopo il 1883.
+- **Conseguenze:** da tenere separate. Partiti che votano e trattano; una rivoluzione nata da una guerra; Stati che uccidono. Il filo che li lega a lui ha uno spessore diverso ogni volta, e la ricerca deve dire quale.
+- **Memoria:** prima di un amico, poi di partiti, poi di Stati; e, in silenzio, di chi pubblica le carte.
+
+## Il mondo senza di lui [HYPOTHESIS]
+
+**Che cosa c'era prima.** Il movimento operaio non lo ha aspettato: sindacati, cooperative, casse di mutuo soccorso, la petizione dei cartisti con milioni di firme. La parola «comunismo» circolava, e il *Manifesto* fu commissionato da un'associazione che esisteva già.
+
+**Chi altro poteva, e che cosa cercava di preciso.** Si conoscevano quasi tutti, e lui litigò con quasi tutti: nessuno è un testimone indipendente.
+- **Pierre-Joseph Proudhon** cercava scambi giusti fra piccoli produttori, senza Stato e senza rivoluzione. In Francia, per decenni, fu più letto di lui.
+- **Ferdinand Lassalle** cercava il voto per tutti e cooperative finanziate dallo Stato. Fondò lui, nel 1863, il primo partito operaio tedesco; l'anno dopo morì in un duello per amore.
+- **Michail Bakunin** cercava la fine di ogni Stato, subito.
+
+**Domande per il Researcher:**
+1. **Sopravvivenza:** dove il movimento operaio crebbe senza leggerlo o quasi? Il caso da provare è la Gran Bretagna, fino al Partito laburista. E nei partiti che si dicevano marxisti, che cosa leggevano davvero gli iscritti?
+2. **Sostituibilità:** un'altra teoria avrebbe potuto unire i partiti operai alla fine dell'Ottocento? Quella di Lassalle era già in uso: che cosa le mancava? E un rivoluzionario russo come Lenin, con un fratello impiccato nel 1887 e la tradizione dei populisti alle spalle, aveva bisogno di Marx per fare ciò che fece?
+3. **Specificità:** che cosa si trova solo in lui? La certezza di avere la storia dalla propria parte è sua, di Engels, o dei partiti? È quella che fece la differenza, nel bene per chi lottava e nel male per chi finì sotto?
+
+**Sospetto da mettere alla prova:** la questione operaia avrebbe trovato altre parole, e in Inghilterra le trovò. Più difficile immaginare senza di lui dei partiti convinti di conoscere il futuro. La Russia del 1917 deve molto alla guerra, e poco a un libro. **Contro il sospetto:** il caso inglese può dipendere dalla ricchezza inglese; e chi fece quella rivoluzione, il libro, lo aveva studiato davvero.
+
+**Nel testo:** se la ricerca regge, nessun mondo ipotetico e nessun rivale. Il mondo senza Marx era fuori dalla sua porta: due frasi sui sindacati di Londra, nel quinto beat, mentre il libro va a ruba a Pietroburgo. Attenzione: **anche i piani del 9 e del 10 usano un fatto della trama al posto dell'ipotesi,** e tre di fila si sentono. Se lo tengono entrambi, qui basta una riga, oppure niente. Lassalle, che nel 1862 fu ospite in casa Marx e spese in sigari ciò che i padroni non avevano per la cena, è una scena comica e una tentazione: sarebbe il quinto rivale. Decide la fase 2.
 
 ## Punti contesi
 
-1. **"Religione oppio dei popoli".** Frase autentica (introduzione alla *Critica della filosofia del diritto di Hegel*, 1844), ma il contesto ("sospiro della creatura oppressa") ne cambia il senso. Il capitolo la cita intera.
-2. **"Materialismo dialettico" e "socialismo scientifico".** Nessuna delle due è una formula di Marx. "Materialismo dialettico" non compare neanche in Engels: è di Joseph Dietzgen (1887) e la rese corrente Plechanov (1891). "Socialismo scientifico" lo rese corrente Engels (*L'evoluzione del socialismo dall'utopia alla scienza*, 1880), ma lo avevano già usato Proudhon (1840) e Marx stesso (1874-75). Il capitolo le attribuisce con precisione, senza piantare un errore nuovo al posto di quello vecchio.
-3. **"Da ciascuno secondo le sue capacità, a ciascuno secondo i suoi bisogni".** È nella *Critica del programma di Gotha* (1875), ma la formula circolava già (Louis Blanc, prima ancora Étienne-Gabriel Morelly; da verificare). Il capitolo dice che Marx la riprende.
-4. **Il *Capitale* II e III.** Quanto è di Marx e quanto di Engels: l'edizione critica MEGA² ha pubblicato i manoscritti originali e mostrato interventi editoriali rilevanti (Michael Heinrich e altri; da verificare la misura). Il capitolo lo segnala come ricostruzione filologica in corso.
-5. **"Marx profeta dei regimi" contro "Marx tradito".** Due letture opposte: Leszek Kołakowski (*Main Currents of Marxism*, 1976-78) vede germi autoritari nel pensiero stesso; altri (Gareth Stedman Jones, *Karl Marx: Greatness and Illusion*, 2016; Jonathan Sperber, *Karl Marx: A Nineteenth-Century Life*, 2013) riportano Marx al suo secolo. Il capitolo presenta entrambe e misura la linea testo per testo, senza scegliere per tifo.
-6. **"Un terzo del mondo".** Al massimo, attorno al 1980, i regimi che si dichiaravano marxisti-leninisti governavano circa un terzo della popolazione mondiale (stima corrente, da verificare con fonte). Il dato va dato con fonte e anno.
-7. **Lo Stato sociale come merito di Marx.** Attribuzione esagerata se diretta: Bismarck, i liberali britannici (1906-1911), Beveridge (1942) e i cristiano-sociali hanno ragioni proprie. Il capitolo argomenta il nesso come pressione del movimento operaio, non come progetto di Marx.
-8. **Il controfattuale.** Socialismo e critica del capitalismo esistevano prima di lui (Owen, Fourier, Proudhon, Lassalle): il capitolo dice, se il dossier lo permette, che cosa sarebbe mancato senza Marx (l'analisi sistematica e il nome) e che cosa no (il movimento operaio).
+1. **Il rapporto dell'agente.** Data, autore, destinatario, testo intero. Se l'agente entrò davvero o mise insieme voci. Il fratellastro ministro: date del mandato, e se il rapporto passò da lui.
+2. **L'ultimatum.** Testo, data, chi lo firmò; quando il *Manifesto* arrivò a Londra. Il foglio superstite: di chi sono le prime due righe. Quanto è di Engels.
+3. **La miseria.** Quanto mandava Engels, anno per anno, e quanto si viveva allora con quella cifra. Povertà vera fino al 1856; dopo, di che genere.
+4. **Il figlio di Helene Demuth.** Che cosa dice la lettera del 1898, in che forma ci è arrivata, chi la giudica falsa e chi no, quali altri indizi ci sono. **Nel testo è probabile, non certo.** Nessuna parola attribuita a Helene, a Jenny o a Frederick che non sia attestata.
+5. **La morte di Edgar.** Malattia, giorno, lettere. Nessuna causa suggerita fra il libro e la morte dei bambini.
+6. **Che cosa sostiene il primo volume.** Da dire in modo semplice e corretto: che cosa compra chi paga una giornata di lavoro. **Il testo la espone come tesi di Marx,** non come verità né come errore: gli economisti di oggi, in larga parte, non spiegano così i prezzi.
+7. **Mary Anne Walkley.** Età, ore, abiti per quale ballo; che cosa disse il medico; che cosa scrissero i giornali; se Marx riporta tutto con esattezza.
+8. **Le vendite.** Quante copie ad Amburgo e in quanto tempo; quante in Russia. Il parere del censore: parole esatte, chi lo firmò.
+9. **Le note su Bakunin.** Che cosa è copiato e che cosa è commento; se le risposte sono tutte sbrigative; se Marx pensava di pubblicarle. E l'anticipo che Bakunin avrebbe preso per tradurre il *Capitale* senza farlo: come finì.
+10. **La lettera a Zasulich.** Quante stesure, quanto lunghe, che cosa dicono e che cosa manca nel testo spedito. Chi la ricevette, chi la vide, perché non fu pubblicata; che cosa risposero i superstiti a Riazanov, e quando riapparve. **Che cosa c'era già nella prefazione del 1882.**
+11. **«Io non sono marxista.»** Tutte le volte che Engels la riferisce, a chi, a proposito di chi. In che rapporti era Marx con quei francesi.
+12. **Le parole sul potere.** «Dittatura del proletariato»: quante volte, che cosa voleva dire allora la parola «dittatura», che cosa aggiungono le pagine sulla Comune. **È la prova contraria a tutto il capitolo e non si lascia fuori dalla ricerca.**
+13. **Engels e i volumi postumi.** Che cosa aggiunse, tolse, riordinò; che cosa dichiarò e che cosa no.
+14. **«Profeta dei regimi» o «tradito».** Due letture opposte, tutte e due sostenute da studiosi seri. Il testo non sceglie: mette in fila le due domande russe e lascia al lettore il conto.
+15. **Il razzismo e l'antiebraismo.** Lo scritto del 1844 sulla questione ebraica, le lettere su Lassalle. Che cosa è documentato e come lo leggono gli studiosi. Se resta fuori dal testo, la fase 2 scrive perché e lo segnala nella consegna.
+16. **I villaggi.** Quando la comune contadina fu abolita, da chi, che cosa ne restava dopo la rivoluzione; la collettivizzazione; la carestia del 1932-33, con regioni e forbice. **Nessun legame di causa con la lettera di Marx:** averla letta non avrebbe salvato nessuno, e il testo non lo lascia credere.
+17. **La Cina e «un terzo del mondo».** I morti del 1959-61, con la forbice e chi la propone. La quota di popolazione, l'anno, che cosa conta come «marxista».
+18. **Riazanov.** L'accusa esatta, la lettera di Marx che avrebbe nascosto e che cosa diceva, la confessione estorta a un suo collaboratore, il processo, la data della morte. La battuta a Stalin è tradizione.
+19. **La trattativa per le carte.** Chi andò a Parigi, chi vendeva e perché, quali cifre, perché saltò; la vendita ad Amsterdam, la somma, chi mise il denaro. E dove finirono le carte durante la guerra.
 
-## NUF — Narrative Utility Functions
+## NUF — Che cosa il lettore porta via
 
-```
-utility(factual) [BLOCCANTE]: Le date chiave dei testi di Marx (Manifesto 1848, Capitale I 1867, Critica del programma di Gotha 1875) e della loro sorte editoriale (libri II 1885 e III 1894 a cura di Engels; Manoscritti del 1844, Ideologia tedesca e Grundrisse pubblicati nel XX secolo) sono presenti e con fonte → score += 1
+utility(factual) [BLOCCANTE]: Il lettore sa chi era Marx, di che cosa viveva e chi pagava, che cosa pubblicò lui e che cosa uscì dopo la sua morte.
 
-utility(factual) [BLOCCANTE]: La catena dei testi della seconda vita (Anti-Dühring 1878, programma di Erfurt 1891, Che fare? 1902, Breve corso 1938, Repubblica popolare 1949) è data con date e fonti, e le cifre (quota di popolazione sotto regimi marxisti-leninisti, morti della collettivizzazione e del Grande balzo) hanno anno, forbice e autore → score += 1
+utility(factual) [BLOCCANTE]: Il lettore sa che parte ebbe Engels, da vivo l'amico e dopo, qualunque peso gli dia la ricerca.
 
-utility(understanding) [BLOCCANTE]: Il lettore può distinguere ciò che Marx elaborò e pubblicò da ciò che ricevette da predecessori (Hegel, economisti, socialisti), da ciò che fu completato, sistemato o nominato da Engels, e da ciò che partiti e Stati costruirono dopo, testo per testo → score += 1
+utility(factual) [BLOCCANTE]: Il lettore sa che degli Stati governarono in nome di Marx una parte enorme del mondo, e quanto costò in vite almeno una delle loro scelte.
 
-utility(understanding) [BLOCCANTE]: Il lettore può dire, per i testi e gli episodi principali, che cosa è documentato, che cosa è tradizione e che cosa è ricostruzione filologica, e perché qui il problema è più la paternità dei testi che i fatti della vita → score += 1
+utility(factual) [BLOCCANTE]: Il lettore sa quali frasi, aneddoti e notizie di famiglia, se compaiono, sono probabili, riferiti da altri o venuti dopo.
 
-utility(understanding) [BLOCCANTE]: Il lettore può spiegare senza gergo che cosa sostiene il libro I del Capitale, e tenere separata questa spiegazione dal giudizio sugli usi che ne furono fatti → score += 1
+utility(understanding) [BLOCCANTE]: Il lettore sa dire a parole sue che cosa sostiene il libro più famoso di Marx, senza termini tecnici, e distingue questo dal fatto che sia vero.
 
-utility(narrative) [QUALITATIVO, non bloccante]: La distanza fra un esule povero e malato, mantenuto da un industriale, e gli Stati che useranno il suo nome resta percepibile, senza ironia facile e senza diventare la frase finale del capitolo.
-```
+utility(understanding) [BLOCCANTE]: Il lettore sa dire che cosa scrisse Marx, che cosa trovò già pronto, che cosa completarono altri e che cosa fecero gli Stati, dovunque la ricerca metta il confine.
 
-## BEAT LIST (proposta per l'Architect fase 2, non vincolante)
+utility(understanding) [BLOCCANTE]: Il lettore capisce, da almeno un caso concreto, che cosa Marx rispose, o non rispose, a chi gli chiese dove portavano le sue idee.
 
-Numero, ordine e proporzione dei beat sono una proposta coerente con l'architettura suggerita; l'Architect fase 2 li ridisegna dal dossier. I tag [VITA] e [SECONDA VITA] indicano la dimensione analitica prevalente, non un ordine: vita e seconda vita possono alternarsi, procedere in parallelo o all'indietro.
+utility(narrative) [QUALITATIVO]: Il lettore ride di un uomo che non consegna mai, si affeziona a chi lo aspetta, e a un certo punto smette di ridere.
 
-### Beat 1 — "Una pagina del *Capitale*"
-**Core question:** Che cosa dice l'idea nella sua forma più compiuta, e su quali documenti fu costruita?
-**Tag:** [ALL] [VITA]
-**Target:** 1.000 parole circa
-**Funzione:** Documento → Spiegazione (l'idea prima dell'uomo)
-**Key facts da cercare (Researcher):**
-- Quali *Blue Books* cita il libro I del *Capitale*; un caso preciso (es. le ore di lavoro nei laboratori di modiste, il caso Mary Anne Walkley, 1863; da verificare).
-- Apertura della sala di lettura (1857), tessera di Marx (data), testimonianze del suo lavoro lì.
-- La povertà a Soho, Dean Street (fino al 1856) e la carbuncolosi dal 1863 circa, a Kentish Town (lettere a Engels).
+utility(narrative) [QUALITATIVO]: Finito il capitolo, il lettore si chiede di chi sia un'idea lasciata a metà, senza che nessuno glielo domandi.
 
-### Beat 2 — "Da Treviri a Parigi"
-**Core question:** Da quali materiali (filosofia tedesca, economia inglese, socialismo francese, fabbriche di Manchester) si forma la critica, e che cosa ci mette Marx di suo?
-**Tag:** [ALL] [VITA]
-**Target:** 1.150 parole circa
-**Funzione:** Genesi → Debiti
-**Key facts da cercare (Researcher):**
-- Famiglia (padre avvocato convertito al protestantesimo), studi, dottorato a Jena (1841).
-- *Rheinische Zeitung* e la censura prussiana (1843); Parigi, Jenny von Westphalen.
-- Incontro con Engels (agosto 1844) e *La situazione della classe operaia in Inghilterra* di Engels (1845).
+## BEAT LIST
 
-### Beat 3 — "Il programma e l'esilio"
-**Core question:** Che cosa promette il *Manifesto*, e perché il suo autore finisce a Londra senza un soldo e a carico di un altro?
-**Tag:** [ALL] [VITA]
-**Target:** 1.100 parole circa
-**Funzione:** Cronaca → Dipendenza
-**Key facts da cercare (Researcher):**
-- Committente e data del *Manifesto* (Lega dei comunisti, febbraio 1848), tiratura, prime traduzioni.
-- Espulsioni (Bruxelles, Colonia, Parigi) e arrivo a Londra (1849).
-- I soldi di Engels: cifre annuali documentate nelle lettere; la vendita della ditta (1869) e la rendita a Marx.
+Proposta per la fase 2: nove beat, otto se il secondo entra nel primo. I titoli sono segnaposto. L'arco: nessuno sa che cosa c'è scritto; lui promette di dirlo; lo dice a metà; glielo chiedono; un amico risponde per lui; uno Stato smette di chiedere.
 
-### Beat 4 — "Il libro che pochi lessero"
-**Core question:** Chi lesse il libro I mentre Marx era vivo, e quanto controllava Marx il movimento che lo citava?
-**Tag:** [GENERAL] [VITA]
-**Target:** 1.150 parole circa
-**Funzione:** Ricezione → Limiti del controllo
-**Key facts da cercare (Researcher):**
-- Pubblicazione ad Amburgo (Meissner, 1867), tiratura (1.000 copie, da verificare), vendite lente; traduzione russa (1872) prima di quella inglese (1887).
-- Prima Internazionale, Comune di Parigi (1871), rottura con Bakunin (L'Aia, 1872); *Critica del programma di Gotha* (1875) e la "dittatura del proletariato".
-- Ultimi anni, morte (14 marzo 1883) e funerale a Highgate.
+1. **La sedia.** L'agente entra, cerca un complotto e trova una famiglia. Lui vuole vedere un uomo pericoloso, i bambini vogliono finire di cucinare, Marx vuole parlare. Il rapporto parte per la Germania con i mobili descritti bene e i fogli non letti. Cambia questo: il lettore è stato in quella casa e ci è stato bene. **Comico.**
+2. **L'ultimatum.** Quello che la polizia sa già: un giornale chiuso dalla censura, poi Parigi, Bruxelles, Colonia, e ogni volta l'espulsione. Nel 1848 un'associazione di artigiani esuli gli commissiona un manifesto, la scadenza passa, da Londra lo minacciano. Consegna: poche decine di pagine, che in tre righe si possono riassumere. Poche settimane dopo mezza Europa si solleva, per ragioni sue. Della minuta resta un foglio: le prime due righe si leggono, sono di Jenny. Cambia questo: nessuno gli darà più una scadenza con quel tono. **Svelto.**
+3. **Cinque settimane.** Aprile 1851: ha quasi finito con l'economia, scrive a Engels. Engels vende filati a Manchester e gli manda mezze banconote. Il cappotto è al banco dei pegni, e senza cappotto non si va in biblioteca. Nella stessa primavera, nelle stesse due stanze, nascono due bambini: uno è di Jenny, l'altro di Helene, e il padre non si nomina; se lo prende in conto Engels, come le altre spese. Poi il 1855, Edgar. Cambia questo: le cinque settimane sono diventate anni, e il lettore ha smesso di contarle. **Comincia comico, finisce in silenzio. Edgar sta da solo, senza battute vicine.**
+4. **Il cappotto.** L'idea. Il suo libro comincia proprio da un cappotto e da venti braccia di tela: a casa una cosa che tiene caldo, al banco un numero di scellini. E chi l'ha cucito? Nel giugno del 1863 muore Mary Anne Walkley, vent'anni, dopo più di ventisei ore di lavoro sugli abiti per un ballo. Lui la mette nel libro. Che cosa ha comprato chi le pagava la giornata, e quante ore gli ha dato lei oltre a quelle pagate. Cambia questo: adesso si sa che cosa c'è scritto. **Chiaro, grave. È il beat in cui il capitolo si guadagna il lettore, e non ha battute.**
+5. **Pochi lo capiranno.** Le ferrovie gli hanno negato un posto per la calligrafia. Nel 1867 il primo volume è pronto, ma per portarlo ad Amburgo servono i vestiti e l'orologio, che sono in pegno. Una notte d'agosto, alle due, finisce le bozze e ringrazia Engels. Poi quasi silenzio. La prima traduzione esce nel 1872 nell'impero dello zar: il censore l'ha letto e l'ha lasciato passare, perché pochi lo leggeranno e ancora meno lo capiranno. Fuori dalla porta di casa, i sindacati inglesi contrattano, votano, e non sanno chi sia. La Comune di Parigi sta in due frasi: lo rende famoso per una cosa che non ha fatto. Cambia questo: il libro ha trovato dei lettori, nel posto sbagliato. **Comico secco.**
+6. **Due domande dalla Russia.** Ha imparato il russo dopo i cinquant'anni. Tutti chiedono del secondo volume. Copia un libro di Bakunin e lo annota: chi comanderà, quando comanderanno gli operai? Quaranta milioni di tedeschi, tutti al governo? Certo, scrive lui, e passa oltre. Qualche anno dopo arriva la lettera di Vera Zasulich: da noi c'è chi dice, in nome suo, che il villaggio deve morire; è vero che lei lo pensa? Per noi è questione di vita o di morte. Comincia a rispondere, cancella, ricomincia, quattro volte. Spedisce una pagina. Cambia questo: una domanda gli è sembrata sciocca e una difficilissima. **Culmine, quasi immobile: un uomo a un tavolo. Il testo non dice quale delle due contasse di più.** Che cosa c'era nella pagina si può dire qui, oppure quando riappare: decide la fase 2.
+7. **Il pacco.** Marzo 1883, la poltrona. Engels apre i pacchi e scopre che il secondo volume non c'è: ce ne sono troppi, tutti cominciati. A chi gli chiede come mai non lo sapesse, risponde che, se lo avesse saputo, non gli avrebbe dato pace né giorno né notte, e che l'altro per questo taceva. Solo lui sa leggere quella mano. Ci si rovina gli occhi, paga due giovani perché imparino, ci mette undici anni. Helene Demuth gli tiene la casa. Intanto i suoi opuscoli spiegano tutto in poche pagine chiare, e il mondo legge quelli. Lui racconta volentieri che l'amico diceva di non essere marxista. Cambia questo: adesso l'opera è finita. **Affettuoso, poi un'ombra.** La confessione sul letto di morte, se entra, è due righe, dette da chi le racconta.
+8. **Un palazzo a Mosca.** Nel 1911, in una casa fuori Parigi, David Riazanov trova quattro minute di una risposta e scrive ai vecchi amici di Vera, e a lei: la lettera arrivò? Nessuno se la ricorda. Poi la rivoluzione scoppia dove il libro non se l'aspettava per prima; un giornalista sardo la chiama, in un titolo, rivoluzione contro il *Capitale*. Lenin dà a Riazanov un palazzo e del denaro, e lui fotografa ogni foglio di Marx che trova in Europa. La lettera riappare, la pubblicano. Diceva, più o meno, che il suo libro parlava dell'Europa occidentale, e su quei villaggi non decideva niente. Cambia questo: per la prima volta qualcuno può leggere tutto. **Curioso, quasi allegro.**
+9. **Il prezzo.** Pochi anni dopo, lo Stato che ha quel nome in ogni ufficio scioglie i villaggi di cui parlava la lettera e porta via il grano. Una cifra, con la sua forbice, e una frase sulla Cina, dove fu più grande. Una frase sul terzo del mondo. Riazanov è arrestato: fra le accuse, avere nascosto una lettera di Marx. Lo fucilano nel gennaio del 1938. Nel frattempo degli inviati di Mosca sono andati a Parigi a comprare gli originali da chi li aveva salvati, e non si sono messi d'accordo. Cambia questo: le carte passano di mano per una somma. **Freddo sui villaggi, asciutto su Riazanov, poi un paradosso che nessuno indica.**
 
-### Beat 5 — "L'editore"
-**Core question:** Quanto di Marx è passato per le mani di Engels, e che cosa cambia quando un'analisi diventa un sistema?
-**Tag:** [GENERAL] [SECONDA VITA]
-**Target:** 1.100 parole circa
-**Funzione:** Passaggio di mano → Filologia
-**Key facts da cercare (Researcher):**
-- Curatela dei libri II (1885) e III (1894); risultati della MEGA² sui manoscritti originali.
-- *Anti-Dühring* (1878), *Utopia e scienza* (1880), il discorso di Highgate.
-- Origine di "materialismo dialettico" (Dietzgen 1887, Plechanov 1891, da verificare) e di "socialismo scientifico" (Proudhon 1840, Marx 1874-75, Engels 1880).
-- La frase "io non sono marxista" e il suo contesto preciso.
+**Filo:** qualcuno guarda dei fogli e non sa, non può o non vuole leggerli: un agente, le ferrovie, un censore, un amico, uno studioso, uno Stato. Il testo non lo indica mai.
 
-### Beat 6 — "L'ortodossia e l'eresia"
-**Core question:** Come il nome di Marx diventa il programma di un partito di massa, e che cosa ottiene il movimento operaio che lo porta?
-**Tag:** [GENERAL] [SECONDA VITA]
-**Target:** 900 parole circa
-**Funzione:** Istituzionalizzazione → Biforcazione
-**Key facts da cercare (Researcher):**
-- Programma di Erfurt (1891), Kautsky, Bernstein (1899).
-- Lo Stato sociale: Bismarck (1883-1889), riforme liberali britanniche (1906-1911), Beveridge (1942); che cosa ne dicono gli storici del welfare.
+**Nomi da portare in scena, non di più:** Engels, Jenny, Helene Demuth, Edgar; Mary Anne Walkley; Bakunin e Vera Zasulich; Riazanov. Il censore e l'agente per funzione. Kautsky è uno dei due giovani pagati per imparare a leggere, e tanto basta. Lenin, Stalin e Mao per ciò che ordinano. Gramsci per un titolo.
 
-### Beat 7 — "Il partito, la rivoluzione, lo Stato"
-**Core question:** Come il nome di Marx passa a Stati che governano un terzo del mondo, e che cosa di quei regimi si trova, o non si trova, nei suoi testi?
-**Tag:** [ALL] [SECONDA VITA]
-**Target:** 1.100 parole circa
-**Funzione:** Escalation → Confronto testo per testo
-**Key facts da cercare (Researcher):**
-- Lenin, *Che fare?* (1902), ottobre 1917; Stalin, *Breve corso* (1938), collettivizzazione; Mao (1949), Grande balzo (1958-1962) con stime dei morti e loro forbice.
-- Stima della quota di popolazione mondiale sotto regimi marxisti-leninisti attorno al 1980, con fonte.
-- Le due letture: Kołakowski contro Sperber e Stedman Jones; una frase per ciascuno, con citazione.
+**Forma alternativa, da valutare in fase 2:** solo lettere. Dal 1845 al 1881 Marx annuncia a editori e amici che il libro è quasi pronto, e ogni sezione è una scadenza mancata; poi Engels apre i pacchi. Più comica e più unita; rischia di arrivare al Novecento senza spazio, ed è la stessa forma che il piano del 9 tiene di riserva.
+
+**Da tenere fuori, salvo sorprese:** Hegel spiegato; Feuerbach; «l'oppio dei popoli»; la dialettica; la caduta del saggio di profitto; l'Internazionale congresso per congresso; Bernstein e i revisionisti; Erfurt; lo Stato sociale; Trotsky; il muro di Berlino; la tomba, il busto e il biglietto d'ingresso; le crisi di oggi; il suicidio di Eleanor, che non può stare in un inciso; le dispute fra storici con i nomi.
 
 ## REVIEWER READINESS NOTES
 
-- **Tension points:** (1) l'uomo povero e malato e l'icona di Stati totalitari; (2) l'editore amico (Engels) che salva l'opera e insieme, forse, la trasforma; (3) la domanda che il lettore porta con sé: "Marx è colpevole dei regimi?", a cui il capitolo risponde misurando la linea dove il materiale lo permette, non con un verdetto.
-- **Catene da rendere esplicite:** *Blue Books* → analisi del lavoro di fabbrica → libro I; morte di Marx → curatela di Engels → sistema "marxista" → ortodossia SPD → partito d'avanguardia di Lenin → Stato sovietico → esportazione del modello (1945-1949).
-- **Guardie di proporzionalità:** le vittime dei regimi comunisti si danno con forbici e fonti (mai un numero unico da polemica); il capitolo non assolve né condanna Marx per atti di altri, ma dice che cosa nei suoi testi è stato usato e che cosa no; il movimento operaio e lo Stato sociale non vanno raccontati come semplice "effetto Marx". Contributo intellettuale, influenza storica e responsabilità morale restano categorie distinte: l'una non si deduce dall'altra.
+- **Dove può rompersi:**
+  - **l'assoluzione.** Riazanov e la lettera a Zasulich, da soli, fanno da avvocati: lui aveva detto un'altra cosa, gli altri non hanno letto. Le note su Bakunin sono il contrappeso. **Se la fase 2 le toglie, deve ripensare anche la lettera;**
+  - **la condanna.** Dal «certo» scritto in margine ai campi non c'è una linea dritta, e il testo non la traccia;
+  - **il quarto beat,** se diventa una lezione. Un cappotto, una ragazza, una giornata: nient'altro;
+  - **il nono,** se corre. Sono milioni di morti in poche righe: la frase deve fermarsi, non passare oltre con eleganza;
+  - **Engels,** se diventa il santo o il falsario. È uno che voleva bene a un amico e scriveva più chiaro di lui;
+  - **Helene Demuth,** se diventa un segreto piccante. Lavorò in quella casa per quasi quarant'anni;
+  - **il doppio senso pronto,** il padre che non riconobbe i figli. Regge sul bambino e sui marxisti insieme, ed è per questo che il testo non lo fa.
+- **Successioni che non sono cause:** la miseria e la morte dei bambini; i manoscritti in ritardo e la dottrina di Engels; il *Capitale* in russo e la rivoluzione; la lettera ritrovata e i villaggi; il lavoro di Riazanov e la sua condanna.
+- **Quattro cose diverse, da non confondere:** ciò che Marx pubblicò, ciò che lasciò in un cassetto, ciò che Engels ne fece, ciò che uno Stato ordinò.
+- **Merito, influenza, responsabilità:** non aver scritto un ordine non rende innocente un silenzio, e un silenzio non è un ordine. Il testo mostra tutti e due e non fa la somma.
+- **Morti:** forbice e fonte nel registro; nel testo una cifra per la fame sovietica e una per quella cinese, dette come stime. Nessuna gara, nessun paragone con altri capitoli.
+- **Attualità e politica:** chi legge ha già un'opinione, in un senso o nell'altro. Il capitolo riesce se tutti e due i lettori arrivano in fondo e nessuno dei due si sente dare ragione. Mai «il vero marxismo».
+- **Fedi e origini:** Marx è di famiglia ebraica, battezzato da bambino. Si dice se serve, in mezza frase, senza farne una spiegazione.
+- **Ironia:** su sedie, scadenze, spie, censori, editori, rivoluzionari in riunione, prezzi. Mai sui bambini, su Helene, su Mary Anne Walkley, sui villaggi, su Riazanov dopo l'arresto.
+- **Citazioni:** le lettere sono in tedesco, inglese e francese mescolati, e le traduzioni correnti le ripuliscono. Tra virgolette va ciò che è stato letto nell'originale.
+- **Due punti da far vedere all'autore nella consegna:** la domanda del `PRD.md` nomina Kautsky, Stalin e Mao, e qui hanno poche righe; il centro del capitolo sono due domande russe che quasi nessun lettore conosce. Sono proposte della redazione.
 
 ## RESEARCHER BRIEF
 
-- **Web search terms:** "Marx British Museum reading room ticket 1850", "Marx Blue Books factory inspectors Capital", "Engels financial support Marx letters amounts", "MEGA2 Capital volume III Engels editing", "Heinrich Engels edition Capital manuscripts", "Plekhanov dialectical materialism first use", "Erfurt Program 1891 Kautsky", "Bismarck social insurance SPD motivation", "share world population communist states 1980"; italiano: "Marx Engels lettere denaro", "funerale di Marx Highgate presenti"; tedesco: "Marx Lesesaal British Museum", "Engels Herausgabe Kapital Band III".
-- **Document types to prioritize:** Jonathan Sperber, *Karl Marx: A Nineteenth-Century Life* (2013); Gareth Stedman Jones, *Karl Marx: Greatness and Illusion* (2016); Francis Wheen, *Karl Marx* (1999) per i dettagli di vita; Leszek Kołakowski, *Main Currents of Marxism*; Marx-Engels Collected Works (lettere); edizione MEGA² e la sua letteratura; Eric Hobsbawm, *How to Change the World* (2011).
-- **Facts to hunt for:** numero dei presenti al funerale; tiratura e vendite del libro I; cifre dei sussidi di Engels; data e contesto del "je ne suis pas marxiste"; date dei testi chiave della seconda vita; forbici dei morti della collettivizzazione e del Grande balzo con autori.
-- Oltre al dossier, scrivere `evidence_chapter_11.yaml` (INSTRUCTION.md § Researcher): ogni claim materiale con fonti, prossimità temporale, indipendenza, confidenza, etichetta per il lettore (documentato/tradizione/ricostruzione) e quali ipotesi di questa struttura sostiene o smentisce.
+Si parte dal notebook del libro, dalle fonti con il prefisso C11; poi le lettere, le edizioni critiche e gli studi.
+
+**Prima di tutto, le otto verifiche da cui dipende il disegno:**
+1. **L'agente:** testo intero del rapporto, data, autore, destinatario, prima pubblicazione; che cosa dice dei manoscritti e della conversazione. Il ministro von Westphalen e la sorella.
+2. **Le scadenze:** tutte le volte che Marx annuncia il libro come quasi pronto, con data, destinatario e parole; il contratto e l'anticipo del 1845; l'ultimatum del 1848.
+3. **Il cappotto:** la lettera del 1852, quella del 1867 su abiti e orologio, e il primo capitolo del *Capitale*. Se qualche studioso le ha già messe insieme, che cosa ne ricava.
+4. **Bakunin:** le note del 1874-75 nel testo originale, con il passo di Bakunin accanto. **Quante risposte sono battute e quante argomenti.**
+5. **Zasulich:** lettera, stesure e risposta nel testo francese; la storia del ritrovamento raccontata da Riazanov; la prefazione del 1882. **È la prova di H4.**
+6. **Il pacco:** le lettere di Engels del 1883 su ciò che trovò; quanto tempo, quale aiuto, quali malattie; chi pagò per imparare a leggere quella mano; che cosa dice l'edizione critica dei suoi interventi.
+7. **Riazanov:** 1911, l'istituto, le fotografie, l'arresto, l'accusa, la morte.
+8. **La trattativa e la vendita:** date, inviati, cifre, valuta, perché saltò; il contratto di Amsterdam.
+
+**Poi:**
+- la casa: indirizzo, piani, stanze, chi ci dormiva, le date in cui la lasciarono; le banconote a metà; quanto mandò Engels in tutto;
+- Edgar: la malattia, le lettere di quei giorni, che cosa scrisse Jenny. Solo parole attestate;
+- Helene Demuth e Frederick: atto di nascita, balia, mestiere, sindacato, morte; la lettera del 1898 e chi ne discute;
+- Jenny copista: che cosa ne scrisse lei; il foglio superstite del *Manifesto*;
+- la domanda alle ferrovie: anno, compagnia, fonte;
+- Mary Anne Walkley: giornali del giugno 1863, il medico, il laboratorio, il passo del *Capitale*;
+- Amburgo: viaggio, editore, tiratura; la notte delle bozze;
+- la censura russa: il parere, i nomi, le copie, in quanto tempo si vendettero;
+- che cosa sapevano di lui i sindacalisti inglesi; che cosa leggevano gli operai socialdemocratici tedeschi, per esempio dai prestiti delle loro biblioteche;
+- «dittatura del proletariato»: tutti i luoghi, con il senso; le pagine sulla Comune del 1871;
+- «io non sono marxista»: tutti i luoghi in Engels; il programma francese del 1880;
+- il 1917: il titolo di Gramsci, data e giornale; che cosa scrissero della rivoluzione i marxisti contrari, Kautsky e i menscevichi;
+- la comune contadina fra il 1917 e il 1930: quanta terra teneva, con quale atto finì; la carestia del 1932-33 e quella cinese, con le stime e i loro autori; un villaggio, se le carte ne danno uno;
+- la quota della popolazione mondiale sotto governi che si dicevano marxisti, con anno e fonte;
+- le tre domande sul mondo senza di lui;
+- gli insulti razzisti e antiebraici: i passi, le date, il giudizio degli studiosi.
+
+**Fonti da cui partire:** Marx-Engels, *Collected Works* e *Opere*, per le lettere; l'edizione critica (MEGA²) per i volumi II e III e per le note su Bakunin; *Karl Marx: Interviews and Recollections*, a cura di David McLellan; Gustav Mayer per il rapporto dell'agente. Jonathan Sperber, *Karl Marx: A Nineteenth-Century Life*; Gareth Stedman Jones, *Karl Marx: Greatness and Illusion*; Francis Wheen, con cautela; Mary Gabriel, *Love and Capital*; Rachel Holmes su Eleanor Marx; Tristram Hunt su Engels; Peter Stallybrass, «Marx's Coat»; Teodor Shanin, *Late Marx and the Russian Road*; Albert Resis sul *Capitale* in Russia; Michael Heinrich e Regina Roth sui manoscritti e su Engels; Terrell Carver, anche sulla paternità; Hal Draper sulla «dittatura del proletariato»; Leszek Kołakowski, *Main Currents of Marxism*, sull'altro fronte; Eric Hobsbawm, *How to Change the World*; Dieter Langewiesche e Klaus Schönhoven sulle biblioteche operaie; le ricerche su Riazanov e il suo istituto pubblicate nei *Beiträge zur Marx-Engels-Forschung*; Paul Mayer e l'International Institute of Social History sulla sorte delle carte; Moshe Lewin sui contadini; R. W. Davies e Stephen Wheatcroft, Andrea Graziosi sulla carestia sovietica; Yang Jisheng, Frank Dikötter e i demografi che li discutono sulla Cina. Titoli, anni e pagine vanno controllati.
+
+**Termini di ricerca:** "Prussian spy report Marx Dean Street 1853 chair three legs Gustav Mayer", "Ferdinand von Westphalen Innenminister Jenny Marx Halbbruder", "Communist League ultimatum Marx January 1848 Manifesto February 1", "Manifest Entwurf Seite Handschrift Jenny Marx", "Marx to Engels 2 April 1851 five weeks", "Marx to Engels 27 February 1852 coats pawn", "Engels banknotes cut in half Marx", "Marx railway clerk handwriting Kugelmann 1862", "Mary Ann Walkley 1863 Madame Elise milliner death", "Marx April 1867 clothes watch pawnbroker Hamburg", "Russian censor Skuratov Das Kapital few will read 1872 Resis", "Marx Konspekt Bakunin Staatlichkeit und Anarchie forty million Germans", "Zasulich Marx 1881 drafts Riazanov 1911 Axelrod letter found", "preface Russian edition Manifesto 1882 commune", "Engels to Bebel 30 August 1883 night and day", "Engels Kautsky Bernstein decipher Marx handwriting 1889", "ce qu'il y a de certain c'est que moi je ne suis pas marxiste", "Freyberger letter 1898 Freddy Demuth authenticity Carver", "Gramsci La rivoluzione contro il Capitale", "Riazanov arrest 1931 letter Marx Kautsky Pravda", "Rubin interrogation 1931 Riazanov", "abolition of the commune 1930 decree obshchina collectivization", "Soviet attempt to buy Marx Engels papers 1935 1936 Bukharin Nicolaevsky price", "SPD archive sale IISH Amsterdam 1938 guilders", "British trade unions knowledge of Marx 1870s", "share of world population communist states 1980".
+
+**Regole:** ogni aneddoto è etichettato come tradizione, con la distanza della fonte e l'interesse di chi racconta; ogni citazione ha testo originale, lingua, data e collocazione; per le frasi riferite da Engels si dice a chi le riferì e quanti anni dopo; per i volumi postumi si dice sempre se un passo è di Marx, di Engels o incerto; per i morti si danno minimo, massimo, autore e che cosa conta; sui regimi si riportano separati il documento e la lettura dello studioso. Se un'ipotesi cade, lo si scrive in testa alla sezione «Ipotesi della struttura». Oltre al dossier, `evidence_chapter_11.yaml` nel formato di `INSTRUCTION.md` § 3.
 
 ## TARGET
 
-- **Word count:** circa 7500 parole (indicativo)
-- **Apertura:** come opzione, una pagina del libro I del *Capitale* che cita i rapporti degli ispettori di fabbrica: si parte dall'idea stampata e si risale all'esule che la scrisse con i documenti di uno Stato liberale e i soldi di un industriale.
-- **Chiusura:** naturale, decisa dall'Architect fase 2 e dal Writer; nessuna sintesi imposta, nessuna frase memorabile per effetto. Può lasciare aperta la differenza fra una teoria senza istituzioni e le istituzioni costruite da altri sul suo nome, se il dossier conferma che è questa la differenza.
+- **Lunghezza:** decide la storia; 2.500-4.000 parole come orientamento (REG-22, delegata).
+- **Apertura:** proposta A, la sedia. Se il rapporto non regge, si apre sull'ultimatum del 1848, con Marx presente e in ritardo.
+- **Culmine:** le quattro stesure. **Centro dell'idea:** il cappotto. **Punto più triste:** Edgar. **Punto più freddo:** i villaggi.
+- **Chiusa, quattro possibilità:**
+  - **la trattativa (proposta).** Lo Stato che governa in nome di Marx tratta per comprare le sue carte, e non si trova l'accordo sul prezzo; le prende un istituto di Amsterdam, per una somma precisa. Fra quei fogli ci sono anche le lettere in cui chiedeva qualche sterlina. Finisce dove la storia è arrivata, su una compravendita, e non dà ragione a nessuno. Rischi: una battuta su soldi e comunismo, se il tono scivola; un documento in fondo, come nel 6; troppo vicina alla morte di Riazanov, che chiede una pausa;
+  - **la risposta.** Le parole della lettera a Zasulich, lette quarant'anni dopo: nessun capitolo finisce con la voce del protagonista. È la più forte, e risponde alla prima pagina. Rischi: lo assolve in ultima riga, risale nel tempo, tiene in serbo un segreto come il 2 e l'8. Meglio prima dei villaggi, dove pesa di più;
+  - **l'operaio.** Frederick Demuth, meccanico a Londra, iscritto al sindacato, che muore nel 1929 mentre in Russia si governa nel nome di chi, forse, era suo padre. Rischi: poggia su una paternità non provata, e realizza il doppio senso che il testo deve evitare;
+  - **la calligrafia,** oggi: qualcuno, in un'accademia di Berlino, è ancora fermo su una parola. Rischi: arriva a oggi e mostra gente al lavoro, come già l'8 e il 13.
+  - In tutti i casi: nessuna tomba, nessuna statua, nessun muro, nessuna domanda, nessun ritorno alla sedia, nessun verdetto su chi avesse ragione. L'ultima riga la trova il Writer.

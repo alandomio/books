@@ -1,0 +1,33 @@
+{
+  "chapter": "11",
+  "history": [
+    {
+      "at": "2026-12-24T23:29:46+0100",
+      "phase": "architect",
+      "status": "ok",
+      "summary": "ARCHITECT DONE (SCAFFOLDED)",
+      "verdict": "DONE"
+    }
+  ],
+  "lineage": [],
+  "phases": {
+    "architect": {
+      "at": "2026-12-24T23:29:46+0100",
+      "details": {
+        "summary": "ARCHITECT DONE (SCAFFOLDED)"
+      },
+      "inputs": {},
+      "outputs": {
+        "struttura": "fbe0219caf73e194bf4129fb73688c961d32a55826d6e8bfb89c970cf3790109"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    }
+  },
+  "produced": {
+    "struttura": [
+      "fbe0219caf73e194bf4129fb73688c961d32a55826d6e8bfb89c970cf3790109"
+    ]
+  },
+  "schema_version": 1
+}
