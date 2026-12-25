@@ -98,6 +98,20 @@
       "status": "ok",
       "summary": "READER RE-SCORE overall 8/10 (was 8,5); 1 alta, 7 media, 2 bassa; read by GPT 6.2 Sol",
       "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T21:32:31+0100",
+      "phase": "restore",
+      "status": "ok",
+      "summary": "RESTORED (3 passages; 2876 -> 2907 words in the text)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T21:37:06+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 2 advisory, 0 claims invalidated, 1 sources inaccessible); closed findings kept 0, cut 0, regressed 0",
+      "verdict": "PASS"
     }
   ],
   "ledger_additions": {
@@ -115,6 +129,11 @@
       "at": "2026-12-24T15:20:28+0100",
       "by": "cut",
       "sha": "4d3232f2363f167bba64f960ffd426714b95abc94acb878247b15ba479dd8b0d"
+    },
+    {
+      "at": "2026-12-25T21:32:31+0100",
+      "by": "restored",
+      "sha": "bc95df5a37f654adb9c15ed647e95bef3e582710ce2b63d5c22aa37fa42ca9c5"
     }
   ],
   "phases": {
@@ -223,13 +242,12 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-24T15:20:28+0100",
+      "at": "2026-12-25T21:32:31+0100",
       "details": {
-        "mode": "cut",
-        "notes": 4,
-        "summary": "LAST SUBTRACTION DONE (2879 -> 2876 words in the text, 4 notes)",
-        "words_after": 2876,
-        "words_before": 2879
+        "mode": "restore",
+        "summary": "RESTORED (3 passages; 2876 -> 2907 words in the text)",
+        "words_after": 2907,
+        "words_before": 2876
       },
       "inputs": {
         "dossier": "4d3e58f9a3b7a90414c9d740faad6df92437c4d64a2259ad69956060f6e3804e",
@@ -238,32 +256,34 @@
         "validata": "ee1261a2ffddb9c77bcd0c4825d4b309ad1b0872788535fb262f7c738966df51"
       },
       "outputs": {
-        "chapter": "4d3232f2363f167bba64f960ffd426714b95abc94acb878247b15ba479dd8b0d"
+        "chapter": "bc95df5a37f654adb9c15ed647e95bef3e582710ce2b63d5c22aa37fa42ca9c5"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "editorial_check": {
-      "at": "2026-12-24T15:23:50+0100",
+      "at": "2026-12-25T21:37:06+0100",
       "details": {
-        "advisory": 0,
+        "advisory": 2,
         "blocking": 0,
         "findings": [],
-        "inaccessible_sources": [],
+        "inaccessible_sources": [
+          "C44: M. J. Kister, The Struggle against Musaylima and the Conquest of Yamama (2002), e voce Musaylima, Encyclopaedia of the Qur'an: il sito dell'autore non ha dato i testi; non contati come verificati"
+        ],
         "invalidated": [],
         "locked_findings": {},
-        "summary": "EDITORIAL CHECK PASS (0 blocking, 0 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
+        "summary": "EDITORIAL CHECK PASS (0 blocking, 2 advisory, 0 claims invalidated, 1 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
       },
       "inputs": {
-        "approved_text": "f102c254dc7349ac7e69623e067c05e37930d8cf7e63f39937227649b491b524",
-        "chapter": "4d3232f2363f167bba64f960ffd426714b95abc94acb878247b15ba479dd8b0d",
+        "approved_text": "4d3232f2363f167bba64f960ffd426714b95abc94acb878247b15ba479dd8b0d",
+        "chapter": "bc95df5a37f654adb9c15ed647e95bef3e582710ce2b63d5c22aa37fa42ca9c5",
         "dossier": "4d3e58f9a3b7a90414c9d740faad6df92437c4d64a2259ad69956060f6e3804e",
         "evidence": "efe78aad0a03ba22c5362323ca536ac27fd60cc6d3b1d40cb9c3c231e0fc0233",
-        "locked_findings": "6798bb3c2be080d64ce99e679553bf655584dc7f38bfed784976c47dc8db65a3",
+        "locked_findings": "8bc1dccaadcaee8718d0ddffc96254955067418db4abb5356c56d78db33af35f",
         "validata": "ee1261a2ffddb9c77bcd0c4825d4b309ad1b0872788535fb262f7c738966df51"
       },
       "outputs": {
-        "editorial_check": "c871dd78f85316bd1924bf4b2c81a5ad452b95a9126708282e5e8d5e03c1adc9"
+        "editorial_check": "a6d391481a50870f2d965ae0b8d09358259da29010ba4019f21862e671b3cd1c"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -438,7 +458,8 @@
       "5d554713c6999c85e8b079f8f934435f330350012c7c625ff82ac3a16605e932"
     ],
     "editorial_check": [
-      "c871dd78f85316bd1924bf4b2c81a5ad452b95a9126708282e5e8d5e03c1adc9"
+      "c871dd78f85316bd1924bf4b2c81a5ad452b95a9126708282e5e8d5e03c1adc9",
+      "a6d391481a50870f2d965ae0b8d09358259da29010ba4019f21862e671b3cd1c"
     ],
     "evidence": [
       "2f12d3accdac27665dcaf495e20154aecd304fdc1e9a185c98a20a956c384202",
@@ -464,5 +485,6 @@
       "ee1261a2ffddb9c77bcd0c4825d4b309ad1b0872788535fb262f7c738966df51"
     ]
   },
+  "restored_spec": "6513d2fb7ee1d6fa93979cc489b9aa1577db5642cfab7f33333a64083a44e0e4",
   "schema_version": 1
 }

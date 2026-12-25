@@ -1,50 +1,66 @@
-# Controllo delle regressioni — Capitolo 4 (`Maometto. Il profeta e lo Stato`)
+# Controllo delle regressioni — Capitolo 4 (Maometto. Il profeta e lo Stato)
 
-- **Esito:** `PASS`
-- **Regressioni bloccanti (P0):** 0
-- **Rilievi non bloccanti (ADVISORY, P1–P3):** 0
-- **Claim invalidati:** 0
-- **Testo confrontato:** `.ralph/chapter_4/approved_text.md` vs `chapter_4.md` (numerazione da `.ralph/chapter_4/paragraphs.md`, `P01`–`P75`)
+Esito: **PASS** — **0** regressioni bloccanti (`BLOCKING`), **2** note (`ADVISORY`, sul solo registro delle prove).
 
 ## Rilievi bloccati (`locked_findings.json`)
 
-Il file `.ralph/chapter_4/locked_findings.json` non contiene rilievi bloccati (`"findings": []`, `"invalidated_claims": []`). Nessuna correzione precedente poteva quindi regredire.
+L'elenco è vuoto (`"findings": []`, `"invalidated_claims": []`): non c'è nessun rilievo da giudicare mantenuto, tagliato o tornato.
 
-## Verifica delle modifiche del passaggio editoriale
+## Che cosa è cambiato
 
-Il confronto riga per riga fra il testo approvato e `chapter_4.md` mostra interventi circoscritti su selezione, chiarezza dei riferimenti, ordine di due blocchi e ritmo. Nessun intervento introduce errori di fatto, alterazioni causali, ricostruzioni non attestate nei momenti decisivi, nelle parole di fede o sulle vittime, né ironia a spese di vittime o credenti:
+Il confronto fra `approved_text.md` e `chapter_4.md` dà tre aggiunte e nessun altro cambiamento. Sono i tre passaggi di `restored_4.yaml`, tornati alla lettera. Li ho controllati come affermazioni nuove, con le fonti aperte.
 
-- **`P06` (`C20`, `C53` — T):** «che lui, della tribù, era soltanto un alleato, e un alleato non può garantire contro chi ne è per sangue» (prima: «che lui era soltanto un alleato, e un alleato non può garantire contro gente di sangue»). Più chiaro e aderente alla distinzione *ḥalīf* / *ṣarīḥ* di al-Ṭabarī (I 1202–1203) e Ibn Hishām (I 381).
-- **`P17` (`C20`, `C24`, `C53` — T/I):** aggiunto l'inciso «l'alleato» dopo «al-Akhnas». Richiamo corretto a `P06`.
-- **`P18`, `P27`, `P28` (`C25`, `C26`, `C28`, `C29` — F/T):** i nomi delle tre grandi tribù ebraiche (Qaynuqa, Nadir, Qurayza) sono tolti da `P18` e introdotti al momento in cui entrano nell'azione in `P27`–`P28` («Delle tre grandi tribù ebraiche, a Medina ne restava una... la terza tribù, i Qurayza»). Taglio e riordino privi di distorsioni; resta chiara la distinzione di `P18` fra i gruppi ebraici legati ai clan arabi e le tre tribù maggiori.
-- **`P29` (`C29`, `C58` — T):** «nell'assedio di Medina era stato ferito» (prima: «nell'assedio era stato ferito»). Migliora la precisione fattuale: scioglie l'ambiguità con l'assedio dei Qurayza, conformemente a *Ṣaḥīḥ al-Bukhārī* 3043 e 4121 e alla *Sīra* (ferita ricevuta al Fossato).
-- **`P30` (`C30` — T):** «da quattrocento a novecento secondo i racconti.[^2]» (prima: «quattrocento secondo alcuni racconti, fino a novecento secondo altri.[^2]»). Conserva la qualificazione di tradizione, la forbice delle fonti (Ibn Isḥāq, al-Wāqidī, al-Ṭabarī; Kister 1986; Arafat 1976) e la nota `[^2]` (`P73`). Tono sobrio e privo di ironia sulle vittime.
-- **`P33` (`C59` — T/I):** taglio della frase introduttiva ridondante «Un clan sarebbe stato un'altra cosa:»; resta «Un clan, di regola, non scappa.». Nessuna perdita fattuale.
-- **`P49` (`C31`, `C35` — F/T):** «La tregua non durò due anni. Fu dichiarata rotta, e Maometto riprese la strada della Mecca, questa volta in armi. Nel gennaio del 630 ci entrò, quasi senza combattere.» Coerente con l'intervallo tra Ḥudaybiyya (febbraio–marzo 628) e l'ingresso alla Mecca (gennaio 630) e con il contrasto rispetto al pellegrinaggio del 628.
-- **`P58` (`C39` — T):** aggiunto «per quelli venuti dalla Mecca» alla proposta degli uomini di Medina alla Saqīfa («un capo per noi e uno per voi»). Fedele a *Ṣaḥīḥ al-Bukhārī* 3668 e 6830 (*Anṣār* rivolti ai *Muhājirūn*/Quraysh).
-- **`P60`–`P62` (`C42`, `C43` — T/I):** «non avrebbero più pagato quello che pagavano a Maometto» (`P60`), «Abu Bakr no» (`P61`), «Alla Mecca, al suo garante, la parola lui l'aveva restituita. Alle tribù la loro non la rese.» (`P62`). Aderente al rifiuto della *zakāt* in *Ṣaḥīḥ al-Bukhārī* 7284 e 1399–1400; il paragrafo successivo (`P63`, invariato) mantiene intatta la precisazione storiografica che fra i vinti vi erano anche tribù mai sottomesse prima a Medina (`C43`).
-- **`P64` (`C13` — R/C):** sintesi di due frasi in una («un capotribù razziava l'Iraq per conto suo già prima di unirsi a Medina»). Coerente con al-Muthannā ibn Ḥāritha in Donner (1981).
-- **`P66` (`C11`, `C37`, `C45` — F/T/R):** spostati in questo paragrafo sia il riferimento alla codificazione uthmanica del Corano (prima dopo `P69`) sia la spedizione di Maometto verso le terre di Bisanzio e il patto di Ayla (prima in coda alla sezione «La porta chiusa»).
-  - «poi Othman, che secondo la tradizione fece preparare le copie ufficiali del Corano e bruciare le altre» mantiene l'intera proposizione sotto la qualificazione «secondo la tradizione» (evitando di dare per indiscussa la datazione della forma unica) ed è fedele a *Ṣaḥīḥ al-Bukhārī* 4987 (preparazione delle copie ufficiali, *maṣāḥif*, e rogo delle altre).
-  - «Verso le terre di Bisanzio si era già mosso Maometto, di persona, e Ayla, una città cristiana sul Mar Rosso, aveva ottenuto la sua protezione in cambio di un tributo. Adesso molte città si arrendevano a condizioni simili: un tributo in cambio della vita, dei beni e delle chiese.» I tempi al trapassato prossimo collocano correttamente Tabūk/Ayla (630) prima delle conquiste dei successori (`C37`, Ibn Isḥāq, Donner 1981); «a condizioni simili» esprime un'analogia strutturale con i patti *ṣulḥ*/*amān* delle conquiste (`C45`, Levy-Rubin 2011) senza attribuire a Maometto un piano imperiale di conquista.
-- **Note `P72`–`P75` (`[^1]`–`[^4]`):** invariate, richiami completi e in ordine.
+1. **P17 · C24** · «Bastava essere dentro il patto, e la parola dell'ultimo impegnava anche il primo.» **Regge.**
+   - Il patto, in Ibn Hisham (testo arabo), dice: «وإن ذمة الله واحدة يجير عليهم أدناهم». La protezione di Dio è una sola, e il più piccolo di loro la concede con effetto su tutti.
+   - Ovamir Anjum traduce «binding for all of them»; Serjeant «on behalf of them all».
+   - Il principio torna in al-Bukhari 3179: la protezione dei musulmani è una, la può dare il più umile, e chi la viola è maledetto.
+   - «Il primo» è solo il rovescio di «l'ultimo»: non aggiunge un fatto. La frase chiosa la riga citata in P16 e prepara P64 e P68.
+2. **P25 · C28** · «vinsero i Meccani, e corse la voce che Maometto fosse morto.» **Regge.**
+   - Al-Tabari, da Ibn Ishaq: un grido annunciò «Maometto è stato ucciso» (II 513). Più avanti: «si sparse fra la gente la voce che il Messaggero di Dio era stato ucciso» (II 520). Lo stesso racconto vi lega Corano 3,144.
+   - In al-Bukhari 4043 Abu Sufyan, dopo la battaglia, chiede se Maometto è fra i vivi e conclude che è stato ucciso.
+   - Il testo la chiama «voce», e le pagine seguenti mostrano Maometto vivo: nessuno può prenderla per vera. Non c'è un gesto né un pensiero ricostruito, e non c'è ironia sui caduti.
+3. **P63 · C44** · «Altre ancora avevano un profeta loro: il più forte, Musaylima, ci è noto attraverso i vincitori, che lo chiamano il bugiardo.» **Regge.**
+   - **«Il più forte».** In al-Tabari la forza degli uomini della Yamama è «dura» e la potenza di Musaylima è cresciuta (III 271). I suoi combattenti sarebbero quarantamila (III 281), cifra della tradizione che il capitolo non usa. I musulmani non avevano mai incontrato, fra le guerre degli Arabi, una guerra come quella (III 289).
+   - **«Il bugiardo».** È l'epiteto *al-Kadhdhab*: al-Bukhari 3620, 4373 e 4378; al-Tabari III 146, nella lettera attribuita a Maometto.
+   - **«Attraverso i vincitori».** Le fonti che ho aperto sono tutte musulmane, e il registro dice lo stesso nei limiti di `C44`. L'epiteto resta loro: il testo non lo fa proprio e non ride di chi seguiva Musaylima.
 
-## Fonti riaperte e controllate per i passi modificati
+I numeri di pagina di al-Tabari sono quelli dell'edizione digitale Shamela (OpenITI), non quelli dell'edizione di Leida.
 
-- **`C11`** (`P66`): verificato *Ṣaḥīḥ al-Bukhārī* 4987 (incarico di ʿUthmān a Zayd ibn Thābit e ai tre Quraysh di preparare le copie ufficiali del Corano e bruciare gli altri fogli/codici).
-- **`C13`** (`P64`): verificata la ricostruzione di Fred M. Donner (*The Early Islamic Conquests*, 1981) sulle incursioni indipendenti di al-Muthannā ibn Ḥāritha in Iraq prima dell'accordo con Abū Bakr.
-- **`C20` / `C53`** (`P06`, `P17`): verificato l'episodio del ritorno da al-Ṭāʾif in al-Ṭabarī e Ibn Hishām sul rifiuto di al-Akhnas ibn Sharīq in quanto alleato (*ḥalīf*) incapace di garantire contro membri di sangue puro (*ṣarīḥ*) dei Quraysh.
-- **`C29` / `C58`** (`P29`): verificati *Ṣaḥīḥ al-Bukhārī* 3043 e 4121 sulla ferita di Saʿd ibn Muʿādh nella battaglia del Fossato (assedio di Medina) e sul suo arbitrato sui Banū Qurayẓa.
-- **`C30`** (`P30`): verificato il dibattito storiografico tra W. N. Arafat (1976) e M. J. Kister (1986) e la forbice 400–900 delle fonti islamiche classiche sui Banū Qurayẓa.
-- **`C37`** (`P66`): verificato il trattato di Tabūk (630) tra Maometto e Yūḥannā ibn Ruʾba di Ayla (protezione/*amān* in cambio di tributo/*jizya*) nella tradizione di Ibn Isḥāq.
-- **`C39`** (`P58`): verificati *Ṣaḥīḥ al-Bukhārī* 3668 e 6830 sulla riunione alla Saqīfa e sulla proposta degli *Anṣār* ai *Muhājirūn* («un capo da noi e uno da voi»).
-- **`C42`** (`P60`–`P62`): verificati *Ṣaḥīḥ al-Bukhārī* 7284 e 1399 sul rifiuto della *zakāt* pagata a Maometto e sulla risposta di Abū Bakr a ʿUmar (la corda del cammello / *ʿiqāl*).
-- **`C45`** (`P66`): verificata la sintesi di Milka Levy-Rubin (*Non-Muslims in the Early Islamic Empire*, 2011) sui primi trattati locali di resa (*ṣulḥ*/*amān*) basati sullo scambio tra tributo e garanzia di vita, beni e chiese.
+Le aggiunte non cambiano il senso di ciò che hanno intorno. In P17 «Quanto alle liti» riprende ancora il patto. In P63 Musaylima sta fra i vinti, com'è giusto, e la frase finale sull'Arabia resta quella approvata.
 
-## Regressioni bloccanti (BLOCKING)
+## Regressioni (BLOCKING)
 
 Nessuna.
 
-## Rilievi non bloccanti (ADVISORY)
+## Note (ADVISORY)
 
-Nessuno.
+### A-01 · C28 · inadequate_source · ADVISORY
+- **Dove:** P25, «corse la voce che Maometto fosse morto».
+- **Tipo e gravità:** FACT, P2. Riguarda il registro, non il capitolo.
+- **Prova:** certezza alta. La voce è attestata, ma Nallino, la prima fonte citata da `C28`, racconta la sconfitta di Uhud e della voce non parla. Le altre due fonti di `C28` (Rodwell e Margoliouth; Görke, Motzki e Schoeler) non le ho riaperte.
+- **Il lettore crede** il vero: per lui non cambia nulla.
+- **Intervento minimo:** nessuna parola del capitolo. Nel registro, aggiungere a `C28` al-Tabari II 513 e 520 (da Ibn Ishaq) e al-Bukhari 4043. **Costo:** nessuno per il testo.
+- **Esito:** aperto.
+
+### A-02 · C44 · inadequate_source · ADVISORY
+- **Dove:** P63, «il più forte, Musaylima».
+- **Tipo e gravità:** FACT, P2. Riguarda il registro, non il capitolo.
+- **Prova:** certezza buona. `C44` dice che Musaylima fu «sconfitto a fatica», ma non che fosse il più forte dei profeti rivali. Il confronto è una sintesi ragionevole di al-Tabari III 271, 281 e 289, non una frase della fonte. L'articolo di Kister, citato da `C44`, non si è lasciato aprire.
+- **Il lettore crede** il vero: fra i profeti rivali, Musaylima fu quello che costò di più a Medina.
+- **Intervento minimo:** nessuna parola del capitolo. Nel registro, aggiungere a `C44` i tre passi di al-Tabari. **Costo:** nessuno per il testo.
+- **Esito:** aperto.
+
+## Fonti aperte
+
+- Ibn Hisham, *al-Sira al-nabawiyya*, testo arabo (OpenITI/Shamela): la clausola del patto. In questa copia digitale il racconto di Uhud non si trova; per quello ho usato al-Tabari, che cita Ibn Ishaq.
+- Al-Tabari, *Ta'rikh*, testo arabo (OpenITI/Shamela): Uhud, la lettera a Musaylima, la guerra della Yamama.
+- Al-Bukhari 1870, 3179 e 4043 (arabo e inglese); 3620 e 4373 (inglese); 4378 (arabo e inglese).
+- Corano 3,144 (arabo).
+- C. A. Nallino, «Maometto», *Enciclopedia Italiana*, 1934 (Treccani).
+- Il patto di Medina nelle traduzioni di O. Anjum (Yaqeen Institute) e di R. B. Serjeant (riproduzione in rete, letta per la sola clausola).
+
+## Fonti non accessibili
+
+- M. J. Kister, «The Struggle against Musaylima and the Conquest of Yamama», 2002, e la sua voce «Musaylima» nell'*Encyclopaedia of the Qur'an*: il sito dell'autore non ha dato i testi. Non contano come verificate.
+
+Nessuna fonte aperta smentisce il registro. Le fonti dei passaggi rimasti identici non le ho riaperte.

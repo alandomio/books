@@ -16,7 +16,7 @@ Uscirono nella neve marito e moglie, più o meno.
 
 ## La stanza lunga
 
-Cinque anni dopo governava la Francia. Un gruppo di politici cercava un generale per un colpo di Stato, e il colpo riuscì così bene che i politici si ritrovarono un padrone. Il titolo era Primo console. Ce n'erano altri due, ma il numero serviva a non confondersi.
+Cinque anni dopo governava la Francia. C'era stato un gruppo di politici in cerca di un generale per un colpo di Stato; quello a cui avevano pensato era morto, Bonaparte era appena tornato dall'Egitto, e il colpo riuscì così bene che i politici si ritrovarono un padrone. Il titolo era Primo console. Ce n'erano altri due, ma il numero serviva a non confondersi.
 
 Del Paese che gli era toccato si diceva, da tempo, che chi viaggiava cambiava legge quasi quanto cambiava cavalli. La battuta è di Voltaire. Si ereditava in un modo di qua dal fiume e in un altro di là. La Rivoluzione aveva cominciato a rifare tutto: il matrimonio era diventato una faccenda civile, si poteva divorziare, i figli ereditavano in parti uguali. Mancava un libro solo che tenesse insieme il resto. A scriverlo ci aveva già provato tre volte Jean-Jacques Cambacérès, giurista paziente, e per tre volte il progetto era finito in un cassetto. Adesso Cambacérès era il secondo console. Quattro giuristi prepararono un progetto nuovo, e il Consiglio di Stato si mise a discuterlo articolo per articolo.
 
@@ -30,7 +30,7 @@ Di tutto questo passò poco. Al matrimonio l'ufficiale avrebbe letto agli sposi 
 
 Sull'adulterio il Primo console aveva idee larghe. Non è un fenomeno, disse, «è una faccenda di canapè», comunissima. Nel verbale stampato il canapè non si trova.
 
-Sul divorzio, i progetti da cui partire erano due. Il consigliere Regnaud chiese di cominciare da quello che conteneva, disse, il sistema del Primo console. Si votò due volte, e passò l'altro. Poi, nel gennaio del 1802, si arrivò a un articolo minuto. Due sposi potevano lasciarsi di comune accordo, ma non dopo vent'anni di matrimonio, e nemmeno quando la moglie ne aveva compiuti quarantacinque. Lui di limiti non ne voleva, né di durata né d'età. Il Consiglio tenne i vent'anni e gli concesse il resto: la regola dell'età fu cancellata. Dieci mesi dopo, nel testo finale, era di nuovo al suo posto. Il verbale non dice chi ce l'avesse rimessa.
+Sul divorzio, i progetti da cui partire erano due. Il consigliere Regnaud chiese di cominciare da quello che conteneva, disse, il sistema del Primo console. Si votò: parità. Il Primo console fece rivotare, e passò l'altro. Poi, nel gennaio del 1802, si arrivò a un articolo minuto. Due sposi potevano lasciarsi di comune accordo, ma non dopo vent'anni di matrimonio, e nemmeno quando la moglie ne aveva compiuti quarantacinque. Lui di limiti non ne voleva, né di durata né d'età. Il Consiglio tenne i vent'anni e gli concesse il resto: la regola dell'età fu cancellata. Dieci mesi dopo, nel testo finale, era di nuovo al suo posto. Il verbale non dice chi ce l'avesse rimessa.
 
 E a circa metà delle sedute la poltrona era vuota. Presiedeva Cambacérès, il bracciolo riposava, e gli articoli andavano avanti.
 
@@ -74,7 +74,7 @@ Nel pomeriggio, a quanto pare, si preparò per il giornale una sentenza completa
 
 Con l'Impero venne il problema dei parenti. Napoleone conquistava, metteva sul trono un fratello o un cognato, e gli spediva il Codice insieme alle istruzioni.
 
-A Giuseppe, re di Napoli, nel giugno del 1806 spiegò a che cosa serviva. Introducilo, gli scrisse, e tutto quello che non ti è legato si distruggerà in pochi anni. I grandi patrimoni, a dividerli fra i figli, si sbriciolano da soli, e di grandi casate resteranno unicamente quelle che avrai creato tu, con beni che non si dividono. «È questo che mi ha fatto predicare un codice civile, e mi ha portato a istituirlo.»
+A Giuseppe, re di Napoli, nel giugno del 1806 spiegò a che cosa serviva. Introducilo, gli scrisse, e tutto quello che non ti è legato si distruggerà in pochi anni. I grandi patrimoni, a dividerli fra i figli, si sbriciolano da soli, e di grandi casate resteranno unicamente quelle che avrai creato tu, con beni che non si dividono. «È questo che mi ha fatto predicare un codice civile, e mi ha portato a istituirlo.» I fratelli di solito si scambiano confidenze peggiori, ma raramente le mettono in archivio.
 
 Il divorzio a Napoli dava fastidio? Lui lo riteneva utile, scrisse a Giuseppe, ma poco male: si stampa una pagina diversa e si incolla al posto dell'altra.
 
@@ -120,7 +120,7 @@ Dalla Russia, alla fine del 1812, l'esercito non tornò, o ne tornò poco. Bisog
 
 Gli sposati, se si erano sposati in tempo, non partivano. Le regole cambiavano da una leva all'altra, e non era detto che bastasse; ma nel 1813 in Francia si celebrarono quasi tre matrimoni in più ogni quattro. Gilbert Clain, coltivatore vicino a Parigi, aveva già speso una fortuna per pagare uno che andasse in guerra al posto suo. Gli spiegarono che non era sufficiente, e che per non essere soldato bisognava essere sposato. «Il 30 novembre 1813 fui sposato civilmente», scrisse poi nelle sue memorie, con il verbo al passivo.
 
-Ad Aulon, un villaggio dei Pirenei, della leva in massa si seppe all'inizio di marzo del 1814. Pochi giorni dopo, l'11, in municipio si celebrarono sette matrimoni, uno dietro l'altro, e i testimoni erano sempre gli stessi quattro. Félix Ferras, ventinove anni, sposò Marie Souret, che ne aveva quaranta. Louis Ferras, ventisette anni, sposò Louise Contre, che ne aveva quarantacinque. Può darsi che ad Aulon, quella settimana, ci si fosse innamorati in molti.
+Ad Aulon, un villaggio dei Pirenei, della leva in massa si seppe all'inizio di marzo del 1814. Pochi giorni dopo, l'11, in municipio si celebrarono sette matrimoni, uno dietro l'altro, e i testimoni erano sempre gli stessi quattro. Avranno imparato la cerimonia a memoria. Félix Ferras, ventinove anni, sposò Marie Souret, che ne aveva quaranta. Louis Ferras, ventisette anni, sposò Louise Contre, che ne aveva quarantacinque. Può darsi che ad Aulon, quella settimana, ci si fosse innamorati in molti.
 
 Un mese dopo Napoleone aveva abdicato e la guerra era finita. I mariti no: quelli restavano.
 

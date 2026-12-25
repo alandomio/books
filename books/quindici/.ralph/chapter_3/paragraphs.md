@@ -82,7 +82,7 @@ I figli sono Israele. I cagnolini sono lei e la bambina.
 Per questa parola, le dice, va': il demonio è uscito da tua figlia. Lei torna a casa e trova la bambina distesa sul letto, liberata.
 
 [P28]
-Nei Vangeli discutono con lui scribi e sacerdoti, gente istruita, e di rado ne escono bene. Stavolta a cedere è lui, davanti a una donna di cui Marco non sa dirci il nome.
+Nei Vangeli discutono con lui scribi e sacerdoti, gente istruita, e di rado ne escono bene. Stavolta a cedere è lui, davanti a una donna di cui Marco non sa dirci il nome. Lei non aveva chiesto un posto. Aveva fatto notare che anche da sotto si mangia.
 
 [P29]
 C'è chi pensa che la storia sia nata più tardi, fra i suoi, negli anni in cui litigavano proprio su chi potesse mangiare con chi: la risposta non c'era, e qualcuno l'avrebbe messa nella sua vita. Può darsi. Ma allora ci mise anche il rifiuto.
@@ -136,10 +136,10 @@ Se dopo la croce anche i discepoli di Gesù si fossero dispersi per sempre, è p
 Invece dissero di averlo visto vivo. Paolo riporta un elenco che gli era stato insegnato: primo Cefa, cioè Pietro, più avanti Giacomo, e in mezzo più di cinquecento persone in una volta. In fondo aggiunge sé stesso. Che ne fossero convinti, e che lo siano stati presto, è sicuro.
 
 [P46]
-L'ultimo della lista era anche il meno prevedibile. Era un fariseo, e quella gente fino ad allora l'aveva perseguitata. Dopo tre anni salì a Gerusalemme per conoscere Cefa e restò da lui quindici giorni. Possiamo immaginare che a raccontare, per una volta, fosse l'altro.
+L'ultimo della lista era anche il meno prevedibile. Era un fariseo, e quella gente fino ad allora l'aveva perseguitata. Dopo tre anni salì a Gerusalemme per conoscere Cefa e restò da lui quindici giorni. Che cosa si siano detti non lo scrive. Possiamo immaginare che a raccontare, per una volta, fosse l'altro.
 
 [P47]
-Ad Antiochia, nel frattempo, la tavola l'avevano apparecchiata degli sconosciuti. Erano ebrei di Cipro e di Cirene, fuggiti da Gerusalemme quando l'aria si era fatta cattiva, e secondo gli Atti furono loro a mettersi a parlare di Gesù anche ai greci. In quella città, a un certo punto, qualcuno cominciò a chiamarli cristiani.
+Ad Antiochia, nel frattempo, la tavola l'avevano apparecchiata degli sconosciuti. Erano ebrei di Cipro e di Cirene, fuggiti da Gerusalemme quando l'aria si era fatta cattiva, e secondo gli Atti furono loro a mettersi a parlare di Gesù anche ai greci. Gli Atti, che di nomi sono generosi, stavolta non ne fanno. In quella città, a un certo punto, qualcuno cominciò a chiamarli cristiani.
 
 [P48]
 A Gerusalemme Paolo tornò dopo quattordici anni, con Barnaba. C'era da decidere se uno straniero, per essere dei loro, dovesse prima farsi ebreo, circoncisione compresa. Si erano portati dietro Tito, che era greco e adulto, e alla risposta aveva un interesse personale. Non lo obbligarono.
@@ -202,7 +202,7 @@ Restava il modo di fissare la data. Molte chiese d'Oriente la regolavano ancora 
 La lettera partì. La festa di cui fissava il giorno ricorda la passione di Gesù, che era cominciata di sera, a Gerusalemme, con una cena. A tavola erano tutti ebrei.
 
 [P68]
-[^1]: È la lettera ai Galati, scritta pochi anni dopo i fatti.
+[^1]: È la lettera ai Galati, scritta pochi anni dopo i fatti. Della lite abbiamo soltanto la versione di Paolo: quelle di Cefa, di Giacomo e di Barnaba mancano.
 
 [P69]
 [^2]: Gli anni si ricavano dal governo di Pilato e dal calendario della Pasqua ebraica. I giorni più probabili sono il 7 aprile del 30 e il 3 aprile del 33, due venerdì.

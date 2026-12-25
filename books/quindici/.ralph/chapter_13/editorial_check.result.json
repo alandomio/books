@@ -2,33 +2,45 @@
   "schema_version": 1,
   "chapter": "13",
   "phase": "editorial_check",
-  "input_sha256": "26a632a198203b0c9d9843be254f2bd66f1ed79181bba892c8bdf34426d8947d",
-  "verdict": "PASS",
-  "blocking": 0,
-  "advisory": 0,
+  "input_sha256": "62a17fea04a3c39923f9860f2fe22c93208ab93a65755078fa80265f41d8553e",
+  "verdict": "BLOCKING",
+  "blocking": 1,
+  "advisory": 2,
   "findings_by_class": {
-    "manuscript_error": 0,
+    "manuscript_error": 1,
     "dossier_misreading": 0,
     "inadequate_source": 0,
     "inaccessible_source": 0,
     "contested_interpretation": 0
   },
   "sources_checked": [
-    "C07, C10, C14: Fritz Haber, Nobel Lecture (2 June 1920), PDF su nobelprize.org",
-    "C11: Carl Bosch, Nobel Lecture (21 May 1932), PDF su nobelprize.org",
-    "C25, C28: Nobel Foundation, Fritz Haber – Biographical su nobelprize.org",
-    "C26: Deutsches Reichspatent DE 438818 C su Google Patents (inventore Dr Walter Heerdt, deposito 20 giugno 1922, pubblicazione 27 dicembre 1926)",
-    "C45: estratto francese di Henri Mordacq su maisondusouvenir.be/guerre_gaz.php (la capote enlevée ou largement ouverte)",
-    "C49: Plutarco, Vita di Marcello 19,4-6 in greco su Greek Wikisource",
-    "C58, C59: VRT NWS, 16 luglio 2025 (vrt.be) sull'incidente di Diksmuide",
-    "C60: Joshua Coe, The World / PRX, 4 agosto 2023 (theworld.org) sulle oltre 150 t/anno di ordigni inesplosi in Belgio"
+    "C10: opened the Deutscher Wetterdienst daily series for Karlsruhe (station 02522), not cited in the ledger: on 2 July 1909 maximum 14.0 °C, mean 12.1 °C, overcast; it contradicts the restored sentence in P05, not the claim",
+    "C10: opened Smil, Nature 400 (1999), p. 415, and Johnson 2022, ch. 12, p. 151: the bolt, the hours of delay and Bosch leaving are confirmed",
+    "C40: opened Johnson 2022, ch. 12, p. 151: Haber took a sample and demonstrated it was ammonia, how is not said; the same book says ammonia is readily detectable by its smell",
+    "C39: opened Johnson 2022, p. 66: the process consumes 1-2% of the world's total energy production",
+    "C16: opened the European Nitrogen Assessment 2011, Summary for policy makers, paragraphs 17 and 21: agricultural nitrogen lost to air and water, with environmental and health damage"
   ],
   "inaccessible_sources": [
-    "C17, C23, C48, C51, C52: capitoli di One Hundred Years of Chemical Warfare (Springer, 2017) su link.springer.com (HTTP 503)",
-    "C10, C11, C33, C50, C53: depositi MPG.PuRe (pure.mpg.de item_2400118, item_3040691, item_3291388: HTTP 403)",
-    "C58: Focus en WTV (focus-wtv.be: HTTP 403)"
+    "Haber's letter to BASF of 3 July 1909, original in the BASF archive: not opened, not needed for the three restored passages",
+    "Smil, Enriching the Earth (2001), p. 81: not opened, not needed for the three restored passages"
   ],
   "invalidated_claims": [],
   "locked_findings": {},
-  "findings": []
+  "findings": [
+    {
+      "id": "B-01",
+      "kind": "FACT",
+      "severity": "P0",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C10"
+      ],
+      "paragraphs": [
+        "P05"
+      ],
+      "quote": "Doveva fare caldo, e in un laboratorio di luglio non c'è molto da fare, per un ospite, se non guardare gli altri che lavorano.",
+      "problem": "The restored sentence, absent from the approved text, infers heat from the month, but the reconstruction contradicts the record: the Deutscher Wetterdienst daily series for Karlsruhe gives a maximum of 14.0 °C, a mean of 12.1 °C and an overcast sky on 2 July 1909, against an average July maximum of 23.9 °C in 1881-1910.",
+      "fix": "Faceva freddo, per essere luglio, e in un laboratorio non c'è molto da fare, per un ospite, se non guardare gli altri che lavorano."
+    }
+  ]
 }

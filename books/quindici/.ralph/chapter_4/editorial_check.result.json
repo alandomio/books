@@ -2,29 +2,26 @@
   "schema_version": 1,
   "chapter": "4",
   "phase": "editorial_check",
-  "input_sha256": "df26671ea0c5920e627a2c5896e5278a46e05905e09343f08671d0f80c98b3eb",
+  "input_sha256": "f5e76606979f227b58e75d6a2033913cf2209890a1e99ebf7d57f3b24b34e3df",
   "verdict": "PASS",
   "blocking": 0,
-  "advisory": 0,
+  "advisory": 2,
   "findings_by_class": {
     "manuscript_error": 0,
     "dossier_misreading": 0,
-    "inadequate_source": 0,
+    "inadequate_source": 2,
     "inaccessible_source": 0,
     "contested_interpretation": 0
   },
   "sources_checked": [
-    "C11: Sahih al-Bukhari 4987 (Uthman's commission to prepare official copies of the Qur'an and burn other copies/fragments)",
-    "C13: Fred M. Donner, The Early Islamic Conquests (1981) on al-Muthanna ibn Haritha's independent raids into Iraq before joining Medina",
-    "C20/C53: al-Tabari and Ibn Hisham on al-Akhnas ibn Shariq refusing jiwar as an ally (halif) unable to grant protection against full blood members (sarih) of Quraysh",
-    "C29/C58: Sahih al-Bukhari 3043 and 4121 on Sa'd ibn Mu'adh wounded at the Trench (siege of Medina) and his judgment on Banu Qurayza",
-    "C30: W. N. Arafat (1976) and M. J. Kister (1986) on the Banu Qurayza accounts and the 400-900 range in classical Islamic sources",
-    "C37: Ibn Ishaq / Tabuk tradition on Yuhanna ibn Ru'ba of Ayla obtaining Muhammad's protection (aman) in exchange for tribute (jizya) in 630",
-    "C39: Sahih al-Bukhari 3668 and 6830 on the Saqifa assembly and the Ansar proposal to the Muhajirun ('one ruler from us and one from you')",
-    "C42: Sahih al-Bukhari 7284 and 1399 on tribes withholding zakat paid to Muhammad and Abu Bakr's reply to Umar (camel hobbling cord / iqal)",
-    "C45: Milka Levy-Rubin, Non-Muslims in the Early Islamic Empire (2011) on early surrender treaties (sulh/aman) granting safety of life, property and churches for tribute"
+    "C24: Ibn Hisham, Sira, testo arabo (OpenITI), clausola «dhimmat Allah wahida yujiru 'alayhim adnahum»; al-Bukhari 1870 e 3179; traduzioni di Anjum e Serjeant: la protezione data dall'ultimo vincola tutti; P17 regge",
+    "C28: al-Tabari, testo arabo (OpenITI/Shamela) II 513 e 520, da Ibn Ishaq; al-Bukhari 4043; Corano 3,144: la voce della morte a Uhud è attestata; P25 regge",
+    "C28: Nallino, Enciclopedia Italiana 1934: conferma la sconfitta di Uhud, non parla della voce (nota A-01)",
+    "C44: al-Tabari, testo arabo (OpenITI/Shamela) III 146, 271, 281 e 289; al-Bukhari 3620, 4373 e 4378: forza di Musaylima ed epiteto al-Kadhdhab; P63 regge (nota A-02)"
   ],
-  "inaccessible_sources": [],
+  "inaccessible_sources": [
+    "C44: M. J. Kister, The Struggle against Musaylima and the Conquest of Yamama (2002), e voce Musaylima, Encyclopaedia of the Qur'an: il sito dell'autore non ha dato i testi; non contati come verificati"
+  ],
   "invalidated_claims": [],
   "locked_findings": {},
   "findings": []

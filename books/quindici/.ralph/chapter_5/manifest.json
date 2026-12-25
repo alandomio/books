@@ -168,6 +168,20 @@
       "status": "ok",
       "summary": "READER RE-SCORE overall 8/10 (was 8); 1 alta, 8 media, 1 bassa; read by GPT 6.2 Sol",
       "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T21:37:06+0100",
+      "phase": "restore",
+      "status": "ok",
+      "summary": "RESTORED (2 passages; 3644 -> 3662 words in the text)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T21:39:59+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 2 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 0, cut 0, regressed 0",
+      "verdict": "PASS"
     }
   ],
   "ledger_additions": {
@@ -195,6 +209,11 @@
       "at": "2026-12-24T18:21:43+0100",
       "by": "cut",
       "sha": "3bf3708b740529a8705e576c804e6c45f87edcca4714582a8605a9e8f34d26d6"
+    },
+    {
+      "at": "2026-12-25T21:37:06+0100",
+      "by": "restored",
+      "sha": "69fa071736f41fd25ffb95a3e707068ca6e851ae37f77de51d32aea722788b62"
     }
   ],
   "phases": {
@@ -316,13 +335,12 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-24T18:21:43+0100",
+      "at": "2026-12-25T21:37:06+0100",
       "details": {
-        "mode": "cut",
-        "notes": 4,
-        "summary": "LAST SUBTRACTION DONE (3652 -> 3644 words in the text, 4 notes)",
-        "words_after": 3644,
-        "words_before": 3652
+        "mode": "restore",
+        "summary": "RESTORED (2 passages; 3644 -> 3662 words in the text)",
+        "words_after": 3662,
+        "words_before": 3644
       },
       "inputs": {
         "dossier": "fa3324a6a62f3c4eee09551def2b5acdfc7a05ed9e9946af946f467bf099c0e4",
@@ -331,34 +349,32 @@
         "validata": "1a165716bc69aed6478139700e41ee6363c2fd7e9cbdb7f4299ddbe3ba882275"
       },
       "outputs": {
-        "chapter": "3bf3708b740529a8705e576c804e6c45f87edcca4714582a8605a9e8f34d26d6"
+        "chapter": "69fa071736f41fd25ffb95a3e707068ca6e851ae37f77de51d32aea722788b62"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "editorial_check": {
-      "at": "2026-12-24T18:29:35+0100",
+      "at": "2026-12-25T21:39:59+0100",
       "details": {
-        "advisory": 1,
+        "advisory": 2,
         "blocking": 0,
         "findings": [],
         "inaccessible_sources": [],
         "invalidated": [],
-        "locked_findings": {
-          "B-01": "kept"
-        },
-        "summary": "EDITORIAL CHECK PASS (0 blocking, 1 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 1, cut 0, regressed 0"
+        "locked_findings": {},
+        "summary": "EDITORIAL CHECK PASS (0 blocking, 2 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
       },
       "inputs": {
-        "approved_text": "e2a90e30da700d0e443e0988c3fd92557549d6a424b18349c6ce35c819110c09",
-        "chapter": "3bf3708b740529a8705e576c804e6c45f87edcca4714582a8605a9e8f34d26d6",
+        "approved_text": "3bf3708b740529a8705e576c804e6c45f87edcca4714582a8605a9e8f34d26d6",
+        "chapter": "69fa071736f41fd25ffb95a3e707068ca6e851ae37f77de51d32aea722788b62",
         "dossier": "fa3324a6a62f3c4eee09551def2b5acdfc7a05ed9e9946af946f467bf099c0e4",
         "evidence": "1751bda33be728e80a925db1c2507a876addfb904a5f5151af6f218aed0e82d1",
-        "locked_findings": "a2b680bc54dfab80e6e7950ae90aecbae452723e1d3d9b5167ed137c40515764",
+        "locked_findings": "d3b84b31e7e48d064e3624d096700d53752e41e5ca7c1f9d17e6e5d02d2919e2",
         "validata": "1a165716bc69aed6478139700e41ee6363c2fd7e9cbdb7f4299ddbe3ba882275"
       },
       "outputs": {
-        "editorial_check": "fa9cd441e64d24c100e5813be23b4eaf60b8778ad335700967d5d7d023352481"
+        "editorial_check": "ac4fbbf8328aac33b1da00dca51442d0db07d8e1a5377e59bf90b0157a724076"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -604,7 +620,8 @@
       "6ac4ecfcc6db7d5f442f982554f5c43401732b080c3d5ee44c08063ce7924fbd"
     ],
     "editorial_check": [
-      "fa9cd441e64d24c100e5813be23b4eaf60b8778ad335700967d5d7d023352481"
+      "fa9cd441e64d24c100e5813be23b4eaf60b8778ad335700967d5d7d023352481",
+      "ac4fbbf8328aac33b1da00dca51442d0db07d8e1a5377e59bf90b0157a724076"
     ],
     "evidence": [
       "55c16400dbede41714bc3182e4a3dabb578887d095d56da39031a5877d29ccf7",
@@ -640,5 +657,6 @@
       "1a165716bc69aed6478139700e41ee6363c2fd7e9cbdb7f4299ddbe3ba882275"
     ]
   },
+  "restored_spec": "08614adc8b51718d60379f8c6536d4313f0e44cbb49b46b016a19d767257cd96",
   "schema_version": 1
 }

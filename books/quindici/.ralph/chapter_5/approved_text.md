@@ -38,7 +38,7 @@ Smontarono e guardarono dentro.
 
 Per riprenderla Temujin chiese aiuto a due uomini più forti di lui. Uno era Toghrul, un re della steppa che era stato amico di suo padre. L'altro era Jamukha, il suo fratello giurato. Attaccarono di notte, e lui corse in mezzo alla gente in fuga chiamandola per nome, finché lei riconobbe la voce. I Merkit, intanto, l'avevano data a uno dei loro.
 
-Nacque un bambino, Jochi. Una cronaca persiana assicura che Borte lo aspettasse già prima di quell'alba.[^2] Temujin lo tenne come il primo dei suoi figli.
+Nacque un bambino, Jochi. Di chi fosse figlio non lo sa nessuno: una cronaca persiana assicura che Borte lo aspettasse già prima di quell'alba.[^2] Temujin lo tenne come il primo dei suoi figli.
 
 ## Il perno
 
@@ -46,15 +46,15 @@ Nel 1202 vinse i Tatari. Avevano ucciso degli antenati, e i conti con loro erano
 
 I parenti si riunirono in una tenda, senza estranei, per decidere che cosa fare dei prigionieri. Il perno che tiene la ruota di un carro attaccata all'asse sta a un metro da terra, circa. Decisero di uccidere tutti i maschi più alti del perno. Gli altri li avrebbero divisi fra loro come schiavi.
 
-All'uscita un tataro, Yeke Cheren, chiese a Belgutei che cosa avessero deciso. Belgutei glielo disse.
+All'uscita un tataro, Yeke Cheren, chiese a Belgutei, il fratello di Begter, che cosa avessero deciso. Belgutei glielo disse.
 
-I Tatari si barricarono. Ciascuno si mise un coltello nella manica. Ne uccisero molti, prima di essere uccisi. Poi i maschi furono misurati. Le donne rimasero vive, e i bambini piccoli.
+I Tatari si barricarono. Ciascuno si mise un coltello nella manica. Uccisero molti uomini, prima di essere uccisi. Poi i maschi furono misurati. Le donne rimasero vive, e i bambini piccoli.
 
 Temujin prese in moglie una figlia di Yeke Cheren. Lei gli parlò di una sorella più grande, Yisui. La cercarono, la trovarono in un bosco, e prese in moglie anche lei.
 
 Un giorno bevevano insieme, lui e le due sorelle, con molta gente intorno. Yisui sospirò. Lui la sentì. Ordinò che tutti i presenti si dividessero in gruppi, ognuno con la sua famiglia.
 
-Avanzò un giovane. Era lo sposo di Yisui. Era scappato, e aveva creduto che in mezzo a tanti nessuno lo avrebbe notato.
+Rimase fuori un giovane. Era lo sposo di Yisui. Era scappato, e aveva creduto che in mezzo a tanti nessuno lo avrebbe notato.
 
 Quelli come lui, disse Temujin, li abbiamo già misurati al perno.
 
@@ -62,7 +62,7 @@ Lo uccisero subito.
 
 ## Sotto la stessa coperta
 
-Presi uno per uno, gli uomini li misurava in un altro modo. Dopo una battaglia chiese ai prigionieri chi di loro, dall'alto di una cresta, gli avesse colpito al collo il cavallo. Un arciere si fece avanti: io. A Temujin piacque che non l'avesse nascosto. Lo chiamò Jebe, freccia, e gli diede un comando. Pochi hanno fatto carriera tirando al cavallo del capo.
+Presi uno per uno, gli uomini li misurava in un altro modo. Dopo una battaglia chiese ai vinti chi di loro, dall'alto di una cresta, gli avesse colpito al collo il cavallo. Un arciere si fece avanti: io. A Temujin piacque che non l'avesse nascosto. Lo chiamò Jebe, freccia, e gli diede un comando. Pochi hanno fatto carriera tirando al cavallo del capo.
 
 Quello che si era scelto prima di tutti era Jamukha. A undici anni si erano scambiati un ossicino di capriolo e uno di rame, e ci avevano giocato sul ghiaccio dell'Onon. Da grandi, ritrovata Borte, se lo giurarono di nuovo. Si scambiarono cinture d'oro e cavalli, fecero festa, e la notte dormirono loro due soli sotto la stessa coperta. Durò un anno e mezzo.
 
@@ -70,13 +70,13 @@ Una sera, mentre spostavano il campo, Jamukha disse una cosa sui pascoli. Se ci 
 
 Viaggiarono fino all'alba. L'amicizia più bella della steppa era finita su una frase intorno alle pecore, e può anche darsi che Jamukha stesse parlando di pecore.
 
-Nel 1201 quelli che di Temujin non volevano saperne elessero lui, Jamukha, khan di tutti. Un capo solo, la steppa lo stava già cercando; altri ci avevano provato prima, e a sud gli imperatori Jin, padroni della Cina del nord, si davano da fare perché nessuno ci riuscisse. Per un momento quel capo fu lui. Avesse vinto, forse la sua alleanza si sarebbe sciolta alla prima estate, forse avrebbe retto.
+L'anno prima dei Tatari, nel 1201, quelli che di Temujin non volevano saperne si allearono ed elessero lui, Jamukha, khan di tutti. Un capo solo, la steppa lo stava già cercando; altri ci avevano provato prima, e a sud gli imperatori Jin, padroni della Cina del nord, si davano da fare perché nessuno ci riuscisse. Per un momento quel capo sembrò lui. Avesse vinto, forse la sua alleanza si sarebbe sciolta alla prima estate, forse avrebbe retto.
 
 Perse, e poi continuò a perdere. Alla fine gli erano rimasti cinque compagni, sui monti, e quei cinque lo legarono e lo consegnarono. Si aspettavano un premio. Ma sui servi che consegnano il padrone Temujin aveva un'idea precisa: chi l'ha fatto una volta sa come si fa. Li fece uccidere davanti a Jamukha, con i loro figli.
 
 A lui, invece, propose di ricominciare. Torniamo insieme, disse, come le due stanghe di un carro.
 
-No, disse Jamukha. Ormai il mondo è tuo. Sarei un pidocchio nel tuo colletto, una spina nel risvolto della veste. Poi gli spiegò perché era andata così. Tu avevi una madre saggia, dei fratelli, dei compagni coraggiosi. Io ho perso i genitori da piccolo, fratelli non ne avevo, i compagni li hai visti, e mia moglie parla troppo.
+No, disse Jamukha. Ormai il mondo è tuo. Sarei un pidocchio nel tuo colletto, una spina nel risvolto della veste. Tu avevi una madre saggia, dei fratelli, dei compagni coraggiosi. Io ho perso i genitori da piccolo, fratelli non ne avevo, i compagni li hai visti, e mia moglie parla troppo.
 
 Nel libro della famiglia, insomma, il vinto analizza la sconfitta con grande lucidità, e arriva alla conclusione che alla famiglia piaceva di più.
 
@@ -84,11 +84,13 @@ Chiese di morire senza che si versasse il suo sangue, e fu accontentato. Era il 
 
 ## Il cammello bianco
 
-Nel 1206, alle sorgenti dell'Onon, sotto uno stendardo bianco a nove code, un'assemblea di tutta la steppa gli diede il nome nuovo: Gengis Khan. Il fiume era quello del pesce.
+Nel 1206, alle sorgenti dell'Onon, sotto uno stendardo bianco a nove code, un'assemblea di tutta la steppa lo proclamò Gengis Khan. Il fiume era quello del pesce.
 
-Contare la gente per dieci, per cento e per mille era un'usanza vecchia di secoli. Lui la adoperò per smontare i nemici. I popoli vinti finirono a pezzi dentro unità di mille, mescolati, e a comandarli mise un po' chi voleva: un pastore, un carpentiere, Sorqan Shira, quello della lana. Chi si era alleato in tempo e aveva sposato una sua figlia, invece, si tenne la sua gente tutta intera. Conveniva molto essere un genero. I figli dei comandanti entrarono nella guardia del khan, diecimila uomini, con un rango superiore a quello di chi, fuori, ne comandava mille. Per i ragazzi era un onore; per i padri, un motivo di riflettere prima di farsi venire delle idee.
+Contare la gente per dieci, per cento e per mille era un'usanza vecchia di secoli. Lui contò tutti, famiglie comprese, e lo fece per smontare i nemici. I popoli vinti finirono a pezzi, mescolati, in unità di mille, e a comandarle mise un po' chi voleva: un pastore, un carpentiere, Sorqan Shira, quello della lana. Chi si era alleato in tempo e aveva sposato una sua figlia, invece, si tenne la sua gente tutta intera. Conveniva molto essere un genero.
 
-Restava la famiglia, che ebbe quasi la metà di tutto. Fra la madre e il fratello più piccolo ne toccarono diecimila. Hoelun, che era partita dalle radici, trovò che fossero pochi, e tacque.
+I figli dei comandanti se li prese accanto, nella sua guardia: diecimila uomini, con un rango superiore a quello di chi, fuori, ne comandava mille. Per i ragazzi era un onore; per i padri, un motivo di riflettere prima di farsi venire delle idee.
+
+Restava la famiglia, che ebbe una fetta enorme della gente. Alla madre e al fratello più piccolo, insieme, toccarono diecimila persone. Hoelun, che era partita dalle radici, trovò che fossero poche, e tacque.
 
 Non tacque a lungo. Uno sciamano molto ascoltato andò a riferire un messaggio del Cielo: una volta avrebbe regnato Temujin, un'altra Khasar. Khasar era quello dell'altra freccia. Il khan montò a cavallo la notte stessa e andò ad arrestarlo.
 
@@ -102,9 +104,11 @@ Quando Hoelun lo venne a sapere, invecchiò di colpo.
 
 ## Madre Terra è larga
 
-Poi la guerra uscì dalla steppa. Toccò ai Tangut, a sud del deserto, che si piegarono e promisero un tributo. Dal 1211 toccò ai Jin; nel 1215 cadde la loro capitale, dove oggi c'è Pechino, e fu saccheggiata. Non faceva tutto lui. La guerra in Cina la lasciò a Muqali, uno di quelli scelti, e a prendersi un regno intero nel cuore dell'Asia mandò Jebe, quello del cavallo. Così arrivò ad avere per vicino lo scià di Corasmia, padrone di Samarcanda, e gli mandò una carovana. Un governatore dello scià massacrò i mercanti. Gengis Khan mandò degli ambasciatori a chiedere conto, e lo scià li fece ammazzare.
+Poi la guerra uscì dalla steppa. I Tangut, a sud del deserto, si piegarono e promisero un tributo. Dal 1211 toccò ai Jin; nel 1215 cadde la loro capitale, dove oggi c'è Pechino, e fu saccheggiata. Non faceva tutto lui. La guerra in Cina la lasciò a uno di quelli scelti, e a prendersi un regno intero nel cuore dell'Asia mandò Jebe, quello del cavallo.
 
-Era il 1219, e si preparava la partenza. Quello che successe allora in una tenda lo racconta soltanto il libro della famiglia. C'erano i fratelli, i figli, i vecchi compagni. Parlò Yisui, la moglie tatara. Tu vai a passare monti alti e fiumi larghi, disse, e chi nasce non dura. «Quando il tuo corpo, come un grande vecchio albero, cadrà», a chi lascerai la tua gente?
+Preso quel regno, si ritrovò per vicino lo scià di Corasmia, padrone di Samarcanda, e gli mandò una carovana. Un governatore dello scià massacrò i mercanti. Partirono degli ambasciatori a chiedere conto, e lo scià ne fece ammazzare il capo.
+
+Era il 1219, e Gengis Khan si preparava a partire di persona. Quello che successe allora in una tenda lo racconta soltanto il libro della famiglia. C'erano i fratelli, i figli, i vecchi compagni. Parlò Yisui, la moglie tatara. Tu vai a passare monti alti e fiumi larghi, disse, e chi nasce non dura. «Quando il tuo corpo, come un grande vecchio albero, cadrà», a chi lascerai la tua gente?
 
 Ci avevano pensato tutti. Dirlo era un altro mestiere.
 
@@ -122,7 +126,7 @@ Chagatai si calmò, quasi sorrise. Trovò anche una via d'uscita: i più grandi 
 
 Insieme? disse Gengis Khan. E perché arrivare a tanto? Madre Terra è larga, e ha molti fiumi e molte acque. Allargheremo i pascoli, darò a ciascuno il suo, e vi separerò.
 
-Restava da sentire l'erede. Ogodei rispose che avrebbe fatto il possibile. Dei discendenti, però, non garantiva: potevano nascergliene di così scarsi che, avvolti nell'erba fresca, un bue non li avrebbe mangiati. Il padre trovò l'immagine di suo gusto, la ripeté tale e quale e aggiunse che, in quel caso, fra tutti i suoi discendenti uno buono si sarebbe pur trovato.
+Restava da sentire l'erede. Ogodei rispose che avrebbe fatto il possibile. Dei discendenti, però, non garantiva: potevano nascergliene di così scarsi che, avvolti nell'erba fresca, un bue non li avrebbe mangiati. Il padre trovò l'immagine di suo gusto, la ripeté tale e quale e aggiunse che fra tutti i suoi discendenti uno buono si sarebbe pur trovato.
 
 Poi partirono per la guerra, tutti insieme.
 
@@ -132,7 +136,7 @@ Dietro alla guerra, a un anno o due di distanza, viaggiava un monaco. Si chiamav
 
 A nord della frontiera cinese passarono per un campo di battaglia «coperto di ossa umane sbiancate». Arrivarono a Samarcanda alla fine del 1221. L'acqua, scrive il discepolo, correva nei canali fino alle case. Prima della guerra ci vivevano più di centomila famiglie. Ne era rimasta la quarta parte.
 
-Samarcanda l'aveva presa Gengis Khan di persona. Nishapur la prese Tolui, il figlio più giovane. A Urgench mandò Jochi e Chagatai, che sotto le mura ricominciarono a litigare, finché il comando passò a Ogodei. Davanti a Bamiyan una freccia uccise un ragazzo, figlio di Chagatai, e Gengis Khan, che era il nonno, ordinò che in quella valle non restasse vivo niente. A Nishapur era morto un genero. Le cronache spiegano così le due stragi, con il lutto. Ma le città che resistevano, o che si ribellavano, facevano quella fine anche quando in famiglia non era morto nessuno.
+Samarcanda l'aveva presa Gengis Khan. A Urgench mandò Jochi e Chagatai, che sotto le mura ricominciarono a litigare, finché il comando passò a Ogodei. Davanti a Bamiyan una freccia uccise un ragazzo, figlio di Chagatai, e Gengis Khan, che era il nonno, ordinò che in quella valle non restasse vivo niente. Le cronache spiegano così la strage, con il lutto. Ma le città che resistevano, o che si ribellavano, facevano quella fine anche quando in famiglia non era morto nessuno.
 
 A Mosul uno storico, Ibn al-Athir, ascoltava i profughi. Per anni non se la sentì di scriverne. Quando cominciò, scrisse che avrebbe voluto non essere mai nato.
 
@@ -142,7 +146,7 @@ Il monaco arrivò all'accampamento, fra le montagne dell'Hindu Kush, nel maggio 
 
 L'interprete tradusse. Il khan lo lodò per la franchezza, e gli fece piantare una tenda vicino alla sua.
 
-Presero l'abitudine di parlare. L'inverno passò, e in marzo, a caccia, Gengis Khan tirò a un grosso cinghiale; il cavallo inciampò e lui finì per terra, davanti alla bestia, che per qualche ragione rimase a guardarlo. Il monaco andò a trovarlo. Alla tua età, gli disse, dovresti cacciare meno. Consiglio eccellente, rispose lui; solo che noi Mongoli impariamo a cavalcare e a tirare da bambini, e smettere così, di colpo, non è facile. Comunque ci avrebbe pensato. Per due mesi, annota il discepolo, non andò a caccia.
+Presero l'abitudine di parlare. L'inverno passò, e in marzo, a caccia, Gengis Khan tirò a un grosso cinghiale; il cavallo inciampò e lui finì per terra, davanti alla bestia, che per qualche ragione rimase a guardarlo. Il monaco andò a trovarlo. Alla tua età, gli disse, dovresti cacciare meno. Consiglio eccellente, rispose lui; solo che noi Mongoli impariamo a cavalcare e a tirare da bambini, e smettere così, di colpo, non è facile. Per due mesi, annota il discepolo, non andò a caccia.
 
 Qiu Chuji ripartì in primavera. Non volle bestiame; accettò un decreto con il sigillo che liberava dalle imposte i maestri del Tao. Alla morte non c'era rimedio. Alle tasse, per i taoisti, sì.[^3]
 
@@ -150,15 +154,17 @@ Nell'inverno del 1226 Gengis Khan era di nuovo in marcia contro i Tangut, che gl
 
 La mattina dopo fu Yisui a uscire e a parlare ai comandanti. Il khan aveva passato la notte con la febbre, disse, decidessero loro il da farsi. Gli consigliarono di tornare a casa e di riprendere la guerra quando fosse guarito. I Tangut avrebbero detto che era scappato, rispose. Andò avanti.
 
-Morì nell'agosto del 1227. Di che cosa, non si sa. Dei Tangut, si racconta, volle lo sterminio, e volle che a ogni pasto qualcuno ripetesse che non c'erano più. Gran parte di quelli rimasti la diede a Yisui.
+Morì nell'agosto del 1227. Di che cosa, non si sa.
+
+Dei Tangut, si racconta, aveva voluto lo sterminio, e che a ogni pasto qualcuno ripetesse che non c'erano più. Ne rimasero, invece, e gran parte andò a Yisui.
 
 ## Genero
 
-Jochi era morto qualche mese prima di lui. Tolui tenne la casa per due anni, e nel 1229 fu eletto Ogodei, come d'accordo.
+Jochi era morto qualche mese prima di lui. Tolui, il figlio più giovane, tenne la casa per due anni, e nel 1229 fu eletto Ogodei, come d'accordo.
 
-Le conquiste più grandi vennero dopo. Ogodei finì di prendersi la Cina del nord. Batu, figlio di Jochi, sottomise i principi russi e si spinse fino in Ungheria. Hulegu, figlio di Tolui, prese Baghdad e fece uccidere il califfo; suo fratello Kublai prese la Cina del sud. Quando si racconta che Gengis Khan galoppò dal Pacifico al Danubio, si mette in conto al nonno il lavoro dei nipoti.
+Le conquiste più grandi vennero dopo. Ogodei finì di prendersi la Cina del nord. Un figlio di Jochi sottomise i principi russi e si spinse fino in Ungheria. Dei figli di Tolui, Hulegu prese Baghdad e fece uccidere il califfo, Kublai prese la Cina del sud. Quando si racconta che Gengis Khan galoppò dal Pacifico al Danubio, si mette in conto al nonno il lavoro dei nipoti.
 
-In famiglia, intanto, si andava avanti come si era cominciato. Nel 1251 il potere passò a un altro figlio di Tolui, Mongke, che per stare tranquillo fece giustiziare i capi che stavano con il ramo di Ogodei e ne disperse i principi. La storia dell'erba e del bue, a quel punto, gli tornava molto comoda. C'è chi sospetta che nella tenda del 1219 di buoi non avesse parlato nessuno, e che ce li abbia fatti entrare più tardi il ramo di Mongke, quando il libro era ormai in mano sua.[^4]
+In famiglia, intanto, si andava avanti come si era cominciato. Nel 1251 il potere cambiò ramo e passò a un altro figlio di Tolui, Mongke, che per stare tranquillo fece giustiziare i capi che stavano con il ramo di Ogodei e ne disperse i principi. La battuta di Ogodei sui discendenti che un bue non avrebbe mangiato, a quel punto, gli tornava molto comoda. C'è chi sospetta che nella tenda del 1219 di buoi non avesse parlato nessuno, e che ce li abbia fatti entrare più tardi il ramo di Mongke, quando il libro era ormai in mano sua.[^4]
 
 Verso il 1260 Kublai combatteva contro un fratello, e Hulegu contro un cugino. A dividerli c'era mezza Asia, e la trovarono stretta.
 
@@ -176,9 +182,9 @@ Andarono a chiedere al direttore della biblioteca di Stato, il linguista Serjee,
 
 A chi non trovava niente, o trovava i sette ubriachi, Serjee consigliava di avere coraggio e di inventarsene uno. Oggi sembrerà nuovo, diceva, ma fra cinquant'anni sarà vecchio.
 
-Una quantità enorme di gente preferì andare sul sicuro e scrisse Borjigin, il clan di Gengis Khan. Entrare nella famiglia compilando un modulo: nemmeno Tamerlano ci aveva pensato. Una madre di trent'anni, Ganaa, che in casa ne aveva discusso e poi aveva scelto il nome del villaggio dei suoi, faceva notare un inconveniente: i cognomi servivano a non confondersi, e se tutti prendono lo stesso ci si confonde come prima.
+Una quantità enorme di gente preferì andare sul sicuro e scrisse Borjigin, il clan di Gengis Khan. Entrare nella famiglia compilando un modulo: nemmeno Tamerlano ci aveva pensato. Una giovane madre, Ganaa, faceva notare un inconveniente: i cognomi servivano a non confondersi, e se tutti prendono lo stesso ci si confonde come prima.
 
-Dovette scegliere anche Gurragchaa. Scelse Sansar, che vuol dire Cosmo. Nel marzo del 1981 era stato il primo mongolo a salirci, con una navicella sovietica, e per quasi otto giorni aveva girato intorno alla Terra, un giro ogni ora e mezza, più di cento giri, mentre sotto passavano, una volta o l'altra, la steppa e il deserto, Samarcanda, Pechino, il Danubio, le città illuminate di gente che dormiva, e poi l'oceano, che da lassù dura una mezz'ora, e poi di nuovo la steppa.
+Dovette scegliere anche un certo Gurragchaa. Scelse Sansar, che vuol dire Cosmo. Nel marzo del 1981 era stato il primo mongolo a salirci, con una navicella sovietica, e per quasi otto giorni aveva girato intorno alla Terra, un giro ogni ora e mezza, più di cento giri, mentre sotto passavano, una volta o l'altra, la steppa e il deserto, Samarcanda, Pechino, il Danubio, le città illuminate di gente che dormiva, e poi l'oceano, che da lassù dura una mezz'ora, e poi di nuovo la steppa.
 
 [^1]: L'originale mongolo è perduto. Il libro si è salvato perché più tardi, in Cina, qualcuno lo trascrisse suono per suono con i caratteri cinesi. Quasi tutto quello che si racconta della giovinezza di Temujin viene da lì.
 

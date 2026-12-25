@@ -336,6 +336,41 @@
       "status": "ok",
       "summary": "READER RE-SCORE overall 8,5/10 (was 8); 1 alta, 8 media, 4 bassa; read by GPT 6.2 Sol",
       "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T21:51:07+0100",
+      "phase": "restore",
+      "status": "ok",
+      "summary": "RESTORED (3 passages; 2723 -> 2786 words in the text)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T21:54:24+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK BLOCKING (1 blocking, 2 advisory, 0 claims invalidated, 2 sources inaccessible); closed findings kept 0, cut 0, regressed 0",
+      "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-25T21:55:01+0100",
+      "phase": "ratchet_revise",
+      "status": "ok",
+      "summary": "RATCHET REVISE DONE (1 units; paragraphs changed: P05)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T21:56:23+0100",
+      "phase": "ratchet",
+      "status": "ok",
+      "summary": "RATCHET PASS: 1 blocking findings closed in 1 iterations",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-25T21:56:23+0100",
+      "phase": "ratchet_review",
+      "status": "ok",
+      "summary": "RATCHET ITERATION 1 CONVERGED: open blocking findings 1 -> 0 (accepted U1, rejected none)",
+      "verdict": "CONVERGED"
     }
   ],
   "ledger_additions": {
@@ -353,6 +388,16 @@
       "at": "2026-12-24T13:56:22+0100",
       "by": "cut",
       "sha": "23340240a8dc1e9e660e5e62f6d6e381195b940e9da78566cfea0493c6a91182"
+    },
+    {
+      "at": "2026-12-25T21:51:07+0100",
+      "by": "restored",
+      "sha": "5cc165fdef8c1941b0d637527b94ddbee461b31df7d4236b367ce05ebc8e0fba"
+    },
+    {
+      "at": "2026-12-25T21:56:23+0100",
+      "by": "ratchet",
+      "sha": "225c2c64a768c1c265c732b65ca8bf9f9d47137f176b9806be32fc9b860556f7"
     }
   ],
   "phases": {
@@ -449,13 +494,12 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-24T13:56:22+0100",
+      "at": "2026-12-25T21:51:07+0100",
       "details": {
-        "mode": "cut",
-        "notes": 2,
-        "summary": "LAST SUBTRACTION DONE (2750 -> 2723 words in the text, 2 notes)",
-        "words_after": 2723,
-        "words_before": 2750
+        "mode": "restore",
+        "summary": "RESTORED (3 passages; 2723 -> 2786 words in the text)",
+        "words_after": 2786,
+        "words_before": 2723
       },
       "inputs": {
         "dossier": "0f73a90831b0855bf592364841511a7195b7256c8635956405f6c3d7ce7f9f54",
@@ -464,39 +508,54 @@
         "validata": "e79e441226b94039313f2856ca16ae9361829b811b54231b5182f6de684a75ac"
       },
       "outputs": {
-        "chapter": "23340240a8dc1e9e660e5e62f6d6e381195b940e9da78566cfea0493c6a91182"
+        "chapter": "5cc165fdef8c1941b0d637527b94ddbee461b31df7d4236b367ce05ebc8e0fba"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "editorial_check": {
-      "at": "2026-12-24T14:02:06+0100",
+      "at": "2026-12-25T21:54:24+0100",
       "details": {
-        "advisory": 0,
-        "blocking": 0,
-        "findings": [],
+        "advisory": 2,
+        "blocking": 1,
+        "findings": [
+          {
+            "claim_ids": [
+              "C10"
+            ],
+            "class": "manuscript_error",
+            "fix": "Faceva freddo, per essere luglio, e in un laboratorio non c'è molto da fare, per un ospite, se non guardare gli altri che lavorano.",
+            "id": "B-01",
+            "kind": "FACT",
+            "paragraphs": [
+              "P05"
+            ],
+            "problem": "The restored sentence, absent from the approved text, infers heat from the month, but the reconstruction contradicts the record: the Deutscher Wetterdienst daily series for Karlsruhe gives a maximum of 14.0 °C, a mean of 12.1 °C and an overcast sky on 2 July 1909, against an average July maximum of 23.9 °C in 1881-1910.",
+            "quote": "Doveva fare caldo, e in un laboratorio di luglio non c'è molto da fare, per un ospite, se non guardare gli altri che lavorano.",
+            "severity": "P0"
+          }
+        ],
         "inaccessible_sources": [
-          "C17, C23, C48, C51, C52: capitoli di One Hundred Years of Chemical Warfare (Springer, 2017) su link.springer.com (HTTP 503)",
-          "C10, C11, C33, C50, C53: depositi MPG.PuRe (pure.mpg.de item_2400118, item_3040691, item_3291388: HTTP 403)",
-          "C58: Focus en WTV (focus-wtv.be: HTTP 403)"
+          "Haber's letter to BASF of 3 July 1909, original in the BASF archive: not opened, not needed for the three restored passages",
+          "Smil, Enriching the Earth (2001), p. 81: not opened, not needed for the three restored passages"
         ],
         "invalidated": [],
         "locked_findings": {},
-        "summary": "EDITORIAL CHECK PASS (0 blocking, 0 advisory, 0 claims invalidated, 3 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
+        "summary": "EDITORIAL CHECK BLOCKING (1 blocking, 2 advisory, 0 claims invalidated, 2 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
       },
       "inputs": {
-        "approved_text": "cfe41188149a935da17e511560930c96b2c56bc865cfbae2e39b6e0cd89cdb0d",
-        "chapter": "23340240a8dc1e9e660e5e62f6d6e381195b940e9da78566cfea0493c6a91182",
+        "approved_text": "23340240a8dc1e9e660e5e62f6d6e381195b940e9da78566cfea0493c6a91182",
+        "chapter": "5cc165fdef8c1941b0d637527b94ddbee461b31df7d4236b367ce05ebc8e0fba",
         "dossier": "0f73a90831b0855bf592364841511a7195b7256c8635956405f6c3d7ce7f9f54",
         "evidence": "a37e1df6812fb5e7b1276cbf82af13daaf45019f874bc3fad33384e1a23ebe63",
-        "locked_findings": "92b0647e718fad808ab703a4a3350a0004afba8068bbcad190cfd6e3e38fabcc",
+        "locked_findings": "d13900de81b77c24e95921fa5bc5b3382b42a957004e19d695e4d4463235e131",
         "validata": "e79e441226b94039313f2856ca16ae9361829b811b54231b5182f6de684a75ac"
       },
       "outputs": {
-        "editorial_check": "53243e6043a59f72b166c358f713fddedec78496f56e83c157e913f060b0d77c"
+        "editorial_check": "4d61224bd82ad4622e85d1b5b54e19017433b7327b89760218937edaff1276fb"
       },
       "status": "ok",
-      "verdict": "PASS"
+      "verdict": "BLOCKING"
     },
     "findings_extract": {
       "at": "2026-12-11T14:26:56+0100",
@@ -515,21 +574,21 @@
       "verdict": "DONE"
     },
     "ratchet": {
-      "at": "2026-12-11T15:00:49+0100",
+      "at": "2026-12-25T21:56:23+0100",
       "details": {
         "blocking": 0,
-        "iterations": 2,
+        "iterations": 1,
         "residual": [],
-        "review": "reader",
-        "summary": "RATCHET PASS (reader round): 10 of 10 reader findings resolved in 2 iterations"
+        "review": "editorial_check",
+        "summary": "RATCHET PASS: 1 blocking findings closed in 1 iterations"
       },
       "inputs": {
-        "dossier": "edaef3c15c1c462c1525686012af85bbb552445b7c8425960efa27e597456bb2",
-        "evidence": "ee2e8f1cc22cc288d3179096f73ed9d41caee3ea175732426f64824a5bf7c701",
-        "validata": "ee6c35be67687e5ea763cbaaa3ddc33c786e2f4a2c1fb46252daeac7e9fdab18"
+        "dossier": "0f73a90831b0855bf592364841511a7195b7256c8635956405f6c3d7ce7f9f54",
+        "evidence": "a37e1df6812fb5e7b1276cbf82af13daaf45019f874bc3fad33384e1a23ebe63",
+        "validata": "e79e441226b94039313f2856ca16ae9361829b811b54231b5182f6de684a75ac"
       },
       "outputs": {
-        "chapter": "cd6f48e3a45d1637f4bdd343cd898d1776660fcefbe02571927b52b7ef2bddac"
+        "chapter": "225c2c64a768c1c265c732b65ca8bf9f9d47137f176b9806be32fc9b860556f7"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -547,37 +606,37 @@
       "verdict": "DONE"
     },
     "ratchet_review": {
-      "at": "2026-12-11T15:00:49+0100",
+      "at": "2026-12-25T21:56:23+0100",
       "details": {
         "open_after": 0,
-        "open_before": 7,
-        "summary": "RATCHET ITERATION 2 CONVERGED: open blocking findings 7 -> 0 (accepted U1, U2, U3, U4, U5, U6, rejected none)"
+        "open_before": 1,
+        "summary": "RATCHET ITERATION 1 CONVERGED: open blocking findings 1 -> 0 (accepted U1, rejected none)"
       },
       "inputs": {
-        "evidence": "ee2e8f1cc22cc288d3179096f73ed9d41caee3ea175732426f64824a5bf7c701",
-        "patch": "b7b841525fd3ded915cbe3d9c262dacd20062d7e8a08d3751a28aceea183f24d",
-        "ratchet_state": "8153bfff7ed1121219907fdf602225a2025aa1a47fc8cf590c5f29597ce24015",
-        "units": "05468098f3d6c9a184464afb93b48971b879c1961f02c7172e5981734b609e1d"
+        "evidence": "a37e1df6812fb5e7b1276cbf82af13daaf45019f874bc3fad33384e1a23ebe63",
+        "patch": "05b8e7780508a0c12c1556c54a7c8678d84708c0206abfef2867dc05870b625f",
+        "ratchet_state": "939e6754161f4859d506054ed48681fb66e3a8ab533b8988ba3533b7d23f5ec3",
+        "units": "ff9cb8e3930bafe978bcec8447c96222931f1a4eb2cf459f855f4bb7d5c034eb"
       },
       "outputs": {
-        "ratchet_notes": "181509f8ba1e176bbc28a567a9d74a533f2f61c929a0cb72a93ef742d822b609"
+        "ratchet_notes": "4d10293b760ca32a0a4ebc16e13b7d77824c026db87d89b10505b062fa7e8a4e"
       },
       "status": "ok",
       "verdict": "CONVERGED"
     },
     "ratchet_revise": {
-      "at": "2026-12-11T14:51:57+0100",
+      "at": "2026-12-25T21:55:01+0100",
       "details": {
-        "summary": "RATCHET REVISE DONE (6 units; paragraphs changed: P03, P08, P10, P19, P21, P23, P32, P33, P46, P51, P52, P53, P55, P57)"
+        "summary": "RATCHET REVISE DONE (1 units; paragraphs changed: P05)"
       },
       "inputs": {
-        "dossier": "edaef3c15c1c462c1525686012af85bbb552445b7c8425960efa27e597456bb2",
-        "evidence": "ee2e8f1cc22cc288d3179096f73ed9d41caee3ea175732426f64824a5bf7c701",
-        "ratchet_state": "c58a2fa8c1a64e28d25a2b8dc6c7ffa0b3cff6e74026d25d7a17434e69c07fe8",
-        "units": "61b9763c635973e5b7c53670e5806714f13a77c27ae2cde1d14c6db554f3270a"
+        "dossier": "0f73a90831b0855bf592364841511a7195b7256c8635956405f6c3d7ce7f9f54",
+        "evidence": "a37e1df6812fb5e7b1276cbf82af13daaf45019f874bc3fad33384e1a23ebe63",
+        "ratchet_state": "640d1a760734b29ef94c4ac775f3a866ffac929f3c770ea1556ad162773053eb",
+        "units": "6de540ee09bc948aa13565bc037e2add5f421c4b22551aefe76c709e50970464"
       },
       "outputs": {
-        "patch": "b7b841525fd3ded915cbe3d9c262dacd20062d7e8a08d3751a28aceea183f24d"
+        "patch": "05b8e7780508a0c12c1556c54a7c8678d84708c0206abfef2867dc05870b625f"
       },
       "status": "ok",
       "verdict": "DONE"
@@ -763,7 +822,8 @@
     ],
     "editorial_check": [
       "ea36d0c7b00c3de3a2cf3c18f9a7f19567cb98409de5cdca329c0a1e6c0bf5af",
-      "53243e6043a59f72b166c358f713fddedec78496f56e83c157e913f060b0d77c"
+      "53243e6043a59f72b166c358f713fddedec78496f56e83c157e913f060b0d77c",
+      "4d61224bd82ad4622e85d1b5b54e19017433b7327b89760218937edaff1276fb"
     ],
     "evidence": [
       "befba20ffd4f42cd6359e99cf106698856d55a126ca4155b10d945a3a71979d7",
@@ -786,14 +846,16 @@
       "4dcaeaa7bb4547d149be40aed5723330c36e64371645ce1eb55f401b2b8ba96e",
       "bbde193f14cb04a5ee20105047ae322c5513b1f62cab394a825bc5666081418e",
       "1b330c20afcb59d1c0d16244c3998c336dd9b73edf2b7a16dc5fddefdb75aebb",
-      "b7b841525fd3ded915cbe3d9c262dacd20062d7e8a08d3751a28aceea183f24d"
+      "b7b841525fd3ded915cbe3d9c262dacd20062d7e8a08d3751a28aceea183f24d",
+      "05b8e7780508a0c12c1556c54a7c8678d84708c0206abfef2867dc05870b625f"
     ],
     "ratchet_notes": [
       "719560123d330168d973a60667f19da229d038d6dbd5ba998caf695335f9df01",
       "73f81b20948596e41347909e980f962ea7e7617128679a767e96b22ce4b904a1",
       "ebbfe2c8ae81eeb1472496eae0155e5afd9d3540ab69407a9523786f05354850",
       "cc3e55a24088e166bc70962b62b32ce2e856bdd4d9cd4ad83aa76d6ad89f731b",
-      "181509f8ba1e176bbc28a567a9d74a533f2f61c929a0cb72a93ef742d822b609"
+      "181509f8ba1e176bbc28a567a9d74a533f2f61c929a0cb72a93ef742d822b609",
+      "4d10293b760ca32a0a4ebc16e13b7d77824c026db87d89b10505b062fa7e8a4e"
     ],
     "reader_check": [
       "fc342c9e0a3b89f2a7127ed68269ecf698d2d2ba8e8f68dade88c54f1a5b25e1",
@@ -815,5 +877,6 @@
       "e79e441226b94039313f2856ca16ae9361829b811b54231b5182f6de684a75ac"
     ]
   },
+  "restored_spec": "1edaccb29b197bc3791eec4b3963c9996e7d7b58577825ec4e102470f9e4a504",
   "schema_version": 1
 }

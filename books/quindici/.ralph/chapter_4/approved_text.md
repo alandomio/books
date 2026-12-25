@@ -8,7 +8,7 @@ Alla Mecca la vita di un uomo valeva quanto quelli disposti a risponderne. Se lo
 
 Di quel Dio, alla Mecca, avevano già sentito parlare. A quanto pare lo mettevano perfino sopra tutti gli altri. Quello che non andava giù era l'idea di togliere gli altri. La predica durava da una decina d'anni, i notabili ne avevano abbastanza, e finché ci fu Abu Talib dovettero sopportarla. Poi, a poca distanza, morirono Khadija e lo zio. Maometto andò a cercare appoggio a Ta'if, in montagna, e da Ta'if lo cacciarono. Adesso era per strada fra una città che lo aveva appena mandato via e un'altra in cui, senza qualcuno che rispondesse di lui, non poteva rientrare.
 
-Il messaggero bussò da al-Akhnas. Al-Akhnas rispose che lui era soltanto un alleato, e un alleato non può garantire contro gente di sangue. Il messaggero tornò indietro, riferì, ripartì. Bussò da Suhayl ibn Amr, che alla Mecca era famoso per come parlava. Quella volta gli bastò una frase: il suo ramo della tribù non dava garanzie contro quello di Maometto. Erano due no impeccabili. Nessuno dei due aveva detto di volerlo morto; era una questione di procedura.
+Il messaggero bussò da al-Akhnas. Al-Akhnas rispose che lui, della tribù, era soltanto un alleato, e un alleato non può garantire contro chi ne è per sangue. Il messaggero tornò indietro, riferì, ripartì. Bussò da Suhayl ibn Amr, che alla Mecca era famoso per come parlava. Quella volta gli bastò una frase: il suo ramo della tribù non dava garanzie contro quello di Maometto. Erano due no impeccabili. Nessuno dei due aveva detto di volerlo morto; era una questione di procedura.
 
 Il terzo era Mut'im ibn Adi. A quello che Maometto predicava non credeva. Rispose di sì, che venisse pure.
 
@@ -30,9 +30,9 @@ Lì fece mettere per iscritto un patto. L'originale è perduto; il testo ci è a
 
 A leggerlo in fretta sembra che non cambi molto. Ogni clan continua a pagare il prezzo del sangue come ha sempre fatto, e a riscattare i suoi prigionieri. Poi arriva una riga diversa. «La protezione di Dio è una sola», e anche il più piccolo di loro può concederla a nome di tutti.
 
-Con una riga così, al-Akhnas avrebbe dovuto cercarsi un'altra scusa. Per dare una garanzia non serviva più il sangue giusto, né un seguito di nipoti armati. Bastava essere dentro il patto. Quanto alle liti che minacciavano di finire male, si portavano davanti a Dio e a Maometto. Pochi anni prima era lui a mandare un passante di porta in porta.
+Con una riga così al-Akhnas, l'alleato, avrebbe dovuto cercarsi un'altra scusa. Per dare una garanzia non serviva più il sangue giusto, né un seguito di nipoti armati. Bastava essere dentro il patto. Quanto alle liti che minacciavano di finire male, si portavano davanti a Dio e a Maometto. Pochi anni prima era lui a mandare un passante di porta in porta.
 
-Nel patto c'erano anche degli ebrei, quelli legati ai clan arabi dell'oasi. Le tre tribù ebraiche più grandi, i Qaynuqa, i Nadir e i Qurayza, per nome non ci sono.
+Nel patto c'erano anche degli ebrei, quelli legati ai clan arabi dell'oasi. Le tre tribù ebraiche più grandi per nome non ci sono.
 
 ## I denti di Suhayl
 
@@ -50,19 +50,19 @@ L'anno dopo, sotto il monte Uhud, vinsero i Meccani.
 
 ## Venticinque giorni
 
-I Qaynuqa e i Nadir erano già stati espulsi da Medina. Maometto aveva cacciato i primi dopo Badr e i secondi dopo Uhud, e ai Nadir aveva preso le armi e le terre.
+Delle tre grandi tribù ebraiche, a Medina ne restava una. Maometto aveva cacciato i Qaynuqa dopo Badr e i Nadir dopo Uhud, e ai Nadir aveva preso le armi e le terre.
 
-Nel 627 i Meccani e i loro alleati assediarono Medina, poi se ne andarono. Allora Maometto assediò i Qurayza. L'accusa era di essersi intesi con gli assedianti. Lo dicono i vincitori, e altre voci non ci sono.
+Nel 627 i Meccani e i loro alleati assediarono Medina, poi se ne andarono. Allora Maometto assediò la terza tribù, i Qurayza. L'accusa era di essersi intesi con gli assedianti. Lo dicono i vincitori, e altre voci non ci sono.
 
-Dopo circa venticinque giorni i Qurayza si arresero. Gli Aws erano loro alleati da prima che Maometto arrivasse, e gli chiesero clemenza. Lui domandò se accettavano che a giudicare fosse uno di loro. Dissero di sì. Scelse Sa'd ibn Mu'adh, che nell'assedio era stato ferito. Lo portarono su un asino, e lungo la strada i suoi gli chiedevano di essere buono con loro.
+Dopo circa venticinque giorni i Qurayza si arresero. Gli Aws erano loro alleati da prima che Maometto arrivasse, e gli chiesero clemenza. Lui domandò se accettavano che a giudicare fosse uno di loro. Dissero di sì. Scelse Sa'd ibn Mu'adh, che nell'assedio di Medina era stato ferito. Lo portarono su un asino, e lungo la strada i suoi gli chiedevano di essere buono con loro.
 
-Sa'd decise che gli uomini fossero uccisi, e le donne e i bambini fatti schiavi. Maometto disse che era il giudizio di Dio, e lo fece eseguire. Gli uomini uccisi furono centinaia: quattrocento secondo alcuni racconti, fino a novecento secondo altri.[^2] Le donne e i bambini furono ridotti in schiavitù.
+Sa'd decise che gli uomini fossero uccisi, e le donne e i bambini fatti schiavi. Maometto disse che era il giudizio di Dio, e lo fece eseguire. Gli uomini uccisi furono centinaia, da quattrocento a novecento secondo i racconti.[^2] Le donne e i bambini furono ridotti in schiavitù.
 
 ## Come si scrive
 
 All'inizio del 628 Maometto si mise in viaggio verso la Mecca con circa millecinquecento persone. Ci andava da pellegrino, con gli animali per il sacrificio. A Hudaybiyya, sul confine del territorio sacro, lo fermarono.
 
-Cominciarono ad andare e venire i mediatori. Uno di loro guardò la gente che Maometto aveva intorno e glielo disse in faccia: vedo un'accozzaglia, uno viene di qua e uno di là, scapperanno e ti lasceranno solo. Un clan sarebbe stato un'altra cosa: un clan, di regola, non scappa. Abu Bakr, che piangeva pregando, gli rispose con un insulto.
+Cominciarono ad andare e venire i mediatori. Uno di loro guardò la gente che Maometto aveva intorno e glielo disse in faccia: vedo un'accozzaglia, uno viene di qua e uno di là, scapperanno e ti lasceranno solo. Un clan, di regola, non scappa. Abu Bakr, che piangeva pregando, gli rispose con un insulto.
 
 Poi la Mecca mandò Suhayl. I denti li aveva tutti.
 
@@ -94,7 +94,7 @@ Tornarono a Medina con un foglio in cui il loro profeta era soltanto il figlio d
 
 ## La porta chiusa
 
-Meno di due anni dopo la tregua fu dichiarata rotta, e nel gennaio del 630 Maometto entrò alla Mecca, quasi senza combattere. Fece togliere gli idoli dal santuario, vietò il saccheggio e perdonò quasi tutti. Fra i notabili le conversioni furono svelte, come succede quando c'è un esercito in strada.
+La tregua non durò due anni. Fu dichiarata rotta, e Maometto riprese la strada della Mecca, questa volta in armi. Nel gennaio del 630 ci entrò, quasi senza combattere. Fece togliere gli idoli dal santuario, vietò il saccheggio e perdonò quasi tutti. Fra i notabili le conversioni furono svelte, come succede quando c'è un esercito in strada.
 
 Suhayl, si racconta, si chiuse in casa e sbarrò la porta. Aveva un altro figlio, Abdallah, che da tempo stava con Maometto, e mandò lui a chiedere protezione. La parola era la stessa che una decina d'anni prima un passante aveva portato a quella casa.
 
@@ -108,37 +108,33 @@ A quelli di Medina, che lo avevano accolto otto anni prima, non toccò niente. �
 
 Bastò, e tornò a Medina con loro.
 
-Guardava anche a nord, verso le terre di Bisanzio. In autunno ci andò di persona, e Ayla, una città cristiana sul Mar Rosso, ottenne la sua protezione in cambio di un tributo.
-
 ## Una corda
 
 Morì a Medina nel giugno del 632. Lo racconta Aisha, la più giovane delle sue mogli.[^3] Omar giurava che non era morto. Arrivò Abu Bakr, scoprì il volto di Maometto e lo baciò. Poi uscì e parlò alla gente. «Chi adorava Maometto sappia che Maometto è morto; ma chi adorava Dio sappia che Dio è vivo e non muore mai».
 
-Il corpo non era ancora sepolto. Mentre Ali, che era suo cugino e suo genero, se ne occupava con la famiglia, gli uomini di Medina si erano già riuniti sotto una tettoia, e avevano una proposta: un capo per noi e uno per voi. Abu Bakr e Omar corsero là. Si discusse, e ne uscì un capo solo, Abu Bakr. Lo dissero califfo, cioè successore. Ali non c'era. Anni dopo Omar avrebbe ammesso che era stata una cosa fatta di colpo, e che dal male che poteva venirne li aveva salvati Dio.
+Il corpo non era ancora sepolto. Mentre Ali, che era suo cugino e suo genero, se ne occupava con la famiglia, gli uomini di Medina si erano già riuniti sotto una tettoia, e avevano una proposta per quelli venuti dalla Mecca: un capo per noi e uno per voi. Abu Bakr e Omar corsero là. Si discusse, e ne uscì un capo solo, Abu Bakr. Lo dissero califfo, cioè successore. Ali non c'era. Anni dopo Omar avrebbe ammesso che era stata una cosa fatta di colpo, e che dal male che poteva venirne li aveva salvati Dio.
 
 Gli sciiti credono che Maometto avesse già scelto, e che avesse scelto Ali. I sunniti credono che non avesse scelto nessuno.
 
-Poi si fecero vive le tribù. Molte avrebbero continuato a pregare, dicevano, ma a Medina non avrebbero più mandato la loro parte. L'accordo lo avevano fatto con lui. Secondo le vecchie regole era un discorso sensato: a garantire è un uomo, e quando muore si ricomincia da capo.
+Poi si fecero vive le tribù. Molte avrebbero continuato a pregare, dicevano, ma a Medina non avrebbero più pagato quello che pagavano a Maometto. L'accordo lo avevano fatto con lui. Secondo le vecchie regole era un discorso sensato: a garantire è un uomo, e quando muore si ricomincia da capo.
 
-Omar, stavolta, esitava. Come si fa la guerra a chi dice che c'è un Dio solo? Abu Bakr non esitava affatto. «Se mi rifiuteranno anche solo una corda per legare i cammelli che consegnavano al Messaggero di Dio, li combatterò per questo».
+Omar, stavolta, esitava. Come si fa la guerra a chi dice che c'è un Dio solo? Abu Bakr no. «Se mi rifiuteranno anche solo una corda per legare i cammelli che consegnavano al Messaggero di Dio, li combatterò per questo».
 
-Una protezione, alla Mecca, lui l'aveva restituita. Questa non si restituiva.
+Alla Mecca, al suo garante, la parola lui l'aveva restituita. Alle tribù la loro non la rese.
 
 La guerra durò circa un anno. Fra i vinti c'erano tribù che avevano smesso di pagare, e altre che a Medina non si erano mai sottomesse. Altre ancora avevano un profeta loro. Alla fine l'Arabia intera obbediva a Medina, e per buona parte dell'Arabia era la prima volta.
 
-Più a nord, sul confine della Persia, qualcuno si era mosso da solo. Un capotribù razziava l'Iraq già prima di unirsi a Medina. Persiani e Bizantini si erano combattuti per un quarto di secolo e ne erano usciti sfiniti, e razzie come le sue è probabile che ci sarebbero state comunque, anche senza un profeta alla Mecca. Se ne sarebbe nato qualcosa di più duraturo, non si può dire. Una razzia finisce quando si divide il bottino. Quelli che adesso salivano da Medina avevano una cassa comune, avrebbero avuto presto un loro conto degli anni, e la parola di uno impegnava tutti.
+Più a nord, sul confine della Persia, un capotribù razziava l'Iraq per conto suo già prima di unirsi a Medina. Persiani e Bizantini si erano combattuti per un quarto di secolo e ne erano usciti sfiniti, e razzie come le sue è probabile che ci sarebbero state anche senza un profeta alla Mecca. Se ne sarebbe nato qualcosa di più duraturo, non si può dire. Una razzia finisce quando si divide il bottino. Quelli che adesso salivano da Medina avevano una cassa comune, avrebbero avuto presto un loro conto degli anni, e la parola di uno impegnava tutti.
 
 ## Sessantacinque pecore
 
-In una ventina d'anni presero la Siria, l'Iraq, l'Egitto e gran parte dell'Iran. Le conquiste le guidarono i successori: Abu Bakr per poco, poi Omar, poi Othman. Molte città si arrendevano a condizioni, un tributo in cambio della vita, dei beni e delle chiese. A cambiare fede, la gente di quei paesi ci avrebbe messo secoli.
+In una ventina d'anni presero la Siria, l'Iraq, l'Egitto e gran parte dell'Iran. Le conquiste le guidarono i successori: Abu Bakr per poco, poi Omar, poi Othman, che secondo la tradizione fece preparare le copie ufficiali del Corano e bruciare le altre. Verso le terre di Bisanzio si era già mosso Maometto, di persona, e Ayla, una città cristiana sul Mar Rosso, aveva ottenuto la sua protezione in cambio di un tributo. Adesso molte città si arrendevano a condizioni simili: un tributo in cambio della vita, dei beni e delle chiese. A cambiare fede, la gente di quei paesi ci avrebbe messo secoli.
 
 Nel Fars, in Persia, si racconta che un esercito stesse assediando una fortezza, e che con l'esercito ci fosse uno schiavo. Lo schiavo scrisse agli assediati una garanzia, la legò a una freccia e la tirò dentro le mura. La sua garanzia non vale niente, dissero i soldati. Gli altri risposero che loro, fra gli assedianti, non distinguevano chi era schiavo e chi era libero. In effetti, vista da dentro, una freccia vale l'altra.
 
 Si scrisse al califfo. Era Omar, e la risposta fu breve: «Lo schiavo dei musulmani è uno di loro: la sua protezione è la loro protezione».
 
 Poi ci sono le cose che nessuno ha dovuto tramandare, perché esistono ancora. Una è un foglio di papiro, e sta a Vienna. Nell'aprile del 643, in Egitto, un emiro prese sessantacinque pecore per i suoi soldati e fece stendere una ricevuta in due lingue, il greco per gli egiziani che tenevano i conti e l'arabo per i nuovi arrivati. Il notaio greco scrisse la cifra e poi la ripeté in lettere: «sessantacinque soltanto». Era un uomo del mestiere, e sapeva che con i soldati le pecore tendono ad aumentare. In testa alle righe arabe si legge: «Nel nome di Dio, il Compassionevole, il Misericordioso». In fondo c'è la data, «anno ventidue». Gli anni si contavano dalla partenza di Maometto per Medina, e a deciderlo, dicono, era stato Omar.
-
-Pochi anni dopo anche il Corano ebbe una forma sola. Secondo la tradizione fu Othman a fissarla in un libro, e fece bruciare le altre copie.
 
 L'altra cosa è una moneta. Fu battuta nel Fars, fra il 685 e il 686. I credenti erano in guerra fra loro, e i califfi erano due, uno in Siria e uno alla Mecca. Un governatore di quello della Mecca fece coniare una dracma d'argento com'era abituata a vederla la gente del posto, con il busto di un re persiano e, sul rovescio, l'altare del fuoco. Lungo il bordo, accanto al re, fece aggiungere in arabo: «Maometto è il messaggero di Dio». È la più antica moneta datata che conosciamo con quelle parole.[^4]
 

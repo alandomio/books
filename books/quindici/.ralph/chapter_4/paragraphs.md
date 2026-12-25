@@ -49,7 +49,7 @@ Lì fece mettere per iscritto un patto. L'originale è perduto; il testo ci è a
 A leggerlo in fretta sembra che non cambi molto. Ogni clan continua a pagare il prezzo del sangue come ha sempre fatto, e a riscattare i suoi prigionieri. Poi arriva una riga diversa. «La protezione di Dio è una sola», e anche il più piccolo di loro può concederla a nome di tutti.
 
 [P17]
-Con una riga così al-Akhnas, l'alleato, avrebbe dovuto cercarsi un'altra scusa. Per dare una garanzia non serviva più il sangue giusto, né un seguito di nipoti armati. Bastava essere dentro il patto. Quanto alle liti che minacciavano di finire male, si portavano davanti a Dio e a Maometto. Pochi anni prima era lui a mandare un passante di porta in porta.
+Con una riga così al-Akhnas, l'alleato, avrebbe dovuto cercarsi un'altra scusa. Per dare una garanzia non serviva più il sangue giusto, né un seguito di nipoti armati. Bastava essere dentro il patto, e la parola dell'ultimo impegnava anche il primo. Quanto alle liti che minacciavano di finire male, si portavano davanti a Dio e a Maometto. Pochi anni prima era lui a mandare un passante di porta in porta.
 
 [P18]
 Nel patto c'erano anche degli ebrei, quelli legati ai clan arabi dell'oasi. Le tre tribù ebraiche più grandi per nome non ci sono.
@@ -73,7 +73,7 @@ I denti di Suhayl rimasero dov'erano.
 Di quei prigionieri Maometto disse anche un'altra cosa. Mut'im ibn Adi nel frattempo era morto, ed era morto senza credergli. Se fosse stato vivo, disse, e fosse venuto a chiederglieli, li avrebbe liberati tutti, per lui.
 
 [P25]
-L'anno dopo, sotto il monte Uhud, vinsero i Meccani.
+L'anno dopo, sotto il monte Uhud, vinsero i Meccani, e corse la voce che Maometto fosse morto.
 
 [P26]
 ## Venticinque giorni
@@ -187,7 +187,7 @@ Omar, stavolta, esitava. Come si fa la guerra a chi dice che c'è un Dio solo? A
 Alla Mecca, al suo garante, la parola lui l'aveva restituita. Alle tribù la loro non la rese.
 
 [P63]
-La guerra durò circa un anno. Fra i vinti c'erano tribù che avevano smesso di pagare, e altre che a Medina non si erano mai sottomesse. Altre ancora avevano un profeta loro. Alla fine l'Arabia intera obbediva a Medina, e per buona parte dell'Arabia era la prima volta.
+La guerra durò circa un anno. Fra i vinti c'erano tribù che avevano smesso di pagare, e altre che a Medina non si erano mai sottomesse. Altre ancora avevano un profeta loro: il più forte, Musaylima, ci è noto attraverso i vincitori, che lo chiamano il bugiardo. Alla fine l'Arabia intera obbediva a Medina, e per buona parte dell'Arabia era la prima volta.
 
 [P64]
 Più a nord, sul confine della Persia, un capotribù razziava l'Iraq per conto suo già prima di unirsi a Medina. Persiani e Bizantini si erano combattuti per un quarto di secolo e ne erano usciti sfiniti, e razzie come le sue è probabile che ci sarebbero state anche senza un profeta alla Mecca. Se ne sarebbe nato qualcosa di più duraturo, non si può dire. Una razzia finisce quando si divide il bottino. Quelli che adesso salivano da Medina avevano una cassa comune, avrebbero avuto presto un loro conto degli anni, e la parola di uno impegnava tutti.

@@ -98,6 +98,20 @@
       "status": "ok",
       "summary": "READER RE-SCORE overall 8/10 (was 8,5); 1 alta, 7 media, 1 bassa; read by GPT 6.2 Sol",
       "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T21:40:01+0100",
+      "phase": "restore",
+      "status": "ok",
+      "summary": "RESTORED (3 passages; 4150 -> 4204 words in the text)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T21:42:06+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 1 advisory, 0 claims invalidated, 1 sources inaccessible); closed findings kept 0, cut 0, regressed 0",
+      "verdict": "PASS"
     }
   ],
   "ledger_additions": {
@@ -115,6 +129,11 @@
       "at": "2026-12-24T23:06:32+0100",
       "by": "cut",
       "sha": "e807c9b97433153037f67c9f0653c53cf9aff2781380eacbf366a452f0e09fb8"
+    },
+    {
+      "at": "2026-12-25T21:40:01+0100",
+      "by": "restored",
+      "sha": "3b026d5afea65fea31f8b670dff8d03515e28d4d551deb1a3824d47ebc8cef73"
     }
   ],
   "phases": {
@@ -225,13 +244,12 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-24T23:06:32+0100",
+      "at": "2026-12-25T21:40:01+0100",
       "details": {
-        "mode": "cut",
-        "notes": 3,
-        "summary": "LAST SUBTRACTION DONE (4174 -> 4150 words in the text, 3 notes)",
-        "words_after": 4150,
-        "words_before": 4174
+        "mode": "restore",
+        "summary": "RESTORED (3 passages; 4150 -> 4204 words in the text)",
+        "words_after": 4204,
+        "words_before": 4150
       },
       "inputs": {
         "dossier": "5a2c04edb9b450e8b4bf084fb8719029ac02c0b9deba14c512826797a3b74220",
@@ -240,32 +258,34 @@
         "validata": "59b050926326f3c5c889f5de8b24b91de15659067825945c866f6b869c9785f6"
       },
       "outputs": {
-        "chapter": "e807c9b97433153037f67c9f0653c53cf9aff2781380eacbf366a452f0e09fb8"
+        "chapter": "3b026d5afea65fea31f8b670dff8d03515e28d4d551deb1a3824d47ebc8cef73"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "editorial_check": {
-      "at": "2026-12-24T23:12:37+0100",
+      "at": "2026-12-25T21:42:06+0100",
       "details": {
-        "advisory": 2,
+        "advisory": 1,
         "blocking": 0,
         "findings": [],
-        "inaccessible_sources": [],
+        "inaccessible_sources": [
+          "C43: Niccolò Guicciardini, sul calcolo newtoniano e la sua ricezione - testo non raggiungibile, non conta come verifica"
+        ],
         "invalidated": [],
         "locked_findings": {},
-        "summary": "EDITORIAL CHECK PASS (0 blocking, 2 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
+        "summary": "EDITORIAL CHECK PASS (0 blocking, 1 advisory, 0 claims invalidated, 1 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
       },
       "inputs": {
-        "approved_text": "c6e4b29dcc54b6962b821c9b879f714b317adc319a315efd1987e6a16186dcd1",
-        "chapter": "e807c9b97433153037f67c9f0653c53cf9aff2781380eacbf366a452f0e09fb8",
+        "approved_text": "e807c9b97433153037f67c9f0653c53cf9aff2781380eacbf366a452f0e09fb8",
+        "chapter": "3b026d5afea65fea31f8b670dff8d03515e28d4d551deb1a3824d47ebc8cef73",
         "dossier": "5a2c04edb9b450e8b4bf084fb8719029ac02c0b9deba14c512826797a3b74220",
         "evidence": "ac0b48d17ea99a98bc00cc8ff88116021e9fa4f9cbbcd0a2a310b22ec41e4cb1",
-        "locked_findings": "6260927c9d724203a7aa450c3001ccad9757aec9af9002f9a9f5098811739ebf",
+        "locked_findings": "4eb8d8b7fafd517961814b768aa261937ed343360063119c28c85e7b7495a52c",
         "validata": "59b050926326f3c5c889f5de8b24b91de15659067825945c866f6b869c9785f6"
       },
       "outputs": {
-        "editorial_check": "7ecea78972da4b84ad8979343e893a249e68c6d5b1a0290199b4f76d1575721b"
+        "editorial_check": "0565678838b2a1cf57e3da186aa354c0d73b0bd0cc605dbb566e2e0e002a6a37"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -440,7 +460,8 @@
       "2b4cdbd5fcab35bf135c4d6afec3b2a0bea72d8f69bb04baa457054716453d8f"
     ],
     "editorial_check": [
-      "7ecea78972da4b84ad8979343e893a249e68c6d5b1a0290199b4f76d1575721b"
+      "7ecea78972da4b84ad8979343e893a249e68c6d5b1a0290199b4f76d1575721b",
+      "0565678838b2a1cf57e3da186aa354c0d73b0bd0cc605dbb566e2e0e002a6a37"
     ],
     "evidence": [
       "f639162bd0f0c014d7464424ba76dd7dec238d1b11220b0b3604c9477e565f7a",
@@ -469,5 +490,6 @@
       "59b050926326f3c5c889f5de8b24b91de15659067825945c866f6b869c9785f6"
     ]
   },
+  "restored_spec": "e516a148569413a3f4a3aef10adcd97d5e8a4626b9c6f6b0ef9d93a3cf5ad0e8",
   "schema_version": 1
 }

@@ -36,7 +36,7 @@ Su una cosa, invece, Newton taceva davvero. Leggendo i padri della Chiesa con lo
 
 Tre anni dopo Hooke gli riscrisse. Era diventato segretario della Royal Society, voleva riportare Newton all'ovile, e aveva un'idea buona. Un pianeta, lasciato a sé stesso, andrebbe dritto. Se gira, è perché qualcosa lo tira verso il centro e lo piega, un istante dopo l'altro. Che cosa ne pensava?
 
-Newton rispose che di queste cose non si occupava più. Però, già che c'era, propose un esperimento sulla rotazione della Terra, e disegnò il percorso di un corpo che cade: una spirale che va a finire al centro del pianeta. Era sbagliato. Se anche potesse attraversare la Terra, un corpo così passerebbe oltre e tornerebbe su. Hooke se ne accorse, glielo scrisse e, siccome una gioia tenuta per sé è una gioia a metà, lo raccontò alla Royal Society riunita.
+Newton rispose che di queste cose non si occupava più. Però, già che c'era, propose un esperimento sulla rotazione della Terra, e disegnò il percorso di un corpo che cade: una spirale che va a finire al centro del pianeta. Era sbagliato. Se anche potesse attraversare la Terra, un corpo così passerebbe oltre e tornerebbe su. Hooke se ne accorse, glielo scrisse e, siccome una gioia tenuta per sé è una gioia a metà, lo raccontò alla Royal Society riunita. Molti anni più tardi, a morti sepolti, gli amici e i parenti di Newton avrebbero sostenuto che era stato un tratto di penna distratto.
 
 Hooke intanto aveva fatto un altro passo. Quella forza, scrisse, si indebolisce con il quadrato della distanza: due volte più lontano, quattro volte più debole. Che curva ne viene fuori? Lui non riusciva a cavarla. Newton, con il suo metodo eccellente, ci sarebbe riuscito di sicuro.
 
@@ -60,7 +60,7 @@ Newton si sedette a rifare i conti, e i conti non tornavano. Rivide tutto da cap
 
 ## La Luna cade
 
-Il resto diventò un libro. Il grosso lo scrisse in diciassette o diciotto mesi, dirà più tardi Newton, che sui tempi aveva i suoi motivi per essere preciso. Il segretario che copiava per lui ricordava i pasti portati in camera e ritrovati lì, freddi. Si raccontava anche del padrone in giardino, che si ferma, raccoglie un bastone, traccia una figura sulla ghiaia e se ne va; e dei professori del Trinity che nei giorni seguenti ci girano intorno per non calpestarla. In cinque anni il segretario lo vide ridere una volta. Un conoscente, a cui Newton aveva prestato Euclide, gli aveva chiesto a che cosa servisse.
+Il resto diventò un libro. Il grosso lo scrisse in diciassette o diciotto mesi, dirà più tardi Newton, che sui tempi aveva i suoi motivi per essere preciso. Il segretario che copiava per lui, e che si chiamava Newton anche lui senza essergli parente, ricordava i pasti portati in camera e ritrovati lì, freddi. Si raccontava anche del padrone in giardino, che si ferma, raccoglie un bastone, traccia una figura sulla ghiaia e se ne va; e dei professori del Trinity che nei giorni seguenti ci girano intorno per non calpestarla. In cinque anni il segretario lo vide ridere una volta. Un conoscente, a cui Newton aveva prestato Euclide, gli aveva chiesto a che cosa servisse.
 
 In un altro giardino, il suo, accanto alle camere, c'erano le fornaci. In primavera e in autunno, per settimane, il fuoco non si spegneva: Newton cercava di capire i metalli come gli alchimisti, e pesava, annotava, ricominciava, con la stessa serietà con cui faceva il resto. Poi rientrava e tornava alla Luna.
 
@@ -118,7 +118,7 @@ La Società nominò un comitato. Erano sei, poi sette, poi otto. C'era Halley. G
 
 Un verdetto simile meritava una recensione, e ne uscì una sulla rivista della Società, una cinquantina di pagine, senza nome. L'anonimo trovava il rapporto eccellente. Rimproverava a Leibniz di voler deporre a proprio favore, e ricordava che «nessun uomo è testimone nella propria causa». Newton aveva dunque scritto la recensione, il libro recensito e, volendo, anche la causa.
 
-L'anonimo stabiliva pure un principio: i secondi inventori non hanno diritti. Il secondo inventore, però, a quel punto non aveva bisogno di chiederli, perché sul Continente si calcolava già con i suoi segni, che sono quelli che si usano ancora.
+L'anonimo stabiliva pure un principio: i secondi inventori non hanno diritti. Il secondo inventore, però, a quel punto non aveva bisogno di chiederli, perché sul Continente si calcolava già con i suoi segni, che sono quelli che si usano ancora. Per tutta quella parte della matematica l'Europa faceva a meno di Newton, con Newton vivo, in salute e in poltrona.
 
 Leibniz, da parte sua, non era un agnello. Fece girare un foglio volante, anonimo, con il parere di un grande matematico imparziale; il matematico era grande, ma era il suo migliore alleato. E su un proprio manoscritto corresse la data, da 1675 a 1673. Il calcolo l'aveva trovato davvero, da solo, e nel 1675. Si concesse lo stesso due anni in più.
 

@@ -1,70 +1,59 @@
-# Controllo delle regressioni (Passaggio editoriale) — Capitolo 13
+# Controllo delle regressioni (passaggi reintegrati) — Capitolo 13
 
-- **Esito:** `PASS`
-- **Rilievi bloccanti (P0):** `0`
-- **Note consultive (P1–P3):** `0`
-- **Claim invalidati in questo passaggio:** nessuno (`[]`)
-- **Ambito:** confronto completo fra il testo precedente al passaggio editoriale (`.ralph/chapter_13/approved_text.md`, 71 paragrafi) e la nuova versione (`chapter_13.md`, 71 paragrafi, numerati in `.ralph/chapter_13/paragraphs.md`), con verifica delle 17 modifiche introdotte rispetto al registro delle prove (`evidence_chapter_13.yaml`), al dossier (`dossier_chapter_13.md`), a `PRD.md` § 7 e al cancello più stretto per questo capitolo (REG-23, delegata dal coordinatore).
+- **Esito:** `BLOCKING`
+- **Rilievi bloccanti (P0):** 1 (B-01)
+- **Note consultive (P1–P3):** 2 (A-01, A-02)
+- **Claim del registro smentiti:** nessuno
+- **Ambito:** il confronto parola per parola fra `.ralph/chapter_13/approved_text.md` e `chapter_13.md` mostra tre sole differenze, le tre frasi di `restored_13.yaml` (P05, P09, P66). Tutto il resto, note comprese, è identico al testo già controllato e non è stato riaperto. Le tre frasi sono state trattate come affermazioni nuove, con le fonti aperte in questa sessione. Vale il cancello più stretto dei capitoli delicati (REG-23, delegata dal coordinatore).
 
-## 1. Stato dei rilievi bloccati (`locked_findings.json`)
+## 1. Rilievi bloccati
 
-Il file `.ralph/chapter_13/locked_findings.json` non contiene rilievi bloccati da una precedente revisione a cricchetto (`"findings": []`).
+`locked_findings.json` ha `findings: []`: non c'è nessun rilievo da giudicare. Gli otto claim corretti in passato (C02, C09, C17, C22, C23, C26, C30, C31) toccano frasi rimaste identiche, tranne C31, che sta in P09: la sua frase («Andò avanti per cinque ore. Ne veniva un cucchiaino ogni due o tre minuti») è intatta accanto a quella reintegrata.
 
-Per scrupolo di verifica, sono stati ricontrollati nel nuovo testo anche gli otto claim precedentemente corretti nel registro (`invalidated_claims` in `locked_findings.json`: `C02`, `C09`, `C17`, `C22`, `C23`, `C26`, `C30`, `C31`): nessuno presenta regressioni.
+## 2. Le tre frasi reintegrate
 
-- **`C02`** — conservato: P16 («La cattedra era del 1906... E prima ancora, nel 1905, era venuto il libro importante») e P42 («nel 1892 si era convertito al cristianesimo»).
-- **`C09`** — conservato: P15 («il quaranta per cento dei profitti tecnici») e P16 («Il contratto con la BASF, del 1908»).
-- **`C17`** — conservato: P30 («I primi furono i francesi, in agosto... fra gli scienziati c'era Nernst, arrivato anche stavolta prima di Haber... Erich von Falkenhayn... Voleva qualcosa che lo mettesse fuori combattimento per sempre») e P33 («Haber... propose il cloro... Falkenhayn a una nube non credeva. Ci credettero due generali che stavano nelle Fiandre»).
-- **`C22`** — conservato: P27 («In pace all'umanità, in guerra alla patria») e P51 («chiamò a testimone Archimede»).
-- **`C23`** — conservato: P44–P47 (notte del 1°–2 maggio 1915, partenza la sera dopo, assenza di lettere d'addio sopravvissute, tradizione della protesta da oltre quarant'anni, compresenza di più ragioni incluso il gas).
-- **`C26`** — conservato e precisato: P55 («Nel suo istituto fu messo a punto un prodotto che si chiamava Zyklon A. Haber fece anche nascere una società per la disinfestazione, e nel 1920 ne lasciò la gestione. Lo Zyklon B, diverso e più maneggevole, venne qualche anno dopo, in quella società che lui non gestiva più, e lo ideò un altro chimico, Walter Heerdt.»).
-- **`C30`** — conservato: P63 («Hildegard, la figlia della sua sorellastra Frieda, fu uccisa ad Auschwitz con il marito e i figli. Dieter, il figlio della sorellastra Else, morì a Dachau nel 1945.»).
-- **`C31`** — conservato: P09 («Andò avanti per cinque ore. Ne veniva un cucchiaino ogni due o tre minuti, e veniva dall'aria.»).
+| Paragrafo | Frase | Tipo | Esito |
+|---|---|---|---|
+| P05 | «Doveva fare caldo, e in un laboratorio di luglio…» | R | smentita dal registro meteorologico: B-01 |
+| P09 | «Forse bastava il naso: l'ammoniaca sa di stalla chiusa…» | R dichiarata, più F sull'odore | regge: A-01 |
+| P66 | «Costa molta energia, e una parte dell'azoto non si ferma nelle piante…» | F | regge: A-02 |
 
-## 2. Verifica puntuale dei 17 paragrafi modificati
+## 3. Rilievi bloccanti
 
-Nessuna delle 17 modifiche introdotte nel passaggio editoriale peggiora fatti, attribuzioni, cronologia o nessi causali, né introduce gesti, pensieri o dialoghi ricostruiti nei momenti decisivi o sulle vittime, né ironia a spese delle vittime.
+### B-01 · C10 · manuscript_error · BLOCKING
 
-- **P05 (`C10`):** omesso il nome del capo meccanico (`Julius Kranz`) e riscritto «Rimasero il capo meccanico e un chimico, Alwin Mittasch». Taglio ammesso, nessuna distorsione.
-- **P07 (`C05`, `C12`, `C14`):** aggiunta l'esplicitazione «, e con l'ammoniaca si fanno i concimi». Fatto attestato e utile al lettore; non esclude gli esplosivi, introdotti in P29.
-- **P16 (`C02`, `C09`, `C42`):** tolto l'inciso «, insomma,». Nessun effetto fattuale.
-- **P21 (`C33`):** riformulato «l'ammoniaca c'era, sì, ma l'azoto stava già nel ferro prima di cominciare». Chimicamente più fedele a `C33` rispetto alla formulazione precedente.
-- **P23 (`C11`):** semplificato «con un po' di allumina e di alcali» in «con qualche aggiunta». Semplificazione lecita e fedele al ruolo dei promotori del catalizzatore al ferro.
-- **P30 (`C17`):** aggiunto «Il gas era un'altra faccenda: con l'ammoniaca non c'entrava, e cominciò senza di lui». Fatto corretto: distingue i nitrati/esplosivi da ammoniaca (P29) dagli aggressivi chimici della Prima guerra mondiale (cloro, fosgene, iprite).
-- **P40 (`C45`):** modificato «con il cappotto aperto o buttato via» in «con il cappotto aperto o senza cappotto». Verificato sull'estratto francese di Mordacq (`la capote enlevée ou largement ouverte`): più aderente alla fonte originale.
-- **P47 (`C23`, `C48`):** modificato «con un telegramma appena arrivato dal fronte» in «subito dopo un telegramma dal fronte» (più fedele a `C48`, «right after receiving a telegram from the front») e rimossa la frase «Anche questo è un ricordo di molti anni dopo». La datazione tarda e la natura memorialistica restano esplicite nella frase stessa («Nel 1934, facendo a Hermann le condoglianze per il padre, il suo vecchio preside si ricordava invece...»), e la chiusura mantiene l'impianto multicausale.
-- **P51 (`C20`, `C22`, `C49`):** tagliata la clausola «; una versione dice che voleva prima finire una dimostrazione». Verificato sul testo greco di Plutarco (*Vita di Marcello* 19,4–6): resta fedele e marcato come tradizione («racconta Plutarco»).
-- **P52 (`C06`, `C07`, `C17`, `C20`, `C33`, `C34`):** precisato «Su un punto, però, Haber aveva ragione: non era stato il solo» (al posto del generico «In parte, però, Haber aveva ragione») e chiarita la sintassi di «E Falkenhayn voleva già un gas che uccidesse». Riduce l'ambiguità e mantiene il controfattuale dichiarato come ipotesi.
-- **P53 (`C38`):** eliminata la frase ridondante «Sull'arma umana la pensava diversamente». La citazione di Einstein resta invariata.
-- **P54 (`C25`, `C50`):** tagliati «, quasi in segreto» e «nel mare... come c'è ancora», e asciugato «troppo diluito per pescarlo». Coerente con Nobel Foundation (1966) e `C50`.
-- **P55 (`C26`, `C51`, `C52`):** invertito l'ordine di presentazione tra Zyklon A e fondazione/uscita dalla Degesch con «Haber fece anche nascere una società per la disinfestazione, e nel 1920 ne lasciò la gestione», precisato «in quella società che lui non gestiva più» e sostituito «lo brevettò» con «e lo ideò un altro chimico, Walter Heerdt». Verificato sul brevetto `DE 438818 C` (inventore: Dr. Walter Heerdt; assegnataria: Degesch): la formulazione è più esatta della precedente e rispetta `PRD.md` § 7.
-- **P59 (`C28`, `C53`):** chiarito «I suoi collaboratori ebrei invece dovevano andarsene. Erano dodici, sui quarantanove pagati dall'istituto». Elimina l'ambiguità del precedente «I suoi collaboratori no» ed è fedele a `C53`.
-- **P64 (`C28`, `C57`):** sostituito «Lui era morto» con «Haber era morto molto prima». Più chiaro rispetto ai familiari uccisi nel 1943–1945 (P63) e coerente con Nobel Foundation (1966).
-- **P67 (`C60`):** precisato «Di ordigni inesplosi, in Belgio, se ne raccolgono in media più di centocinquanta tonnellate all'anno». Verificato su *The World* / PRX (4 agosto 2023): più aderente alla fonte («over 150 metric tons of unexploded ordnance on average») rispetto al precedente riferimento ai soli proiettili.
-- **P68 (`C58`, `C59`):** rimossa la frase «Era tedesco, secondo la televisione locale». Taglio lecito: non afferma che la nazionalità fosse ignota, resta pienamente coerente con VRT NWS (16 luglio 2025, verificato direttamente) e non induce un'attribuzione fuorviante dato che P49 e P62 chiariscono l'uso dell'iprite su entrambi i fronti.
-- **Note P70–P71 (`[^1]`, `[^2]`):** invariate rispetto al testo precedente.
+- **Paragrafo e citazione:** P05, «Doveva fare caldo»
+- **Tipo e gravità:** FACT, P0 (ricostruzione che contraddice ciò che si sa)
+- **Problema:** il 2 luglio 1909 a Karlsruhe non faceva caldo. La frase deduce il tempo dal mese, e il mese inganna.
+- **Prova:** serie giornaliera del Deutscher Wetterdienst, stazione 02522 Karlsruhe, file `tageswerte_KL_02522_18760101_20081031_hist.zip`, aperto e letto. Per il 2 luglio 1909: massima 14,0 °C, minima 11,0, media 12,1, cielo coperto (8 ottavi), umidità 93%. Il giorno prima la massima era stata di 14,5. La media delle massime di luglio, a Karlsruhe, fra il 1881 e il 1910 è 23,9: su 930 giorni di luglio di quei trent'anni solo 4 ebbero una massima di 14 gradi o meno.
+- **Certezza:** alta sul tempo all'aperto. La massima del file va dalle 21:30 del giorno prima alle 21:30 del giorno stesso, quindi copre la prova. Nessuna fonte aperta dice che temperatura ci fosse dentro il laboratorio; ma la frase lega il caldo a luglio, non al forno.
+- **Che cosa crede il lettore:** una giornata afosa, con gli ospiti ad aspettare nel caldo. Era una delle giornate di luglio più fredde di quei decenni. Il «doveva» avverte che è una deduzione, ma la deduzione porta dalla parte sbagliata. Il danno è circoscritto: non cambia persone, ordine degli eventi o responsabilità. Blocca perché la regola mette fra i P0 la ricostruzione che contraddice ciò che si sa, e perché il testo approvato non aveva questa frase.
+- **Correzione minima:** «Faceva freddo, per essere luglio, e in un laboratorio non c'è molto da fare, per un ospite, se non guardare gli altri che lavorano.»
+- **Costo:** si perde l'afa, resta l'attesa, che è il motivo per cui la frase è tornata; il dettaglio diventa attestato. Il dato va aggiunto al registro.
+- **Esito:** aperto
 
-## 3. Regressioni bloccanti (BLOCKING)
+## 4. Note consultive
 
-Nessuna regressione bloccante rilevata.
+### A-01 · C40 · ADVISORY
 
-## 4. Note consultive (ADVISORY)
+- **Paragrafo e citazione:** P09, «Forse bastava il naso»
+- **Tipo e gravità:** FACT, P2 (solo da aggiungere al registro)
+- **Prova:** Johnson, *Making Ammonia* (2022), cap. 12, p. 151, aperto: «Haber took a sample and demonstrated to the representatives from BASF: it was ammonia». Non dice come. Lo stesso libro ricorda che l'ammoniaca «is readily detectable by its smell». Certezza: alta sull'odore; il modo della dimostrazione resta ignoto.
+- **Che cosa crede il lettore:** che non si sappia come Haber lo mostrò e che l'odore potesse bastare. È giusto. «Forse» dichiara l'ipotesi e nessun gesto è dato per avvenuto, quindi il cancello più stretto non è violato.
+- **Intervento minimo:** nessuno sul testo; una voce nel registro sull'odore. Costo: nessuno.
+- **Esito:** aperto
 
-Nessuna nota consultiva.
+### A-02 · C16, C39 · ADVISORY
 
-## 5. Fonti riaperte e fonti non accessibili
+- **Paragrafo e citazione:** P66, «una parte dell'azoto non si ferma nelle piante»
+- **Tipo e gravità:** FACT, P2 (solo da aggiungere al registro)
+- **Prova:** sull'energia, Johnson 2022, p. 66, aperto: il processo «consumes 1–2% of the world's total energy production». Sulle perdite, il sommario per i decisori dello *European Nitrogen Assessment* (2011), §§ 17 e 21, aperto: ammoniaca e protossido di azoto dall'agricoltura vanno nell'aria, i nitrati nelle acque, con danni agli ecosistemi e alla salute. Certezza: alta. C16 riporta i costi delle perdite, ma non dice per esteso dove finisce l'azoto dei campi.
+- **Che cosa crede il lettore:** che i concimi abbiano un costo in energia e in inquinamento. È vero, e «una parte» non promette una precisione che le fonti non hanno.
+- **Intervento minimo:** nessuno sul testo; completare C16. Costo: nessuno.
+- **Esito:** aperto
 
-**Fonti riaperte direttamente in questo controllo:**
-- `C07`, `C10`, `C14`: Fritz Haber, *The synthesis of ammonia from its elements*, Nobel Lecture (2 giugno 1920), PDF su `nobelprize.org`.
-- `C11`: Carl Bosch, *The development of the chemical high pressure method during the establishment of the new ammonia industry*, Nobel Lecture (21 maggio 1932), PDF su `nobelprize.org`.
-- `C25`, `C28`: Nobel Foundation, *Fritz Haber – Biographical* (`nobelprize.org`).
-- `C26`: *Deutsches Reichspatent* `DE 438818 C` (Google Patents: inventore Walter Heerdt, deposito 20 giugno 1922, pubblicazione 27 dicembre 1926).
-- `C45`: estratto francese di Henri Mordacq su `maisondusouvenir.be/guerre_gaz.php` (`la capote enlevée ou largement ouverte`).
-- `C49`: Plutarco, *Vita di Marcello* 19,4–6 nel testo greco originale (Greek Wikisource).
-- `C58`, `C59`: VRT NWS, 16 luglio 2025 (`vrt.be`).
-- `C60`: Joshua Coe, *'Iron harvest:' A Belgian team unearths unexploded ammunition from WWI*, *The World* / PRX, 4 agosto 2023 (`theworld.org`).
+## 5. Fonti
 
-**Fonti non accessibili al momento del controllo (non contate come verificate direttamente):**
-- `C17`, `C23`, `C48`, `C51`, `C52`: capitoli open access di *One Hundred Years of Chemical Warfare* (Springer, 2017) su `link.springer.com` (HTTP 503).
-- `C10`, `C11`, `C33`, `C50`, `C53`: depositi PDF su `pure.mpg.de` (`item_2400118`, `item_3040691`, `item_3291388`, HTTP 403).
-- `C58`: Focus en WTV (`focus-wtv.be`, HTTP 403; il riferimento alla nazionalità tedesca era comunque stato tagliato in P68).
+- **Aperte in questa sessione:** serie giornaliera DWD di Karlsruhe con i suoi metadati; Johnson 2022 (PDF ad accesso libero su OAPEN), passi di cap. 12 e p. 66 e sull'odore; Smil, *Nature* 400 (1999), p. 415 (bullone, ore di ritardo, Bosch che riparte); sommario dello *European Nitrogen Assessment* 2011.
+- **Non aperte:** la lettera di Haber alla BASF del 3 luglio 1909, nell'originale, e Smil, *Enriching the Earth* (2001), p. 81. Non servono a decidere nessuna delle tre frasi.
+- **Bilancio:** nessuna fonte aperta smentisce il registro; una smentisce il testo reintegrato.

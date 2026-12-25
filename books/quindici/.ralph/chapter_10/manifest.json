@@ -161,6 +161,20 @@
       "status": "ok",
       "summary": "READER RE-SCORE overall 8,5/10 (was 8); 1 alta, 6 media, 3 bassa; read by GPT 6.2 Sol",
       "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T21:45:58+0100",
+      "phase": "restore",
+      "status": "ok",
+      "summary": "RESTORED (4 passages; 3518 -> 3558 words in the text)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T21:49:11+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 3 advisory, 0 claims invalidated, 1 sources inaccessible); closed findings kept 0, cut 0, regressed 0",
+      "verdict": "PASS"
     }
   ],
   "ledger_additions": {
@@ -188,6 +202,11 @@
       "at": "2026-12-25T18:02:50+0100",
       "by": "cut",
       "sha": "1cfe456db6c1792a99c1d661bc5a6ce630adbfceeda80d5b92ad7c0d3fea08d4"
+    },
+    {
+      "at": "2026-12-25T21:45:58+0100",
+      "by": "restored",
+      "sha": "ec4fa3ba5fd0687333aa448e67140709e87abec72f726f927f5379ac735ac7ad"
     }
   ],
   "phases": {
@@ -326,13 +345,12 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-25T18:02:50+0100",
+      "at": "2026-12-25T21:45:58+0100",
       "details": {
-        "mode": "cut",
-        "notes": 4,
-        "summary": "LAST SUBTRACTION DONE (3550 -> 3518 words in the text, 4 notes)",
-        "words_after": 3518,
-        "words_before": 3550
+        "mode": "restore",
+        "summary": "RESTORED (4 passages; 3518 -> 3558 words in the text)",
+        "words_after": 3558,
+        "words_before": 3518
       },
       "inputs": {
         "dossier": "daf37232626651b23c46436012a984413de3c7a68a2a29c7a1ce548259259a27",
@@ -341,32 +359,34 @@
         "validata": "29075ae3352a79bc06320faa8b2044aa7f9bb790d88f18f7da4d60f6fcb46a55"
       },
       "outputs": {
-        "chapter": "1cfe456db6c1792a99c1d661bc5a6ce630adbfceeda80d5b92ad7c0d3fea08d4"
+        "chapter": "ec4fa3ba5fd0687333aa448e67140709e87abec72f726f927f5379ac735ac7ad"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "editorial_check": {
-      "at": "2026-12-25T18:05:01+0100",
+      "at": "2026-12-25T21:49:11+0100",
       "details": {
-        "advisory": 5,
+        "advisory": 3,
         "blocking": 0,
         "findings": [],
-        "inaccessible_sources": [],
+        "inaccessible_sources": [
+          "C100: Encyclopædia Universalis, Dix-huit brumaire an VIII: the page loads without readable text"
+        ],
         "invalidated": [],
         "locked_findings": {},
-        "summary": "EDITORIAL CHECK PASS (0 blocking, 5 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
+        "summary": "EDITORIAL CHECK PASS (0 blocking, 3 advisory, 0 claims invalidated, 1 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
       },
       "inputs": {
-        "approved_text": "5e4447775722ba7f8332b69781974f8dbe8352ee7820055ef8c37b383b424a8f",
-        "chapter": "1cfe456db6c1792a99c1d661bc5a6ce630adbfceeda80d5b92ad7c0d3fea08d4",
+        "approved_text": "1cfe456db6c1792a99c1d661bc5a6ce630adbfceeda80d5b92ad7c0d3fea08d4",
+        "chapter": "ec4fa3ba5fd0687333aa448e67140709e87abec72f726f927f5379ac735ac7ad",
         "dossier": "daf37232626651b23c46436012a984413de3c7a68a2a29c7a1ce548259259a27",
         "evidence": "b687e31dc28b4bcf27a522cbfd200081168b3b0c966875b76af9204f878a76f7",
-        "locked_findings": "acf8c1bee18778a6f47b93c593c6e2d85ff646cfe77e5d63dd00230b455dcca9",
+        "locked_findings": "34f81ddb3aec4f6225c64f4f143588aa4ac1639d4d6bfea60e56fafe6686a779",
         "validata": "29075ae3352a79bc06320faa8b2044aa7f9bb790d88f18f7da4d60f6fcb46a55"
       },
       "outputs": {
-        "editorial_check": "59bf719d0cd26ff827c8abb63b2513d95117d867c6a7a3bca1ad494ea4e17b96"
+        "editorial_check": "0fb02fab3e26fbb18484476b00389f33811c5d10cccb435a88252df8644d7d23"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -613,7 +633,8 @@
     ],
     "editorial_check": [
       "5ee0ec6e65ce07d0133e3853382708dce524eea409c1d63ca459655ddd9fc01b",
-      "59bf719d0cd26ff827c8abb63b2513d95117d867c6a7a3bca1ad494ea4e17b96"
+      "59bf719d0cd26ff827c8abb63b2513d95117d867c6a7a3bca1ad494ea4e17b96",
+      "0fb02fab3e26fbb18484476b00389f33811c5d10cccb435a88252df8644d7d23"
     ],
     "evidence": [
       "844d95404d001cbc4dfbe4ee6502acc985ddfc5d48784f38bc74852cbb9fd41c",
@@ -651,5 +672,6 @@
       "29075ae3352a79bc06320faa8b2044aa7f9bb790d88f18f7da4d60f6fcb46a55"
     ]
   },
+  "restored_spec": "01512625b6e97f86c74ebe423edb1275acb0966d043f5d726095d6f1b0b9f9ad",
   "schema_version": 1
 }

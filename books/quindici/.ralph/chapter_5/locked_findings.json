@@ -1,21 +1,7 @@
 {
-  "approved_sha": "e2a90e30da700d0e443e0988c3fd92557549d6a424b18349c6ce35c819110c09",
-  "approved_words": 3652,
-  "findings": [
-    {
-      "id": "B-01",
-      "class": "inadequate_source",
-      "claim_ids": [
-        "C36"
-      ],
-      "quote": "Nel 1251 il potere passò a un altro figlio di Tolui, Mongke, che per stare tranquillo fece uccidere gran parte dei principi discesi da Ogodei.",
-      "problem": "Contro Rashid al-Din (trad. Boyle 1971, pp. 212-217) e Juvayni (trad. Boyle 1958, vol. II, pp. 582-592), Mongke nel 1251 non fece uccidere gran parte dei principi discesi da Ogodei: i 77 giustiziati erano emiri e comandanti che avevano appoggiato la congiura (oltre a funzionari come Qadaq e Cinqai e alla reggente Oghul Qaimish), mentre i principi ogodeidi furono in larga parte risparmiati ed esiliati o confinati (Shiremun e Naqu inviati in Cina, Khwaja sul Selenga, i figli di Koten, Qadan e Melik dotati di ordo). Anche May (2008) non menziona alcuna strage di principi e Bechtel (2021, § 3.5) conferma che Shiremun, Quca e Naqu evitarono le esecuzioni.",
-      "fix": "Sostituire «fece uccidere gran parte dei principi discesi da Ogodei» con «fece giustiziare i capi che stavano con il ramo di Ogodei e ne disperse i principi».",
-      "accepted_text": [
-        "In famiglia, intanto, si andava avanti come si era cominciato. Nel 1251 il potere passò a un altro figlio di Tolui, Mongke, che per stare tranquillo fece giustiziare i capi che stavano con il ramo di Ogodei e ne disperse i principi. La storia dell'erba e del bue, a quel punto, gli tornava molto comoda. C'è chi sospetta che nella tenda del 1219 di buoi non avesse parlato nessuno, e che ce li abbia fatti entrare più tardi il ramo di Mongke, quando il libro era ormai in mano sua.[^4]"
-      ]
-    }
-  ],
+  "approved_sha": "3bf3708b740529a8705e576c804e6c45f87edcca4714582a8605a9e8f34d26d6",
+  "approved_words": 3644,
+  "findings": [],
   "invalidated_claims": [
     "C23",
     "C36"

@@ -14,7 +14,7 @@ Poi arrivarono alcuni da parte di Giacomo. Giacomo era il fratello di Gesù, e a
 
 Chi lo racconta si chiama Paolo, e ci tornava su, per lettera, ancora qualche anno dopo.[^1] Affrontò Cefa davanti a tutti. Tu sei ebreo, gli disse, e vivi come uno che non lo è: come mai obblighi loro a vivere da ebrei?
 
-È una lite strana, a guardarla da vicino. C'è un amico di Gesù che esita e un fratello di Gesù che manda gente. Il più sicuro dei tre è quello che da vivo, a quanto risulta, non l'aveva mai incontrato. Per chiuderla sarebbe bastata una frase: una volta il maestro disse che a tavola si fa così. Paolo aveva tutto l'interesse a trovarla. Nella lettera in cui racconta la lite ragiona di fede e di Legge, ragiona a lungo, e quella frase non la cita. Come sia andata a finire, non lo scrive.
+È una lite strana, a guardarla da vicino. C'è un amico di Gesù che esita e un fratello di Gesù da cui arriva gente. Il più sicuro dei tre è quello che da vivo, a quanto risulta, non l'aveva mai incontrato. Per chiuderla sarebbe bastata una frase: una volta il maestro disse che a tavola si fa così. Paolo aveva tutto l'interesse a trovarla. Nella lettera in cui racconta la lite ragiona di fede e di Legge, ragiona a lungo, e quella frase non la cita. Come sia andata a finire, non lo scrive.
 
 L'unico che avrebbe potuto metterli d'accordo era morto. Da vivo, però, a tavola ci stava volentieri.
 
@@ -22,7 +22,7 @@ L'unico che avrebbe potuto metterli d'accordo era morto. Da vivo, però, a tavol
 
 Veniva da Nazareth, in Galilea: qualche centinaio di abitanti, campi intorno, cisterne e silos scavati nella roccia sotto le case, e quel genere di strada in cui tutti sanno di chi sei figlio. Faceva l'artigiano, lavorava il legno e forse anche la pietra. Aveva quattro fratelli, Giacomo il primo della lista, e delle sorelle. Era nato, per un errore di chi molto più tardi fece i conti, qualche anno avanti Cristo.
 
-Sui trent'anni andò a sentire un certo Giovanni, che chiamava la gente a cambiare vita e la immergeva nell'acqua. Si fece battezzare anche lui. Ai suoi seguaci, in seguito, la cosa avrebbe dato qualche pensiero, perché di solito è il più grande che battezza il più piccolo; in uno dei loro racconti Giovanni protesta, e dice che dovrebbero scambiarsi di posto.
+Sui trent'anni andò a sentire un certo Giovanni, che chiamava la gente a cambiare vita e la immergeva nell'acqua. Si fece battezzare anche lui. Ai suoi seguaci, col tempo, la cosa avrebbe dato qualche pensiero, perché di solito è il più grande che battezza il più piccolo; in uno dei loro racconti Giovanni protesta, e dice che dovrebbero scambiarsi di posto.
 
 Giovanni digiunava, parlava, e le folle crescevano. Erode Antipa, che governava la Galilea all'ombra di Roma, temette una rivolta e lo fece uccidere.
 
@@ -32,7 +32,7 @@ La voce girò. «Mangione e beone», dicevano, «amico di esattori e peccatori»
 
 I suoi si preoccuparono. Un giorno in casa c'era tanta folla che non riusciva neanche a toccare cibo, e vennero a prenderselo. «È fuori di sé», dicevano. Arrivarono la madre e i fratelli, si fermarono fuori e lo mandarono a chiamare. Lui guardò quelli che gli stavano seduti intorno. Mia madre e i miei fratelli, disse, sono questi. Fra quelli rimasti in strada, è da supporre, c'era Giacomo.
 
-Quando voleva far capire com'era fatto il regno, raccontava una storia. In una c'è un uomo che prepara una grande cena e invita molta gente. Viene l'ora, lui manda il servo a dire che è pronto, e cominciano le scuse. Il primo ha comprato un campo e deve andare a vederlo; si direbbe che l'abbia comprato al buio. Il secondo ha preso cinque paia di buoi e deve provarli, proprio stasera. Il terzo si è appena sposato, e non chiede nemmeno di essere scusato.
+Quando voleva far capire com'era fatto il regno, raccontava una storia. In una, che abbiamo da Luca, un uomo prepara una grande cena e invita molta gente. Viene l'ora, lui manda il servo a dire che è pronto, e cominciano le scuse. Il primo ha comprato un campo e deve andare a vederlo; si direbbe che l'abbia comprato al buio. Il secondo ha preso cinque paia di buoi e deve provarli, proprio stasera. Il terzo si è appena sposato, e non chiede nemmeno di essere scusato.
 
 Il padrone va su tutte le furie. Ha la cena pronta e i posti vuoti. Allora manda il servo per le piazze e per i vicoli: che porti dentro i poveri, gli storpi, i ciechi, gli zoppi. Fatto, dice il servo, e c'è ancora posto. E allora fuori, sulle strade di campagna, lungo le siepi, chi trovi trovi, e falli entrare per forza, «perché la mia casa si riempia».
 
@@ -62,7 +62,7 @@ Salì a Gerusalemme per la Pasqua, nel 30 o nel 33.[^2] La città era piena, e i
 
 Nel grande cortile esterno entravano tutti, stranieri compresi. Poi c'era una balaustra, e sulla balaustra un avviso, in greco e in latino, perché fosse chiaro a chi era rivolto. Nessuno straniero vada oltre. Chi verrà sorpreso «sarà causa a se stesso della morte che ne seguirà».[^3]
 
-Nel Tempio, raccontano i Vangeli, Gesù rovesciò i tavoli dei cambiavalute. Citava il profeta Isaia: la casa di Dio sarà chiamata casa di preghiera «per tutte le nazioni».
+Nel Tempio, scrive Marco, Gesù rovesciò i tavoli dei cambiavalute. Citava il profeta Isaia: la casa di Dio sarà chiamata casa di preghiera «per tutte le nazioni».
 
 A Gerusalemme, per la festa, la folla era un pericolo, e il governatore romano, Ponzio Pilato, aveva la mano pesante. Forse a perdere Gesù fu quel gesto. Forse fu la gente che lo acclamava.
 
@@ -80,31 +80,29 @@ Nel pomeriggio gridò. Marco, che scrive in greco, quel grido lo ha lasciato in 
 
 Di solito la storia si fermava lì.
 
-Una quindicina d'anni dopo un certo Teuda si disse profeta e portò una folla al Giordano: al suo comando, prometteva, il fiume si sarebbe aperto. Arrivò prima la cavalleria. A Teuda tagliarono la testa e la spedirono a Gerusalemme. Poi venne uno dall'Egitto, salì sul Monte degli Ulivi e promise che le mura di Gerusalemme sarebbero cadute a un suo ordine. I soldati uccisero centinaia dei suoi, e lui sparì.[^4]
+Una quindicina d'anni dopo un certo Teuda si disse profeta e portò una folla al Giordano: al suo comando, prometteva, il fiume si sarebbe aperto. Arrivò prima la cavalleria, e a Teuda tagliarono la testa. Poi venne uno dall'Egitto, salì sul Monte degli Ulivi e promise che le mura di Gerusalemme sarebbero cadute a un suo ordine. I soldati uccisero centinaia dei suoi, e lui sparì.[^4]
 
 Visti da Roma si somigliavano tutti. Negli Atti degli Apostoli c'è un ufficiale che accorre al Tempio, dove la folla sta per linciare un uomo accusato di avere portato dei greci nel luogo santo. Lo arresta, e gli chiede se per caso non sia lui, l'Egiziano. Era Paolo.
 
 Se dopo la croce anche i discepoli di Gesù si fossero dispersi per sempre, è probabile che oggi di lui avremmo quello che abbiamo di Teuda: qualche riga, in uno storico di malumore.
 
-Invece dissero di averlo visto vivo. Paolo riporta un elenco che gli era stato insegnato: primo Cefa, poi i Dodici, poi più di cinquecento persone in una volta, poi Giacomo, poi tutti gli apostoli. In fondo aggiunge sé stesso. Che ne fossero convinti, e che lo siano stati presto, è sicuro.
+Invece dissero di averlo visto vivo. Paolo riporta un elenco che gli era stato insegnato: primo Cefa, cioè Pietro, più avanti Giacomo, e in mezzo più di cinquecento persone in una volta. In fondo aggiunge sé stesso. Che ne fossero convinti, e che lo siano stati presto, è sicuro.
 
-L'ultimo della lista era anche il meno prevedibile. Era un fariseo, e quella gente fino ad allora l'aveva perseguitata. Dopo tre anni salì a Gerusalemme per conoscere Cefa e restò da lui quindici giorni. Che cosa si siano detti non lo scrive. Possiamo immaginare che a raccontare, per una volta, fosse l'altro.
+L'ultimo della lista era anche il meno prevedibile. Era un fariseo, e quella gente fino ad allora l'aveva perseguitata. Dopo tre anni salì a Gerusalemme per conoscere Cefa e restò da lui quindici giorni. Possiamo immaginare che a raccontare, per una volta, fosse l'altro.
 
 Ad Antiochia, nel frattempo, la tavola l'avevano apparecchiata degli sconosciuti. Erano ebrei di Cipro e di Cirene, fuggiti da Gerusalemme quando l'aria si era fatta cattiva, e secondo gli Atti furono loro a mettersi a parlare di Gesù anche ai greci. In quella città, a un certo punto, qualcuno cominciò a chiamarli cristiani.
 
-Passarono quattordici anni e Paolo tornò a Gerusalemme, con Barnaba. C'era da decidere se uno straniero, per essere dei loro, dovesse prima farsi ebreo, circoncisione compresa. Si erano portati dietro Tito, che era greco e adulto, e alla risposta aveva un interesse personale. Non lo obbligarono.
+A Gerusalemme Paolo tornò dopo quattordici anni, con Barnaba. C'era da decidere se uno straniero, per essere dei loro, dovesse prima farsi ebreo, circoncisione compresa. Si erano portati dietro Tito, che era greco e adulto, e alla risposta aveva un interesse personale. Non lo obbligarono.
 
 Giacomo, Cefa e Giovanni, un altro dei Dodici, diedero a Paolo e a Barnaba la mano destra. Voi andate dai non ebrei, noi dagli ebrei. Chiesero soltanto che si ricordassero dei poveri. Era un buon accordo: si erano divisi il mondo in due. Che cosa fare quando le due metà si fossero trovate a cena, nel racconto di Paolo, non lo domandò nessuno.
 
 Capitò ad Antiochia.
 
-Giacomo restò a Gerusalemme. Nel 62 un sommo sacerdote lo fece lapidare.
-
 ## Cibo comune
 
 A Corinto, verso il 56, mangiavano tutti insieme, e andava male lo stesso. I cristiani della città si riunivano per la cena del Signore, ma ciascuno attaccava la propria senza aspettare gli altri. Chi aveva molto si era portato molto, chi non aveva niente guardava. Il risultato, scrive Paolo, è che «uno ha fame e l'altro è ubriaco».
 
-Per quella tavola aveva litigato con Cefa davanti a tutti. Adesso gli toccava spiegare, per lettera, che ci si aspetta. Ma non le avete, le case, per mangiare e per bere? E dato che la sgridata non gli bastava, ripeté una cosa che aveva già insegnato loro, e che diceva di avere ricevuto dal Signore. Nella notte in cui fu consegnato, Gesù prese del pane, rese grazie, lo spezzò e disse: «Questo è il mio corpo per voi; fate questo in memoria di me». Dopo cena fece lo stesso con il calice.
+Per la tavola di Antiochia aveva litigato con Cefa davanti a tutti. Adesso gli toccava spiegare, per lettera, che ci si aspetta. Ma non le avete, le case, per mangiare e per bere? E dato che la sgridata non gli bastava, ripeté una cosa che aveva già insegnato loro, e che diceva di avere ricevuto dal Signore. Nella notte in cui fu consegnato, Gesù prese del pane, rese grazie, lo spezzò e disse: «Questo è il mio corpo per voi; fate questo in memoria di me». Dopo cena fece lo stesso con il calice.
 
 È il racconto più antico di quella sera, e lo dobbiamo a una cena finita male.
 
@@ -122,7 +120,7 @@ A preoccuparlo era il numero. Sono molti, avverte, «di ogni età, di ogni ceto�
 
 Due secoli dopo, sempre in Bitinia, l'imperatore invitò a cena i vescovi.
 
-Era il 325, e la città si chiamava Nicea. Da dodici anni un accordo fra imperatori lasciava ai cristiani, come a tutti gli altri, la libertà del loro culto.[^5] Prima c'era stata una lunga persecuzione, e fra gli invitati c'era chi l'aveva attraversata. Costantino li aveva fatti venire da mezzo impero, più di duecentocinquanta, perché smettessero di litigare: su che cosa fosse esattamente Cristo rispetto a Dio, e sulla data della Pasqua. Quell'anno cadevano i suoi vent'anni di regno, e volle festeggiarli con loro.
+Era il 325, e la città si chiamava Nicea. Costantino li aveva fatti venire da mezzo impero, più di duecentocinquanta, perché smettessero di litigare: su che cosa fosse esattamente Cristo rispetto a Dio, e sulla data della Pasqua. Quell'anno cadevano i suoi vent'anni di regno, e volle festeggiarli con loro. Da dodici anni un accordo fra imperatori lasciava ai cristiani, come a tutti gli altri, la libertà del loro culto.[^5] Prima c'era stata una lunga persecuzione, e fra gli invitati c'era chi l'aveva attraversata.
 
 Davanti al palazzo c'erano le guardie con le spade sguainate. I vescovi ci passarono in mezzo «senza paura», scrive Eusebio, che era vescovo anche lui e di Costantino un grande ammiratore. Attraversarono le sale fino alla più interna e si stesero a mangiare, alcuni accanto all'imperatore, gli altri sui letti disposti ai due lati. Si racconta che a qualcuno, durante le persecuzioni, avessero cavato un occhio, e che Costantino si chinasse a baciare le cicatrici.
 
@@ -130,7 +128,7 @@ A Eusebio parve di scorgere «un'immagine del regno di Cristo». Sembrava un sog
 
 Poi l'imperatore scrisse alle chiese. La Pasqua andava celebrata ovunque nello stesso giorno. Era grave e sconveniente, spiegava, che nelle stesse giornate alcuni digiunassero e altri fossero a banchetto. Voleva una tavola sola.
 
-Restava il modo di fissare la data. Molte chiese d'Oriente facevano ancora i conti con gli ebrei, e dovevano smettere. Gli ebrei, scriveva Costantino, avevano ucciso il Signore. Era un'accusa cresciuta negli anni, dopo la croce: verso il 170 un vescovo dell'Asia Minore predicava già che Dio era stato assassinato, e per mano di Israele.[^6] Adesso stava in una lettera dell'imperatore. Con loro, ordinava, non ci sia «nulla in comune».
+Restava il modo di fissare la data. Molte chiese d'Oriente la regolavano ancora sulla Pasqua degli ebrei, e dovevano smettere. Gli ebrei, scriveva Costantino, avevano ucciso il Signore. Era un'accusa cresciuta negli anni, dopo la croce: verso il 170 un vescovo dell'Asia Minore predicava già che Dio era stato assassinato, e per mano di Israele.[^6] Adesso stava in una lettera dell'imperatore. Con loro, ordinava, non ci sia «nulla in comune».
 
 La lettera partì. La festa di cui fissava il giorno ricorda la passione di Gesù, che era cominciata di sera, a Gerusalemme, con una cena. A tavola erano tutti ebrei.
 

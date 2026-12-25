@@ -1,54 +1,54 @@
 # Controllo delle regressioni — Capitolo 3 (Gesù. Il predicatore di Galilea)
 
-Esito: **PASS** — **0** regressioni bloccanti (`BLOCKING`), **0** note (`ADVISORY`).
+Esito: **PASS** — **0** regressioni bloccanti (`BLOCKING`), **1** nota (`ADVISORY`, sul solo registro delle prove).
 
 ## Rilievi bloccati (`locked_findings.json`)
 
-`locked_findings.json` non contiene rilievi bloccati (`"findings": []`): il testo approvato non ha richiesto una revisione mirata a cricchetto su rilievi P0 aperti.
+L'elenco è vuoto (`"findings": []`): non c'è nessun rilievo da giudicare mantenuto, tagliato o tornato.
 
-Per completezza si è controllato anche che il testo rivisto non reintroduca alcuno dei cinque problemi già chiusi nel registro delle prove (`invalidated_claims` in `locked_findings.json`: `C37`, `C47`, `C48`, `C72`, `C78`):
+Il file nomina cinque claim corretti in passato (`C37`, `C47`, `C48`, `C72`, `C78`). I passaggi tornati non li toccano, e i paragrafi che potevano riguardarli sono identici al testo approvato.
 
-- `C37` (assenza di scritti di Gesù; paragone con Socrate): assente dal testo.
-- `C47` (cifre della folla pasquale in Flavio Giuseppe): assente dal testo (`P31` dice soltanto «La città era piena»).
-- `C48` (crocifissione sotto Pilato e portata dei testimoni): invariato rispetto al testo approvato (`P04`, `P37`, `P38`), pienamente coerente con il registro.
-- `C72` (tolleranza prima del 313): `P62` e la nota `P72` (`[^5]`) riprendono parola per parola il testo approvato senza presentare l'accordo del 313 come primo atto di tolleranza né come «editto di Milano».
-- `C78` (leggi contro i sacrifici nel IV secolo): assente dal testo (la nota `P72` nomina solo la legge del 380 di Teodosio e dei suoi colleghi, `C77`).
+## Che cosa è cambiato
 
-## Modifiche verificate rispetto al testo approvato
+Il confronto parola per parola fra `approved_text.md` e `chapter_3.md` dà quattro aggiunte e nessun altro cambiamento. Sono i quattro passaggi di `restored_3.yaml`, tornati alla lettera. Li ho controllati come affermazioni nuove, sul testo greco (SBLGNT).
 
-Il confronto integrale fra `approved_text.md` e `chapter_3.md` (note comprese) rileva dodici interventi locali. Nessuno introduce una regressione P0 né un problema P1–P3; diversi migliorano la precisione dell'attribuzione alle fonti:
+1. **P28 · C90, C92, C93** · «Lei non aveva chiesto un posto. Aveva fatto notare che anche da sotto si mangia.» **Regge.**
+   - In Marco 7,26 la donna chiede solo che il demonio sia scacciato dalla figlia. In 7,28 risponde che i cagnolini «sotto la tavola» (ὑποκάτω τῆς τραπέζης) mangiano delle briciole. Un posto a tavola non lo chiede mai.
+   - È un'interpretazione che riassume parole già citate in P26. Non le attribuisce un pensiero né un gesto, e non ride di lei: il cancello più stretto è rispettato.
+2. **P46 · C15** · «Che cosa si siano detti non lo scrive.» **Regge.**
+   - Galati 1,18-20 dà lo scopo della visita (ἱστορῆσαι Κηφᾶν), i quindici giorni e l'incontro con Giacomo. Del contenuto dei colloqui non dice nulla.
+   - La frase rende più chiaro che quella che segue («Possiamo immaginare») è una congettura.
+3. **P47 · C64** · «Gli Atti, che di nomi sono generosi, stavolta non ne fanno.» **Regge.**
+   - Atti 11,20 dice soltanto «alcuni di loro, uomini di Cipro e di Cirene» (τινες ἐξ αὐτῶν ἄνδρες Κύπριοι καὶ Κυρηναῖοι).
+   - «Generosi» è giusto: Atti 6,5 nomina tutti e sette gli incaricati, 13,1 cinque profeti e maestri di Antiochia.
+   - Barnaba, che è di Cipro (4,36), arriva dopo, mandato da Gerusalemme (11,22). Lucio di Cirene è nominato in 13,1 fra i maestri della comunità, non fra quelli che cominciarono. Nessuno dei due smentisce la frase.
+4. **P68 (nota 1) · C63, C82, C83** · «Della lite abbiamo soltanto la versione di Paolo: quelle di Cefa, di Giacomo e di Barnaba mancano.» **Regge.**
+   - Il racconto è in Galati 2,11-14. Gli Atti mettono ad Antiochia due contrasti diversi: quello sulla circoncisione con gente venuta dalla Giudea (15,1-2) e quello fra Paolo e Barnaba su Marco (15,36-40). Di una lite con Pietro non parlano.
+   - Le *Omelie* pseudo-clementine (XVII, 19) fanno polemizzare Pietro con un avversario che gli si è opposto. È un testo più tardo e romanzesco, non la versione di Cefa.
+   - Lo dice già il registro, nei limiti di `C82`.
 
-1. **`P09` (`C82`) — Miglioramento:** «un fratello di Gesù che manda gente» → «un fratello di Gesù da cui arriva gente». Più fedele al greco di Galati 2,12 (`τινας ἀπὸ Ἰακώβου`, «alcuni da parte di Giacomo», già in `P07`), che non stabilisce se Giacomo li abbia inviati personalmente.
-2. **`P13` (`C22`) — Neutro:** «Ai suoi seguaci, in seguito» → «Ai suoi seguaci, col tempo». Ritocco lessicale privo di effetti fattuali; il dato sul battesimo e la protesta di Giovanni in Matteo 3,14 restano intatti.
-3. **`P18` (`C89`) — Miglioramento:** «In una c'è un uomo che prepara una grande cena» → «In una, che abbiamo da Luca, un uomo prepara una grande cena». Attribuisce esplicitamente la parabola a Luca 14,15-24 (dove risponde alla beatitudine sul regno di Dio al v. 15), distinguendola dalla versione divergente di Matteo 22,1-14.
-4. **`P33` (`C40`, `C44`) — Miglioramento:** «Nel Tempio, raccontano i Vangeli, Gesù rovesciò i tavoli dei cambiavalute. Citava il profeta Isaia: la casa di Dio sarà chiamata casa di preghiera «per tutte le nazioni».» → «Nel Tempio, scrive Marco, …». Corregge una leggera imprecisione del testo approvato: solo Marco 11,17 conserva «per tutte le nazioni» (`πᾶσιν τοῖς ἔθνεσιν`) accanto al rovesciamento dei tavoli dei cambiavalute (11,15).
-5. **`P42` (`C98`) — Taglio legittimo:** eliminato «e la spedirono a Gerusalemme» nella frase su Teuda («Arrivò prima la cavalleria, e a Teuda tagliarono la testa.»). Il taglio non rende fuorviante ciò che resta, confermato da Flavio Giuseppe (*Antichità giudaiche* XX.97-98).
-6. **`P45` (`C14`) — Taglio legittimo e selezione fedele:** «primo Cefa, poi i Dodici, poi più di cinquecento persone in una volta, poi Giacomo, poi tutti gli apostoli. In fondo aggiunge sé stesso.» → «primo Cefa, cioè Pietro, più avanti Giacomo, e in mezzo più di cinquecento persone in una volta. In fondo aggiunge sé stesso.». L'ordine di 1 Corinzi 15,5-8 è rispettato (Cefa al v. 5, oltre cinquecento al v. 6 fra Cefa e Giacomo, Giacomo al v. 7, Paolo per ultimo al v. 8), e «più avanti» / «in mezzo» non fanno credere che la lista contenga solo quattro voci.
-7. **`P46` (`C15`) — Taglio legittimo:** eliminata la frase «Che cosa si siano detti non lo scrive.» prima di «Possiamo immaginare che a raccontare, per una volta, fosse l'altro.». La frase che resta era già identica nel testo approvato e dichiara apertamente la congettura («Possiamo immaginare»), senza spacciare nulla per attestato né violare il cancello più stretto del capitolo.
-8. **`P48` (`C60`) — Miglioramento:** «Passarono quattordici anni e Paolo tornò a Gerusalemme, con Barnaba.» → «A Gerusalemme Paolo tornò dopo quattordici anni, con Barnaba.». Più vicino alla formulazione di Galati 2,1 (`διὰ δεκατεσσάρων ἐτῶν`) e meno esposto a legare i quattordici anni al paragrafo precedente su Antiochia.
-9. **Taglio dopo `P50` (`C05`) — Taglio legittimo:** rimosso il capoverso «Giacomo restò a Gerusalemme. Nel 62 un sommo sacerdote lo fece lapidare.». Nessun passo successivo dipende da questa notizia né diventa fuorviante per la sua assenza.
-10. **`P53` (`C63`, `C82`, `C83`) — Miglioramento:** «Per quella tavola aveva litigato con Cefa davanti a tutti.» → «Per la tavola di Antiochia aveva litigato con Cefa davanti a tutti.». Elimina l'ambiguità con la tavola di Corinto appena nominata in `P52`.
-11. **`P62` (`C74`, `C75`, `C106`) — Riordino neutro:** invertito l'ordine interno fra le due frasi su Costantino e Nicea e le due sull'accordo del 313 (`[^5]`) e sulla persecuzione precedente. Fatti, date, pronomi e numerazione delle note restano coerenti.
-12. **`P66` (`C75`, `C109`, `C110`) — Miglioramento:** «Molte chiese d'Oriente facevano ancora i conti con gli ebrei, e dovevano smettere.» → «Molte chiese d'Oriente la regolavano ancora sulla Pasqua degli ebrei, e dovevano smettere.». Rende trasparente e storicamente accurato il nodo del computo pasquale attestato dalla lettera sinodale di Nicea e dalla lettera di Costantino in Eusebio (*Vita di Costantino* III.18-19).
+Le aggiunte non cambiano il senso di ciò che hanno intorno. In P46 il soggetto di «non lo scrive» resta Paolo. In P47 «In quella città» indica ancora Antiochia.
 
 ## Regressioni (BLOCKING)
 
-Nessuna regressione bloccante.
+Nessuna.
 
 ## Note (ADVISORY)
 
-Nessuna nota.
+### A-01 · C15, C64 · dossier_misreading · ADVISORY
+- **Dove:** P46, «Che cosa si siano detti non lo scrive»; P47, «stavolta non ne fanno».
+- **Tipo e gravità:** FACT, P2. Riguarda il registro, non il capitolo.
+- **Prova:** certezza alta. Le due frasi sono vere (Galati 1,18-20; Atti 11,20), ma il registro non annota né il silenzio di Paolo né l'anonimato degli esuli. La classe è la più vicina fra quelle previste: il registro è incompleto, non sbagliato, e nessun claim è invalidato.
+- **Il lettore crede** il vero: per lui non cambia nulla.
+- **Intervento minimo:** nessuna parola del capitolo. Nel registro, aggiungere a `C15` che Paolo non riferisce che cosa si dissero, e a `C64` che Atti 11,20 non nomina quegli uomini. **Costo:** nessuno per il testo.
+- **Esito:** aperto.
 
-## Fonti riaperte per le affermazioni modificate
+## Fonti aperte
 
-- `C14`: 1 Corinzi 15,5-8 (SBLGNT) — ordine delle apparizioni.
-- `C15`: Galati 1,18-19 (SBLGNT) — visita di Paolo a Cefa e incontro con Giacomo.
-- `C22`: Matteo 3,14 (SBLGNT) — protesta di Giovanni al battesimo.
-- `C40`, `C44`: Marco 11,15-17 (SBLGNT) — rovesciamento dei tavoli dei cambiavalute e citazione di Isaia 56,7 con «πᾶσιν τοῖς ἔθνεσιν».
-- `C60`: Galati 2,1 (SBLGNT) — ritorno a Gerusalemme dopo quattordici anni.
-- `C75`: Lettera sinodale del Concilio di Nicea (325, trad. NPNF) — chiese d'Oriente che seguivano l'uso ebraico per la Pasqua.
-- `C82`: Galati 2,12 (SBLGNT) — «τινας ἀπὸ Ἰακώβου».
-- `C89`: Luca 14,15-16 (SBLGNT) — contesto sul regno di Dio e inizio della parabola della grande cena.
-- `C98`: Flavio Giuseppe, *Antichità giudaiche* XX.97-98 (trad. Whiston) — cavalleria di Fado e decapitazione di Teuda.
-- `C106`: Eusebio di Cesarea, *Vita di Costantino* III.15 (trad. NPNF) — ventesimo anno di regno, banchetto dei vescovi, guardie con spade sguainate.
-- `C109`, `C110`: Eusebio di Cesarea, *Vita di Costantino* III.18-19 (trad. NPNF) — lettera di Costantino sulla data comune della Pasqua, il computo ebraico e la formula «nulla in comune».
+- Marco 7,24-30 e, per confronto, Matteo 15,21-28 (SBLGNT).
+- Galati 1,15-24 e 2,1-21 (SBLGNT).
+- Atti 4,36; 6,5; 9,26-29; 11,19-30; 13,1; 15,1-2 e 15,35-40 (SBLGNT); cercate anche tutte le menzioni di Antiochia, e quelle di Pietro dal capitolo 11 in poi.
+- 1 e 2 Corinzi, 1 e 2 Pietro, Giacomo (SBLGNT): cercati i nomi di Cefa, Pietro e Barnaba. Nessun passo racconta la lite.
+- *Omelie* pseudo-clementine XVII, 19 (traduzione inglese, New Advent).
+
+Nessuna fonte necessaria è rimasta inaccessibile, e nessuna smentisce il registro. Le fonti dei passaggi rimasti identici non le ho riaperte.

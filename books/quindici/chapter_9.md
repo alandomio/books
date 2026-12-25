@@ -54,7 +54,7 @@ Le tabelle erano oneste. Per avere un termine di paragone si erano prese due del
 
 In Cornovaglia non la presero bene. Quasi tutta la contea, scrisse lui, li riteneva oppressori e tiranni, e aspettava che a liberarla venissero «i folletti cornuti di Satana».
 
-Fu Boulton a trattare. «Un patto duro è un cattivo patto», diceva, e proponeva una cifra fissa, tonda, comprensibile: Chacewater si accordò quasi subito per settecento sterline l'anno. Watt cedeva di malavoglia, abbracciato alle sue tabelle. Davanti al cannone carico, si era scoperto un artigliere. Chi trovava scomodo pagarlo, scrisse, somigliava a chi trova scomodo che uno tenga abbottonata la tasca dei calzoni. Non fosse stato per i debiti, avrebbe vissuto di pane e formaggio piuttosto che cedere di uno iota.
+Fu Boulton a trattare. «Un patto duro è un cattivo patto», diceva, e proponeva una cifra fissa, tonda, comprensibile: Chacewater si accordò quasi subito per settecento sterline l'anno. Quando una miniera era in perdita parlava di fare uno sconto. Watt cedeva di malavoglia, abbracciato alle sue tabelle. Davanti al cannone carico, si era scoperto un artigliere. Chi trovava scomodo pagarlo, scrisse, somigliava a chi trova scomodo che uno tenga abbottonata la tasca dei calzoni. Non fosse stato per i debiti, avrebbe vissuto di pane e formaggio piuttosto che cedere di uno iota.
 
 I debiti, appunto. Nel 1778 una banca di Londra prestò alla ditta quattordicimila sterline, con in garanzia il brevetto e i canoni delle miniere. Il carbone non bruciato, a saperlo presentare, si poteva portare in banca.
 
@@ -64,7 +64,7 @@ A forza di scrivere lettere di quel tenore Watt si stancò anche di ricopiarle, 
 
 «La gente a Londra, a Manchester e a Birmingham va matta per i mulini a vapore», scrisse Boulton nell'estate del 1781. Non voleva mettergli fretta, aggiunse. Solo che brevettasse qualcosa entro un mese o due.
 
-La macchina, fino a quel momento, sapeva fare una cosa: su e giù. Per una pompa basta. Per macinare il grano o muovere un telaio ci vuole una ruota che gira. Watt si mise a disegnare, e intanto dubitava che dai mulini si cavasse un soldo. La strada più semplice era la manovella, quella che chiunque avesse visto un arrotino conosceva da sempre. Ma la manovella applicata al vapore l'aveva appena brevettata un fabbricante di bottoni di Birmingham. Watt era convinto che l'idea l'avessero rubata a lui. Fargli causa, però, voleva dire dare un cattivo esempio a tutti quelli che morivano dalla voglia di farla a lui.
+La macchina, fino a quel momento, sapeva fare una cosa: su e giù. Per una pompa basta. Per macinare il grano o muovere un telaio ci vuole una ruota che gira. Watt si mise a disegnare, e intanto dubitava che dai mulini si cavasse un soldo. La strada più semplice era la manovella, quella che chiunque avesse visto un arrotino conosceva da sempre. Ma la manovella applicata al vapore l'aveva appena brevettata un fabbricante di bottoni di Birmingham. Watt era convinto che l'idea l'avessero rubata a lui. Fargli causa, però, voleva dire dare un cattivo esempio a tutti quelli che morivano dalla voglia di farla a lui. Con un brevetto come il suo in tasca, conveniva rispettare i brevetti.
 
 Così ci girò intorno, alla lettera: due ruote dentate, una che corre attorno all'altra come un pianeta attorno al Sole. Era un suo vecchio progetto, disse, rimesso in vita e realizzato da William Murdoch. Boulton diceva che era di Murdoch e basta.
 
