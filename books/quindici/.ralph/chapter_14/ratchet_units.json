@@ -1,0 +1,38 @@
+{
+  "iteration": 1,
+  "units": [
+    {
+      "unit": "U1",
+      "findings": [
+        {
+          "id": "B-01",
+          "class": "manuscript_error",
+          "claim_ids": [
+            "C102"
+          ],
+          "quote": "Ci furono interrogatori della polizia segreta e un procedimento disciplinare, ma di farne un martire non aveva voglia nessuno.",
+          "problem": "Gli interrogatori della polizia segreta sono del maggio 1939 e il procedimento disciplinare è del 16 dicembre 1939, per faccende di chiesa: vengono prima della protesta del luglio 1940 e non ne sono la conseguenza (Gruchmann 1984, pp. 468-473, documenti 5-7). Il ministero tenne anzi le uccisioni fuori dall'istruttoria. Il testo rovescia l'ordine e suggerisce una causa falsa; il registro (C102) dice «prima».",
+          "fix": "Dalla polizia segreta era già stato interrogato, e un procedimento disciplinare lo aveva addosso da un anno, per faccende di chiesa; ma di farne un martire non aveva voglia nessuno.",
+          "review_section": "### B-01 — P40\n- **Citazione:** «Ci furono interrogatori della polizia segreta e un procedimento disciplinare, ma di farne un martire non aveva voglia nessuno.»\n- **Tipo:** FACT. **Gravità:** P0. **Classe:** `manuscript_error`. **Claim:** C102.\n- **Prova.** Gruchmann 1984, pp. 468–473 e documenti 5–7. La polizia segreta interrogò Kreyssig nel maggio del 1939, per una funzione impedita nella chiesa di San Gottardo a Brandeburgo. Il procedimento disciplinare fu aperto il 16 dicembre 1939, per quella e per altre faccende di chiesa. Tutto questo viene prima della lettera del luglio 1940. Nel dicembre 1940 si aggiunse l'istruttoria per il pensionamento, e il ministero volle tenerne fuori le uccisioni, «um nicht von hier aus den Anstoß zur Erörterung gewisser Vorgänge im Brandenburger Bezirk zu geben». Il registro dice giusto: «Prima ci furono interrogatori».\n- **Certezza:** alta; le date stanno in documenti del tempo stampati da Gruchmann.\n- **Che cosa crede il lettore:** che la polizia segreta e il procedimento siano la risposta al suo no sui malati. È l'ordine rovesciato e una causa falsa, nella scena che misura quanto costò un rifiuto.\n- **Intervento minimo:** «Dalla polizia segreta era già stato interrogato, e un procedimento disciplinare lo aveva addosso da un anno, per faccende di chiesa; ma di farne un martire non aveva voglia nessuno.»\n- **Costo:** una decina di parole. La battuta resta, e si capisce meglio perché il ministero ci andasse piano.\n- **Esito:** (aperto)"
+        }
+      ],
+      "rejected_before": [],
+      "paragraphs": [
+        {
+          "id": "P40",
+          "current": "Il ministero gli cercò una via d'uscita che salvasse la faccia a tutti. Lui la rifiutò, e chiese di andare in pensione. Ci furono interrogatori della polizia segreta e un procedimento disciplinare, ma di farne un martire non aveva voglia nessuno. Alla fine Hitler lo mandò in pensione con l'assegno intero.",
+          "proposed": "Il ministero gli cercò una via d'uscita che salvasse la faccia a tutti. Lui la rifiutò, e chiese di andare in pensione. Già l'anno prima, per faccende di chiesa, la polizia segreta lo aveva interrogato e gli avevano aperto un procedimento disciplinare; ma di farne un martire non aveva voglia nessuno. Alla fine Hitler lo mandò in pensione con l'assegno intero."
+        }
+      ],
+      "context_before": {
+        "id": "P39",
+        "text": "Il 13 novembre 1940 fece venire il giudice e gli mostrò la fotocopia. La firma era riprodotta, gli disse, ma era autentica. A Kreyssig non bastava. Ventinove anni dopo ricordava così la risposta del ministro: «Se Lei non può riconoscere la volontà del Führer come fonte del diritto, come fondamento del diritto, allora non può restare giudice». E ricordava la propria: un'ingiustizia non diventa diritto neppure se la si fa in piena regola."
+      },
+      "context_after": {
+        "id": "P41",
+        "text": "Le uccisioni andarono avanti. Di giudici che fecero come lui se ne conoscono pochissimi. Gürtner morì in gennaio, ancora ministro. In aprile i vertici della magistratura furono convocati a Berlino, un funzionario spiegò come stavano le cose, e la fotocopia passò di mano in mano."
+      }
+    }
+  ],
+  "notes_dropped": []
+}

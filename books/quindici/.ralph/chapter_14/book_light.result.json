@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "chapter": "14",
+  "phase": "book_light",
+  "input_sha256": "06512a7b30ddd5a1597619c2cf09bc2a5bd9021e6b63877f5fe05234eebcc5f3",
+  "verdict": "PASS",
+  "repetitions": [
+    {
+      "kind": "opening",
+      "other_chapter": "10",
+      "justified": true,
+      "justification": "Un'attesa prima di una cerimonia, al chiuso, che diventa comica. La prima parola è il nome del protagonista, e lui ha fretta: «Napoleone Bonaparte arrivò al proprio matrimonio con più di due ore di ritardo, e aveva fretta.»; «Hitler voleva nuove elezioni, subito, e Alfred Hugenberg disse di no.» In tutti e due conta l'ora: «Dopo le dieci»; «Erano già le undici». È il primo punto al limite. La struttura validata lo sapeva e ha spostato il peso sulla lite; l'attesa resta in due mezze frasi. Nel 10 il ritardo è di lui, e dice com'è fatto. Qui l'orologio è di un segretario, e fa cedere un altro: Hugenberg resiste a Hitler e non all'ora. È già la domanda del capitolo, a chi si dice di no e per quale motivo si smette. Dopo l'orologio il testo non torna più a sorridere dell'attesa, passa a chi stavano facendo entrare."
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "12",
+      "justified": true,
+      "justification": "L'attacco che sorride. È così nei cinque capitoli dall'8 al 12, e il registro del 12 chiedeva di aprire in un altro modo. Qui la prima frase non sorride, la quarta sì: «Mancava soltanto che i ministri smettessero di litigare.» La condizione è rispettata a metà, e per un motivo. Negli altri cinque si ride del protagonista o di un personaggio minore. Qui si ride di chi credeva di averlo in pugno, e il lettore sa già come è andata. Il sorriso serve a farsi spegnere: finisce dentro la seconda sezione, quando «Il popolo fu avvertito per telefono.» Fra il 12 e questo c'è il 13, che comincia da un guasto. (Anche con: 8, 9, 10, 11.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "10",
+      "justified": true,
+      "justification": "Dei politici si prendono un uomo per adoperarlo, e se lo ritrovano padrone. Nel 10 è una frase, «i politici si ritrovarono un padrone»; qui è tutta la prima sezione, con «Lo incorniciamo». Il piano non lo segnalava. Nel 10 è una battuta che fa saltare cinque anni. Qui è la materia: chi aprì la porta, che cosa sperava, che cosa gli fu promesso, quanto durò la promessa. Senza questa pagina il lettore non saprebbe che a farlo cancelliere non furono gli elettori. Nessuna frase accosta i due uomini, e così deve restare."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "10",
+      "justified": true,
+      "justification": "In quasi ogni sezione c'è gente intorno a un foglio: nel 10 l'atto di nozze, la sentenza, il testo di Giuseppina, il testamento; qui la promessa messa a verbale, la carta con l'aquila d'oro, la fotocopia, la risposta per Lohse, il verbale di Wannsee, i certificati del dopoguerra. Nel 10 la carta è una regola che finisce per riguardare chi l'ha voluta. Qui conta il contrario: più la cosa è grave, meno resta scritto, fino a una risposta che rinvia a quello che si è detto a voce. Il foglio firmato serve agli altri, per poter fare, e Kreyssig è quello a cui non basta. Le ultime carte sono di chi veniva ucciso. È lo stesso oggetto con un altro percorso."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "Una persona dopo l'altra a cui si chiede qualcosa, e che risponde di sì o di no: le tre case della Mecca; Hugenberg, i medici, il giudice, gli uomini di Trapp, il ministro bulgaro. In fondo c'è chi resta fuori dalla protezione: Abu Jandal riconsegnato, gli ebrei della Tracia consegnati. Nel 4 si chiede di rispondere per qualcuno, e il sì salva una vita. Qui quasi tutti i sì la tolgono. Il testo cambia ogni volta chi chiede e che cosa, perché la fila non diventi una formula: era una consegna del piano, ed è rispettata. Da Kjustendil il treno non parte, dalla Tracia sì, e il sollievo dura una riga."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Un uomo dello Stato a cui si chiede di firmare contro altri, che scrive una lettera di principio e lascia il posto: Haber nel 1933, Kreyssig nel 1940. Sono due capitoli di seguito. Nel 10 c'è anche un giudice, Tramaglia, che si dimette per ragioni di coscienza. Tramaglia è una battuta di una riga. Haber se ne va per non scegliere i nomi, dopo avere servito tutto il resto, e il capitolo finisce poco dopo. Kreyssig resta e adopera la carica: scrive, denuncia per omicidio, vieta a sette istituti di spostare i suoi. L'uscita arriva quando il ministro gli toglie il terreno sotto i piedi. Serve anche alla domanda che il 13 non pone, quanto costava dire di no: qui costò la carriera, con l'assegno intero. (Anche con: 10.)"
+    },
+    {
+      "kind": "explanation",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "La difesa di chi dice che decideva un altro: «A decidere era Falkenhayn», davanti al Reichstag; qui i tedeschi del dopoguerra, Halder che dà la colpa a Hitler, e «a quegli ordini non si poteva dire di no, perché si moriva». Il registro del 13 chiedeva che qui la difesa avesse un'altra funzione, e ce l'ha. Là la usa un uomo solo, davanti a una commissione, e il narratore gliela concede in parte. Qui è di tutti, e viene controllata: ottantacinque casi, nessuno ucciso per avere rifiutato, per quanto si sa. Il lettore ha già visto Józefów e può giudicare da sé."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "Chi è parte in causa e scrive il verdetto: Newton che corregge le bozze del proprio processo; la famiglia di Gengis Khan che scrive il libro; qui Halder, che ha diretto la guerra e per quindici anni ne guida la storia. Newton fa ridere, e il danno è di Leibniz. Halder ha una parte nell'ordine sui commissari sovietici, e la frase «Era una materia che conosceva bene.» non lo assolve. Serve da cerniera: nello stesso 1946 in cui lui comincia a scrivere, a Varsavia si cerca quello che avevano scritto gli altri. (Anche con: 5, 13.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "10",
+      "justified": true,
+      "justification": "L'uomo che comanda non c'è, e il lavoro va avanti: la poltrona vuota di Napoleone a circa metà delle sedute; Wannsee, dove «Hitler non era fra i presenti». Le due assenze dicono cose opposte. Nel 10 la sedia vuota misura quanto della legge si faceva senza di lui, ed è il controfattuale. Qui la frase dopo toglie il dubbio: «Il suo nome sta nel verbale.» Gli uffici si mettono d'accordo su una cosa che risulta autorizzata da lui. Se restasse la sola assenza sarebbe un'attenuante, e il testo non la lascia sola."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "La parte senza sorriso, che nel libro è in nove capitoli e in otto è anche la sezione più corta. Il registro del 12 chiedeva di cambiare misura, ed è stato fatto. Qui il freddo non è una sezione: dura dalla seconda metà di «Al telefono» fino a «Kjustendil», e «Carta da lettere», che ne è il centro, è la sezione più lunga, 732 parole. La più corta, «Sotto la scuola», 251 parole, è quieta: parlano i tre che seppelliscono le casse. In un capitolo così un angolo freddo in mezzo alla commedia sarebbe stato falso. (Anche con: 2, 4, 5, 7, 8, 10, 12, 13.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "5",
+      "justified": true,
+      "justification": "L'uccisione di molte persone in poche righe, con una cifra: i Tatari misurati al perno, i Qurayza, le catture di Hispaniola, le carestie; qui la notte del 1938, Kamenec-Podol'skij, Rumbula, Józefów. Altrove il lettore vede un ordine e un numero. Józefów comincia dal paese: i tipografi, i cappellai, una fotografia del 1936 con due bambini, il pane razionato. Poi arrivano i camion. Quando il testo dice millecinquecento, Lipa e Hanna il lettore li conosce già. Nessun dettaglio delle uccisioni. Il registro del 4 vietava un legame con i Qurayza, quello del 5 e quello del 7 altri richiami, e non ce ne sono. (Anche con: 4, 7, 11.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "7",
+      "justified": true,
+      "justification": "Gente portata via con una bugia sul viaggio: le anime dei padri, per gli abitanti delle Bahamas; «prepararsi per un lungo viaggio», per gli ebrei della Tracia. Nel 7 la bugia la dice chi carica le navi, ed è quasi una fiaba. Qui sta nella lettera di uno dei prigionieri, che la riferisce al fratello senza sapere che cosa significhi. Sono undicimila persone, e quella riga è di una sola. Nessuna parola in comune, e sei capitoli in mezzo."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Una famiglia seguita fino a chi fu ucciso, in poche righe asciutte: Hildegard e Dieter, parenti di Haber; i Kabili di Kavala. I due capitoli si leggono di seguito. Il registro del 13 l'aveva segnalato. Là i nomi arrivano insieme alla morte e pesano sulla storia di Haber, che non c'era più. Qui i Kabili arrivano prima, con il negozio e i cinque figli, e aprono la sezione che molti racconterebbero come un salvataggio. Senza di loro resterebbe solo il treno che non parte."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "Una persona qualunque che si conosce da un documento, con il nome e l'età: Victoire nel registro della vendita, Mary Anne Walkley, Julie-Antoinette Poughon; qui Anna Lehnkering, dalla cartella della clinica. Il registro del 10 chiedeva di non rifare il corpo descritto con le misure, e qui non ci sono misure. Prima della cartella c'è la casa: come la chiamavano, la trattoria, i fratelli che la ricordano. E la cartella non la riduce a un caso, perché ripete quello che lei chiede, tornare a casa. Viene subito dopo un foglio che di persone come lei parla in generale. (Anche con: 10, 12.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Il mondo senza di lui affidato a un personaggio e chiuso con un «non si sa»: Haber che si difende, l'ufficiale che scambia Paolo per l'Egiziano, «io non lo so» sulla Russia, «questo era tutto quello che si sapeva» su Joseph; qui Elser e i tredici minuti. La forma somiglia, il peso no (REG-94, delegata alla redazione). Haber adopera l'ipotesi per scusarsi. Elser prova a realizzarla, e muoiono otto persone che il testo non dimentica: Maria Henle viene prima del ragionamento. Poi due fatti lo limitano, la guerra già cominciata e Göring già nominato successore, che era anche nella sua lista. Nessun rivale, nessuna domanda, nessuna concessione con il limite, come chiedevano le voci 3, 5 e 11. L'ultima frase della sezione torna subito a quello che si sa, il foglio firmato. (Anche con: 3, 11, 12.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "12",
+      "justified": true,
+      "justification": "La morte del protagonista in mezza riga: «Pasteur era morto nel 1895», «Morì tre settimane dopo, e gli esecutori andarono a riscuotere.»; qui «Il giorno dopo si uccise.» È il quinto capitolo che fa così, e qui la ragione è la più forte: una scena nel bunker darebbe a lui l'ultima parola e il rilievo che il capitolo dà ad altri. In quelle pagine hanno un momento Anna, i Majmon, i Kabili, i tre della cantina. A lui restano una dettatura e la delusione di chi batteva a macchina. (Anche con: 7, 9, 10.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "Delle carte messe via con cura e ritrovate dopo anni, e chi era vivo che potrebbe ricordarsene: la lettera a Zasulich, che i destinatari avevano dimenticato; l'archivio di Varsavia, che ricorda uno solo. Il piano non lo segnalava. Le due storie sono una il rovescio dell'altra. Là la lettera era arrivata, i compagni erano vivi e «Nessuno se ne ricordava», perché avevano cambiato idea: fa sorridere. Qui chi aveva sepolto le casse è stato ucciso, e il solo che sa il posto non si orienta più, perché la città non c'è. In mezzo ci sono due capitoli, e le due pagine non hanno una formula in comune."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Una corsa in avanti e un ritorno per l'ultima scena: il 6 arriva a Lutero e torna al 1465. Qui l'ultima sezione tocca il 1948, il 1949, il 1964 e i quindici anni di Halder, poi torna al settembre del 1946. Vicina anche l'ultima frase che risale nel tempo, nel 2, nel 3, nel 5 e nell'8. Il ritorno è di pochi anni e ha una cerniera nei fatti: Halder comincia a lavorare per gli americani nel 1946, «Nel settembre di quel 1946» si cerca la cantina. Il testo mette vicine due storie dello stesso anno, e a quello serve il passo indietro. Non c'è un «Ma sto correndo troppo», e non si torna a lui. (Anche con: 2, 3, 5, 8.)"
+    },
+    {
+      "kind": "explanation",
+      "other_chapter": "5",
+      "justified": true,
+      "justification": "Il lavoro di molti messo in conto a uno solo, detto in una frase: «si mette in conto al nonno il lavoro dei nipoti»; qui «Da vivo aveva avuto bisogno di tutti. Da morto risultò che aveva fatto tutto da solo.» È la domanda del libro, e questo è il solo capitolo in cui la risposta è rovesciata per interesse. Agli altri si regala il merito di molti; a lui i molti regalano la propria colpa. Il testo ha appena mostrato quanto pesò la sua volontà, quindi la frase non lo alleggerisce. Va tenuta così, senza spiegazione, e la conclusione del libro non la riscriva. (Anche con: 8, 9.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "I nomi che qualcuno rimette al loro posto: Nicole-Reine Lepaute, tolta da un libro e ricordata da Lalande; Louise, fuori dal conto e poi prima della lista; qui Gela Seksztajn, Margolit, «Ricordate: mi chiamo Nachum Grzywacz.» Negli altri due capitoli il nome lo rimette un altro, dopo. Qui lo scrivono loro, prima di essere uccisi, e nessuno sa se verrà letto. Il narratore non aggiunge una parola. Che una madre pittrice e una bambina che parla bene lo yiddish entrino nel capitolo su Hitler con la voce di chi le amava è una delle cose per cui il capitolo esiste. (Anche con: 12.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "La data ritoccata: Leibniz che sul suo manoscritto cambia il 1675 in 1673, gli sposi che si aggiustano l'età; qui il foglio di fine ottobre datato 1° settembre 1939, la minaccia di gennaio spostata allo stesso giorno, la morte di Anna comunicata con un'altra data. Leibniz e gli sposi aggiustano due o tre anni, e fanno ridere. Qui lui sposta le sue date al giorno della guerra, e alla famiglia di Anna ne arriva una falsa. Il testo non lo fa notare. Il lettore se ne accorge a Varsavia, quando un ragazzo segna il giorno e l'ora giusti. (Anche con: 10.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "10",
+      "justified": true,
+      "justification": "Le ultime volontà di un uomo che muore, dettate o ricopiate: Napoleone a Sant'Elena, Aristotele, Haber; qui Hitler con la segretaria. Il registro del 10 avvertiva che il testamento è già in tre capitoli. Qui la parola non compare, la scena dura un paragrafo ed è vista da chi scrive a macchina. Non decide niente: serve a far sentire che una spiegazione non arriverà. Le volontà che contano sono quelle dei tre nella cantina. (Anche con: 2, 13.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "12",
+      "justified": true,
+      "justification": "Medici, malati affidati a loro, e una richiesta che viene da un genitore: i Pelletier che portano Louise da Pasteur, il padre che chiede a Hitler la morte del figlio. Il registro del 12 chiedeva di non richiamare le cure provate su persone né i condannati a morte offerti alla scienza, e il testo non lo fa. La vicinanza è nella materia, con un capitolo in mezzo, e il 14 la racconta con uffici, treni e carta, senza una parola di medicina. Il nome del bambino non c'è, e di suo padre si dice soltanto che cosa chiese."
+    },
+    {
+      "kind": "explanation",
+      "other_chapter": "3",
+      "justified": true,
+      "justification": "L'odio per gli ebrei prima di Hitler: il 3 arriva alla lettera di Costantino del 325, qui c'è «L'odio per gli ebrei era molto più vecchio di lui; lui ne aveva fatto uno scopo.» Una frase, senza secoli in mezzo e senza far discendere una cosa dall'altra, come chiedeva la voce 3. Il lettore che ricorda Nicea ci arriva da solo. Non viene rispiegato niente, e il documento del 1965 resta nella nota del 3."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "10",
+      "justified": true,
+      "justification": "La carta aggiustata perché una cosa risulti in regola: il certificato di nozze senza la data di nascita, i cognomi presi da un modulo in Mongolia; qui il posto da consigliere di governo inventato per fare di Hitler un tedesco. Nel 10 e nel 5 ognuno si aggiusta da sé. Qui ci provano un governo regionale dopo l'altro, e il lettore vede quanta gente si diede da fare prima ancora che comandasse. È anche la prima serie di mani che rendono possibile una cosa voluta da lui. Il registro del 5 vietava ogni richiamo alla prova degli antenati, e non ce n'è: si parla di cittadinanza. (Anche con: 5.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "10",
+      "justified": true,
+      "justification": "Il ricordo tardo di chi ha un interesse, segnato con una battuta: Hulin, che racconta Vincennes quando «aveva ogni interesse a raccontarla così»; Loir e i conigli; qui Duesterberg, «Però lo scrisse nel 1946, quando era diventato più facile averlo detto.» Nel 10 la battuta sta dentro la notte di Vincennes e mette in guardia su un solo testimone. Qui anticipa l'ultima sezione, dove il passato si aggiusta con i certificati. È la prima volta che il lettore vede quel 1946, e il capitolo ci finirà. La frase è fra le migliori, e non va toccata. (Anche con: 12.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "12",
+      "justified": true,
+      "justification": "Il silenzio detto in una riga, con l'argomento in testa: «Del disinfettante non fece parola.»; «Di rami della tribù, quella volta, non si parlò.»; «Di denaro, per il bambino, nel testamento non ce n'era.» Qui torna tre volte in chiusa di paragrafo: «Degli ebrei, in pubblico, il vescovo non parlò.»; «Degli ebrei non aveva detto una parola.»; «Di Józefów, in aula, non si parlò.» Le prime due chiudono anche due sezioni di seguito. È il secondo punto al limite. Nel libro la forma è un'abitudine, e questo capitolo la usa più di ogni altro. Regge perché qui il silenzio in pubblico è un argomento e non una cadenza: tacciono il vescovo che per i malati ha parlato, il capo che dà alla propria minaccia una data sbagliata, un tribunale. In mezzo, un ragazzo scrive «Quello che non abbiamo potuto gridare al mondo». I tre fatti sono prescritti dal piano. Uno però si può dire con un'altra frase, e il primo va cambiato comunque, perché dice più della fonte: L1. (Anche con: 10, 4.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "10",
+      "justified": true,
+      "justification": "Il documento che evita la parola o rinvia ad altro: il decreto sulla Guadalupa, che la schiavitù non la nomina; la nomina di Gutenberg; il rapporto della spia; qui la risposta per Lohse, «chiarita a voce», e l'«evacuazione» del verbale di Wannsee. La voce 10 chiedeva di non tornarci, o di dirlo in un altro modo se un documento dell'epoca lo impone. Lo impongono due documenti. Il testo non fa la battuta sulla parola che manca: dice quale parola usa il verbale e quante persone conta. Nel 10 il silenzio tiene fuori dalla raccolta una legge. Qui il rinvio alla voce è il titolo della sezione, e quindi il suo argomento. (Anche con: 6, 11, 12.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "La promessa misurata con il calendario: «Le cinque settimane erano passate da un pezzo.»; il programma firmato da Pasteur; la tregua di Hudaybiyya; qui «La sacra parola d'onore aveva tenuto cinque mesi.» In Marx la promessa non mantenuta torna per tutta la vita, e fa la commedia. Qui è una sola, il testo la mette a verbale nel pomeriggio e la chiude in fondo alla sezione. Il «cinque» in comune è un caso e viene dalle date. Il lettore ha appena visto Hugenberg fidarsi dell'uomo che voleva incorniciare. (Anche con: 12, 4.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "La data o il momento in testa al paragrafo: trentuno volte su 82. Con lo stesso conto, largo e uguale per tutti, sono ventidue su 71 nel 12, diciannove su 63 nell'11, sedici su 59 nel 13, quindici su 68 nel 7. È la quota più alta del libro. Il motivo c'è: qui l'ordine dei giorni è una prova, e più volte due cose accadono lo stesso giorno senza che il testo le leghi. Il 27 agosto 1940 e il 18 dicembre 1941 funzionano perché la data è lì. In «A voce», però, cinque paragrafi di fila cominciano con il tempo, e si sente la scaletta. Due si possono girare mettendo in testa chi agì: L2. (Anche con: 12, 13, 7.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "La chiusa di paragrafo su una negazione o un'assenza: circa venti su 82. In proporzione è meno che nel 6, nel 9, nel 10 e nell'11, e la cadenza è della voce del libro. Le più nette sono fatti: il treno che non parte, le regole che il ministro non ebbe, il mormorio che il giornalista non sentì. (Anche con: 1, 9, 10, 11.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "Il paragrafo di una riga: otto fino a undici parole, come nel 4 e nell'8, uno meno che nel 5. Su 82 paragrafi sono pochi. Due fanno la battuta, «Hitler era tedesco da undici mesi.» e «Il popolo fu avvertito per telefono.», e la seconda è quella che spegne il sorriso. Dopo, la riga sola porta un nome o un fatto: «Fra loro c'erano Lipa e Hanna Majmon.»; «Dei cinque figli di Jacko sopravvisse solo Nissim.» (Anche con: 5, 8.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "«Nessuno gli aveva chiesto niente.», su Elser, somiglia all'ultima frase del primo capitolo: «Nessuno gli ha chiesto se fosse quella giusta.» L'aveva notato anche l'Editor. In un capitolo dove tutti chiedono o aspettano che qualcuno chieda, Elser è il solo che si muove da sé, e la riga lo dice. Fra i due testi ci sono dodici capitoli, e là la frase riguarda un cane. L'ordine delle parole però è lo stesso, e quella dell'1 è una chiusa che il lettore si porta dietro: L3."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "«Non […], né […]»: «Lichtensztajn scrisse che non voleva ringraziamenti, né monumenti.» La forma è già nell'1, nel 2, nel 4 e nel 6, e i registri chiedevano di fermarsi. Negli altri capitoli è il narratore che fa l'elenco di quello che manca. Qui riferisce che cosa un uomo rifiuta per sé, ed è nel suo scritto. Il contenuto non si può togliere, la congiunzione sì: L4. (Anche con: 1, 2, 4.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "L'elenco di oggetti disparati: il tavolo di Dean Street, con i giocattoli, il cucito e le pipe; le casse di Varsavia, con le tessere del pane, i biglietti del tram e le carte di caramelle. Sul tavolo di Marx il disordine è comico, e l'agente non dice che cosa ci fosse scritto. Nelle casse ogni cosa è stata messa apposta, perché si sapesse come si viveva. L'elenco serve alla chiusa: quando la pala tocca qualcosa di duro, il lettore sa che cosa c'è dentro."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "5",
+      "justified": true,
+      "justification": "Il personaggio che torna, richiamato con quello che aveva fatto: «Jebe, quello del cavallo», «quello che non aveva aspettato»; qui Gürtner, Göring, Eberl, «Franz Halder, il generale del colpo di Stato mancato». Altrove è un aiuto alla memoria. Qui è la tesi, mai detta: sono le stesse persone, e passano da una sezione all'altra salendo di grado. Gürtner trova difficile rifiutare la cittadinanza nel 1929 e mostra la fotocopia nel 1940. Eberl uccide i malati a Brandeburgo e poi dirige Treblinka. La formula «quello che» non c'è. Un solo richiamo suona male, «dal dottor Eberl» detto dei treni, come ha segnalato l'Editor. (Anche con: 6, 7, 13.)"
+    },
+    {
+      "kind": "metaphor",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Dei libri messi in una cantina, e l'acqua che li rovina: quelli di Aristotele in Asia Minore, dove «Ci pensarono l'umidità e i vermi.»; le casse di Varsavia, saldate male, in cui era entrata l'acqua. Il piano non lo segnalava. Nel 2 la cantina è una tradizione, la racconta uno scrittore di tre secoli dopo, e i vermi mangiano la pagina che parla di loro. Qui è un fatto con la data, chi seppellisce sa di stare per morire, e l'acqua sta soltanto nella nota. Fra le due ci sono undici capitoli, e nessuna parola le collega."
+    },
+    {
+      "kind": "metaphor",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Si scava per trovare qualcuno: a Qufu, nel 1966, «Scavarono per due giorni», poi la dinamite, e «Dentro, a quanto si racconta, non c'era niente. Terra.»; a Varsavia «Scavarono ancora, finché una pala incontrò qualcosa di duro.» Neanche questo era nel piano, ed è l'eco più bella che il capitolo abbia. A Qufu si scava per distruggere un uomo e si trova il vuoto. A Varsavia si scava perché qualcuno ha chiesto di essere ricordato, e c'è. Il primo capitolo arrivava a chiedere che cosa trasmettiamo di chi non c'è più; qui le parole le avevano sepolte loro, con il nome e l'ora. Nessuna frase lo indica, ed è giusto. Resta anche il filo interno: scava Elser nella colonna, scavano i ragazzi nella cantina, si scava in fondo."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "La terra che restituisce qualcosa di sepolto: i proiettili nei campi di Ypres, le casse di Varsavia. Sono due chiuse di seguito. È il terzo punto al limite, e il piano l'ha voluto. Nel 13 la terra rende da sola un'arma, ogni anno, a uno che non la cerca. Qui rende una volta sola quello che le era stato affidato, a uno che lo cerca e quasi non lo trova. La prima cosa fa ancora male, la seconda aspettava di essere letta. Anche il passo cambia: là una frase detta da un vivo, qui un gesto senza voce. Il testo non lo fa notare. I due finali vanno letti di seguito nella revisione globale, insieme a quello del 12."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "Le carte di chi è morto, in mano ad altri, nelle ultime righe: la ricevuta di Humery, il Codice aperto di Laffitte, i fogli di economia di Amsterdam; qui l'archivio. La voce 11 chiedeva di non tornarci con gente d'ufficio, e qui uffici non ce ne sono: c'è un sopravvissuto in una cantina che può crollare. Per lo stesso motivo il testo si ferma prima che le casse si aprano. Negli altri tre le carte servono a chi le tocca per un interesse o un fastidio. Qui sono la sola cosa rimasta di chi le aveva scritte. (Anche con: 6, 10.)"
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "Ci si ferma un momento prima che la cosa attesa arrivi: la cometa che «viene giù, con un mese di anticipo», la pala che incontra «qualcosa di duro». Il piano non lo segnalava. Nell'8 è una scena immaginata e dichiarata, in una frase lunga, con tre persone al lavoro. Qui è un fatto raccontato da un testimone, in nove parole. In tutti e due il lettore sa più di chi è in scena, ma là pensa a chi arriverà in anticipo, qui a chi non è arrivato. Cinque capitoli in mezzo."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "9",
+      "justified": true,
+      "justification": "L'ultima frase breve, affermativa e senza commento. Il registro del 9 la contava in quattro capitoli e chiedeva di non rifarla. È rispettato a metà. «Scavarono ancora, finché una pala incontrò qualcosa di duro.» è breve e non commenta. Le altre quattro però chiudono su un dato, che è lì tutto intero: la tavola di ebrei, la scritta sulla moneta, la lettera sul bollitore, un proiettile all'anno. Questa non dice che cosa ha trovato. Il nome della cosa lo mette chi legge, e può farlo perché due sezioni prima ha visto riempire le casse. (Anche con: 3, 4, 13.)"
+    }
+  ]
+}

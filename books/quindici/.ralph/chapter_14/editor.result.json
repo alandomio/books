@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "chapter": "14",
+  "phase": "editor",
+  "input_sha256": "e6607c6382b33f8c6db5b03bc1522a69df1748216406ad34547e182a64387cb4",
+  "verdict": "PASS",
+  "factual_gates": {
+    "unsupported_claims": 0,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 0,
+    "misleading_attributions": 0,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 0
+  },
+  "nufs": [
+    {
+      "id": "N1",
+      "category": "factual",
+      "score": 1,
+      "note": "The quarrel, the word of honour, Papen, Hindenburg, the three Nazis, 'Lo incorniciamo' and the vote loss give how he got in, who opened the door and what they expected. Non-blocking, severity P1: 'una cattedra di pedagogia' (the subject in Morsey is politics and social theory, see A-01); smallest repair 'una cattedra di politica'. Severity P2: Hugenberg leaving under pressure holds but is not in the ledger."
+    },
+    {
+      "id": "N2",
+      "category": "factual",
+      "score": 1,
+      "note": "The 1919 letter, the 1938 order by voice, 22 August, the signed sheet, the 1939 threat, Goebbels and Himmler are all there. Non-blocking, severity P1: 'il capo degli apparati di polizia' is loose for Heydrich, repair 'il capo della polizia di sicurezza'; 'Degli ebrei, in pubblico, il vescovo non parlò' says more than the source (A-02), repair 'Di quello che si faceva agli ebrei, in pubblico, il vescovo non parlò.'"
+    },
+    {
+      "id": "N3",
+      "category": "factual",
+      "score": 1,
+      "note": "Kreyssig, the Hamburg policemen and Peshev with Gabrovski show who acted, what was asked and what could be chosen. Non-blocking, severity P1, to fix before the reading: (a) 'dove i treni erano già pronti': the ledger (C161) and the pages that could be opened speak of trains or a deportation being prepared, none of trains already waiting at Kjustendil; repair 'dove i treni si stavano già preparando'. (b) 'E ricordava la propria' lets the judge seem to answer the minister's sentence; in Gruchmann 1972 p. 253 (opened) Kreyssig objects first and Gürtner replies; repair 'E ricordava la frase a cui il ministro rispondeva'."
+    },
+    {
+      "id": "N4",
+      "category": "factual",
+      "score": 1,
+      "note": "Anna Lehnkering, Lipa and Hanna Majmon, the Kabili family and Grzywacz are named with something of their lives; about six million is stated. Severity P2: the Majmon deaths rest on one family booklet (C204)."
+    },
+    {
+      "id": "N5",
+      "category": "understanding",
+      "score": 1,
+      "note": "What he pushed, what others proposed or asked (Willikens, Goebbels, Lohse) and what others did (doctors, police, Bulgarian officials) stay distinct. Non-blocking, severity P1: 'A dirigere i nuovi campi, in Polonia' reads as every new camp, while C106 covers the Operation Reinhard camps; repair 'A dirigere alcuni dei nuovi campi'. Severity P2: Elser's 'allora' is dropped from 'Abolire il nazismo... non era quello che voleva'; 'certi colleghi' is clearer as 'certi medici'; 'Non lo presentò nessuno in tempo' is better as 'Nessun piano lo fermò'."
+    },
+    {
+      "id": "N6",
+      "category": "understanding",
+      "score": 1,
+      "note": "No signed order was found, and in the same sentence come the diary, the agenda, the reports and the dead; the answer to Lohse by voice and the Wannsee record show what the missing signature does not mean."
+    },
+    {
+      "id": "N7",
+      "category": "understanding",
+      "score": 1,
+      "note": "His weight is large from the facts, and the last section sets it against the alibis ('Da morto risultò che aveva fatto tutto da solo', Halder, the certificates, Kitterman's cases)."
+    },
+    {
+      "id": "N8",
+      "category": "narrative",
+      "score": null,
+      "note": "Works: the smile is at Hugenberg, the clock and the word of honour, and it stops inside the second section without an announcement. Severity P2 for the reading: 'Andavano a Treblinka, dal dottor Eberl' can be heard as 'going to the doctor's', a pun next to victims; 'Andavano a Treblinka, dove comandava Eberl' avoids it."
+    },
+    {
+      "id": "N9",
+      "category": "narrative",
+      "score": null,
+      "note": "Likely to work through the clock at the door and the policeman who thought he could cope; the text does not prompt the reader. Variety warnings only: 'Nessuno gli aveva chiesto niente' is close to the last line of chapter 1 ('Nessuno gli ha chiesto se fosse quella giusta'); the one-line paragraph as punch is frequent here, as in several earlier chapters; the buried object at the end echoes chapter 13 on purpose, as the validated struttura says."
+    }
+  ]
+}

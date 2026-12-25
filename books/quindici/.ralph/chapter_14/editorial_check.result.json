@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "chapter": "14",
+  "phase": "editorial_check",
+  "input_sha256": "178b40f559dbc411b4b79451d54a79d0fc7065d8ea6b4cf0fd217c0554b531a8",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 2,
+  "findings_by_class": {
+    "manuscript_error": 0,
+    "dossier_misreading": 2,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C25: Morsey 1960, documento 6, aperto: insegnamento di «organische Gesellschaftslehre und Politik»; P07 ora è giusto",
+    "C27: Deuerlein 1959, p. 185, aperto: «das erste Schriftstück der politischen Laufbahn Hitlers»; conferma P10",
+    "C88: voce Wikipedia su Galen, aperta: non condannò in pubblico la persecuzione degli ebrei; conferma P44",
+    "C96: Gruchmann 1984, pp. 470-471, aperto: i tutelati portati a Hartheim; conferma P37",
+    "C99, C100: Gruchmann 1972, p. 253, aperto: prima parla il giudice, poi risponde il ministro; conferma P40",
+    "C122: discorso del 30 settembre 1942, trascrizione inglese dell'ascolto radio, aperta: conferma P56",
+    "C162: Yad Vashem su Peshev (copia d'archivio) e voci Wikipedia, aperte: confermano P78; i due tempi con il ministro stanno solo nelle enciclopedie"
+  ],
+  "inaccessible_sources": [],
+  "invalidated_claims": [],
+  "locked_findings": {
+    "B-01": "kept"
+  },
+  "findings": []
+}

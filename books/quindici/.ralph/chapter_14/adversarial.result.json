@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "chapter": "14",
+  "phase": "adversarial",
+  "input_sha256": "2232dd94b3fa8f9ea796c82fa85031f7e707a4164f311cb1e9d1de535d70a9d1",
+  "verdict": "BLOCKING",
+  "blocking": 1,
+  "advisory": 3,
+  "findings_by_class": {
+    "manuscript_error": 3,
+    "dossier_misreading": 1,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C02, C03, C05, C09, C10, C11: Duesterberg 1946 (IfZ ZS 1700), scansione letta; conferma",
+    "C04, C12: verbale del 30 gennaio 1933 nel documento 351-PS (Harvard), trad. inglese; conferma",
+    "C23, C24, C25: Morsey 1960; conferma i claim, ma la cattedra era di «organische Gesellschaftslehre und Politik», non di pedagogia (nota di C25)",
+    "C27, C28, C201: lettera a Gemlich e appunti Liebmann, testo tedesco; conferma",
+    "C41, C42, C43: Hermann 2008, testo tedesco del diario di Goebbels; conferma",
+    "C49: Baumgart 1968; conferma",
+    "C57, C58, C61, C62: verbale Elser, testo tedesco; conferma",
+    "C71, C72, C73, C75, C76, C78, C82, C99, C100: Gruchmann 1972; conferma",
+    "C95, C97, C98, C101, C102: Gruchmann 1984 con i documenti 5-7; conferma il registro e smentisce P40 sull'ordine dei fatti",
+    "C89, C90, C91, C92: Falkenstein, con la cartella clinica; conferma",
+    "C108, C109, C111, C112, C113: Longerich, perizia; conferma",
+    "C114: Brayard 2008; conferma",
+    "C118: lettere Lohse, Yad Vashem, copia in web.archive.org; conferma",
+    "C120, C121: protocollo di Wannsee in tedesco e pagina della Gedenkstätte; conferma",
+    "C122, C124: discorsi del 30 settembre 1942 e del 1° settembre 1939, in inglese; conferma",
+    "C126, C127, C80: museo di Washington, conteggio delle vittime; conferma",
+    "C130, C131: Kitterman 1988; conferma",
+    "C142, C143, C144, C145, C146, C147, C151: Hoebel, appendice, caso H; conferma",
+    "C157: Szurek 2013, in polacco; conferma",
+    "C162, C164, C165, C166, C167: Yad Vashem, museo di Washington, Wikipedia; conferma",
+    "C185, C186, C187, C188, C190, C191: Jewish Historical Institute; conferma",
+    "C204, C205: opuscolo Avni, pp. 2 e 6; conferma"
+  ],
+  "inaccessible_sources": [
+    "C107: studio di Acemoglu, Hassan e Robinson non raggiunto, quindi non verificato",
+    "C119: letta solo la scheda dell'archivio di Harvard, non il testo della lettera di Göring",
+    "C117: intervista a Mommsen non aperta, quindi non verificata",
+    "C175: memorie di Traudl Junge non aperte, lette solo attraverso Wikipedia"
+  ],
+  "invalidated_claims": [],
+  "findings": [
+    {
+      "id": "B-01",
+      "kind": "FACT",
+      "severity": "P0",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C102"
+      ],
+      "paragraphs": [
+        "P40"
+      ],
+      "quote": "Ci furono interrogatori della polizia segreta e un procedimento disciplinare, ma di farne un martire non aveva voglia nessuno.",
+      "problem": "Gli interrogatori della polizia segreta sono del maggio 1939 e il procedimento disciplinare è del 16 dicembre 1939, per faccende di chiesa: vengono prima della protesta del luglio 1940 e non ne sono la conseguenza (Gruchmann 1984, pp. 468-473, documenti 5-7). Il ministero tenne anzi le uccisioni fuori dall'istruttoria. Il testo rovescia l'ordine e suggerisce una causa falsa; il registro (C102) dice «prima».",
+      "fix": "Dalla polizia segreta era già stato interrogato, e un procedimento disciplinare lo aveva addosso da un anno, per faccende di chiesa; ma di farne un martire non aveva voglia nessuno."
+    }
+  ]
+}

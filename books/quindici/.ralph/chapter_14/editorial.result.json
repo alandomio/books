@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "chapter": "14",
+  "phase": "editorial",
+  "input_sha256": "be6bd2c6f60072fd35abdf386b7ceeadcf5c8502ccd2cd64660c834871722e0d",
+  "verdict": "DONE",
+  "outcomes": {
+    "A-01": "accettato: «una cattedra di politica»",
+    "A-02": "accettato insieme a V14-01",
+    "A-03": "accettato: le due battute sono nell'ordine del resoconto, prima il giudice e poi il ministro",
+    "B-01": "accettato: correzione già nel testo, lasciata com'era",
+    "V14-01": "accettato: «La persecuzione degli ebrei, in pubblico, il vescovo non la condannò.»",
+    "V14-02": "accettato: «andavano prese»",
+    "L-01": "accettato: Wannsee ed Eberl vengono prima della sintesi, il Wannsee riguarda «uno sterminio già cominciato», «ma ci sono» separa l'ordine che manca dalla responsabilità, le altre vittime hanno un paragrafo loro",
+    "L-02": "accettato in parte: la lettera del 1919 è detta il primo scritto politico che si conosce di lui; respinto il profilo biografico, che fermerebbe la scena",
+    "L-03": "respinto: i tentativi falliti sono la parte comica e mostrano da quanti uffici Hitler dipese; Gürtner e Frick tornano",
+    "L-04": "accettato: anno alla prima data di novembre e all'apertura di «La colonna»",
+    "L-05": "accettato: Eberl e il suo istituto hanno un paragrafo proprio, prima del giudice",
+    "L-06": "accettato: anno del discorso e data vera della minaccia accanto a quella detta da Hitler",
+    "L-07": "respinto: i nomi del consiglio e del rabbino danno un volto al paese prima della strage, e l'inciampo è lieve",
+    "L-08": "accettato in parte: l'annullamento riguarda «le deportazioni dalla vecchia Bulgaria»; la distinzione fra territori occupati e vecchia Bulgaria c'era già",
+    "L-09": "accettato: il raccordo distingue i no detti davanti a tutti",
+    "L-10": "respinto: Halder sta lì perché il suo 1946 porta al settembre 1946 di Varsavia; spostarlo spezza il passaggio alla chiusa",
+    "L-T1": "respinto: la battuta di Duesterberg rivela la sicurezza di Hugenberg e la memoria comoda del dopoguerra, e presenta il testimone della prima nota",
+    "L-T2": "respinto: la frase corregge B-01 e spiega la cautela del ministero"
+  },
+  "cuts": []
+}

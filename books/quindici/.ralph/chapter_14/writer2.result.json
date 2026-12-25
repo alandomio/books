@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "chapter": "14",
+  "phase": "writer2",
+  "input_sha256": "ec914d8a03ae20c868eb201466a8771855aba4ae26aba2cc1048a1ef95526325",
+  "verdict": "DONE",
+  "cuts": [
+    {
+      "quote": "e non si può sapere",
+      "reason": "Il dubbio è detto due volte nella stessa frase; «non si sa» basta e regge il «Si sa che» che segue.",
+      "loss": "La sfumatura che la risposta non è soltanto ignota ma irraggiungibile."
+    },
+    {
+      "quote": "Sapevano già come si fa.",
+      "reason": "Spiega quello che la frase precedente ha già detto: nei nuovi campi andarono quelli che avevano ucciso i malati.",
+      "loss": "Una sottolineatura secca sulla competenza passata da un'uccisione all'altra."
+    }
+  ]
+}

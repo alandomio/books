@@ -1,0 +1,195 @@
+- claim_id: C200
+  claim: Il 30 gennaio 1933 Alfred Hugenberg, nato il 19 giugno 1865, ha sessantasette anni; possiede un gruppo editoriale con il gruppo Scherl e partecipazioni in molti giornali, dal 1927 controlla la casa cinematografica Ufa e dal 1928 presiede il partito tedesco-nazionale (DNVP).
+  claim_type: fatto
+  sources:
+  - ref: Manfred Wichmann, Alfred Hugenberg 1865-1951, Deutsches Historisches Museum, LeMO, 14 settembre 2014
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: istituzione museale
+    locator: 'voci 1865, 1916-1920, 1927 e 1928: «19. Juni: Alfred Hugenberg wird in Hannover […] geboren»; «Medienkonglomerat aus Verlag, Nachrichtendiensten, Werbeagenturen, Korrespondenzdiensten, Filmgesellschaften und zahlreichen Zeitungsbeteiligungen»; «Kauf der Universum Film AG (Ufa)»; «zum Parteivorsitzenden gewählt» — https://www.dhm.de/lemo/biografie/alfred-hugenberg'
+    access: aperta
+  - ref: Neue Deutsche Biographie, voce Hugenberg, Alfred, in Deutsche Biographie
+    type: terziaria
+    temporal_proximity: voce del dopoguerra
+    independence: dizionario biografico scientifico
+    locator: 'intestazione: «* 19.6.1865 Hannover»; testo: «H.s Wahl zum Parteivorsitzenden am 20.10.1928»; «etliche Kapitalbeteiligungen bei Zeitungen» — https://www.deutsche-biographie.de/pnd118554565.html'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'chi è l’uomo che dice di no: l’età e ciò che possiede'
+  limitations: 'Letto direttamente: le due voci biografiche, in tedesco. Solo tramite altri: nulla. L’età è un calcolo: ne compie sessantotto nel giugno 1933. «Un partito suo» vuol dire che lo presiede. Per la seconda voce si occupava della Ufa solo per gli affari, e l’influenza sulla linea dei suoi giornali è provata solo in parte.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C201
+  claim: 'La sera del 3 febbraio 1933, in casa del generale Hammerstein, dopo la cena, Hitler dice ai comandanti dell’esercito e della marina che come usare il potere, una volta conquistato, non si può ancora dire: forse per nuove esportazioni, forse, e meglio, per conquistare nuovo spazio vitale a est e germanizzarlo senza riguardi.'
+  claim_type: citazione
+  sources:
+  - ref: Appunti manoscritti del generale Liebmann, 3 febbraio 1933, Institut für Zeitgeschichte, Nr. 167/51, fol. 39, in Thilo Vogelsang, Neue Dokumente zur Geschichte der Reichswehr 1930-1933, Vierteljahrshefte für Zeitgeschichte 2 (1954), 4, Nr. 8
+    type: primaria
+    temporal_proximity: appunti intestati allo stesso giorno
+    independence: appunti di un presente, non un verbale
+    locator: 'pp. 434-435: «Wie soll pol. Macht, wenn sie gewonnen ist, gebraucht werden? Jetzt noch nicht zu sagen. Vielleicht Erkämpfung neuer Export-Mögl., vielleicht — und wohl besser — Eroberung neuen Lebensraums im Osten u. dessen rücksichtslose Germanisierung»; per il momento della serata p. 434: «Nach Aufhebung der Tafel […] sprach Hitler zweieinhalb Stunden» — https://www.ifz-muenchen.de/heftarchiv/1954_4_5_vogelsang.pdf ; stesso testo in https://germanhistorydocs.org/de/deutschland-nationalsozialismus-1933-1945/ghdi:document-1538'
+    access: aperta
+  - ref: Andreas Wirsching, «Man kann nur Boden germanisieren». Eine neue Quelle zu Hitlers Rede vor den Spitzen der Reichswehr am 3. Februar 1933, Vierteljahrshefte für Zeitgeschichte 49 (2001), 3
+    type: secondaria
+    temporal_proximity: 68 anni dopo; pubblica una trascrizione del 1933
+    independence: storico; la trascrizione è arrivata a Mosca attraverso il servizio informazioni del partito comunista tedesco, autore incerto
+    locator: 'p. 526, che cita le righe 84-88 del documento: «Das Ziel würde wahrscheinlich der Osten sein»; «Man kann nur Boden germanisieren» — https://www.ifz-muenchen.de/heftarchiv/2001_3.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cosa vuole, detto a chi comanda le armi; tenere il «forse»
+  limitations: 'Letto direttamente: gli appunti di Liebmann nell’edizione del 1954 e nella pagina in rete; l’articolo di Wirsching nelle parti che riguardano la fonte e il passo sull’est. Solo tramite altri: il manoscritto. «Vielleicht — und wohl besser» sono parole degli appunti di Liebmann. Nella seconda trascrizione l’espansione con le armi è detta più nettamente e l’est resta «probabile». Non è il programma dello sterminio.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C202
+  claim: 'Georg Elser, falegname, nasce a Hermaringen, nel Württemberg, il 4 gennaio 1903: nell’autunno 1938 ha trentacinque anni.'
+  claim_type: data
+  sources:
+  - ref: Verbale degli interrogatori di Georg Elser, Berlino, 19-23 novembre 1939, Bundesarchiv R 3001/23100, trascrizione del Georg-Elser-Arbeitskreis
+    type: primaria
+    temporal_proximity: due settimane dopo l’attentato
+    independence: 'verbale della Gestapo: parole di un detenuto, trascritte da chi lo interrogava'
+    locator: 'generalità e inizio del primo giorno: «geb. 4.1.03 Hermaringen/Württemberg […] ledig, Schreiner»; «Ich wurde am 4.1.1903 in Hermaringen […] geboren» — https://www.georg-elser-arbeitskreis.de/texts/geverhoer1.htm'
+    access: aperta
+  - ref: Manfred Wichmann, Johann Georg Elser, Deutsches Historisches Museum, LeMO, 14 settembre 2014
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: istituzione museale
+    locator: 'intestazione «Tischler»; voci 1903 e 1922: «4. Januar: Johann Georg Elser wird in Hermaringen (Württemberg) […] geboren» — https://www.dhm.de/lemo/biografie/johann-georg-elser'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'chi è: mestiere ed età'
+  limitations: 'Letto direttamente: la prima pagina del verbale e la voce del museo, in tedesco. Solo tramite altri: nulla. Falegname è il mestiere imparato; dal 1936 al 1939, secondo il museo, lavora come manovale in una fabbrica di Heidenheim. Il museo mette la decisione nel novembre 1938, il verbale nell’autunno (C60): l’età non cambia.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C203
+  claim: 'Il 30 novembre e l’8-9 dicembre 1941 almeno venticinquemila ebrei del ghetto di Riga sono fucilati nel vicino bosco di Rumbula da unità tedesche di SS e polizia e dai loro ausiliari lettoni: prima della risposta a Lohse del 18 dicembre.'
+  claim_type: numero
+  sources:
+  - ref: United States Holocaust Memorial Museum, voce Riga
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: istituzione museale
+    locator: 'parte sul ghetto: «On November 30 and December 8-9, at least 25,000 Jews from the Riga ghetto were shot by German SS and police units and their Latvian auxiliaries in the nearby Rumbula Forest» — https://encyclopedia.ushmm.org/content/en/article/riga'
+    access: aperta
+  - ref: Einsatzgruppe A, rapporto segreto senza data, documento 2273-PS, trad. inglese parziale in Nazi Conspiracy and Aggression, IV, Avalon Project, Yale
+    type: primaria
+    temporal_proximity: rapporto posteriore alla metà di dicembre 1941
+    independence: parola degli uccisori, che contano i morti per i superiori
+    locator: 'sezione 2, Latvia: «as the result of an action ordered and carried out by high authorities and Police chiefs, 27,800 were executed in Riga at the beginning of December 1941» — https://avalon.law.yale.edu/imt/2273-ps.asp'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cosa accade mentre Lohse aspetta la risposta
+  limitations: 'Letto direttamente: la voce del museo e la traduzione inglese parziale del rapporto. Solo tramite altri: l’originale tedesco del rapporto. Il rapporto dà 27.800 morti e parla solo dell’inizio di dicembre: «almeno venticinquemila» sta sotto le due cifre. Successione di date, non effetto della lettera di Lohse.'
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C204
+  claim: Lipa e Hanna Majmon, fratello e sorella, di Józefów, furono uccisi il 13 luglio 1942.
+  claim_type: fatto
+  sources:
+  - ref: Yossi Avni, Jozefow {Bilgorajski}, Poland, 1715 - 13/7/1942, opuscolo di storia familiare e del paese, in inglese, Haifa (PDF del 30 novembre 2009)
+    type: secondaria
+    temporal_proximity: 67 anni dopo
+    independence: figlio di una loro sorella, emigrata nel 1940; si basa sui racconti di famiglia e su documenti
+    locator: 'p. 2: «They had six children: Rivka, Efraim, Hava, Menashe, Lipa and Hanna. Lipa and Hanna’le were murdered by the Nazis on July 13,1942» — http://bloodandfrogs.com/wp-content/uploads/encyclopedia/poland/Jozefow_eng.pdf'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: due persone uccise quel giorno, con il loro nome
+  limitations: 'Letto direttamente: l’opuscolo, in inglese. Solo tramite altri: nulla; la banca dati dei nomi di Yad Vashem non si è aperta e la lapide non è stata letta. Unica fonte, un nipote; la madre era partita nel 1940 e non vide. Non dice come né dove morirono, né che cosa fu della loro madre Chaya. Il mestiere non c’è: erano ragazzi (C205). Il padre Josef era morto nel 1938.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C205
+  claim: In una fotografia della famiglia Majmon fatta a Józefów nel 1936, e spedita alla sorella Rivka in Palestina, Lipa è un bambino e Hanna, detta Chanale, è molto piccola.
+  claim_type: fatto
+  sources:
+  - ref: Yossi Avni, Jozefow {Bilgorajski}, Poland, 1715 - 13/7/1942, opuscolo di storia familiare e del paese, in inglese, Haifa (PDF del 30 novembre 2009)
+    type: primaria
+    temporal_proximity: fotografia del 1936; didascalia di circa 73 anni dopo
+    independence: fotografia di famiglia, nomi messi da un nipote
+    locator: 'p. 6, fotografia letta come immagine, con i nomi «Lipa» e «Chanale»; didascalia: «A picture of Rabbi Josef Majmon family was taken in 1936 in Jozefow and sent to my aunt Rivka Majmon in Kibbutz Shefaym Israel» — http://bloodandfrogs.com/wp-content/uploads/encyclopedia/poland/Jozefow_eng.pdf'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: qualcosa di loro da vivi, al posto del mestiere
+  limitations: 'Letto direttamente: la pagina con la fotografia. Solo tramite altri: nulla. Le età non sono scritte: si vede un bambino in piedi e una bimba piccola, e non si può dire quanti anni avessero nel 1942. La didascalia dice Israele; nel 1936 era la Palestina sotto mandato britannico.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C206
+  claim: Il 22 luglio 1942 i tedeschi cominciano a deportare in massa gli ebrei dal ghetto di Varsavia verso Treblinka; entro settembre sono circa 265.000.
+  claim_type: data
+  sources:
+  - ref: Przemysław Batorski, The Archive’s guardian, teacher, man of letters. Israel Lichtensztajn, Jewish Historical Institute, Varsavia
+    type: secondaria
+    temporal_proximity: ricostruzione recente
+    independence: istituto che conserva l’archivio
+    locator: 'parte Hide the Archive: «On July 22, 1942, the Germans began mass deportations from the Warsaw ghetto to the Treblinka extermination camp» — https://www.jhi.pl/en/articles/the-archives-guardian-teacher-man-of-letters-israel-lichtensztajn,5171'
+    access: aperta
+  - ref: United States Holocaust Memorial Museum, voce Deportations to and from the Warsaw Ghetto
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: istituzione museale
+    locator: «Between July and September 1942, German SS and police units, supported by non-German auxiliaries, deported about 265,000 Jews from the Warsaw ghetto to their deaths in the Treblinka killing center» — https://encyclopedia.ushmm.org/content/en/article/deportations-to-and-from-the-warsaw-ghetto
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: perché si seppelliscono le casse proprio allora
+  limitations: 'Letto direttamente: le due pagine, in inglese. Solo tramite altri: nulla. Il giorno viene dall’istituto di Varsavia; il museo di Washington nella voce dà il mese e la cifra. Un’altra pagina dell’istituto di Varsavia dà circa 300.000 uccisi fino al 21 settembre.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C207
+  claim: 'Nel testamento scritto in quei giorni Izrael Lichtensztajn chiede che sia ricordata la figlia e la chiama per nome: Margalit (l’istituto di Varsavia scrive Margolit) ha venti mesi e parla già bene lo yiddish.'
+  claim_type: citazione
+  sources:
+  - ref: Testamento di Izrael Lichtensztajn, estate 1942, trad. inglese da Joseph Kermish (a cura di), To Live with Honor and Die with Honor!..., Yad Vashem, 1986, brano in 70 Voices, 27 gennaio 2015
+    type: primaria
+    temporal_proximity: testo dell’estate 1942
+    independence: scritto dal padre; brano scelto da un progetto di memoria
+    locator: «I wish my little daughter to be remembered. Margalit is 20 months old today. She has fully mastered the Yiddish language, and speaks it perfectly» — https://www.70voices.org.uk/content/day3
+    access: aperta
+  - ref: Przemysław Batorski, The Archive’s guardian, teacher, man of letters. Israel Lichtensztajn, Jewish Historical Institute, Varsavia
+    type: secondaria
+    temporal_proximity: ricostruzione recente
+    independence: istituto che conserva l’archivio
+    locator: «In 1940 their daughter Margolit was born»; «It was then that Gela and Margolit were also murdered» — https://www.jhi.pl/en/articles/the-archives-guardian-teacher-man-of-letters-israel-lichtensztajn,5171
+    access: aperta
+  - ref: Joseph Kermish (a cura di), To Live with Honor and Die with Honor!... Selected Documents from the Warsaw Ghetto Underground Archives «O.S.», Yad Vashem, 1986
+    type: primaria
+    temporal_proximity: testi del 1940-1943, edizione del 1986
+    independence: edizione dei documenti
+    locator: 'volume non consultato: citato come fonte del brano da 70 Voices'
+    access: non_aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il nome della bambina, scritto dal padre
+  limitations: 'Letto direttamente: il brano del testamento in inglese e la pagina dell’istituto. Solo tramite altri: il volume di Kermish e l’originale yiddish. Integra C188: il nome mancava solo nella traduzione abbreviata letta lì, che data il testo 31 luglio 1942. Lei e la madre furono uccise nella primavera del 1943, all’inizio della rivolta del ghetto.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
