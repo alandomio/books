@@ -45,6 +45,7 @@
 #                                      paragraphs it names may change; then the factual regression check
 #   ./ralph.sh <chapter> sources       The details of the plan the ledger lacks (marked ◊ by the Architect): the Researcher
 #                                      opens their sources and adds entries; the ones already there do not change
+#   ./ralph.sh <chapter> restore      Words an earlier version had, put back as restored_N.yaml says, then the fact check
 #   ./ralph.sh <chapter> insert        Approved words, put in by exact replacement as author_insertions_N.yaml
 #                                      says, with their sources into the ledger; then the fact check and the regression
 #                                      check. Nothing revises them: every finding goes to the author
@@ -406,7 +407,7 @@ esac
 shift
 while [[ $# -gt 0 ]]; do
   case "$1" in
-    all|architect|researcher|architect2|writer|writer1|writer2|adversarial|ratchet|editorial|editorial_check|editor|reviewer|book_light|reader|lint|status|adopt|corrections|insert|sources|passages|author_ok)
+    all|architect|researcher|architect2|writer|writer1|writer2|adversarial|ratchet|editorial|editorial_check|editor|reviewer|book_light|reader|lint|status|adopt|corrections|insert|restore|sources|passages|author_ok)
       PHASE="$1"; shift ;;
     --force)    FORCE=true; shift ;;
     --dry-run)  DRY_RUN=true; shift ;;
@@ -742,6 +743,8 @@ people through scenes, actions and conflicts.
 - Never invent a decisive event or statement. A fictional figure is declared as such.
 - Interpretation, metaphor and modern analogy are free; a succession of events is not turned into a single cause.
 - Doubt lives in a word of the story, never in a refrain. Sources and scholars stay out unless they are characters.
+- Length is never a reason (author, REG-91): no word is cut or added to reach a number. A cut must make the page better, and
+  its reason is in the text: a repetition, a digression that loses the reader, a joke explained. In doubt, the words stay.
 - This chapter has its own form. The voice is the book's; the skeleton, motifs, tricks and ending of another chapter,
   the Confucius (chapter 1) first of all, are not to be copied.
 ENDPACT
@@ -774,7 +777,8 @@ P1, significant, does not block: a causal shortcut (one event suggested as the o
   something else.
 P2, improvement. P3, preference.
 Not findings at all: an approximate date, a traditional physical description, a declared simplification, a paraphrased
-  dialogue, a plausible everyday detail, a metaphor or a modern analogy, a detail left out, a source not named.
+  dialogue, a plausible everyday detail, a metaphor or a modern analogy, a detail left out, a source not named, the length
+  of the chapter.
 A statement missing from the ledger is not false for that: check it in the sources. If it holds, or you cannot tell, it
   is at most P2, to be added to the ledger.
 Judge the text as a reader takes it, with its notes if it has any. For each finding propose the smallest change of words
@@ -793,6 +797,12 @@ inserted_note() {
   echo "The new passages and cuts listed in ${PROJECT_DIR}/author_insertions_${CHAPTER}.yaml are approved, each by the decision it names; a program
 put them in, no one rewrote the chapter. Check them as strictly as the rest. Nothing will be revised on your review: every
 finding is a proposal for the author."
+}
+
+restored_note() {
+  [[ "$(st text-origin "$CHAPTER" 2>/dev/null)" == "restored" ]] || return 0
+  echo "The only change is that the passages listed in ${PROJECT_DIR}/restored_${CHAPTER}.yaml are back. They come from an earlier
+version, and some were cut before any fact check: check each one as a new statement, with its source opened."
 }
 
 # How a finding is written (all reviewers).
@@ -1137,8 +1147,8 @@ $(counterfactual_rule)
 - Update the factual NUFs with verified claim ids; keep understanding NUFs neutral about the result. A NUF asks only
   for what the reader must take away, not for a list, a source or a degree of certainty.
 - Keep the plan short, about 2,000 words: it is a story line for the Writer, not a second ledger. The chapter's length
-  follows the story: 2,500-4,000 words as orientation. Longer targets and beat lists in ${STRUTTURA} come from the old
-  book: drop them, write no target per beat.
+  follows the story: 2,500-4,000 words are only an orientation, and nothing the story needs is left out to stay within
+  them. Targets and beat lists in ${STRUTTURA} come from the old book: drop them, write no target per beat.
   Keep the NUF lines in the form utility(category) [BLOCCANTE] or [QUALITATIVO]: the runner numbers them.
 - A detail the story needs and the ledger lacks may enter the plan with the mark ◊ after it, and its source in a section
   "## Fuori dal registro": the Researcher opens that source before anyone writes, and what does not hold is taken out.
@@ -1191,7 +1201,7 @@ ${feedback_directive}
 ## Rules
 - Follow the design of the validated struttura, not a mechanical order; the form fits this chapter's material.
 - Open on a scene and a tension. The chapter's question is alive in the first page, asked or not. The length follows
-  the story: 2,500-4,000 words as orientation, no target to fill.
+  the story: 2,500-4,000 words are only an orientation, neither a target to fill nor a limit.
 - Give time where the emotion is and run where it is not. Where a scene has already said it, do not comment.
 - Where the plan integrates the counterfactual, state it as a hypothesis, with possible and not certain outcomes, in the
   place the plan gives it; where the plan omits it, leave it out and do not tell the reader why.
@@ -1240,7 +1250,10 @@ ${voice}
 Facts, names, dates and qualifications that do not move the story; doubts repeated after the first; sources named that
 are not characters; comments that explain what the scene has already said; the same maxim-at-the-end cadence where it
 has become predictable; redundant demonstrations; superfluous transitions; anything the ledger shows was already explained.
-There is no quota of cuts: a draft that works loses little.
+There is no quota of cuts and no length to reach: a draft that works loses nothing. Cut only where the page is better without
+the passage, for a reason that is in the text, never in the count. A concrete detail, a comic turn or a clarification that
+helps the reader stays. In your result, field cuts: one item for each clause or longer passage removed, with its first
+words (quote), the reason, and what the reader loses (loss).
 
 ## Preserve
 Scenes, dialogue, the narrator's presence, metaphors and paradoxes that do something, recurring motifs, the ending, the
@@ -2163,7 +2176,7 @@ now rewritten it for the reader (selection, order, voice, footnotes). You check 
 
 $(blocking_rule)
 
-$(inserted_note)
+$(inserted_note)$(restored_note)
 
 ## What counts as a regression (BLOCKING)
 Compare the statements of the new text, footnotes included, with the approved text and the ledger. A regression is a P0
@@ -2208,7 +2221,8 @@ ${voice}
 1. Read ${STYLE_BIBLE} — the contract with the reader, irony, editorial principles
 2. Read ${CHAPTER_FILE} — the text to revise, in place. Read it whole, as a reader, before touching it
 3. Read ${READER_REVIEW} — an independent reader's review of this very text: where the reader slows down, gets lost or
-   stops. It describes problems; the remedy is yours. Where it asks for more, first look for what is in the way
+   stops. It describes problems; the remedy is yours. Where the reader lacks a word to follow, add it. A remark that
+   wants the chapter shorter without naming a passage and what it costs the reader is not a task: drop it
 4. Read ${ADVERSARIAL} and ${review} — the findings that did not block (P1 and P2) on sentences still in the text: repair
    the P1 with the smallest change of words; take the P2 only if the sentence gains
 5. Read ${VALIDATA} — the arc, the motifs and the place of the counterfactual
@@ -2217,11 +2231,14 @@ ${voice}
 
 ## Rules
 - Cut or shorten what is redundant or predictable: a comment that explains the scene, a cadence repeated paragraph after
-  paragraph, a doubt said twice, a name or a date that never comes back, a transition that announces. No quota.
+  paragraph, a doubt said twice, a name or a date that never comes back, a transition that announces. No quota, and no length to
+  reach: the text may end longer or shorter. A clarification is not paid for with a cut somewhere else.
+- In your result, field cuts: one item for each clause or longer passage removed, with its first words (quote), the reason,
+  which is in the text and never in the count, and what the reader loses (loss). If the loss is greater, it stays.
 - Keep scenes, dialogue, motifs, metaphors, the narrator's presence, what the review lists as not to be touched, and the
   ending. Do not make the prose neutral or academic.
 - Never drop an essential qualification for the sake of rhythm: find a better sentence for it.
-- The running text must not get longer: the runner counts. No new facts, numbers or quotes, and no new cautions.
+- No new facts, numbers or quotes, and no new cautions.
 - Do not reorder sections. Keep the join between paragraphs natural.
 - A statement that goes takes its note with it, unless the note still serves another statement. ${NOTES_FORMAT}
 - No phrases about the research process, no claim ids.
@@ -2616,6 +2633,17 @@ run_insert() {
   run_editorial_check
 }
 
+# Words an earlier version of this chapter had, put back by exact replacement as restored_N.yaml says (author, REG-91).
+# The program refuses words that version does not have. Then the facts are checked, as after the last pass.
+run_restore() {
+  divider "↩️  WORDS PUT BACK — Chapter ${CHAPTER}"
+  if $DRY_RUN; then ok "[DRY-RUN] Would put back the passages and check their facts"; return 0; fi
+  require_register
+  local summary; summary=$(st restore "$CHAPTER") || { err "Nothing was put back."; exit 1; }
+  ok "$summary"
+  run_editorial_check
+}
+
 run_editorial_pass() {
   divider "✍️  EDITORIAL PASS — Chapter ${CHAPTER}"
   if is_inserted; then
@@ -2675,7 +2703,9 @@ Write your review in Italian, in Markdown, with these parts:
    - **Da preservare:** what must survive the change (an idea, a nuance of certainty, a detail that works).
    Order the findings by gravity. Report what you actually find; 8 to 20 findings is typical, fewer is fine.
 4. **Da non toccare**: the passages and choices that work best and should be kept as they are, with the first words quoted.
-5. **Lunghezza**: the chapter's approximate length and, if you think it should change, a target in words with the reason.
+5. **Tagli**: only the passages the page would be better without. For each: the first words quoted, the reason, which is in the text (a repetition, a digression that loses the reader, a joke explained), and what the reader loses by keeping it. If there are none, say so.
+
+The chapter's length is not yours to judge: give no word count, no target and no total to cut, and never lower a score because the chapter is long or short.
 
 Use one Markdown heading (##) for each part. Address no one: write the review impersonally.
 Do not modify any file. Your final message is the review itself, nothing else.
@@ -2908,6 +2938,7 @@ case "$PHASE" in
   corrections) run_author_corrections ;;
   passages)    run_passages ;;
   insert)      run_insert ;;
+  restore)     run_restore ;;
   sources)     run_sources ;;
   adopt)       if $AUTHOR_TEXT; then st adopt "$CHAPTER" --author; else st adopt "$CHAPTER"; fi && show_status ;;
   author_ok)   st author-ok "$CHAPTER" ;;

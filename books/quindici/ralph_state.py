@@ -38,7 +38,8 @@ was met.
   deterministically.
 - The subtraction pass has the last word on rhythm (delegated, REG-24): on an APPROVED text the independent reader reviewed, it runs
   once more with that review as its input (the editorial phase in mode "cut")
-  and must not lengthen the text. Only the regression check follows; the cut
+  and may end longer or shorter: length is never a gate (author, REG-91).
+  Only the regression check follows; the cut
   text keeps the approval once the check, or the ratchet on its findings, is
   clear.
 - Only a P0 finding blocks: a substantial falsehood or a serious breach of the
@@ -107,6 +108,9 @@ METADISCOURSE_READABLE = ("«questo capitolo», «questi capitoli», «di/in que
 NOTE_REF_RE = re.compile(r"\[\^([^\]\s]+)\](?!:)")
 NOTE_DEF_RE = re.compile(r"^\[\^([^\]\s]+)\]:\s*\S")
 EDITORIAL_KEEP = ("kept", "cut", "regressed")
+# What a pass that removes something says about it: recorded for the author, never a gate (author, REG-91).
+CUTS_EXAMPLE = [{"quote": "first words of the passage removed", "reason": "repetition | digression | joke explained | ... "
+                 "(in the text, never the length)", "loss": "what the reader loses"}]
 # The Reviewer may correct the text only in these chapters. In all the others it judges and proposes (author, REG-59): the
 # Writer's last pass takes its proposals, and a P0 finding gets one targeted revision.
 REVIEWER_REWRITES = ("1",)
@@ -537,11 +541,11 @@ class Book:
         return self.chapter_state(ch)
 
     def cut_text(self, ch: str, m: dict | None = None) -> bool:
-        """The current text is the last subtraction pass's, or that text after the targeted revision of
-        the regressions its check found."""
+        """The current text is the last subtraction pass's, or that text with earlier words put back (restore),
+        or either after the targeted revision of the regressions its check found."""
         m = m if m is not None else self.load_manifest(ch)
         lin = m.get("lineage") or []
-        idx = [i for i, x in enumerate(lin) if x["by"] == "cut"]
+        idx = [i for i, x in enumerate(lin) if x["by"] in ("cut", "restored")]
         if not idx or lin[-1]["sha"] != self.artifact_hash(ch, "chapter"):
             return False
         return all(b == "ratchet" for b in self._lineage_since(ch, m, idx[-1]))
@@ -1051,7 +1055,7 @@ class Book:
         self._check_prose(text)
         before = body_words(self.paths(ch)["draft"].read_text(encoding="utf-8"))
         return EXIT_OK, "DONE", {"summary": f"WRITER2 DONE ({before} -> {body_words(text)} words in the text, "
-                                            f"{len(note_blocks(split_blocks(text)))} notes)"}
+                                            f"{len(note_blocks(split_blocks(text)))} notes)", "cuts": res.get("cuts")}
 
     @staticmethod
     def _check_prose(text: str) -> None:
@@ -1323,11 +1327,10 @@ class Book:
                                  + "); changed too: " + ", ".join(outside))
         what = {"author": f"AUTHOR'S CORRECTIONS DONE (changed {', '.join(changed) or 'nothing'})",
                 "light": "REPETITION FIX DONE", "cut": "LAST SUBTRACTION DONE"}.get(pending.get("mode"), "EDITORIAL DONE")
-        if pending.get("mode") == "cut" and words > before:
-            raise StateError(f"the last pass must not lengthen the text: {before} -> {words} words")
         return EXIT_OK, "DONE", {"summary": f"{what} ({before} -> {words} words in the text, {notes} notes)",
                                  "words_before": before, "words_after": words, "notes": notes,
-                                 "mode": pending.get("mode", "full")} | ({"changed": changed} if changed else {})
+                                 "mode": pending.get("mode", "full")} | ({"changed": changed} if changed else {}) \
+            | ({"cuts": res.get("cuts")} if pending.get("mode") == "cut" else {})
 
     def _commit_editorial_check(self, ch, phase, res, pending, outputs, m):
         judged = res.get("locked_findings")
@@ -2239,6 +2242,52 @@ class Book:
         self.save_manifest(ch, m)
         return summary
 
+    def restore(self, ch: str) -> str:
+        """Put back words an earlier version of this chapter had and a pass cut (author, REG-91). Only words that
+        version really has, verbatim: nothing new enters here. Everything is checked before anything is written."""
+        p, m = self.paths(ch), self.load_manifest(ch)
+        path = self.root / f"restored_{ch}.yaml"
+        if not path.is_file():
+            raise StateError(f"missing input {path.name}")
+        spec_sha = sha_file(path)
+        if m.get("restored_spec") == spec_sha:
+            return "the passages are already back in the text"
+        if self.author_text(ch, m) or self.inserted_text(ch, m):
+            raise StateError("the author has worked on this text: what was cut is only proposed to them")
+        if self.gates_state(ch) != "APPROVED":
+            raise StateError(f"a passage goes back into an APPROVED text (chapter is {self.gates_state(ch)})")
+        versions = {"draft": p["draft"], "before_last_pass": p["approved_text"]}
+        text = p["chapter"].read_text(encoding="utf-8")
+        before, edits = body_words(text), load_yaml(path)["edits"]
+        for n, e in enumerate(edits, 1):
+            if e.get("from") not in versions:
+                raise StateError(f"edit {n}: from is draft or before_last_pass")
+            if not str(e.get("why") or "").strip():
+                raise StateError(f"edit {n}: say why the page is better with it")
+            old = e["old"].strip()
+            if old not in versions[e["from"]].read_text(encoding="utf-8"):
+                raise StateError(f"edit {n}: these words are not in the earlier version")
+            anchor = e.get("after") or e.get("before") or e.get("instead_of") or ""
+            if not anchor or text.count(anchor) != 1:
+                raise StateError(f"edit {n}: the place is there {text.count(anchor) if anchor else 0} times, not once")
+            sep = "\n\n" if e.get("paragraph") else " "
+            new = anchor + sep + old if e.get("after") else old + sep + anchor if e.get("before") else old
+            text = text.replace(anchor, new)
+        self._check_prose(text)
+        self._snapshot_approved(ch)
+        p["chapter"].write_text(text, encoding="utf-8")
+        after = body_words(text)
+        summary = f"RESTORED ({len(edits)} passages; {before} -> {after} words in the text)"
+        m["phases"]["editorial"] = {"status": "ok", "verdict": "DONE", "at": now_iso(),
+                                    "inputs": self.current_inputs(ch, "editorial"),
+                                    "outputs": {"chapter": sha_file(p["chapter"])},
+                                    "details": {"summary": summary, "mode": "restore", "words_before": before, "words_after": after}}
+        m["restored_spec"] = spec_sha
+        m.setdefault("lineage", []).append({"sha": sha_file(p["chapter"]), "by": "restored", "at": now_iso()})
+        m.setdefault("history", []).append({"phase": "restore", "status": "ok", "verdict": "DONE", "at": now_iso(), "summary": summary})
+        self.save_manifest(ch, m)
+        return summary
+
     # ── pilot gate ─────────────────────────────────────────────────────────
     def pilot_check(self, ch: str) -> tuple[bool, str]:
         if ch in PILOT_CHAPTERS:
@@ -2754,6 +2803,7 @@ def contract(book: Book, ch: str, phase: str, input_sha: str) -> str:
         pend = json.loads(book.pending_path(ch, phase).read_text(encoding="utf-8"))
         if pend.get("mode") == "cut":
             example["outcomes"] = {"A-01": "accettato | respinto: reason | autore: reason"}
+            example["cuts"] = CUTS_EXAMPLE
         locked_line = ("Only these paragraphs may change, by the numbering of " + str(p["paragraphs"]) + ": "
                        + ", ".join(pend["allowed"]) + ". Every other one must keep every word (a note marker may be "
                        "added): the runner compares them.\n") if pend.get("mode") == "author" else ""
@@ -2931,7 +2981,7 @@ def main(argv=None) -> int:
     s = sub.add_parser("adopt")
     s.add_argument("chapter")
     s.add_argument("--author", action="store_true")
-    for name in ("state", "status", "mode", "pilot-check", "nufs", "author-text", "author-ok", "insert", "add-sources"):
+    for name in ("state", "status", "mode", "pilot-check", "nufs", "author-text", "author-ok", "insert", "restore", "add-sources"):
         sub.add_parser(name).add_argument("chapter")
     for name in ("fresh", "passed", "ready", "result-path"):
         s = sub.add_parser(name)
@@ -3032,6 +3082,8 @@ def main(argv=None) -> int:
             print(book.ratchet_start(ch))
         elif a.cmd == "add-sources":
             print(book.add_sources(ch))
+        elif a.cmd == "restore":
+            print(book.restore(a.chapter))
         elif a.cmd == "insert":
             print(book.insert(ch))
         elif a.cmd == "text-origin":

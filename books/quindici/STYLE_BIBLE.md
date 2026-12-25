@@ -36,7 +36,7 @@
 - **Motivi e richiami** che prendono significato lungo il capitolo valgono più di una spiegazione.
 - **Il commento aggiunge un livello o si taglia.** Una quota di ambiguità resta al lettore.
 - **La chiusa** è un'immagine, un paradosso o una domanda che ridà senso al percorso. Non spiega, e dopo non viene nessuna morale.
-- **Ogni capitolo ha la sua forma.** La lunghezza segue la storia: 2.500-4.000 parole come orientamento, nessun numero da riempire.
+- **Ogni capitolo ha la sua forma.** La lunghezza segue la storia: 2.500-4.000 parole sono solo un orientamento, né un numero da riempire né un limite. Non si toglie mai una parola buona per stare in un numero (REG-91).
 
 ## Fatti, tradizioni, ricostruzioni
 

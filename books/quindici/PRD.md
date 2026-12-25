@@ -21,7 +21,7 @@ La voce è quella di `STYLE_BIBLE.md`: un narratore riconoscibile, ironico, vici
 
 ## 4. Structure
 
-Una prefazione, un'introduzione, quindici vite in ordine cronologico, una conclusione. Ogni vita: 2.500-4.000 parole come orientamento, decide la storia. La prefazione ha l'id `prefazione`, l'introduzione è il capitolo 0, la conclusione il 16. Titoli di lavoro; la domanda è una bussola, non un tema da svolgere. Le forme suggerite sono in `BOOK_ARCHITECTURE.md`.
+Una prefazione, un'introduzione, quindici vite in ordine cronologico, una conclusione. Ogni vita: 2.500-4.000 parole, solo come orientamento; decide la storia (REG-91). La prefazione ha l'id `prefazione`, l'introduzione è il capitolo 0, la conclusione il 16. Titoli di lavoro; la domanda è una bussola, non un tema da svolgere. Le forme suggerite sono in `BOOK_ARCHITECTURE.md`.
 
 | # | Chapter Title | Core Question |
 |---|---|---|

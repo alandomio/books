@@ -1032,17 +1032,63 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(p.returncode, 0, p.out)
         self.assertEqual({x: len(self.calls(x)) for x in counts}, counts, "nothing reruns")
 
-    def test_a_last_pass_that_lengthens_the_text_is_rejected(self):
+    def test_length_is_never_a_gate(self):
+        # Author, REG-91: no word is cut or added to reach a number.
+        longer = self.DRAFT + "\nUna frase che al lettore serviva.\n"
+        cuts = [{"quote": "Una", "reason": "ripetizione", "loss": "niente"}]
         self.set_scenario({"writer1": {"files": {"draft": self.DRAFT}}, "reader": self.READER,
-                           "editorial": [{"editorial": self.DRAFT + "\nUna cautela in più.\n"}, {}]})
-        p = self.ralph("1")
-        self.assertEqual(p.returncode, 1, p.out)
-        self.assertIn("must not lengthen the text", p.out)
-        self.assertEqual(self.file("chapter_1.md").read_text(), self.DRAFT)
-        self.assertEqual(self.state("1"), "APPROVED")
+                           "editorial": {"editorial": longer, "result": {"cuts": cuts}}})
         self.approve()
-        self.assertEqual(len(self.calls("reader")), 1, "a second try reuses the review")
-        self.assertEqual(self.manifest()["lineage"][-1]["by"], "cut")
+        self.assertEqual(self.file("chapter_1.md").read_text(), longer)
+        d = self.manifest()["phases"]["editorial"]["details"]
+        self.assertGreater(d["words_after"], d["words_before"])
+        self.assertEqual(d["cuts"], cuts, "what was removed, and why, is on record")
+        for phase in ("writer2", "editorial"):
+            self.assertIn("field cuts", self.calls(phase)[0]["prompt"])
+            self.assertIn("Length is never a reason", self.calls(phase)[0]["prompt"])
+        reader = self.calls("reader")[0]["prompt"]
+        self.assertIn("length is not yours to judge", reader)
+        self.assertNotIn("target in words", reader)
+        for phase in ("adversarial", "editor", "reviewer"):
+            self.assertIn("the length\n  of the chapter", self.calls(phase)[0]["prompt"], "not a finding")
+
+    def test_only_words_an_earlier_version_had_go_back(self):
+        self.set_scenario({"writer1": {"files": {"draft": self.DRAFT}}, "reader": self.READER})
+        self.approve()
+        text, old = self.file("chapter_1.md").read_text(), rs.split_blocks(self.DRAFT)[-1].strip()
+        self.assertNotIn(old, text)
+        first = rs.split_blocks(text)[0].strip()
+        edit = {"from": "before_last_pass", "old": old, "after": first, "paragraph": True, "why": "regge la chiusa"}
+
+        def restore(**over):
+            self.file("restored_1.yaml").write_text(json.dumps({"edits": [{**edit, **over}]}))
+            return self.ralph("1", "restore")
+        for over, why in (({"old": "Parole nuove."}, "not in the earlier version"), ({"why": ""}, "say why"),
+                          ({"after": "Non c'è."}, "0 times, not once"), ({"from": "altro"}, "from is draft")):
+            p = restore(**over)
+            self.assertNotEqual(p.returncode, 0)
+            self.assertIn(why, p.out)
+            self.assertEqual(self.file("chapter_1.md").read_text(), text)
+        writers = len(self.calls("editorial"))
+        p = restore()
+        self.assertEqual(p.returncode, 0, p.out)
+        self.assertEqual(self.file("chapter_1.md").read_text(), text.replace(first, first + "\n\n" + old))
+        self.assertIn("check each one as a new statement", self.calls("editorial_check")[-1]["prompt"])
+        self.assertEqual(len(self.calls("editorial")), writers, "no model writes")
+        self.assertEqual(self.state("1"), "APPROVED", "its facts are checked")
+        checks = len(self.calls("editorial_check"))
+        self.assertIn("already back", self.ralph("1", "restore").out)
+        self.assertEqual(len(self.calls("editorial_check")), checks)
+
+    def test_a_text_the_author_worked_on_gets_only_proposals(self):
+        self.approve("6")
+        line = [x for x in self.file("chapter_6.md").read_text().split("\n\n") if not x.startswith(("#", "[^"))][0].strip()
+        self.insertion("6", line, "Parole approvate.")
+        self.file("restored_6.yaml").write_text(json.dumps({"edits": [
+            {"from": "draft", "old": line, "after": "Parole approvate.", "why": "prova"}]}))
+        p = self.ralph("6", "restore")
+        self.assertNotEqual(p.returncode, 0)
+        self.assertIn("only proposed to them", p.out)
 
     def test_a_regression_of_the_last_cut_goes_through_the_ratchet(self):
         block = {"result": {"verdict": "BLOCKING", "blocking": 1}}

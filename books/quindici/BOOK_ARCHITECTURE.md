@@ -1,6 +1,6 @@
 # BOOK ARCHITECTURE: Quindici
 
-> La funzione di ogni capitolo, la storia che potrebbe raccontare e la domanda sul mondo senza il suo protagonista. Sono **suggerimenti**: l'Architect fase 2 li conferma, li cambia o li abbandona davanti al dossier. Riscritto il 23 dicembre 2026 sul nuovo contratto con il lettore (`STYLE_BIBLE.md`). Lunghezza: 2.500-4.000 parole come orientamento, decide la storia.
+> La funzione di ogni capitolo, la storia che potrebbe raccontare e la domanda sul mondo senza il suo protagonista. Sono **suggerimenti**: l'Architect fase 2 li conferma, li cambia o li abbandona davanti al dossier. Riscritto il 23 dicembre 2026 sul nuovo contratto con il lettore (`STYLE_BIBLE.md`). Lunghezza: 2.500-4.000 parole, solo come orientamento; decide la storia (REG-91).
 
 ## Capitolo per capitolo
 

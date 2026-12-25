@@ -133,7 +133,7 @@ def reader_review(gravities, overall):
         out += [f"{k}. **Dove:** sezione, «{b[:25]}».  ", f"   **Gravità:** {g}.  ",
                 "   **Problema per il lettore:** si perde.  ", "   **Azione proposta:** spostare in nota.  ",
                 "   **Da preservare:** il fatto.", ""]
-    out += ["## Da non toccare", "", "- «la prima frase».", "", "## Lunghezza", "", "Circa 100 parole."]
+    out += ["## Da non toccare", "", "- «la prima frase».", "", "## Tagli", "", "Nessuno."]
     return "\n".join(out) + "\n"
 
 

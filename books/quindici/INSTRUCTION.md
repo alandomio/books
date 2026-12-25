@@ -125,8 +125,10 @@ Non si aggiungono fasi se una esistente può prendersi la responsabilità.
 - **Eccezione: la prefazione.** È il resoconto in prima persona dell'autore umano, con un prompt di voce proprio. Niente ricostruzioni: racconta ciò che è successo davvero, chi risponde delle conclusioni, come sono state controllate le fonti e con quali limiti. Si scrive per ultima.
 
 ### ✂️ Writer fase 2 — prima e ultima mano
-- **Prima mano:** toglie il ridondante e il prevedibile; non neutralizza la voce e non ha una quota di tagli. Scrive in `.ralph/chapter_X/glossary_entry.md` i concetti nuovi.
-- **Ultima mano**, dopo il lettore indipendente: revisione locale e conservativa. Ripara i P1 rimasti con il minimo cambiamento, risponde al lettore, ha l'ultima parola sul ritmo. Il testo non si allunga. Per ogni rilievo dice l'esito: accettato, respinto con il motivo, o all'autore.
+- **Prima mano:** toglie il ridondante e il prevedibile; non neutralizza la voce. Scrive in `.ralph/chapter_X/glossary_entry.md` i concetti nuovi.
+- **Ultima mano**, dopo il lettore indipendente: revisione locale e conservativa. Ripara i P1 rimasti con il minimo cambiamento, risponde al lettore, ha l'ultima parola sul ritmo. Se al lettore manca una parola per seguire, la aggiunge. Per ogni rilievo dice l'esito: accettato, respinto con il motivo, o all'autore.
+- **La lunghezza non è mai un motivo (REG-91).** Nessuna parola si toglie o si aggiunge per arrivare a un numero. Un taglio è ammesso solo se la pagina ne esce migliore, e il motivo sta nel testo: una ripetizione, una digressione che perde il lettore, una battuta spiegata. Di ogni taglio si scrive che cosa si toglie, perché, e che cosa il lettore perde. Nel dubbio le parole restano.
+- **Rimettere un taglio:** `./ralph.sh X restore` riporta nel testo, parola per parola, passaggi che una versione precedente aveva, elencati con il motivo in `restored_X.yaml`; poi controlla i fatti. Su un testo che l'autore ha già lavorato si può solo proporre.
 - **In entrambe:** una qualificazione essenziale non si toglie per il ritmo; si cerca una frase migliore.
 
 ### 🗡️ Adversarial Reviewer (controllo dei fatti)
@@ -146,7 +148,7 @@ Non si aggiungono fasi se una esistente può prendersi la responsabilità.
 - Il Writer riscrive un capitolo `APPROVED` seguendo la revisione del lettore. Poi il controllo delle regressioni confronta il nuovo testo con quello di partenza: è una regressione solo un P0 che prima non c'era. Un taglio non lo è. Seguono Editor, Reviewer in sola verifica e Book-level Reviewer.
 
 ### 📖 Lettore indipendente
-- GPT 6.2 Sol tramite Codex (REG-05), in una cartella con due soli file: il capitolo e il profilo del lettore (`PRD.md` § 2). Dice come si legge, non se è vero. **Codex si usa solo per due revisioni**, questa e quella del Reviewer. Qui al massimo due volte per testo: la revisione e la nuova lettura dopo l'ultima mano. Chi consegna riporta i token di ogni chiamata. Se ha finito la quota legge Opus 5.6 e il manifest lo dice; per ogni altro errore il runner esce con codice 7.
+- GPT 6.2 Sol tramite Codex (REG-05), in una cartella con due soli file: il capitolo e il profilo del lettore (`PRD.md` § 2). Dice come si legge, non se è vero. Non giudica la lunghezza: ogni taglio che propone indica il passaggio e che cosa costa al lettore tenerlo, altrimenti non conta (REG-91). **Codex si usa solo per due revisioni**, questa e quella del Reviewer. Qui al massimo due volte per testo: la revisione e la nuova lettura dopo l'ultima mano. Chi consegna riporta i token di ogni chiamata. Se ha finito la quota legge Opus 5.6 e il manifest lo dice; per ogni altro errore il runner esce con codice 7.
 - Rilievi di gravità alta o media → ultima mano → controllo delle regressioni → nuova lettura. Un giro solo. I voti del lettore sono una misura, non una soglia.
 
 ### ⚖️ Editor (cancelli)
@@ -239,6 +241,7 @@ Esempi che lo giustificano: abbandonare l'architettura suggerita di un capitolo 
 ./ralph.sh 1 adopt           # accetta le modifiche a mano dell'autore; le fasi successive diventano obsolete
 ./ralph.sh 3 author_ok       # registra che l'autore ha letto questo testo (capitoli 3, 4, 13, 14; solo su sua parola)
 ./ralph.sh 2 sources         # apre le fonti dei dettagli che il piano segna con ◊ e le aggiunge al registro delle prove (REG-66)
+./ralph.sh 8 restore         # rimette passaggi tagliati, da restored_8.yaml (REG-91); poi il controllo dei fatti
 ./ralph.sh 1 insert          # le parole approvate in author_insertions_1.yaml entrano esatte, con le loro fonti (REG-63); poi due controlli dei fatti
 ./ralph.sh 1 passages        # analisi e versioni di prova di un passaggio (author_passages_1.md); il capitolo non cambia
 ./ralph.sh registro          # controlla il registro delle decisioni e le attribuzioni all'autore
