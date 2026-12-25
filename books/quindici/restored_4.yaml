@@ -1,0 +1,14 @@
+# Capitolo 4: passaggi tagliati che tornano nel testo, parola per parola (REG-91, REG-92). Poi il controllo dei fatti.
+edits:
+- from: draft
+  old: Bastava essere dentro il patto, e la parola dell'ultimo impegnava anche il primo.
+  instead_of: Bastava essere dentro il patto.
+  why: Prepara «la parola di uno impegnava tutti», che senza questa frase arriva dal nulla.
+- from: draft
+  old: L'anno dopo, sotto il monte Uhud, vinsero i Meccani, e corse la voce che Maometto fosse morto.
+  instead_of: L'anno dopo, sotto il monte Uhud, vinsero i Meccani.
+  why: Prepara la scena in cui Omar non crede alla morte.
+- from: draft
+  old: 'Altre ancora avevano un profeta loro: il più forte, Musaylima, ci è noto attraverso i vincitori, che lo chiamano il bugiardo.'
+  instead_of: Altre ancora avevano un profeta loro.
+  why: 'Dice chi racconta: i vincitori.'

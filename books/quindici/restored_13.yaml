@@ -1,0 +1,14 @@
+# Capitolo 13: passaggi tagliati che tornano nel testo, parola per parola (REG-91, REG-92). Poi il controllo dei fatti.
+edits:
+- from: draft
+  old: Doveva fare caldo, e in un laboratorio di luglio non c'è molto da fare, per un ospite, se non guardare gli altri che lavorano.
+  after: Passarono ore.
+  why: Fa sentire l'attesa, e prepara chi se ne va e chi resta.
+- from: draft
+  old: 'Forse bastava il naso: l''ammoniaca sa di stalla chiusa, e chi l''ha sentita una volta non la confonde.'
+  after: mostrò ai due della BASF che cos'era.
+  why: L'unico odore della scena.
+- from: draft
+  old: 'Costa molta energia, e una parte dell''azoto non si ferma nelle piante: scappa nell''aria e nell''acqua, e fa danni anche lì.'
+  after: di un secolo di operai, di agronomi e di fabbriche.
+  why: 'È il costo dei concimi: senza, il bilancio pende da una parte sola.'

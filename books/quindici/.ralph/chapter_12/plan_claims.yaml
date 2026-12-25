@@ -1,0 +1,152 @@
+- claim_id: C148
+  claim: 'Louis Pasteur nasce a Dole venerdì 27 dicembre 1822, alle due del mattino: l''11 marzo 1879 ha cinquantasei anni.'
+  claim_type: data
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: 'cap. I, p. 7: «le vendredi 27 décembre 1822, à deux heures du matin, Louis Pasteur venait au monde»; la data torna a p. 535, nel discorso ufficiale per la lapide sulla casa natale — https://archive.org/details/b2485590x'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'età di Pasteur quando chiede la parola all'Accademia
+  limitations: 'Letto direttamente: Vallery-Radot, 1900. Solo tramite altri: l''atto di nascita, non aperto. L''età è un calcolo nostro sulle due date.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C149
+  claim: 'Alla Maternité, alla donna che sta morendo di febbre puerperale si prende il sangue pungendole un dito: il 12 marzo 1879 l''indice della mano sinistra, prima lavato e asciugato, e di nuovo un dito il 13. La coltura del 12 resta sterile, quella del 13 dà il microbo.'
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: 'p. 152, «Première observation»: «D''une piqûre à l''index de la main gauche […] on recueille un peu de sang […]. Les jours suivants la culture est restée stérile. Le 13, on recueille de nouveau du sang par une piqûre au doigt, qui, cette fois, se montre féconde»; p. 136, seduta del 18 marzo 1879: «Le sang recueilli au doigt par une piqûre d''épingle» — https://archive.org/details/uvresdepasteur0006past'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la goccia di sangue nel reparto: è la stessa donna di C07. Si dice che le si punge un dito, senza dire chi'
+  limitations: 'Letto direttamente: tutti e due i resoconti di Pasteur; coincidono la Maternité, il servizio di Hervieux, il 12 marzo e la morte alle sei del mattino di domenica 16. Solo tramite altri: nulla. Pasteur usa l''impersonale («on recueille») e non dice chi tiene lo spillo: non si può scrivere che la punge lui. Il primo prelievo non diede niente; l''ultimo da viva, il 15, fu preso al piede.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C150
+  claim: 'Il 5 maggio 1881, quando Chamberland e Roux lasciano il laboratorio per andare a Pouilly-le-Fort a inoculare il primo vaccino, Pasteur dice loro allegramente: «Surtout ne vous trompez pas de flacons!»'
+  claim_type: citazione
+  sources:
+  - ref: Émile Duclaux, Pasteur. Histoire d'un esprit, 1896
+    type: secondaria
+    temporal_proximity: 15 anni dopo
+    independence: allievo; per Pouilly-le-Fort riporta il testo francese di Roux
+    locator: 'p. 360, testo di Roux: «Surtout ne vous trompez pas de flacons! disait gaiement Pasteur lorsque, le 5 mai, nous quittions le laboratoire» — https://archive.org/details/b21959298'
+    access: aperta
+  - ref: Émile Roux, «L'œuvre médicale de Pasteur», 1896, trad. inglese di Erwin F. Smith, «The Medical Work of Pasteur», The Scientific Monthly, XXI, ottobre 1925
+    type: primaria
+    temporal_proximity: 15-17 anni dopo i fatti
+    independence: collaboratore e testimone diretto; scrive subito dopo la morte di Pasteur
+    locator: 'p. 379: «Especially do not make any mistake in the flasks, said Pasteur gayly» — https://dec.hsls.pitt.edu/files/original/8ee7db2d5c1a14c865c20801a27666c9b9fd6d33.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la battuta alla partenza, dopo la paura degli assistenti
+  limitations: 'Letto direttamente: il testo francese di Roux nella citazione di Duclaux, e la traduzione inglese del 1925. Solo tramite altri: l''edizione originale francese di Roux. È il ricordo di uno dei due destinatari, quindici anni dopo: le due fonti valgono per una. «Gaiement» vuol dire di buon umore, non che ridesse. La frase è del 5 maggio, non del giorno in cui gli assistenti lessero il programma, firmato il 28 aprile.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C151
+  claim: 'Fra il morso di un cane rabbioso e i primi sintomi passano di solito settimane: Pasteur, nel 1886, dice che la rabbia si manifesta soprattutto fra i quaranta e i sessanta giorni. Già nel febbraio del 1884 si chiedeva se quell''intervallo non bastasse per rendere resistente chi era stato morso, prima che la malattia cominciasse.'
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: 'p. 619, comunicazione del 1° marzo 1886: «c''est surtout dans les deux mois, c''est-à-dire dans les quarante à soixante jours, qui suivent les morsures, que la rage se manifeste»; p. 585, seduta del 26 febbraio 1884: «profiter de la longue durée d''incubation de la rage pour tenter d''établir dans cet intervalle de temps, avant l''éclosion des premiers symptômes rabiques, l''état réfractaire des sujets mordus»; p. 587, 19 maggio 1884, lo stesso ragionamento — https://archive.org/details/uvresdepasteur0006past'
+    access: aperta
+  - ref: Émile Roux, «L'œuvre médicale de Pasteur», 1896, trad. inglese di Erwin F. Smith, «The Medical Work of Pasteur», The Scientific Monthly, XXI, ottobre 1925
+    type: primaria
+    temporal_proximity: 15-17 anni dopo i fatti
+    independence: collaboratore e testimone diretto; scrive subito dopo la morte di Pasteur
+    locator: 'p. 383: «men bitten by mad dogs do not ordinarily contract rabies sooner than a month and often more after the bite» — https://dec.hsls.pitt.edu/files/original/8ee7db2d5c1a14c865c20801a27666c9b9fd6d33.pdf'
+    access: aperta
+  - ref: 'Renaud Suzor, Hydrophobia: an Account of M. Pasteur''s System, Chatto & Windus, Londra, 1887'
+    type: primaria
+    temporal_proximity: coeva
+    independence: medico inviato dal governo di Mauritius a studiare la cura a Parigi, dove restò molti mesi; favorevole a Pasteur
+    locator: 'pp. 24-25, dove cita Brouardel: su 170 casi 147 cominciano entro tre mesi, il più spesso nel secondo mese — https://archive.org/details/b24976325'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: perché la cura arriva dopo il morso e fa ancora in tempo; serve a capire Joseph e Louise
+  limitations: 'Letto direttamente: Pasteur, Roux in traduzione, Suzor. Solo tramite altri: le statistiche di Brouardel, lette in Suzor. L''intervallo è variabile: più breve nei bambini morsi al viso (quattro-sei settimane, Œuvres, VI, p. 632) e dopo i morsi di lupo (a volte 13-15 giorni, pp. 626-627), a volte di molti mesi. Nel 1884 è una domanda, non un risultato: «un long chemin reste encore à parcourir» (p. 585).'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C152
+  claim: 'Una volta comparsi i sintomi, la rabbia finiva con la morte: lo scrivono i medici del tempo, e ancora oggi, a quel punto, è praticamente sempre mortale. Nemmeno le iniezioni di Pasteur servivano più.'
+  claim_type: fatto
+  sources:
+  - ref: 'Renaud Suzor, Hydrophobia: an Account of M. Pasteur''s System, Chatto & Windus, Londra, 1887'
+    type: primaria
+    temporal_proximity: coeva
+    independence: medico inviato dal governo di Mauritius a studiare la cura a Parigi, dove restò molti mesi; favorevole a Pasteur
+    locator: 'p. 2: i sintomi sono «uniformly terminating in death about the fourth day» — https://archive.org/details/b24976325'
+    access: aperta
+  - ref: Annales de l'Institut Pasteur, t. I, 1887
+    type: primaria
+    temporal_proximity: coeva
+    independence: 'rivista del laboratorio di Pasteur: parte in causa'
+    locator: 'p. 81, articolo di Gamaleia, che cita Brouardel: «Une fois déclarée la rage se termine toujours par la mort»; p. 235: le iniezioni «n''ont aucune influence sur la rage déclarée» — https://archive.org/details/CAT30148170001'
+    access: aperta
+  - ref: Organizzazione mondiale della sanità, «Rabies», scheda informativa
+    type: secondaria
+    temporal_proximity: scheda attuale, letta il 25 dicembre 2026
+    independence: organismo sanitario internazionale
+    locator: «Once clinical symptoms appear, rabies is virtually 100% fatal» — https://www.who.int/news-room/fact-sheets/detail/rabies
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'dopo i primi segni è finita: il peso dell''attesa, per Joseph e per Louise'
+  limitations: 'Letto direttamente: Suzor, i due passi degli Annales, la scheda dell''OMS. Solo tramite altri: Brouardel, citato da Gamaleia. Gamaleia lo cita per dubitarne, e a p. 81 ricorda cinque casi di guarigione che un altro autore riteneva provati. Pasteur parla di «maladie mortelle» (Œuvres, VI, p. 587), ma fece fare iniezioni anche a malati già dichiarati, Louise compresa (Vallery-Radot, p. 625): non si dica che la dava per persa.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C153
+  claim: Le iniezioni si facevano alle undici, nello studio di Pasteur, che stava in piedi davanti alla porta aperta e chiamava per nome le persone morse.
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: 'p. 624: «Elles avaient lieu à onze heures, dans le cabinet de Pasteur qui, debout devant la porte ouverte, faisait l''appel nominal des personnes mordues» — https://archive.org/details/b2485590x'
+    access: aperta
+  - ref: 'Renaud Suzor, Hydrophobia: an Account of M. Pasteur''s System, Chatto & Windus, Londra, 1887'
+    type: primaria
+    temporal_proximity: coeva
+    independence: medico inviato dal governo di Mauritius a studiare la cura a Parigi, dove restò molti mesi; favorevole a Pasteur
+    locator: 'pp. 187-190: nel 1887, nella nuova sede, i malati si radunano alle dieci, «one hour before the time for the inoculations to begin», e a chiamare i nomi è il segretario — https://archive.org/details/b24976325'
+    access: aperta
+  - ref: Institut Pasteur su Google Arts & Culture, «The Development of the Rabies Vaccine», didascalia di un disegno di Émile Bayard del 1886
+    type: secondaria
+    temporal_proximity: disegno coevo, didascalia moderna
+    independence: istituto fondato da Pasteur
+    locator: «Le docteur Joseph Grancher vaccine tandis que Louis Pasteur fait l'appel des mordus russes, anglais, français...» — https://artsandculture.google.com/story/SQXR79_F6foELA
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la scena che si ripete, dall'autunno del 1885 ai primi mesi del 1886, all'École normale di rue d'Ulm
+  limitations: 'Letto direttamente: il genero, Suzor, la didascalia. Solo tramite altri: il disegno del 1886, conosciuto dalla didascalia e non esaminato. L''ora è confermata da Suzor; che chiamasse Pasteur lo dicono il genero e la didascalia. Vale per i primi mesi: quando il servizio si trasferì in rue Vauquelin (data non trovata) i nomi li chiamava il segretario. Non lo si mostri a fare l''appello per anni.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato

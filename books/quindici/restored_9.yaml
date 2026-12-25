@@ -1,0 +1,10 @@
+# Capitolo 9: passaggi tagliati che tornano nel testo, parola per parola (REG-91, REG-92). Poi il controllo dei fatti.
+edits:
+- from: draft
+  old: Quando una miniera era in perdita parlava di fare uno sconto.
+  after: Chacewater si accordò quasi subito per settecento sterline l'anno.
+  why: Senza, «Watt cedeva di malavoglia» non ha niente a cui cedere.
+- from: draft
+  old: Con un brevetto come il suo in tasca, conveniva rispettare i brevetti.
+  after: tutti quelli che morivano dalla voglia di farla a lui.
+  why: Spiega perché Watt gira intorno alla manovella, con ironia.

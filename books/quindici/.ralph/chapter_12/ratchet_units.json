@@ -1,0 +1,40 @@
+{
+  "iteration": 1,
+  "units": [
+    {
+      "unit": "U1",
+      "findings": [
+        {
+          "id": "B-01",
+          "class": "manuscript_error",
+          "claim_ids": [
+            "C72",
+            "C69",
+            "C81"
+          ],
+          "quote": "Sui cani la cosa funzionava: quell'estate una commissione ne confrontò ventitré vaccinati e diciannove no",
+          "problem": "After P41 the reader takes «la cosa» as the dried cord given after the bite, and believes an official commission had tested it a year before Joseph. The 23 dogs of 1884 were vaccinated before exposure, with virus weakened by passage in monkeys (Pasteur, Œuvres, VI, pp. 586-587 and 600). In the June 1884 speech quoted in this same paragraph Pasteur says the oxygen method cannot yet be applied to rabies (Œuvres, VII, p. 369). The dried cord is presented as the new method in October 1885 (VI, pp. 603-604). It changes the order of events and what was known when Joseph was treated, and it contradicts P51.",
+          "fix": "«Sui cani, con un vaccino di prima del midollo e dato prima del morso, qualcosa funzionava già: quell'estate una commissione ne confrontò ventitré vaccinati e diciannove no», leaving the rest of the sentence as it is.",
+          "review_section": "### B-01 — P0, FACT (manuscript_error) — P43 — C72, C69, C81\n- **Citazione:** «Sui cani la cosa funzionava: quell'estate una commissione ne confrontò ventitré vaccinati e diciannove no»\n- **Prova:** certezza alta.\n  - *Œuvres*, VI, pp. 586-587, 19 maggio 1884: il virus si indebolisce passando «de singe à singe» e si rinforza nei conigli. Il midollo seccato non c'è.\n  - *Œuvres*, VI, p. 600: i ventitré cani sono «rendus réfractaires par des inoculations préventives», e solo dopo esposti alla rabbia.\n  - *Œuvres*, VII, p. 369, il discorso del giugno 1884 citato in questo stesso paragrafo: «Il y a, quant à présent, impossibilité d'appliquer au virus rabique la méthode d'atténuation des virus par l'oxygène».\n  - *Œuvres*, VI, pp. 603-604, ottobre 1885: il metodo delle note precedenti era «plus scientifique que pratique», e su venti cani Pasteur non ne avrebbe garantiti più di quindici o sedici. Il midollo seccato arriva dopo.\n- **Il lettore crede** che un anno prima di Joseph una commissione ufficiale avesse già provato la cura appena spiegata, cioè il midollo seccato dato dopo il morso. Cambia l'ordine degli eventi, e cambia quanto Pasteur sapeva quando decise sul bambino. P51 dice il contrario: «in prova sui cani da poche settimane».\n- **Intervento minimo:** «Sui cani, con un vaccino di prima del midollo e dato prima del morso, qualcosa funzionava già: quell'estate una commissione ne confrontò ventitré vaccinati e diciannove no […]». Il resto della frase resta. Nel registro, aggiungere a C72 il metodo e le pagine.\n- **Costo:** una dozzina di parole e l'attacco secco «la cosa funzionava». In cambio l'esitazione di P51 pesa di più.\n- **Esito:** aperto"
+        }
+      ],
+      "rejected_before": [],
+      "paragraphs": [
+        {
+          "id": "P43",
+          "current": "Sui cani la cosa funzionava: quell'estate una commissione ne confrontò ventitré vaccinati e diciannove no, e dei primi non se ne ammalò nessuno, degli altri quattordici. Restavano gli uomini, e Pasteur in giugno spiegò in un discorso qual era la difficoltà. Di cento persone morse da un cane rabbioso, disse, se ne ammalano soltanto dieci. Le altre novanta stanno bene comunque. Come si fa a provare un rimedio, se bisogna aspettare per mesi un risultato che nella maggior parte dei casi non si produce? «A lungo», disse, «ho pensato ai condannati a morte».",
+          "proposed": "Sui cani qualcosa funzionava già, ma era un vaccino più vecchio, senza midolli appesi, e andava dato prima del morso: quell'estate una commissione ne confrontò ventitré vaccinati e diciannove no, e dei primi non se ne ammalò nessuno, degli altri quattordici. Restavano gli uomini, e Pasteur in giugno spiegò in un discorso qual era la difficoltà. Di cento persone morse da un cane rabbioso, disse, se ne ammalano soltanto dieci. Le altre novanta stanno bene comunque. Come si fa a provare un rimedio, se bisogna aspettare per mesi un risultato che nella maggior parte dei casi non si produce? «A lungo», disse, «ho pensato ai condannati a morte»."
+        }
+      ],
+      "context_before": {
+        "id": "P42",
+        "text": "«Vostro padre», scrisse Marie ai figli, il 29 maggio del 1884, parla poco con me, dorme poco, si alza all'alba, «in una parola continua la vita che ho cominciato con lui trentacinque anni fa, oggi»."
+      },
+      "context_after": {
+        "id": "P44",
+        "text": "Ci pensava dal 1879, almeno. In settembre scrisse all'imperatore del Brasile, Dom Pedro II, che era un uomo colto e un suo ammiratore. Sull'uomo non aveva ancora osato tentare niente. Ma se fosse stato re, o imperatore, o presidente di una repubblica, ecco che cosa avrebbe fatto: alla vigilia dell'esecuzione avrebbe offerto al condannato di scegliere fra la morte e le inoculazioni contro la rabbia. C'era poi il colera. Ai condannati se ne poteva far ingerire una coltura, e quando si fossero ammalati provare su di loro i rimedi. Se Sua Maestà era d'accordo, lui era pronto a partire per Rio de Janeiro."
+      }
+    }
+  ],
+  "notes_dropped": []
+}

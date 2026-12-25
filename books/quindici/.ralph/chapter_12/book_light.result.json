@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "chapter": "12",
+  "phase": "book_light",
+  "input_sha256": "563194e1c6f7004c995bf88ba59bce4275b2a183e166ecaa7695c45856eb8dc1",
+  "verdict": "PASS",
+  "repetitions": [
+    {
+      "kind": "opening",
+      "other_chapter": "9",
+      "justified": true,
+      "justification": "Si comincia sorridendo, su un personaggio minore e sul suo stato d'animo: il signor Wilson che non dorme, il dottor Hervieux che ha «una paura terribile». È il quinto capitolo di fila, dall'8, che apre così. È il primo punto al limite. Il piano escludeva «un signor Tale e il suo stato d'animo, come nel 9», e nello stesso tempo prescriveva la paura di Hervieux nel primo beat (C01). Di Wilson ride il narratore, e la sua frase fa paragrafo da sola. Hervieux è l'avversario: la battuta la dice lui, in pubblico, dopo una lettura su donne che muoiono. Porta la domanda del capitolo, cioè come si vede quello che non si vede. Più avanti la paura passa a Pasteur, e lì è vera. La sezione finisce su una morte, senza sorriso. (Anche con: 8, 10, 11.)"
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "Nella prima scena qualcuno disegna o annota quello che gli altri non vedono: lo studente con i suoi cerchi, il chimico con i puntini alla lavagna. Le due scene sono opposte. Newton lo fa in una stanza, per nessuno; Pasteur domanda il permesso e lo fa sotto gli occhi di un'Accademia. Uno trattiene, l'altro mostra, ed è la differenza fra i due uomini."
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Due parti in disaccordo nella prima pagina: i pescatori e lo straniero, i commensali di Antiochia, gli isolani e l'Ammiraglio, i medici e il chimico. Negli altri tre conta chi ha ragione. Qui il lettore lo sa già, e il testo passa alla domanda dopo: «E se avevano ragione, da che cosa ce ne si accorgeva?» Il verdetto in una riga non c'è, e il giorno seguente i due avversari sono davanti alla stessa goccia di sangue. (Anche con: 3, 7.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "9",
+      "justified": true,
+      "justification": "Una cosa che manca e che bisogna far vedere a qualcuno: il carbone non bruciato di Watt, la febbre che non viene di Pasteur. È la parentela più profonda del capitolo, e la struttura la dichiara. In Watt l'assenza si calcola, si mette in fattura e si litiga sul prezzo. Qui, su una persona sola, non si può contare: davanti a Joseph che sta bene nessuno sa che cosa gli sarebbe successo. Stesso paradosso, risposta contraria. Un terzo capitolo non lo usi."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "La prova davanti a testimoni, con l'attesa: la macchina di Karlsruhe davanti agli uomini della BASF, la pressa davanti a Fust, le pecore di Pouilly-le-Fort. Il 13 si legge subito dopo e apre così. La voce del 13 aveva avvertito, e il testo ha cambiato posto alla scena. La prova si aspetta da Parigi, di notte, attraverso una pecora che non mangia; il prato arriva dopo il telegramma, in un paragrafo. Là la prova apre il capitolo e decide chi paga. Qui è al quarto posto e riguarda uno che aveva messo per iscritto come sarebbe finita. (Anche con: 6.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "Una promessa per iscritto con una scadenza: le cinque settimane di Marx, il programma firmato da Pasteur. Il registro dell'11 chiedeva che qui il giorno arrivasse davvero, e arriva, con il conto delle pecore. Là fa ridere la promessa non mantenuta; qui fa ridere la promessa senza un «quasi», e il lettore aspetta di vedere se cade."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "Una previsione con la data, attesa da tutti: la cometa che «aveva avuto un orario, e lo aveva quasi rispettato»; la profezia di Pasteur, a cui manca proprio il «quasi». Nel passaggio precedente non era stata segnalata. Nell'8 è l'epilogo, la fanno altri dopo la morte del protagonista, e un margine è dichiarato, un mese in più o in meno. Qui la firma il protagonista in persona, a metà capitolo, senza margine, e poi ammette che era una temerarietà. La parola uguale è un caso, e i due capitoli ne hanno tre in mezzo."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "Annunciare un risultato e tenere per sé una parte: il foglio che Newton non trova; il disinfettante di Chamberland e i due malati trattati prima di Joseph, di cui all'Accademia non si parla. Il registro dell'8 chiedeva un altro perno, e il perno è un altro. I due silenzi stanno in poche righe. Newton tace quello che ha, e così si fa cercare; Pasteur tace quello che complicherebbe il racconto. Senza questi due fatti il lettore si fiderebbe troppo dei conti che vengono dopo. (Anche con: 10.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "Il silenzio fatto notare in una riga, in fondo al paragrafo: «Delle carte sul tavolo, che cosa ci fosse scritto, l'agente non dice.» (11); qui «Del disinfettante non fece parola.» e «In ottobre, quando presentò all'Accademia delle scienze la cura sull'uomo, Pasteur non parlò di loro.» Il registro dell'11 chiedeva di fare a meno del documento che tace, ed è rispettato a metà. La differenza è che qui non tace una carta: tace un uomo, su due cose che il lettore ha appena saputo. Il piano prescrive tutti e due i fatti (C56, C78). Le due righe non portano una battuta, e la seconda chiude la sezione sui condannati nel modo più freddo possibile. Un terzo silenzio nel capitolo sarebbe di troppo. (Anche con: 3, 6, 10.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "La lite fra scienziati in pubblico: Haber e Nernst ad Amburgo, Newton e Leibniz; Koch a Ginevra, Guérin all'Accademia di medicina. Con il 13 ci sono anche cinque parole uguali di fila, «davanti a un congresso intero». Koch occupa una frase, e serve a far pesare le corone di Alessandria. Guérin è il centro comico: una zuffa vera, i padrini, un duello finito in segreteria, che negli altri due non c'è. Le cinque parole uguali sono un caso, e cambiarle non costa niente: L1. (Anche con: 8.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "L'avversario che si comporta bene: Pope che invita Haber a Cambridge dopo avere lavorato alla stessa arma sull'altro lato del fronte, l'arcivescovo che aveva preso Magonza e che poi si fa carico del vecchio Gutenberg; qui Hervieux che apre il reparto, Rossignol che manda il telegramma, Koch che inchioda le corone. Nel passaggio precedente non era stata segnalata. Altrove è un episodio solo. Qui succede tre volte ed è un motivo del capitolo: gli avversari li convincono i fatti, o li ferma una morte. Dice qualcosa sulla prova, che è il tema, e fa da contrappeso a Peter, che non perdona niente. (Anche con: 6.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Un collaboratore che muore nel mezzo della ricerca: Sackur nell'istituto di Haber, Dritzehn che lavorava di notte alla pressa; Thuillier ad Alessandria. Nel passaggio precedente non era stata segnalata. Sackur muore provando una sostanza per i proiettili, Thuillier cercando la causa di una malattia, e ai suoi funerali viene il rivale. In Haber il lavoro sulle altre sostanze continua. Qui la morte ferma per un giorno una guerra fra laboratori, in un paragrafo. I due capitoli di seguito stanno bene: sono la cura e il gas. (Anche con: 6.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Un altro che ci arriva prima o accanto, e poi sparisce: Waldvogel, Deng Xi, Jamukha; Toussaint, che trova un vaccino per le pecore e si ammala. Negli altri capitoli il rivale regge il confronto o il controfattuale. Qui è un pezzo della trama, arriva in agosto e guasta le vacanze a Pasteur. Il testo dice «alle pecore Toussaint ci era arrivato prima» e non scommette su che cosa avrebbe fatto. Il controfattuale è altrove, e non ha rivali. (Anche con: 1, 5.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Le mani degli altri: Le Rossignol con le valvole, Murdoch con gli ingranaggi, Halley con le bozze; Chamberland con i flaconi, Roux con il trapano, Grancher con l'ago. È la domanda del libro, e ogni capitolo deve rispondere con i nomi. Qui la divisione ha un senso in più: Pasteur non è medico, e il gesto che decide non può farlo lui. «Pasteur era un chimico: l'ago lo teneva Grancher.» (Anche con: 9, 8.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "Un lutto dentro la seconda sezione, in mezzo a pagine che scherzano: Edgar, Margaret, Clara; le tre figlie di Pasteur. Con l'11, che si legge prima, è quasi la stessa frase: «Negli anni di Dean Street morirono tre figli.»; «Fra il 1859 e il 1866 morirono tre delle sue figlie, Jeanne, Camille e Cécile, tutte bambine.» Il registro dell'11 chiedeva di non rifarlo in fondo alla sezione, e qui sta in mezzo: una riga, tre nomi, nessuna scena, nessun legame dichiarato con il lavoro. La sezione si chiude sul pane grattato. In Marx il lutto è il punto a cui porta tutta la sezione. La frase però si può spostare un poco dall'altra: L3. (Anche con: 9, 13.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "La morte di un bambino seguita giorno per giorno, con il padre accanto: Edgar, fra l'inverno e l'aprile del 1855; Louise, fra il 27 novembre e il 3 dicembre 1885. Sono due capitoli di seguito. Nel passaggio precedente non era stata segnalata, ed è la più delicata fra quelle nuove. Edgar è il figlio del protagonista, e la sua morte spegne la commedia delle promesse. Louise è la paziente che per il suo metodo Pasteur avrebbe dovuto rifiutare, ed è il culmine del capitolo, in una sezione sua. In Marx parla il padre, per lettera. Qui parla lei, che chiede scusa a suo padre perché non lo riconosce. Il compito è diverso, e toglierne una vorrebbe dire togliere il centro a uno dei due capitoli."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "10",
+      "justified": true,
+      "justification": "La sezione senza sorriso, che è anche la più corta: Vincennes, «Centoventitré giorni», «I villaggi», «La casa di Dahlem»; qui «Louise», 159 parole. È il nono capitolo con una sezione fredda. La chiede un fatto, come voleva il registro del 7. Altrove il freddo viene quasi sempre da un ordine o da una violenza; qui viene da un uomo che cura una bambina arrivata troppo tardi. La misura breve è giusta, perché un paragrafo in più farebbe di lei una lezione su di lui. Però la sezione più corta è anche la più fredda in otto capitoli su tredici, 2, 5, 7, 8, 10, 11, 12 e 13, e gli ultimi quattro si leggono di fila. È un'abitudine del libro: il 14 e il 15 cambino misura. (Anche con: 2, 4, 5, 7, 8, 11, 13.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "Una persona comune presa da un documento, con il nome e l'età: Mary Anne Walkley, le donne del Codice; Julie-Antoinette Poughon, Joseph Meister, Louise Pelletier. Negli altri due capitoli è un caso che illumina una teoria o una legge. Qui le persone sono la materia: il metodo chiede casi da contare, e alla porta arrivano bambini con un nome. Louise entra ed esce dal conto, e il lettore se ne accorge perché la conosce. (Anche con: 10.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "Un nome tolto da una pagina e poi rimesso: Lepaute, fuori dal libro di Clairaut e ricordata da Lalande; Louise, messa «a parte» nel conto di novembre e prima della lista l'anno dopo. Qui il nome non manca mai: Pasteur la mette da parte nominandola. A tornare è una morte e non un merito. È il modo in cui il capitolo mostra che cosa costa una percentuale, e senza questa sequenza la settima sezione resterebbe un episodio. (Anche con: 10.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "Il racconto che va avanti per lettere: le date di Marx a Engels, l'anno di posta di Newton, i lamenti di Watt; il dispaccio, le lettere di Grancher, quelle di Marie. Nell'11 le lettere portano promesse. Qui portano notizie, e la notizia buona è quella che non dice niente di nuovo: «ogni giorno Pasteur apriva la lettera sperando di annoiarsi». È il modo di raccontare un'attesa in cui, se tutto va bene, non succede nulla. (Anche con: 8, 9.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "La moglie accanto al lavoro del marito, attraverso le sue parole: Clara, Margaret, Giuseppina, Jenny; Marie, che scrive ai figli. Nel 12 e nel 13, di seguito, una moglie dice in una lettera che cosa è stato il matrimonio. Clara scrive quello che ha perso. Marie, nel giorno dell'anniversario, scrive una frase che si può prendere in due modi, e il testo non sceglie. Ha soprattutto un compito che le altre non hanno: dice le paure che all'Accademia non si dicono. Senza di lei il protagonista resterebbe quello delle cerimonie. (Anche con: 9, 10, 11.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "7",
+      "justified": true,
+      "justification": "La proposta che raffredda il lettore, fatta con cortesia e riferita senza commento: la gente da tenere sottomessa, il gas più umano degli altri mezzi, lo schiavo per natura; qui i condannati a morte chiesti all'imperatore, colera compreso. Qui qualcuno risponde, ed è un sovrano che dice di no con un ragionamento migliore del suo. Il fatto poi serve: quando arriva Joseph il lettore sa che quest'uomo un condannato lo avrebbe accettato, e capisce che cosa vuol dire che adesso esita. Nessuna allusione a quello che si fece dopo, altrove. (Anche con: 9, 13, 2.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "5",
+      "justified": true,
+      "justification": "Il controfattuale con due «forse» affiancati e il ritorno al fatto: «forse la sua alleanza si sarebbe sciolta alla prima estate, forse avrebbe retto», poi «Perse»; qui le due mattine di agosto, poi «Joseph stava bene, e questo era tutto quello che si sapeva.» Il doppio «forse» è anche nel 3. La forma somiglia, l'oggetto è nuovo: il «senza» riguarda un bambino e non la Storia (REG-93, delegata alla redazione). Nel 5 le due ipotesi sono un modo di non scommettere. Qui sono tutto quello che si può sapere, e il lettore ha già in mano le cifre. Non c'è un rivale, e non c'è la concessione con il limite, che il registro dell'11 chiedeva di non rifare. (Anche con: 3, 4, 7, 11, 13.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Due versioni che non si lasciano mettere d'accordo, una delle quali arriva molto tardi: i motivi di Clara, il ricordo di Hulin, la leggenda di Haarlem; i conigli di Roux e quelli di Loir. Hulin aveva un interesse, e il testo lo dice; la leggenda di Haarlem fa ridere. Qui una carta firmata sta contro il ricordo di un vecchio, e il narratore si ferma: «i conigli sono gli stessi». È l'ombra che ci vuole subito dopo un conto quasi perfetto. (Anche con: 10, 6.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Un suicidio, e il motivo bello che la memoria gli ha dato: Clara e il gas, Meister e la cripta di Pasteur. Sono due capitoli di seguito. In Haber è una sezione, e il dubbio resta aperto. Qui sono tre frasi in nota, e la leggenda è smentita. La nota serve, perché chi conosce la storia della cripta la cercherebbe, e la chiusa resta alle api. Nel 15 c'è una terza morte così: la racconti in un altro modo."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "10",
+      "justified": true,
+      "justification": "Un testo letto da un altro perché chi doveva leggerlo è troppo commosso: Giuseppina, che si ferma e tende il foglio a Regnaud; Pasteur, che ascolta il suo discorso letto dal figlio. Nel passaggio precedente non era stata segnalata. Là il testo l'hanno preparato altri, è un'umiliazione ed è una scena. Qui è suo, occupa una frase, e serve a mettere Pasteur seduto fra gli altri mentre sente un consiglio che nel 1881 non aveva seguito. Il fatto è attestato nei due casi, e nessuna parola è in comune."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "Un istituto per lo studioso, in tre capitoli di fila: Riazanov a Mosca, Pasteur a Parigi, Haber a Dahlem. Nel passaggio precedente non era stata segnalata. Negli altri due l'istituto dipende dallo Stato, e chi lo dirige lo perde per mano dello Stato. Qui lo pagano le offerte di mezzo mondo, sorge fra le lattughe, e chi gli dà il nome sta uscendo di scena. È il luogo dell'ultima sezione, quindi il lettore deve averlo visto costruire. (Anche con: 13.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "L'ultima sezione comincia con un grande numero sui posteri, subito diviso fra molti: la parte di umanità che mangia grazie all'ammoniaca, con gli operai e gli agronomi; quarantatré e cinquantasette anni di vita, con le fogne, i salari, i disinfettanti. La domanda è la stessa, che parte ne ha lui, e il libro la fa a tutti. La risposta è diversa: in Haber il numero si può stimare, qui «nessuno è mai riuscito a dire quanto». Dopo il numero viene il paragrafo su chi non si è ammalato e non lo sa, che nel libro non ha un gemello. Insieme alla riga 41 però fa due sezioni finali con lo stesso disegno, una dopo l'altra. (Anche con: 9.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "10",
+      "justified": true,
+      "justification": "La morte del protagonista in una frase o meno, detta di passaggio: «Morì tre settimane dopo, e gli esecutori andarono a riscuotere.»; qui «Pasteur era morto nel 1895», dentro un discorso sulla durata della vita. È il quarto capitolo che fa così, e la ragione qui è sua. In queste pagine muoiono delle donne, un assistente, due bambine, tre contadini e un ragazzo, e la fine di un uomo anziano e celebrato non deve pesare di più. La sua uscita di scena è già avvenuta, nella sala dell'inaugurazione. (Anche con: 7, 9.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "Qualcuno che gira di porta in porta con una richiesta: l'uomo della Mecca che cerca chi protegga Maometto, la donna alsaziana che gira per gli ospedali con un bambino che cammina male. Nel passaggio precedente non era stata segnalata. Là si chiede per il protagonista, si raccolgono due no prima del sì, ed è l'apertura del capitolo. Qui si cerca il protagonista, e la porta che si apre è la sua. In mezzo ci sono sette capitoli."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "La formula di fede adoperata per un uomo: «Maometto è il messaggero di Dio», sulla moneta; «Soltanto il microbo è eternamente vero, e Pasteur è il suo profeta». La parodia è di Rossignol ed è attestata (C44). Il narratore la porta in chiesa e non alla Mecca, e Maometto non è nominato. Dal profeta nasce la profezia, cioè la scena, quindi la frase non si può togliere."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "10",
+      "justified": true,
+      "justification": "La battuta sul verbale: il canapè che nel verbale stampato non si trova, le riunioni raccontate per quello che gli atti tacciono; qui «l'onore di Guérin andò agli atti insieme al resto». Là si sorride di quello che il verbale tace o precisa. Qui gli atti sono l'arma con cui Pasteur schiva un duello: vi ho offeso in seduta, rivolgetevi a chi stampa le sedute. È la soluzione della scena. (Anche con: 2, 6.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "La data o il momento in testa al paragrafo: quindici su 71. Con lo stesso conto sono diciassette su 63 nell'11, diciotto su 59 nel 13, quindici su 67 nel 9, tredici su 68 nel 10. In proporzione cala rispetto all'11 e al 13, e serve a misurare le attese, che sono la materia del capitolo. Si sente dove due date si seguono senza un'attesa in mezzo: L4. (Anche con: 9, 10, 13.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "Il ritratto comico dello studioso con le sue fissazioni: Newton che si dimentica di mangiare, Aristotele e la sua palla di bronzo; Pasteur che a cena gratta il pane fino alla mollica. Newton non vede quello che ha nel piatto. Pasteur ci vede troppo, e guasta la cena agli altri. È la prima dimostrazione comica dell'idea del capitolo, il mondo abitato, e la fa a spese di una padrona di casa. (Anche con: 2.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "3",
+      "justified": true,
+      "justification": "Il paragrafo di una riga che apre una sezione con «Di solito»: «Di solito la storia si fermava lì.»; «Di solito lo chiamavano quando qualcosa era andato a male.» Nel 3 è la cerniera del capitolo, e dice che la storia doveva finire. Qui presenta un mestiere, e porta dal letto di una donna morta alle barbabietole senza uno strappo. Ci sono otto capitoli in mezzo. (Anche con: 5, 7.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "«Un'altra faccenda», per cambiare argomento: una volta nel 6, una nel 7, «Il gas era un'altra faccenda» nel 13; qui «Convincerlo era un'altra faccenda.» Il passaggio serve, perché separa il disegno dalla prova. Sono parole di uso comune e non una battuta. Con questo però diventano quattro capitoli, e il 13 è il prossimo: L2. (Anche con: 6, 7.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "La morte in una riga secca, con il giorno o l'ora: Mary Anne Walkley e l'esecuzione di Vincennes; «La donna morì la domenica mattina, alle sei.» e «Morì la sera del 3.» L'ora è quella che Pasteur annotò per la donna della Maternité. Le due righe chiudono la prima e la settima sezione e si rispondono: due malate per cui lui non può fare niente, una senza nome e una che il lettore conosce. È un'eco interna, e regge il disegno. (Anche con: 10.)"
+    },
+    {
+      "kind": "explanation",
+      "other_chapter": "9",
+      "justified": true,
+      "justification": "L'idea spiegata con una cosa di casa: la pentola, la palla di cannone, il campo, il cappotto; qui i microbi come inquilini, da «sfrattare […] senza rovinare la casa». Il registro dell'11 chiedeva di spiegare in un altro modo, e per l'idea che conta il testo lo fa: il microbo indebolito si capisce con venti galline e venti galline, cioè con l'esperimento vero. Gli inquilini durano due paragrafi, servono al vino e alla birra e se ne vanno. Nessun concetto è spiegato due volte nel libro. (Anche con: 8, 10, 11.)"
+    },
+    {
+      "kind": "metaphor",
+      "other_chapter": "7",
+      "justified": true,
+      "justification": "Una cosa che torna e cambia senso: il sonaglio, il cappello, la regola dell'età, il cappotto; qui la puntura, sul dito della donna, nella coscia di Grancher, come «una grossa zanzara», infine quella delle api che non arriva. E la buona salute: di Hervieux, di Joseph, dei ragazzi di Newark, del portiere. Il testo non lo fa notare mai. Hervieux «in ottima salute» fa ridere perché non prova niente. Il portiere «in buona salute» è la sola prova che il capitolo possa dare, e nemmeno quella è sicura. Il mezzo è quello degli altri, il significato appartiene solo a questo. (Anche con: 1, 10, 11.)"
+    },
+    {
+      "kind": "metaphor",
+      "other_chapter": "9",
+      "justified": true,
+      "justification": "Il nome di un uomo che diventa il nome di una cosa: l'unità di misura, il continente, il calendario di un'università, l'ufficio di collocamento; «il proprio nome, che adesso era quello di un edificio». Gli altri sono morti, o non lo sanno, e il nome lo usano estranei. Pasteur è seduto lì e lo sente leggere dal figlio. È una frase sola, chiude la sezione e gli serve da uscita di scena, sette anni prima della morte. (Anche con: 7, 2, 1.)"
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "L'ultima immagine è un uomo qualunque che lavora all'aperto, in mezzo a qualcosa che può fargli male, e lo fa tutti i giorni: Meister fra le arnie, il contadino fra i proiettili. Sono due chiuse di seguito. È il secondo punto al limite. Con la riga 28 le due sezioni finali fanno lo stesso percorso: il grande numero, i molti, un uomo solo in un campo o in un giardino. Regge per quello che i due uomini dicono. Il contadino non ha nome, la terra gli rende un'arma, e la pelle gli si brucia. Meister il lettore lo conosce da quando aveva nove anni, e non lo punge nessuno. Una accanto all'altra sono la cura e il gas. Il piano l'aveva previsto e motivato. Anche il passo è diverso: là una frase detta, breve, al presente; qui una frase di misura media, all'imperfetto. Nella revisione globale le due pagine vanno lette di seguito. (Anche con: 5, 2, 8.)"
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "7",
+      "justified": true,
+      "justification": "Il ragazzo che il protagonista ha avuto in mano torna da adulto, e la fine è sua: Diego Colón, l'interprete di Guanahaní; Joseph Meister, il portiere. Dell'interprete non si sa quasi niente, e il capitolo finisce su una domanda che nessuno gli ha fatto. Di Meister si sa che mestiere faceva, da che parte mandava la gente e che cosa si raccontava in famiglia. Là la seconda vita è una lacuna. Qui è una giornata normale, e quella giornata è il risultato."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "10",
+      "justified": true,
+      "justification": "Si finisce su qualcuno che ripete un gesto: il banchiere con il Codice aperto, lo straniero sulla spiaggia che scuote la testa e scrive; il portiere che apre, indica e bada alle arnie. Il banchiere adopera la legge del morto contro il morto, e la frase è una battuta. Questa ha ventotto parole, non ha un bersaglio e non fa ridere. In mezzo c'è il verbale di Amsterdam, che ha un altro passo. (Anche con: 2.)"
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Un uomo a una porta, e un impiego trovato: il vecchio fermo da solo alla porta orientale di Zheng, l'uomo che diventa «il più grande ufficio di collocamento della storia»; Meister che si presenta all'istituto e finisce in portineria. In tutti e due c'è una tomba che qualcuno voleva aprire. Confucio è fermo alla porta perché nessuno lo prende. Meister ci sta perché l'hanno preso, e dà indicazioni agli altri. Le due porte sono a undici capitoli di distanza, e nessuna frase le collega. La cripta resta in nota, come leggenda."
+    }
+  ]
+}

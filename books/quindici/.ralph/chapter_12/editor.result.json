@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "chapter": "12",
+  "phase": "editor",
+  "input_sha256": "bd9fc7839e8f57fdb2f39ecc152409f00d900ecbd2efcb66aaa29d008c2c6217",
+  "verdict": "PASS",
+  "factual_gates": {
+    "unsupported_claims": 0,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 0,
+    "misleading_attributions": 0,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 0
+  },
+  "nufs": [
+    {
+      "id": "N1",
+      "category": "factual",
+      "score": 1,
+      "note": "Si capisce: un chimico che lavora su fermentazioni e microbi, la prova pubblica sulle pecore a Pouilly-le-Fort, la cura su Joseph. P1, non blocca (A-01 dell'Adversarial): «Il giorno seguente le si punse un dito un'altra volta» fa arrivare le coroncine alla seconda goccia, e i due resoconti di Pasteur non coincidono. Riparazione: «Nei giorni seguenti la si punse ancora, e nel brodo comparvero le coroncine.»"
+    },
+    {
+      "id": "N2",
+      "category": "factual",
+      "score": 1,
+      "note": "Chamberland prepara il vaccino, Grancher tiene l'ago, l'idea del midollo seccato è data a Roux con «pare»."
+    },
+    {
+      "id": "N3",
+      "category": "factual",
+      "score": 1,
+      "note": "Tarnier, Semmelweis, Koch, Toussaint e Galtier sono in scena o nominati con quello che fecero; Toussaint arriva prima sul vaccino per le pecore."
+    },
+    {
+      "id": "N4",
+      "category": "factual",
+      "score": 1,
+      "note": "Il rifiuto di Roux è detto con «pare»; sul ragazzo del 1886 restano due versioni. P1: «In quello stesso autunno» viene dopo «L'anno dopo il laboratorio pubblicò l'elenco» e si può leggere 1887. Riparazione: «Nell'autunno del 1886». P1 (A-04): la conclusione sui reni si legge come parte della nota di Roux, ma è del medico legale. Riparazione: «dopo quarantadue giorni stavano bene; il medico legale ne concluse che non era rabbia, erano stati i reni.»"
+    },
+    {
+      "id": "N5",
+      "category": "understanding",
+      "score": 1,
+      "note": "Il microbo invecchiato all'aria è «vivo, solo che aveva perso la forza», il corpo impara e dopo riconosce quello forte. Le venti e venti galline lo fanno vedere."
+    },
+    {
+      "id": "N6",
+      "category": "understanding",
+      "score": 1,
+      "note": "Dieci su cento in media, quattordici ferite, il dubbio dell'avversario e sul cane: «Joseph stava bene, e questo era tutto quello che si sapeva.» P1 (A-05): «al secondo che aveva curato» contraddice i due trattati prima di Joseph. Riparazione: «al secondo ragazzo che aveva curato». P1 (A-02): «se bisogna aspettare per mesi un risultato» nel discorso riguardava gli esperimenti sui cani, e passa per ragionamento di Pasteur sull'uomo. Riparazione: «e Pasteur in giugno, in un discorso, diede una cifra scomoda.» P1: «In settembre scrisse all'imperatore» segue «Ci pensava dal 1879» e si può leggere settembre 1879. Riparazione: «Nel settembre del 1884 scrisse»."
+    },
+    {
+      "id": "N7",
+      "category": "understanding",
+      "score": 1,
+      "note": "«c'è qualcosa di suo, ma nessuno è mai riuscito a dire quanto», poi fogne, salari, i disinfettanti con Tarnier e il parto in Gran Bretagna. P1 (A-03): «da quella paura venne, più tardi, una cura più forte» tace che la cominciarono proprio i sedici. Riparazione: «da quella paura venne una cura più forte, cominciata da loro.» P2: «quasi due anni» per la lite di Torino sono circa quindici mesi («più di un anno»); «anche nell'anno peggiore» non ha un confronto nelle fonti («anche in un anno come quello»). P2: «Ogni giorno Grancher mandava notizie» segue il ritorno di Joseph in Alsazia e fa credere che Grancher lo vedesse ancora. P2: l'età di Jupille, quindici anni, va aggiunta al registro."
+    },
+    {
+      "id": "N8",
+      "category": "narrative",
+      "score": null,
+      "note": "Riuscito: si sorride del duello, del profeta e della zanzara; la paura si vede nella sera della pecora numero 3 e nella lettera di Marie; davanti a Joseph e a Louise la scelta resta difficile, e sulle due morti il testo non scherza. Varietà, solo avviso: l'apertura su un personaggio minore e la sua battuta, con il protagonista al secondo paragrafo, è vicina a quella del capitolo 9 (e, per il tono, dell'8)."
+    },
+    {
+      "id": "N9",
+      "category": "narrative",
+      "score": null,
+      "note": "In gran parte riuscito: «Quelli che non si ammalarono» porta il lettore a ciò che non gli è capitato; «A nessuno venne in mente di ringraziare» lo suggerisce un poco. Varietà, soli avvisi: la chiusa su un uomo al lavoro all'aperto è vicina a quella del capitolo 13, e il lavoro che continua è anche nell'8 e nell'11; «Forse [...] Forse [...]» affiancati sono già nel 3; «Del disinfettante non fece parola» e «Pasteur non parlò di loro» hanno la cadenza dei silenzi del 3 e del 6."
+    }
+  ]
+}

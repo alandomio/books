@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "chapter": "12",
+  "phase": "editorial",
+  "input_sha256": "a7ee01997323ada24afe95f8ff6ab7a83a9a2eb415faf5eeb42e5f47c05898e0",
+  "verdict": "DONE",
+  "outcomes": {
+    "B-01": "accettato: già corretto, la sostanza è conservata; aggiunta una frase che dice che cosa quella prova non dimostrava",
+    "A-01": "accettato",
+    "A-02": "accettato: la domanda su come provare un rimedio passa al narratore",
+    "A-03": "accettato",
+    "A-04": "accettato",
+    "A-05": "accettato",
+    "A-06": "accettato",
+    "A-07": "accettato",
+    "Q12-V01": "accettato: con altre parole, «Si sarebbe ammalato, altrimenti?», per non ripetere il «senza» che torna due volte più avanti",
+    "Q12-V02": "accettato",
+    "R-01": "accettato: dopo i numeri dei cani si dice che la prova non riguardava chi era già stato morso",
+    "R-02": "accettato: aria e tempo da una parte, disinfettante dall'altra, prima del resoconto all'Accademia",
+    "R-03": "accettato: si dice che Louise non era fra i dieci insuccessi di novembre; i totali restano, perché sono il conto di cui si discute",
+    "R-04": "accettato: come A-05",
+    "R-05": "accettato: la domanda ora riguarda la febbre che si può fermare prima del letto accanto",
+    "R-06": "respinto: il duello è il centro comico del capitolo e mostra l'umore di Pasteur dopo l'annuncio di Toussaint; la frase d'attacco lo lega già a quell'autunno",
+    "R-07": "accettato: in parte, il passaggio alla rabbia ora riprende il rischio di chi maneggia la malattia; il preambolo su Koch resta, perché senza la guerra il gesto delle corone non sorprende",
+    "R-08": "accettato: in parte, chiarita la domanda iniziale; le due stime restano, perché una è la media dei morsi e l'altra l'obiezione sul caso di Joseph, e il testo lo dice",
+    "R-09": "respinto: il dato britannico impedisce di credere che il calo negli ospedali valesse per tutte; chiarito però che «altrove» voleva dire fuori da quegli ospedali",
+    "R-10": "respinto: le cifre intermedie fanno vedere la gallina che impara dose dopo dose",
+    "R-11": "accettato",
+    "R-taglio-Roux-genero": "respinto: le due durate sono una battuta breve e preparano la lettera di Marie",
+    "R-taglio-Jupille-Grancher": "respinto: riprende il motivo dell'ago e di chi lo tiene, e alleggerisce prima di Louise"
+  },
+  "cuts": [
+    {
+      "quote": "Pasteur in giugno spiegò in un discorso qual era la difficoltà",
+      "reason": "attribuiva a Pasteur un ragionamento sull'uomo che è del narratore; sostituita dalla cifra che Pasteur diede davvero",
+      "loss": "l'annuncio della difficoltà, che la domanda successiva pone comunque"
+    },
+    {
+      "quote": "le si punse un dito un'altra volta",
+      "reason": "inesattezza: le coroncine si videro in colture di giorni diversi, e non solo dal dito; sostituita da «la si punse ancora»",
+      "loss": "il ritorno del dito"
+    }
+  ]
+}

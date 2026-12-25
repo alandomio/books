@@ -1,0 +1,3365 @@
+- claim_id: C01
+  claim: 'L''11 marzo 1879, all''Académie de médecine, il medico Hervieux chiude una lunga lettura sulla febbre puerperale attribuendola a un «miasma» e dice di avere «une peur terrible»: morire prima che si scopra il vibrione che la provocherebbe.'
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 131, Bulletin de l'Académie de médecine, 2ª serie, VIII, pp. 238-256 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'apertura A: la battuta di Hervieux è autentica'
+  limitations: Il volume stampa solo la conclusione della lettura di Hervieux, non le pagine precedenti.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C02
+  claim: 'Nella stessa seduta Pasteur chiede all''Accademia di poter disegnare «sous ses yeux le dangereux microbe»: piccole coroncine di grani sferici. Il verbale conferma il disegno alla lavagna («que je dessinais tout à l''heure sur le tableau»).'
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 133-134 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il gesto della lavagna si può raccontare come fatto
+  limitations: Il verbale dice chapelets, coroncine o file di grani; non descrive come Pasteur arrivò alla lavagna, né se zoppicasse.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C03
+  claim: Nel verbale dell'11 marzo 1879 Pasteur parla dopo la lettura, non la interrompe, e comincia dicendosi «vraiment confus de prendre la parole»; presenta le sue idee come «des faits et des inductions plus ou moins hypothétiques».
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 131 e 135 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'corregge la scena: cortesia e cautela, non un''interruzione'
+  limitations: Il Bulletin può avere levigato il parlato. Il 6 maggio Pasteur ricorda che una frase di Hervieux gli fece prendere «immédiatement la parole» (p. 139).
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H1
+  - H2
+  verification_status: verificato
+- claim_id: C04
+  claim: La battuta per cui sarebbero la medicina e il suo personale a trasportare il microbo da una donna malata a una sana («c'est la médecine et son personnel qui transportent le microbe d'une femme malade à une femme saine»), con l'interruzione dal posto, viene da Roux, che scrive nel 1896; il genero la riprende nel 1900. Roux non dà né la data né il nome dell'oratore.
+  claim_type: attribuzione
+  sources:
+  - ref: Émile Roux, «L'œuvre médicale de Pasteur», 1896, trad. inglese di Erwin F. Smith, «The Medical Work of Pasteur», The Scientific Monthly, XXI, ottobre 1925
+    type: primaria
+    temporal_proximity: 15-17 anni dopo i fatti
+    independence: collaboratore e testimone diretto; scrive subito dopo la morte di Pasteur
+    locator: p. 376 della rivista — https://dec.hsls.pitt.edu/files/original/8ee7db2d5c1a14c865c20801a27666c9b9fd6d33.pdf
+    access: aperta
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 415-416, che cita Roux — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: si può raccontare come ricordo di Roux, dicendolo in due parole; non tra virgolette come detta l'11 marzo
+  limitations: Negli interventi di Pasteur dell'11 marzo, del 18 marzo e del 6 maggio 1879 stampati nelle Œuvres, t. VI, pp. 131-142, la frase non c'è. Può essere stata detta in un'altra seduta o non essere entrata a verbale.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C05
+  claim: Cavaillon e Legout scrivono che Pasteur non disse mai che le mani degli ostetrici potevano trasmettere la malattia. Nel ricordo di Roux è invece il personale medico a portare il microbo, senza che si nominino le mani.
+  claim_type: interpretazione
+  sources:
+  - ref: 'Jean-Marc Cavaillon e Sandra Legout, «Louis Pasteur: Between Myth and Reality», Biomolecules, 12, 2022, 596'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: studiosi dell'Institut Pasteur; per i quaderni dipendono da Geison, per i ricordi da Loir (1938)
+    locator: sezione sulla febbre puerperale — https://pmc.ncbi.nlm.nih.gov/articles/PMC9027159/
+    access: aperta
+  - ref: Émile Roux, «L'œuvre médicale de Pasteur», 1896, trad. inglese di Erwin F. Smith, «The Medical Work of Pasteur», The Scientific Monthly, XXI, ottobre 1925
+    type: primaria
+    temporal_proximity: 15-17 anni dopo i fatti
+    independence: collaboratore e testimone diretto; scrive subito dopo la morte di Pasteur
+    locator: p. 376 della rivista — https://dec.hsls.pitt.edu/files/original/8ee7db2d5c1a14c865c20801a27666c9b9fd6d33.pdf
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: serve a non far dire a Pasteur «guardatevi le mani» in quella seduta
+  limitations: 'Le due fonti non parlano della stessa cosa: una delle mani, l''altra del personale. Le nostre letture coprono solo gli interventi citati in C04.'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H3
+  verification_status: verificato
+- claim_id: C06
+  claim: Il 30 aprile 1878, davanti all'Académie de médecine, Pasteur dice che se avesse «l'honneur d'être chirurgien» userebbe solo strumenti perfettamente puliti e, dopo avere lavato le mani «avec le plus grand soin», le passerebbe rapidamente sulla fiamma.
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: p. 124, «La théorie des germes et ses applications à la médecine et à la chirurgie» — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'le mani, attestate: parla di chirurgia, un anno prima della lavagna'
+  limitations: La data del 30 aprile 1878 è quella nota della comunicazione; nel volume la pagina letta non la ripete. Parla di chirurghi, non di ostetrici.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C07
+  claim: Il 12 marzo 1879, il giorno dopo la discussione, Hervieux riceve Pasteur nel suo reparto della Maternité, dove una donna sta morendo di febbre puerperale; muore la domenica mattina alle sei. Pasteur coltiva il suo sangue.
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 136 e 151-152 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'dopo la lite, i due lavorano insieme: dettaglio umano forte e poco noto'
+  limitations: La donna non ha nome nel testo. Nessuna battuta possibile.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C08
+  claim: Ancora il 6 maggio 1879 Pasteur ammette che «il n'est pas prouvé du tout» che la febbre puerperale venga da organismi microscopici; aggiunge che il miasma è provato ancora meno.
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 138-139 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: Pasteur sicuro nel merito e prudente nelle parole
+  limitations: È una concessione dentro una polemica.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C09
+  claim: Il rimedio che Pasteur propone nel 1879 alle partorienti è un lavaggio frequente con una soluzione di acido borico al 4 per cento, perché quei germi non si sviluppino.
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 138-140 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: di quanto fosse concreto
+  limitations: Che il rimedio fosse efficace non è detto dalle fonti lette.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C10
+  claim: Alla Maternité di Parigi, dal 1° aprile al 10 maggio 1856, su 347 parti ci furono 64 morti; nel 1864, 310 morti su 1.530 parti. Lo riferisce Vallery-Radot.
+  claim_type: numero
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 414-415 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'una cifra sola: nel 1864 circa una donna su cinque'
+  limitations: Fonte di seconda mano, del 1900; la statistica originale non è stata aperta. Anni di epidemia, non una media.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C11
+  claim: Stéphane Tarnier, alla Maternité dal 1867, pensava prima di tutto a isolare le malate e poi adottò l'acido fenico; già convinto del contagio da undici anni.
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 415 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: altri medici francesi agivano prima e accanto a Pasteur
+  limitations: Racconto del genero di Pasteur, che non aveva interesse a favorire Tarnier.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C12
+  claim: Sotto Tarnier le morti per infezione puerperale alla Maternité sarebbero scese da 93 a 23 per mille parti fra il 1870 e il 1880, poi a 7 per mille nel decennio seguente.
+  claim_type: numero
+  sources:
+  - ref: «Étienne Stéphane Tarnier (1828-1897)», Embryo Project Encyclopedia, Arizona State University
+    type: terziaria
+    temporal_proximity: oltre un secolo dopo
+    independence: enciclopedia universitaria; non dà la tabella originale
+    locator: testo della voce — https://embryo.asu.edu/pages/etienne-stephane-tarnier-1828-1897
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: il calo comincia prima e accanto alla lezione di Pasteur
+  limitations: 'Enciclopedia: la tabella originale non è stata aperta. Le cifre vanno citate come ordini di grandezza.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C13
+  claim: Ignaz Semmelweis aveva mostrato a Vienna nel 1847 che le mani degli studenti, dopo le autopsie, contaminavano le partorienti; Alexander Gordon aveva ammesso nel 1795 di avere portato lui la malattia. Secondo Cavaillon e Legout Pasteur li ignorava.
+  claim_type: fatto
+  sources:
+  - ref: 'Jean-Marc Cavaillon e Sandra Legout, «Louis Pasteur: Between Myth and Reality», Biomolecules, 12, 2022, 596'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: studiosi dell'Institut Pasteur; per i quaderni dipendono da Geison, per i ricordi da Loir (1938)
+    locator: sezione sulla febbre puerperale — https://pmc.ncbi.nlm.nih.gov/articles/PMC9027159/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il predecessore viennese, in mezza frase
+  limitations: 'Nella scansione del t. VI delle Œuvres una ricerca del nome Semmelweis non dà risultati: è un controllo su un testo riconosciuto a macchina, non una prova.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C14
+  claim: Nell'estate del 1856 un industriale di Lille, Bigo, va da Pasteur perché la sua barbabietola non dà l'alcol che dovrebbe. Al microscopio i globuli sono tondi quando la fermentazione è sana, allungati quando si guasta.
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 91-92, con la lettera del figlio di Bigo — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: prima chiamata
+  limitations: Racconto tardivo, ma appoggiato alla lettera di un allievo presente.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C15
+  claim: Per il vino e per la birra Pasteur propone il riscaldamento; per la birra in bottiglia fra 50 e 55 gradi. Da lì viene la parola «pasteurisée».
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 308-309 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il verbo nasce dalla birra e dal vino, non dal latte
+  limitations: Il passo letto riguarda la birra e richiama il vino.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C16
+  claim: 'Alla Sorbona, il 7 aprile 1864, Pasteur mostra due infusioni uguali: una nel pallone comune si altera, l''altra, nel pallone dal collo stirato e ricurvo ma aperto, resta limpida «non pas un mois, une année, mais trois et quatre années».'
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 127-129, dal testo della conferenza — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: i palloni in due righe
+  limitations: È il testo della conferenza riportato dal genero.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C17
+  claim: A tavola Pasteur esamina e asciuga più volte piatti e bicchieri e gratta il pane fino alla mollica, in casa come dagli altri; certe padrone di casa si allarmano, lui sorride.
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 308-309 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 2; il pane è grattato, non sbriciolato
+  limitations: Testimone di famiglia, senza data né luogo. Perutz lo chiama ipocondria degli ultimi anni.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C18
+  claim: Pasteur era molto restio a stringere la mano.
+  claim_type: fatto
+  sources:
+  - ref: 'Jean-Marc Cavaillon e Sandra Legout, «Louis Pasteur: Between Myth and Reality», Biomolecules, 12, 2022, 596'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: studiosi dell'Institut Pasteur; per i quaderni dipendono da Geison, per i ricordi da Loir (1938)
+    locator: sezione sulla febbre puerperale — https://pmc.ncbi.nlm.nih.gov/articles/PMC9027159/
+    access: aperta
+  confidence: bassa
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: dettaglio da mezza riga, come cosa che si racconta
+  limitations: Cavaillon e Legout non citano la fonte del dettaglio. Vallery-Radot, nei passi letti, non lo riporta.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C19
+  claim: Nell'ottobre del 1868 un'emorragia cerebrale gli paralizza il lato sinistro; otto giorni dopo l'Accademia legge una sua nota dettata di notte a un assistente.
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 226-230, con le note del medico — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il colpo e la nota dettata
+  limitations: La nota al Comptes rendus del 26 ottobre 1868 non è stata riaperta.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C20
+  claim: 'Anni dopo trascina ancora un poco la gamba sinistra: Roux dice di riconoscerne il passo la mattina alle otto.'
+  claim_type: fatto
+  sources:
+  - ref: Émile Roux, «L'œuvre médicale de Pasteur», 1896, trad. inglese di Erwin F. Smith, «The Medical Work of Pasteur», The Scientific Monthly, XXI, ottobre 1925
+    type: primaria
+    temporal_proximity: 15-17 anni dopo i fatti
+    independence: collaboratore e testimone diretto; scrive subito dopo la morte di Pasteur
+    locator: p. 384 della rivista — https://dec.hsls.pitt.edu/files/original/8ee7db2d5c1a14c865c20801a27666c9b9fd6d33.pdf
+    access: aperta
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: passi sul lavoro dopo il 1868 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il passo che si sente arrivare
+  limitations: L'inciso sulla paralisi, nella traduzione inglese, è del traduttore.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C21
+  claim: Roux racconta che Pasteur era sempre il primo al laboratorio, faceva colture, autopsie ed esami al microscopio con gli altri e non lasciava a nessuno il compito di scrivere il quaderno.
+  claim_type: fatto
+  sources:
+  - ref: Émile Roux, «L'œuvre médicale de Pasteur», 1896, trad. inglese di Erwin F. Smith, «The Medical Work of Pasteur», The Scientific Monthly, XXI, ottobre 1925
+    type: primaria
+    temporal_proximity: 15-17 anni dopo i fatti
+    independence: collaboratore e testimone diretto; scrive subito dopo la morte di Pasteur
+    locator: pp. 384-385 — https://dec.hsls.pitt.edu/files/original/8ee7db2d5c1a14c865c20801a27666c9b9fd6d33.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le mani degli altri, ma anche le sue
+  limitations: Testimone affezionato; scrive nel 1896.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H3
+  verification_status: verificato
+- claim_id: C22
+  claim: Quando Pasteur diceva «è nel quaderno», nessuno osava rispondere; ma Roux aggiunge di non averlo mai visto resistere a una buona ragione.
+  claim_type: citazione
+  sources:
+  - ref: Émile Roux, «L'œuvre médicale de Pasteur», 1896, trad. inglese di Erwin F. Smith, «The Medical Work of Pasteur», The Scientific Monthly, XXI, ottobre 1925
+    type: primaria
+    temporal_proximity: 15-17 anni dopo i fatti
+    independence: collaboratore e testimone diretto; scrive subito dopo la morte di Pasteur
+    locator: p. 385 — https://dec.hsls.pitt.edu/files/original/8ee7db2d5c1a14c865c20801a27666c9b9fd6d33.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il capo: autorità e ascolto'
+  limitations: 'Tradotto dall''inglese: le parole francesi vanno riprese dall''originale prima di metterle tra virgolette.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C23
+  claim: 'Tre figlie muoiono bambine: la maggiore, Jeanne, nel settembre del 1859 ad Arbois, di febbre tifoide; Camille nel settembre del 1865, a due anni; Cécile il 23 maggio 1866 a Chambéry, a dodici anni e mezzo, di febbre tifoide.'
+  claim_type: data
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 101-102, 154, 166-168 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: una frase sola, senza legarla al lavoro
+  limitations: L'anno 1859 per Jeanne e il 1866 per Cécile si ricavano dal contesto del racconto; la malattia di Camille non è detta nei passi letti.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C24
+  claim: 'Di Jeanne Pasteur scrive al padre il 30 dicembre: «ma pauvre petite, si bonne, si pleine de vie, si heureuse de vivre».'
+  claim_type: citazione
+  sources:
+  - ref: Lettere di Louis e Marie Pasteur citate in René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: primaria
+    temporal_proximity: coeva (lettere dei giorni stessi), stampata nel 1900
+    independence: lettere di famiglia scelte e pubblicate dal genero; originali non visti
+    locator: p. 102 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: parole attestate, se servono
+  limitations: Lettera pubblicata dal genero.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C25
+  claim: Il 29 maggio 1884 Marie Pasteur scrive ai figli che il marito le parla poco, dorme poco, si alza all'alba, «en un mot continue la vie que j'ai commencée avec lui il y a trente-cinq ans aujourd'hui».
+  claim_type: citazione
+  sources:
+  - ref: Lettere di Louis e Marie Pasteur citate in René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: primaria
+    temporal_proximity: coeva (lettere dei giorni stessi), stampata nel 1900
+    independence: lettere di famiglia scelte e pubblicate dal genero; originali non visti
+    locator: pp. 564-565 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la voce di Marie; è la lettera cercata dal piano, e la data è l'anniversario di nozze
+  limitations: Il passo precedente nella lettera parla della commissione sulla rabbia. Originale non visto.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C26
+  claim: 'Nel gennaio del 1876 Pasteur si candida al Senato nel Jura: su 650 elettori prende 62 voti; gli eletti ne hanno 446 e 445. La mattina stessa la figlia gli aveva scritto augurandogli di perdere.'
+  claim_type: numero
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 359-361 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: comico e gentile
+  limitations: L'anno 1876 viene dal contesto del capitolo di Vallery-Radot; la cronologia di Cavaillon mette la sconfitta nel 1875.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C27
+  claim: Il 18 febbraio 1874 Joseph Lister ringrazia Pasteur per avergli dimostrato la verità della teoria dei germi della putrefazione e avergli dato «le seul principe» su cui fondare il metodo antisettico, che perfeziona da nove anni.
+  claim_type: citazione
+  sources:
+  - ref: Lettere di Louis e Marie Pasteur citate in René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: primaria
+    temporal_proximity: coeva (lettere dei giorni stessi), stampata nel 1900
+    independence: lettere di famiglia scelte e pubblicate dal genero; originali non visti
+    locator: p. 345 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: Lister in mezza frase, con il debito detto da lui
+  limitations: Testo francese stampato da Vallery-Radot; l'inglese originale non è stato aperto.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C28
+  claim: 'Il 26 ottobre 1880 Pasteur annuncia che il virus del colera delle galline, lasciato a lungo all''aria prima di essere trapiantato, s''indebolisce: fino a due mesi quasi non cambia; dopo tre, quattro, cinque, otto mesi le morti calano da dieci su dieci fino a nessuna.'
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 325-329 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'l''idea: un microbo indebolito apposta'
+  limitations: 'Pasteur avverte che il processo non è regolare: a volte la coltura resta forte, a volte muore.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C29
+  claim: 'La prova semplice: di 80 galline, 20 ricevono il virus forte e muoiono tutte; 20 ricevono prima una dose di virus indebolito, nessuna ne muore, e poi sei o otto resistono anche al forte. Con due dosi ne resistono dodici o quindici, con tre o quattro tutte.'
+  claim_type: numero
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 304-305, comunicazione del febbraio 1880 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la gallina e i due brodi, con numeri veri
+  limitations: Pasteur presenta la serie come dimostrazione; la data di febbraio è quella dell'annuncio, non riletta nella pagina.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C30
+  claim: La scoperta per caso, con una coltura vecchia dimenticata, si legge in Vallery-Radot nel 1900 («une vieille culture oubliée, datant de quelques semaines»); la versione delle vacanze estive viene dagli allievi. Pasteur, nelle comunicazioni del 1880 lette qui, non racconta un caso.
+  claim_type: attribuzione
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 427 — https://archive.org/details/b2485590x
+    access: aperta
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 303-305 e 323-329 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  - ref: 'Jean-Marc Cavaillon e Sandra Legout, «Louis Pasteur: Between Myth and Reality», Biomolecules, 12, 2022, 596'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: studiosi dell'Institut Pasteur; per i quaderni dipendono da Geison, per i ricordi da Loir (1938)
+    locator: sezione sul colera delle galline — https://pmc.ncbi.nlm.nih.gov/articles/PMC9027159/
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: solo come tradizione, in due parole
+  limitations: 'Le pagine di Pasteur controllate sono quelle citate, non tutti i suoi scritti. C''è anche un''incongruenza: per lui servono mesi, non qualche settimana.'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H6
+  verification_status: verificato
+- claim_id: C31
+  claim: Cavaillon e Legout, che riassumono Cadeddu e Geison sui quaderni, scrivono che l'episodio delle colture dimenticate non avvenne.
+  claim_type: interpretazione
+  sources:
+  - ref: 'Jean-Marc Cavaillon e Sandra Legout, «Louis Pasteur: Between Myth and Reality», Biomolecules, 12, 2022, 596'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: studiosi dell'Institut Pasteur; per i quaderni dipendono da Geison, per i ricordi da Loir (1938)
+    locator: sezione sul colera delle galline — https://pmc.ncbi.nlm.nih.gov/articles/PMC9027159/
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: il motivo per dire «si racconta»
+  limitations: 'Cadeddu (1985) non è stato aperto: se ne conosce solo il riassunto. I quaderni non sono stati visti.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C32
+  claim: Il microbo delle galline glielo aveva mandato Toussaint, nel dicembre del 1878.
+  claim_type: fatto
+  sources:
+  - ref: 'Jean-Marc Cavaillon e Sandra Legout, «Louis Pasteur: Between Myth and Reality», Biomolecules, 12, 2022, 596'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: studiosi dell'Institut Pasteur; per i quaderni dipendono da Geison, per i ricordi da Loir (1938)
+    locator: sezione sul colera delle galline — https://pmc.ncbi.nlm.nih.gov/articles/PMC9027159/
+    access: aperta
+  - ref: Gérard Orth, «Pasteur and the veterinarians», Comptes Rendus. Biologies, 345, 3, 2022, pp. 71-81
+    type: secondaria
+    temporal_proximity: 140 anni dopo
+    independence: storia della veterinaria, articolo accademico
+    locator: sezione 2.3 — https://comptes-rendus.academie-sciences.fr/biologies/articles/10.5802/crbiol.90/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: Toussaint c'è già prima del vaccino
+  limitations: Cavaillon parla del cuore di una cavia inoculata; Orth, meno preciso, dice che gli mandò il microbo.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C33
+  claim: 'Il 12 luglio 1880 viene annunciato all''Académie des sciences che Henri Toussaint, veterinario a Tolosa, vaccina cani e pecore contro il carbonchio; il 2 agosto si apre la busta con il metodo: sangue infetto scaldato a 55 gradi per dieci minuti.'
+  claim_type: data
+  sources:
+  - ref: Nadine Chevallier-Jussiau, «Henry Toussaint et Louis Pasteur. Une rivalité pour un vaccin», Histoire des sciences médicales, XLIV, 1, 2010, pp. 55-64 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: 130 anni dopo; cita lettere e quaderni
+    independence: autrice di una tesi su Toussaint, apertamente dalla sua parte
+    locator: pp. 59-60 — https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx2010x044x001/HSMx2010x044x001x0055.pdf
+    access: aperta
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 436 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un altro arriva prima
+  limitations: Le fonti divergono sul numero di animali. Poco dopo Toussaint passò all'acido fenico.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C34
+  claim: Pasteur, in vacanza ad Arbois, risponde il 7 agosto 1880 di essere «dans l'étonnement et l'admiration»; non capisce più niente, e dieci volte in un giorno pensa di prendere il treno per Parigi.
+  claim_type: citazione
+  sources:
+  - ref: Nadine Chevallier-Jussiau, «Henry Toussaint et Louis Pasteur. Une rivalité pour un vaccin», Histoire des sciences médicales, XLIV, 1, 2010, pp. 55-64 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: 130 anni dopo; cita lettere e quaderni
+    independence: autrice di una tesi su Toussaint, apertamente dalla sua parte
+    locator: p. 60 — https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx2010x044x001/HSMx2010x044x001x0055.pdf
+    access: aperta
+  - ref: Kendall A. Smith, «Louis Pasteur, the father of immunology?», Frontiers in Immunology, 2012 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: 130 anni dopo
+    independence: immunologo; per i quaderni dipende da Geison
+    locator: lettera a Bouley, trad. inglese — letto nelle citazioni del notebook del libro, sezione sul carbonchio
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la notizia che non fa dormire: nella versione inglese dice di averci sognato, dormendo e da sveglio'
+  limitations: Il testo francese è un estratto; la versione intera è letta in inglese.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C35
+  claim: Al genero, il 13 agosto 1880, scrive che non crederà al «fait Toussaint» prima di averlo visto con i suoi occhi, e fa comprare venti pecore.
+  claim_type: citazione
+  sources:
+  - ref: Lettere di Louis e Marie Pasteur citate in René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: primaria
+    temporal_proximity: coeva (lettere dei giorni stessi), stampata nel 1900
+    independence: lettere di famiglia scelte e pubblicate dal genero; originali non visti
+    locator: pp. 436-437 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: non ci crede e controlla
+  limitations: 'Testo a stampa danneggiato nella scansione: la frase va ricontrollata sull''originale prima di citarla fra virgolette.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C36
+  claim: Nella prova di Alfort, nell'agosto del 1880, quattro pecore su venti morirono dopo il vaccino di Toussaint; le altre sedici si ammalarono e si ripresero. Toussaint corresse la propria spiegazione a Reims.
+  claim_type: numero
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 437-438 — https://archive.org/details/b2485590x
+    access: aperta
+  - ref: Nadine Chevallier-Jussiau, «Henry Toussaint et Louis Pasteur. Une rivalité pour un vaccin», Histoire des sciences médicales, XLIV, 1, 2010, pp. 55-64 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: 130 anni dopo; cita lettere e quaderni
+    independence: autrice di una tesi su Toussaint, apertamente dalla sua parte
+    locator: p. 60, telegramma di Roux del 19 agosto — https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx2010x044x001/HSMx2010x044x001x0055.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il vaccino di Toussaint era instabile, ma c'era
+  limitations: Le fonti aperte non dicono con precisione come andò poi la controprova.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C37
+  claim: Toussaint si ammalò già nel 1881 di una malattia neurologica e morì nell'agosto del 1890, a 43 anni.
+  claim_type: fatto
+  sources:
+  - ref: Nadine Chevallier-Jussiau, «Henry Toussaint et Louis Pasteur. Une rivalité pour un vaccin», Histoire des sciences médicales, XLIV, 1, 2010, pp. 55-64 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: 130 anni dopo; cita lettere e quaderni
+    independence: autrice di una tesi su Toussaint, apertamente dalla sua parte
+    locator: p. 55 — https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx2010x044x001/HSMx2010x044x001x0055.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: due righe, senza cause
+  limitations: La fonte non dà una diagnosi. Nessun nesso con Pasteur.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C38
+  claim: In un quaderno Pasteur annota di Toussaint che è «sans probité scientifique» e che prende le sue idee e le dà per proprie; ne loda però l'operosità.
+  claim_type: citazione
+  sources:
+  - ref: Nadine Chevallier-Jussiau, «Henry Toussaint et Louis Pasteur. Une rivalité pour un vaccin», Histoire des sciences médicales, XLIV, 1, 2010, pp. 55-64 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: 130 anni dopo; cita lettere e quaderni
+    independence: autrice di una tesi su Toussaint, apertamente dalla sua parte
+    locator: pp. 61-62, dall'11° quaderno — https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx2010x044x001/HSMx2010x044x001x0055.pdf
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il lato duro, se serve
+  limitations: Quaderno letto attraverso un'autrice schierata con Toussaint.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C39
+  claim: Nell'ottobre del 1880, dopo che Pasteur ha ridicolizzato le sue operazioni, il medico Jules Guérin, quasi ottantenne, lascia il posto per gettarglisi addosso; Larrey lo ferma. Il giorno dopo gli manda due padrini.
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 440-441 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: centro comico; Vallery-Radot scrive «à la veille de ses quatre-vingts ans»
+  limitations: Una fonte sola, di parte. La seduta è quella del 5 ottobre secondo il rinvio delle Œuvres (t. VI); il Bulletin non è stato aperto.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C40
+  claim: 'Pasteur rinvia i padrini ai segretari dell''Accademia, che pubblicano gli atti, e chiude con una lettera al presidente: non aveva voluto offendere un collega.'
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 441 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il duello finisce in segreteria
+  limitations: Stessa fonte unica.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C41
+  claim: 'Il 28 aprile 1881 Pasteur firma con la Società agricola di Melun un programma con l''esito già scritto: «Les vingt-cinq moutons non vaccinés périront tous; les vingt-cinq vaccinés résisteront».'
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 347, Comptes rendus, 13 giugno 1881 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il programma senza uscite
+  limitations: È Pasteur stesso a riportarlo a cose fatte; il testo a stampa del programma non è stato visto.
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C42
+  claim: Pasteur ammette che il programma aveva «des hardiesses de prophétie» che solo un successo poteva scusare, e che più persone gliel'avevano rimproverato come un'imprudenza.
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: p. 348 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: lo dice lui, davanti all'Accademia
+  limitations: Detto dopo il successo.
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C43
+  claim: Agli assistenti Chamberland e Roux, richiamati dalle vacanze e preoccupati, risponde che ciò che è riuscito su quattordici pecore in laboratorio riuscirà su cinquanta a Melun.
+  claim_type: numero
+  sources:
+  - ref: Émile Duclaux, Pasteur. Histoire d'un esprit, 1896
+    type: secondaria
+    temporal_proximity: 15 anni dopo
+    independence: allievo; per Pouilly-le-Fort riporta il testo francese di Roux
+    locator: pp. 359-360, testo di Roux — https://archive.org/details/b21959298
+    access: aperta
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 448 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la scommessa: 14 pecore'
+  limitations: La cifra viene da Roux, quindici anni dopo. Pasteur parla di «solides appuis dans des expériences préalables», senza numeri.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C44
+  claim: 'A proporre la prova pubblica è il veterinario Hippolyte Rossignol, che pochi mesi prima sulla sua rivista aveva scritto: «Le microbe seul est éternellement vrai et Pasteur est son prophète».'
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 446-447 — https://archive.org/details/b2485590x
+    access: aperta
+  - ref: Hippolyte Rossignol, Rapport à la Société d'agriculture de Melun sur les expériences de Pouilly-le-Fort, 1881, in Pasteur, Œuvres, t. VI, Documents
+    type: primaria
+    temporal_proximity: coeva, poche settimane dopo
+    independence: 'indipendente da Pasteur: veterinario, promotore e in partenza scettico'
+    locator: p. 711, dove Rossignol si pente in pubblico — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la sfida nasce da una presa in giro
+  limitations: La citazione è nel racconto del genero, che indica la Presse vétérinaire del 31 gennaio 1881.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C45
+  claim: Gli animali vaccinati furono 24 pecore, una capra e sei bovini; altrettante pecore, una capra e quattro bovini non lo furono. Vaccini il 5 e il 17 maggio, virus mortale il 31.
+  claim_type: numero
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 348-349 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 24 e una capra, non 25 pecore
+  limitations: Il programma diceva 25 pecore; due furono sostituite con capre.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C46
+  claim: Il 1° giugno la brebis numero 3, vaccinata, ha la febbre e non mangia; verso le sei di sera Rossignol le trova gli stessi sintomi allarmanti delle non vaccinate. Quella sera sono già morte tre pecore non vaccinate.
+  claim_type: fatto
+  sources:
+  - ref: Hippolyte Rossignol, Rapport à la Société d'agriculture de Melun sur les expériences de Pouilly-le-Fort, 1881, in Pasteur, Œuvres, t. VI, Documents
+    type: primaria
+    temporal_proximity: coeva, poche settimane dopo
+    independence: 'indipendente da Pasteur: veterinario, promotore e in partenza scettico'
+    locator: pp. 709-710 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la cattiva notizia, con il numero dell'animale
+  limitations: 'Rossignol, qui, non parla del telegramma: lo riferisce Vallery-Radot (p. 455).'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C47
+  claim: 'Quella sera Pasteur ha paura. Tre testimoni: una lettera di Marie del 2 giugno («nous étions encore très préoccupés et dans l''attente de la dépêche qui aurait pu nous annoncer quelque désastre»), una di Bouley del 5 giugno, che dice di averlo visto preso dall''inquietudine, e Roux nel 1896.'
+  claim_type: fatto
+  sources:
+  - ref: Lettere di Louis e Marie Pasteur citate in René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: primaria
+    temporal_proximity: coeva (lettere dei giorni stessi), stampata nel 1900
+    independence: lettere di famiglia scelte e pubblicate dal genero; originali non visti
+    locator: pp. 455-456 e 459 — https://archive.org/details/b2485590x
+    access: aperta
+  - ref: Émile Roux, «L'œuvre médicale de Pasteur», 1896, trad. inglese di Erwin F. Smith, «The Medical Work of Pasteur», The Scientific Monthly, XXI, ottobre 1925
+    type: primaria
+    temporal_proximity: 15-17 anni dopo i fatti
+    independence: collaboratore e testimone diretto; scrive subito dopo la morte di Pasteur
+    locator: p. 379 della rivista — https://dec.hsls.pitt.edu/files/original/8ee7db2d5c1a14c865c20801a27666c9b9fd6d33.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la notte del telegramma regge: due lettere sono di quei giorni'
+  limitations: Le lettere sono stampate dal genero nel 1900; originali non visti.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C48
+  claim: 'Quanto durò la paura non è chiaro: per Roux «quelques instants», una reazione che «ne dura guère»; per Vallery-Radot fu una notte senza sonno.'
+  claim_type: fatto
+  sources:
+  - ref: Émile Duclaux, Pasteur. Histoire d'un esprit, 1896
+    type: secondaria
+    temporal_proximity: 15 anni dopo
+    independence: allievo; per Pouilly-le-Fort riporta il testo francese di Roux
+    locator: p. 361, testo di Roux — https://archive.org/details/b21959298
+    access: aperta
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 455 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: si può dire che dormì poco, non che passò la notte a disperarsi
+  limitations: Roux era presente; il genero scrive da racconti di casa.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C49
+  claim: Che quella sera Pasteur se la sia presa con Roux, accusandolo di mettere in pericolo il laboratorio, è raccontato in testi divulgativi senza indicazione della fonte.
+  claim_type: attribuzione
+  sources:
+  - ref: '«Un pari osé: vacciner contre la maladie du charbon», Meer, articolo divulgativo'
+    type: terziaria
+    temporal_proximity: 140 anni dopo
+    independence: non cita la fonte dell'episodio
+    locator: paragrafo sulla vigilia del 2 giugno — https://www.meer.com/fr/71600-un-pari-ose-vacciner-contre-la-maladie-du-charbon
+    access: aperta
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: da non usare come fatto; se entra, solo come cosa che si racconta
+  limitations: Roux, nel testo del 1896, e Vallery-Radot nel 1900 non ne parlano. La fonte probabile, Loir o Geison, non è stata aperta.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C50
+  claim: Il telegramma di Rossignol arriva il 2 giugno verso le nove; annuncia diciotto non vaccinate morte e le altre moribonde, tutte le vaccinate in piedi, e finisce con «Succès épatant».
+  claim_type: citazione
+  sources:
+  - ref: Lettere di Louis e Marie Pasteur citate in René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: primaria
+    temporal_proximity: coeva (lettere dei giorni stessi), stampata nel 1900
+    independence: lettere di famiglia scelte e pubblicate dal genero; originali non visti
+    locator: p. 456, lettera di Pasteur ai figli del 2 giugno 1881 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le due parole si possono mettere tra virgolette
+  limitations: Il telegramma è noto dalla lettera di Pasteur scritta quella mattina. Rossignol, nella sua relazione, conta undici morte trovate alle quattro oltre alle tre della sera prima.
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C51
+  claim: Marie scrive che, leggendo il telegramma, passò «par toutes les couleurs de l'arc-en-ciel».
+  claim_type: citazione
+  sources:
+  - ref: Lettere di Louis e Marie Pasteur citate in René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: primaria
+    temporal_proximity: coeva (lettere dei giorni stessi), stampata nel 1900
+    independence: lettere di famiglia scelte e pubblicate dal genero; originali non visti
+    locator: pp. 455-456 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la voce di Marie, coeva
+  limitations: Lettera pubblicata dal genero.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C52
+  claim: Alle due del pomeriggio del 2 giugno ventuno pecore non vaccinate e la capra sono morte secondo Pasteur, ventidue secondo il genero, quattordici secondo Rossignol; le ultime muoiono sotto gli occhi del pubblico o entro sera. Le vaccinate stanno bene.
+  claim_type: numero
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: p. 349 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 457 — https://archive.org/details/b2485590x
+    access: aperta
+  - ref: Hippolyte Rossignol, Rapport à la Société d'agriculture de Melun sur les expériences de Pouilly-le-Fort, 1881, in Pasteur, Œuvres, t. VI, Documents
+    type: primaria
+    temporal_proximity: coeva, poche settimane dopo
+    independence: 'indipendente da Pasteur: veterinario, promotore e in partenza scettico'
+    locator: p. 710 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: il prato in tre righe, senza un numero preciso all'arrivo
+  limitations: 'I conti divergono sull''ora, non sull''esito: tutte le non vaccinate morirono.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C53
+  claim: Una pecora vaccinata morì subito dopo, il 3 giugno per Pasteur, il 4 per Vallery-Radot. Era gravida; i veterinari attribuirono la morte al feto morto, ma il medico Blot contestò la spiegazione all'Accademia, e una coltura del sangue diede il bacillo.
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 349-355 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 458 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il successo ha una coda, e fu discussa in pubblico
+  limitations: Pasteur sostenne che trovarne traccia a tre giorni dall'inoculazione era normale.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C54
+  claim: 'Il 2 giugno, prima di partire per Melun, Pasteur scrive: «C''est trop tôt encore pour juger en dernier ressort».'
+  claim_type: citazione
+  sources:
+  - ref: Lettere di Louis e Marie Pasteur citate in René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: primaria
+    temporal_proximity: coeva (lettere dei giorni stessi), stampata nel 1900
+    independence: lettere di famiglia scelte e pubblicate dal genero; originali non visti
+    locator: p. 456 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: prudente in casa, sicuro in pubblico
+  limitations: Lettera di famiglia; originale non visto.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C55
+  claim: Il vaccino iniettato a Pouilly-le-Fort era indebolito con il bicromato di potassio e preparato da Chamberland, non quello indebolito dall'aria di cui Pasteur parlava. Lo dicono i quaderni letti da Geison e il ricordo di Loir; Perutz, che lo difende, non lo nega.
+  claim_type: fatto
+  sources:
+  - ref: Kendall A. Smith, «Louis Pasteur, the father of immunology?», Frontiers in Immunology, 2012 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: 130 anni dopo
+    independence: immunologo; per i quaderni dipende da Geison
+    locator: sezione sul carbonchio, che cita il quaderno — letto nelle citazioni del notebook del libro, sezione sul carbonchio
+    access: aperta
+  - ref: Max F. Perutz, «The Pioneer Defended», The New York Review of Books, 21 dicembre 1995
+    type: secondaria
+    temporal_proximity: 110 anni dopo
+    independence: difensore di Pasteur; usa i dati di Geison
+    locator: testo — https://www.nybooks.com/articles/1995/12/21/the-pioneer-defended/
+    access: aperta
+  - ref: Nadine Chevallier-Jussiau, «Henry Toussaint et Louis Pasteur. Une rivalité pour un vaccin», Histoire des sciences médicales, XLIV, 1, 2010, pp. 55-64 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: 130 anni dopo; cita lettere e quaderni
+    independence: autrice di una tesi su Toussaint, apertamente dalla sua parte
+    locator: p. 61 — https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx2010x044x001/HSMx2010x044x001x0055.pdf
+    access: aperta
+  - ref: Gerald L. Geison, The Private Science of Louis Pasteur, Princeton University Press, 1995
+    type: secondaria
+    temporal_proximity: 110 anni dopo; legge i quaderni di laboratorio
+    independence: indipendente; ha letto i quaderni
+    locator: 'cap. 6 — non aperto: la copia in prestito su archive.org non è leggibile né ricercabile'
+    access: non_aperta
+  - ref: Adrien Loir, À l'ombre de Pasteur. Souvenirs personnels, Le Mouvement sanitaire, 1938
+    type: primaria
+    temporal_proximity: circa 50 anni dopo i fatti
+    independence: nipote e preparatore di Pasteur, testimone diretto; ricordi tardivi
+    locator: 'p. 160 — non aperto: nessuna copia accessibile trovata'
+    access: non_aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il fatto in due righe
+  limitations: I quaderni non sono stati visti. Secondo Smith il ceppo era stato rinforzato con tre passaggi nel topo.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C56
+  claim: Il 13 giugno 1881 Pasteur dichiara i vaccini «préparés enfin par une méthode qu'on peut croire susceptible de généralisation, puisque, une première fois, elle a servi à trouver le vaccin du choléra des poules». Non nomina il bicromato.
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 350-351 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cosa disse, con le sue parole
+  limitations: Il testo non dice esplicitamente «ossigeno», ma rimanda al metodo delle galline.
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C57
+  claim: Loir attribuisce a Pasteur l'ordine «Moi vivant, vous ne publierez pas cela, avant d'avoir trouvé l'atténuation de la bactéridie par l'oxygène».
+  claim_type: citazione
+  sources:
+  - ref: Nadine Chevallier-Jussiau, «Henry Toussaint et Louis Pasteur. Une rivalité pour un vaccin», Histoire des sciences médicales, XLIV, 1, 2010, pp. 55-64 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: 130 anni dopo; cita lettere e quaderni
+    independence: autrice di una tesi su Toussaint, apertamente dalla sua parte
+    locator: p. 61, che cita Loir, p. 160 — https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx2010x044x001/HSMx2010x044x001x0055.pdf
+    access: aperta
+  - ref: Adrien Loir, À l'ombre de Pasteur. Souvenirs personnels, Le Mouvement sanitaire, 1938
+    type: primaria
+    temporal_proximity: circa 50 anni dopo i fatti
+    independence: nipote e preparatore di Pasteur, testimone diretto; ricordi tardivi
+    locator: 'p. 160 — non aperto: nessuna copia accessibile trovata'
+    access: non_aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: come ricordo di Loir, mezzo secolo dopo
+  limitations: Loir non è stato aperto. Nel 1883 Chamberland e Roux pubblicarono due note sull'indebolimento con antisettici, la seconda presentata da Pasteur (Œuvres, t. VI, bibliografia).
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C58
+  claim: Geison vede nelle parole di Pasteur su quel vaccino un inganno; Perutz risponde che anche il bicromato è un ossidante e che Pasteur non disse mai che il vaccino fosse stato indebolito dall'aria.
+  claim_type: interpretazione
+  sources:
+  - ref: Max F. Perutz, «The Pioneer Defended», The New York Review of Books, 21 dicembre 1995
+    type: secondaria
+    temporal_proximity: 110 anni dopo
+    independence: difensore di Pasteur; usa i dati di Geison
+    locator: testo — https://www.nybooks.com/articles/1995/12/21/the-pioneer-defended/
+    access: aperta
+  - ref: 'Gerald L. Geison e Max F. Perutz, «Pasteur and the Culture Wars: An Exchange», The New York Review of Books, 4 aprile 1996'
+    type: secondaria
+    temporal_proximity: 110 anni dopo
+    independence: le due parti della polemica, con la loro voce
+    locator: lettera di Geison e risposta — https://www.nybooks.com/articles/1996/04/04/pasteur-and-the-culture-wars-an-exchange/
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: 'disputa fra studiosi: resta fuori dal testo'
+  limitations: La posizione di Geison è letta nella sua lettera del 1996 e nelle citazioni di Perutz, non nel libro.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C59
+  claim: 'Il vaccino contro il carbonchio ebbe fallimenti: a Torino non protesse le pecore, e la polemica con i veterinari durò fino al 1883; a Odessa, nell''estate del 1887, uccise 3.549 pecore vaccinate.'
+  claim_type: fatto
+  sources:
+  - ref: 'Jean-Marc Cavaillon e Sandra Legout, «Louis Pasteur: Between Myth and Reality», Biomolecules, 12, 2022, 596'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: studiosi dell'Institut Pasteur; per i quaderni dipendono da Geison, per i ricordi da Loir (1938)
+    locator: sezione sul carbonchio — https://pmc.ncbi.nlm.nih.gov/articles/PMC9027159/
+    access: aperta
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: p. 411, risposta di Pasteur sulla prova di Torino — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dopo il trionfo
+  limitations: La strage di Odessa riguarda un vaccino preparato sul posto.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C60
+  claim: Nell'Eure-et-Loir, un anno dopo, su 79.392 pecore vaccinate la mortalità fu sotto l'uno per cento, contro più del nove negli anni precedenti.
+  claim_type: numero
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 515 circa — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: funzionava, nella maggior parte dei casi
+  limitations: Rapporto di un sostenitore; confronto con anni precedenti, non con un gruppo di controllo.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C61
+  claim: Robert Koch, nel 1876, descrive per primo le spore del bacillo del carbonchio e prova che la malattia viene da lì; Pasteur, non convinto, fa altri esperimenti che lo confermano.
+  claim_type: fatto
+  sources:
+  - ref: Maxime Schwartz e Annick Perrot, «Pasteur et Koch, un duel de géants dans le monde des microbes», 2015 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: 130 anni dopo
+    independence: ex direttore dell'Institut Pasteur e conservatrice del museo
+    locator: p. 1 — letto nelle citazioni del notebook del libro, pp. 1-2
+    access: aperta
+  - ref: Kendall A. Smith, «Louis Pasteur, the father of immunology?», Frontiers in Immunology, 2012 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: 130 anni dopo
+    independence: immunologo; per i quaderni dipende da Geison
+    locator: sezione su Koch — letto nelle citazioni del notebook del libro, sezione sul carbonchio
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cosa è di Koch
+  limitations: Letto nelle citazioni del notebook.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C62
+  claim: 'A Ginevra, nel settembre del 1882, Pasteur sfida Koch per nome davanti al congresso; Koch sale sul palco e rifiuta di discutere: risponderà per iscritto.'
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 509 — https://archive.org/details/b2485590x
+    access: aperta
+  - ref: Maxime Schwartz e Annick Perrot, «Pasteur et Koch, un duel de géants dans le monde des microbes», 2015 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: 130 anni dopo
+    independence: ex direttore dell'Institut Pasteur e conservatrice del museo
+    locator: p. 1-2 — letto nelle citazioni del notebook del libro, pp. 1-2
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la lite, in una frase
+  limitations: Racconto del genero di Pasteur, confermato in breve da Schwartz e Perrot.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C63
+  claim: L'equivoco per cui a Ginevra «recueil allemand» sarebbe stato capito come «orgueil allemand» circola in testi divulgativi. Il testo di Pasteur dice davvero «Recueil allemand de 1881».
+  claim_type: attribuzione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: p. 411, discorso di Ginevra — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: bassa
+  historiographical_status: minoritaria
+  narrative_label: tradizione
+  narrative_usage: solo come tradizione, o fuori
+  limitations: 'Nessuna fonte aperta racconta l''equivoco: Vallery-Radot (pp. 508-509), che descrive la seduta, non ne parla. Lo si conosce solo da risultati di ricerca non aperti.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C64
+  claim: 'Louis Thuillier, 26 anni, muore di colera ad Alessandria la mattina del 19 settembre 1883, dopo circa ventiquattro ore di agonia. Roux scrive: «De nous tous, Thuillier prenait le plus de précautions».'
+  claim_type: fatto
+  sources:
+  - ref: Lettere di Louis e Marie Pasteur citate in René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: primaria
+    temporal_proximity: coeva (lettere dei giorni stessi), stampata nel 1900
+    independence: lettere di famiglia scelte e pubblicate dal genero; originali non visti
+    locator: pp. 540-542, lettera di Roux del 21 settembre 1883 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un paragrafo grave, se serve
+  limitations: Pasteur, scrivendo a Dumas il 19, dice «mort hier».
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C65
+  claim: Koch e i suoi portano due corone, le inchiodano loro stessi alla bara; Koch dice che sono modeste, «mais elles sont de laurier; ce sont celles que l'on donne aux glorieux», e tiene un lembo del drappo funebre.
+  claim_type: citazione
+  sources:
+  - ref: Lettere di Louis e Marie Pasteur citate in René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: primaria
+    temporal_proximity: coeva (lettere dei giorni stessi), stampata nel 1900
+    independence: lettere di famiglia scelte e pubblicate dal genero; originali non visti
+    locator: pp. 541-542, lettera di Roux del 21 settembre 1883 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un gesto di Koch, attestato due giorni dopo
+  limitations: 'Non porta la bara: tiene un angolo del drappo. Le parole sono riferite in francese da Roux.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C66
+  claim: Pierre-Victor Galtier, a Lione, mostra nel 1879 che la rabbia passa dal cane al coniglio, con un'incubazione media di 18 giorni; il 1° agosto 1881 annuncia che pecore inoculate nelle vene non si ammalano e sembrano immuni.
+  claim_type: fatto
+  sources:
+  - ref: Jean Théodoridès, «Intervention», Histoire des sciences médicales, XX, 3, 1986, pp. 257-258 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: un secolo dopo
+    independence: storico della rabbia, critico verso Pasteur
+    locator: p. 257 — https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx1986x020x003/HSMx1986x020x003x0257.pdf
+    access: aperta
+  - ref: Gérard Orth, «Pasteur and the veterinarians», Comptes Rendus. Biologies, 345, 3, 2022, pp. 71-81
+    type: secondaria
+    temporal_proximity: 140 anni dopo
+    independence: storia della veterinaria, articolo accademico
+    locator: sezione 2.2 — https://comptes-rendus.academie-sciences.fr/biologies/articles/10.5802/crbiol.90/
+    access: aperta
+  - ref: 'Jean-Marc Cavaillon e Sandra Legout, «Louis Pasteur: Between Myth and Reality», Biomolecules, 12, 2022, 596'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: studiosi dell'Institut Pasteur; per i quaderni dipendono da Geison, per i ricordi da Loir (1938)
+    locator: sezione sulla rabbia — https://pmc.ncbi.nlm.nih.gov/articles/PMC9027159/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il precursore; senza di lui, scrive Théodoridès, il lavoro di Pasteur non sarebbe cominciato
+  limitations: Galtier sosteneva a torto che il sistema nervoso non fosse infettivo.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C67
+  claim: Pasteur cita il lavoro di Galtier come «précieux» e ne contesta i risultati del 1881 sull'immunità; più tardi Roux e Nocard diedero ragione a Galtier sulle pecore.
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: p. 579 in nota e capitolo sulla rabbia — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  - ref: Gérard Orth, «Pasteur and the veterinarians», Comptes Rendus. Biologies, 345, 3, 2022, pp. 71-81
+    type: secondaria
+    temporal_proximity: 140 anni dopo
+    independence: storia della veterinaria, articolo accademico
+    locator: sezione 2.2 — https://comptes-rendus.academie-sciences.fr/biologies/articles/10.5802/crbiol.90/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'si leggevano: non erano indipendenti'
+  limitations: La nota che contesta è di Pasteur; il riferimento bibliografico fra parentesi quadre è dell'edizione.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C68
+  claim: 'Il microbo della rabbia non fu mai visto da Pasteur e dai suoi: Roux nel 1896 scrive che nessuno era riuscito a coltivarlo né a vederlo. Lo si coltivava nel cervello dei conigli.'
+  claim_type: fatto
+  sources:
+  - ref: Émile Roux, «L'œuvre médicale de Pasteur», 1896, trad. inglese di Erwin F. Smith, «The Medical Work of Pasteur», The Scientific Monthly, XXI, ottobre 1925
+    type: primaria
+    temporal_proximity: 15-17 anni dopo i fatti
+    independence: collaboratore e testimone diretto; scrive subito dopo la morte di Pasteur
+    locator: sezione sulla rabbia — https://dec.hsls.pitt.edu/files/original/8ee7db2d5c1a14c865c20801a27666c9b9fd6d33.pdf
+    access: aperta
+  - ref: Jacques-Joseph Grancher, M. Pasteur et la médecine contemporaine, conferenza del 18 novembre 1893, Masson, 1894
+    type: primaria
+    temporal_proximity: 8 anni dopo
+    independence: chi fece le iniezioni; amico di Pasteur
+    locator: pp. 19-20 — https://archive.org/details/b30589356
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: curare quello che non si vede
+  limitations: Il virus fu osservato solo con strumenti del Novecento.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C69
+  claim: L'idea di inoculare direttamente nel cervello e quella di seccare il midollo dei conigli sono attribuite a Roux.
+  claim_type: attribuzione
+  sources:
+  - ref: Jean Théodoridès, «Intervention», Histoire des sciences médicales, XX, 3, 1986, pp. 257-258 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: un secolo dopo
+    independence: storico della rabbia, critico verso Pasteur
+    locator: p. 257 — https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx1986x020x003/HSMx1986x020x003x0257.pdf
+    access: aperta
+  - ref: 'Jean-Marc Cavaillon e Sandra Legout, «Louis Pasteur: Between Myth and Reality», Biomolecules, 12, 2022, 596'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: studiosi dell'Institut Pasteur; per i quaderni dipendono da Geison, per i ricordi da Loir (1938)
+    locator: sezione sulla rabbia — https://pmc.ncbi.nlm.nih.gov/articles/PMC9027159/
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: che cosa mise Roux
+  limitations: Il testo di Roux del 1896 non rivendica l'idea nel passo letto. Pasteur loda la sua abilità nell'operare, non l'idea.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C70
+  claim: Vallery-Radot racconta che Pasteur, con un tubo sottile fra le labbra, aspirò la bava dalla gola di un bulldog rabbioso tenuto fermo da due aiutanti.
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 559 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: bassa
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: tradizione, da dire tale
+  limitations: Una fonte sola, di famiglia, senza data.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C71
+  claim: Pasteur non sopportava l'idea di far forare il cranio a un cane; Roux lo fece un giorno che lui era assente. Il giorno dopo Pasteur compatì l'animale, poi lo vide correre vispo per il laboratorio e lo coprì di parole affettuose, lui che i cani non li amava.
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 452-453, che cita il racconto di Roux — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: tratto piccolo e comico, raccontato da chi c'era
+  limitations: Ricordo di Roux, scritto anni dopo e letto nella citazione di Vallery-Radot. L'episodio è della primavera del 1881.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C72
+  claim: 'Nell''estate del 1884 una commissione ministeriale confronta 23 cani vaccinati da Pasteur con 19 cani non vaccinati: nessuno dei primi si ammala, 14 dei secondi sì.'
+  claim_type: numero
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: capitolo sulla commissione della rabbia, 1884 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  - ref: Jean Théodoridès, «Intervention», Histoire des sciences médicales, XX, 3, 1986, pp. 257-258 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: un secolo dopo
+    independence: storico della rabbia, critico verso Pasteur
+    locator: pp. 257-258 — https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx1986x020x003/HSMx1986x020x003x0257.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la prova fatta davanti a testimoni, con un metodo diverso
+  limitations: I cani erano stati vaccinati prima di essere esposti. Il rapporto stesso della commissione non è stato aperto.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C73
+  claim: 'Il 22 settembre 1884 Pasteur scrive a Dom Pedro II: «Je n''ai rien osé tenter jusqu''ici sur l''homme»; se fosse re, imperatore o presidente, offrirebbe ai condannati a morte, la vigilia dell''esecuzione, di scegliere fra la morte e le inoculazioni contro la rabbia.'
+  claim_type: citazione
+  sources:
+  - ref: Lettere di Louis e Marie Pasteur citate in René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: primaria
+    temporal_proximity: coeva (lettere dei giorni stessi), stampata nel 1900
+    independence: lettere di famiglia scelte e pubblicate dal genero; originali non visti
+    locator: pp. 579-580 — https://archive.org/details/b2485590x
+    access: aperta
+  - ref: Marleide da Mota Gomes, «Louis Pasteur and Dom Pedro II engaged in rabies vaccine development», Journal of Preventive Medicine and Hygiene, 62, 2021, pp. E231-E236
+    type: secondaria
+    temporal_proximity: 137 anni dopo; usa le carte del Museu Imperial
+    independence: storica della medicina brasiliana
+    locator: p. E232-E234 — https://www.jpmh.org/index.php/jpmh/article/download/1631/853/
+    access: aperta
+  - ref: Daniel Raichvarg, conferenza sulla lettera di Pasteur a Pedro II, Iatreia, 9, 1, marzo 1996 (Universidad de Antioquia)
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo; stampa lettera e risposta in traduzione spagnola
+    independence: indipendente; non dà la collocazione dell'originale
+    locator: trad. spagnola della lettera — https://revistas.udea.edu.co/index.php/iatreia/article/download/3602/3364/11266
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'fatto grave: si racconta con le sue parole'
+  limitations: Testo francese danneggiato nella scansione solo nella prima parte; la frase sui condannati è leggibile.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C74
+  claim: 'Nella stessa lettera propone di fare lo stesso con il colera: far ingerire ai condannati colture del bacillo e provare i rimedi; si dice pronto ad andare a Rio de Janeiro.'
+  claim_type: citazione
+  sources:
+  - ref: Lettere di Louis e Marie Pasteur citate in René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: primaria
+    temporal_proximity: coeva (lettere dei giorni stessi), stampata nel 1900
+    independence: lettere di famiglia scelte e pubblicate dal genero; originali non visti
+    locator: p. 580 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: più grave della prima proposta, e quasi mai ricordata
+  limitations: 'Resta una proposta: nessuna fonte aperta parla di prove eseguite.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C75
+  claim: 'L''idea dei condannati non nasce con quella lettera. Pasteur la espone già in una nota sulla peste presentata il 1° aprile 1879 a una commissione e pubblicata nell''aprile del 1880, e la ripete a voce, parlando di rabbia, in un discorso stampato il 28 giugno 1884: «Longtemps, j''ai pensé aux condamnés à mort».'
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: p. 500 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VII, Mélanges scientifiques et littéraires, Masson, 1939
+    type: primaria
+    temporal_proximity: coeva, ristampata nel 1939
+    independence: testo dello stesso Pasteur; curatore nipote
+    locator: p. 370, da Le Génie civil, 28 giugno 1884 — https://archive.org/details/uvresdepasteur0007past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un pensiero coltivato per anni, detto in pubblico
+  limitations: 'Nel discorso del 1884 aggiunge che è diventato difficile guardare da quella parte: tre mesi dopo scrive all''imperatore.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C76
+  claim: 'L''imperatore non accetta: in Brasile la pena di morte è di fatto sospesa, e chi sceglierebbe una morte dubbia al posto di una che può non arrivare?'
+  claim_type: citazione
+  sources:
+  - ref: Daniel Raichvarg, conferenza sulla lettera di Pasteur a Pedro II, Iatreia, 9, 1, marzo 1996 (Universidad de Antioquia)
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo; stampa lettera e risposta in traduzione spagnola
+    independence: indipendente; non dà la collocazione dell'originale
+    locator: p. 2, risposta tradotta in spagnolo — https://revistas.udea.edu.co/index.php/iatreia/article/download/3602/3364/11266
+    access: aperta
+  - ref: Marleide da Mota Gomes, «Louis Pasteur and Dom Pedro II engaged in rabies vaccine development», Journal of Preventive Medicine and Hygiene, 62, 2021, pp. E231-E236
+    type: secondaria
+    temporal_proximity: 137 anni dopo; usa le carte del Museu Imperial
+    independence: storica della medicina brasiliana
+    locator: p. E233 — https://www.jpmh.org/index.php/jpmh/article/download/1631/853/
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la risposta, di una logica secca
+  limitations: 'Letta solo in traduzione spagnola, senza collocazione dell''originale: niente virgolette nel testo.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C77
+  claim: 'Prima di Joseph furono trattate altre due persone: il 2 maggio 1885, al Necker, un uomo di 61 anni, Girard, che migliorò e fu dimesso; il 22 giugno, all''ospedale di Saint-Denis, Julie-Antoinette Poughon, 11 anni, che morì il giorno dopo.'
+  claim_type: fatto
+  sources:
+  - ref: 'Jean-Marc Cavaillon e Sandra Legout, «Louis Pasteur: Between Myth and Reality», Biomolecules, 12, 2022, 596'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: studiosi dell'Institut Pasteur; per i quaderni dipendono da Geison, per i ricordi da Loir (1938)
+    locator: sezione sulla rabbia, da Geison — https://pmc.ncbi.nlm.nih.gov/articles/PMC9027159/
+    access: aperta
+  - ref: Gerald L. Geison, The Private Science of Louis Pasteur, Princeton University Press, 1995
+    type: secondaria
+    temporal_proximity: 110 anni dopo; legge i quaderni di laboratorio
+    independence: indipendente; ha letto i quaderni
+    locator: 'capitolo sulla rabbia — non aperto: la copia in prestito su archive.org non è leggibile né ricercabile'
+    access: non_aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: documentato nei quaderni, letti da Geison; la bambina era già malata
+  limitations: Fonte diretta non vista. Resta un dubbio sulla malattia di Girard; l'ospedale fermò la cura.
+  supports_hypotheses:
+  - H4
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C78
+  claim: Pasteur non parla dei due malati precedenti nella comunicazione del 26 ottobre 1885; Grancher nel 1893, Roux nel 1896 e Vallery-Radot nel 1900 non li ricordano.
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 603-612 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  - ref: Jacques-Joseph Grancher, M. Pasteur et la médecine contemporaine, conferenza del 18 novembre 1893, Masson, 1894
+    type: primaria
+    temporal_proximity: 8 anni dopo
+    independence: chi fece le iniezioni; amico di Pasteur
+    locator: pp. 19-21 — https://archive.org/details/b30589356
+    access: aperta
+  - ref: Émile Roux, «L'œuvre médicale de Pasteur», 1896, trad. inglese di Erwin F. Smith, «The Medical Work of Pasteur», The Scientific Monthly, XXI, ottobre 1925
+    type: primaria
+    temporal_proximity: 15-17 anni dopo i fatti
+    independence: collaboratore e testimone diretto; scrive subito dopo la morte di Pasteur
+    locator: sezione sulla rabbia — https://dec.hsls.pitt.edu/files/original/8ee7db2d5c1a14c865c20801a27666c9b9fd6d33.pdf
+    access: aperta
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 600-606 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'nel testo: non lo disse all''Accademia'
+  limitations: Il silenzio riguarda solo questi quattro testi. Per Vallery-Radot il controllo dei nomi è fatto sulla scansione.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C79
+  claim: Il 26 ottobre 1885 Pasteur dichiara che prima di Joseph aveva reso resistenti cinquanta cani «sans avoir rencontré un seul insuccès»; ammette che non erano stati morsi prima, ma dice di averci già riuscito «sur un grand nombre de chiens après morsure».
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 605-606 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cosa disse in ottobre
+  limitations: 'È la frase più discussa della vicenda: vedi i due claim seguenti.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C80
+  claim: Secondo Geison, riassunto da Cavaillon e Legout, sui cani già morsi c'erano 26 prove con tre metodi diversi e un successo del 62 per cento; nessuno dei tre era quello usato su Joseph.
+  claim_type: numero
+  sources:
+  - ref: 'Jean-Marc Cavaillon e Sandra Legout, «Louis Pasteur: Between Myth and Reality», Biomolecules, 12, 2022, 596'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: studiosi dell'Institut Pasteur; per i quaderni dipendono da Geison, per i ricordi da Loir (1938)
+    locator: sezione sulla rabbia — https://pmc.ncbi.nlm.nih.gov/articles/PMC9027159/
+    access: aperta
+  - ref: Gerald L. Geison, The Private Science of Louis Pasteur, Princeton University Press, 1995
+    type: secondaria
+    temporal_proximity: 110 anni dopo; legge i quaderni di laboratorio
+    independence: indipendente; ha letto i quaderni
+    locator: 'capitolo sulla rabbia — non aperto: la copia in prestito su archive.org non è leggibile né ricercabile'
+    access: non_aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'nel testo: provato su cani sani, molto meno su cani già morsi'
+  limitations: I quaderni non sono stati visti. È la lettura di uno studioso, riferita da altri.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C81
+  claim: 'Il metodo usato su Joseph era in prova da poche settimane: venti cani dal 28 maggio e dal 3 giugno, altri venti dal 25 e 27 giugno 1885.'
+  claim_type: data
+  sources:
+  - ref: 'Jean-Marc Cavaillon e Sandra Legout, «Louis Pasteur: Between Myth and Reality», Biomolecules, 12, 2022, 596'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: studiosi dell'Institut Pasteur; per i quaderni dipendono da Geison, per i ricordi da Loir (1938)
+    locator: sezione sulla rabbia, da Geison — https://pmc.ncbi.nlm.nih.gov/articles/PMC9027159/
+    access: aperta
+  - ref: Gerald L. Geison, The Private Science of Louis Pasteur, Princeton University Press, 1995
+    type: secondaria
+    temporal_proximity: 110 anni dopo; legge i quaderni di laboratorio
+    independence: indipendente; ha letto i quaderni
+    locator: 'capitolo sulla rabbia — non aperto: la copia in prestito su archive.org non è leggibile né ricercabile'
+    access: non_aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'le prove erano recenti: H4 regge'
+  limitations: Perutz, sugli stessi dati, dice che nessun cane del primo gruppo si era ammalato e che erano passati 27 giorni, abbastanza per vederlo.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C82
+  claim: Perutz sostiene che, davanti a un bambino morso così, sarebbe stato pavido non provare; Geison risponde che non c'è modo di sapere se la cura abbia salvato la vita di Joseph.
+  claim_type: interpretazione
+  sources:
+  - ref: Max F. Perutz, «The Pioneer Defended», The New York Review of Books, 21 dicembre 1995
+    type: secondaria
+    temporal_proximity: 110 anni dopo
+    independence: difensore di Pasteur; usa i dati di Geison
+    locator: testo — https://www.nybooks.com/articles/1995/12/21/the-pioneer-defended/
+    access: aperta
+  - ref: 'Gerald L. Geison e Max F. Perutz, «Pasteur and the Culture Wars: An Exchange», The New York Review of Books, 4 aprile 1996'
+    type: secondaria
+    temporal_proximity: 110 anni dopo
+    independence: le due parti della polemica, con la loro voce
+    locator: le due lettere — https://www.nybooks.com/articles/1996/04/04/pasteur-and-the-culture-wars-an-exchange/
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: le due voci, senza nomi nel testo
+  limitations: Polemica fra studiosi moderni.
+  supports_hypotheses:
+  - H4
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C83
+  claim: Joseph Meister, 9 anni, viene morso il 4 luglio 1885 verso le otto del mattino dal cane di Théodore Vone, droghiere a Meissengott; ha quattordici ferite alla mano, alle gambe e alle cosce, cauterizzate con acido fenico solo dodici ore dopo dal dottor Weber.
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 605-606 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: i fatti del morso
+  limitations: Nel racconto di famiglia era partito all'alba per comprare il lievito per il forno del padre, non per andare a scuola.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C84
+  claim: Nella memoria di famiglia Joseph, figlio di un fornaio di Steige, era in cammino con una gamella di latta per prendere il lievito di birra a Maisonsgoutte; tornando a casa si sedeva sulla scarpata quasi ogni dieci metri.
+  claim_type: fatto
+  sources:
+  - ref: Marie-José (Mijo) Demouron, «Il était une fois», blog personale, 21 gennaio 2008
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo; riporta parole attribuite a Joseph Meister
+    independence: 'nipote di Joseph Meister, nata dopo la sua morte: memoria di famiglia'
+    locator: parole attribuite a Joseph Meister — http://www.mijo.demouron.fr/2008/01/21/il-etait-une-fois/index.html
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: dettagli concreti, come ricordo di famiglia
+  limitations: Parole riferite dalla nipote, che non lo conobbe e non dice da dove le trae. Divergono dalla versione di Pasteur e del genero (la strada della scuola).
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C85
+  claim: A Parigi la madre gira gli ospedali e non le dicono dove trovare Pasteur; in uno vogliono tenersi il bambino. Lei insiste e piange finché le danno l'indirizzo.
+  claim_type: fatto
+  sources:
+  - ref: Marie-José (Mijo) Demouron, «Il était une fois», blog personale, 21 gennaio 2008
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo; riporta parole attribuite a Joseph Meister
+    independence: 'nipote di Joseph Meister, nata dopo la sua morte: memoria di famiglia'
+    locator: parole attribuite a Joseph Meister — http://www.mijo.demouron.fr/2008/01/21/il-etait-une-fois/index.html
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: la madre, protagonista della mattina del 6 luglio
+  limitations: Memoria di famiglia. Vallery-Radot non racconta la ricerca.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C86
+  claim: Che il cane fosse rabbioso si dedusse dal suo comportamento e dal fieno, dalla paglia e dal legno trovati nello stomaco. L'avversario Peter obiettò già nel gennaio del 1887 che quel segno non valeva più; per Théodoridès la questione è insolubile.
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: p. 605 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  - ref: 'Jean-Marc Cavaillon e Sandra Legout, «Louis Pasteur: Between Myth and Reality», Biomolecules, 12, 2022, 596'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: studiosi dell'Institut Pasteur; per i quaderni dipendono da Geison, per i ricordi da Loir (1938)
+    locator: sezione sulla rabbia — https://pmc.ncbi.nlm.nih.gov/articles/PMC9027159/
+    access: aperta
+  - ref: Jean Théodoridès, «Intervention», Histoire des sciences médicales, XX, 3, 1986, pp. 257-258 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: un secolo dopo
+    independence: storico della rabbia, critico verso Pasteur
+    locator: p. 258 — https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx1986x020x003/HSMx1986x020x003x0257.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: anche sul cane non c'è certezza
+  limitations: 'Pasteur scrisse poi che le autorità tedesche avevano accertato la rabbia dopo una severa inchiesta (Vallery-Radot, p. 636): l''inchiesta non è stata vista.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C87
+  claim: Vulpian e Grancher visitano il bambino la sera del 6 luglio e lo giudicano esposto quasi certamente alla rabbia. Grancher scrive nel 1893 che Pasteur esitava e chiese il loro parere.
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: p. 606 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  - ref: Jacques-Joseph Grancher, M. Pasteur et la médecine contemporaine, conferenza del 18 novembre 1893, Masson, 1894
+    type: primaria
+    temporal_proximity: 8 anni dopo
+    independence: chi fece le iniezioni; amico di Pasteur
+    locator: p. 20 — https://archive.org/details/b30589356
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: due medici dicono di sì
+  limitations: Grancher parla di sé stesso, otto anni dopo.
+  supports_hypotheses:
+  - H3
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C88
+  claim: Le iniezioni sono tredici in dieci giorni, dalle otto di sera del 6 luglio al 16 luglio, la prima con midollo seccato da quindici giorni, l'ultima con midollo di un giorno. Le fa Grancher.
+  claim_type: numero
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 606-607 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  - ref: Jacques-Joseph Grancher, M. Pasteur et la médecine contemporaine, conferenza del 18 novembre 1893, Masson, 1894
+    type: primaria
+    temporal_proximity: 8 anni dopo
+    independence: chi fece le iniezioni; amico di Pasteur
+    locator: p. 20 — https://archive.org/details/b30589356
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: tredici, e l'ultima è la più forte
+  limitations: Vallery-Radot ne conta dodici e parte da quattordici giorni; la nipote ne conta ventuno.
+  supports_hypotheses:
+  - H3
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C89
+  claim: Pasteur scrive che Joseph è scampato «non seulement à la rage que ses morsures auraient pu développer, mais à celle que je lui ai inoculée pour contrôle de l'immunité».
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: p. 607 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il punto più teso, con le sue parole
+  limitations: Detto il 26 ottobre, a cose finite.
+  supports_hypotheses:
+  - H4
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C90
+  claim: L'11 luglio Pasteur scrive al genero che «tout va bien» e che se il bambino starà bene nelle tre settimane dopo le iniezioni di controllo «le succès de l'expérience me paraîtra assuré».
+  claim_type: citazione
+  sources:
+  - ref: Lettere di Louis e Marie Pasteur citate in René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: primaria
+    temporal_proximity: coeva (lettere dei giorni stessi), stampata nel 1900
+    independence: lettere di famiglia scelte e pubblicate dal genero; originali non visti
+    locator: p. 602 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la parola «expérience» è sua
+  limitations: Lettera pubblicata dal genero.
+  supports_hypotheses:
+  - H2
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C91
+  claim: 'In quei giorni Marie scrive ai figli: «encore une mauvaise nuit pour votre père. Il ne s''accoutume pas du tout à l''idée d''opérer en dernier ressort sur cet enfant. Et cependant il faut bien maintenant s''exécuter».'
+  claim_type: citazione
+  sources:
+  - ref: Lettere di Louis e Marie Pasteur citate in René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: primaria
+    temporal_proximity: coeva (lettere dei giorni stessi), stampata nel 1900
+    independence: lettere di famiglia scelte e pubblicate dal genero; originali non visti
+    locator: p. 603 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la voce di Marie, la più bella della sezione
+  limitations: Lettera senza data nel testo stampato.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C92
+  claim: Di giorno Joseph gioca con galline, conigli e cavie e ottiene da Pasteur la grazia per i più piccoli; di notte Pasteur ha la febbre e non dorme.
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 602-604 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: i giochi sono plausibili, la grazia per gli animali è racconto di casa
+  limitations: Fonte unica e affettuosa; l'insonnia è confermata dalla lettera di Marie.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C93
+  claim: Secondo la memoria di famiglia madre e figlio dormirono in due letti messi in una sala di scherma in rue Vauquelin; secondo Vallery-Radot in una stanza del vecchio Collège Rollin.
+  claim_type: fatto
+  sources:
+  - ref: Marie-José (Mijo) Demouron, «Il était une fois», blog personale, 21 gennaio 2008
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo; riporta parole attribuite a Joseph Meister
+    independence: 'nipote di Joseph Meister, nata dopo la sua morte: memoria di famiglia'
+    locator: parole attribuite a Joseph Meister — http://www.mijo.demouron.fr/2008/01/21/il-etait-une-fois/index.html
+    access: aperta
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 602 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: la sala di scherma è un dettaglio da scena, come ricordo
+  limitations: 'Le due indicazioni possono riferirsi allo stesso edificio: non è stato verificato.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C94
+  claim: 'Finita la cura Pasteur parte: è dalla figlia in Borgogna, poi nel Jura. Grancher gli manda ogni giorno notizie; Joseph torna in Alsazia il 27 luglio. Il 3 agosto Pasteur scrive che l''indomani saranno trentuno giorni dal morso.'
+  claim_type: fatto
+  sources:
+  - ref: Lettere di Louis e Marie Pasteur citate in René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: primaria
+    temporal_proximity: coeva (lettere dei giorni stessi), stampata nel 1900
+    independence: lettere di famiglia scelte e pubblicate dal genero; originali non visti
+    locator: pp. 604-605 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'attesa a distanza, contata a giorni
+  limitations: Che contasse «trentuno giorni domani» è in una lettera al figlio.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C95
+  claim: Il 26 ottobre, dopo «trois mois et trois semaines», Pasteur dice che la salute di Joseph non lascia nulla a desiderare. A novembre, davanti al consiglio d'igiene, lo crede «absolument sauvé» ma aggiunge che per il secondo ragazzo vorrebbe essere già qualche mese più avanti.
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 607 e 888 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: sicuro e insieme in attesa
+  limitations: Il verbale del consiglio d'igiene è un riassunto.
+  supports_hypotheses:
+  - H2
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C96
+  claim: Joseph, tornato a casa, scrive spesso a Pasteur; nel gennaio del 1886 questi lo porta a esempio a Jupille, il pastore curato dopo di lui, perché fa più progressi a scuola.
+  claim_type: fatto
+  sources:
+  - ref: Lettere di Louis e Marie Pasteur citate in René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: primaria
+    temporal_proximity: coeva (lettere dei giorni stessi), stampata nel 1900
+    independence: lettere di famiglia scelte e pubblicate dal genero; originali non visti
+    locator: pp. 626-627, lettera del 14 gennaio 1886 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: comico e affettuoso
+  limitations: Lettera pubblicata dal genero.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C97
+  claim: Che Roux abbia rifiutato di vaccinare Joseph lo scrivono Cavaillon e Legout e, in forma più larga, come rifiuto dei collaboratori e fra loro di Roux, il sito dell'Institut Pasteur; la fonte di fondo è Loir, 1938, letto da Geison.
+  claim_type: attribuzione
+  sources:
+  - ref: 'Jean-Marc Cavaillon e Sandra Legout, «Louis Pasteur: Between Myth and Reality», Biomolecules, 12, 2022, 596'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: studiosi dell'Institut Pasteur; per i quaderni dipendono da Geison, per i ricordi da Loir (1938)
+    locator: sezione sulla rabbia — https://pmc.ncbi.nlm.nih.gov/articles/PMC9027159/
+    access: aperta
+  - ref: Institut Pasteur, «The history of the first rabies vaccination in 1885», pagina del sito
+    type: terziaria
+    temporal_proximity: contemporanea
+    independence: istituzione fondata da Pasteur; non cita fonti
+    locator: testo — https://www.pasteur.fr/en/whats-new/latest-news/news/history-first-rabies-vaccination-1885
+    access: aperta
+  - ref: Adrien Loir, À l'ombre de Pasteur. Souvenirs personnels, Le Mouvement sanitaire, 1938
+    type: primaria
+    temporal_proximity: circa 50 anni dopo i fatti
+    independence: nipote e preparatore di Pasteur, testimone diretto; ricordi tardivi
+    locator: 'non aperto: nessuna copia accessibile trovata'
+    access: non_aperta
+  - ref: Gerald L. Geison, The Private Science of Louis Pasteur, Princeton University Press, 1995
+    type: secondaria
+    temporal_proximity: 110 anni dopo; legge i quaderni di laboratorio
+    independence: indipendente; ha letto i quaderni
+    locator: 'non aperto: la copia in prestito su archive.org non è leggibile né ricercabile'
+    access: non_aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: si può raccontare, dicendo che lo si sa da tardi
+  limitations: 'Loir e Geison non sono stati aperti: anno e interesse del testimone sono noti, le sue parole no.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C98
+  claim: 'Le fonti più vicine aperte non parlano di un rifiuto: né Pasteur nel 1885, né Grancher nel 1893, né Roux nel 1896, né Vallery-Radot nel 1900. Perutz obietta a Geison di non citare documenti per quell''affermazione.'
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 603-612 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  - ref: Jacques-Joseph Grancher, M. Pasteur et la médecine contemporaine, conferenza del 18 novembre 1893, Masson, 1894
+    type: primaria
+    temporal_proximity: 8 anni dopo
+    independence: chi fece le iniezioni; amico di Pasteur
+    locator: pp. 19-23 — https://archive.org/details/b30589356
+    access: aperta
+  - ref: Émile Roux, «L'œuvre médicale de Pasteur», 1896, trad. inglese di Erwin F. Smith, «The Medical Work of Pasteur», The Scientific Monthly, XXI, ottobre 1925
+    type: primaria
+    temporal_proximity: 15-17 anni dopo i fatti
+    independence: collaboratore e testimone diretto; scrive subito dopo la morte di Pasteur
+    locator: sezione sulla rabbia — https://dec.hsls.pitt.edu/files/original/8ee7db2d5c1a14c865c20801a27666c9b9fd6d33.pdf
+    access: aperta
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 600-606 — https://archive.org/details/b2485590x
+    access: aperta
+  - ref: Max F. Perutz, «The Pioneer Defended», The New York Review of Books, 21 dicembre 1995
+    type: secondaria
+    temporal_proximity: 110 anni dopo
+    independence: difensore di Pasteur; usa i dati di Geison
+    locator: testo — https://www.nybooks.com/articles/1995/12/21/the-pioneer-defended/
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: il no di Roux non va scritto come scena certa
+  limitations: Il silenzio è compatibile con un disaccordo taciuto. Il saggio di Roux, nella traduzione letta, non nomina neppure Joseph.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C99
+  claim: Roux non firmò la comunicazione dell'ottobre 1885, che, scrive Théodoridès, «lui devait cependant beaucoup»; lo spiega con la sua prudenza.
+  claim_type: interpretazione
+  sources:
+  - ref: Jean Théodoridès, «Intervention», Histoire des sciences médicales, XX, 3, 1986, pp. 257-258 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: un secolo dopo
+    independence: storico della rabbia, critico verso Pasteur
+    locator: p. 257 — https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx1986x020x003/HSMx1986x020x003x0257.pdf
+    access: aperta
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 603-612, a nome del solo Pasteur — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'un fatto che si vede sulla carta: una firma manca'
+  limitations: Il motivo è una lettura di Théodoridès, non una dichiarazione di Roux.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C100
+  claim: 'Fra la fine del 1886 e l''inizio del 1887 Roux è di nuovo nella cura: con Pasteur malato a Bordighera, Grancher ricorda che lui e Roux sostennero tutto il peso della battaglia.'
+  claim_type: fatto
+  sources:
+  - ref: Jacques-Joseph Grancher, M. Pasteur et la médecine contemporaine, conferenza del 18 novembre 1893, Masson, 1894
+    type: primaria
+    temporal_proximity: 8 anni dopo
+    independence: chi fece le iniezioni; amico di Pasteur
+    locator: p. 22 — https://archive.org/details/b30589356
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: Roux torna
+  limitations: Le fonti aperte non danno la data del ritorno.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C101
+  claim: Durante la cura di Jupille, nell'ottobre del 1885, Grancher si punse una coscia con una siringa carica e dovette farsi vaccinare; lo fecero anche Loir e il tecnico Viala.
+  claim_type: fatto
+  sources:
+  - ref: 'Jean-Marc Cavaillon e Sandra Legout, «Louis Pasteur: Between Myth and Reality», Biomolecules, 12, 2022, 596'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: studiosi dell'Institut Pasteur; per i quaderni dipendono da Geison, per i ricordi da Loir (1938)
+    locator: sezione sulla rabbia, da Loir — https://pmc.ncbi.nlm.nih.gov/articles/PMC9027159/
+    access: aperta
+  - ref: Adrien Loir, À l'ombre de Pasteur. Souvenirs personnels, Le Mouvement sanitaire, 1938
+    type: primaria
+    temporal_proximity: circa 50 anni dopo i fatti
+    independence: nipote e preparatore di Pasteur, testimone diretto; ricordi tardivi
+    locator: 'non aperto: nessuna copia accessibile trovata'
+    access: non_aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: come racconto di Loir
+  limitations: Fonte di fondo tardiva e non aperta. Pasteur chiese di essere vaccinato e gli fu rifiutato.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C102
+  claim: 'Senza cura, la maggior parte dei morsi da cane rabbioso non si ammalava: le statistiche citate allora vanno dal 16 per cento di Leblanc al 40 per cento di Bouley su 320 persone. Pasteur scelse la più bassa.'
+  claim_type: numero
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 618-619 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 628-629 — https://archive.org/details/b2485590x
+    access: aperta
+  - ref: Annales de l'Institut Pasteur, t. I, 1887
+    type: primaria
+    temporal_proximity: coeva
+    independence: 'rivista del laboratorio di Pasteur: parte in causa'
+    locator: p. 292 — https://archive.org/details/CAT30148170001
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: circa uno su sei, secondo la stima scelta da Pasteur stesso
+  limitations: Chi conta è un veterinario della prefettura; non si sa in quanti casi la rabbia del cane fosse provata.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C103
+  claim: 'Le ferite contano: per le statistiche di Brouardel l''88 per cento dei morsi al viso, il 30 a mani e braccia, il 21 alle gambe. Babès nel 1912 dava valori più bassi: 45 per la testa, 27,5 per ferite multiple gravi, 5 per gli arti.'
+  claim_type: numero
+  sources:
+  - ref: Jean Théodoridès, «Intervention», Histoire des sciences médicales, XX, 3, 1986, pp. 257-258 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: un secolo dopo
+    independence: storico della rabbia, critico verso Pasteur
+    locator: p. 257 — https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx1986x020x003/HSMx1986x020x003x0257.pdf
+    access: aperta
+  - ref: Alexandra M. Medley e altri, «Retrospective Cohort Study to Assess the Risk of Rabies in Biting Dogs, 2013-2015, Republic of Haiti», Tropical Medicine and Infectious Disease, 2, 2017, 14
+    type: secondaria
+    temporal_proximity: i valori vengono da Babès, 1912
+    independence: epidemiologi; per il rischio secondo la ferita dipendono da Babès
+    locator: tabella 4, colonna da Babès — https://pmc.ncbi.nlm.nih.gov/articles/PMC6082081/
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'Joseph era morso a mano e gambe, più volte: probabilmente meno di una su due'
+  limitations: Applicare queste cifre a Joseph è un nostro ragionamento, e vale solo se il cane era rabbioso.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C104
+  claim: 'L''obiezione migliore è del medico Peter, gennaio 1887: il caso di Joseph «ne prouvait rien», perché aveva «5/6 de chance» di non ammalarsi comunque.'
+  claim_type: citazione
+  sources:
+  - ref: Michel Peter, interventi all'Académie de médecine, gennaio 1887, in Pasteur, Œuvres, t. VI, Documents
+    type: primaria
+    temporal_proximity: coeva
+    independence: avversario dichiarato di Pasteur
+    locator: p. 811 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  - ref: Auguste Lutaud, Nouvelles études sur la rage, 1891 circa
+    type: primaria
+    temporal_proximity: coeva
+    independence: avversario dichiarato di Pasteur; ristampa gli interventi di Peter
+    locator: pp. 367-368 — https://archive.org/details/b20400998
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il «se non» del capitolo, detto da un avversario del tempo
+  limitations: Peter era un nemico dichiarato, e i cinque sesti sono la media di tutti i morsi, non quella di quattordici ferite.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C105
+  claim: Louise Pelletier, 10 anni, morsa il 3 ottobre 1885 a La Varenne-Saint-Hilaire da un grosso cane da montagna, con ferite profonde all'ascella e alla testa, arriva da Pasteur il 9 novembre, trentasette giorni dopo; la ferita alla testa, lunga 12-15 centimetri, è ancora aperta.
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: p. 617, comunicazione del 1° marzo 1886 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: i dati, da chi la vide
+  limitations: Altrove, nello stesso anno, Pasteur scrive trentasei giorni.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C106
+  claim: 'Pasteur scrive tre mesi dopo: «J''aurais dû, dans l''intérêt scientifique de la méthode, refuser de soigner cette enfant arrivée si tard»; ma «par un sentiment d''humanité et en face des angoisses des parents, je me serais reproché de ne pas tout tenter».'
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: p. 617 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'H5 regge con le parole sue: sapeva che cosa rischiava il metodo'
+  limitations: Lo scrive dopo la morte di Louise, davanti all'Accademia. Chiese a Vulpian di vedere la ferita.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C107
+  claim: I pensieri che Vallery-Radot gli attribuisce mentre la guarda (troppo tardi, gli altri malati scoraggiati, il danno per la cura) sono un ampliamento del passo del 1886.
+  claim_type: attribuzione
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 624-625 — https://archive.org/details/b2485590x
+    access: aperta
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: p. 617 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: usare il testo di Pasteur, non il monologo del genero
+  limitations: Il timore per gli altri malati si trova solo nel genero.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+- claim_id: C108
+  claim: La cura finisce verso il 16 novembre; Louise riprende la scuola nella casa di rue Dauphine; i primi segni compaiono il 27 novembre, si aggravano il 1° dicembre; muore la sera del 3 dicembre.
+  claim_type: data
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: p. 617 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 625 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la sequenza dei fatti, con le date
+  limitations: 'La fine della cura si ricava da «onze jours seulement après la fin du traitement». Una pagina divulgativa dà il 6 dicembre: è un errore.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C109
+  claim: Il 2 dicembre ci furono otto ore di calma, mentre si ripetevano le iniezioni ogni due ore. Louise a tratti non riconosceva il padre, poi se ne accorgeva e gli chiedeva scusa.
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 680-681, racconto del genero citato da Pasteur nel 1889-90 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'materia fortissima: un gesto solo, e il testo tace'
+  limitations: Racconto di Vallery-Radot, che Pasteur riporta dicendolo fedele. La sorella intanto faceva i compiti nella stanza accanto.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C110
+  claim: Pasteur passò accanto a lei la giornata dopo i funerali di Bouley; lei gli chiedeva di non andarsene. Ai genitori disse «J'aurais tant voulu», e poi «sauver votre pauvre petite!», e sulle scale pianse.
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 625 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: 'tradizione di famiglia: usarne poco'
+  limitations: Solo Vallery-Radot; il testo del 1889 non lo ripete.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C111
+  claim: 'Dopo la morte, con il permesso dei genitori e della prefettura, si prelevò un poco di cervello e lo si inoculò a due conigli: ammalati dopo diciotto giorni, e non sette, mostrarono che il virus era quello del cane.'
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 617-618 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'rispondeva alla domanda peggiore: l''ha uccisa il morso o la cura?'
+  limitations: È la dimostrazione di Pasteur stesso; Peter ne discusse la lettura davanti all'Accademia.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C112
+  claim: 'Il 1° marzo 1886, su 350 curati, Pasteur dichiara Louise come l''unico insuccesso: «Pour une seule personne, le traitement a été inefficace».'
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: p. 617 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: prima la conta, e lo dice
+  limitations: Nella stessa pagina spiega il ritardo.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C113
+  claim: 'Il 2 novembre 1886, su 1.700 francesi e algerini curati, dà dieci insuccessi e scrive: «Je mets à part deux autres personnes, Louise Pelletier et Moermann, dont la mort doit être attribuée à leur arrivée tardive».'
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 628-629 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'otto mesi dopo la mette da parte: il conto non si guasta'
+  limitations: 'Dice apertamente di farlo e ne fa il nome: non la nasconde.'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+- claim_id: C114
+  claim: Nel primo volume degli Annales, 1887, Louise è la prima della lista dei morti dopo la cura. La redazione scrive che le persone morte subito dopo la cura «devraient être retranchées de la statistique», ma che quei casi restano contati.
+  claim_type: fatto
+  sources:
+  - ref: Annales de l'Institut Pasteur, t. I, 1887
+    type: primaria
+    temporal_proximity: coeva
+    independence: 'rivista del laboratorio di Pasteur: parte in causa'
+    locator: pp. 31-34 — https://archive.org/details/CAT30148170001
+    access: aperta
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: p. 863 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: alla fine rientra nel conto
+  limitations: 'La redazione è il laboratorio di Pasteur. La soglia che propone è di quindici giorni dalla fine della cura: Louise si ammalò all''undicesimo.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C115
+  claim: Peter protestò che non si aveva il diritto di togliere Louise e Moermann dal conto dei morti.
+  claim_type: fatto
+  sources:
+  - ref: Michel Peter, interventi all'Académie de médecine, gennaio 1887, in Pasteur, Œuvres, t. VI, Documents
+    type: primaria
+    temporal_proximity: coeva
+    independence: avversario dichiarato di Pasteur
+    locator: p. 803, 18 gennaio 1887 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  - ref: Auguste Lutaud, Nouvelles études sur la rage, 1891 circa
+    type: primaria
+    temporal_proximity: coeva
+    independence: avversario dichiarato di Pasteur; ristampa gli interventi di Peter
+    locator: passo su Pelletier e Moermann — https://archive.org/details/b20400998
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la critica c'era già allora
+  limitations: Avversario dichiarato.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+- claim_id: C116
+  claim: Nel 1900 il padre di Louise scrive al genero di Pasteur di non vederne altri capaci di «marcher sciemment à un douloureux échec, simplement par humanité» per la sua bambina.
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: p. 617, nota dell'edizione — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la lettera è del solo padre, quindici anni dopo, e scritta dopo avere letto la biografia
+  limitations: Non è una lettera dei genitori del 1885; pubblicata dalla famiglia Pasteur.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C117
+  claim: Quattro ragazzi di Newark, morsi il 2 dicembre 1885, partono per Parigi grazie a una sottoscrizione lanciata da un medico e gonfiata dai giornali; l'offerta di un milionario di pagare tutto viene rifiutata perché i soldi ci sono già.
+  claim_type: fatto
+  sources:
+  - ref: Bert Hansen, «New Images of a New Medicine», Bulletin of the History of Medicine, 73, 1999, pp. 641-645
+    type: secondaria
+    temporal_proximity: 114 anni dopo; lavora sui giornali del 1885-86
+    independence: indipendente, storico della medicina
+    locator: pp. 643-644 — https://www.usrf.org/news/TRT/Hansen,%20Bull.Hist.Med,%201999%20(Brown-Sequard).pdf
+    access: aperta
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 626 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: comico, a tutta stampa
+  limitations: Vallery-Radot attribuisce la sottoscrizione al New York Herald.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C118
+  claim: 'Il primo a ricevere l''iniezione, Lane, scoppia a ridere: «Why, it''s like the bite of a big mosquito. It doesn''t hurt a bit».'
+  claim_type: citazione
+  sources:
+  - ref: Bert Hansen, «New Images of a New Medicine», Bulletin of the History of Medicine, 73, 1999, pp. 641-645
+    type: secondaria
+    temporal_proximity: 114 anni dopo; lavora sui giornali del 1885-86
+    independence: indipendente, storico della medicina
+    locator: p. 644, dispaccio di un corrispondente del 1885 — https://www.usrf.org/news/TRT/Hansen,%20Bull.Hist.Med,%201999%20(Brown-Sequard).pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: battuta attestata da un giornale del tempo
+  limitations: La frase «è solo per questo che abbiamo viaggiato tanto?», del più piccolo, cinque anni, è in Vallery-Radot (p. 626).
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C119
+  claim: 'Il più piccolo, cinque anni, dopo la puntura chiese stupito: «Est-ce seulement pour cela que nous avons voyagé si longtemps?».'
+  claim_type: citazione
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 626 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: come cosa raccontata dal genero
+  limitations: 'Bambino americano, frase in francese: è riferita. Non è stata trovata in un giornale.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C120
+  claim: Tornati a casa, per settimane migliaia di persone pagarono per vederli sui palchi dei «dime museums», a New York, Philadelphia e forse altrove; intanto un museo delle cere aveva già Pasteur che vaccina uno di loro.
+  claim_type: fatto
+  sources:
+  - ref: Bert Hansen, «New Images of a New Medicine», Bulletin of the History of Medicine, 73, 1999, pp. 641-645
+    type: secondaria
+    temporal_proximity: 114 anni dopo; lavora sui giornali del 1885-86
+    independence: indipendente, storico della medicina
+    locator: p. 644 — https://www.usrf.org/news/TRT/Hansen,%20Bull.Hist.Med,%201999%20(Brown-Sequard).pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: si paga per vedere dei ragazzi sani
+  limitations: Il museo delle cere è l'Eden Musée di New York.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C121
+  claim: Che il museo fosse sulla Bowery, che il biglietto costasse dieci centesimi, e i nomi e le età dei quattro ragazzi.
+  claim_type: fatto
+  sources:
+  - ref: Bert Hansen, «America's First Medical Breakthrough», The American Historical Review, 103, 2, 1998, pp. 373-418
+    type: secondaria
+    temporal_proximity: 113 anni dopo
+    independence: indipendente
+    locator: 'non aperto: a pagamento'
+    access: non_aperta
+  confidence: bassa
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: da non usare finché non si apre Hansen 1998 o un giornale del tempo
+  limitations: 'Noto solo da risultati di ricerca non aperti (nomi: Austin Fitzgerald, William Lane, Eddie Ryan, Patrick Reynolds). La biblioteca del Congresso e la rivista Smithsonian non erano leggibili.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C122
+  claim: Nel marzo del 1886 arrivano diciannove contadini da Smolensk, morsi da un lupo rabbioso circa quindici giorni prima; cinque vanno in ospedale. Tre muoiono, sedici si salvano.
+  claim_type: numero
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 681-682 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 630-631 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: i numeri
+  limitations: 'Con il lupo la mortalità attesa era molto più alta che con il cane: 82 per cento secondo Vallery-Radot.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C123
+  claim: «Pasteur! c'était le seul mot, le seul nom français qu'ils connussent», scrive Vallery-Radot dei contadini di Smolensk.
+  claim_type: citazione
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 631 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: racconto del genero, bello e plausibile
+  limitations: Testimone possibile, ma fonte unica.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C124
+  claim: Quando tre dei diciannove russi morirono, uno in piena cura e due pochi giorni dopo la fine, Pasteur e Grancher furono «très troublés» e temettero per gli altri sedici; da lì venne una cura più intensa.
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: sezione sui russi, comunicazione del 2 novembre 1886 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la paura, detta in pubblico da lui
+  limitations: Lo dice Pasteur stesso mesi dopo, per giustificare il cambio di metodo.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C125
+  claim: 'Un ragazzo, Rouyer, morso l''8 ottobre 1886 e curato dal 20 ottobre, muore il 26 novembre. In accademia, nel gennaio del 1887, Brouardel legge una nota firmata da Roux: due conigli inoculati con il suo tessuto nervoso sono in buona salute dopo quarantadue giorni, quindi non era rabbia ma un male dei reni.'
+  claim_type: fatto
+  sources:
+  - ref: Paul Brouardel, relazione all'Académie de médecine sulla morte del giovane Rouyer, gennaio 1887, in Pasteur, Œuvres, t. VI, Documents
+    type: primaria
+    temporal_proximity: coeva, sei settimane dopo la morte
+    independence: perito del tribunale, ma sostenitore di Pasteur; contiene una nota di Roux, che era parte in causa
+    locator: pp. 779-782 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la versione ufficiale, con il documento
+  limitations: Aveva dodici anni e mezzo; nel verbale si chiama Édouard-Jules e il padre Joseph-Napoléon.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C126
+  claim: Secondo il ricordo di Loir (1938), ripreso da Cavaillon e Legout, i due conigli morirono invece di rabbia, e Roux e Brouardel dissero il contrario per salvare la vaccinazione. Pasteur era in Riviera.
+  claim_type: fatto
+  sources:
+  - ref: 'Jean-Marc Cavaillon e Sandra Legout, «Louis Pasteur: Between Myth and Reality», Biomolecules, 12, 2022, 596'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: studiosi dell'Institut Pasteur; per i quaderni dipendono da Geison, per i ricordi da Loir (1938)
+    locator: sezione sul caso Rouyer — https://pmc.ncbi.nlm.nih.gov/articles/PMC9027159/
+    access: aperta
+  - ref: Adrien Loir, À l'ombre de Pasteur. Souvenirs personnels, Le Mouvement sanitaire, 1938
+    type: primaria
+    temporal_proximity: circa 50 anni dopo i fatti
+    independence: nipote e preparatore di Pasteur, testimone diretto; ricordi tardivi
+    locator: 'non aperto: nessuna copia accessibile trovata'
+    access: non_aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: 'tre righe, dette da chi lo racconta: contraddice un documento firmato'
+  limitations: Una fonte sola, cinquant'anni dopo. Cavaillon e Legout sbagliano l'età (dieci anni) e il nome; parlano di una testimonianza in tribunale.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C127
+  claim: 'La polemica fu dura: nel 1886-87 un collega di Grancher gridava che Pasteur era «un assassin» che la rabbia la dava, e si parlò di una denuncia per omicidio colposo.'
+  claim_type: citazione
+  sources:
+  - ref: Jacques-Joseph Grancher, M. Pasteur et la médecine contemporaine, conferenza del 18 novembre 1893, Masson, 1894
+    type: primaria
+    temporal_proximity: 8 anni dopo
+    independence: chi fece le iniezioni; amico di Pasteur
+    locator: pp. 21-23 — https://archive.org/details/b30589356
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: gli avversari
+  limitations: Ricordo di Grancher del 1893; il professore non è nominato, e non era Peter.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C128
+  claim: Fino al 1887 la statistica dell'istituto contava 2.682 persone curate e 31 morti; fra i francesi e gli algerini 1.929 curati e 18 morti, lo 0,93 per cento.
+  claim_type: numero
+  sources:
+  - ref: Annales de l'Institut Pasteur, t. I, 1887
+    type: primaria
+    temporal_proximity: coeva
+    independence: 'rivista del laboratorio di Pasteur: parte in causa'
+    locator: pp. 32-33 — https://archive.org/details/CAT30148170001
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'una cifra sola, con chi conta: l''istituto'
+  limitations: Statistica della parte interessata, che però separa i casi secondo la prova che l'animale fosse rabbioso.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C129
+  claim: La sottoscrizione raccoglie 2.586.680 franchi; l'istituto si inaugura il 14 novembre 1888 e Pasteur, troppo commosso, fa leggere il discorso al figlio.
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 653-656 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: è l'emozione, non la malattia, il motivo scritto
+  limitations: Vallery-Radot dice «ne pouvait maîtriser son émotion».
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C130
+  claim: Nel discorso raccomanda, a chi crede di avere trovato qualcosa e ha «la fièvre de l'annoncer», di costringersi per giorni, settimane, anni «à s'efforcer de ruiner ses propres expériences».
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VII, Mélanges scientifiques et littéraires, Masson, 1939
+    type: primaria
+    temporal_proximity: coeva, ristampata nel 1939
+    independence: testo dello stesso Pasteur; curatore nipote
+    locator: p. 419 — https://archive.org/details/uvresdepasteur0007past
+    access: aperta
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: p. 657 — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'ironia affidata al lettore: lo dice l''uomo di Pouilly-le-Fort'
+  limitations: Nessuna fonte aperta mette in relazione il discorso con il 1881 o il 1885.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C131
+  claim: In Francia la speranza di vita alla nascita era di circa 43 anni nel 1880 e di circa 57 nel 1930.
+  claim_type: numero
+  sources:
+  - ref: Our World in Data, «Life expectancy», serie per la Francia, dati scaricati il 25 dicembre 2026
+    type: secondaria
+    temporal_proximity: elaborazione moderna di tavole di mortalità
+    independence: raccolta di serie demografiche
+    locator: anni 1880 (42,79) e 1930 (56,8) — https://ourworldindata.org/grapher/life-expectancy?country=~FRA
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: una cifra sola nel testo
+  limitations: Media di uomini e donne; nel 1914 e nel 1918 crolla per la guerra.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C132
+  claim: 'A Parigi, fra il 1880 e il 1914, contarono sia il reddito sia le fogne: un aumento di una deviazione standard in uno dei due dà circa due anni di vita in più. I soli redditi non bastano a spiegare il miglioramento.'
+  claim_type: causalità
+  sources:
+  - ref: Lionel Kesztenbaum e Jean-Laurent Rosenthal, «Income versus Sanitation; Mortality Decline in Paris, 1880-1914», versione di lavoro, 2014 (poi Journal of Urban Economics, 98, 2017)
+    type: secondaria
+    temporal_proximity: un secolo dopo; dati dei quartieri di Parigi
+    independence: indipendenti, storici dell'economia
+    locator: abstract e pp. 11-12 — https://eml.berkeley.edu/~webfac/eichengreen/e211_sp14/rosenthal_4-7-14.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: tubi e salari, insieme
+  limitations: Studio su una città; versione di lavoro. Non misura il peso della teoria dei germi.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C133
+  claim: 'Sugli Stati Uniti gli studiosi litigano: per Cutler e Miller l''acqua filtrata spiega il 38 per cento del calo della mortalità nelle città studiate; per Anderson, Charles e Rees nessuno degli interventi pubblici studiati contò molto.'
+  claim_type: causalità
+  sources:
+  - ref: David Cutler e Grant Miller, commento a «Re-Examining the Contribution of Public Health Efforts to the Decline in Urban Mortality», 2020 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: un secolo dopo
+    independence: autori della stima criticata
+    locator: abstract — letto nelle citazioni del notebook del libro, abstract e sezioni 1-5
+    access: aperta
+  - ref: D. Mark Anderson, Kerwin Kofi Charles e Daniel I. Rees, «Public Health Efforts and the Decline in Urban Mortality», 2018 (corpus del libro, C12)
+    type: secondaria
+    temporal_proximity: un secolo dopo
+    independence: critici di Cutler e Miller
+    locator: abstract e p. 24 — letto nelle citazioni del notebook del libro, abstract e p. 24
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: nessuna quota precisa nel testo
+  limitations: 'Dati americani del Novecento: non si trasferiscono alla Francia.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C134
+  claim: 'Negli ospedali londinesi per partorienti le morti calano molto con l''antisepsi, intorno al 1880: al Queen Charlotte''s da 29,6 a 6 per mille. Ma nell''intera Gran Bretagna la mortalità per parto non scende in modo significativo fino al 1935.'
+  claim_type: numero
+  sources:
+  - ref: Irvine Loudon, «Deaths in Childbed from the Eighteenth Century to 1935», Medical History, 30, 1986, pp. 1-41
+    type: secondaria
+    temporal_proximity: un secolo dopo; serie statistiche britanniche
+    independence: indipendente, storico della medicina
+    locator: sezione sugli ospedali e conclusioni, pp. 39-40 — https://doi.org/10.1017/S0025727300045014
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'corregge «le sale parto dove si torna a casa»: vale per gli ospedali, non per tutti'
+  limitations: Dati britannici. Per Loudon i rimedi erano noti e non venivano applicati.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C135
+  claim: 'Pasteur non propose di scaldare il latte per i bambini: lo fecero altri, a partire dagli anni Ottanta e Novanta dell''Ottocento.'
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: pp. 308-309, dove il metodo riguarda vino e birra — https://archive.org/details/b2485590x
+    access: aperta
+  confidence: bassa
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: da non affermare finché non si apre una fonte sul latte
+  limitations: 'I nomi di Soxhlet, Budin, Dufour e Straus vengono da risultati di ricerca: nessuna fonte aperta.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C136
+  claim: Joseph Meister lavorò da adulto all'Institut Pasteur, e nel 1940 vi era portiere.
+  claim_type: fatto
+  sources:
+  - ref: Héloïse D. Dufour e Sean B. Carroll, «Great Myths Die Hard», Nature, 502, 2013, pp. 32-33, nella traduzione tedesca di Spektrum.de, «Große Mythen sterben langsam», 2013
+    type: secondaria
+    temporal_proximity: 73 anni dopo; usa il diario coevo di Eugène Wollman e un'intervista alla nipote
+    independence: indipendente dalla leggenda; ricerca d'archivio all'Institut Pasteur
+    locator: testo — https://www.spektrum.de/news/grosse-mythen-sterben-langsam/1210205
+    access: aperta
+  - ref: Marie-José (Mijo) Demouron, «Il était une fois», blog personale, 21 gennaio 2008
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo; riporta parole attribuite a Joseph Meister
+    independence: 'nipote di Joseph Meister, nata dopo la sua morte: memoria di famiglia'
+    locator: testo — http://www.mijo.demouron.fr/2008/01/21/il-etait-une-fois/index.html
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la chiusa sul portiere regge
+  limitations: Il registro del personale non è stato visto.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C137
+  claim: Secondo la nipote cominciò come aiuto di laboratorio, dopo il fallimento del forno, e fu portiere dal 1918; altri testi mettono l'assunzione nel 1912.
+  claim_type: data
+  sources:
+  - ref: Marie-José (Mijo) Demouron, «Il était une fois», blog personale, 21 gennaio 2008
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo; riporta parole attribuite a Joseph Meister
+    independence: 'nipote di Joseph Meister, nata dopo la sua morte: memoria di famiglia'
+    locator: testo — http://www.mijo.demouron.fr/2008/01/21/il-etait-une-fois/index.html
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: dire «dopo la guerra», non un anno preciso
+  limitations: 'Il 1912 è in voci enciclopediche e pagine divulgative senza documento. Pasteur era morto dal 1895: non lo assunse lui, come si legge in giro.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C138
+  claim: Secondo la nipote, allevava api nei giardini dell'istituto, e non lo pungevano mai.
+  claim_type: fatto
+  sources:
+  - ref: Marie-José (Mijo) Demouron, «Il était une fois», blog personale, 21 gennaio 2008
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo; riporta parole attribuite a Joseph Meister
+    independence: 'nipote di Joseph Meister, nata dopo la sua morte: memoria di famiglia'
+    locator: testo — http://www.mijo.demouron.fr/2008/01/21/il-etait-une-fois/index.html
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: immagine viva e quieta per il portiere, come ricordo di famiglia
+  limitations: 'La nipote è nata un anno dopo la sua morte: lo sa dalla madre.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C139
+  claim: L'appartamento di Pasteur nell'istituto diventò museo il 20 maggio 1936. Prima era rimasto quasi vuoto, per volontà di Roux; delegati stranieri lo visitarono nel 1922, e nel salotto c'erano già vetrine con flaconi e palloni.
+  claim_type: fatto
+  sources:
+  - ref: 'Institut Pasteur, «Le Musée Pasteur: toute une histoire», pagina del sito'
+    type: secondaria
+    temporal_proximity: contemporanea
+    independence: istituzione che custodisce il museo
+    locator: testo — https://www.pasteur.fr/fr/institut-pasteur/musee-pasteur/histoire
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: portiere e museo coesistono per quattro anni, dal 1936 al 1940
+  limitations: La pagina non parla di visite del pubblico in quegli anni, né di Meister.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C140
+  claim: Che Joseph Meister accompagnasse o ricevesse i visitatori dell'appartamento, o aprisse loro i palloni.
+  claim_type: fatto
+  sources:
+  - ref: 'Institut Pasteur, «Le Musée Pasteur: toute une histoire», pagina del sito'
+    type: secondaria
+    temporal_proximity: contemporanea
+    independence: istituzione che custodisce il museo
+    locator: testo, che non ne parla — https://www.pasteur.fr/fr/institut-pasteur/musee-pasteur/histoire
+    access: aperta
+  - ref: Héloïse D. Dufour e Sean B. Carroll, «Great Myths Die Hard», Nature, 502, 2013, pp. 32-33, nella traduzione tedesca di Spektrum.de, «Große Mythen sterben langsam», 2013
+    type: secondaria
+    temporal_proximity: 73 anni dopo; usa il diario coevo di Eugène Wollman e un'intervista alla nipote
+    independence: indipendente dalla leggenda; ricerca d'archivio all'Institut Pasteur
+    locator: testo, che non ne parla — https://www.spektrum.de/news/grosse-mythen-sterben-langsam/1210205
+    access: aperta
+  confidence: bassa
+  historiographical_status: minoritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'non scriverlo: si può mettere vicino, non insieme'
+  limitations: Le due fonti controllate tacciono. Servono le carte dell'archivio dell'Institut Pasteur.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: bloccato
+- claim_id: C141
+  claim: Che nel museo si conservino palloni originali del 1860-64 con il brodo ancora limpido.
+  claim_type: fatto
+  sources:
+  - ref: 'Institut Pasteur, «Le Musée Pasteur: toute une histoire», pagina del sito'
+    type: secondaria
+    temporal_proximity: contemporanea
+    independence: istituzione che custodisce il museo
+    locator: 'testo: parla di palloni, non del brodo né dell''anno — https://www.pasteur.fr/fr/institut-pasteur/musee-pasteur/histoire'
+    access: aperta
+  confidence: bassa
+  historiographical_status: minoritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'non scriverlo: la chiusa sul brodo limpido non ha una fonte'
+  limitations: Nessuna fonte aperta dice di che anno siano, se siano aperti o sigillati, e in che stato sia il liquido.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H1
+  verification_status: bloccato
+- claim_id: C142
+  claim: Joseph Meister fu trovato morto la mattina del 24 giugno 1940, dieci giorni dopo l'ingresso dei tedeschi a Parigi. Si era ucciso con il gas, convinto che moglie e figlie, che aveva fatto partire, fossero morte sotto le bombe. Tornarono quel giorno stesso.
+  claim_type: fatto
+  sources:
+  - ref: Héloïse D. Dufour e Sean B. Carroll, «Great Myths Die Hard», Nature, 502, 2013, pp. 32-33, nella traduzione tedesca di Spektrum.de, «Große Mythen sterben langsam», 2013
+    type: secondaria
+    temporal_proximity: 73 anni dopo; usa il diario coevo di Eugène Wollman e un'intervista alla nipote
+    independence: indipendente dalla leggenda; ricerca d'archivio all'Institut Pasteur
+    locator: testo, dal diario di Eugène Wollman — https://www.spektrum.de/news/grosse-mythen-sterben-langsam/1210205
+    access: aperta
+  - ref: Marie-José (Mijo) Demouron, «Il était une fois», blog personale, 21 gennaio 2008
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo; riporta parole attribuite a Joseph Meister
+    independence: 'nipote di Joseph Meister, nata dopo la sua morte: memoria di famiglia'
+    locator: testo — http://www.mijo.demouron.fr/2008/01/21/il-etait-une-fois/index.html
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: solo in nota, in due righe, senza il mezzo
+  limitations: Il diario è letto attraverso Dufour e Carroll, in traduzione tedesca.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C143
+  claim: 'La storia per cui Meister si uccise per non aprire ai tedeschi la cripta di Pasteur è una leggenda: nel diario coevo di Wollman non c''è, e cambiano data, mezzo e motivo.'
+  claim_type: attribuzione
+  sources:
+  - ref: Héloïse D. Dufour e Sean B. Carroll, «Great Myths Die Hard», Nature, 502, 2013, pp. 32-33, nella traduzione tedesca di Spektrum.de, «Große Mythen sterben langsam», 2013
+    type: secondaria
+    temporal_proximity: 73 anni dopo; usa il diario coevo di Eugène Wollman e un'intervista alla nipote
+    independence: indipendente dalla leggenda; ricerca d'archivio all'Institut Pasteur
+    locator: testo — https://www.spektrum.de/news/grosse-mythen-sterben-langsam/1210205
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: una riga di nota
+  limitations: Il blog della nipote lascia aperto che la guerra pesasse sul suo stato d'animo.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C144
+  claim: 'Fra il 1° e il 18 maggio 1885, ad Alcira, in Spagna, Jaime Ferran dichiarava di avere inoculato 5.432 persone contro il colera: sette malati e nessun morto fra loro, contro 64 malati e 30 morti fra gli altri abitanti.'
+  claim_type: numero
+  sources:
+  - ref: Hansard, House of Commons, 22 maggio 1885, vol. 298, cc. 1147-1148
+    type: primaria
+    temporal_proximity: coeva
+    independence: 'riporta un telegramma dello stesso Ferran: cifre di parte'
+    locator: colonne 1147-1148 — https://api.parliament.uk/historic-hansard/commons/1885/may/22/public-health-cholera-vaccination
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: due mesi prima di Joseph un altro vaccinava migliaia di persone; provare su esseri umani non era un'idea di uno solo
+  limitations: Sono cifre dello stesso Ferran, lette ai Comuni; l'efficacia era discussa.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C145
+  claim: Il primo Institut Pasteur aprì a Rio de Janeiro il 25 febbraio 1888, nove mesi prima di quello di Parigi; nel 1886 anche altre città, come San Pietroburgo, Varsavia e Odessa, curavano già i morsi con il suo metodo.
+  claim_type: fatto
+  sources:
+  - ref: Marleide da Mota Gomes, «Louis Pasteur and Dom Pedro II engaged in rabies vaccine development», Journal of Preventive Medicine and Hygiene, 62, 2021, pp. E231-E236
+    type: secondaria
+    temporal_proximity: 137 anni dopo; usa le carte del Museu Imperial
+    independence: storica della medicina brasiliana
+    locator: p. E233 — https://www.jpmh.org/index.php/jpmh/article/download/1631/853/
+    access: aperta
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: pp. 638-640 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la cura andò avanti in altre mani, da subito
+  limitations: Tutte partivano dal suo laboratorio o dalle sue istruzioni.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C146
+  claim: Il preparato originale, molto modificato, fu usato all'Institut Pasteur di Parigi fino al 1953.
+  claim_type: fatto
+  sources:
+  - ref: Max F. Perutz, «The Pioneer Defended», The New York Review of Books, 21 dicembre 1995
+    type: secondaria
+    temporal_proximity: 110 anni dopo
+    independence: difensore di Pasteur; usa i dati di Geison
+    locator: citazione di Hilary Koprowski, 1985 — https://www.nybooks.com/articles/1995/12/21/the-pioneer-defended/
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'sopravvivenza: quasi settant''anni'
+  limitations: Letto in una citazione di seconda mano.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C147
+  claim: Nel giugno del 1884, un anno prima di Joseph, Pasteur dice in un discorso che di cento cani morsi se ne ammalano una ventina, «et, chez l'homme, 10 pour 100 seulement», e che è difficile aspettare per mesi «un résultat qui dans bien des cas ne se produit pas».
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VII, Mélanges scientifiques et littéraires, Masson, 1939
+    type: primaria
+    temporal_proximity: coeva, ristampata nel 1939
+    independence: testo dello stesso Pasteur; curatore nipote
+    locator: p. 364, da Le Génie civil, V, 9, 28 giugno 1884; cifra controllata sull'immagine della pagina — https://archive.org/details/uvresdepasteur0007past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il cuore del capitolo, detto da lui: nel testo può reggere da solo il «se non» di Joseph'
+  limitations: È una media su tutti i morsi e una stima a voce. Nell'ottobre del 1885 scrive invece che la morte di Joseph, per il numero e la gravità delle ferite, pareva «inévitable» (Œuvres, t. VI, p. 606).
+  supports_hypotheses:
+  - H5
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C148
+  claim: 'Louis Pasteur nasce a Dole venerdì 27 dicembre 1822, alle due del mattino: l''11 marzo 1879 ha cinquantasei anni.'
+  claim_type: data
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: 'cap. I, p. 7: «le vendredi 27 décembre 1822, à deux heures du matin, Louis Pasteur venait au monde»; la data torna a p. 535, nel discorso ufficiale per la lapide sulla casa natale — https://archive.org/details/b2485590x'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'età di Pasteur quando chiede la parola all'Accademia
+  limitations: 'Letto direttamente: Vallery-Radot, 1900. Solo tramite altri: l''atto di nascita, non aperto. L''età è un calcolo nostro sulle due date.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C149
+  claim: 'Alla Maternité, alla donna che sta morendo di febbre puerperale si prende il sangue pungendole un dito: il 12 marzo 1879 l''indice della mano sinistra, prima lavato e asciugato, e di nuovo un dito il 13. La coltura del 12 resta sterile, quella del 13 dà il microbo.'
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: 'p. 152, «Première observation»: «D''une piqûre à l''index de la main gauche […] on recueille un peu de sang […]. Les jours suivants la culture est restée stérile. Le 13, on recueille de nouveau du sang par une piqûre au doigt, qui, cette fois, se montre féconde»; p. 136, seduta del 18 marzo 1879: «Le sang recueilli au doigt par une piqûre d''épingle» — https://archive.org/details/uvresdepasteur0006past'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la goccia di sangue nel reparto: è la stessa donna di C07. Si dice che le si punge un dito, senza dire chi'
+  limitations: 'Letto direttamente: tutti e due i resoconti di Pasteur; coincidono la Maternité, il servizio di Hervieux, il 12 marzo e la morte alle sei del mattino di domenica 16. Solo tramite altri: nulla. Pasteur usa l''impersonale («on recueille») e non dice chi tiene lo spillo: non si può scrivere che la punge lui. Il primo prelievo non diede niente; l''ultimo da viva, il 15, fu preso al piede.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C150
+  claim: 'Il 5 maggio 1881, quando Chamberland e Roux lasciano il laboratorio per andare a Pouilly-le-Fort a inoculare il primo vaccino, Pasteur dice loro allegramente: «Surtout ne vous trompez pas de flacons!»'
+  claim_type: citazione
+  sources:
+  - ref: Émile Duclaux, Pasteur. Histoire d'un esprit, 1896
+    type: secondaria
+    temporal_proximity: 15 anni dopo
+    independence: allievo; per Pouilly-le-Fort riporta il testo francese di Roux
+    locator: 'p. 360, testo di Roux: «Surtout ne vous trompez pas de flacons! disait gaiement Pasteur lorsque, le 5 mai, nous quittions le laboratoire» — https://archive.org/details/b21959298'
+    access: aperta
+  - ref: Émile Roux, «L'œuvre médicale de Pasteur», 1896, trad. inglese di Erwin F. Smith, «The Medical Work of Pasteur», The Scientific Monthly, XXI, ottobre 1925
+    type: primaria
+    temporal_proximity: 15-17 anni dopo i fatti
+    independence: collaboratore e testimone diretto; scrive subito dopo la morte di Pasteur
+    locator: 'p. 379: «Especially do not make any mistake in the flasks, said Pasteur gayly» — https://dec.hsls.pitt.edu/files/original/8ee7db2d5c1a14c865c20801a27666c9b9fd6d33.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la battuta alla partenza, dopo la paura degli assistenti
+  limitations: 'Letto direttamente: il testo francese di Roux nella citazione di Duclaux, e la traduzione inglese del 1925. Solo tramite altri: l''edizione originale francese di Roux. È il ricordo di uno dei due destinatari, quindici anni dopo: le due fonti valgono per una. «Gaiement» vuol dire di buon umore, non che ridesse. La frase è del 5 maggio, non del giorno in cui gli assistenti lessero il programma, firmato il 28 aprile.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C151
+  claim: 'Fra il morso di un cane rabbioso e i primi sintomi passano di solito settimane: Pasteur, nel 1886, dice che la rabbia si manifesta soprattutto fra i quaranta e i sessanta giorni. Già nel febbraio del 1884 si chiedeva se quell''intervallo non bastasse per rendere resistente chi era stato morso, prima che la malattia cominciasse.'
+  claim_type: fatto
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: testi del 1877-1889, ristampati nel 1933
+    independence: atti originali delle accademie; curatore nipote di Pasteur
+    locator: 'p. 619, comunicazione del 1° marzo 1886: «c''est surtout dans les deux mois, c''est-à-dire dans les quarante à soixante jours, qui suivent les morsures, que la rage se manifeste»; p. 585, seduta del 26 febbraio 1884: «profiter de la longue durée d''incubation de la rage pour tenter d''établir dans cet intervalle de temps, avant l''éclosion des premiers symptômes rabiques, l''état réfractaire des sujets mordus»; p. 587, 19 maggio 1884, lo stesso ragionamento — https://archive.org/details/uvresdepasteur0006past'
+    access: aperta
+  - ref: Émile Roux, «L'œuvre médicale de Pasteur», 1896, trad. inglese di Erwin F. Smith, «The Medical Work of Pasteur», The Scientific Monthly, XXI, ottobre 1925
+    type: primaria
+    temporal_proximity: 15-17 anni dopo i fatti
+    independence: collaboratore e testimone diretto; scrive subito dopo la morte di Pasteur
+    locator: 'p. 383: «men bitten by mad dogs do not ordinarily contract rabies sooner than a month and often more after the bite» — https://dec.hsls.pitt.edu/files/original/8ee7db2d5c1a14c865c20801a27666c9b9fd6d33.pdf'
+    access: aperta
+  - ref: 'Renaud Suzor, Hydrophobia: an Account of M. Pasteur''s System, Chatto & Windus, Londra, 1887'
+    type: primaria
+    temporal_proximity: coeva
+    independence: medico inviato dal governo di Mauritius a studiare la cura a Parigi, dove restò molti mesi; favorevole a Pasteur
+    locator: 'pp. 24-25, dove cita Brouardel: su 170 casi 147 cominciano entro tre mesi, il più spesso nel secondo mese — https://archive.org/details/b24976325'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: perché la cura arriva dopo il morso e fa ancora in tempo; serve a capire Joseph e Louise
+  limitations: 'Letto direttamente: Pasteur, Roux in traduzione, Suzor. Solo tramite altri: le statistiche di Brouardel, lette in Suzor. L''intervallo è variabile: più breve nei bambini morsi al viso (quattro-sei settimane, Œuvres, VI, p. 632) e dopo i morsi di lupo (a volte 13-15 giorni, pp. 626-627), a volte di molti mesi. Nel 1884 è una domanda, non un risultato: «un long chemin reste encore à parcourir» (p. 585).'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C152
+  claim: 'Una volta comparsi i sintomi, la rabbia finiva con la morte: lo scrivono i medici del tempo, e ancora oggi, a quel punto, è praticamente sempre mortale. Nemmeno le iniezioni di Pasteur servivano più.'
+  claim_type: fatto
+  sources:
+  - ref: 'Renaud Suzor, Hydrophobia: an Account of M. Pasteur''s System, Chatto & Windus, Londra, 1887'
+    type: primaria
+    temporal_proximity: coeva
+    independence: medico inviato dal governo di Mauritius a studiare la cura a Parigi, dove restò molti mesi; favorevole a Pasteur
+    locator: 'p. 2: i sintomi sono «uniformly terminating in death about the fourth day» — https://archive.org/details/b24976325'
+    access: aperta
+  - ref: Annales de l'Institut Pasteur, t. I, 1887
+    type: primaria
+    temporal_proximity: coeva
+    independence: 'rivista del laboratorio di Pasteur: parte in causa'
+    locator: 'p. 81, articolo di Gamaleia, che cita Brouardel: «Une fois déclarée la rage se termine toujours par la mort»; p. 235: le iniezioni «n''ont aucune influence sur la rage déclarée» — https://archive.org/details/CAT30148170001'
+    access: aperta
+  - ref: Organizzazione mondiale della sanità, «Rabies», scheda informativa
+    type: secondaria
+    temporal_proximity: scheda attuale, letta il 25 dicembre 2026
+    independence: organismo sanitario internazionale
+    locator: «Once clinical symptoms appear, rabies is virtually 100% fatal» — https://www.who.int/news-room/fact-sheets/detail/rabies
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'dopo i primi segni è finita: il peso dell''attesa, per Joseph e per Louise'
+  limitations: 'Letto direttamente: Suzor, i due passi degli Annales, la scheda dell''OMS. Solo tramite altri: Brouardel, citato da Gamaleia. Gamaleia lo cita per dubitarne, e a p. 81 ricorda cinque casi di guarigione che un altro autore riteneva provati. Pasteur parla di «maladie mortelle» (Œuvres, VI, p. 587), ma fece fare iniezioni anche a malati già dichiarati, Louise compresa (Vallery-Radot, p. 625): non si dica che la dava per persa.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C153
+  claim: Le iniezioni si facevano alle undici, nello studio di Pasteur, che stava in piedi davanti alla porta aperta e chiamava per nome le persone morse.
+  claim_type: fatto
+  sources:
+  - ref: René Vallery-Radot, La vie de Pasteur, Hachette, 1900
+    type: secondaria
+    temporal_proximity: da 15 a 50 anni dopo; cita lettere coeve
+    independence: genero di Pasteur, testimone di casa; agiografico
+    locator: 'p. 624: «Elles avaient lieu à onze heures, dans le cabinet de Pasteur qui, debout devant la porte ouverte, faisait l''appel nominal des personnes mordues» — https://archive.org/details/b2485590x'
+    access: aperta
+  - ref: 'Renaud Suzor, Hydrophobia: an Account of M. Pasteur''s System, Chatto & Windus, Londra, 1887'
+    type: primaria
+    temporal_proximity: coeva
+    independence: medico inviato dal governo di Mauritius a studiare la cura a Parigi, dove restò molti mesi; favorevole a Pasteur
+    locator: 'pp. 187-190: nel 1887, nella nuova sede, i malati si radunano alle dieci, «one hour before the time for the inoculations to begin», e a chiamare i nomi è il segretario — https://archive.org/details/b24976325'
+    access: aperta
+  - ref: Institut Pasteur su Google Arts & Culture, «The Development of the Rabies Vaccine», didascalia di un disegno di Émile Bayard del 1886
+    type: secondaria
+    temporal_proximity: disegno coevo, didascalia moderna
+    independence: istituto fondato da Pasteur
+    locator: «Le docteur Joseph Grancher vaccine tandis que Louis Pasteur fait l'appel des mordus russes, anglais, français...» — https://artsandculture.google.com/story/SQXR79_F6foELA
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la scena che si ripete, dall'autunno del 1885 ai primi mesi del 1886, all'École normale di rue d'Ulm
+  limitations: 'Letto direttamente: il genero, Suzor, la didascalia. Solo tramite altri: il disegno del 1886, conosciuto dalla didascalia e non esaminato. L''ora è confermata da Suzor; che chiamasse Pasteur lo dicono il genero e la didascalia. Vale per i primi mesi: quando il servizio si trasferì in rue Vauquelin (data non trovata) i nomi li chiamava il segretario. Non lo si mostri a fare l''appello per anni.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato

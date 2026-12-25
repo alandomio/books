@@ -1,0 +1,18 @@
+# Capitolo 10: passaggi tagliati che tornano nel testo, parola per parola (REG-91, REG-92). Poi il controllo dei fatti.
+edits:
+- from: before_last_pass
+  old: C'era stato un gruppo di politici in cerca di un generale per un colpo di Stato; quello a cui avevano pensato era morto, Bonaparte era appena tornato dall'Egitto, e il colpo riuscì così bene che
+  instead_of: Un gruppo di politici cercava un generale per un colpo di Stato, e il colpo riuscì così bene che
+  why: 'Rimette il colpo di Stato prima dei cinque anni dopo: il taglio aveva creato un punto medio del lettore.'
+- from: before_last_pass
+  old: 'Si votò: parità. Il Primo console fece rivotare, e passò l''altro.'
+  instead_of: Si votò due volte, e passò l'altro.
+  why: Si vede l'uomo che fa rivotare e perde lo stesso.
+- from: draft
+  old: I fratelli di solito si scambiano confidenze peggiori, ma raramente le mettono in archivio.
+  after: e mi ha portato a istituirlo.»
+  why: Una battuta sulla lettera, che nessun'altra frase ripete.
+- from: draft
+  old: Avranno imparato la cerimonia a memoria.
+  after: e i testimoni erano sempre gli stessi quattro.
+  why: Dà il titolo alla sezione il suo peso comico.

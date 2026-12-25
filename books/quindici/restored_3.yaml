@@ -1,0 +1,18 @@
+# Capitolo 3: passaggi tagliati che tornano nel testo, parola per parola (REG-91, REG-92). Poi il controllo dei fatti.
+edits:
+- from: draft
+  old: Lei non aveva chiesto un posto. Aveva fatto notare che anche da sotto si mangia.
+  after: Stavolta a cedere è lui, davanti a una donna di cui Marco non sa dirci il nome.
+  why: Dice in due righe che cosa ha fatto la donna, e tiene vivo il motivo della tavola.
+- from: before_last_pass
+  old: Che cosa si siano detti non lo scrive.
+  before: Possiamo immaginare che a raccontare, per una volta, fosse l'altro.
+  why: Dice che Paolo tace, prima che il narratore immagini.
+- from: draft
+  old: Gli Atti, che di nomi sono generosi, stavolta non ne fanno.
+  after: secondo gli Atti furono loro a mettersi a parlare di Gesù anche ai greci.
+  why: 'È il motivo del capitolo: chi fa la cosa decisiva resta senza nome.'
+- from: draft
+  old: '[^1]: È la lettera ai Galati, scritta pochi anni dopo i fatti. Della lite abbiamo soltanto la versione di Paolo: quelle di Cefa, di Giacomo e di Barnaba mancano.'
+  instead_of: '[^1]: È la lettera ai Galati, scritta pochi anni dopo i fatti.'
+  why: Il lettore sa che sente una parte sola.

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "chapter": "12",
+  "phase": "writer2",
+  "input_sha256": "8638615b4b7b069272dfc9d2ebbb72914f8038c55f7f05dca63af809d70b687d",
+  "verdict": "DONE",
+  "cuts": [
+    {
+      "quote": "Quale giorno, Roux non lo scrive.",
+      "reason": "«un giorno» dice già che la data non c'è; il commento sul silenzio di chi testimonia ferma il racconto ed è una cadenza già usata in altri capitoli.",
+      "loss": "Il lettore non sa più in modo esplicito che Roux non dà la data."
+    },
+    {
+      "quote": "Pasteur era diventato l'uomo che lo aveva detto prima.",
+      "reason": "Sentenza in coda che ripete «il prato lo ricordavano tutti» e riprende la formula «l'uomo che», che il ledger sconsiglia di far tornare.",
+      "loss": "La formulazione esplicita della fama di Pasteur come profeta riuscito."
+    },
+    {
+      "quote": "ma lo si trova scritto soltanto molto più tardi",
+      "reason": "Dubbio ripetuto: «pare» dice già che il rifiuto di Roux non è sicuro.",
+      "loss": "Che la testimonianza è tarda."
+    },
+    {
+      "quote": "le pecore, comunque, non erano fra gli invitati",
+      "reason": "Seconda battuta poco chiara che distrae dal confronto, già ironico, fra il consiglio e i trentacinque giorni.",
+      "loss": "Un richiamo scherzoso alle pecore di Pouilly-le-Fort."
+    }
+  ]
+}

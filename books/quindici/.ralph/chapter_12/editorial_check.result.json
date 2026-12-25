@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "chapter": "12",
+  "phase": "editorial_check",
+  "input_sha256": "65abd312588d120046518873b0c04bd8ffc404e4529908b68691ac1d1921ad6c",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 1,
+  "findings_by_class": {
+    "manuscript_error": 0,
+    "dossier_misreading": 0,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C72: Œuvres, VI, pp. 600-601: 23 cani vaccinati prima dell'esposizione, 19 testimoni; la frase aggiunta in P43 è esatta",
+    "C149, C07: Œuvres, VI, pp. 136 e 152: colture del 12, 13 e 15 marzo 1879; P08 vale per tutti e due i resoconti",
+    "C10: Vallery-Radot, pp. 414-415: 28 morti su 103 parti nel febbraio 1866; il 1864 non è detto l'anno peggiore",
+    "C55: Cavaillon e Legout, Chevallier-Jussiau, Perutz: bicromato di potassio, non aria",
+    "C59: Vallery-Radot, pp. 521-527, e Cavaillon e Legout: da marzo 1882 al 10 giugno 1883",
+    "C65: Vallery-Radot, pp. 541-542, lettera di Roux: le parole sulle corone sono di Koch",
+    "C147, C75: Œuvres, VII, pp. 363-370: la cifra del 10 per cento e i condannati; discorso del 15 maggio 1884, stampato il 28 giugno",
+    "C73: Vallery-Radot, p. 579, e Raichvarg: lettera del 22 settembre 1884",
+    "C124: Œuvres, VI, pp. 631-633: secondo e terzo trattamento ai sedici russi rimasti",
+    "C113: Œuvres, VI, pp. 628-629: i dieci nomi, senza Louise Pelletier, messa a parte",
+    "C125: Œuvres, VI, pp. 781-782: la conclusione sui reni è di Brouardel",
+    "C12: Embryo Project, voce Tarnier: da 93 a 23 per mille fra il 1870 e il 1880",
+    "C66: Œuvres, VI, p. 559: nota del 24 gennaio 1881, il laboratorio lavorava sulla rabbia già prima del 1883"
+  ],
+  "inaccessible_sources": [
+    "C134: Loudon, Deaths in Childbed: raggiunta solo la pagina di presentazione, non il testo dell'articolo"
+  ],
+  "invalidated_claims": [],
+  "locked_findings": {
+    "B-01": "kept"
+  },
+  "findings": []
+}

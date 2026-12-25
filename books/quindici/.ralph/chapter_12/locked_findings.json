@@ -1,0 +1,22 @@
+{
+  "approved_sha": "89c98b83d2b80bbd4a1d7cd033322b557d3ad494b0524a690df7e3c7b4741d8a",
+  "approved_words": 4560,
+  "findings": [
+    {
+      "id": "B-01",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C72",
+        "C69",
+        "C81"
+      ],
+      "quote": "Sui cani la cosa funzionava: quell'estate una commissione ne confrontò ventitré vaccinati e diciannove no",
+      "problem": "After P41 the reader takes «la cosa» as the dried cord given after the bite, and believes an official commission had tested it a year before Joseph. The 23 dogs of 1884 were vaccinated before exposure, with virus weakened by passage in monkeys (Pasteur, Œuvres, VI, pp. 586-587 and 600). In the June 1884 speech quoted in this same paragraph Pasteur says the oxygen method cannot yet be applied to rabies (Œuvres, VII, p. 369). The dried cord is presented as the new method in October 1885 (VI, pp. 603-604). It changes the order of events and what was known when Joseph was treated, and it contradicts P51.",
+      "fix": "«Sui cani, con un vaccino di prima del midollo e dato prima del morso, qualcosa funzionava già: quell'estate una commissione ne confrontò ventitré vaccinati e diciannove no», leaving the rest of the sentence as it is.",
+      "accepted_text": [
+        "Sui cani qualcosa funzionava già, ma era un vaccino più vecchio, senza midolli appesi, e andava dato prima del morso: quell'estate una commissione ne confrontò ventitré vaccinati e diciannove no, e dei primi non se ne ammalò nessuno, degli altri quattordici. Restavano gli uomini, e Pasteur in giugno spiegò in un discorso qual era la difficoltà. Di cento persone morse da un cane rabbioso, disse, se ne ammalano soltanto dieci. Le altre novanta stanno bene comunque. Come si fa a provare un rimedio, se bisogna aspettare per mesi un risultato che nella maggior parte dei casi non si produce? «A lungo», disse, «ho pensato ai condannati a morte»."
+      ]
+    }
+  ],
+  "invalidated_claims": []
+}

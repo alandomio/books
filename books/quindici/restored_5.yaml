@@ -1,0 +1,10 @@
+# Capitolo 5: passaggi tagliati che tornano nel testo, parola per parola (REG-91, REG-92). Poi il controllo dei fatti.
+edits:
+- from: draft
+  old: Di Jamukha sappiamo quello che ha voluto raccontare la famiglia di chi lo sconfisse.
+  after: forse la sua alleanza si sarebbe sciolta alla prima estate, forse avrebbe retto.
+  why: Dice da chi viene la storia del rivale.
+- from: before_last_pass
+  old: Comunque ci avrebbe pensato.
+  after: e smettere così, di colpo, non è facile.
+  why: È la battuta che rende comici i due mesi senza caccia.

@@ -1,0 +1,14 @@
+# Capitolo 8: passaggi tagliati che tornano nel testo, parola per parola (REG-91, REG-92). Poi il controllo dei fatti.
+edits:
+- from: draft
+  old: Molti anni più tardi, a morti sepolti, gli amici e i parenti di Newton avrebbero sostenuto che era stato un tratto di penna distratto.
+  after: lo raccontò alla Royal Society riunita.
+  why: 'Newton non ammette l''errore neppure per bocca degli altri: è il personaggio.'
+- from: draft
+  old: Il segretario che copiava per lui, e che si chiamava Newton anche lui senza essergli parente, ricordava i pasti
+  instead_of: Il segretario che copiava per lui ricordava i pasti
+  why: Un dettaglio vero e buffo, che fa ricordare il segretario.
+- from: draft
+  old: Per tutta quella parte della matematica l'Europa faceva a meno di Newton, con Newton vivo, in salute e in poltrona.
+  after: perché sul Continente si calcolava già con i suoi segni, che sono quelli che si usano ancora.
+  why: È il controfattuale del capitolo detto con una battuta.
