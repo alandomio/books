@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "chapter": "9",
+  "phase": "editorial_check",
+  "input_sha256": "98fc202166393c9312d52f94de472b9f9ab37d5a19393dd365d9c01edb0763f6",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 3,
+  "findings_by_class": {
+    "manuscript_error": 0,
+    "dossier_misreading": 0,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C01: Smiles 1865, letter with Wilson's name; Muirhead 1854, I, same letter with the name left out; the new wording of note 1 holds",
+    "C03: Smiles 1865, p. 235, Ann Watt's letter: mounted behind her husband to go to some of the places visited; the new wording holds",
+    "C14: Smiles 1865, pp. 242-243, 12 fathoms, 18 and a fraction, then over 30; the rounding holds",
+    "C37: Smiles 1865, pp. 289-290, Pickard's patent and Watt's reason for not attacking it",
+    "C80: Library of Birmingham PDF, letter of 31 October 1791 and nearly 200 engines; the start of shipments in 1803 was not reopened",
+    "C82: Smiles 1865, p. 360 note, profits later divided equally at Watt's request; the new wording holds",
+    "C83: Muirhead 1854, II, pp. 209-210, conditional sentence; the new wording holds",
+    "C88: Smiles 1865, Boulton's steam-mill mad letter",
+    "C94: Library of Birmingham PDF, Dawson's letter and the archive's line on Watt's reply"
+  ],
+  "inaccessible_sources": [],
+  "invalidated_claims": [],
+  "locked_findings": {},
+  "findings": []
+}

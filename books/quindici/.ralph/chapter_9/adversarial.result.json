@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "chapter": "9",
+  "phase": "adversarial",
+  "input_sha256": "fba26d78145027a95cd5d848e6cea67ceeac51913b5df9ffeda2189ce1612849",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 5,
+  "findings_by_class": {
+    "manuscript_error": 4,
+    "dossier_misreading": 1,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C01: Smiles 1865, p. 236, and Muirhead 1854, I, p. clxviii: noise, Wilson, modest merit confirmed; Muirhead printed the letter first, undated and without Wilson's name (A-05)",
+    "C03: Smiles 1865, p. 235: Ann's letter confirmed; the riding was on local outings, not on the arrival (A-03)",
+    "C05, C09, C21: O'Sullivan 2021 (archived PDF): one third for twenty-five years, non-existent comparison engine at Poldice, doubts dated 28 November 1782 (A-04)",
+    "C06: Gilbert, Phil. Trans. 1830: two atmospheric engines tested, report dated Poldice, 30 October 1778",
+    "C08, C10, C11, C12, C14, C86, C87: Smiles 1865, chapters XIII-XV: fixed dues, quotes, water depths, bankers' loan confirmed",
+    "C13: Pryce 1778: three thousand pounds of coal a year, 'amounts to a prohibition'",
+    "C19, C20: Muirhead 1854, I; Smiles; Boswell (Gutenberg 9072): three counties, all the world, POWER confirmed",
+    "C22, C23, C26, C31, C32, C52, C96: Muirhead 1859: confirmed",
+    "C25: Hart, Reminiscences (transcription): Sabbath afternoon, Herd's-house, Golf-house confirmed",
+    "C28, C33, C34, C37, C39, C41, C44, C47, C49, C65, C66, C67, C88, C89: Smiles 1865: confirmed",
+    "C38: Muirhead 1854, III, pp. 37-38: foot-lathe inventor 'not been deified' confirmed",
+    "C42, C43: Southey 1807, letter LXVI: doubtful cause, idle crowd, ballads on the smoking ruins confirmed",
+    "C45: DNB, Murdock (Wikisource): Boulton's letter of 2 September 1786 confirmed word for word",
+    "C30, C46, C90, C91, C92: Muirhead 1854, II: confirmed",
+    "C83: Muirhead 1854, II, pp. 209-210: Watt's sentence on death is conditional ('perhaps ... should have thought'); the ledger drops the conditional (A-02), not a contradiction",
+    "C53: F. Trevithick 1872, II, pp. 124-125, and Dickinson and Titley 1934, p. 59: 8 September 1803, eels, fastened valve, four dead confirmed",
+    "C56, C57: Nuvolari, Verspagen, von Tunzelmann 2011 (archived PDF): 2,279 engines, 479 Watt, 616 Newcomen in 1775-1800",
+    "C58, C60, C84: Nuvolari thesis 2004 (archived PDF): confirmed",
+    "C61, C62: Lean 1839: average duty 17 millions at the end of 1811 and 43.3 in 1830; 'pronounced it perfect' reported by Davey",
+    "C69, C71, C72, C74, C97, C98: Muirhead 1859 and Arago 1839, Westminster Abbey page, Jevons 1865, Siemens 1882, Robison with Watt's note, two kettle manuals: confirmed",
+    "C70: Muirhead 1859, pp. 508-509, and the proceedings of the 1824 meeting printed with Arago 1839, p. 187: Lord Liverpool in the chair, the king's 500 pounds, the speakers confirmed",
+    "C80, C94, C95: Library of Birmingham, Archives of Soho: Dawson, the reply, the letter of 31 October 1791 and nearly 200 engines confirmed; Mullen's History Workshop essay confirms shipments from 1803",
+    "C82: Smiles 1865, p. 218 and p. 360 note 2: opening terms confirmed; Smiles adds that the profits were later divided equally at Watt's request (A-01)"
+  ],
+  "inaccessible_sources": [
+    "C85: Desaguliers not opened, so not verified; Smiles only confirms Newcomen the ironmonger working with Calley",
+    "C05: Dickinson, Matthew Boulton, 1937, not accessible; the letter was read in O'Sullivan",
+    "C42, C43: Barlow's print of 1791 not opened",
+    "C59, C60: Nuvolari, Collective invention, not opened",
+    "C75: CIPM resolution of 1946 not opened; the act adopting Siemens's unit was not opened either",
+    "C80: Mullen's History West Midlands article not opened"
+  ],
+  "invalidated_claims": [],
+  "findings": []
+}

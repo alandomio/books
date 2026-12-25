@@ -1,0 +1,2248 @@
+- claim_id: C01
+  claim: Il 13 settembre 1777 Watt scrive a Boulton dalla Cornovaglia che «the velocity, violence, magnitude, and horrible noise of the engine» soddisfano tutti; che ha regolato la macchina una o due volte perché finisse la corsa con dolcezza e facesse meno rumore, «but Mr. Wilson cannot sleep without it seems quite furious, so I have left it to the engine-men»; e che il rumore dà grandi idee della potenza agli ignoranti, «no more taken with modest merit in an engine than in a man».
+  claim_type: citazione
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XIII, p. 236 e nota (Watt to Boulton, 13th September, 1777, Boulton MSS) — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  - ref: James Patrick Muirhead, The Origin and Progress of the Mechanical Inventions of James Watt, vol. I, John Murray, London, 1854
+    type: secondaria
+    temporal_proximity: 77 anni dopo il 1777; edizione di lettere coeve
+    independence: edizione di lettere dalle carte di famiglia, curata da un parente di Watt; ritocca e tace nomi
+    locator: p. clxviii (variante, senza data, con il nome di Wilson taciuto) — https://archive.org/details/india.history.resource.111611
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: apertura possibile; il testo da tradurre è quello di Smiles
+  limitations: Letta in due edizioni ottocentesche che divergono in alcune parole («seems»/«seem», «engine-men»/«engine-man»); l'originale non è stato visto. Muirhead la dice scritta da Truro, senza data.
+  supports_hypotheses:
+  - H1
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C02
+  claim: La macchina della lettera è quella di Chacewater (miniera Wheal Busy); il signor Wilson è il sovrintendente della miniera, nella cui casa i Watt erano ospiti perché vicino alla miniera non si trovava alloggio.
+  claim_type: fatto
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XIII, pp. 234-236; lettera di Ann Watt alla signora Boulton, Chacewater, 1 settembre 1777, p. 235 — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'chi è Wilson: non il proprietario, ma l''uomo che ospita Watt e dirige la miniera'
+  limitations: L'identità fra il Wilson ospite e quello che non dorme è un'inferenza forte, non un'affermazione della lettera. Da non confondere, senza prova, con Thomas Wilson, agente della ditta negli anni Ottanta.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C03
+  claim: 'Ann Watt descrive il luogo il 1 settembre 1777: terra rotta in diecimila mucchi di detriti e quasi nessun albero («The face of the earth is broken up in ten thousand heaps of rubbish, and there is scarce a tree to be seen»); racconta di essere stata messa in groppa, dietro al marito, su un cavallo alto.'
+  claim_type: citazione
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XIII, p. 235 — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dettagli di luogo per la prima scena
+  limitations: Ortografia riportata da Smiles; originale non visto.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C04
+  claim: All'avvio la macchina di Chacewater faceva undici corse di otto piedi al minuto e consumava circa un terzo del carbone delle macchine comuni; Watt annuncia per il giorno dopo la visita di tutti i capitani di miniera dell'ovest.
+  claim_type: numero
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XIII, pp. 235-236 — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la sola cifra memorabile: un terzo del carbone'
+  limitations: La cifra viene dalla parte che vendeva la macchina; il confronto è con le macchine comuni della zona.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C05
+  claim: 'Il principio del pagamento, scritto da Watt a J. Hornblower il 17 ottobre 1776: il guadagno non viene dal costruire le macchine ma da una parte del combustibile risparmiato rispetto a una macchina comune che alzi la stessa acqua alla stessa altezza; un terzo ogni anno per venticinque anni, oppure dieci anni di quel prezzo in contanti.'
+  claim_type: citazione
+  sources:
+  - ref: 'Mary O''Sullivan, Power & Profit: Copper Mines and Steam Engines in Late 18th Century Cornwall, working paper, Université de Genève, 2021'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: 'indipendente: ricalcolo sulle tabelle e lettere Boulton & Watt (Library of Birmingham, MS 3147)'
+    locator: p. 7 e nota 35 (cita Dickinson 1937, p. 95) — access.archive-ouverte.unige.ch, copia Wayback 2023
+    access: aperta
+  - ref: H. W. Dickinson, Matthew Boulton, Cambridge University Press, 1937
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: usa le carte Boulton & Watt
+    locator: p. 95
+    access: non_aperta
+  - ref: Davies Gilbert, On the progressive improvements made in the efficiency of steam engines in Cornwall, Philosophical Transactions, 1830
+    type: primaria
+    temporal_proximity: testimone e arbitro nel 1798; stampa di 52 anni dopo il rapporto del 1778
+    independence: indipendente dai Watt; trascrive il rapporto di Poldice del 1778
+    locator: pp. 121-123 (conferma il terzo)
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: è il cuore del beat sul conto
+  limitations: La lettera è letta in O'Sullivan, che la cita da Dickinson. Un contratto intero non è stato aperto.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C06
+  claim: 'Nel 1778 il termine di paragone fu misurato: a Poldice due macchine atmosferiche, ritenute allora fra le migliori della Cornovaglia, furono provate insieme da Boulton e Watt e dai tecnici delle miniere, e il rapporto dell''ottobre 1778 fu firmato dalle due parti. Secondo Gilbert, un lavoro da 278 staia di carbone ne chiedeva 100 alla macchina di Watt.'
+  claim_type: numero
+  sources:
+  - ref: Davies Gilbert, On the progressive improvements made in the efficiency of steam engines in Cornwall, Philosophical Transactions, 1830
+    type: primaria
+    temporal_proximity: testimone e arbitro nel 1798; stampa di 52 anni dopo il rapporto del 1778
+    independence: indipendente dai Watt; trascrive il rapporto di Poldice del 1778
+    locator: pp. 121-123
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dice rispetto a quale macchina si contava il risparmio
+  limitations: Il giorno del mese è illeggibile nella scansione. Il rapporto 2,78 a 1 è un calcolo di Gilbert, del 1830.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C07
+  claim: 'Dove non c''era una somma fissa, il risparmio si calcolava dal numero di corse: un contatore a orologeria, chiuso in una scatola e fissato al bilanciere, mostrava all''apertura quante corse la macchina aveva fatto dall''ultima ispezione.'
+  claim_type: fatto
+  sources:
+  - ref: François Arago, Historical Eloge of James Watt, trad. J. P. Muirhead, John Murray, London, 1839
+    type: secondaria
+    temporal_proximity: 20 anni dopo la morte di Watt
+    independence: elogio ufficiale; usa materiali forniti da James Watt jr. e note del traduttore, parente di Watt
+    locator: p. 77, nota del traduttore Muirhead — https://archive.org/details/historicaleloge00araggoog
+    access: aperta
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XIII — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la scatola chiusa a chiave
+  limitations: L'ingranaggio e la scatola sono documentati; chi tenesse materialmente la chiave non è detto nel passo di Muirhead.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C08
+  claim: 'Il canone fisso arrivò presto: a fine 1778 Chacewater si accordò per 700 sterline l''anno, contro un risparmio stimato di oltre 2.400; Wheal Union e Tingtang per circa 400; nell''autunno 1780 Boulton propose a Wheal Virgin 2.500 sterline l''anno per cinque macchine, e Watt, che difendeva le sue tabelle, cedette malvolentieri.'
+  claim_type: fatto
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XIII (Chacewater) e cap. XIV, con lettera di Boulton del 14 settembre 1780 — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  - ref: Alessandro Nuvolari, The Making of Steam Power Technology, tesi, Technische Universiteit Eindhoven, 2004
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; per la Cornovaglia usa anche Barton 1965 e i Lean
+    locator: pp. 101-102, nota 7 (da Barton 1965) — tesi, PDF TU Eindhoven
+    access: aperta
+  - ref: 'Mary O''Sullivan, Power & Profit: Copper Mines and Steam Engines in Late 18th Century Cornwall, working paper, Université de Genève, 2021'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: 'indipendente: ricalcolo sulle tabelle e lettere Boulton & Watt (Library of Birmingham, MS 3147)'
+    locator: 'pp. 11-13 (Poldice: premio variabile sostituito da un''annualità) — access.archive-ouverte.unige.ch, copia Wayback 2023'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il terzo è il principio; in pratica spesso diventò un canone
+  limitations: Smiles attribuisce il passaggio a Boulton; i canoni fissi furono anch'essi contestati.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C09
+  claim: Il risparmio su cui si pagava era in parte ipotetico. A Poldice, 1785-86, le tabelle confrontavano il consumo reale con quello di una macchina comune che, secondo O'Sullivan, non esisteva per quel lavoro; con quei costi la miniera avrebbe chiuso. Il premio teorico equivaleva all'80-100% della spesa reale di carbone.
+  claim_type: interpretazione
+  sources:
+  - ref: 'Mary O''Sullivan, Power & Profit: Copper Mines and Steam Engines in Late 18th Century Cornwall, working paper, Université de Genève, 2021'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: 'indipendente: ricalcolo sulle tabelle e lettere Boulton & Watt (Library of Birmingham, MS 3147)'
+    locator: pp. 11-13, fig. 3 — access.archive-ouverte.unige.ch, copia Wayback 2023
+    access: aperta
+  confidence: media
+  historiographical_status: minoritaria
+  narrative_label: ricostruzione
+  narrative_usage: spiega perché i proprietari non capivano che cosa pagassero
+  limitations: È il ricalcolo di una studiosa per una macchina; altri storici, citati da lei, hanno preso poco sul serio le lamentele.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C10
+  claim: 'Le proteste dei clienti: gli azionisti dissero, secondo la ditta, «we had cheated, deceived and abused the County»; Watt scrisse nel marzo 1782 che quasi tutta la contea li considerava «oppressors and tyrants, from whose power they believe the horned imps of Satan are to relieve them».'
+  claim_type: citazione
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XVI, Watt to Boulton, marzo 1782 — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  - ref: 'Mary O''Sullivan, Power & Profit: Copper Mines and Steam Engines in Late 18th Century Cornwall, working paper, Université de Genève, 2021'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: 'indipendente: ricalcolo sulle tabelle e lettere Boulton & Watt (Library of Birmingham, MS 3147)'
+    locator: pp. 9-12 — access.archive-ouverte.unige.ch, copia Wayback 2023
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: battute dei clienti, sempre riferite dai creditori
+  limitations: 'Le parole dei proprietari arrivano dalle lettere di Boulton e Watt: parla la parte che riscuoteva.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C11
+  claim: 'Watt difende il brevetto il 17 ottobre 1780: chi trova scomodo pagare è come chi trova scomodo che lui tenga abbottonata la tasca dei calzoni («that I should keep my breeches-pocket buttoned»); se non fosse per i debiti, vivrebbe di pane e formaggio e lascerebbe uscire l''acqua dalle gallerie piuttosto che cedere un iota.'
+  claim_type: citazione
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XIV, pp. 279-280 e nota (Watt to Boulton, 17th October, 1780) — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: mostra un Watt duro sul denaro quanto spiritoso
+  limitations: Edizione ottocentesca. Smiles distribuisce la lettera fra testo e nota.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C12
+  claim: 'Boulton è spesso il più morbido dei due sul denaro: «A hard bargain is a bad bargain» (settembre 1780); nel marzo 1782 propone di abbuonare un terzo del canone finché la miniera lavora in perdita.'
+  claim_type: citazione
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XIV, lettera del 14 settembre 1780 — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  - ref: 'Mary O''Sullivan, Power & Profit: Copper Mines and Steam Engines in Late 18th Century Cornwall, working paper, Université de Genève, 2021'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: 'indipendente: ricalcolo sulle tabelle e lettere Boulton & Watt (Library of Birmingham, MS 3147)'
+    locator: p. 11, nota 56 (MS 3147/3/6, 7 marzo 1782) — access.archive-ouverte.unige.ch, copia Wayback 2023
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: corregge la coppia mite contro avido
+  limitations: 'Boulton concede anche per interesse: teme una legge contro il brevetto.'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C13
+  claim: 'Prima di Watt il carbone pesava già come un divieto: Pryce, nel 1778, scrive che ogni grande macchina a fuoco consumava circa tremila sterline di carbone l''anno e che questa tassa «amounts to a prohibition».'
+  claim_type: citazione
+  sources:
+  - ref: William Pryce, Mineralogia Cornubiensis, London, 1778
+    type: primaria
+    temporal_proximity: coeva (1778)
+    independence: 'indipendente dai Watt: medico e uomo di miniera cornovagliese'
+    locator: passo sul consumo delle fire engines, copia digitale con s lunga letta come f
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il problema prima della soluzione, detto da uno che non vendeva macchine
+  limitations: Cifra tonda, stimata dall'autore; pagina non rilevata nella copia digitale.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C14
+  claim: 'In piccolo, a Chacewater, il risparmio si trasformò in profondità: nell''agosto 1778 l''acqua era scesa di 12 braccia, quattro giorni dopo di 18 e mezzo, poi di oltre 30; Watt nota che «the feeders grow stronger as we go deeper», cioè che scendendo le vene d''acqua crescono.'
+  claim_type: citazione
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XIII, pp. 242-243, lettere dell'agosto 1778 — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'caso concreto: più in basso c''è rame, e altra acqua'
+  limitations: È lo svuotamento di una miniera allagata, non ancora uno scavo nuovo; Smiles non dà il consumo degli anni seguenti.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C15
+  claim: 'Il rame della Cornovaglia salì in media da circa 3.500 tonnellate l''anno (1771-77) a circa 4.800 nel 1786, ma nello stesso periodo Anglesey, che usava poco il vapore, passò da circa 950 a 2.825. O''Sullivan lega la crescita alla domanda imperiale: fodere di rame delle navi, Compagnia delle Indie, tratta.'
+  claim_type: causalità
+  sources:
+  - ref: 'Mary O''Sullivan, Power & Profit: Copper Mines and Steam Engines in Late 18th Century Cornwall, working paper, Université de Genève, 2021'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: 'indipendente: ricalcolo sulle tabelle e lettere Boulton & Watt (Library of Birmingham, MS 3147)'
+    locator: pp. 14-18, figg. 5-6 — access.archive-ouverte.unige.ch, copia Wayback 2023
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: le miniere crebbero, ma non solo per merito della macchina
+  limitations: 'Produzione e macchine crescono insieme: non prova che una causi l''altra.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C16
+  claim: 'A Dolcoath il risparmio restò un risparmio: conti del carbone per 11.179 sterline nel 1811 e 4.592 nel 1823, con più macchine al lavoro e prezzo del carbone poco diverso.'
+  claim_type: numero
+  sources:
+  - ref: Alessandro Nuvolari, The Making of Steam Power Technology, tesi, Technische Universiteit Eindhoven, 2004
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; per la Cornovaglia usa anche Barton 1965 e i Lean
+    locator: cap. 5, lettera di John Lean, 1827 — tesi, PDF TU Eindhoven
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: controprova di H1, da non nascondere
+  limitations: Riguarda i miglioramenti cornovagliesi dopo Watt e una sola miniera; la fonte è interessata a lodare i bollettini.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C17
+  claim: Lean calcola nel 1839 che i miglioramenti fatti dopo il 1814 facevano risparmiare alla contea circa 80.000 sterline di carbone l'anno rispetto all'efficienza del 1814.
+  claim_type: numero
+  sources:
+  - ref: Thomas Lean and Brother, Historical Statement of the Improvements made in the Duty performed by the Steam Engines in Cornwall, London, 1839
+    type: primaria
+    temporal_proximity: compilata dagli stessi autori dei bollettini mensili
+    independence: 'famiglia Lean: interessata a mostrare i progressi cornovagliesi'
+    locator: tavola X, pp. 148-149 — https://archive.org/details/historicalstate00leangoog
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: misura del progresso venuto dopo di lui
+  limitations: È un risparmio calcolato rispetto a macchine peggiori, non una riduzione osservata del consumo totale.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C18
+  claim: 'Nei testi controllati (O''Sullivan 2021, tesi Nuvolari 2004, tesi di Worcester cap. 3, Pryce 1778, Lemon 1838, Lean 1839) non è stata trovata una serie del carbone arrivato in Cornovaglia prima e dopo il 1777: se la contea ne comprò di più o di meno negli anni di Watt resta non dimostrato.'
+  claim_type: fatto
+  sources:
+  - ref: 'Mary O''Sullivan, Power & Profit: Copper Mines and Steam Engines in Late 18th Century Cornwall, working paper, Université de Genève, 2021'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: 'indipendente: ricalcolo sulle tabelle e lettere Boulton & Watt (Library of Birmingham, MS 3147)'
+    locator: ricerca per parole nel testo intero — access.archive-ouverte.unige.ch, copia Wayback 2023
+    access: aperta
+  - ref: Alessandro Nuvolari, The Making of Steam Power Technology, tesi, Technische Universiteit Eindhoven, 2004
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; per la Cornovaglia usa anche Barton 1965 e i Lean
+    locator: ricerca per parole — tesi, PDF TU Eindhoven
+    access: aperta
+  - ref: Tesi di dottorato sull'industria del rame, 1760-1820, University of Worcester (eprints.worc.ac.uk/293), cap. 3, The Mining of Copper 1760-1820
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; usa Lemon 1838 e carte minerarie
+    locator: ricerca per parole — https://eprints.worc.ac.uk/293/4/4._Ch_3.pdf
+    access: aperta
+  - ref: William Pryce, Mineralogia Cornubiensis, London, 1778
+    type: primaria
+    temporal_proximity: coeva (1778)
+    independence: 'indipendente dai Watt: medico e uomo di miniera cornovagliese'
+    locator: ricerca per parole
+    access: aperta
+  - ref: Charles Lemon, The Statistics of the Copper Mines of Cornwall, Journal of the Statistical Society of London, 1838
+    type: primaria
+    temporal_proximity: dati del 1836; riassunto di dati precedenti
+    independence: indipendente
+    locator: ricerca per parole; dà solo dati del 1836 e un vecchio memoriale
+    access: aperta
+  - ref: Thomas Lean and Brother, Historical Statement of the Improvements made in the Duty performed by the Steam Engines in Cornwall, London, 1839
+    type: primaria
+    temporal_proximity: compilata dagli stessi autori dei bollettini mensili
+    independence: 'famiglia Lean: interessata a mostrare i progressi cornovagliesi'
+    locator: ricerca per parole — https://archive.org/details/historicalstate00leangoog
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: il testo non può dire che la Cornovaglia comprò più carbone
+  limitations: 'Ricerca per parole su testi digitalizzati: un dato può sfuggire. Registri doganali e carte dei porti gallesi non sono stati consultati.'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H1
+  verification_status: da_verificare
+- claim_id: C19
+  claim: 'Boulton a Watt, 7 febbraio 1769: non gli conviene fare macchine per tre sole contee, ma gli conviene farle per tutto il mondo («I find it very well worth my while to make for all the world»); lo muovono «love of you, and love of a money-getting, ingenious project».'
+  claim_type: citazione
+  sources:
+  - ref: James Patrick Muirhead, The Origin and Progress of the Mechanical Inventions of James Watt, vol. I, John Murray, London, 1854
+    type: secondaria
+    temporal_proximity: 77 anni dopo il 1777; edizione di lettere coeve
+    independence: edizione di lettere dalle carte di famiglia, curata da un parente di Watt; ritocca e tace nomi
+    locator: Extracts, pp. 41-43 — https://archive.org/details/india.history.resource.111611
+    access: aperta
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XI, p. 203 — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: Boulton in una frase
+  limitations: Edizioni ottocentesche concordi.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C20
+  claim: 'Boswell, in visita a Soho il 22 marzo 1776, riporta la frase di Boulton: «I sell here, Sir, what all the world desires to have—POWER.» Conta circa settecento operai e lo chiama un capitano del ferro («iron chieftain»).'
+  claim_type: citazione
+  sources:
+  - ref: James Boswell, Life of Johnson (1791), ed. G. B. Hill, vol. II, Clarendon Press, 1887
+    type: primaria
+    temporal_proximity: visita del marzo 1776, stampata 15 anni dopo
+    independence: testimone diretto; scrittore che cura l'effetto
+    locator: anno 1776, 22 marzo — Project Gutenberg 9072
+    access: aperta
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XXIII, p. 475 — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: battuta di Boulton, con la firma di Boswell
+  limitations: Stampata quindici anni dopo; Boswell è testimone, ma scrive per l'effetto.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C21
+  claim: 'Watt dubitò a lungo che i mulini rendessero: il 28 novembre 1782 scrive «I entertain some doubts whether anything is to be got by them». La macchina per le ruote la progettò comunque lui.'
+  claim_type: citazione
+  sources:
+  - ref: 'Mary O''Sullivan, Power & Profit: Copper Mines and Steam Engines in Late 18th Century Cornwall, working paper, Université de Genève, 2021'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: 'indipendente: ricalcolo sulle tabelle e lettere Boulton & Watt (Library of Birmingham, MS 3147)'
+    locator: p. 8 circa, lettera del 28 novembre 1782 — access.archive-ouverte.unige.ch, copia Wayback 2023
+    access: aperta
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: cap. XVIII, brevetti del 1781 e 1782 — https://archive.org/details/b3377500x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: Boulton spinge, Watt dubita e poi disegna
+  limitations: La frase riguarda il profitto, non la fattibilità.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C22
+  claim: 'Nell''inverno 1763-64 Watt, costruttore di strumenti per l''università di Glasgow, ripara un modello della macchina di Newcomen e scopre quanto vapore si perde a riscaldare il cilindro a ogni colpo: per usarlo bene il cilindro dovrebbe restare sempre caldo quanto il vapore, e il vapore condensarsi al freddo.'
+  claim_type: fatto
+  sources:
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: pp. 78-79, racconto di Watt; p. 92, delibera dell'università, 25 giugno 1760 — https://archive.org/details/b3377500x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'lo spreco, detto semplice: scaldare e raffreddare la stessa pentola a ogni colpo'
+  limitations: Il racconto è di Watt da vecchio; il modello esisteva già ed era stato mandato a riparare a Londra.
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C23
+  claim: 'Negli esperimenti di quegli anni c''era un bollitore vero: Watt mise un tubo di vetro al becco di un bollitore da tè e misurò che il vapore scaldava circa sei volte il suo peso d''acqua.'
+  claim_type: fatto
+  sources:
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: pp. 78-79; anche il racconto di Robison, pp. 68-69 — https://archive.org/details/b3377500x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la leggenda ha il bollitore giusto e l'età sbagliata
+  limitations: Racconto autobiografico scritto decenni dopo; coerente con Robison.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C24
+  claim: 'Watt attribuisce a Black la spiegazione del calore latente nell''estate del 1764, ma nega che la teoria gli abbia suggerito il condensatore: corregge Robison scrivendo «I had not attended to Dr. Black''s experiment or theory on latent heat, until I was led to it» dai propri esperimenti.'
+  claim_type: attribuzione
+  sources:
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: p. 66 nota, pp. 78-79 — https://archive.org/details/b3377500x
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: Black gli spiegò un fatto già incontrato
+  limitations: Parla Watt, parte interessata; Robison raccontava diversamente.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C25
+  claim: 'Il racconto della passeggiata: a Robert Hart, Watt vecchio disse che l''idea gli venne sul prato di Glasgow «on a fine Sabbath afternoon», arrivato alla casa del mandriano («Herd''s-house»), e che prima della Golf-house tutto era in ordine nella sua mente.'
+  claim_type: citazione
+  sources:
+  - ref: Robert Hart, Reminiscences of James Watt, Transactions of the Glasgow Archaeological Society, vol. I, 1859
+    type: primaria
+    temporal_proximity: colloquio avvenuto circa 43 anni prima della lettura del 1857; fatto raccontato di circa 92 anni prima
+    independence: testimone del racconto, non del fatto
+    locator: pp. 1-7 (letto il 2 novembre 1857) — trascrizione in thehopkinthomasproject.com
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: dirlo come racconto suo da vecchio
+  limitations: 'Hart sente il racconto circa 48 anni dopo il fatto e lo legge in pubblico altri 43 anni dopo. In Hart non c''è l''attesa del lunedì: è un''aggiunta successiva.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C26
+  claim: Watt stesso colloca l'idea all'inizio del 1765 («early in 1765»); la domenica e il prato vengono solo da Hart fra le fonti aperte.
+  claim_type: data
+  sources:
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: p. 79, racconto di Watt — https://archive.org/details/b3377500x
+    access: aperta
+  - ref: Robert Hart, Reminiscences of James Watt, Transactions of the Glasgow Archaeological Society, vol. I, 1859
+    type: primaria
+    temporal_proximity: colloquio avvenuto circa 43 anni prima della lettura del 1857; fatto raccontato di circa 92 anni prima
+    independence: testimone del racconto, non del fatto
+    locator: pp. 1-7 — trascrizione in thehopkinthomasproject.com
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: data certa a livello di stagione, non di giorno
+  limitations: Il giorno non è documentato.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C27
+  claim: 'Il brevetto n. 913 è del 5 gennaio 1769: chiede che il cilindro resti caldo quanto il vapore e che la condensazione avvenga in un recipiente separato; l''articolo 4 prevede già il vapore senza condensazione.'
+  claim_type: fatto
+  sources:
+  - ref: James Watt, A.D. 1769 No. 913. Steam Engines, &c. Watt's Specification, ristampa, London, 1855
+    type: primaria
+    temporal_proximity: coeva (1769)
+    independence: documento legale di Watt
+    locator: specifica, artt. 1-4 — letto nel testo riportato dal notebook
+    access: aperta
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: p. 74 (Watt sull'articolo 4) — https://archive.org/details/b3377500x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il brevetto copre anche la strada che lui non prenderà
+  limitations: La formulazione larga fu al centro delle cause.
+  supports_hypotheses:
+  - H3
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C28
+  claim: Fra il 1765 e il 1776 ci furono modelli funzionanti (1768) e una macchina di prova a Kinneil (1769) rovinata dalla cattiva lavorazione. Il primo socio, Roebuck, aveva due terzi dell'invenzione e pagò 1.000 sterline di debiti; fallì nel 1773 e la sua quota passò a Boulton per un credito di 1.200.
+  claim_type: fatto
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: capp. VIII, X e XI — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: mancavano denaro e precisione, non l'idea
+  limitations: 'Baracca 2023 stampa 1763 per il fallimento: è un refuso.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C29
+  claim: 'Le prime macchine vendute entrano in servizio all''inizio del 1776: una alla miniera di Bloomfield e una per la fonderia di Wilkinson a Broseley. Fra l''idea e quelle macchine passano undici anni.'
+  claim_type: data
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XII — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: p. 251, lettera del marzo 1776 sulla macchina di Willey — https://archive.org/details/b3377500x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 1765-1776, undici anni
+  limitations: '«Venduta» vale per la macchina a licenza: il cliente comprava i pezzi e pagava un canone.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C30
+  claim: 'Watt descrive il lavoro di agrimensore del canale il 24 novembre 1772, a William Small: cinque o sei ore al giorno nei campi con il tempo pessimo, dieci miglia a cavallo, e «I would rather face a loaded cannon than settle an account or make a bargain».'
+  claim_type: citazione
+  sources:
+  - ref: James Patrick Muirhead, The Origin and Progress of the Mechanical Inventions of James Watt, vol. II (Extracts from Correspondence), John Murray, London, 1854
+    type: primaria
+    temporal_proximity: lettere coeve, edite nel 1854
+    independence: edizione per estratti dalle carte di famiglia, curata da un parente di Watt
+    locator: lettera 102, pp. 33-35 — https://archive.org/details/india.history.resource.111621
+    access: aperta
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: pp. 202-203 — https://archive.org/details/b3377500x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la pioggia e il cannone stanno nella stessa lettera
+  limitations: 'Destinatario: Small, non Boulton.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C31
+  claim: A Small scrive anche che nella vita non c'è niente di più sciocco che inventare («Of all things in life, there is nothing more foolish than inventing»), mentre un certo Moore si è preso tre brevetti e i giornali.
+  claim_type: citazione
+  sources:
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: capitolo sulle carrozze a vapore, lettera a Small su Moore — https://archive.org/details/b3377500x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: frase breve; il contesto è la rabbia per Moore
+  limitations: Data esatta non rilevata nella copia aperta (circa 1769). La stessa frase torna in una lettera di sfogo contro i brevetti copiati (Muirhead 1859, p. 403).
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C32
+  claim: 'Margaret Miller, sposata nel luglio 1764, gli scrive nell''agosto 1768: «I beg you would not make yourself uneasy, though things should not succeed to your wish. If it will not do, something else will. Never despair.»'
+  claim_type: citazione
+  sources:
+  - ref: James Patrick Muirhead, The Origin and Progress of the Mechanical Inventions of James Watt, vol. I, John Murray, London, 1854
+    type: secondaria
+    temporal_proximity: 77 anni dopo il 1777; edizione di lettere coeve
+    independence: edizione di lettere dalle carte di famiglia, curata da un parente di Watt; ritocca e tace nomi
+    locator: pp. cxliii-cxliv — https://archive.org/details/india.history.resource.111611
+    access: aperta
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: p. 234 — https://archive.org/details/b3377500x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la lettera, da sola
+  limitations: 'Muirhead aggiunge fra parentesi quadre «the new steam-engine»: è sua, non di lei.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C33
+  claim: Margaret morì di parto nell'autunno 1773 mentre Watt rilevava il percorso di un canale nelle Highlands; tornato a Glasgow, la trovò morta. Per qualche tempo si fermava sulla soglia di casa senza il coraggio di entrare.
+  claim_type: fatto
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: capitolo sul Monkland Canal, p. 158 circa — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: p. 234 — https://archive.org/details/b3377500x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: una riga, senza ironia
+  limitations: Il particolare della soglia è di Smiles, 92 anni dopo.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C34
+  claim: La legge del 1775 prolungò il brevetto fino al 1800. Si opposero gli interessi minerari al grido «No monopoly» e, alla Camera, Edmund Burke.
+  claim_type: fatto
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XI, pp. 209-212 — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: pp. 241-242 — https://archive.org/details/b3377500x
+    access: aperta
+  - ref: Michele Boldrin e David K. Levine, Against Intellectual Monopoly, cap. 1, Cambridge University Press, 2008
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: economisti contrari ai brevetti; tesi militante
+    locator: cap. 1 — letto nel testo riportato dal notebook
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: venticinque anni di vantaggio
+  limitations: 'Il motivo di Burke è supposto dai biografi: interessi minerari vicino a Bristol, suo collegio.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C35
+  claim: Il cilindro abbastanza tondo lo fece John Wilkinson, con una macchina per alesare di sua invenzione; un cilindro da 18 pollici fuso a Bersham sostituì quello di stagno portato da Kinneil.
+  claim_type: fatto
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XI, p. 212 — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  - ref: Angelo Baracca, Technological Breakthroughs, Energy, and Efficiency, Max Planck Institute for the History of Science, 2023
+    type: terziaria
+    temporal_proximity: sintesi moderna
+    independence: sintesi da Cardwell e altri
+    locator: § 5.4 — letto nel testo riportato dal notebook
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il pezzo che mancava lo fa un altro
+  limitations: Le due fonti datano la macchina al 1775.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C36
+  claim: Wilkinson aveva brevettato nel 1774 un modo di forare i cannoni (n. 1063); la macchina per i cilindri era diversa.
+  claim_type: fatto
+  sources:
+  - ref: Wikipedia, voce John Wilkinson (industrialist) (consultata nel dicembre 2026)
+    type: terziaria
+    temporal_proximity: sintesi moderna
+    independence: enciclopedia collettiva; solo orientamento
+    locator: sezioni 2.1 e 2.3
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: «che fora i cannoni» regge; «con la stessa macchina» no
+  limitations: 'Solo una voce enciclopedica collettiva: serve una fonte migliore.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C37
+  claim: La manovella la brevettò James Pickard, fabbricante di bottoni di Birmingham, il 23 agosto 1780 (n. 1263). Watt non lo portò in tribunale per non dare un'arma a chi attaccava il suo brevetto, e usò altri meccanismi.
+  claim_type: fatto
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XV — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  - ref: Michele Boldrin e David K. Levine, Against Intellectual Monopoly, cap. 1, Cambridge University Press, 2008
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: economisti contrari ai brevetti; tesi militante
+    locator: cap. 1 — letto nel testo riportato dal notebook
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il brevetto altrui frena lui
+  limitations: 'Watt sosteneva che l''idea gli fosse stata sottratta: è la sua versione.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C38
+  claim: Nel 1808 Watt scrive al figlio che il vero inventore della manovella è l'uomo, «who unfortunately has not been deified», che inventò il comune tornio a pedale; altrove, che applicarla alla macchina fu come tagliare il formaggio con un coltello da pane.
+  claim_type: citazione
+  sources:
+  - ref: James Patrick Muirhead, The Origin and Progress of the Mechanical Inventions of James Watt, vol. III, John Murray, London, 1854
+    type: primaria
+    temporal_proximity: lettera del 1808, edita nel 1854
+    independence: edizione dalle carte di famiglia, curata da un parente di Watt
+    locator: 'pp. 37-38, nota: lettera al figlio, 10 novembre 1808, e altra lettera — https://archive.org/details/india.history.resource.111682'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: battuta da vecchio, ventisette anni dopo
+  limitations: Non è una frase del 1781.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C39
+  claim: Gli ingranaggi a sole e pianeta, che sostituirono la manovella, Watt li presenta il 3 gennaio 1782 come un suo vecchio progetto «revived and executed» da Murdoch; Boulton e un testimone tardo li attribuiscono a Murdoch.
+  claim_type: attribuzione
+  sources:
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: lettera a Boulton, 3 gennaio 1782 — https://archive.org/details/b3377500x
+    access: aperta
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: 'cap. XV, nota: lettera di Boulton a Henderson, 22 gennaio 1782, e ricordo di Josiah Parkes — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft'
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: uno dei pezzi firmati Watt con mani di Murdoch
+  limitations: Le fonti si contraddicono.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C40
+  claim: Watt fissò il cavallo-vapore a 33.000 libbre alzate di un piede al minuto; la storia del birraio e del cavallo sfinito è una leggenda.
+  claim_type: numero
+  sources:
+  - ref: Angelo Baracca, Technological Breakthroughs, Energy, and Efficiency, Max Planck Institute for the History of Science, 2023
+    type: terziaria
+    temporal_proximity: sintesi moderna
+    independence: sintesi da Cardwell e altri
+    locator: § 6 — letto nel testo riportato dal notebook
+    access: aperta
+  - ref: Wikipedia, voce Horsepower (consultata nel dicembre 2026)
+    type: terziaria
+    temporal_proximity: sintesi moderna
+    independence: enciclopedia collettiva; solo orientamento
+    locator: sezione storica
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il cavallo in una riga; il birraio solo come racconto
+  limitations: Che la cifra fosse alta apposta, perché nessuno reclamasse, non è stato trovato in una fonte affidabile aperta.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C41
+  claim: 'Watt sul progetto di una mascherata per inaugurare Albion Mills (aprile 1786): «What have Dukes, Lords, and Ladies to do with masquerading in a flour-mill? … Let us content ourselves with doing.»'
+  claim_type: citazione
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XVII, p. 357 e nota (Watt to Boulton, 17th April, 1786) — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: i signori infarinati
+  limitations: La mascherata era un'intenzione riferita, non un fatto avvenuto.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C42
+  claim: Albion Mills bruciò all'inizio di marzo 1791. Smiles parla di incendiari, di rubinetto bloccato e del 3 marzo; una stampa del mese dopo dice 2 marzo; Southey scrive che non si sa se fu un incidente. La colpa di qualcuno non è provata.
+  claim_type: fatto
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XVII, pp. 358-359 — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  - ref: Inigo Barlow (acquaforte) da Samuel Collings, Conflagration! or the merry mealmongers, 1 aprile 1791, Wellcome Collection 35962i
+    type: primaria
+    temporal_proximity: coeva, un mese dopo
+    independence: stampa satirica
+    locator: 'didascalia: Blackfriars March 2d. 1791'
+    access: aperta
+  - ref: Robert Southey, Letters from England (1807), lettera LXVI
+    type: primaria
+    temporal_proximity: 16 anni dopo l'incendio
+    independence: Southey non dice di essere stato presente; favorevole al mulino
+    locator: lettera LXVI — https://archive.org/details/india.history.resource.74567
+    access: aperta
+  - ref: Wikipedia, voce Albion Mills, Southwark (consultata nel dicembre 2026)
+    type: terziaria
+    temporal_proximity: sintesi moderna
+    independence: enciclopedia collettiva; solo orientamento
+    locator: 'Rennie e Wyatt: una macchina non ingrassata'
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: brucia, e nessuno sa perché
+  limitations: Smiles è il solo a dare il sabotaggio per certo.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C43
+  claim: 'Che i mugnai abbiano ballato sul ponte non è documentato come fatto: il ballo è il tema di una stampa satirica del 1 aprile 1791, «Conflagration! or the merry mealmongers, A new dance». Southey, nel 1807, dice che la folla guardò senza aiutare e che ballate di gioia furono stampate e cantate sul posto mentre le rovine fumavano.'
+  claim_type: fatto
+  sources:
+  - ref: Inigo Barlow (acquaforte) da Samuel Collings, Conflagration! or the merry mealmongers, 1 aprile 1791, Wellcome Collection 35962i
+    type: primaria
+    temporal_proximity: coeva, un mese dopo
+    independence: stampa satirica
+    locator: titolo della stampa, scheda di catalogo
+    access: aperta
+  - ref: Robert Southey, Letters from England (1807), lettera LXVI
+    type: primaria
+    temporal_proximity: 16 anni dopo l'incendio
+    independence: Southey non dice di essere stato presente; favorevole al mulino
+    locator: lettera LXVI — https://archive.org/details/india.history.resource.74567
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: scrivere che si cantò, e che una stampa li fece ballare
+  limitations: Southey scrive sedici anni dopo; la stampa è satira.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C44
+  claim: 'La macchina per copiare le lettere, brevettata nel 1780, vendette nel primo anno i 150 esemplari costruiti. I banchieri la osteggiavano per paura dei falsi: assalivano l''agente e volevano che fosse soppressa.'
+  claim_type: fatto
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XIV, pp. 265-268 — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: 'p. 267 (brevetto: 14 febbraio 1780) — https://archive.org/details/b3377500x'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un altro spreco tolto; grazie a lei restano le lettere
+  limitations: Smiles data il brevetto a maggio, Muirhead al 14 febbraio, con descrizione depositata il 31 maggio.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C45
+  claim: 'Boulton a Watt, Truro, 2 settembre 1786: vicino a Exeter incrocia la diligenza con Murdoch, che dice di andare a cercare operai ma va a Londra a mostrare il suo carretto a vapore e a brevettarlo. «I prevailed upon him to return to Cornwall by the next day''s diligence.» A Truro Murdoch fa correre il carretto per un miglio o due nella sala grande di Rivers, carico di paletta, attizzatoio e molle.'
+  claim_type: citazione
+  sources:
+  - ref: R. B. Prosser, voce Murdock, William, Dictionary of National Biography, vol. 39, 1894
+    type: secondaria
+    temporal_proximity: 108 anni dopo; trascrive lettere coeve allora a Soho
+    independence: usa originali della ditta definiti fino ad allora inediti
+    locator: voce Murdock, trascrizione dagli originali di Soho — Wikisource
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'centro del capitolo: a fermarlo è Boulton'
+  limitations: Letta nella trascrizione del 1894. Boulton confida di guarirlo «of the disorder».
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C46
+  claim: 'Watt a Boulton, 12 settembre 1786: gli dispiace che Murdoch si occupi ancora del carretto e vorrebbe che facesse come loro, «to mind the business in hand, and let such as Symington and Sadler throw away their time and money, hunting shadows». Ma nella stessa lettera dice di averne in lavorazione uno anche lui.'
+  claim_type: citazione
+  sources:
+  - ref: James Patrick Muirhead, The Origin and Progress of the Mechanical Inventions of James Watt, vol. II (Extracts from Correspondence), John Murray, London, 1854
+    type: primaria
+    temporal_proximity: lettere coeve, edite nel 1854
+    independence: edizione per estratti dalle carte di famiglia, curata da un parente di Watt
+    locator: lettera 279, pp. 210-211 — https://archive.org/details/india.history.resource.111621
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la battuta e la contraddizione insieme
+  limitations: 'La lettera è per estratti. Watt chiede un miracolo per quelle carrozze: non ci crede molto.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C47
+  claim: Nel 1784 Watt aveva scritto che non avrebbe ostacolato il progetto di Murdoch («I shall form no obstacle to the scheme»); temeva di perdere un uomo prezioso, di distrarsi e di buttare denaro.
+  claim_type: citazione
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XVI, p. 337 — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il freno è fatto di interesse e di dubbio tecnico
+  limitations: La data dell'episodio in Smiles non coincide con le lettere del 1786.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C48
+  claim: 'Il parroco di Redruth spaventato di notte dal carretto: Smiles lo racconta per l''estate del 1784, circa ottant''anni dopo; nelle lettere aperte del 1786 non c''è.'
+  claim_type: attribuzione
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XVI, p. 336 — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  - ref: R. B. Prosser, voce Murdock, William, Dictionary of National Biography, vol. 39, 1894
+    type: secondaria
+    temporal_proximity: 108 anni dopo; trascrive lettere coeve allora a Soho
+    independence: usa originali della ditta definiti fino ad allora inediti
+    locator: voce Murdock — Wikisource
+    access: aperta
+  confidence: bassa
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: solo come racconto
+  limitations: Anno discorde; nessun testimone nominato. Il diavolo non è nel passo di Smiles.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C49
+  claim: Le cause contro Bull e contro Hornblower e Maberley si chiusero con la vittoria di Boulton e Watt nel gennaio 1799; Watt scrisse «We have won the cause hollow». In Cornovaglia furono poi riscossi circa 30.000 sterline di arretrati.
+  claim_type: fatto
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XX, pp. 420-421 (Watt to Boulton, 25th January, 1799) — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  - ref: Alessandro Nuvolari, The Making of Steam Power Technology, tesi, Technische Universiteit Eindhoven, 2004
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; per la Cornovaglia usa anche Barton 1965 e i Lean
+    locator: pp. 102-103 — tesi, PDF TU Eindhoven
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il freno è il tribunale
+  limitations: Il citato nella causa è Jabez Hornblower, non Jonathan.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C50
+  claim: Boldrin e Levine scrivono che Jonathan Hornblower finì rovinato e in carcere; la tesi di Nuvolari indica invece Jabez come l'Hornblower citato in giudizio. La storia di Jonathan in prigione non va usata.
+  claim_type: attribuzione
+  sources:
+  - ref: Michele Boldrin e David K. Levine, Against Intellectual Monopoly, cap. 1, Cambridge University Press, 2008
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: economisti contrari ai brevetti; tesi militante
+    locator: cap. 1 — letto nel testo riportato dal notebook
+    access: aperta
+  - ref: Alessandro Nuvolari, The Making of Steam Power Technology, tesi, Technische Universiteit Eindhoven, 2004
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; per la Cornovaglia usa anche Barton 1965 e i Lean
+    locator: pp. 102-103 — tesi, PDF TU Eindhoven
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: correzione per il testo
+  limitations: Non è stato aperto un documento sul carcere.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C51
+  claim: 'Sull''effetto del brevetto gli studiosi si dividono. Boldrin e Levine: bloccò l''alta pressione e ritardò la rivoluzione industriale di dieci o vent''anni. Selgin e Turner: il ritardo venne da altre cause, come la paura degli scoppi, e il monopolio spinse Trevithick a cercare un''altra strada.'
+  claim_type: interpretazione
+  sources:
+  - ref: Michele Boldrin e David K. Levine, Against Intellectual Monopoly, cap. 1, Cambridge University Press, 2008
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: economisti contrari ai brevetti; tesi militante
+    locator: cap. 1 — letto nel testo riportato dal notebook
+    access: aperta
+  - ref: George Selgin e John L. Turner, Strong Steam, Weak Patents, or the Myth of Watt's Innovation-Blocking Monopoly, Exploded, Journal of Law and Economics 54, 2011
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; replica a Boldrin e Levine
+    locator: 841-861; conosciuto solo attraverso il riassunto
+    access: non_aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: una frase del narratore, senza scegliere scuola
+  limitations: 'Selgin e Turner non sono stati aperti: la loro tesi va riletta prima di citarla.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses:
+  - H4
+  verification_status: da_verificare
+- claim_id: C52
+  claim: 'Watt spiega da sé perché lasciò il vapore forte: il pericolo di far scoppiare la caldaia, la difficoltà di giunti a tenuta e la perdita di forza senza il vuoto. Lo descrisse però nei brevetti del 1769 e del 1784.'
+  claim_type: citazione
+  sources:
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: p. 74 circa, racconto di Watt — https://archive.org/details/b3377500x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: paura e recinto insieme
+  limitations: Scritto a posteriori, quando l'alta pressione era già diffusa.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C53
+  claim: 'L''8 settembre 1803 a Greenwich scoppiò una caldaia di Trevithick: un manovale fermò la macchina senza togliere il blocco dalla valvola, mentre il ragazzo di guardia era a pescare anguille. Morirono tre persone sul colpo e una dopo.'
+  claim_type: fatto
+  sources:
+  - ref: Francis Trevithick, Life of Richard Trevithick, vol. II, E. & F. N. Spon, London, 1872
+    type: secondaria
+    temporal_proximity: 69 anni dopo il 1803; pubblica lettere coeve
+    independence: biografia scritta dal figlio di Trevithick; di parte
+    locator: pp. 124-125, lettera del 1 ottobre 1803
+    access: aperta
+  - ref: 'H. W. Dickinson e Arthur Titley, Richard Trevithick: The Engineer and the Man, Cambridge University Press, 1934'
+    type: secondaria
+    temporal_proximity: 131 anni dopo il 1803; trascrive lettere coeve
+    independence: usa le Enys Papers
+    locator: pp. 59-60 — https://archive.org/details/in.ernet.dli.2015.76270
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le caldaie scoppiano davvero
+  limitations: Racconta Trevithick, che incolpa gli addetti. Il numero dei morti si legge nella trascrizione del figlio; in quella del 1934 la cifra è illeggibile nella scansione.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C54
+  claim: Trevithick scrive che Boulton e Watt fecero di tutto per far riferire lo scoppio, sui giornali e in lettere private, «very different to what it really was».
+  claim_type: citazione
+  sources:
+  - ref: Francis Trevithick, Life of Richard Trevithick, vol. II, E. & F. N. Spon, London, 1872
+    type: secondaria
+    temporal_proximity: 69 anni dopo il 1803; pubblica lettere coeve
+    independence: biografia scritta dal figlio di Trevithick; di parte
+    locator: p. 125, lettera del 1 ottobre 1803
+    access: aperta
+  - ref: 'H. W. Dickinson e Arthur Titley, Richard Trevithick: The Engineer and the Man, Cambridge University Press, 1934'
+    type: secondaria
+    temporal_proximity: 131 anni dopo il 1803; trascrive lettere coeve
+    independence: usa le Enys Papers
+    locator: p. 60 — https://archive.org/details/in.ernet.dli.2015.76270
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: accusa di un rivale, da presentare come tale
+  limitations: Gli articoli e le lettere della ditta non sono stati visti.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C55
+  claim: Trevithick, vicino alla morte, scrive che «the late Mr. James Watt» aveva detto a uno studioso ancora vivo che lui meritava la forca per aver messo in uso l'alta pressione. I biografi del 1934 ritengono più probabile che la frase fosse di James Watt figlio.
+  claim_type: attribuzione
+  sources:
+  - ref: Francis Trevithick, Life of Richard Trevithick, vol. II, E. & F. N. Spon, London, 1872
+    type: secondaria
+    temporal_proximity: 69 anni dopo il 1803; pubblica lettere coeve
+    independence: biografia scritta dal figlio di Trevithick; di parte
+    locator: pp. 395-396
+    access: aperta
+  - ref: 'H. W. Dickinson e Arthur Titley, Richard Trevithick: The Engineer and the Man, Cambridge University Press, 1934'
+    type: secondaria
+    temporal_proximity: 131 anni dopo il 1803; trascrive lettere coeve
+    independence: usa le Enys Papers
+    locator: cap. I, nota al passo — https://archive.org/details/in.ernet.dli.2015.76270
+    access: aperta
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: 'se si usa: lo raccontava Trevithick'
+  limitations: Di terza mano, circa trent'anni dopo, da un avversario; attribuzione al padre dubbia.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C56
+  claim: L'elenco aggiornato di Kanefsky conta 2.279 macchine a vapore costruite in Gran Bretagna fra il 1700 e il 1800; di Watt sono 479 (449 secondo Tann).
+  claim_type: numero
+  sources:
+  - ref: 'Alessandro Nuvolari, Bart Verspagen, Nick von Tunzelmann, The early diffusion of the steam engine in Britain, 1700-1800: a reappraisal, Cliometrica 5, 2011'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: basato sull'elenco Kanefsky-Robey aggiornato da John Kanefsky
+    locator: pp. 295-302, tab. 1
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: circa una su cinque
+  limitations: Macchine costruite, non in funzione; l'elenco è incompleto per natura.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C57
+  claim: Anche fra il 1775 e il 1800 si costruirono più macchine Newcomen (616) che Watt (479).
+  claim_type: numero
+  sources:
+  - ref: 'Alessandro Nuvolari, Bart Verspagen, Nick von Tunzelmann, The early diffusion of the steam engine in Britain, 1700-1800: a reappraisal, Cliometrica 5, 2011'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: basato sull'elenco Kanefsky-Robey aggiornato da John Kanefsky
+    locator: tab. 1
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: la minoranza vale anche negli anni del brevetto
+  limitations: 'Si contano i pezzi, non la potenza: quelle di Watt potevano essere più grandi.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C58
+  claim: 'Le miniere di carbone tennero le macchine vecchie perché bruciavano carbone a buon mercato o invendibile: lì il consumo non era un limite serio.'
+  claim_type: causalità
+  sources:
+  - ref: Alessandro Nuvolari, The Making of Steam Power Technology, tesi, Technische Universiteit Eindhoven, 2004
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; per la Cornovaglia usa anche Barton 1965 e i Lean
+    locator: cap. sulla macchina di Newcomen — tesi, PDF TU Eindhoven
+    access: aperta
+  - ref: Robert C. Allen, The British Industrial Revolution in Global Perspective, Keynes Lecture, 2010
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: passo che cita Desaguliers, 1744 — letto nel testo riportato dal notebook
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dove il carbone è quasi gratis lo spreco non importa a nessuno
+  limitations: Contavano anche il costo d'acquisto e la semplicità.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C59
+  claim: 'John Smeaton aveva già migliorato molto la vecchia macchina: 7-10 milioni di lavoro utile per staio di carbone, contro 18 e poi 26 della macchina di Watt. Allen dà la scala lunga: da 44 libbre di carbone per cavallo-ora nel 1727 a circa 3 a metà Ottocento.'
+  claim_type: numero
+  sources:
+  - ref: 'Alessandro Nuvolari, Collective invention during the British Industrial Revolution: the case of the Cornish pumping engine, Cambridge Journal of Economics, 2004'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; stesso autore della tesi del 2004
+    locator: § 3 (da Hills 1989, p. 131) — letto nel testo riportato dal notebook
+    access: aperta
+  - ref: Robert C. Allen, The British Industrial Revolution in Global Perspective, Keynes Lecture, 2010
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: fig. 13 — letto nel testo riportato dal notebook
+    access: aperta
+  - ref: William Stanley Jevons, The Coal Question, Macmillan, London, 1865
+    type: primaria
+    temporal_proximity: coeva all'argomento; 89 anni dopo le prime macchine vendute
+    independence: indipendente
+    locator: p. 108 — https://archive.org/details/in.ernet.dli.2015.224624
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il risparmio dipende dal confronto; usare il terzo rispetto alle macchine comuni
+  limitations: Le cifre variano secondo carbone, macchina e metodo di prova.
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C60
+  claim: Dopo il 1800 gli ordini cornovagliesi a Boulton e Watt cessarono e seguì un periodo di fiacca; dal 1811 i capitani di miniera pubblicarono ogni mese, con Joel Lean, le prestazioni di ogni macchina, e l'efficienza crebbe in modo costante.
+  claim_type: fatto
+  sources:
+  - ref: 'Alessandro Nuvolari, Collective invention during the British Industrial Revolution: the case of the Cornish pumping engine, Cambridge Journal of Economics, 2004'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; stesso autore della tesi del 2004
+    locator: §§ 3-4 — letto nel testo riportato dal notebook
+    access: aperta
+  - ref: Alessandro Nuvolari, The Making of Steam Power Technology, tesi, Technische Universiteit Eindhoven, 2004
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; per la Cornovaglia usa anche Barton 1965 e i Lean
+    locator: cap. 5 — tesi, PDF TU Eindhoven
+    access: aperta
+  - ref: Thomas Lean and Brother, Historical Statement of the Improvements made in the Duty performed by the Steam Engines in Cornwall, London, 1839
+    type: primaria
+    temporal_proximity: compilata dagli stessi autori dei bollettini mensili
+    independence: 'famiglia Lean: interessata a mostrare i progressi cornovagliesi'
+    locator: pp. 7-8 — https://archive.org/details/historicalstate00leangoog
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il miglioramento continua senza di lui e senza segreto
+  limitations: 'Il miglioramento non è immediato: fra il 1800 e il 1811 si ristagna.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C61
+  claim: 'Il lavoro utile medio in Cornovaglia: circa 17-19,5 milioni negli anni Novanta e ancora nel 1813; 28 nel 1820, 43 nel 1830, 54 nel 1859.'
+  claim_type: numero
+  sources:
+  - ref: Thomas Lean and Brother, Historical Statement of the Improvements made in the Duty performed by the Steam Engines in Cornwall, London, 1839
+    type: primaria
+    temporal_proximity: compilata dagli stessi autori dei bollettini mensili
+    independence: 'famiglia Lean: interessata a mostrare i progressi cornovagliesi'
+    locator: pp. 7-8 — https://archive.org/details/historicalstate00leangoog
+    access: aperta
+  - ref: Charles Lemon, The Statistics of the Copper Mines of Cornwall, Journal of the Statistical Society of London, 1838
+    type: primaria
+    temporal_proximity: dati del 1836; riassunto di dati precedenti
+    independence: indipendente
+    locator: tavole del lavoro utile
+    access: aperta
+  - ref: William Stanley Jevons, The Coal Question, Macmillan, London, 1865
+    type: primaria
+    temporal_proximity: coeva all'argomento; 89 anni dopo le prime macchine vendute
+    independence: indipendente
+    locator: p. 108 — https://archive.org/details/in.ernet.dli.2015.224624
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: in una ventina d'anni le macchine di Watt sembrano sprecone
+  limitations: Le serie hanno basi diverse; quella dopo il 1811 riguarda solo le macchine iscritte ai bollettini.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C62
+  claim: Secondo il capitano John Davey, Watt, ispezionando la macchina della miniera Herland, «pronounced it perfect, and that further improvement could not be expected».
+  claim_type: attribuzione
+  sources:
+  - ref: Thomas Lean and Brother, Historical Statement of the Improvements made in the Duty performed by the Steam Engines in Cornwall, London, 1839
+    type: primaria
+    temporal_proximity: compilata dagli stessi autori dei bollettini mensili
+    independence: 'famiglia Lean: interessata a mostrare i progressi cornovagliesi'
+    locator: pp. 7-8 — https://archive.org/details/historicalstate00leangoog
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: piccola ironia della sorte
+  limitations: Riferita da Lean circa quarant'anni dopo, attraverso Davey.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C63
+  claim: 'Nel 1800 il vapore dava circa 35.000 cavalli e nel 1830 circa 160.000, quanto l''acqua: finché Watt lavorò, il vapore pesava ancora poco nell''economia.'
+  claim_type: numero
+  sources:
+  - ref: 'Nicholas Crafts, Steam as a General Purpose Technology: A Growth Accounting Perspective, LSE Working Paper 75/03, 2003'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: usa stime di potenza di Kanefsky
+    locator: tabella delle fonti di energia — letto nel testo riportato dal notebook
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: toglie al capitolo la rivoluzione istantanea
+  limitations: Stime da Kanefsky; studi più recenti, non aperti, le alzano.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C64
+  claim: Humphrey Gainsborough, pastore a Henley e fratello del pittore, avrebbe avuto un modello con condensatore separato. La storia viene dalla famiglia (Fulcher, 1856) e da Thicknesse; Muirhead la respinge perché mancano testimoni nominati e una descrizione.
+  claim_type: attribuzione
+  sources:
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: pp. 102-104 — https://archive.org/details/b3377500x
+    access: aperta
+  - ref: David Tyler, studio su Humphrey Gainsborough, Transactions of the Newcomen Society, 2006
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: non aperto
+    locator: non consultato
+    access: non_aperta
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: meglio fuori dal testo
+  limitations: 'Letta solo nel racconto di chi la nega, parente di Watt. Lo studio moderno non è stato aperto: non si può dire se fosse indipendente.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C65
+  claim: 'La soffitta di Heathfield: padella e fornello per non scendere ai pasti; Ann Watt, nemica dello sporco, odiava il grembiule di cuoio, sorvegliava la cucina da una finestra e, si raccontava, aveva insegnato ai due carlini a pulirsi le zampe.'
+  claim_type: fatto
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XXIII-XXIV, pp. 494-496 — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: commedia domestica; i carlini come racconto
+  limitations: 'I carlini vengono da Mrs Schimmelpenninck, citata da Smiles: tradizione. Finestra e padella sono in Smiles, che visitò la stanza.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C66
+  claim: Watt regalava copie dei suoi busti fatti con la macchina per scolpire come «the productions of a young artist just entering his eighty-third year».
+  claim_type: citazione
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XXIV, p. 506 — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la battuta in scena
+  limitations: Riportata da Smiles senza indicare la lettera.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C67
+  claim: 'Smiles trovò la stanza quasi com''era rimasta: l''ultimo pezzo sul tornio, le ceneri nella grata, l''ultimo carbone nel secchio, un grappolo secco e il baule con i quaderni di scuola di Gregory, il figlio morto nell''ottobre 1804.'
+  claim_type: fatto
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XXIV, pp. 512-514; p. 471 per Gregory — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: oggetti veri; il baule senza ironia
+  limitations: La stanza era stata spazzata una volta.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C68
+  claim: L'officina passò al Science Museum nel 1924 con porta, finestra, assi del pavimento e oltre 8.400 oggetti, e fu riaperta al pubblico in una nuova galleria nel 2011.
+  claim_type: fatto
+  sources:
+  - ref: 'Science Museum Group Journal, Watt''s workshop: craft and philosophy in the Science Museum, 2014'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: museo che conserva l'officina
+    locator: introduzione e fig. 1, https://journal.sciencemuseum.ac.uk/article/watts-workshop/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dov'è oggi
+  limitations: Il 2011 è letto nel riassunto di ricerca della stessa pagina; altre pagine del museo danno conteggi diversi.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C69
+  claim: 'Il bambino e il bollitore: Marion Campbell, cugina di Watt, lo mise per iscritto nel 1798, circa 48 anni dopo; Arago lo rese celebre nell''elogio stampato in inglese nel 1839 e vi lesse la futura condensazione del vapore. Nel racconto la zia lo rimprovera di essere pigro.'
+  claim_type: attribuzione
+  sources:
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: pp. 21-22 (dentro il memorandum Campbell) — https://archive.org/details/b3377500x
+    access: aperta
+  - ref: François Arago, Historical Eloge of James Watt, trad. J. P. Muirhead, John Murray, London, 1839
+    type: secondaria
+    temporal_proximity: 20 anni dopo la morte di Watt
+    independence: elogio ufficiale; usa materiali forniti da James Watt jr. e note del traduttore, parente di Watt
+    locator: pp. 6-8 — https://archive.org/details/historicaleloge00araggoog
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: racconto di famiglia diventato emblema
+  limitations: Il memorandum arrivò ad Arago attraverso il figlio James. Smiles, p. 88, dà ragione alla zia.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C70
+  claim: 'Nel 1824 una riunione alla Freemasons'' Hall, presieduta dal primo ministro, lanciò il monumento: il re sottoscrisse 500 sterline e parlarono Davy, Peel, Huskisson, Mackintosh, Wilberforce.'
+  claim_type: fatto
+  sources:
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: capitolo finale sugli onori — https://archive.org/details/b3377500x
+    access: aperta
+  - ref: François Arago, Historical Eloge of James Watt, trad. J. P. Muirhead, John Murray, London, 1839
+    type: secondaria
+    temporal_proximity: 20 anni dopo la morte di Watt
+    independence: elogio ufficiale; usa materiali forniti da James Watt jr. e note del traduttore, parente di Watt
+    locator: pp. 144-146 e note — https://archive.org/details/historicaleloge00araggoog
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: i ministri fanno il simbolo, cinque anni dopo la morte
+  limitations: Atti originali del 1824 non aperti.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C71
+  claim: La statua di Chantrey costò oltre 6.000 sterline. Durante la posa nell'abbazia di Westminster il pavimento cedette e mostrò file di bare dorate; un tavolato salvò gli operai. Fu tolta nel 1960 ed è oggi a Edimburgo.
+  claim_type: fatto
+  sources:
+  - ref: Westminster Abbey, pagina James Watt nel sito dell'Abbazia
+    type: secondaria
+    temporal_proximity: sintesi moderna
+    independence: istituzione che ospitava la statua
+    locator: pagina James Watt — westminster-abbey.org
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il monumento sfonda il pavimento
+  limitations: L'abbazia cita un racconto sull'episodio; la sede esatta a Edimburgo è indicata in modo diverso dalle pagine consultate.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C72
+  claim: 'Jevons nel 1865: «It is wholly a confusion of ideas to suppose that the economical use of fuel is equivalent to a diminished consumption. The very contrary is the truth.» La macchina di Savery, aggiunge, non consumava carbone perché ne consumava troppo.'
+  claim_type: citazione
+  sources:
+  - ref: William Stanley Jevons, The Coal Question, Macmillan, London, 1865
+    type: primaria
+    temporal_proximity: coeva all'argomento; 89 anni dopo le prime macchine vendute
+    independence: indipendente
+    locator: pp. 103-106 — https://archive.org/details/in.ernet.dli.2015.224624
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la formula, una volta sola, in fondo
+  limitations: È una tesi, non una misura; le sue serie più antiche del carbone sono calcolate all'indietro.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C73
+  claim: 'Che il risparmio faccia crescere il consumo totale è discusso. Una rassegna del 2007 trova possibile l''effetto per tecnologie diffuse come la macchina a vapore, ma non lo considera una regola generale. Il carbone serviva anche a scaldare le case: negli anni Sessanta dell''Ottocento circa 22 milioni di tonnellate l''anno per usi domestici in Inghilterra.'
+  claim_type: interpretazione
+  sources:
+  - ref: Steve Sorrell, The Rebound Effect, UK Energy Research Centre, 2007
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; rassegna di studi
+    locator: sommario e introduzione
+    access: aperta
+  - ref: Gregory Clark e David Jacks, Coal and the Industrial Revolution, versione di lavoro, University of California, Davis, 2004
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; serie dei prezzi e costi del carbone di Newcastle
+    locator: sezione finale (cita Church 1987, p. 19); https://faculty.econ.ucdavis.edu/faculty/gclark/210a/readings/Coal2004-final-Jacks.pdf
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: la macchina non è causa unica
+  limitations: Il peso delle altre cause non è misurato qui; Sorrell discute anche prove storiche deboli.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C74
+  claim: 'Il watt fu proposto da C. William Siemens nel discorso di presidente alla British Association, a Southampton, il 23 agosto 1882: la potenza di una corrente di un ampere sotto la differenza di un volt «might be appropriately called a Watt, in honour of that master mind in mechanical science, James Watt». Un cavallo vale 746 watt.'
+  claim_type: citazione
+  sources:
+  - ref: C. William Siemens, Presidential Address, British Association, Southampton, agosto 1882, in The Scientific Works of C. William Siemens, vol. III
+    type: primaria
+    temporal_proximity: coeva (1882)
+    independence: è chi propone il nome
+    locator: vol. III, p. 322 — https://archive.org/details/scientificworksc03siemuoft
+    access: aperta
+  - ref: Wikipedia, voce Watt (consultata nel dicembre 2026)
+    type: terziaria
+    temporal_proximity: sintesi moderna
+    independence: enciclopedia collettiva; solo orientamento
+    locator: sezione sull'origine del nome
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la battuta finale ha un autore e una data
+  limitations: Letto nella raccolta postuma delle opere di Siemens, non negli atti del 1882.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C75
+  claim: Il watt misura quanta energia si usa al secondo (un joule al secondo), non quanta in tutto.
+  claim_type: fatto
+  sources:
+  - ref: Comité international des poids et mesures, Resolution 2, 1946
+    type: primaria
+    temporal_proximity: documento ufficiale
+    independence: indipendente
+    locator: 'definizione: https://www.bipm.org/en/committees/ci/cipm/41-1946/resolution-2'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la velocità con cui si consuma
+  limitations: La diffusione dell'uso corrente non è stata ricostruita.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C76
+  claim: 'Su un comune bollitore elettrico di oggi il produttore dichiara tensione, frequenza e potenza in watt: per esempio 220-240 V, 50/60 Hz, 1850-2200 W.'
+  claim_type: fatto
+  sources:
+  - ref: Philips, scheda tecnica di bollitore elettrico (documents.philips.com)
+    type: primaria
+    temporal_proximity: coeva (oggi)
+    independence: dati del produttore
+    locator: scheda https://www.documents.philips.com/assets/20211219/a86748c87fd3478ebc96ae03005308a5.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il nome di Watt sotto il bollitore di casa
+  limitations: Dato letto sulla scheda tecnica; la targhetta fisica non è stata vista.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C77
+  claim: La clausola che avrebbe vietato le carrozze a vapore vicino a casa di Watt è riferita con un «it is even said» da una voce biografica in rete; nessun contratto è stato trovato.
+  claim_type: attribuzione
+  sources:
+  - ref: NNDB, voce James Watt
+    type: terziaria
+    temporal_proximity: sintesi moderna
+    independence: ripete un si dice senza fonte
+    locator: https://www.nndb.com/people/531/000050381/
+    access: aperta
+  confidence: bassa
+  historiographical_status: minoritaria
+  narrative_label: tradizione
+  narrative_usage: da lasciare cadere, o dire che è una storia
+  limitations: Nessun documento e nessuna fonte antica aperta.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C78
+  claim: Il 17 marzo 1762, a Greenock, una ricevuta attesta la consegna «from John Watt» di «a Black Boy» da portare al mercante John Warrand di Glasgow; una lista di vestiti lo chiama Fridrick.
+  claim_type: fatto
+  sources:
+  - ref: Library of Birmingham, References to slaves in the Archives of Soho (regesto con estratti)
+    type: primaria
+    temporal_proximity: estratti di documenti coevi
+    independence: archivio che conserva le carte; estratti scelti
+    locator: MS 3219/3/71b/61 e 62 — PDF della Library of Birmingham
+    access: aperta
+  - ref: Stephen Mullen, articolo su James Watt e la schiavitù, History West Midlands, 2020
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; ricerca sulle carte Watt di Birmingham
+    locator: testo dell'articolo
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'fatto pesante: un posto suo, senza ironia, o fuori'
+  limitations: John è il fratello di Watt. Chi avesse portato il ragazzo dall'America è incerto.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C79
+  claim: Il 3 ottobre 1762 James Brodie chiede per lettera a James Watt notizie del suo «Black boy» e il conto delle spese. Mullen ritiene che il destinatario sia l'ingegnere; il regesto della Library of Birmingham indica il padre omonimo.
+  claim_type: attribuzione
+  sources:
+  - ref: Stephen Mullen, articolo su James Watt e la schiavitù, History West Midlands, 2020
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; ricerca sulle carte Watt di Birmingham
+    locator: testo dell'articolo
+    access: aperta
+  - ref: Library of Birmingham, References to slaves in the Archives of Soho (regesto con estratti)
+    type: primaria
+    temporal_proximity: estratti di documenti coevi
+    independence: archivio che conserva le carte; estratti scelti
+    locator: MS 3219/3/92/96 — PDF della Library of Birmingham
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: la parte personale di Watt è discussa
+  limitations: L'originale non è stato visto. Mullen scrive possibile e probabile, anche per la fuga del ragazzo.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C80
+  claim: Il 31 ottobre 1791 la ditta, con lettera attribuita a Watt, sospende un ordine per Saint-Domingue e auspica che il sistema della schiavitù, «so disgraceful to humanity», sia abolito «by prudent though progressive measures». La ditta fornì poi quasi duecento macchine ai Caraibi.
+  claim_type: citazione
+  sources:
+  - ref: Library of Birmingham, References to slaves in the Archives of Soho (regesto con estratti)
+    type: primaria
+    temporal_proximity: estratti di documenti coevi
+    independence: archivio che conserva le carte; estratti scelti
+    locator: MS 3147/3/88, p. 119 — PDF della Library of Birmingham
+    access: aperta
+  - ref: Stephen Mullen, articolo su James Watt e la schiavitù, History West Midlands, 2020
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; ricerca sulle carte Watt di Birmingham
+    locator: testo dell'articolo
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le due cose insieme, senza che una scusi l'altra
+  limitations: Le spedizioni ai Caraibi citate da Mullen partono dal 1803, dopo il ritiro di Watt (1800). Il coordinamento con il capitolo 10 spetta alla fase 2.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C81
+  claim: James Watt nacque a Greenock il 19 gennaio 1736 e morì a Heathfield, presso Birmingham, il 25 agosto 1819, a ottantatré anni.
+  claim_type: data
+  sources:
+  - ref: Westminster Abbey, pagina James Watt nel sito dell'Abbazia
+    type: secondaria
+    temporal_proximity: sintesi moderna
+    independence: istituzione che ospitava la statua
+    locator: pagina James Watt, vita e iscrizione — westminster-abbey.org
+    access: aperta
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XXIV — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dati di base
+  limitations: Nessuna limitazione rilevante; il luogo di morte e la data concordano nelle due fonti.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C82
+  claim: 'La società fra Boulton e Watt partì il 1 giugno 1775 per venticinque anni: due terzi a Boulton, che pagava le spese passate e future, un terzo degli utili a Watt.'
+  claim_type: fatto
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; pubblica lettere coeve
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: cap. XI — https://archive.org/details/livesofboultonwa00smil e copia livesofboultonwa00smiluoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: chi rischia il denaro è Boulton
+  limitations: Condizioni lette in Smiles, non nell'atto di società.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C83
+  claim: Il 18 giugno 1786 Watt scrive a un amico, Hamilton, di essere sfinito e di avere avuto pensieri di «throwing off the mortal coil», trattenuto da altri sentimenti; aggiunge che Salomone, invece di sapere, avrebbe dovuto scrivere affari.
+  claim_type: citazione
+  sources:
+  - ref: James Patrick Muirhead, The Origin and Progress of the Mechanical Inventions of James Watt, vol. II (Extracts from Correspondence), John Murray, London, 1854
+    type: primaria
+    temporal_proximity: lettere coeve, edite nel 1854
+    independence: edizione per estratti dalle carte di famiglia, curata da un parente di Watt
+    locator: pp. 209-210 — https://archive.org/details/india.history.resource.111621
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la malinconia è vera: trattarla sul serio'
+  limitations: 'È un pensiero di morte espresso in una lettera: non farne una macchietta.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C84
+  claim: Trevithick montò nel 1812, a Wheal Prosper, una macchina ad alta pressione con condensatore che diventò il modello cornovagliese, e non la brevettò.
+  claim_type: fatto
+  sources:
+  - ref: Alessandro Nuvolari, The Making of Steam Power Technology, tesi, Technische Universiteit Eindhoven, 2004
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; per la Cornovaglia usa anche Barton 1965 e i Lean
+    locator: § 5.5 (non brevettata; modello per le altre) — tesi, PDF TU Eindhoven
+    access: aperta
+  - ref: 'H. W. Dickinson e Arthur Titley, Richard Trevithick: The Engineer and the Man, Cambridge University Press, 1934'
+    type: secondaria
+    temporal_proximity: 131 anni dopo il 1803; trascrive lettere coeve
+    independence: usa le Enys Papers
+    locator: pp. 129-130 (condensatore, vapore ad alta pressione) — https://archive.org/details/in.ernet.dli.2015.76270
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le due strade, forza e risparmio, si ricongiungono
+  limitations: Il merito fu condiviso con altri tecnici. La macchina di Trevithick senza condensatore consumava invece circa il 25% in più di quella di Watt (Nuvolari, tesi, p. 40).
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C85
+  claim: 'Le macchine a vapore a pistone usate prima di Watt erano opera di Thomas Newcomen, «Ironmonger», cioè ferramenta, di Dartmouth, con il vetraio John Calley: dopo una proposta respinta alla fine del 1711, nel marzo seguente si accordarono per prosciugare una miniera presso Wolverhampton, e lì la macchina funzionò. Nel 1777 erano passati circa sessantacinque anni.'
+  claim_type: attribuzione
+  sources:
+  - ref: John Theophilus Desaguliers, A Course of Experimental Philosophy, vol. II, 3a ed., London, 1763 (1a ed. del volume 1744)
+    type: primaria
+    temporal_proximity: una trentina d'anni dopo i fatti; l'autore si occupava di quelle macchine già attorno al 1717
+    independence: indipendente da Newcomen; ne sminuisce il sapere («not being either Philosophers [...] or Mathematicians enough»)
+    locator: 'Lect. XII, annotazioni, An Account of the Inventors or Improvers, pp. 532-533: «Tho. Newcomen, Ironmonger, and John Calley, Glazier [...] in the latter End of the Year 1711, made Proposals to draw the Water at Griff [...] in March following [...] they bargain''d to draw Water for Mr. Back of Wolverhampton, where, after a great many laborious Attempts, they did make the Engine work» — https://archive.org/details/india.history.resource.117143; stesso passo nell''ed. 1744, https://archive.org/details/courseofexperime00john_0'
+    access: aperta
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 153 anni dopo il 1712
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: 'cap. IV: «Thomas Newcomen was by trade an ironmonger and a blacksmith»; Wolverhampton «in 1712» — https://archive.org/details/livesofboultonwa00smiluoft'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il mestiere di chi fece la macchina di prima: basta la parola'
+  limitations: 'Letto direttamente: il passo di Desaguliers nelle edizioni 1744 e 1763 e il cap. IV di Smiles, in copie digitali con errori di lettura automatica. Solo tramite altri: nulla. Newcomen non era solo: Desaguliers nomina sempre anche Calley. Prima c''era la macchina di Thomas Savery, a vapore ma senza pistone: il conto degli anni parte da Newcomen.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C86
+  claim: 'Il 15 agosto 1778 Watt scrive a Boulton che a Chacewater la gente è di ottimo umore: «Captain Mayor furiously in love with the engine».'
+  claim_type: citazione
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 87 anni dopo il 1778; pubblica una lettera coeva
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: 'cap. XIII, p. 242, lettera del 15 agosto 1778: «Chacewater people in high spirits: Captain Mayor furiously in love with the engine» — https://archive.org/details/livesofboultonwa00smiluoft'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: '«furiosamente innamorato»: parole di Watt, non del capitano'
+  limitations: 'Letto direttamente: Smiles, p. 242. Solo tramite altri: l''originale della lettera (Boulton MSS). Lo dice Watt, che vende la macchina, al socio; Smiles non spiega chi sia il capitano Mayor.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C87
+  claim: Nel 1778 i banchieri londinesi Lowe, Vere e Williams concessero alla ditta un'anticipazione di 14.000 sterline, garantita da un'ipoteca sui canoni del brevetto e su tutti i diritti che ne venivano.
+  claim_type: numero
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 87 anni dopo il 1778; usa le carte della ditta
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: 'cap. XIII, p. 242: «the London bankers, Lowe, Vere, and Williams, allowed an advance of 14,000l. on security of a mortgage granted by Boulton and Watt on the royalties derived from the engine patent, and of all their rights and privileges therein» — https://archive.org/details/livesofboultonwa00smiluoft'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'in garanzia non ci sono solo i canoni: c''è il brevetto'
+  limitations: 'Letto direttamente: Smiles, p. 242. Solo tramite altri: l''atto di ipoteca, che Smiles non trascrive. L''anno si ricava dal posto nel racconto, fra le lettere del luglio e dell''agosto 1778. Altre 7.000 sterline vennero da un certo Wiss, con un''altra garanzia.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C88
+  claim: 'Il 21 giugno 1781 Boulton scrive a Watt: «The people in London, Manchester, and Birmingham, are steam-mill mad», e lo spinge a brevettare entro un mese o due il moto rotatorio, pur dicendo di non volergli mettere fretta.'
+  claim_type: citazione
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 84 anni dopo il 1781; pubblica una lettera coeva
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: 'cap. XV, p. 293 e nota 2 (Boulton to Watt, 21st June, 1781): «are steam-mill mad. I don''t mean to hurry you, but I think that in the course of a month or two we should determine to take out a patent» — https://archive.org/details/livesofboultonwa00smiluoft'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la voce del socio che vende; «vanno matte per i mulini a vapore»
+  limitations: 'Letto direttamente: Smiles, p. 293. Solo tramite altri: l''originale della lettera. È l''entusiasmo di chi vuole convincere il socio, non una misura della domanda.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C89
+  claim: 'Si raccontava che nel 1777 il giovane scozzese William Murdoch, chiedendo lavoro a Soho, si rigirasse fra le mani un cappello di legno («Timmer, sir») tornito da lui: Boulton, che gli aveva appena detto di non avere posto, guardò il cappello e gli disse di ripassare; al ritorno lo mise in prova e poi lo assunse.'
+  claim_type: fatto
+  sources:
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 88 anni dopo il 1777; non dice da chi viene il racconto
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: 'cap. XIII, pp. 255-256: «kept twirling his hat [...] "I turned it mysel'', sir, in a bit lathey of my own making." [...] "You may call again, my man" [...] at once put upon a trial job, after which he was entered as a regular hand» — https://archive.org/details/livesofboultonwa00smiluoft'
+    access: aperta
+  - ref: R. B. Prosser, voce Murdock, William, Dictionary of National Biography, vol. 39, 1894
+    type: secondaria
+    temporal_proximity: 117 anni dopo il 1777
+    independence: conosce Smiles e carte della ditta; non dà la fonte del racconto
+    locator: 'voce Murdock: «he obtained in 1777 employment under Boulton & Watt at Soho. According to a well-known story, Boulton was struck [...] by the peculiar hat» — https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Murdock,_William'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: tradizione, da dire tale in due parole; l'assunzione nel 1777 è un fatto
+  limitations: 'Letto direttamente: Smiles, pp. 255-256, e la voce del Dictionary of National Biography. Solo tramite altri: l''origine dell''aneddoto, che nessuno dei due indica. Le versioni divergono: in Smiles il cappello è fra le mani, nella voce del 1894 Murdoch lo ha in testa e gli cade con un rumore strano. Il colloquio è del 1777, quattro anni prima della lettera sui mulini.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C90
+  claim: 'Nella lettera a Hamilton del 18 giugno 1786 Watt scrive: «my stable of hobby-horses pulled down, and the horses given to the dogs for carrion», la scuderia dei miei cavallucci demolita e i cavalli dati ai cani come carogne.'
+  claim_type: citazione
+  sources:
+  - ref: James Patrick Muirhead, The Origin and Progress of the Mechanical Inventions of James Watt, vol. II (Extracts from Correspondence), John Murray, London, 1854
+    type: primaria
+    temporal_proximity: lettere coeve, edite nel 1854
+    independence: edizione per estratti dalle carte di famiglia, curata da un parente di Watt
+    locator: 'lettera 278, pp. 209-210: «my head and memory failing me much; my stable of hobby-horses pulled down, and the horses given to the dogs for carrion» — https://archive.org/details/india.history.resource.111621'
+    access: aperta
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 73 anni dopo il 1786; riporta la lettera
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: p. 297, stessa lettera — https://archive.org/details/b3377500x
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'l''immagine è sua: i cavallucci sono le invenzioni e gli interessi, non animali'
+  limitations: 'Letto direttamente: Muirhead 1854, vol. II, pp. 209-210, e Life 1859, p. 297, con lo stesso testo. Solo tramite altri: l''originale. La frase è al passivo: Watt non dice chi ha demolito la scuderia. È la lettera di C83, a poche righe dai pensieri di morte.'
+  supports_hypotheses:
+  - H3
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C91
+  claim: Nella lettera a Boulton del 12 settembre 1786 Watt dice di avere in lavorazione una carrozza a vapore di una certa grandezza e di voler vedere «if God will work a miracle in favour of these carriages»; lo fa, scrive, per evitare altre discussioni inutili.
+  claim_type: citazione
+  sources:
+  - ref: James Patrick Muirhead, The Origin and Progress of the Mechanical Inventions of James Watt, vol. II (Extracts from Correspondence), John Murray, London, 1854
+    type: primaria
+    temporal_proximity: lettere coeve, edite nel 1854
+    independence: edizione per estratti dalle carte di famiglia, curata da un parente di Watt
+    locator: 'lettera 279, p. 211: «to prevent as much as possible more fruitless argument about it, I have one of some size under hand, and am resolved to try if God will work a miracle in favour of these carriages» — https://archive.org/details/india.history.resource.111621'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la battuta spiega perché ne costruisce una anche lui: per chiudere la discussione'
+  limitations: 'Letto direttamente: Muirhead 1854, vol. II, pp. 210-211. Solo tramite altri: l''originale; la lettera è edita per estratti. Il miracolo è ironico: Watt non se lo aspetta. Nella lettera viene prima della frase sulle ombre (C46).'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C92
+  claim: 'Il 24 novembre 1789 Watt scrive a Erasmus Darwin: «I ride no hobby-horses; but other men ride mine, and beat and drive the poor creatures unmercifully».'
+  claim_type: citazione
+  sources:
+  - ref: James Patrick Muirhead, The Origin and Progress of the Mechanical Inventions of James Watt, vol. II (Extracts from Correspondence), John Murray, London, 1854
+    type: primaria
+    temporal_proximity: lettere coeve, edite nel 1854
+    independence: edizione per estratti dalle carte di famiglia, curata da un parente di Watt
+    locator: 'lettera 300, p. 236: «I use no baths, I ride no hobby-horses; but other men ride mine, and beat and drive the poor creatures unmercifully» — https://archive.org/details/india.history.resource.111621'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: tre anni dopo la scuderia demolita, la stessa immagine rovesciata
+  limitations: 'Letto direttamente: Muirhead 1854, vol. II, p. 236. Solo tramite altri: l''originale. Watt non dice quali invenzioni né quali uomini abbia in mente.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C93
+  claim: 'Nella stessa lettera a Darwin del 24 novembre 1789 Watt scrive: «If I have excelled, I think now it has been by chance, and by the neglects of others», se mi sono distinto, ormai penso che sia stato per caso, e per le negligenze degli altri.'
+  claim_type: citazione
+  sources:
+  - ref: James Patrick Muirhead, The Origin and Progress of the Mechanical Inventions of James Watt, vol. II (Extracts from Correspondence), John Murray, London, 1854
+    type: primaria
+    temporal_proximity: lettere coeve, edite nel 1854
+    independence: edizione per estratti dalle carte di famiglia, curata da un parente di Watt
+    locator: 'lettera 300, p. 236: «If I have excelled, I think now it has been by chance, and by the neglects of others» — https://archive.org/details/india.history.resource.111621'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: modestia da lettera, non una prova sulla sostituibilità
+  limitations: 'Letto direttamente: Muirhead 1854, vol. II, p. 236. Solo tramite altri: l''originale. La frase è ipotetica («If I have excelled») e sta in una richiesta all''amico di non lodarlo troppo in un libro.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C94
+  claim: Il 9 novembre 1790 John Dawson, di Liverpool, scrive a Boulton e Watt che sta per far costruire degli zuccherifici a Trinidad e chiede se vi sarebbe praticabile una macchina a vapore; aggiunge che il re di Spagna ha prestato un milione di dollari agli abitanti per costruire zuccherifici e comprare schiavi, «which I am to have the supplying of». Watt risponde il 14 novembre parlando soltanto di questioni tecniche.
+  claim_type: citazione
+  sources:
+  - ref: Library of Birmingham, References to slaves in the Archives of Soho (regesto con estratti)
+    type: primaria
+    temporal_proximity: estratti di documenti coevi
+    independence: archivio che conserva le carte; estratti scelti
+    locator: 'pp. 2-3 del PDF, MS 3147/3/88/9: «the King of Spain having granted a loan of a million Dollars to the Inhabitants of Trinidad for the purpose of erecting Sugar Works & purchase of Slaves which I am to have the supplying of»; risposta in MS 3147/3/87: «James Watt replied on 14 Nov. 1790 in letter book [...], but mentioned only engineering matters» — https://calmview.birmingham.gov.uk/CalmView/app_themes/customer/images/bah-source-Slavery%20in%20Archives%20of%20Soho.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il fatto senza commento; Dawson chiede un parere, non ordina
+  limitations: 'Letto direttamente: la lettera di Dawson come la trascrive la Library of Birmingham, e la riga dell''archivio sulla risposta. Solo tramite altri: il testo della risposta di Watt, che l''archivio riassume e non trascrive. Gli schiavi che Dawson fornirà sono quelli comprati dagli abitanti dell''isola con il prestito, non soltanto i suoi. Un sito sulla storia delle Midlands, Revolutionary Players, a quanto ne riferisce una ricerca, dice perduta la risposta: la pagina non si è aperta, e l''archivio che conserva le carte ne dà la segnatura.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C95
+  claim: 'Il 31 ottobre 1791, nella lettera a Beguye & Co. di Nantes che sospende l''ordine per Saint-Domingue, scritta da Watt e firmata Boulton & Watt, si legge: «We sincerely condole with the unhappy sufferers».'
+  claim_type: citazione
+  sources:
+  - ref: Library of Birmingham, References to slaves in the Archives of Soho (regesto con estratti)
+    type: primaria
+    temporal_proximity: estratti di documenti coevi
+    independence: archivio che conserva le carte; estratti scelti
+    locator: 'p. 3 del PDF, MS 3147/3/88, p. 119: «We sincerely condole with the unhappy sufferers, though we heartily pray that the system of slavery so disgraceful to humanity were abolished by prudent though progressive measures» — https://calmview.birmingham.gov.uk/CalmView/app_themes/customer/images/bah-source-Slavery%20in%20Archives%20of%20Soho.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'le condoglianze e l''augurio stanno nella stessa frase, uniti da un «though»: tenerli insieme'
+  limitations: 'Letto direttamente: la trascrizione della Library of Birmingham, che indica Watt come autore della copia. Solo tramite altri: l''originale. La lettera non dice chi siano gli «unhappy sufferers»; subito prima teme un incidente mortale al signor Bertrand, amico dei destinatari. È la lettera di C80.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C96
+  claim: 'Da vecchio, riferisce Muirhead, Watt soleva dire: «without a hobby-horse, what is life?».'
+  claim_type: citazione
+  sources:
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: 'p. 454: «as he used to say, "without a hobby-horse, what is life?"», subito prima della macchina per copiare le sculture — https://archive.org/details/b3377500x'
+    access: aperta
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 46 anni dopo la morte di Watt
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: 'cap. XXIII, p. 490: «"Without a hobby-horse," said he, "what is life?"» — https://archive.org/details/livesofboultonwa00smiluoft'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'frase riferita: «diceva», come fa già il piano'
+  limitations: 'Letto direttamente: Life 1859, p. 454, e Smiles, p. 490. Solo tramite altri: la frase stessa, che nessuno dei due riporta da una lettera; Smiles può averla presa da Muirhead.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C97
+  claim: Boulton morì il 17 agosto 1809. Nel 1814, annotando per la ristampa il saggio di Robison sulla macchina a vapore, Watt scrive che al suo «friendly encouragement», alla sua conoscenza degli affari e al suo spirito d'impresa «must in a great measure be ascribed whatever success may have attended my exertions».
+  claim_type: citazione
+  sources:
+  - ref: John Robison, A System of Mechanical Philosophy, a cura di David Brewster, con note di James Watt, vol. II, Edinburgh, 1822
+    type: primaria
+    temporal_proximity: nota di Watt; la sua lettera al curatore è datata Heathfield, maggio 1814
+    independence: parole di Watt sul socio e amico morto
+    locator: 'p. 144, nota firmata W.: «As a memorial due to that friendship, I avail myself of this, probably a last public opportunity, of stating, that to his friendly encouragement, to his partiality for scientific improvements [...]; to his intimate knowledge of business and manufactures, and to his extended views and liberal spirit of enterprise, must in a great measure be ascribed whatever success may have attended my exertions» — https://archive.org/details/asystemmechanic03wattgoog'
+    access: aperta
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 50 anni dopo la morte di Boulton
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: p. 504, stessa nota — https://archive.org/details/b3377500x
+    access: aperta
+  - ref: Samuel Smiles, Lives of Boulton and Watt, John Murray, London, 1865
+    type: secondaria
+    temporal_proximity: 56 anni dopo la morte di Boulton
+    independence: biografo ottocentesco che usa le carte Boulton (Boulton MSS); favorevole ai due soci
+    locator: 'cap. XXII, p. 477: «peacefully expired on the 17th of August, 1809, at the age of eighty-one» — https://archive.org/details/livesofboultonwa00smiluoft'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un ringraziamento pubblico, scritto cinque anni dopo; non una lettera di condoglianze
+  limitations: 'Letto direttamente: la nota nell''edizione del 1822, la lettera di Watt a Brewster premessa al volume, Life p. 504 e Smiles p. 477. Solo tramite altri: nulla. Il 1814 è la data della lettera al curatore; la nota uscì a stampa nel 1822, morto Watt. L''incoraggiamento è il primo di più meriti elencati.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C98
+  claim: 'Sui bollitori elettrici la targhetta con i dati sta spesso sotto: due manuali britannici la dicono sotto il bollitore o sotto la base, e danno la potenza in watt, 1850-2200 W l''uno e 2550-3000 W l''altro. La norma indiana sugli elettrodomestici chiede di marcare la potenza in watt oppure la corrente in ampere.'
+  claim_type: fatto
+  sources:
+  - ref: Tesco, manuale del bollitore JKRBP13, copia della University of Cumbria
+    type: primaria
+    temporal_proximity: coeva (oggi)
+    independence: dati del venditore
+    locator: 'p. 2 del PDF: «Check that the voltage marked on the rating plate under the kettle or the base matches your mains voltage»; p. 1: «Power Consumption: 2550-3000 W» — https://my.cumbria.ac.uk/media/MyCumbria/Documents/Accommodation/Manuals/Kettles/TESCO-kettle-(JKRBP13).pdf'
+    access: aperta
+  - ref: PIFCO, Instruction Manual, 1.7L Kettle, prodotto 204622, copia della University of Kent
+    type: primaria
+    temporal_proximity: coeva (oggi)
+    independence: dati del produttore
+    locator: 'p. 3 del PDF: «check that the voltage indicated on the appliance (underside the kettle & base)»; p. 5: «Power: 1850-2200W» — https://media.www.kent.ac.uk/se/36587/PIFCOWhite1.7LKettle.pdf'
+    access: aperta
+  - ref: Bureau of Indian Standards, IS 302-1:2008, Safety of household and similar electrical appliances, Part 1
+    type: primaria
+    temporal_proximity: coeva (2008)
+    independence: ente di normazione
+    locator: 'p. 8, § 7.1: «Appliances shall be marked with the: [...] c) Rated power input in watts or rated current, in amperes» — https://law.resource.org/pub/in/bis/S05/is.302.1.2008.pdf'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: '«spesso sotto»: uso comune, non regola'
+  limitations: 'Letto direttamente: i due manuali e la p. 8 della norma. Solo tramite altri: il rapporto con la norma internazionale IEC 60335-1. I manuali parlano della tensione sulla targhetta e danno i watt fra i dati tecnici; nessuna targhetta è stata vista. Nei bollitori senza filo può stare sotto la base e non sotto la caraffa.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato

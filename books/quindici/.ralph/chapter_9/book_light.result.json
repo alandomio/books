@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "chapter": "9",
+  "phase": "book_light",
+  "input_sha256": "20b1a4667e035188fb6d3593a3e329017b7c92e707c4720151436a2077db35b5",
+  "verdict": "PASS",
+  "repetitions": [
+    {
+      "kind": "opening",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Una macchina in una scena datata, con gente intorno che aspetta di vedere: «Il bullone cedette mentre lo stringevano.»; la pressa da smontare; la macchina che parte a Chacewater. Ad Haber la macchina non parte, a Gutenberg i pezzi mancano. Qui funziona, ed è il guaio: è troppo silenziosa per chi la compra. Il soggetto della prima frase è un cliente insonne, non un guasto. Il lettore ne esce sapendo che cosa vende Watt e perché a nessuno importa la ragione giusta. (Anche con: 13 e 6.)"
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Il protagonista entra dalla parte di un altro, che di lui vuole o capisce una cosa diversa: il passante di Zheng, il falegname, il signor Wilson. Il nome di Watt arriva al secondo paragrafo, con l'età e il mal di testa: nessuna attesa. E Wilson non è di passaggio: è il primo di quelli che spendono in un altro modo quello che Watt risparmia. (Anche con: 1 e 6.)"
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "La prima frase fa paragrafo da sola. È un'abitudine grafica, e siamo al quarto capitolo. Qui la frase è una battuta completa, e il paragrafo le dà il tempo di arrivare. Dal 10 si cambi. (Anche con: 2, 3 e 13.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "Una scena da grande, poi un passo indietro all'inizio della seconda sezione: «Due anni prima, ad Amburgo»; «Una dozzina d'anni prima Watt fabbricava strumenti». Prima si vede che cosa fa la macchina, poi si capisce come. Non c'è ritorno alla nascita, e gli ultimi capitoli scritti in ordine, 4, 5 e 7, andavano solo avanti. (Anche con: 13, 1, 2, 3 e 8.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "Chi paga l'impresa di un altro: Fust, Halley, Boulton. Eco prevista dalla struttura validata. Fust vuole vedere e poi incassa, Halley paga e viene ripagato in pesci. Boulton è metà della storia: vende il contrario di quello che l'altro ha fatto, e nel 1786 diventa lui il freno. È il terzo capitolo: l'11, con Engels, parta da altro. (Anche con: 8 e 6.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "La più profonda. Penultima sezione: lui vecchio, una stanza o un giardino, gli amici e i nemici morti, la morte in una frase. Ultima sezione: la leggenda, gli altri che si servono di lui. Newton da vecchio tiene in vita la lite: corregge le bozze del processo e toglie un nome dalla pagina. Watt, da vecchio, fa il contrario: scherza sulla manovella rubata e scrive da solo quanto doveva a Boulton. In fila, i due capitoli si leggono come due modi di finire. I fatti sono attestati, la soffitta e la macchina per le statue sono solo sue, e l'ultima sezione porta a un oggetto e non a tre persone al lavoro."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "La seconda sezione finisce sulla lettera di una moglie: Clara a Abegg; Margaret a Watt. Le due lettere dicono il contrario. Clara fa il conto di quello che ha perso, Margaret consola un marito che si dà per vinto: «Non disperare mai». Sono attestate tutte e due, e qui la voce smette di scherzare fino alla soglia. Fra i due capitoli ce ne sono tre."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "La cosa va avanti con lui ancora vivo, il racconto corre in avanti e poi torna: «Ma sto correndo troppo [...] lui è ancora vivo.»; «Watt nel frattempo era salito in soffitta.» Nel 6 il ritorno è una scena, dichiarata dal narratore. Qui è mezza riga, e fa ridere: mentre in Cornovaglia si pubblicano bollettini, lui è di sopra con la padella. È anche il punto in cui smette di difendere la macchina. (Anche con: 6 e 13.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "7",
+      "justified": true,
+      "justification": "In mezzo a un capitolo che sorride, delle righe fredde sugli schiavi. Con il 7 anche il luogo: Saint-Domingue è la parte occidentale di Hispaniola. Il registro chiedeva di fare a meno di una sezione fredda, e la sezione non c'è: è un paragrafo solo. Lo chiedono due lettere di Watt e la domanda del capitolo, dove va a finire una macchina che risparmia. L'isola è un caso, e il testo non lo fa notare. (Anche con: 7, 2, 4, 5, 8 e 13.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Lui, poi quello che ne fanno gli altri. Dopo la morte resta un decimo del testo. Senza quella parte il lettore non arriverebbe all'unità di misura, cioè al rovesciamento che BOOK_ARCHITECTURE.md assegna al capitolo. (Anche con: tutti, tranne in parte il 6.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "L'idea avuta all'aperto, raccontata da vecchio, e subito dopo il conto degli anni, con lo stesso stampo: «Fra quella mela e il libro passarono vent'anni, e parecchia gente.»; «Fra il pomeriggio e la prima macchina venduta ne passarono undici, di anni.» I fatti sono attestati, e smontare l'attimo di genio è il lavoro del libro. In Newton il conto chiude, vicino alla fine; qui apre l'elenco di tutto quello che mancava. Il compito è diverso, la frase no: L2."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "La leggenda che conoscono tutti, rimessa al suo posto. Con l'8 di più: un oggetto di casa, un genio che si annuncia, un francese che la porta in giro (Voltaire, Arago). La mela la racconta Newton di sé, il bollitore lo aggiunge una cugina, quasi mezzo secolo dopo. E Watt un bollitore l'aveva usato davvero, da grande, con un tubo nel becco: il lettore lo sa già, e si gode la zia. Senza la leggenda la chiusa non esisterebbe. (Anche con: 8, 6 e 13.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "Chi odia discutere si scopre bravissimo a farlo: «scoprì di essere bravissimo a discutere con i ladri»; «si era scoperto un artigliere». Due capitoli vicini e la stessa sorpresa. Ma il cannone è di Watt, l'ha scritto lui una sezione prima, e la battuta è la sua frase che gli torna indietro. Per Newton il talento serve a far impiccare un uomo; per Watt a tenersi la tasca abbottonata."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Quasi la stessa frase nello stesso posto, il controfattuale: «Un mondo senza il suo nome, dunque, c'era già»; «Il mondo senza di lui c'era già, accanto al suo». Nel 6 la stampa va avanti senza chi l'ha fatta. Qui le vecchie macchine vanno avanti senza accorgersi di lui. Sono due risposte diverse, e il numero, quattro su cinque, non è in nessun altro capitolo. La formula però è del 6: L1."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "L'invito al lettore a mettersi al posto di qualcuno: «Provate a stare un momento dietro le spalle del cardinale.»; «Provate a mettervi dalla parte del proprietario.» Là si guarda una pagina, qui si riceve un conto e si risponde. È la scena più comica del capitolo, e senza quel «voi» sarebbe la spiegazione di un contratto. Li separano due capitoli."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "La trattativa clausola per clausola, e il ragionamento che visto da una parte sola non ha difetti: «Dal suo lato del foglio, il ragionamento filava.»; «Ragionamento impeccabile, se siete Watt.» A Hudaybiyya si discute di come si chiama un uomo, qui di carbone che non esiste. La battuta è parente. Là tocca all'avversario, qui al protagonista, che ne esce un po' ridicolo. Quattro capitoli in mezzo."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "La battuta che comincia con «Come» e un nome: «Come censura aveva il pregio della semplicità.»; «Come complimento, da un professore, è piuttosto esplicito.»; «Come recupero crediti non pareva un affare.» Qui serve a fare il passaggio dal fallito al socio in una riga. È una sola, ma nel libro sono quattro: è diventata una formula. Non torni. (Anche con: 13 e 4.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Un sapere chiuso che si apre, e il mestiere che corre: i bottoni della pressa e i lavoranti in fuga; i numeri nella scatola e il bollettino dei capitani. Nel 6 è la trama. Qui sono quattro righe, e nessuno scappa: gli stessi numeri, da segreto di chi riscuote, diventano una gara. È la prova che il risparmio va avanti senza Watt."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "La rivelazione in coda, su chi fa di nascosto quello che rimprovera agli altri: «L'aveva scritta Leibniz.»; «una carrozza a vapore la stava costruendo anche lui». In Newton è una gara fra due ed è cattiva. Qui capita una volta sola, sta nella stessa lettera, e Watt lo dice lui: non nasconde niente, non si accorge. È il culmine comico del capitolo. (Anche con: 8 e 6.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Un luogo di sepoltura nell'ultima sezione, una folla di posteri, e il suolo che si apre: «La tomba»; «Il pavimento dell'abbazia». Là si scava per distruggere, e dentro non c'è niente. Qui si posa un omaggio, e sotto c'è troppo. È attestato, dura due frasi, non chiude il capitolo e serve al rumore: Watt, che lo odiava, finisce per farne."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "7",
+      "justified": true,
+      "justification": "Qualcuno deve dare un nome a una cosa nuova, e sceglie una persona: il cartografo e l'America; Siemens e il watt. Nel 7 il nome è sbagliato e non si riesce più a toglierlo. Qui è un omaggio, e l'ironia sta in che cosa misura: quanto in fretta. Il 7 lo usa come inciso, il 9 come arrivo."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "«Possiamo immaginare», due volte: la casa di notte, il ciglio della strada. È il modo con cui il contratto dichiara una ricostruzione, e lì una dichiarazione ci vuole. Due volte con le stesse parole, in testa al paragrafo, sono una di troppo: L4. L'ha segnalato anche l'Editor. (Anche con: 1, 3 e 7.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "«Per una volta»: le buone maniere, a raccontare, la povertà dell'alfabeto, il rumore. È il quarto capitolo. Qui la frase chiude il motivo del rumore aperto da Wilson, e l'idea è solo di Watt; l'attacco no: L5. L'ha segnalato anche l'Editor. (Anche con: 1, 3 e 6.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "Lo stesso salto, con le stesse parole: «Passarono altri tre anni, e un giorno di gennaio [...]»; «Passarono altri tre anni, e a Erasmus Darwin [...]». Il salto ci vuole: separa la lettera a Boulton da quella a Darwin, dove i cavallucci li cavalcano gli altri. Le parole sono di servizio, e nei due capitoli vicini si possono variare: L3."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Il paragrafo che finisce su una negazione o un'assenza: circa dieci su 65. È la stessa misura dell'8, sotto il 6 e il 7. Qui il risparmio è per forza una mancanza, e la battuta migliore, «fatturare la mancanza di qualcosa», viene da lì. (Anche con: 6, 7, 1, 8 e 4.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Il meccanismo spiegato con cose di casa, entro la prima metà: la lettera fusa, la montagna e il cucchiaio, i tubi con i buchi; le due pentole. È il modo del libro di spiegare. L'immagine è nuova, e prepara il bollitore dell'ultima pagina. La struttura ha evitato apposta «due stanze», che sono del 13. (Anche con: 6, 8 e 13.)"
+    },
+    {
+      "kind": "metaphor",
+      "other_chapter": "7",
+      "justified": true,
+      "justification": "Una cosa che torna e cambia senso: il sonaglio, il perno, il cappello, il polpo; i cavallucci e il bollitore. I cavallucci sono una parola di Watt, e passano di mano come tutto quello che fa. Il bollitore torna tre volte, da attrezzo, da leggenda, da targhetta, e il testo non lo fa notare. Nessuno dei due misura un dolore, come fanno il sonaglio e il perno. (Anche con: 7, 5, 1 e 2.)"
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "5",
+      "justified": true,
+      "justification": "Si arriva a oggi, fra gente comune. Là c'è una statua, un cosmonauta, un contadino. Qui non c'è nessuno, tranne chi legge, con un bollitore in mano. È il primo capitolo che finisce in casa del lettore. È anche il quarto che arriva a oggi: basta. (Anche con: 1, 5 e 13.)"
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "L'ultima frase breve, affermativa, senza commento. Con il 4 anche la cosa: una scritta su un oggetto che passa per le mani di tutti, e che il lettore ha già incontrato. Fra il 4 e il 9 ci sono le chiuse diverse di 5, 7 e 8. Nel 4 le parole sopravvivono a una guerra. Qui il nome è ridotto a una lettera, da cercare vicino alla finestra: fa sorridere, e misura la fama meglio del marmo. (Anche con: 4, 3 e 13.)"
+    }
+  ]
+}

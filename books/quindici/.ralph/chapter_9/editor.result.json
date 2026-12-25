@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "chapter": "9",
+  "phase": "editor",
+  "input_sha256": "02a12291e1b24259b05f30213b40a090073ee5971fccb1f269ed25c336f96f41",
+  "verdict": "PASS",
+  "factual_gates": {
+    "unsupported_claims": 0,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 0,
+    "misleading_attributions": 0,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 0
+  },
+  "nufs": [
+    {
+      "id": "N1",
+      "category": "factual",
+      "score": 1,
+      "note": "Si sa chi era Watt (strumenti per l'università di Glasgow), che cosa aggiunse a Newcomen (la seconda pentola, il condensatore separato) e che fra l'idea del 1765 e la prima macchina venduta passarono undici anni."
+    },
+    {
+      "id": "N2",
+      "category": "factual",
+      "score": 1,
+      "note": "Un terzo del carbone risparmiato ogni anno per venticinque anni, poi il canone fisso (700 sterline a Chacewater); brevetto allungato fino al 1800 e scaduto nel 1800."
+    },
+    {
+      "id": "N3",
+      "category": "factual",
+      "score": 1,
+      "note": "Boulton rimanda Murdoch in Cornovaglia; Watt scrive di badare al lavoro e di lasciare ad altri la caccia alle ombre, mentre ha in lavorazione una carrozza sua."
+    },
+    {
+      "id": "N4",
+      "category": "understanding",
+      "score": 1,
+      "note": "La pentola scaldata e raffreddata a ogni colpo rende visibile lo spreco; le due pentole mostrano il rimedio, senza termini tecnici."
+    },
+    {
+      "id": "N5",
+      "category": "understanding",
+      "score": 1,
+      "note": "Sono distinti ciò che c'era (Newcomen), ciò che fece Watt, e il lavoro di Boulton, Wilkinson, Murdoch, Trevithick e dei bollettini, accanto a lui e dopo."
+    },
+    {
+      "id": "N6",
+      "category": "understanding",
+      "score": 1,
+      "note": "Chacewater: con meno carbone l'acqua scende di oltre trenta braccia, e si va più giù."
+    },
+    {
+      "id": "N7",
+      "category": "narrative",
+      "score": null,
+      "note": "Riuscito: emicranie, cannone carico, l'inventare sciocco, tasca abbottonata e cavallucci fanno un uomo lamentoso e simpatico. Il debito con Boulton si capisce dalla nota del 1814; la divisione degli utili lo racconta in modo inesatto (primo P1 nelle note)."
+    },
+    {
+      "id": "N8",
+      "category": "narrative",
+      "score": null,
+      "note": "Riuscito: la leggenda del bambino davanti al bollitore prepara la chiusa, e il gesto di vuotarlo e capovolgerlo è concreto. La W arriva nell'ultima riga senza spiegazioni."
+    }
+  ],
+  "notes": [
+    "P1 (A-01), da sistemare per primo: «Per venticinque anni si erano divisi gli utili, due terzi e un terzo». Smiles, p. 360 nota 2, riletta in questa fase: su richiesta di Watt Boulton accettò poi parti uguali. Non è P0: non cambia identità, ordine, responsabilità o cause. Cambio minimo: «Per venticinque anni si erano divisi gli utili, prima due terzi e un terzo, poi, su richiesta di Watt, a metà.» Completare C82.",
+    "P1: «Vennero a vederla tutti i capitani dei pozzi dell'ovest [...] e il fracasso li conquistò». Nella lettera del 13 settembre 1777 (Smiles, p. 236) i capitani sono attesi per l'indomani; la soddisfazione è degli spettatori già venuti. Cambio minimo: «Vennero a vederla in tanti, chi ci credeva e chi no, e il fracasso li conquistò.»",
+    "P1 (A-02): «Aveva pensato anche di lasciare questa vita». In C83 il pensiero è al condizionale. Cambio minimo: «Se altri sentimenti non fossero stati più forti, scriveva, forse avrebbe pensato anche di lasciare questa vita.»",
+    "P2 (A-03): il cavallo di Ann è delle gite nei dintorni, non dell'arrivo: «che nei dintorni viaggiava in groppa dietro di lui».",
+    "P2 (A-04): il dubbio citato sui mulini è del 1782, i disegni del 1781: «e senza smettere di dubitare si mise a disegnare».",
+    "P2: «la ditta aveva un ordine anche per lì» può far credere a un ordine per Trinidad: togliere «anche».",
+    "P2, registro: «Chi lo pagava caro» regge, perché la lettera di Dawson dà il carbone a Trinidad a non meno di 71 scellini e 6 pence al chaldron; aggiungerlo a C94.",
+    "P3 (A-05): nella nota 1, Muirhead aveva già stampato la lettera nel 1854, senza data e senza il nome di Wilson.",
+    "Varietà (avviso): «Possiamo immaginare» e «Possiamo immaginarli», due volte, è già nei capitoli 1, 3 e 7.",
+    "Varietà (avviso): «Per una volta, il rumore lo aveva fatto lui»: la formula è già nei capitoli 1, 3 e 6; basta «Stavolta».",
+    "Varietà (avviso): apertura su una macchina in una scena datata, vicina al capitolo 13 (là non parte, qui fa troppo rumore); la forma e la chiusa su un oggetto restano diverse."
+  ]
+}

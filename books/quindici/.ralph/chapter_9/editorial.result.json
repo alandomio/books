@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "chapter": "9",
+  "phase": "editorial",
+  "input_sha256": "0c7114111b8d740dc2b5c8c272fdee4e6f42ce9a952711ff941396f7e3949bcf",
+  "verdict": "DONE",
+  "outcomes": {
+    "A-01": "accettato: gli utili divisi prima due terzi e un terzo, poi a metà su richiesta di Watt",
+    "A-02": "accettato: ripristinato il condizionale della lettera",
+    "A-03": "accettato: il cavallo è nelle gite nei dintorni, non nell'arrivo",
+    "A-04": "accettato: il dubbio accompagna i disegni, non li precede",
+    "A-05": "accettato: la nota dice che Smiles la pubblicò con la data e il nome di Wilson",
+    "V9-01": "accettato: il raccordo con Trinidad non attribuisce più a Dawson il movente del carbone caro",
+    "R-01": "accettato: dopo la pentola fredda si vede il vuoto in quella calda, il coperchio che scende e il calore risparmiato",
+    "R-02": "accettato: Wilkinson richiama la perdita di vapore; la visita di Boswell è più breve e ha un paragrafo suo",
+    "R-03": "accettato: il canone è un terzo del carbone non bruciato; distinti i colpi contati dal carbone calcolato",
+    "R-04": "accettato: il carretto di Murdoch entra come un cavalluccio suo; «L'estate passò» resta",
+    "R-05": "accettato: stacco fra Trinidad e Saint-Domingue, soggetto esplicito dopo il ritiro di Watt",
+    "R-06": "accettato: la macchina parca suggerisce altri lavori, non più «la comprano tutti»",
+    "R-07": "accettato: le braccia sono il dislivello guadagnato; tolta una cifra intermedia",
+    "R-08": "accettato in parte: il richiamo lascia la battuta e va dove si nomina la lettera; una nota senza richiamo non è ammessa dal formato",
+    "R-09": "accettato: tolto il dato sulle vendite del copialettere",
+    "R-10": "accettato: il testo dice che le macchine si contano una per una; i totali restano in nota"
+  }
+}

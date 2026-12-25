@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "chapter": "9",
+  "phase": "reviewer_verify",
+  "input_sha256": "d1a9d4efe994fe05dd217cbf6e81c3e07f3e80311c52f4548750265d258f0e45",
+  "mode": "VERIFY",
+  "verdict": "PASS",
+  "criteria": {
+    "identita": "soddisfatto",
+    "apertura": "soddisfatto",
+    "protagonista": "soddisfatto",
+    "arco": "soddisfatto",
+    "ironia": "soddisfatto",
+    "contratto": "soddisfatto",
+    "fatti": "soddisfatto",
+    "concetti": "soddisfatto",
+    "controfattuale": "soddisfatto",
+    "progresso": "soddisfatto",
+    "note": "soddisfatto"
+  }
+}
