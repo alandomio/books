@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "chapter": "10",
+  "phase": "adversarial",
+  "input_sha256": "c044da9ff302a0d44cbef83b54b2f2a049f861c5119b6e2739b1377698e787b6",
+  "verdict": "BLOCKING",
+  "blocking": 2,
+  "advisory": 6,
+  "findings_by_class": {
+    "manuscript_error": 4,
+    "dossier_misreading": 4,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C01, C02, C03, C07: Branda e Masson aperti; ritardo, età, certificato senza data e paragrafo cancellato confermati",
+    "C05, C09: scheda Mondragon e pagina BNP Paribas aperte; confermati",
+    "C10: Voltaire, Coutumes, Wikisource; confermato",
+    "C11, C16: Cador e de Vauplane aperti; tre progetti e 55 sedute su 107 confermati",
+    "C19, C21, C26, C33: Thibaudeau 1827 aperto; citazioni confermate",
+    "C28: Thibaudeau pp. 143-145; il foglio lo consegna Fouché e la lettura è davanti a più persone, non in Consiglio",
+    "C23, C24, C25, C103: Fenet IX aperto; confermati, con il limite d'età rimasto nell'articolo 60 della stessa seduta",
+    "C29, C31: Tulard con Las Cases; confermati",
+    "C15, C20, C50, C65, C80, C81, C91, C96, C107: Code civil 1804 e legge di riunione, Wikisource; articoli confermati",
+    "C34, C53, C54, C56, C101: Correspondance de Napoléon, voll. VII, XII, XVIII, XVI, I; lettere confermate",
+    "C36, C37, C42: Niort e Richard 2009; confermati",
+    "C38, C104: Lentz e Fondation pour la mémoire de l'esclavage; confermati",
+    "C39: Dubois 2003, p. 161; confermato",
+    "C46, C105, C106, C108: Davy-Rousseau e biografia di Hulin; confermati",
+    "C47, C48, C49: Ministère de la Justice, Chateaubriand con Dupin e Hulin, Explications di Hulin; confermati",
+    "C52, C92: Prévot e Montholon; parole e date confermate, ma per Montholon la riga su Enghien fu aggiunta a fine aprile",
+    "C57, C58, C86: Sciarra; confermati",
+    "C60: Corbellini; confermato",
+    "C62, C63: Stein; confermati",
+    "C44, C45: di Camillo e tesi in rete sull'art. 197; confermati",
+    "C66, C67, C69, C111: Welschinger 1889; confermati",
+    "C68, C71, C72, C112: cronologia 1804-1810 della Fondation Napoléon e Masson; confermati",
+    "C73, C74, C113: Bienaymé, Pigeard, Sabot; confermati, ma manca la leva del 15 novembre 1813",
+    "C75, C76, C77, C78: Galicia e La France agricole; confermati con due sfumature",
+    "C84: Fondation Napoléon, bilancio umano; confermato",
+    "C88, C95: Assemblée nationale n. 3 e diario di Bertrand riassunto; confermati",
+    "C96, C117: Dupin, Mémoires, I, pp. 292-305, e Prévot; confermati",
+    "C102, C114, C115: cronologie della Correspondance générale, tomi 1 e 15; confermati"
+  ],
+  "inaccessible_sources": [
+    "C11, C14, C15: Halpérin 2002 non aperto; per C14 l'uguaglianza degli eredi del 1794 non è verificata",
+    "C32: Beignier e opuscolo del Sénat non aperti; il numero di venti tribuni non è verificato",
+    "C58: Croce non aperto, letto solo nel riassunto di Sciarra",
+    "C87: voce Universalis senza testo leggibile; il nome tolto sotto la Restaurazione non è verificato",
+    "C100: voce Universalis senza testo leggibile; Joubert trovato solo in Wikipedia"
+  ],
+  "invalidated_claims": [
+    {
+      "claim_id": "C28",
+      "reason": "Thibaudeau, p. 143: il foglio glielo consegna Fouché e lui lo legge «en présence de plusieurs personnes». Il Consiglio non è nominato; compare una pagina dopo, per un altro foglio, il bollettino manoscritto."
+    }
+  ],
+  "findings": [
+    {
+      "id": "B-01",
+      "kind": "FACT",
+      "severity": "P0",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C52",
+        "C92"
+      ],
+      "paragraphs": [
+        "P72"
+      ],
+      "quote": "Parola per parola copiò che aveva fatto arrestare e giudicare il duca d'Enghien",
+      "problem": "Montholon, il testimone della scena, dice che la riga su Enghien non fu dettata né ricopiata il 15 aprile: Napoleone la aggiunse fra le righe a fine aprile, a testamento già scritto, dopo la lettura di un giornale inglese, «without saying a word to us». Anche Lentz e Davy-Rousseau parlano di un'aggiunta. I claim C52 e C92 restano validi.",
+      "fix": "Una riga non gliel'aveva dettata nessuno. Racconta Montholon che qualche giorno più tardi, sentito leggere un giornale inglese, si fece riportare il foglio e aggiunse fra le altre, senza dire una parola, che aveva fatto arrestare e giudicare il duca d'Enghien «perché era necessario alla sicurezza, all'interesse e all'onore del popolo francese». E che, in una circostanza simile, lo avrebbe rifatto."
+    },
+    {
+      "id": "B-02",
+      "kind": "FACT",
+      "severity": "P0",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C28"
+      ],
+      "paragraphs": [
+        "P13"
+      ],
+      "quote": "Lui arrivò in Consiglio con il foglio in mano, lo lesse ad alta voce e parve divertirsi.",
+      "problem": "L'unica fonte, Thibaudeau p. 143, dice che il foglio glielo consegnò Fouché e che lui lo lesse davanti a più persone. Non nomina il Consiglio: la scena nella stanza del Codice è una ricostruzione passata per attestata.",
+      "fix": "Il ministro della polizia gliene mise in mano una copia; lui la lesse ad alta voce ai presenti e parve divertirsi. Nel C28 togliere «in Consiglio» e aggiungere Fouché."
+    }
+  ]
+}

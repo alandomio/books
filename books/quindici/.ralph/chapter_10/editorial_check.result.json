@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "chapter": "10",
+  "phase": "editorial_check",
+  "input_sha256": "6ed311c5d5d4448a8568254e6b32d3fba6c32f3a8d6b2426c9e6868b9021c131",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 5,
+  "findings_by_class": {
+    "manuscript_error": 0,
+    "dossier_misreading": 0,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C25: Fenet IX, p. 312, tied vote, second vote, Boulay's project passes; the shortened wording holds",
+    "C54: Correspondance XII, n. 10314, 'cependant je le crois utile', and XVIII, n. 14519, to Murat; the new wording holds",
+    "C75: Galicia, letter of 5 March 1814 on the mass levy, addressed to the canton of Nestier; 'si seppe' holds",
+    "C76: Galicia, court papers: punches and kicks, the stick only as a threat; 'a botte' holds",
+    "C77: Galicia, marriage at Guchen on 13 August 1813; 'Nell'estate del 1813' holds",
+    "C80: Code civil 1804, arts. 115, 116, 119 and 129; 'almeno altri trenta' holds",
+    "C81: Code civil 1804, art. 139; the wording holds",
+    "C113: Pigeard, senatus-consultes of 11 January, 3 April, 9 October and 15 November 1813, 1,110,000 men in all; 'più di un milione' holds, the ledger omits the last one"
+  ],
+  "inaccessible_sources": [],
+  "invalidated_claims": [],
+  "locked_findings": {},
+  "findings": []
+}

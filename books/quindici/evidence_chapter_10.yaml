@@ -1,0 +1,2676 @@
+- claim_id: C01
+  claim: Il 9 marzo 1796 (19 ventoso anno IV) Giuseppina di Beauharnais arriva poco prima delle otto di sera, sotto la neve, alla seconda municipalità di Parigi, in rue d'Antin; Bonaparte entra soltanto dopo le dieci. La sala è di circa trenta metri quadri, con pannelli bianchi e oro. Con lei ci sono Barras, Tallien e Calmelet; il quarto testimone è l'aiutante di campo Le Marois.
+  claim_type: fatto
+  sources:
+  - ref: Pierre Branda, «Les coulisses d'un mariage conclu à la hâte», napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: storico della Fondation Napoléon; usa atto e contratto
+    locator: paragrafi iniziali — https://www.napoleon.org/histoire-des-2-empires/articles/une-chronique-de-pierre-branda-les-coulisses-dun-mariage-conclu-a-la-hate/
+    access: aperta
+  - ref: «Hôtel de Mondragon (Paris)», napoleon.org, Fondation Napoléon
+    type: terziaria
+    temporal_proximity: oltre due secoli dopo
+    independence: scheda di luogo, senza note
+    locator: descrizione della sala delle nozze — https://www.napoleon.org/magazine/lieux/hotel-de-mondragon-paris
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'apertura A: luogo, orario, presenti'
+  limitations: Gli orari vengono da storici moderni che non danno la fonte coeva. Branda mette Le Marois già nella sala; la scheda sul palazzo lo fa arrivare con lo sposo.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C02
+  claim: Nell'atto lo sposo dichiara 28 anni e la sposa 29; ne avevano 26 e 32. Giuseppina si dà per nata il 23 giugno 1767 invece che 1763; Bonaparte dà il 1768 invece del 15 agosto 1769.
+  claim_type: data
+  sources:
+  - ref: Frédéric Masson, Napoléon et les femmes, Paris (copia digitale dell'Università di Toronto)
+    type: secondaria
+    temporal_proximity: circa un secolo dopo il 1796
+    independence: storico bonapartista che lavora sugli atti; ostile a Giuseppina
+    locator: cap. «Joséphine de Beauharnais», pp. 34-36 — https://archive.org/details/napolonetlesfe00massuoft
+    access: aperta
+  - ref: Henri Welschinger, Le divorce de Napoléon, Plon, Paris, 1889
+    type: secondaria
+    temporal_proximity: 80 anni dopo il 1809; pubblica carte delle Archives nationales (AF IV 1220)
+    independence: archivista e storico, critico verso Napoleone
+    locator: pp. 4-5 — https://archive.org/details/ledivorcedenapo00welsgoog
+    access: aperta
+  - ref: Pierre Branda, «Les coulisses d'un mariage conclu à la hâte», napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: storico della Fondation Napoléon; usa atto e contratto
+    locator: paragrafo sugli atti — https://www.napoleon.org/histoire-des-2-empires/articles/une-chronique-de-pierre-branda-les-coulisses-dun-mariage-conclu-a-la-hate/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le due età false
+  limitations: 'L''originale del registro è bruciato nel 1871: nessuno di questi autori moderni può mostrarlo. Che la data di lui fosse una «confusione voluta» con il fratello Giuseppe è un giudizio di Welschinger.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C03
+  claim: 'Le carte di nascita non potevano arrivare: la Martinica era occupata. In luogo dell''atto, Calmelet e un certo Lesourd certificano davanti a un notaio di conoscere bene la sposa e che le è impossibile procurarselo, «attendu l''occupation actuelle de l''île par les Anglais». Il certificato non indica nessuna data di nascita.'
+  claim_type: fatto
+  sources:
+  - ref: Frédéric Masson, Napoléon et les femmes, Paris (copia digitale dell'Università di Toronto)
+    type: secondaria
+    temporal_proximity: circa un secolo dopo il 1796
+    independence: storico bonapartista che lavora sugli atti; ostile a Giuseppina
+    locator: pp. 34-35, con citazione del certificato — https://archive.org/details/napolonetlesfe00massuoft
+    access: aperta
+  - ref: Pierre Branda, «Les coulisses d'un mariage conclu à la hâte», napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: storico della Fondation Napoléon; usa atto e contratto
+    locator: «la Corse et la Martinique étant occupées» — https://www.napoleon.org/histoire-des-2-empires/articles/une-chronique-de-pierre-branda-les-coulisses-dun-mariage-conclu-a-la-hate/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: come si aggira un modulo, con una carta vera
+  limitations: Masson non dà la collocazione archivistica nel passo letto.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C04
+  claim: 'Secondo Pierre Branda, sotto il Direttorio queste approssimazioni «n''avaient rien d''exceptionnel»: età, domicili e funzioni inesatti non rendevano quel matrimonio un caso unico.'
+  claim_type: interpretazione
+  sources:
+  - ref: Pierre Branda, «Les coulisses d'un mariage conclu à la hâte», napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: storico della Fondation Napoléon; usa atto e contratto
+    locator: paragrafo sugli atti — https://www.napoleon.org/histoire-des-2-empires/articles/une-chronique-de-pierre-branda-les-coulisses-dun-mariage-conclu-a-la-hate/
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: da dire subito dopo la commedia, per non presentare le irregolarità come un tratto suo
+  limitations: È il giudizio di uno storico della Fondation Napoléon, senza cifre né altri casi citati.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C05
+  claim: L'ufficiale di stato civile previsto, Charles Leclerq, sarebbe stato sostituito illegalmente da un commissario del Direttorio, Collin-Lacombe, il cui nome non compare sull'atto; la lunga attesa «spiega senza dubbio» la sostituzione. Una scheda della banca proprietaria della sala fa invece registrare il matrimonio da Leclerq.
+  claim_type: fatto
+  sources:
+  - ref: «Hôtel de Mondragon (Paris)», napoleon.org, Fondation Napoléon
+    type: terziaria
+    temporal_proximity: oltre due secoli dopo
+    independence: scheda di luogo, senza note
+    locator: paragrafo sul 9 marzo 1796 — https://www.napoleon.org/magazine/lieux/hotel-de-mondragon-paris
+    access: aperta
+  - ref: BNP Paribas, sito storico, pagina sul palazzo di 3 rue d'Antin
+    type: terziaria
+    temporal_proximity: oltre due secoli dopo
+    independence: la banca è proprietaria della sala e possiede la copia del 1829
+    locator: paragrafo sulla sera del 19 ventoso — https://histoire.bnpparibas/en/videos/3-rue-dantin-an-impressive-address-for-bnp-paribas
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: 'l''impiegato senza potere: da dare come racconto'
+  limitations: Il legame fra ritardo e sostituzione è una supposizione della scheda. Masson e Branda, nei passi letti, non parlano di Collin-Lacombe. In quattro testi (Masson, Branda, scheda sull'hôtel de Mondragon, pagina di BNP Paribas) non si legge che l'ufficiale fosse andato a dormire.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C06
+  claim: Le Marois, testimone e aiutante di campo dello sposo, non era maggiorenne. Welschinger riferisce che si disse poi che la falsa età e il testimone minorenne potevano servire a sciogliere il legame civile, ma ritiene che non sarebbero bastati.
+  claim_type: fatto
+  sources:
+  - ref: Frédéric Masson, Napoléon et les femmes, Paris (copia digitale dell'Università di Toronto)
+    type: secondaria
+    temporal_proximity: circa un secolo dopo il 1796
+    independence: storico bonapartista che lavora sugli atti; ostile a Giuseppina
+    locator: 'p. 36: «Lemarrois, qui n''est pas majeur» — https://archive.org/details/napolonetlesfe00massuoft'
+    access: aperta
+  - ref: Henri Welschinger, Le divorce de Napoléon, Plon, Paris, 1889
+    type: secondaria
+    temporal_proximity: 80 anni dopo il 1809; pubblica carte delle Archives nationales (AF IV 1220)
+    independence: archivista e storico, critico verso Napoleone
+    locator: pp. 4-5 — https://archive.org/details/ledivorcedenapo00welsgoog
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: terzo dettaglio irregolare della scena
+  limitations: La norma del tempo sull'età dei testimoni non è stata riletta.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C07
+  claim: Il contratto dell'8 marzo 1796 esclude ogni comunione di beni e dà a lei 1.500 livres di rendita se resta vedova. Un paragrafo cancellato diceva che lo sposo possedeva soltanto «sa garde-robe et ses équipages de guerre».
+  claim_type: fatto
+  sources:
+  - ref: Frédéric Masson, Napoléon et les femmes, Paris (copia digitale dell'Università di Toronto)
+    type: secondaria
+    temporal_proximity: circa un secolo dopo il 1796
+    independence: storico bonapartista che lavora sugli atti; ostile a Giuseppina
+    locator: pp. 35-36 — https://archive.org/details/napolonetlesfe00massuoft
+    access: aperta
+  - ref: Pierre Branda, «Les coulisses d'un mariage conclu à la hâte», napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: storico della Fondation Napoléon; usa atto e contratto
+    locator: paragrafi sul contratto — https://www.napoleon.org/histoire-des-2-empires/articles/une-chronique-de-pierre-branda-les-coulisses-dun-mariage-conclu-a-la-hate/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la sicurezza che cerca lei
+  limitations: Per Masson la rendita spetta alla vedova; Branda la lega alla separazione. L'atto non è stato visto.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C08
+  claim: Il notaio Raguideau sconsigliò alla cliente un militare che aveva soltanto «la cape et l'épée».
+  claim_type: citazione
+  sources:
+  - ref: Frédéric Masson, Napoléon et les femmes, Paris (copia digitale dell'Università di Toronto)
+    type: secondaria
+    temporal_proximity: circa un secolo dopo il 1796
+    independence: storico bonapartista che lavora sugli atti; ostile a Giuseppina
+    locator: p. 36 — https://archive.org/details/napolonetlesfe00massuoft
+    access: aperta
+  - ref: Pierre Branda, «Les coulisses d'un mariage conclu à la hâte», napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: storico della Fondation Napoléon; usa atto e contratto
+    locator: paragrafo su Raguideau — https://www.napoleon.org/histoire-des-2-empires/articles/une-chronique-de-pierre-branda-les-coulisses-dun-mariage-conclu-a-la-hate/
+    access: aperta
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: solo come racconto
+  limitations: Nessuno dei due autori dà, nei passi letti, un testimone coevo.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C09
+  claim: L'originale del registro fu distrutto nell'incendio del 1871; resta un estratto rilasciato nel 1829, esposto dalla banca che oggi possiede la sala.
+  claim_type: fatto
+  sources:
+  - ref: BNP Paribas, sito storico, pagina sul palazzo di 3 rue d'Antin
+    type: terziaria
+    temporal_proximity: oltre due secoli dopo
+    independence: la banca è proprietaria della sala e possiede la copia del 1829
+    locator: paragrafo sull'estratto del 1829 — https://histoire.bnpparibas/en/videos/3-rue-dantin-an-impressive-address-for-bnp-paribas
+    access: aperta
+  - ref: Pierre Branda, «Les coulisses d'un mariage conclu à la hâte», napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: storico della Fondation Napoléon; usa atto e contratto
+    locator: «il n'en subsiste qu'une copie» — https://www.napoleon.org/histoire-des-2-empires/articles/une-chronique-de-pierre-branda-les-coulisses-dun-mariage-conclu-a-la-hate/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'limite da ricordare: l''atto si conosce da una copia'
+  limitations: La copia non è stata letta.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C10
+  claim: 'Il diritto cambiava da un luogo all''altro. Voltaire: in Francia ci sono, «dit-on», centoquarantaquattro usanze con forza di legge, e chi viaggia «change de loi presque autant de fois qu''il change de chevaux de poste».'
+  claim_type: citazione
+  sources:
+  - ref: Voltaire, Dictionnaire philosophique, voce «Coutumes», Œuvres complètes, éd. Garnier, t. 18, 1878
+    type: primaria
+    temporal_proximity: testo settecentesco in edizione del 1878
+    independence: 'scrittore satirico: l''immagine è polemica'
+    locator: prime righe — https://fr.wikisource.org/wiki/Dictionnaire_philosophique/Garnier_(1878)/Coutumes
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il Paese prima del Codice, in una frase
+  limitations: È una battuta polemica; la cifra è data con «dit-on». Non è stato trovato un caso di due paesi vicini con eredità diverse.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C11
+  claim: 'Cambacérès aveva già presentato tre progetti di codice civile: il 9 agosto 1793, il 9 settembre 1794 (297 articoli) e il 14 giugno 1796 (1.104 articoli). Nessuno arrivò in fondo.'
+  claim_type: fatto
+  sources:
+  - ref: 'Jean-Louis Halpérin, «Le droit privé de la Révolution: héritage législatif et héritage idéologique», Annales historiques de la Révolution française, 2002 (letto nei passi citati dal notebook NotebookLM del libro, fonte «C10 -»)'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: 'storico del diritto; fonte [CONTRO] del corpus: insiste sul debito verso la Rivoluzione'
+    locator: 'notebook, risposte 1, 2 e 5: discussione dei tre progetti'
+    access: aperta
+  - ref: Alix Cador, «Cambacérès et les trois projets de Code civil de la Révolution», napoleon.org
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: sintesi che cita Halpérin, L'impossible Code civil
+    locator: sezioni sui tre progetti — https://www.napoleon.org/histoire-des-2-empires/articles/cambaceres-et-les-trois-projets-de-code-civil-de-la-revolution/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: i tre progetti nel cassetto
+  limitations: Le cifre degli articoli vengono dal notebook, che le ricava dalle fonti C10; non sono state ricontate sui progetti.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C12
+  claim: Il progetto del 1793 dava ai due sposi l'amministrazione comune dei beni e uguali diritti ai figli naturali riconosciuti; quello del 1796 tornava all'incapacità della moglie.
+  claim_type: fatto
+  sources:
+  - ref: 'Jean-Louis Halpérin, «Le droit privé de la Révolution: héritage législatif et héritage idéologique», Annales historiques de la Révolution française, 2002 (letto nei passi citati dal notebook NotebookLM del libro, fonte «C10 -»)'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: 'storico del diritto; fonte [CONTRO] del corpus: insiste sul debito verso la Rivoluzione'
+    locator: 'notebook, risposte 1, 2 e 5: confronto fra i progetti'
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: prova che prima di lui la legge aveva già guardato altrove, e che era già tornata indietro
+  limitations: Letto nei passi riportati dal notebook.
+  supports_hypotheses:
+  - H2
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C13
+  claim: 'Portalis, sui progetti di Cambacérès: «Ce magistrat, aussi sage qu''éclairé, ne nous eût rien laissé à faire, s''il eût pu donner un libre essor à ses lumières».'
+  claim_type: citazione
+  sources:
+  - ref: Jean-Étienne-Marie Portalis, Discours préliminaire sur le projet de Code civil, 1801 (letto nei passi citati dal notebook NotebookLM del libro, fonte «C10 -»)
+    type: primaria
+    temporal_proximity: coevo
+    independence: uno dei quattro redattori
+    locator: 'notebook, risposte 1 e 2: riferimento al console Cambacérès'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il debito riconosciuto da chi scrive il Codice
+  limitations: 'È anche un complimento a un superiore: nel 1801 Cambacérès è secondo console.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C14
+  claim: Prima del Codice la Rivoluzione aveva già dato il matrimonio civile, lo stato civile e il divorzio, anche consensuale o per incompatibilità (20 settembre 1792), e l'uguaglianza fra gli eredi (17 nevoso anno II, 6 gennaio 1794).
+  claim_type: fatto
+  sources:
+  - ref: 'Jean-Louis Halpérin, «Le droit privé de la Révolution: héritage législatif et héritage idéologique», Annales historiques de la Révolution française, 2002 (letto nei passi citati dal notebook NotebookLM del libro, fonte «C10 -»)'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: 'storico del diritto; fonte [CONTRO] del corpus: insiste sul debito verso la Rivoluzione'
+    locator: 'notebook, risposte 1, 2 e 5: bilancio delle leggi rivoluzionarie'
+    access: aperta
+  - ref: 'Federico Sciarra, Alle origini dell''istituto divorzile: dal modello napoleonico al dibattito nell''Italia liberale, tesi di dottorato, Università Roma Tre'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico del diritto; riporta Croce, De Nicola e il testo delle leggi
+    locator: §§ 1.1.4 e 1.2.1 — https://arcadia.sba.uniroma3.it/bitstream/2307/40631/1/TESI%20DEFINITIVA.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cosa trovò già pronto
+  limitations: La tesi di Sciarra e il notebook riassumono le leggi; i testi del 1792 e del 1794 non sono stati aperti.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C15
+  claim: Rispetto alle leggi rivoluzionarie il Codice tiene il matrimonio civile, il divorzio per colpa e, molto ristretto, quello consensuale, e l'uguaglianza fra figli legittimi; toglie il divorzio per incompatibilità e l'uguaglianza dei figli naturali; l'incapacità della moglie resta quella del diritto antico.
+  claim_type: interpretazione
+  sources:
+  - ref: 'Jean-Louis Halpérin, «Le droit privé de la Révolution: héritage législatif et héritage idéologique», Annales historiques de la Révolution française, 2002 (letto nei passi citati dal notebook NotebookLM del libro, fonte «C10 -»)'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: 'storico del diritto; fonte [CONTRO] del corpus: insiste sul debito verso la Rivoluzione'
+    locator: 'notebook, risposte 1, 2 e 5: confronto fra diritto rivoluzionario e Codice'
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: il confine fra trovato e cambiato
+  limitations: Sintesi di Halpérin letta nei passi riportati dal notebook.
+  supports_hypotheses:
+  - H2
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C16
+  claim: 'Bonaparte presiedette circa metà delle sedute sul Codice: 55 su 107 secondo due testi del Conseil d''État, 57 su 102 secondo Colson.'
+  claim_type: numero
+  sources:
+  - ref: 'Hubert de Vauplane, «Le Conseil d''État et la rédaction du code civil: le cas de Berlier», conferenza, 18 novembre 2024, Conseil d''État'
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: avvocato; dipende da Locré e Thibaudeau
+    locator: «Les séances du Conseil d'Etat dédiées au code civil» — https://conseil-etat.fr/Media/actualites/documents/2024/octobre-2024/livre-participant_colloque_code-civil
+    access: aperta
+  - ref: Terry Olson, Le Conseil d'État napoléonien, Histoire et mémoire n. 9, Conseil d'État
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: magistrato del Conseil d'État; pubblicazione della stessa istituzione
+    locator: passo sull'investimento personale — https://conseil-etat.fr/content/download/224049/file/HM%209%20-%20Le%20Conseil%20d%27Etat%20napol%C3%A9onien.pdf
+    access: aperta
+  - ref: Bruno Colson, «Napoléon et l'élaboration du Code de commerce (1805-1807)», in Liber amicorum Michel Coipel, Kluwer, 2004
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico dell'Università di Namur
+    locator: p. 1 dell'articolo — https://pure.unamur.be/ws/files/38576832/napoleon.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: «circa metà delle sedute»; non scegliere una cifra secca
+  limitations: 'I conteggi divergono e nessuno dei tre testi spiega il metodo. Il secondo console presiedette quasi tutte le altre (Cador: «près de la moitié»).'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C17
+  claim: Secondo i testi del Conseil d'État le sedute con Bonaparte riguardano soprattutto filiazione e famiglia. Nessuno dei quattro testi controllati, de Vauplane, Olson, Colson e Cador, confronta il contenuto delle parti discusse con lui e senza di lui.
+  claim_type: fatto
+  sources:
+  - ref: 'Hubert de Vauplane, «Le Conseil d''État et la rédaction du code civil: le cas de Berlier», conferenza, 18 novembre 2024, Conseil d''État'
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: avvocato; dipende da Locré e Thibaudeau
+    locator: «pour l'essentiel, il s'agit de celles sur la filiation et le droit de la famille» — https://conseil-etat.fr/Media/actualites/documents/2024/octobre-2024/livre-participant_colloque_code-civil
+    access: aperta
+  - ref: Terry Olson, Le Conseil d'État napoléonien, Histoire et mémoire n. 9, Conseil d'État
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: magistrato del Conseil d'État; pubblicazione della stessa istituzione
+    locator: passo sul diritto di filiazione — https://conseil-etat.fr/content/download/224049/file/HM%209%20-%20Le%20Conseil%20d%27Etat%20napol%C3%A9onien.pdf
+    access: aperta
+  - ref: Bruno Colson, «Napoléon et l'élaboration du Code de commerce (1805-1807)», in Liber amicorum Michel Coipel, Kluwer, 2004
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico dell'Università di Namur
+    locator: introduzione — https://pure.unamur.be/ws/files/38576832/napoleon.pdf
+    access: aperta
+  - ref: Alix Cador, «Cambacérès et les trois projets de Code civil de la Révolution», napoleon.org
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: sintesi che cita Halpérin, L'impossible Code civil
+    locator: intera pagina — https://www.napoleon.org/histoire-des-2-empires/articles/cambaceres-et-les-trois-projets-de-code-civil-de-la-revolution/
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'risposta alla domanda di specificità: l''esperimento esiste, ma qui non è stato misurato'
+  limitations: Il silenzio vale solo per questi quattro testi. Martin e Halpérin, L'impossible Code civil, non sono stati aperti.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C18
+  claim: 'Colson: Bonaparte non fu «ni l''inspirateur ni le rédacteur mais bien le catalyseur» del Codice; non sapeva condurre una discussione giuridica, ma impediva ai dibattiti di arenarsi e obbligava a decidere.'
+  claim_type: interpretazione
+  sources:
+  - ref: Bruno Colson, «Napoléon et l'élaboration du Code de commerce (1805-1807)», in Liber amicorum Michel Coipel, Kluwer, 2004
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico dell'Università di Namur
+    locator: introduzione — https://pure.unamur.be/ws/files/38576832/napoleon.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'che cosa è suo: la fretta e l''arrivo in fondo'
+  limitations: 'Colson scrive del Codice di commercio: sul Codice civile il giudizio è una premessa, senza prove proprie.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C19
+  claim: 'Il 4 vendemmiaio anno X (26 settembre 1801) Bonaparte chiede: «Est-ce que vous ne ferez pas promettre obéissance par la femme ?» Vuole una formula, pronunciata dall''ufficiale, che contenga «la promesse d''obéissance et de fidélité par la femme»; la cerimonia civile «est trop sec», ci vuole qualcosa come la predica dei preti.'
+  claim_type: citazione
+  sources:
+  - ref: '[Antoine-Claire Thibaudeau], Mémoires sur le Consulat, 1799 à 1804, par un ancien conseiller d''État, Ponthieu, Paris, 1827'
+    type: primaria
+    temporal_proximity: circa 25 anni dopo le sedute; appunti di un presente
+    independence: consigliere di Stato, poi in rotta con Napoleone; pubblica le parole «proprie» accanto al verbale stampato
+    locator: p. 433 — https://archive.org/details/mmoiressurleco00thibuoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la cosa che voleva e non ottenne: una promessa in bocca alla sposa'
+  limitations: È il ricordo di Thibaudeau, pubblicato 26 anni dopo; il verbale stampato di quella seduta non è stato confrontato parola per parola.
+  supports_hypotheses:
+  - H2
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C20
+  claim: 'Nel testo finale la sposa non promette niente: l''articolo 75 fa leggere agli sposi il capitolo sui diritti e i doveri, e l''articolo 213 dice «Le mari doit protection à sa femme, la femme obéissance à son mari».'
+  claim_type: citazione
+  sources:
+  - ref: Code civil des Français, édition originale et seule officielle, Imprimerie de la République, Paris, an XII (1804), trascrizione Wikisource
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo di legge
+    locator: Livre I, Titre II, art. 75; Titre V, art. 213 — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: da una promessa chiesta a una lettura
+  limitations: 'Che l''articolo 75 sia la risposta alla sua richiesta è una deduzione: nei passi letti di Thibaudeau il legame non è scritto.'
+  supports_hypotheses:
+  - H2
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C21
+  claim: 'L''obbedienza della moglie era già nel progetto portato in seduta. Il 5 vendemmiaio (27 settembre 1801) Cretet domanda se le leggi l''abbiano mai imposta; Bonaparte: «L''Ange l''a dit à Adam et Ève», «Ce mot-là est bon pour Paris surtout où les femmes se croient en droit de faire ce qu''elles veulent». Propone di aggiungere che la moglie non è padrona di vedere chi non piace al marito: nell''articolo non c''è.'
+  claim_type: citazione
+  sources:
+  - ref: '[Antoine-Claire Thibaudeau], Mémoires sur le Consulat, 1799 à 1804, par un ancien conseiller d''État, Ponthieu, Paris, 1827'
+    type: primaria
+    temporal_proximity: circa 25 anni dopo le sedute; appunti di un presente
+    independence: consigliere di Stato, poi in rotta con Napoleone; pubblica le parole «proprie» accanto al verbale stampato
+    locator: pp. 435-436 — https://archive.org/details/mmoiressurleco00thibuoft
+    access: aperta
+  - ref: Code civil des Français, édition originale et seule officielle, Imprimerie de la République, Paris, an XII (1804), trascrizione Wikisource
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo di legge
+    locator: Titre V, art. 213 — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: non è lui a mettere l'obbedienza; è lui a volerne di più
+  limitations: Ricordo del 1827.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses:
+  - H3
+  verification_status: verificato
+- claim_id: C22
+  claim: 'Il 14 vendemmiaio anno X (6 ottobre 1801) Bonaparte difende un divorzio più facile di quello voluto dai giuristi: «Je ne trouve rien de plus funeste qu''un mauvais mariage ou un divorce déshonorant». Tronchet e Bigot sono contrari. Portalis: «Si nous avions affaire à un peuple neuf, je ne l''établirais pas.»'
+  claim_type: citazione
+  sources:
+  - ref: '[Antoine-Claire Thibaudeau], Mémoires sur le Consulat, 1799 à 1804, par un ancien conseiller d''État, Ponthieu, Paris, 1827'
+    type: primaria
+    temporal_proximity: circa 25 anni dopo le sedute; appunti di un presente
+    independence: consigliere di Stato, poi in rotta con Napoleone; pubblica le parole «proprie» accanto al verbale stampato
+    locator: pp. 436-441 — https://archive.org/details/mmoiressurleco00thibuoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la seduta sul divorzio
+  limitations: Parole riportate da Thibaudeau nel 1827; il verbale stampato è più sobrio.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C23
+  claim: Il 4 gennaio 1802 (14 nevoso anno X) si discute l'articolo per cui il divorzio consensuale non è ammesso dopo vent'anni di matrimonio né quando la moglie ha quarantacinque anni. «Le Premier Consul pense que le divorce par consentement mutuel ne doit être limité, ni par la durée du mariage, ni par l'âge des époux.» Il Consiglio toglie il limite d'età della moglie e lascia quello dei vent'anni.
+  claim_type: citazione
+  sources:
+  - ref: Pierre-Antoine Fenet, Recueil complet des travaux préparatoires du Code civil, vol. IX, Paris, 1827
+    type: primaria
+    temporal_proximity: raccolta del 1827 di verbali ufficiali stampati dal 1801
+    independence: verbale ufficiale di Locré, ripulito prima della stampa
+    locator: pp. 404-405, discussione dell'art. 48 — https://archive.org/details/recueilcompletde09fene
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'scena centrale della stanza: chiede di togliere proprio la regola che nel 1809 gli sarebbe servita'
+  limitations: È il verbale ufficiale, ripulito. Nella stessa seduta un altro articolo, passato senza discussione, chiede ancora una moglie sotto i quarantacinque anni (p. 410).
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C24
+  claim: Il limite dei quarantacinque anni ricompare nella redazione finale dell'11 novembre 1802 (20 brumaio anno XI) e diventa l'articolo 277. Le osservazioni del Tribunato stampate da Fenet non lo chiedono in quel punto; né queste né il verbale finale, nelle pagine lette, dicono chi lo rimise e perché.
+  claim_type: fatto
+  sources:
+  - ref: Pierre-Antoine Fenet, Recueil complet des travaux préparatoires du Code civil, vol. IX, Paris, 1827
+    type: primaria
+    temporal_proximity: raccolta del 1827 di verbali ufficiali stampati dal 1801
+    independence: verbale ufficiale di Locré, ripulito prima della stampa
+    locator: pp. 432-446 e 461 — https://archive.org/details/recueilcompletde09fene
+    access: aperta
+  - ref: Code civil des Français, édition originale et seule officielle, Imprimerie de la République, Paris, an XII (1804), trascrizione Wikisource
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo di legge
+    locator: Livre I, Titre VI, art. 277 — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: aveva vinto, e la regola tornò
+  limitations: Il silenzio vale solo per le pagine di Fenet lette. La spiegazione può essere altrove, per esempio in Locré.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C25
+  claim: 'Il 16 ottobre 1801 (24 vendemmiaio) il Consiglio vota su quale progetto di divorzio discutere: parità. Bonaparte fa ripetere il voto e passa il progetto di Boulay, non quello di Berlier che secondo Regnaud conteneva il sistema del Primo console.'
+  claim_type: fatto
+  sources:
+  - ref: Pierre-Antoine Fenet, Recueil complet des travaux préparatoires du Code civil, vol. IX, Paris, 1827
+    type: primaria
+    temporal_proximity: raccolta del 1827 di verbali ufficiali stampati dal 1801
+    independence: verbale ufficiale di Locré, ripulito prima della stampa
+    locator: pp. 298-312 — https://archive.org/details/recueilcompletde09fene
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: una sconfitta possibile, sobria
+  limitations: Il verbale non dice come votò lui.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C26
+  claim: 'Thibaudeau dà le parole «proprie» del Primo console accanto alla versione stampata, più grave. Bonaparte stesso, sui verbali: «J''ai pu ne pas parler comme le citoyen Tronchet». Fra le battute che nella stampa cambiano: «L''adultère n''est pas un phénomène, c''est une affaire de canapé, il est très-commun».'
+  claim_type: citazione
+  sources:
+  - ref: '[Antoine-Claire Thibaudeau], Mémoires sur le Consulat, 1799 à 1804, par un ancien conseiller d''État, Ponthieu, Paris, 1827'
+    type: primaria
+    temporal_proximity: circa 25 anni dopo le sedute; appunti di un presente
+    independence: consigliere di Stato, poi in rotta con Napoleone; pubblica le parole «proprie» accanto al verbale stampato
+    locator: pp. 412-413 e 446-449 — https://archive.org/details/mmoiressurleco00thibuoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'le battute vengono dal ricordo, non dal verbale: dirlo una volta'
+  limitations: 'I verbali manoscritti sono bruciati nel 1871: il confronto con l''originale non è più possibile.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C27
+  claim: 'Nel dicembre 1801 (24 frimaio anno X), discutendo dell''errore sulla persona, Bonaparte porta l''esempio di «une femme brune, qui m''était bien connue depuis six mois»; Cambacérès oppone un militare che voleva una donna brutta e povera e se ne trova una bella e ricca. Bonaparte: «on se marie corps à corps».'
+  claim_type: citazione
+  sources:
+  - ref: '[Antoine-Claire Thibaudeau], Mémoires sur le Consulat, 1799 à 1804, par un ancien conseiller d''État, Ponthieu, Paris, 1827'
+    type: primaria
+    temporal_proximity: circa 25 anni dopo le sedute; appunti di un presente
+    independence: consigliere di Stato, poi in rotta con Napoleone; pubblica le parole «proprie» accanto al verbale stampato
+    locator: pp. 431-433 — https://archive.org/details/mmoiressurleco00thibuoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il centro comico della stanza
+  limitations: 'Il «j''ai épousé» che precede è un''ipotesi di scuola, non un racconto di sé. Il giorno è ricostruito da una scansione difettosa di Thibaudeau e dalla data che Fenet dà per la seduta. Il verbale di quella discussione, dice Thibaudeau, non fu stampato: resta solo il ricordo del 1827.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C28
+  claim: Un foglio realista clandestino, L'Invisible, scrisse che Bonaparte progettava di divorziare perché la moglie non poteva dargli eredi. Un giorno Fouché, ministro della polizia, gliene consegnò un numero; lui lo lesse ad alta voce davanti a più persone e parve riderne.
+  claim_type: fatto
+  sources:
+  - ref: '[Antoine-Claire Thibaudeau], Mémoires sur le Consulat, 1799 à 1804, par un ancien conseiller d''État, Ponthieu, Paris, 1827'
+    type: primaria
+    temporal_proximity: circa 25 anni dopo
+    independence: consigliere di Stato, poi in rotta con Napoleone; non dice se era presente né da chi lo sa
+    locator: 'p. 143, cap. X: «Fouché lui en remit un jour un numéro où l''on disait qu''il projetait de divorcer, parce que sa femme ne pouvait pas lui donner d''héritiers. Il le lut tout haut en présence de plusieurs personnes et eut l''air d''en rire» — https://archive.org/details/mmoiressurleco00thibuoft'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la voce sul divorzio per mancanza di figli era stampata, e lui ne rideva davanti ad altri; la scena non si può mettere in una seduta del Consiglio
+  limitations: 'Una sola testimonianza, senza data né luogo. Thibaudeau non nomina il Consiglio di Stato; dei presenti nomina soltanto Roederer, che coglie l''occasione per attaccare Fouché. Il Consiglio compare a p. 144 per un altro foglio, un bollettino manoscritto di cui Bonaparte parla «dans son cabinet, devant le conseil d''état»: sono due episodi diversi.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C29
+  claim: 'Il Consiglio sedeva alle Tuileries in una sala lunga accanto alla cappella: tavoli ai due lati, i consiglieri con il nome su un cartoncino, in fondo la poltrona di Napoleone su una pedana di uno o due gradini e un tavolino con carta, penne e temperini.'
+  claim_type: fatto
+  sources:
+  - ref: Jean Tulard, «La récréation du Conseil d'État», napoleon.org
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: storico; cita per esteso Las Cases, che era stato membro del Consiglio
+    locator: citazione di Las Cases, Mémorial — https://www.napoleon.org/histoire-des-2-empires/articles/la-recreation-du-conseil-detat/
+    access: aperta
+  - ref: '[Privat Joseph Claramond Pelet de la Lozère], Opinions de Napoléon sur divers sujets de politique et d''administration, Paris (copia digitale datata 1838)'
+    type: primaria
+    temporal_proximity: circa 30 anni dopo
+    independence: testimone diretto, membro del Consiglio sotto l'Impero; OCR molto rovinato
+    locator: prefazione — https://archive.org/download/Napoleon07LannexionDeLeglise/
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'aspetto della stanza
+  limitations: Las Cases e Pelet descrivono il Consiglio dell'Impero. Per il 1801-1802 la disposizione è solo probabile.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C30
+  claim: Pelet racconta sedute a Saint-Cloud dalle nove del mattino alle cinque di sera con un quarto d'ora di pausa, e l'arcicancelliere Cambacérès che avvertiva Napoleone dell'ora tarda.
+  claim_type: fatto
+  sources:
+  - ref: '[Privat Joseph Claramond Pelet de la Lozère], Opinions de Napoléon sur divers sujets de politique et d''administration, Paris (copia digitale datata 1838)'
+    type: primaria
+    temporal_proximity: circa 30 anni dopo
+    independence: testimone diretto, membro del Consiglio sotto l'Impero; OCR molto rovinato
+    locator: prefazione, pp. 8-9 — https://archive.org/download/Napoleon07LannexionDeLeglise/
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la fretta e la resistenza
+  limitations: Riguarda l'Impero, non il Codice civile.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C31
+  claim: Napoleone dava colpi di temperino al bracciolo della poltrona, scarabocchiava, a volte si addormentava, e allora Cambacérès prendeva la guida.
+  claim_type: fatto
+  sources:
+  - ref: Jean Tulard, «La récréation du Conseil d'État», napoleon.org
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: storico; cita per esteso Las Cases, che era stato membro del Consiglio
+    locator: paragrafo sulle abitudini in Consiglio — https://www.napoleon.org/histoire-des-2-empires/articles/la-recreation-du-conseil-detat/
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: un gesto, detto come racconto
+  limitations: Tulard non dà la fonte nel passo letto. Ribalta la scena prevista dei consiglieri che dormono e lui no.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C32
+  claim: 'Dopo il rifiuto dei primi titoli da parte delle assemblee, nel 1802 il Tribunato viene epurato: ne escono venti membri, fra cui Say, Constant e Daunou. Poi il Codice passa a larga maggioranza.'
+  claim_type: fatto
+  sources:
+  - ref: Bernard Beignier, «Portalis et le droit naturel dans le Code civil», Revue d'histoire des facultés de droit, 1988 (letto nei passi citati dal notebook NotebookLM del libro, fonte «C10 -»)
+    type: secondaria
+    temporal_proximity: quasi due secoli dopo
+    independence: giurista, favorevole a Portalis
+    locator: 'notebook, risposta 1: epurazione del Tribunato'
+    access: aperta
+  - ref: Sénat, Bibliothèque, Le Code civil, grande œuvre de Napoléon, Paris, 2004 (letto nei passi citati dal notebook NotebookLM del libro, fonte «C10 -»)
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: opuscolo istituzionale per il bicentenario
+    locator: 'notebook, risposte 1, 2 e 5: cronologia del 1802'
+    access: aperta
+  - ref: Assemblée nationale, Le Code civil, giornale dell'esposizione per il bicentenario, n. 2
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: istituzionale
+    locator: pagina sul Consolato — https://www.assemblee-nationale.fr/evenements/code-civil/journal-2.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: come fece ad arrivare in fondo
+  limitations: Letto nei passi del notebook e in un opuscolo istituzionale.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C33
+  claim: 'In una seduta sulle colonie Bonaparte risponde a Truguet: «Je suis pour les blancs, parce que je suis blanc; je n''en ai pas d''autre raison, et celle-là est la bonne. Comment a-t-on pu accorder la liberté à des Africains, à des hommes qui n''avaient aucune civilisation».'
+  claim_type: citazione
+  sources:
+  - ref: '[Antoine-Claire Thibaudeau], Mémoires sur le Consulat, 1799 à 1804, par un ancien conseiller d''État, Ponthieu, Paris, 1827'
+    type: primaria
+    temporal_proximity: circa 25 anni dopo le sedute; appunti di un presente
+    independence: consigliere di Stato, poi in rotta con Napoleone; pubblica le parole «proprie» accanto al verbale stampato
+    locator: pp. 116-121 — https://archive.org/details/mmoiressurleco00thibuoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la stessa stanza, le stesse sedie
+  limitations: 'Thibaudeau non dà la data: discussione su un progetto di camere d''agricoltura nelle colonie. Non si può scrivere «nel maggio del 1802».'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C34
+  claim: Il 27 aprile 1802 (7 floreale anno X) Bonaparte manda a Cambacérès gli appunti per cinque progetti, uno per la Guadalupa, da avere pronti «après-demain»; la nota allegata sottopone i neri non compresi in una lista ai regolamenti che nel 1789 componevano «le code noir des colonies».
+  claim_type: citazione
+  sources:
+  - ref: Correspondance de Napoléon Ier, publiée par ordre de l'empereur Napoléon III, vol. VII
+    type: primaria
+    temporal_proximity: lettera coeva; edizione degli anni Sessanta dell'Ottocento
+    independence: edizione ufficiale del Secondo Impero, che omise lettere scomode; questa c'è
+    locator: nn. 6053-6054, pp. 444-446 — https://archive.org/details/correspondancede07napouoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il comando è suo, scritto, e arriva sul tavolo di Cambacérès
+  limitations: È un progetto, non un atto; il testo finale fu diverso.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C35
+  claim: La legge del 20 maggio 1802 (30 floreale anno X) mantiene la schiavitù nelle colonie restituite dal trattato di Amiens, dove non era stata abolita. Non riguarda la Guadalupa.
+  claim_type: fatto
+  sources:
+  - ref: Jean-François Niort e Jérémy Richard, «À propos de la découverte de l'arrêté consulaire du 16 juillet 1802 et du rétablissement de l'ancien ordre colonial (spécialement de l'esclavage) à la Guadeloupe», Bulletin de la Société d'histoire de la Guadeloupe, n. 152, 2009, pp. 31-59
+    type: secondaria
+    temporal_proximity: due secoli dopo; pubblica gli atti dalle Archives nationales
+    independence: 'storici del diritto dell''Università delle Antille; tesi dichiarata: l''atto era illegale'
+    locator: analisi della legge, artt. 1-4 — http://calamar.univ-ag.fr/cagi/NiortArrete1802.pdf
+    access: aperta
+  - ref: 'Fondation Napoléon, Point d''histoire: Napoléon et l''esclavage, 2020'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: Fondation Napoléon
+    locator: sezione sulla legge del 1802 — https://www.napoleon.org/wp-content/uploads/2020/12/pointhistoirenapoleonesclavage2020.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: tenere separate le due decisioni
+  limitations: Testo della legge letto negli studi di Niort e della Fondation Napoléon, non nel Bulletin des lois.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H3
+  verification_status: verificato
+- claim_id: C36
+  claim: 'Il ritorno della schiavitù in Guadalupa è in un decreto consolare del 16 luglio 1802 (27 messidoro anno X): la colonia sarà retta «par les mêmes lois qui y étaient en vigueur en 1789». Il testo non contiene la parola «esclavage», non fu stampato nel Bulletin des lois e fu ritrovato alla fine del 2007; la minuta ha per titolo «concernant le rétablissement de l''Esclavage à la Guadeloupe».'
+  claim_type: fatto
+  sources:
+  - ref: Jean-François Niort e Jérémy Richard, «À propos de la découverte de l'arrêté consulaire du 16 juillet 1802 et du rétablissement de l'ancien ordre colonial (spécialement de l'esclavage) à la Guadeloupe», Bulletin de la Société d'histoire de la Guadeloupe, n. 152, 2009, pp. 31-59
+    type: secondaria
+    temporal_proximity: due secoli dopo; pubblica gli atti dalle Archives nationales
+    independence: 'storici del diritto dell''Università delle Antille; tesi dichiarata: l''atto era illegale'
+    locator: testo del decreto e commento — http://calamar.univ-ag.fr/cagi/NiortArrete1802.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un'altra pagina che non dice la parola
+  limitations: 'Gli autori sostengono che fosse illegale: è la loro tesi. La minuta porta la formula «Le Conseil d''État entendu»; se il Consiglio ne abbia discusso davvero non è stabilito nei passi letti.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C37
+  claim: Il decreto arrivò sull'isola nel settembre 1802 e vi fu pubblicato soltanto nel maggio 1803. Già il 17 luglio 1802 il generale Richepance aveva riservato ai bianchi il titolo di cittadino francese; a Basse-Terre la parola «citoyen» sparisce dagli atti di stato civile dalla fine di maggio 1802.
+  claim_type: fatto
+  sources:
+  - ref: Jean-François Niort e Jérémy Richard, «À propos de la découverte de l'arrêté consulaire du 16 juillet 1802 et du rétablissement de l'ancien ordre colonial (spécialement de l'esclavage) à la Guadeloupe», Bulletin de la Société d'histoire de la Guadeloupe, n. 152, 2009, pp. 31-59
+    type: secondaria
+    temporal_proximity: due secoli dopo; pubblica gli atti dalle Archives nationales
+    independence: 'storici del diritto dell''Università delle Antille; tesi dichiarata: l''atto era illegale'
+    locator: cronologia e note 90-92 — http://calamar.univ-ag.fr/cagi/NiortArrete1802.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il registro che perde una parola
+  limitations: Riguarda i registri di Basse-Terre; per il resto dell'isola la data può cambiare.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C38
+  claim: La riconquista della Guadalupa finì il 28 maggio 1802, quando Louis Delgrès e circa trecento compagni si fecero saltare in aria al Matouba. Seguirono 250 condanne a morte e, secondo Lentz, massacri con diverse migliaia di vittime e circa cinquemila neri espulsi.
+  claim_type: fatto
+  sources:
+  - ref: Thierry Lentz, «La politique consulaire aux Antilles», napoleon.org
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico, direttore della Fondation Napoléon
+    locator: paragrafi sulla Guadalupa — https://www.napoleon.org/histoire-des-2-empires/articles/la-politique-consulaire-aux-antilles
+    access: aperta
+  - ref: Fondation pour la mémoire de l'esclavage, dossier pedagogico sul 1802, 2021
+    type: terziaria
+    temporal_proximity: oltre due secoli dopo
+    independence: istituzione di memoria, di impostazione diversa dalla Fondation Napoléon
+    locator: pagina su Delgrès — https://memoire-esclavage.org/sites/default/files/2021-10/Dos%20pedago%20retablissement%20esclavage%201802%20FME2021.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: Delgrès in poche righe
+  limitations: Le cifre delle vittime sono stime. Nella pagina di Lentz un «5 mai 1801» è un refuso per 1802.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C39
+  claim: In un registro coloniale del 13 dicembre 1802 è descritta «Victoire, négresse Ibo provenant des prises, 25, taille de quatre pieds huit pouces, front ordinaire, yeux grands et gros», con i segni del suo paese sulla schiena, alle tempie e sul ventre; vale 1.630 livres. Era fra gli africani liberati dalle navi negriere, spesso ribattezzati, e lo Stato francese li vendette.
+  claim_type: citazione
+  sources:
+  - ref: Laurent Dubois, «La restauration de l'esclavage en Guadeloupe, 1802-1803», Cahiers du Brésil contemporain, n. 53/54, 2003, pp. 149-161
+    type: secondaria
+    temporal_proximity: due secoli dopo; trascrive registri coloniali (CAOM)
+    independence: storico delle Antille; lavora sugli archivi
+    locator: p. 161, dal registro CAOM C7A 81 — http://www.revues.msh-paris.fr/vernumpub/08-Dubois%20laurent.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la persona con un nome: una descrizione d''inventario al posto di un atto di stato civile'
+  limitations: 'Il nome può essere quello del battesimo: Dubois lo dice del gruppo, non di lei. «25» è verosimilmente l''età. Che cosa le accadde dopo non è detto.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C40
+  claim: 'Il 19 agosto 1802 un atto notarile chiama «vente» la cessione della mulatta Thérèse da parte della cittadina Élisabeth, vedova Orange: la parola torna prima che il decreto consolare sia pubblicato sull''isola.'
+  claim_type: fatto
+  sources:
+  - ref: Jean-François Niort e Jérémy Richard, «À propos de la découverte de l'arrêté consulaire du 16 juillet 1802 et du rétablissement de l'ancien ordre colonial (spécialement de l'esclavage) à la Guadeloupe», Bulletin de la Société d'histoire de la Guadeloupe, n. 152, 2009, pp. 31-59
+    type: secondaria
+    temporal_proximity: due secoli dopo; pubblica gli atti dalle Archives nationales
+    independence: 'storici del diritto dell''Università delle Antille; tesi dichiarata: l''atto era illegale'
+    locator: note 90-92 e 128, da Régent — http://calamar.univ-ag.fr/cagi/NiortArrete1802.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: seconda persona possibile, con un atto
+  limitations: Notizia di seconda mano, da Régent.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C41
+  claim: Un decreto locale del 17 settembre 1803 ristabilisce i registri degli schiavi e li esclude dallo stato civile.
+  claim_type: fatto
+  sources:
+  - ref: Jean-François Niort e Jérémy Richard, «À propos de la découverte de l'arrêté consulaire du 16 juillet 1802 et du rétablissement de l'ancien ordre colonial (spécialement de l'esclavage) à la Guadeloupe», Bulletin de la Société d'histoire de la Guadeloupe, n. 152, 2009, pp. 31-59
+    type: secondaria
+    temporal_proximity: due secoli dopo; pubblica gli atti dalle Archives nationales
+    independence: 'storici del diritto dell''Università delle Antille; tesi dichiarata: l''atto era illegale'
+    locator: note 90-92 e 128 — http://calamar.univ-ag.fr/cagi/NiortArrete1802.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: chi esce dal registro
+  limitations: Notizia tratta da note, non dal testo del decreto locale.
+  supports_hypotheses:
+  - H3
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C42
+  claim: 'Il Codice civile entra in vigore in Guadalupa il 9 novembre 1805, per i bianchi e, soltanto fra loro, per i liberi di colore: vietati matrimoni, adozioni, riconoscimenti, donazioni e testamenti fra gli uni e gli altri. Gli schiavi restano sotto il Codice nero e aspettano il 1848.'
+  claim_type: fatto
+  sources:
+  - ref: Jean-François Niort e Jérémy Richard, «À propos de la découverte de l'arrêté consulaire du 16 juillet 1802 et du rétablissement de l'ancien ordre colonial (spécialement de l'esclavage) à la Guadeloupe», Bulletin de la Société d'histoire de la Guadeloupe, n. 152, 2009, pp. 31-59
+    type: secondaria
+    temporal_proximity: due secoli dopo; pubblica gli atti dalle Archives nationales
+    independence: 'storici del diritto dell''Università delle Antille; tesi dichiarata: l''atto era illegale'
+    locator: pp. 55-57 — http://calamar.univ-ag.fr/cagi/NiortArrete1802.pdf
+    access: aperta
+  - ref: Assemblée nationale, Le Code civil, giornale dell'esposizione per il bicentenario, n. 3
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: istituzionale
+    locator: paragrafo su Codice e schiavitù — https://www.assemblee-nationale.fr/evenements/code-civil/journal-3.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: '«tutti» misurato: lo stesso libro, tre categorie'
+  limitations: I divieti sono riassunti da Niort, che cita il discorso del commissario Bertolio.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C43
+  claim: 'Che sia stata Giuseppina a volere il ritorno della schiavitù è un racconto senza prove note: secondo la Fondation pour la mémoire de l''esclavage niente nelle testimonianze dei contemporanei né nella sua corrispondenza ve la lega.'
+  claim_type: attribuzione
+  sources:
+  - ref: Fondation pour la mémoire de l'esclavage, dossier pedagogico sul 1802, 2021
+    type: terziaria
+    temporal_proximity: oltre due secoli dopo
+    independence: istituzione di memoria, di impostazione diversa dalla Fondation Napoléon
+    locator: paragrafo su Joséphine — https://memoire-esclavage.org/sites/default/files/2021-10/Dos%20pedago%20retablissement%20esclavage%201802%20FME2021.pdf
+    access: aperta
+  - ref: Thierry Lentz, «La politique consulaire aux Antilles», napoleon.org
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico, direttore della Fondation Napoléon
+    locator: nota 13 — https://www.napoleon.org/histoire-des-2-empires/articles/la-politique-consulaire-aux-antilles
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: da lasciare fuori o smentire in mezza frase
+  limitations: L'assenza di prove riguarda i documenti indicati dalla fondazione; la famiglia di Giuseppina possedeva schiavi in Martinica.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C44
+  claim: Haiti si diede un Codice civile promulgato dal presidente Boyer il 27 marzo 1825 e in vigore dal 1° maggio 1826, modellato su quello francese. Prima ancora, nel 1812, Christophe aveva emanato il Code Henry.
+  claim_type: data
+  sources:
+  - ref: Iterio di Camillo, La codificazione di Haiti. Dal Code Henry al Codice civile del 1825, Sapienza Università Editrice, Roma, 2025
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico del diritto; usa la raccolta di Linstant de Pradine
+    locator: pp. 55-56 — https://www.editricesapienza.it/sites/default/files/6391_9788893773539_La_codificazione_di_Haiti_eBook.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un paese nato contro il suo esercito prende il suo libro
+  limitations: '«Una ventina d''anni dopo» il 1802 è giusto: ventitré.'
+  supports_hypotheses:
+  - H3
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C45
+  claim: Nel codice di Haiti la moglie deve obbedienza al marito con le parole francesi (art. 197). Le norme sulla famiglia ricalcano quelle del 1804, ma manca la separazione dei coniugi; nelle campagne era diffusa un'unione di fatto, il plaçage, che il codice ignorava.
+  claim_type: fatto
+  sources:
+  - ref: Iterio di Camillo, La codificazione di Haiti. Dal Code Henry al Codice civile del 1825, Sapienza Università Editrice, Roma, 2025
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico del diritto; usa la raccolta di Linstant de Pradine
+    locator: pp. 99-101 — https://www.editricesapienza.it/sites/default/files/6391_9788893773539_La_codificazione_di_Haiti_eBook.pdf
+    access: aperta
+  - ref: «La législation haïtienne à l'épreuve de la violence conjugale», tesi su memoireonline.com
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: lavoro di studente, cita gli articoli del codice
+    locator: citazione dell'art. 197 — https://www.memoireonline.com/11/13/7963/m_La-legislation-hatienne--l-epreuve-de-la-violence-conjugale13.html
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cosa si copiò
+  limitations: L'articolo 197 è letto in una tesi in rete, non nel codice.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C46
+  claim: 'Il duca d''Enghien arrivò a Vincennes il 20 marzo 1804 alle cinque e mezza di sera e fu «jugé et fusillé à 3 heures du matin» del 21: così il rapporto del comandante del castello, Harel, a Réal.'
+  claim_type: data
+  sources:
+  - ref: Andréa Davy-Rousseau, «Autour de la mort du duc d'Enghien», Revue du Souvenir Napoléonien, su napoleon.org
+    type: secondaria
+    temporal_proximity: quasi due secoli dopo
+    independence: racconto divulgativo di area napoleonica, con dialoghi senza nota; riporta il rapporto Harel
+    locator: testo del rapporto Harel — https://www.napoleon.org/histoire-des-2-empires/articles/autour-de-la-mort-du-duc-d-enghien/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: gli orari della notte
+  limitations: Il rapporto è letto in un articolo divulgativo. Chateaubriand, da Dupin, dà l'ingresso davanti ai giudici alle due.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C47
+  claim: 'Nella minuta del giudizio l''articolo e la legge sono in bianco: «lui a appliqué l''article … de la loi du … ainsi conçu … et en conséquence l''a condamné à la peine de mort». Nessun difensore, nessun testimone, nessuna firma del cancelliere.'
+  claim_type: citazione
+  sources:
+  - ref: Ministère de la Justice, «Procès du duc d'Enghien», testo del giudizio e commento
+    type: primaria
+    temporal_proximity: trascrizione di un atto coevo
+    independence: ministero francese; il commento accoglie anche una lettera di grazia non provata
+    locator: 'testo del giudizio: «les blancs laissés à la fin du jugement sont d''origine» — https://www.justice.gouv.fr/actualites/actualite/proces-du-duc-denghien'
+    access: aperta
+  - ref: François-René de Chateaubriand, Mémoires d'outre-tombe, parte II, libro III (cita per esteso Dupin e Hulin, 1823)
+    type: primaria
+    temporal_proximity: cita opuscoli del 1823, 19 anni dopo; Hulin era il presidente dei giudici
+    independence: Chateaubriand è un nemico politico; Hulin si difende; Dupin è un avvocato che accusa
+    locator: citazione del giudizio e di Dupin, 1823 — https://fr.wikisource.org/wiki/M%C3%A9moires_d%E2%80%99outre-tombe/Deuxi%C3%A8me_partie/Livre_III
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: lo spazio bianco c'è, ed è nell'originale
+  limitations: 'La minuta non è stata vista in immagine: si legge nella trascrizione del ministero e in Dupin, citato da Chateaubriand.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C48
+  claim: Le redazioni sono due. Nella prima, con gli spazi bianchi, si ordina l'esecuzione «de suite»; Hulin, presidente dei giudici, nel 1823 sostiene che l'unica vera è la seconda, che ordinava soltanto di leggere subito la sentenza al condannato.
+  claim_type: fatto
+  sources:
+  - ref: François-René de Chateaubriand, Mémoires d'outre-tombe, parte II, libro III (cita per esteso Dupin e Hulin, 1823)
+    type: primaria
+    temporal_proximity: cita opuscoli del 1823, 19 anni dopo; Hulin era il presidente dei giudici
+    independence: Chateaubriand è un nemico politico; Hulin si difende; Dupin è un avvocato che accusa
+    locator: citazione di Hulin, Explications offertes aux hommes impartiaux, 1823, e di Dupin — https://fr.wikisource.org/wiki/M%C3%A9moires_d%E2%80%99outre-tombe/Deuxi%C3%A8me_partie/Livre_III
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: dire «nella prima stesura», non «nel verdetto» in generale
+  limitations: Hulin si difende diciannove anni dopo, sotto i Borboni. Il testo della seconda stesura non è stato letto.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C49
+  claim: 'Hulin racconta che stava scrivendo al Primo console per riferire la richiesta di colloquio del principe, quando un uomo gli tolse la penna: «Votre affaire est finie … maintenant cela me regarde».'
+  claim_type: citazione
+  sources:
+  - ref: François-René de Chateaubriand, Mémoires d'outre-tombe, parte II, libro III (cita per esteso Dupin e Hulin, 1823)
+    type: primaria
+    temporal_proximity: cita opuscoli del 1823, 19 anni dopo; Hulin era il presidente dei giudici
+    independence: Chateaubriand è un nemico politico; Hulin si difende; Dupin è un avvocato che accusa
+    locator: citazione di Hulin, 1823 — https://fr.wikisource.org/wiki/M%C3%A9moires_d%E2%80%99outre-tombe/Deuxi%C3%A8me_partie/Livre_III
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: una penna tolta di mano; da attribuire a Hulin
+  limitations: 'Testimonianza interessata e tarda: scarica la colpa su un altro.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C50
+  claim: Il 21 marzo 1804 (30 ventoso anno XII) la legge che riunisce le leggi civili in un solo Codice è votata; è promulgata il 31 marzo (10 germinale). L'articolo 7 toglie forza alle leggi romane, alle ordinanze e alle usanze nelle materie del Codice.
+  claim_type: data
+  sources:
+  - ref: Code civil des Français, édition originale et seule officielle, Imprimerie de la République, Paris, an XII (1804), trascrizione Wikisource
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo di legge
+    locator: 'Loi sur la réunion des lois civiles: «Décrété le 30 Ventôse an XII. Promulgué le 10 Germinal suivant»; art. 7 — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: «quel giorno si vota», mai «entra in vigore»
+  limitations: Le singole leggi erano già state votate e promulgate una per una dal marzo 1803.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C51
+  claim: 'Cambacérès si oppose al rapimento e Bonaparte gli avrebbe risposto: «Vous êtes devenu bien avare du sang des Bourbons !»'
+  claim_type: citazione
+  sources:
+  - ref: Andréa Davy-Rousseau, «Autour de la mort du duc d'Enghien», Revue du Souvenir Napoléonien, su napoleon.org
+    type: secondaria
+    temporal_proximity: quasi due secoli dopo
+    independence: racconto divulgativo di area napoleonica, con dialoghi senza nota; riporta il rapporto Harel
+    locator: racconto del consiglio — https://www.napoleon.org/histoire-des-2-empires/articles/autour-de-la-mort-du-duc-d-enghien/
+    access: aperta
+  - ref: Jean-Jacques-Régis de Cambacérès, Mémoires inédits, a cura di Laurence Chatel de Brancion, Perrin, 1999
+    type: primaria
+    temporal_proximity: memorie scritte dopo i fatti
+    independence: parte in causa
+    locator: non accessibile; visti solo gli estratti in altre pagine
+    access: non_aperta
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: solo come frase attribuita
+  limitations: L'articolo non cita la fonte; le Memorie di Cambacérès non sono state aperte.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C52
+  claim: 'Nel testamento Napoleone rivendica il fatto, con una frase che aggiunse di sua mano dopo: «J''ai fait arrêter et juger le duc d''Enghien parce que cela était nécessaire à la sûreté, à l''intérêt et à l''honneur du peuple français … Dans une semblable circonstance, j''agirais de même.»'
+  claim_type: citazione
+  sources:
+  - ref: 'Chantal Prévot, «Document commenté: le testament de Napoléon Ier», con trascrizione integrale, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo; trascrive l'atto del 1821
+    independence: storica della Fondation Napoléon
+    locator: trascrizione del testamento, parte I — https://www.napoleon.org/histoire-des-2-empires/articles/document-commente-le-testament-de-napoleon-ier
+    access: aperta
+  - ref: Henri Welschinger, Le duc d'Enghien, 1772-1804, Plon, Paris, 1888
+    type: secondaria
+    temporal_proximity: 67 anni dopo il testamento; dice di avere guardato l'originale
+    independence: archivista e storico, molto critico verso Napoleone; non dice da dove prende il giorno, che è lo stesso di Montholon
+    locator: 'p. 452, nota: «La phrase ajoutée le 26 avril 1821 par Napoléon lui-même aux lignes 6, 7, 8 et 9 de son testament […] Nous avons remarqué, sur l''original lui-même, qu''il y avait eu hésitation de la part de Napoléon pour le nom du comte d''Artois et pour le nombre des assassins» — https://archive.org/details/leducdenghien17700welsuoft'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: unisce il culmine e l'ultima scena
+  limitations: 'Scritto diciassette anni dopo; altrove Napoleone diede altre versioni, non controllate qui. La trascrizione di Prévot non segnala che la frase è un''aggiunta: lo dicono Welschinger, Montholon, Lentz e Davy-Rousseau, in disaccordo sul giorno (C118). Nessuno di loro la dà per dettata o ricopiata con il resto.'
+  supports_hypotheses:
+  - H4
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C53
+  claim: 'Napoleone a Giuseppe, re di Napoli, 5 giugno 1806: «Établissez le Code civil à Naples; tout ce qui ne vous est pas attaché va se détruire alors en peu d''années»; il Codice «consolide votre puissance, puisque par lui tout ce qui n''est pas fidéicommis tombe, et qu''il ne reste plus de grandes maisons que celles que vous érigez en fiefs. C''est ce qui m''a fait prêcher un code civil et m''a porté à l''établir.»'
+  claim_type: citazione
+  sources:
+  - ref: Correspondance de Napoléon Ier, vol. XII
+    type: primaria
+    temporal_proximity: lettera coeva; edizione degli anni Sessanta dell'Ottocento
+    independence: edizione ufficiale del Secondo Impero
+    locator: n. 10314, pp. 432-433, Saint-Cloud, 5 giugno 1806 — https://archive.org/details/correspondancede12napouoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: a che cosa gli serve, con parole sue
+  limitations: Il numero della lettera è ricostruito da una scansione difettosa. Il motivo dato a un fratello re non è per forza l'unico.
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C54
+  claim: 'Nella stessa lettera il divorzio si può togliere: «Si le divorce vous gêne pour Naples, je ne vois pas d''inconvénient de cartonner cet article». Due anni dopo, il 27 novembre 1808, scrive a Murat il contrario: il divorzio «est le fondement» del Codice, «Je préférerais que Naples fût à l''ancien roi de Sicile plutôt que de laisser ainsi châtrer le code Napoléon».'
+  claim_type: citazione
+  sources:
+  - ref: Correspondance de Napoléon Ier, vol. XII
+    type: primaria
+    temporal_proximity: lettera coeva; edizione degli anni Sessanta dell'Ottocento
+    independence: edizione ufficiale del Secondo Impero
+    locator: n. 10314, pp. 432-433 — https://archive.org/details/correspondancede12napouoft
+    access: aperta
+  - ref: Correspondance de Napoléon Ier, vol. XVIII, Paris, 1865
+    type: primaria
+    temporal_proximity: lettera coeva; edizione del 1865
+    independence: edizione ufficiale del Secondo Impero
+    locator: n. 14519, p. 85, Aranda, 27 novembre 1808 — https://archive.org/details/correspondancede18napouoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'dettaglio forte: lo difende a Napoli un anno prima di divorziare lui'
+  limitations: Fra le due lettere cambiano il re e la situazione. «Cartonner» vuol dire sostituire una pagina stampata.
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C55
+  claim: 'A Luigi, re d''Olanda, 13 novembre 1807: «Si vous faites retoucher au code Napoléon, ce ne sera plus le code Napoléon … Les Romains donnaient leurs lois à leurs alliés».'
+  claim_type: citazione
+  sources:
+  - ref: Correspondance de Napoléon Ier, vol. XVI
+    type: primaria
+    temporal_proximity: lettera coeva; edizione degli anni Sessanta dell'Ottocento
+    independence: edizione ufficiale del Secondo Impero
+    locator: n. 13357, p. 161 — https://archive.org/details/correspondancede16napouoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il Codice come legge dell'alleato più forte
+  limitations: 'Lettera a un fratello che il Codice voleva ritoccarlo: il tono è di rimprovero.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C56
+  claim: 'A Girolamo, re di Vestfalia, 15 novembre 1807: i benefici del Codice Napoleone, la pubblicità dei processi e le giurie contano più «que … le résultat des plus grandes victoires»; «Quel peuple voudra retourner sous le gouvernement arbitraire prussien, quand il aura goûté les bienfaits d''une administration sage et libérale ?»'
+  claim_type: citazione
+  sources:
+  - ref: Correspondance de Napoléon Ier, vol. XVI
+    type: primaria
+    temporal_proximity: lettera coeva; edizione degli anni Sessanta dell'Ottocento
+    independence: edizione ufficiale del Secondo Impero
+    locator: n. 13361, p. 166 — https://archive.org/details/correspondancede16napouoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la fiducia che chi accetta la legge accetti anche lui
+  limitations: È un programma dettato a un re di ventitré anni, non un resoconto di ciò che accadde in Vestfalia.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C57
+  claim: A Napoli Murat promulga il Codice nell'ottobre 1808 senza il divorzio; dopo la lettera di Napoleone lo mette in vigore intero con un atto del 29 dicembre 1808. Il giudice d'appello Raffaele Tramaglia si dimette per motivi di coscienza.
+  claim_type: fatto
+  sources:
+  - ref: 'Federico Sciarra, Alle origini dell''istituto divorzile: dal modello napoleonico al dibattito nell''Italia liberale, tesi di dottorato, Università Roma Tre'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico del diritto; riporta Croce, De Nicola e il testo delle leggi
+    locator: pp. 67-69, da De Nicola, Diario napoletano — https://arcadia.sba.uniroma3.it/bitstream/2307/40631/1/TESI%20DEFINITIVA.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'chi non lo voleva: un giudice con un nome'
+  limitations: Date e dimissioni lette nella tesi di Sciarra, che cita il diario di De Nicola.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C58
+  claim: Secondo Croce, riassunto da Sciarra, a Napoli dal 1809 al 1816 i divorzi sicuri furono tre, e in tutta Italia meno di venti.
+  claim_type: numero
+  sources:
+  - ref: 'Federico Sciarra, Alle origini dell''istituto divorzile: dal modello napoleonico al dibattito nell''Italia liberale, tesi di dottorato, Università Roma Tre'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico del diritto; riporta Croce, De Nicola e il testo delle leggi
+    locator: p. 69, che riassume Croce — https://arcadia.sba.uniroma3.it/bitstream/2307/40631/1/TESI%20DEFINITIVA.pdf
+    access: aperta
+  - ref: Benedetto Croce, «Il divorzio nelle province napoletane», in Aneddoti di varia letteratura, Laterza, Bari, 1954
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: storico; studio sugli atti napoletani
+    locator: visto soltanto nel riassunto di Sciarra (pp. 412 ss.)
+    access: non_aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: «pare che lo chiedessero in tre»
+  limitations: 'Croce non è stato aperto. Gli studi recenti di Mastrolia (Napoli) e Solimano (Regno d''Italia) lavorano sugli archivi e non erano accessibili: le cifre possono essere superate.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C59
+  claim: Antonio Manias di Talmassons e Antonia Laureati di Bertiolo, in Friuli, sono i due sposi di un divorzio consensuale chiesto sotto il Codice napoleonico; ne resta traccia negli atti di un notaio di Udine. In un'altra pratica di divorzio, della stessa zona, a una donna vengono assegnati per via giudiziaria un alloggio e la restituzione della dote.
+  claim_type: fatto
+  sources:
+  - ref: 'Roberta Corbellini, «La formazione delle nuove famiglie nel Friuli napoleonico: fonti per la ricerca», in Per Furio. Studi in onore di Furio Bianco, Forum, Udine, 2014, pp. 123-132'
+    type: secondaria
+    temporal_proximity: due secoli dopo; lavora sugli atti notarili
+    independence: archivista; Archivio di Stato di Udine
+    locator: 'p. 128, nota 22: Archivio di Stato di Udine, Archivio notarile, bb. 10356 e 10622 — https://forumeditrice.it/percorsi/storia-e-societa/tracce/per-furio/la-formazione-delle-nuove-famiglie-nel-friuli/download_capitolo'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le persone italiane, con nome e paese
+  limitations: 'Corbellini parla di «istanza»: non dice se il divorzio fu pronunciato, né l''anno, né chi dei due lo volle. L''archivio del tribunale è perduto.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C60
+  claim: Il 29 ottobre 1811 il conte Rambaldo Antonini, podestà di Udine, trentasei anni, sposa davanti all'ufficiale di stato civile la diciannovenne Anna Maria Vincenza Valentinis. Il padre e la madre avevano dichiarato a un notaio il loro disaccordo; il Codice obbligava a chiedere il consenso, ma alla sua età non a ottenerlo.
+  claim_type: fatto
+  sources:
+  - ref: 'Roberta Corbellini, «La formazione delle nuove famiglie nel Friuli napoleonico: fonti per la ricerca», in Per Furio. Studi in onore di Furio Bianco, Forum, Udine, 2014, pp. 123-132'
+    type: secondaria
+    temporal_proximity: due secoli dopo; lavora sugli atti notarili
+    independence: archivista; Archivio di Stato di Udine
+    locator: pp. 125-126 — https://forumeditrice.it/percorsi/storia-e-societa/tracce/per-furio/la-formazione-delle-nuove-famiglie-nel-friuli/download_capitolo
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il Codice che lascia sposare chi disobbedisce; alternativa più allegra
+  limitations: Che la dote modesta fosse la ragione del rifiuto è un'ipotesi di Corbellini.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C61
+  claim: Nel Regno d'Italia i registri dello stato civile furono introdotti nel 1806 e impegnarono migliaia di ufficiali, molti senza paga.
+  claim_type: fatto
+  sources:
+  - ref: 'Poggi, Educare al Code Napoléon: manuali e traduzioni nell''Italia napoleonica, 2024 (letto nei passi citati dal notebook NotebookLM del libro, fonte «C10 -»)'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: studio sui manuali e le traduzioni
+    locator: 'notebook, risposta 5: sullo stato civile'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il registro arriva in Italia
+  limitations: Letto nei passi riportati dal notebook.
+  supports_hypotheses:
+  - H5
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C62
+  claim: 'La Renania passata alla Prussia tenne il diritto francese fino al codice tedesco del 1900. Per Stein nel 1814 la regione se ne appropria: libera da un regime poco amato, difende il «diritto renano» per le libertà che garantiva, contro il codice prussiano.'
+  claim_type: interpretazione
+  sources:
+  - ref: Dr. Stein, «200 Jahre Code civil im Rheinland», conferenza, Amtsgericht Emmerich, 5 settembre 2005
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: giurista tedesco; conferenza con bibliografia
+    locator: parte III, «Liberales Regionalrecht» — https://www.ag-emmerich.nrw.de/behoerde/gerichtsvorstellung/Geschichte/Vortrag-von-Dr_-Stein.pdf
+    access: aperta
+  - ref: 'Daron Acemoglu, Davide Cantoni, Simon Johnson, James Robinson, «The Consequences of Radical Reform: The French Revolution», American Economic Review, 2011 (letto nei passi citati dal notebook NotebookLM del libro, fonte «C10 -»)'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: economisti; studio quantitativo sulla Germania
+    locator: 'notebook, risposta 5: sulla Renania'
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: tenersi la legge e fare a meno di chi l'ha portata
+  limitations: La data del 1900 è quella del codice tedesco (BGB), che secondo Stein «abroga definitivamente» il diritto francese. Per lui anche il divorzio napoleonico era una regola poco liberale da mandare giù.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C63
+  claim: 'Negli Stati tedeschi alleati il Codice fallì quasi ovunque: per Stein la sua introduzione è «la storia di un fallimento», anche perché i maggiorati e le rendite feudali per i nuovi nobili di Napoleone erano incompatibili con l''uguaglianza che il Codice portava.'
+  claim_type: interpretazione
+  sources:
+  - ref: Dr. Stein, «200 Jahre Code civil im Rheinland», conferenza, Amtsgericht Emmerich, 5 settembre 2005
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: giurista tedesco; conferenza con bibliografia
+    locator: parte II — https://www.ag-emmerich.nrw.de/behoerde/gerichtsvorstellung/Geschichte/Vortrag-von-Dr_-Stein.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: la deroga sua che guasta la regola sua
+  limitations: Giudizio di un giurista; il Baden è l'eccezione.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+- claim_id: C64
+  claim: Lo statuto di Bayona, dato alla Spagna nel 1808, prometteva un solo codice di leggi civili e criminali (art. 96).
+  claim_type: fatto
+  sources:
+  - ref: Constitución de Bayona, 1808, trascrizione Wikisource
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo costituzionale
+    locator: art. 96 — https://es.wikisource.org/wiki/Constituci%C3%B3n_de_Bayona_de_1808
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la Spagna in una riga
+  limitations: 'Non dice che sarebbe stato il Codice Napoleone. Perché insorsero gli spagnoli, e in nome di che cosa, non è stato studiato su una fonte aperta: il testo non può attribuire al Codice la rivolta, né dire che le guerre crearono i nazionalismi.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C65
+  claim: Nel testo del 1804 il divorzio consensuale non è ammesso quando la moglie ha quarantacinque anni (art. 277), e chi divorzia così non può risposarsi prima di tre anni (art. 297).
+  claim_type: citazione
+  sources:
+  - ref: Code civil des Français, édition originale et seule officielle, Imprimerie de la République, Paris, an XII (1804), trascrizione Wikisource
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo di legge
+    locator: Livre I, Titre VI, artt. 277 e 297 — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le due regole saltate nel 1809-1810
+  limitations: Edizione letta nella trascrizione di Wikisource, non nell'originale stampato.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C66
+  claim: L'articolo 7 dello statuto della famiglia imperiale, 30 marzo 1806, vietava il divorzio ai membri della casa imperiale «de tout sexe et de tout âge».
+  claim_type: citazione
+  sources:
+  - ref: Henri Welschinger, Le divorce de Napoléon, Plon, Paris, 1889
+    type: secondaria
+    temporal_proximity: 80 anni dopo il 1809; pubblica carte delle Archives nationales (AF IV 1220)
+    independence: archivista e storico, critico verso Napoleone
+    locator: pp. 37-38 — https://archive.org/details/ledivorcedenapo00welsgoog
+    access: aperta
+  - ref: 'Fondation Napoléon, «1804-1810: les différentes étapes conduisant au divorce», cronologia con documenti, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo; riporta atti e memorie
+    independence: Fondation Napoléon
+    locator: voce del 1806 — https://www.napoleon.org/histoire-des-2-empires/chronologies/1804-1810-les-differentes-etapes-conduisant-au-divorce-de-napoleon-ier-et-de-limperatrice-josephine/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la regola fatta da lui per i suoi
+  limitations: Il testo integrale dello statuto non è stato trovato; la cronologia della Fondation Napoléon lo data 31 marzo.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C67
+  claim: La sera del 15 dicembre 1809, davanti alla famiglia, Giuseppina comincia a leggere la sua dichiarazione, si ferma alle prime parole e tende il foglio a Regnaud de Saint-Jean-d'Angély, che finisce di leggere. Aveva dovuto copiare di sua mano un testo preparato da altri; di suo aggiunse la frase sulla «plus grande preuve d'attachement et de dévouement».
+  claim_type: fatto
+  sources:
+  - ref: Henri Welschinger, Le divorce de Napoléon, Plon, Paris, 1889
+    type: secondaria
+    temporal_proximity: 80 anni dopo il 1809; pubblica carte delle Archives nationales (AF IV 1220)
+    independence: archivista e storico, critico verso Napoleone
+    locator: pp. 41-44, da Archives nationales, AF IV 1220 e AE II 12 — https://archive.org/details/ledivorcedenapo00welsgoog
+    access: aperta
+  - ref: 'Fondation Napoléon, «1804-1810: les différentes étapes conduisant au divorce», cronologia con documenti, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo; riporta atti e memorie
+    independence: Fondation Napoléon
+    locator: 15 dicembre 1809 — https://www.napoleon.org/histoire-des-2-empires/chronologies/1804-1810-les-differentes-etapes-conduisant-au-divorce-de-napoleon-ier-et-de-limperatrice-josephine/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la scena del divorzio; un'altra persona che copia di sua mano
+  limitations: Il «gesto febbrile» e gli occhi pieni di lacrime sono di Welschinger.
+  supports_hypotheses:
+  - H1
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C68
+  claim: Il 16 dicembre 1809 il Senato dichiara «dissous» il matrimonio, con 76 voti contro 7 e 4 astenuti; nell'atto la parola divorzio non c'è.
+  claim_type: fatto
+  sources:
+  - ref: 'Fondation Napoléon, «1804-1810: les différentes étapes conduisant au divorce», cronologia con documenti, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo; riporta atti e memorie
+    independence: Fondation Napoléon
+    locator: 16 dicembre 1809 — https://www.napoleon.org/histoire-des-2-empires/chronologies/1804-1810-les-differentes-etapes-conduisant-au-divorce-de-napoleon-ier-et-de-limperatrice-josephine/
+    access: aperta
+  - ref: Henri Welschinger, Le divorce de Napoléon, Plon, Paris, 1889
+    type: secondaria
+    temporal_proximity: 80 anni dopo il 1809; pubblica carte delle Archives nationales (AF IV 1220)
+    independence: archivista e storico, critico verso Napoleone
+    locator: pp. 55-56 — https://archive.org/details/ledivorcedenapo00welsgoog
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la regola nuova, fatta per uno
+  limitations: Il testo integrale dell'atto è letto in Welschinger, non negli archivi.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C69
+  claim: 'Giuseppina aveva quarantasei anni: l''articolo 277 non le permetteva il divorzio consensuale, e Napoleone si risposò dopo meno di quattro mesi invece che dopo tre anni. Welschinger, 1889, lo dice già: l''imperatore «en avait violé sciemment une disposition essentielle».'
+  claim_type: interpretazione
+  sources:
+  - ref: Henri Welschinger, Le divorce de Napoléon, Plon, Paris, 1889
+    type: secondaria
+    temporal_proximity: 80 anni dopo il 1809; pubblica carte delle Archives nationales (AF IV 1220)
+    independence: archivista e storico, critico verso Napoleone
+    locator: pp. 63-64 — https://archive.org/details/ledivorcedenapo00welsgoog
+    access: aperta
+  - ref: Code civil des Français, édition originale et seule officielle, Imprimerie de la République, Paris, an XII (1804), trascrizione Wikisource
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo di legge
+    locator: artt. 277 e 297 — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: il cuore di H1
+  limitations: La via del Senato era un atto pubblico e formale. Se i giuristi del tempo la ritenessero ovvia per un sovrano non è stato verificato.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C70
+  claim: Con la data falsa dell'atto del 1796 Giuseppina, nel dicembre 1809, avrebbe avuto quarantadue anni e il limite dei quarantacinque non sarebbe scattato; con la data vera ne aveva quarantasei.
+  claim_type: numero
+  sources:
+  - ref: Henri Welschinger, Le divorce de Napoléon, Plon, Paris, 1889
+    type: secondaria
+    temporal_proximity: 80 anni dopo il 1809; pubblica carte delle Archives nationales (AF IV 1220)
+    independence: archivista e storico, critico verso Napoleone
+    locator: pp. 4-5 e 63-64 — https://archive.org/details/ledivorcedenapo00welsgoog
+    access: aperta
+  - ref: Code civil des Français, édition originale et seule officielle, Imprimerie de la République, Paris, an XII (1804), trascrizione Wikisource
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo di legge
+    locator: art. 277 — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'un''ironia possibile: a rispettare il registro, il divorzio era in regola'
+  limitations: 'È un calcolo: 23 giugno 1767 e 23 giugno 1763. Nelle fonti lette, Welschinger e la cronologia della Fondation Napoléon, nessuno nel 1809 solleva la questione dell''età. Non si può scrivere che qualcuno usò quella data. Welschinger, al contrario, dice che lei «payait cher une coquetterie d''un instant», senza spiegare come.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C71
+  claim: 'Il matrimonio religioso del 1° dicembre 1804, celebrato da Fesch la vigilia dell''incoronazione, fu dichiarato nullo nel gennaio 1810: la causa si aprì il 6, i quattro testimoni furono sentiti in quattro ore, la sentenza diocesana è del 9. Le ragioni: mancavano il parroco e i testimoni, e Napoleone sosteneva di non avere davvero acconsentito.'
+  claim_type: fatto
+  sources:
+  - ref: 'Fondation Napoléon, «1804-1810: les différentes étapes conduisant au divorce», cronologia con documenti, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo; riporta atti e memorie
+    independence: Fondation Napoléon
+    locator: 1° dicembre 1804 e gennaio 1810 — https://www.napoleon.org/histoire-des-2-empires/chronologies/1804-1810-les-differentes-etapes-conduisant-au-divorce-de-napoleon-ier-et-de-limperatrice-josephine/
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: l'assicurazione di lei ha un difetto
+  limitations: Quanti testimoni ci fossero fu discusso a lungo; Thiers si corresse.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C72
+  claim: Il matrimonio con Maria Luisa si fa per procura l'11 marzo 1810; il 27 marzo Napoleone le va incontro sulla strada e passa la notte a Compiègne.
+  claim_type: fatto
+  sources:
+  - ref: 'Fondation Napoléon, «1804-1810: les différentes étapes conduisant au divorce», cronologia con documenti, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo; riporta atti e memorie
+    independence: Fondation Napoléon
+    locator: marzo 1810 — https://www.napoleon.org/histoire-des-2-empires/chronologies/1804-1810-les-differentes-etapes-conduisant-au-divorce-de-napoleon-ier-et-de-limperatrice-josephine/
+    access: aperta
+  - ref: Frédéric Masson, Napoléon et les femmes, Paris (copia digitale dell'Università di Toronto)
+    type: secondaria
+    temporal_proximity: circa un secolo dopo il 1796
+    independence: storico bonapartista che lavora sugli atti; ostile a Giuseppina
+    locator: capitolo su Maria Luisa — https://archive.org/details/napolonetlesfe00massuoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: lo sposo, questa volta, è in anticipo
+  limitations: Il racconto dell'arrivo a Compiègne usa memorie di corte; non è stata cercata una fonte coeva.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C73
+  claim: 'In Francia i matrimoni del 1813 furono 387.186, contro una media di 223.223 negli otto anni prima: circa il 73 per cento in più. Bienaymé lo spiega con le leve, da cui gli sposati erano esclusi; nel 1814 i nati salirono a 994.082.'
+  claim_type: numero
+  sources:
+  - ref: Irénée-Jules Bienaymé, nota alla Société philomathique, seduta del 23 dicembre 1837, trad. inglese di R. J. Pulskamp
+    type: primaria
+    temporal_proximity: 24 anni dopo; usa le tavole ufficiali della popolazione
+    independence: statistico; non ha interesse politico nella cifra
+    locator: nota del 23 dicembre 1837 — https://www.gtfp.cs.rhul.ac.uk/pulskamp/Bienayme/trans%201837b.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: '«quasi tre matrimoni in più ogni quattro»: non «raddoppiano»'
+  limitations: La nota dà la media degli otto anni, non la serie anno per anno 1810-1815. Il calcolo del 73 per cento è nostro.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C74
+  claim: 'Il matrimonio esentava dalla leva, ma solo se celebrato prima della sua promulgazione. Pigeard: la regola diede luogo a molti matrimoni di giovani «avec des femmes d''un âge avancé». Secondo Sabot dopo il 1809 il matrimonio non proteggeva più.'
+  claim_type: fatto
+  sources:
+  - ref: Alain Pigeard, «La conscription sous le Premier Empire», Revue du Souvenir Napoléonien, su napoleon.org
+    type: secondaria
+    temporal_proximity: quasi due secoli dopo
+    independence: storico militare di area napoleonica; autore di una tesi sul tema
+    locator: sezione sulle esenzioni — https://www.napoleon.org/histoire-des-2-empires/articles/la-conscription-sous-le-premier-empire/
+    access: aperta
+  - ref: Thierry Sabot, «Comment échapper à la conscription?», histoire-genealogie.com, 16 marzo 2007
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: divulgatore di genealogia
+    locator: elenco degli artifici — https://www.histoire-genealogie.com/Comment-echapper-a-la-conscription?lang=fr
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: la regola che riempie i municipi
+  limitations: Le regole cambiano da una leva all'altra; le fonti lette non le danno una per una. Bienaymé dice esclusi gli sposati nelle leve del 1813.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C75
+  claim: L'11 marzo 1814 ad Aulon, nei Pirenei, si celebrano sette matrimoni in un giorno, con gli stessi quattro testimoni, e un ottavo il 12. Louis Ferras, 27 anni, sposa Louise Contre, 45; Félix Ferras, 29, Marie Souret, 40; Jean Gascon, 26, Françoise Mingous, 40. Sei giorni prima il generale Maransin aveva ordinato la leva in massa.
+  claim_type: fatto
+  sources:
+  - ref: André Galicia, «L'aventure rocambolesque que vécut un Aurois en 1814», histoire-genealogie.com, 20 settembre 2018
+    type: secondaria
+    temporal_proximity: due secoli dopo; usa carte processuali del 1828-1830 e i registri dello stato civile
+    independence: ricercatore locale; carte private e Archives départementales
+    locator: elenco dai registri dello stato civile di Aulon — https://www.histoire-genealogie.com/L-aventure-rocambolesque-que-vecut-un-Aurois-en-1814
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: due sposi con nome, paese ed età; spose di quaranta e quarantacinque anni, non di ottanta
+  limitations: Il secondo elenco è del 1814, non del 1813. Che fossero matrimoni di comodo è una deduzione, salvo per Gascon, dove c'è una causa.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C76
+  claim: Jean Gascon raccontò ai giudici di essere stato bastonato dal padre e trascinato in municipio; sposò Françoise Mingous senza mai vivere con lei. Il matrimonio fu annullato il 30 giugno 1830; il 20 novembre 1831 si risposò.
+  claim_type: fatto
+  sources:
+  - ref: André Galicia, «L'aventure rocambolesque que vécut un Aurois en 1814», histoire-genealogie.com, 20 settembre 2018
+    type: secondaria
+    temporal_proximity: due secoli dopo; usa carte processuali del 1828-1830 e i registri dello stato civile
+    independence: ricercatore locale; carte private e Archives départementales
+    locator: carte del tribunale di Bagnères — https://www.histoire-genealogie.com/L-aventure-rocambolesque-que-vecut-un-Aurois-en-1814
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un matrimonio durato sedici anni per scampare a una guerra che finì un mese dopo
+  limitations: È la versione di lui, in una causa in cui lei non si presentò.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C77
+  claim: A Guchen, il 13 agosto 1813, Dominiquette Gascon, circa diciotto anni, fu portata a forza dal padre davanti all'ufficiale e «déclare en versant des larmes» di non volere sposare Bertrand Rouys. L'atto fu fatto lo stesso; il tribunale lo annullò nel 1825.
+  claim_type: fatto
+  sources:
+  - ref: André Galicia, «L'aventure rocambolesque que vécut un Aurois en 1814», histoire-genealogie.com, 20 settembre 2018
+    type: secondaria
+    temporal_proximity: due secoli dopo; usa carte processuali del 1828-1830 e i registri dello stato civile
+    independence: ricercatore locale; carte private e Archives départementales
+    locator: seconda parte, «Deuxième affaire Gascon» — https://www.histoire-genealogie.com/L-aventure-rocambolesque-que-vecut-un-Aurois-en-1814
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: da qui in poi non si ride più; è del 1813
+  limitations: Dai motivi della causa, dodici anni dopo.
+  supports_hypotheses:
+  - H6
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C78
+  claim: 'Gilbert Clain, coltivatore del Seine-et-Marne, scrisse nelle sue memorie: speso circa diecimila franchi per un sostituto, gli dissero che «pour ne pas être soldat, il fallait être marié». «Le 30 novembre 1813, je fus marié civilement.»'
+  claim_type: citazione
+  sources:
+  - ref: La France agricole, «Pour ne pas être soldat, il fallait être marié», 9 aprile 2023 (memorie di Gilbert Clain)
+    type: secondaria
+    temporal_proximity: due secoli dopo; cita memorie private
+    independence: giornale di categoria che cita le memorie di un coltivatore
+    locator: citazioni dalle memorie — https://lafranceagricole.fr/actualites/article/838478/pour-ne-pas-etre-soldat-il-fallait-etre-marie
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un caso del 1813, in prima persona
+  limitations: Memorie citate da un giornale; edizione non vista.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C79
+  claim: 'Che nel 1813 ragazzi in età di leva sposassero donne di ottant''anni non è confermato: nel saggio di Galicia, in Pigeard, in Sabot e nell''articolo su Clain non c''è nessun caso con nome e luogo.'
+  claim_type: fatto
+  sources:
+  - ref: André Galicia, «L'aventure rocambolesque que vécut un Aurois en 1814», histoire-genealogie.com, 20 settembre 2018
+    type: secondaria
+    temporal_proximity: due secoli dopo; usa carte processuali del 1828-1830 e i registri dello stato civile
+    independence: ricercatore locale; carte private e Archives départementales
+    locator: intero saggio — https://www.histoire-genealogie.com/L-aventure-rocambolesque-que-vecut-un-Aurois-en-1814
+    access: aperta
+  - ref: Alain Pigeard, «La conscription sous le Premier Empire», Revue du Souvenir Napoléonien, su napoleon.org
+    type: secondaria
+    temporal_proximity: quasi due secoli dopo
+    independence: storico militare di area napoleonica; autore di una tesi sul tema
+    locator: sezione sulle esenzioni — https://www.napoleon.org/histoire-des-2-empires/articles/la-conscription-sous-le-premier-empire/
+    access: aperta
+  - ref: Thierry Sabot, «Comment échapper à la conscription?», histoire-genealogie.com, 16 marzo 2007
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: divulgatore di genealogia
+    locator: elenco degli artifici — https://www.histoire-genealogie.com/Comment-echapper-a-la-conscription?lang=fr
+    access: aperta
+  - ref: La France agricole, «Pour ne pas être soldat, il fallait être marié», 9 aprile 2023 (memorie di Gilbert Clain)
+    type: secondaria
+    temporal_proximity: due secoli dopo; cita memorie private
+    independence: giornale di categoria che cita le memorie di un coltivatore
+    locator: intero articolo — https://lafranceagricole.fr/actualites/article/838478/pour-ne-pas-etre-soldat-il-fallait-etre-marie
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: togliere la sposa di ottant'anni, oppure dirla leggenda
+  limitations: Il silenzio vale solo per questi quattro testi. Altri casi sono stati visti soltanto in anteprime di ricerca.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H6
+  verification_status: verificato
+- claim_id: C80
+  claim: 'Per il Codice chi non dà notizie non è morto: è assente. Dopo quattro anni i parenti possono chiedere che l''assenza sia dichiarata, e la sentenza arriva almeno un anno dopo l''inchiesta (artt. 115 e 119). L''eredità si divide definitivamente dopo altri trent''anni (art. 129).'
+  claim_type: citazione
+  sources:
+  - ref: Code civil des Français, édition originale et seule officielle, Imprimerie de la République, Paris, an XII (1804), trascrizione Wikisource
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo di legge
+    locator: Livre I, Titre IV, artt. 115-129 — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cos'è un assente
+  limitations: Se l'assente aveva lasciato una procura i quattro anni diventano dieci (art. 121).
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C81
+  claim: Il Codice non scioglie mai il matrimonio per la sola assenza. Se la moglie si risposa, soltanto il marito assente può attaccare le nuove nozze, presentandosi o mandando un procuratore con la prova che è vivo (art. 139).
+  claim_type: citazione
+  sources:
+  - ref: Code civil des Français, édition originale et seule officielle, Imprimerie de la République, Paris, an XII (1804), trascrizione Wikisource
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo di legge
+    locator: Livre I, Titre IV, art. 139 — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le mogli che non sono vedove
+  limitations: La prima frase è una lettura del titolo IV, che non prevede altro sul matrimonio; la prassi dei tribunali non è stata studiata.
+  supports_hypotheses:
+  - H6
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C82
+  claim: Una legge del 1817 facilitò la prova della morte dei militari scomparsi.
+  claim_type: fatto
+  sources:
+  - ref: Legge del 13 gennaio 1817 sui militari assenti
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo di legge
+    locator: cercata due volte in rete, testo non trovato
+    access: non_aperta
+  confidence: bassa
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: solo se il controllo la trova
+  limitations: Testo non aperto. Non è stato trovato neppure un caso documentato di moglie rimasta senza carte.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C83
+  claim: 'Il colonnello Chabert, creduto morto a Eylau e registrato come tale, torna e trova la moglie risposata: è un personaggio di Balzac.'
+  claim_type: attribuzione
+  sources:
+  - ref: Honoré de Balzac, Le Colonel Chabert, romanzo
+    type: primaria
+    temporal_proximity: circa vent'anni dopo la caduta dell'Impero
+    independence: opera di invenzione
+    locator: racconto di Chabert a Derville — https://fr.wikisource.org/wiki/Le_Colonel_Chabert
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: si può nominare, dicendo che è un romanzo
+  limitations: 'Chabert ha un atto di morte: non è un «assente» del Codice.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C84
+  claim: 'Morti fra i soldati francesi, dal 1800 al 1815: Houdaille, dai registri, conta 439.000 morti accertati e 706.000 sorti ignote, di cui 300-350.000 forse tornati a casa; il totale stimato è fra 900.000 e un milione. Le stime vanno da 580.000 (Pigeard, uccisi 1805-1815) a 1,7 milioni (Hargenvilliers).'
+  claim_type: numero
+  sources:
+  - ref: Fondation Napoléon, Bilan humain des guerres napoléoniennes, 2020 (letto nei passi citati dal notebook NotebookLM del libro, fonte «C10 -»)
+    type: secondaria
+    temporal_proximity: due secoli dopo; riassume Houdaille 1972 e altri
+    independence: Fondation Napoléon
+    locator: 'notebook, risposta 4: sezione sulle perdite francesi'
+    access: aperta
+  - ref: Alain Pigeard, «La conscription sous le Premier Empire», Revue du Souvenir Napoléonien, su napoleon.org
+    type: secondaria
+    temporal_proximity: quasi due secoli dopo
+    independence: storico militare di area napoleonica; autore di una tesi sul tema
+    locator: sezione sulle perdite — https://www.napoleon.org/histoire-des-2-empires/articles/la-conscription-sous-le-premier-empire/
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: una cifra sola, detta come stima; le 706.000 sorti ignote parlano dei registri
+  limitations: 'Le cifre contano cose diverse: morti accertati, dispersi, uccisi. Gli anni considerati non coincidono.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C85
+  claim: Per tutti gli eserciti stranieri la Fondation Napoléon propone circa due milioni di morti, con stime da uno a due e mezzo. Per la Spagna Aymes stima da 215.000 a 375.000 civili uccisi.
+  claim_type: numero
+  sources:
+  - ref: Fondation Napoléon, Bilan humain des guerres napoléoniennes, 2020 (letto nei passi citati dal notebook NotebookLM del libro, fonte «C10 -»)
+    type: secondaria
+    temporal_proximity: due secoli dopo; riassume Houdaille 1972 e altri
+    independence: Fondation Napoléon
+    locator: 'notebook, risposta 4: sezione sugli stranieri e sui civili'
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: il conto degli altri
+  limitations: Letto nei passi riportati dal notebook; stime con metodi diversi.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C86
+  claim: 'La Restaurazione abolì il divorzio con la legge dell''8 maggio 1816: «Art. 1. Le divorce est aboli». Tornò in Francia nel 1884.'
+  claim_type: data
+  sources:
+  - ref: 'Federico Sciarra, Alle origini dell''istituto divorzile: dal modello napoleonico al dibattito nell''Italia liberale, tesi di dottorato, Università Roma Tre'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico del diritto; riporta Croce, De Nicola e il testo delle leggi
+    locator: testo della legge, § sulla Restaurazione — https://arcadia.sba.uniroma3.it/bitstream/2307/40631/1/TESI%20DEFINITIVA.pdf
+    access: aperta
+  - ref: Assemblée nationale, Le Code civil, giornale dell'esposizione per il bicentenario, n. 3
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: istituzionale
+    locator: cronologia — https://www.assemblee-nationale.fr/evenements/code-civil/journal-3.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cosa si tolse per primo
+  limitations: Il testo della legge è letto nella tesi di Sciarra.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C87
+  claim: 'Il Codice cambiò nome: Code civil des Français nel 1804, Code Napoléon nel 1807; il nome fu tolto sotto la Restaurazione e reso nel 1852.'
+  claim_type: data
+  sources:
+  - ref: Code civil des Français, édition originale et seule officielle, Imprimerie de la République, Paris, an XII (1804), trascrizione Wikisource
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo di legge
+    locator: frontespizio e legge di riunione — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804
+    access: aperta
+  - ref: Encyclopædia Universalis, voce «Code Napoléon»
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: enciclopedia
+    locator: prime righe — https://www.universalis.fr/encyclopedie/code-napoleon/
+    access: aperta
+  - ref: Assemblée nationale, Le Code civil, giornale dell'esposizione per il bicentenario, n. 2
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: istituzionale
+    locator: «impose son nom au Code en 1807» — https://www.assemblee-nationale.fr/evenements/code-civil/journal-2.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: una frase
+  limitations: 'Universalis parla delle Carte del 1814 e del 1830: il meccanismo preciso non è stato verificato.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C88
+  claim: In Francia la donna sposata resta sotto la potestà del marito, incapace di contrattare o di stare in giudizio da sola, fino al 1938.
+  claim_type: data
+  sources:
+  - ref: Assemblée nationale, Le Code civil, giornale dell'esposizione per il bicentenario, n. 3
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: istituzionale
+    locator: «Jusqu'en 1938, le Code civil soumet la femme mariée à la puissance maritale» — https://www.assemblee-nationale.fr/evenements/code-civil/journal-3.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: quando finisce l'obbedienza
+  limitations: 'Il testo della legge del 18 febbraio 1938 non è stato aperto: che abroghi la parola «obéissance» è da ricontrollare.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C89
+  claim: In Italia l'ufficiale di stato civile legge ancora agli sposi tre articoli, 143, 144 e 147, prima di raccogliere il sì (art. 107 del codice civile).
+  claim_type: citazione
+  sources:
+  - ref: Codice civile italiano, art. 107, con commento, brocardi.it
+    type: primaria
+    temporal_proximity: testo in vigore
+    independence: riproduzione privata del testo di legge
+    locator: testo dell'art. 107 — https://www.brocardi.it/codice-civile/libro-primo/titolo-vi/capo-iii/sezione-iv/art107.html
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'articolo 75 che continua, con un altro contenuto
+  limitations: Che discenda dall'art. 75 del 1804 è una somiglianza evidente, non un fatto documentato qui. Per la Francia di oggi la lettura non è stata trovata sulla pagina ufficiale consultata.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C90
+  claim: Stendhal scrisse a Balzac di leggere ogni mattina qualche pagina del Codice, mentre componeva La Certosa di Parma, per trovare il tono.
+  claim_type: attribuzione
+  sources:
+  - ref: Stendhal, lettera a Balzac, 30 ottobre 1840
+    type: primaria
+    temporal_proximity: 36 anni dopo il Codice
+    independence: scrittore, ex funzionario imperiale
+    locator: vista solo in un estratto di ricerca del sito della Maison de Balzac; la pagina non si è aperta
+    access: non_aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: solo se il controllo apre la lettera
+  limitations: Testo francese non aperto.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C91
+  claim: 'L''articolo 970 del Codice: «Le testament olographe ne sera point valable, s''il n''est écrit en entier, daté et signé de la main du testateur : il n''est assujetti à aucune autre forme.»'
+  claim_type: citazione
+  sources:
+  - ref: Code civil des Français, édition originale et seule officielle, Imprimerie de la République, Paris, an XII (1804), trascrizione Wikisource
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo di legge
+    locator: Livre III, Titre II, art. 970 — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la regola dell'ultima scena
+  limitations: Edizione letta nella trascrizione di Wikisource.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C92
+  claim: 'Montholon racconta che il 13 aprile 1821 Napoleone gli dettò per due ore le ultime volontà, a porta chiusa, e gli disse di farne una bella copia: «you shall dictate it to me, and I will write». Il 14 corresse; la mattina del 15 la passò a scrivere.'
+  claim_type: fatto
+  sources:
+  - ref: Charles de Montholon, History of the Captivity of Napoleon at St. Helena, edizione inglese (copia digitale di Princeton, voll. I-IV)
+    type: primaria
+    temporal_proximity: testimone diretto; pubblicato circa 25 anni dopo
+    independence: esecutore testamentario e primo beneficiario; memorialista poco affidabile
+    locator: vol. III, p. 87, 13-15 aprile 1821 — https://archive.org/details/historyofcaptivi14mont
+    access: aperta
+  - ref: 'Chantal Prévot, «Document commenté: le testament de Napoléon Ier», con trascrizione integrale, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo; trascrive l'atto del 1821
+    independence: storica della Fondation Napoléon
+    locator: commento introduttivo — https://www.napoleon.org/histoire-des-2-empires/articles/document-commente-le-testament-de-napoleon-ier
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'si fa dettare le proprie parole: la scena esiste'
+  limitations: 'Montholon è il primo beneficiario e pubblicò venticinque anni dopo. La traduzione inglese non è l''originale. Il passo stampa «April 18th» per il 13, errore di scansione. La dettatura del 13 e la copia del 15 non comprendono la frase su Enghien: per lo stesso Montholon fu aggiunta fra le righe più tardi, senza dettatura (C118).'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C93
+  claim: Il testamento comincia «Aujourd'hui 15 avril 1821, à Longwood, île de Sainte-Hélène. Ceci est mon testament ou acte de ma dernière volonté», e si chiude dicendo di essere interamente scritto di sua mano, firmato e sigillato.
+  claim_type: citazione
+  sources:
+  - ref: 'Chantal Prévot, «Document commenté: le testament de Napoléon Ier», con trascrizione integrale, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo; trascrive l'atto del 1821
+    independence: storica della Fondation Napoléon
+    locator: trascrizione integrale — https://www.napoleon.org/histoire-des-2-empires/articles/document-commente-le-testament-de-napoleon-ier
+    access: aperta
+  - ref: Charles de Montholon, History of the Captivity of Napoleon at St. Helena, edizione inglese (copia digitale di Princeton, voll. I-IV)
+    type: primaria
+    temporal_proximity: testimone diretto; pubblicato circa 25 anni dopo
+    independence: esecutore testamentario e primo beneficiario; memorialista poco affidabile
+    locator: testo inglese del testamento — https://archive.org/details/historyofcaptivi14mont
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: una data giusta, alla fine
+  limitations: Trascrizione moderna; l'originale non è stato visto in immagine.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C94
+  claim: 'Chi dice che copiò il testamento per obbedire alla legge francese è Chantal Prévot, storica di oggi: «afin que le document soit totalement de sa main comme la législation française le recommande en l''absence de notaire». Nel racconto di Montholon e nel riassunto del diario di Bertrand, nei passi letti, nessuno nomina il Codice.'
+  claim_type: causalità
+  sources:
+  - ref: 'Chantal Prévot, «Document commenté: le testament de Napoléon Ier», con trascrizione integrale, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo; trascrive l'atto del 1821
+    independence: storica della Fondation Napoléon
+    locator: commento introduttivo — https://www.napoleon.org/histoire-des-2-empires/articles/document-commente-le-testament-de-napoleon-ier
+    access: aperta
+  - ref: Charles de Montholon, History of the Captivity of Napoleon at St. Helena, edizione inglese (copia digitale di Princeton, voll. I-IV)
+    type: primaria
+    temporal_proximity: testimone diretto; pubblicato circa 25 anni dopo
+    independence: esecutore testamentario e primo beneficiario; memorialista poco affidabile
+    locator: 10-29 aprile 1821 — https://archive.org/details/historyofcaptivi14mont
+    access: aperta
+  - ref: '«Mars-mai 1821: les derniers jours de Napoléon du point de vue du général Bertrand», napoleon.org'
+    type: secondaria
+    temporal_proximity: diario coevo, in riassunto moderno
+    independence: deriva dal diario di Bertrand, presente e in quei giorni in disgrazia
+    locator: aprile 1821 — https://www.napoleon.org/histoire-des-2-empires/chronologies/mars-mai-2021-les-derniers-jours-de-napoleon-du-point-de-vue-du-general-bertrand
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: scrivere che la legge lo chiede e che lui lo fa; non mettergli in bocca il motivo
+  limitations: Il silenzio vale per l'edizione inglese di Montholon, nei passi di aprile, e per quella pagina su Bertrand. Marchand non è stato aperto.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses:
+  - H7
+  verification_status: verificato
+- claim_id: C95
+  claim: Al medico Arnott, che gli chiedeva se l'avesse dettato, Napoleone rispose che era tutto di sua mano, e che scriveva così male che nessuno riusciva a leggerlo; nei giorni migliori dettava a quattro segretari.
+  claim_type: fatto
+  sources:
+  - ref: '«Mars-mai 1821: les derniers jours de Napoléon du point de vue du général Bertrand», napoleon.org'
+    type: secondaria
+    temporal_proximity: diario coevo, in riassunto moderno
+    independence: deriva dal diario di Bertrand, presente e in quei giorni in disgrazia
+    locator: aprile 1821 — https://www.napoleon.org/histoire-des-2-empires/chronologies/mars-mai-2021-les-derniers-jours-de-napoleon-du-point-de-vue-du-general-bertrand
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'uomo che dettava deve scrivere
+  limitations: 'La pagina è una traduzione goffa dall''inglese: riportare il senso, non le parole.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C96
+  claim: 'Il testamento rispetta la forma del Codice, non la sostanza: ignora la quota riservata al figlio (metà dei beni, art. 913). Il banchiere Laffitte se ne servì per non pagare, e la lite durò cinque anni, fino al 1826.'
+  claim_type: fatto
+  sources:
+  - ref: 'Chantal Prévot, «Document commenté: le testament de Napoléon Ier», con trascrizione integrale, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo; trascrive l'atto del 1821
+    independence: storica della Fondation Napoléon
+    locator: commento sull'esecuzione — https://www.napoleon.org/histoire-des-2-empires/articles/document-commente-le-testament-de-napoleon-ier
+    access: aperta
+  - ref: Code civil des Français, édition originale et seule officielle, Imprimerie de la République, Paris, an XII (1804), trascrizione Wikisource
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo di legge
+    locator: Livre III, Titre II, art. 913 — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: anche l'ultima volta, una regola del suo Codice salta
+  limitations: Se il diritto francese si applicasse a un esule in territorio inglese è una questione che le fonti lette non sciolgono.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses:
+  - H7
+  verification_status: verificato
+- claim_id: C97
+  claim: Il governo di Luigi XVIII rifiutò di far convalidare il testamento da un notaio francese; Montholon ne fece registrare una parte a Londra, da cui dipendeva Sant'Elena.
+  claim_type: fatto
+  sources:
+  - ref: 'Chantal Prévot, «Document commenté: le testament de Napoléon Ier», con trascrizione integrale, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo; trascrive l'atto del 1821
+    independence: storica della Fondation Napoléon
+    locator: commento sull'esecuzione — https://www.napoleon.org/histoire-des-2-empires/articles/document-commente-le-testament-de-napoleon-ier
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che fine fece il foglio
+  limitations: Il valore dichiarato dei beni davanti al tribunale inglese non è stato trovato.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C98
+  claim: '«Ma vraie gloire n''est pas d''avoir gagné quarante batailles … ce qui vivra éternellement, c''est mon Code civil»: la frase è attribuita a Napoleone a Sant''Elena, sulla parola di Montholon, stampata nel 1847.'
+  claim_type: citazione
+  sources:
+  - ref: Charles de Montholon, Récits de la captivité de l'empereur Napoléon à Sainte-Hélène, Paulin, Paris, 1847
+    type: primaria
+    temporal_proximity: 26 anni dopo la morte di Napoleone
+    independence: memorialista interessato
+    locator: la citazione corrente rimanda al vol. I, p. 401; edizione francese non trovata in rete
+    access: non_aperta
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: si può citare solo dicendo che la riferisce un altro, molto dopo
+  limitations: Pagina non aperta. Nell'edizione inglese di Montholon consultata una ricerca di «forty battles» trova soltanto una battuta di Montholon stesso sulle quaranta battaglie a cui aveva preso parte.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C99
+  claim: Codici se ne facevano anche altrove. L'Austria pubblicò il suo nel 1811, ed è ancora in vigore, molto cambiato; la Prussia ne aveva uno, l'Allgemeines Landrecht, che il 1° gennaio 1815 rimise in vigore nei suoi vecchi territori, anche sul Reno.
+  claim_type: fatto
+  sources:
+  - ref: Allgemeines bürgerliches Gesetzbuch, testo consolidato, Rechtsinformationssystem des Bundes, Austria
+    type: primaria
+    temporal_proximity: legge del 1811 nel testo in vigore
+    independence: banca dati ufficiale austriaca
+    locator: 'intestazione: JGS Nr. 946/1811 — https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622'
+    access: aperta
+  - ref: Dr. Stein, «200 Jahre Code civil im Rheinland», conferenza, Amtsgericht Emmerich, 5 settembre 2005
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: giurista tedesco; conferenza con bibliografia
+    locator: parti II e III — https://www.ag-emmerich.nrw.de/behoerde/gerichtsvorstellung/Geschichte/Vortrag-von-Dr_-Stein.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'un codice sarebbe arrivato: con quale contenuto è un''altra domanda'
+  limitations: La data prussiana del 1794 non è stata verificata su una fonte aperta.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C100
+  claim: Nel 1799 Sieyès cercava un generale per il colpo di Stato e pensò a Joubert, ucciso a Novi; il ritorno di Bonaparte dall'Egitto gli diede «le sabre».
+  claim_type: fatto
+  sources:
+  - ref: Encyclopædia Universalis, voce «Dix-huit brumaire an VIII»
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: enciclopedia
+    locator: secondo paragrafo — https://www.universalis.fr/encyclopedie/dix-huit-brumaire-an-viii/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: da lasciare fuori, salvo una mezza frase
+  limitations: Sintesi enciclopedica; la battuta sulla «spada» attribuita a Sieyès non è stata verificata.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C101
+  claim: 'Il 5 ottobre 1795 (13 vendemmiaio anno IV) Bonaparte, chiamato da Barras come suo secondo, combatte a Parigi contro le sezioni realiste insorte. La notte stessa scrive al fratello Giuseppe: «Les royalistes, formés en sections, devenaient tous les jours plus fiers»; «les ennemis sont venus nous attaquer aux Tuileries ; nous leur avons tué beaucoup de monde».'
+  claim_type: fatto
+  sources:
+  - ref: Correspondance de Napoléon Ier, tome I, Plon et Dumaine, Paris, 1858
+    type: primaria
+    temporal_proximity: lettera della notte stessa e rapporto dei giorni dopo
+    independence: parla il vincitore; il testo della lettera viene dalle Mémoires du roi Joseph
+    locator: 'n. 72, p. 91, a Joseph, 14 vendemmiaio anno IV, 2 del mattino; n. 73, pp. 91-94, rapporto: pezzi da 8 «à tous les débouchés», «l''on tira pendant la nuit plusieurs coups de canon» — https://archive.org/details/correspondancede01napouoft'
+    access: aperta
+  - ref: Chronologie de la Correspondance générale de Napoléon Bonaparte, tome 1, napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: cronologia degli editori della corrispondenza
+    locator: '5 ottobre 1795: «L''insurrection royaliste de sept sections du centre de Paris est écrasée par Barras […] qui a décidé d''employer Napoléon» — https://www.napoleon.org/histoire-des-2-empires/chronologies/chronologie-de-la-correspondance-generale-de-napoleon-bonaparte-tome-premier-les-apprentissages-1784-1797/'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'chi è lo sposo, in mezza frase: ha sparato sui realisti a Parigi'
+  limitations: 'Letto direttamente: lettera e rapporto nella Correspondance; la cronologia. Solo tramite altri: nulla. Comandava Barras: Bonaparte era il secondo. «Realisti» è la parola dei vincitori; il rapporto parla di sezionari e di «rebelles», che avrebbero sparato per primi. Il rapporto racconta dei cannoni, ma non dice quanti morti fecero.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C102
+  claim: Bonaparte è nominato comandante in capo dell'armata d'Italia il 2 marzo 1796 e parte l'11, due giorni dopo le nozze.
+  claim_type: data
+  sources:
+  - ref: Chronologie de la Correspondance générale de Napoléon Bonaparte, tome 1, napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: cronologia degli editori della corrispondenza
+    locator: '2 marzo 1796: «nommé commandant en chef de l''armée d''Italie»; 11 marzo: «Napoléon part pour l''armée d''Italie» — https://www.napoleon.org/histoire-des-2-empires/chronologies/chronologie-de-la-correspondance-generale-de-napoleon-bonaparte-tome-premier-les-apprentissages-1784-1797/'
+    access: aperta
+  - ref: Pierre Branda, «Les coulisses d'un mariage conclu à la hâte», napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: storico della Fondation Napoléon; usa atto e contratto
+    locator: «alors que Bonaparte s'apprêtait à rejoindre l'armée d'Italie»; «un général de vingt-six ans» — https://www.napoleon.org/histoire-des-2-empires/articles/une-chronique-de-pierre-branda-les-coulisses-dun-mariage-conclu-a-la-hate/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la fretta: sta per partire per l''Italia'
+  limitations: 'Letto direttamente: la cronologia e l''articolo di Branda. Solo tramite altri: il decreto di nomina. La cronologia mette il matrimonio alle 21: per gli orari vale C01.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C103
+  claim: Il consigliere Regnaud che nell'ottobre 1801 chiede la precedenza per il progetto di Berlier è Regnaud de Saint-Jean-d'Angély, lo stesso che la sera del 15 dicembre 1809 finisce di leggere la dichiarazione di Giuseppina, come segretario di Stato della famiglia imperiale.
+  claim_type: attribuzione
+  sources:
+  - ref: Pierre-Antoine Fenet, Recueil complet des travaux préparatoires du Code civil, vol. IX, Paris, 1827
+    type: primaria
+    temporal_proximity: verbali delle sedute del 1801, ristampati nel 1827
+    independence: verbali ufficiali, ripuliti per la stampa
+    locator: 'p. 312: «M. Regnaud (de Saint-Jean-d''Angely) demande la priorité pour le projet de M. Berlier […] il organise le système proposé par le Premier Consul […] Il y a partage. Le Premier Consul fait une seconde épreuve, et le projet de M. Boulay obtient la priorité» — https://archive.org/details/recueilcompletde09fene'
+    access: aperta
+  - ref: Henri Welschinger, Le divorce de Napoléon, Plon, Paris, 1889
+    type: secondaria
+    temporal_proximity: 80 anni dopo il 1809; pubblica carte delle Archives nationales
+    independence: archivista e storico, critico verso Napoleone
+    locator: 'p. 38: «le secrétaire de l''État, Regnaud de Saint-Jean d''Angely»; p. 44: «elle tendit le discours au secrétaire de l''État, Regnaud de Saint-Jean d''Angely, qui l''acheva à sa place» — https://archive.org/details/ledivorcedenapo00welsgoog'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un uomo della stanza che torna nella sera del 1809; il testo non lo fa notare
+  limitations: 'Letto direttamente: Fenet, p. 312; Welschinger, pp. 38-44. Solo tramite altri: nulla. Nessuna delle due fonti accosta le due scene: l''identità viene dal nome completo e dalla carica. Nel 1801 Regnaud sostiene il progetto più vicino al Primo console, che perde.'
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C104
+  claim: La Convenzione abolì la schiavitù in tutte le colonie il 4 febbraio 1794 (16 piovoso anno II). La legge fu applicata davvero soltanto in alcuni luoghi, e la Guadalupa era uno di questi.
+  claim_type: data
+  sources:
+  - ref: Fondation pour la mémoire de l'esclavage, dossier pedagogico sul 1802, 2021
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: fondazione pubblica; dossier per le scuole con testi di storici e documenti
+    locator: '«En Guadeloupe, l''esclavage avait été aboli en 1794»; cronologia, 4 febbraio 1794: «l''esclavage des nègres dans toutes les colonies est aboli»; «cette décision n''est mise en œuvre qu''en Guadeloupe et en Guyane» — https://memoire-esclavage.org/sites/default/files/2021-10/Dos%20pedago%20retablissement%20esclavage%201802%20FME2021.pdf'
+    access: aperta
+  - ref: Thierry Lentz, «La politique consulaire aux Antilles», napoleon.org
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: storico della Fondation Napoléon
+    locator: «le 4 février 1794 (16 pluviôse an II) […] la Convention vota par acclamations l'abolition pour l'ensemble des colonies françaises»; a Saint-Domingue e in Guadalupa il testo «avait été si bien appliqué» — https://www.napoleon.org/histoire-des-2-empires/articles/la-politique-consulaire-aux-antilles/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'prima della svolta: sull''isola la schiavitù era finita nel 1794'
+  limitations: 'Letto direttamente: il dossier e l''articolo sulla politica alle Antille. Solo tramite altri: il testo del decreto, citato nel dossier. A Saint-Domingue l''abolizione era cominciata nel 1793, prima di Parigi. In che condizioni lavorassero i liberati in Guadalupa non è stato studiato qui: «finita» vale per la legge.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C105
+  claim: 'Louis-Antoine-Henri di Borbone, duca d''Enghien, nato a Chantilly il 2 agosto 1772, aveva trentun anni. Viveva a Ettenheim, nel Baden, oltre il Reno: a metà marzo del 1804 dragoni e gendarmi francesi passarono il fiume di notte e lo portarono via da casa sua.'
+  claim_type: fatto
+  sources:
+  - ref: Andréa Davy-Rousseau, «Autour de la mort du duc d'Enghien», Revue du Souvenir Napoléonien, su napoleon.org
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: testo narrativo con bibliografia finale, senza note; ostile a Talleyrand
+    locator: «le 2 août 1772 […] au château de Chantilly»; «il n'avait pas trente-deux ans»; «les troupes se sont mises en marche et franchissent sans encombre le fleuve»; «les gendarmes pistolets au poing envahissent la maison» — https://www.napoleon.org/histoire-des-2-empires/articles/autour-de-la-mort-du-duc-d-enghien/
+    access: aperta
+  - ref: «Hulin, Pierre-Auguste (1758-1841), général», biografia, napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: scheda biografica della Fondation Napoléon, con note
+    locator: 'marzo 1804: «Le 15 mars 1804, à l''aube, un détachement du 22e dragons arrive à Ettenheim, cerne la maison […] et l''enlève» — https://www.napoleon.org/histoire-des-2-empires/biographies/hulin-pierre-auguste-1758-1841-general/'
+    access: aperta
+  - ref: Ministère de la Justice, «Procès du duc d'Enghien», testo del giudizio e commento
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: pagina divulgativa del ministero, senza note
+    locator: «Émigré à Etteinheim, à quelques kilomètres de la frontière française […] protégé par le duché souverain de Bade» — https://www.justice.gouv.fr/actualites/actualite/proces-du-duc-denghien
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'chi è il prigioniero: un Borbone di trentun anni preso oltre il Reno'
+  limitations: 'Letto direttamente: le tre pagine. Solo tramite altri: gli ordini e i rapporti dell''operazione. La data non coincide: la biografia di Hulin dice il 15 all''alba, il ministero la notte fra il 15 e il 16. Non datare la cattura.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C106
+  claim: 'Il decreto del 20 marzo 1804 (29 ventoso anno XII), firmato da Bonaparte, manda il duca davanti a una commissione militare con tre accuse: avere portato le armi contro la Repubblica, essere al soldo dell''Inghilterra, far parte dei complotti di quella potenza contro la sicurezza dello Stato.'
+  claim_type: fatto
+  sources:
+  - ref: Ministère de la Justice, «Procès du duc d'Enghien», testo del giudizio e commento
+    type: secondaria
+    temporal_proximity: due secoli dopo; cita il decreto
+    independence: pagina divulgativa del ministero, senza note
+    locator: «prévenu d'avoir porté les armes contre la République, d'avoir été et d'être encore à la solde de l'Angleterre, de faire partie des complots tramés par cette dernière puissance contre la sûreté intérieure et extérieure de la République» — https://www.justice.gouv.fr/actualites/actualite/proces-du-duc-denghien
+    access: aperta
+  - ref: Andréa Davy-Rousseau, «Autour de la mort du duc d'Enghien», Revue du Souvenir Napoléonien, su napoleon.org
+    type: secondaria
+    temporal_proximity: due secoli dopo; cita il decreto con parole un po' diverse
+    independence: testo narrativo con bibliografia finale, senza note; ostile a Talleyrand
+    locator: 'decreto del 29 ventoso: «de faire parti de complots tramés contre la République, sera traduit devant une commission militaire composée de sept membres» — https://www.napoleon.org/histoire-des-2-empires/articles/autour-de-la-mort-du-duc-d-enghien/'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: '«accusato di complotto»: è l''accusa, non un fatto'
+  limitations: 'Letto direttamente: le due pagine che citano il decreto. Solo tramite altri: l''originale; le due citazioni differiscono in qualche parola. Il duca negò di avere a che fare con il complotto; ammise di avere combattuto contro la Francia nell''esercito di Condé (così la biografia di Hulin, nota 3, napoleon.org). Secondo Davy-Rousseau solo due delle sei accuse finali erano fondate.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C107
+  claim: Il Codice civile del 1804 ha 2.281 articoli, numerati in una serie sola.
+  claim_type: numero
+  sources:
+  - ref: Code civil des Français, édition originale et seule officielle, Imprimerie de la République, Paris, an XII (1804), trascrizione Wikisource
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo di legge
+    locator: 'Livre III, Titre XX, ultimo articolo «2281. Les prescriptions commencées à l''époque de la publication du présent titre…» — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804/Livre_III,_Titre_XX ; legge del 30 ventoso, art. 5: «une seule série de numéros» — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804/Loi'
+    access: aperta
+  - ref: Code civil des Français, edizione del 1804 (copia digitale della Bayerische Staatsbibliothek)
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo di legge
+    locator: 'ultimo articolo prima di «FIN»: «2281. Les prescriptions commencées à l''époque de la publication du présent titre» — https://archive.org/details/10548846bsb'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la mole del libro, in una cifra
+  limitations: 'Letto direttamente: l''ultimo titolo e la legge di riunione nella trascrizione Wikisource; l''ultima pagina nella copia digitale, con errori di lettura automatica. Solo tramite altri: nulla. È il numero del 1804: il Codice di oggi ne ha un altro.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C108
+  claim: Il giudizio con gli spazi bianchi non è quello che lesse il pubblico. Secondo due testi della Fondation Napoléon, nel pomeriggio del 21 marzo Bonaparte ne fece preparare uno completo, con sei accuse, che il Moniteur stampò il 22 marzo (1° germinale). Hulin, presidente dei giudici, sostenne invece che la seconda stesura l'avevano voluta i giudici.
+  claim_type: fatto
+  sources:
+  - ref: Andréa Davy-Rousseau, «Autour de la mort du duc d'Enghien», Revue du Souvenir Napoléonien, su napoleon.org
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: testo narrativo con bibliografia finale, senza note; ostile a Talleyrand
+    locator: «Dans l'après-midi du 21 mars, douze heures après l'exécution du prince, le Premier Consul fait établir un nouveau texte de jugement, très complet cette fois […] C'est donc ce texte apocryphe qu'il fait insérer dans le Moniteur» — https://www.napoleon.org/histoire-des-2-empires/articles/autour-de-la-mort-du-duc-d-enghien/
+    access: aperta
+  - ref: «Hulin, Pierre-Auguste (1758-1841), général», biografia, napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: 'scheda della stessa Fondation Napoléon: può dipendere dal testo precedente'
+    locator: '«Le Moniteur du 1er germinal an XII (22 mars 1804) publie le texte du jugement (complété, dans l''après-midi du 21 mars, à la demande du Premier Consul : 6 chefs d''inculpation […])» — https://www.napoleon.org/histoire-des-2-empires/biographies/hulin-pierre-auguste-1758-1841-general/'
+    access: aperta
+  - ref: Henri Welschinger, Le duc d'Enghien, 1772-1804, Plon, Paris, 1888
+    type: secondaria
+    temporal_proximity: 84 anni dopo
+    independence: archivista e storico, molto critico verso Napoleone
+    locator: 'pp. 359-361: dopo l''esecuzione Réal chiede due volte a Hulin il giudizio; «On fit appel à des légistes qui mirent de l''ordre et de la régularité dans l''arrêt. On inséra au Moniteur […] un jugement définitif»; «Le jugement, remanié par Réal et les légistes» — https://archive.org/details/leducdenghien17700welsuoft'
+    access: aperta
+  - ref: Conte Hulin, Explications offertes aux hommes impartiaux, 1823, trascrizione napoleon-empire.org
+    type: primaria
+    temporal_proximity: 19 anni dopo
+    independence: era il presidente dei giudici e si difende, sotto i Borboni, dall'accusa di avere firmato un giudizio irregolare
+    locator: «après qu'elle eut été signée, elle ne nous parut pas régulière, et nous fîmes procéder à une nouvelle rédaction par le greffier» — https://www.napoleon-empire.org/texte-officiel/explications_hulin.php
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: con «a quanto pare»; il foglio rifatto per il giornale
+  limitations: 'Letto direttamente: i due testi della Fondation, Welschinger pp. 359-361, le Explications di Hulin in trascrizione. Solo tramite altri: il Moniteur del 22 marzo e le lettere di Réal. L''ora («pomeriggio») e l''ordine di Bonaparte li danno solo i due testi della Fondation, senza prova citata; Welschinger non dà l''ora e parla di Réal e di giuristi. Hulin parla sempre al plurale dei giudici e non dice quando. Si concilia con C48: due stesure, la seconda fatta dopo; in disaccordo è chi la volle. Welschinger nota che il testo stampato dice «séance publique», e non lo era stata.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C109
+  claim: Il 18 maggio 1804 (28 floreale anno XII) un atto del Senato trasforma la Repubblica in Impero e fa di Bonaparte l'imperatore Napoleone, meno di due mesi dopo la morte di Enghien.
+  claim_type: data
+  sources:
+  - ref: 'Fondation Napoléon, «1804-1810: les différentes étapes conduisant au divorce», cronologia con documenti, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo; riporta gli articoli
+    independence: Fondation Napoléon
+    locator: «18 mai 1804 (28 floréal an XII), le sénatus-consulte organique organisa le passage de la République française à l'Empire français» — https://www.napoleon.org/histoire-des-2-empires/chronologies/1804-1810-les-differentes-etapes-conduisant-au-divorce-de-napoleon-ier-et-de-limperatrice-josephine/
+    access: aperta
+  - ref: «Chronologie détaillée et illustrée du Consulat et du Premier Empire», napoleon.org, Fondation Napoléon
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: materiale per le scuole della Fondation Napoléon
+    locator: «le Premier Empire est proclamé par le sénatus-consulte […] du 28 floréal an XII (18 mai 1804), et le Premier Consul devient Empereur sous le nom de Napoléon Ier» — https://www.napoleon.org/enseignants/documents/chronologie-detaillee-et-illustree-du-consulat-et-du-premier-empire/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: '«due mesi dopo è imperatore»: successione, non causa'
+  limitations: 'Letto direttamente: le due cronologie. Solo tramite altri: il senatoconsulto. Fra il 21 marzo e il 18 maggio passano cinquantotto giorni; la cronologia per le scuole scrive «presque un mois plus tard», ed è sbagliato. L''incoronazione è del 2 dicembre.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C110
+  claim: 'Haiti nacque battendo l''esercito mandato da Bonaparte: la guerra a Saint-Domingue finì con la sconfitta francese a Vertières, il 18 novembre 1803, e l''indipendenza è del 1° gennaio 1804.'
+  claim_type: fatto
+  sources:
+  - ref: Fondation pour la mémoire de l'esclavage, dossier pedagogico sul 1802, 2021
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: fondazione pubblica; dossier per le scuole con testi di storici e documenti
+    locator: «la guerre se termina par la première défaite militaire du régime napoléonien après la bataille de Vertières, le 18 novembre 1803, avec pour conséquence immédiate l'indépendance de Saint-Domingue aux mains des anciens esclaves, le 1er janvier 1804» — https://memoire-esclavage.org/sites/default/files/2021-10/Dos%20pedago%20retablissement%20esclavage%201802%20FME2021.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: una frase, quando Haiti riprende il Codice da sola
+  limitations: 'Letto direttamente: il dossier. Solo tramite altri: nulla. Che il nuovo Stato si chiamasse subito «République d''Haïti» lo scrive il dossier e non è stato controllato. Saint-Domingue e la Guadalupa sono due isole e due guerre: non confonderle.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C111
+  claim: 'Alla riunione di famiglia del 15 dicembre 1809, alle nove di sera, c''era Cambacérès, arcicancelliere dell''Impero: è a lui che Napoleone parla, ed è lui a riprendere la parola quando la lettura finisce, a stendere il verbale e a porgere la penna agli sposi.'
+  claim_type: fatto
+  sources:
+  - ref: Henri Welschinger, Le divorce de Napoléon, Plon, Paris, 1889
+    type: secondaria
+    temporal_proximity: 80 anni dopo il 1809; pubblica carte delle Archives nationales (AF IV 1220)
+    independence: archivista e storico, critico verso Napoleone
+    locator: 'pp. 38-39: «Napoléon invitait l''archichancelier à se rendre le soir du même jour, à neuf heures, dans son grand cabinet»; p. 44: «La lecture terminée, Cambacérès reprit ses fonctions officielles […] il dressa le procès-verbal […] et présenta la plume à l''Empereur et à l''Impératrice» — https://archive.org/details/ledivorcedenapo00welsgoog'
+    access: aperta
+  - ref: 'Fondation Napoléon, «1804-1810: les différentes étapes conduisant au divorce», cronologia con documenti, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo; riporta atti e memorie
+    independence: Fondation Napoléon
+    locator: '15 dicembre 1809, «à 21 heures», elenco dei presenti: «Cambacérès, Regnault Saint-Jean d''Angély» — https://www.napoleon.org/histoire-des-2-empires/chronologies/1804-1810-les-differentes-etapes-conduisant-au-divorce-de-napoleon-ier-et-de-limperatrice-josephine/'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: due uomini della stanza ricompaiono; il testo non lo fa notare
+  limitations: 'Letto direttamente: Welschinger, pp. 38-44; la cronologia. Solo tramite altri: il verbale originale. Welschinger chiama l''atto «divorce»; nel testo del Senato la parola non c''è (C68).'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C112
+  claim: Il 20 marzo 1811 Maria Luisa partorisce un maschio, Napoléon François Charles Joseph, l'erede.
+  claim_type: data
+  sources:
+  - ref: 'Fondation Napoléon, «1804-1810: les différentes étapes conduisant au divorce», cronologia con documenti, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo; riporta atti e memorie
+    independence: Fondation Napoléon
+    locator: «Le 20 mars 1811, l'impératrice Marie-Louise donne naissance à Napoléon François Charles Joseph Bonaparte, fils de Napoléon Ier et héritier du trône impérial» — https://www.napoleon.org/histoire-des-2-empires/chronologies/1804-1810-les-differentes-etapes-conduisant-au-divorce-de-napoleon-ier-et-de-limperatrice-josephine/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il figlio arriva: è lo stesso che torna nell''ultima scena'
+  limitations: 'Letto direttamente: la cronologia. Solo tramite altri: l''atto di nascita. Con il matrimonio nel marzo-aprile 1810, «l''anno dopo» è giusto.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C113
+  claim: 'Dopo la campagna di Russia del 1812 l''esercito va rifatto: l''11 gennaio 1813 il Senato mette a disposizione 350.000 uomini, il 3 aprile altri 180.000, il 9 ottobre 280.000.'
+  claim_type: numero
+  sources:
+  - ref: Alain Pigeard, «La conscription sous le Premier Empire», Revue du Souvenir Napoléonien, su napoleon.org
+    type: secondaria
+    temporal_proximity: quasi due secoli dopo
+    independence: storico della coscrizione napoleonica
+    locator: «Le 11 janvier 1813, un sénatus-consulte met à la disposition du ministre de la Guerre 350 000 hommes»; «Un sénatus-consulte du 3 avril 1813 autorise une nouvelle levée de 180 000 hommes»; 280.000, ratificati il 9 ottobre — https://www.napoleon.org/histoire-des-2-empires/articles/la-conscription-sous-le-premier-empire/
+    access: aperta
+  - ref: «Chronologie détaillée et illustrée du Consulat et du Premier Empire», napoleon.org, Fondation Napoléon
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: materiale per le scuole della Fondation Napoléon
+    locator: «En 1813, les restes de la Grande Armée finissent de rentrer de la campagne de Russie […] Napoléon Ier appelle des renforts de France» — https://www.napoleon.org/enseignants/documents/chronologie-detaillee-et-illustree-du-consulat-et-du-premier-empire/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'mezza frase di passaggio: dopo la Russia servono uomini'
+  limitations: 'Letto direttamente: Pigeard e la cronologia. Solo tramite altri: i testi dei senatoconsulti. Sono uomini messi a disposizione, non soldati arrivati ai reggimenti. Una prima chiamata sulla classe del 1813 è del 1° settembre 1812, prima della ritirata.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C114
+  claim: Il 6 aprile 1814 Napoleone abdica; il 23 aprile è firmato l'armistizio fra la Francia e la coalizione.
+  claim_type: data
+  sources:
+  - ref: Chronologie de la Correspondance générale de Napoléon Bonaparte, tome 15, napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: cronologia degli editori della corrispondenza
+    locator: «6 avril. Abdication de Napoléon, qui renonce pour lui et ses héritiers aux trônes de France et d'Italie»; «23 avril. Armistice entre la France et la Coalition» — https://www.napoleon.org/histoire-des-2-empires/chronologies/chronologie-de-la-correspondance-generale-de-napoleon-bonaparte-tome-15-les-chutes-1814-1821-supplement-1788-1813/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un mese dopo i matrimoni di Aulon la guerra è finita
+  limitations: 'Letto direttamente: la cronologia. Solo tramite altri: gli atti. Dall''11 marzo all''abdicazione passano ventisei giorni, all''armistizio quarantatré: «un mese dopo» vale in mezzo. Nel 1815 Napoleone torna e si combatte ancora (C115).'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C115
+  claim: Tornato al potere nel 1815 e sconfitto a Waterloo il 18 giugno, Napoleone abdica di nuovo il 22; gli inglesi lo portano a Sant'Elena, dove sbarca il 17 ottobre 1815.
+  claim_type: fatto
+  sources:
+  - ref: Chronologie de la Correspondance générale de Napoléon Bonaparte, tome 15, napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: cronologia degli editori della corrispondenza
+    locator: '18 giugno: «Défaite de Napoléon à Waterloo»; 22 giugno: «Abdication de Napoléon en faveur de son fils»; 7 agosto: «embarque à bord du HMS Northumberland»; 17 ottobre: «Napoléon débarque» — https://www.napoleon.org/histoire-des-2-empires/chronologies/chronologie-de-la-correspondance-generale-de-napoleon-bonaparte-tome-15-les-chutes-1814-1821-supplement-1788-1813/'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: come ci è arrivato, in una frase, senza raccontare la battaglia
+  limitations: 'Letto direttamente: la cronologia. Solo tramite altri: nulla. Il 31 luglio protesta contro l''esilio: aveva chiesto asilo agli inglesi, non quell''isola. Nell''aprile 1821 ci stava da cinque anni e mezzo.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C116
+  claim: 'Al figlio il testamento lascia «armes, selles, éperons», libri, biancheria e altri oggetti d''uso, chiamandoli «ce faible legs». Nell''inventario c''è la sveglia: «c''est le réveille-matin de Frédéric II, que j''ai pris à Postdam».'
+  claim_type: citazione
+  sources:
+  - ref: 'Chantal Prévot, «Document commenté: le testament de Napoléon Ier», con trascrizione integrale, napoleon.org'
+    type: primaria
+    temporal_proximity: trascrive gli atti dell'aprile 1821
+    independence: trascrizione integrale di una storica della Fondation Napoléon
+    locator: 'testamento, legato al figlio: «boîtes, Ordres et autres objets tels qu''argenterie, lit de camp, armes, selles, éperons […] Je désire que ce faible legs lui soit cher»; stato A, «Inventaire de mes effets que Marchand gardera pour remettre à mon fils»: «Mon réveille-matin» — https://www.napoleon.org/histoire-des-2-empires/articles/document-commente-le-testament-de-napoleon-ier/'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'elenco delle cose per il figlio
+  limitations: 'Letto direttamente: testamento e stato A nella trascrizione. Solo tramite altri: l''originale alle Archives nationales. Prévot aggiunge che gli oggetti non arrivarono mai al figlio: Vienna non diede il permesso, e nel 1832, morto lui, se li divisero i Bonaparte. «Postdam» è la grafia della trascrizione.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C117
+  claim: Nel febbraio 1822, all'udienza a porte chiuse a Parigi, l'avvocato della banca Laffitte sostenne fra l'altro che il testamento poteva essere nullo perché firmato «Napoléon», mentre il testatore avrebbe dovuto firmare Bonaparte, «qui est son nom de famille». Dupin, avvocato degli esecutori, rispose che dopo l'incoronazione non c'era un solo atto firmato in altro modo.
+  claim_type: fatto
+  sources:
+  - ref: André Dupin, Mémoires de M. Dupin, tome I, Souvenirs du barreau, Plon, Paris, 1855
+    type: primaria
+    temporal_proximity: 33 anni dopo; l'autore parlò in quell'udienza e dice di avere ritrovato i suoi appunti
+    independence: 'era l''avvocato degli esecutori, contro la banca: riassume lui le obiezioni dell''avversario'
+    locator: 'p. 300: «Le testament, avait-on dit, pouvait être argué de nullité comme étant signé Napoléon, tandis que le testateur aurait dû signer Bonaparte, qui est son nom de famille. — Je répliquai que la signature s''estimait par l''usage constant du testateur»; udienza a porte chiuse fissata al 25 febbraio 1822, pp. 297-298 — https://archive.org/details/mmoiresdemdupin02dupigoog'
+    access: aperta
+  - ref: 'Chantal Prévot, «Document commenté: le testament de Napoléon Ier», con trascrizione integrale, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storica della Fondation Napoléon; non dà la fonte
+    locator: 'commento sull''esecuzione: «le banquier renâclait à se dessaisir d''une telle somme prétextant "l''oubli" du patronyme dans la signature, ou pinaillant sur les intérêts à verser» — https://www.napoleon.org/histoire-des-2-empires/articles/document-commente-le-testament-de-napoleon-ier/'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'nella firma manca il cognome: lo dice l''avvocato della banca, non Laffitte in persona'
+  limitations: 'Letto direttamente: Dupin, pp. 292-305, e Prévot. Solo tramite altri: le conclusioni scritte della banca. L''obiezione è una fra molte e, nel racconto di Dupin, non decise la causa. Quella del figlio non venne dopo: Laffitte la fece già nel novembre 1821 (pp. 294-295), e l''avvocato la ripeté nella stessa udienza (p. 299). Laffitte si diceva pronto a pagare, purché una volta sola: «Je suis prêt à payer, mais je veux payer valablement» (lettera al Constitutionnel, 28 febbraio 1822, in Dupin, p. 304). La cautela era anche giuridica: non farne un ladro.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C118
+  claim: 'La frase su Enghien è un''aggiunta, fatta da Napoleone di sua mano. Montholon racconta che il 26 aprile 1821 Bertrand gli traduceva un giornale inglese e capitò su un articolo contro Caulaincourt e Savary; Napoleone gridò che era una vergogna, si fece portare il testamento, già scritto, lo aprì e aggiunse la frase fra le righe «without saying a word to us».'
+  claim_type: fatto
+  sources:
+  - ref: Charles de Montholon, History of the Captivity of Napoleon at St. Helena, edizione inglese (copia digitale di Princeton, voll. I-IV)
+    type: primaria
+    temporal_proximity: testimone diretto; pubblicato circa 25 anni dopo
+    independence: esecutore testamentario e primo beneficiario; memorialista poco affidabile
+    locator: 'vol. III, p. 101, 26 aprile: «ordered me to bring him his will, opened it, and interlined the following words without saying a word to us»; p. 88, nota al testo: «This passage was interlined»; vol. II, p. 280: «had written and sealed up his will about twelve days […] he seized his pen, and wrote, in characters scarcely legible» — https://archive.org/details/historyofcaptivi14mont'
+    access: aperta
+  - ref: Henri Welschinger, Le duc d'Enghien, 1772-1804, Plon, Paris, 1888
+    type: secondaria
+    temporal_proximity: 67 anni dopo il testamento; dice di avere guardato l'originale
+    independence: archivista e storico, molto critico verso Napoleone; non dice da dove prende il giorno, che è lo stesso di Montholon
+    locator: 'p. 452, nota: «La phrase ajoutée le 26 avril 1821 par Napoléon lui-même aux lignes 6, 7, 8 et 9 de son testament […] Nous avons remarqué, sur l''original lui-même, qu''il y avait eu hésitation de la part de Napoléon pour le nom du comte d''Artois et pour le nombre des assassins» — https://archive.org/details/leducdenghien17700welsuoft'
+    access: aperta
+  - ref: Thierry Lentz, «L'exécution du duc d'Enghien», napoleon.org
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico della Fondation Napoléon; non dà la fonte del giorno
+    locator: 'prima frase: «Le 15 avril 1821, Napoléon ajouta un codicille à son testament» — https://www.napoleon.org/histoire-des-2-empires/articles/lexecution-du-duc-denghien-2/'
+    access: aperta
+  - ref: Andréa Davy-Rousseau, «Autour de la mort du duc d'Enghien», Revue du Souvenir Napoléonien, su napoleon.org
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: articolo di rivista; non dà la fonte del giorno
+    locator: «A Sainte-Hélène, le 15 avril 1821, trois semaines avant sa mort, il ajoute ce codicille à son testament» — https://www.napoleon.org/histoire-des-2-empires/articles/autour-de-la-mort-du-duc-d-enghien/
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: l'aggiunta è solida; il giornale inglese e il silenzio si raccontano come racconto di Montholon; il giorno è conteso
+  limitations: 'Che sia un''aggiunta lo dicono tutti e quattro i testi, e nessuno dei quattro la dà per dettata. Sul giorno non concordano: 26 aprile per Montholon e Welschinger, 15 aprile per Lentz e Davy-Rousseau, che parlano di un codicillo, mentre nella trascrizione di Prévot la frase sta nel corpo del testamento (parte I). La scena del giornale è solo in Montholon, che la racconta due volte con differenze: nel vol. III il testamento non è ancora sigillato e lo si sigilla la mattina dopo; nel vol. II Napoleone rompe il sigillo e lo fa richiudere un''ora dopo. «Fra le righe», in questi quattro testi, lo dice solo Montholon; Welschinger, che vide l''originale, indica le righe da 6 a 9. Montholon è letto in traduzione inglese: l''edizione francese e i Mémoires di Marchand non sono stati raggiunti. La pagina di napoleon.org tratta dal diario di Bertrand non ne parla.'
+  supports_hypotheses:
+  - H4
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato

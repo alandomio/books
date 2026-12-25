@@ -1,0 +1,413 @@
+- claim_id: C101
+  claim: 'Il 5 ottobre 1795 (13 vendemmiaio anno IV) Bonaparte, chiamato da Barras come suo secondo, combatte a Parigi contro le sezioni realiste insorte. La notte stessa scrive al fratello Giuseppe: «Les royalistes, formés en sections, devenaient tous les jours plus fiers»; «les ennemis sont venus nous attaquer aux Tuileries ; nous leur avons tué beaucoup de monde».'
+  claim_type: fatto
+  sources:
+  - ref: Correspondance de Napoléon Ier, tome I, Plon et Dumaine, Paris, 1858
+    type: primaria
+    temporal_proximity: lettera della notte stessa e rapporto dei giorni dopo
+    independence: parla il vincitore; il testo della lettera viene dalle Mémoires du roi Joseph
+    locator: 'n. 72, p. 91, a Joseph, 14 vendemmiaio anno IV, 2 del mattino; n. 73, pp. 91-94, rapporto: pezzi da 8 «à tous les débouchés», «l''on tira pendant la nuit plusieurs coups de canon» — https://archive.org/details/correspondancede01napouoft'
+    access: aperta
+  - ref: Chronologie de la Correspondance générale de Napoléon Bonaparte, tome 1, napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: cronologia degli editori della corrispondenza
+    locator: '5 ottobre 1795: «L''insurrection royaliste de sept sections du centre de Paris est écrasée par Barras […] qui a décidé d''employer Napoléon» — https://www.napoleon.org/histoire-des-2-empires/chronologies/chronologie-de-la-correspondance-generale-de-napoleon-bonaparte-tome-premier-les-apprentissages-1784-1797/'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'chi è lo sposo, in mezza frase: ha sparato sui realisti a Parigi'
+  limitations: 'Letto direttamente: lettera e rapporto nella Correspondance; la cronologia. Solo tramite altri: nulla. Comandava Barras: Bonaparte era il secondo. «Realisti» è la parola dei vincitori; il rapporto parla di sezionari e di «rebelles», che avrebbero sparato per primi. Il rapporto racconta dei cannoni, ma non dice quanti morti fecero.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C102
+  claim: Bonaparte è nominato comandante in capo dell'armata d'Italia il 2 marzo 1796 e parte l'11, due giorni dopo le nozze.
+  claim_type: data
+  sources:
+  - ref: Chronologie de la Correspondance générale de Napoléon Bonaparte, tome 1, napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: cronologia degli editori della corrispondenza
+    locator: '2 marzo 1796: «nommé commandant en chef de l''armée d''Italie»; 11 marzo: «Napoléon part pour l''armée d''Italie» — https://www.napoleon.org/histoire-des-2-empires/chronologies/chronologie-de-la-correspondance-generale-de-napoleon-bonaparte-tome-premier-les-apprentissages-1784-1797/'
+    access: aperta
+  - ref: Pierre Branda, «Les coulisses d'un mariage conclu à la hâte», napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: storico della Fondation Napoléon; usa atto e contratto
+    locator: «alors que Bonaparte s'apprêtait à rejoindre l'armée d'Italie»; «un général de vingt-six ans» — https://www.napoleon.org/histoire-des-2-empires/articles/une-chronique-de-pierre-branda-les-coulisses-dun-mariage-conclu-a-la-hate/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la fretta: sta per partire per l''Italia'
+  limitations: 'Letto direttamente: la cronologia e l''articolo di Branda. Solo tramite altri: il decreto di nomina. La cronologia mette il matrimonio alle 21: per gli orari vale C01.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C103
+  claim: Il consigliere Regnaud che nell'ottobre 1801 chiede la precedenza per il progetto di Berlier è Regnaud de Saint-Jean-d'Angély, lo stesso che la sera del 15 dicembre 1809 finisce di leggere la dichiarazione di Giuseppina, come segretario di Stato della famiglia imperiale.
+  claim_type: attribuzione
+  sources:
+  - ref: Pierre-Antoine Fenet, Recueil complet des travaux préparatoires du Code civil, vol. IX, Paris, 1827
+    type: primaria
+    temporal_proximity: verbali delle sedute del 1801, ristampati nel 1827
+    independence: verbali ufficiali, ripuliti per la stampa
+    locator: 'p. 312: «M. Regnaud (de Saint-Jean-d''Angely) demande la priorité pour le projet de M. Berlier […] il organise le système proposé par le Premier Consul […] Il y a partage. Le Premier Consul fait une seconde épreuve, et le projet de M. Boulay obtient la priorité» — https://archive.org/details/recueilcompletde09fene'
+    access: aperta
+  - ref: Henri Welschinger, Le divorce de Napoléon, Plon, Paris, 1889
+    type: secondaria
+    temporal_proximity: 80 anni dopo il 1809; pubblica carte delle Archives nationales
+    independence: archivista e storico, critico verso Napoleone
+    locator: 'p. 38: «le secrétaire de l''État, Regnaud de Saint-Jean d''Angely»; p. 44: «elle tendit le discours au secrétaire de l''État, Regnaud de Saint-Jean d''Angely, qui l''acheva à sa place» — https://archive.org/details/ledivorcedenapo00welsgoog'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un uomo della stanza che torna nella sera del 1809; il testo non lo fa notare
+  limitations: 'Letto direttamente: Fenet, p. 312; Welschinger, pp. 38-44. Solo tramite altri: nulla. Nessuna delle due fonti accosta le due scene: l''identità viene dal nome completo e dalla carica. Nel 1801 Regnaud sostiene il progetto più vicino al Primo console, che perde.'
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C104
+  claim: La Convenzione abolì la schiavitù in tutte le colonie il 4 febbraio 1794 (16 piovoso anno II). La legge fu applicata davvero soltanto in alcuni luoghi, e la Guadalupa era uno di questi.
+  claim_type: data
+  sources:
+  - ref: Fondation pour la mémoire de l'esclavage, dossier pedagogico sul 1802, 2021
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: fondazione pubblica; dossier per le scuole con testi di storici e documenti
+    locator: '«En Guadeloupe, l''esclavage avait été aboli en 1794»; cronologia, 4 febbraio 1794: «l''esclavage des nègres dans toutes les colonies est aboli»; «cette décision n''est mise en œuvre qu''en Guadeloupe et en Guyane» — https://memoire-esclavage.org/sites/default/files/2021-10/Dos%20pedago%20retablissement%20esclavage%201802%20FME2021.pdf'
+    access: aperta
+  - ref: Thierry Lentz, «La politique consulaire aux Antilles», napoleon.org
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: storico della Fondation Napoléon
+    locator: «le 4 février 1794 (16 pluviôse an II) […] la Convention vota par acclamations l'abolition pour l'ensemble des colonies françaises»; a Saint-Domingue e in Guadalupa il testo «avait été si bien appliqué» — https://www.napoleon.org/histoire-des-2-empires/articles/la-politique-consulaire-aux-antilles/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'prima della svolta: sull''isola la schiavitù era finita nel 1794'
+  limitations: 'Letto direttamente: il dossier e l''articolo sulla politica alle Antille. Solo tramite altri: il testo del decreto, citato nel dossier. A Saint-Domingue l''abolizione era cominciata nel 1793, prima di Parigi. In che condizioni lavorassero i liberati in Guadalupa non è stato studiato qui: «finita» vale per la legge.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C105
+  claim: 'Louis-Antoine-Henri di Borbone, duca d''Enghien, nato a Chantilly il 2 agosto 1772, aveva trentun anni. Viveva a Ettenheim, nel Baden, oltre il Reno: a metà marzo del 1804 dragoni e gendarmi francesi passarono il fiume di notte e lo portarono via da casa sua.'
+  claim_type: fatto
+  sources:
+  - ref: Andréa Davy-Rousseau, «Autour de la mort du duc d'Enghien», Revue du Souvenir Napoléonien, su napoleon.org
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: testo narrativo con bibliografia finale, senza note; ostile a Talleyrand
+    locator: «le 2 août 1772 […] au château de Chantilly»; «il n'avait pas trente-deux ans»; «les troupes se sont mises en marche et franchissent sans encombre le fleuve»; «les gendarmes pistolets au poing envahissent la maison» — https://www.napoleon.org/histoire-des-2-empires/articles/autour-de-la-mort-du-duc-d-enghien/
+    access: aperta
+  - ref: «Hulin, Pierre-Auguste (1758-1841), général», biografia, napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: scheda biografica della Fondation Napoléon, con note
+    locator: 'marzo 1804: «Le 15 mars 1804, à l''aube, un détachement du 22e dragons arrive à Ettenheim, cerne la maison […] et l''enlève» — https://www.napoleon.org/histoire-des-2-empires/biographies/hulin-pierre-auguste-1758-1841-general/'
+    access: aperta
+  - ref: Ministère de la Justice, «Procès du duc d'Enghien», testo del giudizio e commento
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: pagina divulgativa del ministero, senza note
+    locator: «Émigré à Etteinheim, à quelques kilomètres de la frontière française […] protégé par le duché souverain de Bade» — https://www.justice.gouv.fr/actualites/actualite/proces-du-duc-denghien
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'chi è il prigioniero: un Borbone di trentun anni preso oltre il Reno'
+  limitations: 'Letto direttamente: le tre pagine. Solo tramite altri: gli ordini e i rapporti dell''operazione. La data non coincide: la biografia di Hulin dice il 15 all''alba, il ministero la notte fra il 15 e il 16. Non datare la cattura.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C106
+  claim: 'Il decreto del 20 marzo 1804 (29 ventoso anno XII), firmato da Bonaparte, manda il duca davanti a una commissione militare con tre accuse: avere portato le armi contro la Repubblica, essere al soldo dell''Inghilterra, far parte dei complotti di quella potenza contro la sicurezza dello Stato.'
+  claim_type: fatto
+  sources:
+  - ref: Ministère de la Justice, «Procès du duc d'Enghien», testo del giudizio e commento
+    type: secondaria
+    temporal_proximity: due secoli dopo; cita il decreto
+    independence: pagina divulgativa del ministero, senza note
+    locator: «prévenu d'avoir porté les armes contre la République, d'avoir été et d'être encore à la solde de l'Angleterre, de faire partie des complots tramés par cette dernière puissance contre la sûreté intérieure et extérieure de la République» — https://www.justice.gouv.fr/actualites/actualite/proces-du-duc-denghien
+    access: aperta
+  - ref: Andréa Davy-Rousseau, «Autour de la mort du duc d'Enghien», Revue du Souvenir Napoléonien, su napoleon.org
+    type: secondaria
+    temporal_proximity: due secoli dopo; cita il decreto con parole un po' diverse
+    independence: testo narrativo con bibliografia finale, senza note; ostile a Talleyrand
+    locator: 'decreto del 29 ventoso: «de faire parti de complots tramés contre la République, sera traduit devant une commission militaire composée de sept membres» — https://www.napoleon.org/histoire-des-2-empires/articles/autour-de-la-mort-du-duc-d-enghien/'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: '«accusato di complotto»: è l''accusa, non un fatto'
+  limitations: 'Letto direttamente: le due pagine che citano il decreto. Solo tramite altri: l''originale; le due citazioni differiscono in qualche parola. Il duca negò di avere a che fare con il complotto; ammise di avere combattuto contro la Francia nell''esercito di Condé (così la biografia di Hulin, nota 3, napoleon.org). Secondo Davy-Rousseau solo due delle sei accuse finali erano fondate.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C107
+  claim: Il Codice civile del 1804 ha 2.281 articoli, numerati in una serie sola.
+  claim_type: numero
+  sources:
+  - ref: Code civil des Français, édition originale et seule officielle, Imprimerie de la République, Paris, an XII (1804), trascrizione Wikisource
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo di legge
+    locator: 'Livre III, Titre XX, ultimo articolo «2281. Les prescriptions commencées à l''époque de la publication du présent titre…» — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804/Livre_III,_Titre_XX ; legge del 30 ventoso, art. 5: «une seule série de numéros» — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804/Loi'
+    access: aperta
+  - ref: Code civil des Français, edizione del 1804 (copia digitale della Bayerische Staatsbibliothek)
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo di legge
+    locator: 'ultimo articolo prima di «FIN»: «2281. Les prescriptions commencées à l''époque de la publication du présent titre» — https://archive.org/details/10548846bsb'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la mole del libro, in una cifra
+  limitations: 'Letto direttamente: l''ultimo titolo e la legge di riunione nella trascrizione Wikisource; l''ultima pagina nella copia digitale, con errori di lettura automatica. Solo tramite altri: nulla. È il numero del 1804: il Codice di oggi ne ha un altro.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C108
+  claim: Il giudizio con gli spazi bianchi non è quello che lesse il pubblico. Secondo due testi della Fondation Napoléon, nel pomeriggio del 21 marzo Bonaparte ne fece preparare uno completo, con sei accuse, che il Moniteur stampò il 22 marzo (1° germinale). Hulin, presidente dei giudici, sostenne invece che la seconda stesura l'avevano voluta i giudici.
+  claim_type: fatto
+  sources:
+  - ref: Andréa Davy-Rousseau, «Autour de la mort du duc d'Enghien», Revue du Souvenir Napoléonien, su napoleon.org
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: testo narrativo con bibliografia finale, senza note; ostile a Talleyrand
+    locator: «Dans l'après-midi du 21 mars, douze heures après l'exécution du prince, le Premier Consul fait établir un nouveau texte de jugement, très complet cette fois […] C'est donc ce texte apocryphe qu'il fait insérer dans le Moniteur» — https://www.napoleon.org/histoire-des-2-empires/articles/autour-de-la-mort-du-duc-d-enghien/
+    access: aperta
+  - ref: «Hulin, Pierre-Auguste (1758-1841), général», biografia, napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: 'scheda della stessa Fondation Napoléon: può dipendere dal testo precedente'
+    locator: '«Le Moniteur du 1er germinal an XII (22 mars 1804) publie le texte du jugement (complété, dans l''après-midi du 21 mars, à la demande du Premier Consul : 6 chefs d''inculpation […])» — https://www.napoleon.org/histoire-des-2-empires/biographies/hulin-pierre-auguste-1758-1841-general/'
+    access: aperta
+  - ref: Henri Welschinger, Le duc d'Enghien, 1772-1804, Plon, Paris, 1888
+    type: secondaria
+    temporal_proximity: 84 anni dopo
+    independence: archivista e storico, molto critico verso Napoleone
+    locator: 'pp. 359-361: dopo l''esecuzione Réal chiede due volte a Hulin il giudizio; «On fit appel à des légistes qui mirent de l''ordre et de la régularité dans l''arrêt. On inséra au Moniteur […] un jugement définitif»; «Le jugement, remanié par Réal et les légistes» — https://archive.org/details/leducdenghien17700welsuoft'
+    access: aperta
+  - ref: Conte Hulin, Explications offertes aux hommes impartiaux, 1823, trascrizione napoleon-empire.org
+    type: primaria
+    temporal_proximity: 19 anni dopo
+    independence: era il presidente dei giudici e si difende, sotto i Borboni, dall'accusa di avere firmato un giudizio irregolare
+    locator: «après qu'elle eut été signée, elle ne nous parut pas régulière, et nous fîmes procéder à une nouvelle rédaction par le greffier» — https://www.napoleon-empire.org/texte-officiel/explications_hulin.php
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: con «a quanto pare»; il foglio rifatto per il giornale
+  limitations: 'Letto direttamente: i due testi della Fondation, Welschinger pp. 359-361, le Explications di Hulin in trascrizione. Solo tramite altri: il Moniteur del 22 marzo e le lettere di Réal. L''ora («pomeriggio») e l''ordine di Bonaparte li danno solo i due testi della Fondation, senza prova citata; Welschinger non dà l''ora e parla di Réal e di giuristi. Hulin parla sempre al plurale dei giudici e non dice quando. Si concilia con C48: due stesure, la seconda fatta dopo; in disaccordo è chi la volle. Welschinger nota che il testo stampato dice «séance publique», e non lo era stata.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C109
+  claim: Il 18 maggio 1804 (28 floreale anno XII) un atto del Senato trasforma la Repubblica in Impero e fa di Bonaparte l'imperatore Napoleone, meno di due mesi dopo la morte di Enghien.
+  claim_type: data
+  sources:
+  - ref: 'Fondation Napoléon, «1804-1810: les différentes étapes conduisant au divorce», cronologia con documenti, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo; riporta gli articoli
+    independence: Fondation Napoléon
+    locator: «18 mai 1804 (28 floréal an XII), le sénatus-consulte organique organisa le passage de la République française à l'Empire français» — https://www.napoleon.org/histoire-des-2-empires/chronologies/1804-1810-les-differentes-etapes-conduisant-au-divorce-de-napoleon-ier-et-de-limperatrice-josephine/
+    access: aperta
+  - ref: «Chronologie détaillée et illustrée du Consulat et du Premier Empire», napoleon.org, Fondation Napoléon
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: materiale per le scuole della Fondation Napoléon
+    locator: «le Premier Empire est proclamé par le sénatus-consulte […] du 28 floréal an XII (18 mai 1804), et le Premier Consul devient Empereur sous le nom de Napoléon Ier» — https://www.napoleon.org/enseignants/documents/chronologie-detaillee-et-illustree-du-consulat-et-du-premier-empire/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: '«due mesi dopo è imperatore»: successione, non causa'
+  limitations: 'Letto direttamente: le due cronologie. Solo tramite altri: il senatoconsulto. Fra il 21 marzo e il 18 maggio passano cinquantotto giorni; la cronologia per le scuole scrive «presque un mois plus tard», ed è sbagliato. L''incoronazione è del 2 dicembre.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C110
+  claim: 'Haiti nacque battendo l''esercito mandato da Bonaparte: la guerra a Saint-Domingue finì con la sconfitta francese a Vertières, il 18 novembre 1803, e l''indipendenza è del 1° gennaio 1804.'
+  claim_type: fatto
+  sources:
+  - ref: Fondation pour la mémoire de l'esclavage, dossier pedagogico sul 1802, 2021
+    type: secondaria
+    temporal_proximity: oltre due secoli dopo
+    independence: fondazione pubblica; dossier per le scuole con testi di storici e documenti
+    locator: «la guerre se termina par la première défaite militaire du régime napoléonien après la bataille de Vertières, le 18 novembre 1803, avec pour conséquence immédiate l'indépendance de Saint-Domingue aux mains des anciens esclaves, le 1er janvier 1804» — https://memoire-esclavage.org/sites/default/files/2021-10/Dos%20pedago%20retablissement%20esclavage%201802%20FME2021.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: una frase, quando Haiti riprende il Codice da sola
+  limitations: 'Letto direttamente: il dossier. Solo tramite altri: nulla. Che il nuovo Stato si chiamasse subito «République d''Haïti» lo scrive il dossier e non è stato controllato. Saint-Domingue e la Guadalupa sono due isole e due guerre: non confonderle.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C111
+  claim: 'Alla riunione di famiglia del 15 dicembre 1809, alle nove di sera, c''era Cambacérès, arcicancelliere dell''Impero: è a lui che Napoleone parla, ed è lui a riprendere la parola quando la lettura finisce, a stendere il verbale e a porgere la penna agli sposi.'
+  claim_type: fatto
+  sources:
+  - ref: Henri Welschinger, Le divorce de Napoléon, Plon, Paris, 1889
+    type: secondaria
+    temporal_proximity: 80 anni dopo il 1809; pubblica carte delle Archives nationales (AF IV 1220)
+    independence: archivista e storico, critico verso Napoleone
+    locator: 'pp. 38-39: «Napoléon invitait l''archichancelier à se rendre le soir du même jour, à neuf heures, dans son grand cabinet»; p. 44: «La lecture terminée, Cambacérès reprit ses fonctions officielles […] il dressa le procès-verbal […] et présenta la plume à l''Empereur et à l''Impératrice» — https://archive.org/details/ledivorcedenapo00welsgoog'
+    access: aperta
+  - ref: 'Fondation Napoléon, «1804-1810: les différentes étapes conduisant au divorce», cronologia con documenti, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo; riporta atti e memorie
+    independence: Fondation Napoléon
+    locator: '15 dicembre 1809, «à 21 heures», elenco dei presenti: «Cambacérès, Regnault Saint-Jean d''Angély» — https://www.napoleon.org/histoire-des-2-empires/chronologies/1804-1810-les-differentes-etapes-conduisant-au-divorce-de-napoleon-ier-et-de-limperatrice-josephine/'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: due uomini della stanza ricompaiono; il testo non lo fa notare
+  limitations: 'Letto direttamente: Welschinger, pp. 38-44; la cronologia. Solo tramite altri: il verbale originale. Welschinger chiama l''atto «divorce»; nel testo del Senato la parola non c''è (C68).'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C112
+  claim: Il 20 marzo 1811 Maria Luisa partorisce un maschio, Napoléon François Charles Joseph, l'erede.
+  claim_type: data
+  sources:
+  - ref: 'Fondation Napoléon, «1804-1810: les différentes étapes conduisant au divorce», cronologia con documenti, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo; riporta atti e memorie
+    independence: Fondation Napoléon
+    locator: «Le 20 mars 1811, l'impératrice Marie-Louise donne naissance à Napoléon François Charles Joseph Bonaparte, fils de Napoléon Ier et héritier du trône impérial» — https://www.napoleon.org/histoire-des-2-empires/chronologies/1804-1810-les-differentes-etapes-conduisant-au-divorce-de-napoleon-ier-et-de-limperatrice-josephine/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il figlio arriva: è lo stesso che torna nell''ultima scena'
+  limitations: 'Letto direttamente: la cronologia. Solo tramite altri: l''atto di nascita. Con il matrimonio nel marzo-aprile 1810, «l''anno dopo» è giusto.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C113
+  claim: 'Dopo la campagna di Russia del 1812 l''esercito va rifatto: l''11 gennaio 1813 il Senato mette a disposizione 350.000 uomini, il 3 aprile altri 180.000, il 9 ottobre 280.000.'
+  claim_type: numero
+  sources:
+  - ref: Alain Pigeard, «La conscription sous le Premier Empire», Revue du Souvenir Napoléonien, su napoleon.org
+    type: secondaria
+    temporal_proximity: quasi due secoli dopo
+    independence: storico della coscrizione napoleonica
+    locator: «Le 11 janvier 1813, un sénatus-consulte met à la disposition du ministre de la Guerre 350 000 hommes»; «Un sénatus-consulte du 3 avril 1813 autorise une nouvelle levée de 180 000 hommes»; 280.000, ratificati il 9 ottobre — https://www.napoleon.org/histoire-des-2-empires/articles/la-conscription-sous-le-premier-empire/
+    access: aperta
+  - ref: «Chronologie détaillée et illustrée du Consulat et du Premier Empire», napoleon.org, Fondation Napoléon
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: materiale per le scuole della Fondation Napoléon
+    locator: «En 1813, les restes de la Grande Armée finissent de rentrer de la campagne de Russie […] Napoléon Ier appelle des renforts de France» — https://www.napoleon.org/enseignants/documents/chronologie-detaillee-et-illustree-du-consulat-et-du-premier-empire/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'mezza frase di passaggio: dopo la Russia servono uomini'
+  limitations: 'Letto direttamente: Pigeard e la cronologia. Solo tramite altri: i testi dei senatoconsulti. Sono uomini messi a disposizione, non soldati arrivati ai reggimenti. Una prima chiamata sulla classe del 1813 è del 1° settembre 1812, prima della ritirata.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C114
+  claim: Il 6 aprile 1814 Napoleone abdica; il 23 aprile è firmato l'armistizio fra la Francia e la coalizione.
+  claim_type: data
+  sources:
+  - ref: Chronologie de la Correspondance générale de Napoléon Bonaparte, tome 15, napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: cronologia degli editori della corrispondenza
+    locator: «6 avril. Abdication de Napoléon, qui renonce pour lui et ses héritiers aux trônes de France et d'Italie»; «23 avril. Armistice entre la France et la Coalition» — https://www.napoleon.org/histoire-des-2-empires/chronologies/chronologie-de-la-correspondance-generale-de-napoleon-bonaparte-tome-15-les-chutes-1814-1821-supplement-1788-1813/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un mese dopo i matrimoni di Aulon la guerra è finita
+  limitations: 'Letto direttamente: la cronologia. Solo tramite altri: gli atti. Dall''11 marzo all''abdicazione passano ventisei giorni, all''armistizio quarantatré: «un mese dopo» vale in mezzo. Nel 1815 Napoleone torna e si combatte ancora (C115).'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C115
+  claim: Tornato al potere nel 1815 e sconfitto a Waterloo il 18 giugno, Napoleone abdica di nuovo il 22; gli inglesi lo portano a Sant'Elena, dove sbarca il 17 ottobre 1815.
+  claim_type: fatto
+  sources:
+  - ref: Chronologie de la Correspondance générale de Napoléon Bonaparte, tome 15, napoleon.org, Fondation Napoléon
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: cronologia degli editori della corrispondenza
+    locator: '18 giugno: «Défaite de Napoléon à Waterloo»; 22 giugno: «Abdication de Napoléon en faveur de son fils»; 7 agosto: «embarque à bord du HMS Northumberland»; 17 ottobre: «Napoléon débarque» — https://www.napoleon.org/histoire-des-2-empires/chronologies/chronologie-de-la-correspondance-generale-de-napoleon-bonaparte-tome-15-les-chutes-1814-1821-supplement-1788-1813/'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: come ci è arrivato, in una frase, senza raccontare la battaglia
+  limitations: 'Letto direttamente: la cronologia. Solo tramite altri: nulla. Il 31 luglio protesta contro l''esilio: aveva chiesto asilo agli inglesi, non quell''isola. Nell''aprile 1821 ci stava da cinque anni e mezzo.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C116
+  claim: 'Al figlio il testamento lascia «armes, selles, éperons», libri, biancheria e altri oggetti d''uso, chiamandoli «ce faible legs». Nell''inventario c''è la sveglia: «c''est le réveille-matin de Frédéric II, que j''ai pris à Postdam».'
+  claim_type: citazione
+  sources:
+  - ref: 'Chantal Prévot, «Document commenté: le testament de Napoléon Ier», con trascrizione integrale, napoleon.org'
+    type: primaria
+    temporal_proximity: trascrive gli atti dell'aprile 1821
+    independence: trascrizione integrale di una storica della Fondation Napoléon
+    locator: 'testamento, legato al figlio: «boîtes, Ordres et autres objets tels qu''argenterie, lit de camp, armes, selles, éperons […] Je désire que ce faible legs lui soit cher»; stato A, «Inventaire de mes effets que Marchand gardera pour remettre à mon fils»: «Mon réveille-matin» — https://www.napoleon.org/histoire-des-2-empires/articles/document-commente-le-testament-de-napoleon-ier/'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'elenco delle cose per il figlio
+  limitations: 'Letto direttamente: testamento e stato A nella trascrizione. Solo tramite altri: l''originale alle Archives nationales. Prévot aggiunge che gli oggetti non arrivarono mai al figlio: Vienna non diede il permesso, e nel 1832, morto lui, se li divisero i Bonaparte. «Postdam» è la grafia della trascrizione.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C117
+  claim: Nel febbraio 1822, all'udienza a porte chiuse a Parigi, l'avvocato della banca Laffitte sostenne fra l'altro che il testamento poteva essere nullo perché firmato «Napoléon», mentre il testatore avrebbe dovuto firmare Bonaparte, «qui est son nom de famille». Dupin, avvocato degli esecutori, rispose che dopo l'incoronazione non c'era un solo atto firmato in altro modo.
+  claim_type: fatto
+  sources:
+  - ref: André Dupin, Mémoires de M. Dupin, tome I, Souvenirs du barreau, Plon, Paris, 1855
+    type: primaria
+    temporal_proximity: 33 anni dopo; l'autore parlò in quell'udienza e dice di avere ritrovato i suoi appunti
+    independence: 'era l''avvocato degli esecutori, contro la banca: riassume lui le obiezioni dell''avversario'
+    locator: 'p. 300: «Le testament, avait-on dit, pouvait être argué de nullité comme étant signé Napoléon, tandis que le testateur aurait dû signer Bonaparte, qui est son nom de famille. — Je répliquai que la signature s''estimait par l''usage constant du testateur»; udienza a porte chiuse fissata al 25 febbraio 1822, pp. 297-298 — https://archive.org/details/mmoiresdemdupin02dupigoog'
+    access: aperta
+  - ref: 'Chantal Prévot, «Document commenté: le testament de Napoléon Ier», con trascrizione integrale, napoleon.org'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storica della Fondation Napoléon; non dà la fonte
+    locator: 'commento sull''esecuzione: «le banquier renâclait à se dessaisir d''une telle somme prétextant "l''oubli" du patronyme dans la signature, ou pinaillant sur les intérêts à verser» — https://www.napoleon.org/histoire-des-2-empires/articles/document-commente-le-testament-de-napoleon-ier/'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'nella firma manca il cognome: lo dice l''avvocato della banca, non Laffitte in persona'
+  limitations: 'Letto direttamente: Dupin, pp. 292-305, e Prévot. Solo tramite altri: le conclusioni scritte della banca. L''obiezione è una fra molte e, nel racconto di Dupin, non decise la causa. Quella del figlio non venne dopo: Laffitte la fece già nel novembre 1821 (pp. 294-295), e l''avvocato la ripeté nella stessa udienza (p. 299). Laffitte si diceva pronto a pagare, purché una volta sola: «Je suis prêt à payer, mais je veux payer valablement» (lettera al Constitutionnel, 28 febbraio 1822, in Dupin, p. 304). La cautela era anche giuridica: non farne un ladro.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato

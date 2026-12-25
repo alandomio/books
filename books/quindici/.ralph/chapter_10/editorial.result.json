@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "chapter": "10",
+  "phase": "editorial",
+  "input_sha256": "e78aa9fd17944c7958d1f7558cfd66f7cdf1fcca1bd2911cf2170113dd63cbac",
+  "verdict": "DONE",
+  "outcomes": {
+    "B-01": "accettato: era già corretto nel testo ricevuto, sostanza conservata; aggiunto solo il richiamo a Vincennes",
+    "B-02": "accettato: era già corretto nel testo ricevuto, lasciato com'è",
+    "A-01": "accettato: più di un milione di uomini; nel registro C113 manca ancora la leva del 15 novembre 1813",
+    "A-02": "accettato",
+    "A-03": "accettato",
+    "A-04": "accettato: «a botte», che non precisa l'arma",
+    "A-05": "respinto: la frase è vera, e la precisazione sull'altro articolo allunga un passaggio che il lettore trova già denso",
+    "A-06": "accettato",
+    "V10-01": "accettato: la sposa promette, non pronuncia più la formula",
+    "V10-02": "accettato: è lo stesso rilievo di A-02",
+    "L-01": "accettato: la pagina incollata è attribuita alla lettera a Giuseppe, e Murat toglie il divorzio",
+    "L-02": "accettato: è lo stesso rilievo di A-02",
+    "L-03": "accettato: alleggerito il colpo di Stato, conservata la battuta sul padrone",
+    "L-04": "accettato: il doppio voto è compresso",
+    "L-05": "accettato: chiarito il passaggio dal Consiglio di Stato alle assemblee",
+    "L-06": "accettato: detto che nel 1789 c'era la schiavitù",
+    "L-07": "accettato: Vincennes è richiamata a Sant'Elena; la scena di Hulin non è toccata",
+    "L-08": "accettato: accorciato il caso di Udine, la Renania ha un capoverso suo; niente spazio aggiunto",
+    "L-09": "accettato: meno cifre, la moglie arriva prima delle scadenze",
+    "L-10": "accettato: Napoleone nominato subito, frase divisa",
+    "L-11": "accettato: battuta accorciata, non tolta, perché prepara il bracciolo che riposa"
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "schema_version": 1,
+  "status": "converged",
+  "base_chapter": "9cafc81d0d9f43f6cccd2eaae3fbfe645548e221baa566be1089e1cd4eeb1028",
+  "chapter_sha": "0a35b0c81b1616589f89eeba49847140236fd1dd07641196a4dc03c9cc0bec82",
+  "review_at": "2026-12-25T17:19:46+0100",
+  "started": "2026-12-25T17:19:47+0100",
+  "review": "adversarial",
+  "segments": [
+    {
+      "id": "P01",
+      "text": "# Napoleone. Il codice e la guerra",
+      "locked": true
+    },
+    {
+      "id": "P02",
+      "text": "## Più di due ore",
+      "locked": true
+    },
+    {
+      "id": "P03",
+      "text": "Napoleone Bonaparte arrivò al proprio matrimonio con più di due ore di ritardo, e aveva fretta. Era una sera di marzo del 1796, a Parigi nevicava, e la sposa stava ad aspettarlo da prima delle otto in una sala bianca e oro grande come un salotto. Con lei c'erano i testimoni, uno dei quali era fra i cinque uomini che governavano la Francia, e i mantelli avevano avuto tutto il tempo di asciugarsi. Dopo le dieci si sentirono finalmente dei passi nel corridoio.",
+      "locked": true
+    },
+    {
+      "id": "P04",
+      "text": "Lo sposo era un generale di ventisei anni. In autunno aveva difeso il governo sparando sui realisti in mezzo a Parigi, il governo si era ricordato di lui, e da una settimana aveva il comando dell'armata d'Italia. Partiva due giorni dopo. Lei, Giuseppina di Beauharnais, veniva dalla Martinica, era vedova di un generale ghigliottinato e aveva due figli, che del matrimonio seppero qualche giorno più tardi. Lui voleva lei e voleva l'Italia. Lei voleva una sicurezza, e la stava sposando con gli stivali già ai piedi.",
+      "locked": true
+    },
+    {
+      "id": "P05",
+      "text": "Si passò alle carte. Lo sposo dichiarò ventotto anni, e ne aveva ventisei. La sposa ne dichiarò ventinove, e ne aveva trentadue. Si erano venuti incontro, e sul registro diventarono quasi coetanei. A fare la somma, del resto, sbagliavano di un anno soltanto.[^1]",
+      "locked": true
+    },
+    {
+      "id": "P06",
+      "text": "L'atto di nascita di lei non c'era, perché la Martinica l'avevano occupata gli inglesi. Al suo posto c'era un certificato, fatto davanti a un notaio, in cui due conoscenti garantivano di conoscerla bene e spiegavano perché quel documento non si potesse avere. Era un certificato impeccabile. Quando fosse nata, però, si erano scordati di scriverlo, o avevano preferito così.",
+      "locked": true
+    },
+    {
+      "id": "P07",
+      "text": "Nel contratto, firmato il giorno prima, una riga era stata cancellata. Diceva che cosa possedeva lo sposo: il guardaroba e gli equipaggi di guerra. E pare che a unirli in matrimonio sia stato un funzionario che non ne aveva il potere, subentrato durante quella lunga attesa.",
+      "locked": true
+    },
+    {
+      "id": "P08",
+      "text": "Uscirono nella neve marito e moglie, più o meno.",
+      "locked": true
+    },
+    {
+      "id": "P09",
+      "text": "## La stanza lunga",
+      "locked": true
+    },
+    {
+      "id": "P10",
+      "text": "Cinque anni dopo governava la Francia. C'era stato un gruppo di politici in cerca di un generale per un colpo di Stato; quello a cui avevano pensato era morto, Bonaparte era appena tornato dall'Egitto, e il colpo riuscì così bene che i politici si ritrovarono un padrone. Il titolo era Primo console. Ce n'erano altri due, ma il numero serviva a non confondersi.",
+      "locked": true
+    },
+    {
+      "id": "P11",
+      "text": "Del Paese che gli era toccato si diceva, da tempo, che chi viaggiava cambiava legge quasi quanto cambiava cavalli. La battuta è di Voltaire. Si ereditava in un modo di qua dal fiume e in un altro di là. La Rivoluzione aveva cominciato a rifare tutto: il matrimonio era diventato una faccenda civile, si poteva divorziare, i figli ereditavano in parti uguali. Mancava un libro solo che tenesse insieme il resto. A scriverlo ci aveva già provato tre volte Jean-Jacques Cambacérès, giurista paziente, e per tre volte il progetto era finito in un cassetto. Adesso Cambacérès era il secondo console. Quattro giuristi prepararono un progetto nuovo, e il Consiglio di Stato si mise a discuterlo articolo per articolo.",
+      "locked": true
+    },
+    {
+      "id": "P12",
+      "text": "La stanza era lunga, con i tavoli sui due lati e davanti a ogni consigliere un cartoncino con il nome. In fondo stava la poltrona di lui, e su un tavolino carta, penne e temperini. Con il temperino, si racconta, anni dopo scavava il bracciolo; il quale, immagino, aveva cominciato a preoccuparsi subito.",
+      "locked": true
+    },
+    {
+      "id": "P13",
+      "text": "Si parlava di famiglia. Presiedeva un marito che dalla moglie non aveva avuto figli, e lo sapevano tutti: un foglio clandestino scrisse che voleva divorziare per quello. Quando il ministro della polizia gliene mise in mano una copia, lui la lesse ad alta voce davanti a varie persone e parve divertirsi. Gli altri avranno riso con prudenza.",
+      "locked": true
+    },
+    {
+      "id": "P14",
+      "text": "«Non farete promettere obbedienza alla moglie?» domandò un giorno il Primo console.[^2] Le nozze in municipio gli parevano secche. Ci voleva una formula, qualcosa come la predica dei preti, e la sposa doveva dirla davanti a tutti. Che la moglie dovesse obbedienza al marito, nel progetto, c'era già scritto. Un consigliere chiese se una legge l'avesse mai imposta davvero. L'Angelo l'ha detto ad Adamo ed Eva, rispose lui. E quella parola andava bene soprattutto per Parigi, dove le donne si credono in diritto di fare quello che vogliono. Propose di aggiungere che la moglie non può vedere chi non piace al marito.",
+      "locked": true
+    },
+    {
+      "id": "P15",
+      "text": "Di tutto questo passò poco. Al matrimonio l'ufficiale avrebbe letto agli sposi gli articoli sui loro doveri, compreso quello: «Il marito deve protezione alla moglie, la moglie obbedienza al marito». La sposa ascoltava, diceva di sì al matrimonio e non prometteva altro.",
+      "locked": true
+    },
+    {
+      "id": "P16",
+      "text": "Sull'adulterio il Primo console aveva idee larghe. Non è un fenomeno, disse, «è una faccenda di canapè», comunissima. Nel verbale stampato il canapè non si trova.",
+      "locked": true
+    },
+    {
+      "id": "P17",
+      "text": "Sul divorzio, i progetti da cui partire erano due. Il consigliere Regnaud chiese di cominciare da quello che conteneva, disse, il sistema del Primo console. Si votò: parità. Il Primo console fece rivotare, e passò l'altro. Poi, nel gennaio del 1802, si arrivò a un articolo minuto. Due sposi potevano lasciarsi di comune accordo, ma non dopo vent'anni di matrimonio, e nemmeno quando la moglie ne aveva compiuti quarantacinque. Lui era contrario. Di limiti non ne voleva, né di durata né d'età. Il Consiglio tenne i vent'anni e gli concesse il resto: la regola dell'età fu cancellata. Dieci mesi dopo, nel testo finale, era di nuovo al suo posto. Il verbale non dice chi ce l'avesse rimessa.",
+      "locked": true
+    },
+    {
+      "id": "P18",
+      "text": "E a circa metà delle sedute la poltrona era vuota. Presiedeva Cambacérès, il bracciolo riposava, e gli articoli andavano avanti.",
+      "locked": true
+    },
+    {
+      "id": "P19",
+      "text": "Per capire che cosa usciva da quella stanza bastano un campo e tre figli, inventati tutti e quattro. Il padre muore, e il campo si divide in tre. Il primogenito prende quanto l'ultimo, la figlia quanto i fratelli. Con un testamento il padre poteva favorire chi gli pareva, ma solo con una fetta: un quarto, se i figli erano tre; se ce n'era uno solo, la metà. Il resto era loro, e toglierglielo non poteva nessuno, neppure lui. La figlia dunque ha il suo pezzo di terra. Poi si sposa, e per venderlo le ci vuole il permesso del marito. Il permesso, in Francia, servirà fino al 1938.",
+      "locked": true
+    },
+    {
+      "id": "P20",
+      "text": "## Dopodomani",
+      "locked": true
+    },
+    {
+      "id": "P21",
+      "text": "Fra le assemblee del nuovo regime ce n'era una, il Tribunato, che aveva il compito di discutere le leggi. Lo prese sul serio. I primi titoli del Codice furono bocciati, e il Primo console, che a una discussione resisteva volentieri purché finisse, trovò il modo di farla finire: nel 1802 uscirono dal Tribunato venti membri, quelli che discutevano meglio. Dopo, il Codice passò a larga maggioranza.",
+      "locked": true
+    },
+    {
+      "id": "P22",
+      "text": "Aveva preso gusto alla velocità. Alla fine di aprile scrisse a Cambacérès: gli mandava gli appunti per cinque progetti, e li voleva pronti dopodomani. Cambacérès, che in nove anni ne aveva visti affondare tre, adesso ne aveva cinque da consegnare in due giorni.",
+      "locked": true
+    },
+    {
+      "id": "P23",
+      "text": "Uno era per la Guadalupa.",
+      "locked": true
+    },
+    {
+      "id": "P24",
+      "text": "Sull'isola la schiavitù era finita nel 1794, per legge, con la Rivoluzione. Negli appunti del Primo console i neri tornavano sotto i regolamenti del 1789, salvo quelli compresi in una lista. Un codice, per loro, esisteva già. Si chiamava Codice nero.",
+      "locked": true
+    },
+    {
+      "id": "P25",
+      "text": "In una seduta sulle colonie qualcuno gli aveva fatto delle obiezioni. «Sono per i bianchi, perché sono bianco», aveva risposto. «Non ho altra ragione, e questa è quella buona.»",
+      "locked": true
+    },
+    {
+      "id": "P26",
+      "text": "L'esercito mandato a riprendere l'isola la riprese in poche settimane. Il 28 maggio Louis Delgrès, che gli aveva resistito, si fece saltare in aria con circa trecento compagni. A Basse-Terre, dai registri delle nascite e delle morti, sparì la parola «cittadino». A luglio, a Parigi, un decreto stabilì che la colonia sarebbe stata retta dalle stesse leggi che vi erano in vigore nel 1789. Di schiavitù il testo non parlava: bisognava ricordarsi come si viveva nel 1789. Non fu stampato nella raccolta delle leggi.",
+      "locked": true
+    },
+    {
+      "id": "P27",
+      "text": "Il 13 dicembre, in un registro della colonia, fu descritta una donna. «Victoire, negra ibo, proveniente dalle prede, 25, statura quattro piedi e otto pollici, fronte ordinaria, occhi grandi e grossi.» Seguivano il naso, la bocca, le labbra, poi i segni del suo paese, sulla schiena, alle tempie e sul ventre. «Prede» erano le navi negriere catturate: chi veniva trovato a bordo era stato liberato. Il nome, forse, glielo avevano dato allora. Il venticinque doveva essere l'età. In fondo c'era il prezzo, 1.630 livres. La vendeva lo Stato francese.",
+      "locked": true
+    },
+    {
+      "id": "P28",
+      "text": "Il Codice civile arrivò in Guadalupa nel novembre del 1805. Valeva per i bianchi. Valeva anche per i liberi di colore, ma soltanto fra loro: fra gli uni e gli altri erano vietati i matrimoni, le adozioni, i testamenti. Per gli schiavi non valeva. Aspettarono il 1848.",
+      "locked": true
+    },
+    {
+      "id": "P29",
+      "text": "## L'articolo … della legge del …",
+      "locked": true
+    },
+    {
+      "id": "P30",
+      "text": "A Vincennes, alle porte di Parigi, il prigioniero arrivò verso le cinque e mezza di sera del 20 marzo 1804. Aveva trentun anni e si chiamava Louis-Antoine-Henri di Borbone, duca d'Enghien: era un parente del re ghigliottinato, e viveva a Ettenheim, in Germania, dall'altra parte del Reno. Soldati francesi avevano passato il fiume di notte ed erano andati a prenderlo in casa. Lo si accusava di essere al soldo dell'Inghilterra e di complottare con lei.",
+      "locked": true
+    },
+    {
+      "id": "P31",
+      "text": "Lo giudicarono dei militari, in piena notte, nel castello. Un difensore non c'era, e non fu sentito nessun testimone. Ammise di avere combattuto contro la Francia; con il complotto, disse, non aveva a che fare. Chiese di parlare con Bonaparte.",
+      "locked": true
+    },
+    {
+      "id": "P32",
+      "text": "Presiedeva il generale Hulin. Molti anni dopo, quando sul trono erano tornati i Borboni e lui aveva ogni interesse a raccontarla così, disse che si era messo a scrivere al Primo console, per riferirgli quella richiesta. Un uomo gli chiese che cosa stesse facendo, e gli tolse la penna di mano. La vostra parte è finita, gli disse: «adesso la cosa riguarda me».",
+      "locked": true
+    },
+    {
+      "id": "P33",
+      "text": "La sentenza era già scritta. Nella prima stesura si legge che il tribunale «gli ha applicato l'articolo … della legge del …, così concepito …, e in conseguenza lo ha condannato alla pena di morte».[^3] L'articolo doveva cercarlo qualcuno, e la data anche.",
+      "locked": true
+    },
+    {
+      "id": "P34",
+      "text": "Si sentirono dei passi sulle scale, poi fuori. Alle tre del mattino lo fucilarono.",
+      "locked": true
+    },
+    {
+      "id": "P35",
+      "text": "Quel giorno, a Parigi, si votò la legge che riuniva tutte le leggi civili in un solo Codice. Gli articoli erano 2.281, numerati dal primo all'ultimo.",
+      "locked": true
+    },
+    {
+      "id": "P36",
+      "text": "Nel pomeriggio, a quanto pare, si preparò per il giornale una sentenza completa, con sei capi d'accusa. Uscì la mattina dopo. A maggio il Primo console diventò l'imperatore Napoleone.",
+      "locked": true
+    },
+    {
+      "id": "P37",
+      "text": "## Tre divorzi a Napoli",
+      "locked": true
+    },
+    {
+      "id": "P38",
+      "text": "Con l'Impero venne il problema dei parenti. Napoleone conquistava, metteva sul trono un fratello o un cognato, e gli spediva il Codice insieme alle istruzioni.",
+      "locked": true
+    },
+    {
+      "id": "P39",
+      "text": "A Giuseppe, re di Napoli, nel giugno del 1806 spiegò a che cosa serviva. Introducilo, gli scrisse, e tutto quello che non ti è legato si distruggerà in pochi anni. I grandi patrimoni, a dividerli fra i figli, si sbriciolano da soli, e di grandi casate resteranno unicamente quelle che avrai creato tu, con beni che non si dividono. «È questo che mi ha fatto predicare un codice civile, e mi ha portato a istituirlo.»",
+      "locked": true
+    },
+    {
+      "id": "P40",
+      "text": "Il divorzio a Napoli dava fastidio? Poco male: si stampa una pagina diversa e si incolla al posto dell'altra.",
+      "locked": true
+    },
+    {
+      "id": "P41",
+      "text": "Due anni dopo a Napoli il re era Murat, il cognato, che la pagina la tolse davvero. Napoleone si infuriò. Il divorzio era il fondamento di tutto! Preferirei, scrisse, che Napoli tornasse al vecchio re di Sicilia «piuttosto che lasciar castrare così il Codice Napoleone». Si chiamava così, ormai.",
+      "locked": true
+    },
+    {
+      "id": "P42",
+      "text": "Murat rimise il divorzio. Un giudice d'appello, Raffaele Tramaglia, si dimise per ragioni di coscienza, che fu un bel gesto e forse un eccesso di prudenza: a Napoli, in tutti quegli anni, pare che si divorziasse tre volte.",
+      "locked": true
+    },
+    {
+      "id": "P43",
+      "text": "In Friuli il Codice toccò al podestà di Udine, conte Rambaldo Antonini, che voleva sposarsi. Aveva trentasei anni, la ragazza diciannove, e il padre e la madre di lui erano contrari. Il Codice gli imponeva di chiedere il loro consenso. Lo chiese. Quelli dichiararono davanti a un notaio che non lo davano. Alla sua età, però, il Codice voleva che lo si chiedesse, non che lo si ottenesse, e il podestà, che le leggi doveva pur farle rispettare, si sposò.",
+      "locked": true
+    },
+    {
+      "id": "P44",
+      "text": "«Quale popolo vorrà tornare sotto il governo arbitrario prussiano», aveva scritto Napoleone nel 1807 a Girolamo, il fratello più giovane, re in Germania, «quando avrà gustato i benefici di un'amministrazione saggia e liberale?» In gran parte della Germania il Codice attecchì male, anche perché i nobili nuovi, quelli creati da lui, avevano terre che non si dovevano dividere. Sul Reno attecchì benissimo. Quando lui cadde e arrivarono i prussiani, la gente della Renania lasciò andare l'imperatore senza troppe lacrime e si tenne la legge. La difese contro quella di Berlino per generazioni, fino al 1900.",
+      "locked": true
+    },
+    {
+      "id": "P45",
+      "text": "E Haiti, che era nata sconfiggendo il suo esercito, nel 1825 si diede un codice civile. Lo modellò su quello francese, compresa l'obbedienza della moglie.",
+      "locked": true
+    },
+    {
+      "id": "P46",
+      "text": "## Quarantasei anni",
+      "locked": true
+    },
+    {
+      "id": "P47",
+      "text": "Gli serviva un figlio. Un impero si eredita, e lui non aveva a chi lasciarlo.",
+      "locked": true
+    },
+    {
+      "id": "P48",
+      "text": "Fra Napoleone e un figlio c'erano tre regole. La prima stava nel Codice: niente divorzio di comune accordo, se la moglie ha compiuto quarantacinque anni. Giuseppina ne aveva quarantasei. La seconda pure: chi divorzia così aspetta tre anni prima di risposarsi. La terza l'aveva voluta lui per la propria famiglia, nel 1806, e vietava il divorzio ai suoi membri «di ogni sesso e di ogni età». A una di quelle regole si era opposto, nella stanza lunga. Se l'avesse spuntata per più di dieci mesi, adesso ne avrebbe avuta una di meno.",
+      "locked": true
+    },
+    {
+      "id": "P49",
+      "text": "I giuristi si misero al lavoro, e fra le possibilità scelsero di non chiamarlo divorzio.",
+      "locked": true
+    },
+    {
+      "id": "P50",
+      "text": "La sera del 15 dicembre 1809, alle nove, la famiglia si riunì alle Tuileries, nel gabinetto dell'imperatore. C'erano i re e le regine, c'era Cambacérès per il verbale, c'era Regnaud. Napoleone parlò per primo. Poi toccò a lei.",
+      "locked": true
+    },
+    {
+      "id": "P51",
+      "text": "Giuseppina aveva in mano un foglio. Il testo l'avevano preparato altri, e lei aveva dovuto copiarlo di suo pugno, perché fosse suo. Una frase l'aveva aggiunta: diceva che stava dando la più grande prova di attaccamento e di devozione. Cominciò a leggere. Alle prime parole si fermò.",
+      "locked": true
+    },
+    {
+      "id": "P52",
+      "text": "Nella stanza nessuno parlava. Lei tese il foglio a Regnaud, e lui lesse il resto fino in fondo. Era scritto in prima persona: io non conservo più speranza di avere figli.",
+      "locked": true
+    },
+    {
+      "id": "P53",
+      "text": "Cambacérès stese il verbale e porse la penna agli sposi.",
+      "locked": true
+    },
+    {
+      "id": "P54",
+      "text": "Il giorno dopo il Senato dichiarò «sciolto» il matrimonio, con sette voti contrari. La parola divorzio nell'atto non c'è. A credere al registro di quella sera di neve, poi, Giuseppina di anni ne avrebbe avuti quarantadue, e la prima regola non l'avrebbe riguardata; ma a nessuno, che si sappia, venne in mente di crederci.",
+      "locked": true
+    },
+    {
+      "id": "P55",
+      "text": "C'era ancora la Chiesa. Nel 1804, alla vigilia dell'incoronazione, li aveva sposati anche il cardinale Fesch, zio dello sposo. Risultò che mancavano il parroco e i testimoni. Napoleone, da parte sua, sostenne di non avere mai acconsentito davvero. Aveva voluto una promessa solenne in bocca a ogni sposa di Francia, e adesso spiegava che il suo sì non contava. La causa si aprì il 6 gennaio; il 9 il matrimonio era nullo.",
+      "locked": true
+    },
+    {
+      "id": "P56",
+      "text": "A marzo sposò per procura Maria Luisa, figlia dell'imperatore d'Austria, diciottenne. Per il loro incontro era pronto un cerimoniale. Lui non resistette, saltò in carrozza e le andò incontro sulla strada, in anticipo.",
+      "locked": true
+    },
+    {
+      "id": "P57",
+      "text": "L'anno dopo nacque un maschio.",
+      "locked": true
+    },
+    {
+      "id": "P58",
+      "text": "## Gli stessi quattro testimoni",
+      "locked": true
+    },
+    {
+      "id": "P59",
+      "text": "Dalla Russia, alla fine del 1812, l'esercito non tornò, o ne tornò poco. Bisognava farne un altro. In un anno il Senato mise a disposizione ottocentomila uomini, e nelle famiglie si cominciò a studiare la legge.",
+      "locked": true
+    },
+    {
+      "id": "P60",
+      "text": "Gli sposati, se si erano sposati in tempo, non partivano. Le regole cambiavano da una leva all'altra, e non era detto che bastasse; ma nel 1813 in Francia si celebrarono quasi tre matrimoni in più ogni quattro. Gilbert Clain, coltivatore vicino a Parigi, aveva già speso una fortuna per pagare uno che andasse in guerra al posto suo. Gli spiegarono che non era sufficiente, e che per non essere soldato bisognava essere sposato. «Il 30 novembre 1813 fui sposato civilmente», scrisse poi nelle sue memorie, con il verbo al passivo.",
+      "locked": true
+    },
+    {
+      "id": "P61",
+      "text": "Ad Aulon, un villaggio dei Pirenei, l'ordine della leva in massa arrivò all'inizio di marzo del 1814. Pochi giorni dopo, l'11, in municipio si celebrarono sette matrimoni, uno dietro l'altro, e i testimoni erano sempre gli stessi quattro. Félix Ferras, ventinove anni, sposò Marie Souret, che ne aveva quaranta. Louis Ferras, ventisette anni, sposò Louise Contre, che ne aveva quarantacinque. Può darsi che ad Aulon, quella settimana, ci si fosse innamorati in molti.",
+      "locked": true
+    },
+    {
+      "id": "P62",
+      "text": "Un mese dopo Napoleone aveva abdicato e la guerra era finita. I mariti no: quelli restavano.",
+      "locked": true
+    },
+    {
+      "id": "P63",
+      "text": "Tornarono i re, lessero il Codice e lo trovarono comodo. Gli tolsero il nome di Napoleone. Poi, nel 1816, gli tolsero il divorzio. Uno degli sposi di quell'11 marzo, Jean, raccontò ai giudici che in municipio ce l'aveva trascinato suo padre, a bastonate, e che con la moglie, quarant'anni contro i suoi ventisei, non aveva mai vissuto. Gli credettero nel 1830. Per sfuggire a una guerra che aveva ancora un mese di vita, era stato sposato sedici anni.",
+      "locked": true
+    },
+    {
+      "id": "P64",
+      "text": "L'estate prima, in un altro paese, a Guchen, davanti all'ufficiale era stata portata una ragazza di circa diciotto anni. Si chiamava Dominiquette. Ce l'aveva condotta a forza il padre. Quando le fu chiesto se voleva quell'uomo, dichiarò, piangendo, che non lo voleva. L'atto fu fatto lo stesso. Per legge, durante la cerimonia, si leggeva agli sposi l'articolo sull'obbedienza e sulla protezione.",
+      "locked": true
+    },
+    {
+      "id": "P65",
+      "text": "Il tribunale lo annullò dodici anni dopo.",
+      "locked": true
+    },
+    {
+      "id": "P66",
+      "text": "Altri erano partiti. I francesi morti nelle guerre di quegli anni furono, si stima, fra i novecentomila e un milione, e gli stranieri di più. Di settecentomila soldati i registri non dicono che fine fecero; una parte, forse poco meno della metà, era tornata a casa senza che nessuno lo segnasse. Per il Codice, chi non dà notizie non è morto. È assente. Dopo quattro anni i parenti possono chiedere a un giudice di dichiararlo; il giudice ordina un'inchiesta e aspetta un altro anno. Per dividersi i suoi beni una volta per tutte ne devono passare ancora trenta.",
+      "locked": true
+    },
+    {
+      "id": "P67",
+      "text": "Il matrimonio non si scioglie mai. La moglie di un assente non è vedova. Se si risposa, l'unico che possa contestare le nuove nozze è il marito, purché si presenti, o mandi qualcuno con la prova che è vivo.",
+      "locked": true
+    },
+    {
+      "id": "P68",
+      "text": "## Di sua mano",
+      "locked": true
+    },
+    {
+      "id": "P69",
+      "text": "Era tornato anche lui, nel 1815, per cento giorni, e dopo Waterloo gli inglesi l'avevano portato a Sant'Elena, uno scoglio in mezzo all'Atlantico da cui non si torna. Nell'aprile del 1821 era là da cinque anni e mezzo, malato, e doveva fare testamento.",
+      "locked": true
+    },
+    {
+      "id": "P70",
+      "text": "La regola, in mancanza di notai, era all'articolo 970: il testamento privato non vale, se non è «scritto per intero, datato e firmato» da chi lo fa. Per uno come lui era una seccatura. Aveva dettato per tutta la vita, nei giorni buoni a quattro segretari insieme, e quando scriveva da sé, lo ammetteva, nessuno riusciva a leggerlo.",
+      "locked": true
+    },
+    {
+      "id": "P71",
+      "text": "Il 13 aprile fece chiudere la porta e dettò per due ore al generale Montholon.[^4] Gli disse di ricopiare tutto in bella. Poi si sarebbero scambiati i posti: voi detterete, e io scriverò. La mattina del 15 la passò così, seduto con la penna in mano, a farsi dettare Napoleone da un altro. In testa al foglio mise la data, che era quella giusta.",
+      "locked": true
+    },
+    {
+      "id": "P72",
+      "text": "Una riga, però, non gliela dettò nessuno. Racconta Montholon che la aggiunse qualche giorno più tardi, a testamento già scritto: sentito leggere un giornale inglese, si fece riportare il foglio e scrisse fra le altre, senza dire una parola, che aveva fatto arrestare e giudicare il duca d'Enghien «perché era necessario alla sicurezza, all'interesse e all'onore del popolo francese». E che, in una circostanza simile, lo avrebbe rifatto.",
+      "locked": true
+    },
+    {
+      "id": "P73",
+      "text": "Distribuì milioni fra generali, servitori e vecchi soldati. Al figlio, che aveva dieci anni e cresceva a Vienna dal nonno, lasciò le armi, le selle, gli speroni, i libri, la biancheria, e una sveglia che era stata di Federico II di Prussia e che lui si era preso a Potsdam. Di denaro, per il bambino, nel testamento non ce n'era. Firmò: Napoleone.",
+      "locked": true
+    },
+    {
+      "id": "P74",
+      "text": "Morì tre settimane dopo, e gli esecutori andarono a riscuotere.",
+      "locked": true
+    },
+    {
+      "id": "P75",
+      "text": "I soldi erano a Parigi, dal banchiere Jacques Laffitte. Laffitte si dichiarava prontissimo a pagare. Voleva soltanto essere certo di farlo una volta sola, e a questo scopo gli vennero parecchi scrupoli. In tribunale il suo avvocato esaminò la firma: Napoleone è un nome di battesimo, fece notare, e in fondo a un testamento ci vuole quello di famiglia, che è Bonaparte. Gli risposero che da quando portava la corona quell'uomo non aveva firmato in nessun altro modo.",
+      "locked": true
+    },
+    {
+      "id": "P76",
+      "text": "Lo scrupolo più serio, però, era il primo che gli era venuto, e riguardava il bambino di Vienna. Un padre, con un figlio solo, può disporre della metà di quello che ha; l'altra metà è del figlio, qualunque cosa il padre abbia scritto e chiunque il padre sia stato. La lite andò avanti cinque anni, e per cinque anni, ogni volta che gli esecutori tornavano a chiedere i loro milioni, trovavano il banchiere con il Codice aperto alla pagina dei figli, che faceva i conti a nome del ragazzo.",
+      "locked": true
+    },
+    {
+      "id": "P77",
+      "text": "[^1]: Il registro bruciò negli incendi del 1871. Dell'atto rimane un estratto, copiato nel 1829.",
+      "locked": true
+    },
+    {
+      "id": "P78",
+      "text": "[^2]: Lo scambio lo riferisce il consigliere Antoine Thibaudeau, che pubblicò i ricordi di quelle sedute un quarto di secolo dopo. Nei verbali le parole erano state messe in ordine.",
+      "locked": true
+    },
+    {
+      "id": "P79",
+      "text": "[^3]: Le stesure sono due. Hulin sostenne che valesse la seconda, nella quale, diceva, non si ordinava di eseguire subito la condanna.",
+      "locked": true
+    },
+    {
+      "id": "P80",
+      "text": "[^4]: Lo racconta lui, che del testamento era il primo beneficiario.",
+      "locked": true
+    }
+  ],
+  "findings": {
+    "B-01": {
+      "claim_ids": [
+        "C52",
+        "C92"
+      ],
+      "class": "manuscript_error",
+      "fix": "Una riga non gliel'aveva dettata nessuno. Racconta Montholon che qualche giorno più tardi, sentito leggere un giornale inglese, si fece riportare il foglio e aggiunse fra le altre, senza dire una parola, che aveva fatto arrestare e giudicare il duca d'Enghien «perché era necessario alla sicurezza, all'interesse e all'onore del popolo francese». E che, in una circostanza simile, lo avrebbe rifatto.",
+      "id": "B-01",
+      "kind": "FACT",
+      "paragraphs": [
+        "P72"
+      ],
+      "problem": "Montholon, il testimone della scena, dice che la riga su Enghien non fu dettata né ricopiata il 15 aprile: Napoleone la aggiunse fra le righe a fine aprile, a testamento già scritto, dopo la lettura di un giornale inglese, «without saying a word to us». Anche Lentz e Davy-Rousseau parlano di un'aggiunta. I claim C52 e C92 restano validi.",
+      "quote": "Parola per parola copiò che aveva fatto arrestare e giudicare il duca d'Enghien",
+      "severity": "P0",
+      "status": "closed",
+      "review_section": "### B-01 — P72 — FACT — P0\n- **Citazione:** «Parola per parola copiò che aveva fatto arrestare e giudicare il duca d'Enghien»\n- **Claim:** C52, C92 (tutti e due restano validi). **Origine:** manuscript_error.\n- **Prova:** Montholon, il testimone su cui poggia la scena (P71 e nota 4), dice il contrario, due volte e con una nota al testamento. Alla fine di aprile, sentito leggere un giornale inglese che attaccava Caulaincourt e Savary, Napoleone si fa portare il testamento, lo apre e «interlined the following words without saying a word to us»: seguono le parole su Enghien. Il giorno dopo è il 27 aprile. Altrove precisa che il testamento era scritto e sigillato da circa dodici giorni. In calce al testo: «This passage was interlined». Anche Lentz e Davy-Rousseau parlano di un'aggiunta, che però datano al 15 aprile.\n- **Certezza:** alta che nessuna fonte aperta la dia per dettata e ricopiata; alta che per Montholon sia un'aggiunta; media sul giorno.\n- **Il lettore crede** che la rivendicazione della morte di Enghien fosse già nella dettatura del 13, e che quella mattina lui la ricopiasse come il resto. Per il testimone fu l'unica riga che nessuno gli dettò.\n- **Perché è P0:** è un gesto decisivo, legato a una responsabilità storica, raccontato come attestato e opposto alla fonte che il capitolo cita.\n- **Intervento minimo:** «Una riga non gliel'aveva dettata nessuno. Racconta Montholon che qualche giorno più tardi, sentito leggere un giornale inglese, si fece riportare il foglio e aggiunse fra le altre, senza dire una parola, che aveva fatto arrestare e giudicare il duca d'Enghien «perché era necessario alla sicurezza, all'interesse e all'onore del popolo francese». E che, in una circostanza simile, lo avrebbe rifatto.»\n- **Costo:** si perde «parola per parola»; in cambio il motivo della penna si rovescia proprio su Enghien. «Qualche giorno più tardi» evita la data contesa e lascia in piedi il «tre settimane dopo» del P74.\n- **Esito:** aperto.",
+      "closed_in": 1
+    },
+    "B-02": {
+      "claim_ids": [
+        "C28"
+      ],
+      "class": "dossier_misreading",
+      "fix": "Il ministro della polizia gliene mise in mano una copia; lui la lesse ad alta voce ai presenti e parve divertirsi. Nel C28 togliere «in Consiglio» e aggiungere Fouché.",
+      "id": "B-02",
+      "kind": "FACT",
+      "paragraphs": [
+        "P13"
+      ],
+      "problem": "L'unica fonte, Thibaudeau p. 143, dice che il foglio glielo consegnò Fouché e che lui lo lesse davanti a più persone. Non nomina il Consiglio: la scena nella stanza del Codice è una ricostruzione passata per attestata.",
+      "quote": "Lui arrivò in Consiglio con il foglio in mano, lo lesse ad alta voce e parve divertirsi.",
+      "severity": "P0",
+      "status": "closed",
+      "review_section": "### B-02 — P13 — FACT — P0\n- **Citazione:** «Lui arrivò in Consiglio con il foglio in mano, lo lesse ad alta voce e parve divertirsi.»\n- **Claim:** C28 (invalidato). **Origine:** dossier_misreading.\n- **Prova:** Thibaudeau, p. 143, unica fonte: «Fouché lui en remit un jour un numéro […] Il le lut tout haut en présence de plusieurs personnes et eut l'air d'en rire». Il foglio glielo consegna il ministro della polizia, e il Consiglio non è nominato. Il Consiglio di Stato compare una pagina dopo, per un altro foglio, un bollettino manoscritto di cui il Primo console parla «dans son cabinet, devant le conseil d'état». Il registro ha unito i due episodi.\n- **Certezza:** alta sul testo. Fra le «plusieurs personnes» c'era il consigliere Roederer, ma questo non fa una seduta.\n- **Il lettore crede** che la scena sia avvenuta nella stanza del Codice, mentre si parlava di famiglia. È l'unico fatto attestato del paragrafo, e regge la battuta sul marito senza figli.\n- **Perché è P0:** una ricostruzione che contraddice l'unica fonte, passata per attestata, su un claim da invalidare. Il danno è piccolo: non tocca né le leggi né le responsabilità. È il meno grave dei due.\n- **Intervento minimo:** «Il ministro della polizia gliene mise in mano una copia; lui la lesse ad alta voce ai presenti e parve divertirsi. Gli altri avranno riso con prudenza.»\n- **Costo:** si perde l'entrata in scena; la battuta finale resta intera. Nel C28 va tolto «in Consiglio» e aggiunto Fouché.\n- **Esito:** aperto.",
+      "closed_in": 1
+    }
+  },
+  "invalidated_open": [],
+  "iterations": [
+    {
+      "n": 1,
+      "open_before": 2,
+      "open_after": 0,
+      "accepted": [
+        {
+          "unit": "U1",
+          "findings": [
+            "B-02"
+          ],
+          "paragraphs": [
+            "P13"
+          ]
+        },
+        {
+          "unit": "U2",
+          "findings": [
+            "B-01"
+          ],
+          "paragraphs": [
+            "P72"
+          ]
+        }
+      ],
+      "rejected": [],
+      "at": "2026-12-25T17:26:36+0100",
+      "notes_dropped": [],
+      "notes": "# Rilettura mirata, capitolo 10, iterazione 1\n\nEsito: B-02 e B-01 chiusi. Nessun nuovo P0 nei due paragrafi proposti. Il dossier non è stato letto.\n\n## Fonti riaperte per questa rilettura\n\n| Fonte | Che cosa ho letto |\n|---|---|\n| Thibaudeau, *Mémoires sur le Consulat*, 1827, pp. 143-145 (archive.org, trascrizione automatica) | I due episodi, L'Invisible e il bollettino manoscritto |\n| Montholon, *History of the Captivity*, ed. inglese (archive.org, trascrizione automatica) | 13, 14, 15, 25, 26 e 27 aprile; nota al testo del testamento; vol. II, p. 280 |\n| Welschinger, *Le duc d'Enghien*, 1888, nota sulla frase aggiunta (archive.org) | La nota per intero |\n| Lentz; Davy-Rousseau; Prévot (napoleon.org) | I passi sulla frase e sul testamento |\n\nNon visti: il manoscritto del testamento, l'edizione francese di Montholon, i *Mémoires* di Marchand.\n\n## U1 — P13 — B-02: chiuso\n\n- Thibaudeau: «Fouché lui en remit un jour un numéro […] Il le lut tout haut en présence de plusieurs personnes et eut l'air d'en rire». Il testo proposto dice le stesse cose: il ministro della polizia consegna la copia, lui la legge ad alta voce davanti a varie persone, pare divertirsi. Fouché era il ministro della polizia.\n- Il Consiglio non è più nominato, e l'ingresso con il foglio in mano è sparito. Il C28 corretto corrisponde alla pagina.\n- «Gli altri avranno riso con prudenza» è una congettura e suona come tale.\n- Nuovi P0: nessuno. Il paragrafo comincia ancora con «Si parlava di famiglia. Presiedeva…», quindi un lettore può immaginare la lettura in quella stanza; ma il testo non lo afferma, e la fonte non dà un luogo che lo contraddica. Non chiedo modifiche.\n\n## U2 — P72 — B-01: chiuso\n\n- La riga non è più dettata né ricopiata. Montholon, 26 aprile: la lettura di un giornale inglese, il testamento riportato, «interlined the following words without saying a word to us». Il testo proposto lo segue e lo attribuisce a lui.\n- «Una riga, però, non gliela dettò nessuno» è detto dal narratore, non da Montholon. Regge: Montholon racconta un gesto muto, Welschinger scrive «ajoutée […] par Napoléon lui-même», Lentz e Davy-Rousseau parlano di un'aggiunta. Nessuna fonte aperta la dà per dettata.\n- «A testamento già scritto» regge in tutti e due i racconti di Montholon, che si contraddicono soltanto sul sigillo; il testo non ne parla.\n- «Qualche giorno più tardi» vale per Montholon (26 aprile) e per Welschinger. Lentz e Davy-Rousseau danno il 15: il testo attribuisce il tempo a Montholon, e basta.\n- Le parole fra virgolette corrispondono alla trascrizione di Prévot. La responsabilità rivendicata resta intera.\n- Nuovi P0: nessuno.\n- P2, non blocca: il P73, bloccato, torna al testamento del 15 («Distribuì milioni… Firmò») dopo un salto in avanti di qualche giorno. «A testamento già scritto» basta a orientare il lettore; il «tre settimane dopo» del P74 resta giusto contando dal 15."
+    }
+  ],
+  "invalidated_left": [],
+  "researched": [
+    "B-01",
+    "B-02"
+  ],
+  "extra_researched": [],
+  "research": [
+    {
+      "iteration": 1,
+      "at": "2026-12-25T17:24:56+0100",
+      "changed": [
+        "C28",
+        "C52",
+        "C92"
+      ],
+      "added": [
+        "C118"
+      ],
+      "second_pass": []
+    }
+  ]
+}

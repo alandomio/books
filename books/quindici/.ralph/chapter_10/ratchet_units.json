@@ -1,0 +1,71 @@
+{
+  "iteration": 1,
+  "units": [
+    {
+      "unit": "U1",
+      "findings": [
+        {
+          "id": "B-02",
+          "class": "dossier_misreading",
+          "claim_ids": [
+            "C28"
+          ],
+          "quote": "Lui arrivò in Consiglio con il foglio in mano, lo lesse ad alta voce e parve divertirsi.",
+          "problem": "L'unica fonte, Thibaudeau p. 143, dice che il foglio glielo consegnò Fouché e che lui lo lesse davanti a più persone. Non nomina il Consiglio: la scena nella stanza del Codice è una ricostruzione passata per attestata.",
+          "fix": "Il ministro della polizia gliene mise in mano una copia; lui la lesse ad alta voce ai presenti e parve divertirsi. Nel C28 togliere «in Consiglio» e aggiungere Fouché.",
+          "review_section": "### B-02 — P13 — FACT — P0\n- **Citazione:** «Lui arrivò in Consiglio con il foglio in mano, lo lesse ad alta voce e parve divertirsi.»\n- **Claim:** C28 (invalidato). **Origine:** dossier_misreading.\n- **Prova:** Thibaudeau, p. 143, unica fonte: «Fouché lui en remit un jour un numéro […] Il le lut tout haut en présence de plusieurs personnes et eut l'air d'en rire». Il foglio glielo consegna il ministro della polizia, e il Consiglio non è nominato. Il Consiglio di Stato compare una pagina dopo, per un altro foglio, un bollettino manoscritto di cui il Primo console parla «dans son cabinet, devant le conseil d'état». Il registro ha unito i due episodi.\n- **Certezza:** alta sul testo. Fra le «plusieurs personnes» c'era il consigliere Roederer, ma questo non fa una seduta.\n- **Il lettore crede** che la scena sia avvenuta nella stanza del Codice, mentre si parlava di famiglia. È l'unico fatto attestato del paragrafo, e regge la battuta sul marito senza figli.\n- **Perché è P0:** una ricostruzione che contraddice l'unica fonte, passata per attestata, su un claim da invalidare. Il danno è piccolo: non tocca né le leggi né le responsabilità. È il meno grave dei due.\n- **Intervento minimo:** «Il ministro della polizia gliene mise in mano una copia; lui la lesse ad alta voce ai presenti e parve divertirsi. Gli altri avranno riso con prudenza.»\n- **Costo:** si perde l'entrata in scena; la battuta finale resta intera. Nel C28 va tolto «in Consiglio» e aggiunto Fouché.\n- **Esito:** aperto."
+        }
+      ],
+      "rejected_before": [],
+      "paragraphs": [
+        {
+          "id": "P13",
+          "current": "Si parlava di famiglia. Presiedeva un marito che dalla moglie non aveva avuto figli, e lo sapevano tutti: un foglio clandestino scrisse che voleva divorziare per quello. Lui arrivò in Consiglio con il foglio in mano, lo lesse ad alta voce e parve divertirsi. Gli altri avranno riso con prudenza.",
+          "proposed": "Si parlava di famiglia. Presiedeva un marito che dalla moglie non aveva avuto figli, e lo sapevano tutti: un foglio clandestino scrisse che voleva divorziare per quello. Quando il ministro della polizia gliene mise in mano una copia, lui la lesse ad alta voce davanti a varie persone e parve divertirsi. Gli altri avranno riso con prudenza."
+        }
+      ],
+      "context_before": {
+        "id": "P12",
+        "text": "La stanza era lunga, con i tavoli sui due lati e davanti a ogni consigliere un cartoncino con il nome. In fondo stava la poltrona di lui, e su un tavolino carta, penne e temperini. Con il temperino, si racconta, anni dopo scavava il bracciolo; il quale, immagino, aveva cominciato a preoccuparsi subito."
+      },
+      "context_after": {
+        "id": "P14",
+        "text": "«Non farete promettere obbedienza alla moglie?» domandò un giorno il Primo console.[^2] Le nozze in municipio gli parevano secche. Ci voleva una formula, qualcosa come la predica dei preti, e la sposa doveva dirla davanti a tutti. Che la moglie dovesse obbedienza al marito, nel progetto, c'era già scritto. Un consigliere chiese se una legge l'avesse mai imposta davvero. L'Angelo l'ha detto ad Adamo ed Eva, rispose lui. E quella parola andava bene soprattutto per Parigi, dove le donne si credono in diritto di fare quello che vogliono. Propose di aggiungere che la moglie non può vedere chi non piace al marito."
+      }
+    },
+    {
+      "unit": "U2",
+      "findings": [
+        {
+          "id": "B-01",
+          "class": "manuscript_error",
+          "claim_ids": [
+            "C52",
+            "C92"
+          ],
+          "quote": "Parola per parola copiò che aveva fatto arrestare e giudicare il duca d'Enghien",
+          "problem": "Montholon, il testimone della scena, dice che la riga su Enghien non fu dettata né ricopiata il 15 aprile: Napoleone la aggiunse fra le righe a fine aprile, a testamento già scritto, dopo la lettura di un giornale inglese, «without saying a word to us». Anche Lentz e Davy-Rousseau parlano di un'aggiunta. I claim C52 e C92 restano validi.",
+          "fix": "Una riga non gliel'aveva dettata nessuno. Racconta Montholon che qualche giorno più tardi, sentito leggere un giornale inglese, si fece riportare il foglio e aggiunse fra le altre, senza dire una parola, che aveva fatto arrestare e giudicare il duca d'Enghien «perché era necessario alla sicurezza, all'interesse e all'onore del popolo francese». E che, in una circostanza simile, lo avrebbe rifatto.",
+          "review_section": "### B-01 — P72 — FACT — P0\n- **Citazione:** «Parola per parola copiò che aveva fatto arrestare e giudicare il duca d'Enghien»\n- **Claim:** C52, C92 (tutti e due restano validi). **Origine:** manuscript_error.\n- **Prova:** Montholon, il testimone su cui poggia la scena (P71 e nota 4), dice il contrario, due volte e con una nota al testamento. Alla fine di aprile, sentito leggere un giornale inglese che attaccava Caulaincourt e Savary, Napoleone si fa portare il testamento, lo apre e «interlined the following words without saying a word to us»: seguono le parole su Enghien. Il giorno dopo è il 27 aprile. Altrove precisa che il testamento era scritto e sigillato da circa dodici giorni. In calce al testo: «This passage was interlined». Anche Lentz e Davy-Rousseau parlano di un'aggiunta, che però datano al 15 aprile.\n- **Certezza:** alta che nessuna fonte aperta la dia per dettata e ricopiata; alta che per Montholon sia un'aggiunta; media sul giorno.\n- **Il lettore crede** che la rivendicazione della morte di Enghien fosse già nella dettatura del 13, e che quella mattina lui la ricopiasse come il resto. Per il testimone fu l'unica riga che nessuno gli dettò.\n- **Perché è P0:** è un gesto decisivo, legato a una responsabilità storica, raccontato come attestato e opposto alla fonte che il capitolo cita.\n- **Intervento minimo:** «Una riga non gliel'aveva dettata nessuno. Racconta Montholon che qualche giorno più tardi, sentito leggere un giornale inglese, si fece riportare il foglio e aggiunse fra le altre, senza dire una parola, che aveva fatto arrestare e giudicare il duca d'Enghien «perché era necessario alla sicurezza, all'interesse e all'onore del popolo francese». E che, in una circostanza simile, lo avrebbe rifatto.»\n- **Costo:** si perde «parola per parola»; in cambio il motivo della penna si rovescia proprio su Enghien. «Qualche giorno più tardi» evita la data contesa e lascia in piedi il «tre settimane dopo» del P74.\n- **Esito:** aperto."
+        }
+      ],
+      "rejected_before": [],
+      "paragraphs": [
+        {
+          "id": "P72",
+          "current": "Parola per parola copiò che aveva fatto arrestare e giudicare il duca d'Enghien «perché era necessario alla sicurezza, all'interesse e all'onore del popolo francese». E che, in una circostanza simile, lo avrebbe rifatto.",
+          "proposed": "Una riga, però, non gliela dettò nessuno. Racconta Montholon che la aggiunse qualche giorno più tardi, a testamento già scritto: sentito leggere un giornale inglese, si fece riportare il foglio e scrisse fra le altre, senza dire una parola, che aveva fatto arrestare e giudicare il duca d'Enghien «perché era necessario alla sicurezza, all'interesse e all'onore del popolo francese». E che, in una circostanza simile, lo avrebbe rifatto."
+        }
+      ],
+      "context_before": {
+        "id": "P71",
+        "text": "Il 13 aprile fece chiudere la porta e dettò per due ore al generale Montholon.[^4] Gli disse di ricopiare tutto in bella. Poi si sarebbero scambiati i posti: voi detterete, e io scriverò. La mattina del 15 la passò così, seduto con la penna in mano, a farsi dettare Napoleone da un altro. In testa al foglio mise la data, che era quella giusta."
+      },
+      "context_after": {
+        "id": "P73",
+        "text": "Distribuì milioni fra generali, servitori e vecchi soldati. Al figlio, che aveva dieci anni e cresceva a Vienna dal nonno, lasciò le armi, le selle, gli speroni, i libri, la biancheria, e una sveglia che era stata di Federico II di Prussia e che lui si era preso a Potsdam. Di denaro, per il bambino, nel testamento non ce n'era. Firmò: Napoleone."
+      }
+    }
+  ],
+  "notes_dropped": []
+}

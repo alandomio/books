@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "chapter": "10",
+  "phase": "editor",
+  "input_sha256": "c1abb4b21a40af02794d2eac0dded96c4b48bf171ea0b3fa91934dfcfca639b5",
+  "verdict": "PASS",
+  "factual_gates": {
+    "unsupported_claims": 0,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 0,
+    "misleading_attributions": 0,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 0
+  },
+  "nufs": [
+    {
+      "id": "N1",
+      "category": "factual",
+      "score": 1,
+      "note": "Il lettore porta via chi era (generale di 26 anni), come arrivò al potere (13 vendemmiaio, colpo di Stato, Primo console, imperatore) e come finì (abdicazione, Sant'Elena, morte), senza battaglie. P3: «La sentenza era già scritta» si può leggere come verdetto deciso prima del processo; il registro attesta la minuta con i vuoti."
+    },
+    {
+      "id": "N2",
+      "category": "factual",
+      "score": 1,
+      "note": "Cambacérès e i tre progetti, i quattro giuristi, il Consiglio di Stato, le richieste di lui non tutte passate, metà delle sedute senza di lui, i venti membri tolti al Tribunato. P2, da aggiungere al registro: i «quattro giuristi» (vero, senza claim). P2 (A-05): il limite d'età restava in un articolo successivo della stessa seduta; basta «fu cancellata lì»."
+    },
+    {
+      "id": "N3",
+      "category": "factual",
+      "score": 1,
+      "note": "Schiavitù finita nel 1794, rimessa dagli appunti di lui e dal decreto di luglio; Victoire venduta; Codice non per gli schiavi fino al 1848. P2: «aveva risposto» colloca la seduta sulle colonie prima di aprile, ma il claim C33 non ha data; basta «rispose» in una frase senza tempo relativo, per esempio «una volta gli rispose»."
+    },
+    {
+      "id": "N4",
+      "category": "factual",
+      "score": 1,
+      "note": "Le tre regole, la sera del 15 dicembre 1809, il Senato che dichiara «sciolto», l'annullamento religioso. P2: «lui non aveva a chi lasciarlo» semplifica, perché la successione prevedeva anche i fratelli (dato di conoscenza generale, non nel registro); basta «non aveva un figlio a cui lasciarlo». P2: «Risultò che mancavano il parroco e i testimoni» è la sentenza diocesana, sui testimoni discussa (C71)."
+    },
+    {
+      "id": "N5",
+      "category": "understanding",
+      "score": 1,
+      "note": "Il campo e i tre figli dichiarano chi guadagna (parti uguali, anche la figlia) e chi perde (la moglie, che per vendere ha bisogno del marito); poi gli schiavi esclusi, il podestà che si sposa contro i genitori, la moglie dell'assente."
+    },
+    {
+      "id": "N6",
+      "category": "understanding",
+      "score": 1,
+      "note": "Si distingue ciò che c'era già (Rivoluzione, progetti, obbedienza già nel testo), ciò che fu suo (spinta a finire, esclusione degli oppositori, Guadalupa, Enghien) e ciò che fecero altri dopo (Restaurazione, Renania, Haiti)."
+    },
+    {
+      "id": "N7",
+      "category": "understanding",
+      "score": 1,
+      "note": "Aulon, Gilbert Clain, Jean, Dominiquette e la moglie dell'assente: casi concreti di legge e guerra insieme. Restano aperti, non bloccanti: A-01 (P1), nel 1813 i soldati chiesti furono più di un milione, non ottocentomila: basta «più di un milione di uomini»; A-02 (P1), «L'estate prima» dopo il 1830 si legge male: basta «Nell'estate del 1813»; A-03 (P2), «l'ordine arrivò» ad Aulon è una deduzione; A-04 (P2), «a bastonate» nella fonte sono pugni e calci."
+    },
+    {
+      "id": "N8",
+      "category": "narrative",
+      "score": null,
+      "note": "Riuscito: le nozze e la stanza sono comiche; la svolta arriva dentro la sezione sulla fretta, con la Guadalupa e Victoire, dove le battute tacciono, e il ritorno della comicità a Napoli non copre quello che segue. Avvisi di varietà: frase lunga in chiusa (anche capitoli 5 e 8); sezione fredda a metà strada (già in molti capitoli); controfattuale come fatto della trama per il quarto capitolo di fila; testamento come scena (2 e 13); «impeccabile» ironico (4 e 9), «Lo prese sul serio» (8), «immagino» (2, 6, 8)."
+    },
+    {
+      "id": "N9",
+      "category": "narrative",
+      "score": null,
+      "note": "Riuscito: la domanda su chi siano i «tutti» nasce dai casi (bianchi e liberi di colore separati, schiavi fuori, figlia che eredita ma non vende, moglie dell'assente, il figlio a cui la legge riserva la metà) e il testo non la formula."
+    }
+  ]
+}

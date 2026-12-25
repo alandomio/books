@@ -18,3 +18,8 @@ meteco — straniero residente ad Atene senza diritto di cittadinanza, e per que
 Gravitazione universale — ogni pezzetto di materia attira ogni altro, con una forza che cala con il quadrato della distanza: la stessa fa cadere i sassi e piega l'orbita della Luna.
 Calcolo — il modo di trattare le cose che cambiano di continuo, trovato da Newton e da Leibniz ciascuno per proprio conto; si usano ancora i segni di Leibniz.
 <!-- /ralph:glossary:chapter_8 -->
+
+<!-- ralph:glossary:chapter_10 -->
+Codice civile (Codice Napoleone): il libro unico delle leggi civili francesi, del 1804, che fissa eredità in parti uguali, obbedienza della moglie al marito e divorzio con limiti.
+Assente: per il Codice, chi non dà notizie; non è morto, e il suo matrimonio non si scioglie.
+<!-- /ralph:glossary:chapter_10 -->
