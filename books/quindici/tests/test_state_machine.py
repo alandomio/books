@@ -345,16 +345,61 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(len(self.calls("editor")), 1)
 
     # ── model routing ───────────────────────────────────────────────────────
-    def test_researcher_and_fact_checker_route_to_neon(self):
-        p = self.ralph("1", "researcher", "--dry-run")
-        self.assertEqual(p.returncode, 0, p.out)
-        self.assertIn("Would invoke agy with Gemini 4 Neon (high) as gemini-4-neon-high", p.out)
-        p = self.ralph("1", "researcher", "--dry-run", "--phase-model", "researcher=gemini-4-hydrogen:medium")
-        self.assertEqual(p.returncode, 0, p.out)
-        self.assertIn("Would invoke agy with Gemini 4 Hydrogen (medium) as gemini-4-hydrogen-medium", p.out)
-        p = self.ralph("1", "researcher", "--dry-run", "--phase-model", "researcher=gemini-4-hydrogen:xhigh")
-        self.assertEqual(p.returncode, 0, p.out)
-        self.assertIn("as gemini-4-hydrogen-xhigh", p.out, "Gemini 4 has an xhigh tier: no fallback to high")
+    def test_researcher_and_fact_checker_are_separate_opus_sessions(self):
+        opus = "Would invoke claude with Opus 5.6 (high) as claude-opus-5-6"
+        out = self.ralph("1", "researcher", "--dry-run").out
+        self.assertIn(opus, out)
+        self.assertNotIn("isolated", out, "the Researcher needs the notebook skill and the document server")
+        out = self.ralph("1", "adversarial", "--dry-run").out
+        self.assertIn(opus + ", isolated: --setting-sources project,local --strict-mcp-config --no-session-persistence", out)
+        out = self.ralph("1", "ratchet", "--dry-run", "--phase-model", "researcher=opus:medium",
+                         "--phase-model", "adversarial=opus:xhigh").out
+        self.assertIn("Opus 5.6 (medium)", out)
+        self.assertRegex(out, r"Opus 5\.6 \(xhigh\) as claude-opus-5-6, isolated", "the targeted re-review is isolated too")
+        for phase in ("researcher", "adversarial", "sources"):
+            self.assertNotIn("agy", self.ralph("1", phase, "--dry-run").out, phase)
+
+    def test_the_real_command_isolates_only_the_fact_checker(self):
+        bin_dir = self.dir / "bin"
+        bin_dir.mkdir(exist_ok=True)
+        fake = bin_dir / "claude"   # stands in for the CLI: writes its arguments, runs no model
+        fake.write_text('#!/usr/bin/env bash\nshift 2\nprintf "%s\\n" "$*" >> "$FAKE_CLAUDE_LOG"\n')
+        fake.chmod(0o755)
+        seen = self.dir / "claude_args.txt"
+        env = {"PATH": f"{bin_dir}:{os.environ['PATH']}", "FAKE_CLAUDE_LOG": str(seen), "RALPH_AGENT_MOCK": ""}
+        for phase in ("researcher", "architect2", "writer"):   # with the mock: a text to check
+            self.assertEqual(self.ralph("1", phase).returncode, 0, phase)
+        self.ralph("1", "adversarial", **env)
+        self.ralph("1", "researcher", "--force", **env)
+        checker, researcher = seen.read_text().splitlines()[:2]
+        self.assertIn("--setting-sources project,local --strict-mcp-config --no-session-persistence", checker)
+        self.assertNotIn("--strict-mcp-config", researcher)
+        for args in (checker, researcher):
+            self.assertIn("--model claude-opus-5-6 --effort high", args)
+
+    def test_the_fact_checker_never_gets_the_researchers_reasoning(self):
+        self.approve()
+        prompt = self.calls("adversarial")[0]["prompt"]
+        self.assertIn("agreeing with it proves nothing", prompt)
+        self.assertRegex(prompt, r"do not read \S*dossier_chapter_1\.md")
+        self.assertEqual(prompt.count("dossier_chapter_1.md"), 1, "named only to forbid it")
+        for p in (prompt, self.calls("researcher")[0]["prompt"]):
+            self.assertIn("OPENING A SOURCE means", p)
+
+    def test_a_verified_claim_needs_a_source_really_opened(self):
+        path = self.dir / "evidence_chapter_1.yaml"
+        good = re.search(r'EVIDENCE = """(.*?)"""', MOCK.read_text(encoding="utf-8"), re.S).group(1)
+        for bad, why in ((good.replace("      access: aperta\n", ""), "access=None"),
+                         (good.replace("access: aperta", "access: forse"), "access='forse'"),
+                         (good.replace("access: aperta", "access: non_aperta"), "none of its sources was opened")):
+            self.set_scenario({"researcher": {"files": {"evidence": bad}}})
+            p = self.ralph("1", "researcher", "--force")
+            self.assertNotEqual(p.returncode, 0)
+            self.assertIn(why, p.out)
+        path.write_text(good.replace("      access: aperta\n", "").replace("      access: non_aperta\n", ""))
+        self.assertEqual(rs.validate_evidence(path)[0], [], "the ledgers of before the rule stay valid")
+        self.assertEqual(rs.validate_evidence(path, opened={"C02"})[0],
+                         ["C02 source 1: access=None not in ['aperta', 'non_aperta']"], "only the entries now written")
 
     # ── P0.3 / structure states ────────────────────────────────────────────
     def test_scaffolded_structure_blocks_writer(self):
@@ -1309,21 +1354,6 @@ class Pipeline(unittest.TestCase):
         self.approve()
         self.assertEqual(len(self.calls("findings_extract")), 1)
         self.assertEqual(len(self.calls("writer1")), 1)
-
-    def test_adversarial_routes_to_neon_and_to_claude_on_request(self):
-        p = self.ralph("1", "adversarial", "--dry-run")
-        self.assertEqual(p.returncode, 0, p.out)
-        self.assertIn("Would invoke agy with Gemini 4 Neon (high) as gemini-4-neon-high", p.out)
-        p = self.ralph("1", "adversarial", "--dry-run", "--phase-model", "adversarial=opus:high")
-        self.assertIn("Would invoke claude with Opus 5.6 (high)", p.out)
-        p = self.ralph("1", "adversarial", "--dry-run", "--phase-model", "adversarial=gemini-4-neon:xhigh")
-        self.assertEqual(p.returncode, 0, p.out)
-        self.assertIn("Would invoke agy with Gemini 4 Neon (xhigh) as gemini-4-neon-xhigh", p.out)
-        p = self.ralph("1", "ratchet", "--dry-run", "--phase-model", "adversarial=gemini-4-neon:xhigh",
-                       "--phase-model", "researcher=gemini-4-hydrogen:medium")
-        self.assertEqual(p.returncode, 0, p.out)
-        self.assertIn("as gemini-4-neon-xhigh", p.out, "the targeted re-review runs on the same adversary")
-        self.assertIn("as gemini-4-hydrogen-medium", p.out)
 
     # ── P1.11 preface voice, P1.12 pilot gate ──────────────────────────────
     def without_the_start_of_the_others(self):

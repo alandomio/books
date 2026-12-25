@@ -183,6 +183,7 @@ EVIDENCE_TEXT_FIELDS = ("claim", "narrative_usage", "limitations")
 EVIDENCE_LIST_FIELDS = ("supports_hypotheses", "challenges_hypotheses")
 SOURCE_TYPES = {"primaria", "secondaria", "terziaria"}
 SOURCE_TEXT_FIELDS = ("ref", "temporal_proximity", "independence", "locator")
+SOURCE_ACCESS = {"aperta", "non_aperta"}   # did whoever wrote the entry open the source? (REG-84, REG-85)
 
 # Exit codes of `commit` (read by ralph.sh).
 EXIT_OK = 0          # phase done / verdict PASS
@@ -476,7 +477,7 @@ class Book:
         base = sha_file(p["evidence"])
         p["evidence"].write_text(old.rstrip("\n") + "\n\n" + new.lstrip(), encoding="utf-8")
         try:
-            errors, ids = validate_evidence(p["evidence"])
+            errors, ids = validate_evidence(p["evidence"], opened={e.get("claim_id") for e in entries if isinstance(e, dict)})
             if errors:
                 raise StateError("evidence ledger invalid: " + "; ".join(errors[:8]))
             _, _, details = self._commit_architect2(ch, "architect2", {"verdict": "DONE"}, {}, {}, m)
@@ -995,7 +996,7 @@ class Book:
 
     def _commit_researcher(self, ch, phase, res, pending, outputs, m):
         self._expect_verdict(res, {"DONE"})
-        errors, ids = validate_evidence(self.paths(ch)["evidence"])
+        errors, ids = validate_evidence(self.paths(ch)["evidence"], opened="all")
         if errors:
             raise StateError("evidence ledger invalid: " + "; ".join(errors[:8]))
         # A claim invalidated by the Adversarial Reviewer must not come back
@@ -1787,12 +1788,12 @@ class Book:
     def _commit_ratchet_research(self, ch, phase, res, pending, outputs, m):
         self._expect_verdict(res, {"DONE"})
         r = self.ratchet_open(ch)
-        errors, _ = validate_evidence(self.paths(ch)["evidence"])
-        if errors:
-            raise StateError("evidence ledger invalid: " + "; ".join(errors[:8]))
         before, after = pending["claims_before"], claim_hashes(self.paths(ch)["evidence"])
         changed = {c for c in before if after.get(c) != before[c]}
         added = set(after) - set(before)
+        errors, _ = validate_evidence(self.paths(ch)["evidence"], opened=changed | added)
+        if errors:
+            raise StateError("evidence ledger invalid: " + "; ".join(errors[:8]))
         locked = sorted(changed - self.ratchet_allowed_claims(r))
         if locked:
             raise StateError("locked claims were changed (the Adversarial Reviewer raised no blocking finding "
@@ -2625,7 +2626,9 @@ def load_yaml(path: Path):
     return yaml.safe_load(path.read_text(encoding="utf-8"))
 
 
-def validate_evidence(path: Path) -> tuple[list[str], list[str]]:
+def validate_evidence(path: Path, opened=()) -> tuple[list[str], list[str]]:
+    """opened: the claims that must say, for each source, whether it was opened ("all", or their ids). The ledgers written before
+    25 December 2026 do not say it, and stay valid as they are."""
     if not path.is_file():
         return [f"missing {path.name}"], []
     try:
@@ -2671,6 +2674,11 @@ def validate_evidence(path: Path) -> tuple[list[str], list[str]]:
                     errors.append(f"{where} source {k}: {f} missing or empty")
             if s.get("type") not in SOURCE_TYPES:
                 errors.append(f"{where} source {k}: type={s.get('type')!r} not in {sorted(SOURCE_TYPES)}")
+            if s.get("access") not in SOURCE_ACCESS and ("access" in s or opened == "all" or cid in opened):
+                errors.append(f"{where} source {k}: access={s.get('access')!r} not in {sorted(SOURCE_ACCESS)}")
+        if (opened == "all" or cid in opened) and item.get("verification_status") == "verificato" \
+                and not any(isinstance(s, dict) and s.get("access") == "aperta" for s in sources):
+            errors.append(f"{where}: verificato, but none of its sources was opened")
     return errors, ids
 
 

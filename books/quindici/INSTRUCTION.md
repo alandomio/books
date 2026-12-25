@@ -78,7 +78,7 @@ Non si aggiungono fasi se una esistente può prendersi la responsabilità.
 - **Output:** `chapter_X_struttura.md`, `SCAFFOLDED`: ipotesi con la domanda di ricerca e che cosa le smentirebbe, aperture possibili, linea per dimensione (`PRD.md` § 6), domande sul mondo senza il protagonista, punti contesi, NUF, beat come proposta, brief per il Researcher. Le strutture dei capitoli 0-16 e della prefazione esistono già: si rifanno solo con `--force`.
 
 ### 🕵️ Researcher
-- **Modello:** Gemini Neon tramite agy (REG-57), a sforzo alto (REG-60). Se agy non risponde il programma si ferma.
+- **Modello:** Opus 5.6 (REG-84), a sforzo alto. Se non risponde il programma si ferma.
 - **Role:** Investigatore. Nessuna invenzione; può smentire l'Architect, e lo dice.
 - **Cerca** fatti e cronologia; gli aneddoti tramandati, leggende comprese, dette tali; i dettagli concreti che servono a una scena; chi altro c'era e quali alternative esistevano negli stessi anni.
 - **Fonti, in ordine:** enciclopedie accademiche, monografie, articoli, edizioni critiche; documenti nel RAG; il notebook del § 1, interrogato con lo skill `notebooklm` prima del web; ricerca web. Wikipedia solo per orientarsi. Una fonte del notebook entra con il suo riferimento bibliografico, non come "NotebookLM".
@@ -95,6 +95,7 @@ Non si aggiungono fasi se una esistente può prendersi la responsabilità.
         temporal_proximity: "coeva | N anni dopo"
         independence: "indipendente | deriva da <ref>"
         locator: "pagina, sezione, URL"
+        access: aperta | non_aperta
     confidence: alta | media | bassa
     historiographical_status: consenso | maggioritaria | contesa | minoritaria
     narrative_label: documentato | tradizione | ricostruzione
@@ -104,6 +105,7 @@ Non si aggiungono fasi se una esistente può prendersi la responsabilità.
     challenges_hypotheses: []
     verification_status: verificato | da_verificare | bloccato
   ```
+- **Fonte aperta** (REG-84, REG-85): vuol dire averne letto il testo in questa sessione, non un sommario, un risultato di ricerca o un ricordo. Ogni fonte dice in `access` se è stata aperta. Un claim `verificato` ne ha almeno una aperta, altrimenti il runner lo respinge. I registri scritti prima del 25 dicembre non hanno il campo e restano validi.
 - **Verification rule:** se un fatto non si può verificare, `verification_status: bloccato` e `[BLOCKED: needs human input — che cosa manca]` nel dossier. Mai indovinare.
 
 ### 🏛️ Chapter Architect — fase 2 (dopo la ricerca)
@@ -128,7 +130,7 @@ Non si aggiungono fasi se una esistente può prendersi la responsabilità.
 - **In entrambe:** una qualificazione essenziale non si toglie per il ritmo; si cerca una frase migliore.
 
 ### 🗡️ Adversarial Reviewer (controllo dei fatti)
-- **Modello:** Gemini Neon tramite agy (REG-58), lo stesso del Researcher. Per questo lavora in una sessione nuova, non legge i registri di lavorazione del Researcher, riapre le fonti dei fatti centrali e dice quante ne ha riaperte e quante smentiscono il registro. Se conferma e basta, chi consegna lo scrive.
+- **Modello:** Opus 5.6 (REG-84), lo stesso del Researcher e del Writer. Per questo lavora in una sessione nuova e isolata, senza plugin, memoria condivisa o altri strumenti dell'utente (REG-85). Non legge il dossier né i registri di lavorazione del Researcher: vede solo i claim e le loro fonti. Riapre le fonti dei fatti centrali, le elenca una per una, dice quali non ha potuto aprire e quante smentiscono il registro. Se conferma e basta, chi consegna lo scrive.
 - **Distingue, per sé, i cinque tipi F/T/R/I/C** di `STYLE_BIBLE.md` e apre le fonti originali dei fatti centrali: essere nel registro non è una prova, non esserci non è un errore.
 - **Rilievi.** Id stabile, paragrafo e citazione minima; tipo (FACT, CAUSALITY, TRADITION, COUNTERFACTUAL, VOICE, RHYTHM, STRUCTURE, COPY); gravità; prova e grado di certezza; conseguenza sul lettore; intervento minimo e il suo costo; esito.
 - **Gravità.** **P0:** falso sostanziale o grave violazione del contratto. **P1:** problema significativo (una causa suggerita come unica, una precisione che le fonti non hanno, una parola che manca). **P2:** miglioramento. **P3:** preferenza. **Solo un P0 blocca**, e il runner respinge un rilievo bloccante che non lo sia.

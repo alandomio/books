@@ -80,8 +80,8 @@
 #   ./ralph.sh review_all               # Review all existing chapters
 #   ./ralph.sh 1 status                 # Check what's done
 #   ./ralph.sh 1 --phase-model architect=gpt-5.5:xhigh
-#   ./ralph.sh 1 --phase-model researcher=gemini-4-hydrogen:high
-#   ./ralph.sh 1 --phase-model adversarial=gemini-4-neon:high
+#   ./ralph.sh 1 --phase-model researcher=opus:xhigh
+#   ./ralph.sh 1 --phase-model adversarial=opus:xhigh
 # ══════════════════════════════════════════════════════════════════════════════
 
 # ⚠️  EDITING WARNING (from storia_c): every PROMPT below is an UNQUOTED heredoc so ${VAR}
@@ -259,22 +259,22 @@ init_phase_model_defaults() {
   PHASE_REASONING_LEVELS["adversarial"]="xhigh"
 
   # Per-phase model assignment. Author's decision (REG-01, 9 December 2026): Anthropic models, with
-  # later exceptions: Gemini via agy (Researcher, Adversarial Reviewer), GPT via codex (Reviewer, reader). Architect phases 1 and 2
+  # later exceptions: GPT via codex (Reviewer, reader). Architect phases 1 and 2
   # and the Adversarial Reviewer ran on GPT 5.6 Sol via codex until 9 December.
   # Architect: structural/logical reasoning + strict constraint adherence.
   PHASE_MODEL_KEYS["architect"]="opus"
   PHASE_MODEL_KEYS["architect2"]="opus"
-  # Adversarial Reviewer: attacks the Writer's inferences and attributions. Gemini 4 Neon via agy,
-  # author's decision (REG-04, confirmed by REG-58), high effort (delegated, REG-60): a provider different from
-  # the Writer's. It is the Researcher's model too, so it runs in a fresh session, never reads the Researcher's
-  # logs and opens the original sources again. If agy fails the run stops: no other model stands in.
-  PHASE_MODEL_KEYS["adversarial"]="gemini-4-neon"
+  # Adversarial Reviewer: attacks the Writer's inferences and attributions. Opus, author's decision (REG-84, 25 December
+  # 2026: it replaces Gemini 4 Neon), high effort (delegated, REG-85). It is the Researcher's and the Writer's model too, so
+  # run_agent isolates its session (ISOLATED_PHASES): no user plugins, hooks, shared memory or MCP servers, nothing saved. It
+  # does not read the Researcher's dossier or logs, only the claims and their sources, and opens the sources again.
+  PHASE_MODEL_KEYS["adversarial"]="opus"
   PHASE_REASONING_LEVELS["adversarial"]="high"
   PHASE_MODEL_KEYS["book_reviewer"]="opus"
-  # Researcher: Gemini 4 Neon via agy, author's decision (REG-57, 23 December 2026), high effort (delegated,
-  # REG-60). It also corrects the ledger in the ratchet and reads the sources of trial passages. It queries
-  # the book's NotebookLM corpus first. If agy fails, the run stops with agy's error: no silent fallback.
-  PHASE_MODEL_KEYS["researcher"]="gemini-4-neon"
+  # Researcher: Opus, author's decision (REG-84, 25 December 2026: it replaces Gemini 4 Neon), high effort (delegated, REG-85).
+  # It also corrects the ledger in the ratchet and reads the sources of trial passages. It queries the book's NotebookLM
+  # corpus first. Every source it cites is marked as opened or not (field access): ralph_state.py checks it.
+  PHASE_MODEL_KEYS["researcher"]="opus"
   PHASE_REASONING_LEVELS["researcher"]="high"
   # Writer Stage 1: strongest literary/prose fidelity.
   PHASE_MODEL_KEYS["writer1"]="opus"
@@ -517,6 +517,12 @@ log_run() {
 export CLAUDE_CODE_MAX_OUTPUT_TOKENS="64000"
 CLAUDE_SETTINGS='{"env":{"CLAUDE_CODE_MAX_OUTPUT_TOKENS":"64000"}}'
 
+# The fact checker runs on the Researcher's model (REG-84). Its Claude session loads no user settings, so no plugin and no hook
+# can hand it what earlier sessions did, reaches no MCP server (shared memory included) and leaves no session on disk.
+ISOLATED_PHASES=" adversarial "
+CLAUDE_ISOLATION=(--setting-sources "project,local" --strict-mcp-config --no-session-persistence)
+is_isolated() { [[ "$ISOLATED_PHASES" == *" $1 "* && "$RESOLVED_AGENT" == "claude" ]]; }
+
 resolve_phase_runtime() {
   local phase="$1"
   local model_key="${PHASE_MODEL_KEYS[$phase]}"
@@ -614,7 +620,7 @@ run_agent() {
   trap 'rm -f "$OUTPUT_FILE"' EXIT
 
   if $DRY_RUN; then
-    echo -e "${DIM}[DRY-RUN] Would invoke ${RESOLVED_AGENT} with ${RESOLVED_DISPLAY_NAME} (${RESOLVED_REASONING}) as ${RESOLVED_PROVIDER_MODEL}${NC}"
+    echo -e "${DIM}[DRY-RUN] Would invoke ${RESOLVED_AGENT} with ${RESOLVED_DISPLAY_NAME} (${RESOLVED_REASONING}) as ${RESOLVED_PROVIDER_MODEL}$(is_isolated "$phase" && echo ", isolated: ${CLAUDE_ISOLATION[*]}")${NC}"
     echo -e "${DIM}          Prompt preview: $(echo "$prompt" | head -3 | tr '\n' ' ')...${NC}"
     return 0
   fi
@@ -634,7 +640,9 @@ run_agent() {
 
   case "$RESOLVED_AGENT" in
     claude)
-      claude -p "$prompt" \
+      local isolation=()
+      if is_isolated "$phase"; then isolation=("${CLAUDE_ISOLATION[@]}"); fi
+      claude -p "$prompt" "${isolation[@]}" \
         --permission-mode bypassPermissions \
         --model "$RESOLVED_PROVIDER_MODEL" \
         --effort "$RESOLVED_REASONING" \
@@ -960,6 +968,25 @@ struttura_state_of() {
   echo "${s:-UNKNOWN}"
 }
 
+# Opening a source (REG-85): one rule for whoever researches and whoever checks.
+opening_rule() {
+  cat <<'ENDOPEN'
+OPENING A SOURCE means that in this session you had its own text in front of you: the page, the PDF, the edition, or the
+document as the notebook quotes it. A search result, an abstract, a review, another work that cites it and your own memory
+are not the source. A tool that answers questions about a page gives you a summary: for a quote, a number or a date download
+the page to a temporary folder outside the project (curl) and find the exact words in it. If a text is out of reach, look for
+an accessible edition or another source that carries the same fact, and open that one.
+ENDOPEN
+}
+access_rule() {
+  cat <<'ENDACCESS'
+Every source carries one more field, access: aperta if you opened it in this session, non_aperta if you did not (known only
+through others, behind a paywall, a book you could not reach). For an opened source, locator gives the URL or the edition and
+the place where you read it. A claim is verificato only if at least one of its sources is aperta and says it: otherwise it is
+da_verificare. The runner rejects a source without access, and a claim marked verificato with no opened source.
+ENDACCESS
+}
+
 # ─── RESEARCHER ────────────────────────────────────────────────────────────
 run_researcher() {
   divider "🕵️  RESEARCHER — Chapter ${CHAPTER}"
@@ -1007,6 +1034,8 @@ At the top of the dossier, list the notebook sources you actually consulted, and
 If the notebook cannot be queried, say exactly why at the top of the dossier (the error you got); do not replace
 it silently with your own memory of the literature: a claim you could not check in a source is da_verificare.
 
+$(opening_rule)
+
 ## Method
 - Loop 1 (Macro): dates, places and chronology; for each event the oldest source and its distance in years.
 - Loop 2 (People): predecessors, rivals, collaborators, editors, successors, institutions, with dates; and the
@@ -1035,6 +1064,7 @@ A YAML list, one item per material claim, with exactly the fields of the schema 
 historiographical_status, narrative_label, narrative_usage, limitations, supports_hypotheses,
 challenges_hypotheses, verification_status). The runner validates it: invalid YAML, missing fields, duplicate
 ids, values outside the enums or sources without ref fail the phase.
+$(access_rule)
 ENDPROMPT
 )
 
@@ -1266,7 +1296,7 @@ successors) and causal links.
 
 ## Read These Files
 1. Read ${CHAPTER_FILE}, and ${PARAGRAPHS}: the same text split into numbered paragraphs (P01, P02...)
-2. Read ${EVIDENCE} and ${DOSSIER}
+2. Read ${EVIDENCE} — the claims and the sources they cite
 3. Read ${VALIDATA} — the findings the chapter is supposed to rest on
 4. Read ${PRD} — section 7 (causal contribution, merit, influence, responsibility are distinct)
 5. Read ${INSTRUCTION} — section 3, Adversarial Reviewer; ${STYLE_BIBLE} — the contract and the five types of content
@@ -1281,9 +1311,13 @@ Presence in the evidence ledger is not evidence. For the central claims, open th
 ledger when they are accessible to you, and check them yourself: decisive literal quotes; claims the interpretation
 depends on; attributions of individual responsibility; contested causal conclusions; quantitative data supporting
 an interpretation; claims that contradict consolidated historiography.
-The Researcher who wrote the ledger may be the same model as you: agreeing with it proves nothing. Do not read
-${LOG_DIR}. In the review say how many original sources you opened again, which ones, and how many say something other
-than the ledger; if you only had the ledger to go by, say that too.
+The Researcher who wrote the ledger is the same model as you: agreeing with it proves nothing. You work without its reasoning:
+do not read ${DOSSIER}, ${LOG_DIR} or any session, memory or note of earlier work. access: aperta in the ledger is the
+Researcher's word, not yours: open the source again. For a central claim whose sources are all non_aperta, look for one you
+can open. $(opening_rule)
+The review starts with a table, one row per central claim: claim id, source, URL or edition, opened by you (yes or no), what
+it says against the ledger. Then say how many original sources you opened and how many say something other than the ledger.
+A source you did not open is listed as such, and never counts as verified; if you only had the ledger to go by, say that too.
 Say where every error comes from (class): manuscript_error (the chapter misstates the ledger), dossier_misreading (the
 ledger misstates its source), inadequate_source (the source cannot carry the claim), inaccessible_source (you could
 not check it: declare it, never count it as verified), contested_interpretation (a legitimate scholarly dispute).
@@ -1417,6 +1451,9 @@ ${brief}
 - Edit ${EVIDENCE} in place: change only the items of the claims you may change, keep every other item exactly as it
   is, do not renumber. A new claim gets a new id after the highest one. Update in ${DOSSIER} only the passages about
   the claims you changed. If you could not reach a source, say so in the claim's limitations.
+
+$(opening_rule)
+For the claims you change or add: $(access_rule)
 ENDPROMPT
 }
 
@@ -1582,7 +1619,7 @@ paragraphs tied to them. You judge only those proposed paragraphs: the rest of t
 1. Read ${RATCHET_UNITS} — for each unit: its blocking findings with their full review section, the current and the
    proposed text of its paragraphs, the paragraph before and after for context, and your notes on any earlier
    rejected revision of the unit
-2. Read ${EVIDENCE} and ${DOSSIER} — the ledger, possibly corrected since your review
+2. Read ${EVIDENCE} — the ledger, possibly corrected since your review. Do not read ${DOSSIER}, the Researcher's reasoning
 3. Read ${RATCHET_SOURCE} — your full review, for the findings' reasoning
 4. Read ${PRD} — section 7 (causal contribution, merit, influence, responsibility are distinct)
 5. Read ${INSTRUCTION} — section 3, Adversarial Reviewer (independent verification)
@@ -2120,7 +2157,7 @@ now rewritten it for the reader (selection, order, voice, footnotes). You check 
 2. Read ${CHAPTER_FILE}, and ${PARAGRAPHS}: the new text split into numbered paragraphs (P01, P02...; each
    footnote definition is a paragraph too)
 3. Read ${LOCKED_FINDINGS} — the blocking findings the approved text was cleared on, with the accepted wording
-4. Read ${EVIDENCE} and ${DOSSIER}
+4. Read ${EVIDENCE} — the claims and the sources they cite. Do not read ${DOSSIER}, the Researcher's reasoning
 5. Read ${PRD} — section 7 (causal contribution, merit, influence, responsibility are distinct)
 6. Read ${INSTRUCTION} — section 3, Adversarial Reviewer
 
@@ -2451,7 +2488,7 @@ $(is_clarification && echo "You check a clearer version of one paragraph." || ec
    this round); facts.md, the writer's own list of supports; claims.yaml, if it exists, the entries for the ledger: open
    their sources again and check that they say what the claim says, and that what was only read through others is declared. Leave the folders bozza1 and stesura1 alone: earlier drafts
 2. Read ${PASSAGES_BRIEF} — what the author asked; ${CHAPTER_FILE} — the chapter each passage enters
-3. Read ${EVIDENCE} and ${DOSSIER}
+3. Read ${EVIDENCE} — the claims and the sources they cite. Do not read ${DOSSIER}, the Researcher's reasoning
 
 $(blocking_rule)
 
@@ -2523,6 +2560,7 @@ the evidence ledger. You make sure that each of them has a source someone has re
 3. Read ${STYLE_BIBLE} — the five types of content: a legend may be told, if the reader can tell it is one
 
 ## Method
+- $(opening_rule)
 - Open every source yourself, the text in the original where you can, or a full translation. Do not trust the plan's summary
   of it: look for what the plan gets wrong, for the words that change the meaning, for what it leaves out.
 - Nothing may rest on an abstract, a search result or another's summary. If you cannot open the text, look for one you can;
@@ -2534,6 +2572,7 @@ the evidence ledger. You make sure that each of them has a source someone has re
 1. Write ${PLAN_CLAIMS}: a YAML list in exactly the format of the ledger, every field filled, with claim ids that continue
    after its highest one. One claim per thing a reader may be told. In locator the place and the words, in the original
    where you read it. In limitations start with "Letto direttamente:" and "Solo tramite altri:".
+   $(access_rule)
 2. Edit ${VALIDATA} only where the mark ◊ is: put the claim id in its place. Where the source says something else, correct that
    detail with the smallest change. Where it does not hold, or stays da_verificare, take the detail out and leave the
    sentence whole. No mark may be left, in any section. Then replace the section "Fuori dal registro" with one of the same

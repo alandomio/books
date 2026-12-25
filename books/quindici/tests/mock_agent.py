@@ -56,6 +56,7 @@ EVIDENCE = """- claim_id: C01
       temporal_proximity: coeva
       independence: indipendente
       locator: "p. 1"
+      access: aperta
   confidence: alta
   historiographical_status: consenso
   narrative_label: documentato
@@ -73,6 +74,7 @@ EVIDENCE = """- claim_id: C01
       temporal_proximity: "200 anni dopo"
       independence: indipendente
       locator: "cap. 2"
+      access: non_aperta
   confidence: media
   historiographical_status: contesa
   narrative_label: tradizione
