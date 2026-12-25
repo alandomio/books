@@ -1,0 +1,3109 @@
+- claim_id: C01
+  claim: Un agente al servizio della Prussia entrò in casa di Marx a Soho e ne lasciò un rapporto, stampato per la prima volta nel 1922 nell'Archiv für die Geschichte des Sozialismus.
+  claim_type: fatto
+  sources:
+  - ref: 'Boris Nicolaievsky e Otto Maenchen-Helfen, Karl Marx: Man and Fighter, traduzione inglese, 1936'
+    type: secondaria
+    temporal_proximity: rapporto del 1852-53; libro di oltre ottant'anni dopo
+    independence: Nicolaevsky custodì l'archivio Marx-Engels; stampa per esteso il rapporto dell'agente
+    locator: pp. 241-242 — https://archive.org/stream/in.ernet.dli.2015.210638/2015.210638.Karl-Marx_djvu.txt
+    access: aperta
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: pp. 242-243 e nota 133 — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: apertura A
+  limitations: 'Tedesco originale e articolo di Gustav Mayer non aperti: il testo è letto in due traduzioni inglesi. Nicolaevsky e Maenchen-Helfen lo definiscono malizioso e da non credere parola per parola; McLellan lo ritiene in gran parte esatto.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C02
+  claim: 'Il rapporto dice che Marx ha trentaquattro anni: se il dato è giusto, fu scritto fra il 5 maggio 1852 e il 5 maggio 1853.'
+  claim_type: data
+  sources:
+  - ref: 'Boris Nicolaievsky e Otto Maenchen-Helfen, Karl Marx: Man and Fighter, traduzione inglese, 1936'
+    type: secondaria
+    temporal_proximity: rapporto del 1852-53; libro di oltre ottant'anni dopo
+    independence: Nicolaevsky custodì l'archivio Marx-Engels; stampa per esteso il rapporto dell'agente
+    locator: pp. 241-242 — https://archive.org/stream/in.ernet.dli.2015.210638/2015.210638.Karl-Marx_djvu.txt
+    access: aperta
+  - ref: Jonathan Wolff e David Leopold, «Karl Marx», Stanford Encyclopedia of Philosophy, 2017, rev. 2025 (corpus del libro, C11)
+    type: secondaria
+    temporal_proximity: contemporanea
+    independence: voce accademica di filosofi non legati a un partito
+    locator: nascita nel 1818, inizio della voce — https://plato.stanford.edu/entries/marx/
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: data dell'apertura
+  limitations: Deduzione dall'età. McLellan lo mette nel 1852, Nicolaevsky e Maenchen-Helfen nel 1853. Il testo può dire «nel 1852 o nel 1853».
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C03
+  claim: 'Sul tavolo grande, coperto di tela cerata, l''agente vede tutto insieme: manoscritti, libri, giornali, giocattoli dei bambini, il cucito della moglie, tazze sbeccate, posate, lampade, un calamaio, bicchieri, pipe di gesso, cenere.'
+  claim_type: fatto
+  sources:
+  - ref: 'Boris Nicolaievsky e Otto Maenchen-Helfen, Karl Marx: Man and Fighter, traduzione inglese, 1936'
+    type: secondaria
+    temporal_proximity: rapporto del 1852-53; libro di oltre ottant'anni dopo
+    independence: Nicolaevsky custodì l'archivio Marx-Engels; stampa per esteso il rapporto dell'agente
+    locator: pp. 241-242 — https://archive.org/stream/in.ernet.dli.2015.210638/2015.210638.Karl-Marx_djvu.txt
+    access: aperta
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: p. 243 — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'apertura A: l''inventario'
+  limitations: 'Correzione del piano: non c''è un tavolo «solo per i manoscritti». Le parole citate esistono qui solo in traduzione.'
+  supports_hypotheses:
+  - H1
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C04
+  claim: Una sedia ha tre gambe; un'altra, intera, serve ai bambini per giocare a cucinare, ed è quella offerta al visitatore, che rischia i pantaloni.
+  claim_type: fatto
+  sources:
+  - ref: 'Boris Nicolaievsky e Otto Maenchen-Helfen, Karl Marx: Man and Fighter, traduzione inglese, 1936'
+    type: secondaria
+    temporal_proximity: rapporto del 1852-53; libro di oltre ottant'anni dopo
+    independence: Nicolaevsky custodì l'archivio Marx-Engels; stampa per esteso il rapporto dell'agente
+    locator: pp. 241-242 — https://archive.org/stream/in.ernet.dli.2015.210638/2015.210638.Karl-Marx_djvu.txt
+    access: aperta
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: p. 243 — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'apertura A: la sedia'
+  limitations: 'Inglese: «there a chair with only three legs, there another, which happens to be whole, on which the children are playing at cooking». Un solo testimone, interessato a far colore.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C05
+  claim: L'agente giudica Marx un uomo di genio e di energia, si lava di rado, beve volentieri e lavora giorno e notte quando serve; come marito e padre lo trova il più mite degli uomini; e la conversazione ripaga dei disagi della casa.
+  claim_type: fatto
+  sources:
+  - ref: 'Boris Nicolaievsky e Otto Maenchen-Helfen, Karl Marx: Man and Fighter, traduzione inglese, 1936'
+    type: secondaria
+    temporal_proximity: rapporto del 1852-53; libro di oltre ottant'anni dopo
+    independence: Nicolaevsky custodì l'archivio Marx-Engels; stampa per esteso il rapporto dell'agente
+    locator: pp. 241-242 — https://archive.org/stream/in.ernet.dli.2015.210638/2015.210638.Karl-Marx_djvu.txt
+    access: aperta
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: pp. 242-243 — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: tono dell'incontro
+  limitations: Giudizio di una spia. «A clever and interesting conversation arises to make amends for all the domestic deficiencies».
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C06
+  claim: Del contenuto dei manoscritti visti sul tavolo il rapporto non dice niente, nel testo stampato da Nicolaevsky e Maenchen-Helfen.
+  claim_type: fatto
+  sources:
+  - ref: 'Boris Nicolaievsky e Otto Maenchen-Helfen, Karl Marx: Man and Fighter, traduzione inglese, 1936'
+    type: secondaria
+    temporal_proximity: rapporto del 1852-53; libro di oltre ottant'anni dopo
+    independence: Nicolaevsky custodì l'archivio Marx-Engels; stampa per esteso il rapporto dell'agente
+    locator: pp. 241-242 — https://archive.org/stream/in.ernet.dli.2015.210638/2015.210638.Karl-Marx_djvu.txt
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la domanda del capitolo sta sul tavolo
+  limitations: Vale per il testo stampato in quel libro, che ne dà una parte ampia ma potrebbe non darlo tutto.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C07
+  claim: 'Nicolaevsky e McLellan, nelle pagine lette, non dicono a quale ufficio il rapporto fosse diretto: parlano di una spia prussiana, o del governo prussiano.'
+  claim_type: fatto
+  sources:
+  - ref: 'Boris Nicolaievsky e Otto Maenchen-Helfen, Karl Marx: Man and Fighter, traduzione inglese, 1936'
+    type: secondaria
+    temporal_proximity: rapporto del 1852-53; libro di oltre ottant'anni dopo
+    independence: Nicolaevsky custodì l'archivio Marx-Engels; stampa per esteso il rapporto dell'agente
+    locator: pp. 241-242 — https://archive.org/stream/in.ernet.dli.2015.210638/2015.210638.Karl-Marx_djvu.txt
+    access: aperta
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: pp. 242-243 — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: limite alla battuta sul cognato
+  limitations: Se il testo vuole far arrivare il foglio sulla scrivania del ministro, qui non c'è prova.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C08
+  claim: Ferdinand von Westphalen, fratellastro di Jenny Marx, fu ministro dell'Interno di Prussia dal 1850 al 1858, nel governo Manteuffel; il rapporto lo sa e scrive che la moglie di Marx è sorella del ministro.
+  claim_type: fatto
+  sources:
+  - ref: «Westphalen, Ferdinand von», Neue Deutsche Biographie, deutsche-biographie.de
+    type: terziaria
+    temporal_proximity: oltre un secolo dopo
+    independence: dizionario biografico scientifico, indipendente dai marxisti
+    locator: testo della voce e genealogia — https://www.deutsche-biographie.de/sfz60626.html
+    access: aperta
+  - ref: 'Boris Nicolaievsky e Otto Maenchen-Helfen, Karl Marx: Man and Fighter, traduzione inglese, 1936'
+    type: secondaria
+    temporal_proximity: rapporto del 1852-53; libro di oltre ottant'anni dopo
+    independence: Nicolaevsky custodì l'archivio Marx-Engels; stampa per esteso il rapporto dell'agente
+    locator: pp. 241-242 — https://archive.org/stream/in.ernet.dli.2015.210638/2015.210638.Karl-Marx_djvu.txt
+    access: aperta
+  - ref: Terrell Carver, «Marx's 'Illegitimate Son' … or Gresham's Law in the World of Scholarship», marxmyths.org, 2005, copia su marxists.org
+    type: secondaria
+    temporal_proximity: un secolo e mezzo dopo
+    independence: studioso di Engels, scettico sulla paternità di Marx; discute i documenti
+    locator: https://www.marxists.org/subject/marxmyths/terrell-carver/article.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il cognato ministro
+  limitations: 'L''agente scrive «sister»: è sorella per parte di padre. Il fatto è certo; che il ministro abbia letto il rapporto no.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C09
+  claim: I Marx vivevano in due stanze al numero 28 di Dean Street, una piccola da letto e una di circa quattro metri e mezzo per cinque e mezzo sulla strada, subaffittate a 22 sterline l'anno.
+  claim_type: fatto
+  sources:
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: p. 241, pdf p. 270 — PDF su ik.imagekit.io/slashit
+    access: aperta
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 39, lettere 1852-1855, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: lettere datate 28 Dean Street, Soho, 1852-1855 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la casa
+  limitations: 15 per 18 piedi. Carver parla di tre piccole stanze. Lasciarono la casa nel 1856 secondo McLellan; una didascalia di MECW 38 scrive 1857.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C10
+  claim: Il 1 agosto 1846 Marx scrive all'editore Leske, che gli ha dato un anticipo di 1.500 franchi, che il manoscritto «quasi finito» del primo volume è rimasto fermo troppo a lungo per uscire senza un'altra revisione; promette il primo volume per la fine di novembre.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 38, lettere 1844-1851, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: pp. 48-51 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: prima scadenza
+  limitations: 'Inglese: «the all but completed manuscript». Originale tedesco non letto. È un libro diverso dal Capitale, sullo stesso tema.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C11
+  claim: 'Il 2 aprile 1851 Marx scrive a Engels che in cinque settimane avrà finito in biblioteca con tutta la faccenda economica, poi completerà il lavoro a casa e passerà a un''altra scienza: «Ça commence de m''ennuyer».'
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 38, lettere 1844-1851, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: p. 325 — scansione PDF su michaelharrison.org.uk; anche https://www.marxists.org/archive/marx/works/1851/letters/51_04_02.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le cinque settimane
+  limitations: 'Inglese: «I will have finished with the whole economic stuff in 5 weeks'' time»; La frase sulla noia è in francese nell''originale. Cinque settimane servono a finire le letture, non ad avere il libro pronto. Aggiunge che dopo Smith e Ricardo quella scienza non ha fatto progressi.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C12
+  claim: Il 3 febbraio 1860 scrive a Engels che, se ci si mette con decisione, il Capitale sarà finito in sei settimane.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 41, lettere 1860-1864, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: pp. 21-23, lettera 12 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: nove anni dopo, sei settimane
+  limitations: «It will be finished in 6 weeks». Nella lettera dà la precedenza alla causa contro Vogt.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C13
+  claim: Il 28 dicembre 1862 annuncia a Kugelmann che la seconda parte è finita, salvo la bella copia e l'ultima lima.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 41, lettere 1860-1864, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: p. 435 — scansione PDF su michaelharrison.org.uk; anche https://www.marxists.org/archive/marx/works/1862/letters/62_12_28.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: catena delle scadenze
+  limitations: La stessa lettera avverte che le difficoltà di denaro ritarderanno la stampa.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C14
+  claim: 'Il 31 luglio 1865 scrive a Engels che mancano tre capitoli, più tutto il quarto libro, e che non può mandare niente finché non ha davanti l''intero: il pregio dei suoi scritti è di essere un tutto artistico.'
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 42, lettere 1864-1868, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: p. 173 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: perché non consegna, detto da lui
+  limitations: «They are an artistic whole». È la prova migliore che lo scrupolo contava.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C15
+  claim: Il 2 aprile 1867 scrive a Engels che il libro è finito, ma che per portarlo ad Amburgo deve prima riprendersi dal banco dei pegni i vestiti e l'orologio.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 42, lettere 1864-1868, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: p. 350 — scansione PDF su michaelharrison.org.uk; anche https://www.marxists.org/archive/marx/works/1867/letters/67_04_02.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: Amburgo
+  limitations: «Reclaim my clothes and timepiece from their abode at the pawnbroker's». Aggiunge che non può lasciare la famiglia senza un soldo.
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C16
+  claim: 'Il 16 agosto 1867, alle due di notte, finisce le ultime bozze e scrive a Engels: lo deve soltanto a lui se è stato possibile.'
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 42, lettere 1864-1868, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: p. 402 — scansione PDF su michaelharrison.org.uk; anche https://www.marxists.org/archive/marx/works/1867/letters/67_08_16.htm
+    access: aperta
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: p. 340 del pdf — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la notte delle bozze
+  limitations: «So, this volume is finished. I owe it to you alone that it was possible!»
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C17
+  claim: Il primo volume uscì nel settembre 1867 in mille copie.
+  claim_type: numero
+  sources:
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: pdf pp. 340 e 348 — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dimensione del libro
+  limitations: 'McLellan: quattro anni per venderle. Heinrich: a metà o fine 1871 l''editore avverte che è quasi esaurito. Le due cose concordano.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C18
+  claim: Il 10 aprile 1879 Marx scrive a Danielson che non pubblicherà il secondo volume prima che la crisi industriale inglese sia arrivata al culmine.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 45, lettere 1874-1879, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: p. 354 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un'altra ragione per aspettare
+  limitations: 'Contro l''idea di un semplice ritardatario: aspetta che i fatti gli diano il materiale.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C19
+  claim: 'Sul perché il Capitale rimase incompiuto gli studiosi non concordano: per Heinrich pesano la politica, le revisioni del primo volume, la salute e problemi di teoria non risolti; l''opera è incompiuta anche nella qualità, non solo nella quantità.'
+  claim_type: interpretazione
+  sources:
+  - ref: 'Michael Heinrich, «''Capital'' after MEGA: Discontinuities, Interruptions, and New Beginnings», Crisis & Critique, 3/3, 2016, pp. 92-138 (corpus del libro, C11)'
+    type: secondaria
+    temporal_proximity: contemporanea
+    independence: studioso che lavora sull'edizione critica; critico verso Engels curatore
+    locator: sezioni 3.4 e 4, pdf pp. 13 e 22 — https://www.crisiscritique.org/storage/app/media/2016-11-16/michael-heinrich.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: evitare «pigrizia» e «perfezionismo» come unica causa
+  limitations: Heinrich parla di programma di ricerca.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C20
+  claim: Per Ghosh la causa principale fu la malattia, e gli altri lavori erano un modo di occuparsi quando era malato.
+  claim_type: interpretazione
+  sources:
+  - ref: Peter Ghosh, «Constructing Marx in the History of Ideas», Global Intellectual History, 2017 (corpus del libro, C11)
+    type: secondaria
+    temporal_proximity: contemporanea
+    independence: storico; attribuisce il ritardo alla malattia e polemizza con Stedman Jones
+    locator: passo letto solo in citazione, attraverso il corpus del libro
+    access: non_aperta
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: lettura alternativa
+  limitations: Articolo non aperto.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H1
+  verification_status: da_verificare
+- claim_id: C21
+  claim: Engels scrive nel 1885 che negli ultimi anni Marx sembra aver capito che non sarebbe riuscito a finire.
+  claim_type: attribuzione
+  sources:
+  - ref: Friedrich Engels, prefazione a Capital, II, 5 maggio 1885
+    type: primaria
+    temporal_proximity: due anni dopo la morte di Marx
+    independence: Engels descrive il proprio lavoro di curatore
+    locator: https://www.marxists.org/archive/marx/works/1885-c2/ch00.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: lo sapeva
+  limitations: Parola di Engels, sui manoscritti, non di Marx.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C22
+  claim: La Lega dei comunisti commissionò il Manifesto nel congresso di Londra del novembre 1847; il manoscritto partì per Londra poche settimane prima della rivoluzione di febbraio.
+  claim_type: fatto
+  sources:
+  - ref: Karl Marx e Friedrich Engels, prefazioni al Manifesto del 1872, 1882 e 1883
+    type: primaria
+    temporal_proximity: 24-35 anni dopo il Manifesto; coeve per il 1882
+    independence: gli autori stessi
+    locator: prefazione 1872 — https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: commissione e consegna
+  limitations: Ricordo degli autori, 24 anni dopo, su un fatto che conoscevano.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C23
+  claim: Il 26 gennaio 1848 il comitato centrale della Lega scrive che, se il Manifesto non arriva a Londra entro martedì 1 febbraio, si prenderanno altre misure contro Marx; vuole anche indietro i documenti. Firmano Schapper, Bauer e Moll.
+  claim_type: citazione
+  sources:
+  - ref: David Riazanov, Karl Marx and Friedrich Engels, 1927, cap. 4
+    type: secondaria
+    temporal_proximity: ottant'anni dopo il 1848; pubblica i documenti della Lega
+    independence: primo editore scientifico di Marx
+    locator: https://www.marxists.org/archive/riazanov/works/1927-ma/ch04.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'ultimatum
+  limitations: '«Further measures will be taken against him». La delibera è del 24 gennaio. Riazanov ritiene che Marx abbia finito ai primi di febbraio: anche questa consegna, probabilmente, fu in ritardo.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C24
+  claim: Della minuta del Manifesto resta una pagina.
+  claim_type: fatto
+  sources:
+  - ref: David Riazanov, Karl Marx and Friedrich Engels, 1927, cap. 4
+    type: secondaria
+    temporal_proximity: ottant'anni dopo il 1848; pubblica i documenti della Lega
+    independence: primo editore scientifico di Marx
+    locator: https://www.marxists.org/archive/riazanov/works/1927-ma/ch04.htm
+    access: aperta
+  - ref: Radio Svoboda, trasmissione del 22 settembre 2007 con documenti e intervento di G. Bagaturia, svoboda.org/a/413316.html
+    type: secondaria
+    temporal_proximity: documenti del 1935, trasmissione di oltre settant'anni dopo
+    independence: legge il rapporto segreto di Arosev; Bagaturia lavorò all'edizione critica
+    locator: Bagaturia parla di una o due pagine — https://www.svoboda.org/a/413316.html
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il foglio
+  limitations: Nessuna oltre alla fonte indicata.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C25
+  claim: Le prime due righe di quella pagina sarebbero di mano di Jenny Marx, e nel 1883 Engels la regalò a Bernstein.
+  claim_type: fatto
+  sources:
+  - ref: IISG, «The Communist Manifesto», Rebels with a Cause, n. 49, iisg.nl
+    type: terziaria
+    temporal_proximity: contemporanea
+    independence: istituto che possiede le carte
+    locator: letto solo in un estratto di ricerca; sito chiuso per manutenzione il 25 dicembre 2026 — https://iisg.nl/rebels/en/content/49-communist-manifesto
+    access: non_aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le due righe
+  limitations: La pagina non è stata aperta. Riazanov parla del foglio e non della mano. Da ricontrollare quando il sito riapre.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C26
+  claim: Il Manifesto fu abbozzato prima da Engels e poi rivisto da Marx, secondo la voce della Stanford Encyclopedia; Engels scrisse nel 1883 che il pensiero di fondo appartiene unicamente a Marx.
+  claim_type: attribuzione
+  sources:
+  - ref: «Friedrich Engels», Stanford Encyclopedia of Philosophy, 2026 (corpus del libro, C11)
+    type: secondaria
+    temporal_proximity: contemporanea
+    independence: voce accademica con bibliografia sulle scuole opposte
+    locator: https://plato.stanford.edu/entries/engels/
+    access: aperta
+  - ref: Karl Marx e Friedrich Engels, prefazioni al Manifesto del 1872, 1882 e 1883
+    type: primaria
+    temporal_proximity: 24-35 anni dopo il Manifesto; coeve per il 1882
+    independence: gli autori stessi
+    locator: prefazione 1883 — https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: di chi è il Manifesto
+  limitations: 'Le due cose non si escludono: una riguarda la stesura, l''altra l''idea. Engels tende a farsi piccolo.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C27
+  claim: Il 27 febbraio 1852 Marx scrive a Engels che da una settimana non può uscire, perché i cappotti sono in pegno, e non può mangiare carne, perché nessuno gli fa credito.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 39, lettere 1852-1855, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: pp. 49-50, pdf p. 81 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il cappotto
+  limitations: '«Unable to go out for want of the coats I have in pawn». La lettera non nomina la biblioteca: «senza cappotto non va in biblioteca» sarebbe una deduzione del testo.'
+  supports_hypotheses:
+  - H2
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C28
+  claim: 'Engels mandava banconote tagliate a metà in due spedizioni diverse: così nel maggio 1852 con una da dieci sterline e nel marzo 1853 con una da cinque.'
+  claim_type: fatto
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 39, lettere 1852-1855, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: lettere del 21 e 22 maggio 1852; p. 283 per il 10 marzo 1853 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: pdf p. 279 — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le mezze banconote
+  limitations: Nel 1853 l'altra metà va a Dronke, sotto un'altra busta.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C29
+  claim: Nel suo primo anno a Manchester Engels guadagnò più di 230 sterline; alla fine del decennio più di mille l'anno. In certi anni diede a Marx più di quanto spendesse per sé.
+  claim_type: numero
+  sources:
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: pdf p. 279 — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: chi paga
+  limitations: Stima di McLellan. Il totale versato in tutta la vita non è stato trovato.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C30
+  claim: A Londra, nei primi anni Cinquanta, 150 sterline l'anno bastavano a una famiglia del ceto medio basso con tre figli. Il New York Tribune gliene rese 80 nel 1853 e più di 160 nel 1854. McLellan attribuisce parte dei guai alla cattiva amministrazione e al bisogno di salvare le apparenze.
+  claim_type: numero
+  sources:
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: p. 241, pdf p. 269 — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: povertà e conti
+  limitations: Il 1852 fu l'anno peggiore. Dal 1853 la povertà è vera ma non continua. Un amico con entrate simili vantava la bistecca.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C31
+  claim: Alla fine del 1868 Engels chiese a Marx se potesse vivere con 350 sterline l'anno, dopo averne saldato i debiti; nel luglio 1869 lasciò l'azienda.
+  claim_type: fatto
+  sources:
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: pdf p. 350 — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la fine dell'ufficio
+  limitations: Festeggiò con lo champagne.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C32
+  claim: 'Il 28 dicembre 1862 Marx racconta a Kugelmann di aver cercato un impiego in un ufficio delle ferrovie e di non averlo avuto per la brutta calligrafia: per fortuna, scrive, o forse per disgrazia.'
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 41, lettere 1860-1864, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: pp. 435-436 — scansione PDF su michaelharrison.org.uk; anche https://www.marxists.org/archive/marx/works/1862/letters/62_12_28.htm
+    access: aperta
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 41, lettere 1860-1864, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: a Wolff, 4 ottobre 1862, p. 417, sul progetto — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le ferrovie
+  limitations: 'Fonte unica: Marx stesso. Non dice quale compagnia. «Luckily — or perhaps I should say unluckily?»'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C33
+  claim: Jenny Marx copiava gli articoli del marito, teneva la corrispondenza e trattava con i creditori; scrisse poi che il ricordo dei giorni passati nel suo studiolo a copiare quelle pagine scarabocchiate era fra i più felici della vita.
+  claim_type: citazione
+  sources:
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: p. 243, pdf p. 273, da J. Marx, Short Sketch — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: Jenny copista
+  limitations: Memoria scritta anni dopo; letta in citazione estesa.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C34
+  claim: I bambini sarebbero stati mandati alla porta a dire ai creditori che il signor Marx non era in casa.
+  claim_type: fatto
+  sources:
+  - ref: 'Boris Nicolaievsky e Otto Maenchen-Helfen, Karl Marx: Man and Fighter, traduzione inglese, 1936'
+    type: secondaria
+    temporal_proximity: rapporto del 1852-53; libro di oltre ottant'anni dopo
+    independence: Nicolaevsky custodì l'archivio Marx-Engels; stampa per esteso il rapporto dell'agente
+    locator: p. 240 — stessa copia digitale
+    access: aperta
+  confidence: bassa
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: solo come racconto
+  limitations: Nessuna fonte coeva letta.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C35
+  claim: Franziska Marx nacque il 28 marzo 1851 e Frederick, figlio di Helene Demuth, il 23 giugno 1851, mentre le due donne vivevano nella stessa casa.
+  claim_type: data
+  sources:
+  - ref: Terrell Carver, «Marx's 'Illegitimate Son' … or Gresham's Law in the World of Scholarship», marxmyths.org, 2005, copia su marxists.org
+    type: secondaria
+    temporal_proximity: un secolo e mezzo dopo
+    independence: studioso di Engels, scettico sulla paternità di Marx; discute i documenti
+    locator: https://www.marxists.org/subject/marxmyths/terrell-carver/article.htm
+    access: aperta
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: cronologia, pdf p. 457 — PDF su ik.imagekit.io/slashit
+    access: aperta
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 38, lettere 1844-1851, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: p. 325, sulla nascita della bambina — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le due nascite
+  limitations: L'atto di nascita del bambino non dà il padre. Fu affidato ad altri; Franziska fu mandata a balia.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C36
+  claim: Che Marx fosse il padre di Frederick Demuth è ritenuto probabile da molti biografi, ma non è provato.
+  claim_type: attribuzione
+  sources:
+  - ref: Terrell Carver, «Marx's 'Illegitimate Son' … or Gresham's Law in the World of Scholarship», marxmyths.org, 2005, copia su marxists.org
+    type: secondaria
+    temporal_proximity: un secolo e mezzo dopo
+    independence: studioso di Engels, scettico sulla paternità di Marx; discute i documenti
+    locator: https://www.marxists.org/subject/marxmyths/terrell-carver/article.htm
+    access: aperta
+  - ref: Lasse Andersen, «The Freyberger Letter», A Thousand Manuscripts Blog, intellectualhistory.net
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: storico delle idee; ricostruisce la trasmissione della lettera
+    locator: https://intellectualhistory.net/thousand-manuscripts-blog/the-freyberger-letter
+    access: aperta
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: pdf pp. 274-275 — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: da dire come probabile
+  limitations: Carver è scettico e trova Engels un candidato migliore; McLellan e altri accettano il racconto.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C37
+  claim: La fonte principale sulla paternità è una lettera di Louise Freyberger a August Bebel del settembre 1898, arrivata in copia dattiloscritta non firmata e pubblicata solo nel 1962; documenti emersi nel 1994 rendono probabile che la lettera sia stata scritta davvero.
+  claim_type: fatto
+  sources:
+  - ref: Lasse Andersen, «The Freyberger Letter», A Thousand Manuscripts Blog, intellectualhistory.net
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: storico delle idee; ricostruisce la trasmissione della lettera
+    locator: https://intellectualhistory.net/thousand-manuscripts-blog/the-freyberger-letter
+    access: aperta
+  - ref: Terrell Carver, «Marx's 'Illegitimate Son' … or Gresham's Law in the World of Scholarship», marxmyths.org, 2005, copia su marxists.org
+    type: secondaria
+    temporal_proximity: un secolo e mezzo dopo
+    independence: studioso di Engels, scettico sulla paternità di Marx; discute i documenti
+    locator: https://www.marxists.org/subject/marxmyths/terrell-carver/article.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: la catena della fonte
+  limitations: Che sia autentica non prova che dica il vero. Bernstein, a cui fu mostrata, la giudicò un'invenzione.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C38
+  claim: Secondo quella lettera, Engels morente scrisse su una lavagna, perché non poteva parlare, che il figlio era di Marx; e Frederick, in visita alla madre, entrava dalla cucina.
+  claim_type: attribuzione
+  sources:
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: pdf pp. 274-275, che cita la lettera — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: la lavagna, al massimo in due righe
+  limitations: Racconto di chi non era imparziale, tre anni dopo.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C39
+  claim: Il 31 marzo 1851, tre giorni dopo la nascita di Franziska, Marx scrive a Engels che in casa non c'è un soldo e che c'è un «mystère» nel quale anche lui ha una parte.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 38, lettere 1844-1851, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: p. 324 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  - ref: Terrell Carver, «Marx's 'Illegitimate Son' … or Gresham's Law in the World of Scholarship», marxmyths.org, 2005, copia su marxists.org
+    type: secondaria
+    temporal_proximity: un secolo e mezzo dopo
+    independence: studioso di Engels, scettico sulla paternità di Marx; discute i documenti
+    locator: https://www.marxists.org/subject/marxmyths/terrell-carver/article.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: il mistero
+  limitations: Molti lo riferiscono alla gravidanza di Helene Demuth. Marx rimanda la spiegazione e la lettera non la dà.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C40
+  claim: Frederick Demuth visse dal 1851 al 1929 e fu l'unico erede della madre, che gli lasciò 95 sterline.
+  claim_type: fatto
+  sources:
+  - ref: Terrell Carver, «Marx's 'Illegitimate Son' … or Gresham's Law in the World of Scholarship», marxmyths.org, 2005, copia su marxists.org
+    type: secondaria
+    temporal_proximity: un secolo e mezzo dopo
+    independence: studioso di Engels, scettico sulla paternità di Marx; discute i documenti
+    locator: https://www.marxists.org/subject/marxmyths/terrell-carver/article.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: Frederick
+  limitations: Nessuna oltre alla fonte indicata.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C41
+  claim: Frederick Demuth sarebbe stato operaio meccanico e iscritto al sindacato.
+  claim_type: fatto
+  sources:
+  - ref: Terrell Carver, «Marx's 'Illegitimate Son' … or Gresham's Law in the World of Scholarship», marxmyths.org, 2005, copia su marxists.org
+    type: secondaria
+    temporal_proximity: un secolo e mezzo dopo
+    independence: studioso di Engels, scettico sulla paternità di Marx; discute i documenti
+    locator: nella pagina letta il mestiere non è indicato — https://www.marxists.org/subject/marxmyths/terrell-carver/article.htm
+    access: aperta
+  confidence: bassa
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: da non usare senza un'altra fonte
+  limitations: Due ricerche non hanno dato una fonte apribile.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C42
+  claim: Franziska morì il 14 aprile 1852; per la bara un profugo francese diede due sterline.
+  claim_type: fatto
+  sources:
+  - ref: Terrell Carver, «Marx's 'Illegitimate Son' … or Gresham's Law in the World of Scholarship», marxmyths.org, 2005, copia su marxists.org
+    type: secondaria
+    temporal_proximity: un secolo e mezzo dopo
+    independence: studioso di Engels, scettico sulla paternità di Marx; discute i documenti
+    locator: https://www.marxists.org/subject/marxmyths/terrell-carver/article.htm
+    access: aperta
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: p. 243, pdf p. 273, da Jenny Marx — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la bara
+  limitations: «She had no cradle when she came into the world and for a long time was refused a last resting place», scrive la madre.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C43
+  claim: 'Tre figli morirono negli anni di Dean Street: Guido nel settembre 1850, Franziska nell''aprile 1852, Edgar nell''aprile 1855.'
+  claim_type: numero
+  sources:
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: pdf pp. 239 e 457-458 — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: quanti figli
+  limitations: 'Il piano dice quattro: per il quarto, un neonato del 1857, non è stata aperta una fonte. Scrivere tre, a Dean Street.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C44
+  claim: Edgar, detto Musch, si ammalò nell'inverno 1855 di una febbre gastrica. Il 6 aprile Marx scrive a Engels che il bambino si è addormentato fra le cinque e le sei, alla lettera, nelle sue braccia.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 39, lettere 1852-1855, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: 3 marzo 1855, pp. 524-525; 6 aprile 1855, pdf p. 561 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  - ref: Terrell Carver, «Marx's 'Illegitimate Son' … or Gresham's Law in the World of Scholarship», marxmyths.org, 2005, copia su marxists.org
+    type: secondaria
+    temporal_proximity: un secolo e mezzo dopo
+    independence: studioso di Engels, scettico sulla paternità di Marx; discute i documenti
+    locator: https://www.marxists.org/subject/marxmyths/terrell-carver/article.htm (nascita, dicembre 1846)
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la morte di Edgar
+  limitations: «Poor Musch is no more». Aveva otto anni. La lettera porta la stessa data della morte.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C45
+  claim: Il 12 aprile 1855 Marx scrive che la casa è vuota da quando manca il bambino che ne era la vita e l'anima, e che solo adesso sa che cos'è una vera infelicità.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 39, lettere 1852-1855, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: pdf p. 564 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dopo Edgar
+  limitations: «Only now do I know what real unhappiness is».
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C46
+  claim: Il 28 luglio 1855 scrive a Lassalle che, secondo Bacone, gli uomini davvero importanti hanno tanti legami con il mondo da superare facilmente ogni perdita. «Io non sono uno di questi uomini importanti.»
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 39, lettere 1852-1855, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: pdf p. 575 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la frase su Bacone
+  limitations: 'Inglese: «I am not one of those important people. The death of my child has shattered me to the very core». Traduzione italiana nostra.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C47
+  claim: 'Al funerale Liebknecht cercò di consolarlo ricordandogli la moglie, le figlie e gli amici; Marx rispose: non potete ridarmi il mio bambino.'
+  claim_type: attribuzione
+  sources:
+  - ref: 'Wilhelm Liebknecht, Karl Marx: Biographical Memoirs, 1896, traduzione inglese'
+    type: primaria
+    temporal_proximity: memorie di circa quarant'anni dopo
+    independence: testimone presente, amico e devoto
+    locator: https://www.marxists.org/archive/liebknecht-w/1896/karl-marx.htm
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: facoltativo
+  limitations: Testimone oculare, ma quarant'anni dopo e con dialogo ricostruito.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C48
+  claim: 'Nel primo capitolo del Capitale l''esempio che ritorna di continuo è un cappotto scambiato con una pezza di tela di venti iarde: lo stesso oggetto è una cosa che si porta e una cosa che vale.'
+  claim_type: fatto
+  sources:
+  - ref: Karl Marx, Capital, I, cap. 1, traduzione Moore-Aveling, 1887
+    type: primaria
+    temporal_proximity: testo del 1867, traduzione di vent'anni dopo
+    independence: l'autore stesso; traduzione rivista da Engels
+    locator: https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il cappotto come idea
+  limitations: 'L''inglese dice «coat» e «20 yards of linen». Il testo tedesco non è stato aperto: quale parola usi, e se è la stessa della lettera del 1852, va controllato.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C49
+  claim: Secondo Marx chi paga una giornata compra la capacità di lavorare; in una parte della giornata il lavoratore rende quanto riceve, nel resto lavora per chi lo paga. Quel resto è la fonte del profitto.
+  claim_type: interpretazione
+  sources:
+  - ref: Jonathan Wolff e David Leopold, «Karl Marx», Stanford Encyclopedia of Philosophy, 2017, rev. 2025 (corpus del libro, C11)
+    type: secondaria
+    temporal_proximity: contemporanea
+    independence: voce accademica di filosofi non legati a un partito
+    locator: sezione 3.2 — https://plato.stanford.edu/entries/marx/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il cuore dell'idea
+  limitations: Va esposta come tesi di Marx. La voce la presenta come dottrina discussa.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C50
+  claim: Marx racconta di Mary Anne Walkley, vent'anni, sarta in una casa di moda di Londra, morta dopo aver lavorato ventisei ore e mezza senza sosta con altre sessanta ragazze, trenta per stanza, agli abiti per un ballo in onore della principessa di Galles.
+  claim_type: fatto
+  sources:
+  - ref: Karl Marx, Capital, I, cap. 10, § 3, traduzione Moore-Aveling, 1887
+    type: primaria
+    temporal_proximity: testo del 1867 su fatti del 1863
+    independence: l'autore usa il caso come prova; cita giornali e rapporti ufficiali
+    locator: https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm, § 3
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la ragazza
+  limitations: Si ammalò il venerdì e morì la domenica. Le ore e il ballo sono la versione di Marx, dai giornali.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C51
+  claim: Lo Spectator del 27 giugno 1863 scrive che lavorò ventitré ore e che si trattava di un ricevimento a corte, non di un ballo; quattro ragazze per camera, due per letto.
+  claim_type: fatto
+  sources:
+  - ref: «Mary Anne Walkley», The Spectator, 27 giugno 1863, p. 10
+    type: primaria
+    temporal_proximity: pochi giorni dopo la morte
+    independence: settimanale liberale, indipendente da Marx
+    locator: https://archive.spectator.co.uk/article/27th-june-1863/10/mary-anne-walk-ley
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: non dare le ventisei ore come certe
+  limitations: 'I due testi divergono su ore e occasione. Formula sicura: «dopo più di venti ore».'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H3
+  verification_status: verificato
+- claim_id: C52
+  claim: 'Il 23 giugno 1863 il caso arrivò alla Camera dei Comuni: secondo il verdetto la ragazza morì di apoplessia, affrettata dalle lunghe ore in stanze affollate e da una camera mal ventilata.'
+  claim_type: fatto
+  sources:
+  - ref: Hansard, House of Commons, 23 giugno 1863, coll. 1315-1316, «Milliners' Work-rooms and Dormitories»
+    type: primaria
+    temporal_proximity: pochi giorni dopo la morte
+    independence: verbale parlamentare; deputato e ministro si basano sui giornali
+    locator: https://api.parliament.uk/historic-hansard/commons/1863/jun/23/milliners-work-rooms-and-dormitories
+    access: aperta
+  - ref: Karl Marx, Capital, I, cap. 10, § 3, traduzione Moore-Aveling, 1887
+    type: primaria
+    temporal_proximity: testo del 1867 su fatti del 1863
+    independence: l'autore usa il caso come prova; cita giornali e rapporti ufficiali
+    locator: https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm, § 3, sul medico Keys
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il verdetto
+  limitations: 'La bottega era in Regent Street 170, di Madame Elise. Marx colloca la notizia nell''ultima settimana di giugno: era pubblica già il 23.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C53
+  claim: Nel capitolo sulla giornata lavorativa Marx cita di continuo rapporti ufficiali britannici, come quelli della commissione sul lavoro dei bambini.
+  claim_type: fatto
+  sources:
+  - ref: Karl Marx, Capital, I, cap. 10, § 3, traduzione Moore-Aveling, 1887
+    type: primaria
+    temporal_proximity: testo del 1867 su fatti del 1863
+    independence: l'autore usa il caso come prova; cita giornali e rapporti ufficiali
+    locator: https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm, testo e note
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: lo Stato che stampa le prove
+  limitations: Nessuna oltre alla fonte indicata.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C54
+  claim: Il collegamento fra il cappotto in pegno e il cappotto del primo capitolo è già stato fatto da Peter Stallybrass.
+  claim_type: attribuzione
+  sources:
+  - ref: Peter Stallybrass, «Marx's Coat», 1998
+    type: secondaria
+    temporal_proximity: contemporanea
+    independence: storico della cultura
+    locator: non cercato in copia integrale
+    access: non_aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: non presentarlo come scoperta del libro
+  limitations: Saggio non aperto.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C55
+  claim: 'La prima traduzione del Capitale uscì in Russia: tremila copie, in vendita dal 27 marzo 1872; mille erano vendute il 15 maggio, secondo Marx, novecento in sei settimane secondo Harker.'
+  claim_type: numero
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 44, lettere 1870-1873, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: a Sorge, 21 giugno 1872, pp. 399-400 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  - ref: Dave Harker, Building the Old Bolsheviks, 1881-1903, cap. 1, marxists.org
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: storico militante; sintesi da studi sulla censura
+    locator: https://www.marxists.org/history/etol/writers/harker/oldbolsh2/chap1.html
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il successo nel posto sbagliato
+  limitations: Nella stessa lettera le 10.000 copie stampate e 8.000 vendute sono dell'edizione francese a dispense.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C56
+  claim: La censura russa riconobbe che l'autore era un socialista dichiarato, ma lasciò passare il libro perché non era accessibile a tutti e aveva la forma di una dimostrazione scientifica rigorosamente matematica.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 44, lettere 1870-1873, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: pp. 399-400, che riporta un sunto mandato dalla Russia — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il censore
+  limitations: 'È il parere come lo riferisce Marx: due censori e un comitato, non un censore solo.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C57
+  claim: Nel parere si leggerebbe che in Russia pochi lo leggeranno e ancora meno lo capiranno.
+  claim_type: citazione
+  sources:
+  - ref: Dave Harker, Building the Old Bolsheviks, 1881-1903, cap. 1, marxists.org
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: storico militante; sintesi da studi sulla censura
+    locator: https://www.marxists.org/history/etol/writers/harker/oldbolsh2/chap1.html
+    access: aperta
+  - ref: Albert Resis, «Das Kapital Comes to Russia», Slavic Review, 29/2, 1970
+    type: secondaria
+    temporal_proximity: un secolo dopo
+    independence: studio di riferimento sulla censura
+    locator: riferimento cercato, dietro abbonamento
+    access: non_aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: la battuta del censore
+  limitations: «In Russia few will read it and even fewer will understand it». Letta in Harker, che cita altri; nel sunto di Marx questa frase non c'è. Il nome del censore non è stato trovato in una fonte aperta.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C58
+  claim: Bakunin si era impegnato a tradurre il Capitale in russo e fece solo una parte del primo capitolo; il resto è di Lopatin e di Danielson.
+  claim_type: fatto
+  sources:
+  - ref: Dave Harker, Building the Old Bolsheviks, 1881-1903, cap. 1, marxists.org
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: storico militante; sintesi da studi sulla censura
+    locator: https://www.marxists.org/history/etol/writers/harker/oldbolsh2/chap1.html
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: chi tradusse
+  limitations: L'anticipo in denaro e la lettera di minacce non sono nelle fonti aperte.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C59
+  claim: Fra il 1874 e l'inizio del 1875 Marx copiò in un quaderno, in tedesco e in russo, lunghi passi di Stato e anarchia di Bakunin, con i propri commenti; furono pubblicati la prima volta nel 1926.
+  claim_type: fatto
+  sources:
+  - ref: Karl Marx, Konspekt von Bakunins Buch «Staatlichkeit und Anarchie», in Marx-Engels-Werke, vol. 18, pp. 597-642
+    type: primaria
+    temporal_proximity: quaderno privato, 1874 - inizio 1875
+    independence: Marx copia Bakunin e lo commenta; testo tedesco e russo, con traduzione dei passi russi
+    locator: pp. 597-642 — https://blogs.law.columbia.edu/abolition1313/files/2020/11/Karl-Marx-Konspekt-von-Bakunins-Buch-_Staatlichkeit-und-Anarchie_.pdf
+    access: aperta
+  - ref: Karl Marx, Conspectus of Bakunin's Statism and Anarchy, estratto inglese, marxists.org
+    type: primaria
+    temporal_proximity: quaderno privato, 1874 - inizio 1875
+    independence: estratto dell'edizione tedesca, con nota sulla prima pubblicazione
+    locator: https://www.marxists.org/archive/marx/works/1874/04/bakunin-notes.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cosa sono le note
+  limitations: Quaderno privato. Nelle due edizioni lette non c'è segno che Marx volesse pubblicarlo.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C60
+  claim: 'Bakunin chiede se tutti i quaranta milioni di tedeschi saranno membri del governo. Marx risponde: «Certainly!», perché la cosa comincia con l''autogoverno del comune.'
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Konspekt von Bakunins Buch «Staatlichkeit und Anarchie», in Marx-Engels-Werke, vol. 18, pp. 597-642
+    type: primaria
+    temporal_proximity: quaderno privato, 1874 - inizio 1875
+    independence: Marx copia Bakunin e lo commenta; testo tedesco e russo, con traduzione dei passi russi
+    locator: p. 634 — https://blogs.law.columbia.edu/abolition1313/files/2020/11/Karl-Marx-Konspekt-von-Bakunins-Buch-_Staatlichkeit-und-Anarchie_.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la prima domanda
+  limitations: 'Tedesco: «Certainly! Da die Sache mit der Selbstregierung der Gemeine anfängt». La battuta ha una motivazione, anche se breve.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C61
+  claim: 'Alcune risposte a Bakunin sono battute: «Schülerhafte Eselei!», «Asine!», «quelle rêverie!», «Non, mon cher!».'
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Konspekt von Bakunins Buch «Staatlichkeit und Anarchie», in Marx-Engels-Werke, vol. 18, pp. 597-642
+    type: primaria
+    temporal_proximity: quaderno privato, 1874 - inizio 1875
+    independence: Marx copia Bakunin e lo commenta; testo tedesco e russo, con traduzione dei passi russi
+    locator: pp. 633-636 — https://blogs.law.columbia.edu/abolition1313/files/2020/11/Karl-Marx-Konspekt-von-Bakunins-Buch-_Staatlichkeit-und-Anarchie_.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il tono
+  limitations: Dopo quasi tutte viene una spiegazione.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C62
+  claim: 'Altre risposte sono argomenti: un sindacato non mette tutti gli iscritti nel comitato; il carattere di un''elezione dipende dalle basi economiche; finite le classi, le funzioni comuni diventano una faccenda d''ufficio che non dà potere; Bakunin guardi la posizione di un direttore in una fabbrica cooperativa.'
+  claim_type: interpretazione
+  sources:
+  - ref: Karl Marx, Konspekt von Bakunins Buch «Staatlichkeit und Anarchie», in Marx-Engels-Werke, vol. 18, pp. 597-642
+    type: primaria
+    temporal_proximity: quaderno privato, 1874 - inizio 1875
+    independence: Marx copia Bakunin e lo commenta; testo tedesco e russo, con traduzione dei passi russi
+    locator: pp. 634-636 — https://blogs.law.columbia.edu/abolition1313/files/2020/11/Karl-Marx-Konspekt-von-Bakunins-Buch-_Staatlichkeit-und-Anarchie_.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: correzione di H4
+  limitations: 'L''argomento presuppone che il potere sparisca con le classi: è proprio il punto che Bakunin contesta.'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C63
+  claim: Bakunin prevede che i governanti saranno ex operai, che guarderanno dall'alto il mondo del lavoro e rappresenteranno se stessi, e che il governo degli scienziati sarà la dittatura più pesante e odiosa.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Konspekt von Bakunins Buch «Staatlichkeit und Anarchie», in Marx-Engels-Werke, vol. 18, pp. 597-642
+    type: primaria
+    temporal_proximity: quaderno privato, 1874 - inizio 1875
+    independence: Marx copia Bakunin e lo commenta; testo tedesco e russo, con traduzione dei passi russi
+    locator: pp. 635-636, passi copiati da Marx — https://blogs.law.columbia.edu/abolition1313/files/2020/11/Karl-Marx-Konspekt-von-Bakunins-Buch-_Staatlichkeit-und-Anarchie_.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la previsione di Bakunin
+  limitations: Parole di Bakunin attraverso il quaderno di Marx. Il testo non deve commentare che si avverò.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C64
+  claim: Nelle stesse note Marx scrive che il governo operaio deve migliorare subito la condizione del contadino e non può urtarlo, per esempio proclamando l'abolizione dell'eredità o della sua proprietà.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Konspekt von Bakunins Buch «Staatlichkeit und Anarchie», in Marx-Engels-Werke, vol. 18, pp. 597-642
+    type: primaria
+    temporal_proximity: quaderno privato, 1874 - inizio 1875
+    independence: Marx copia Bakunin e lo commenta; testo tedesco e russo, con traduzione dei passi russi
+    locator: pp. 632-633 — https://blogs.law.columbia.edu/abolition1313/files/2020/11/Karl-Marx-Konspekt-von-Bakunins-Buch-_Staatlichkeit-und-Anarchie_.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: Marx sui contadini, da mettere accanto ai villaggi del 1930
+  limitations: 'Tedesco: «es darf aber nicht den Bauer vor den Kopf stoßen». La abolizione è possibile, dice, dove i contadini sono già stati sostituiti da salariati. Nessun documento aperto dice che qualcuno a Mosca ne tenne conto o no.'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C65
+  claim: Il 16 febbraio 1881 Vera Zasulich scrive a Marx che la sorte della comune contadina è una questione di vita o di morte per il partito socialista russo, perché dei suoi seguaci, i «marxisti», la danno per condannata in nome suo; gli chiede una lettera da tradurre e pubblicare.
+  claim_type: citazione
+  sources:
+  - ref: Vera Zasulich a Marx, 16 febbraio 1881, in Teodor Shanin (a cura di), Late Marx and the Russian Road, 1983
+    type: primaria
+    temporal_proximity: coeva
+    independence: chi scrive è parte del dibattito russo; traduzione dal francese
+    locator: https://www.marxists.org/archive/marx/works/1881/zasulich/zasulich.htm
+    access: aperta
+  - ref: Maximilien Rubel, «Karl Marx et le socialisme populiste russe», La Revue socialiste, maggio 1947
+    type: secondaria
+    temporal_proximity: 66 anni dopo la lettera, 23 dopo la pubblicazione
+    independence: traduce e cita l'introduzione di Riazanov; ostile ai marxisti russi
+    locator: https://www.marxists.org/francais/rubel/works/1947/rubel_19470500.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la seconda domanda
+  limitations: «Une question de vie ou de mort», in Rubel.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C66
+  claim: Marx scrisse quattro abbozzi. In inglese ne occupano circa 4.500, 2.000, 2.000 e 320 parole; la lettera spedita circa 350.
+  claim_type: numero
+  sources:
+  - ref: Karl Marx, abbozzi 1-4 della risposta a Vera Zasulich, traduzione inglese in Shanin, 1983
+    type: primaria
+    temporal_proximity: coeva
+    independence: minute private non spedite
+    locator: https://www.marxists.org/archive/marx/works/1881/zasulich/draft-1.htm e seguenti
+    access: aperta
+  - ref: Karl Marx, Réponse à Vera Zassoulitch, 8 mars 1881, testo francese pubblicato da Maximilien Rubel
+    type: primaria
+    temporal_proximity: coeva
+    independence: l'originale francese, con facsimile
+    locator: https://www.marxists.org/francais/marx/works/1881/03/km18810308.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le quattro stesure
+  limitations: Conteggio nostro sulla traduzione inglese. L'ordine è discusso.
+  supports_hypotheses:
+  - H4
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C67
+  claim: 'L''ordine degli abbozzi è discusso: per Hinada furono scritti nell''ordine 2, 1, 3, 4.'
+  claim_type: interpretazione
+  sources:
+  - ref: Shizuma Hinada, «On the Meaning in Our Time of the Drafts of Marx's Letter to Vera Zasulich», Slavic Studies (Hokkaido University), 20, 1975, pp. 69-80
+    type: secondaria
+    temporal_proximity: quasi un secolo dopo
+    independence: studio filologico sull'ordine degli abbozzi
+    locator: p. 74 circa — https://eprints.lib.hokudai.ac.jp/repo/huscap/all/5050/KJ00000113012.pdf
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: non dire «la prima stesura» come certo
+  limitations: Riazanov unì lui stesso passi che Marx non aveva ordinato.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C68
+  claim: L'8 marzo 1881 Marx risponde in francese che la «fatalité historique» del suo libro vale solo per l'Europa occidentale, e che l'analisi del Capitale non offre ragioni né pro né contro la vitalità della comune.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Réponse à Vera Zassoulitch, 8 mars 1881, testo francese pubblicato da Maximilien Rubel
+    type: primaria
+    temporal_proximity: coeva
+    independence: l'originale francese, con facsimile
+    locator: https://www.marxists.org/francais/marx/works/1881/03/km18810308.htm
+    access: aperta
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 46, lettere 1880-1883, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: pp. 71-72 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la risposta
+  limitations: «expressément restreinte aux pays de l'Europe occidentale».
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C69
+  claim: 'La stessa lettera prende posizione: uno studio speciale lo ha convinto che la comune è «le point d''appui de la régénération sociale en Russie», purché si eliminino gli influssi dannosi che la assalgono.'
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Réponse à Vera Zassoulitch, 8 mars 1881, testo francese pubblicato da Maximilien Rubel
+    type: primaria
+    temporal_proximity: coeva
+    independence: l'originale francese, con facsimile
+    locator: https://www.marxists.org/francais/marx/works/1881/03/km18810308.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: correzione del beat 8
+  limitations: '«Su quei villaggi non decideva niente» è falso: Marx dice da che parte sta e a quale condizione.'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C70
+  claim: Marx avverte Zasulich che non può darle un testo «destiné à la publicité», per la malattia di nervi e perché ha già promesso uno scritto al Comitato di Pietroburgo.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Réponse à Vera Zassoulitch, 8 mars 1881, testo francese pubblicato da Maximilien Rubel
+    type: primaria
+    temporal_proximity: coeva
+    independence: l'originale francese, con facsimile
+    locator: https://www.marxists.org/francais/marx/works/1881/03/km18810308.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: perché non fu pubblicata subito
+  limitations: Spiega in parte il silenzio senza bisogno di un occultamento.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C71
+  claim: 'Negli abbozzi c''è una frase che nella lettera spedita manca: «Pour sauver la commune russe, il faut une Révolution russe».'
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, abbozzi della risposta a Vera Zasulich, testo francese, febbraio-marzo 1881
+    type: primaria
+    temporal_proximity: coeva
+    independence: minute private non spedite
+    locator: primo abbozzo — https://www.marxists.org/francais/marx/works/1881/03/km18810300.htm
+    access: aperta
+  - ref: Karl Marx, Réponse à Vera Zassoulitch, 8 mars 1881, testo francese pubblicato da Maximilien Rubel
+    type: primaria
+    temporal_proximity: coeva
+    independence: l'originale francese, con facsimile
+    locator: https://www.marxists.org/francais/marx/works/1881/03/km18810308.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cosa resta nel cassetto
+  limitations: È la differenza più netta fra le minute e la pagina spedita. Perché l'abbia tolta non è scritto nei due testi.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C72
+  claim: Nella prefazione del 21 gennaio 1882 alla nuova edizione russa del Manifesto, Marx ed Engels scrivono che la proprietà comune della terra può essere il punto di partenza di uno sviluppo comunista, se la rivoluzione russa dà il segnale a una rivoluzione operaia in Occidente.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx e Friedrich Engels, prefazioni al Manifesto del 1872, 1882 e 1883
+    type: primaria
+    temporal_proximity: 24-35 anni dopo il Manifesto; coeve per il 1882
+    independence: gli autori stessi
+    locator: prefazione 1882 — https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la risposta era in stampa dieci mesi dopo
+  limitations: La sostanza era quindi pubblica. La condizione, una rivoluzione anche in Occidente, nella lettera a Zasulich non c'è.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C73
+  claim: Nel 1911 Riazanov trovò gli abbozzi fra le carte conservate dai Lafargue, a Draveil vicino a Parigi.
+  claim_type: fatto
+  sources:
+  - ref: Maximilien Rubel, «Karl Marx et le socialisme populiste russe», La Revue socialiste, maggio 1947
+    type: secondaria
+    temporal_proximity: 66 anni dopo la lettera, 23 dopo la pubblicazione
+    independence: traduce e cita l'introduzione di Riazanov; ostile ai marxisti russi
+    locator: https://www.marxists.org/francais/rubel/works/1947/rubel_19470500.htm
+    access: aperta
+  - ref: David Riazanov, New Information on the Literary Legacy of Karl Marx and Friedrich Engels, relazione all'Accademia socialista, 20 novembre 1923
+    type: primaria
+    temporal_proximity: dodici anni dopo il 1911
+    independence: il protagonista del ritrovamento
+    locator: https://www.marxists.org/archive/riazanov/1924/mei/app1.html (la visita a Draveil)
+    access: aperta
+  - ref: Max Shachtman (M. S.), «Marx, Trotsky and Lenin on Russia», The New International, novembre 1942, pp. 296-298
+    type: secondaria
+    temporal_proximity: 18 anni dopo la pubblicazione
+    independence: militante trotskista; riassume Riazanov
+    locator: https://www.marxists.org/archive/shachtma/1942/11/mtl-intro.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il ritrovamento
+  limitations: Nessuna oltre alla fonte indicata.
+  supports_hypotheses:
+  - H4
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C74
+  claim: 'Riazanov chiese a Plechanov e, per altra via, a Vera Zasulich se Marx avesse risposto: nessuno se ne ricordava.'
+  claim_type: fatto
+  sources:
+  - ref: Maximilien Rubel, «Karl Marx et le socialisme populiste russe», La Revue socialiste, maggio 1947
+    type: secondaria
+    temporal_proximity: 66 anni dopo la lettera, 23 dopo la pubblicazione
+    independence: traduce e cita l'introduzione di Riazanov; ostile ai marxisti russi
+    locator: https://www.marxists.org/francais/rubel/works/1947/rubel_19470500.htm
+    access: aperta
+  - ref: Max Shachtman (M. S.), «Marx, Trotsky and Lenin on Russia», The New International, novembre 1942, pp. 296-298
+    type: secondaria
+    temporal_proximity: 18 anni dopo la pubblicazione
+    independence: militante trotskista; riassume Riazanov
+    locator: https://www.marxists.org/archive/shachtma/1942/11/mtl-intro.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la dimenticanza
+  limitations: Tutto viene dal racconto di Riazanov. Con Axelrod è solo probabile.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C75
+  claim: Riazanov scrisse che quella dimenticanza, su una lettera così attesa, aveva qualcosa di strano e poteva offrire a uno psicologo un esempio notevole dei limiti della memoria.
+  claim_type: citazione
+  sources:
+  - ref: Maximilien Rubel, «Karl Marx et le socialisme populiste russe», La Revue socialiste, maggio 1947
+    type: secondaria
+    temporal_proximity: 66 anni dopo la lettera, 23 dopo la pubblicazione
+    independence: traduce e cita l'introduzione di Riazanov; ostile ai marxisti russi
+    locator: citazione dell'introduzione del 1924 — https://www.marxists.org/francais/rubel/works/1947/rubel_19470500.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: battuta di chi c'era
+  limitations: 'Francese: «un des exemples les plus frappants de l''insuffisance extraordinaire du mécanisme de notre mémoire». Rubel aggiunge che si sarebbe tentati di paragonarla a una congiura del silenzio.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C76
+  claim: Due anni circa dopo la lettera, Zasulich e i suoi amici erano diventati marxisti; nel 1884, nella prefazione a un opuscolo di Engels, lei descrive la comune in via di disfacimento.
+  claim_type: fatto
+  sources:
+  - ref: Maximilien Rubel, «Karl Marx et le socialisme populiste russe», La Revue socialiste, maggio 1947
+    type: secondaria
+    temporal_proximity: 66 anni dopo la lettera, 23 dopo la pubblicazione
+    independence: traduce e cita l'introduzione di Riazanov; ostile ai marxisti russi
+    locator: https://www.marxists.org/francais/rubel/works/1947/rubel_19470500.htm
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: che cosa ne fece chi l'aveva chiesta
+  limitations: 'È l''argomento di Rubel, ostile ai marxisti russi. Si presta a una scena: chiede, riceve, cambia idea.'
+  supports_hypotheses:
+  - H4
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C77
+  claim: La lettera spedita fu ritrovata nel 1923 fra le carte di Axelrod, a Berlino, e pubblicata nel 1924.
+  claim_type: data
+  sources:
+  - ref: David Riazanov, introduzione del 1924 alla corrispondenza Marx-Zasulich, citata in «1923. Una lettera di Marx trovata nell'archivio di Axelrod», marx-karl.com
+    type: terziaria
+    temporal_proximity: testo del 1924, pagina divulgativa del 2011
+    independence: riporta le parole di Riazanov tradotte
+    locator: https://www.marx-karl.com/2011/12/1923-una-lettera-di-marx-trovata-nellarchivio-di-axelrod/
+    access: aperta
+  - ref: Maximilien Rubel, «Karl Marx et le socialisme populiste russe», La Revue socialiste, maggio 1947
+    type: secondaria
+    temporal_proximity: 66 anni dopo la lettera, 23 dopo la pubblicazione
+    independence: traduce e cita l'introduzione di Riazanov; ostile ai marxisti russi
+    locator: https://www.marxists.org/francais/rubel/works/1947/rubel_19470500.htm
+    access: aperta
+  - ref: Max Shachtman (M. S.), «Marx, Trotsky and Lenin on Russia», The New International, novembre 1942, pp. 296-298
+    type: secondaria
+    temporal_proximity: 18 anni dopo la pubblicazione
+    independence: militante trotskista; riassume Riazanov
+    locator: https://www.marxists.org/archive/shachtma/1942/11/mtl-intro.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la riapparizione
+  limitations: L'avvisò Boris Nicolaevsky, lo stesso che poi trattò la vendita delle carte.
+  supports_hypotheses:
+  - H4
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C78
+  claim: Il 5 marzo 1852 Marx scrive a Weydemeyer che la lotta di classe porta alla dittatura del proletariato, e che questa è solo il passaggio a una società senza classi.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx a Joseph Weydemeyer, 5 marzo 1852
+    type: primaria
+    temporal_proximity: coeva
+    independence: l'autore stesso
+    locator: https://www.marxists.org/archive/marx/works/1852/letters/52_03_05-ab.htm
+    access: aperta
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 39, lettere 1852-1855, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: pp. 62-65 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le parole sul potere
+  limitations: Lettera privata.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C79
+  claim: Nel 1875, nella critica al programma di Gotha, scrive che nel periodo di passaggio lo Stato non può essere altro che la dittatura rivoluzionaria del proletariato.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Critique of the Gotha Programme, 1875, cap. 4
+    type: primaria
+    temporal_proximity: 1875, pubblicata da Engels nel 1891
+    independence: l'autore stesso; testo interno al partito
+    locator: https://www.marxists.org/archive/marx/works/1875/gotha/ch04.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le parole sul potere
+  limitations: Il testo non dice con quali istituzioni.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C80
+  claim: 'Nel 1871 Marx loda la Comune di Parigi: consiglieri eletti a suffragio universale, responsabili e revocabili a breve scadenza, polizia e magistrati revocabili, stipendio da operaio.'
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, The Civil War in France, 1871, cap. 5
+    type: primaria
+    temporal_proximity: coeva alla Comune
+    independence: l'autore stesso, che difende la Comune
+    locator: https://www.marxists.org/archive/marx/works/1871/civil-war-france/ch05.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la prova contraria a tutto il capitolo
+  limitations: «Responsible and revocable at short terms». A chi domanda che cosa fermerà chi comanda, una risposta Marx l'aveva data in pubblico tre anni prima delle note su Bakunin.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C81
+  claim: Per la Stanford Encyclopedia Marx usò di rado la formula, e «dittatura» indicava un potere d'emergenza e temporaneo, sostenuto dalla maggioranza e con i diritti democratici.
+  claim_type: interpretazione
+  sources:
+  - ref: Jonathan Wolff e David Leopold, «Karl Marx», Stanford Encyclopedia of Philosophy, 2017, rev. 2025 (corpus del libro, C11)
+    type: secondaria
+    temporal_proximity: contemporanea
+    independence: voce accademica di filosofi non legati a un partito
+    locator: sezione 6.2 — https://plato.stanford.edu/entries/marx/
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: che cosa voleva dire la parola
+  limitations: Interpretazione maggioritaria fra gli studiosi citati, non unanime. La voce ricorda che resta un potere «extra-legal».
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C82
+  claim: Nel 1918 Karl Kautsky, richiamandosi alle pagine sulla Comune, scrive che per Marx la dittatura del proletariato nasceva dalla democrazia a suffragio universale, e non era un modo di abolirla.
+  claim_type: interpretazione
+  sources:
+  - ref: Karl Kautsky, The Dictatorship of the Proletariat, 1918, cap. 5
+    type: primaria
+    temporal_proximity: coevo alla rivoluzione russa
+    independence: marxista contrario ai bolscevichi
+    locator: https://www.marxists.org/archive/kautsky/1918/dictprole/ch05.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: un marxista contro i bolscevichi
+  limitations: 'Lenin gli rispose nello stesso anno: testo non aperto. Mostra che nel 1918 dei marxisti leggevano la formula in modo opposto.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C83
+  claim: Marx morì a Londra il 14 marzo 1883. Engels salì, chiamato da Helene Demuth, che lo aveva lasciato da due minuti, e lo trovò addormentato per sempre.
+  claim_type: fatto
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 46, lettere 1880-1883, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: telegramma a Longuet, p. 457; a Liebknecht, p. 458 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la poltrona
+  limitations: «He was sound asleep, but it was for ever». Il telegramma dice le tre del pomeriggio. La poltrona non è nominata nei passi letti.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C84
+  claim: Dopo la morte Engels trova un grosso pacco di manoscritti per la seconda parte del Capitale, e commenta la calligrafia.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 47, lettere 1883-1886, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: a Nieuwenhuis, aprile 1883, pdf p. 32 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il pacco
+  limitations: «A great wad of manuscript … (and what handwriting!)».
+  supports_hypotheses:
+  - H5
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C85
+  claim: 'Il 30 agosto 1883 Engels spiega a Bebel perché nessuno gli aveva detto a che punto era il libro: se lo avesse saputo, avrebbe tormentato Marx notte e giorno finché non fosse finito e stampato; e Marx lo sapeva meglio di chiunque.'
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 47, lettere 1883-1886, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: p. 53 — scansione PDF su michaelharrison.org.uk; anche https://www.marxists.org/archive/marx/works/1883/letters/83_08_30.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la confessione dell'amico
+  limitations: «I should have pestered him night and day until it was all finished and printed». Originale tedesco non letto.
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C86
+  claim: Nella stessa lettera dice che la scrittura può decifrarla soltanto lui, e a fatica; altrove che non c'è un'altra anima viva capace, e che a lume di lampada ci si perde la vista.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 47, lettere 1883-1886, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: p. 53; p. 93, a Lavrov; pdf p. 164 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la calligrafia
+  limitations: Nel 1884 ammette che Marx stesso spesso non riusciva a rileggersi, mentre la moglie e lui sì (pdf p. 178).
+  supports_hypotheses:
+  - H5
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C87
+  claim: 'Il 28 gennaio 1889 Engels, che deve risparmiare gli occhi, propone a Kautsky di imparare a leggere i «geroglifici» di Marx: cento sterline in tutto, cinquanta l''anno in rate trimestrali, per ricopiare circa 750 pagine.'
+  claim_type: fatto
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 48, lettere 1887-1890, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: pp. 257-259, letto sulle immagini delle pagine — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la scuola di calligrafia
+  limitations: '«Hieroglyphics»; «a book with seven seals». Fu una proposta: che cosa Kautsky abbia poi riscosso non è stato verificato.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C88
+  claim: 'Anche Bernstein avrebbe imparato, ma senza paga: Engels gli disse che poteva pagarne uno solo, e lui accettò volentieri.'
+  claim_type: fatto
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 48, lettere 1887-1890, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: p. 258 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: correzione del beat 7
+  limitations: Il piano dice «paga due giovani». Ne paga uno.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+- claim_id: C89
+  claim: Il secondo volume uscì nel 1885. Engels dichiara che le sue aggiunte non arrivano a dieci pagine di stampa e sono solo di forma.
+  claim_type: numero
+  sources:
+  - ref: Friedrich Engels, prefazione a Capital, II, 5 maggio 1885
+    type: primaria
+    temporal_proximity: due anni dopo la morte di Marx
+    independence: Engels descrive il proprio lavoro di curatore
+    locator: https://www.marxists.org/archive/marx/works/1885-c2/ch00.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: che cosa dichiarò Engels
+  limitations: 'Giudizio dell''interessato: gli studi sull''edizione critica trovano interventi più larghi.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C90
+  claim: Il terzo volume uscì nel 1894, undici anni dopo la morte. Engels dichiara di aver scritto per intero il capitolo quarto, di cui esisteva solo il titolo, e di aver tentato tre volte di riordinare la quinta parte.
+  claim_type: fatto
+  sources:
+  - ref: Friedrich Engels, prefazione a Capital, III, 4 ottobre 1894
+    type: primaria
+    temporal_proximity: undici anni dopo la morte di Marx
+    independence: Engels descrive il proprio lavoro di curatore
+    locator: https://www.marxists.org/archive/marx/works/1894-c3/pref.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: undici anni
+  limitations: Segnala molte aggiunte con le sue iniziali.
+  supports_hypotheses:
+  - H5
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C91
+  claim: 'Per Heinrich Engels intervenne in misura significativa: molte modifiche rendono il testo più leggibile, alcune nascono da errori; e i lettori non furono avvertiti che in certi punti l''originale non era chiaro.'
+  claim_type: interpretazione
+  sources:
+  - ref: 'Michael Heinrich, «''Capital'' after MEGA: Discontinuities, Interruptions, and New Beginnings», Crisis & Critique, 3/3, 2016, pp. 92-138 (corpus del libro, C11)'
+    type: secondaria
+    temporal_proximity: contemporanea
+    independence: studioso che lavora sull'edizione critica; critico verso Engels curatore
+    locator: pdf p. 22 — https://www.crisiscritique.org/storage/app/media/2016-11-16/michael-heinrich.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: quanto è di Engels
+  limitations: Non parla di falsificazione. Il titolo del capitolo 15 del terzo volume è di Engels.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C92
+  claim: Socialismo utopistico e scientifico, un opuscolo ricavato da Engels nel 1880 da un suo libro, fu per molti decenni l'introduzione più letta alle idee di Marx ed Engels.
+  claim_type: fatto
+  sources:
+  - ref: «Friedrich Engels», Stanford Encyclopedia of Philosophy, 2026 (corpus del libro, C11)
+    type: secondaria
+    temporal_proximity: contemporanea
+    independence: voce accademica con bibliografia sulle scuole opposte
+    locator: https://plato.stanford.edu/entries/engels/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: gli opuscoli
+  limitations: «By far the most influential popular introduction». Uscì con Marx vivo.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C93
+  claim: 'La frase «Ce qu''il y a de certain c''est que moi, je ne suis pas Marxiste» la riferisce Engels: a Bernstein il 2-3 novembre 1882, con Marx vivo, dicendo che era stata detta a Lafargue; poi a Conrad Schmidt nel 1890.'
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 46, lettere 1880-1883, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: p. 356, pdf p. 383 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  - ref: The Programme of the Parti Ouvrier, 1880, con nota redazionale, marxists.org
+    type: primaria
+    temporal_proximity: 1880; nota moderna
+    independence: testo dettato in parte da Marx; nota di un archivio militante
+    locator: nota redazionale — https://www.marxists.org/archive/marx/works/1880/05/parti-ouvrier.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: «Io non sono marxista»
+  limitations: Riguarda i marxisti francesi, non il marxismo in genere. Rubel elenca altri due luoghi del 1890, non aperti.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C94
+  claim: Nel 1880 Marx aiutò gli stessi francesi, Guesde e Lafargue, a scrivere il programma del loro partito.
+  claim_type: fatto
+  sources:
+  - ref: The Programme of the Parti Ouvrier, 1880, con nota redazionale, marxists.org
+    type: primaria
+    temporal_proximity: 1880; nota moderna
+    independence: testo dettato in parte da Marx; nota di un archivio militante
+    locator: https://www.marxists.org/archive/marx/works/1880/05/parti-ouvrier.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: non è un padre che rinnega
+  limitations: Lo scontro venne dopo, sull'uso del programma. Toglie forza alla formula del padre che non riconobbe i figli.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+- claim_id: C95
+  claim: Secondo Rubel le parole «marxista» e «marxismo» nacquero come insulti nel campo di Bakunin, e il marxismo come dottrina è opera di Engels.
+  claim_type: interpretazione
+  sources:
+  - ref: Maximilien Rubel, «The Legend of Marx, or 'Engels the Founder'», 1972 (corpus del libro, C11, [CONTRO])
+    type: secondaria
+    temporal_proximity: novant'anni dopo
+    independence: marxologo ostile ai partiti marxisti
+    locator: letto solo in citazione, attraverso il corpus del libro
+    access: non_aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: lettura forte di H5
+  limitations: Saggio [CONTRO] non aperto.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C96
+  claim: Nel giugno 1871, dopo lo scritto sulla Comune, Marx passò da quasi sconosciuto a famigerato in Inghilterra; il 18 giugno scrive a Kugelmann di avere l'onore di essere l'uomo più calunniato e minacciato di Londra, e che dopo vent'anni di vita appartata gli fa bene.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 44, lettere 1870-1873, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: pp. 157-158 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: pdf p. 395, che data la lettera al 28 giugno — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la fama per una cosa che non ha fatto
+  limitations: «The best calumniated and the most menaced man of London».
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C97
+  claim: McLellan osserva che, dopo più di trent'anni a Londra, Marx rimase poco conosciuto in Inghilterra, e che il suo necrologio sul Times conteneva errori ridicoli.
+  claim_type: interpretazione
+  sources:
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: pdf p. 438 — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: fuori dalla porta
+  limitations: McLellan data al 1894 l'edizione inglese del Capitale; la traduzione Moore-Aveling è del 1887.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C98
+  claim: 'Nel giugno 1906 una rivista chiese ai deputati operai britannici quali libri li avessero formati. Nelle circa trentasei risposte leggibili nella copia digitale, Marx è nominato due volte: da Will Thorne e da J. O''Grady.'
+  claim_type: numero
+  sources:
+  - ref: «The Labour Party and the Books that Helped to Make It», Review of Reviews, vol. 33, giugno 1906, pp. 568 ss.
+    type: primaria
+    temporal_proximity: coeva
+    independence: risposte firmate dei deputati, raccolte da W. T. Stead
+    locator: https://archive.org/stream/TheReviewOfReviewsV33/TheReviewOfReviewsV33_djvu.txt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la prova più forte per la Gran Bretagna
+  limitations: Conteggio nostro su testo da scansione automatica. Tornano spesso la Bibbia, Dickens, Ruskin e Carlyle. Sono deputati, non operai qualunque.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C99
+  claim: Nel settembre 1883 Engels scrive a Kautsky della nullità politica degli operai inglesi, appendice del Partito liberale perché partecipano ai vantaggi del monopolio mondiale.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 47, lettere 1883-1886, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: pp. 54-55 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il giudizio di Engels
+  limitations: Giudizio di parte, irritato.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C100
+  claim: Il 2 aprile 1867 Marx racconta che l'Internazionale ha ottenuto denaro dai sindacati di Londra per gli operai del bronzo di Parigi in sciopero, e che i padroni hanno ceduto.
+  claim_type: fatto
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 42, lettere 1864-1868, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: p. 351, pdf p. 388 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'prova contraria: i sindacati lo conoscevano'
+  limitations: Contatto fra dirigenti, non diffusione del libro.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H7
+  verification_status: verificato
+- claim_id: C101
+  claim: 'Nelle biblioteche operaie tedesche descritte nel 1894 il Capitale si prende poco: quattro prestiti in una, da due a cinque in altre, contro i dodici e i ventitré di Bebel; in una biblioteca non c''è.'
+  claim_type: numero
+  sources:
+  - ref: Rapporti su biblioteche operaie, Die Neue Zeit, 1894, trascrizione in «What Were Organized German Workers Reading?», socdoneleft.substack.com
+    type: primaria
+    temporal_proximity: coevi
+    independence: rapporti di militanti del partito; trascrizione amatoriale
+    locator: https://socdoneleft.substack.com/p/what-were-organized-german-workers
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: che cosa leggevano i marxisti
+  limitations: Pochi elenchi, trascrizione amatoriale. Gli opuscoli non si prendevano in prestito perché gli iscritti li possedevano già, dice un rapporto.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C102
+  claim: Nel maggio 1863 Ferdinand Lassalle fondò la prima organizzazione socialista tedesca efficace, l'Associazione generale degli operai tedeschi, senza Marx.
+  claim_type: fatto
+  sources:
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: pdf p. 324 — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: sostituibilità
+  limitations: 'Lassalle conosceva Marx: non è un caso indipendente.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C103
+  claim: Nell'estate 1862 Lassalle fu ospite dei Marx e spendeva più di una sterlina al giorno in carrozze e sigari, mentre in casa si impegnava la roba.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 41, lettere 1860-1864, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: 30 luglio 1862, p. 389; agosto 1862, pdf p. 434 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: scena possibile
+  limitations: Versione di Marx, furioso.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C104
+  claim: 'Nella lettera del 30 luglio 1862 Marx insulta Lassalle con parole razziste e antiebraiche: usa nell''originale la parola inglese «nigger» unita a «ebreo».'
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 41, lettere 1860-1864, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: pp. 389-390 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il lato che non fa sorridere
+  limitations: Se il testo cita la visita di Lassalle e tace la lettera, nasconde qualcosa.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C105
+  claim: Nello scritto Sulla questione ebraica, del 1844, Marx scrive che il culto mondano dell'ebreo è il traffico e il suo dio mondano il denaro.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, On the Jewish Question, 1844, parte II, traduzione inglese
+    type: primaria
+    temporal_proximity: coeva
+    independence: l'autore stesso
+    locator: https://www.marxists.org/archive/marx/works/1844/jewish-question/
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: l'antiebraismo
+  limitations: «What is the worldly religion of the Jew? Huckstering. What is his worldly God? Money». Come leggerlo è discusso; studi non aperti. Marx difende lì l'emancipazione politica degli ebrei.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C106
+  claim: Il 24 dicembre 1917 Antonio Gramsci scrive sull'Avanti! che quella dei bolscevichi è la rivoluzione contro il Capitale di Karl Marx, che in Russia era il libro dei borghesi più che degli operai.
+  claim_type: citazione
+  sources:
+  - ref: Antonio Gramsci, «La rivoluzione contro il Capitale», Avanti!, 24 dicembre 1917, traduzione inglese su marxists.org
+    type: primaria
+    temporal_proximity: poche settimane dopo la presa del potere
+    independence: giornalista socialista favorevole ai bolscevichi
+    locator: https://www.marxists.org/archive/gramsci/1917/12/revolution-against-capital.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il titolo di giornale
+  limitations: 'Testo italiano non aperto: la citazione tra virgolette va ripresa dall''originale.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C107
+  claim: Nel 1927 il 95 per cento della terra contadina russa era coltivato da comunità.
+  claim_type: numero
+  sources:
+  - ref: Moshe Lewin, Russian Peasants and Soviet Power, traduzione inglese, 1968
+    type: secondaria
+    temporal_proximity: circa quarant'anni dopo
+    independence: storico del mondo contadino sovietico; usa fonti ufficiali
+    locator: p. 39, nota 30 — PDF su arxiujosepserradell.cat
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: i villaggi c'erano ancora
+  limitations: La comune degli anni Venti non era identica a quella del 1881.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C108
+  claim: Un decreto del 30 luglio 1930 abolì le comunità rurali nella Repubblica russa.
+  claim_type: data
+  sources:
+  - ref: Moshe Lewin, Russian Peasants and Soviet Power, traduzione inglese, 1968
+    type: secondaria
+    temporal_proximity: circa quarant'anni dopo
+    independence: storico del mondo contadino sovietico; usa fonti ufficiali
+    locator: pp. 38-39, nota 28, che cita Kukushkin, 1962
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'atto
+  limitations: Vale per la RSFSR e per le zone collettivizzate; testo del decreto non aperto.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C109
+  claim: 'La carestia sovietica del 1932-33 uccise fra 5 e 10,8 milioni di persone: Davies e Wheatcroft 5,5-6,5; Kondrashin 5-7; Conquest 7; Ellman circa 8,5 con la repressione; Poljakov e Žiromskaja 7,2-10,8.'
+  claim_type: numero
+  sources:
+  - ref: Andrei Markevich, Natalya Naumenko, Nancy Qian, «The Causes of Ukrainian Famine Mortality, 1932-33», NBER Working Paper 29089
+    type: secondaria
+    temporal_proximity: quasi novant'anni dopo
+    independence: economisti; confrontano le stime di autori diversi
+    locator: nota 16 — https://egc.yale.edu/sites/default/files/2022-11/Naumenko%20paper%20w29089.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: la cifra con la forbice
+  limitations: 'Le stime contano periodi e cause diverse. Le opere originali non sono state aperte. Nel testo: fra cinque e più di dieci milioni.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C110
+  claim: In Kazakistan morirono da uno a un milione e mezzo di persone.
+  claim_type: numero
+  sources:
+  - ref: Andrei Markevich, Natalya Naumenko, Nancy Qian, «The Causes of Ukrainian Famine Mortality, 1932-33», NBER Working Paper 29089
+    type: secondaria
+    temporal_proximity: quasi novant'anni dopo
+    independence: economisti; confrontano le stime di autori diversi
+    locator: nota 2
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: dove
+  limitations: Gli autori avvertono che i dati kazaki non sono affidabili.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C111
+  claim: 'La carestia cinese del 1959-61 uccise fra 16,5 e 45 milioni di persone: Coale 16,5, Banister 30, Dikötter 45.'
+  claim_type: numero
+  sources:
+  - ref: Xin Meng, Nancy Qian, Pierre Yared, «The Institutional Causes of China's Great Famine, 1959-1961», Review of Economic Studies, 82/4, 2015 (corpus del libro, C11)
+    type: secondaria
+    temporal_proximity: oltre cinquant'anni dopo
+    independence: economisti; riportano le stime di autori diversi
+    locator: p. 1568 e nota 1 — https://www.kellogg.northwestern.edu/faculty/qian/resources/MPQY_FINAL.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: una frase sulla Cina
+  limitations: Gli autori attribuiscono dal 32 al 43 per cento dei morti al sistema rigido di requisizione. Il minimo viene da dati ufficiali.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C112
+  claim: Negli anni Cinquanta un terzo della popolazione mondiale viveva sotto governi comunisti.
+  claim_type: numero
+  sources:
+  - ref: Mark Harrison, «Communism and Economic Modernization», CAGE Working Paper 92, Warwick, 2012 (corpus del libro, C11)
+    type: secondaria
+    temporal_proximity: contemporanea
+    independence: storico dell'economia sovietica
+    locator: prima riga — https://warwick.ac.uk/markharrison/public/communism_modernization_wp_version.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: «un terzo del mondo»
+  limitations: Vale per gli anni Cinquanta e per i governi comunisti; non dice quanti fossero marxisti convinti.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C113
+  claim: Riazanov diresse dal 1921 l'Istituto Marx-Engels di Mosca. Nel 1931 vi si contavano più di 15.000 documenti originali e 175.000 fotocopie.
+  claim_type: numero
+  sources:
+  - ref: N. Smirnova, «Pervyj direktor Instituta K. Marksa i F. Engel'sa D. B. Rjazanov», Voprosy istorii KPSS, 1989, n. 9
+    type: secondaria
+    temporal_proximity: mezzo secolo dopo; usa gli archivi del partito
+    independence: storica dell'Istituto, negli anni della perestrojka
+    locator: pdf p. 7; p. 72 — archive.org
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: chi sa leggere
+  limitations: 'Il primo nucleo stava in cinque stanzette di una casa signorile (pdf p. 5). Il «palazzo» del piano non è in Smirnova: dire «un istituto».'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C114
+  claim: Riazanov fu arrestato il 16 febbraio 1931, escluso dal partito ed esiliato; il pretesto furono le deposizioni di imputati nel processo ai menscevichi che lavoravano nel suo istituto.
+  claim_type: fatto
+  sources:
+  - ref: N. Smirnova, «Pervyj direktor Instituta K. Marksa i F. Engel'sa D. B. Rjazanov», Voprosy istorii KPSS, 1989, n. 9
+    type: secondaria
+    temporal_proximity: mezzo secolo dopo; usa gli archivi del partito
+    independence: storica dell'Istituto, negli anni della perestrojka
+    locator: p. 15 del pdf — archive.org
+    access: aperta
+  - ref: Huub Sanders, Het virus der betrokkenheid. Het Internationaal Instituut voor Sociale Geschiedenis 1935-1989, Amsterdam University Press, 2019
+    type: secondaria
+    temporal_proximity: ottant'anni dopo; usa verbali e lettere dell'archivio De Centrale
+    independence: storico dell'istituto acquirente
+    locator: pdf p. 162 — library.oapen.org
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'arresto
+  limitations: L'accusa era politica. Aver letto o pubblicato Marx non era il capo d'accusa.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H6
+  verification_status: verificato
+- claim_id: C115
+  claim: Isaak Rubin, che lavorava con lui, dopo settimane di pressioni e l'uccisione di due detenuti sotto i suoi occhi accettò di dichiarare di avergli consegnato una busta sigillata di documenti menscevichi, che non era mai esistita.
+  claim_type: fatto
+  sources:
+  - ref: Testimonianza della sorella di Isaak Rubin, in «David Riazanov and the tragic fate of Isaak Rubin», thecharnelhouse.org
+    type: primaria
+    temporal_proximity: memoria scritta decenni dopo
+    independence: sorella della vittima; racconto ricevuto dal fratello
+    locator: https://thecharnelhouse.org/2017/03/31/
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: la confessione estorta
+  limitations: 'Racconto della sorella. Rubin fece mettere a verbale che aveva ingannato Riazanov: gli sembrava di parlare contro suo padre.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C116
+  claim: Il 12 marzo 1931 la Pravda accusò Riazanov di avere accuratamente nascosto una lettera di Marx, ricevuta nel 1925 da Lidija Dan.
+  claim_type: citazione
+  sources:
+  - ref: Lev Trotsky, «A New Slander Against D. B. Riazanov», The Militant, 4 luglio 1931, che cita la Pravda del 12 marzo 1931
+    type: primaria
+    temporal_proximity: coevo
+    independence: avversario di Stalin; cita il comunicato ufficiale
+    locator: https://www.marxists.org/archive/trotsky/1931/xx/riazanov.htm, che cita la nota
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la lettera nascosta
+  limitations: Accusa aggiunta all'arresto. Pravda letta attraverso Trotsky, che suppone un impegno preso con chi l'aveva ceduta.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C117
+  claim: La lettera era quella dell'11 aprile 1881 alla figlia Jenny, in cui Marx descrive il giovane Kautsky come un mediocre, saccente, laborioso a modo suo, in fondo una brava persona.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Frederick Engels, Collected Works, vol. 46, lettere 1880-1883, Lawrence & Wishart / Progress
+    type: primaria
+    temporal_proximity: lettere scritte nei giorni dei fatti
+    independence: parte in causa; traduzione inglese condotta sugli originali
+    locator: p. 82 — scansione PDF su michaelharrison.org.uk
+    access: aperta
+  - ref: Lev Trotsky, «A New Slander Against D. B. Riazanov», The Militant, 4 luglio 1931, che cita la Pravda del 12 marzo 1931
+    type: primaria
+    temporal_proximity: coevo
+    independence: avversario di Stalin; cita il comunicato ufficiale
+    locator: https://www.marxists.org/archive/trotsky/1931/xx/riazanov.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cosa diceva
+  limitations: «He's a mediocrity … for the rest, a decent fellow in his own way». Scritta un mese dopo la risposta a Zasulich. È lo stesso Kautsky a cui Engels insegnerà a leggere la calligrafia.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C118
+  claim: Riazanov lavorò a Saratov in una biblioteca, fu arrestato di nuovo nell'estate 1937, condannato e fucilato il 21 gennaio 1938, senza mai confessare; fu riabilitato nel 1958.
+  claim_type: fatto
+  sources:
+  - ref: N. Smirnova, «Pervyj direktor Instituta K. Marksa i F. Engel'sa D. B. Rjazanov», Voprosy istorii KPSS, 1989, n. 9
+    type: secondaria
+    temporal_proximity: mezzo secolo dopo; usa gli archivi del partito
+    independence: storica dell'Istituto, negli anni della perestrojka
+    locator: p. 15 del pdf — archive.org
+    access: aperta
+  - ref: 'Michael Heinrich, «''Capital'' after MEGA: Discontinuities, Interruptions, and New Beginnings», Crisis & Critique, 3/3, 2016, pp. 92-138 (corpus del libro, C11)'
+    type: secondaria
+    temporal_proximity: contemporanea
+    independence: studioso che lavora sull'edizione critica; critico verso Engels curatore
+    locator: pdf p. 2, sulla fucilazione nel 1938 — https://www.crisiscritique.org/storage/app/media/2016-11-16/michael-heinrich.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la fine
+  limitations: 'Il collegamento fra la sua morte e il lavoro su Marx è di chi lo afferma: in Smirnova non c''è.'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H6
+  verification_status: verificato
+- claim_id: C119
+  claim: Riazanov avrebbe detto a Stalin di lasciar perdere la teoria, che non era il suo mestiere.
+  claim_type: citazione
+  sources:
+  - ref: N. Smirnova, «Pervyj direktor Instituta K. Marksa i F. Engel'sa D. B. Rjazanov», Voprosy istorii KPSS, 1989, n. 9
+    type: secondaria
+    temporal_proximity: mezzo secolo dopo; usa gli archivi del partito
+    independence: storica dell'Istituto, negli anni della perestrojka
+    locator: non trovato in questo articolo — archive.org
+    access: aperta
+  confidence: bassa
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: non usare
+  limitations: Nessuna fonte aperta.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C120
+  claim: Nell'autunno 1935 il lascito di Marx ed Engels, salvato dalla Germania nazista, era diviso fra Parigi e le cassette di una banca di Copenaghen; proprietaria formale era la direzione in esilio della SPD, e un inviato di Mosca, Arosev, ne riferì in segreto a Stalin.
+  claim_type: fatto
+  sources:
+  - ref: Radio Svoboda, trasmissione del 22 settembre 2007 con documenti e intervento di G. Bagaturia, svoboda.org/a/413316.html
+    type: secondaria
+    temporal_proximity: documenti del 1935, trasmissione di oltre settant'anni dopo
+    independence: legge il rapporto segreto di Arosev; Bagaturia lavorò all'edizione critica
+    locator: https://www.svoboda.org/a/413316.html
+    access: aperta
+  - ref: Rolf Hecker, «Zum 150. Jahrestag der IAA. Zur Geschichte der Veröffentlichung der Generalratsprotokolle der Internationalen Arbeiterassoziation», 2014, library.fes.de
+    type: secondaria
+    temporal_proximity: oltre settant'anni dopo
+    independence: storico delle edizioni di Marx
+    locator: pp. 166-167 — https://library.fes.de/jbzg/2014/rolf_hecker.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dove erano le carte
+  limitations: Arosev segnala anche carte a Praga.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C121
+  claim: In quel rapporto l'olandese Posthumus, direttore dell'istituto di Amsterdam, è sospettato di essere un agente della polizia segreta di Hitler.
+  claim_type: fatto
+  sources:
+  - ref: Radio Svoboda, trasmissione del 22 settembre 2007 con documenti e intervento di G. Bagaturia, svoboda.org/a/413316.html
+    type: secondaria
+    temporal_proximity: documenti del 1935, trasmissione di oltre settant'anni dopo
+    independence: legge il rapporto segreto di Arosev; Bagaturia lavorò all'edizione critica
+    locator: https://www.svoboda.org/a/413316.html
+    access: aperta
+  - ref: Huub Sanders, Het virus der betrokkenheid. Het Internationaal Instituut voor Sociale Geschiedenis 1935-1989, Amsterdam University Press, 2019
+    type: secondaria
+    temporal_proximity: ottant'anni dopo; usa verbali e lettere dell'archivio De Centrale
+    independence: storico dell'istituto acquirente
+    locator: p. 171 — https://library.oapen.org/bitstream/20.500.12657/25188/1/9789048544493.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un altro rapporto di agente
+  limitations: Falso. Arosev scrive che Posthumus aveva offerto 500.000 franchi. Fa eco al primo beat senza bisogno di dirlo.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C122
+  claim: Alla fine del 1935 i venditori chiedevano ai sovietici 5 milioni di franchi svizzeri, circa 2,5 milioni di fiorini.
+  claim_type: numero
+  sources:
+  - ref: Huub Sanders, Het virus der betrokkenheid. Het Internationaal Instituut voor Sociale Geschiedenis 1935-1989, Amsterdam University Press, 2019
+    type: secondaria
+    temporal_proximity: ottant'anni dopo; usa verbali e lettere dell'archivio De Centrale
+    independence: storico dell'istituto acquirente
+    locator: p. 171, che segue Hecker — https://library.oapen.org/bitstream/20.500.12657/25188/1/9789048544493.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la prima cifra
+  limitations: Nessuna oltre alla fonte indicata.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C123
+  claim: Visitando l'appartamento di Nicolaevsky, che custodiva le carte, l'inviato Tichomirnov finse di mettersi in tasca due biglietti di Marx; l'altro rise e glieli lasciò portare via.
+  claim_type: fatto
+  sources:
+  - ref: Huub Sanders, Het virus der betrokkenheid. Het Internationaal Instituut voor Sociale Geschiedenis 1935-1989, Amsterdam University Press, 2019
+    type: secondaria
+    temporal_proximity: ottant'anni dopo; usa verbali e lettere dell'archivio De Centrale
+    independence: storico dell'istituto acquirente
+    locator: p. 172, che cita Hecker — https://library.oapen.org/bitstream/20.500.12657/25188/1/9789048544493.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: scena possibile
+  limitations: 'Fonte prima: una lettera di Tichomirnov dell''11 febbraio 1936, non aperta.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C124
+  claim: Nel marzo 1936 arrivò a Parigi una delegazione guidata da Bucharin, che controllò anche le carte di Copenaghen e offrì l'equivalente di 680.000 fiorini, una cifra concordata con Stalin.
+  claim_type: numero
+  sources:
+  - ref: Huub Sanders, Het virus der betrokkenheid. Het Internationaal Instituut voor Sociale Geschiedenis 1935-1989, Amsterdam University Press, 2019
+    type: secondaria
+    temporal_proximity: ottant'anni dopo; usa verbali e lettere dell'archivio De Centrale
+    independence: storico dell'istituto acquirente
+    locator: p. 172 e nota 209 — https://library.oapen.org/bitstream/20.500.12657/25188/1/9789048544493.pdf
+    access: aperta
+  - ref: Rolf Hecker, «Zum 150. Jahrestag der IAA. Zur Geschichte der Veröffentlichung der Generalratsprotokolle der Internationalen Arbeiterassoziation», 2014, library.fes.de
+    type: secondaria
+    temporal_proximity: oltre settant'anni dopo
+    independence: storico delle edizioni di Marx
+    locator: p. 167
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'offerta
+  limitations: I venditori la trovarono bassa. La delegazione lasciò Parigi in tutta fretta il 23 aprile.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C125
+  claim: 'Nel giugno 1936 i sovietici salirono a 750.000 fiorini e i venditori accettarono. Aspettarono l''incaricato per la firma, che non arrivò mai: in agosto cominciò il primo grande processo di Mosca.'
+  claim_type: fatto
+  sources:
+  - ref: Huub Sanders, Het virus der betrokkenheid. Het Internationaal Instituut voor Sociale Geschiedenis 1935-1989, Amsterdam University Press, 2019
+    type: secondaria
+    temporal_proximity: ottant'anni dopo; usa verbali e lettere dell'archivio De Centrale
+    independence: storico dell'istituto acquirente
+    locator: p. 173, che segue Hunink — https://library.oapen.org/bitstream/20.500.12657/25188/1/9789048544493.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: perché saltò
+  limitations: 'Correzione: l''accordo sul prezzo ci fu. Che la causa sia il processo lo suggeriscono Sanders e Hecker; una rinuncia ordinata da Stalin è una versione diffusa, non trovata in queste fonti.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C126
+  claim: Nella primavera 1938 la SPD in esilio, a corto di denaro, si rivolse ad Amsterdam. Uno dei suoi dirigenti, Crummenerl, fece balenare un'università americana e l'offerta salì da 66.000 a 72.000 fiorini.
+  claim_type: numero
+  sources:
+  - ref: Huub Sanders, Het virus der betrokkenheid. Het Internationaal Instituut voor Sociale Geschiedenis 1935-1989, Amsterdam University Press, 2019
+    type: secondaria
+    temporal_proximity: ottant'anni dopo; usa verbali e lettere dell'archivio De Centrale
+    independence: storico dell'istituto acquirente
+    locator: p. 174 e nota 215 — https://library.oapen.org/bitstream/20.500.12657/25188/1/9789048544493.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la trattativa finale
+  limitations: Lettere del 13 e 16 aprile 1938, citate da Sanders.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C127
+  claim: 'Il 19 maggio 1938 fu firmato il contratto: la compagnia di assicurazioni operaie De Centrale comprò le carte di Marx ed Engels per 72.000 fiorini, per conto dell''istituto di Amsterdam.'
+  claim_type: numero
+  sources:
+  - ref: Huub Sanders, Het virus der betrokkenheid. Het Internationaal Instituut voor Sociale Geschiedenis 1935-1989, Amsterdam University Press, 2019
+    type: secondaria
+    temporal_proximity: ottant'anni dopo; usa verbali e lettere dell'archivio De Centrale
+    independence: storico dell'istituto acquirente
+    locator: pp. 158 e 174 — https://library.oapen.org/bitstream/20.500.12657/25188/1/9789048544493.pdf
+    access: aperta
+  - ref: Rolf Hecker, «Zum 150. Jahrestag der IAA. Zur Geschichte der Veröffentlichung der Generalratsprotokolle der Internationalen Arbeiterassoziation», 2014, library.fes.de
+    type: secondaria
+    temporal_proximity: oltre settant'anni dopo
+    independence: storico delle edizioni di Marx
+    locator: p. 167, per la data
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la somma precisa della chiusa
+  limitations: 'È meno di un decimo di quanto Mosca aveva accettato di pagare due anni prima. Riazanov era morto da quattro mesi: successione, non causa.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C128
+  claim: Comprate le carte, i dirigenti di Amsterdam si chiesero che cosa fare della parte economica e decisero di non essere loro a lavorarci.
+  claim_type: fatto
+  sources:
+  - ref: Huub Sanders, Het virus der betrokkenheid. Het Internationaal Instituut voor Sociale Geschiedenis 1935-1989, Amsterdam University Press, 2019
+    type: secondaria
+    temporal_proximity: ottant'anni dopo; usa verbali e lettere dell'archivio De Centrale
+    independence: storico dell'istituto acquirente
+    locator: p. 174 e nota 216, verbale del 16 giugno 1938 — https://library.oapen.org/bitstream/20.500.12657/25188/1/9789048544493.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: possibile ultima nota
+  limitations: È la parte del Capitale mai finita. Dettaglio da verbale, letto in Sanders.
+  supports_hypotheses:
+  - H1
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C129
+  claim: Dal settembre 1938 l'istituto spedì casse in Inghilterra, prima a Harrogate e poi a Oxford, per proteggerle dalla guerra; le carte di Marx vi restarono fino alla fine del conflitto.
+  claim_type: fatto
+  sources:
+  - ref: Huub Sanders, Het virus der betrokkenheid. Het Internationaal Instituut voor Sociale Geschiedenis 1935-1989, Amsterdam University Press, 2019
+    type: secondaria
+    temporal_proximity: ottant'anni dopo; usa verbali e lettere dell'archivio De Centrale
+    independence: storico dell'istituto acquirente
+    locator: p. 182 e seguente — https://library.oapen.org/bitstream/20.500.12657/25188/1/9789048544493.pdf
+    access: aperta
+  - ref: «Karl Marx 2.0», Doing History in Public, doinghistoryinpublic.org
+    type: terziaria
+    temporal_proximity: contemporanea
+    independence: blog di storici, sintesi senza note
+    locator: https://doinghistoryinpublic.org/2025/08/12/karl-marx-2-0/
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dove finirono
+  limitations: Sanders documenta le casse dell'istituto; che contenessero le carte di Marx lo dice solo la sintesi divulgativa.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C130
+  claim: Nell'autunno 1936 Mosca comprò da un privato, Kriger, i quaderni economici del 1857-58 e del 1861-63.
+  claim_type: fatto
+  sources:
+  - ref: Rolf Hecker, «Die Entstehungs-, Überlieferungs- und Editionsgeschichte», 2003, mxks.de
+    type: secondaria
+    temporal_proximity: oltre sessant'anni dopo
+    independence: storico delle edizioni di Marx
+    locator: http://mxks.de/files/mew/Hecker.EntstehungsgeschDKapitals.t281203.html
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cosa prese Mosca
+  limitations: Come Kriger li avesse non è chiarito.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C131
+  claim: Nel 2007 un terzo degli originali era a Mosca e due terzi ad Amsterdam.
+  claim_type: numero
+  sources:
+  - ref: Radio Svoboda, trasmissione del 22 settembre 2007 con documenti e intervento di G. Bagaturia, svoboda.org/a/413316.html
+    type: secondaria
+    temporal_proximity: documenti del 1935, trasmissione di oltre settant'anni dopo
+    independence: legge il rapporto segreto di Arosev; Bagaturia lavorò all'edizione critica
+    locator: https://www.svoboda.org/a/413316.html
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dove sono
+  limitations: Lo dice Bagaturia, che lavorò all'edizione critica.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C132
+  claim: Una notte Marx, Liebknecht ed Edgar Bauer ruppero a sassate quattro o cinque lampioni in Tottenham Court Road e scapparono dalla polizia.
+  claim_type: fatto
+  sources:
+  - ref: 'Wilhelm Liebknecht, Karl Marx: Biographical Memoirs, 1896, traduzione inglese'
+    type: primaria
+    temporal_proximity: memorie di circa quarant'anni dopo
+    independence: testimone presente, amico e devoto
+    locator: https://www.marxists.org/archive/liebknecht-w/1896/karl-marx.htm
+    access: aperta
+  - ref: 'David McLellan, Karl Marx: A Biography, Palgrave Macmillan'
+    type: secondaria
+    temporal_proximity: oltre un secolo dopo
+    independence: biografo accademico; usa lettere e memorie
+    locator: pp. 241-242 — PDF su ik.imagekit.io/slashit
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: facoltativo
+  limitations: Ricordo di un partecipante, quarant'anni dopo.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C133
+  claim: Il 1 aprile 1865, in un gioco di società, Marx risponde che il vizio che odia di più è il servilismo, quello che scusa più facilmente la credulità, e che il suo motto è «De omnibus dubitandum».
+  claim_type: citazione
+  sources:
+  - ref: «Karl Marx's Confession», Zalt-Bommel, 1 aprile 1865, edita in International Review of Social History, 1956
+    type: primaria
+    temporal_proximity: coevo
+    independence: gioco di società compilato da Marx; più versioni
+    locator: https://www.marxists.org/archive/marx/works/1865/04/01.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: tratto piccolo
+  limitations: Un gioco, compilato per divertire. Esistono versioni diverse.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C134
+  claim: 'Prima di arrivare a Londra Marx fu messo alla porta da tre paesi: la Francia (gennaio 1845), il Belgio (marzo 1848) e la Prussia (maggio 1849, da Colonia, dove dirigeva un giornale). Nell''estate del 1849 la Francia lo mandò via da Parigi una seconda volta.'
+  claim_type: fatto
+  sources:
+  - ref: Provvedimento di espulsione pubblicato nella Neue Rheinische Zeitung, n. 301, maggio 1849, traduzione inglese
+    type: primaria
+    temporal_proximity: coevo
+    independence: riporta il testo dell'ordine del governo prussiano; il giornale è quello di Marx
+    locator: «he is ordered to leave them within 24 hours», Colonia, 11 maggio 1849, consegnato il 16 — https://www.marxists.org/archive/marx/works/1849/05/19c.htm
+    access: aperta
+  - ref: Karl Marx, lettera al direttore della Réforme, Parigi, 8 marzo 1848, traduzione inglese
+    type: primaria
+    temporal_proximity: coevo, pochi giorni dopo
+    independence: racconta l'espulso
+    locator: «an order to leave the kingdom of Belgium within twenty-four hours»; ricorda anche le carte avute da Duchâtel «in expelling me from France» — https://www.marxists.org/archive/marx/works/1848/03/08.htm
+    access: aperta
+  - ref: 'Boris Nicolaievsky e Otto Maenchen-Helfen, Karl Marx: Man and Fighter, traduzione inglese, 1936'
+    type: secondaria
+    temporal_proximity: quasi novant'anni dopo e oltre
+    independence: biografi con accesso ai documenti; uno dei due custodì le carte di Marx
+    locator: pp. 83-84 (Francia, ordine dell'11 gennaio 1845), 144 (Belgio, 3 marzo 1848), 195-196 (Prussia, 16 maggio 1849), 203 (Parigi, ordine del 19 luglio 1849) — https://archive.org/stream/in.ernet.dli.2015.210638/2015.210638.Karl-Marx_djvu.txt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 1, presentazione di Marx
+  limitations: 'Letto direttamente: l''ordine prussiano e la lettera alla Réforme, in inglese; Nicolaevsky e Maenchen-Helfen, in inglese. Solo tramite altri: gli ordini francesi del 1845 e del 1849 e quello belga, che non sono stati aperti. «Mezza Europa» è un''iperbole: i paesi sono tre. Nel 1849 la Francia lo mandava nel Morbihan, in Bretagna, non fuori dai confini: fu lui a scegliere di andarsene. Aveva rinunciato alla cittadinanza prussiana nel dicembre 1845: fu cacciato da Colonia come straniero. La Stanford Encyclopedia, indicata dal piano, oggi non ha una parte biografica.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C135
+  claim: Marx si trasferì a Londra alla fine di agosto del 1849.
+  claim_type: data
+  sources:
+  - ref: Karl Marx, lettera a Engels, Parigi, 23 agosto 1849, traduzione inglese, MECW 38
+    type: primaria
+    temporal_proximity: coevo, il giorno prima della partenza
+    independence: scrive l'interessato
+    locator: 'p. 212: «hence I must go to London, and that tomorrow» — https://www.marxists.org/archive/marx/works/1849/letters/49_08_23.htm'
+    access: aperta
+  - ref: 'Boris Nicolaievsky e Otto Maenchen-Helfen, Karl Marx: Man and Fighter, traduzione inglese, 1936'
+    type: secondaria
+    temporal_proximity: quasi novant'anni dopo e oltre
+    independence: biografi con accesso ai documenti; uno dei due custodì le carte di Marx
+    locator: 'p. 203: «Marx crossed the Channel on August 24, 1849, and his wife followed on September 15» — https://archive.org/stream/in.ernet.dli.2015.210638/2015.210638.Karl-Marx_djvu.txt'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 1, presentazione di Marx
+  limitations: 'Letto direttamente: la lettera, in inglese; Nicolaevsky e Maenchen-Helfen. Solo tramite altri: il giorno esatto della traversata, che la lettera annuncia e i biografi danno per avvenuta. Non era la prima volta a Londra: c''era già stato due volte. Jenny e i figli lo raggiunsero a settembre.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C136
+  claim: Il Manifesto sostiene che la storia di ogni società è storia di lotte di classi, che la borghesia ha rivoluzionato il mondo e così facendo ha prodotto gli operai che la seppelliranno, e che la loro vittoria è inevitabile.
+  claim_type: interpretazione
+  sources:
+  - ref: Karl Marx e Friedrich Engels, Manifest der Kommunistischen Partei, 1848, testo tedesco
+    type: primaria
+    temporal_proximity: coevo
+    independence: è il testo stesso, scritto dagli autori per la Lega dei comunisti
+    locator: 'cap. I: «Die Geschichte aller bisherigen Gesellschaft ist die Geschichte von Klassenkämpfen» — https://de.wikisource.org/wiki/Manifest_der_Kommunistischen_Partei_(1848)'
+    access: aperta
+  - ref: Karl Marx e Friedrich Engels, Manifesto of the Communist Party, traduzione inglese del 1888
+    type: primaria
+    temporal_proximity: quarant'anni dopo il testo
+    independence: traduzione rivista da Engels
+    locator: 'cap. I: «The bourgeoisie, historically, has played a most revolutionary part»; «its own grave-diggers. Its fall and the victory of the proletariat are equally inevitable» — https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm'
+    access: aperta
+  - ref: Friedrich Engels, prefazione all'edizione tedesca del 1883, traduzione inglese
+    type: primaria
+    temporal_proximity: trentacinque anni dopo
+    independence: parla uno dei due autori, dopo la morte dell'altro
+    locator: «all history has been a history of class struggles» — https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 2, prima delle due righe sul Manifesto
+  limitations: 'Letto direttamente: il testo tedesco del 1848, il capitolo I in inglese, la prefazione del 1883 in inglese. Solo tramite altri: nulla. Il riassunto è nostro. È quello che il testo afferma, non un fatto. «Inevitabile» è parola sua, ed è del 1848: nella lettera del 1881 Marx restringe (C68). Engels, nel 1883, toglie dalla regola la terra comune delle origini.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C137
+  claim: Il Manifesto riassume il programma dei comunisti in una frase, l'abolizione della proprietà privata, e precisa che intende quella borghese, non la proprietà in generale.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx e Friedrich Engels, Manifest der Kommunistischen Partei, 1848, testo tedesco
+    type: primaria
+    temporal_proximity: coevo
+    independence: è il testo stesso, scritto dagli autori per la Lega dei comunisti
+    locator: 'cap. II: «nicht die Abschaffung des Eigenthums überhaupt, sondern die Abschaffung des bürgerlichen Eigenthums»; «Aufhebung des Privat-Eigenthums» — https://de.wikisource.org/wiki/Manifest_der_Kommunistischen_Partei_(1848)'
+    access: aperta
+  - ref: Karl Marx e Friedrich Engels, Manifesto of the Communist Party, traduzione inglese del 1888
+    type: primaria
+    temporal_proximity: quarant'anni dopo il testo
+    independence: traduzione rivista da Engels
+    locator: 'cap. II: «not the abolition of property generally, but the abolition of bourgeois property» — https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch02.htm'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 2, seconda delle due righe sul Manifesto
+  limitations: 'Letto direttamente: il testo tedesco del 1848 e il capitolo II in inglese. Solo tramite altri: nulla. Detta senza la precisazione, la frase cambia senso: poco dopo il testo aggiunge che non vuole abolire quello che ciascuno guadagna lavorando per vivere.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C138
+  claim: Il cappotto impegnato della lettera del 27 febbraio 1852 e quello dell'esempio nel Capitale sono in tedesco la stessa parola, «Rock».
+  claim_type: fatto
+  sources:
+  - ref: Karl Marx, lettera a Engels, Londra, 27 febbraio 1852, in Marx-Engels-Gesamtausgabe (MEGA), III/5, Dietz, 1987
+    type: primaria
+    temporal_proximity: coevo
+    independence: edizione critica sul manoscritto
+    locator: 'p. 60: «aus Mangel an den im Pfandhaus untergebrachten Röcken nicht mehr ausgehe» — https://thecharnelhouse.org/wp-content/uploads/2016/02/megac2b2-iii-5-karl-marx-friedrich-engels-briefwechsel-januar-bis-august-1852-text.pdf (pdf p. 72)'
+    access: aperta
+  - ref: Karl Marx, Das Kapital, I, prima edizione, Amburgo, 1867, Deutsches Textarchiv
+    type: primaria
+    temporal_proximity: quindici anni dopo la lettera
+    independence: testo pubblicato da Marx
+    locator: 'p. 7: «Nehmen wir zwei Waaren, etwa einen Rock und 10 Ellen Leinwand» — https://www.deutschestextarchiv.de/book/download_text/marx_kapital01_1867'
+    access: aperta
+  - ref: Karl Marx, Das Kapital, I, testo tedesco corrente, zeno.org
+    type: primaria
+    temporal_proximity: edizione successiva alla prima
+    independence: stesso testo di Marx, rivisto
+    locator: 'cap. 1, § 2, pp. 55-60: «Rock» — http://www.zeno.org/Philosophie/M/Marx,+Karl/Das+Kapital/I.+Band:+Der+Produktionsprozeß+des+Kapitals/I.+Ware+und+Geld/1.+Die+Ware/2.+Doppelcharakter+der+in+den+Waren+dargestellten+Arbeit'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 3, mezza frase sul cappotto
+  limitations: 'Letto direttamente: la lettera nell''edizione critica e nell''edizione Bebel-Bernstein (Project Gutenberg 64327); il Capitale nella prima edizione e in una successiva. Solo tramite altri: nulla. Nella lettera la parola è al plurale. «Rock» era il nome comune della giacca o del soprabito da uomo: la coincidenza è nel vocabolario, e niente dice che Marx pensasse al proprio. Nel libro il cappotto arriva al § 2 del primo capitolo, non nella prima pagina, dove si scambiano grano e ferro. La tela, in tedesco, si misura in «Ellen», non in iarde: le iarde sono della traduzione inglese.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C139
+  claim: Il 24 gennaio 1878 del calendario russo (5 febbraio) Vera Zasulich sparò a Fëdor Trepov, governatore di San Pietroburgo, e lo ferì.
+  claim_type: fatto
+  sources:
+  - ref: Anatolij Koni, Vospominanija o dele Very Zasulič (Memorie sul processo di Vera Zasulich), testo russo
+    type: primaria
+    temporal_proximity: memorie scritte anni dopo
+    independence: presidente del tribunale che la giudicò; vide lei e il ferito quel giorno
+    locator: 'Koni la vede interrogata nell''anticamera di Trepov: «выстрелившая в него в упор из револьвера-бульдога» — https://ru.wikisource.org/wiki/Воспоминания_о_деле_Веры_Засулич_(Кони)'
+    access: aperta
+  - ref: Wickham Hoffman, legazione degli Stati Uniti a San Pietroburgo, dispaccio n. 32 a Evarts, 29 aprile 1878
+    type: primaria
+    temporal_proximity: coevo, tre mesi dopo
+    independence: diplomatico straniero, senza parte nel processo
+    locator: 'pp. 758-760: «General Trepoff, chief of police and governor of St. Petersburg […] shot him in the groin» — https://history.state.gov/historicaldocuments/frus1878/d445'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 5, chi è Zasulich
+  limitations: 'Letto direttamente: Koni in russo, Hoffman in inglese. Solo tramite altri: nulla; la biografia di Bergman non è stata aperta, e la Britannica ha rifiutato l''accesso. La carica era «gradonačal''nik», capo della città e della sua polizia: «governatore» è la parola di Hoffman. Trepov guarì. Lei disse di avere sparato perché lui aveva fatto frustare un detenuto che non si era tolto il cappello.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C140
+  claim: Il 31 marzo 1878 del calendario russo (12 aprile) una giuria di San Pietroburgo assolse Vera Zasulich, che non negava di avere sparato.
+  claim_type: fatto
+  sources:
+  - ref: Anatolij Koni, Vospominanija o dele Very Zasulič (Memorie sul processo di Vera Zasulich), testo russo
+    type: primaria
+    temporal_proximity: memorie scritte anni dopo, con gli atti in appendice
+    independence: presidente del tribunale che la giudicò
+    locator: '«Против первого вопроса стояло крупным почерком: "Нет, не виновна!.."»; data dell''udienza e decisione del Senato nelle appendici — https://ru.wikisource.org/wiki/Воспоминания_о_деле_Веры_Засулич_(Кони)'
+    access: aperta
+  - ref: Wickham Hoffman, legazione degli Stati Uniti a San Pietroburgo, dispaccio n. 32 a Evarts, 29 aprile 1878
+    type: primaria
+    temporal_proximity: coevo, poche settimane dopo
+    independence: diplomatico straniero, senza parte nel processo
+    locator: 'p. 759: «They acquitted her promptly and magnanimously» — https://history.state.gov/historicaldocuments/frus1878/d445'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 5, chi è Zasulich
+  limitations: 'Letto direttamente: Koni in russo, con gli atti in appendice; Hoffman in inglese. Solo tramite altri: nulla. Il Senato annullò poi il verdetto per un vizio di forma e ordinò un nuovo processo a Novgorod, ma lei era già sparita: «assolta» è giusto, «prosciolta per sempre» no.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C141
+  claim: Nel dicembre del 1917 Gramsci scrive sull'Avanti! che la rivoluzione dei bolscevichi «è la rivoluzione contro il Capitale di Carlo Marx», e che il Capitale «era, in Russia, il libro dei borghesi, più che dei proletari».
+  claim_type: citazione
+  sources:
+  - ref: Antonio Gramsci, La rivoluzione contro il «Capitale», Avanti!, dicembre 1917, testo italiano
+    type: primaria
+    temporal_proximity: coevo, poche settimane dopo
+    independence: socialista, favorevole ai bolscevichi
+    locator: 'secondo capoverso: «Essa è la rivoluzione contro il Capitale di Carlo Marx. Il Capitale di Marx era, in Russia, il libro dei borghesi, più che dei proletari» — https://www.marxists.org/italiano/gramsci/17/rivoluzionecontrocapitale.htm'
+    access: aperta
+  - ref: Giovanna Savant, recensione a Gramsci, Scritti (1910-1926), vol. 2, Scritti 1917, a cura di Leonardo Rapone, International Gramsci Journal, 2(4), 2018
+    type: secondaria
+    temporal_proximity: un secolo dopo
+    independence: studiosa; cita dall'edizione nazionale
+    locator: 'p. 113 e p. 115, nota 102: «Avanti!», 22 dicembre 1917 (ed. romana) e 24 dicembre 1917 (ed. milanese) — https://journals.uniurb.it/index.php/igj/article/download/4081/3521/15542'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 7, le parole di Gramsci
+  limitations: 'Letto direttamente: il testo italiano in una trascrizione in rete e lo studio di Savant, che ne cita altri passi. Solo tramite altri: il volume dell''edizione nazionale e la pagina del giornale. La trascrizione in rete data l''articolo 24 novembre: è un errore, l''edizione nazionale dà 22 e 24 dicembre. È un elogio, non un''accusa: i bolscevichi «non sono "marxisti", ecco tutto», ma di Marx «vivono il pensiero […] quello che non muore mai».'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C142
+  claim: Marx veniva da una famiglia ebraica, con rabbini fra gli antenati del padre e della madre; il padre si era fatto protestante e lui fu battezzato a sei anni, nel 1824.
+  claim_type: fatto
+  sources:
+  - ref: 'Boris Nicolaievsky e Otto Maenchen-Helfen, Karl Marx: Man and Fighter, traduzione inglese, 1936'
+    type: secondaria
+    temporal_proximity: quasi novant'anni dopo e oltre
+    independence: biografi con accesso ai documenti; uno dei due custodì le carte di Marx
+    locator: 'pp. 4-6: «his ancestors, on his father''s and his mother''s side alike, had been rabbis»; battesimo dei figli il 24 agosto 1824 — https://archive.org/stream/in.ernet.dli.2015.210638/2015.210638.Karl-Marx_djvu.txt'
+    access: aperta
+  - ref: 'Franz Mehring, Karl Marx: The Story of His Life, 1918, traduzione inglese'
+    type: secondaria
+    temporal_proximity: cento anni dopo la nascita
+    independence: biografo socialista; usa le carte di famiglia e la testimonianza di Eleanor Marx
+    locator: 'cap. 1: il nonno «was a Rabbi in Trier»; la madre «a Dutch Jewess»; conversione del padre nel 1824 — https://www.marxists.org/archive/mehring/1918/marx/ch01.htm'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 7, la lettera del 1862
+  limitations: 'Letto direttamente: le due biografie, in inglese. Solo tramite altri: l''atto di battesimo. Sulla data della conversione del padre le fonti divergono: fra il 1816 e il 1817 per Nicolaevsky, 1824 per Mehring. Nicolaevsky dice «his father''s and his mother''s side» parlando degli antenati del padre; per la madre di Marx i rabbini li attesta Mehring, su parola di Eleanor. La Stanford Encyclopedia, indicata dal piano, non ne parla. L''origine non spiega né attenua gli insulti della lettera (C104).'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C143
+  claim: Aleksandr Arosev, l'inviato di Mosca nella trattativa per le carte di Marx, fu arrestato nel luglio 1937, condannato a morte l'8 febbraio 1938 e fucilato il 10.
+  claim_type: data
+  sources:
+  - ref: Otkrytyj spisok (Lista aperta), scheda di Aleksandr Arosev, dalle liste di fucilazione di Mosca, Kommunarka
+    type: terziaria
+    temporal_proximity: banca dati odierna su atti del 1937-38
+    independence: dati ripresi dalle liste di fucilazione e dai libri della memoria
+    locator: '«Дата расстрела: 10 февраля 1938 г.»; condanna dell''8 febbraio, Collegio militare della Corte suprema — https://ru.openlist.wiki/Аросев_Александр_Яковлевич_(1890)'
+    access: aperta
+  - ref: Radio Svoboda, trasmissione del 22 settembre 2007 con documenti e intervento di G. Bagaturia, svoboda.org/a/413316.html
+    type: secondaria
+    temporal_proximity: quasi settant'anni dopo
+    independence: trasmissione che legge il rapporto segreto di Arosev
+    locator: «расстреляли его потом, в 38-м» — https://www.svoboda.org/a/413316.html
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 9, le fucilazioni del 1938
+  limitations: 'Letto direttamente: la scheda e la trasmissione, in russo. Solo tramite altri: il verbale e la lista di fucilazione; il libro di David-Fox non è stato aperto. L''accusa era di far parte di un''organizzazione terroristica controrivoluzionaria; la scheda dice che pesarono i suoi incontri con stranieri. Che c''entrasse la trattativa per le carte non lo dice nessuna fonte aperta. Fu riabilitato nel 1956.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C144
+  claim: Nikolaj Bucharin fu condannato a morte il 13 marzo 1938, alla fine di un grande processo pubblico a Mosca, e fucilato il 15.
+  claim_type: data
+  sources:
+  - ref: Report of Court Proceedings in the Case of the Anti-Soviet «Bloc of Rights and Trotskyites», Mosca, 1938
+    type: primaria
+    temporal_proximity: coevo
+    independence: 'resoconto ufficiale dell''accusa: vale per la sentenza, non per la colpa'
+    locator: 'sentenza del 13 marzo, p. 799 e precedenti: «to the supreme penalty — to be shot» — https://archive.org/download/reportofcourtpro000214mbp/reportofcourtpro000214mbp_djvu.txt'
+    access: aperta
+  - ref: Otkrytyj spisok (Lista aperta), scheda di Nikolaj Bucharin, dalle liste di fucilazione di Mosca, Kommunarka
+    type: terziaria
+    temporal_proximity: banca dati odierna su atti del 1937-38
+    independence: dati ripresi dalle liste di fucilazione e dai libri della memoria
+    locator: '«Дата расстрела: 15 марта 1938 г.» — https://ru.openlist.wiki/Бухарин_Николай_Иванович_(1888)'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 9, le fucilazioni del 1938
+  limitations: 'Letto direttamente: la sentenza, in inglese, e la scheda, in russo. Solo tramite altri: il verbale di esecuzione; la biografia di Cohen non è stata aperta, e la Britannica ha rifiutato l''accesso. La Corte suprema sovietica lo riabilitò nel 1988. Al processo la missione di Parigi del 1936 gli fu contata contro: in una confessione che un tribunale di Stalin gli chiedeva, dice (pp. 426-427) di avere visto Nicolaevsky e che l''impegno ufficiale gli faceva da copertura («I had a quite legitimate cover»). Le carte di Marx non le nomina, e quel contatto è uno fra molti addebiti: la trattativa non è la causa della condanna, ma nemmeno le è estranea.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato

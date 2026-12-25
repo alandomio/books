@@ -7,10 +7,144 @@
       "status": "ok",
       "summary": "ARCHITECT DONE (SCAFFOLDED)",
       "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T18:32:17+0100",
+      "phase": "researcher",
+      "status": "ok",
+      "summary": "RESEARCHER DONE (133 claims)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T18:40:17+0100",
+      "phase": "architect2",
+      "status": "ok",
+      "summary": "ARCHITECT2 DONE (113 claims cited; counterfactual: INTEGRARE)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T18:46:39+0100",
+      "phase": "sources",
+      "status": "ok",
+      "summary": "SOURCES DONE (11 entries added, 144 in the ledger); ARCHITECT2 DONE (124 claims cited; counterfactual: INTEGRARE)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T18:55:53+0100",
+      "phase": "writer1",
+      "status": "ok",
+      "summary": "WRITER1 DONE",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T18:57:40+0100",
+      "phase": "writer2",
+      "status": "ok",
+      "summary": "WRITER2 DONE (4201 -> 4195 words in the text, 1 notes)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T19:05:50+0100",
+      "phase": "adversarial",
+      "status": "ok",
+      "summary": "ADVERSARIAL PASS (0 blocking, 7 advisory, 0 claims invalidated, 4 sources inaccessible)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-25T19:10:32+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=10.0/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-25T19:12:23+0100",
+      "phase": "reviewer_verify",
+      "status": "ok",
+      "summary": "REVIEWER VERIFY PASS 10/11 criteria met; for the last pass: fatti",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-25T19:23:15+0100",
+      "phase": "book_light",
+      "status": "ok",
+      "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-25T19:26:06+0100",
+      "phase": "reader",
+      "status": "ok",
+      "summary": "READER BLOCKING (overall 8/10; 1 alta, 7 media, 2 bassa; read by GPT 6.2 Sol)",
+      "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-25T19:27:51+0100",
+      "phase": "editorial",
+      "status": "ok",
+      "summary": "LAST SUBTRACTION DONE (4195 -> 4191 words in the text, 1 notes)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-25T19:36:00+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 4 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 0, cut 0, regressed 0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-25T19:38:03+0100",
+      "phase": "reader_rescore",
+      "status": "ok",
+      "summary": "READER RE-SCORE overall 8/10 (was 8); 2 alta, 8 media, 1 bassa; read by GPT 6.2 Sol",
+      "verdict": "DONE"
     }
   ],
-  "lineage": [],
+  "ledger_additions": {
+    "at": "2026-12-25T18:46:39+0100",
+    "base": "7ad46a80cbf7828a8ed09f608de7b794ffac17a0496767e52200bc11cf7f4f10",
+    "sha": "adf61d651538ff25d8f4d1de8654ca992a0b85f7b19b7d5c5880493889f83905"
+  },
+  "lineage": [
+    {
+      "at": "2026-12-25T18:57:40+0100",
+      "by": "writer2",
+      "sha": "16799f1bd966dcd128cddfaa8c0dab1d9ede9e849deb3075c9be5974229881f9"
+    },
+    {
+      "at": "2026-12-25T19:27:51+0100",
+      "by": "cut",
+      "sha": "4a1cb4d73378a4aaf783c60e4eb084459c74f6f0bf5ada51ba6fc0ef72674665"
+    }
+  ],
   "phases": {
+    "adversarial": {
+      "at": "2026-12-25T19:05:50+0100",
+      "details": {
+        "advisory": 7,
+        "blocking": 0,
+        "findings": [],
+        "inaccessible_sources": [
+          "C138: Das Kapital 1867 in German, deutschestextarchiv.de returned a browser check page, so the word Rock in the book was not verified",
+          "C116: Pravda of 12 March 1931 read only as quoted by Trotsky",
+          "C128: minutes of 16 June 1938 read only as reported by Sanders",
+          "C57: text of the Russian censor read only as quoted by Harker"
+        ],
+        "invalidated": [],
+        "summary": "ADVERSARIAL PASS (0 blocking, 7 advisory, 0 claims invalidated, 4 sources inaccessible)"
+      },
+      "inputs": {
+        "chapter": "16799f1bd966dcd128cddfaa8c0dab1d9ede9e849deb3075c9be5974229881f9",
+        "dossier": "d0fe2942c280b98ac14b78d1b39192474c251d1f32b81ebb5e13a0d2f4904934",
+        "evidence": "adf61d651538ff25d8f4d1de8654ca992a0b85f7b19b7d5c5880493889f83905",
+        "validata": "9111d843afc1def335ccbb63ec4f675e0d2caaffe35e3f32e0bfeb620215e538"
+      },
+      "outputs": {
+        "adversarial": "6cd7b16cd0bb510476ddacb77e94e4fa639a951fe4a7a9c28b2f77c1ae310bb0"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
     "architect": {
       "at": "2026-12-24T23:29:46+0100",
       "details": {
@@ -22,11 +156,307 @@
       },
       "status": "ok",
       "verdict": "DONE"
+    },
+    "architect2": {
+      "at": "2026-12-25T18:40:17+0100",
+      "details": {
+        "counterfactual": "INTEGRARE",
+        "summary": "ARCHITECT2 DONE (124 claims cited; counterfactual: INTEGRARE)"
+      },
+      "inputs": {
+        "dossier": "d0fe2942c280b98ac14b78d1b39192474c251d1f32b81ebb5e13a0d2f4904934",
+        "evidence": "adf61d651538ff25d8f4d1de8654ca992a0b85f7b19b7d5c5880493889f83905",
+        "struttura": "fbe0219caf73e194bf4129fb73688c961d32a55826d6e8bfb89c970cf3790109"
+      },
+      "outputs": {
+        "validata": "9111d843afc1def335ccbb63ec4f675e0d2caaffe35e3f32e0bfeb620215e538"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "book_light": {
+      "at": "2026-12-25T19:23:15+0100",
+      "details": {
+        "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+        "unjustified": []
+      },
+      "inputs": {
+        "chapter": "16799f1bd966dcd128cddfaa8c0dab1d9ede9e849deb3075c9be5974229881f9"
+      },
+      "outputs": {
+        "book_note": "0a3871b59afe67be90309cf90a4b889952682adfb7211dc07ba760bbea0b7d5d",
+        "ledger_entry": "5769ae3af341b55bb8ed4eb72043b74d05a6d6a0eb925ff156470553e9f3b155"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "editor": {
+      "at": "2026-12-25T19:10:32+0100",
+      "details": {
+        "gates": {
+          "fabricated_quotes": 0,
+          "factual_errors": 0,
+          "invented_scenes": 0,
+          "misleading_attributions": 0,
+          "unresolved_adversarial_blocking": 0,
+          "unsupported_causal_conclusions": 0,
+          "unsupported_claims": 0
+        },
+        "reasons": [],
+        "score": 10.0,
+        "summary": "EDITOR PASS score=10.0/10 gates=0"
+      },
+      "inputs": {
+        "adversarial": "6cd7b16cd0bb510476ddacb77e94e4fa639a951fe4a7a9c28b2f77c1ae310bb0",
+        "chapter": "16799f1bd966dcd128cddfaa8c0dab1d9ede9e849deb3075c9be5974229881f9",
+        "dossier": "d0fe2942c280b98ac14b78d1b39192474c251d1f32b81ebb5e13a0d2f4904934",
+        "evidence": "adf61d651538ff25d8f4d1de8654ca992a0b85f7b19b7d5c5880493889f83905",
+        "validata": "9111d843afc1def335ccbb63ec4f675e0d2caaffe35e3f32e0bfeb620215e538"
+      },
+      "outputs": {},
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "editorial": {
+      "at": "2026-12-25T19:27:51+0100",
+      "details": {
+        "mode": "cut",
+        "notes": 1,
+        "summary": "LAST SUBTRACTION DONE (4195 -> 4191 words in the text, 1 notes)",
+        "words_after": 4191,
+        "words_before": 4195
+      },
+      "inputs": {
+        "dossier": "d0fe2942c280b98ac14b78d1b39192474c251d1f32b81ebb5e13a0d2f4904934",
+        "evidence": "adf61d651538ff25d8f4d1de8654ca992a0b85f7b19b7d5c5880493889f83905",
+        "reader_review": "17a9c2ce92210b18f54a87e8f1e096f5f0491b58550d3834ca2257934dbcc4ba",
+        "validata": "9111d843afc1def335ccbb63ec4f675e0d2caaffe35e3f32e0bfeb620215e538"
+      },
+      "outputs": {
+        "chapter": "4a1cb4d73378a4aaf783c60e4eb084459c74f6f0bf5ada51ba6fc0ef72674665"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "editorial_check": {
+      "at": "2026-12-25T19:36:00+0100",
+      "details": {
+        "advisory": 4,
+        "blocking": 0,
+        "findings": [],
+        "inaccessible_sources": [],
+        "invalidated": [],
+        "locked_findings": {},
+        "summary": "EDITORIAL CHECK PASS (0 blocking, 4 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
+      },
+      "inputs": {
+        "approved_text": "16799f1bd966dcd128cddfaa8c0dab1d9ede9e849deb3075c9be5974229881f9",
+        "chapter": "4a1cb4d73378a4aaf783c60e4eb084459c74f6f0bf5ada51ba6fc0ef72674665",
+        "dossier": "d0fe2942c280b98ac14b78d1b39192474c251d1f32b81ebb5e13a0d2f4904934",
+        "evidence": "adf61d651538ff25d8f4d1de8654ca992a0b85f7b19b7d5c5880493889f83905",
+        "locked_findings": "24a32c2585a8ba576c92c72823c0a3365efdf9d0b43c15abe625f4a9cbb894ff",
+        "validata": "9111d843afc1def335ccbb63ec4f675e0d2caaffe35e3f32e0bfeb620215e538"
+      },
+      "outputs": {
+        "editorial_check": "e61d1d0e37ef1698e48904cdac1c338f1cef5834f30ccf0d3bcdee883f51cc77"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "reader": {
+      "at": "2026-12-25T19:26:06+0100",
+      "details": {
+        "blocking": 8,
+        "gravity": {
+          "alta": 1,
+          "bassa": 2,
+          "media": 7
+        },
+        "invalidated": [],
+        "scores": {
+          "chiarezza": 7.0,
+          "complessivo": 8.0,
+          "conclusione": 8.0,
+          "densita": 7.0,
+          "incipit": 9.0,
+          "persona": 9.0,
+          "ritmo": 8.0,
+          "struttura": 7.0,
+          "voce": 9.0
+        },
+        "summary": "READER BLOCKING (overall 8/10; 1 alta, 7 media, 2 bassa; read by GPT 6.2 Sol)"
+      },
+      "inputs": {
+        "chapter": "16799f1bd966dcd128cddfaa8c0dab1d9ede9e849deb3075c9be5974229881f9"
+      },
+      "outputs": {
+        "reader_check": "17a9c2ce92210b18f54a87e8f1e096f5f0491b58550d3834ca2257934dbcc4ba"
+      },
+      "status": "ok",
+      "verdict": "BLOCKING"
+    },
+    "reader_rescore": {
+      "at": "2026-12-25T19:38:03+0100",
+      "details": {
+        "gravity": {
+          "alta": 2,
+          "bassa": 1,
+          "media": 8
+        },
+        "scores": {
+          "chiarezza": 7.0,
+          "complessivo": 8.0,
+          "conclusione": 7.0,
+          "densita": 7.0,
+          "incipit": 9.0,
+          "persona": 9.0,
+          "ritmo": 8.0,
+          "struttura": 7.0,
+          "voce": 9.0
+        },
+        "scores_before": {
+          "chiarezza": 7.0,
+          "complessivo": 8.0,
+          "conclusione": 8.0,
+          "densita": 7.0,
+          "incipit": 9.0,
+          "persona": 9.0,
+          "ritmo": 8.0,
+          "struttura": 7.0,
+          "voce": 9.0
+        },
+        "summary": "READER RE-SCORE overall 8/10 (was 8); 2 alta, 8 media, 1 bassa; read by GPT 6.2 Sol"
+      },
+      "inputs": {
+        "chapter": "4a1cb4d73378a4aaf783c60e4eb084459c74f6f0bf5ada51ba6fc0ef72674665"
+      },
+      "outputs": {
+        "reader_score": "86806720fd8349635f4c9aa61eceaf08aa7cf5b544b9e086c7934f097da6211f"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "researcher": {
+      "at": "2026-12-25T18:32:17+0100",
+      "details": {
+        "claims": 133,
+        "summary": "RESEARCHER DONE (133 claims)"
+      },
+      "inputs": {
+        "invalidated": "absent",
+        "struttura": "fbe0219caf73e194bf4129fb73688c961d32a55826d6e8bfb89c970cf3790109"
+      },
+      "outputs": {
+        "dossier": "d0fe2942c280b98ac14b78d1b39192474c251d1f32b81ebb5e13a0d2f4904934",
+        "evidence": "adf61d651538ff25d8f4d1de8654ca992a0b85f7b19b7d5c5880493889f83905"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "reviewer_verify": {
+      "at": "2026-12-25T19:12:23+0100",
+      "details": {
+        "changed": false,
+        "criteria": {
+          "apertura": "soddisfatto",
+          "arco": "soddisfatto",
+          "concetti": "soddisfatto",
+          "contratto": "soddisfatto",
+          "controfattuale": "soddisfatto",
+          "fatti": "in_parte",
+          "identita": "soddisfatto",
+          "ironia": "soddisfatto",
+          "note": "soddisfatto",
+          "progresso": "soddisfatto",
+          "protagonista": "soddisfatto"
+        },
+        "summary": "REVIEWER VERIFY PASS 10/11 criteria met; for the last pass: fatti"
+      },
+      "inputs": {
+        "chapter": "16799f1bd966dcd128cddfaa8c0dab1d9ede9e849deb3075c9be5974229881f9",
+        "evidence": "adf61d651538ff25d8f4d1de8654ca992a0b85f7b19b7d5c5880493889f83905",
+        "validata": "9111d843afc1def335ccbb63ec4f675e0d2caaffe35e3f32e0bfeb620215e538"
+      },
+      "outputs": {
+        "review_verify": "615464d2b651e016ab13449da0e2c39a62a5c31038689bcce6c73706c43dbf64"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "writer1": {
+      "at": "2026-12-25T18:55:53+0100",
+      "details": {
+        "summary": "WRITER1 DONE"
+      },
+      "inputs": {
+        "dossier": "d0fe2942c280b98ac14b78d1b39192474c251d1f32b81ebb5e13a0d2f4904934",
+        "evidence": "adf61d651538ff25d8f4d1de8654ca992a0b85f7b19b7d5c5880493889f83905",
+        "validata": "9111d843afc1def335ccbb63ec4f675e0d2caaffe35e3f32e0bfeb620215e538"
+      },
+      "outputs": {
+        "draft": "f6b55c132a3364108c8416fa51a71bfc412e30041ba4bff998359b018645bc6b"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "writer2": {
+      "at": "2026-12-25T18:57:40+0100",
+      "details": {
+        "summary": "WRITER2 DONE (4201 -> 4195 words in the text, 1 notes)"
+      },
+      "inputs": {
+        "draft": "f6b55c132a3364108c8416fa51a71bfc412e30041ba4bff998359b018645bc6b"
+      },
+      "outputs": {
+        "chapter": "16799f1bd966dcd128cddfaa8c0dab1d9ede9e849deb3075c9be5974229881f9",
+        "glossary_entry": "absent"
+      },
+      "status": "ok",
+      "verdict": "DONE"
     }
   },
   "produced": {
+    "adversarial": [
+      "6cd7b16cd0bb510476ddacb77e94e4fa639a951fe4a7a9c28b2f77c1ae310bb0"
+    ],
+    "book_note": [
+      "0a3871b59afe67be90309cf90a4b889952682adfb7211dc07ba760bbea0b7d5d"
+    ],
+    "chapter": [
+      "16799f1bd966dcd128cddfaa8c0dab1d9ede9e849deb3075c9be5974229881f9",
+      "4a1cb4d73378a4aaf783c60e4eb084459c74f6f0bf5ada51ba6fc0ef72674665"
+    ],
+    "dossier": [
+      "d0fe2942c280b98ac14b78d1b39192474c251d1f32b81ebb5e13a0d2f4904934"
+    ],
+    "draft": [
+      "f6b55c132a3364108c8416fa51a71bfc412e30041ba4bff998359b018645bc6b"
+    ],
+    "editorial_check": [
+      "e61d1d0e37ef1698e48904cdac1c338f1cef5834f30ccf0d3bcdee883f51cc77"
+    ],
+    "evidence": [
+      "7ad46a80cbf7828a8ed09f608de7b794ffac17a0496767e52200bc11cf7f4f10",
+      "adf61d651538ff25d8f4d1de8654ca992a0b85f7b19b7d5c5880493889f83905"
+    ],
+    "ledger_entry": [
+      "5769ae3af341b55bb8ed4eb72043b74d05a6d6a0eb925ff156470553e9f3b155"
+    ],
+    "reader_check": [
+      "17a9c2ce92210b18f54a87e8f1e096f5f0491b58550d3834ca2257934dbcc4ba"
+    ],
+    "reader_score": [
+      "86806720fd8349635f4c9aa61eceaf08aa7cf5b544b9e086c7934f097da6211f"
+    ],
+    "review_verify": [
+      "615464d2b651e016ab13449da0e2c39a62a5c31038689bcce6c73706c43dbf64"
+    ],
     "struttura": [
       "fbe0219caf73e194bf4129fb73688c961d32a55826d6e8bfb89c970cf3790109"
+    ],
+    "validata": [
+      "c19ac0b40ee86ba1481d98d1998bb486dc443e455e79cb0e964731e163e274b1",
+      "9111d843afc1def335ccbb63ec4f675e0d2caaffe35e3f32e0bfeb620215e538"
     ]
   },
   "schema_version": 1

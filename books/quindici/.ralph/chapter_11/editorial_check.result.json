@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "chapter": "11",
+  "phase": "editorial_check",
+  "input_sha256": "fc4086ebf181da26fb68f3e6ca56d95408cea476d211babe21de70ba437d1811",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 4,
+  "findings_by_class": {
+    "manuscript_error": 0,
+    "dossier_misreading": 0,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C39: Marx to Engels, 31 March 1851: he is interrupted before explaining the 'mystère'; the new wording holds",
+    "C13, C32: Marx to Kugelmann, 28 December 1862: second part finished save the fair copy, railway post, handwriting; holds",
+    "C80: The Civil War in France, ch. 5: councillors by universal suffrage, revocable at short terms; holds",
+    "C65: Zasulich to Marx, 16 February 1881: decades and centuries, holds; written from Geneva, see A-01",
+    "C68, C69: Marx to Zasulich, 8 March 1881, French text: expropriation of the cultivators, restricted to Western Europe; holds; 'point d'appui' is conditional, see A-02",
+    "C72: 1882 preface to the Manifesto: the condition of a revolution in the West, absent from the letter; holds",
+    "C64: Konspekt, MEW 18, pp. 632-633: 'so daß der Bauer von selbst ökonomisch dazu kommt'; the new wording holds, the ledger omits it",
+    "C76: Rubel 1947: Marxists two years after the letter, 1884 preface; holds",
+    "C101: 1894 report on the bookbinders' library: first volume of Capital, 4 loans; holds",
+    "C37: Andersen, The Freyberger Letter: Bernstein dismissed it as a fiction; holds",
+    "C109, C110: Markevich, Naumenko and Qian: 5 to 10.8 million, Kazakhstan 1 to 1.5 million; holds",
+    "C111: Meng, Qian and Yared: collectivization, state procurement, 16.5 to 45 million; holds",
+    "C115: testimony of Rubin's sister: Suzdal, nights of 28 and 29 January 1931, sealed envelope that never existed; holds",
+    "C120, C121: Arosev's report on svoboda.org and Sanders, p. 171: suspicion that Posthumus was an agent of Hitler's secret police; holds",
+    "C123, C124, C125, C126, C127, C128: Sanders 2019, pp. 172-174, read in the Wayback Machine copy of the OAPEN PDF: notes, offers, contract, meeting of 16 June 1938 and its reason; holds"
+  ],
+  "inaccessible_sources": [],
+  "invalidated_claims": [],
+  "locked_findings": {},
+  "findings": []
+}

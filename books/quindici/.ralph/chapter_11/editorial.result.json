@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "chapter": "11",
+  "phase": "editorial",
+  "input_sha256": "77254f0f3fadf52c4a427c2a9a79e59eaa8c0e43f58d408f42b899d0c50c4a1a",
+  "verdict": "DONE",
+  "outcomes": {
+    "A-01": "accettato: il motivo ora è quello del verbale; le ultime parole del capitolo restano",
+    "A-02": "accettato",
+    "A-03": "accettato",
+    "A-04": "accettato",
+    "A-05": "accettato",
+    "A-06": "accettato",
+    "A-07": "accettato",
+    "V11-01": "accettato, in entrambe le frasi",
+    "R-01": "accettato: detto chi decide del grano e lo scarto con la lettera; tolto «un'altra volta»",
+    "R-02": "accettato",
+    "R-03": "accettato",
+    "R-04": "accettato: Parigi ripresa in poche parole, 1871 e 1875 separati",
+    "R-05": "accettato: si riparte dall'istituto, insieme ad A-02",
+    "R-06": "accettato in parte: tolte Copenaghen e due cifre; restano il sospetto di Arosev e l'università americana, che riprendono il motivo della spia e fanno sorridere",
+    "R-07": "accettato: tolta la scadenza del 1860",
+    "R-08": "accettato in parte: la lettera non spiega il «mystère», e ora si dice; il dubbio sulla paternità era già nella frase che la nomina; nota accorciata",
+    "R-09": "accettato",
+    "R-10": "accettato"
+  }
+}

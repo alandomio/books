@@ -1,0 +1,293 @@
+- claim_id: C134
+  claim: 'Prima di arrivare a Londra Marx fu messo alla porta da tre paesi: la Francia (gennaio 1845), il Belgio (marzo 1848) e la Prussia (maggio 1849, da Colonia, dove dirigeva un giornale). Nell''estate del 1849 la Francia lo mandò via da Parigi una seconda volta.'
+  claim_type: fatto
+  sources:
+  - ref: Provvedimento di espulsione pubblicato nella Neue Rheinische Zeitung, n. 301, maggio 1849, traduzione inglese
+    type: primaria
+    temporal_proximity: coevo
+    independence: riporta il testo dell'ordine del governo prussiano; il giornale è quello di Marx
+    locator: «he is ordered to leave them within 24 hours», Colonia, 11 maggio 1849, consegnato il 16 — https://www.marxists.org/archive/marx/works/1849/05/19c.htm
+    access: aperta
+  - ref: Karl Marx, lettera al direttore della Réforme, Parigi, 8 marzo 1848, traduzione inglese
+    type: primaria
+    temporal_proximity: coevo, pochi giorni dopo
+    independence: racconta l'espulso
+    locator: «an order to leave the kingdom of Belgium within twenty-four hours»; ricorda anche le carte avute da Duchâtel «in expelling me from France» — https://www.marxists.org/archive/marx/works/1848/03/08.htm
+    access: aperta
+  - ref: 'Boris Nicolaievsky e Otto Maenchen-Helfen, Karl Marx: Man and Fighter, traduzione inglese, 1936'
+    type: secondaria
+    temporal_proximity: quasi novant'anni dopo e oltre
+    independence: biografi con accesso ai documenti; uno dei due custodì le carte di Marx
+    locator: pp. 83-84 (Francia, ordine dell'11 gennaio 1845), 144 (Belgio, 3 marzo 1848), 195-196 (Prussia, 16 maggio 1849), 203 (Parigi, ordine del 19 luglio 1849) — https://archive.org/stream/in.ernet.dli.2015.210638/2015.210638.Karl-Marx_djvu.txt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 1, presentazione di Marx
+  limitations: 'Letto direttamente: l''ordine prussiano e la lettera alla Réforme, in inglese; Nicolaevsky e Maenchen-Helfen, in inglese. Solo tramite altri: gli ordini francesi del 1845 e del 1849 e quello belga, che non sono stati aperti. «Mezza Europa» è un''iperbole: i paesi sono tre. Nel 1849 la Francia lo mandava nel Morbihan, in Bretagna, non fuori dai confini: fu lui a scegliere di andarsene. Aveva rinunciato alla cittadinanza prussiana nel dicembre 1845: fu cacciato da Colonia come straniero. La Stanford Encyclopedia, indicata dal piano, oggi non ha una parte biografica.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C135
+  claim: Marx si trasferì a Londra alla fine di agosto del 1849.
+  claim_type: data
+  sources:
+  - ref: Karl Marx, lettera a Engels, Parigi, 23 agosto 1849, traduzione inglese, MECW 38
+    type: primaria
+    temporal_proximity: coevo, il giorno prima della partenza
+    independence: scrive l'interessato
+    locator: 'p. 212: «hence I must go to London, and that tomorrow» — https://www.marxists.org/archive/marx/works/1849/letters/49_08_23.htm'
+    access: aperta
+  - ref: 'Boris Nicolaievsky e Otto Maenchen-Helfen, Karl Marx: Man and Fighter, traduzione inglese, 1936'
+    type: secondaria
+    temporal_proximity: quasi novant'anni dopo e oltre
+    independence: biografi con accesso ai documenti; uno dei due custodì le carte di Marx
+    locator: 'p. 203: «Marx crossed the Channel on August 24, 1849, and his wife followed on September 15» — https://archive.org/stream/in.ernet.dli.2015.210638/2015.210638.Karl-Marx_djvu.txt'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 1, presentazione di Marx
+  limitations: 'Letto direttamente: la lettera, in inglese; Nicolaevsky e Maenchen-Helfen. Solo tramite altri: il giorno esatto della traversata, che la lettera annuncia e i biografi danno per avvenuta. Non era la prima volta a Londra: c''era già stato due volte. Jenny e i figli lo raggiunsero a settembre.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C136
+  claim: Il Manifesto sostiene che la storia di ogni società è storia di lotte di classi, che la borghesia ha rivoluzionato il mondo e così facendo ha prodotto gli operai che la seppelliranno, e che la loro vittoria è inevitabile.
+  claim_type: interpretazione
+  sources:
+  - ref: Karl Marx e Friedrich Engels, Manifest der Kommunistischen Partei, 1848, testo tedesco
+    type: primaria
+    temporal_proximity: coevo
+    independence: è il testo stesso, scritto dagli autori per la Lega dei comunisti
+    locator: 'cap. I: «Die Geschichte aller bisherigen Gesellschaft ist die Geschichte von Klassenkämpfen» — https://de.wikisource.org/wiki/Manifest_der_Kommunistischen_Partei_(1848)'
+    access: aperta
+  - ref: Karl Marx e Friedrich Engels, Manifesto of the Communist Party, traduzione inglese del 1888
+    type: primaria
+    temporal_proximity: quarant'anni dopo il testo
+    independence: traduzione rivista da Engels
+    locator: 'cap. I: «The bourgeoisie, historically, has played a most revolutionary part»; «its own grave-diggers. Its fall and the victory of the proletariat are equally inevitable» — https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm'
+    access: aperta
+  - ref: Friedrich Engels, prefazione all'edizione tedesca del 1883, traduzione inglese
+    type: primaria
+    temporal_proximity: trentacinque anni dopo
+    independence: parla uno dei due autori, dopo la morte dell'altro
+    locator: «all history has been a history of class struggles» — https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 2, prima delle due righe sul Manifesto
+  limitations: 'Letto direttamente: il testo tedesco del 1848, il capitolo I in inglese, la prefazione del 1883 in inglese. Solo tramite altri: nulla. Il riassunto è nostro. È quello che il testo afferma, non un fatto. «Inevitabile» è parola sua, ed è del 1848: nella lettera del 1881 Marx restringe (C68). Engels, nel 1883, toglie dalla regola la terra comune delle origini.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C137
+  claim: Il Manifesto riassume il programma dei comunisti in una frase, l'abolizione della proprietà privata, e precisa che intende quella borghese, non la proprietà in generale.
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx e Friedrich Engels, Manifest der Kommunistischen Partei, 1848, testo tedesco
+    type: primaria
+    temporal_proximity: coevo
+    independence: è il testo stesso, scritto dagli autori per la Lega dei comunisti
+    locator: 'cap. II: «nicht die Abschaffung des Eigenthums überhaupt, sondern die Abschaffung des bürgerlichen Eigenthums»; «Aufhebung des Privat-Eigenthums» — https://de.wikisource.org/wiki/Manifest_der_Kommunistischen_Partei_(1848)'
+    access: aperta
+  - ref: Karl Marx e Friedrich Engels, Manifesto of the Communist Party, traduzione inglese del 1888
+    type: primaria
+    temporal_proximity: quarant'anni dopo il testo
+    independence: traduzione rivista da Engels
+    locator: 'cap. II: «not the abolition of property generally, but the abolition of bourgeois property» — https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch02.htm'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 2, seconda delle due righe sul Manifesto
+  limitations: 'Letto direttamente: il testo tedesco del 1848 e il capitolo II in inglese. Solo tramite altri: nulla. Detta senza la precisazione, la frase cambia senso: poco dopo il testo aggiunge che non vuole abolire quello che ciascuno guadagna lavorando per vivere.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C138
+  claim: Il cappotto impegnato della lettera del 27 febbraio 1852 e quello dell'esempio nel Capitale sono in tedesco la stessa parola, «Rock».
+  claim_type: fatto
+  sources:
+  - ref: Karl Marx, lettera a Engels, Londra, 27 febbraio 1852, in Marx-Engels-Gesamtausgabe (MEGA), III/5, Dietz, 1987
+    type: primaria
+    temporal_proximity: coevo
+    independence: edizione critica sul manoscritto
+    locator: 'p. 60: «aus Mangel an den im Pfandhaus untergebrachten Röcken nicht mehr ausgehe» — https://thecharnelhouse.org/wp-content/uploads/2016/02/megac2b2-iii-5-karl-marx-friedrich-engels-briefwechsel-januar-bis-august-1852-text.pdf (pdf p. 72)'
+    access: aperta
+  - ref: Karl Marx, Das Kapital, I, prima edizione, Amburgo, 1867, Deutsches Textarchiv
+    type: primaria
+    temporal_proximity: quindici anni dopo la lettera
+    independence: testo pubblicato da Marx
+    locator: 'p. 7: «Nehmen wir zwei Waaren, etwa einen Rock und 10 Ellen Leinwand» — https://www.deutschestextarchiv.de/book/download_text/marx_kapital01_1867'
+    access: aperta
+  - ref: Karl Marx, Das Kapital, I, testo tedesco corrente, zeno.org
+    type: primaria
+    temporal_proximity: edizione successiva alla prima
+    independence: stesso testo di Marx, rivisto
+    locator: 'cap. 1, § 2, pp. 55-60: «Rock» — http://www.zeno.org/Philosophie/M/Marx,+Karl/Das+Kapital/I.+Band:+Der+Produktionsprozeß+des+Kapitals/I.+Ware+und+Geld/1.+Die+Ware/2.+Doppelcharakter+der+in+den+Waren+dargestellten+Arbeit'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 3, mezza frase sul cappotto
+  limitations: 'Letto direttamente: la lettera nell''edizione critica e nell''edizione Bebel-Bernstein (Project Gutenberg 64327); il Capitale nella prima edizione e in una successiva. Solo tramite altri: nulla. Nella lettera la parola è al plurale. «Rock» era il nome comune della giacca o del soprabito da uomo: la coincidenza è nel vocabolario, e niente dice che Marx pensasse al proprio. Nel libro il cappotto arriva al § 2 del primo capitolo, non nella prima pagina, dove si scambiano grano e ferro. La tela, in tedesco, si misura in «Ellen», non in iarde: le iarde sono della traduzione inglese.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C139
+  claim: Il 24 gennaio 1878 del calendario russo (5 febbraio) Vera Zasulich sparò a Fëdor Trepov, governatore di San Pietroburgo, e lo ferì.
+  claim_type: fatto
+  sources:
+  - ref: Anatolij Koni, Vospominanija o dele Very Zasulič (Memorie sul processo di Vera Zasulich), testo russo
+    type: primaria
+    temporal_proximity: memorie scritte anni dopo
+    independence: presidente del tribunale che la giudicò; vide lei e il ferito quel giorno
+    locator: 'Koni la vede interrogata nell''anticamera di Trepov: «выстрелившая в него в упор из револьвера-бульдога» — https://ru.wikisource.org/wiki/Воспоминания_о_деле_Веры_Засулич_(Кони)'
+    access: aperta
+  - ref: Wickham Hoffman, legazione degli Stati Uniti a San Pietroburgo, dispaccio n. 32 a Evarts, 29 aprile 1878
+    type: primaria
+    temporal_proximity: coevo, tre mesi dopo
+    independence: diplomatico straniero, senza parte nel processo
+    locator: 'pp. 758-760: «General Trepoff, chief of police and governor of St. Petersburg […] shot him in the groin» — https://history.state.gov/historicaldocuments/frus1878/d445'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 5, chi è Zasulich
+  limitations: 'Letto direttamente: Koni in russo, Hoffman in inglese. Solo tramite altri: nulla; la biografia di Bergman non è stata aperta, e la Britannica ha rifiutato l''accesso. La carica era «gradonačal''nik», capo della città e della sua polizia: «governatore» è la parola di Hoffman. Trepov guarì. Lei disse di avere sparato perché lui aveva fatto frustare un detenuto che non si era tolto il cappello.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C140
+  claim: Il 31 marzo 1878 del calendario russo (12 aprile) una giuria di San Pietroburgo assolse Vera Zasulich, che non negava di avere sparato.
+  claim_type: fatto
+  sources:
+  - ref: Anatolij Koni, Vospominanija o dele Very Zasulič (Memorie sul processo di Vera Zasulich), testo russo
+    type: primaria
+    temporal_proximity: memorie scritte anni dopo, con gli atti in appendice
+    independence: presidente del tribunale che la giudicò
+    locator: '«Против первого вопроса стояло крупным почерком: "Нет, не виновна!.."»; data dell''udienza e decisione del Senato nelle appendici — https://ru.wikisource.org/wiki/Воспоминания_о_деле_Веры_Засулич_(Кони)'
+    access: aperta
+  - ref: Wickham Hoffman, legazione degli Stati Uniti a San Pietroburgo, dispaccio n. 32 a Evarts, 29 aprile 1878
+    type: primaria
+    temporal_proximity: coevo, poche settimane dopo
+    independence: diplomatico straniero, senza parte nel processo
+    locator: 'p. 759: «They acquitted her promptly and magnanimously» — https://history.state.gov/historicaldocuments/frus1878/d445'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 5, chi è Zasulich
+  limitations: 'Letto direttamente: Koni in russo, con gli atti in appendice; Hoffman in inglese. Solo tramite altri: nulla. Il Senato annullò poi il verdetto per un vizio di forma e ordinò un nuovo processo a Novgorod, ma lei era già sparita: «assolta» è giusto, «prosciolta per sempre» no.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C141
+  claim: Nel dicembre del 1917 Gramsci scrive sull'Avanti! che la rivoluzione dei bolscevichi «è la rivoluzione contro il Capitale di Carlo Marx», e che il Capitale «era, in Russia, il libro dei borghesi, più che dei proletari».
+  claim_type: citazione
+  sources:
+  - ref: Antonio Gramsci, La rivoluzione contro il «Capitale», Avanti!, dicembre 1917, testo italiano
+    type: primaria
+    temporal_proximity: coevo, poche settimane dopo
+    independence: socialista, favorevole ai bolscevichi
+    locator: 'secondo capoverso: «Essa è la rivoluzione contro il Capitale di Carlo Marx. Il Capitale di Marx era, in Russia, il libro dei borghesi, più che dei proletari» — https://www.marxists.org/italiano/gramsci/17/rivoluzionecontrocapitale.htm'
+    access: aperta
+  - ref: Giovanna Savant, recensione a Gramsci, Scritti (1910-1926), vol. 2, Scritti 1917, a cura di Leonardo Rapone, International Gramsci Journal, 2(4), 2018
+    type: secondaria
+    temporal_proximity: un secolo dopo
+    independence: studiosa; cita dall'edizione nazionale
+    locator: 'p. 113 e p. 115, nota 102: «Avanti!», 22 dicembre 1917 (ed. romana) e 24 dicembre 1917 (ed. milanese) — https://journals.uniurb.it/index.php/igj/article/download/4081/3521/15542'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 7, le parole di Gramsci
+  limitations: 'Letto direttamente: il testo italiano in una trascrizione in rete e lo studio di Savant, che ne cita altri passi. Solo tramite altri: il volume dell''edizione nazionale e la pagina del giornale. La trascrizione in rete data l''articolo 24 novembre: è un errore, l''edizione nazionale dà 22 e 24 dicembre. È un elogio, non un''accusa: i bolscevichi «non sono "marxisti", ecco tutto», ma di Marx «vivono il pensiero […] quello che non muore mai».'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C142
+  claim: Marx veniva da una famiglia ebraica, con rabbini fra gli antenati del padre e della madre; il padre si era fatto protestante e lui fu battezzato a sei anni, nel 1824.
+  claim_type: fatto
+  sources:
+  - ref: 'Boris Nicolaievsky e Otto Maenchen-Helfen, Karl Marx: Man and Fighter, traduzione inglese, 1936'
+    type: secondaria
+    temporal_proximity: quasi novant'anni dopo e oltre
+    independence: biografi con accesso ai documenti; uno dei due custodì le carte di Marx
+    locator: 'pp. 4-6: «his ancestors, on his father''s and his mother''s side alike, had been rabbis»; battesimo dei figli il 24 agosto 1824 — https://archive.org/stream/in.ernet.dli.2015.210638/2015.210638.Karl-Marx_djvu.txt'
+    access: aperta
+  - ref: 'Franz Mehring, Karl Marx: The Story of His Life, 1918, traduzione inglese'
+    type: secondaria
+    temporal_proximity: cento anni dopo la nascita
+    independence: biografo socialista; usa le carte di famiglia e la testimonianza di Eleanor Marx
+    locator: 'cap. 1: il nonno «was a Rabbi in Trier»; la madre «a Dutch Jewess»; conversione del padre nel 1824 — https://www.marxists.org/archive/mehring/1918/marx/ch01.htm'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 7, la lettera del 1862
+  limitations: 'Letto direttamente: le due biografie, in inglese. Solo tramite altri: l''atto di battesimo. Sulla data della conversione del padre le fonti divergono: fra il 1816 e il 1817 per Nicolaevsky, 1824 per Mehring. Nicolaevsky dice «his father''s and his mother''s side» parlando degli antenati del padre; per la madre di Marx i rabbini li attesta Mehring, su parola di Eleanor. La Stanford Encyclopedia, indicata dal piano, non ne parla. L''origine non spiega né attenua gli insulti della lettera (C104).'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C143
+  claim: Aleksandr Arosev, l'inviato di Mosca nella trattativa per le carte di Marx, fu arrestato nel luglio 1937, condannato a morte l'8 febbraio 1938 e fucilato il 10.
+  claim_type: data
+  sources:
+  - ref: Otkrytyj spisok (Lista aperta), scheda di Aleksandr Arosev, dalle liste di fucilazione di Mosca, Kommunarka
+    type: terziaria
+    temporal_proximity: banca dati odierna su atti del 1937-38
+    independence: dati ripresi dalle liste di fucilazione e dai libri della memoria
+    locator: '«Дата расстрела: 10 февраля 1938 г.»; condanna dell''8 febbraio, Collegio militare della Corte suprema — https://ru.openlist.wiki/Аросев_Александр_Яковлевич_(1890)'
+    access: aperta
+  - ref: Radio Svoboda, trasmissione del 22 settembre 2007 con documenti e intervento di G. Bagaturia, svoboda.org/a/413316.html
+    type: secondaria
+    temporal_proximity: quasi settant'anni dopo
+    independence: trasmissione che legge il rapporto segreto di Arosev
+    locator: «расстреляли его потом, в 38-м» — https://www.svoboda.org/a/413316.html
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 9, le fucilazioni del 1938
+  limitations: 'Letto direttamente: la scheda e la trasmissione, in russo. Solo tramite altri: il verbale e la lista di fucilazione; il libro di David-Fox non è stato aperto. L''accusa era di far parte di un''organizzazione terroristica controrivoluzionaria; la scheda dice che pesarono i suoi incontri con stranieri. Che c''entrasse la trattativa per le carte non lo dice nessuna fonte aperta. Fu riabilitato nel 1956.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C144
+  claim: Nikolaj Bucharin fu condannato a morte il 13 marzo 1938, alla fine di un grande processo pubblico a Mosca, e fucilato il 15.
+  claim_type: data
+  sources:
+  - ref: Report of Court Proceedings in the Case of the Anti-Soviet «Bloc of Rights and Trotskyites», Mosca, 1938
+    type: primaria
+    temporal_proximity: coevo
+    independence: 'resoconto ufficiale dell''accusa: vale per la sentenza, non per la colpa'
+    locator: 'sentenza del 13 marzo, p. 799 e precedenti: «to the supreme penalty — to be shot» — https://archive.org/download/reportofcourtpro000214mbp/reportofcourtpro000214mbp_djvu.txt'
+    access: aperta
+  - ref: Otkrytyj spisok (Lista aperta), scheda di Nikolaj Bucharin, dalle liste di fucilazione di Mosca, Kommunarka
+    type: terziaria
+    temporal_proximity: banca dati odierna su atti del 1937-38
+    independence: dati ripresi dalle liste di fucilazione e dai libri della memoria
+    locator: '«Дата расстрела: 15 марта 1938 г.» — https://ru.openlist.wiki/Бухарин_Николай_Иванович_(1888)'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: beat 9, le fucilazioni del 1938
+  limitations: 'Letto direttamente: la sentenza, in inglese, e la scheda, in russo. Solo tramite altri: il verbale di esecuzione; la biografia di Cohen non è stata aperta, e la Britannica ha rifiutato l''accesso. La Corte suprema sovietica lo riabilitò nel 1988. Al processo la missione di Parigi del 1936 gli fu contata contro: in una confessione che un tribunale di Stalin gli chiedeva, dice (pp. 426-427) di avere visto Nicolaevsky e che l''impegno ufficiale gli faceva da copertura («I had a quite legitimate cover»). Le carte di Marx non le nomina, e quel contatto è uno fra molti addebiti: la trattativa non è la causa della condanna, ma nemmeno le è estranea.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
