@@ -1,0 +1,29 @@
+# Capitolo 3: i punti accettati della revisione critica (REG-114), messi senza un nuovo giro di controlli (REG-129).
+edits:
+- decision: REG-114
+  find: "come mai obblighi loro a vivere da ebrei?"
+  replace: "come mai obblighi loro a vivere da ebrei? Ordini, Cefa, non ne aveva dati. Ma chi voleva tornare a tavola con lui, ormai, doveva mangiare come lui."
+- decision: REG-114
+  find: "Poi arrivarono alcuni da parte di Giacomo."
+  replace: "Poi arrivarono alcuni da Giacomo."
+- decision: REG-114
+  find: "Erode Antipa, che governava la Galilea all'ombra di Roma, temette una rivolta e lo fece uccidere."
+  replace: "Erode Antipa, che governava la Galilea all'ombra di Roma, temette una rivolta, a quanto racconta uno storico ebreo, e lo fece uccidere."
+- decision: REG-114
+  find: "Accettava inviti da chiunque, dagli esattori dei dazi, che non erano simpatici a nessuno, e da quelli che il paese chiamava peccatori."
+  replace: "Accettava inviti da chiunque, dagli esattori dei dazi, che non erano simpatici a nessuno, e da quelli che il paese chiamava peccatori. A chi gliene chiedeva conto rispondeva che del medico hanno bisogno i malati, non i sani."
+- decision: REG-114
+  find: "Citava il profeta Isaia: la casa di Dio sarà chiamata casa di preghiera «per tutte le nazioni»."
+  replace: "Citava il profeta Isaia: la casa di Dio sarà chiamata casa di preghiera «per tutte le nazioni». Voi, aggiunse, ne avete fatto un covo di banditi."
+- decision: REG-114
+  find: "Che ne fossero convinti, e che lo siano stati presto, è sicuro."
+  replace: "Che fra i suoi lo si credesse, e presto, è sicuro."
+- decision: REG-114
+  find: "L'ultimo della lista era anche il meno prevedibile. Era un fariseo"
+  replace: "Paolo, l'ultimo della lista, era anche il meno prevedibile. Era un fariseo"
+- decision: REG-114
+  find: "Restava il modo di fissare la data. Molte chiese d'Oriente la regolavano ancora sulla Pasqua degli ebrei, e dovevano smettere."
+  replace: "Restava il modo di fissare la data. Era la festa dei cristiani, ma molte chiese d'Oriente la regolavano ancora sulla Pasqua degli ebrei, e dovevano smettere."
+- decision: REG-114
+  find: "La festa di cui fissava il giorno ricorda la passione di Gesù, che era cominciata di sera, a Gerusalemme, con una cena."
+  replace: "La festa di cui fissava il giorno ricorda la morte e la risurrezione di Gesù, una storia che era cominciata di sera, a Gerusalemme, con una cena."

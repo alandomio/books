@@ -10,9 +10,9 @@ Per un ebreo mangiare con gli stranieri poteva essere una faccenda complicata. C
 
 Fra quelli che mangiavano con tutti c'era Cefa, che noi chiamiamo Pietro. Era il nome più autorevole della compagnia: lui Gesù lo aveva conosciuto, lo aveva seguito, era stato a tavola con lui. A volerlo sapere, come si faceva, bastava guardare Cefa.
 
-Poi arrivarono alcuni da parte di Giacomo. Giacomo era il fratello di Gesù, e a Gerusalemme contava molto. Che cosa fossero venuti a dire non è scritto da nessuna parte. È scritto che Cefa cominciò a tirarsi indietro, e che con i non ebrei non mangiò più. Per paura, assicura chi lo racconta. Gli altri ebrei gli andarono dietro, e alla fine si lasciò trascinare perfino Barnaba, che pure fra i non ebrei ci lavorava.
+Poi arrivarono alcuni da Giacomo. Giacomo era il fratello di Gesù, e a Gerusalemme contava molto. Che cosa fossero venuti a dire non è scritto da nessuna parte. È scritto che Cefa cominciò a tirarsi indietro, e che con i non ebrei non mangiò più. Per paura, assicura chi lo racconta. Gli altri ebrei gli andarono dietro, e alla fine si lasciò trascinare perfino Barnaba, che pure fra i non ebrei ci lavorava.
 
-Chi lo racconta si chiama Paolo, e ci tornava su, per lettera, ancora qualche anno dopo.[^1] Affrontò Cefa davanti a tutti. Tu sei ebreo, gli disse, e vivi come uno che non lo è: come mai obblighi loro a vivere da ebrei?
+Chi lo racconta si chiama Paolo, e ci tornava su, per lettera, ancora qualche anno dopo.[^1] Affrontò Cefa davanti a tutti. Tu sei ebreo, gli disse, e vivi come uno che non lo è: come mai obblighi loro a vivere da ebrei? Ordini, Cefa, non ne aveva dati. Ma chi voleva tornare a tavola con lui, ormai, doveva mangiare come lui.
 
 È una lite strana, a guardarla da vicino. C'è un amico di Gesù che esita e un fratello di Gesù da cui arriva gente. Il più sicuro dei tre è quello che da vivo, a quanto risulta, non l'aveva mai incontrato. Per chiuderla sarebbe bastata una frase: una volta il maestro disse che a tavola si fa così. Paolo aveva tutto l'interesse a trovarla. Nella lettera in cui racconta la lite ragiona di fede e di Legge, ragiona a lungo, e quella frase non la cita. Come sia andata a finire, non lo scrive.
 
@@ -24,9 +24,9 @@ Veniva da Nazareth, in Galilea: qualche centinaio di abitanti, campi intorno, ci
 
 Sui trent'anni andò a sentire un certo Giovanni, che chiamava la gente a cambiare vita e la immergeva nell'acqua. Si fece battezzare anche lui. Ai suoi seguaci, col tempo, la cosa avrebbe dato qualche pensiero, perché di solito è il più grande che battezza il più piccolo; in uno dei loro racconti Giovanni protesta, e dice che dovrebbero scambiarsi di posto.
 
-Giovanni digiunava, parlava, e le folle crescevano. Erode Antipa, che governava la Galilea all'ombra di Roma, temette una rivolta e lo fece uccidere.
+Giovanni digiunava, parlava, e le folle crescevano. Erode Antipa, che governava la Galilea all'ombra di Roma, temette una rivolta, a quanto racconta uno storico ebreo, e lo fece uccidere.
 
-Gesù era partito da lì, e annunciava che il regno di Dio era vicino. Se volesse dire che stava per arrivare, o che in qualche modo era già cominciato, si discute ancora. Ma su una cosa si distingueva da Giovanni a prima vista: mangiava. Accettava inviti da chiunque, dagli esattori dei dazi, che non erano simpatici a nessuno, e da quelli che il paese chiamava peccatori. I discepoli di Giovanni digiunano, gli fecero osservare, e i tuoi no. Avete mai visto gli invitati digiunare a un matrimonio, rispose, finché c'è lo sposo?
+Gesù era partito da lì, e annunciava che il regno di Dio era vicino. Se volesse dire che stava per arrivare, o che in qualche modo era già cominciato, si discute ancora. Ma su una cosa si distingueva da Giovanni a prima vista: mangiava. Accettava inviti da chiunque, dagli esattori dei dazi, che non erano simpatici a nessuno, e da quelli che il paese chiamava peccatori. A chi gliene chiedeva conto rispondeva che del medico hanno bisogno i malati, non i sani. I discepoli di Giovanni digiunano, gli fecero osservare, e i tuoi no. Avete mai visto gli invitati digiunare a un matrimonio, rispose, finché c'è lo sposo?
 
 La voce girò. «Mangione e beone», dicevano, «amico di esattori e peccatori». Di Giovanni, che non mangiava, gli stessi avevano detto che era indemoniato. Con certa gente, a tavola, si sbaglia sempre.
 
@@ -62,7 +62,7 @@ Salì a Gerusalemme per la Pasqua, nel 30 o nel 33.[^2] La città era piena, e i
 
 Nel grande cortile esterno entravano tutti, stranieri compresi. Poi c'era una balaustra, e sulla balaustra un avviso, in greco e in latino, perché fosse chiaro a chi era rivolto. Nessuno straniero vada oltre. Chi verrà sorpreso «sarà causa a se stesso della morte che ne seguirà».[^3]
 
-Nel Tempio, scrive Marco, Gesù rovesciò i tavoli dei cambiavalute. Citava il profeta Isaia: la casa di Dio sarà chiamata casa di preghiera «per tutte le nazioni».
+Nel Tempio, scrive Marco, Gesù rovesciò i tavoli dei cambiavalute. Citava il profeta Isaia: la casa di Dio sarà chiamata casa di preghiera «per tutte le nazioni». Voi, aggiunse, ne avete fatto un covo di banditi.
 
 A Gerusalemme, per la festa, la folla era un pericolo, e il governatore romano, Ponzio Pilato, aveva la mano pesante. Forse a perdere Gesù fu quel gesto. Forse fu la gente che lo acclamava.
 
@@ -86,9 +86,9 @@ Visti da Roma si somigliavano tutti. Negli Atti degli Apostoli c'è un ufficiale
 
 Se dopo la croce anche i discepoli di Gesù si fossero dispersi per sempre, è probabile che oggi di lui avremmo quello che abbiamo di Teuda: qualche riga, in uno storico di malumore.
 
-Invece dissero di averlo visto vivo. Paolo riporta un elenco che gli era stato insegnato: primo Cefa, cioè Pietro, più avanti Giacomo, e in mezzo più di cinquecento persone in una volta. In fondo aggiunge sé stesso. Che ne fossero convinti, e che lo siano stati presto, è sicuro.
+Invece dissero di averlo visto vivo. Paolo riporta un elenco che gli era stato insegnato: primo Cefa, cioè Pietro, più avanti Giacomo, e in mezzo più di cinquecento persone in una volta. In fondo aggiunge sé stesso. Che fra i suoi lo si credesse, e presto, è sicuro.
 
-L'ultimo della lista era anche il meno prevedibile. Era un fariseo, e quella gente fino ad allora l'aveva perseguitata. Dopo tre anni salì a Gerusalemme per conoscere Cefa e restò da lui quindici giorni. Che cosa si siano detti non lo scrive. Possiamo immaginare che a raccontare, per una volta, fosse l'altro.
+Paolo, l'ultimo della lista, era anche il meno prevedibile. Era un fariseo, e quella gente fino ad allora l'aveva perseguitata. Dopo tre anni salì a Gerusalemme per conoscere Cefa e restò da lui quindici giorni. Che cosa si siano detti non lo scrive. Possiamo immaginare che a raccontare, per una volta, fosse l'altro.
 
 Ad Antiochia, nel frattempo, la tavola l'avevano apparecchiata degli sconosciuti. Erano ebrei di Cipro e di Cirene, fuggiti da Gerusalemme quando l'aria si era fatta cattiva, e secondo gli Atti furono loro a mettersi a parlare di Gesù anche ai greci. Gli Atti, che di nomi sono generosi, stavolta non ne fanno. In quella città, a un certo punto, qualcuno cominciò a chiamarli cristiani.
 
@@ -128,9 +128,9 @@ A Eusebio parve di scorgere «un'immagine del regno di Cristo». Sembrava un sog
 
 Poi l'imperatore scrisse alle chiese. La Pasqua andava celebrata ovunque nello stesso giorno. Era grave e sconveniente, spiegava, che nelle stesse giornate alcuni digiunassero e altri fossero a banchetto. Voleva una tavola sola.
 
-Restava il modo di fissare la data. Molte chiese d'Oriente la regolavano ancora sulla Pasqua degli ebrei, e dovevano smettere. Gli ebrei, scriveva Costantino, avevano ucciso il Signore. Era un'accusa cresciuta negli anni, dopo la croce: verso il 170 un vescovo dell'Asia Minore predicava già che Dio era stato assassinato, e per mano di Israele.[^6] Adesso stava in una lettera dell'imperatore. Con loro, ordinava, non ci sia «nulla in comune».
+Restava il modo di fissare la data. Era la festa dei cristiani, ma molte chiese d'Oriente la regolavano ancora sulla Pasqua degli ebrei, e dovevano smettere. Gli ebrei, scriveva Costantino, avevano ucciso il Signore. Era un'accusa cresciuta negli anni, dopo la croce: verso il 170 un vescovo dell'Asia Minore predicava già che Dio era stato assassinato, e per mano di Israele.[^6] Adesso stava in una lettera dell'imperatore. Con loro, ordinava, non ci sia «nulla in comune».
 
-La lettera partì. La festa di cui fissava il giorno ricorda la passione di Gesù, che era cominciata di sera, a Gerusalemme, con una cena. A tavola erano tutti ebrei.
+La lettera partì. La festa di cui fissava il giorno ricorda la morte e la risurrezione di Gesù, una storia che era cominciata di sera, a Gerusalemme, con una cena. A tavola erano tutti ebrei.
 
 [^1]: È la lettera ai Galati, scritta pochi anni dopo i fatti. Della lite abbiamo soltanto la versione di Paolo: quelle di Cefa, di Giacomo e di Barnaba mancano.
 
