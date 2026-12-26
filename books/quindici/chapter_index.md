@@ -24,27 +24,24 @@ La massima sulla pace e la guerra viene messa alla prova nei due sensi. La sinte
 <!-- /ralph:index:chapter_13 -->
 
 <!-- ralph:index:chapter_6 -->
+## Capitolo 6 — Gutenberg. Il debitore di Magonza
+
 ### Termini canonici
 
-- **Johannes Gutenberg**, patrizio di Magonza. **Andreas Dritzehn**, socio a Strasburgo. **Johann Fust**, finanziatore a sua volta debitore. **Peter Schöffer**, il Peter di Gernsheim del refettorio.
-- **Forma regolabile**, attrezzo che si apre alla larghezza della lettera. **Caratteri mobili**, lettere che si possono ricomporre. **Bibbia di 42 righe**, **Salterio di Magonza**, **Jikji**.
-- **Procopio Waldvogel**, argentiere di Praga ad Avignone. **Scrivere artificialmente** è l'arte che insegna.
+Johannes Gutenberg, Andreas Dritzehn, Johann Fust, Peter Schöffer (Peter di Gernsheim), Heinrich Keffer, Procopio Waldvogel, Konrad Humery. Strasburgo, Magonza, Avignone. Punzone, matrice, forma regolabile, caratteri mobili, *Jikji*, Bibbia di 42 righe, indulgenze di Cipro, atto Helmasperger, Salterio di Magonza.
 
 ### Claim centrali
 
-- C02–C06 — Il segreto di Strasburgo, il credito a Magonza e il rendiconto del 1455. I 1.550 fiorini del giuramento non determinano il saldo.
-- C07, C16, C17 — I fascicoli di Francoforte, la scala della Bibbia e i moduli per Cipro.
-- C13, C18, C20, C25 — Precedenti asiatici, vantaggio dell'alfabeto e ricostruzione della fabbricazione dei caratteri.
-- C08, C09, C21–C23, C27 — Salterio firmato, dispersione dei lavoranti, diffusione e prezzi dei libri, circolazione di Lutero.
-- C30, C32–C38, C40–C42, C44, C46 — Strumenti, pegni e segretezza ad Avignone. Restano ipotetici il procedimento e il contatto con Strasburgo.
-- C29, C10, C11 — Memorie rivali, rendita di corte e ricevuta di Humery del 26 febbraio 1468.
+- C02–C06 — Società di Strasburgo, lite con gli eredi, credito a Magonza, rendiconto condizionato. I 1.550 fiorini del giuramento non fissano il rimborso.
+- C13–C14, C18, C20, C25 — Fusione in serie, precedenti asiatici, vantaggio dell'alfabeto latino. Trasmissione diretta indimostrata.
+- C07–C08, C12, C16–C17 — Fascicoli visti da Piccolomini, Bibbia attribuita all'officina, moduli, Salterio firmato da Fust e Schöffer.
+- C30–C42, C44–C46 — Attrezzi e patti di segretezza ad Avignone. Uso tipografico e legame con Strasburgo incerti.
+- C09, C21–C23, C27, C29 — Diffusione già avviata prima del sacco, prezzi, Lutero e contesa del primato.
+- C10–C11 — Rendita di corte, morte e ricevuta di Humery.
 
 ### Posizioni narrative prese
 
-- Il segreto si segue attraverso il denaro. Fust aspetta e Gutenberg manca all'appuntamento. L'atto lascia aperta la sorte dell'officina.
-- Il Salterio mostra che si stampa senza il suo nome. Per immaginare la stampa senza di lui si passa da Waldvogel e ci si ferma alla distanza fra una grammatica e una Bibbia.
-- Il mestiere viaggiava già prima del sacco. Gli stessi torchi servono indulgenze e dissenso. La corsa fino a Lutero e Coster precede il ritorno al 1465.
-- Alla fine Humery può ritirare ogni attrezzo. Il gesto del fonditore è già altrove.
+Il credito dà ai soci titolo per chiedere di vedere. La dimostrazione a Fust è immaginata. Il contributo di Magonza sta nell'insieme dei procedimenti, con quote individuali difficili da separare. Waldvogel rende pensabile una grammatica senza Gutenberg. La Bibbia resta una scommessa diversa. I torchi servono i due arcivescovi e poi diffondono anche la protesta contro le indulgenze. Il racconto torna dal futuro al 1465. Il ragazzo immaginato sa già fare il gesto mentre Humery ritira gli attrezzi.
 <!-- /ralph:index:chapter_6 -->
 
 <!-- ralph:index:chapter_1 -->
@@ -383,3 +380,21 @@ Efeso, tempio di Artemide, Pissodaro (Evangelo), Chersifrone, Metagene, Creso, A
 
 Il narratore tace il nome dell’incendiario e vorrebbe poter dire quello della donatrice. Il fuoco precede la costruzione di quella particolare meraviglia. Il merito di averla fatta spetta ad altri. Criside lascia aperta la possibilità di un incendio senza incendiario. La scelta dei quindici tiene conto anche di come le vite stanno insieme. Alessandro resta fuori, Hitler rende evidente che un posto non è un premio.
 <!-- /ralph:index:chapter_0 -->
+
+<!-- ralph:index:chapter_16 -->
+## Capitolo 16 — Conclusione. Quindici linee
+
+### Termini canonici
+Auguste Comte, calendario positivista, festa universale dei morti, Pedro de Isla, Bartolomé de las Casas, Ordem e Progresso, rue Monsieur-le-Prince.
+
+### Claim centrali
+- C01–C05, C07–C08, C11–C18. Sette dei quindici nella tavola, il posto di Newton, i reclami e la fine della riprovazione.
+- C25, C95, C55–C56, C58–C60, C62. Il governo dei morti e la volontà dei vivi nelle letture di Colombo, Newton, Bonaparte e Marx.
+- C74–C75, C91–C94. Deportazioni dalle Bahamas, spedizione di Pedro de Isla e undici persone viste da Las Casas.
+- C27–C29, C32, C35–C39, C41, C44. Morte di Comte, giudizi di Marx e Pasteur, motto sulla bandiera brasiliana.
+- C50–C52. Progetto del Maryland e contabilità Kodak su tredici periodi.
+- C19–C23, C42. Festa fuori settimana, confini dell’Umanità e annuncio parigino del 1904.
+
+### Posizioni narrative prese
+Il narratore confronta i suoi quindici con i nomi di Comte. Le correzioni dei vivi attraversano il racconto. Le deportazioni dopo la morte di Colombo hanno responsabili propri. Il confronto con la Kodak lascia aperta la questione della trasmissione dei tredici mesi. Il Capodanno futuro è un’invenzione del narratore che estende la festa a tutti.
+<!-- /ralph:index:chapter_16 -->

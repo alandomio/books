@@ -5644,3 +5644,407 @@ Nessuno è necessario. Da L1 a L4 sono quelli del primo passaggio, con lo stesso
 - **Il nome vietato** non è più fra i termini canonici di `chapter_index.md`, come chiedeva il primo passaggio.
 - **Il lettore indipendente** non ha ancora letto questo testo.
 
+
+## Passaggio leggero — capitolo 16 — 2026-12-26T09:52:59+0100 — BLOCKING
+
+**Capitolo 16, «Conclusione. Quindici linee». Verdetto: BLOCKING, per quattro passi.** Testo del 26 dicembre, sha256 `cad3b128…0244fe5`, 2.879 parole e quattro note (`./ralph.sh 16 lint`). È il primo passaggio leggero su questo testo. Le somiglianze con altri capitoli sono 32: 28 giustificate, quattro no. Si correggono in cinque paragrafi e un titolo, senza toccare la struttura, i fatti e la chiusa.
+
+Ho letto tutto il registro, il piano, i controlli precedenti, l'inizio e la fine degli altri sedici testi e i passi vicini a questo. I capitoli non li ho riletti per intero. Le citazioni le ho cercate nei testi, e i conteggi li ho fatti con lo stesso criterio per tutti.
+
+### Che cosa fa il capitolo
+
+Un uomo dà a ogni grande morto un giorno dell'anno, convinto che i morti governino i vivi. I vivi vengono a reclamare, e lui i morti li sposta. Poi muore, e spostano lui. Dentro questa storia i quindici si incontrano fra loro: chi cita chi, chi dà il nome a chi, chi arriva tardi. La domanda è chi comanda, loro o noi, e il testo non risponde.
+
+- Prima frase: «Una signora non era contenta di come Auguste Comte trattava Filippo II.»
+- Ultima frase: «Sarà la festa universale dei morti, e riuscirà benissimo: salteranno i tappi, suoneranno le navi nei porti e i clacson nelle strade, i cani abbaieranno da un balcone all'altro, e la gente si griderà gli auguri nelle orecchie, ridendo, per farsi sentire da chi le sta accanto.»
+
+### Perché BLOCKING
+
+In tutti e quattro i casi il fatto serve e resta. A ripetersi è il modo di dirlo, e nessuno ha scritto perché dovesse tornare.
+
+**1. Il morto che non può protestare** (riga 1; primo paragrafo, P03, e titolo della sezione).
+
+- Nel testo: «Il re di Spagna era morto da due secoli e mezzo e non poteva difendersi da solo, così ci pensò lei, e reclamò.» Il titolo sopra è «La grazia».
+- Il modello, a una pagina di distanza, in fondo al 15: «Tommy Flowers era morto da quindici anni, e non poté protestare.» Il paragrafo dopo comincia così: «La grazia arrivò la vigilia di Natale.»
+- È la stessa battuta, e nel libro sta solo in questi due posti. Nessun controllo l'aveva segnalata. Chi legge di seguito passa dalla grazia a Turing a una grazia per ridere, con le stesse parole.
+- **Correzione preferita:** «Il re di Spagna era morto da due secoli e mezzo, e a lei sembrò lo stesso il caso di reclamare.» Il titolo della sezione diventa «Il reclamo», come nel piano. «Concesse la grazia» resta.
+- **Da evitare:** «non poteva», «non poté», «da solo».
+
+**2. La concessione con il limite** (riga 2; paragrafo sulla Kodak, P42).
+
+- Nel testo: «È probabile, allora, che anche senza di lui a qualcuno sarebbe venuto in mente un anno così; quelle parole su una bandiera, forse a nessuno.»
+- I modelli sono nel 4, nel 7, nell'11 e nel 13. Il registro, alla voce 11, chiude: «Non torni.» Il 15 e l'introduzione sono stati fermati per la stessa forma.
+- Va anche contro il piano, che per questo passo vuole «un fatto, non un mondo immaginato» e toglie tutti i nomi insieme, non una persona (REG-105, delegata alla redazione).
+- **Correzione preferita:** cancellare la frase. «Non risulta che Comte c'entrasse. Alla Kodak dentro i mesi non c'era un'anima. Dove lui aveva messo Aristotele c'era il periodo tre, […]»
+- **Da evitare:** «anche senza di lui», «prima o poi», «sarebbe venuto in mente», «forse a nessuno», «nessuno può dirlo».
+
+**3. Il silenzio con l'argomento in testa** (riga 3; paragrafo sul decreto, P41, e primo paragrafo di «Ordine e progresso», P36).
+
+- Nel testo: «Il decreto descrive la bandiera con cura, colore per colore. Di chi siano le parole non lo dice.» E cinque paragrafi prima: «quanti erano i suoi mesi; se l'avesse fatto apposta, chi lo racconta non lo dice.»
+- Il modello più vicino è nel 6: «Di quali servizi si tratti non lo dice. La parola stampare non c'è.» La forma è anche nel 3, nel 10, nell'11, nel 14 e nel 15, e il registro la dà per consumata due volte.
+- **Correzione preferita per il decreto:** «Il decreto descrive la bandiera con cura, colore per colore, motto compreso, come se quelle parole fossero nate lì. Un vescovo, raccontano, capì da dove venivano, e si rifiutò di benedire la bandiera di un battaglione perché portava il motto di una setta.» Risolve anche il «se ne accorse» segnalato dall'Editor.
+- **Correzione preferita per gli esecutori:** «Lasciava tredici esecutori testamentari, quanti erano i suoi mesi. Può essere un caso.»
+- **Da evitare:** «non lo dice», «non lo nomina», «il nome di Comte non c'è».
+- Non vanno toccate altre tre frasi della stessa famiglia: «una lista non può dirlo», perché la riga dopo la rovescia, e le due nelle note 2 e 4, dove è un'informazione e non una cadenza.
+
+**4. La carta d'America** (riga 4; P28).
+
+- Nel testo: «Un cartografo tedesco aveva dovuto dare un nome alla terra nuova, e l'aveva chiamata America, da Amerigo Vespucci. […] Ma la carta di prima era già in giro per l'Europa, e gli altri copiavano da quella.»
+- Il modello, nel 7: «un cartografo tedesco dovette dare un nome alla terra nuova a sud, e la chiamò America, da Amerigo Vespucci […]. Ma la carta di prima aveva già fatto il giro.»
+- La voce 7 del registro lo chiedeva a questo testo per nome: «Si può richiamare, non raccontare di nuovo.» Il piano dava ai richiami «Una riga ciascuno».
+- **Correzione preferita:** «Colombo ebbe indietro un continente quando non serviva più. Un cartografo tedesco, che alla terra nuova aveva dato il nome di un altro navigatore, qualche anno più tardi rifece la carta: al posto di America mise «Terra incognita», e in una nota restituì la scoperta a Colombo. Era una rettifica in piena regola, e gli altri continuarono a copiare dalla carta vecchia.» Il titolo della sezione resta spiegato, e si capisce anche senza avere letto il 7.
+- **Da evitare:** «dovuto dare un nome», «Ma la carta di prima», «il giro».
+
+Tutto il resto va lasciato com'è.
+
+### I casi al limite
+
+**La grazia a un morto** (riga 7). Il fatto è vero ed è l'inizio della storia. Cambiati il titolo e la seconda frase, resta un incontro fra due capitoli vicini.
+
+**Gli usi di Aristotele** (riga 12). La costruzione è quella del capitolo 1 davanti alla tomba vuota. Passa perché chi lo adopera sono quattro dei quindici, e perché la frase dopo chiede chi dava gli ordini.
+
+**Tamerlano** (riga 16). È vicino al 5 quasi quanto la carta d'America al 7. Due cose li dividono. Il registro non aveva chiesto di non raccontarlo, e qui la storia è vista dalla parte del morto: «e non fece eccezioni». Se nella revisione globale sembrasse troppo, si accorcia.
+
+**La chiusa** (righe da 28 a 32). Tocca cinque abitudini del libro: la scena immaginata, la frase lunga, l'arrivo a oggi, la gente qualunque, il cane. Regge perché nessun'altra parla al futuro, e perché quella scena il lettore la vivrà davvero. Il piano ne discute due.
+
+### Le condizioni degli altri capitoli
+
+**Rispettate:**
+- dallo 0: come furono dati i posti non si rispiega, niente grazie, l'ultima frase non è breve;
+- dall'1: la domanda su che cosa trasmettiamo non è riformulata; niente «L'uomo che […]»;
+- dal 2: i pescatori non sono nominati;
+- dal 5: niente nonno e nipoti;
+- dal 6 e dall'11: l'ultima frase non è una negazione;
+- dal 7: nessuna domanda in chiusa, e nessuna in tutto il testo;
+- dall'8 e dal 9: niente Lepaute, niente watt; manca «Per una volta»;
+- dal 10: né la poltrona vuota né i nazionalismi né il banchiere; mancano «immagino», «Per capire» e «impeccabile»;
+- dall'11: niente Amsterdam, niente quaderno blu; dal 12: niente Joseph, niente api;
+- dal 13 e dal 14: niente di sepolto, niente carte di un morto, niente cantina di Varsavia;
+- dal 15: niente cassa automatica; la prima frase non fa paragrafo da sola.
+
+**Rispettate a metà:**
+- dall'8, la scena immaginata in fondo (riga 28) e la frase lunga (riga 29);
+- dal 15, l'arrivo a oggi (riga 30).
+
+**Non rispettate:**
+- dal 7, la carta d'America (riga 4);
+- dall'11, la concessione con il limite (riga 2);
+- dall'11 e dal 15, il silenzio con l'argomento in testa (riga 3).
+
+### Somiglianze con gli altri capitoli
+
+| # | Tipo | Con | Che cosa si ripete | Perché è giustificata, o no |
+|---|---|---|---|---|
+| 1 | espediente | 15 | **La battuta sul morto che non può protestare, con lo stesso stampo, e la grazia postuma, a una pagina di distanza.** In fondo al 15: «Tommy Flowers era morto da quindici anni, e non poté protestare.» E subito dopo: «La grazia arrivò la vigilia di Natale.» In testa al 16, sotto il titolo «La grazia»: «Il re di Spagna era morto da due secoli e mezzo e non poteva difendersi da solo, così ci pensò lei, e reclamò.» | **Non giustificata nelle parole, giustificata nel fatto.** In tutto il libro la battuta è solo in questi due posti, e si leggono uno dopo l'altro. Il piano non parla del 15. Là la frase è amara, perché a Flowers hanno tolto un'invenzione; qui, dopo la grazia a Turing, scherzare su un'altra grazia con le stesse parole stona. Il reclamo e la grazia al re restano. Correzione: «Il re di Spagna era morto da due secoli e mezzo, e a lei sembrò lo stesso il caso di reclamare.», e il titolo della sezione da «La grazia» a «Il reclamo», che è il nome che le dava il piano. |
+| 2 | espediente | 7 (anche 4, 11 e 13) | **La concessione con il limite, nel controfattuale:** «molto probabilmente, prima o poi, qualcuno quelle terre le avrebbe toccate anche se Colombo non fosse mai nato» (7); «è probabile che ci sarebbero state anche senza un profeta alla Mecca» (4); «probabilmente si faceva anche senza di lui» (11); «senza di lui sarebbe probabilmente arrivata lo stesso» (13); qui «È probabile, allora, che anche senza di lui a qualcuno sarebbe venuto in mente un anno così; quelle parole su una bandiera, forse a nessuno.» | **Non giustificata.** La voce 11 del registro la conta in quattro capitoli e chiude: «Non torni.» Per la stessa forma sono stati fermati il 15 e l'introduzione. Il piano vuole qui «un fatto, non un mondo immaginato», e del motto dice che «non si può dire». E il controfattuale toglie tutti i nomi insieme, non una persona (REG-105, delegata alla redazione): questa frase toglie una persona. Correzione: cancellarla. «Non risulta che Comte c'entrasse. Alla Kodak dentro i mesi non c'era un'anima.» Il resto del paragrafo dice già tutto. |
+| 3 | espediente | 6 (anche 3, 10, 11, 14 e 15) | **Il silenzio di chi scrive, con l'argomento in testa, due volte nella stessa sezione:** «Di quali servizi si tratti non lo dice.» (6); «Delle carte sul tavolo, che cosa ci fosse scritto, l'agente non dice.» (11); «Che cosa avessero tirato fuori da quello scafo, la gazzetta non lo diceva.» (15); qui «Di chi siano le parole non lo dice.» e «se l'avesse fatto apposta, chi lo racconta non lo dice.» | **Non giustificata nella forma, giustificata nel contenuto.** Le voci 11 e 15 del registro la danno per consumata, con «Di» o con «Che»: «Non torni.» La prima frase è quasi quella del 6. Che nell'atto il nome di Comte manchi serve al motivo del silenzio, e il piano lo vuole; della formula non parla. Correzioni: «Il decreto descrive la bandiera con cura, colore per colore, motto compreso, come se quelle parole fossero nate lì. Un vescovo, raccontano, capì da dove venivano, e si rifiutò […]»; «Lasciava tredici esecutori testamentari, quanti erano i suoi mesi. Può essere un caso.» |
+| 4 | spiegazione | 7 | **La carta d'America, raccontata per la seconda volta.** Nel 7: «dovette dare un nome alla terra nuova a sud, e la chiamò America, da Amerigo Vespucci, che c'era andato dopo. Poi ci ripensò, tolse il nome e scrisse che l'aveva scoperta Colombo, genovese. Ma la carta di prima aveva già fatto il giro.» Qui: «aveva dovuto dare un nome alla terra nuova, e l'aveva chiamata America, da Amerigo Vespucci. […] Il nome lo tolse […]. Ma la carta di prima era già in giro per l'Europa, e gli altri copiavano da quella.» | **Non giustificata nel racconto, giustificata nel richiamo.** Stessa storia, stesso ordine, stesse parole, stessa frase finale. La voce 7 del registro lo chiedeva a questo testo per nome: «Si può richiamare, non raccontare di nuovo.» Il piano dava ai richiami «Una riga ciascuno». Il fatto serve, perché dà il titolo alla sezione. Correzione: partire dalla rettifica e non dal battesimo. «Colombo ebbe indietro un continente quando non serviva più. Un cartografo tedesco, che alla terra nuova aveva dato il nome di un altro navigatore, qualche anno più tardi rifece la carta: al posto di America mise «Terra incognita», e in una nota restituì la scoperta a Colombo. Era una rettifica in piena regola, e gli altri continuarono a copiare dalla carta vecchia.» |
+| 5 | apertura | 9 | Si comincia da un personaggio minore con una pretesa bizzarra: «Il signor Wilson non riusciva a dormire se la macchina non sembrava infuriata.»; qui «Una signora non era contenta di come Auguste Comte trattava Filippo II.» | Il piano se n'era accorto e dà una ragione: Wilson serve a presentare Watt, il reclamo della signora mette in moto tutto il racconto. E la prima frase non fa paragrafo da sola. |
+| 6 | apertura | 12 (anche 8, 9, 10, 11 e 15) | L'attacco che sorride. La voce 12 chiedeva un altro tono per i capitoli dopo, e la fila si è già interrotta con il 13 e il 14. | È la conclusione, viene dopo Turing, e il lettore ha bisogno di sapere subito che non lo aspetta un bilancio. Si sorride di un vivo che amministra i morti, non di uno dei quindici. |
+| 7 | apertura | 15 (anche 12) | Una grazia concessa a un morto: Turing nel 15, Filippo II qui. Nel 12 Joseph Meister chiede «la grazia per i più piccoli». | Al limite, per la vicinanza. Il fatto però è vero, è l'inizio della storia, e va nel verso opposto: là uno Stato perdona una vittima, qui un filosofo perdona un re perché una signora ha insistito. Cambiati il titolo e la seconda frase (riga 1), resta un incontro e non un'eco. |
+| 8 | struttura | 0 | Un altro che fa un elenco di nomi: chi c'è, chi manca, nessuna donna fra i posti migliori, Alessandro lasciato fuori, il silenzio come pena per chi cercava la fama. | È l'eco su cui sono costruiti i due testi di cornice, ed è discussa nel piano. Nell'introduzione l'elenco è del narratore, qui è di un altro, e per lui i posti sono giorni. Efeso non è nominata. Come furono dati i quindici posti non si rispiega, come chiedeva la voce 0. |
+| 9 | struttura | 1 (anche 2, 5 e 11) | Prima un uomo, poi quelli che lo adoperano dopo la morte. Nell'11 la morte apre la sesta sezione, qui la quinta. | Occupa due sezioni su sei, e serve al rovescio: tocca a chi aveva sistemato gli altri. Il testo non fa notare la simmetria. Comte non diventa la sedicesima vita: niente infanzia, niente dottrina oltre a due frasi. |
+| 10 | struttura | 10 (anche 7, 8 e 9) | Il controfattuale come un fatto della trama: la poltrona vuota, Cabral, il Continente che calcola con i segni di Leibniz, quattro macchine su cinque; qui la Kodak. | Il piano lo riconosce e porta un motivo in più: qui non si toglie una persona, si tolgono tutti i nomi insieme (REG-105, delegata alla redazione). È vero, a patto che cada la frase della riga 2. |
+| 11 | struttura | 13 (anche 2, 4, 5, 7, 8, 10, 11 e 12) | Una sezione in cui non si sorride: «La casa di Dahlem», i villaggi, Vincennes, «Louise»; qui la nave di Pedro de Isla. | La chiede un fatto, come vuole il registro. In quasi tutti gli altri è anche la sezione più corta, e la voce 15 chiedeva di non rifarlo: qui sta in fondo alla più lunga, ed è il culmine. È l'unica in cui qualcuno prova a rimediare, e il testo non lo commenta. |
+| 12 | metafora | 1 | I morti nelle mani dei vivi, con l'elenco degli usi: «L'imperatore ci aveva visto un trono, i funzionari uno stipendio, Hong un nemico da frustare»; qui «Aristotele è stato un'autorità sul mare, un amico da salutare, uno scolaro brillante nato troppo presto.» | Al limite: è la stessa costruzione, tre usi in fila per lo stesso morto. Tiene per due ragioni. Chi adopera Aristotele sono quattro dei quindici, e vederli l'uno davanti all'altro è il compito di questo testo. E la frase dopo rovescia la domanda: chi dà gli ordini. La voce 1 chiedeva di non riformulare la domanda su che cosa trasmettiamo, e non c'è. |
+| 13 | metafora | 4 (anche 15) | Le parole di qualcuno messe da altri su un oggetto ufficiale: le due frasi sulla ricevuta e sulla moneta; qui il motto sulla bandiera. | Nel 4 sono le parole rifiutate da un nemico, e la moneta chiude il capitolo. Qui un vescovo le rifiuta e i discepoli, per difenderle, le cedono. Nessuna frase in comune. |
+| 14 | metafora | 2 (anche 3 e 4) | Il calendario fatto con un uomo, o da un uomo: «L'uomo della palla di bronzo era diventato un calendario» (2); la data della Pasqua a Nicea (3); gli anni contati dalla partenza per Medina (4). Qui Aristotele ha un mese. | È un caso felice: nel libro Aristotele diventa due volte un pezzo di calendario, a Parigi, a sei secoli di distanza. Il testo non lo fa notare, e fa bene. |
+| 15 | metafora | 8 (anche 0, 7 e 10) | Il nome messo e tolto da una pagina: *clarissimus*, Lepaute, il Codice, i nomi di Efeso; qui Fléchier, Filippo, Bonaparte, l'America. | È la materia della conclusione. Lepaute, il watt e la poltrona vuota, che il registro ammetteva solo come richiami, non compaiono. |
+| 16 | spiegazione | 5 | Tamerlano che non può essere khan e si fa chiamare genero. Nel 5: «dappertutto si faceva chiamare genero: di un suocero morto da un secolo e mezzo». Qui: «per il resto della vita si fece chiamare genero.» | Al limite: il fatto e l'ultima parola sono gli stessi, in quattro frasi invece di una riga. Tiene perché qui comanda il morto, «e non fece eccezioni», mentre nel 5 si ride del genero. È l'esempio di un nome che vincola, e il piano lo chiede come utilità bloccante. La voce 5 non chiedeva di lasciarlo là. |
+| 17 | spiegazione | 11 | Zasulich, i «marxisti» e «io non sono marxista». | La voce 11 permetteva di richiamare le parole messe in bocca a un maestro. Qui sono sei frasi brevi, con una cosa nuova: Marx trattato da morto mentre ha un indirizzo. Gli abbozzi e la busta restano nell'11. Il lettore di questa pagina può credere che Marx non abbia risposto: lo segnala anche l'Editor. |
+| 18 | spiegazione | 12 | I morsi che non si sarebbero ammalati comunque, e chi non sa di essere stato salvato. | La voce 12 lo ammetteva in modo esplicito. È una frase, le cifre mancano, e mancano la battuta sul ringraziare, Joseph e le api. |
+| 19 | spiegazione | 7 | Il Gran Khan cercato a Cuba, le isole svuotate, Las Casas testimone. | L'ambasciata sta in due frasi. Pedro de Isla nel 7 non c'è, e il culmine ne è il rovescio: là due navi portano via la gente con una bugia sulle anime dei morti, qui una nave va a cercare chi resta, e ai marinai si insegna a dire la verità. Il testo non lo dice. |
+| 20 | spiegazione | 2 (anche 8 e 9) | Aristotele come autorità, e la sua pagina sugli schiavi; Newton studente; il brevetto di Watt. | Il 2 racconta che cosa Aristotele scrisse degli schiavi, qui Marx spiega che cosa quella pagina gli impedì di vedere: è un passo avanti. Il quaderno con «amico Platone» e il giudizio di Marx sul brevetto non sono né nell'8 né nel 9. I pescatori non sono nominati. |
+| 21 | espediente | 5 (anche 2, 7, 11 e 14) | «Non risulta che», due volte: «e non risulta che il khan avesse obiezioni» (5), «e non risulta che qualcuno sia tornato sulla spiaggia» (2); qui «e non risulta che qualcuno si fosse riunito a maledire» e «Non risulta che Comte c'entrasse». | La seconda serve: dice dove finiscono le prove. La prima è la battuta del 5 con le parole del 2, e si può dire meglio: L1. |
+| 22 | espediente | 15 (anche 2) | «con il tono di chi»: «con il tono di chi ha perso un ombrello», nel primo paragrafo del 15; qui «con il tono di chi riconsegna un ottimo compito». | È una costruzione comune, e il paragone è un altro. I due capitoli però si leggono di seguito: L2. |
+| 23 | espediente | 0 (anche 5 e 15) | «Insomma» nella frase che tira le somme: «Il denaro, insomma, al tempio arrivò»; «Il teorema senza Alan Turing, insomma, gli era arrivato per posta»; qui «In quattro, insomma, si sono trovati davanti gli stessi signori.» | Una volta sola. La frase va comunque ritoccata per i fatti (A-05 e V16-01), e «insomma» può cadere lì. |
+| 24 | espediente | 3 (anche 0, 5, 13 e 15) | «Restava» in testa a un paragrafo, per passare al punto dopo: «Restava il modo di fissare la data.»; «Restava l'osmio.»; qui «Restava Bonaparte.» e «Restavano i tredici mesi.» | È un passaggio di servizio, e in un testo che sbriga una lista ha senso. Due volte però si notano: L3. |
+| 25 | espediente | 11 (anche 0, 6, 9 e 15) | Il paragrafo che finisce su una negazione o un'assenza: 12 su 41, il 29%. | È nella media del libro: con lo stesso conto il 30% nell'introduzione e nell'11, il 29% nel 6 e nel 15. Tolte le due frasi della riga 3 il conto scende. L'ultima frase è affermativa. |
+| 26 | espediente | 0 (anche 2 e 8) | Il narratore dice «io»: «Io ne avevo quindici.»; «al quale io il posto lo avevo negato»; «A me resta un dubbio». | Nei due testi di cornice il narratore è uno che ha fatto un elenco, e qui si misura con un altro. Tre volte, sempre per questo. Nell'ultimo paragrafo tace. |
+| 27 | espediente | 6 (anche 2 e 15) | Il paragrafo di una riga: «Gutenberg trattava. Dritzehn ci credeva.»; qui «La nave cercò un'isola dopo l'altra, per tre anni.» | Capita dove tre anni devono passare in una riga, un momento prima dello sbarco. L'altro, il conto dei giorni, apre l'ultima sezione e dice un numero. |
+| 28 | chiusa | 8 (anche 2 e 7) | L'ultima scena è immaginata: «Me lo immagino ancora là»; «Io me li vedo»; i due che parlano di Guanahaní. La voce 8 chiedeva di non farlo in un quarto capitolo. | Gli altri tre immaginano una scena del passato, con gente già incontrata nel capitolo. Questa deve ancora venire, è di tutti, e succede ogni anno: è quasi una previsione. È la prima chiusa al futuro del libro. |
+| 29 | chiusa | 5 (anche 8, 10 e 15) | L'ultima frase è lunga e mette in fila le cose: 47 parole, contro 73 nel 5, 52 nell'8 e nel 15, 40 nel 10. La voce 8 chiedeva di non rifarlo con qualcosa in orbita. | Il piano la voleva di misura media o lunga, perché la voce 0 e la 14 escludevano qui una chiusa breve e affermativa. Non c'è niente in orbita, e si sale di volume invece che di quota. |
+| 30 | chiusa | 15 (anche 0, 1, 5, 9 e 13) | La chiusa arriva all'oggi del lettore. La voce 15 chiedeva di non rifarlo, e il 15 si legge subito prima. | Discussa nel piano. Là c'è un oggetto o una persona di adesso: una macchina, una statua, un bollitore, un contadino. Qui una folla senza nomi, al futuro. Il titolo del capitolo promette quindici, e l'ultima parola è per tutti gli altri. |
+| 31 | chiusa | 12 (anche 6) | In fondo c'è la vita di gente qualunque: Meister in portineria e fra le arnie, il ragazzo che fonde lettere; qui le cucine, il bambino sul divano, gli auguri nelle orecchie. | Negli altri è una persona sola, con una parte nella storia. Qui nessuno sa che cosa sta festeggiando, e il lettore sì. |
+| 32 | chiusa | 1 | Un cane nell'ultimo paragrafo: «Anche il cane, alla fine, ha trovato casa.»; qui «i cani abbaieranno da un balcone all'altro». | Nell'1 è un'immagine di Confucio, piantata all'inizio. Qui sono cani veri, che rispondono al rumore, e Comte li aveva appena fatti entrare nell'Umanità. |
+
+### Concetti spiegati due volte
+
+Uno: il nome America (riga 4). Gli altri richiami, Tamerlano, i «marxisti», i morsi, il Gran Khan e le isole, aggiungono qualcosa o si fermano a poche frasi.
+
+### Che cosa aggiunge al libro
+
+- **I quindici in rapporto fra loro.** Prima di essere dei morti illustri sono stati dei vivi che leggevano altri morti. Gli altri capitoli li raccontano uno per volta.
+- **La domanda rovesciata.** L'introduzione chiede chi decide quale nome resta; qui si chiede chi comanda, quando è rimasto.
+- **Tre destini di un nome:** quello che altri usano a modo loro (Marx), quello che vincola (Gengis Khan), quello che arriva tardi (Colombo). E una conseguenza che nessun nome può aggiustare, le undici persone di Pedro de Isla.
+- **Il narratore messo alla prova** da un altro che un elenco l'aveva fatto sul serio.
+- **Una conclusione che non riassume e non mette in ordine,** e finisce con chi nell'elenco non c'è.
+
+### Ritocchi facoltativi
+
+Nessuno serve a sbloccare. L4 sta in un paragrafo che si corregge comunque, e conviene prenderlo insieme.
+
+- **L1.** «ne era passato uno, e non risulta che qualcuno si fosse riunito a maledire» → «ne era passato uno, e a maledire, a quanto pare, non si era riunito nessuno». Lascia la formula al 2 e al 5.
+- **L2.** «Lo dice senza cattiveria, con il tono di chi riconsegna un ottimo compito.» → «Lo dice senza cattiveria, come si riconsegna un ottimo compito.»
+- **L3.** «Restava Bonaparte. Con i calendari aveva dei precedenti.» → «Bonaparte, con i calendari, aveva dei precedenti.»
+- **L4.** «Quelli, a dire la verità, li aveva proposti già un pastore» → «Quelli li aveva già proposti un pastore». Toglie il doppione con «a dire il vero», segnalato dall'Editor.
+
+**Da non toccare:** la prima frase, la domenica di Lagrange, Manzoni che si sveglia nel suo giorno, i due ospiti accompagnati alla porta, tutto il passo su Pedro de Isla, il periodo tre e il periodo nove, l'ultimo paragrafo.
+
+### Per chi coordina
+
+- **Dopo la correzione** vanno riguardate le parole nuove del decreto: il testo dice «come se quelle parole fossero nate lì», e il registro delle prove (C39) dice che il decreto riporta il motto e non nomina Comte. Le due cose stanno insieme, ma il controllo dei fatti deve confermarlo.
+- **Restano aperti i rilievi dei fatti:** da A-01 a A-05 in `adversarial_review_16.md`, da V16-01 a V16-03 in `review_chapter_16_verifica.md`. Nessuno blocca. Vanno portati in `CORREZIONI_APERTE.md` prima della consegna (REG-56).
+- **Il titolo del capitolo.** «Quindici linee» usa una parola che nessun testo spiega. Il piano ha due alternative, «Tredici mesi» e «Il giorno che avanza».
+- **Che cosa far notare con la consegna.** La conclusione racconta il calendario di Comte (REG-104, delegata alla redazione). La domanda di `PRD.md` sui grandi di oggi è raccontata e non detta. Il confronto fra le quindici risposte non c'è (REG-105, delegata alla redazione).
+- **Revisione globale.** Da leggere di seguito l'ultima sezione del 15 e la prima del 16, e poi, una dopo l'altra, le chiuse del 14, del 15 e del 16.
+- **Il lettore indipendente** non ha ancora letto questo testo.
+
+
+## Passaggio leggero — capitolo 16 — 2026-12-26T10:19:34+0100 — BLOCKING
+
+**Capitolo 16, «Conclusione. Quindici linee». Verdetto: BLOCKING, per una frase.** Testo del 26 dicembre, sha256 `8efe7e7c…de2e95b6`, 2.830 parole e quattro note (`./ralph.sh 16 lint`). È il secondo passaggio leggero. I quattro passi fermati dal primo sono corretti. Resta una formula che il primo non aveva visto, e il registro la vieta. Le somiglianze con altri capitoli sono 35: 34 giustificate, una no.
+
+Ho letto per intero il 16, il capitolo 0 e il registro. Degli altri ho letto l'inizio, la fine e i passi vicini. Ho cercato in tutti le parole uguali di fila: con questo testo non ce ne sono mai sette. I conteggi li ho fatti con lo stesso criterio per tutti.
+
+### Che cosa fa il capitolo
+
+Auguste Comte dà a ogni grande morto un giorno dell'anno, convinto che i morti governino i vivi. I vivi vengono a reclamare e lui i morti li sposta. Poi muore, e spostano anche lui. Dentro questo racconto i quindici si incontrano: Colombo, Newton e Marx alle prese con Aristotele, Bonaparte con i suoi libri, Tamerlano con Gengis Khan. La domanda è chi comanda, loro o noi, e il testo non risponde.
+
+Si sorride quasi sempre. Il centro comico è la domenica data a Newton invece che a Lagrange. Il culmine, senza battute, è la nave che per tre anni cerca chi è rimasto nelle isole e torna con undici persone.
+
+- Prima frase: «Una signora non era contenta di come Auguste Comte trattava Filippo II.»
+- Ultima frase: «Sarà la festa universale dei morti, e riuscirà benissimo: salteranno i tappi, suoneranno le navi nei porti e i clacson nelle strade, i cani abbaieranno da un balcone all'altro, e la gente si griderà gli auguri nelle orecchie, ridendo, per farsi sentire da chi le sta accanto.»
+
+### Perché BLOCKING: la frase da cambiare
+
+Sezione «Le domeniche», in fondo al paragrafo su Dunoyer (riga 1 della tabella):
+
+> Un uomo che aveva affidato ai morti tutto l'anno, davanti a un vivo dimenticato, non riusciva ad aspettare.
+
+È la battuta «L'uomo che […]», sempre in fondo a un paragrafo:
+
+- «L'uomo che non trovava lavoro sarebbe diventato il più grande ufficio di collocamento della storia.» (1)
+- «L'uomo della palla di bronzo era diventato un calendario» (2)
+- «L'uomo che per quasi vent'anni si era fatto pagare per non spiegare doveva mostrare i conti.» (6)
+
+Le voci 1 e 6 del registro chiedono di non usarla in un quarto capitolo. Il 15 è stato fermato per «L'uomo che aveva spiegato il calcolo a Gödel con un impiegato svogliato non riusciva a spiegarsi con il capoufficio.», che ha lo stesso giro e quasi lo stesso verbo. Quella frase è stata cambiata, e il 16 si legge subito dopo. Lasciare questa vorrebbe dire usare due misure.
+
+Il contenuto invece serve. Il piano vuole che si veda questa gentilezza di Comte, che con i vivi non sapeva aspettare. Basta cambiare la forma:
+
+> Ai morti aveva affidato tutto l'anno, ma davanti a un vivo dimenticato non sapeva aspettare.
+
+I fatti restano gli stessi (voce C13 del registro delle prove). Se si preferisce un'altra frase, eviti «Un uomo che», «non riusciva a», un inizio con «Con un», che rifarebbe la frase corretta del 15, e «aveva fretta», che è nella prima frase del 10.
+
+### I quattro passi del primo passaggio
+
+Li ho ricontrollati uno per uno.
+
+| Passo fermato | Adesso | Esito |
+|---|---|---|
+| Il morto che non può protestare, e il titolo della prima sezione | «Il reclamo»; «Il re di Spagna era morto da due secoli e mezzo, e a lei sembrò lo stesso il caso di reclamare.» | Tolto |
+| La concessione con il limite, sulla Kodak | «Alla Kodak dentro i mesi non c'era un'anima.» | Tolta. L'ipotesi non c'è più, restano i fatti |
+| Il silenzio con l'argomento in testa, sul decreto e sugli esecutori | «[…] come se quelle parole fossero nate lì»; «Può essere un caso.» | Tolto da tutti e due |
+| La carta d'America, raccontata una seconda volta | «Un cartografo tedesco, che alla terra nuova aveva dato il nome di un altro navigatore […]» | È un richiamo, e parte dalla rettifica |
+
+Nessuna delle frasi nuove riprende una formula consumata altrove.
+
+**Una correzione alla prima nota.** Dava «L'uomo che […]» per assente da questo testo. Non lo era: la frase c'era già allora, con l'articolo «Un» al posto di «L'».
+
+### I casi al limite
+
+- **Tamerlano** (riga 13), quello su cui ho esitato di più. È già nel 5, con molti degli stessi particolari. Passa perché è il solo esempio di un nome che vincola chi viene dopo, e il piano lo vuole per questo. Quattro frasi però sono più di quelle che servono: L4.
+- **La grazia a un morto** (riga 4). Chiude il 15 e apre il 16. È vera in tutti e due i casi, e va nel verso opposto. Le due pagine vanno lette di seguito.
+- **Gli usi di Aristotele** (riga 9). La costruzione è quella dell'1 davanti alla tomba. Passa perché chi lo adopera sono altri dei quindici.
+- **Newton e gli altri studenti** (riga 23). La voce 10 dava per consumato «di solito gli altri fanno così». Qui il confronto è un'informazione, e la battuta viene dopo.
+- **La chiusa** (righe da 31 a 35). Tocca cinque abitudini del libro: la scena immaginata, la frase lunga, l'arrivo a oggi, la gente qualunque, il cane. Regge perché è l'unica al futuro, e perché quella sera il lettore ci sarà.
+
+### Le condizioni degli altri capitoli
+
+- **Rispettate:** quelle dello 0, del 2, del 5, del 7, dell'8 e del 9 sui nomi, dell'11, del 12, del 13, del 14 e del 15 sulla cassa automatica.
+- **Rispettate a metà:** l'ultima scena immaginata (8); l'arrivo a oggi (15); il re fantoccio e «di solito gli altri» (10).
+- **Non rispettata:** «L'uomo che [...]» (1 e 6).
+
+### Somiglianze con gli altri capitoli
+
+| # | Tipo | Con | Che cosa si ripete | Perché è giustificata, o no |
+|---|---|---|---|---|
+| 1 | espediente | 6 (anche 1, 2, 4 e 15) | **La battuta «Un uomo che [ha fatto una cosa] [adesso non riesce a farne un'altra]», in fondo al paragrafo:** «L'uomo che per quasi vent'anni si era fatto pagare per non spiegare doveva mostrare i conti.» (6); «L'uomo che non trovava lavoro sarebbe diventato il più grande ufficio di collocamento della storia.» (1); «L'uomo della palla di bronzo era diventato un calendario» (2); «un uomo che una volta, per rientrare a casa, aveva dovuto farsi prestare un garante» (4); qui «Un uomo che aveva affidato ai morti tutto l'anno, davanti a un vivo dimenticato, non riusciva ad aspettare.» | **Non giustificata nella forma, giustificata nel contenuto.** Le voci 1 e 6 del registro dicono: «Non torni in un quarto». Il 15 è stato fermato per lo stesso stampo, quasi con le stesse parole: «L'uomo che aveva spiegato il calcolo […] non riusciva a spiegarsi con il capoufficio». Il piano vuole il fatto, che Comte con i vivi non sapeva aspettare, e della forma non parla. Il primo passaggio la dava per assente, e sbagliava. Correzione: «Ai morti aveva affidato tutto l'anno, ma davanti a un vivo dimenticato non sapeva aspettare.» |
+| 2 | apertura | 9 | Si comincia da un personaggio minore con una pretesa bizzarra: «Il signor Wilson non riusciva a dormire se la macchina non sembrava infuriata.»; qui «Una signora non era contenta di come Auguste Comte trattava Filippo II.» | Il piano la discute. Wilson serve a presentare Watt, il reclamo della signora mette in moto tutto il racconto. E la prima frase non fa paragrafo da sola. |
+| 3 | apertura | 12 (anche 8, 9, 10, 11 e 15) | L'attacco che sorride, che la voce 12 dava per consumato. | La fila si è interrotta con il 13 e il 14. Dopo Turing il lettore deve sapere subito che non lo aspetta un bilancio. Si sorride di un vivo che amministra i morti, non di uno dei quindici. |
+| 4 | apertura | 15 (anche 12) | Una grazia concessa a un morto, a una pagina di distanza: «La grazia arrivò la vigilia di Natale.»; qui «Ci rifletté e concesse la grazia.» Nel 12 si chiede «la grazia per i più piccoli». | Al limite, per la vicinanza. Dopo la correzione il titolo è «Il reclamo» e la battuta sul morto che non può protestare non c'è più. Resta il fatto, che è vero e va nel verso opposto: là uno Stato perdona una vittima, qui un filosofo perdona un re perché una signora ha insistito. |
+| 5 | struttura | 0 | Un altro elenco di nomi: chi c'è, chi manca, le donne senza un posto fra i migliori, Alessandro, il silenzio come pena per chi cercava la fama. | È l'eco su cui sono costruiti i due testi di cornice, ed è discussa nel piano. Nell'introduzione l'elenco è del narratore, qui è di un altro, e per lui i posti sono giorni. Efeso non è nominata, e come furono dati i quindici posti non si rispiega, come chiedeva la voce 0. |
+| 6 | struttura | 1 (anche 2, 5 e 11) | Prima un uomo, poi quelli che lo adoperano dopo la morte. Nell'11 la morte apre la sesta sezione, qui la quinta. | Sono due sezioni su sei, e servono al rovescio: tocca a chi aveva sistemato gli altri. Comte non diventa la sedicesima vita. Il testo non fa notare la simmetria, dice soltanto «Adesso la cosa riguardava anche lui.» |
+| 7 | struttura | 10 (anche 7, 8 e 9) | Il controfattuale come fatto della trama: la poltrona vuota, Cabral, i segni di Leibniz, quattro macchine su cinque; qui il pastore del Maryland e la Kodak. | Il motivo in più è nel piano: non si toglie una persona, si tolgono tutti i nomi insieme (REG-105, delegata alla redazione). Dopo la correzione resta solo il fatto. La concessione con il limite, consumata nel 4, nel 7, nell'11 e nel 13, non c'è più. |
+| 8 | struttura | 13 (anche 2, 4, 5, 7, 8, 10, 11 e 12) | Un passo in cui non si sorride: «La casa di Dahlem», i villaggi, Vincennes, «Louise»; qui la nave di Pedro de Isla. | La chiede un fatto, come vuole il registro. Altrove è quasi sempre la sezione più corta, e la voce 15 chiedeva di non rifarlo: qui sta in fondo alla più lunga, ed è il culmine. È l'unico passo in cui qualcuno prova a rimediare, e il testo non lo commenta. |
+| 9 | metafora | 1 | I morti nelle mani dei vivi, con l'elenco degli usi: «un trono», «uno stipendio», «un nemico da frustare»; qui «Aristotele è stato un'autorità sul mare, un amico da salutare, uno scolaro brillante nato troppo presto.» | Al limite: la costruzione è la stessa, tre usi in fila per lo stesso morto. Tiene perché chi lo adopera sono altri dei quindici, e metterli l'uno davanti all'altro è il compito di questo testo. E la frase dopo rovescia la domanda: chi dà gli ordini. |
+| 10 | metafora | 4 | Le parole di qualcuno messe da altri su un oggetto ufficiale: la moneta con «Maometto è il messaggero di Dio»; qui il motto sulla bandiera. | Nel 4 sono le parole che un nemico aveva rifiutato, e chiudono il capitolo. Qui un vescovo le rifiuta, e i discepoli per difenderle le cedono. Nessuna frase in comune. |
+| 11 | metafora | 2 (anche 3 e 4) | Un uomo e un calendario: «L'uomo della palla di bronzo era diventato un calendario»; la data della Pasqua a Nicea; gli anni contati da Medina. Qui Aristotele ha un mese. | È un caso felice, ed è una cosa vera. Aristotele diventa due volte un pezzo di calendario, a Parigi, a sei secoli di distanza. Il testo non lo fa notare, e fa bene. |
+| 12 | metafora | 8 (anche 0, 7, 10 e 11) | Il nome messo, tolto o assente da una pagina: «Il nome di Leibniz non c'era più.»; qui Fléchier, Filippo, Bonaparte, l'America, e in fondo «accanto non c'è scritto nessun nome». | È la materia della conclusione. Altrove il nome che manca è un torto o un silenzio. Sull'ultimo giorno lo spazio è lasciato bianco apposta, perché il giorno è di tutti. Lepaute, il watt e la poltrona vuota non sono richiamati. |
+| 13 | spiegazione | 5 (anche 10) | Tamerlano che non può essere khan e si fa chiamare genero. In tutti e due i testi ci sono mezza Asia, la paura che fa, la principessa, il khan messo sul trono «con gli antenati in regola» (qui «con gli antenati giusti») e il suocero morto da un secolo e mezzo. Il khan messo lì da un altro è anche il re fantoccio che la voce 10 chiedeva di non rifare. | **Al limite, ed è la riga su cui ho esitato di più.** Tiene per una ragione scritta nel piano: «Qui un morto comanda davvero». È il solo esempio di un nome che vincola, e senza di lui la sezione direbbe che i nomi si lasciano fare tutto. Il punto di vista è rovesciato: nel 5 si ride del genero, qui decide il suocero, che «non fece eccezioni». La battuta sul khan senza obiezioni non torna. Quattro frasi però sono più della riga promessa dal piano, e due particolari si possono togliere: L4. |
+| 14 | spiegazione | 7 | Il nome America, dato e poi tolto dalla carta. | Dopo la correzione è un richiamo e non un secondo racconto. Parte dalla rettifica e non dal battesimo, Vespucci non è nominato, e la frase finale è un'altra. Il fatto dà il titolo alla sezione. È quello che chiedeva la voce 7: «Si può richiamare, non raccontare di nuovo.» |
+| 15 | spiegazione | 7 | Il Gran Khan cercato a Cuba, le isole svuotate, Las Casas testimone. | L'ambasciata sta in due frasi. Pedro de Isla nel 7 non c'è, e il culmine ne è il rovescio: là due navi portano via la gente con una bugia, qui una nave va a cercare chi resta, e ai marinai si insegna che cosa dire per rassicurarla. Il testo non lo fa notare. |
+| 16 | spiegazione | 11 | La lettera dalla Russia, i «marxisti», e la frase di Marx: «Quel che è certo è che io non sono marxista» (11); qui, riferita da Engels, «lui marxista non era». | La voce 11 permetteva di richiamare le parole messe in bocca a un maestro. Qui sono poche frasi, con una cosa nuova: Marx trattato da morto mentre «aveva un indirizzo». Gli abbozzi e la risposta restano nell'11. Zasulich non è nominata. |
+| 17 | spiegazione | 12 | I morsi che non avrebbero fatto ammalare comunque, e chi non sa di essere stato salvato. | La voce 12 lo ammetteva in modo esplicito. È una frase, senza cifre, senza la battuta sul ringraziare, senza Joseph e senza le api. |
+| 18 | spiegazione | 2 (anche 8 e 9) | Aristotele come autorità e la sua pagina sugli schiavi; Newton studente; un brevetto di Watt. | Il 2 racconta che cosa Aristotele scrisse degli schiavi, qui Marx spiega che cosa quella pagina gli impedì di vedere: è un passo avanti. Il quaderno con «amico Platone» non è nell'8, e il giudizio di Marx sul brevetto non è nel 9. I pescatori non sono nominati. |
+| 19 | espediente | 2 (anche 5, 7, 11 e 14) | «e non risulta che»: «e non risulta che qualcuno sia tornato sulla spiaggia» (2); «e non risulta che il khan avesse obiezioni» (5); qui «e non risulta che qualcuno si fosse riunito a maledire» e «Non risulta che Comte c'entrasse.» | Al limite la prima, che ha le parole del 2 e il tono del 5. Tiene perché dice dove finiscono le prove: della cerimonia si conosce il progetto, non una riunione. La seconda è necessaria al controfattuale. La prima si può dire meglio: L1. |
+| 20 | espediente | 15 | «con il tono di chi ha perso un ombrello», nel primo paragrafo di «Due poste»; qui «con il tono di chi riconsegna un ottimo compito». | La costruzione è comune e il paragone è un altro. I due capitoli però si leggono di seguito: L2. |
+| 21 | espediente | 0 (anche 5 e 15) | «Insomma» nella frase che tira le somme: «Il denaro, insomma, al tempio arrivò»; «Il teorema senza Alan Turing, insomma, gli era arrivato per posta»; qui «In quattro, insomma, si sono trovati davanti gli stessi signori.» | Una volta sola. La frase va comunque ritoccata per i fatti (A-05 e V16-02), e lì «insomma» può cadere. |
+| 22 | espediente | 3 (anche 0, 5, 13 e 15) | «Restava» in testa a un paragrafo, per passare al punto dopo: «Restava il modo di fissare la data.»; «Restava l'osmio.»; qui «Restava Bonaparte.» e «Restavano i tredici mesi.» | È un passaggio di servizio, e in un testo che sbriga una lista ha senso. Due volte però si notano: L3. |
+| 23 | espediente | 10 (anche 5, 11 e 14) | «Di solito gli altri fanno così, questo no», che la voce 10 dava per consumata: «Altri, in quei casi, lasciano detto dove sono i soldi.» (11); «Un altro ci avrebbe ringraziato per un invito a cena.» (14); qui «Quasi tutti, dopo averlo scritto, tornavano a studiare Aristotele.» | Negli altri il confronto è con una persona qualunque, ed è la battuta. Qui è con i compagni di studi, ed è un'informazione: senza, il lettore crederebbe che la frase in latino fosse un'idea di Newton. La battuta viene dopo ed è un'altra, i due ospiti accompagnati alla porta. |
+| 24 | espediente | 6 (anche 3, 10, 11, 14 e 15) | Il silenzio di chi scrive. Restano «una lista non può dirlo» e due note: «In che anno la nave sia partita non lo dice.» e «Quanti si presentarono, non c'è scritto.» | Le due frasi che avevano fermato il testo sono state riscritte. Nel racconto la formula con l'argomento in testa resta una volta, sulla lista di Bonaparte, e la frase dopo la rovescia: «Però dice a che cosa pensava che servissero.» Nelle note il silenzio è l'informazione, non una cadenza. |
+| 25 | espediente | 10 (anche 0) | L'inciso che finge di credere: «Può darsi che ad Aulon, quella settimana, ci si fosse innamorati in molti.»; «Può darsi che il dono e la legge parlino degli stessi orecchini.»; qui «Può essere un caso.» | È una frase nuova, nata dalla correzione. Sono quattro parole, una volta sola, e il dubbio è vero: se il numero degli esecutori fosse voluto non si sa. |
+| 26 | espediente | 9 (anche 0, 1, 3 e 7) | La ricostruzione dichiarata: «Possiamo immaginare»; qui «Si può pensare alle scale fatte piano, ai cappotti tenuti addosso per il freddo.» | È il modo in cui la voce del libro avverte che sta ricostruendo, e non è una battuta. Capita una volta, con parole diverse. I cappotti tornano poche righe dopo, sul divano, e legano le due sere. |
+| 27 | espediente | 2 (anche 6, 10 e 11) | Il futuro anteriore: «Qualcuno avrà riso.»; «A novembre Leske avrà controllato la posta.»; qui «qualcuno avrà portato troppo da mangiare, un bambino avrà ottenuto di restare sveglio». | La formula consumata è la congettura su un fatto passato. Qui il verbo è un futuro vero, perché la sera deve ancora venire. È il tempo di tutto l'ultimo paragrafo. |
+| 28 | espediente | 0 (anche 2, 6, 8 e 11) | Il narratore dice «io»: «Io ne avevo quindici.»; «al quale io il posto lo avevo negato»; «A me resta un dubbio». | Nei due testi di cornice il narratore è uno che ha fatto un elenco, e qui si misura con un altro. Sta in due sezioni su sei, e nell'ultimo paragrafo tace. Nell'introduzione la prima persona è confermata dall'autore (REG-107). |
+| 29 | espediente | 6 (anche 2, 4 e 15) | Il paragrafo di una riga: «Gutenberg trattava. Dritzehn ci credeva.»; qui «La nave cercò un'isola dopo l'altra, per tre anni.» e «Tredici per ventotto fa trecentosessantaquattro.» | La prima fa passare tre anni in una riga, un momento prima dello sbarco. La seconda dice un numero e apre l'ultima sezione. Nessuna delle due è una battuta. |
+| 30 | espediente | 11 (anche 0, 6, 9 e 15) | Il paragrafo che finisce su una negazione o un'assenza: 11 su 41, poco più di uno su quattro. | Con lo stesso conto per tutti sono il 30% nello 0, il 31% nel 6 e nel 9, il 30% nell'11 e nel 15. È un'abitudine del libro, e qui erano 12 prima della correzione. L'ultima frase è affermativa. |
+| 31 | chiusa | 8 (anche 2 e 7) | L'ultima scena è immaginata: «Me lo immagino ancora là»; «Io me li vedo»; l'interprete e il frate. La voce 8 chiedeva di non farlo in un quarto capitolo. | Le altre tre immaginano una scena del passato, con gente già incontrata nel capitolo. Questa deve ancora venire, è di tutti, e succede ogni anno. È l'unica chiusa al futuro del libro. |
+| 32 | chiusa | 5 (anche 8, 10 e 15) | L'ultima frase è lunga e mette in fila le cose: 47 parole, contro 73 nel 5, 52 nell'8 e nel 15, 40 nel 10. | Il piano la voleva di misura media o lunga, perché le voci 0 e 14 escludevano qui una chiusa breve e affermativa. Non c'è niente in orbita, e si sale di volume invece che di quota. |
+| 33 | chiusa | 15 (anche 0, 1, 5, 9 e 13) | La chiusa arriva all'oggi di chi legge. La voce 15 chiedeva di non rifarlo, e il 15 si legge subito prima. | Discussa nel piano. Là c'è un oggetto o una persona di adesso: una macchina, una statua, un bollitore, un contadino. Qui c'è una folla senza nomi, al futuro. Il titolo del capitolo promette quindici, e l'ultima parola è per tutti gli altri. |
+| 34 | chiusa | 12 (anche 6) | In fondo c'è la vita di gente qualunque: Meister in portineria e fra le arnie, il ragazzo che fonde lettere; qui le cucine, il bambino sul divano, gli auguri nelle orecchie. | Negli altri è una persona sola, con una parte nella storia. Qui nessuno sa che cosa sta festeggiando, e il lettore sì. |
+| 35 | chiusa | 1 | Un cane nell'ultimo paragrafo: «Anche il cane, alla fine, ha trovato casa.»; qui «i cani abbaieranno da un balcone all'altro». | Nell'1 è un'immagine di Confucio, piantata all'inizio. Qui sono cani veri, che rispondono al rumore, e Comte li aveva appena fatti entrare nell'Umanità. |
+### Concetti spiegati due volte
+
+Nessuno senza motivo. Cinque fatti già raccontati tornano in poche righe: Tamerlano (5), il nome America e le isole (7), i «marxisti» (11), i curati di Pasteur (12). Ognuno porta qualcosa che il suo capitolo non aveva. Il più lungo è Tamerlano.
+
+### Contributo al libro
+
+- **I quindici in rapporto fra loro.** Finora ognuno stava nel proprio capitolo. Qui si leggono, si citano e si correggono.
+- **La domanda dell'introduzione girata.** Là si chiede chi decide quale nome resta, qui chi comanda quando un nome è rimasto.
+- **Tre destini di un nome:** usato da altri, capace di vincolare, restituito tardi. E un danno che nessun nome ripara.
+- **Il narratore davanti a un altro come lui,** con un elenco più lungo e la stessa sicurezza.
+- **Una conclusione che non riassume e non mette in classifica,** e finisce con chi non è in nessun elenco.
+
+### Ritocchi facoltativi
+
+Nessuno serve a sbloccare. L1, L2 e L3 sono quelli della prima nota, L4 è nuovo.
+
+- **L1.** «ne era passato uno, e non risulta che qualcuno si fosse riunito a maledire» può diventare «ne era passato uno, e a maledire, a quanto pare, non si era riunito nessuno». Lascia la formula al 2 e al 5.
+- **L2.** «con il tono di chi riconsegna un ottimo compito» può diventare «come si riconsegna un ottimo compito». Lascia «con il tono di chi» al 15.
+- **L3.** «Restava Bonaparte. Con i calendari aveva dei precedenti.» può diventare «Bonaparte, con i calendari, aveva dei precedenti.» Toglie uno dei due «Restava».
+- **L4.** Tamerlano più corto: «A Tamerlano era successo il contrario. Mezza Asia era sua, e il titolo di khan no: spettava soltanto ai discendenti di Gengis Khan, che era morto da quasi un secolo e mezzo e non fece eccezioni. Dovette contentarsi di sposare una della famiglia, e per il resto della vita si fece chiamare genero.» Escono la paura e il khan messo sul trono, che sono già nel 5.
+
+**Da non toccare:** la prima frase, la domenica di Lagrange, Manzoni nel giorno di Manzoni, i due ospiti accompagnati alla porta, tutto il passo su Pedro de Isla, il periodo tre e il periodo nove, l'ultimo paragrafo.
+
+### Per chi coordina
+
+- **La correzione automatica delle ripetizioni è già stata usata.** INSTRUCTION.md ne prevede una sola, quindi adesso si passa all'autore. È una frase, e la proposta è scritta sopra.
+- **La riga di REG-105 (delegata alla redazione) non descrive più il testo.** Parla di tre o quattro frasi di controfattuale. Adesso ci sono i fatti e non l'ipotesi. O si aggiorna la riga o si decide che manca qualcosa: lo segnala anche il controllo delle regressioni (`editorial_check_16.md`, A-01).
+- **Cinque rilievi sui fatti sono aperti,** nessuno bloccante, da A-01 ad A-05 in `adversarial_review_16.md`. Due coincidono con V16-01 e V16-02 del Reviewer. Per A-05 basta ritoccare «In quattro, insomma, si sono trovati davanti gli stessi signori.»: Bonaparte, in quel passo, davanti ad Aristotele non ci sta.
+- **Nessuno di questi rilievi è in `CORREZIONI_APERTE.md`.** Vanno portati lì prima della consegna (REG-56).
+- **Il titolo.** «Quindici linee» usa una parola che nessun testo del libro spiega. Il piano aveva due alternative, «Tredici mesi» e «Il giorno che avanza».
+- **L'introduzione sta per cambiare** (da REG-108 a REG-110). La battuta su Alessandro resta (REG-109), e la frase del 16 che le risponde regge. Dopo la correzione i due testi vanno comunque riletti uno accanto all'altro.
+- **Anche il capitolo 1 sta per cambiare** (REG-111). Se cambia la frase sull'ufficio di collocamento, il divieto vale lo stesso, perché la formula resta nel 2 e nel 6. Va invece ricontrollata la riga 9, gli usi del morto.
+- **Revisione globale.** La fine del 15 e l'inizio del 16 vanno letti di seguito, e poi le chiuse del 14, del 15 e del 16.
+- **Il lettore indipendente** non ha ancora letto questo testo.
+
+
+## Passaggio leggero — capitolo 6 — 2026-12-26T10:44:40+0100 — PASS
+
+**Capitolo 6, «Gutenberg. Il debitore di Magonza». Verdetto: PASS.** Testo del 26 dicembre, sha256 `0fba3140…a44a6e`, 3.730 parole e 5 note. Le somiglianze con altri capitoli sono 34, tutte giustificate. Sono più delle venti del 24 dicembre soprattutto perché allora il confronto si faceva con quattro capitoli e adesso con sedici. Quelle che nascono da frasi nuove sono quattro.
+
+Ho confrontato il testo con quello reale di tutti gli altri capitoli, da 0 a 16, e con il registro. La voce attuale del registro sul 6 descrive il testo del 24 dicembre: non l'ho usata come termine di paragone.
+
+### Che cosa è cambiato dall'ultimo passaggio
+
+Quattro frasi. Il resto è uguale.
+
+- **Piccolomini:** «Il nome Piccolomini non lo scrisse, forse non lo sapeva, forse contava di dirlo a voce.» (REG-97)
+- **Gli stampatori di Roma:** «Vista da lontano è un'epopea, vista dalla contabilità è una fila di gente che ha anticipato i soldi della carta.» (REG-97)
+- **La lite sul primato:** «Quando una cosa la sanno fare tutti, comincia la lite su chi l'abbia fatta per primo.» (REG-97)
+- **Il ragazzo verso la fine** è dichiarato immaginato: «m'immagino un ragazzo che di Gutenberg non ha mai sentito il nome». (REG-106)
+
+### Che cosa fa il capitolo
+
+Un uomo si fa pagare per un segreto e costruisce la macchina che i segreti non li tiene. Si parte da un oggetto sparito in casa di un morto. Il segreto passa poi ai soci, a un creditore, ai lavoranti in fuga e a mezza Europa; a metà strada il testo si chiede se un altro ci sarebbe arrivato. Alla fine si torna a lui, vecchio e con il vino pagato, e a un giurista che controlla gli attrezzi.
+
+- Prima frase: «Il giorno di Santo Stefano del 1438, a Strasburgo, un falegname entrò nella casa di un morto per smontare una cosa che aveva costruito a metà.»
+- Ultima frase: «Non mancava niente.»
+
+### Perché PASS
+
+Il disegno è suo: la diffusione, fino a Lutero e a Haarlem, viene prima della morte, e il narratore dichiara il ritorno a un uomo ancora vivo. Altrove corse e ritorni ci sono, ma non reggono il capitolo. Quasi tutte le somiglianze riguardano cose che nel 6 sono la trama (il segreto, il denaro, le carte che tacciono, ciò che manca) e altrove sono un episodio.
+
+I casi al limite sono due.
+
+- **La scena immaginata vicino alla fine (riga 15).** Il registro chiede che quella nell'ultimo paragrafo, già nel 2, nel 7 e nell'8, non torni in un quarto capitolo. Qui sta nel penultimo, dura due frasi, e il capitolo finisce su un documento: per questo passa. Resta però un fatto: chi legge di seguito 6, 7 e 8 trova tre volte, verso la fine, una scena che il narratore immagina o fa immaginare. Se una deve cambiare, è quella dell'8, dove basta togliere «Io me li vedo».
+- **«L'uomo che per quasi vent'anni» (riga 18).** Il 6 ha la formula da prima del 16, che per lo stesso motivo ha dovuto cambiare la sua frase (REG-113). Non blocco, ma la toglierei: vedi L1.
+
+### Somiglianze con gli altri capitoli
+
+| # | Tipo | Con | Che cosa si ripete | Perché è giustificata |
+|---|---|---|---|---|
+| 1 | struttura | 1 (e 5, 11) | L'uomo, poi quelli che adoperano la sua opera. | Qui l'ordine è rovesciato: la diffusione viene prima della morte, perché cominciò con lui vivo. Non c'è una cerniera fra la vita e i posteri. |
+| 2 | struttura | 9 (e 2, 13, 14) | La corsa in avanti e il ritorno a un uomo ancora vivo: «Ma sto correndo troppo.»; «Watt nel frattempo era salito in soffitta.» | Qui il ritorno è dichiarato e regge il disegno intero: porta alla ricevuta, che risponde alla prima pagina. Nel 9 è un cambio di stanza fra due sezioni. |
+| 3 | struttura | 2 (e 11, 15) | Qualcosa che passa di mano in mano: i rotoli, le carte, il segreto dei polacchi. | Qui a passare è un mestiere, che viaggia nelle persone, e il passaggio è il conflitto fra chi paga e chi nasconde. Negli altri è un tratto della storia dopo l'uomo. |
+| 4 | struttura | 8 (e 15) | Un segreto trattenuto, qualcuno che paga per averlo, la lite su chi è stato il primo. | Nel 6 il segreto è una merce e scappa da solo. Nell'8 è un vanto che gli altri devono tirare fuori, nel 15 un obbligo di Stato. |
+| 5 | struttura | 9 (e 8, 11, 13) | Il denaro degli altri: soci, contratti, prestiti, interessi. | È la funzione del 6 in BOOK_ARCHITECTURE.md, l'invenzione vista dal lato dei debiti. Negli altri il denaro è un episodio. |
+| 6 | struttura | 10 (e 1, 11) | Qualcuno aspetta una persona che non arriva, con le carte e i testimoni pronti. | Qui l'assenza è la scena: chi vive di segreti non si presenta il giorno in cui si leggono i conti. Negli altri è un contrattempo o un motivo di commedia. |
+| 7 | struttura | 10 (e 4, 7) | La causa per i soldi di un morto, con notaio, testimoni e giuramenti. | Nel 6 il processo serve a mostrare un uomo che si difende senza poter dire da che cosa. Nel 10 chiude il libro dei conti di un imperatore. Fatti, tono e posizione sono diversi. |
+| 8 | struttura | 1 (e 3, 5) | Il controfattuale misurato su un rivale vero, che scompare: Deng Xi, Teuda e l'Egiziano, Jamukha, Waldvogel. Nell'1 e nel 6 finisce su una domanda. | Le domande sono diverse, e qui sono due e separate (REG-18). Il testo su Waldvogel è quello di REG-61. I capitoli su questo schema sono quattro: il motivo in più che REG-56 chiede al terzo rivale tocca al 3 e al 5. |
+| 9 | espediente | 9 (e 8, 10, 13) | Il mondo che va avanti senza di lui, e lui è vivo: «Un mondo senza il suo nome, dunque, c'era già, e lui poteva andarlo a vedere.»; «Il mondo senza di lui c'era già, accanto al suo»; «l'Europa faceva a meno di Newton, con Newton vivo, in salute e in poltrona»; «Di Haber non aveva più bisogno.» | Qui è metà del controfattuale, la stampa che sopravvive al suo inventore (REG-18), e poggia su un colophon che non lo nomina. La frase del 9 è quasi la stessa: se una cambia, è quella. |
+| 10 | apertura | 2 (e 0, 1, 8) | Il nome arriva tardi, dopo una scena vista da altri: «Lo straniero si chiamava Aristotele»; «Si chiamava Johannes Gutenberg.» | Nel 2 i pescatori non sanno con chi parlano. Qui è lui che non vuole farsi trovare, e un uomo che si nasconde arriva per ultimo. |
+| 11 | apertura | 4 (e 3) | Il protagonista non c'è, e qualcuno si muove per conto suo. | Qui il servo e il falegname eseguono un ordine di far sparire le prove: l'assenza è già il suo modo di trattare. |
+| 12 | apertura | 13 (e 9) | Una macchina in una scena datata, con qualcosa che non va: «Il bullone cedette mentre lo stringevano.» | Nel 13 un pezzo si rompe, nel 6 i pezzi non ci sono più. La cosa mancante è la trama, e l'ultima frase le risponde. |
+| 13 | chiusa | 1 (e 11) | L'ultima frase breve e negativa: «Nessuno gli ha chiesto se fosse quella giusta.»; «convennero che non sarebbero stati loro»; «Non mancava niente.» | Qui è l'esito di un inventario: una negazione che dice che c'è tutto, e risponde ai pezzi spariti dell'inizio. Nell'1 è una battuta sul presente, nell'11 un rifiuto. |
+| 14 | chiusa | 10 (e 11, 14, 15) | In chiusura qualcuno controlla le cose o le carte di un morto. | Qui il controllo riesce e chi lo fa se ne va contento. Il 10 rovescia il gesto, con un banchiere che cerca motivi per non pagare; nel 14 si scava, nel 15 controlla una macchina. |
+| 15 | chiusa, **nuova** | 8 (e 2, 7, 16) | Una scena immaginata vicino alla fine: «m'immagino un ragazzo che di Gutenberg non ha mai sentito il nome»; «Me lo immagino ancora là»; «Io me li vedo, con i piatti spinti da una parte». | Il ragazzo c'era già. Adesso il testo dice che è immaginato, con le parole approvate in REG-106. Sono due frasi nel penultimo paragrafo, il gesto il lettore l'ha già visto davanti a Fust, e l'ultima parola resta alla ricevuta, che è un documento. |
+| 16 | espediente | 1 (e 2, 10, 12) | Un gesto rifatto da chi non conosce il protagonista: l'inchino; lo strattone e il conto fino a due. | Nell'1 il gesto cambia senso. Qui è il segreto stesso: vederlo rifare vuol dire che è uscito. |
+| 17 | espediente | 1 (e 2) | Un giovane lontano e senza fama su cui si vede l'effetto dell'opera: Chen nella cella, il quindicenne di Parigi, il ragazzo che fonde lettere. | Negli altri due subisce un programma di studi. Qui fa una cosa con le mani, in una riga, e non sa di dovere niente a nessuno. |
+| 18 | espediente | 1 (e 2) | La formula «L'uomo che» in fondo a un paragrafo: «L'uomo che non trovava lavoro sarebbe diventato il più grande ufficio di collocamento della storia.»; «L'uomo che per quasi vent'anni si era fatto pagare per non spiegare doveva mostrare i conti.» | Qui è il punto di svolta, e i termini sono quelli della scena. Per la stessa forma però il 16 ha dovuto cambiare la sua frase (REG-113): vedi L1. |
+| 19 | espediente | 3 (e 2, 4, 10, 11, 14, 15, 16) | Il documento che tace su una cosa: «Di quali servizi si tratti non lo dice. La parola stampare non c'è.»; «Che cosa si siano detti non lo scrive.» | In una storia di segreti il silenzio delle carte è la materia del racconto. Altrove è un limite delle fonti. Uno dei silenzi si può togliere: vedi L2. |
+| 20 | espediente | 8 (e 0, 4, 10, 11) | Il nome che manca dalla pagina: «Gutenberg non era nominato.»; «Nel libro il suo nome non c'era.» | Nel 6 è il fatto su cui poggia la prima domanda del controfattuale. Nell'8 è il torto fatto a Nicole-Reine Lepaute, e l'ultimo paragrafo lo ripara. |
+| 21 | espediente | 1 (e 9, 11, 15) | Il paragrafo che finisce su una negazione o su un'assenza: 21 su 72. | Con lo stesso criterio per tutti i capitoli il 6 sta al 29%, come l'1 e il 15, sotto il 9 e l'11. È alto, ma non è più il caso isolato che sembrava, e qui la mancanza è l'argomento. |
+| 22 | espediente | 4 (e 1, 13) | Lo stesso strumento, o le stesse parole, per due parti opposte: «Li stampavano Fust e Schöffer. Per tutti e due.»; il perdono e la protesta «con le stesse lettere». | Qui è una proprietà della macchina, preparata dalle lettere che si rimettono in fila «per dire il contrario». Negli altri dipende dalle persone. |
+| 23 | espediente | 1 (e 2) | L'elenco di ciò che manca, con i «né»: «non c'è un libro, né un foglio, né una goccia d'inchiostro». | Qui l'elenco è la prova: sono le cose che una stamperia avrebbe lasciato. Le parole sono di REG-61. Tre capitoli bastano. |
+| 24 | espediente, **nuova** | 1 (e 3, 5) | Due ipotesi in coppia, «forse» e «forse»: «Forse le ossa si erano consumate, forse non erano mai state lì.»; «forse la sua alleanza si sarebbe sciolta alla prima estate, forse avrebbe retto»; «forse non lo sapeva, forse contava di dirlo a voce». | Le parole sono di REG-97. La coppia riguarda perché Piccolomini tace un nome, che nel 6 è la domanda di tutti. È breve, e nel capitolo non ce n'è un'altra uguale. |
+| 25 | espediente, **nuova** | 9 (e 3, 16) | La stessa cosa vista da lontano e vista dai conti: «Vista da lontano è un'epopea, vista dalla contabilità è una fila di gente che ha anticipato i soldi della carta.»; «Visti da Roma si somigliavano tutti.» | Le parole sono di REG-97, e dicono in una riga il punto di vista del capitolo. Nel 3 lo sguardo da lontano confonde le persone; qui quello da vicino trova chi ha pagato. |
+| 26 | espediente, **nuova** | 8 (e 7, 15) | La lite sul primato annunciata al lettore: «Quando una cosa la sanno fare tutti, comincia la lite su chi l'abbia fatta per primo.» | Le parole sono di REG-97. Nell'8 la lite è una sezione, con un tribunale truccato; qui sono due paragrafi, e la frase dice perché la lite nasce quando il segreto non vale più niente. |
+| 27 | espediente | 1 (e 3, 9) | «Per una volta» che introduce un piccolo paradosso: «Per una volta le buone maniere avevano fermato le lance.»; «Per una volta la povertà dell'alfabeto era un affare.»; «Per una volta, il rumore lo aveva fatto lui.» | Sono tre parole, a distanza di capitoli, e qui introducono una spiegazione tecnica. È però lo stesso attacco: vedi L3. |
+| 28 | espediente | 9 | L'invito al lettore con «Provate a»: «Provate a stare un momento dietro le spalle del cardinale.»; «Provate a mettervi dalla parte del proprietario.» | Una volta per capitolo. Nel 6 serve a far vedere delle lettere, nel 9 a far fare un conto. |
+| 29 | espediente | 0 (e 5, 10) | Il modulo con il posto per il nome di chi paga: l'indulgenza; «Era un listino, e valeva per chiunque avesse i soldi.»; «Entrare nella famiglia compilando un modulo». | Nel 6 il modulo è un oggetto stampato e torna con Lutero, che proprio su quello ebbe da ridire. Nello 0 è un'iscrizione, nel 5 una battuta, che è quella da ritoccare se dà fastidio. |
+| 30 | espediente | 13 (e 1, 12) | Una persona qualunque accanto a lui paga il prezzo dell'impresa: Dritzehn, Clara Immerwahr. | Dritzehn paga perché ci crede e mette i soldi, in una commedia che finisce male. La storia di Clara è un'altra cosa, per fatti e per tono. |
+| 31 | espediente | 1 (e 10) | L'avversario di ieri che mantiene il vecchio: Lu che richiama Confucio; Adolfo di Nassau che passa a Gutenberg abito, grano e vino. | Qui la rendita ha una clausola sul vino, e la clausola riporta alla mezza botte del processo. La scena è fatta di quella. |
+| 32 | espediente | 7 | L'inventario in cui non manca niente: «all'inventario non mancava uno spillo»; «Non mancava niente.» | Nel 6 è l'ultima frase e risponde alla prima pagina. Nel 7 è un inciso: se una cambia, è quella. |
+| 33 | espediente | 8 (e 10) | «Immagino» come inciso: «Fust, immagino, avrà chiesto di vedere.»; «Il tè, immagino, si raffreddò.»; «che già allora, immagino, si preoccupava». | È il narratore che avverte. Nel 6 prepara la scena davanti a Fust. Con «m'immagino» il capitolo arriva però a cinque interventi in prima persona: non ne aggiungerei altri. |
+| 34 | espediente | 0 (e 2, 15, 16) | Due frasi brevi e opposte che fanno un paragrafo: «Gli altri compravano una colonna. Lui comprava il tempio.»; «Gutenberg trattava. Dritzehn ci credeva.» | Nel 6 una volta sola, e divide in due la sezione: prima chi vende, poi chi compra. |
+
+**Concetti spiegati due volte:** nessuno. La fusione delle lettere, le indulgenze, Lutero e la diffusione dei torchi sono spiegati solo qui.
+
+**Parole in comune:** nessuna sequenza di sei parole è uguale a una di un altro capitolo. Di cinque ce n'è una, «aveva trovato il modo di», con il 15, ed è casuale.
+
+**Minori, fuori dal conto:**
+- «trattandosi di» (2 e 6); «un'altra faccenda» (6, 7, 12 e 13);
+- «a voce»: chiude due paragrafi del 6 (vedi L4) e torna nel 16, «Lo diceva a voce.»;
+- i regali al maestro, la carne secca (1) e le pere (6);
+- la notte di Natale (6, 7, 8 e 15).
+
+### Contributo al libro
+
+- **Racconta un'invenzione dal lato di chi la paga.** Ogni fiorino che entra apre un poco il segreto.
+- **Ha un protagonista che si sottrae:** nella scena più forte lui non c'è.
+- **Fa cominciare i posteri mentre è vivo**, e intorno a questo costruisce tutto il disegno.
+- **Separa due domande:** se la stampa poteva fare a meno di lui, e se poteva nascere senza di lui. Alla prima risponde sì, la seconda la lascia aperta.
+- **Fa spazio a una persona qualunque.** Dritzehn, che lavora di notte e muore debitore, resta in mente quanto Gutenberg.
+- **Spiega una tecnica con le mani**, senza termini di mestiere.
+
+### Proposte per l'autore
+
+Sono facoltative, e nessuna tocca le parole di REG-61, REG-97 o REG-106.
+
+- **L1.** «L'uomo che per quasi vent'anni si era fatto pagare per non spiegare doveva mostrare i conti.» → «Per quasi vent'anni si era fatto pagare per un segreto. Adesso doveva mostrare i conti.» Toglie la formula che c'è anche nell'1 e nel 2 e chiude una riga di `CORREZIONI_APERTE.md`: i soci pagavano perché spiegasse. È quella che farei per prima.
+- **L2.** «Che cosa abbiano raccontato, nessuno lo ha scritto. E l'atto, che elenca tutto, non dice come finirono i conti» → «L'atto, che elenca tutto, non dice come finirono i conti». Un silenzio solo pesa più di due in fila.
+- **L3.** «Per una volta la povertà dell'alfabeto era un affare.» → «Con il metallo, la povertà dell'alfabeto era un affare.» Evita l'attacco che c'è nell'1 e nel 9.
+- **L4, nuova.** «Glielo aveva detto a voce.» → «Glielo aveva promesso.» Dal ritorno della frase su Piccolomini, «a voce» chiude due paragrafi a poca distanza. Anche il controllo dei fatti propone «promesso» (A-07).
+
+Lascerei stare l'ultima frase, il ragazzo e «Ma sto correndo troppo».
+
+### Per chi coordina
+
+- **Ritocchi che spettano ad altri capitoli** e che nei testi di oggi non ci sono ancora: «compilando un modulo» nel 5; «non mancava uno spillo» nel 7; «Io me li vedo» nell'8; «Il mondo senza di lui c'era già» nel 9.
+- **`CORREZIONI_APERTE.md`:** la riga su «Poi venne la lite su chi fosse stato il primo.» cita una frase che nel testo non c'è più. Il dubbio sulla cronologia vale anche per quella nuova. Mancano dall'elenco i rilievi A-01…A-07, V6-01 e V6-02, che REG-56 vuole chiusi prima della pubblicazione.
+- **I capitoli da 0 a 5 stanno per cambiare** (REG-107–112, 114, 115, 118): le righe che li riguardano valgono per i testi di oggi.
+- **Il lettore indipendente** ha letto il testo del 23 dicembre: non conosce Waldvogel, i tagli né le quattro frasi nuove.
+- **Nella revisione globale** conviene leggere di seguito le chiuse di 6, 7 e 8.
+

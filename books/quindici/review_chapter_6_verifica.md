@@ -1,59 +1,45 @@
 # Gutenberg. Il debitore di Magonza — Verifica
 
-Di Gutenberg mi ricorderò che, davanti al giudice, si ricordò delle pere. Di Fust, che aspettò fino a mezzogiorno. Quando il denaro passa di mano si può ancora chiamare un notaio. Quando passa di mano il mestiere, il notaio arriva tardi.
-
-La chiusa funziona. Proprio lì, fra due date di febbraio, entra per una riga un ragazzo inventato. Manca il segnale che lo faccia entrare per la porta dell’immaginazione. È l’unico rilievo bloccante.
+Humery si porta via tutto. Il lettore ha appena visto un ragazzo, chissà dove, fare il gesto che Humery non può portarsi via. È qui che il capitolo guadagna le sue ultime tre parole. Resta un equivoco circoscritto sul foglio per Cipro e un inciampo nella lettura dell'atto.
 
 ## Criteri
 
-| Criterio | Esito | Ragione |
+| Criterio | Giudizio | Ragione |
 |---|---|---|
-| identita | soddisfatto | «Così, a guardarli, nessuno capirà che cosa sono.» Un uomo si fa pagare per insegnare un segreto che vorrebbe tenere per sé. |
-| apertura | soddisfatto | «una cosa che aveva costruito a metà» mi fa cercare la metà che il falegname ignora. So già dove sono, quando e perché c’è fretta. |
-| protagonista | soddisfatto | «In compenso Andreas aveva mangiato spesso a casa sua» lascia vedere insieme l’ospitalità e la meschinità di chi se la mette in conto. |
-| arco | soddisfatto | «I quattro pezzi non c'erano più.» Alla fine «Non mancava niente.» Fra le due case di morti il lettore ha imparato quanto poco basti possedere tutti gli attrezzi. |
-| ironia | soddisfatto | «una quantità di miracoli in magazzino» fa sentire il costo di un rinvio. «Per tutti e due.» fa riconoscere i clienti dei tipografi appena prima che cominci la strage. Lì il sorriso si ferma. |
-| contratto | non_soddisfatto | «La scena non l'ha raccontata nessuno, e io me la figuro così» regge tutta la dimostrazione. Nel finale «un ragazzo che di Gutenberg non aveva mai sentito il nome» introduce anche una biografia minima, data per vera. V6-01. |
-| fatti | in_parte | «Non è la somma da restituire» distingue il giuramento dal saldo (C06). «Qualcuno aveva già preso la strada prima» evita di far nascere la diffusione dal sacco (C21). Il foglio di Cipro accorcia troppo la strada dall’offerta all’assoluzione. V6-02. |
-| concetti | soddisfatto | «si allargano se c'è da fare una *m*, si stringono per una *i*» mi mette in mano la forma. Capisco perché conviene ripetere il gesto e perché le lettere possono poi «dire il contrario». |
-| controfattuale | soddisfatto | Il piano validato sceglie di integrarlo dopo il Salterio. «Forse non cercava la stampa» lascia aperta perfino la natura dell’arte di Waldvogel. «Su una Bibbia di milletrecento pagine non scommetterei» dà la misura del salto dalle grammatiche (C30–C38, C40–C42, C44, C46). |
-| progresso | soddisfatto | Rispetto a draft_prose_6.md, «Le forme, che erano un'altra faccenda» separa subito ciò che fu ritirato dai quattro pezzi introvabili. La voce resta parlata, la pausa prima di «Non mancava niente» è intatta. A differenza della porta di Zheng, qui è un inventario a chiudere il cerchio. |
-| note | soddisfatto | «Li leggiamo perché qualcuno, nel Settecento, li aveva fatti stampare.» La prima nota regala una seconda vita ai verbali. Le altre quattro lasciano scorrere la storia, compresa la versione interessata di Schöffer. |
+| identita | soddisfatto | Gutenberg vive di quello che riesce a tenere nascosto e insegna un mestiere che viaggia anche a mani vuote. «Non portavano quasi niente.» |
+| apertura | soddisfatto | «Il giorno di Santo Stefano del 1438, a Strasburgo» dà subito le coordinate. «I quattro pezzi non c'erano più» mi fa tornare con gli occhi alla pressa. |
+| protagonista | soddisfatto | «In compenso Andreas aveva mangiato spesso a casa sua» fa conoscere il maestro capace di ospitare un allievo e di ricordarsene al momento di saldare il conto con gli eredi. |
+| arco | soddisfatto | «Fust aspetta.» L'assenza di Gutenberg tiene ferma una sala intera. Dopo la corsa fino a Lutero, «e lui è ancora vivo» ci restituisce un vecchio che ha bisogno di campare. La ricevuta chiude il conto aperto in casa di un altro morto. |
+| ironia | soddisfatto | «una quantità di miracoli in magazzino» fa sentire il costo del rinvio. «Per tutti e due.» fa scoprire di che cosa campano i tipografi. Al saccheggio il sorriso si ferma. |
+| contratto | soddisfatto | «La scena non l'ha raccontata nessuno, e io me la figuro così» regge la dimostrazione a Fust. «m'immagino» dichiara il ragazzo. Coster entra con «una leggenda». |
+| fatti | in_parte | «Non è la somma da restituire» distingue il giuramento dal rendiconto (C06). «Qualcuno aveva già preso la strada prima» evita di far nascere la diffusione dal sacco (C09, C21). Sul «perdono dei peccati per iscritto» resta V6-01. |
+| concetti | soddisfatto | «si allargano se c'è da fare una *m*, si stringono per una *i*.» Ora capisco a cosa serve la forma e riconosco il mestiere quando esce dalle mura. La Corea ha già tolto a Magonza il primato del metallo. |
+| controfattuale | soddisfatto | «Su una Bibbia di milletrecento pagine non scommetterei.» Il piano integra Avignone dopo il Salterio. Gli attrezzi ci sono, l'uso rimane aperto, la grammatichetta dà la misura della scommessa (C30–C42, C44–C46). |
+| progresso | soddisfatto | Rispetto a HEAD, «stava dando uno strattone verso l'alto e contava fino a due» diventa «Dà uno strattone verso l'alto e conta fino a due.» Il presente accorcia la distanza dal banco. «Non mancava niente.» resta intatto. A differenza di Confucio, qui i posteri entrano prima della morte e l'ultima parola spetta a un inventario. |
+| note | soddisfatto | «Li leggiamo perché qualcuno, nel Settecento, li aveva fatti stampare.» La prima nota regala una seconda sorte ai verbali. La quarta precisa «soltanto il primo punto della causa» senza interrompere l'attesa. |
 
 ## Proposte per l'autore
 
-### V6-01 · VOICE · P0
+### V6-01 · P33, Senza occhiali · FACT · P1
 
-**La ricevuta**, penultimo paragrafo, r. 151.
+- Testo esatto — «riceveva il perdono dei peccati per iscritto»
+- Proposta — «riceveva per iscritto la promessa del perdono»
+- Prova e certezza alta — C17 identifica i moduli. Nella [formula trascritta da De Vinne, cap. XXI](https://en.wikisource.org/wiki/The_Invention_of_Printing/Chapter_21) il confessore ascolta la confessione e impartisce l'assoluzione. Anche [Princeton](https://library.princeton.edu/about/library-news/2019/inside-milberg-gallery-indulgences) descrive il foglio come una promessa.
+- Effetto e costo — Oggi sembra che l'offerta procuri da sola l'assoluzione allo sportello. «Promessa» separa i due momenti. Si perde un poco della secchezza dello scambio, restano il bianco per il nome e il modulo per andare in paradiso.
+- Esito aperto al Writer.
 
-**Testo** «Da qualche parte, in quello stesso momento, un ragazzo che di Gutenberg non aveva mai sentito il nome stava dando uno strattone verso l'alto e contava fino a due.»
+### V6-02 · P44, Mezzogiorno · RHYTHM · P2
 
-**Proposta** «Da qualche parte, in quello stesso momento, m’immagino un ragazzo che di Gutenberg non ha mai sentito il nome. Dà uno strattone verso l'alto e conta fino a due.»
+- Testo esatto — «Gutenberg, nei giorni in cui rispondeva, aveva risposto»
+- Proposta — «Gutenberg aveva risposto»
+- Prova e certezza alta sul contesto, media sull'effetto — «La causa è già stata discussa» ha già collocato la replica nel passato (C06). Alla seconda occorrenza del verbo mi fermo a capire se ci siano state due risposte, proprio mentre voglio sentire che cosa Fust gli avesse promesso.
+- Costo — Si perde una cadenza da verbale. Il trapassato conserva la distanza dall'ora del giuramento.
+- Esito aperto al Writer.
 
-**Prova e certezza alta.** C11 documenta la ricevuta, C21 la circolazione del mestiere. Il gesto quotidiano riprende liberamente la dimostrazione di C13. Il punto è ciò che il narratore sa del ragazzo. Gli assegna una storia personale precisa, l’ignoranza del nome, e proprio a lui affida la prova finale che il mestiere può fare a meno della fama. «Da qualche parte» lascia indeterminato il luogo. Dopo i due stampatori di Roma, l’indicativo fa prendere per storico anche il terzo. Vale la clausola della *Style Bible* sulla figura inventata.
+## Per l'autore
 
-**Costo** Rientra per un istante la voce dell’io. Il presente avvicina le mani del ragazzo e la ricevuta conserva l’ultima parola.
-
-**Esito** Aperto per il giro di correzione.
-
-### V6-02 · FACT · P1
-
-**Senza occhiali**, terzo paragrafo, r. 69.
-
-**Testo** «chi versava un'offerta per difendere Cipro dai turchi riceveva il perdono dei peccati per iscritto.»
-
-**Proposta** «chi versava un'offerta per difendere Cipro dai turchi riceveva un foglio da portare al confessore per farsi assolvere.»
-
-**Prova e certezza alta.** C17 identifica le due serie. Nel [testo della lettera per Cipro tradotto da De Vinne](https://en.wikisource.org/wiki/The_Invention_of_Printing/Chapter_21) il confessore scelto dal fedele ascolta la confessione e può impartire l’assoluzione. La frase fa sembrare sufficiente il versamento. È una scorciatoia locale nella spiegazione del modulo. Rimangono veri l’offerta, lo spazio per il nome e l’uso del torchio.
-
-**Costo** Si perde la secchezza di «per iscritto» e si ripete «foglio». Resta intera la battuta sul modulo per andare in paradiso.
-
-**Esito** Aperto per l’ultima passata.
-
-## Per l’autore
-
-Resta una scelta di voce in V6-01, quanto far sentire l’io a un passo dalla firma. La proposta richiama la prima fusione davanti a Fust. Il richiamo decisivo rimane il conto fino a due.
+Resta di gusto la cadenza di P44, se vi si vuole sentire la voce del cancelliere. Nessun'altra scelta di poetica in sospeso.
 
 ## Verdetto
 
-**REWRITE** per V6-01 soltanto. V6-02 non blocca.
+**PASS**. Nessun P0. Il capitolo prosegue così com'è.

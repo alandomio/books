@@ -886,6 +886,32 @@ phase_is_current() {
   st passed "$CHAPTER" "$1" 2>/dev/null
 }
 
+# The preface tells how the book was made, in the name of a real person: its only sources are the project's own records.
+preface_rule() {
+  [[ "$CHAPTER" == "prefazione" ]] || return 0
+  cat <<ENDPREFACE
+
+## THIS TEXT IS THE PREFACE: these rules win over whatever above assumes a life and its sources
+- It tells how this book was really made, in the first person of its human author, a real person. Its sources are only the
+  project's own records: ${PROJECT_DIR}/REGISTRO_DECISIONI.md (who decided what, with the exact words), ${PRD} section 8,
+  ${INSTRUCTION}, ${PROJECT_DIR}/PILOT_REPORT.md, the git history of this folder (git log, git show), and the chapters with
+  their check files. No NotebookLM and no web search. Opening a source here means reading that file or that commit in this
+  session; the locator is the file and the row, the section or the commit.
+- "I decided", "I asked", "I wanted" stand only on a row of the register marked APPROVATA, and say no more than its words
+  and its question do: a yes covers only what was asked. A row marked ATTRIBUITA, DA CONFERMARE has none of the author's words:
+  tell what it holds as a fact about the book ("the fifteen are..."), never as something they decided or as their reason. A row marked
+  DELEGATA was decided by the models: say so. A row corrected or overtaken by a later one is told as it ended.
+- Never give this person a feeling, a memory, a motive, a habit, a scene or a spoken line that the records do not hold. Do
+  not say that they read or approved a text, or that they checked a source, unless a row says exactly that. Where the story
+  needs a reason that is not recorded, leave it out and list it for them in a section "## Da chiedere a chi firma" of the plan.
+- Errors found and corrected are part of the story, the ones the models made included, with the measure the records give.
+- In the text: families of models only (Claude, GPT, Gemini), no versions, no internal ids, file names, paths or scores.
+- The pact with the reader is said plainly: the facts that matter are true, legends are told as legends, some gestures are imagined.
+- The six dimensions, the second life and the world without the person do not apply: say so in one line each where a plan
+  must have them (**Controfattuale:** OMETTERE), and do not design around them.
+ENDPREFACE
+}
+
 # run_tracked <chapter> <phase> <model_phase> <prompt>
 # Returns the exit code of the state module's commit (see ralph_state.py).
 run_tracked() {
@@ -907,6 +933,7 @@ run_tracked() {
   local contract; contract=$(st contract "$ch" "$phase" "$CURRENT_INPUT_SHA") || exit 1
   local agent_rc=0
   run_agent "$model_phase" "${prompt}
+$(preface_rule)
 ${contract}" "$log_file" || agent_rc=$?
   local rc=0 summary
   summary=$(st commit "$ch" "$phase" "$agent_rc") || rc=$?

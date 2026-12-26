@@ -1,11 +1,5 @@
-# Capitolo 6: i tre passaggi che l'autore ha voluto di nuovo nel testo (REG-97), parola per parola come nella prima stesura. Quelli di REG-61, REG-62 e REG-72 sono già nel testo.
+# Capitolo 6: la frase sul ragazzo, parola per parola come l'ha scelta l'autore (REG-106). Le frasi di REG-61, REG-62, REG-72 e REG-97 sono già nel testo.
 edits:
-- decision: REG-97
-  find: Il nome, Piccolomini non lo scrisse.
-  replace: Il nome Piccolomini non lo scrisse, forse non lo sapeva, forse contava di dirlo a voce.
-- decision: REG-97
-  find: la casa era piena di fogli stampati e vuota di tutto il necessario.
-  replace: la casa era piena di fogli stampati e vuota di tutto il necessario. Vista da lontano è un'epopea, vista dalla contabilità è una fila di gente che ha anticipato i soldi della carta.
-- decision: REG-97
-  find: Poi venne la lite su chi fosse stato il primo.
-  replace: Quando una cosa la sanno fare tutti, comincia la lite su chi l'abbia fatta per primo.
+- decision: REG-106
+  find: "Da qualche parte, in quello stesso momento, un ragazzo che di Gutenberg non aveva mai sentito il nome stava dando uno strattone verso l'alto e contava fino a due."
+  replace: "Da qualche parte, in quello stesso momento, m'immagino un ragazzo che di Gutenberg non ha mai sentito il nome. Dà uno strattone verso l'alto e conta fino a due."

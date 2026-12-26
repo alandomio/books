@@ -2,27 +2,22 @@
   "schema_version": 1,
   "chapter": "6",
   "phase": "editorial_check",
-  "input_sha256": "10e67e54bff6d5957640ccade068cc4a306c374210ab5540bcf83522fc3536c9",
+  "input_sha256": "06e1ab7207e3248914c155a0307cec3da36374abb9c3c2077752035f79e3d464",
   "verdict": "PASS",
   "blocking": 0,
-  "advisory": 2,
+  "advisory": 0,
   "findings_by_class": {
-    "manuscript_error": 1,
+    "manuscript_error": 0,
     "dossier_misreading": 0,
     "inadequate_source": 0,
     "inaccessible_source": 0,
-    "contested_interpretation": 1
+    "contested_interpretation": 0
   },
   "sources_checked": [
-    "C07: brano della lettera di Piccolomini a Carvajal (12 marzo 1455) nella traduzione di White 2025, basata su Davies 1996, riportata dalla John Rylands Library: nel brano, abbreviato, nessun nome",
-    "C21: supplica del marzo 1472 di Sweynheym e Pannartz tramite la scheda della John Rylands Library (12.475 volumi, molti invenduti, denaro finito) e De Vinne 1876, p. 501",
-    "C29: passo di Tritemio (Annales Hirsaugienses) nella traduzione di De Vinne 1876, pp. 474-476"
+    "C21: Gesamtkatalog der Wiegendrucke, GW 6754 (Cicero, Brutus and Orator, Rome, Sweynheym and Pannartz, 12 January 1469) and GW 6744 (De oratore, about 1468/69): support Cicero in production in Rome in 1468, the unchanged sentence next to the new one in P72",
+    "P72 gesture, not in the ledger: Moxon, Mechanick Exercises (1683), vol. 1, and De Vinne's notes in vol. 2: the caster's strong shake or jerk is attested; Moxon says forwards, not upwards; the scene is declared imagined"
   ],
-  "inaccessible_sources": [
-    "C07: Martin Davies, The Library, 1996, e testo latino integrale della lettera, non aperti",
-    "C21: testo latino della supplica del 1472, non aperto",
-    "C29: testo latino degli Annales Hirsaugienses, non aperto"
-  ],
+  "inaccessible_sources": [],
   "invalidated_claims": [],
   "locked_findings": {},
   "findings": []

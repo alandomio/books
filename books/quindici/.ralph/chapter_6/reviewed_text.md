@@ -148,7 +148,7 @@ Morì nel febbraio del 1468. Lo seppellirono dai francescani, nella chiesa del c
 
 Prima che il mese finisse si presentò un giurista, Konrad Humery, che era stato anche cancelliere della città. Venne a prendere le cose del morto, perché quelle cose, spiegò, erano sue: lo erano prima e lo erano adesso. Come fosse andata, se le avesse pagate o prese in garanzia, non ritenne di precisarlo. L'arcivescovo gliele consegnò, ma non gratis. Humery dovette impegnarsi per iscritto a non adoperarle fuori da Magonza e, se un giorno le avesse vendute, a preferire un compratore di Magonza, a parità di prezzo.
 
-A Roma, quell'anno, Sweynheym e Pannartz componevano Cicerone. Da qualche parte, in quello stesso momento, un ragazzo che di Gutenberg non aveva mai sentito il nome stava dando uno strattone verso l'alto e contava fino a due.
+A Roma, quell'anno, Sweynheym e Pannartz componevano Cicerone. Da qualche parte, in quello stesso momento, m'immagino un ragazzo che di Gutenberg non ha mai sentito il nome. Dà uno strattone verso l'alto e conta fino a due.
 
 La ricevuta porta la data del 26 febbraio. Il giurista passò in rassegna ogni cosa: le forme, le lettere, gli strumenti, gli attrezzi. Poi firmò e mise il sigillo. Non mancava niente.
 

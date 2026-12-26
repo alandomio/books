@@ -1,84 +1,105 @@
-**Capitolo 6, «Gutenberg. Il debitore di Magonza». Verdetto: PASS.** Testo del 24 dicembre, sha256 `5c3f81d6…c4d5c`, 3.694 parole e 5 note. Le somiglianze con altri capitoli sono venti, tutte giustificate. Quattro entrano nel conto per la prima volta: la più visibile è il controfattuale con un rivale, che ora hanno sia Confucio sia Gutenberg. Tre ritocchi di poche parole (L1-L3) toglierebbero gli echi più facili da sentire.
+**Capitolo 6, «Gutenberg. Il debitore di Magonza». Verdetto: PASS.** Testo del 26 dicembre, sha256 `0fba3140…a44a6e`, 3.730 parole e 5 note. Le somiglianze con altri capitoli sono 34, tutte giustificate. Sono più delle venti del 24 dicembre soprattutto perché allora il confronto si faceva con quattro capitoli e adesso con sedici. Quelle che nascono da frasi nuove sono quattro.
 
-Ho confrontato il testo con quello reale dei capitoli 1, 2, 3 e 13, oltre che con il registro. La vecchia voce sul capitolo 6 non è stata usata come termine di paragone.
+Ho confrontato il testo con quello reale di tutti gli altri capitoli, da 0 a 16, e con il registro. La voce attuale del registro sul 6 descrive il testo del 24 dicembre: non l'ho usata come termine di paragone.
 
 ### Che cosa è cambiato dall'ultimo passaggio
 
-- **Nel 6** sono entrati i due paragrafi su Procopio Waldvogel (REG-61), sono usciti cinque pezzi di «Il segreto in viaggio», statua del 1837 compresa (REG-62), ed è stata corretta la frase su Keffer (REG-72).
-- **Intorno** il capitolo 1 ha una sezione nuova, «L'altro maestro», e il 2 è riscritto nella voce nuova. È soprattutto da qui che vengono le somiglianze in più.
-- **Una somiglianza è caduta:** la statua con il volto che nessuno conosce, vicina alla statua di Qufu, non c'è più.
+Quattro frasi. Il resto è uguale.
+
+- **Piccolomini:** «Il nome Piccolomini non lo scrisse, forse non lo sapeva, forse contava di dirlo a voce.» (REG-97)
+- **Gli stampatori di Roma:** «Vista da lontano è un'epopea, vista dalla contabilità è una fila di gente che ha anticipato i soldi della carta.» (REG-97)
+- **La lite sul primato:** «Quando una cosa la sanno fare tutti, comincia la lite su chi l'abbia fatta per primo.» (REG-97)
+- **Il ragazzo verso la fine** è dichiarato immaginato: «m'immagino un ragazzo che di Gutenberg non ha mai sentito il nome». (REG-106)
 
 ### Che cosa fa il capitolo
 
-Un uomo si fa pagare per un segreto e finisce per costruire la macchina che i segreti non li tiene. Si comincia da un oggetto sparito in casa di un morto e si segue il segreto mentre passa ai soci, a un creditore, ai lavoranti in fuga e a mezza Europa. A metà strada ci si chiede se un altro ci sarebbe arrivato. Poi il racconto torna indietro, e lui è ancora vivo.
+Un uomo si fa pagare per un segreto e costruisce la macchina che i segreti non li tiene. Si parte da un oggetto sparito in casa di un morto. Il segreto passa poi ai soci, a un creditore, ai lavoranti in fuga e a mezza Europa; a metà strada il testo si chiede se un altro ci sarebbe arrivato. Alla fine si torna a lui, vecchio e con il vino pagato, e a un giurista che controlla gli attrezzi.
 
 - Prima frase: «Il giorno di Santo Stefano del 1438, a Strasburgo, un falegname entrò nella casa di un morto per smontare una cosa che aveva costruito a metà.»
 - Ultima frase: «Non mancava niente.»
 
+### Perché PASS
+
+Il disegno è suo: la diffusione, fino a Lutero e a Haarlem, viene prima della morte, e il narratore dichiara il ritorno a un uomo ancora vivo. Altrove corse e ritorni ci sono, ma non reggono il capitolo. Quasi tutte le somiglianze riguardano cose che nel 6 sono la trama (il segreto, il denaro, le carte che tacciono, ciò che manca) e altrove sono un episodio.
+
+I casi al limite sono due.
+
+- **La scena immaginata vicino alla fine (riga 15).** Il registro chiede che quella nell'ultimo paragrafo, già nel 2, nel 7 e nell'8, non torni in un quarto capitolo. Qui sta nel penultimo, dura due frasi, e il capitolo finisce su un documento: per questo passa. Resta però un fatto: chi legge di seguito 6, 7 e 8 trova tre volte, verso la fine, una scena che il narratore immagina o fa immaginare. Se una deve cambiare, è quella dell'8, dove basta togliere «Io me li vedo».
+- **«L'uomo che per quasi vent'anni» (riga 18).** Il 6 ha la formula da prima del 16, che per lo stesso motivo ha dovuto cambiare la sua frase (REG-113). Non blocco, ma la toglierei: vedi L1.
+
 ### Somiglianze con gli altri capitoli
 
-| # | Tipo | Con | Che cosa si ripete | Perché è giustificata, o chi cambia |
+| # | Tipo | Con | Che cosa si ripete | Perché è giustificata |
 |---|---|---|---|---|
-| 1 | struttura | 1 | L'uomo, poi quelli che adoperano la sua opera. | Qui l'ordine è rovesciato: la diffusione viene prima della morte, perché cominciò con lui vivo. Non c'è cerniera. |
-| 2 | apertura | 1 | Il protagonista entra attraverso altri, senza nome, e il primo quadro finisce su un suo paradosso. | Un uomo che si nasconde deve arrivare per ultimo. Il mistero è l'oggetto, non lui, e nessuno annuncia i secoli dopo. |
-| 3 | chiusa | 1 | L'ultima frase, breve e negativa: «Nessuno gli ha chiesto se fosse quella giusta.»; «Non mancava niente.» | Qui è l'esito di un inventario, e chiude la domanda della prima pagina. Tempo, luogo e tono sono diversi. |
-| 4 | espediente | 1 | Un gesto ripetuto quasi con le stesse parole da chi non conosce il protagonista: l'inchino dei generali; lo strattone e il conto fino a due. | Là il gesto cambia senso; qui è il segreto stesso, e vederlo rifare vuol dire che è uscito. |
-| 5 | espediente, **nuova** | 1 | Il controfattuale con un rivale dello stesso mestiere: Deng Xi; Waldvogel. Tutti e due insegnano, si fanno pagare in modo buffo, spariscono. Il testo concede qualcosa («Forse sarebbe arrivato perfino un esame»; «qualche grammatichetta per scolari») e finisce su una domanda. | Le domande sono diverse. Deng Xi aveva una scuola piena, e il confronto è fra due idee di uomo. Waldvogel ha metallo e segreto e nessun libro, e misura quanto fosse vicina la stampa in altre mani, che è la domanda assegnata al 6. I due testi sono approvati parola per parola (REG-61). **Non torni in un terzo capitolo** senza un motivo in più (REG-56). |
-| 6 | espediente, **nuova** | 1 | Lo stesso servizio alle due parti: Deng Xi consiglia la famiglia e chi ha il corpo; Fust e Schöffer stampano i manifesti «Per tutti e due.» | Là è la furbizia di un uomo. Qui è una proprietà della macchina, preparata dalle lettere che possono dire «il contrario» e ripresa con il perdono e la protesta. |
-| 7 | espediente | 1 | Il paragrafo che finisce su una negazione o un silenzio: circa quindici su 72, contro una dozzina su 63. | In una storia di segreti il silenzio delle carte è materia. La quantità però resta alta, e il 2 si ferma a cinque: vedi L2. |
-| 8 | espediente | 1 e 2 | La formula «L'uomo che»: «L'uomo che non trovava lavoro sarebbe diventato [...]»; «L'uomo della palla di bronzo era diventato un calendario»; «L'uomo che per quasi vent'anni si era fatto pagare per non spiegare doveva mostrare i conti.» | Negli altri due dice che cosa diventò da morto. Qui dice che cosa gli tocca fare quel giorno, da vivo, ed è la svolta del capitolo. La forma si può variare: L1. |
-| 9 | espediente, **nuova** | 1 e 2 | L'elenco di ciò che manca: «Non lasciava un libro, né uno Stato, né una chiesa.»; «non è rimasto un nome, né una barca»; «non c'è un libro, né un foglio, né una goccia d'inchiostro». | Qui l'elenco è la prova: sono le cose che una stamperia avrebbe lasciato. Tre capitoli bastano. |
-| 10 | apertura | 2 | Il nome arriva in fondo alla prima sezione: «Lo straniero si chiamava Aristotele»; «Si chiamava Johannes Gutenberg.» | Là i pescatori non sanno con chi parlano. Qui è lui che non vuole farsi trovare. |
-| 11 | struttura | 2 | La corsa nei secoli e il ritorno all'uomo vivo, con il narratore che dice «io»: «Me lo immagino ancora là»; «Ma sto correndo troppo». | Là è un paragrafo immaginato. Qui è un'intera sezione di fatti, con gli ultimi tre anni di vita e la ricevuta. |
-| 12 | struttura | 2 | Qualcosa che passa di mano in mano: i rotoli; il segreto. | Nel 2 occupa tre paragrafi. Qui regge il conflitto fra chi paga e chi nasconde, e a viaggiare è un mestiere. |
-| 13 | espediente | 2 | Il documento che tace su una cosa: «Dei libri non parla.»; «La parola stampare non c'è.» e l'atto del 1455. | Qui il non detto è il tema. Il 2 ha tenuto il fatto senza la battuta, come gli era stato chiesto. |
-| 14 | espediente, **nuova** | 2 e 1 | Un ragazzo lontano su cui si vede l'effetto dell'opera: Chen nella cella, il quindicenne di Parigi, il ragazzo che fonde lettere. | Negli altri due subisce un programma di studi. Qui fa una cosa con le mani, in una frase, e non sa di dovere niente a nessuno. |
-| 15 | chiusa | 3 | La fine su un documento: *Nostra aetate*; la ricevuta. | Qui è un foglio che qualcuno firma in scena, non un testo citato. **Cambia il 3**, che è da rifare (REG-14). |
-| 16 | apertura | 13 | Una scena datata costruita su un'assenza: «Carl Bosch non vide l'ammoniaca.» | Qui la cosa che manca è la trama. **Cambia il 13**, che è da rifare (REG-14). |
-| 17 | struttura | 13 | La corsa in avanti e il ritorno per l'ultima scena: «bisogna tornare al 29 gennaio 1935». | Qui il ritorno regge tutto il disegno. **Cambia il 13.** |
-| 18 | chiusa | 13 | L'ultimo atto lo compie un altro, dopo la morte: Otto Hahn; Humery. | Qui è un'operazione di cose, senza onori né memoria. **Cambia il 13.** |
-| 19 | espediente | 13 | L'invenzione che va avanti senza l'inventore ancora vivo: «Il pane senza di lui»; «Un mondo senza il suo nome, dunque, c'era già». | Qui è metà del controfattuale: distingue la stampa che gli sopravvive dalla stampa che nasce senza di lui (REG-18). **Cambia il 13**, a cominciare dal titolo di sezione. |
-| 20 | espediente | 13 | Il contratto e la somma di denaro come misura di chi comanda. | È la funzione del 6. Nel 13 resti un dettaglio. |
+| 1 | struttura | 1 (e 5, 11) | L'uomo, poi quelli che adoperano la sua opera. | Qui l'ordine è rovesciato: la diffusione viene prima della morte, perché cominciò con lui vivo. Non c'è una cerniera fra la vita e i posteri. |
+| 2 | struttura | 9 (e 2, 13, 14) | La corsa in avanti e il ritorno a un uomo ancora vivo: «Ma sto correndo troppo.»; «Watt nel frattempo era salito in soffitta.» | Qui il ritorno è dichiarato e regge il disegno intero: porta alla ricevuta, che risponde alla prima pagina. Nel 9 è un cambio di stanza fra due sezioni. |
+| 3 | struttura | 2 (e 11, 15) | Qualcosa che passa di mano in mano: i rotoli, le carte, il segreto dei polacchi. | Qui a passare è un mestiere, che viaggia nelle persone, e il passaggio è il conflitto fra chi paga e chi nasconde. Negli altri è un tratto della storia dopo l'uomo. |
+| 4 | struttura | 8 (e 15) | Un segreto trattenuto, qualcuno che paga per averlo, la lite su chi è stato il primo. | Nel 6 il segreto è una merce e scappa da solo. Nell'8 è un vanto che gli altri devono tirare fuori, nel 15 un obbligo di Stato. |
+| 5 | struttura | 9 (e 8, 11, 13) | Il denaro degli altri: soci, contratti, prestiti, interessi. | È la funzione del 6 in BOOK_ARCHITECTURE.md, l'invenzione vista dal lato dei debiti. Negli altri il denaro è un episodio. |
+| 6 | struttura | 10 (e 1, 11) | Qualcuno aspetta una persona che non arriva, con le carte e i testimoni pronti. | Qui l'assenza è la scena: chi vive di segreti non si presenta il giorno in cui si leggono i conti. Negli altri è un contrattempo o un motivo di commedia. |
+| 7 | struttura | 10 (e 4, 7) | La causa per i soldi di un morto, con notaio, testimoni e giuramenti. | Nel 6 il processo serve a mostrare un uomo che si difende senza poter dire da che cosa. Nel 10 chiude il libro dei conti di un imperatore. Fatti, tono e posizione sono diversi. |
+| 8 | struttura | 1 (e 3, 5) | Il controfattuale misurato su un rivale vero, che scompare: Deng Xi, Teuda e l'Egiziano, Jamukha, Waldvogel. Nell'1 e nel 6 finisce su una domanda. | Le domande sono diverse, e qui sono due e separate (REG-18). Il testo su Waldvogel è quello di REG-61. I capitoli su questo schema sono quattro: il motivo in più che REG-56 chiede al terzo rivale tocca al 3 e al 5. |
+| 9 | espediente | 9 (e 8, 10, 13) | Il mondo che va avanti senza di lui, e lui è vivo: «Un mondo senza il suo nome, dunque, c'era già, e lui poteva andarlo a vedere.»; «Il mondo senza di lui c'era già, accanto al suo»; «l'Europa faceva a meno di Newton, con Newton vivo, in salute e in poltrona»; «Di Haber non aveva più bisogno.» | Qui è metà del controfattuale, la stampa che sopravvive al suo inventore (REG-18), e poggia su un colophon che non lo nomina. La frase del 9 è quasi la stessa: se una cambia, è quella. |
+| 10 | apertura | 2 (e 0, 1, 8) | Il nome arriva tardi, dopo una scena vista da altri: «Lo straniero si chiamava Aristotele»; «Si chiamava Johannes Gutenberg.» | Nel 2 i pescatori non sanno con chi parlano. Qui è lui che non vuole farsi trovare, e un uomo che si nasconde arriva per ultimo. |
+| 11 | apertura | 4 (e 3) | Il protagonista non c'è, e qualcuno si muove per conto suo. | Qui il servo e il falegname eseguono un ordine di far sparire le prove: l'assenza è già il suo modo di trattare. |
+| 12 | apertura | 13 (e 9) | Una macchina in una scena datata, con qualcosa che non va: «Il bullone cedette mentre lo stringevano.» | Nel 13 un pezzo si rompe, nel 6 i pezzi non ci sono più. La cosa mancante è la trama, e l'ultima frase le risponde. |
+| 13 | chiusa | 1 (e 11) | L'ultima frase breve e negativa: «Nessuno gli ha chiesto se fosse quella giusta.»; «convennero che non sarebbero stati loro»; «Non mancava niente.» | Qui è l'esito di un inventario: una negazione che dice che c'è tutto, e risponde ai pezzi spariti dell'inizio. Nell'1 è una battuta sul presente, nell'11 un rifiuto. |
+| 14 | chiusa | 10 (e 11, 14, 15) | In chiusura qualcuno controlla le cose o le carte di un morto. | Qui il controllo riesce e chi lo fa se ne va contento. Il 10 rovescia il gesto, con un banchiere che cerca motivi per non pagare; nel 14 si scava, nel 15 controlla una macchina. |
+| 15 | chiusa, **nuova** | 8 (e 2, 7, 16) | Una scena immaginata vicino alla fine: «m'immagino un ragazzo che di Gutenberg non ha mai sentito il nome»; «Me lo immagino ancora là»; «Io me li vedo, con i piatti spinti da una parte». | Il ragazzo c'era già. Adesso il testo dice che è immaginato, con le parole approvate in REG-106. Sono due frasi nel penultimo paragrafo, il gesto il lettore l'ha già visto davanti a Fust, e l'ultima parola resta alla ricevuta, che è un documento. |
+| 16 | espediente | 1 (e 2, 10, 12) | Un gesto rifatto da chi non conosce il protagonista: l'inchino; lo strattone e il conto fino a due. | Nell'1 il gesto cambia senso. Qui è il segreto stesso: vederlo rifare vuol dire che è uscito. |
+| 17 | espediente | 1 (e 2) | Un giovane lontano e senza fama su cui si vede l'effetto dell'opera: Chen nella cella, il quindicenne di Parigi, il ragazzo che fonde lettere. | Negli altri due subisce un programma di studi. Qui fa una cosa con le mani, in una riga, e non sa di dovere niente a nessuno. |
+| 18 | espediente | 1 (e 2) | La formula «L'uomo che» in fondo a un paragrafo: «L'uomo che non trovava lavoro sarebbe diventato il più grande ufficio di collocamento della storia.»; «L'uomo che per quasi vent'anni si era fatto pagare per non spiegare doveva mostrare i conti.» | Qui è il punto di svolta, e i termini sono quelli della scena. Per la stessa forma però il 16 ha dovuto cambiare la sua frase (REG-113): vedi L1. |
+| 19 | espediente | 3 (e 2, 4, 10, 11, 14, 15, 16) | Il documento che tace su una cosa: «Di quali servizi si tratti non lo dice. La parola stampare non c'è.»; «Che cosa si siano detti non lo scrive.» | In una storia di segreti il silenzio delle carte è la materia del racconto. Altrove è un limite delle fonti. Uno dei silenzi si può togliere: vedi L2. |
+| 20 | espediente | 8 (e 0, 4, 10, 11) | Il nome che manca dalla pagina: «Gutenberg non era nominato.»; «Nel libro il suo nome non c'era.» | Nel 6 è il fatto su cui poggia la prima domanda del controfattuale. Nell'8 è il torto fatto a Nicole-Reine Lepaute, e l'ultimo paragrafo lo ripara. |
+| 21 | espediente | 1 (e 9, 11, 15) | Il paragrafo che finisce su una negazione o su un'assenza: 21 su 72. | Con lo stesso criterio per tutti i capitoli il 6 sta al 29%, come l'1 e il 15, sotto il 9 e l'11. È alto, ma non è più il caso isolato che sembrava, e qui la mancanza è l'argomento. |
+| 22 | espediente | 4 (e 1, 13) | Lo stesso strumento, o le stesse parole, per due parti opposte: «Li stampavano Fust e Schöffer. Per tutti e due.»; il perdono e la protesta «con le stesse lettere». | Qui è una proprietà della macchina, preparata dalle lettere che si rimettono in fila «per dire il contrario». Negli altri dipende dalle persone. |
+| 23 | espediente | 1 (e 2) | L'elenco di ciò che manca, con i «né»: «non c'è un libro, né un foglio, né una goccia d'inchiostro». | Qui l'elenco è la prova: sono le cose che una stamperia avrebbe lasciato. Le parole sono di REG-61. Tre capitoli bastano. |
+| 24 | espediente, **nuova** | 1 (e 3, 5) | Due ipotesi in coppia, «forse» e «forse»: «Forse le ossa si erano consumate, forse non erano mai state lì.»; «forse la sua alleanza si sarebbe sciolta alla prima estate, forse avrebbe retto»; «forse non lo sapeva, forse contava di dirlo a voce». | Le parole sono di REG-97. La coppia riguarda perché Piccolomini tace un nome, che nel 6 è la domanda di tutti. È breve, e nel capitolo non ce n'è un'altra uguale. |
+| 25 | espediente, **nuova** | 9 (e 3, 16) | La stessa cosa vista da lontano e vista dai conti: «Vista da lontano è un'epopea, vista dalla contabilità è una fila di gente che ha anticipato i soldi della carta.»; «Visti da Roma si somigliavano tutti.» | Le parole sono di REG-97, e dicono in una riga il punto di vista del capitolo. Nel 3 lo sguardo da lontano confonde le persone; qui quello da vicino trova chi ha pagato. |
+| 26 | espediente, **nuova** | 8 (e 7, 15) | La lite sul primato annunciata al lettore: «Quando una cosa la sanno fare tutti, comincia la lite su chi l'abbia fatta per primo.» | Le parole sono di REG-97. Nell'8 la lite è una sezione, con un tribunale truccato; qui sono due paragrafi, e la frase dice perché la lite nasce quando il segreto non vale più niente. |
+| 27 | espediente | 1 (e 3, 9) | «Per una volta» che introduce un piccolo paradosso: «Per una volta le buone maniere avevano fermato le lance.»; «Per una volta la povertà dell'alfabeto era un affare.»; «Per una volta, il rumore lo aveva fatto lui.» | Sono tre parole, a distanza di capitoli, e qui introducono una spiegazione tecnica. È però lo stesso attacco: vedi L3. |
+| 28 | espediente | 9 | L'invito al lettore con «Provate a»: «Provate a stare un momento dietro le spalle del cardinale.»; «Provate a mettervi dalla parte del proprietario.» | Una volta per capitolo. Nel 6 serve a far vedere delle lettere, nel 9 a far fare un conto. |
+| 29 | espediente | 0 (e 5, 10) | Il modulo con il posto per il nome di chi paga: l'indulgenza; «Era un listino, e valeva per chiunque avesse i soldi.»; «Entrare nella famiglia compilando un modulo». | Nel 6 il modulo è un oggetto stampato e torna con Lutero, che proprio su quello ebbe da ridire. Nello 0 è un'iscrizione, nel 5 una battuta, che è quella da ritoccare se dà fastidio. |
+| 30 | espediente | 13 (e 1, 12) | Una persona qualunque accanto a lui paga il prezzo dell'impresa: Dritzehn, Clara Immerwahr. | Dritzehn paga perché ci crede e mette i soldi, in una commedia che finisce male. La storia di Clara è un'altra cosa, per fatti e per tono. |
+| 31 | espediente | 1 (e 10) | L'avversario di ieri che mantiene il vecchio: Lu che richiama Confucio; Adolfo di Nassau che passa a Gutenberg abito, grano e vino. | Qui la rendita ha una clausola sul vino, e la clausola riporta alla mezza botte del processo. La scena è fatta di quella. |
+| 32 | espediente | 7 | L'inventario in cui non manca niente: «all'inventario non mancava uno spillo»; «Non mancava niente.» | Nel 6 è l'ultima frase e risponde alla prima pagina. Nel 7 è un inciso: se una cambia, è quella. |
+| 33 | espediente | 8 (e 10) | «Immagino» come inciso: «Fust, immagino, avrà chiesto di vedere.»; «Il tè, immagino, si raffreddò.»; «che già allora, immagino, si preoccupava». | È il narratore che avverte. Nel 6 prepara la scena davanti a Fust. Con «m'immagino» il capitolo arriva però a cinque interventi in prima persona: non ne aggiungerei altri. |
+| 34 | espediente | 0 (e 2, 15, 16) | Due frasi brevi e opposte che fanno un paragrafo: «Gli altri compravano una colonna. Lui comprava il tempio.»; «Gutenberg trattava. Dritzehn ci credeva.» | Nel 6 una volta sola, e divide in due la sezione: prima chi vende, poi chi compra. |
 
-**Concetti spiegati due volte:** nessuno.
+**Concetti spiegati due volte:** nessuno. La fusione delle lettere, le indulgenze, Lutero e la diffusione dei torchi sono spiegati solo qui.
+
+**Parole in comune:** nessuna sequenza di sei parole è uguale a una di un altro capitolo. Di cinque ce n'è una, «aveva trovato il modo di», con il 15, ed è casuale.
 
 **Minori, fuori dal conto:**
-- «Per una volta le buone maniere avevano fermato le lance.» (1) e «Per una volta la povertà dell'alfabeto era un affare.» (6): stesso attacco e stesso tipo di paradosso. Era già segnalato il 23 dicembre: L3;
-- «trattandosi di una riunione di professori» (2) e «trattandosi di lui» (6);
-- il vecchio trattato con riguardo quando non dà più fastidio: il ritorno a Lu (1), la livrea di Adolfo (6). I fatti sono diversi, e qui la condizione sul vino fa una battuta tutta sua;
-- i regali al maestro, la carne secca (1) e le pere (6); l'attesa di ciò che non arriva, la porzione di carne (1) e Gutenberg nel refettorio (6).
-
-**Non sono ripetizioni:** il narratore che dice «io», la scena immaginata e dichiarata, i dialoghi senza virgolette, il dubbio in una parola, la frase secca. È la voce del libro.
+- «trattandosi di» (2 e 6); «un'altra faccenda» (6, 7, 12 e 13);
+- «a voce»: chiude due paragrafi del 6 (vedi L4) e torna nel 16, «Lo diceva a voce.»;
+- i regali al maestro, la carne secca (1) e le pere (6);
+- la notte di Natale (6, 7, 8 e 15).
 
 ### Contributo al libro
 
 - **Racconta un'invenzione dal lato di chi la paga.** Ogni fiorino che entra apre un poco il segreto.
-- **Ha un protagonista che si sottrae**, e la scena più forte è quella in cui non c'è.
-- **Rovescia il disegno «lui, poi gli altri».** I posteri cominciano mentre è vivo.
-- **Separa due domande che di solito si confondono:** se la stampa poteva fare a meno di lui, e se poteva nascere senza di lui. Alla prima risponde sì, la seconda la lascia aperta.
+- **Ha un protagonista che si sottrae:** nella scena più forte lui non c'è.
+- **Fa cominciare i posteri mentre è vivo**, e intorno a questo costruisce tutto il disegno.
+- **Separa due domande:** se la stampa poteva fare a meno di lui, e se poteva nascere senza di lui. Alla prima risponde sì, la seconda la lascia aperta.
 - **Fa spazio a una persona qualunque.** Dritzehn, che lavora di notte e muore debitore, resta in mente quanto Gutenberg.
-- **Spiega una tecnica con le mani**, senza un termine di mestiere.
+- **Spiega una tecnica con le mani**, senza termini di mestiere.
 
 ### Proposte per l'autore
 
-Facoltative. Nessuna tocca il passaggio su Waldvogel.
+Sono facoltative, e nessuna tocca le parole di REG-61, REG-97 o REG-106.
 
-1. **L1.** «L'uomo che per quasi vent'anni si era fatto pagare per non spiegare doveva mostrare i conti.» → «Per quasi vent'anni si era fatto pagare per un segreto. Adesso doveva mostrare i conti.» Cade la formula dei capitoli 1 e 2, e si chiude anche la riga aperta in `CORREZIONI_APERTE.md`: i soci pagavano perché spiegasse.
-2. **L2.** «Che cosa abbiano raccontato, nessuno lo ha scritto. E l'atto, che elenca tutto, non dice [...]» → «L'atto, che elenca tutto, non dice [...]». Sono due silenzi di seguito, e il secondo è quello che conta. Era già proposto il 23 dicembre.
-3. **L3.** «Per una volta la povertà dell'alfabeto era un affare.» → «Con il metallo, la povertà dell'alfabeto era un affare.» Si perde l'eco e si capisce meglio perché.
-4. **Non toccare** l'ultima frase, il gesto del ragazzo e il ritorno («Ma sto correndo troppo»): sono ciò che distingue questo capitolo.
+- **L1.** «L'uomo che per quasi vent'anni si era fatto pagare per non spiegare doveva mostrare i conti.» → «Per quasi vent'anni si era fatto pagare per un segreto. Adesso doveva mostrare i conti.» Toglie la formula che c'è anche nell'1 e nel 2 e chiude una riga di `CORREZIONI_APERTE.md`: i soci pagavano perché spiegasse. È quella che farei per prima.
+- **L2.** «Che cosa abbiano raccontato, nessuno lo ha scritto. E l'atto, che elenca tutto, non dice come finirono i conti» → «L'atto, che elenca tutto, non dice come finirono i conti». Un silenzio solo pesa più di due in fila.
+- **L3.** «Per una volta la povertà dell'alfabeto era un affare.» → «Con il metallo, la povertà dell'alfabeto era un affare.» Evita l'attacco che c'è nell'1 e nel 9.
+- **L4, nuova.** «Glielo aveva detto a voce.» → «Glielo aveva promesso.» Dal ritorno della frase su Piccolomini, «a voce» chiude due paragrafi a poca distanza. Anche il controllo dei fatti propone «promesso» (A-07).
 
-### Per i prossimi capitoli
-
-1. **Il rivale nel controfattuale:** due capitoli lo hanno già, e tutti e due finiscono su una domanda. Il prossimo trovi un'altra forma: un'affermazione, un fatto della trama, o niente.
-2. **Haber (13)** è il più vicino: apertura, ritorno finale, ultimo atto di un altro, «senza di lui». Quattro cose da cambiare quando si rifà. Nernst e Le Chatelier stiano dentro la storia, non in una digressione.
-3. **Watt (9)** ha gli stessi ingredienti: una macchina, un socio che paga, operai che se ne vanno con il mestiere. Serve un'altra storia, non un altro Gutenberg.
-4. **Turing (15)** ha un segreto e un nome taciuto. Lì il segreto è un obbligo e pesa su chi lo tiene; qui è una merce.
-5. **Marx (11):** debiti, pegni e un amico che paga. Il banco dei pegni è già qui.
-6. **Tre abitudini da non prolungare:** il nome tenuto in sospeso, la frase breve e negativa in chiusa, la formula «L'uomo che».
+Lascerei stare l'ultima frase, il ragazzo e «Ma sto correndo troppo».
 
 ### Per chi coordina
 
-- **La voce 1 del registro è indietro.** Descrive il testo prima di «L'altro maestro» (REG-61): 2.874 parole, sette sezioni, nessun controfattuale. Va aggiornata prima del passaggio globale.
-- **La voce 2** descrive il testo prima dei ritocchi del 24 dicembre (REG-67). La forma del capitolo non cambia.
-- **I ritocchi L1 e L2 del passaggio sul capitolo 2** non risultano nel testo di oggi. Il primo toglierebbe l'eco di «Suo padre», il secondo la formula della riga 8 qui sopra.
+- **Ritocchi che spettano ad altri capitoli** e che nei testi di oggi non ci sono ancora: «compilando un modulo» nel 5; «non mancava uno spillo» nel 7; «Io me li vedo» nell'8; «Il mondo senza di lui c'era già» nel 9.
+- **`CORREZIONI_APERTE.md`:** la riga su «Poi venne la lite su chi fosse stato il primo.» cita una frase che nel testo non c'è più. Il dubbio sulla cronologia vale anche per quella nuova. Mancano dall'elenco i rilievi A-01…A-07, V6-01 e V6-02, che REG-56 vuole chiusi prima della pubblicazione.
+- **I capitoli da 0 a 5 stanno per cambiare** (REG-107–112, 114, 115, 118): le righe che li riguardano valgono per i testi di oggi.
+- **Il lettore indipendente** ha letto il testo del 23 dicembre: non conosce Waldvogel, i tagli né le quattro frasi nuove.
+- **Nella revisione globale** conviene leggere di seguito le chiuse di 6, 7 e 8.

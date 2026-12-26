@@ -1442,6 +1442,12 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(self.ralph("3", "researcher").returncode, 0, self.ralph("3", "status").out)
         self.approve("prefazione")
         prompt = self.calls("writer1", "prefazione")[0]["prompt"]
+        log = Path(str(self.scenario) + ".calls.jsonl").read_text().splitlines()
+        steps = [x for x in map(json.loads, log) if x["chapter"] == "prefazione" and not x["phase"].startswith("reader")]
+        self.assertGreater(len(steps), 5)
+        for x in steps:
+            self.assertIn("THIS TEXT IS THE PREFACE", x["prompt"], x["phase"])
+        self.assertNotIn("THIS TEXT IS THE PREFACE", self.calls("writer1", "1")[0]["prompt"])
         self.assertIn("preface exception", prompt)
         self.assertNotIn('persona "Lo storico narratore" of', prompt)
         self.assertIn('persona "Lo storico narratore" of', self.calls("writer1", "1")[0]["prompt"])

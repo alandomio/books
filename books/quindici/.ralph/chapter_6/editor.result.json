@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": "6",
   "phase": "editor",
-  "input_sha256": "3756c3294529ffbb1f2834c79e25a77d1dbd6d25304004daad751821b5fca516",
+  "input_sha256": "e937fab6c8b8fe7a3af8e985713d099f9a3909a134fa197352331d873a3f6361",
   "verdict": "PASS",
   "factual_gates": {
     "unsupported_claims": 0,
@@ -18,49 +18,49 @@
       "id": "N1",
       "category": "factual",
       "score": 1,
-      "note": "Il lettore ha tutto il percorso: patrizio di Magonza, i segreti pagati dai soci a Strasburgo, il ritorno nel 1448, il denaro di Fust, il rendiconto del 1455, la livrea del 1465, la morte nel 1468. Non bloccanti. P1: «da uno che aveva appena venduto il grano al mercato» come prestatore: secondo A-01 dell'Adversarial Reviewer (originale in Schorbach, non riaperto qui) era un affittuario che saldava un debito; minimo: «da un affittuario che dovette vendere il grano». P2: «dalla moglie di un amico» per lo stesso rilievo è la domestica di un testimone. P2: «non li può regalare» è conteso, può voler dire «mescere» (A-04). P2: «ne aveva prestati i due fascicoli al proprietario» si contraddice; minimo: «a chi scrive la nota». P2: «per un uomo solo», mentre l'assegnazione è per i bisogni di casa."
+      "note": "Il lettore ha il patrizio di Magonza, i segreti pagati dai soci a Strasburgo, il ritorno, il denaro di Fust, i conti del 1455, la nomina a corte del 1465 e la morte nel febbraio 1468. P2, «Fust alza le dita e giura sui santi»: l'atto dice che le posò sulle reliquie; cambio minimo «Fust posa le dita sulle reliquie e giura». P2, «non li può regalare»: il senso di «verschengke» è discusso (forse «mescere»); lasciare la frase è difendibile."
     },
     {
       "id": "N2",
       "category": "factual",
       "score": 1,
-      "note": "Si stampava in Cina da secoli, caratteri di terracotta, lettere di metallo in Corea nel 1377, nessun contatto dimostrato, e la novità è detta chiaramente: «un modo di fabbricare lettere». P2: «le stesse lettere si scioglievano» si può leggere «si fondevano»; minimo: «si sfilavano»."
+      "note": "Cina (868, XI secolo), Corea 1377 con caratteri di metallo, nessun contatto dimostrato, e la novità di Magonza come modo di fabbricare lettere: tutto in «La lettera». P2, «il più antico libro con una data»: manca «stampato». P2, «le stesse lettere si scioglievano»: può far pensare a una rifusione; cambio minimo «si scomponevano»."
     },
     {
       "id": "N3",
       "category": "factual",
       "score": 1,
-      "note": "Fust e Schöffer firmano il Salterio, Keffer e gli stampatori di Roma portano il mestiere fuori, poi indulgenze e Lutero; si vede che comincia mentre Gutenberg è vivo. P1: «per la prima volta in un libro a stampa» data e nomi vale per l'Europa, non per i libri d'Asia citati dal capitolo stesso (C08, C18); manca una parola: «in un libro stampato in Europa». P1: «il perdono dei peccati per iscritto» accorcia che cosa dava l'indulgenza; minimo: «il perdono delle pene per iscritto». P2: «Qualcuno aveva già preso la strada prima: a Strasburgo si stampava» lascia intendere un legame con i lavoranti di Magonza che per quella città il registro dà solo in blocco (C21). I tre passaggi rimessi (REG-97) non aggiungono errori: il silenzio sul nome è dato con due «forse», le altre due frasi sono giudizi del narratore."
+      "note": "Fust e Schöffer firmano il Salterio con lui vivo; poi Keffer, Sweynheym e Pannartz, Westminster, le indulgenze e Lutero. P1, «per la prima volta in un libro a stampa, c'erano una data» e «Il primo libro firmato»: manca «in Europa», e il capitolo stesso ha appena citato un libro datato dell'868; cambio minimo «in un libro stampato in Europa». P1, «riceveva il perdono dei peccati per iscritto»: il foglio dava il diritto di farsi assolvere dal confessore; cambio minimo «riceveva un foglio da portare al confessore per farsi assolvere»."
     },
     {
       "id": "N4",
       "category": "understanding",
       "score": 1,
-      "note": "Vuole i soldi senza gli occhi e vuole fare la sua opera; ha bisogno del denaro altrui, e chi paga guarda: i soci che chiedono quanto costa sapere, Fust che «poteva guardare quando voleva», il rendiconto. P3: «si era fatto pagare per non spiegare» è una battuta, ma i soci di Strasburgo pagavano per farsi spiegare."
+      "note": "Vuole il denaro e tenere il segreto; ha bisogno di chi paga, e chi paga vuole vedere. Si legge nei gesti, da «Gutenberg trattava» al socio che «poteva guardare quando voleva» e ai conti da mostrare."
     },
     {
       "id": "N5",
       "category": "understanding",
       "score": 1,
-      "note": "Si capisce alla prima lettura: fare i conti, restituire ciò che non è andato nell'opera comune, con interessi se Fust giura; 1.550 fiorini giurati, che non sono ancora la somma dovuta; restano non detti l'esito dei conti e chi tenne le lettere (C06, nota 4). P2: «aveva risposto che il denaro era per gli attrezzi» vale per i primi ottocento (C05). P2: «Li prendeva a prestito a sua volta» dà per fatto ciò che Fust sostiene e giura (C06). P2: «alza le dita» dove per A-05 l'atto ha le dita posate sulle reliquie."
+      "note": "«Il giudizio è questo» lo dice in parole semplici: rendere i conti, restituire ciò che è finito altrove, con interessi se Fust giura il prestito. Il non detto è esplicito (come finirono i conti, chi tenne le lettere) e la nota 4 lo limita al primo punto."
     },
     {
       "id": "N6",
       "category": "understanding",
       "score": 1,
-      "note": "Il lettore ha di che pesare: i precedenti asiatici, il modo di fabbricare lettere, il denaro di Fust, le idee del Salterio che «può darsi» fossero sue, la rivendicazione di Schöffer sul modo di fondere, il caso di Avignone dato come ipotesi con i suoi «forse». P2: «L'uomo che lo mostrava, nella lettera» attribuisce alla lettera una deduzione (A-03); minimo: «L'uomo di Francoforte, nella lettera»."
+      "note": "Il lettore ha il modo di fabbricare lettere, i precedenti asiatici, il denaro di Fust, la firma e la rivendicazione di Schöffer, le idee del Salterio «forse ancora sue», Waldvogel e la diffusione con i lavoranti."
     },
     {
       "id": "N7",
       "category": "narrative",
       "score": null,
-      "note": "Riuscito: i quattro pezzi spariti aprono la domanda dalla prima pagina e i due bottoni tornano con la fuga dei lavoranti; la vista passa dai soci a Fust, al vescovo senza occhiali, ai tre mandati «a sentire e a vedere»; il vino passa dal dono dell'allievo alla rendita da bere in casa. Avvisi di varietà, non bloccanti: il nome del protagonista arriva in fondo alla prima sezione come nel capitolo 2; la corsa nei secoli con ritorno all'uomo vivo è anche nel capitolo 2; la scena immaginata in prima persona («io me la figuro così») ha un parallelo nel capitolo 2; la coppia «forse..., forse...» sul nome taciuto richiama quella sulle ossa nel capitolo 1."
+      "note": "I quattro pezzi spariti reggono la prima pagina. La vista torna con un senso nuovo a ogni passo (nascondere, leggere senza occhiali, vedere per conto di un altro, i due bottoni dopo il sacco); il vino passa dal dono dell'allievo alla rendita del signore. Funziona."
     },
     {
       "id": "N8",
       "category": "narrative",
       "score": null,
-      "note": "Riuscito: si sorride spesso, non di Dritzehn che muore né dei morti del 1462, e l'ultima riga è un inventario che chiude senza lezione. Avvisi di varietà, non bloccanti: ultima frase breve e negativa («Non mancava niente») come nel capitolo 1; la formula «L'uomo che» in fondo a una scena è anche nei capitoli 1 e 2; dentro il capitolo è frequente il paragrafo che finisce su una negazione o un silenzio."
+      "note": "Si sorride spesso (specchi, pere, spalmorum, il modulo per il paradiso), non sulla morte di Dritzehn né sui morti del 1462. La chiusa resta sulla ricevuta, senza lezione. La frase nuova sul ragazzo è ora dichiarata immaginata (REG-106) e non toglie alla ricevuta l'ultima parola. Varietà, solo avvisi: «m'immagino» aggiunge un quinto «io» del narratore e una figura immaginata vicino alla chiusa, come nei capitoli 2 e 8; l'ultima frase breve e negativa e il controfattuale con un rivale restano somiglianze già segnate nel registro narrativo."
     }
   ]
 }
