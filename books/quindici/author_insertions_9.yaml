@@ -1,0 +1,24 @@
+# Capitolo 9: i punti accettati della revisione critica (REG-122), messi senza un nuovo giro di controlli (REG-129).
+sources: .ralph/chapter_9/passages/claims_revisione.yaml
+edits:
+- decision: REG-122
+  find: "Si riempie la pentola di vapore e il coperchio sale."
+  replace: "Il vapore riempie la pentola, e il coperchio sale, tirato su dal peso che sta all'altra parte del braccio."
+- decision: REG-122
+  find: "La macchina, fino a quel momento, sapeva fare una cosa: su e giù. Per una pompa basta. Per macinare il grano o muovere un telaio ci vuole una ruota che gira."
+  replace: "La macchina, fino a quel momento, sapeva fare una cosa: su e giù. E lavorava soltanto quando il coperchio scendeva; a riportarlo su bastava il peso. Per una pompa va bene. Per macinare il grano o muovere un telaio ci vuole una ruota che gira. Nel 1782 Watt brevettò anche il modo di far lavorare il vapore sul coperchio nei due sensi, quando scende e quando sale, e una delle prime macchine così andò a un mulino."
+- decision: REG-122
+  find: "[^2]: Circa 480 su quasi 2.300, secondo l'elenco più aggiornato."
+  replace: "[^2]: Circa 480 su quasi 2.300, secondo l'elenco di John Kanefsky, usato nel 2011 da Nuvolari, Verspagen e von Tunzelmann."
+- decision: REG-122
+  find: "Dopo il ritiro di Watt, la ditta spedì nei Caraibi quasi duecento macchine."
+  replace: "Dal 1803, quando Watt si era già ritirato, la ditta spedì nei Caraibi quasi duecento macchine."
+- decision: REG-122
+  find: "Del carbone risparmiato, quello che la macchina non bruciava, a Boulton e Watt spettava un terzo,"
+  replace: "Del valore del carbone risparmiato, quello che la macchina non bruciava, a Boulton e Watt spettava un terzo,"
+- decision: REG-122
+  find: "che lì si spostava in groppa dietro di lui, su un cavallo troppo alto."
+  replace: "che lì a volte si spostava in groppa dietro di lui, su un cavallo troppo alto."
+- decision: REG-122
+  find: "Quando una miniera era in perdita parlava di fare uno sconto."
+  replace: "Quando una miniera era in perdita finiva per parlare di uno sconto."

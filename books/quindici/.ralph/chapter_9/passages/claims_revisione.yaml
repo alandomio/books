@@ -1,0 +1,18 @@
+- claim_id: C99
+  claim: 'Nella macchina di Newcomen la pressione dell''aria spinge giù il pistone, e a riportarlo su è il peso delle aste della pompa, attraverso il bilanciere, quando il vapore rientra. La specifica del brevetto di Watt depositata il 4 luglio 1782 comprende la macchina a doppio effetto, in cui il vapore preme sul pistone sia quando sale sia quando scende; una delle prime completate per la vendita fu una di quelle dell''Albion Mills, nel 1786.'
+  claim_type: fatto
+  sources:
+  - ref: James Patrick Muirhead, The Life of James Watt, 2a ed., John Murray, London, 1859
+    type: secondaria
+    temporal_proximity: 40 anni dopo la morte di Watt; riporta documenti e narrazioni precedenti
+    independence: biografia di famiglia, basata sulle carte Watt; di parte
+    locator: 'cap. VII, p. 85: «the superior weight of the pump-rods, by means of the great lever or working beam, drew the piston to the top of the cylinder»; cap. XVIII, pp. 279-283: «The double-acting engine; in which steam is admitted to press the piston upwards as well as downwards»; «One of the earliest double-acting engines completed for sale was one of those for the Albion Mills» — https://archive.org/details/b3377500x'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: come lavora la pentola, prima e dopo il 1782
+  limitations: Il doppio effetto rendeva più regolare il giro della ruota, ma le fonti lette non dicono che senza non si potesse fare.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
