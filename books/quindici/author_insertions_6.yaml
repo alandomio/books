@@ -1,5 +1,64 @@
-# Capitolo 6: la frase sul ragazzo, parola per parola come l'ha scelta l'autore (REG-106). Le frasi di REG-61, REG-62, REG-72 e REG-97 sono già nel testo.
+# Capitolo 6: i punti della revisione critica, i sette ritocchi e il dizionario del 1460 (REG-119; il sigillo senza firma è di REG-125).
+sources: .ralph/chapter_6/passages/claims.yaml
 edits:
-- decision: REG-106
-  find: "Da qualche parte, in quello stesso momento, un ragazzo che di Gutenberg non aveva mai sentito il nome stava dando uno strattone verso l'alto e contava fino a due."
-  replace: "Da qualche parte, in quello stesso momento, m'immagino un ragazzo che di Gutenberg non ha mai sentito il nome. Dà uno strattone verso l'alto e conta fino a due."
+- decision: REG-119
+  find: "[^5]: Tritemio ne scrisse int"
+  replace: "[^6]: Tritemio ne scrisse int"
+- decision: REG-119
+  find: " trovato un giovane pieno d'ingegno. Era lui.[^5]"
+  replace: " trovato un giovane pieno d'ingegno. Era lui.[^6]"
+- decision: REG-119
+  find: "[^4]: L'atto del notaio Ulric"
+  replace: "[^5]: L'atto del notaio Ulric"
+- decision: REG-119
+  find: "prestito, ci paghi sopra anche gli interessi.[^4]"
+  replace: "prestito, ci paghi sopra anche gli interessi.[^5]"
+- decision: REG-119
+  find: "[^3]: Delle indulgenze per Ci"
+  replace: "[^4]: Delle indulgenze per Ci"
+- decision: REG-119
+  find: "uno spazio bianco, per il nome di chi pagava.[^3]"
+  replace: "uno spazio bianco, per il nome di chi pagava.[^4]"
+- decision: REG-119
+  find: "[^2]: È il *Jikji*. Dell'ediz"
+  replace: "[^3]: È il *Jikji*. Dell'ediz"
+- decision: REG-119
+  find: "o alla vecchia maniera, intagliato nel legno.[^2]"
+  replace: "o alla vecchia maniera, intagliato nel legno.[^3]"
+- decision: REG-119
+  find: "Aveva impegnato l'eredità del padre. Aveva portato un anello a un banco dei pegni, e su trenta fiorini che valeva gliene avevano dati cinque. Si faceva prestare soldi da chi passava: da uno che aveva appena venduto il grano al mercato, dalla moglie di un amico. Al maestro mandava regali, mezza botte di vino, un cesto di pere, come si fa con chi ti sta insegnando qualcosa."
+  passage: .ralph/chapter_6/passages/inserite/affittuario.md
+- decision: REG-119
+  find: "Quello che Fust aveva davanti era più modesto e più micidiale: un modo di fabbricare lettere. Il cinese ne chiede migliaia, e a fonderle tutte si fa prima a intagliare la pagina. Il latino se la cava con poche decine, più le maiuscole, i segni, le abbreviazioni. Per una volta la povertà dell'alfabeto era un affare."
+  passage: .ralph/chapter_6/passages/inserite/caratteri.md
+- decision: REG-119
+  find: "## La ricevuta\nHa passato i sessant'anni, e da qualche tempo non si sa bene di che cosa campi. Da Eltville, sul Reno, gli arriva una lettera dell'arcivescovo."
+  passage: .ralph/chapter_6/passages/inserite/dizionario.md
+- decision: REG-119
+  find: "I frati sono ancora nella sala. Johann Fust è arrivato con il fratello Jacob, che parla per lui, con un notaio e con i testimoni. La causa è già stata discussa, il giudizio è già stato dato, e quel giorno Fust deve prestare un giuramento. Perché valga, bisogna che l'altra parte possa assistere."
+  passage: .ralph/chapter_6/passages/inserite/frati.md
+- decision: REG-119
+  find: "E intanto, a Magonza, dalle stesse lettere o da lettere sorelle uscivano fogli che rendevano subito. Un foglio solo, stampato da una parte: chi versava un'offerta per difendere Cipro dai turchi riceveva il perdono dei peccati per iscritto. Il testo era uguale per tutti. In mezzo c'era uno spazio bianco, per il nome di chi pagava.[^4] Fra le prime cose che l'Europa stampò ci fu un modulo da compilare, e serviva ad andare in paradiso."
+  passage: .ralph/chapter_6/passages/inserite/indulgenza.md
+- decision: REG-119
+  find: "Forse non cercava la stampa, ma un modo di scrivere una lettera alla volta, come con un timbro. Se invece la cercava, può darsi che una voce gli fosse arrivata da Strasburgo, con due mercanti che conoscevano Gutenberg; o che ci stesse arrivando da solo, e allora qualche grammatichetta per scolari forse l'avremmo avuta lo stesso. Su una Bibbia di milletrecento pagine non scommetterei. Eppure aveva il metallo, un segreto e perfino qualche debito. Che cosa gli mancava?"
+  passage: .ralph/chapter_6/passages/inserite/mercanti.md
+- decision: REG-119
+  find: "[^1]: I verbali del processo di Strasburgo andarono in gran parte distrutti nel 1870, quando i cannoni prussiani incendiarono la biblioteca della città. Li leggiamo perché qualcuno, nel Settecento, li aveva fatti stampare. Quanto alle forme, il verbo antico che le riguarda può voler dire «fuse», ma anche soltanto «disfatte»."
+  passage: .ralph/chapter_6/passages/inserite/nota_tecnica.md
+  where: after
+- decision: REG-119
+  find: "Fust alza le dita e giura sui santi. Millecinquecentocinquanta fiorini, presi a prestito, consegnati a Gutenberg. Non è la somma da restituire: per sapere quella, bisogna prima fare i conti."
+  passage: .ralph/chapter_6/passages/inserite/reliquie.md
+- decision: REG-119
+  find: "La ricevuta porta la data del 26 febbraio. Il giurista passò in rassegna ogni cosa: le forme, le lettere, gli strumenti, gli attrezzi. Poi firmò e mise il sigillo. Non mancava niente."
+  passage: .ralph/chapter_6/passages/inserite/ricevuta.md
+- decision: REG-119
+  find: "In fondo, per la prima volta in un libro a stampa, c'erano una data, la vigilia dell'Assunzione del 1457, e i nomi di chi l'aveva fatto. Quest'opera, dicevano, è nata da un'ingegnosa invenzione di stampare e formare lettere, senza alcun uso di penna, per l'industria di Johann Fust e di Peter Schöffer. Nelle stesse righe in cui spiegavano al mondo la meraviglia, i due scrissero *spalmorum* invece di *psalmorum*. Il primo libro firmato ha un refuso nella firma."
+  passage: .ralph/chapter_6/passages/inserite/salterio.md
+- decision: REG-119
+  find: "Sul tavolo cade una letterina lucida, ancora calda. Poi un'altra. Poi un'altra. L'acciaio si era inciso una volta sola, e da quella fatica ne uscivano a centinaia, alte uguali, pronte a mettersi in fila per dire qualunque cosa. Si componeva una pagina, la si inchiostrava, la si stampava cento volte uguale. Poi le stesse lettere si scioglievano e si rimettevano in fila per dire il contrario."
+  passage: .ralph/chapter_6/passages/inserite/tecnica.md
+- decision: REG-119
+  find: "Per immaginarne uno in cui non fosse mai nato bisogna scendere ad Avignone, nel 1444. Ci lavorava un argentiere di Praga, Procopio Waldvogel, che aveva in prestito due alfabeti d'acciaio, una vite e certe forme di stagno. Insegnava a «scrivere artificialmente», e chi imparava doveva tacere. Lasciò in pegno quarantotto lettere di ferro a un allievo, il tintore ebreo Davin di Caderousse, che si impegnò a non rivelare niente finché l'altro restava nel raggio di trenta leghe. A trentuno, si suppone, poteva parlare. Uno studente suo socio, nell'andarsene, giurò su sua richiesta che quell'arte era vera, facile e utile. Nelle carte rimaste non c'è un libro, né un foglio, né una goccia d'inchiostro. Dopo il 1446, di Waldvogel più niente."
+  passage: .ralph/chapter_6/passages/inserite/waldvogel.md

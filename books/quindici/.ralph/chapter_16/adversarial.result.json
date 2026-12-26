@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "chapter": "16",
+  "phase": "adversarial",
+  "input_sha256": "ad7a41e4a571927dd2818c1eb21db676edc665a311f26e3363fbdc0c04439cf0",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 7,
+  "findings_by_class": {
+    "manuscript_error": 5,
+    "dossier_misreading": 1,
+    "inadequate_source": 1,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C01, C02, C03: Calendrier positiviste 1852, title page and pp. 3-6, two scans; confirmed",
+    "C05, C07, C08, C15: Calendrier positiviste 1852, all the tables read; the seven places, the absences and the women confirmed",
+    "C11, C12, C13, C17: Calendrier positiviste 1852, pp. 18-27; confirmed (the substitutes' rule in 1852 is one year in three, see A-03)",
+    "C16, C18, C19, C20: Calendrier 1852 and Système de politique positive IV (1854), pp. 133, 153, 404-405; confirmed",
+    "C14: Harrison, New Calendar of Great Men, 1892, entry on Manzoni; confirmed",
+    "C21, C22, C25, C27: Catéchisme positiviste 1852, pp. 30-32 and 201; confirmed",
+    "C36, C37, C95: Système de politique positive I, pp. 387-388, and IV, p. 77 and the passage on the two phases; confirmed",
+    "C29, C44: two pages of the Maison d'Auguste Comte museum; second floor, no successor, thirteen executors confirmed",
+    "C32: Marx to Engels, 7 July 1866, German text in MEW 31; confirmed",
+    "C33: Marx to Engels, 7 June and 23 August 1849; confirmed",
+    "C35: Pasteur's reception speech, Académie française; quotation confirmed",
+    "C38, C41: Teixeira Mendes, A Bandeira Nacional, no. 110; confirmed (the message of 17 November asks for the motto only, see A-05)",
+    "C39: Brazilian decree no. 4 of 19 November 1889, on planalto.gov.br; confirmed",
+    "C42: Revue occidentale 1904, announcement for 31 December; confirmed",
+    "C48, C49: Fabre d'Eglantine's report and the Fondation Napoléon page; confirmed",
+    "C50, C51, C52: Wikipedia, 99% Invisible, and Cotsworth 1902 searched for Comte; confirmed at the level of those sources",
+    "C55, C56: Columbus's letter of the third voyage (Major) and the Journal (Olson and Bourne); confirmed, except that the Journal does not say the messengers carried the letter, see A-02",
+    "C58, C59: Marx, Capital I, chapters 1 and 15, English text; confirmed",
+    "C60: Newton, Quaestiones, f. 88r; confirmed",
+    "C62: Bourrienne, Mémoires II, 1829, book list; confirmed",
+    "C64: May 2008 and Wikipedia, Timur; confirmed by secondary sources only",
+    "C66: Zasulich to Marx, 16 February 1881, and the note to the 1880 programme; confirmed, the chapter says more than the letter, see A-01",
+    "C74, C91, C92, C93, C94: Las Casas, Historia de las Indias, book II, chapters 43 and 45, read whole in Spanish; confirmed",
+    "C78: Pasteur, Oeuvres VI, discussion at the Académie de médecine; confirmed"
+  ],
+  "inaccessible_sources": [
+    "C72: Waldseemüller's 1513 map not seen; its inscription read only in Wikipedia",
+    "C64: Manz, The Rise and Rule of Tamerlane, not reached; Timur's case read only in Wikipedia",
+    "C50: Hugh Jones's 1745 article not reached; read only in Wikipedia",
+    "C34: Vallery-Radot's biography not opened; the date and post read only in Wikipedia"
+  ],
+  "invalidated_claims": [],
+  "findings": []
+}

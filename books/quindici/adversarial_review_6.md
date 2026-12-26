@@ -1,39 +1,44 @@
-# Adversarial review: capitolo 6, «Gutenberg. Il debitore di Magonza»
+# Capitolo 6, «Gutenberg. Il debitore di Magonza»: controllo dei fatti
 
-**Esito:** PASS. Rilievi bloccanti (P0): 0. Consultivi: 7 (cinque P2, due P3). Nessuno chiede una revisione: sono proposte per l'autore.
+**Esito: PASS.** Nessun P0, quattro rilievi consultivi (un P1, tre P2). Uno solo riguarda una frase sbagliata del capitolo: i combattimenti del 1462 (A-01). I passaggi inseriti con REG-119 e il ritocco di REG-125 sono stati controllati come il resto e reggono.
 
-La frase nuova di `author_insertions_6.yaml` (P72, il ragazzo, REG-106) è a posto: «m'immagino» la dichiara come immaginata. Roma nel 1468 è sostenuta per Sweynheym e Pannartz; che componessero Cicerone proprio quell'anno è plausibile ma non accertato (vedi C21).
+## Fonti aperte, claim per claim
 
-## Fonti dei fatti centrali
+«Aperta» vuol dire che il testo della fonte è stato letto in questa sessione. Schorbach = K. Schorbach, in *Festschrift* a cura di O. Hartwig, 1900 (archive.org, festschriftzumfu00hart_0, testo OCR).
 
-«Aperta: sì» vuol dire che ne ho letto il testo in questa sessione. L'asterisco segna i testi letti da una copia già scaricata sul computer da un lavoro precedente, che non ho riscaricato.
-
-| Claim | Fonte | Edizione o indirizzo | Aperta da me | Che cosa dice rispetto al registro |
+| Claim | Fonte | Dove | Aperta | Che cosa dice rispetto al registro |
 |---|---|---|---|---|
-| C03 | Atti del processo Dritzehn, 1439 | Schorbach, in Hartwig, *Festschrift* 1900, archive.org `festschriftzumfu00hart_0`, testo originale | sì | Conferma: quattro pezzi, due «würbelin», Kremer gasse, Santo Stefano, 160 + 250 fiorini, cinque anni, 100 − 85 = 15, Dünne «das zu dem trucken gehöret», sentenza del 12 dicembre. Per Schorbach «zurloffen» è solo «fuse»; Hessels traduce «taken asunder»: la nota 1 regge |
-| C03 | De Vinne 1876, pp. 380-389 | archive.org `inventionofprint00deviuoft` | sì | Conferma la merciaia, l'anello, il grano, il vino, le pere, il prete |
-| C02 | Lettera sul segretario di Magonza, 1434 | Schorbach, doc. VI, p. 180 | sì | **Diverge sulla data:** domenica 14 marzo, non 12 (A-04). Il fatto è confermato |
-| C02 | Helbelingzoll, 12 marzo 1444 | Schorbach, p. 248 | sì | Conferma; poi nessuna notizia fino al ritorno a Magonza |
-| C04 | Atto del 6 ottobre 1448 | De Vinne, p. 403 | sì | Conferma |
-| C05, C06 | Atto Helmasperger, 6 novembre 1455 | Schorbach, doc. XX, pp. 256-260, testo tedesco | sì | Conferma le due versioni sul denaro, il giudizio condizionato, i 1.550 fiorini, i tre inviati, Schöffer fra i testimoni. Il giorno era un giovedì |
-| C07 | Piccolomini a Carvajal, 1455 | Ed. Cotta-Schönberg, vol. 8, HAL hal-04660768, testo latino * | sì | Conferma: «sine labore et absque berillo», «non vidi biblias integras», «viro illo mirabili» |
-| C08 | Colophon del Salterio, 1457 | De Vinne, cap. su Schöffer e Fust; Princeton, *Gutenberg & After* | sì | Conferma, compreso «spalmorum» |
-| C09 | Sacco di Magonza, 1462 | De Vinne, p. 439 (cita Schaab); Princeton | sì | Conferma: circa 500 morti, bottino al mercato del bestiame, casa di Fust bruciata. Wikipedia tedesca dà 400 morti: «circa cinquecento» resta ammissibile |
-| C10 | Nomina a cortigiano, 17 gennaio 1465 | Schorbach, doc. XXV, pp. 290-293 | sì | Conferma. La clausola sul vino manca dal registro (A-02) |
-| C11 | Ricevuta di Humery, 26 febbraio 1468 | Schorbach, doc. XXVII, pp. 303-306 | sì | Conferma: solo a Magonza, compratore di Magonza a parità di prezzo; giurista e cancelliere |
-| C16 | Bibbia di 42 righe | Wikipedia inglese, solo per orientarmi | no | 1.288 pagine contando le bianche, 158-180 copie. Le 170 pelli per esemplare non le ho verificate |
-| C17 | Indulgenze per Cipro | Princeton, *Gutenberg & After* | sì | Conferma date e vendita. Le schede GW e ISTC non sono state aperte |
-| C18, C20 | *Jikji*, 1377-1378 | Scheda UNESCO della Repubblica di Corea * | sì | Conferma i due monaci, la monaca, il libro rozzo, il legno l'anno dopo. Il passaggio in Europa vi è affermato senza prove |
-| C21 | Supplica del 1472 | *A Census of Print Runs* *; historyofinformation.com; De Vinne, p. 501 | sì, gli studi; no, la supplica | Conferma 12.475 volumi. Cicerone a Roma: nei soli risultati di ricerca, *De oratore* è datato 1468-69 circa |
-| C22, C23 | Dittmar, bozza 2009 | copia locale * | sì | Conferma 205 città e il calo del 65% |
-| C27 | Rubin, versione 2011 | copia locale * | sì | Conferma: 30 scritti, oltre 300.000 copie |
-| C29 | Tritemio; Junius su Coster | De Vinne, pp. 330-333 e 474-475, traduzioni | sì, in traduzione | Conferma: Schöffer come fonte, Fust «primo inventore», la notte di Natale, «un certo Giovanni», Magonza |
-| C30-C38 | Atti di Avignone, 1444-1446 | Requin 1890, archive.org, atti 1, 3, 15 e 17 in latino | sì | Conferma: «vitis», quarantotto lettere di ferro, trenta leghe, giuramento su richiesta. Il silenzio dopo il 1446 è in Requin, p. 331 |
-| fuori registro | Nota di Keffer nel libro di Parigi | Hessels, *Gutenberg* 1882, p. 173; Schorbach | sì | Sostiene P59: prestito dei due fascicoli, mai ripresi |
+| C02 | Lettera di Gutenberg sul segretario Nicolaus, 1434 | Schorbach, Nr. VI | sì | Conferma arresto, giuramento, rinuncia ai 310 fiorini. **Data diversa:** 14 marzo, non 12 (A-03) |
+| C02 | Registro dell'Helbelingzoll, 12 marzo 1444 | Schorbach, Nr. XIV | sì | Conferma |
+| C03, C70, C71 | Atti del processo Dritzehn, 1439 | Schorbach, Nr. XI, pp. 195-209 | sì | Confermano: quattro pezzi, due bottoni, Santo Stefano, forme ritirate e «zurlossen», 160 + 250 fiorini, cinque anni, vino e pere, affittuario, domestica, Dünne e il «trucken», 100 meno 85 uguale 15 |
+| C04 | Atto del prestito di 150 fiorini, 1448 | Schorbach, Nr. XVIII | sì | Conferma parente e affitti. **Data e interesse diversi** (A-02) |
+| C05, C06, C72, C73 | Atto Helmasperger, 6 novembre 1455 | Schorbach, Nr. XX, pp. 256-260 | sì | Conferma: refettorio, frati nella sala, tre inviati «zu hören und zu sehen», attesa oltre le dodici, giudizio condizionato, 1.550 fiorini, dita sulle reliquie («uff die heilgen»), Schöffer testimone. Il giorno era un giovedì |
+| C07 | Lettera di Piccolomini a Carvajal, 12 marzo 1455 | ed. von Cotta-Schönberg, vol. 8, pp. 133-134 (PDF, HAL) | sì | Conferma «sine labore et absque berillo», quinterni, nessun nome. **Non dice che l'uomo mostrasse i fascicoli** (A-03) |
+| C08, C63 | Chiusa del Salterio, 1457; scheda Princeton | Pollard 1905 (gutenberg.org 56628); dpul.princeton.edu | sì | Confermano data, nomi, «spalmorum», primo libro europeo firmato. **Formato diverso** (A-03) |
+| C09 | *Mainzer Chronik II* e relazione coeva sul 28 ottobre 1462 | *Chroniken der mittelrheinischen Städte. Mainz*, II, ed. Hegel, pp. 52-58, 97 (archive.org, OCR difettoso) | sì | Conferma tradimento, circa 520 morti, casa di Fust («Faustenhaus») fra le bruciate, espulsione. **Gli orari smentiscono il capitolo** (A-01) |
+| C10 | Nomina a cortigiano, 1465 | Schorbach, Nr. XXV, p. 291 | sì | Conferma, compreso il divieto di vendere e regalare; oltre 2.000 litri di vino (Schorbach) |
+| C11 | Epitaffio di Adam Gelthus | Schorbach, Nr. XXVI | sì | Conferma la sepoltura dai francescani |
+| C11, C68 | Dichiarazione di Humery, 26 febbraio 1468 | fotografia dell'originale, *Gutenberg-Jahrbuch* 2016, p. 6; Schorbach, Nr. XXVII | sì | Conferma: sigillo, nessuna firma; solo a Magonza; compratore di Magonza a parità di prezzo |
+| C17, C62 | Indulgenza per Cipro, 31 righe | immagini Princeton, d217qp581 | sì | Conferma: «ut Confessores ydonei... per ipsos eligendi»; nome scritto a mano nello spazio bianco |
+| C18, C20 | Scheda UNESCO del *Jikji*, 2001 | media.unesco.org | sì | Conferma 1377, Seokchan, Daldam, Myodeok, «crude book», edizione in legno del 1378 |
+| C18 | Sutra del Diamante; Shen Kuo | British Library e altri | **no** | Vista solo una voce di enciclopedia sul Sutra: non verificato all'origine |
+| C16 | 170 pelli per esemplare | | **no** | Nessuna fonte primaria o studio aperto: non verificato |
+| C21 | Supplica di Sweynheym e Pannartz, 1472 | Botfield, *Prefaces*, p. 66 (archive.org) | sì | Conferma 12.475 volumi e «domus nostra satis magna plena est quinternionum, inanis rerum necessariarum» |
+| C21 | Nota su Keffer, Biblioteca nazionale di Parigi | trascrizione in Hessels 1882, p. 173 (archive.org) | sì | Conferma il prestito dei due fascicoli mai ripresi |
+| C22, C23 | Dittmar, 2009 | eml.berkeley.edu | sì | Conferma 205 città e calo del 65 per cento |
+| C27 | Rubin, 2012 | MPRA 34294 | sì | Conferma «over 300,000 copies between 1517 and 1520», preso da Spitz 1985 (non aperto) |
+| C29 | Tritemio, *Annales Hirsaugienses* | traduzione inglese in De Vinne 1876, p. 474 | sì, in traduzione | Conferma: Gutenberg inventore, Fust salvatore e poi «first inventor», Schöffer perfezionatore |
+| C29 | Junius, *Batavia* | traduzione inglese in De Vinne 1876, pp. 331-332 | sì, in traduzione | Conferma notte di Natale, furto, Magonza, un lavorante di nome Johann |
+| C30-C35, C37 | Atti di Avignone, 1444-1446 | Requin 1890 (archive.org, OCR): atti 1, 3, 13, 15, 16, 17, 23 letti per intero, negli altri solo una ricerca di parole | sì | Confermano. Il numero quarantotto dell'atto 17 esce deformato dall'OCR, come il registro già avverte |
+| C58 | Comunicato di Princeton, 8 febbraio 2001 | web.archive.org | sì | Conferma |
+| C59 | Reske, versione inglese | openscience.ub.uni-mainz.de | sì, solo in parte | Trovato il passo sulle sei varianti della «i»; il resto non riletto |
+| C64-C67 | Chiusa e schede del *Catholicon* | GW 3182; Pollard 1905; Bridwell Library | sì | Confermano città, anno, assenza del nome, attribuzione probabile |
 
-**Conteggio.** Dieci opere aperte: Hartwig-Schorbach, De Vinne, Requin, Cotta-Schönberg, scheda UNESCO, Dittmar, Rubin, Hessels, il censimento delle tirature, le pagine di Princeton. Di queste, tre danno documenti d'epoca nella lingua originale: Hartwig-Schorbach, Requin e Cotta-Schönberg. Una sola dice altro rispetto al registro, sulla data del 1434.
+**Conteggio.** Testi d'epoca aperti: 19, di cui 17 nella lingua originale (edizioni, trascrizioni o immagini) e 2 in traduzione. In cinque c'è qualcosa di diverso dal registro o dal capitolo: la lettera del 1434, l'atto del 1448, la lettera di Piccolomini e le due relazioni sul 28 ottobre 1462. Diversa è anche una scheda moderna, quella di Princeton sul Salterio. Solo le due relazioni del 1462 toccano un fatto che il capitolo racconta male.
 
-**Non aperte, quindi non verificate:** Davies 1996; il testo della supplica di Bussi; GW e ISTC (il sito non rispondeva); Füssel e Kapr; la fonte delle 170 pelli; Pettegree; Liebenau e Blaser sui due mercanti (C44), che il capitolo dà comunque come «può darsi».
+**Non aperti, quindi non verificati:** le pelli di vitello (C16); il Sutra del Diamante e Shen Kuo (C18); Spitz 1985 dietro Rubin (C27); Davies 1996 (C07); l'articolo di *Nature* (C58, C61); il facsimile di Ing (C62, sostituito dall'immagine di Princeton); la voce del Deutsches Rechtswörterbuch (C73); le biografie di Füssel e Kapr (C01); Stevenson (C19); lo studio di Agüera y Arcas e Needham (C15); van der Linde, Liebenau, Blaser, Duff e Labande sul caso Waldvogel (C40-C46). I claim C12-C14, C24-C26, C28 e C47-C57 non sono stati ricontrollati alla fonte. I registri di Strasburgo sono perduti.
+
+**Nessun claim è in `invalidated_claims`.** C02, C04, C07 e C08 hanno dettagli da correggere, ma nessuno cambia ciò che il capitolo afferma, e metterli lì avrebbe imposto un P0 che non esiste. Vanno corretti nel registro a mano.
 
 ## Rilievi bloccanti
 
@@ -41,56 +46,33 @@ Nessuno.
 
 ## Rilievi consultivi
 
-### A-01 (P2, FACT, manuscript_error)
-- **Dove:** P46, «Fust alza le dita e giura sui santi».
-- **Prova:** l'atto dice «mit uffligenden fyngern lyplichen uff die heilgen», con le dita posate sulle reliquie che teneva il notaio. Certezza alta.
-- **Il lettore crede:** a un giuramento a mano alzata.
-- **Cambio minimo:** «Fust posa le dita sulle reliquie e giura.» **Costo:** nessuno, il gesto è più concreto.
+### A-01 (P1, FACT, manuscript_error)
+- **Dove:** P57, «Si combatté nelle vie fino al giorno.» Claim C09.
+- **Prova:** la *Mainzer Chronik II* fa scalare le mura fra le 5 e le 6 e dice che si combatté «vom morgen bis zu abendt umb 4 uhren», con tre assalti in un giorno. Una seconda relazione coeva dà dalle cinque del mattino alle quattro della sera. Hegel parla di circa dieci ore. Certezza alta. «Entrarono con il buio» invece regge.
+- **Che cosa crede il lettore:** che all'alba fosse finita. La città invece resistette per tutta la giornata.
+- **Intervento minimo:** «Si combatté nelle vie fino al pomeriggio.»
+- **Costo:** una parola; si perde il passaggio dal buio al giorno, si guadagna una resistenza più lunga.
 - **Esito:** aperto.
 
-### A-02 (P2, FACT, contested_interpretation)
-- **Dove:** P67, «il vino e il grano non li può vendere, e non li può regalare».
-- **Prova:** il testo ha «nit verkeuffe ader verschengke». Per van der Linde e Schorbach è una formula: non vendere né mescere al pubblico. De Vinne traduce «give it away», e nello stesso volume Hartwig scrive «verschenken». Certezza media.
-- **Il lettore crede:** che gli fosse vietato fare regali.
-- **Cambio minimo:** «il vino e il grano non li può vendere, e il vino nemmeno mescere.» **Costo:** si perde un po' della simmetria che prepara «Si direbbe che si fossero informati». Anche lasciare la frase è difendibile. In ogni caso la clausola va aggiunta a C10.
+### A-02 (P2, FACT, inadequate_source)
+- **Dove:** solo nel registro, C04. P22 («nell'ottobre del 1448») è giusto e non cambia.
+- **Prova:** l'atto è datato al giorno di san Gallo e registrato il giovedì dopo, 17 ottobre 1448. Schorbach segnala come errato il 6 ottobre, che De Vinne riporta. L'interesse è di «achtehalben gulden», cioè sette e mezzo (il 5 per cento), non otto e mezzo. Certezza alta.
+- **Che cosa crede il lettore:** niente di sbagliato.
+- **Intervento minimo:** correggere data e cifra in C04. **Costo:** nessuno per il testo.
 - **Esito:** aperto.
 
-### A-03 (P2, FACT, inaccessible_source)
-- **Dove:** P59, «un trattatello uscito forse dai torchi di Gutenberg».
-- **Prova:** un risultato di ricerca attribuisce all'ISTC una data non anteriore al 1469 per quell'edizione, cioè dopo la morte di Gutenberg. La scheda non si è aperta. Certezza bassa; il «forse» già protegge la frase.
-- **Il lettore crede:** a una possibile stampa di Gutenberg.
-- **Cambio minimo, se la data è confermata:** «un trattatello uscito da un'officina di Magonza». **Costo:** si perde il legame diretto con lui. La nota di Keffer va aggiunta al registro.
+### A-03 (P2, FACT, dossier_misreading)
+- **Dove:** nel registro C02, C07, C08; nel testo, se si vuole, P37: «L'uomo che lo mostrava, nella lettera, è un «uomo mirabile».»
+- **Prova:** (C02) la lettera è del 14 marzo 1434. (C08) Princeton chiama il Salterio del 1457 «Royal folio» e dà come primo libro in folio imperiale quello del 1459; il capitolo dice solo «enorme». (C07) La lettera nomina l'uomo visto a Francoforte e, nella frase dopo, i quinterni: che fosse lui a mostrarli è la lettura corrente, anche di Princeton, ma non è scritto. Certezza alta sul testo latino.
+- **Che cosa crede il lettore:** che la lettera dica più di quanto dice, su un punto quasi certo.
+- **Intervento minimo:** correggere le tre voci. Per P37, facoltativo: «L'uomo di Francoforte, nella lettera, è un «uomo mirabile».» **Costo:** si perde l'eco di «mostrare».
 - **Esito:** aperto.
 
-### A-04 (P2, FACT, dossier_misreading)
-- **Dove:** registro, C02; riguarda l'episodio di P12, «liberò l'uomo e rinunciò alla somma», che non dà date.
-- **Prova:** il documento è della domenica dopo San Gregorio. Schorbach calcola il 14 marzo 1434 e segnala il 12 come errore di van der Linde; il 14 era domenica, il 12 venerdì. Certezza alta.
-- **Il lettore crede:** niente di falso, il capitolo è giusto.
-- **Cambio minimo:** solo nel registro, 14 al posto di 12. **Costo:** nessuno per il testo.
-- **Perché non è fra i claim invalidati:** è una data che il capitolo non usa. Metterla lì imporrebbe un P0 su una frase corretta.
+### A-04 (P2, FACT, contested_interpretation)
+- **Dove:** P56, «Li stampavano Fust e Schöffer. Per tutti e due.» Non è nel registro.
+- **Prova:** è la tesi corrente (Princeton: «official broadsides supporting both sides») e i caratteri sono i loro. Una cronaca di Magonza, citata in un altro saggio della *Festschrift* del 1900 (pp. 419-426), dice però che il manifesto di Diether lo stampò Gutenberg, e l'autore di quel saggio le crede. Certezza buona sulla tesi corrente.
+- **Che cosa crede il lettore:** la versione più accettata, che può restare.
+- **Intervento minimo:** nessuno nel testo; aggiungere la voce al registro, con la versione contraria. **Costo:** nessuno.
 - **Esito:** aperto.
 
-### A-05 (P2, FACT, inaccessible_source)
-- **Dove:** P60, «la casa era piena di fogli stampati e vuota di tutto il necessario».
-- **Prova:** supplica, volumi e magazzino pieno sono confermati. Le parole di questa frase non le ho trovate in un testo aperto. Certezza media.
-- **Il lettore crede:** di leggere, in parafrasi, la supplica.
-- **Cambio minimo:** nessuno nel testo; aggiungere al registro il passo di Bussi. **Costo:** nessuno.
-- **Esito:** aperto.
-
-### A-06 (P3, FACT, manuscript_error)
-- **Dove:** P39, «I frati sono ancora nella sala».
-- **Prova:** i frati erano nella «couent stuben», la sala del convento, dove Jacob Fust manda a chiedere; i tre inviati arrivano invece nel refettorio. Certezza media, l'atto è contorto.
-- **Il lettore crede:** che i frati siano nel refettorio, attorno a Fust.
-- **Cambio minimo:** «I frati sono ancora riuniti nella loro sala.» **Costo:** la scena è un po' meno affollata.
-- **Esito:** aperto.
-
-### A-07 (P3, FACT, manuscript_error)
-- **Dove:** P44, «Glielo aveva detto a voce.»
-- **Prova:** l'atto dice solo «zugesagt», promesso, in contrasto con il contratto scritto. «A voce» è una deduzione ragionevole. Certezza media.
-- **Il lettore crede:** che l'atto precisi il modo.
-- **Cambio minimo:** «Glielo aveva promesso.» **Costo:** si perde la battuta secca sulla parola contro la carta; si può anche lasciare.
-- **Esito:** aperto.
-
-## Quanto ho aggiunto al registro
-
-Il controllo conferma quasi tutto il registro. Di nuovo ci sono la data del 1434, il senso di «verschengke», le dita sulle reliquie e il dubbio sulla data del libro di Parigi.
+**Altri fatti veri da aggiungere al registro:** la nota di Parigi su Keffer (P59, Hessels 1882, p. 173); gli orari, la casa di Fust e l'espulsione del 1462 (P57, *Mainzer Chronik II*).

@@ -1,92 +1,115 @@
 BLOCKING: 0
 
-# Verifica storica dopo l'ultimo ritocco, capitolo 6 (la stampa senza Gutenberg)
+Dodici versioni, nessun P0. Un P1 (la firma di Humery), tre P2 che riguardano solo il registro. Confronto parola per parola con `chapter_6.md`: ogni file sostituisce il paragrafo che dichiara, e cambia solo ciò che il foglio chiede.
 
-Nessun P0 e nessun P1. Sulla `A2.md` non ho rilievi. Restano tre P2, due nell'analisi e uno nel registro; nessuno chiede di toccare il testo per il lettore.
-Il giro riguardava i soli rilievi R3: sono tutti risolti. La `A.md` è rimasta com'è per istruzione.
-Gli id nuovi cominciano con R4.
+## tecnica.md (P25)
 
-## Rilievi R3: esito
+Nessun rilievo. «Si separavano e si rimettevano in fila» è giusto: Agüera y Arcas e Fairhall seguono gli stessi pezzi che tornano nella bolla del 1456. Il richiamo sta nel punto che serve, subito dopo l'acciaio inciso una volta sola. La scena era già dichiarata come immaginata in P24.
 
-| Rilievo | Esito | Riscontro |
-|---|---|---|
-| R3-AN1 (Duff e Labande) | risolto | Duff, pp. 78-80, e Labande, p. 434, dicono quello che l'analisi riporta |
-| R3-AN2 («scrivere artificialmente») | risolto | «ciascuna per sé» è esatto per gli esempi letti in Requin 1902, pp. 24-26 |
-| R3-AN3 (Riffe e il merciaio) | risolto | atti nn. 15-16, «diocesis Argentine»; Labande, p. 433, nota 1, senza data precisa e con «peut-être» |
-| R3-AN4 (Colonia, 1450) | risolto, e meglio di come l'avevo proposto | l'edizione Löffler mostra che la nota è del Cinquecento e che l'anno non è sicuro: io l'avevo data senza saperlo |
-| R3-AN5 (Fust «primo inventore») | risolto | C29 e nota 5 del capitolo |
-| R3-C1 (C42, Duff) | risolto | la frase decisiva di Duff ora è nel locator |
-| R3-C2 (C35, le ventisette lettere) | risolto | Febvre e Martin, van der Linde |
-| R3-A2-1 («senza penna») | risolto | tolto |
-| R3-A2-2 («più niente») | risolto | «di Waldvogel più niente»: è lui a sparire dalle carte [C38] |
+Fonti: *Nature* 411, 2001, p. 997 (copia già scaricata da un giro precedente: web.archive.org oggi non rispondeva); Gutenberg-Gesellschaft, «Gutenbergs Erfindung» (copia già scaricata).
 
-## Analisi
+## nota_tecnica.md (dopo P74)
 
-Le due domande restano separate, e la risposta all'una non fa da prova per l'altra. La conclusione regge: sopravvivenza certa; nascita plausibile per una forma più semplice, indecidibile per quella che conosciamo; «forse un acceleratore», con sicurezza modesta. Non ho trovato rivali, precedenti o fonti che la cambino.
+La nota è fedele: l'università presenta la proposta con i due nomi, nel 2001; Reske dice che mancano attrezzi e scritti degli anni 1450-1460; e Reske non è d'accordo.
 
-### R4-AN1. Sul legame con Strasburgo manca chi lo respinge
-- **Dove:** Nascita, 8, «Diversi studiosi ritengono probabile un legame, nessuno lo prova»; anche C46.
-- **Tipo e gravità:** FACT, P2.
-- **Prova:** nella voce già letta per C40, van der Linde chiama «Hirngespinnste», fantasticherie, l'idea di un viaggio di Waldvogel da Praga ad Avignone passando per Strasburgo (ADB 40, p. 727). Certezza alta sul testo. Respinge il viaggio; di una notizia arrivata per altre vie non parla.
-- **Effetto sul lettore:** crede che gli studiosi letti pendano tutti per l'eco. Uno dei più citati nell'analisi non ci credeva.
-- **Cambia la risposta?** No: «resta aperto» diventa solo più equilibrato.
-- **Modifica minima:** «Diversi studiosi ritengono probabile un legame, van der Linde chiamava fantasticherie il viaggio per Strasburgo, nessuno prova niente». In C46, la stessa citazione. Costo: una riga.
-- **Esito:**
+### NT-1
+- **Dove:** unico paragrafo, «altri studiosi non sono d'accordo»
+- **Tipo e gravità:** FACT, P2, solo registro
+- **Prova:** C59 porta un solo studioso, Reske, che ho riscontrato. Il plurale è plausibile, ma non ho aperto un secondo nome. Sicurezza media.
+- **Che cosa crede il lettore:** che la proposta sia discussa. È vero.
+- **Cambiamento minimo:** nessuno nel testo; se capita, un secondo nome nel registro. Costo: nullo.
+- **Esito:** aperto
 
-### R4-AN2. Manca il giudizio che risponde più da vicino alla domanda sulla nascita
-- **Dove:** «Gli dà troppo?», «fanno pensare a un problema maturo».
-- **Tipo e gravità:** COUNTERFACTUAL, P2.
-- **Prova:** Febvre e Martin, nella pagina già citata in C42 (p. 54), scrivono che gli uomini al lavoro erano «numerous», e che solo la mancanza di documenti, probabilmente, impedisce di aggiungere altri nomi fra il 1430 e il 1450. Requin diceva l'invenzione «dans l'air» [C39]. Certezza alta sul testo. È un giudizio, non una prova: i nomi che fanno sono Coster, «if he did exist», Magonza e Avignone.
-- **Effetto sul lettore:** prende il «problema maturo» per una deduzione di chi scrive, ricavata da due soli casi. È una tesi sostenuta da storici.
-- **Cambia la risposta?** No. Rafforza «plausibile per una forma più semplice», non il resto.
-- **Modifica minima:** dopo «una sola voce che viaggia», aggiungere «Per Febvre e Martin a provarci erano in molti, e mancano le carte, non gli uomini [C42]». In C42, allungare la citazione di p. 54. Costo: una riga.
-- **Esito:**
+Fonti: Princeton, «Gutenberg's role reviewed», 8 febbraio 2001 (web.archive.org, riaperta); Reske 2020, pp. 1-2 e 18, più le citazioni di C59 e C60 riscontrate nel testo (copia già scaricata: il sito oggi ha dato una pagina web al posto del PDF).
 
-## Registro (`claims.yaml`)
+## caratteri.md (P29)
 
-Ho ricontrollato sulle fonti le voci cambiate o aggiunte in questo giro (C35, C42, C56, C57) e quelle su cui poggia la A2. Dicono quello che riportano; ciò che è letto solo attraverso altri è dichiarato. C51 e C54 restano giustamente «da verificare».
+Nessun rilievo. «Spesso» toglie una regola troppo larga, e va d'accordo con il *Jikji* rifatto in legno, raccontato poco prima. Base: C25 e C18, già controllati.
 
-### R4-C1. C42: di Hartwig c'è la nota, non il testo
-- **Dove:** C42, il locator di Hartwig («pp. 16-17, nota 1») e l'uso narrativo; `facts.md`, la riga sul «forse».
-- **Tipo e gravità:** FACT, P2.
-- **Prova:** nella nota Hartwig non esclude che si trattasse solo di scritte su legature. Ma nel testo, p. 18, scrive che con tante lettere «man kaum glauben kann, sie seien nur für Aufdrucke auf Buchbinderbände hergestellt worden». Subito prima descrive un altro procedimento, che ritiene probabile sia stato tentato: singoli tipi di metallo, anneriti e impressi direttamente su carta o pergamena. Anche Schreiber, pp. 67-68, dà due strade: la bella scrittura, oppure una riproduzione da lastre di metallo, che è già un modo di stampare. Certezza alta sui testi.
-- **Effetto sul lettore:** nessuno oggi. Chi usa il registro crede però che Hartwig e Schreiber sostengano per intero «non cercava la stampa», e non sa che l'immagine del timbro ha una fonte.
-- **Modifica minima:** nel locator di Hartwig, aggiungere p. 18 con la frase citata. Nell'uso: «Hartwig e Schreiber la sostengono solo in parte; il gesto della lettera impressa a mano, una alla volta, è in Hartwig, p. 18». In `facts.md`, lo stesso rinvio accanto a «come con un timbro». Costo: nessuno per il testo.
-- **Esito:**
+## indulgenza.md (P33)
 
-## Versione A2
+Nessun rilievo. Il testo concede che confessori «chosen by themselves», ascoltata la confessione, diano l'assoluzione. Il foglio non assolve da sé, e la versione adesso lo fa capire.
+
+Fonti: traduzione inglese dell'indulgenza in De Vinne 1876 (Wikisource, scansione 419), indipendente dalla lettura in C62; Ing 1983, p. 17 e seguente, per i moduli con lo spazio per nome, luogo e data. Il latino citato in C62 non l'ho riletto sul facsimile: il senso è confermato dalla traduzione.
+
+## salterio.md (P51)
+
+Nessun rilievo. Princeton: «the first European book to provide the names of its printers and date of production». *Spalmorum*, la vigilia dell'Assunzione e i due nomi sono nella chiusa. Dopo «europeo», «il primo libro firmato» si legge ancora in quel senso.
+
+Fonti: Princeton, «Fust and Schoeffer in Mainz»; Pollard 1905, p. 12.
+
+## dizionario.md (P66)
 
 Nessun rilievo.
+- La chiusa ha la città, l'anno, l'aiuto dell'Altissimo e «numerosepe paruulis reuelat quod sapientibus celat». La traduzione è fedele, «spesso» compreso, e il nome dello stampatore non c'è.
+- «Porta […] l'anno, 1460» è vero anche per chi data la stampa al 1469.
+- «Molti pensano a lui, ma non è sicuro» corrisponde a Bridwell («most scholars», con pochi contrari) e al punto interrogativo del GW.
+- «Non si sa bene di che cosa campi» regge accanto: nessuna fonte aperta dice se quel libro gli abbia reso. Humery non è anticipato.
 
-- **I fatti reggono sugli atti:** gli attrezzi tenuti da un altro e da rendere (n. 1); le quarantotto lettere di ferro rimaste a Davin e le trenta leghe (n. 17); il segreto finché Waldvogel resta nei dintorni (n. 13); il giuramento chiesto da Waldvogel nell'atto in cui lo studente vende la sua parte (n. 15). Nei ventitré atti la ricerca di carta, pergamena, inchiostro, libro, torchio e stampa non dà nulla.
-- **«Forse non cercava la stampa, ma un modo di scrivere una lettera alla volta, come con un timbro»** è una possibilità dichiarata, e ha un appoggio più preciso di quello indicato nel registro (R4-C1).
-- **Le ipotesi restano ipotesi.** I due mercanti sono dati con «può darsi»; le grammatichette valgono solo se ci stava arrivando da solo; sulla Bibbia parla il narratore. Non si dice che Waldvogel stampasse, né che avesse copiato.
-- **Le due domande si sentono distinte:** l'indicativo per il mondo senza il suo nome, il «forse» per quello senza di lui.
-- **Nessun contrasto con il capitolo.** Il passaggio ha 214 parole, entro il limite.
+Fonti: GW 3182; Pollard 1905, pp. 13-15; Bridwell Library, «Catholicon»; Princeton, «The Catholicon Press»; Füssel, *Gutenberg-Jahrbuch* 2016; Schorbach 1900 sulla causa di Rottweil.
 
-I tagli proposti in `note.md` per «Il segreto in viaggio» non introducono errori di fatto. I conti tornano: 127 parole in meno contro 124 in più.
+## ricevuta.md (P73)
 
-## Versione A
+La data e l'elenco sono giusti, nello stesso ordine del documento. Togliere la rassegna del giurista corregge un gesto che nessuno attesta.
 
-Lasciata com'è per istruzione. Se l'autore scegliesse lei, restano aperti R2-A1 («il segreto»), R2-A2 («i debiti») e R3-A-1:
+### RIC-1
+- **Dove:** unico paragrafo, «Il giurista firmò e mise il sigillo»
+- **Tipo e gravità:** FACT, P1, non blocca
+- **Prova:** ho guardato la fotografia dell'originale. Il testo annuncia solo il sigillo («myn secret zu ende dieser schrifft getruckt»); sotto l'ultima riga c'è il sigillo e nessuna firma. Il nome apre la dichiarazione: «Ich Conrait Homery doctor». Sicurezza alta. La parola era già nel capitolo e il foglio la voleva tenere; chi scrive l'ha segnalato in `facts.md`.
+- **Che cosa crede il lettore:** che sul foglio ci sia una firma. Il senso dell'atto non cambia: Humery si impegna per iscritto, a suo nome.
+- **Cambiamento minimo:** «Il giurista mise il sigillo.» Costo: due parole, e un tempo in meno prima della chiusa.
+- **Esito:** aperto. Decide l'autore, perché il foglio dice che la firma resta.
 
-- **Dove:** secondo capoverso, «nel raggio di trenta miglia».
-- **Tipo e gravità:** FACT, P2.
-- **Prova:** l'atto n. 17 dice «per xxx leucas». Certezza alta.
-- **Effetto sul lettore:** un divieto più stretto di quello vero; la battuta su «trentuno» funziona uguale.
-- **Modifica minima:** «trenta leghe». Costo: nessuno.
-- **Esito:**
+«Sulla carta non mancava niente» non è un rilievo: è commento, e la frase è voluta dall'autore. Il documento dice «etliche», un certo numero, e «vnd anders», e altro.
 
-## Fonti aperte in questo giro
+Fonti: fotografia dell'originale in *Gutenberg-Jahrbuch* 2016; Schorbach 1900, Nr. XXVII, pp. 302-305.
 
-- P.-H. Requin, «Documents inédits», 1890 (archive.org, OCR): pp. 330-333 e gli atti nn. 1-3, 6-7, 13, 15-18; ricerca di parole su tutti i ventitré.
-- P.-H. Requin, *La question de l'imprimerie à Avignon*, 1902 (archive.org, OCR): pp. 24-26.
-- A. van der Linde, «Waldvogel, Prokop», ADB 40, 1896 (Wikisource), intera.
-- J. H. Hessels, «Typography», *Encyclopaedia Britannica* 1911 (Wikisource): gran parte della sezione su Avignone.
-- *Festschrift* per Gutenberg, 1900 (archive.org, OCR): Hartwig, pp. 16-19; Schreiber, pp. 31 e 67-69; Schorbach, pp. 225-226; Labande, pp. 433-434.
-- E. G. Duff, *Early Printed Books*, 1893 (gutenberg.org): il passo su Avignone.
-- L. Febvre e H.-J. Martin, *The Coming of the Book* (archive.org, OCR): i due passi su Waldvogel.
-- K. Löffler, «Das Gedächtnisbuch des Kölner Fraterhauses Weidenbach», 1919 (zenodo.org): p. 3 e p. 15, con le note.
-- *Dizionario storico della Svizzera*, voce 018797; NDB, «Forster, Konrad»; Columbia University Libraries, scheda del *Doctrinale*: i passi citati nel registro.
+## affittuario.md (P15)
 
-Non riaperti: Liebenau (l'OCR è illeggibile nei passi che servono) e Blaser per C43 e C44; van der Linde 1871 e De Vinne per C48-C50; gli Annali di Taejong (C53); gli atti TAGA (C47). Tranne Blaser, erano stati letti nella verifica precedente. Mai controllati: i registri originali di Avignone e di Lucerna, lo studio di Needham (C51), l'articolo di Buringh e van Zanden (C54). Per i fatti già nel capitolo mi baso sul registro.
+Nessun rilievo. Niger depone che Andreas aveva bisogno di soldi e doveva perciò stringere lui e gli altri «lehenluten»; poi trebbiò, vendette il grano e lo pagò. La «kellerin» di Reimbolt gli prestò denaro più volte. «Un amico» è una semplificazione accettabile: Reimbolt andava a trovarlo, gli prestò soldi e gli comprò il vino. Anche l'anello e le pere sono nella deposizione di Reimbolt.
+
+Fonti: Schorbach 1900, pp. 199-200, testi 11 e 12; Hessels 1882 e Laborde 1840, nei passi citati da C70 e C71.
+
+## frati.md (P39)
+
+Nessun rilievo. I frati erano «noch in der couent stuben versamelt», mentre Fust era nel refettorio. «Un'altra sala» è più esatto di «vicina», perché la distanza non è data. «Per non disturbare i frati» regge.
+
+Fonte: atto Helmasperger in Schorbach 1900, pp. 256-257, letto nel passo.
+
+## reliquie.md (P46)
+
+Il testo non ha rilievi: «mit uffligenden fyngern lyplichen uff die heilgen», e il dizionario giuridico spiega «Heilige», al plurale, come reliquie o reliquiario per i giuramenti.
+
+### REL-1
+- **Dove:** `claims.yaml`, C73, «davanti al notaio»
+- **Tipo e gravità:** FACT, P2, solo registro
+- **Prova:** l'atto dice «in myner offenbar schribers hant», nella mano di me, pubblico scrivano. La voce cita le parole ma le riassume in modo più debole. Sicurezza alta sulle parole, media sul gesto preciso.
+- **Che cosa crede il lettore:** niente di sbagliato, perché la versione non nomina il notaio in quel gesto.
+- **Cambiamento minimo:** nella voce, «nella mano del notaio». Costo: nullo.
+- **Esito:** aperto
+
+Fonti: Schorbach 1900, p. 259; Deutsches Rechtswörterbuch, «Heilige», III.
+
+## waldvogel.md (P54)
+
+Nessun rilievo. L'atto del 4 luglio 1444 dice «teneat et possideat» e «promisit restituere […] ad primam […] requisicionem»: li aveva in mano, da rendere a richiesta. Riscontrati anche le quarantotto lettere di ferro lasciate a Davin, le trenta leghe e il giuramento dello studente.
+
+Fonte: Requin 1890, atti nn. 1, 13, 15 e 17 (copia già scaricata: l'indirizzo provato oggi non rispondeva).
+
+## mercanti.md (P55)
+
+Nessun rilievo. Tolti i due mercanti, la voce da Strasburgo resta una possibilità («può darsi»), e l'altra strada resta aperta. L'ipotesi non è data per certa. Base: C44 e C46.
+
+## claims.yaml (C58-C73)
+
+Le citazioni che ho cercato nelle fonti ci sono, e dicono quello che le voci sostengono. Ciò che è stato letto solo attraverso altri è dichiarato.
+
+### REG-1
+- **Dove:** C68, limiti, «Se il foglio sia carta o pergamena non è detto»
+- **Tipo e gravità:** FACT, P2, solo registro
+- **Prova:** nella fotografia il foglio sembra carta, con la trama visibile e i bordi sfrangiati. Schorbach, che non aveva l'originale, parlava di pergamena. Sicurezza media: è una fotografia.
+- **Che cosa crede il lettore:** niente di sbagliato; «sulla carta» ci guadagna.
+- **Cambiamento minimo:** nella voce, «dalla fotografia sembra carta». Costo: nullo.
+- **Esito:** aperto
+
+Non riaperti: la pagina di Princeton con l'indulgenza di 31 righe e le voci già nel registro del capitolo (C25, C18, C44, C46), controllate in precedenza.

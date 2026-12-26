@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "chapter": "16",
+  "phase": "editorial_check",
+  "input_sha256": "3c575a1684b747b9908b63c4306111bfc012d309b16b2f147b24ccbfbbb90481",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 3,
+  "findings_by_class": {
+    "manuscript_error": 3,
+    "dossier_misreading": 0,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C02: Calendrier positiviste 1852 (OCR, copia già su disco): «un jour complémentaire ou deux»; P05 regge",
+    "C11: Calendrier positiviste 1852, pp. 18-19: Newton, Lagrange e la «moindre opportunité»; P12 regge",
+    "C13: Calendrier positiviste 1852 («de trois ans l'un») e Système IV, 1854 («dans les années bissextiles»); P14 regge con entrambe le regole",
+    "C32: Marx a Engels, 7 luglio 1866, traduzione inglese; P38 regge per data e giudizio",
+    "C35: discorso di Pasteur all'Académie française, 27 aprile 1882: giudizio sul positivismo e biografia di Comte scritta da Littré; P38, vedi A-01",
+    "C36: Système I, pp. 387-388: la formula «s'y décompose» in due motti; P40 regge",
+    "C37: Système IV, p. 422: prima il motto politico, poi quello morale; P40 regge",
+    "C38: A Bandeira Nacional, p. 57, messaggio del 17 novembre 1889: chiede il motto e non nomina la bandiera; P39, vedi A-02",
+    "C42: Revue occidentale 1904, annuncio per il 31 dicembre alle 8 e mezzo di sera; P47 regge",
+    "C56: Diario di Colombo, 2 novembre 1492, traduzione inglese; P20 regge",
+    "C64: Wikipedia, «Timur», con rinvio a Manz: sola fonte secondaria; P27 regge a quel livello",
+    "C66: Zasulich a Marx, 16 febbraio 1881 («Their strongest argument is often») ed Engels, lettera del 1882; P26 regge",
+    "C74: Las Casas, Historia de las Indias, II, 43: «cada dia se les hacian ménos, muriéndoseles»; P30 regge"
+  ],
+  "inaccessible_sources": [
+    "C64: Manz, The Rise and Rule of Tamerlane, non aperto: il caso di Tamerlano è letto solo in Wikipedia"
+  ],
+  "invalidated_claims": [],
+  "locked_findings": {},
+  "findings": []
+}

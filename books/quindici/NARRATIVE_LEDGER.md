@@ -14,7 +14,7 @@
 | 3 | Una lite fra gli eredi che manda a cercare la risposta nella vita di lui: non c'è, e si riparte. Sette sezioni titolate, nessun paragrafo d'apertura fuori sezione, nessuna cronologia, 6 note. La tavola è in ogni sezione. Il controfattuale sta in poche frasi all'inizio della quinta sezione, su Teuda e l'Egiziano, e il confronto lo fa un personaggio | Scena collettiva con il protagonista già morto: una tavola comune che sta per rompersi; chi è Gesù si sa al secondo paragrafo: «Finché non arrivarono quelli di Giacomo, ad Antiochia si mangiava insieme.» | Antiochia intorno al 50; indietro a Nazareth, poi la vita fino alla croce (30 o 33); in avanti fino al ritorno ad Antiochia, a metà della quinta sezione; poi Corinto, la Bitinia, Nicea nel 325, con un inciso al 170; l'ultima frase risale alla cena di Gerusalemme | Una lite a tavola, una vita raccontata per pasti, una notte e un giorno a Gerusalemme, quasi tre secoli | Su un fatto che il lettore ha già, dopo la lettera di un imperatore; breve, affermativo, senza commento: «A tavola erano tutti ebrei.» | APPROVATO |
 | 4 | Un patto messo alla prova: chi risponde di te, quando muore chi rispondeva per te? Un uomo senza garante diventa il garante di tutti, poi il patto deve reggere senza di lui. Otto sezioni titolate, nessun paragrafo d'apertura fuori sezione, nessuna cronologia, 4 note. La morte è nella settima sezione. Il controfattuale sta in un paragrafo in fondo alla settima, sulle razzie già cominciate da un altro, senza rivali e senza domanda | Scena senza data, in casa d'altri: un messaggero chiede una garanzia per conto di Maometto, che è fuori città; chi è lui si sa alla seconda frase: «Un uomo della Mecca faceva il giro delle case che contavano, e portava una domanda non sua.» | Sempre in avanti, dalla ricerca di un garante, prima del 622, alla riforma delle monete, pochi anni dopo il 685-686; nessuna scena anticipata, nessun ritorno alla nascita: l'orfano, il mercante e la vedova stanno in una frase dentro la prima scena | Una mattina in un santuario, una trattativa in un giorno, una dozzina d'anni di una vita, poco più di mezzo secolo dopo la morte | Su un oggetto e un fatto, in una guerra fra credenti; affermativa, senza ritorno a lui e senza commento: «Rimase la scrittura, con le stesse parole del suo nemico.» | APPROVATO |
 | 5 | Una famiglia che non sa stare insieme: un ragazzo uccide il fratellastro, da padre separa i figli dando a ciascuno un pezzo di mondo, e ai nipoti il mondo non basta. Nove sezioni titolate, nessun paragrafo d'apertura fuori sezione, nessuna cronologia, 4 note. La morte è in fondo alla settima sezione. Il controfattuale sta in un paragrafo della quarta, sull'elezione di Jamukha, il fratello giurato: è un rivale, ma è già un personaggio | Scena d'infanzia, con il protagonista in azione e dalla parte del torto; chi diventerà si sa in fondo alla sezione: «Pescavano in quattro sull'alto Onon, con gli aghi da cucito piegati a fare da amo, e quel giorno abboccò un pesce lucido.» | In avanti dall'infanzia al 2004, a salti, con due brevi incisi all'indietro (gli ossicini scambiati a undici anni; il viaggio del monaco); la lite per la successione è nel 1219, con lui vivo; dopo il 1227 due sezioni, circa un quinto del testo; l'ultima frase risale al 1981 | Un pomeriggio di pesca, tre giorni in un carro, una notte di viaggio, una vita, un secolo e mezzo di eredi, un giro della Terra in un'ora e mezza | Su una persona del nostro tempo che si è scelta il cognome; una frase sola, lunga una settantina di parole, che passa dall'alto sui luoghi del capitolo e non conclude: «[...] e poi l'oceano, che da lassù dura una mezz'ora, e poi di nuovo la steppa.» | APPROVATO |
-| 6 | Storia di un segreto che passa di mano, con il denaro come filo: otto sezioni titolate, nessun paragrafo d'apertura fuori sezione, 5 note. La diffusione del mestiere e la lite sul primo inventore sono raccontate prima della morte; il controfattuale sta in «Due nomi», su un rivale di Avignone | Scena datata, in casa di un morto: un falegname deve smontare un oggetto e non lo trova; il nome del protagonista arriva per ultimo, in fondo alla sezione: «Il giorno di Santo Stefano del 1438, a Strasburgo, un falegname entrò nella casa di un morto per smontare una cosa che aveva costruito a metà.» | In avanti dal 26 dicembre 1438, con un passo indietro agli specchi e uno ad Avignone (1444-1446); dopo il sacco del 1462 una corsa fino a Lutero e alla leggenda di Haarlem, poi il ritorno dichiarato al gennaio 1465 («Ma sto correndo troppo») e la fine nel febbraio 1468; al presente il refettorio del 1455 e l'inizio dell'ultima sezione | Un'ora in un refettorio, una notte di guerra, trent'anni di una vita (1438-1468), poco più di mezzo secolo di diffusione in una sezione | Su un gesto e un oggetto dentro la vicenda, pochi giorni dopo la morte: un giurista controlla gli attrezzi e firma la ricevuta, subito dopo che il narratore ha immaginato un ragazzo che fonde lettere; risponde senza dirlo ai pezzi spariti dell'inizio: «Non mancava niente.» | APPROVATO |
+| 6 | Storia di un segreto che passa di mano, con il denaro come filo: otto sezioni titolate, nessun paragrafo d'apertura fuori sezione, nessuna cronologia, 6 note. La diffusione del mestiere e la lite sul primo inventore sono raccontate prima della morte; il controfattuale sta in «Due nomi», su un rivale di Avignone, e finisce su una domanda | Scena datata, in casa di un morto: un falegname deve smontare un oggetto e non lo trova; il nome del protagonista arriva per ultimo, in fondo alla sezione: «Il giorno di Santo Stefano del 1438, a Strasburgo, un falegname entrò nella casa di un morto per smontare una cosa che aveva costruito a metà.» | In avanti dal 26 dicembre 1438, con un passo indietro agli specchi e uno ad Avignone (1444-1446); dopo il sacco del 1462 una corsa fino a Lutero e alla leggenda di Haarlem, poi il ritorno dichiarato al gennaio 1465 («Ma sto correndo troppo»), un'occhiata al dizionario del 1460 e la fine nel febbraio 1468; al presente il refettorio del 1455 e l'inizio dell'ultima sezione | Un'ora in un refettorio, una notte di guerra, trent'anni di una vita (1438-1468), poco più di mezzo secolo di diffusione in una sezione | Su un documento, pochi giorni dopo la morte: una ricevuta fa l'elenco degli attrezzi e un giurista mette il sigillo, subito dopo che il narratore ha immaginato un ragazzo che fonde lettere; breve, negativa e a doppio senso, risponde senza dirlo ai pezzi spariti dell'inizio: «Sulla carta non mancava niente.» | APPROVATO |
 | 7 | Un uomo che sente quello che si aspetta: chiede dov'è, in ogni risposta sente Asia e oro, e quando l'oro non basta lo pretende. Nove sezioni titolate, nessun paragrafo d'apertura fuori sezione, nessuna cronologia, una nota. La morte è una frase, verso la fine dell'ottava sezione. Il controfattuale sta in poche frasi della settima, sullo sbarco di Cabral in Brasile, senza confronto e senza domanda | Scena collettiva su una costa, con il protagonista che guarda e prende nota; la data è in fondo al primo paragrafo, il nome completo al terzo: «Gli uomini di Guanahaní si spiegavano con le mani.» | Sempre in avanti, dall'ottobre 1492 al 1514, con un'occhiata al 1518; l'antefatto e lo sbarco stanno dentro la prima scena, al trapassato; dopo la morte, nel 1506, resta circa un decimo del testo; nessuna scena al presente, nessun salto a oggi salvo i monumenti delle Bahamas | Una conversazione a gesti, una notte di Natale, un giuramento in un giorno, quattordici anni di una vita (1492-1506), una dozzina d'anni di conseguenze | Su una domanda concreta e senza risposta, la prima che chiuda un capitolo: un incontro immaginato fra l'interprete e il frate, e il gesto della prima scena: «E se una volta, una sera qualsiasi, il discorso cadde su Guanahaní, da che parte indicò?» | APPROVATO |
 | 8 | Un uomo che fa sapere di aver trovato e trattiene il resto: ogni volta serve qualcuno che glielo tiri fuori, e nel racconto della vecchiaia quel qualcuno non c'è più. Nove sezioni titolate, nessun paragrafo d'apertura fuori sezione, nessuna cronologia, 3 note. La morte è in due frasi, in fondo all'ottava sezione. Il controfattuale sta in due frasi della settima, sul Continente che calcola già nei segni di Leibniz: è un fatto della trama, senza ipotesi e senza domanda | Una battuta del narratore, poi un gesto: uno studente senza nome si infila un arnese da cucito fra l'occhio e l'osso; il nome è al quarto paragrafo: «La buona notizia è che il punteruolo era smussato.» | In avanti, dai vent'anni del protagonista al ritorno della cometa e poi alla vecchiaia di uno dei tre che l'avevano calcolata; un solo paragrafo all'indietro, su nascita e infanzia, dentro la prima sezione; quasi sempre tempi relativi («tre anni dopo») al posto delle date; l'ultima frase risale all'inverno della cometa | Un esperimento in una stanza, un anno di lettere, una visita, diciotto mesi di lavoro, sette settimane di processo, un tè in giardino, sessant'anni di una vita, circa ottant'anni di conseguenze | Su tre persone al lavoro, vicino a un oggetto in movimento; il protagonista non c'è; una frase lunga, una cinquantina di parole, la prima parte immaginata e dichiarata: «Io me li vedo, con i piatti spinti da una parte: [...] e intanto lassù, al buio, la cometa ha passato Saturno e viene giù, con un mese di anticipo.» | APPROVATO |
 | 9 | Un risparmio che spendono gli altri: un uomo toglie rumore, carbone e fretta, e ogni volta qualcuno riempie il posto vuoto, per primo il socio. Otto sezioni titolate, nessun paragrafo d'apertura fuori sezione, nessuna cronologia, 2 note. La morte è una frase, in fondo alla settima sezione. Il controfattuale sta in poche frasi in testa alla sesta: è un numero, quattro macchine su cinque non erano sue, senza rivali, senza ipotesi e senza domanda | Una battuta su un personaggio minore, il cliente che ospita il protagonista e rivuole il rumore; il nome di Watt è al secondo paragrafo, la data al terzo: «Il signor Wilson non riusciva a dormire se la macchina non sembrava infuriata.» | Dal settembre 1777 indietro di una dozzina d'anni, poi in avanti fino a una cucina di oggi; la sesta sezione corre fino ai bollettini dell'Ottocento con lui ancora vivo, la settima torna in soffitta; nessun ritorno alla nascita | Una notte in una casa, un pomeriggio su un prato, un incontro per strada, un miglio o due dentro una stanza, una cinquantina d'anni di una vita, poco più di sessant'anni di posteri e un gesto di oggi | Su un gesto affidato a chi legge e una scritta su un oggetto di casa; breve, affermativa, senza commento: «Watt è la lettera subito dopo.» | APPROVATO |
@@ -24,6 +24,7 @@
 | 13 | Una regola messa alla prova: un uomo divide la sua scienza fra la pace e la guerra, e i fatti la rimescolano. Un filo solo, nove sezioni titolate, nessun paragrafo d'apertura fuori sezione, nessuna cronologia, 2 note. Il controfattuale sta in un paragrafo della settima sezione, dentro la difesa di Haber al Reichstag, senza rivali e senza domanda | Scena datata attorno a una macchina che si rompe davanti a chi deve comprarla; il protagonista è nominato al secondo paragrafo: «Il bullone cedette mentre lo stringevano.» | In avanti dal 2 luglio 1909, con un passo indietro di due anni e nessun ritorno alla nascita; dopo il 1920 un salto al 1941, poi di nuovo il 1933; la morte nel 1934; l'ultima sezione è oggi, fino al luglio 2025 | Cinque ore in un laboratorio, una sera di vento, una notte, venticinque anni di una vita (1909-1934), poco più di un secolo di conseguenze | Su una persona viva e senza nome, in un campo vicino a Ypres; parole attestate, brevi, affermative, senza commento: «Ne trovo ogni anno.» | APPROVATO |
 | 14 | Le risposte di quelli a cui serviva chiedere: un uomo vuole cose enormi che da solo non può fare, e chi può ancora dirgli di no? Nove sezioni titolate, nessun paragrafo d'apertura fuori sezione, nessuna cronologia, 4 note. Man mano che la sua volontà si compie lui esce di scena: in due sezioni non è nominato. La morte è in mezza riga, nel primo paragrafo dell'ultima. Il controfattuale sta in fondo alla terza: è l'ipotesi di un attentatore, con due fatti che la limitano e un «non si sa» | Una lite al chiuso, prima di un giuramento, con il protagonista nominato dalla prima parola; la prima frase non sorride, la quarta sì; la data arriva al quinto paragrafo: «Hitler voleva nuove elezioni, subito, e Alfred Hugenberg disse di no.» | In avanti dal 30 gennaio 1933 al settembre 1946, con un passo indietro nella prima sezione (1919-1932) e uno breve in alcuni cambi di scena; nessuna infanzia; nell'ultima sezione occhiate fino al 1964 e ritorno al 1946; di oggi c'è solo una lapide | Un'ora in un'anticamera, una trentina di notti in una birreria, un colloquio davanti a una fotocopia, un mese ad aspettare una risposta, un giorno dall'alba alle nove di sera, un pomeriggio in una cantina; dodici anni di potere, un anno e mezzo dopo | Su uno scavo, un momento prima che si sappia che cosa si è trovato; breve, affermativa, senza lui e senza commento; il lettore sa che cosa c'è dentro: «Scavarono ancora, finché una pala incontrò qualcosa di duro.» | APPROVATO |
 | 15 | Ognuno vede la propria casella, e il foglio intero nessuno: un uomo immagina un impiegato che lavora senza capire, poi lavora, vince e viene giudicato fra persone che di lui conoscono un pezzo solo. Dieci sezioni titolate, nessun paragrafo d'apertura fuori sezione, nessuna cronologia, 4 note. Il protagonista manca da una sezione e quasi da un'altra. La morte è nella nona sezione, in un paragrafo che ne discute la causa. Il controfattuale sta in fondo alla prima: gli arriva per posta, ed è l'articolo di Church | Un contrattempo raccontato con un sorriso, in una frase che fa paragrafo da sola, con il nome del protagonista; la data arriva subito dopo: «L'uomo che doveva presentare a Parigi la scoperta di Alan Turing era andato in Cina.» | Sempre in avanti, dal maggio 1936 al giugno 2021 e a un presente senza data; nessuna infanzia; brevi passi indietro dentro alcune sezioni (il 1932, l'estate del 1941, il settembre del 1942) | Una lettera, un pomeriggio in un bosco, una notte in mare, una telefonata, un'udienza, un martedì; sei anni di guerra, quasi trenta di silenzio, ottantacinque dall'articolo alla banconota | Un gesto di oggi, compiuto da una macchina che esamina un biglietto con la sua faccia e non sa chi sia; frase lunga e affermativa, senza commento: «[…] e se tutto corrisponde, lo prende per buono.» | APPROVATO |
+| 16 | Un uomo dà a ogni grande morto un giorno dell'anno, i vivi reclamano e lui i morti li sposta; poi muore, e spostano anche lui. Dentro questo racconto i quindici si leggono, si citano e si correggono fra loro. Sei sezioni titolate, nessun paragrafo d'apertura fuori sezione, nessuna cronologia, 4 note. Il protagonista del racconto non è uno dei quindici, e nessuna vita è riassunta. Il culmine, senza battute, è in fondo alla quarta sezione, la più lunga. Il controfattuale sta in fondo alla quinta: è un fatto, un'azienda che adopera i tredici mesi senza i nomi | Un reclamo per conto di un morto, fatto da un personaggio minore senza nome; Comte è nella prima frase, chi sia si sa al secondo paragrafo: «Una signora non era contenta di come Auguste Comte trattava Filippo II.» | Parigi dal 1849 al 1854; poi i quindici fra loro, dal 1492 al 1881, non in ordine; una nave senza data, dopo la morte di Colombo; dalla morte di Comte, nel 1857, avanti fino al Novecento; il 1904; l'ultimo paragrafo al futuro, un 31 dicembre che deve ancora venire | Un calendario di oltre cinquecento morti, quindici nomi, una nave per tre anni, quasi quattro secoli di incontri, una mezzanotte | Su una folla senza nomi, a mezzanotte, che fa rumore e non sa che cosa sta festeggiando; una frase sola, lunga, affermativa, al futuro: «Sarà la festa universale dei morti, e riuscirà benissimo: salteranno i tappi, suoneranno le navi nei porti e i clacson nelle strade, i cani abbaieranno da un balcone all'altro, e la gente si griderà gli auguri nelle orecchie, ridendo, per farsi sentire da chi le sta accanto.» | APPROVATO |
 
 ## Voce per capitolo (modello)
 
@@ -163,16 +164,16 @@ Copiare questo blocco per ogni capitolo approvato.
 <!-- ralph:ledger:chapter_6 -->
 ## Capitolo 6 — Gutenberg. Il debitore di Magonza
 
-> Questa voce descrive il testo del 26 dicembre 2026 (3.730 parole) e sostituisce quella del 24 dicembre. Da allora sono cambiate quattro frasi: tre tornate con REG-97 e quella sul ragazzo, con REG-106. La struttura è la stessa. I confronti valgono per i testi degli altri capitoli come sono oggi; quelli da 0 a 5 stanno per essere ritoccati.
+> Questa voce descrive il testo del 26 dicembre 2026 dopo la revisione di REG-119 e REG-125 (3.794 parole, 6 note) e sostituisce quella scritta la mattina dello stesso giorno. L'impianto non è cambiato. Sono cambiati l'ultima frase, il paragrafo sul dizionario del 1460, la nota sulla tecnica e una decina di punti di fatto. **La voce 10 cita ancora la chiusa vecchia, «Non mancava niente.»** I confronti valgono per i testi degli altri capitoli come sono oggi: le revisioni già decise per loro (da REG-107 a REG-112, REG-114, REG-115, REG-118, da REG-120 a REG-124, da REG-126 a REG-128) in quei testi non ci sono ancora.
 
 - **Architettura usata:**
   - **Un segreto che passa di mano.** Un uomo si fa pagare per un segreto e costruisce la macchina che i segreti non li tiene. Conferma lo spunto di `BOOK_ARCHITECTURE.md` («Un uomo che promette segreti e chiede denaro»).
-  - **La forma.** «Quattro pezzi», «Specchi», «La lettera», «Senza occhiali», «Mezzogiorno», «Due nomi», «Il segreto in viaggio», «La ricevuta»: 3.730 parole di testo, 5 note, 72 paragrafi. La più lunga è «Specchi», la più breve «Quattro pezzi».
+  - **La forma.** «Quattro pezzi», «Specchi», «La lettera», «Senza occhiali», «Mezzogiorno», «Due nomi», «Il segreto in viaggio», «La ricevuta»: 3.794 parole di testo e 6 note (`./ralph.sh 6 lint`), 72 paragrafi. La più lunga è «Specchi», circa 720 parole; la più breve «Quattro pezzi», circa 290.
   - **Nessuna cerniera fra vita e posteri.** Il racconto esce da Magonza con i lavoranti in fuga, corre fino a Lutero e a Haarlem, e torna a un uomo ancora vivo.
-  - **La linea.** Mostrata e mai enunciata. Suoi la spinta, il segreto e, probabilmente, il modo di fabbricare lettere; di Fust il denaro; di Schöffer e dei lavoranti la firma e la diffusione.
+  - **La linea.** Mostrata e mai enunciata. Suoi la spinta, il segreto e, probabilmente, il modo di fabbricare lettere; di Fust il denaro; di Schöffer e dei lavoranti la firma e la diffusione. Il dizionario del 1460 resta in dubbio.
   - **Il controfattuale**, in «Due nomi», separa due domande (REG-18):
     - se la stampa sopravvive al suo inventore: il Salterio senza il suo nome, «Funzionava.»;
-    - se sarebbe nata senza di lui: Procopio Waldvogel ad Avignone, 1444-1446 (REG-61), con metallo, segreto e debiti e nessun libro. Forse non cercava la stampa. Il testo concede una grammatichetta, non scommette sulla Bibbia e finisce su una domanda: «Che cosa gli mancava?»
+    - se sarebbe nata senza di lui: Procopio Waldvogel ad Avignone, 1444-1446 (REG-61), con metallo, segreto e debiti e nessun libro. Forse non cercava la stampa. Se la cercava, una voce poteva essergli arrivata da Strasburgo: i due mercanti che la portavano sono usciti dal testo, perché erano una congettura (REG-119). Il testo concede una grammatichetta, non scommette sulla Bibbia e finisce su una domanda: «Che cosa gli mancava?»
 - **Tipo di apertura:** scena datata, costruita su un oggetto che manca.
   - Il falegname Sahspach deve separare i quattro pezzi di una pressa perché nessuno capisca che cosa sono. Non ci sono più.
   - Il protagonista è prima «il padrone» di un servo, poi un signore di Magonza che ascolta i testimoni. Il nome chiude la sezione.
@@ -185,93 +186,101 @@ Copiare questo blocco per ogni capitolo approvato.
   5. Il 6 novembre 1455, fra le undici e mezzogiorno, al presente.
   6. Il Salterio del 1457; un passo indietro ad Avignone; la guerra dei due arcivescovi; il sacco del 27-28 ottobre 1462.
   7. La corsa: Keffer a Norimberga, Subiaco e Roma (1472), le duecento città, Lutero, Tritemio, la leggenda di Haarlem.
-  8. Il ritorno al gennaio 1465, la morte nel febbraio 1468, la ricevuta del 26 febbraio.
+  8. Il ritorno al gennaio 1465, con un'occhiata al dizionario che porta la data del 1460; la morte nel febbraio 1468; la ricevuta del 26 febbraio.
 - **Scala:** un'ora in un refettorio; una notte di guerra; trent'anni di una vita, senza infanzia; poco più di mezzo secolo di diffusione in una sola sezione.
-- **Tipo di chiusura:** un gesto e un oggetto, dentro la vicenda.
-  - **La sequenza:** la nomina a corte e il vino da non vendere né regalare; la morte e la sepoltura in due frasi; Humery che dichiara sue le cose del morto; un ragazzo che fonde una lettera, dichiarato immaginato; la ricevuta controllata, firmata e sigillata.
-  - **Che cosa fa:** risponde ai pezzi spariti dell'inizio senza richiamarli. L'inventario è completo, e il segreto è già fuori. Niente presente, niente domanda al lettore, niente monumento.
-  - **Ultima frase:** «Non mancava niente.»
+- **Tipo di chiusura:** un documento, dentro la vicenda.
+  - **La sequenza:** il dizionario senza il nome dello stampatore; la nomina a corte e il vino da non vendere né regalare; la morte e la sepoltura in due frasi; Humery che dichiara sue le cose del morto; un ragazzo che fonde una lettera, dichiarato immaginato; la ricevuta che fa l'elenco, il sigillo.
+  - **Che cosa fa:** risponde ai pezzi spariti dell'inizio senza richiamarli. «Sulla carta» ha due sensi: sul foglio c'è tutto, ma quello che contava è già in giro, nelle mani del ragazzo. Il testo non lo spiega. Il giurista non passa più in rassegna i pezzi e non firma (REG-125, delegata alla redazione). Niente presente, niente domanda al lettore, niente monumento.
+  - **Ultima frase:** «Sulla carta non mancava niente.»
 - **Metafore e immagini ricorrenti** (appartengono a questo capitolo):
-  - **vedere e non far vedere:** i pezzi da separare; Fust che «poteva guardare quando voleva»; le lettere leggibili «senza occhiali»; i tre mandati «a sentire e a vedere»;
+  - **vedere e non far vedere:** i pezzi da separare; Fust che «poteva guardare quando voleva»; le lettere leggibili «senza occhiali»; i tre mandati «a sentire e a vedere»; adesso anche Dio, «che spesso rivela ai piccoli ciò che nasconde ai sapienti», nella chiusa del dizionario;
   - **il vino:** la mezza botte di Dritzehn, i due carri dell'arcivescovo;
   - **i due bottoni** che aprono e nascondono la cosa, all'inizio e dopo il sacco;
   - **il gesto della fusione**, lo «strattone verso l'alto» e il conto fino a due: davanti a Fust, poi nelle mani di un ragazzo senza nome;
   - **la grammatichetta per scolari:** il lavoro prudente, e quello che forse sarebbe nato anche senza di lui;
   - **lo spazio bianco** per il nome di chi paga;
+  - **i libri firmati e no:** il Salterio con i nomi di altri due, il dizionario con la città e l'anno e nessun nome. Il testo non li accosta;
   - **la contabilità:** i conti di Dritzehn sul letto di morte, quelli del 1455, gli stampatori di Roma visti «dalla contabilità»;
+  - **le reliquie:** quelle di Aquisgrana, da cui escono i raggi, e quelle su cui giura Fust. Il testo non le collega;
   - **la notte di Natale:** la cosa sparisce a Santo Stefano; nella leggenda di Haarlem il ladro scappa la notte di Natale.
 - **Espedienti e costruzioni usati più di una volta** (o una volta sola, ma presenti anche altrove):
-  - **La chiusa di paragrafo su una negazione o un silenzio**, 21 volte su 72, il 29%. Con lo stesso criterio: 9 e 11 al 31%, 0 al 30%, 1 e 15 al 29%, 8 al 15%. È la cadenza più riconoscibile del testo, ma non un caso isolato.
-  - **Il documento che elenca tutto tranne una cosa**, tre volte: l'atto del 1455; la nomina del 1465 («La parola stampare non c'è.»); il colophon del 1457, che non lo nomina.
+  - **La chiusa di paragrafo su una negazione o un silenzio**, 21 volte su 72, il 29%, come prima della revisione. È la cadenza più riconoscibile del testo.
+  - **Il documento che dice tutto tranne una cosa**, quattro volte: l'atto del 1455; il colophon del 1457, che non lo nomina; il dizionario («il nome di chi l'ha stampato non lo dà»); la nomina del 1465 («Di quali servizi si tratti non lo dice. La parola stampare non c'è.»). Gli ultimi due sono in due paragrafi di seguito. **Non se ne aggiunga un quinto.**
+  - **«Molti pensano» dopo un nome che manca**, una volta: «Molti pensano a lui, ma non è sicuro.» Nell'11 c'è la stessa costruzione, sul padre di un bambino. Non torni.
   - **L'«io» del narratore**, cinque volte: «immagino»; «io me la figuro così»; «non scommetterei»; «sto correndo troppo»; «m'immagino». È il numero più alto fra i quindici ritratti.
-  - **La scena immaginata e dichiarata**, due volte: per esteso davanti a Fust, in due frasi con il ragazzo, nel penultimo paragrafo. Vicino alla fine una scena immaginata c'è anche nel 2, nel 7, nell'8 e nel 16.
-  - **L'elenco di ciò che manca, con i «né»**, una volta: «non c'è un libro, né un foglio, né una goccia d'inchiostro». È anche nell'1 e nel 2. Tre capitoli bastano.
-  - **La formula «L'uomo che [...]»** in fondo a una scena, una volta: «L'uomo che per quasi vent'anni si era fatto pagare per non spiegare doveva mostrare i conti.» È anche nell'1 e nel 2; il 16 deve rinunciarci (REG-113).
-  - **La coppia «forse [...], forse [...]»**, una volta: «forse non lo sapeva, forse contava di dirlo a voce». È anche nell'1 e nel 5.
+  - **La scena immaginata e dichiarata**, due volte: per esteso davanti a Fust, in due frasi con il ragazzo, nel penultimo paragrafo (REG-106). Vicino alla fine una scena immaginata c'è anche nel 2, nel 7, nell'8 e nel 16.
+  - **L'elenco di ciò che manca, con i «né»**, una volta: «non c'è un libro, né un foglio, né una goccia d'inchiostro». È anche nell'1 e nel 2.
+  - **La formula «L'uomo che [...]»** in fondo a una scena, una volta: «L'uomo che per quasi vent'anni si era fatto pagare per non spiegare doveva mostrare i conti.» È anche nell'1 e nel 2; il 16 vi ha rinunciato (REG-113).
+  - **La coppia «forse [...], forse [...]»**, una volta. È anche nell'1, nel 3 e nel 5.
   - **Da lontano e da vicino**, una volta: «Vista da lontano è un'epopea, vista dalla contabilità [...]».
+  - **Il richiamo di un personaggio con «quello»**, due volte: Keffer, «quello mandato a sentire e a vedere»; Adolfo di Nassau, «quello della notte di ottobre». È anche nell'1, nel 5, nel 7 e nel 13.
   - **Il paragrafo di dieci parole o meno**, cinque: «I quattro pezzi non c'erano più.»; «Era cominciata con gli specchi.»; «Gutenberg trattava. Dritzehn ci credeva.»; «L'altra parte non si vede.»; «Si direbbe che si fossero informati.»
   - **Lo stesso strumento per scopi opposti**, tre volte: le lettere che dicono «qualunque cosa» e poi «il contrario»; i manifesti stampati «Per tutti e due.»; il perdono e la protesta «con le stesse lettere».
-  - **«A voce» in fondo al paragrafo**, due volte: Piccolomini e la promessa di Fust.
-  - **«Poi» in testa alla frase**, undici volte. **«Naturalmente»**, tre, più «com'è naturale» e «si capisce».
+  - **«A voce» in fondo al paragrafo**, due volte: Piccolomini e quello che Fust aveva detto degli interessi.
+  - **«Poi» in testa alla frase**, dieci volte. **«Naturalmente»**, tre, più «com'è naturale» e «si capisce».
   - **L'invito al lettore**, due volte: «Fate il conto della mandria.»; «Provate a stare un momento dietro le spalle del cardinale.»
   - **Il dialogo raccontato**, senza virgolette, dai verbali. Le virgolette sono su parole attestate.
   - **La cifra che caratterizza:** 160 e 250 fiorini, 15 agli eredi, ottocento e ottocento, 1.550 giurati; trenta leghe di silenzio («A trentuno, si suppone, poteva parlare.»); le pere e la mezza botte nel conto davanti al giudice.
 - **Concetti e fatti già spiegati al lettore:**
-  - **Come si fabbrica una lettera:** l'acciaio inciso, l'impronta nel rame, la forma che si allarga e si stringe, il metallo versato; poi la pagina composta, stampata e scomposta. Per gesti, senza i termini «punzone» e «matrice».
-  - **La stampa in Asia:** il sutra dell'868, i caratteri di terracotta, il metallo in Corea nel 1377, il ritorno al legno, nessun contatto dimostrato. Perché l'alfabeto rende conveniente il metallo.
-  - **La società di Strasburgo**, gli specchi di Aquisgrana, il processo del 1439.
+  - **Come si fabbrica una lettera:** l'acciaio inciso, l'impronta nel rame, la forma che si allarga e si stringe, il metallo versato; poi la pagina composta, stampata e separata nelle sue lettere. Nel testo si vede per gesti; i nomi «punzone» e «matrice» e la discussione aperta nel 2001 da Needham e Agüera y Arcas stanno solo nella nota 2.
+  - **La stampa in Asia:** il sutra dell'868, i caratteri di terracotta, il metallo in Corea nel 1377, il ritorno al legno, nessun contatto dimostrato. Perché l'alfabeto rende conveniente il metallo, e il cinese «spesso» no.
+  - **La società di Strasburgo**, gli specchi di Aquisgrana, il processo del 1439. Dritzehn non è solo una vittima: per pagare mette alle strette un affittuario.
   - **Il contratto con Fust** e il giudizio del 1455, limitato al primo punto della causa. La somma giurata non è quella da restituire.
   - **La Bibbia:** pagine, copie, pelli, costi; la testimonianza di Piccolomini.
-  - **L'indulgenza stampata**, con lo spazio per il nome.
-  - **Il Salterio del 1457**, con la data e i due nomi.
-  - **Waldvogel ad Avignone:** l'arte di «scrivere artificialmente», gli alfabeti d'acciaio, le lettere in pegno, il silenzio promesso; che cosa cercasse non si sa.
+  - **L'indulgenza stampata**, con lo spazio per il nome. Dà il diritto di scegliersi il confessore che può assolvere; il perdono non è già concesso sul foglio.
+  - **Il Salterio del 1457**, primo libro a stampa europeo con una data e i nomi di chi l'ha fatto.
+  - **Il *Catholicon***, dizionario latino con la data del 1460: forse suo, e il testo lo lascia in dubbio.
+  - **Waldvogel ad Avignone:** l'arte di «scrivere artificialmente», gli alfabeti d'acciaio da restituire a richiesta, le lettere in pegno, il silenzio promesso; che cosa cercasse non si sa.
   - **Il sacco di Magonza** e la partenza dei lavoranti, già cominciata prima.
   - **Il mercato:** più di duecento città entro la fine del secolo; il prezzo a circa un terzo; gli stampatori di Roma con la casa piena di fogli e vuota del necessario.
   - **Lutero:** più di trecentomila copie in tre anni; la stampa non è l'unica causa. **Nessun capitolo lo rispieghi.**
   - **La memoria contesa:** Schöffer attraverso Tritemio, la leggenda di Coster.
-  - **Che cosa questo testo non spiega:** Manuzio e il libro in ottavo, la crescita delle città, le stime sulla Riforma, il dibattito fra Eisenstein e Johns, la discussione sulle matrici, la statua di un uomo senza ritratti.
-- **Fonti principali usate:** Karl Schorbach (1900) per gli atti di Strasburgo e di Magonza; Theodore Low De Vinne (1876); l'atto del notaio Helmasperger (Gottinga); la lettera di Enea Silvio Piccolomini a Juan de Carvajal; gli atti di Avignone pubblicati da Pierre-Henri Requin (1890); la nota sull'esemplare parigino del trattatello di Keffer; gli studi di Dittmar su città e prezzi; la scheda UNESCO sul *Jikji*; Tritemio. Le note del capitolo ne ricordano alcune.
+  - **Che cosa questo testo non spiega:** Manuzio e il libro in ottavo, la crescita delle città, le stime sulla Riforma, il dibattito fra Eisenstein e Johns, come funzionerebbe il procedimento proposto nel 2001, chi altro potrebbe avere stampato il *Catholicon*, la statua di un uomo senza ritratti.
+- **Fonti principali usate:** Karl Schorbach (1900) per gli atti di Strasburgo e di Magonza; la fotografia della ricevuta di Humery nel *Gutenberg-Jahrbuch* 91 (2016); Theodore Low De Vinne (1876); l'atto del notaio Helmasperger (Gottinga); la lettera di Enea Silvio Piccolomini a Juan de Carvajal; gli atti di Avignone pubblicati da Pierre-Henri Requin (1890); la nota sull'esemplare parigino del trattatello di Keffer; per il *Catholicon* la chiusa del libro (Pollard, 1905) e le schede del GW e della Bridwell Library; per la tecnica Princeton e *Nature* (2001) e Reske (2020); gli studi di Dittmar su città e prezzi; la scheda UNESCO sul *Jikji*; Tritemio. Le note del capitolo ne ricordano alcune.
 - **Contributo al libro:**
   - **L'invenzione vista dal lato dei debiti**, la funzione che `BOOK_ARCHITECTURE.md` gli assegna: chi paga vuole vedere, e ogni pagamento apre un poco il segreto.
   - **Un protagonista sfuggente**, che agisce per ordini, contratti e assenze, e che manca dalla scena più forte.
   - **La seconda vita prima della morte.** Il mondo che fa a meno di lui comincia mentre è vivo.
   - **Quanto era vicina la stampa in altre mani**, misurato su un uomo vero e lasciato aperto.
-  - **Una vittima comune dell'impresa:** Andreas Dritzehn, che ci crede e muore senza un soldo.
+  - **Una persona comune accanto a lui:** Andreas Dritzehn, che ci crede, spreme un affittuario e muore senza un soldo.
   - **Un sapere pratico che viaggia con le persone**, non con i libri.
+  - **Una chiusa su un documento in regola che non dice la cosa più importante.**
 - **Collegamenti con altri capitoli** (testi del 26 dicembre):
-  - **Capitolo 0 (Introduzione):** il modulo con lo spazio per chi paga e il listino dei donatori; due frasi opposte che fanno un paragrafo.
+  - **Capitolo 0 (Introduzione):** il modulo con lo spazio per chi paga e il listino dei donatori; due frasi opposte che fanno un paragrafo; il nome che uno scrittore tace.
   - **Capitolo 1 (Confucio):** il gesto che passa a sconosciuti; l'ultima frase breve e negativa; il rivale dello stesso mestiere che finisce su una domanda; «Per una volta»; l'avversario che mantiene il vecchio.
-  - **Capitolo 2 (Aristotele):** il nome in fondo alla prima sezione; qualcosa che passa di mano; un ragazzo lontano su cui si vede l'effetto dell'opera.
+  - **Capitolo 2 (Aristotele):** il nome in fondo alla prima sezione e poi il passo indietro; qualcosa che passa di mano; un ragazzo lontano su cui si vede l'effetto dell'opera.
   - **Capitolo 3 (Gesù):** un rivale nel controfattuale; il documento che tace; lo sguardo da lontano.
-  - **Capitolo 4 (Maometto):** un incaricato che si muove al posto del protagonista; le stesse parole per due parti.
-  - **Capitolo 5 (Gengis Khan):** il rivale; «forse [...], forse [...]»; il modulo.
-  - **Capitolo 7 (Colombo):** l'inventario in cui non manca niente; una scena immaginata alla fine.
+  - **Capitolo 4 (Maometto):** un incaricato che si muove al posto del protagonista; le stesse parole per due parti; una ricevuta nell'ultima sezione e una cosa scritta come ultimo oggetto.
+  - **Capitolo 5 (Gengis Khan):** il rivale; «forse [...], forse [...]»; il modulo; «quello del cavallo».
+  - **Capitolo 7 (Colombo):** «all'inventario non mancava uno spillo», più lontano di prima; il notaio e il giuramento; una scena immaginata alla fine.
   - **Capitolo 8 (Newton):** il segreto trattenuto, là un vanto e qui una merce; la lite sul primato; il nome tolto da un libro; una scena immaginata alla fine.
-  - **Capitolo 9 (Watt), il più vicino per materia:** chi paga, i contratti, il mestiere che se ne va con gli operai, e «Il mondo senza di lui c'era già», quasi la frase del 6. Se una cambia, è quella del 9.
-  - **Capitolo 10 (Napoleone):** l'attesa di chi non arriva; la causa per i soldi di un morto; le carte controllate alla fine, là per non pagare.
-  - **Capitolo 11 (Marx):** debiti e pegni; le carte di un morto in chiusa; l'ultima frase negativa.
+  - **Capitolo 9 (Watt), il più vicino per materia:** chi paga, i contratti, e «Il mondo senza di lui c'era già», quasi la frase del 6. Se una cambia, è quella del 9.
+  - **Capitolo 10 (Napoleone):** l'attesa di chi non arriva; la causa per i soldi di un morto; le carte alla fine, là per non pagare. «Sulla carta.» è anche una risposta del catechismo di Kleist, dove vuol dire sulla carta geografica: le due non si toccano.
+  - **Capitolo 11 (Marx), più vicino di prima:** il nome che un documento non dà, seguito da «Molti pensano»; «Quale, la lettera non lo dice.»; i debiti e i pegni; le carte di un morto in chiusa; l'ultima frase negativa.
   - **Capitolo 12 (Pasteur):** il gesto rifatto da altri.
   - **Capitolo 13 (Haber):** una macchina con un guasto in apertura; l'invenzione che fa a meno di un inventore vivo; una persona accanto che paga il prezzo.
   - **Capitolo 14 (Hitler):** qualcuno che cerca le carte dei morti in chiusa.
-  - **Capitolo 15 (Turing):** il segreto, là obbligo di Stato; il controllo finale, là fatto da una macchina.
-  - **Capitolo 16 (Conclusione):** Gutenberg dà il nome al nono mese del calendario di Comte; una scena immaginata alla fine.
-  - **Da non ripetere altrove:** la corsa in avanti con il ritorno dichiarato; l'inventario come ultima frase; il gesto della fusione.
+  - **Capitolo 15 (Turing):** il segreto, là obbligo di Stato; la verifica finale, là fatta da una macchina che prende il biglietto «per buono».
+  - **Capitolo 16 (Conclusione):** Gutenberg dà il nome al nono mese del calendario di Comte; una scena immaginata alla fine; «Lo diceva a voce.»
+  - **Da non ripetere altrove:** la corsa in avanti con il ritorno dichiarato; il foglio in regola che non dice tutto, come ultima frase; il gesto della fusione.
 - **Domande aperte:**
-  - **Dal Reviewer** (`review_chapter_6_verifica.md`), non bloccanti: V6-01, il perdono promesso e non ricevuto per iscritto (P1); V6-02, «aveva risposto» ripetuto (P2).
-  - **Dal controllo dei fatti** (`adversarial_review_6.md`), sette rilievi non bloccanti: fra questi A-01, le dita posate sulle reliquie; A-02, il vino che non si poteva mescere; A-07, «promesso» invece di «detto a voce».
-  - **Dall'Editor**, non bloccante: il primo libro datato, «in Europa».
-  - **In `CORREZIONI_APERTE.md`**, otto righe aperte su questo capitolo; una cita una frase che nel testo non c'è più.
-  - **Dal passaggio leggero** (`book_review.md`), quattro ritocchi facoltativi: L1, la formula «L'uomo che»; L2, un silenzio di troppo dopo il refettorio; L3, «Per una volta»; L4, «a voce».
-  - **Il lettore indipendente** ha letto il testo del 23 dicembre, non Waldvogel, i cinque tagli e le frasi del 26 dicembre.
+  - **Dal controllo dei fatti** (`adversarial_review_6.md`): A-01, P1, si combatté «fino al giorno», mentre due relazioni del tempo dicono fino al pomeriggio; A-03, l'uomo di Francoforte che «mostrava» i fascicoli; A-04, chi stampò il manifesto di Diether. A-02 riguarda solo il registro delle prove.
+  - **Dal controllo delle regressioni** (`editorial_check_6.md`): «punzone» e «matrice» compaiono solo nella nota 2.
+  - **Dal Reviewer** (`review_chapter_6_verifica.md`), P2: Q6-V01, «il più antico libro con una data»; Q6-V02, «nei giorni in cui rispondeva, aveva risposto».
+  - **Dall'Editor**, P2: i soldi che Fust prende a prestito, detti dal narratore come un fatto e non come una sua dichiarazione.
+  - **In `CORREZIONI_APERTE.md`** otto righe risultano aperte su questo capitolo: tre sono già risolte nel testo, una cita una frase che non c'è più.
+  - **Dal passaggio leggero** (`book_review.md`), cinque ritocchi facoltativi: L1, due silenzi di seguito nell'ultima sezione; L2, «Molti pensano»; L3, «L'uomo che»; L4, «Per una volta»; L5, «a voce».
+  - **Il lettore indipendente** ha letto il testo del 23 dicembre: non conosce Waldvogel, i cinque tagli e le modifiche del 26 dicembre.
 - **Storia delle revisioni:**
-  - 2026-12-09 / 2026-12-11, inchiesta sui documenti, approvata e poi abbandonata;
-  - 2026-12-23, nuova struttura, Writer fase 1 e fase 2: il testo è riscritto da capo. Adversarial Reviewer, Editor e Reviewer PASS; primo passaggio leggero PASS, quattordici somiglianze;
+  - 2026-12-09 / 2026-12-11, inchiesta sui documenti, che aveva superato i controlli e poi è stata abbandonata;
+  - 2026-12-23, nuova struttura, Writer fase 1 e fase 2: il testo è riscritto da capo. Adversarial Reviewer, Editor e Reviewer PASS; primo passaggio leggero PASS;
   - 2026-12-23, lettore indipendente (8/10), ultima mano che toglie, nuovo punteggio 8,5/10;
   - 2026-12-23, entrano il passaggio su Waldvogel (REG-61) e i cinque tagli (REG-62);
-  - 2026-12-24, la frase su Keffer corretta (REG-72); controlli PASS; secondo passaggio leggero PASS, venti somiglianze;
-  - 2026-12-26, tornano tre frasi (REG-97). Il Reviewer in verifica dà REWRITE: il ragazzo verso la fine era presentato come reale;
-  - 2026-12-26, la frase sul ragazzo dice che è immaginato (REG-106). Adversarial Reviewer PASS, sette rilievi non bloccanti; controllo delle regressioni PASS; Editor PASS; Reviewer in sola verifica PASS, 10 criteri su 11, «fatti» in parte;
-  - 2026-12-26, Book-level Reviewer, terzo passaggio leggero sul testo nuovo: PASS, trentaquattro somiglianze, tutte giustificate.
+  - 2026-12-24, la frase su Keffer corretta (REG-72); controlli PASS; secondo passaggio leggero PASS;
+  - 2026-12-26, tornano tre frasi (REG-97), e la frase sul ragazzo dice che è immaginato (REG-106); controlli PASS; terzo passaggio leggero PASS;
+  - 2026-12-26, entrano il dizionario del 1460, la nota sulla tecnica, la chiusa nuova e i ritocchi di fatto (REG-119); «firmò e» esce (REG-125, delegata alla redazione);
+  - 2026-12-26, sul testo nuovo: Adversarial Reviewer PASS, quattro rilievi non bloccanti; controllo delle regressioni PASS; Editor PASS; Reviewer in sola verifica PASS, 11 criteri su 11 soddisfatti;
+  - 2026-12-26, Book-level Reviewer, quarto passaggio leggero: PASS, quaranta somiglianze, tutte giustificate.
 <!-- /ralph:ledger:chapter_6 -->
 
 <!-- ralph:ledger:chapter_1 -->
@@ -2083,3 +2092,128 @@ Copiare questo blocco per ogni capitolo approvato.
   - 2026-12-26, corretto quel paragrafo: 1.725 parole; controllo delle regressioni PASS; Editor PASS; Reviewer PASS, 10 criteri su 11 soddisfatti, «fatti» in parte;
   - 2026-12-26, Book-level Reviewer, secondo passaggio leggero: PASS, 33 somiglianze, tutte giustificate.
 <!-- /ralph:ledger:chapter_0 -->
+
+<!-- ralph:ledger:chapter_16 -->
+## Capitolo 16 — Conclusione. Quindici linee
+
+> Prima voce su questo testo. Descrive la versione del 26 dicembre 2026 con la frase di REG-113: 2.827 parole, 4 note (`./ralph.sh 16 lint`). I confronti valgono per gli altri capitoli come sono oggi; le revisioni già decise per loro, e non ancora scritte, possono spostarne qualcuno.
+
+- **Architettura usata:**
+  - **Chi comanda, loro o noi?** Auguste Comte è convinto che i morti governino i vivi, e dà a ciascuno un giorno. Poi basta un reclamo, e un morto cambia posto. La domanda resta aperta: «A me resta un dubbio su chi dei due, in quella conversazione, stesse prendendo ordini.»
+  - **Rispetto a `BOOK_ARCHITECTURE.md`.** Il filo del calendario è di REG-104, delegata alla redazione. Il testo non riassume i quindici, non li mette in ordine e non dice una lezione.
+  - **La forma.** «Il reclamo», «Le domeniche», «Amico Aristotele», «Terra incognita», «Ordine e progresso», «Il giorno che avanza»: 41 paragrafi. La sezione più lunga è «Terra incognita», circa 550 parole; la più corta «Il giorno che avanza», circa 330.
+  - **I quindici non hanno una parte ciascuno.** Sette sono nel calendario; Gesù, Gengis Khan, Marx e Pasteur mancano; Haber, Hitler e Turing non erano ancora nati, e hanno mezza frase. Napoleone c'è, ma per essere maledetto.
+  - **Il centro comico** è la domenica data a Newton invece che a Lagrange. **Il culmine** è la nave di Pedro de Isla, che per tre anni cerca chi è rimasto nelle isole e torna con undici persone.
+  - **La linea.** Non è nominata. Un nome può essere adoperato da altri (Marx), può vincolare chi viene dopo (Gengis Khan), può tornare tardi (Colombo). Il danno fatto alle isole nessun nome lo ripara.
+  - **Il controfattuale** (REG-105, delegata alla redazione), in fondo a «Ordine e progresso»:
+    - non si toglie una persona, si tolgono tutti i nomi insieme;
+    - i tredici mesi li aveva proposti un pastore del Maryland, un secolo prima di Comte;
+    - la Kodak ci tenne i conti per una sessantina d'anni: «Dove lui aveva messo Aristotele c'era il periodo tre, dove aveva messo Gutenberg il periodo nove, e i bilanci tornavano.»;
+    - nessuna ipotesi, nessuna concessione, nessuna domanda.
+- **Tipo di apertura:** un reclamo, per conto di un re morto da due secoli e mezzo.
+  - La signora non ha nome e ottiene la grazia. Il calendario è spiegato subito dopo, con il giorno riservato a dire male di tre persone.
+  - La sezione finisce sulla regola di tutto il testo: «I morti, su quella tavola, stavano ognuno al proprio posto, per sempre, e ogni tanto arrivava un vivo a farli spostare.»
+  - **Prima frase:** «Una signora non era contenta di come Auguste Comte trattava Filippo II.»
+- **Struttura temporale:** un racconto in avanti, aperto in mezzo.
+  1. Parigi, dall'aprile del 1849 al 1854: il calendario, i reclami, le correzioni.
+  2. I quindici fra loro: Colombo nel 1498 e nel 1492, Newton studente, Bonaparte prima dell'Egitto, Marx nel *Capitale*.
+  3. Marx nel 1881, Tamerlano, la carta corretta, i curati di Pasteur; poi le isole vuotate e la nave, di cui la fonte non dice l'anno.
+  4. Dalla morte di Comte, il 5 settembre 1857, al 1866, al 1882, al Brasile del 1889 e alla Kodak.
+  5. Il 31 dicembre del 1904, a casa di Comte.
+  6. Un 31 dicembre futuro.
+- **Scala:** un calendario; quindici nomi; tre anni di mare; quasi quattro secoli di incontri; una mezzanotte.
+- **Tipo di chiusura:** una festa, al futuro, con una folla e nessun nome.
+  - **La sequenza:** il giorno che avanza, dato a tutti i morti insieme; chi Comte ne teneva fuori; il programma del 1904, spostato di un giorno; le cucine, il bambino sul divano, il conto alla rovescia; il rumore.
+  - **Che cosa fa:** la festa di Comte si celebra ogni anno, e chi la celebra non lo sa. L'ultima parola è per due persone vicine.
+  - **Ultima frase:** «Sarà la festa universale dei morti, e riuscirà benissimo: salteranno i tappi, suoneranno le navi nei porti e i clacson nelle strade, i cani abbaieranno da un balcone all'altro, e la gente si griderà gli auguri nelle orecchie, ridendo, per farsi sentire da chi le sta accanto.»
+- **Metafore e immagini ricorrenti** (sono quasi tutte cose vere):
+  - **il posto:** il mese, la domenica, il giorno feriale, il sostituto degli anni bisestili, il giorno senza nome. I morti si spostano come inquilini: «come vicini di pianerottolo»;
+  - **il reclamo e la correzione:** la signora, chi segnala l'abate, il positivista britannico, il cartografo, i discepoli che spostano la festa;
+  - **il giudizio che arriva con i suoi tempi:** Comte voleva sette anni, Marx ne lascia passare quasi nove;
+  - **chi conta gli anni e da dove:** i tredici mesi, il calendario delle piante, gli anni della Rivoluzione, la nascita di Gesù;
+  - **i cani:** morsi, ammessi nell'Umanità, sui balconi;
+  - **i cappotti:** addosso nel 1904, sul divano nell'ultima sera.
+- **Espedienti e costruzioni usati più di una volta:**
+  - **L'«io» del narratore**, in due sezioni su sei: «Io ne avevo quindici.»; «al quale io il posto lo avevo negato»; «A me resta un dubbio». Nell'ultimo paragrafo tace.
+  - **La battuta secca in fondo al paragrafo:** «Dopo la signora erano rimasti in due.»; «Gli era capitata l'occasione migliore.»; «Non l'aveva trovata.»; «Glielo spostarono di un giorno.» Tace da «Le isole dove Colombo era sbarcato» alla fine della quarta sezione.
+  - **La chiusa di paragrafo su una negazione o un'assenza**, 11 su 41, il 27%.
+  - **«Non risulta che»**, due volte.
+  - **«Restava» e «Restavano» in testa a un paragrafo**, una volta ciascuno.
+  - **Il silenzio della fonte:** «una lista non può dirlo», e due note.
+  - **Il fatto attribuito in una parola:** «Lo racconta il suo segretario, che diceva di averla conservata.»; «riferisce Engels»; «raccontano».
+  - **Il paragrafo di una riga**, due: la nave e l'aritmetica.
+  - **«Con il tono di chi», «insomma», «come certi», «Può essere un caso.», «Si può pensare a»:** una volta ciascuno.
+  - **Le virgolette:** dieci, tutte per parole documentate o titoli di voci. Nessun dialogo.
+  - **Le domande del narratore:** nessuna.
+- **Concetti e fatti già spiegati al lettore:**
+  - **Il calendario di Comte:** i tredici mesi, chi c'è e chi manca, la legge dei morti, la festa universale. Nessun altro testo lo racconta.
+  - **I quindici che si leggono fra loro:** Colombo, Newton e Marx con Aristotele; Bonaparte con la Bibbia e il Corano; Marx con Watt.
+  - **La scelta di Lagrange:** un posto non misura il valore.
+  - **La nave di Pedro de Isla.** Il capitolo 7 non la racconta.
+  - **Il motto sulla bandiera del Brasile e i tredici periodi della Kodak.**
+  - **Che cosa questo testo non spiega:** che cosa sia la «linea» del titolo, e come fu fatto l'elenco dei quindici. Di quest'ultimo parlano l'introduzione e la prefazione.
+- **Fonti principali usate:** Comte, *Calendrier positiviste* (4ª ed., 1852), *Système de politique positive* (tomi III e IV) e *Catéchisme positiviste*; Las Casas, *Historia de las Indias*, libro II; il diario del primo viaggio di Colombo; la lettera di Marx a Engels del 1866 e il *Capitale*; la lettera di Zasulich; Pasteur, discorso all'Académie française; Teixeira Mendes, *A Bandeira Nacional*, e il decreto brasiliano del 1889; la *Revue occidentale* del 1904; il museo Maison d'Auguste Comte. Solo su fonti terziarie: la Kodak, il pastore del Maryland, la carta del 1513.
+- **Contributo al libro:**
+  - **I quindici in rapporto fra loro.** Finora ognuno stava nel proprio capitolo.
+  - **La domanda dell'introduzione girata:** là chi decide quale nome resta, qui chi comanda quando un nome è rimasto.
+  - **Tre destini di un nome:** adoperato, capace di vincolare, restituito tardi. E un danno che nessun nome ripara.
+  - **Il narratore davanti a un altro come lui,** con un elenco più lungo e la stessa sicurezza.
+  - **Una conclusione che non riassume e non mette in classifica,** e finisce con chi non è in nessun elenco.
+- **Collegamenti con altri capitoli:**
+  - **Condizioni poste dagli altri capitoli, rispettate:**
+    - dal capitolo 0: i quindici posti non sono rispiegati; niente grazie non detto; nessuna chiusa breve e affermativa;
+    - dal capitolo 1: la domanda su che cosa trasmettiamo resta sua; con REG-113 è uscita la formula «L'uomo che [...]», chiesta anche dal 6;
+    - dal capitolo 2: i pescatori non sono raccontati né riformulati;
+    - dal capitolo 5: la battuta sul nonno e i nipoti non torna;
+    - dal capitolo 7: il nome America è richiamato e non raccontato di nuovo;
+    - dal capitolo 8 e dal 9: niente Lepaute, niente watt come unità;
+    - dal capitolo 10: niente poltrona vuota, niente nazionalismi;
+    - dal capitolo 11: niente Amsterdam, niente quaderno blu;
+    - dal capitolo 12: i curati che non lo sanno, senza Joseph e senza le api;
+    - dal capitolo 13: «eredità» non è una parola di questo testo;
+    - dal capitolo 14: niente colpa scaricata su un nome solo; nessuna chiusa breve e affermativa;
+    - dal capitolo 15: niente macchine che leggono, nella chiusa.
+  - **A metà:**
+    - dal capitolo 8, nessuna ultima scena immaginata: c'è, ed è al futuro;
+    - dal capitolo 15, nessun arrivo all'oggi in chiusa: c'è, con una folla al posto di un oggetto;
+    - dal capitolo 10, il re fantoccio e «di solito gli altri»: tornano una volta ciascuno, in poche parole.
+  - **Capitolo 0 (introduzione), il testo gemello.** Un elenco di nomi, Alessandro escluso e poi ritrovato, il silenzio come pena, il narratore in prima persona. Anche un rifiuto cortese: «È il rifiuto più gentile che io conosca» là, «È il modo più educato che ci sia di accompagnare due ospiti alla porta.» qui.
+  - **Capitolo 15 (Turing), che si legge subito prima.** La grazia a un morto chiude quello e apre questo; «con il tono di chi» è in tutti e due.
+  - **Capitolo 5 (Gengis Khan):** Tamerlano genero, qui dalla parte del suocero.
+  - **Capitolo 7 (Colombo):** il Gran Khan, le isole, il nome America. La nave di Pedro de Isla è il rovescio delle due navi bugiarde.
+  - **Capitolo 11 (Marx):** i «marxisti» e la lettera dalla Russia.
+  - **Capitolo 12 (Pasteur):** chi deve la vita alle iniezioni e non lo sa.
+  - **Capitolo 2 (Aristotele):** l'autorità, gli schiavi, un uomo che diventa un pezzo di calendario.
+  - **Capitolo 1 (Confucio):** l'elenco degli usi di un morto; il cane nell'ultimo paragrafo.
+  - **Capitolo 4 (Maometto):** parole contestate messe su un oggetto ufficiale.
+  - **Capitolo 6 (Gutenberg):** il lavoro che va avanti senza il nome.
+  - **Capitolo 8 (Newton):** il nome tolto da una pagina.
+  - **Capitolo 9 (Watt):** l'attacco su un personaggio minore scontento.
+  - **Capitolo 10 (Napoleone):** il controfattuale come fatto della trama.
+  - **Capitolo 13 (Haber):** la sezione in cui non si sorride.
+  - **Capitolo 14 (Hitler):** «andarono avanti» e «a voce», là senza sorriso.
+  - **Quello che con questo testo cresce di uno, e non deve crescere ancora:**
+    - la scena immaginata verso la fine è in cinque testi, 2, 6, 7, 8 e 16;
+    - la chiusa lunga che mette in fila le cose è in cinque, 5, 8, 10, 15 e 16;
+    - la chiusa che arriva all'oggi è in sette, 0, 1, 5, 9, 13, 15 e 16;
+    - l'attacco che sorride è in sette, 8, 9, 10, 11, 12, 15 e 16;
+    - il controfattuale come fatto della trama è in sei, 6, 7, 8, 9, 10 e 16;
+    - il superlativo di cortesia per un rifiuto è in due, 0 e 16.
+  - **Prefazione.** Il calendario, la festa dei morti e la mezzanotte restano qui. Se dice come nacque l'elenco, non usi un altro elenco di grandi per spiegarlo.
+- **Domande aperte:**
+  - **Dal controllo dei fatti** (`adversarial_review_16.md`), sette rilievi non bloccanti, da A-01 ad A-07: l'argomento «uno solo» dei marxisti; la lettera per il Gran Khan; gli anni bisestili di Dunoyer; la cerimonia prevista solo per quattro volte; la proposta per la bandiera; i nativi «quasi finiti»; i tempi di Tamerlano.
+  - **Dal Reviewer** (`review_chapter_16_verifica.md`): V16-01, «In quattro, insomma»; V16-02, «Qualcuno l'ha festeggiato».
+  - **Dall'Editor:** «Così il giorno andò all'abate» dovrebbe dire «il posto».
+  - **La riga di REG-105**, delegata alla redazione, parla di tre o quattro frasi di controfattuale. Adesso ci sono i fatti e nessuna ipotesi.
+  - **Il titolo:** «Quindici linee» usa una parola che nessun testo spiega. Il piano aveva due alternative, «Tredici mesi» e «Il giorno che avanza».
+  - **Dal passaggio leggero** (`book_review.md`), cinque ritocchi facoltativi, da L1 a L5.
+  - **Il lettore indipendente** non ha ancora letto questo testo.
+- **Storia delle revisioni:**
+  - 2026-12-26, piano rifatto con le regole nuove (REG-101, delegata alla redazione), con il calendario di Comte come filo (REG-104, delegata) e i nomi tolti tutti insieme (REG-105, delegata);
+  - 2026-12-26, ricerca, 95 voci nel registro delle prove; scrittura in due fasi, 2.873 parole;
+  - 2026-12-26, Adversarial Reviewer: due rilievi bloccanti, uno per passaggio, chiusi correggendo il paragrafo su Colombo e Aristotele; Editor e Reviewer PASS;
+  - 2026-12-26, Book-level Reviewer, primo passaggio leggero: BLOCKING per quattro passi; corretti in cinque paragrafi e un titolo, 2.830 parole; controllo delle regressioni, Editor e Reviewer PASS;
+  - 2026-12-26, secondo passaggio leggero: BLOCKING per una frase, «Un uomo che aveva affidato ai morti tutto l'anno, davanti a un vivo dimenticato, non riusciva ad aspettare.»;
+  - 2026-12-26, quella frase cambia forma (REG-113): 2.827 parole; Adversarial PASS, sette rilievi non bloccanti; Editor PASS; Reviewer PASS, 10 criteri su 11 soddisfatti, «fatti» in parte;
+  - 2026-12-26, Book-level Reviewer, terzo passaggio leggero: PASS, 37 somiglianze, tutte giustificate.
+<!-- /ralph:ledger:chapter_16 -->

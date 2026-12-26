@@ -1,0 +1,38 @@
+{
+  "iteration": 1,
+  "units": [
+    {
+      "unit": "U1",
+      "findings": [
+        {
+          "id": "B-01",
+          "class": "manuscript_error",
+          "claim_ids": [
+            "C55"
+          ],
+          "quote": "Aristotele arrivò a cose fatte, come certi testimoni, e confermò tutto.",
+          "problem": "Il lettore crede che Colombo sia partito senza Aristotele e l'abbia trovato dopo per darsi ragione. Fernando Colón, Historia del Almirante, cap. VII, mette proprio quel passo di Aristotele fra ciò che «dió ánimo al Almirante para la empresa»; Las Casas, Historia, I, XI, dice che d'Ailly, che su quel mare cita Aristotele, fu l'autore che più lo mosse. Il C55 prova la citazione del 1498, non che Aristotele sia arrivato dopo.",
+          "fix": "Sostituire la sola frase con: «Aristotele gli aveva già fatto coraggio prima della partenza; adesso tornava, come certi testimoni, e confermò tutto.» Il resto del paragrafo resta com'è.",
+          "review_section": "### B-01 — Aristotele non arrivò dopo\n- **Dove:** P20, «Aristotele arrivò a cose fatte, come certi testimoni, e confermò tutto.»\n- **Tipo e gravità:** CAUSALITY, P0. **Classe:** manuscript_error. **Claim:** C55.\n- **Prova.** Le due testimonianze principali dicono il contrario, e sullo stesso passo, quello del poco mare fra la Spagna e le Indie.\n  - Fernando Colón, cap. VII: il secondo fondamento «que dió ánimo al Almirante para la empresa» fu l'autorità dei dotti, «como afirma Aristóteles en el libro 2, del Cielo y el Mundo».\n  - Las Casas, I, XI: d'Ailly, che per quel mare cita Aristotele, è l'autore che «más entre los pasados movió á su negocio». Il libro Colombo lo aveva annotato di sua mano, e Las Casas lo ebbe fra le mani.\n- **Certezza:** alta su che cosa dicono i testimoni. Las Casas scrive «creo cierto», e Fernando difende il padre: quanto Aristotele pesò si può discutere. Che sia comparso solo dopo non lo dice nessuna delle fonti aperte. Il C55 non lo afferma: il suo limite avverte solo che la lettera del 1498 non prova una spinta a partire.\n- **Che cosa crede il lettore:** che Colombo sia partito senza Aristotele e l'abbia pescato sei anni dopo per darsi ragione. L'ordine è rovesciato, proprio nel brano che chiede chi governa chi.\n- **Intervento minimo:** «Aristotele gli aveva già fatto coraggio prima della partenza; adesso tornava, come certi testimoni, e confermò tutto.» Il resto del paragrafo non cambia.\n- **Costo:** si perde «a cose fatte». Restano il testimone, la battuta e la chiusa. La versione dell'Editor, «serviva ancora a cose fatte», è vera, ma affida la correzione al solo «ancora».\n- **Esito:** aperto."
+        }
+      ],
+      "rejected_before": [],
+      "paragraphs": [
+        {
+          "id": "P20",
+          "current": "Nel 1498 Colombo scrive ai sovrani di Spagna per spiegare che ha ragione. Il mondo è piccolo, il mare è stretto, dalla Spagna alle Indie si passa facilmente: lo dice Aristotele. Lo ha trovato nel libro di un cardinale, e nomina anche il cardinale: un'autorità fa più effetto se ne ha un'altra accanto. Quel mare, intanto, lui lo attraversava da sei anni. Aristotele arrivò a cose fatte, come certi testimoni, e confermò tutto. Con un altro morto era andata peggio. Nell'autunno del 1492, a Cuba, Colombo aveva mandato due messaggeri con una lettera per il Gran Khan, l'erede di Gengis Khan, signore della Cina. In Cina quella famiglia non regnava più da oltre un secolo, e i messaggeri trovarono un villaggio.",
+          "proposed": "Nel 1498 Colombo scrive ai sovrani di Spagna per spiegare che ha ragione. Il mondo è piccolo, il mare è stretto, dalla Spagna alle Indie si passa facilmente: lo dice Aristotele. Lo ha trovato nel libro di un cardinale, e nomina anche il cardinale: un'autorità fa più effetto se ne ha un'altra accanto. Quel mare, intanto, lui lo attraversava da sei anni. Aristotele gli aveva già fatto coraggio prima della partenza; adesso tornava a cose fatte, come certi testimoni, e confermava tutto. Con un altro morto era andata peggio. Nell'autunno del 1492, a Cuba, Colombo aveva mandato due messaggeri con una lettera per il Gran Khan, l'erede di Gengis Khan, signore della Cina. In Cina quella famiglia non regnava più da oltre un secolo, e i messaggeri trovarono un villaggio."
+        }
+      ],
+      "context_before": {
+        "id": "P19",
+        "text": "I quindici, prima di diventare dei morti illustri, sono stati dei vivi, e i loro morti li avevano anche loro."
+      },
+      "context_after": {
+        "id": "P21",
+        "text": "A Cambridge, un secolo e mezzo dopo, uno studente apre un quaderno e in cima alla pagina scrive in latino: amico Platone, amico Aristotele, ma più amica è la verità. Era un proverbio di scuola, lo sapevano tutti. Quasi tutti, dopo averlo scritto, tornavano a studiare Aristotele. Newton ci mette sotto un elenco di domande: la materia, la luce, i colori, il moto. È il modo più educato che ci sia di accompagnare due ospiti alla porta."
+      }
+    }
+  ],
+  "notes_dropped": []
+}

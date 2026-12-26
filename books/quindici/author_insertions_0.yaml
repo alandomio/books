@@ -1,0 +1,35 @@
+# Capitolo 0: le risposte dell'autore del 26 dicembre 2026 (REG-108, REG-109, REG-110).
+edits:
+- decision: REG-109
+  find: "Alessandro, per esempio, non c'è. Regnò tredici anni, li passò quasi tutti in guerra, e il mondo che porta il suo segno lo costruirono, dopo di lui e a modo loro, i suoi generali. Gli è andata male un'altra volta."
+  replace: "Alessandro, per esempio, non c'è. Gli è andata male un'altra volta."
+- decision: REG-110
+  find: "Si legge il dono, che non è una colonna ma una soglia,"
+  replace: "Si legge il dono, una soglia,"
+- decision: REG-108
+  find: "Io sono una persona educata, e mi adeguo."
+  passage: .ralph/chapter_0/passages/A.md
+- decision: REG-110
+  find: "Due secoli prima, la stessa città un tempio lo voleva e non sapeva con che pietra farlo. Si discuteva. C'era chi pensava al marmo di Paro, chi a quello di Taso, chi al Proconneso, chi a Eraclea, e ogni proposta aveva i suoi sostenitori e il suo costo di trasporto."
+  passage: .ralph/chapter_0/passages/B.md
+- decision: REG-110
+  find: "Adesso il marmo c'era, a una dozzina di chilometri. In mezzo, però, stava una pianura molle, dove un carro carico sarebbe affondato fino ai mozzi. L'architetto, Chersifrone, guardò i fusti delle colonne, che erano rotondi, e pensò che le ruote le aveva già. Li chiuse in telai di legno con i perni di ferro, ci attaccò i buoi e li fece rotolare fino al cantiere. Suo figlio Metagene ebbe il problema successivo, gli architravi, che rotondi non erano: montò due ruote enormi alle estremità e la pietra in mezzo fece da asse. Padre e figlio ne furono abbastanza contenti da scriverci un libro, che è andato perduto."
+  passage: .ralph/chapter_0/passages/C.md
+- decision: REG-110
+  find: "Artemidoro, che era di Efeso, avrebbe raccontato una pagina commovente. I cittadini misero insieme gli ornamenti delle donne e i propri averi, e fecero un tempio più bello di prima. La raccontava per rispondere a un collega maligno, secondo il quale i lavori si erano pagati con il denaro che i Persiani avevano lasciato in deposito. C'è poi un trattatello sui modi in cui le città fanno cassa, arrivato fino a noi sotto il nome di Aristotele. Ricorda che gli Efesini, una volta che erano a corto, fecero una legge: le donne non portino oro, e quello che hanno lo prestino alla città. Può darsi che il dono e la legge parlino degli stessi orecchini."
+  passage: .ralph/chapter_0/passages/D.md
+- decision: REG-110
+  find: "Si vendettero le colonne vecchie. Per quelle nuove, dice il trattatello, la città fissò una somma, e chi la versava faceva scrivere il proprio nome sulla pietra, come donatore. Era un listino, e valeva per chiunque avesse i soldi. Firmò anche una donna di Sardi, la città che era stata di Creso."
+  passage: .ralph/chapter_0/passages/E.md
+- decision: REG-110
+  find: "È sempre Valerio a dire che l'uomo, quella voglia di fama, la rivelò sotto tortura, e della tortura parla soltanto lui. Aristotele, che di quell'incendio scrisse quando era un fatto recente, descrive come si muovevano le fiamme, e non nomina nessuno."
+  passage: .ralph/chapter_0/passages/F.md
+- decision: REG-110
+  find: "Teopompo faceva il mio mestiere. Chi racconta la storia un nome lo mette e un altro lo lascia, e quasi mai può dare la colpa a una legge. Io avevo quindici posti, per quindici persone che hanno cambiato il mondo. Li ho dati guardando che cosa ha messo in moto ciascuna di loro, che lo volesse o no. Poi, siccome quindici vite devono anche stare bene una accanto all'altra, ho guardato i vicini, e qualcuno è rimasto in piedi per questo. Un altro, con gli stessi posti, avrebbe fatto un altro elenco, e avrebbe avuto le sue ragioni."
+  passage: .ralph/chapter_0/passages/G.md
+- decision: REG-110
+  find: "Non c'è nemmeno una donna. Undici dei quindici sono nati in Europa e quattro in Asia; nel resto del mondo, nessuno. Per finire in un elenco così, prima ancora che qualcuno scegliesse, servivano una scuola, o un potere, o qualcuno che prendesse nota, e quasi tutti quelli che sono vissuti non hanno avuto né l'una né gli altri."
+  passage: .ralph/chapter_0/passages/I.md
+- decision: REG-110
+  find: "[^3]: L'offerta di Alessandro e la risposta vengono da Artemidoro, l'efesino dei gioielli, citato da Strabone, *Geografia*, XIV 1, 22. Arriano, che racconta il passaggio del re da Efeso, ricorda il tributo e la processione, e dell'offerta non parla. La legge sull'oro e il prezzo delle colonne sono nel secondo libro degli *Economici*."
+  passage: .ralph/chapter_0/passages/H.md

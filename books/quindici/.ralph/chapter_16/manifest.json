@@ -28,6 +28,202 @@
       "status": "ok",
       "summary": "SOURCES DONE (5 entries added, 95 in the ledger); ARCHITECT2 DONE (81 claims cited; counterfactual: INTEGRARE)",
       "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T09:12:51+0100",
+      "phase": "writer1",
+      "status": "ok",
+      "summary": "WRITER1 DONE",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T09:14:12+0100",
+      "phase": "writer2",
+      "status": "ok",
+      "summary": "WRITER2 DONE (2880 -> 2873 words in the text, 4 notes)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T09:18:44+0100",
+      "phase": "adversarial",
+      "status": "ok",
+      "summary": "ADVERSARIAL BLOCKING (1 blocking, 3 advisory, 0 claims invalidated, 6 sources inaccessible)",
+      "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-26T09:19:03+0100",
+      "phase": "ratchet_revise",
+      "status": "ok",
+      "summary": "RATCHET REVISE DONE (1 units; paragraphs changed: P20)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T09:19:34+0100",
+      "phase": "ratchet",
+      "status": "ok",
+      "summary": "RATCHET PASS: 1 blocking findings closed in 1 iterations",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T09:19:34+0100",
+      "phase": "ratchet_review",
+      "status": "ok",
+      "summary": "RATCHET ITERATION 1 CONVERGED: open blocking findings 1 -> 0 (accepted U1, rejected none)",
+      "verdict": "CONVERGED"
+    },
+    {
+      "at": "2026-12-26T09:25:34+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR FAIL score=9.29/10 gates=1",
+      "verdict": "FAIL"
+    },
+    {
+      "at": "2026-12-26T09:31:54+0100",
+      "phase": "adversarial",
+      "status": "ok",
+      "summary": "ADVERSARIAL BLOCKING (1 blocking, 5 advisory, 0 claims invalidated, 4 sources inaccessible)",
+      "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-26T09:32:29+0100",
+      "phase": "ratchet_revise",
+      "status": "ok",
+      "summary": "RATCHET REVISE DONE (1 units; paragraphs changed: P20)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T09:33:25+0100",
+      "phase": "ratchet",
+      "status": "ok",
+      "summary": "RATCHET PASS: 1 blocking findings closed in 1 iterations",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T09:33:25+0100",
+      "phase": "ratchet_review",
+      "status": "ok",
+      "summary": "RATCHET ITERATION 1 CONVERGED: open blocking findings 1 -> 0 (accepted U1, rejected none)",
+      "verdict": "CONVERGED"
+    },
+    {
+      "at": "2026-12-26T09:38:12+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=9.29/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T09:40:56+0100",
+      "phase": "reviewer_verify",
+      "status": "ok",
+      "summary": "REVIEWER VERIFY PASS 8/11 criteria met; for the last pass: contratto, fatti, concetti",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T09:52:59+0100",
+      "phase": "book_light",
+      "status": "ok",
+      "summary": "BOOK LIGHT BLOCKING (4 unjustified repetitions)",
+      "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-26T09:53:48+0100",
+      "phase": "editorial",
+      "status": "ok",
+      "summary": "REPETITION FIX DONE (2879 -> 2830 words in the text, 4 notes)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T09:56:21+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 2 advisory, 0 claims invalidated, 1 sources inaccessible); closed findings kept 1, cut 0, regressed 0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T10:01:29+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=9.29/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T10:04:07+0100",
+      "phase": "reviewer_verify",
+      "status": "ok",
+      "summary": "REVIEWER VERIFY PASS 10/11 criteria met; for the last pass: fatti",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T10:19:34+0100",
+      "phase": "book_light",
+      "status": "ok",
+      "summary": "BOOK LIGHT BLOCKING (1 unjustified repetitions)",
+      "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-26T11:45:00+0100",
+      "phase": "adopt",
+      "status": "ok",
+      "summary": "adopted chapter_16.md",
+      "verdict": null
+    },
+    {
+      "at": "2026-12-26T11:50:19+0100",
+      "phase": "adversarial",
+      "status": "ok",
+      "summary": "ADVERSARIAL PASS (0 blocking, 7 advisory, 0 claims invalidated, 4 sources inaccessible)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T11:54:55+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=9.29/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T11:59:38+0100",
+      "phase": "reviewer_verify",
+      "status": "ok",
+      "summary": "REVIEWER VERIFY PASS 10/11 criteria met; for the last pass: fatti",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T12:08:06+0100",
+      "phase": "book_light",
+      "status": "ok",
+      "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T12:10:42+0100",
+      "phase": "reader",
+      "status": "ok",
+      "summary": "READER BLOCKING (overall 8/10; 2 alta, 7 media, 2 bassa; read by GPT 6.2 Sol)",
+      "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-26T12:12:18+0100",
+      "phase": "editorial",
+      "status": "ok",
+      "summary": "LAST SUBTRACTION DONE (2827 -> 2887 words in the text, 4 notes)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T12:14:38+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 3 advisory, 0 claims invalidated, 1 sources inaccessible); closed findings kept 0, cut 0, regressed 0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T12:17:00+0100",
+      "phase": "reader_rescore",
+      "status": "ok",
+      "summary": "READER RE-SCORE overall 8/10 (was 8); 1 alta, 6 media, 3 bassa; read by GPT 6.2 Sol",
+      "verdict": "DONE"
     }
   ],
   "ledger_additions": {
@@ -35,8 +231,66 @@
     "base": "2dd93bc249efc54576dd36df48efac6dc200d4b13725af22dde5b454b1975d64",
     "sha": "fcb5aedbb4f4c2f47cb399dd5c64a3ebf1841a5b022ac9c810531f6c21809c27"
   },
-  "lineage": [],
+  "lineage": [
+    {
+      "at": "2026-12-26T09:14:12+0100",
+      "by": "writer2",
+      "sha": "a4d827e052b2119ce995c1c4d0c4145ddb2852f289a77c481de262d3191c0ea9"
+    },
+    {
+      "at": "2026-12-26T09:19:34+0100",
+      "by": "ratchet",
+      "sha": "a25f0ec2ef9d1a7826c3562783749511f4a67f8b169380f4b5a1820ec41b2c13"
+    },
+    {
+      "at": "2026-12-26T09:33:25+0100",
+      "by": "ratchet",
+      "sha": "cad3b128b6fd10d181596ba390f920e179e5b095eb446a260eca8bf7d0244fe5"
+    },
+    {
+      "at": "2026-12-26T09:53:48+0100",
+      "by": "light_fix",
+      "sha": "8efe7e7c8d1eefd450d9f596829e3939b43284521cd14e226cd77a91de2e95b6"
+    },
+    {
+      "at": "2026-12-26T11:45:00+0100",
+      "by": "adopt",
+      "sha": "498d10782af4619f4b621a0ad53138d05885baa278d927462a6d75f48bd8eccd"
+    },
+    {
+      "at": "2026-12-26T12:12:18+0100",
+      "by": "cut",
+      "sha": "45cabc69c2c5d3bd28203c015a1b86045f06f16222d1911035830836ff82e08b"
+    }
+  ],
   "phases": {
+    "adversarial": {
+      "at": "2026-12-26T11:50:19+0100",
+      "details": {
+        "advisory": 7,
+        "blocking": 0,
+        "findings": [],
+        "inaccessible_sources": [
+          "C72: Waldseemüller's 1513 map not seen; its inscription read only in Wikipedia",
+          "C64: Manz, The Rise and Rule of Tamerlane, not reached; Timur's case read only in Wikipedia",
+          "C50: Hugh Jones's 1745 article not reached; read only in Wikipedia",
+          "C34: Vallery-Radot's biography not opened; the date and post read only in Wikipedia"
+        ],
+        "invalidated": [],
+        "summary": "ADVERSARIAL PASS (0 blocking, 7 advisory, 0 claims invalidated, 4 sources inaccessible)"
+      },
+      "inputs": {
+        "chapter": "498d10782af4619f4b621a0ad53138d05885baa278d927462a6d75f48bd8eccd",
+        "dossier": "04d50a627b194653ffe204992a0aef1491969861bf70bf4e5f087f600289b371",
+        "evidence": "fcb5aedbb4f4c2f47cb399dd5c64a3ebf1841a5b022ac9c810531f6c21809c27",
+        "validata": "20b4f53162bcb45032b258e51dab3272e80181294b922dc881e63705055cc6b8"
+      },
+      "outputs": {
+        "adversarial": "8dcd8fce71ca31a64cc9bda543d3b981a9f583c4e434358a01c1464365573fae"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
     "architect": {
       "at": "2026-12-26T08:34:59+0100",
       "details": {
@@ -66,6 +320,243 @@
       "status": "ok",
       "verdict": "DONE"
     },
+    "book_light": {
+      "at": "2026-12-26T12:08:06+0100",
+      "details": {
+        "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+        "unjustified": []
+      },
+      "inputs": {
+        "chapter": "498d10782af4619f4b621a0ad53138d05885baa278d927462a6d75f48bd8eccd"
+      },
+      "outputs": {
+        "book_note": "5abb38477858fab0a729e15093a3c29a2a49091ebb8b9cc019459fb0d375a839",
+        "ledger_entry": "1163f9a72384acce25a944dc9262f796a522c61fbdfcba0386e5d4c2d89c383a"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "editor": {
+      "at": "2026-12-26T11:54:55+0100",
+      "details": {
+        "gates": {
+          "fabricated_quotes": 0,
+          "factual_errors": 0,
+          "invented_scenes": 0,
+          "misleading_attributions": 0,
+          "unresolved_adversarial_blocking": 0,
+          "unsupported_causal_conclusions": 0,
+          "unsupported_claims": 0
+        },
+        "reasons": [],
+        "score": 9.29,
+        "summary": "EDITOR PASS score=9.29/10 gates=0"
+      },
+      "inputs": {
+        "adversarial": "8dcd8fce71ca31a64cc9bda543d3b981a9f583c4e434358a01c1464365573fae",
+        "chapter": "498d10782af4619f4b621a0ad53138d05885baa278d927462a6d75f48bd8eccd",
+        "dossier": "04d50a627b194653ffe204992a0aef1491969861bf70bf4e5f087f600289b371",
+        "evidence": "fcb5aedbb4f4c2f47cb399dd5c64a3ebf1841a5b022ac9c810531f6c21809c27",
+        "validata": "20b4f53162bcb45032b258e51dab3272e80181294b922dc881e63705055cc6b8"
+      },
+      "outputs": {},
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "editorial": {
+      "at": "2026-12-26T12:12:18+0100",
+      "details": {
+        "cuts": [
+          {
+            "loss": "un raccordo con Marx; l'ostacolo di Gengis Khan basta a far capire il rapporto",
+            "quote": "A Tamerlano era successo il contrario.",
+            "reason": "transizione che annuncia un contrasto che l'episodio non mantiene"
+          },
+          {
+            "loss": "il confronto secco fra sette e nove, che si può ancora fare",
+            "quote": "Per lui ne passarono quasi nove.",
+            "reason": "faceva sembrare Marx e Pasteur parte della procedura prevista da Comte; i nove anni restano nella frase dopo"
+          },
+          {
+            "loss": "l'oggetto lettera; restano la ricerca e il villaggio",
+            "quote": "con una lettera per il Gran Khan",
+            "reason": "dettaglio che faceva credere la lettera in mano ai messaggeri"
+          }
+        ],
+        "mode": "cut",
+        "notes": 4,
+        "summary": "LAST SUBTRACTION DONE (2827 -> 2887 words in the text, 4 notes)",
+        "words_after": 2887,
+        "words_before": 2827
+      },
+      "inputs": {
+        "dossier": "04d50a627b194653ffe204992a0aef1491969861bf70bf4e5f087f600289b371",
+        "evidence": "fcb5aedbb4f4c2f47cb399dd5c64a3ebf1841a5b022ac9c810531f6c21809c27",
+        "reader_review": "4dd75e81236a6bfee882f56cfdec8128ea84bd1c0ff267220dc33cbfee56e43b",
+        "validata": "20b4f53162bcb45032b258e51dab3272e80181294b922dc881e63705055cc6b8"
+      },
+      "outputs": {
+        "chapter": "45cabc69c2c5d3bd28203c015a1b86045f06f16222d1911035830836ff82e08b"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "editorial_check": {
+      "at": "2026-12-26T12:14:38+0100",
+      "details": {
+        "advisory": 3,
+        "blocking": 0,
+        "findings": [],
+        "inaccessible_sources": [
+          "C64: Manz, The Rise and Rule of Tamerlane, non aperto: il caso di Tamerlano è letto solo in Wikipedia"
+        ],
+        "invalidated": [],
+        "locked_findings": {},
+        "summary": "EDITORIAL CHECK PASS (0 blocking, 3 advisory, 0 claims invalidated, 1 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
+      },
+      "inputs": {
+        "approved_text": "498d10782af4619f4b621a0ad53138d05885baa278d927462a6d75f48bd8eccd",
+        "chapter": "45cabc69c2c5d3bd28203c015a1b86045f06f16222d1911035830836ff82e08b",
+        "dossier": "04d50a627b194653ffe204992a0aef1491969861bf70bf4e5f087f600289b371",
+        "evidence": "fcb5aedbb4f4c2f47cb399dd5c64a3ebf1841a5b022ac9c810531f6c21809c27",
+        "locked_findings": "d4c466a1b837d468daaceeded88a9f109e9e5ae292001e018c96edde8d517528",
+        "validata": "20b4f53162bcb45032b258e51dab3272e80181294b922dc881e63705055cc6b8"
+      },
+      "outputs": {
+        "editorial_check": "6c87653e79257f21614690ba7cb45970c57315fa11d044daaa8fb3ce45ff1d71"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "ratchet": {
+      "at": "2026-12-26T09:33:25+0100",
+      "details": {
+        "blocking": 0,
+        "iterations": 1,
+        "residual": [],
+        "review": "adversarial",
+        "summary": "RATCHET PASS: 1 blocking findings closed in 1 iterations"
+      },
+      "inputs": {
+        "dossier": "04d50a627b194653ffe204992a0aef1491969861bf70bf4e5f087f600289b371",
+        "evidence": "fcb5aedbb4f4c2f47cb399dd5c64a3ebf1841a5b022ac9c810531f6c21809c27",
+        "validata": "20b4f53162bcb45032b258e51dab3272e80181294b922dc881e63705055cc6b8"
+      },
+      "outputs": {
+        "chapter": "cad3b128b6fd10d181596ba390f920e179e5b095eb446a260eca8bf7d0244fe5"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "ratchet_review": {
+      "at": "2026-12-26T09:33:25+0100",
+      "details": {
+        "open_after": 0,
+        "open_before": 1,
+        "summary": "RATCHET ITERATION 1 CONVERGED: open blocking findings 1 -> 0 (accepted U1, rejected none)"
+      },
+      "inputs": {
+        "evidence": "fcb5aedbb4f4c2f47cb399dd5c64a3ebf1841a5b022ac9c810531f6c21809c27",
+        "patch": "05ec4737968e98026b93da1745fc583e03dafcc27b697ea993e8e195bf73030e",
+        "ratchet_state": "bf371cbc19e8ac5daa51212c147ceb975600ec093b1108995efcfc1cb1ae9198",
+        "units": "2f996cbd954f4095b8cc7f180407b98f80ee063db33fd51bf0a826e38e79aa86"
+      },
+      "outputs": {
+        "ratchet_notes": "0b444c0587f93548922a097cad7141382c48dffad8283988778a782969ccbfde"
+      },
+      "status": "ok",
+      "verdict": "CONVERGED"
+    },
+    "ratchet_revise": {
+      "at": "2026-12-26T09:32:29+0100",
+      "details": {
+        "summary": "RATCHET REVISE DONE (1 units; paragraphs changed: P20)"
+      },
+      "inputs": {
+        "dossier": "04d50a627b194653ffe204992a0aef1491969861bf70bf4e5f087f600289b371",
+        "evidence": "fcb5aedbb4f4c2f47cb399dd5c64a3ebf1841a5b022ac9c810531f6c21809c27",
+        "ratchet_state": "f2a98b4b6b0e9483ec6538076054f34e62b1bdd3c1a611e277a4fdf5706b4b56",
+        "units": "99de57e81f180931afa6b19987850233369639b0767a2c0d463a611b63d76cb8"
+      },
+      "outputs": {
+        "patch": "05ec4737968e98026b93da1745fc583e03dafcc27b697ea993e8e195bf73030e"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "reader": {
+      "at": "2026-12-26T12:10:42+0100",
+      "details": {
+        "blocking": 9,
+        "gravity": {
+          "alta": 2,
+          "bassa": 2,
+          "media": 7
+        },
+        "invalidated": [],
+        "scores": {
+          "chiarezza": 7.0,
+          "complessivo": 8.0,
+          "conclusione": 9.0,
+          "densita": 8.0,
+          "incipit": 9.0,
+          "persona": 9.0,
+          "ritmo": 8.0,
+          "struttura": 7.0,
+          "voce": 9.0
+        },
+        "summary": "READER BLOCKING (overall 8/10; 2 alta, 7 media, 2 bassa; read by GPT 6.2 Sol)"
+      },
+      "inputs": {
+        "chapter": "498d10782af4619f4b621a0ad53138d05885baa278d927462a6d75f48bd8eccd"
+      },
+      "outputs": {
+        "reader_check": "4dd75e81236a6bfee882f56cfdec8128ea84bd1c0ff267220dc33cbfee56e43b"
+      },
+      "status": "ok",
+      "verdict": "BLOCKING"
+    },
+    "reader_rescore": {
+      "at": "2026-12-26T12:17:00+0100",
+      "details": {
+        "gravity": {
+          "alta": 1,
+          "bassa": 3,
+          "media": 6
+        },
+        "scores": {
+          "chiarezza": 8.0,
+          "complessivo": 8.0,
+          "conclusione": 9.0,
+          "densita": 7.0,
+          "incipit": 9.0,
+          "persona": 9.0,
+          "ritmo": 8.0,
+          "struttura": 7.0,
+          "voce": 9.0
+        },
+        "scores_before": {
+          "chiarezza": 7.0,
+          "complessivo": 8.0,
+          "conclusione": 9.0,
+          "densita": 8.0,
+          "incipit": 9.0,
+          "persona": 9.0,
+          "ritmo": 8.0,
+          "struttura": 7.0,
+          "voce": 9.0
+        },
+        "summary": "READER RE-SCORE overall 8/10 (was 8); 1 alta, 6 media, 3 bassa; read by GPT 6.2 Sol"
+      },
+      "inputs": {
+        "chapter": "45cabc69c2c5d3bd28203c015a1b86045f06f16222d1911035830836ff82e08b"
+      },
+      "outputs": {
+        "reader_score": "d517d0f510826b4c42fa97140de0e529a85bdceff1820353c55df7f51a89cea3"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
     "researcher": {
       "at": "2026-12-26T08:59:51+0100",
       "details": {
@@ -82,15 +573,130 @@
       },
       "status": "ok",
       "verdict": "DONE"
+    },
+    "reviewer_verify": {
+      "at": "2026-12-26T11:59:38+0100",
+      "details": {
+        "changed": false,
+        "criteria": {
+          "apertura": "soddisfatto",
+          "arco": "soddisfatto",
+          "concetti": "soddisfatto",
+          "contratto": "soddisfatto",
+          "controfattuale": "soddisfatto",
+          "fatti": "in_parte",
+          "identita": "soddisfatto",
+          "ironia": "soddisfatto",
+          "note": "soddisfatto",
+          "progresso": "soddisfatto",
+          "protagonista": "soddisfatto"
+        },
+        "summary": "REVIEWER VERIFY PASS 10/11 criteria met; for the last pass: fatti"
+      },
+      "inputs": {
+        "chapter": "498d10782af4619f4b621a0ad53138d05885baa278d927462a6d75f48bd8eccd",
+        "evidence": "fcb5aedbb4f4c2f47cb399dd5c64a3ebf1841a5b022ac9c810531f6c21809c27",
+        "validata": "20b4f53162bcb45032b258e51dab3272e80181294b922dc881e63705055cc6b8"
+      },
+      "outputs": {
+        "review_verify": "b0e4b4a594fb61b1044c0b46b358b621d61f75e325fa32b794e44b45771c20c9"
+      },
+      "status": "ok",
+      "verdict": "PASS"
+    },
+    "writer1": {
+      "at": "2026-12-26T09:12:51+0100",
+      "details": {
+        "summary": "WRITER1 DONE"
+      },
+      "inputs": {
+        "dossier": "04d50a627b194653ffe204992a0aef1491969861bf70bf4e5f087f600289b371",
+        "evidence": "fcb5aedbb4f4c2f47cb399dd5c64a3ebf1841a5b022ac9c810531f6c21809c27",
+        "validata": "20b4f53162bcb45032b258e51dab3272e80181294b922dc881e63705055cc6b8"
+      },
+      "outputs": {
+        "draft": "0890b1d2f81f584f62e187d3c43998e1b6c5330b4da6620c6ce8770718044298"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "writer2": {
+      "at": "2026-12-26T09:14:12+0100",
+      "details": {
+        "cuts": [
+          {
+            "loss": "Il richiamo esplicito alla superiorità di Lagrange accanto alla data di nascita.",
+            "quote": "Lagrange era il più grande dei due ed",
+            "reason": "Ripete il giudizio dato nel paragrafo precedente («era molto superiore a Newton»); resta la spiegazione dell'occasione, «Lagrange era nato quando il lavoro era già stato fatto»."
+          }
+        ],
+        "summary": "WRITER2 DONE (2880 -> 2873 words in the text, 4 notes)"
+      },
+      "inputs": {
+        "draft": "0890b1d2f81f584f62e187d3c43998e1b6c5330b4da6620c6ce8770718044298"
+      },
+      "outputs": {
+        "chapter": "a4d827e052b2119ce995c1c4d0c4145ddb2852f289a77c481de262d3191c0ea9",
+        "glossary_entry": "absent"
+      },
+      "status": "ok",
+      "verdict": "DONE"
     }
   },
   "produced": {
+    "adversarial": [
+      "2db929bced49be42e0fe430502a6db6ea631be47fa6e4de38cf1ebd97b88abcd",
+      "c68e7f078bf3c4430a04799f45f5ce815676f9c58d33224dcf515f38e2237f10",
+      "8dcd8fce71ca31a64cc9bda543d3b981a9f583c4e434358a01c1464365573fae"
+    ],
+    "book_note": [
+      "cff6be7725c47ac8a9d4f9eac9e1761bed273a836d46b1669f4974d1d379bd2c",
+      "41168e3869b28b6e95b265a203834bd8f76050185fc8f30cf7574d108c34635b",
+      "5abb38477858fab0a729e15093a3c29a2a49091ebb8b9cc019459fb0d375a839"
+    ],
+    "chapter": [
+      "a4d827e052b2119ce995c1c4d0c4145ddb2852f289a77c481de262d3191c0ea9",
+      "8efe7e7c8d1eefd450d9f596829e3939b43284521cd14e226cd77a91de2e95b6",
+      "498d10782af4619f4b621a0ad53138d05885baa278d927462a6d75f48bd8eccd",
+      "45cabc69c2c5d3bd28203c015a1b86045f06f16222d1911035830836ff82e08b"
+    ],
     "dossier": [
       "04d50a627b194653ffe204992a0aef1491969861bf70bf4e5f087f600289b371"
+    ],
+    "draft": [
+      "0890b1d2f81f584f62e187d3c43998e1b6c5330b4da6620c6ce8770718044298"
+    ],
+    "editorial_check": [
+      "1c1692ecac744d045f50a548c5771bb9fa53fd65bdbf3785636175ad52489956",
+      "6c87653e79257f21614690ba7cb45970c57315fa11d044daaa8fb3ce45ff1d71"
     ],
     "evidence": [
       "2dd93bc249efc54576dd36df48efac6dc200d4b13725af22dde5b454b1975d64",
       "fcb5aedbb4f4c2f47cb399dd5c64a3ebf1841a5b022ac9c810531f6c21809c27"
+    ],
+    "ledger_entry": [
+      "f1d4bd178f08a0a26c7598429edd81d477bc7228bfdb2c7b5aff68b7fd69d13d",
+      "55eb166b84a3d48b98552f4cbc42dc75e6d138a51dd8d58a373105e9f1260ba5",
+      "1163f9a72384acce25a944dc9262f796a522c61fbdfcba0386e5d4c2d89c383a"
+    ],
+    "patch": [
+      "bb53147bc50966be74fc083a0f09358ff8577c955ef9b8fb60bc35d20743d6e5",
+      "05ec4737968e98026b93da1745fc583e03dafcc27b697ea993e8e195bf73030e"
+    ],
+    "ratchet_notes": [
+      "65405bdfdcaa707f9f0f123c3bfa8c0a36d154bfe62d5cbd5a3bf437d4f876c6",
+      "0b444c0587f93548922a097cad7141382c48dffad8283988778a782969ccbfde"
+    ],
+    "reader_check": [
+      "4dd75e81236a6bfee882f56cfdec8128ea84bd1c0ff267220dc33cbfee56e43b"
+    ],
+    "reader_score": [
+      "d517d0f510826b4c42fa97140de0e529a85bdceff1820353c55df7f51a89cea3"
+    ],
+    "review_verify": [
+      "466cf5649e394fc6cf4f69d312ffb0bc0c8e8c66d8cb4f012d5d62e1f96ee28a",
+      "7ee82b2650dd7b5cfc37dd819b53d9494ac06590a728d4bc916a5ad7f045ae33",
+      "b0e4b4a594fb61b1044c0b46b358b621d61f75e325fa32b794e44b45771c20c9"
     ],
     "struttura": [
       "ea3488f44c9f602702f2aada8e9016e72cb42404682765cabb1d5fa8fd41ad6c"

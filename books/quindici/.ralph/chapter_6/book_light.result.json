@@ -2,170 +2,188 @@
   "schema_version": 1,
   "chapter": "6",
   "phase": "book_light",
-  "input_sha256": "4971cf2e8c1343348152612f129a1eb68d412c6142967fd88065807597a1b940",
+  "input_sha256": "0d10673ba4577326070849ee66bf3445e9256b16f2788ae576f56a2b7f3d4f1f",
   "verdict": "PASS",
   "repetitions": [
     {
       "kind": "structure",
       "other_chapter": "1",
       "justified": true,
-      "justification": "L'uomo, poi quelli che adoperano la sua opera. Qui l'ordine è rovesciato: la diffusione viene prima della morte, perché cominciò con lui vivo. Non c'è una cerniera fra la vita e i posteri. (Anche con i capitoli 5, 11.)"
+      "justification": "L'uomo, poi quelli che adoperano la sua opera. Qui l'ordine è rovesciato: la diffusione viene prima della morte, perché cominciò con lui vivo. Non c'è una cerniera fra la vita e i posteri. Anche con i capitoli 5, 11."
     },
     {
       "kind": "structure",
       "other_chapter": "9",
       "justified": true,
-      "justification": "La corsa in avanti e il ritorno a un uomo ancora vivo: «Ma sto correndo troppo.»; «Watt nel frattempo era salito in soffitta.» Qui il ritorno è dichiarato e regge il disegno intero: porta alla ricevuta, che risponde alla prima pagina. Nel 9 è un cambio di stanza fra due sezioni. (Anche con i capitoli 2, 13, 14.)"
+      "justification": "La corsa in avanti e il ritorno a un uomo ancora vivo: «Ma sto correndo troppo.»; «Watt nel frattempo era salito in soffitta.» Qui il ritorno è dichiarato e regge il disegno intero: porta alla ricevuta, che risponde alla prima pagina. Nel 9 è un cambio di stanza fra due sezioni. Anche con i capitoli 2, 13, 14."
     },
     {
       "kind": "structure",
       "other_chapter": "2",
       "justified": true,
-      "justification": "Qualcosa che passa di mano in mano: i rotoli, le carte, il segreto dei polacchi. Qui a passare è un mestiere, che viaggia nelle persone, e il passaggio è il conflitto fra chi paga e chi nasconde. Negli altri è un tratto della storia dopo l'uomo. (Anche con i capitoli 11, 15.)"
+      "justification": "Una scena, poi il passo indietro in testa alla seconda sezione: «Era cominciata con gli specchi.»; «Una dozzina d'anni prima Watt fabbricava strumenti»; «Due anni prima, ad Amburgo». Il passo è di pochi anni, dentro lo stesso affare, e non porta a una nascita. Serve a dire da dove vengono i pezzi spariti. L'infanzia di Gutenberg nel testo non c'è. Anche con i capitoli 0, 1, 3, 9, 13."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Qualcosa che passa di mano in mano: i rotoli, le carte, il segreto dei polacchi. Qui a passare è un mestiere, che viaggia nelle persone, e il passaggio è il conflitto fra chi paga e chi nasconde. Negli altri è un tratto della storia dopo l'uomo. Anche con i capitoli 11, 15."
     },
     {
       "kind": "structure",
       "other_chapter": "8",
       "justified": true,
-      "justification": "Un segreto trattenuto, qualcuno che paga per averlo, la lite su chi è stato il primo. Nel 6 il segreto è una merce e scappa da solo. Nell'8 è un vanto che gli altri devono tirare fuori, nel 15 un obbligo di Stato. (Anche con il capitolo 15.)"
+      "justification": "Un segreto trattenuto, e qualcuno che si dà da fare per averlo. Nel 6 il segreto è una merce e scappa da solo. Nell'8 è un vanto che gli altri devono tirare fuori, nel 15 un obbligo di Stato. Anche con il capitolo 15."
     },
     {
       "kind": "structure",
       "other_chapter": "9",
       "justified": true,
-      "justification": "Il denaro degli altri: soci, contratti, prestiti, interessi. È la funzione del 6 in BOOK_ARCHITECTURE.md, l'invenzione vista dal lato dei debiti. Negli altri il denaro è un episodio. (Anche con i capitoli 8, 11, 13.)"
+      "justification": "Il denaro degli altri: soci, contratti, prestiti, interessi. È la funzione del 6 in BOOK_ARCHITECTURE.md, l'invenzione vista dal lato dei debiti. Negli altri il denaro è un episodio. Anche con i capitoli 8, 11, 13."
     },
     {
       "kind": "structure",
       "other_chapter": "10",
       "justified": true,
-      "justification": "Qualcuno aspetta una persona che non arriva, con le carte e i testimoni pronti. Qui l'assenza è la scena: chi vive di segreti non si presenta il giorno in cui si leggono i conti. Negli altri è un contrattempo o un motivo di commedia. (Anche con i capitoli 1, 11.)"
+      "justification": "Qualcuno aspetta chi non arriva, con le carte e i testimoni pronti. Qui l'assenza è la scena: chi vive di segreti non si presenta il giorno in cui si leggono i conti. Negli altri è un contrattempo o un motivo di commedia. Anche con i capitoli 1, 11."
     },
     {
       "kind": "structure",
       "other_chapter": "10",
       "justified": true,
-      "justification": "La causa per i soldi di un morto, con notaio, testimoni e giuramenti. Nel 6 il processo serve a mostrare un uomo che si difende senza poter dire da che cosa. Nel 10 chiude il libro dei conti di un imperatore. Fatti, tono e posizione sono diversi. (Anche con i capitoli 4, 7.)"
+      "justification": "La causa per i soldi di un morto; il notaio, i testimoni, il giuramento. Nel 6 il processo mostra un uomo che si difende senza poter dire da che cosa. Nel 10 chiude i conti di un imperatore, nel 7 il giuramento è estorto. Fatti, tono e posizione sono diversi. Anche con il capitolo 7."
     },
     {
       "kind": "structure",
       "other_chapter": "1",
       "justified": true,
-      "justification": "Il controfattuale misurato su un rivale vero, che scompare: Deng Xi, Teuda e l'Egiziano, Jamukha, Waldvogel. Nell'1 e nel 6 finisce su una domanda. Le domande sono diverse, e qui sono due e separate (REG-18). Il testo su Waldvogel è quello di REG-61. I capitoli su questo schema sono quattro: il motivo in più che REG-56 chiede al terzo rivale tocca al 3 e al 5. (Anche con i capitoli 3, 5.)"
+      "justification": "Il controfattuale misurato su un rivale vero, che scompare: Deng Xi, Teuda e l'Egiziano, Jamukha, Waldvogel. Nell'1 e nel 6 finisce su una domanda. Le domande sono diverse, e qui sono due e separate (REG-18). Il passo è entrato con REG-61, e nell'ultima revisione è cambiato in due punti di fatto (REG-119). Il motivo in più che REG-56 chiede dal terzo rivale in poi tocca al 3 e al 5. Anche con i capitoli 3, 5."
     },
     {
       "kind": "device",
       "other_chapter": "9",
       "justified": true,
-      "justification": "Il mondo che va avanti senza di lui, e lui è vivo: «Un mondo senza il suo nome, dunque, c'era già, e lui poteva andarlo a vedere.»; «Il mondo senza di lui c'era già, accanto al suo»; «l'Europa faceva a meno di Newton, con Newton vivo, in salute e in poltrona»; «Di Haber non aveva più bisogno.» Qui è metà del controfattuale, la stampa che sopravvive al suo inventore (REG-18), e poggia su un colophon che non lo nomina. La frase del 9 è quasi la stessa: se una cambia, è quella. (Anche con i capitoli 8, 10, 13.)"
+      "justification": "Il mondo che va avanti senza di lui, e lui è vivo: «Un mondo senza il suo nome, dunque, c'era già, e lui poteva andarlo a vedere.»; «Il mondo senza di lui c'era già, accanto al suo»; «Di Haber non aveva più bisogno.» Qui è metà del controfattuale, la stampa che sopravvive al suo inventore (REG-18), e poggia su un libro firmato da altri. La frase del 9 è quasi la stessa: se una cambia, è quella. Anche con i capitoli 8, 10, 13."
     },
     {
       "kind": "opening",
       "other_chapter": "2",
       "justified": true,
-      "justification": "Il nome arriva tardi, dopo una scena vista da altri: «Lo straniero si chiamava Aristotele»; «Si chiamava Johannes Gutenberg.» Nel 2 i pescatori non sanno con chi parlano. Qui è lui che non vuole farsi trovare, e un uomo che si nasconde arriva per ultimo. (Anche con i capitoli 0, 1, 8.)"
+      "justification": "Il nome arriva tardi, dopo una scena vista da altri: «Lo straniero si chiamava Aristotele»; «Si chiamava Johannes Gutenberg.» Nel 2 i pescatori non sanno con chi parlano. Qui è lui che non vuole farsi trovare, e un uomo che si nasconde arriva per ultimo. Anche con i capitoli 0, 1, 8."
     },
     {
       "kind": "opening",
       "other_chapter": "4",
       "justified": true,
-      "justification": "Il protagonista non c'è, e qualcuno si muove per conto suo. Qui il servo e il falegname eseguono un ordine di far sparire le prove: l'assenza è già il suo modo di trattare. (Anche con il capitolo 3.)"
+      "justification": "Il protagonista non c'è, e qualcuno si muove per conto suo. Qui il servo e il falegname eseguono un ordine di far sparire le prove: l'assenza è già il suo modo di trattare. Anche con il capitolo 3."
     },
     {
       "kind": "opening",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Una macchina in una scena datata, con qualcosa che non va: «Il bullone cedette mentre lo stringevano.» Nel 13 un pezzo si rompe, nel 6 i pezzi non ci sono più. La cosa mancante è la trama, e l'ultima frase le risponde. (Anche con il capitolo 9.)"
+      "justification": "Una macchina in una scena datata, con qualcosa che non va: «Il bullone cedette mentre lo stringevano.» Nel 13 un pezzo si rompe, nel 6 i pezzi non ci sono più. La cosa mancante è la trama, e l'ultima frase le risponde. Anche con il capitolo 9."
     },
     {
       "kind": "ending",
       "other_chapter": "1",
       "justified": true,
-      "justification": "L'ultima frase breve e negativa: «Nessuno gli ha chiesto se fosse quella giusta.»; «convennero che non sarebbero stati loro»; «Non mancava niente.» Qui è l'esito di un inventario: una negazione che dice che c'è tutto, e risponde ai pezzi spariti dell'inizio. Nell'1 è una battuta sul presente, nell'11 un rifiuto. (Anche con il capitolo 11.)"
+      "justification": "L'ultima frase breve e negativa: «Nessuno gli ha chiesto se fosse quella giusta.»; «convennero che non sarebbero stati loro»; «Sulla carta non mancava niente.» Qui la negazione dice che c'è tutto, e con «Sulla carta» (REG-119) lascia capire che cosa invece è uscito: il mestiere, nelle mani del ragazzo del paragrafo prima. Nell'1 è una battuta sul presente, nell'11 un rifiuto. La frase nuova somiglia alle altre due meno di quella vecchia. Anche con il capitolo 11."
     },
     {
       "kind": "ending",
       "other_chapter": "10",
       "justified": true,
-      "justification": "In chiusura qualcuno controlla le cose o le carte di un morto. Qui il controllo riesce e chi lo fa se ne va contento. Il 10 rovescia il gesto, con un banchiere che cerca motivi per non pagare; nel 14 si scava, nel 15 controlla una macchina. (Anche con i capitoli 11, 14, 15.)"
+      "justification": "In chiusura qualcuno ha davanti le cose o le carte di un morto. Il giurista non controlla più i pezzi uno per uno: la ricevuta fa l'elenco e lui mette il sigillo. L'elenco è quello di una fornitura, e chiude una storia di pegni. Il 10 cerca motivi per non pagare, l'11 cerca chi lavori, nel 14 si scava, nel 15 controlla una macchina. Anche con i capitoli 11, 14, 15."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "Una cosa scritta come ultimo oggetto: la moneta («Rimase la scrittura, con le stesse parole del suo nemico.»), la targhetta del bollitore, la banconota, e adesso la carta della ricevuta. Negli altri tre lo scritto dice il vero, o viene preso per buono. Qui il foglio è in regola e non basta, e il lettore lo capisce dal ragazzo del paragrafo prima. Anche con i capitoli 9, 15."
     },
     {
       "kind": "ending",
       "other_chapter": "8",
       "justified": true,
-      "justification": "Una scena immaginata vicino alla fine: «m'immagino un ragazzo che di Gutenberg non ha mai sentito il nome»; «Me lo immagino ancora là»; «Io me li vedo, con i piatti spinti da una parte». Il ragazzo c'era già. Adesso il testo dice che è immaginato, con le parole approvate in REG-106. Sono due frasi nel penultimo paragrafo, il gesto il lettore l'ha già visto davanti a Fust, e l'ultima parola resta alla ricevuta, che è un documento. (Anche con i capitoli 2, 7, 16.)"
+      "justification": "Una scena immaginata vicino alla fine, con lo sguardo che si sposta altrove: «in quello stesso momento, m'immagino un ragazzo»; «Me lo immagino ancora là»; «Io me li vedo, [...] e intanto lassù, al buio». Che il ragazzo sia immaginato lo dice il testo con le parole di REG-106. Sono due frasi nel penultimo paragrafo, il gesto il lettore l'ha già visto davanti a Fust, e l'ultima parola resta a un documento. Con la chiusa nuova servono di più: senza il ragazzo, «Sulla carta» non avrebbe un'altra faccia. Anche con i capitoli 2, 7, 16."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "Un gesto rifatto da chi non conosce il protagonista: l'inchino; lo strattone e il conto fino a due. Nell'1 il gesto cambia senso. Qui è il segreto stesso: vederlo rifare vuol dire che è uscito. (Anche con i capitoli 2, 10, 12.)"
+      "justification": "Un gesto rifatto da chi non conosce il protagonista: l'inchino; lo strattone e il conto fino a due. Nell'1 il gesto cambia senso. Qui è il segreto stesso: vederlo rifare vuol dire che è uscito. Anche con i capitoli 2, 10, 12."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "Un giovane lontano e senza fama su cui si vede l'effetto dell'opera: Chen nella cella, il quindicenne di Parigi, il ragazzo che fonde lettere. Negli altri due subisce un programma di studi. Qui fa una cosa con le mani, in una riga, e non sa di dovere niente a nessuno. (Anche con il capitolo 2.)"
+      "justification": "Un giovane lontano e senza fama su cui si vede l'effetto dell'opera: Chen nella cella, il quindicenne di Parigi, il ragazzo che fonde lettere. Negli altri due subisce un programma di studi. Qui fa una cosa con le mani, in una riga, e non sa di dovere niente a nessuno. Anche con il capitolo 2."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "La formula «L'uomo che» in fondo a un paragrafo: «L'uomo che non trovava lavoro sarebbe diventato il più grande ufficio di collocamento della storia.»; «L'uomo che per quasi vent'anni si era fatto pagare per non spiegare doveva mostrare i conti.» Qui è il punto di svolta, e i termini sono quelli della scena. Per la stessa forma però il 16 ha dovuto cambiare la sua frase (REG-113): vedi L1. (Anche con il capitolo 2.)"
+      "justification": "La formula «L'uomo che» in fondo a una scena: «L'uomo che non trovava lavoro sarebbe diventato il più grande ufficio di collocamento della storia.»; «L'uomo che per quasi vent'anni si era fatto pagare per non spiegare doveva mostrare i conti.» Qui è il punto di svolta, e i termini sono quelli della scena. Per la stessa forma però il 16 ha dovuto cambiare la sua frase (REG-113): vedi L3. Anche con il capitolo 2."
     },
     {
       "kind": "device",
       "other_chapter": "3",
       "justified": true,
-      "justification": "Il documento che tace su una cosa: «Di quali servizi si tratti non lo dice. La parola stampare non c'è.»; «Che cosa si siano detti non lo scrive.» In una storia di segreti il silenzio delle carte è la materia del racconto. Altrove è un limite delle fonti. Uno dei silenzi si può togliere: vedi L2. (Anche con i capitoli 2, 4, 10, 11, 14, 15, 16.)"
+      "justification": "Il documento che tace su una cosa: «Come sia andata a finire, non lo scrive.»; «Quale, la lettera non lo dice.»; «Di quali servizi si tratti non lo dice. La parola stampare non c'è.» Nel 6 adesso sono quattro documenti: ai tre di prima si aggiunge il dizionario del 1460. In una storia di segreti il silenzio delle carte è la materia del racconto; altrove è un limite delle fonti. Il silenzio nuovo ha una ragione sua: un libro che ringrazia chi «rivela ai piccoli» e tace chi l'ha fatto. Sta però subito prima di quello della nomina: vedi L1. Anche con i capitoli 0, 2, 4, 10, 11, 14, 15, 16."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "Il nome che un documento non dà, e «Molti pensano» subito dopo: «il nome di chi l'ha stampato non lo dà. Molti pensano a lui, ma non è sicuro.»; «il nome del padre non c'è. Molti pensano che fosse Marx, e nessuno ha potuto provarlo.» Il dubbio è un fatto, e REG-119 fa entrare il dizionario «detto con il suo dubbio». Nell'11 riguarda un figlio, in una frase di passaggio; qui riguarda la sola opera che riempirebbe il vuoto fra il 1455 e il 1465, in un capitolo dove il nome taciuto è il tema. Fra i due ci sono quattro capitoli. La costruzione però è gemella: vedi L2."
     },
     {
       "kind": "device",
       "other_chapter": "8",
       "justified": true,
-      "justification": "Il nome che manca dalla pagina: «Gutenberg non era nominato.»; «Nel libro il suo nome non c'era.» Nel 6 è il fatto su cui poggia la prima domanda del controfattuale. Nell'8 è il torto fatto a Nicole-Reine Lepaute, e l'ultimo paragrafo lo ripara. (Anche con i capitoli 0, 4, 10, 11.)"
+      "justification": "Il nome che manca dalla pagina: «Gutenberg non era nominato.»; «Nel libro il suo nome non c'era.» Adesso i libri senza il suo nome sono due, il Salterio e il dizionario. Sono due casi opposti: nel Salterio firmano altri, nel dizionario non firma nessuno. Il primo regge la prima domanda del controfattuale, il secondo dice che cosa si sa dei suoi ultimi anni. Nell'8 è il torto fatto a Nicole-Reine Lepaute, e l'ultimo paragrafo lo ripara. Anche con i capitoli 0, 4, 10, 11."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "Il paragrafo che finisce su una negazione o su un'assenza: 21 su 72. Con lo stesso criterio per tutti i capitoli il 6 sta al 29%, come l'1 e il 15, sotto il 9 e l'11. È alto, ma non è più il caso isolato che sembrava, e qui la mancanza è l'argomento. (Anche con i capitoli 9, 11, 15.)"
+      "justification": "Il paragrafo che finisce su una negazione o su un'assenza: 21 su 72, come prima. Il 29% è nella media alta del libro, con l'1 e il 15, sotto il 9 e l'11. Qui la mancanza è l'argomento, e le frasi nuove non hanno alzato il conto. Anche con i capitoli 0, 9, 11, 15."
     },
     {
       "kind": "device",
       "other_chapter": "4",
       "justified": true,
-      "justification": "Lo stesso strumento, o le stesse parole, per due parti opposte: «Li stampavano Fust e Schöffer. Per tutti e due.»; il perdono e la protesta «con le stesse lettere». Qui è una proprietà della macchina, preparata dalle lettere che si rimettono in fila «per dire il contrario». Negli altri dipende dalle persone. (Anche con i capitoli 1, 13.)"
+      "justification": "Lo stesso strumento, o le stesse parole, per due parti opposte: «Li stampavano Fust e Schöffer. Per tutti e due.»; il perdono e la protesta «con le stesse lettere». Qui è una proprietà della macchina, preparata dalle lettere che si rimettono in fila «per dire il contrario». Negli altri dipende dalle persone. Anche con i capitoli 1, 13."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "L'elenco di ciò che manca, con i «né»: «non c'è un libro, né un foglio, né una goccia d'inchiostro». Qui l'elenco è la prova: sono le cose che una stamperia avrebbe lasciato. Le parole sono di REG-61. Tre capitoli bastano. (Anche con il capitolo 2.)"
+      "justification": "L'elenco di ciò che manca, con i «né»: «non c'è un libro, né un foglio, né una goccia d'inchiostro». Qui l'elenco è la prova: sono le cose che una stamperia avrebbe lasciato. Le parole sono di REG-61. Anche con i capitoli 2, 4, 14."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "Due ipotesi in coppia, «forse» e «forse»: «Forse le ossa si erano consumate, forse non erano mai state lì.»; «forse la sua alleanza si sarebbe sciolta alla prima estate, forse avrebbe retto»; «forse non lo sapeva, forse contava di dirlo a voce». Le parole sono di REG-97. La coppia riguarda perché Piccolomini tace un nome, che nel 6 è la domanda di tutti. È breve, e nel capitolo non ce n'è un'altra uguale. (Anche con i capitoli 3, 5.)"
+      "justification": "Due ipotesi in coppia, «forse» e «forse»: «Forse le ossa si erano consumate, forse non erano mai state lì.»; «forse non lo sapeva, forse contava di dirlo a voce». Le parole sono di REG-97. La coppia riguarda perché Piccolomini tace un nome, che nel 6 è la domanda di tutti. È breve, e nel capitolo non ce n'è un'altra uguale. Anche con i capitoli 3, 5, 12."
     },
     {
       "kind": "device",
-      "other_chapter": "9",
+      "other_chapter": "3",
       "justified": true,
-      "justification": "La stessa cosa vista da lontano e vista dai conti: «Vista da lontano è un'epopea, vista dalla contabilità è una fila di gente che ha anticipato i soldi della carta.»; «Visti da Roma si somigliavano tutti.» Le parole sono di REG-97, e dicono in una riga il punto di vista del capitolo. Nel 3 lo sguardo da lontano confonde le persone; qui quello da vicino trova chi ha pagato. (Anche con i capitoli 3, 16.)"
+      "justification": "La stessa cosa vista da lontano: «Visti da Roma si somigliavano tutti.»; «Vista da lontano è un'epopea, vista dalla contabilità è una fila di gente che ha anticipato i soldi della carta.» Le parole sono di REG-97, e dicono in una riga il punto di vista del capitolo. Nel 3 lo sguardo da lontano confonde le persone; qui quello da vicino trova chi ha pagato. Anche con i capitoli 9, 16."
     },
     {
       "kind": "device",
       "other_chapter": "8",
       "justified": true,
-      "justification": "La lite sul primato annunciata al lettore: «Quando una cosa la sanno fare tutti, comincia la lite su chi l'abbia fatta per primo.» Le parole sono di REG-97. Nell'8 la lite è una sezione, con un tribunale truccato; qui sono due paragrafi, e la frase dice perché la lite nasce quando il segreto non vale più niente. (Anche con i capitoli 7, 15.)"
+      "justification": "La lite su chi è stato il primo, con la leggenda che la accompagna: Schöffer e Coster; Leibniz e la mela; il bollitore. Nell'8 la lite è una sezione, con un tribunale truccato; qui sono due paragrafi, e una frase dice perché nasce quando il segreto non vale più niente (REG-97). Anche con i capitoli 7, 9, 15."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "«Per una volta» che introduce un piccolo paradosso: «Per una volta le buone maniere avevano fermato le lance.»; «Per una volta la povertà dell'alfabeto era un affare.»; «Per una volta, il rumore lo aveva fatto lui.» Sono tre parole, a distanza di capitoli, e qui introducono una spiegazione tecnica. È però lo stesso attacco: vedi L3. (Anche con i capitoli 3, 9.)"
+      "justification": "«Per una volta» che introduce un piccolo paradosso: «Per una volta le buone maniere avevano fermato le lance.»; «Per una volta la povertà dell'alfabeto era un affare.»; «Per una volta, il rumore lo aveva fatto lui.» Sono tre parole, a distanza di capitoli, e qui introducono una spiegazione tecnica. È però lo stesso attacco: vedi L4. Anche con i capitoli 3, 9."
     },
     {
       "kind": "device",
@@ -177,37 +195,55 @@
       "kind": "device",
       "other_chapter": "0",
       "justified": true,
-      "justification": "Il modulo con il posto per il nome di chi paga: l'indulgenza; «Era un listino, e valeva per chiunque avesse i soldi.»; «Entrare nella famiglia compilando un modulo». Nel 6 il modulo è un oggetto stampato e torna con Lutero, che proprio su quello ebbe da ridire. Nello 0 è un'iscrizione, nel 5 una battuta, che è quella da ritoccare se dà fastidio. (Anche con i capitoli 5, 10.)"
+      "justification": "Il modulo con il posto per il nome di chi paga: l'indulgenza; «Era un listino, e valeva per chiunque avesse i soldi.»; «Entrare nella famiglia compilando un modulo». Nel 6 il modulo è un oggetto stampato e torna con Lutero, che proprio su quello ebbe da ridire. Adesso il testo dice che cosa si comprava, il diritto di scegliersi il confessore, e il legame con il listino è più lento. Nel 5 è una battuta. Anche con i capitoli 5, 10."
     },
     {
       "kind": "device",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Una persona qualunque accanto a lui paga il prezzo dell'impresa: Dritzehn, Clara Immerwahr. Dritzehn paga perché ci crede e mette i soldi, in una commedia che finisce male. La storia di Clara è un'altra cosa, per fatti e per tono. (Anche con i capitoli 1, 12.)"
+      "justification": "Una persona accanto a lui paga il prezzo dell'impresa: Dritzehn, Clara Immerwahr. Dritzehn paga perché ci crede e mette i soldi, in una commedia che finisce male. La storia di Clara è un'altra cosa, per fatti e per tono. Anche con il capitolo 12."
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "L'avversario di ieri che mantiene il vecchio: Lu che richiama Confucio; Adolfo di Nassau che passa a Gutenberg abito, grano e vino. Qui la rendita ha una clausola sul vino, e la clausola riporta alla mezza botte del processo. La scena è fatta di quella. (Anche con il capitolo 10.)"
+      "justification": "L'avversario di ieri che accoglie il vecchio: Lu che richiama Confucio; Adolfo di Nassau che passa a Gutenberg abito, grano e vino. Qui la rendita ha una clausola sul vino, e la clausola riporta alla mezza botte del processo. La scena è fatta di quella. Anche con il capitolo 13."
     },
     {
       "kind": "device",
       "other_chapter": "7",
       "justified": true,
-      "justification": "L'inventario in cui non manca niente: «all'inventario non mancava uno spillo»; «Non mancava niente.» Nel 6 è l'ultima frase e risponde alla prima pagina. Nel 7 è un inciso: se una cambia, è quella."
+      "justification": "L'inventario in cui non manca niente: «all'inventario non mancava uno spillo»; «Sulla carta non mancava niente.» Nel 7 è un inciso che loda chi ha salvato il carico. Qui è l'ultima frase, e «Sulla carta» ne rovescia il senso. Le due sono più lontane di prima: il ritocco al 7 non serve più."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "Il pegno come misura del bisogno: l'anello di Dritzehn «a un banco dei pegni»; Marx in casa perché «i cappotti erano in pegno». Per Dritzehn è una riga in un elenco che dice quanto ci crede, e l'affittuario costretto a vendere il grano lo rende meno innocente. Nell'11 il cappotto diventa la spiegazione del valore."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "Una ricevuta nell'ultima sezione: quella per sessantacinque pecore; quella per gli attrezzi. Nel 4 è un oggetto ritrovato, vale per le parole che porta e non chiude il capitolo. Qui è l'atto con cui la storia finisce, e dà il titolo alla sezione."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "5",
+      "justified": true,
+      "justification": "Il richiamo di un personaggio con «quello»: «Jebe, quello del cavallo»; «Heinrich Keffer, quello mandato a sentire e a vedere»; «Adolfo di Nassau, quello della notte di ottobre». I nomi sono molti e stranieri, e il lettore ne ha bisogno. Nel 6 sono due, e tutti e due riportano dentro una scena già vista. Anche con i capitoli 1, 7, 13."
     },
     {
       "kind": "device",
       "other_chapter": "8",
       "justified": true,
-      "justification": "«Immagino» come inciso: «Fust, immagino, avrà chiesto di vedere.»; «Il tè, immagino, si raffreddò.»; «che già allora, immagino, si preoccupava». È il narratore che avverte. Nel 6 prepara la scena davanti a Fust. Con «m'immagino» il capitolo arriva però a cinque interventi in prima persona: non ne aggiungerei altri. (Anche con il capitolo 10.)"
+      "justification": "«Immagino» come inciso, con la congettura al futuro: «Fust, immagino, avrà chiesto di vedere.»; «Il tè, immagino, si raffreddò.»; «A novembre Leske avrà controllato la posta.» È il narratore che avverte, e prepara la scena davanti a Fust. Il capitolo è a cinque interventi in prima persona: non ne aggiungerei altri. Anche con i capitoli 2, 10, 11."
     },
     {
       "kind": "device",
       "other_chapter": "0",
       "justified": true,
-      "justification": "Due frasi brevi e opposte che fanno un paragrafo: «Gli altri compravano una colonna. Lui comprava il tempio.»; «Gutenberg trattava. Dritzehn ci credeva.» Nel 6 una volta sola, e divide in due la sezione: prima chi vende, poi chi compra. (Anche con i capitoli 2, 15, 16.)"
+      "justification": "Due frasi brevi e opposte che fanno un paragrafo: «Gli altri compravano una colonna. Lui comprava il tempio.»; «Gutenberg trattava. Dritzehn ci credeva.» Nel 6 una volta sola, e divide in due la sezione: prima chi vende, poi chi compra."
     }
   ]
 }

@@ -1,95 +1,100 @@
 ## Giudizio d'insieme
 
-Il testo fa entrare nella storia di Gutenberg da una porta laterale: un falegname cerca quattro pezzi scomparsi e il lettore vuole sapere che cosa qualcuno abbia tanta fretta di nascondere. Da lì il capitolo trasforma una domanda sul segreto in una domanda su come un mestiere passi di mano e diventi più grande di chi lo esercita. Il narratore dà corpo all’impresa con i soldi impegnati da Dritzehn, le lettere ancora calde e il sollievo di leggere una pagina senza occhiali. Il testo perde slancio soprattutto dopo il Salterio firmato da Fust e Schöffer: proprio quando l’assenza del nome di Gutenberg acquista più forza, il ritorno al 1444 e il successivo salto fino a Lutero fanno perdere il filo della sua storia. Il finale lo riprende con due gesti già familiari, contare fino a due e passare in rassegna gli attrezzi.
+Il testo fa seguire Gutenberg attraverso una domanda che cambia forma lungo il capitolo. All’inizio importa capire che cosa nasconda, poi come riesca a finanziarlo e infine che cosa gli resti quando altri sanno fare lo stesso mestiere. Il narratore rende memorabili sia il procedimento, con una letterina ancora calda che cade sul tavolo, sia l’uomo, con la mezza botte di vino che dichiara al giudice. Il testo funziona come capitolo autonomo e trova nel finale una risposta visiva all’apertura. Chiede però al lettore di ricostruire da sé due passaggi decisivi, la differenza tra un precedente della stampa e il risultato di Gutenberg, e la differenza tra il denaro giurato da Fust e ciò che Gutenberg doveva eventualmente restituire.
 
 ## Punteggi qualitativi
 
-- **Incipit e domanda centrale · 9/10.** Il testo fa nascere la curiosità da un incarico concreto e ritarda il nome di Gutenberg fino a quando il segreto conta già.
-- **Struttura e orientamento · 7/10.** Il testo torna con efficacia su oggetti e gesti, ma nella seconda metà chiede di ricollocarsi più volte nel tempo.
-- **Densità e selezione delle informazioni · 7/10.** Il testo rende memorabili le cifre quando misurano un rischio concreto, mentre alcuni passaggi accumulano nomi e importi prima di chiarire a che cosa servano.
-- **Ritmo · 8/10.** Il narratore scandisce bene attese, scoperte e battute. Il passaggio su Waldvogel sospende la vicenda proprio dopo l’uscita del Salterio.
-- **Chiarezza per il non specialista · 8/10.** Il testo rende visibile il lavoro delle mani, con un’ambiguità sulla possibilità di riusare i caratteri e qualche attrito nel seguire i conti.
-- **Voce e prosa · 9/10.** Il narratore trova l’ironia nelle cose e nei gesti, dalla merce rimasta in magazzino all’attesa messa a verbale.
-- **Presenza della persona · 8/10.** Il testo fa emergere Gutenberg da come tratta con soci e creditori, da ciò che mette in gioco e perfino da come si fa rappresentare quando resta fuori scena.
-- **Conclusione · 9/10.** Il testo riunisce in pochi gesti il destino degli attrezzi, il viaggio del mestiere e la scomparsa del nome.
-- **Complessivo · 8/10.** Il testo rende memorabile Gutenberg attraverso il lavoro, i debiti e il segreto. Le deviazioni più fitte attenuano la tensione fra la causa e il ritorno agli ultimi anni.
+- **Incipit e domanda centrale** — 9/10. Il testo apre con un’azione precisa e quattro pezzi spariti, poi trasforma il mistero in una domanda su chi possa tenersi il segreto.
+- **Struttura e orientamento** — 7/10. Il testo prepara bene i ritorni di persone e oggetti, ma tra il Salterio e il 1465 chiede di rimettere in ordine più volte la cronologia.
+- **Densità e selezione delle informazioni** — 7/10. Il testo dà peso alle cifre quando misurano una scommessa o una perdita. Alcuni dettagli documentari chiedono la stessa attenzione e restituiscono molto meno.
+- **Ritmo** — 8/10. Il narratore sa far aspettare a mezzogiorno e sa far cadere una lettera sul tavolo. Il passo rallenta quando a una scena segue una serie di ipotesi o rivendicazioni.
+- **Chiarezza per il non specialista** — 8/10. Il testo rende visibile come si fondono e si riusano le lettere. La specificità del risultato di Gutenberg e la posta del secondo processo richiedono più orientamento.
+- **Voce e prosa** — 9/10. Il narratore trova umorismo nei fatti minuti, dai miracoli in magazzino al refuso nella firma, e sa essere asciutto quando basta un gesto.
+- **Presenza della persona** — 8/10. Il testo fa riconoscere Gutenberg dal modo in cui tratta, si difende e tiene gli altri a distanza. La scommessa della Bibbia potrebbe dire di più su di lui.
+- **Conclusione** — 9/10. Il testo fa convivere il vincolo scritto sugli attrezzi e il gesto che ormai si può ripetere altrove. L’ultima riga lascia al lettore il piacere del collegamento.
+- **Complessivo** — 8/10. Il testo lascia in memoria un uomo e un mestiere. I passaggi più esigenti coincidono con snodi in cui il lettore deve capire che cosa è appena cambiato.
 
 ## Rilievi strutturati
 
-1. **Dove:** «La lettera», «Poi le stesse lettere si scioglievano».  
+1. **Dove:** *La lettera*, «Quello che Fust aveva davanti era più modesto e più micidiale».  
    **Gravità:** alta.  
-   **Problema per il lettore:** Il testo permette di intendere che, dopo ogni tiratura, i caratteri tornino metallo fuso. In «Quattro pezzi» la fusione era già servita a far sparire le forme, quindi la lettura letterale è plausibile proprio nel punto in cui occorre capire il riuso.  
-   **Azione proposta:** Rendere esplicito che si disfa la composizione della pagina e si rimettono in fila i caratteri intatti.  
-   **Da preservare:** Le stesse lettere possono dire una cosa e il suo contrario, come accadrà con le indulgenze e la protesta di Lutero.
+   **Problema per il lettore:** Il testo ha appena raccontato che in Corea si fondevano già caratteri di metallo. Quando indica come risultato di Gutenberg «un modo di fabbricare lettere» e passa subito alla differenza tra cinese e latino, il lettore può attribuire tutta la novità all’alfabeto e perdere di vista il procedimento appena visto in azione.  
+   **Azione proposta:** Richiamare la produzione in serie di lettere di altezza uniforme, la loro ricomposizione e la scala di lavoro che rendono possibile. Collegare poi a questo vantaggio il numero dei segni da fabbricare.  
+   **Da preservare:** I precedenti asiatici, l’incertezza su eventuali contatti e la dimostrazione concreta con la *m* e la *i*.
 
-2. **Dove:** «Due nomi», «Per immaginarne uno in cui non fosse mai nato».  
+2. **Dove:** *Mezzogiorno*, «Poi si legge. Fust sostiene di aver dato».  
+   **Gravità:** alta.  
+   **Problema per il lettore:** Il testo fa passare in pochi capoversi due versamenti da ottocento fiorini, il disaccordo sugli interessi e il giuramento su millecinquecentocinquanta. Il narratore chiarisce che la cifra giurata è diversa dalla somma da restituire, ma a quel punto il lettore può aver già inteso il giuramento come una condanna. Il Salterio firmato da Fust e Schöffer può allora sembrare la prova che il giudizio abbia assegnato loro l’officina.  
+   **Azione proposta:** Presentare la regola del giudizio in forma compatta prima della cifra giurata. Raccordare l’esito ignoto dei conti e la comparsa dei due nomi sul Salterio, lasciando aperta la sorte degli attrezzi.  
+   **Da preservare:** L’attesa fino a mezzogiorno, il gesto sulle reliquie e il limite preciso di ciò che l’atto permette di sapere.
+
+3. **Dove:** *Senza occhiali*, «Con una macchina capace di stampare qualunque cosa».  
    **Gravità:** media.  
-   **Problema per il lettore:** Il testo passa dal Salterio del 1457 ad Avignone nel 1444, apre un’ipotesi su un mondo senza Gutenberg e chiede di seguire altri nomi, attrezzi e accordi. La domanda «Che cosa gli mancava?» rimane sospesa quando comincia la guerra.  
-   **Azione proposta:** Accorciare l’episodio e ricondurre la domanda al salto fra possedere strumenti e riuscire a portare a termine un’impresa come la Bibbia. Segnalare subito il ritorno al 1444.  
-   **Da preservare:** L’incertezza su che cosa cercasse Waldvogel e il fatto che nelle carte rimaste manchi un risultato stampato.
+   **Problema per il lettore:** Il testo rende evidente quanto fosse costosa la Bibbia, ma passa in fretta dal desiderio di Gutenberg al conto della pergamena. Il lettore sente il peso della spesa e può ancora chiedersi che cosa quel libro rappresenti per il protagonista, dopo anni passati a vendere l’accesso a un segreto.  
+   **Azione proposta:** Far pesare, nel momento in cui compare la Bibbia, il passaggio a un’opera intera che chiunque potrà vedere e che immobilizza denaro fino all’ultima pagina. Usare il ritorno immediato dei fogli singoli per misurare la scommessa.  
+   **Da preservare:** La sproporzione tra le grammatichette e la Bibbia, la concretezza della mandria e il successivo stupore di Piccolomini.
 
-3. **Dove:** «Il segreto in viaggio», «I torchi stampavano quello che si portava loro».  
+4. **Dove:** *Due nomi*, «Per immaginarne uno in cui non fosse mai nato».  
    **Gravità:** media.  
-   **Problema per il lettore:** Il testo passa dalla diaspora dei tipografi a Lutero e alle dispute sul primato. Il ritorno al gennaio del 1465 costringe a ricollocare Gutenberg, ancora vivo, dopo che il racconto ha già assunto il passo di un bilancio storico.  
-   **Azione proposta:** Segnalare il salto in avanti all’ingresso dell’episodio di Lutero e abbreviare il tratto fra quell’episodio e il ritorno a Magonza.  
-   **Da preservare:** Il legame fra i moduli per le indulgenze e la protesta stampata con la stessa tecnica, oltre al ritorno a Gutenberg ancora vivo.
+   **Problema per il lettore:** Il testo ha appena mostrato un libro magnifico senza il nome di Gutenberg. Poi torna indietro ad Avignone e introduce un altro artigiano, i suoi attrezzi, un allievo, un socio e più ipotesi sul loro lavoro. Il lettore può arrivare a «Che cosa gli mancava?» ricordando le condizioni del segreto meglio della domanda sulla statura di Gutenberg.  
+   **Azione proposta:** Anticipare la funzione del confronto e concentrare l’episodio sulle tracce materiali, sull’assenza di uno stampato e sulla distanza fra sperimentare con le lettere e portare a termine una Bibbia.  
+   **Da preservare:** La possibilità che la tecnica fosse alla portata di altri e l’incertezza su ciò che Waldvogel stesse effettivamente tentando.
 
-4. **Dove:** «Specchi», «Fu allora che due di loro».  
+5. **Dove:** *Il segreto in viaggio*, «I torchi stampavano quello che si portava loro».  
    **Gravità:** media.  
-   **Problema per il lettore:** Il testo concentra in poche righe due nomi, due somme, la durata del patto e la clausola sugli eredi. Alla causa, la clausola è ciò che permette di capire perché i fratelli vogliano insieme il denaro e l’accesso al segreto.  
-   **Azione proposta:** Dare risalto alla clausola e comprimere il dettaglio delle due somme, mantenendo chiaro che i soci pagano un sovrapprezzo per entrare nella seconda impresa.  
-   **Da preservare:** Il paradosso dei soci offesi che finiscono per pagare di più e il nesso fra il patto e la causa dei fratelli.
+   **Problema per il lettore:** Il testo porta il lettore fino a Lutero, poi passa alla contesa sul primato e torna a Gutenberg ancora vivo nel gennaio 1465. Il narratore segnala il rientro, ma solo dopo che il lettore ha avuto motivo di credere che la biografia fosse ormai conclusa.  
+   **Azione proposta:** Segnalare già all’ingresso l’anticipo fino a Lutero e sfruttare il cambio di sezione per ricollocare subito Gutenberg a Magonza nel 1465. Avvicinare la rivendicazione di Schöffer alla sua comparsa sul Salterio, dove il lettore ha già in mente la questione della firma.  
+   **Da preservare:** Il ritorno delle indulgenze e l’immagine delle stesse lettere al servizio del perdono e della protesta.
 
-5. **Dove:** «Mezzogiorno», «Poi si legge».  
+6. **Dove:** *Quattro pezzi*, «Le forme, che erano un’altra faccenda».  
    **Gravità:** media.  
-   **Problema per il lettore:** Il testo sovrappone il racconto di Fust sui versamenti, la replica di Gutenberg sulla loro destinazione e la cifra giurata. La precisazione finale chiarisce che 1.550 fiorini sono la somma dichiarata sotto giuramento, ma arriva quando si è già tentati di fare il conto.  
-   **Azione proposta:** Distinguere, al comparire delle cifre, i versamenti rivendicati, la somma giurata e il debito ancora da determinare.  
-   **Da preservare:** Il contrasto fra le versioni, il peso della promessa fatta a voce e l’incertezza su come finirono i conti.
+   **Problema per il lettore:** Il testo distingue le forme dai quattro pezzi, ma introduce entrambi prima che il lettore sappia che cosa sta cercando il falegname. Il mistero riguarda l’uso della macchina. Per un momento l’incertezza si estende anche a quali oggetti siano già stati ritirati e quali risultino appena spariti.  
+   **Azione proposta:** Rendere riconoscibili le forme attraverso il loro destino e tenere in primo piano la consegna del falegname, fino alla scoperta dei pezzi mancanti.  
+   **Da preservare:** Il segreto sulla funzione dei pezzi, i due bottoni e il sospetto suscitato dal ritiro delle forme prima di Natale.
 
-6. **Dove:** «Quattro pezzi», «Le forme, che erano un'altra faccenda».  
+7. **Dove:** *Specchi*, «Aveva impegnato l’eredità del padre».  
    **Gravità:** media.  
-   **Problema per il lettore:** Il testo introduce un secondo insieme di oggetti proprio mentre si cerca di tenere a mente il rapporto fra pressa, pezzi e bottoni. La nota attenua inoltre la certezza della fusione dopo che la scena l’ha già presentata come avvenuta.  
-   **Azione proposta:** Chiarire con un inciso minimo che le forme erano state ritirate a parte e portare nella frase il dubbio sul loro destino.  
-   **Da preservare:** Il mistero sulla funzione degli oggetti e la fretta con cui vengono sottratti agli sguardi.
+   **Problema per il lettore:** Il testo ha già fatto sentire la certezza di Dritzehn nel dialogo notturno. L’elenco di pegni, riscossioni e prestiti ribadisce la sua esposizione prima che il lettore arrivi al rovesciamento sul letto di morte, dove il prezzo della fiducia si fa finalmente personale.  
+   **Azione proposta:** Comprimere i modi in cui Dritzehn procura il denaro, tenendo un esempio della perdita economica e i regali che poi ricompaiono in tribunale.  
+   **Da preservare:** Lo scarto fra il valore dell’anello e il prestito ottenuto, la mezza botte di vino e il cesto di pere.
 
-7. **Dove:** «La lettera», «In Cina si stampava da secoli».  
+8. **Dove:** *Senza occhiali*, «Fra le prime cose che l’Europa stampò».  
    **Gravità:** media.  
-   **Problema per il lettore:** Il testo interrompe la scena di Fust con una sequenza di date, materiali e precedenti. Il lettore deve aspettare che torni Fust per ritrovare la domanda sollevata dalla dimostrazione: quale vantaggio dà quel modo di fabbricare le lettere?  
-   **Azione proposta:** Comprimere la cronologia e legare subito il precedente coreano al problema della produzione dei caratteri in quantità.  
-   **Da preservare:** I precedenti asiatici, l’incertezza su eventuali contatti e il ritorno al legno come dettaglio che rende concreto il problema della riproduzione.
+   **Problema per il lettore:** Il narratore passa dal diritto di scegliersi il confessore alla battuta sul modulo che «serviva ad andare in paradiso». Il lettore che incontra qui le indulgenze può prendere la battuta per una spiegazione letterale di ciò che il foglio concedeva.  
+   **Azione proposta:** Ancorare la battuta al beneficio appena descritto e lasciare che l’effetto comico venga dal contrasto fra quel beneficio e lo spazio bianco per il nome.  
+   **Da preservare:** La scoperta del modulo prestampato, la rapidità con cui rende denaro e il suo ritorno nel passaggio su Lutero.
 
-8. **Dove:** Fra «Mezzogiorno», «E l'atto, che elenca tutto», e «Due nomi», «Gutenberg non era nominato».  
-   **Gravità:** media.  
-   **Problema per il lettore:** Il testo mette così vicino il conto rimasto aperto e il libro firmato dagli altri due che il Salterio può sembrare la prova del passaggio degli attrezzi a Fust e Schöffer. Dell’esito materiale della causa il capitolo ha appena lasciato aperta la questione.  
-   **Azione proposta:** Ancorare il raccordo ai due nomi che compaiono nel libro e lasciare esplicita l’incertezza sulla sorte degli attrezzi.  
-   **Da preservare:** La forza dell’assenza di Gutenberg dalla firma e la possibilità che nel Salterio ci fossero ancora idee sue.
-
-9. **Dove:** «Il segreto in viaggio», «A Parigi c'è un trattatello».  
+9. **Dove:** *La lettera*, nota 2, «Punzone e matrice sono la ricostruzione tradizionale».  
    **Gravità:** bassa.  
-   **Problema per il lettore:** Il testo aggiunge due identificazioni incerte e un aneddoto su fascicoli prestati proprio quando il ritorno di Keffer dovrebbe rendere facile seguire il viaggio del mestiere fino a Norimberga.  
-   **Azione proposta:** Tagliare l’inciso sul trattatello. Tenere il ritorno di Keffer e il suo approdo alla stampa.  
-   **Da preservare:** Il lavorante mandato «a sentire e a vedere» che più avanti sa stampare per conto proprio.
+   **Problema per il lettore:** Il narratore ha già dichiarato immaginaria la scena con Fust. La nota introduce un’incertezza diversa, sul procedimento stesso, ma il lettore deve ricavarla da due termini tecnici, due nomi e una data proprio mentre ha in mente la letterina che cade sul tavolo.  
+   **Azione proposta:** Ridurre la nota a una breve indicazione su quanto è ricostruito del procedimento.  
+   **Da preservare:** La distinzione fra una scena immaginata e una tecnica ricostruita a partire dalle tracce disponibili.
 
-10. **Dove:** Nota 3, «Delle indulgenze per Cipro del 1454-1455 restano due serie».  
+10. **Dove:** *Il segreto in viaggio*, «A Parigi c’è un trattatello uscito forse dai torchi di Gutenberg».  
     **Gravità:** bassa.  
-    **Problema per il lettore:** Il testo apre in nota una disputa sul numero di officine. Nel racconto l’espressione «dalle stesse lettere o da lettere sorelle» ha già dato al lettore la cautela che gli serve.  
-    **Azione proposta:** Togliere la nota e mantenere la riserva nel corpo del capitolo.  
-    **Da preservare:** L’incertezza sulla provenienza dei fogli e il dettaglio visivo dello spazio bianco per il nome.
+    **Problema per il lettore:** Il testo ha appena dato un seguito alla comparsa di Keffer nel refettorio. Il trattatello apre un dubbio sulla provenienza e un altro sull’identità del prestatore, mentre il lettore sta seguendo la diffusione del mestiere.  
+    **Azione proposta:** Chiudere il passaggio su Keffer con il suo arrivo a Norimberga e l’inizio del lavoro di stampa.  
+    **Da preservare:** Il riconoscimento del lavorante mandato «a sentire e a vedere» e il fatto che sappia ormai stampare da sé.
+
+11. **Dove:** *Il segreto in viaggio*, «A Haarlem, in Olanda, andarono oltre».  
+    **Gravità:** bassa.  
+    **Problema per il lettore:** Il testo ha appena dato alla lite sul primato una voce riconoscibile, quella di Schöffer. La leggenda di Haarlem introduce un nuovo pretendente e un furto a Natale subito prima del ritorno a Magonza. Il lettore deve seguire un’altra origine possibile dopo che il meccanismo della contesa è già chiaro.  
+    **Azione proposta:** Chiudere la contesa con la versione interessata di Schöffer.  
+    **Da preservare:** Il passaggio dalla diffusione del mestiere alla disputa sul merito, e l’ambiguità di chi riconosce a Gutenberg l’invenzione mentre rivendica per sé il procedimento più facile.
 
 ## Da non toccare
 
-- **«Il giorno di Santo Stefano del 1438»** — Il testo affida l’ingresso a un falegname con un lavoro da fare. La riga «I quattro pezzi non c'erano più» gli toglie di mano il compito e dà al lettore una ragione per proseguire.
-- **«Il calcolo era ottimo.»** — Il narratore rende il rovescio dell’affare con i «miracoli in magazzino», tenendo insieme l’aspettativa dei pellegrini e il problema dei soci.
-- **«Gutenberg trattava. Dritzehn ci credeva.»** — Il testo mette a fuoco il rapporto in due battute e lascia che la veglia, l’anello al banco dei pegni e la mezza botte gli diano peso.
-- **«Stampare. La parola rimase lì»** — Il narratore lascia che una sola parola cambi retroattivamente il senso del processo e delle reticenze.
-- **«Sul tavolo cade una letterina lucida, ancora calda.»** — Il testo fa capire la ripetibilità attraverso tre cadute sul tavolo, dopo aver mostrato il lavoro che precede la prima.
-- **«Provate a stare un momento dietro le spalle del cardinale.»** — Il narratore fa misurare la novità nella distanza fra gli occhi e la pagina.
-- **«Fust aspetta. Lo ha fatto scrivere nell'atto»** — Il testo rende percepibile l’assenza di Gutenberg attraverso il tempo che un altro passa ad aspettarlo.
-- **«Da qualche parte, in quello stesso momento»** e **«La ricevuta porta la data del 26 febbraio.»** — Il testo accosta il gesto di chi ha imparato il mestiere alla verifica degli attrezzi rimasti a Magonza. L’ultima riga riprende la sparizione iniziale attraverso la concretezza di un inventario.
+- **«Il giorno di Santo Stefano del 1438»** e **«I quattro pezzi non c’erano più.»** Il testo apre con un incarico che si capisce subito e lo fa fallire prima ancora di dire chi l’ha dato. Il nome di Gutenberg arriva quando il lettore ha già un motivo per ricordarlo.
+- **«Il calcolo era ottimo.»** Il narratore fa capire la logica commerciale degli specchi e la rovescia con i miracoli in magazzino. La battuta chiude l’affare in due frasi.
+- **«Gutenberg trattava. Dritzehn ci credeva.»** Il testo distingue i soci prima della scena notturna, che dà un costo umano a quelle due frasi.
+- **«Sul tavolo cade una letterina lucida, ancora calda.»** Il testo fa vedere una piccola cosa ripetersi e porta il lettore da quel gesto alla possibilità di ricomporre la pagina.
+- **«Provate a stare un momento dietro le spalle del cardinale.»** Il narratore fa misurare la novità con la distanza fra gli occhi e la pagina. La frase sugli occhiali acquista così il peso di una scoperta.
+- **«Fust aspetta.»** Il testo rende percepibile l’assenza di Gutenberg attraverso il tempo che un altro passa ad aspettarlo. La formula del verbale basta a sostenere la scena.
+- **«Nelle stesse righe in cui spiegavano al mondo la meraviglia»** e **«Un mondo senza il suo nome, dunque, c’era già».** Il narratore fa convivere la bellezza del Salterio, il refuso e l’assenza di Gutenberg. Il libro rende visibile il successo del mestiere e la perdita di controllo sul suo racconto.
+- **«Da qualche parte, in quello stesso momento, m’immagino un ragazzo»** e **«La ricevuta porta la data del 26 febbraio».** Il testo accosta un gesto che il lettore ormai riconosce a un inventario in cui tutto risulta presente. L’ultima frase chiude il conto sulla carta e riapre il ricordo dei quattro pezzi.
 
 ## Tagli
 
-- **«Lasciò in pegno quarantotto lettere di ferro a un allievo»**, fino a **«A trentuno, si suppone, poteva parlare.»** Il testo ha già stabilito che gli strumenti circolano in prestito e che chi impara deve tacere. Il nome dell’allievo e il raggio del divieto prolungano la sosta ad Avignone e allontanano la domanda su che cosa Waldvogel sia riuscito a produrre.
-- **«A Parigi c'è un trattatello»**. Il testo devia da Norimberga verso la storia di un esemplare e di un prestito. Il lettore perde il filo immediato che unisce il Keffer del processo al Keffer stampatore.
-- **«A Haarlem, in Olanda, andarono oltre»**. Il testo ha appena mostrato con Schöffer quanto conti attribuirsi l’invenzione. La leggenda riapre la contesa con altri nomi e ritarda il ritorno a Gutenberg proprio quando il lettore deve ritrovarlo a Magonza.
-- **«Delle indulgenze per Cipro del 1454-1455 restano due serie»**. La nota ripete in forma specialistica una riserva già contenuta nella scena. Il lettore che la segue perde per un momento di vista la novità più facile da ricordare: lo stesso foglio per tutti, con un bianco per il nome.
+- **«A trentuno, si suppone, poteva parlare.»** Il narratore prolunga una battuta già contenuta nella precisione delle trenta leghe. Il lettore perde lo slancio verso la domanda su che cosa Waldvogel fosse riuscito a fare.
+- **«A Parigi c’è un trattatello uscito forse dai torchi di Gutenberg».** Il testo apre una digressione sul prestito dei fascicoli subito dopo che Keffer ha trovato il suo posto nella storia. Il lettore perde il filo immediato fra il lavorante di Magonza e lo stampatore di Norimberga.
+- **«A Haarlem, in Olanda, andarono oltre».** Il testo aggiunge un secondo racconto di rivendicazione quando quello di Schöffer ha già legato il primato al denaro e al mestiere. Il lettore perde il passaggio diretto dalla disputa sul nome all’uomo ancora vivo.

@@ -1,0 +1,231 @@
+{
+ "schema_version": 1,
+ "chapter": "16",
+ "phase": "book_light",
+ "input_sha256": "250d83a4b55580e578dff8e7b82d91ae6e0dd15f6bfec5cbe56b529ccf65ca4d",
+ "verdict": "PASS",
+ "repetitions": [
+  {
+   "kind": "opening",
+   "other_chapter": "9",
+   "justified": true,
+   "justification": "Si comincia da un personaggio minore con una pretesa bizzarra: «Il signor Wilson non riusciva a dormire se la macchina non sembrava infuriata.»; qui «Una signora non era contenta di come Auguste Comte trattava Filippo II.» Il piano la discute. Wilson serve a presentare Watt; il reclamo della signora mette in moto tutto il racconto, perché mostra subito i vivi che spostano i morti. E la prima frase non fa paragrafo da sola."
+  },
+  {
+   "kind": "opening",
+   "other_chapter": "12",
+   "justified": true,
+   "justification": "L'attacco che sorride, che la voce 12 dava per consumato. La fila si è interrotta con il 13 e il 14. Dopo Turing il lettore deve capire subito che non lo aspetta un bilancio. Si sorride di un vivo che amministra i morti, non di uno dei quindici. (Anche con: 8, 9, 10, 11, 15.)"
+  },
+  {
+   "kind": "opening",
+   "other_chapter": "15",
+   "justified": true,
+   "justification": "Una grazia concessa a un morto, a una pagina di distanza: «La grazia arrivò la vigilia di Natale.»; qui «Ci rifletté e concesse la grazia.» Vicine sono anche due frasi con la stessa partenza: «Tommy Flowers era morto da quindici anni, e non poté protestare.»; qui «Il re di Spagna era morto da due secoli e mezzo, e a lei sembrò lo stesso il caso di reclamare.» Nel 12 si chiede «la grazia per i più piccoli». Al limite, per la vicinanza. La battuta non è più la stessa: là il morto non può difendersi, qui è una viva che si dà da fare. Il fatto è vero e va nel verso opposto: nel 15 uno Stato perdona una vittima, qui un filosofo perdona un re perché una signora ha insistito. (Anche con: 12.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "0",
+   "justified": true,
+   "justification": "Un altro elenco di nomi: chi c'è, chi manca, le donne senza un posto fra i primi, Alessandro, il silenzio come pena per chi cercava la fama. È l'eco su cui sono costruiti i due testi di cornice, ed è discussa nel piano. Nell'introduzione l'elenco è del narratore, qui è di un altro, e i posti sono giorni. Efeso non è nominata, e come furono dati i quindici posti non si rispiega, come chiedeva la voce 0."
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "1",
+   "justified": true,
+   "justification": "Prima un uomo, poi quelli che lo adoperano dopo la morte. Nell'11 la morte apre la sesta sezione, qui la quinta. Sono due sezioni su sei, e servono al rovescio: tocca a chi aveva sistemato gli altri. Comte non diventa la sedicesima vita. Il testo dice soltanto «Adesso la cosa riguardava anche lui.» (Anche con: 2, 5, 11.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "10",
+   "justified": true,
+   "justification": "Il controfattuale come fatto della trama: la poltrona vuota, il Salterio senza il nome di Gutenberg («Funzionava.»), Cabral, i segni di Leibniz, quattro macchine su cinque; qui il pastore del Maryland e la Kodak. Il motivo in più è nel piano: non si toglie una persona, si tolgono tutti i nomi insieme (REG-105, delegata alla redazione). Restano i fatti e nessuna ipotesi. La concessione con il limite, consumata nel 4, nel 7, nell'11 e nel 13, non c'è. (Anche con: 6, 7, 8, 9.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "13",
+   "justified": true,
+   "justification": "Un passo in cui non si sorride: «La casa di Dahlem», i villaggi, Vincennes, «Louise»; qui la nave di Pedro de Isla. La chiede un fatto. Altrove è quasi sempre la sezione più corta; qui sta in fondo alla più lunga, ed è il culmine. È l'unico passo in cui qualcuno prova a rimediare, e il testo non lo commenta. (Anche con: 2, 4, 5, 7, 8, 10, 11, 12.)"
+  },
+  {
+   "kind": "metaphor",
+   "other_chapter": "1",
+   "justified": true,
+   "justification": "I morti nelle mani dei vivi, con l'elenco degli usi: «un trono», «uno stipendio», «un nemico da frustare»; qui «Aristotele è stato un'autorità sul mare, un amico da salutare, uno scolaro brillante nato troppo presto.» Al limite: la costruzione è la stessa, tre usi in fila per lo stesso morto. Tiene perché chi lo adopera sono altri dei quindici, e metterli uno davanti all'altro è il compito di questo testo. La frase dopo gira la domanda: chi dà gli ordini."
+  },
+  {
+   "kind": "metaphor",
+   "other_chapter": "4",
+   "justified": true,
+   "justification": "Le parole di qualcuno messe da altri su un oggetto ufficiale: la moneta con «Maometto è il messaggero di Dio»; qui il motto sulla bandiera. Nel 4 sono parole che un nemico aveva rifiutato, e chiudono il capitolo. Qui le rifiuta un vescovo, e i discepoli per difenderle le cedono. Nessuna frase in comune."
+  },
+  {
+   "kind": "metaphor",
+   "other_chapter": "2",
+   "justified": true,
+   "justification": "Un uomo e un calendario: «L'uomo della palla di bronzo era diventato un calendario»; la data della Pasqua a Nicea; gli anni contati da Medina. Qui Aristotele ha un mese. È una coincidenza vera. Aristotele diventa due volte un pezzo di calendario, sempre a Parigi, a sei secoli di distanza. Il testo non lo fa notare, e fa bene. (Anche con: 3, 4.)"
+  },
+  {
+   "kind": "metaphor",
+   "other_chapter": "8",
+   "justified": true,
+   "justification": "Il nome messo, tolto o assente da una pagina: «Il nome di Leibniz non c'era più.»; qui Fléchier, Filippo, Bonaparte, l'America, e in fondo «accanto non c'è scritto nessun nome». È la materia della conclusione. Altrove il nome che manca è un torto o un silenzio. Sull'ultimo giorno lo spazio è lasciato bianco apposta, perché il giorno è di tutti. Lepaute, il watt e la poltrona vuota non sono richiamati. (Anche con: 0, 7, 10, 11.)"
+  },
+  {
+   "kind": "explanation",
+   "other_chapter": "5",
+   "justified": true,
+   "justification": "Tamerlano che non può essere khan e si fa chiamare genero. In tutti e due i testi ci sono mezza Asia, la paura che fa, la principessa, il khan messo sul trono «con gli antenati in regola» (qui «con gli antenati giusti») e il suocero morto da un secolo e mezzo. Il khan messo lì da un altro è anche il re fantoccio che la voce 10 chiedeva di non rifare. Al limite. Tiene per una ragione scritta nel piano: «Qui un morto comanda davvero». È il solo esempio di un nome che vincola, e senza di lui la sezione direbbe che i nomi si lasciano fare tutto. Nel 5 si ride del genero, qui decide il suocero, che «non fece eccezioni». Quattro frasi però sono più della riga promessa dal piano: L4. (Anche con: 10.)"
+  },
+  {
+   "kind": "explanation",
+   "other_chapter": "7",
+   "justified": true,
+   "justification": "Il nome America, dato e poi tolto dalla carta. È un richiamo e non un secondo racconto. Parte dalla rettifica e non dal battesimo, Vespucci non è nominato, e il fatto dà il titolo alla sezione. È quello che chiedeva la voce 7: «Si può richiamare, non raccontare di nuovo.»"
+  },
+  {
+   "kind": "explanation",
+   "other_chapter": "7",
+   "justified": true,
+   "justification": "Il Gran Khan cercato a Cuba, le isole svuotate, Las Casas testimone. L'ambasciata sta in due frasi. Pedro de Isla nel 7 non c'è, e la sua storia ne è il rovescio: là due navi portano via la gente con una bugia, qui una nave va a cercare chi resta, e ai marinai si insegna che cosa dire per rassicurarla. Il testo non lo fa notare."
+  },
+  {
+   "kind": "explanation",
+   "other_chapter": "11",
+   "justified": true,
+   "justification": "La lettera dalla Russia, i «marxisti», e la frase di Marx: «Quel che è certo è che io non sono marxista» (11); qui, riferita da Engels, «lui marxista non era». La voce 11 permetteva di richiamare le parole messe in bocca a un maestro. Sono poche frasi, con una cosa nuova: Marx trattato da morto mentre «aveva un indirizzo». Gli abbozzi e la risposta restano nell'11, e Zasulich non è nominata."
+  },
+  {
+   "kind": "explanation",
+   "other_chapter": "12",
+   "justified": true,
+   "justification": "I morsi che non avrebbero fatto ammalare comunque, e chi non sa di essere stato salvato. La voce 12 lo ammetteva in modo esplicito. È una frase, senza cifre, senza Joseph e senza le api. Serve a passare dai nomi restituiti a chi un debito ce l'ha e non lo sa."
+  },
+  {
+   "kind": "explanation",
+   "other_chapter": "2",
+   "justified": true,
+   "justification": "Aristotele come autorità e la sua pagina sugli schiavi; Newton studente; un brevetto di Watt. Il 2 racconta che cosa Aristotele scrisse degli schiavi; qui Marx spiega che cosa quella pagina gli impedì di vedere, ed è un passo avanti. Il quaderno con «amico Platone» non è nell'8, e il giudizio di Marx sul brevetto non è nel 9. I pescatori non sono nominati. (Anche con: 8, 9.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "0",
+   "justified": true,
+   "justification": "Il superlativo di cortesia per dire di no a qualcuno di grande: «È il rifiuto più gentile che io conosca, e anche il più solido»; qui «È il modo più educato che ci sia di accompagnare due ospiti alla porta.» Al limite: la frase nasce allo stesso modo, e il piano non ne parla. Tiene perché la battuta è un'altra. Nell'introduzione ride un argomento, che un re vivo non può ribattere; qui ride un'immagine, due maestri morti messi alla porta da uno studente. Le parole non si toccano, i due testi sono ai capi opposti del libro, e sono quelli che si rispondono: là un cittadino evita un nome sul tempio, qui uno studente si libera di due. Se si vuole togliere anche l'ombra: L5."
+  },
+  {
+   "kind": "device",
+   "other_chapter": "2",
+   "justified": true,
+   "justification": "«Non risulta che»: «e non risulta che qualcuno sia tornato sulla spiaggia» (2); «e non risulta che il khan avesse obiezioni» (5); qui «e non risulta che qualcuno si fosse riunito a maledire» e «Non risulta che Comte c'entrasse.» Al limite la prima, che ha le parole del 2 e il tono del 5. Tiene perché dice dove finiscono le prove: della cerimonia si conosce il progetto, non una riunione. La seconda è necessaria al controfattuale. La prima si può dire meglio: L1. (Anche con: 5, 7, 11, 14.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "15",
+   "justified": true,
+   "justification": "«Con il tono di chi»: «con il tono di chi ha perso un ombrello»; qui «con il tono di chi riconsegna un ottimo compito». La costruzione è comune e il paragone è un altro. I due capitoli però si leggono di seguito: L2."
+  },
+  {
+   "kind": "device",
+   "other_chapter": "8",
+   "justified": true,
+   "justification": "Il paragone «come certi» più persone: «lo scrisse come certi uomini parlano del servizio militare»; qui «adesso tornava a cose fatte, come certi testimoni, e confermava tutto». Due volte in tutto il libro, a otto capitoli di distanza. Nell'8 il paragone chiude la frase ed è la battuta. Qui è un inciso di tre parole, e la battuta è nel verbo che segue."
+  },
+  {
+   "kind": "device",
+   "other_chapter": "14",
+   "justified": true,
+   "justification": "La frase secca che dice che gli altri proseguono: «Le uccisioni andarono avanti.» (14); «gli articoli andavano avanti» (10); «Andò avanti.» (5); qui «Lo diceva a voce. I marxisti andarono avanti.» Anche «a voce» in fondo a una frase pesa nel 14 e nel 6: «Glielo aveva detto a voce.» Le due frasi danno un'informazione: di quella battuta non c'è un testo di Marx, e chi parlava in suo nome non ne tenne conto. Nel 14 la frase è terribile e nessuno può scambiarla per questa. Capita una volta sola. (Anche con: 5, 6, 10, 15.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "0",
+   "justified": true,
+   "justification": "«Insomma» nella frase che tira le somme: «Il denaro, insomma, al tempio arrivò»; «Il teorema senza Alan Turing, insomma, gli era arrivato per posta»; qui «In quattro, insomma, si sono trovati davanti gli stessi signori.» Una volta sola. La frase va comunque ritoccata per i fatti (V16-01), e lì «insomma» può cadere. (Anche con: 5, 15.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "3",
+   "justified": true,
+   "justification": "«Restava» in testa a un paragrafo, per passare al punto dopo: «Restava una questione delicata.»; «Restava il modo di fissare la data.»; «Restava l'osmio.»; qui «Restava Bonaparte.» e «Restavano i tredici mesi.» È un passaggio di servizio, e in un testo che sbriga una lista ha senso. Due volte però si notano: L3. (Anche con: 0, 5, 13, 15.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "10",
+   "justified": true,
+   "justification": "«Di solito gli altri fanno così, questo no», che la voce 10 dava per consumata: «Altri, in quei casi, lasciano detto dove sono i soldi.» (11); «Un altro ci avrebbe ringraziato per un invito a cena.» (14); qui «Quasi tutti, dopo averlo scritto, tornavano a studiare Aristotele.» Negli altri il confronto è con una persona qualunque, ed è la battuta. Qui è con i compagni di studi, ed è un'informazione: senza, il lettore crederebbe che la frase in latino fosse un'idea di Newton. (Anche con: 5, 11, 14.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "6",
+   "justified": true,
+   "justification": "Il silenzio di chi scrive: «una lista non può dirlo» e due note, «In che anno la nave sia partita non lo dice.» e «Quanti si presentarono, non c'è scritto.» Nel racconto la formula c'è una volta, sulla lista di Bonaparte, e la frase dopo la rovescia: «Però dice a che cosa pensava che servissero.» Nelle note il silenzio è l'informazione, non una cadenza. (Anche con: 3, 10, 11, 14, 15.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "10",
+   "justified": true,
+   "justification": "L'inciso che finge di credere: «Può darsi che ad Aulon, quella settimana, ci si fosse innamorati in molti.»; «Può darsi che il dono e la legge parlino degli stessi orecchini.»; qui «Può essere un caso.» Sono quattro parole, una volta sola, e il dubbio è vero: se il numero degli esecutori fosse voluto non si sa. (Anche con: 0.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "9",
+   "justified": true,
+   "justification": "La ricostruzione dichiarata: «Possiamo immaginare»; qui «Si può pensare alle scale fatte piano, ai cappotti tenuti addosso per il freddo.» È il modo in cui la voce del libro avverte che sta ricostruendo, e non è una battuta. Capita una volta, con parole diverse. I cappotti tornano poche righe dopo, sul divano, e legano le due sere. (Anche con: 0, 1, 3, 7.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "2",
+   "justified": true,
+   "justification": "Il futuro anteriore: «Qualcuno avrà riso.»; «A novembre Leske avrà controllato la posta.»; qui «qualcuno avrà portato troppo da mangiare, un bambino avrà ottenuto di restare sveglio». La formula consumata è la congettura su un fatto passato. Qui il futuro è vero, perché la sera deve ancora venire. È il tempo di tutto l'ultimo paragrafo. (Anche con: 6, 10, 11.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "0",
+   "justified": true,
+   "justification": "Il narratore dice «io»: «Io ne avevo quindici.»; «al quale io il posto lo avevo negato»; «A me resta un dubbio». Nei due testi di cornice il narratore è uno che ha fatto un elenco, e qui si misura con un altro. Sta in due sezioni su sei, e nell'ultimo paragrafo tace. Per l'introduzione la prima persona è confermata da REG-107. (Anche con: 2, 6, 8, 11.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "6",
+   "justified": true,
+   "justification": "Il paragrafo di una riga: «Gutenberg trattava. Dritzehn ci credeva.»; qui «La nave cercò un'isola dopo l'altra, per tre anni.» e «Tredici per ventotto fa trecentosessantaquattro.» La prima fa passare tre anni in una riga, un momento prima dello sbarco. La seconda dice un numero e apre l'ultima sezione. Nessuna delle due è una battuta. (Anche con: 2, 4, 15.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "11",
+   "justified": true,
+   "justification": "Il paragrafo che finisce su una negazione o un'assenza: 11 su 41, il 27%. Con lo stesso conto per tutti sono il 30% nello 0, il 31% nel 6 e nel 15, il 32% nell'11, il 33% nel 9. È un'abitudine del libro, e qui pesa un poco meno. L'ultima frase è affermativa. (Anche con: 0, 6, 9, 15.)"
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "8",
+   "justified": true,
+   "justification": "L'ultima scena è immaginata: «Me lo immagino ancora là» (2); «m'immagino un ragazzo» (6); «Io me li vedo» (8); l'interprete e il frate (7). La voce 8 chiedeva di non farlo ancora. Le altre immaginano una scena del passato. Questa deve ancora venire, è di tutti, e succede ogni anno. È l'unica chiusa al futuro del libro. (Anche con: 2, 6, 7.)"
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "5",
+   "justified": true,
+   "justification": "L'ultima frase è lunga e mette in fila le cose: 47 parole, contro 73 nel 5, 52 nell'8 e nel 15, 40 nel 10. Il piano la voleva di misura media o lunga, perché le voci 0 e 14 escludevano qui una chiusa breve e affermativa. Le altre seguono un oggetto o una persona; questa sale di volume, da un tappo a una folla, e finisce su due persone vicine. (Anche con: 8, 10, 15.)"
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "15",
+   "justified": true,
+   "justification": "La chiusa arriva all'oggi di chi legge. La voce 15 chiedeva di non rifarlo, e il 15 si legge subito prima. Discussa nel piano. Là c'è un oggetto o una persona di adesso: una macchina, una statua, un bollitore, un contadino. Qui c'è una folla senza nomi, al futuro. Il titolo del capitolo promette quindici, e l'ultima parola è per tutti gli altri. (Anche con: 0, 1, 5, 9, 13.)"
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "12",
+   "justified": true,
+   "justification": "In fondo c'è la vita di gente qualunque: Meister in portineria e fra le arnie, il ragazzo che fonde lettere; qui le cucine, il bambino sul divano, gli auguri nelle orecchie. Negli altri è una persona sola, con una parte nella storia. Qui nessuno sa che cosa sta festeggiando, e il lettore sì. (Anche con: 6.)"
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "1",
+   "justified": true,
+   "justification": "Un cane nell'ultimo paragrafo: «Anche il cane, alla fine, ha trovato casa.»; qui «i cani abbaieranno da un balcone all'altro». Nell'1 è un'immagine di Confucio, piantata all'inizio. Qui sono cani veri, che rispondono al rumore, e Comte li aveva appena fatti entrare nell'Umanità."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "chapter": "16",
+  "phase": "editorial",
+  "input_sha256": "914fa5d1ffa1141dc12c3418bad48dce1cbc462d732ab1e3553effaafa87fd98",
+  "verdict": "DONE",
+  "outcomes": {
+    "A-01": "accettato",
+    "A-02": "accettato: i messaggeri vanno a cercare il Gran Khan, la lettera esce",
+    "A-03": "accettato: «per gli anni in cui toccava ai sostituti», vero sia nel 1852 sia nel 1854 e senza una cifra nuova",
+    "A-04": "respinto: P2, l'inciso sulle prime quattro volte appesantisce la frase comica, e la cerimonia viene abolita poco dopo",
+    "A-05": "accettato: la proposta riguarda le parole da scrivere sulla bandiera",
+    "A-06": "accettato",
+    "A-07": "accettato",
+    "V16-01": "accettato, in una frase sola",
+    "V16-02": "accettato con altre parole: «Qualcuno gli ha dato anche un orario»",
+    "reader-01": "accettato: i quindici sono identificati alla prima menzione",
+    "reader-02": "accettato: si distinguono il giorno che avanza ogni anno e quello dei bisestili; la destinazione del primo resta alla chiusa",
+    "reader-03": "accettato: il passaggio parte dalla gente che abitava le isole",
+    "reader-04": "accettato: il lavoro è quello che valse la domenica a Newton",
+    "reader-05": "accettato, insieme a V16-01",
+    "reader-06": "accettato: la battuta sui marxisti francesi non sembra più la risposta alla lettera russa",
+    "reader-07": "accettato: tolto il raccordo «il contrario»",
+    "reader-08": "accettato: i giudizi di Marx e Pasteur sono staccati dalla procedura dei sette anni",
+    "reader-09": "accettato: prima la formula intera, poi i due motti che Comte ne ricavò",
+    "reader-10": "accettato: la regola del 30 sta accanto allo spostamento",
+    "reader-11": "accettato: il richiamo della nota 1 segue l'abolizione della cerimonia",
+    "reader-taglio-01": "respinto: Marx in fuga e Pasteur sposo fanno vedere due vivi non ancora illustri, ed è ciò che l'elenco non poteva sapere",
+    "reader-taglio-02": "respinto: la battuta rende esplicito che il secondo motto non fu mai aggiunto; ora dice «motto» e riguarda la bandiera",
+    "reader-taglio-03": "respinto: il pastore del Maryland mostra che i tredici mesi non dipendevano da Comte"
+  },
+  "cuts": [
+    {
+      "quote": "A Tamerlano era successo il contrario.",
+      "reason": "transizione che annuncia un contrasto che l'episodio non mantiene",
+      "loss": "un raccordo con Marx; l'ostacolo di Gengis Khan basta a far capire il rapporto"
+    },
+    {
+      "quote": "Per lui ne passarono quasi nove.",
+      "reason": "faceva sembrare Marx e Pasteur parte della procedura prevista da Comte; i nove anni restano nella frase dopo",
+      "loss": "il confronto secco fra sette e nove, che si può ancora fare"
+    },
+    {
+      "quote": "con una lettera per il Gran Khan",
+      "reason": "dettaglio che faceva credere la lettera in mano ai messaggeri",
+      "loss": "l'oggetto lettera; restano la ricerca e il villaggio"
+    }
+  ]
+}

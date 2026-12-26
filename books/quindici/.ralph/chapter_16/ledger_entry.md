@@ -1,0 +1,124 @@
+| 16 | Un uomo dà a ogni grande morto un giorno dell'anno, i vivi reclamano e lui i morti li sposta; poi muore, e spostano anche lui. Dentro questo racconto i quindici si leggono, si citano e si correggono fra loro. Sei sezioni titolate, nessun paragrafo d'apertura fuori sezione, nessuna cronologia, 4 note. Il protagonista del racconto non è uno dei quindici, e nessuna vita è riassunta. Il culmine, senza battute, è in fondo alla quarta sezione, la più lunga. Il controfattuale sta in fondo alla quinta: è un fatto, un'azienda che adopera i tredici mesi senza i nomi | Un reclamo per conto di un morto, fatto da un personaggio minore senza nome; Comte è nella prima frase, chi sia si sa al secondo paragrafo: «Una signora non era contenta di come Auguste Comte trattava Filippo II.» | Parigi dal 1849 al 1854; poi i quindici fra loro, dal 1492 al 1881, non in ordine; una nave senza data, dopo la morte di Colombo; dalla morte di Comte, nel 1857, avanti fino al Novecento; il 1904; l'ultimo paragrafo al futuro, un 31 dicembre che deve ancora venire | Un calendario di oltre cinquecento morti, quindici nomi, una nave per tre anni, quasi quattro secoli di incontri, una mezzanotte | Su una folla senza nomi, a mezzanotte, che fa rumore e non sa che cosa sta festeggiando; una frase sola, lunga, affermativa, al futuro: «Sarà la festa universale dei morti, e riuscirà benissimo: salteranno i tappi, suoneranno le navi nei porti e i clacson nelle strade, i cani abbaieranno da un balcone all'altro, e la gente si griderà gli auguri nelle orecchie, ridendo, per farsi sentire da chi le sta accanto.» | APPROVATO |
+
+## Capitolo 16 — Conclusione. Quindici linee
+
+> Prima voce su questo testo. Descrive la versione del 26 dicembre 2026 con la frase di REG-113: 2.827 parole, 4 note (`./ralph.sh 16 lint`). I confronti valgono per gli altri capitoli come sono oggi; le revisioni già decise per loro, e non ancora scritte, possono spostarne qualcuno.
+
+- **Architettura usata:**
+  - **Chi comanda, loro o noi?** Auguste Comte è convinto che i morti governino i vivi, e dà a ciascuno un giorno. Poi basta un reclamo, e un morto cambia posto. La domanda resta aperta: «A me resta un dubbio su chi dei due, in quella conversazione, stesse prendendo ordini.»
+  - **Rispetto a `BOOK_ARCHITECTURE.md`.** Il filo del calendario è di REG-104, delegata alla redazione. Il testo non riassume i quindici, non li mette in ordine e non dice una lezione.
+  - **La forma.** «Il reclamo», «Le domeniche», «Amico Aristotele», «Terra incognita», «Ordine e progresso», «Il giorno che avanza»: 41 paragrafi. La sezione più lunga è «Terra incognita», circa 550 parole; la più corta «Il giorno che avanza», circa 330.
+  - **I quindici non hanno una parte ciascuno.** Sette sono nel calendario; Gesù, Gengis Khan, Marx e Pasteur mancano; Haber, Hitler e Turing non erano ancora nati, e hanno mezza frase. Napoleone c'è, ma per essere maledetto.
+  - **Il centro comico** è la domenica data a Newton invece che a Lagrange. **Il culmine** è la nave di Pedro de Isla, che per tre anni cerca chi è rimasto nelle isole e torna con undici persone.
+  - **La linea.** Non è nominata. Un nome può essere adoperato da altri (Marx), può vincolare chi viene dopo (Gengis Khan), può tornare tardi (Colombo). Il danno fatto alle isole nessun nome lo ripara.
+  - **Il controfattuale** (REG-105, delegata alla redazione), in fondo a «Ordine e progresso»:
+    - non si toglie una persona, si tolgono tutti i nomi insieme;
+    - i tredici mesi li aveva proposti un pastore del Maryland, un secolo prima di Comte;
+    - la Kodak ci tenne i conti per una sessantina d'anni: «Dove lui aveva messo Aristotele c'era il periodo tre, dove aveva messo Gutenberg il periodo nove, e i bilanci tornavano.»;
+    - nessuna ipotesi, nessuna concessione, nessuna domanda.
+- **Tipo di apertura:** un reclamo, per conto di un re morto da due secoli e mezzo.
+  - La signora non ha nome e ottiene la grazia. Il calendario è spiegato subito dopo, con il giorno riservato a dire male di tre persone.
+  - La sezione finisce sulla regola di tutto il testo: «I morti, su quella tavola, stavano ognuno al proprio posto, per sempre, e ogni tanto arrivava un vivo a farli spostare.»
+  - **Prima frase:** «Una signora non era contenta di come Auguste Comte trattava Filippo II.»
+- **Struttura temporale:** un racconto in avanti, aperto in mezzo.
+  1. Parigi, dall'aprile del 1849 al 1854: il calendario, i reclami, le correzioni.
+  2. I quindici fra loro: Colombo nel 1498 e nel 1492, Newton studente, Bonaparte prima dell'Egitto, Marx nel *Capitale*.
+  3. Marx nel 1881, Tamerlano, la carta corretta, i curati di Pasteur; poi le isole vuotate e la nave, di cui la fonte non dice l'anno.
+  4. Dalla morte di Comte, il 5 settembre 1857, al 1866, al 1882, al Brasile del 1889 e alla Kodak.
+  5. Il 31 dicembre del 1904, a casa di Comte.
+  6. Un 31 dicembre futuro.
+- **Scala:** un calendario; quindici nomi; tre anni di mare; quasi quattro secoli di incontri; una mezzanotte.
+- **Tipo di chiusura:** una festa, al futuro, con una folla e nessun nome.
+  - **La sequenza:** il giorno che avanza, dato a tutti i morti insieme; chi Comte ne teneva fuori; il programma del 1904, spostato di un giorno; le cucine, il bambino sul divano, il conto alla rovescia; il rumore.
+  - **Che cosa fa:** la festa di Comte si celebra ogni anno, e chi la celebra non lo sa. L'ultima parola è per due persone vicine.
+  - **Ultima frase:** «Sarà la festa universale dei morti, e riuscirà benissimo: salteranno i tappi, suoneranno le navi nei porti e i clacson nelle strade, i cani abbaieranno da un balcone all'altro, e la gente si griderà gli auguri nelle orecchie, ridendo, per farsi sentire da chi le sta accanto.»
+- **Metafore e immagini ricorrenti** (sono quasi tutte cose vere):
+  - **il posto:** il mese, la domenica, il giorno feriale, il sostituto degli anni bisestili, il giorno senza nome. I morti si spostano come inquilini: «come vicini di pianerottolo»;
+  - **il reclamo e la correzione:** la signora, chi segnala l'abate, il positivista britannico, il cartografo, i discepoli che spostano la festa;
+  - **il giudizio che arriva con i suoi tempi:** Comte voleva sette anni, Marx ne lascia passare quasi nove;
+  - **chi conta gli anni e da dove:** i tredici mesi, il calendario delle piante, gli anni della Rivoluzione, la nascita di Gesù;
+  - **i cani:** morsi, ammessi nell'Umanità, sui balconi;
+  - **i cappotti:** addosso nel 1904, sul divano nell'ultima sera.
+- **Espedienti e costruzioni usati più di una volta:**
+  - **L'«io» del narratore**, in due sezioni su sei: «Io ne avevo quindici.»; «al quale io il posto lo avevo negato»; «A me resta un dubbio». Nell'ultimo paragrafo tace.
+  - **La battuta secca in fondo al paragrafo:** «Dopo la signora erano rimasti in due.»; «Gli era capitata l'occasione migliore.»; «Non l'aveva trovata.»; «Glielo spostarono di un giorno.» Tace da «Le isole dove Colombo era sbarcato» alla fine della quarta sezione.
+  - **La chiusa di paragrafo su una negazione o un'assenza**, 11 su 41, il 27%.
+  - **«Non risulta che»**, due volte.
+  - **«Restava» e «Restavano» in testa a un paragrafo**, una volta ciascuno.
+  - **Il silenzio della fonte:** «una lista non può dirlo», e due note.
+  - **Il fatto attribuito in una parola:** «Lo racconta il suo segretario, che diceva di averla conservata.»; «riferisce Engels»; «raccontano».
+  - **Il paragrafo di una riga**, due: la nave e l'aritmetica.
+  - **«Con il tono di chi», «insomma», «come certi», «Può essere un caso.», «Si può pensare a»:** una volta ciascuno.
+  - **Le virgolette:** dieci, tutte per parole documentate o titoli di voci. Nessun dialogo.
+  - **Le domande del narratore:** nessuna.
+- **Concetti e fatti già spiegati al lettore:**
+  - **Il calendario di Comte:** i tredici mesi, chi c'è e chi manca, la legge dei morti, la festa universale. Nessun altro testo lo racconta.
+  - **I quindici che si leggono fra loro:** Colombo, Newton e Marx con Aristotele; Bonaparte con la Bibbia e il Corano; Marx con Watt.
+  - **La scelta di Lagrange:** un posto non misura il valore.
+  - **La nave di Pedro de Isla.** Il capitolo 7 non la racconta.
+  - **Il motto sulla bandiera del Brasile e i tredici periodi della Kodak.**
+  - **Che cosa questo testo non spiega:** che cosa sia la «linea» del titolo, e come fu fatto l'elenco dei quindici. Di quest'ultimo parlano l'introduzione e la prefazione.
+- **Fonti principali usate:** Comte, *Calendrier positiviste* (4ª ed., 1852), *Système de politique positive* (tomi III e IV) e *Catéchisme positiviste*; Las Casas, *Historia de las Indias*, libro II; il diario del primo viaggio di Colombo; la lettera di Marx a Engels del 1866 e il *Capitale*; la lettera di Zasulich; Pasteur, discorso all'Académie française; Teixeira Mendes, *A Bandeira Nacional*, e il decreto brasiliano del 1889; la *Revue occidentale* del 1904; il museo Maison d'Auguste Comte. Solo su fonti terziarie: la Kodak, il pastore del Maryland, la carta del 1513.
+- **Contributo al libro:**
+  - **I quindici in rapporto fra loro.** Finora ognuno stava nel proprio capitolo.
+  - **La domanda dell'introduzione girata:** là chi decide quale nome resta, qui chi comanda quando un nome è rimasto.
+  - **Tre destini di un nome:** adoperato, capace di vincolare, restituito tardi. E un danno che nessun nome ripara.
+  - **Il narratore davanti a un altro come lui,** con un elenco più lungo e la stessa sicurezza.
+  - **Una conclusione che non riassume e non mette in classifica,** e finisce con chi non è in nessun elenco.
+- **Collegamenti con altri capitoli:**
+  - **Condizioni poste dagli altri capitoli, rispettate:**
+    - dal capitolo 0: i quindici posti non sono rispiegati; niente grazie non detto; nessuna chiusa breve e affermativa;
+    - dal capitolo 1: la domanda su che cosa trasmettiamo resta sua; con REG-113 è uscita la formula «L'uomo che [...]», chiesta anche dal 6;
+    - dal capitolo 2: i pescatori non sono raccontati né riformulati;
+    - dal capitolo 5: la battuta sul nonno e i nipoti non torna;
+    - dal capitolo 7: il nome America è richiamato e non raccontato di nuovo;
+    - dal capitolo 8 e dal 9: niente Lepaute, niente watt come unità;
+    - dal capitolo 10: niente poltrona vuota, niente nazionalismi;
+    - dal capitolo 11: niente Amsterdam, niente quaderno blu;
+    - dal capitolo 12: i curati che non lo sanno, senza Joseph e senza le api;
+    - dal capitolo 13: «eredità» non è una parola di questo testo;
+    - dal capitolo 14: niente colpa scaricata su un nome solo; nessuna chiusa breve e affermativa;
+    - dal capitolo 15: niente macchine che leggono, nella chiusa.
+  - **A metà:**
+    - dal capitolo 8, nessuna ultima scena immaginata: c'è, ed è al futuro;
+    - dal capitolo 15, nessun arrivo all'oggi in chiusa: c'è, con una folla al posto di un oggetto;
+    - dal capitolo 10, il re fantoccio e «di solito gli altri»: tornano una volta ciascuno, in poche parole.
+  - **Capitolo 0 (introduzione), il testo gemello.** Un elenco di nomi, Alessandro escluso e poi ritrovato, il silenzio come pena, il narratore in prima persona. Anche un rifiuto cortese: «È il rifiuto più gentile che io conosca» là, «È il modo più educato che ci sia di accompagnare due ospiti alla porta.» qui.
+  - **Capitolo 15 (Turing), che si legge subito prima.** La grazia a un morto chiude quello e apre questo; «con il tono di chi» è in tutti e due.
+  - **Capitolo 5 (Gengis Khan):** Tamerlano genero, qui dalla parte del suocero.
+  - **Capitolo 7 (Colombo):** il Gran Khan, le isole, il nome America. La nave di Pedro de Isla è il rovescio delle due navi bugiarde.
+  - **Capitolo 11 (Marx):** i «marxisti» e la lettera dalla Russia.
+  - **Capitolo 12 (Pasteur):** chi deve la vita alle iniezioni e non lo sa.
+  - **Capitolo 2 (Aristotele):** l'autorità, gli schiavi, un uomo che diventa un pezzo di calendario.
+  - **Capitolo 1 (Confucio):** l'elenco degli usi di un morto; il cane nell'ultimo paragrafo.
+  - **Capitolo 4 (Maometto):** parole contestate messe su un oggetto ufficiale.
+  - **Capitolo 6 (Gutenberg):** il lavoro che va avanti senza il nome.
+  - **Capitolo 8 (Newton):** il nome tolto da una pagina.
+  - **Capitolo 9 (Watt):** l'attacco su un personaggio minore scontento.
+  - **Capitolo 10 (Napoleone):** il controfattuale come fatto della trama.
+  - **Capitolo 13 (Haber):** la sezione in cui non si sorride.
+  - **Capitolo 14 (Hitler):** «andarono avanti» e «a voce», là senza sorriso.
+  - **Quello che con questo testo cresce di uno, e non deve crescere ancora:**
+    - la scena immaginata verso la fine è in cinque testi, 2, 6, 7, 8 e 16;
+    - la chiusa lunga che mette in fila le cose è in cinque, 5, 8, 10, 15 e 16;
+    - la chiusa che arriva all'oggi è in sette, 0, 1, 5, 9, 13, 15 e 16;
+    - l'attacco che sorride è in sette, 8, 9, 10, 11, 12, 15 e 16;
+    - il controfattuale come fatto della trama è in sei, 6, 7, 8, 9, 10 e 16;
+    - il superlativo di cortesia per un rifiuto è in due, 0 e 16.
+  - **Prefazione.** Il calendario, la festa dei morti e la mezzanotte restano qui. Se dice come nacque l'elenco, non usi un altro elenco di grandi per spiegarlo.
+- **Domande aperte:**
+  - **Dal controllo dei fatti** (`adversarial_review_16.md`), sette rilievi non bloccanti, da A-01 ad A-07: l'argomento «uno solo» dei marxisti; la lettera per il Gran Khan; gli anni bisestili di Dunoyer; la cerimonia prevista solo per quattro volte; la proposta per la bandiera; i nativi «quasi finiti»; i tempi di Tamerlano.
+  - **Dal Reviewer** (`review_chapter_16_verifica.md`): V16-01, «In quattro, insomma»; V16-02, «Qualcuno l'ha festeggiato».
+  - **Dall'Editor:** «Così il giorno andò all'abate» dovrebbe dire «il posto».
+  - **La riga di REG-105**, delegata alla redazione, parla di tre o quattro frasi di controfattuale. Adesso ci sono i fatti e nessuna ipotesi.
+  - **Il titolo:** «Quindici linee» usa una parola che nessun testo spiega. Il piano aveva due alternative, «Tredici mesi» e «Il giorno che avanza».
+  - **Dal passaggio leggero** (`book_review.md`), cinque ritocchi facoltativi, da L1 a L5.
+  - **Il lettore indipendente** non ha ancora letto questo testo.
+- **Storia delle revisioni:**
+  - 2026-12-26, piano rifatto con le regole nuove (REG-101, delegata alla redazione), con il calendario di Comte come filo (REG-104, delegata) e i nomi tolti tutti insieme (REG-105, delegata);
+  - 2026-12-26, ricerca, 95 voci nel registro delle prove; scrittura in due fasi, 2.873 parole;
+  - 2026-12-26, Adversarial Reviewer: due rilievi bloccanti, uno per passaggio, chiusi correggendo il paragrafo su Colombo e Aristotele; Editor e Reviewer PASS;
+  - 2026-12-26, Book-level Reviewer, primo passaggio leggero: BLOCKING per quattro passi; corretti in cinque paragrafi e un titolo, 2.830 parole; controllo delle regressioni, Editor e Reviewer PASS;
+  - 2026-12-26, secondo passaggio leggero: BLOCKING per una frase, «Un uomo che aveva affidato ai morti tutto l'anno, davanti a un vivo dimenticato, non riusciva ad aspettare.»;
+  - 2026-12-26, quella frase cambia forma (REG-113): 2.827 parole; Adversarial PASS, sette rilievi non bloccanti; Editor PASS; Reviewer PASS, 10 criteri su 11 soddisfatti, «fatti» in parte;
+  - 2026-12-26, Book-level Reviewer, terzo passaggio leggero: PASS, 37 somiglianze, tutte giustificate.

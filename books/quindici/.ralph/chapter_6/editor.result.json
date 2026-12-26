@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": "6",
   "phase": "editor",
-  "input_sha256": "e937fab6c8b8fe7a3af8e985713d099f9a3909a134fa197352331d873a3f6361",
+  "input_sha256": "1e9f334ab56800c84bf5368409da8da53027e259b90ececd18e8096e208f3047",
   "verdict": "PASS",
   "factual_gates": {
     "unsupported_claims": 0,
@@ -18,49 +18,49 @@
       "id": "N1",
       "category": "factual",
       "score": 1,
-      "note": "Il lettore ha il patrizio di Magonza, i segreti pagati dai soci a Strasburgo, il ritorno, il denaro di Fust, i conti del 1455, la nomina a corte del 1465 e la morte nel febbraio 1468. P2, «Fust alza le dita e giura sui santi»: l'atto dice che le posò sulle reliquie; cambio minimo «Fust posa le dita sulle reliquie e giura». P2, «non li può regalare»: il senso di «verschengke» è discusso (forse «mescere»); lasciare la frase è difendibile."
+      "note": "Il lettore ha il patrizio di Magonza, il segreto pagato dai soci a Strasburgo, il ritorno, il denaro di Fust, i conti del 1455, la nomina a corte del 1465 e la morte nel febbraio 1468. P2, «Li prendeva a prestito a sua volta, e pagava interessi»: è ciò che Fust sostiene e giura, detto come fatto dal narratore; cambio minimo «Li prendeva, dirà, a prestito». P2, «dei fascicoli di una Bibbia, che un uomo mostrava in giro»: la lettera non dice alla lettera che l'uomo li mostrasse (A-03 del controllo dei fatti); è la lettura corrente e può restare."
     },
     {
       "id": "N2",
       "category": "factual",
       "score": 1,
-      "note": "Cina (868, XI secolo), Corea 1377 con caratteri di metallo, nessun contatto dimostrato, e la novità di Magonza come modo di fabbricare lettere: tutto in «La lettera». P2, «il più antico libro con una data»: manca «stampato». P2, «le stesse lettere si scioglievano»: può far pensare a una rifusione; cambio minimo «si scomponevano»."
+      "note": "Cina (868, XI secolo), Corea 1377 con lettere di metallo, nessun contatto dimostrato, e la novità di Magonza come modo di fabbricare lettere: tutto in «La lettera». P3, «il più antico libro con una data»: nel contesto si intende stampato, ma la parola manca. P3, nota 2: «Punzone e matrice» non compaiono nel testo; cambio minimo «Il punzone d'acciaio e la matrice di rame sono la ricostruzione tradizionale»."
     },
     {
       "id": "N3",
       "category": "factual",
       "score": 1,
-      "note": "Fust e Schöffer firmano il Salterio con lui vivo; poi Keffer, Sweynheym e Pannartz, Westminster, le indulgenze e Lutero. P1, «per la prima volta in un libro a stampa, c'erano una data» e «Il primo libro firmato»: manca «in Europa», e il capitolo stesso ha appena citato un libro datato dell'868; cambio minimo «in un libro stampato in Europa». P1, «riceveva il perdono dei peccati per iscritto»: il foglio dava il diritto di farsi assolvere dal confessore; cambio minimo «riceveva un foglio da portare al confessore per farsi assolvere»."
+      "note": "Fust e Schöffer firmano il Salterio con lui vivo; poi Keffer, Sweynheym e Pannartz, Westminster, le indulgenze e Lutero. P1, «Si combatté nelle vie fino al giorno»: secondo il controllo dei fatti (A-01, due relazioni coeve) si combatté fino al pomeriggio; non cambia ordine degli eventi né responsabilità, quindi non blocca, ma va corretto: «Si combatté nelle vie fino al pomeriggio». Il rilievo non risulta in CORREZIONI_APERTE.md."
     },
     {
       "id": "N4",
       "category": "understanding",
       "score": 1,
-      "note": "Vuole il denaro e tenere il segreto; ha bisogno di chi paga, e chi paga vuole vedere. Si legge nei gesti, da «Gutenberg trattava» al socio che «poteva guardare quando voleva» e ai conti da mostrare."
+      "note": "Vuole il denaro e tenere il segreto; ha bisogno di chi paga, e chi paga vuole vedere. Si legge nei gesti, da «Gutenberg trattava» al socio che «poteva guardare quando voleva» fino ai conti da mostrare."
     },
     {
       "id": "N5",
       "category": "understanding",
       "score": 1,
-      "note": "«Il giudizio è questo» lo dice in parole semplici: rendere i conti, restituire ciò che è finito altrove, con interessi se Fust giura il prestito. Il non detto è esplicito (come finirono i conti, chi tenne le lettere) e la nota 4 lo limita al primo punto."
+      "note": "«Il giudizio è questo» lo dice in parole semplici: fare i conti, restituire ciò che è finito altrove, con gli interessi se Fust giura il prestito. Il non detto è esplicito (come finirono i conti, chi tenne le lettere) e la nota 5 lo limita al primo punto della causa. P3, «in giro per il convento»: l'atto fa porre la domanda nella sala dei frati, sul convento intero."
     },
     {
       "id": "N6",
       "category": "understanding",
       "score": 1,
-      "note": "Il lettore ha il modo di fabbricare lettere, i precedenti asiatici, il denaro di Fust, la firma e la rivendicazione di Schöffer, le idee del Salterio «forse ancora sue», Waldvogel e la diffusione con i lavoranti."
+      "note": "Il lettore ha il modo di fabbricare lettere, i precedenti asiatici, il denaro di Fust, la firma e la rivendicazione di Schöffer, le idee del Salterio che «può darsi» siano ancora sue, Waldvogel e la diffusione con i lavoranti."
     },
     {
       "id": "N7",
       "category": "narrative",
       "score": null,
-      "note": "I quattro pezzi spariti reggono la prima pagina. La vista torna con un senso nuovo a ogni passo (nascondere, leggere senza occhiali, vedere per conto di un altro, i due bottoni dopo il sacco); il vino passa dal dono dell'allievo alla rendita del signore. Funziona."
+      "note": "I quattro pezzi spariti reggono la prima pagina. La vista torna con un senso diverso (nascondere, leggere senza occhiali, vedere per conto di un altro, i due bottoni dopo il sacco); il vino passa dal regalo del socio alla rendita dell'arcivescovo. Funziona. Avvisi di varietà, non bloccanti: con il Catholicon senza il nome dello stampatore, il documento che dice tutto tranne una cosa compare quattro volte (atto del 1455, colophon del 1457, Catholicon, nomina del 1465); «Provate a stare un momento dietro le spalle del cardinale» ha un gemello nel capitolo 9 («Provate a mettervi dalla parte del proprietario»)."
     },
     {
       "id": "N8",
       "category": "narrative",
       "score": null,
-      "note": "Si sorride spesso (specchi, pere, spalmorum, il modulo per il paradiso), non sulla morte di Dritzehn né sui morti del 1462. La chiusa resta sulla ricevuta, senza lezione. La frase nuova sul ragazzo è ora dichiarata immaginata (REG-106) e non toglie alla ricevuta l'ultima parola. Varietà, solo avvisi: «m'immagino» aggiunge un quinto «io» del narratore e una figura immaginata vicino alla chiusa, come nei capitoli 2 e 8; l'ultima frase breve e negativa e il controfattuale con un rivale restano somiglianze già segnate nel registro narrativo."
+      "note": "Si sorride spesso (le pere, i miracoli in magazzino, il modulo per il paradiso, il refuso nella firma) e mai sul letto di Dritzehn né sui morti del 1462. L'ultima riga, «Sulla carta non mancava niente.», lascia un'immagine e non una lezione. Avvisi di varietà, non bloccanti: la chiusa su un inventario e su una negazione ha parenti nei capitoli 7 e 11; «Sulla carta» è anche il titolo di una sezione del capitolo 10."
     }
   ]
 }

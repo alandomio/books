@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "chapter": "16",
+  "phase": "writer2",
+  "input_sha256": "e2ca2b240871f6c1263557e2c62dd89ea17d2d5126f513f4d26837e752c93c9d",
+  "verdict": "DONE",
+  "cuts": [
+    {
+      "quote": "Lagrange era il più grande dei due ed",
+      "reason": "Ripete il giudizio dato nel paragrafo precedente («era molto superiore a Newton»); resta la spiegazione dell'occasione, «Lagrange era nato quando il lavoro era già stato fatto».",
+      "loss": "Il richiamo esplicito alla superiorità di Lagrange accanto alla data di nascita."
+    }
+  ]
+}

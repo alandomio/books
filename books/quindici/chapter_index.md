@@ -28,20 +28,20 @@ La massima sulla pace e la guerra viene messa alla prova nei due sensi. La sinte
 
 ### Termini canonici
 
-Johannes Gutenberg, Andreas Dritzehn, Johann Fust, Peter Schöffer (Peter di Gernsheim), Heinrich Keffer, Procopio Waldvogel, Konrad Humery. Strasburgo, Magonza, Avignone. Punzone, matrice, forma regolabile, caratteri mobili, *Jikji*, Bibbia di 42 righe, indulgenze di Cipro, atto Helmasperger, Salterio di Magonza.
+Johannes Gutenberg, Andreas Dritzehn, Johann Fust, Peter Schöffer (Peter di Gernsheim), Enea Silvio Piccolomini (Pio II), Heinrich Keffer, Procopio Waldvogel, Adolfo di Nassau, Konrad Humery. Strasburgo, Magonza, Avignone. Punzone, matrice, forma regolabile, caratteri mobili, *Jikji*, Bibbia di 42 righe, indulgenze per Cipro, atto Helmasperger, Salterio di Magonza, *Catholicon*.
 
 ### Claim centrali
 
-- C02–C06 — Società di Strasburgo, lite con gli eredi, credito a Magonza, rendiconto condizionato. I 1.550 fiorini del giuramento non fissano il rimborso.
-- C13–C14, C18, C20, C25 — Fusione in serie, precedenti asiatici, vantaggio dell'alfabeto latino. Trasmissione diretta indimostrata.
-- C07–C08, C12, C16–C17 — Fascicoli visti da Piccolomini, Bibbia attribuita all'officina, moduli, Salterio firmato da Fust e Schöffer.
-- C30–C42, C44–C46 — Attrezzi e patti di segretezza ad Avignone. Uso tipografico e legame con Strasburgo incerti.
-- C09, C21–C23, C27, C29 — Diffusione già avviata prima del sacco, prezzi, Lutero e contesa del primato.
-- C10–C11 — Rendita di corte, morte e ricevuta di Humery.
+- C02–C03, C70–C71. La società degli specchi, i debiti di Dritzehn e i quattro pezzi nella pressa.
+- C04–C07, C16–C17, C62, C72–C73. Il capitale di Fust, i fascicoli di Francoforte, le indulgenze e il giuramento sui prestiti. Il saldo resta ignoto.
+- C13, C18, C20, C25, C58–C61. Precedenti asiatici, ricostruzione della fusione a Magonza e riuso delle lettere.
+- C08, C63, C30–C38, C41–C42, C44–C46. Il Salterio firmato e l’alternativa incerta di Avignone.
+- C09, C21–C23, C27, C29. Dispersione dei lavoranti, mercato del libro, Riforma e contesa sul primato.
+- C10–C11, C64–C69. Il dizionario anonimo, la rendita di corte e la ricevuta di Humery.
 
 ### Posizioni narrative prese
 
-Il credito dà ai soci titolo per chiedere di vedere. La dimostrazione a Fust è immaginata. Il contributo di Magonza sta nell'insieme dei procedimenti, con quote individuali difficili da separare. Waldvogel rende pensabile una grammatica senza Gutenberg. La Bibbia resta una scommessa diversa. I torchi servono i due arcivescovi e poi diffondono anche la protesta contro le indulgenze. Il racconto torna dal futuro al 1465. Il ragazzo immaginato sa già fare il gesto mentre Humery ritira gli attrezzi.
+Il credito obbliga Gutenberg a condividere il segreto. La dimostrazione a Fust è immaginata. Il giuramento lascia aperta la sorte dell’officina. Il Salterio mostra che si stampa senza il nome di Gutenberg. Ad Avignone resta ipotetica perfino la stampa. Il saccheggio accelera una circolazione già cominciata. Il racconto raggiunge Lutero e torna a Gutenberg vivo. Il vincolo sugli attrezzi arriva quando il mestiere è già altrove.
 <!-- /ralph:index:chapter_6 -->
 
 <!-- ralph:index:chapter_1 -->
@@ -385,16 +385,18 @@ Il narratore tace il nome dell’incendiario e vorrebbe poter dire quello della 
 ## Capitolo 16 — Conclusione. Quindici linee
 
 ### Termini canonici
-Auguste Comte, calendario positivista, festa universale dei morti, Pedro de Isla, Bartolomé de las Casas, Ordem e Progresso, rue Monsieur-le-Prince.
+
+Auguste Comte, *Calendrier positiviste*, Umanità, festa universale dei morti, rue Monsieur-le-Prince. Filippo II, Giuliano, Bonaparte, abbé de l’Épée, Lagrange, Dunoyer. Pedro de Isla, Lucayos, Hispaniola, Puerto de Plata, Bartolomé de las Casas. Miguel Lemos, Raimundo Teixeira Mendes, *Ordem e Progresso*, Kodak.
 
 ### Claim centrali
-- C01–C05, C07–C08, C11–C18. Sette dei quindici nella tavola, il posto di Newton, i reclami e la fine della riprovazione.
-- C25, C95, C55–C56, C58–C60, C62. Il governo dei morti e la volontà dei vivi nelle letture di Colombo, Newton, Bonaparte e Marx.
-- C74–C75, C91–C94. Deportazioni dalle Bahamas, spedizione di Pedro de Isla e undici persone viste da Las Casas.
-- C27–C29, C32, C35–C39, C41, C44. Morte di Comte, giudizi di Marx e Pasteur, motto sulla bandiera brasiliana.
-- C50–C52. Progetto del Maryland e contabilità Kodak su tredici periodi.
-- C19–C23, C42. Festa fuori settimana, confini dell’Umanità e annuncio parigino del 1904.
+
+- C01–C05, C07–C08, C11–C18. Tredici mesi, sette dei quindici, domeniche e feriali, vivi ammessi, grazia a Filippo II e abolizione della riprovazione.
+- C25, C95, C55–C56, C58–C60, C62, C64, C66. Il governo dei morti e la volontà dei vivi; autorità invocate, contestate o subite.
+- C72, C78, C74–C75, C91–C94. Il nome America, il debito incerto del singolo paziente, le razzie e gli undici visti da Las Casas.
+- C27–C29, C44, C32, C35–C39, C41. La morte di Comte, i giudizi di Marx e Pasteur, il motto sulla bandiera brasiliana.
+- C50–C52, C19–C23, C42. I periodi contabili della Kodak, il giorno fuori settimana e la festa annunciata per il 31 dicembre 1904.
 
 ### Posizioni narrative prese
-Il narratore confronta i suoi quindici con i nomi di Comte. Le correzioni dei vivi attraversano il racconto. Le deportazioni dopo la morte di Colombo hanno responsabili propri. Il confronto con la Kodak lascia aperta la questione della trasmissione dei tredici mesi. Il Capodanno futuro è un’invenzione del narratore che estende la festa a tutti.
+
+Il reclamo apre la conclusione e riapre la lista dell’introduzione. Il merito non assegna le domeniche. Le razzie successive alla morte di Colombo hanno responsabili propri. La Kodak offre un confronto, non una filiazione. Il programma parigino sposta la festa; il veglione futuro la reinventa per chi sta accanto.
 <!-- /ralph:index:chapter_16 -->

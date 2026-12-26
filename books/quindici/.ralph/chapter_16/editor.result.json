@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "chapter": "16",
+  "phase": "editor",
+  "input_sha256": "1f7568700956ff4cb952dbb32439998467afd43add8e30697292b11f519d25d4",
+  "verdict": "PASS",
+  "factual_gates": {
+    "unsupported_claims": 0,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 0,
+    "misleading_attributions": 0,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 0
+  },
+  "nufs": [
+    {"id": "N1", "category": "factual", "score": 1, "note": "Comte, aprile 1849, tredici mesi di ventotto giorni, i sette presenti, gli assenti (Gesù, Gengis Khan, Marx, Pasteur) e i tre non ancora nati."},
+    {"id": "N2", "category": "factual", "score": 1, "note": "La signora fa graziare Filippo II; il positivista britannico fa abolire la cerimonia. Entrambi riletti nel registro; il primo anche nella scansione del Calendrier 1852."},
+    {"id": "N3", "category": "factual", "score": 1, "note": "Il motto finisce sulla bandiera brasiliana per proposta di Lemos e Teixeira Mendes; il taglio era di Comte, il decreto non lo nomina e il narratore mostra che decidono altri."},
+    {"id": "N4", "category": "factual", "score": 0.5, "note": "Tamerlano, Alessandro, America, morsi e la battuta di Marx coincidono con i capitoli e si capiscono da soli. Due scarti: «il loro argomento era uno solo» (il capitolo 11 dice che invocavano la storia, in nome di Marx) e «i nativi erano quasi finiti» (il capitolo 7 ne conta circa sessantamila nel 1508)."},
+    {"id": "N5", "category": "understanding", "score": 1, "note": "Nome usato a modo proprio: Colombo con Aristotele, il motto in Brasile. Nome che vincola: il titolo di khan. Conseguenza che nessun nome aggiusta: le isole vuotate e gli undici."},
+    {"id": "N6", "category": "understanding", "score": 1, "note": "Colombo, Newton, Bonaparte e Marx si rivolgono ad altri dell'elenco; nessuna classifica, e Lagrange mostra che il posto non misura il valore."},
+    {"id": "N7", "category": "understanding", "score": 1, "note": "Da Marx vivo con i suoi «marxisti» e dalla legge dei morti il lettore ricava chi userà un nome e chi comanda fra i due; il testo non lo trasforma in istruzione. Il salto a una persona di oggi resta al lettore."},
+    {"id": "N8", "category": "narrative", "score": null, "note": "Riuscito: la grazia a Filippo II, i compleanni sempre di martedì e il giorno per maledire tre persone fanno sorridere in prima pagina e si raccontano."},
+    {"id": "N9", "category": "narrative", "score": null, "note": "Riuscito: la chiusa al futuro porta una folla e un rumore, senza ricapitolare i quindici né spiegare il paradosso. «In quattro, insomma» riassume una sola sezione."}
+  ],
+  "notes": [
+    "P1, P12-13: «Così il giorno andò all'abate». Nel Calendrier 1852 (pp. 27 e tavole) l'abbé de l'Épée prende il posto di Fléchier come sostituto di Vincenzo de' Paoli, non un giorno suo. Minimo: «Così il posto andò all'abate». Non è nel registro né nella review adversarial.",
+    "P1, P26: «il loro argomento era uno solo» (A-01). Minimo: «il loro argomento più forte era questo».",
+    "P1, «Era il motto di Comte, o meglio la prima parte»: nella formula intera, citata subito dopo, ordine e progresso vengono dopo l'amore. Minimo: «o meglio una metà».",
+    "P1, P30: «i nativi erano quasi finiti» (A-06, e scarto con il capitolo 7). Minimo: «i nativi erano ogni giorno di meno».",
+    "P2: «Le isole dove Colombo era sbarcato nel 1492» comprende per il lettore anche Hispaniola, nominata subito dopo. Minimo: «Le prime isole dove Colombo era sbarcato».",
+    "P2: Dunoyer «negli anni bisestili» è la regola del 1854, nel 1852 era un anno su tre (A-03). La maledizione era per i primi quattro bisestili (A-04). «Con una lettera» per il Gran Khan (A-02). «Comprese le parole» per la bandiera (A-05). «Si era preso mezza Asia» prima del titolo (A-07).",
+    "P2, da aggiungere al registro: «questa volta Comte non dà spiegazioni» sulle donne (nessuna trovata nella scansione del 1852, ricerca su testo riconosciuto automaticamente) e «Aristotele gli aveva già fatto coraggio prima della partenza» (Las Casas, libro I, cap. XI, secondo la review adversarial).",
+    "P3: «per sempre» sui morti al loro posto contrasta con il calendario dichiarato provvisorio; si legge come ironia.",
+    "Verificato sulla scansione: il programma della Revue occidentale per il 31 dicembre è seguito da quello del 1° gennaio 1905, quindi è proprio il 1904 bisestile.",
+    "Varietà, solo avvisi: apertura su una pretesa bizzarra di un personaggio minore, come nel capitolo 9; «Si può pensare alle scale» è vicino al «Possiamo immaginarcelo» del capitolo 7; «non risulta» due volte qui e presente in molti capitoli; la scena immaginata in chiusa ricorre (2, 8), ma qui è la sola al futuro."
+  ]
+}
