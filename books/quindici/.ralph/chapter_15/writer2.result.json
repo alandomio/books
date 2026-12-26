@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "chapter": "15",
+  "phase": "writer2",
+  "input_sha256": "728e1901b8ea281b532f009cddc39a903755665cfd4c3d4483a7e936f5bf6808",
+  "verdict": "DONE",
+  "cuts": [
+    {
+      "quote": "e per primo",
+      "reason": "La precedenza di Church è già detta nella prima sezione, due volte: che aveva già stampato e che era arrivato per primo. Qui il punto è un altro, che a Church bisognava credere e l'impiegato lo si vedeva lavorare.",
+      "loss": "Un richiamo alla precedenza proprio nel momento in cui Gödel preferisce Turing."
+    },
+    {
+      "quote": "e di lì a poco avrebbe diretto",
+      "reason": "Il passaggio della sezione ad Alexander è raccontato due sezioni dopo, nel momento in cui avviene, quando Turing parte per l'America.",
+      "loss": "L'anticipo del ruolo di Alexander mentre firma la lettera a Churchill."
+    },
+    {
+      "quote": "Aveva scritto il saggio più acuto",
+      "reason": "Commenta ciò che la scena ha appena mostrato (la descrizione falsa smascherata), mette una battuta a spese di Turing nel momento in cui è perduto e usa un superlativo di classifica detto sul serio. Resta «Resistette pochissimo».",
+      "loss": "Il collegamento esplicito fra la falsa descrizione e il gioco del saggio, che il lettore ora deve fare da sé."
+    },
+    {
+      "quote": "Raccontò di quella volta che",
+      "reason": "Ripete senza nessun particolare le corse alle riunioni già raccontate con distanza e destinazione; la bicicletta basta a dare il ritratto di Newman e la frase sulla guerra segue meglio.",
+      "loss": "La notizia che anche Newman ricordò Turing che arrivava di corsa."
+    }
+  ]
+}

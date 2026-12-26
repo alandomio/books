@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "chapter": "15",
+  "phase": "editorial_check",
+  "input_sha256": "fceca00f432b0f80a9e52d47967b69b9208c68708b7329f42264ea4f347e9b49",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 2,
+  "findings_by_class": {
+    "manuscript_error": 0,
+    "dossier_misreading": 2,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C07: Turing 1936 (PDF) e schede AMT/K/1/41 e K/1/42, aperti: appendice del 28 agosto, ancora in viaggio il 28 settembre; conferma P108",
+    "C17: Copeland (SEP), aperto: Post presentò il saggio nell'ottobre del 1936, circa cinque mesi dopo Turing; conferma P14",
+    "C22: lettera del 1° gennaio 1937, letta sulla scansione: conferenza scadente, dopo ne ridevano tutti; conferma P15",
+    "C65, C159: intervista a Ruth Bourne, aperta: fermate controllate, libro del 1974; conferma P50 e P101",
+    "C78, C79: Irish Times, 20 maggio 1997, aperto: conferma P54 e P55",
+    "C98, C100: Hodges, Scrapbook, e Computer 50, aperti: a Teddington nulla costruito nel 1947 e 1948, Manchester il 21 giugno 1948; conferma P63",
+    "C108: Turing 1950 (PDF), aperto: «decide wrongly as often»; conferma P67",
+    "C126: Copeland, Crime and Punishment, copia d'archivio, aperto: la frase è del difensore di Turing; conferma P84",
+    "C131: lettera a Hall del 17 aprile 1952, trascrizione aperta: conferma P87",
+    "C157: voce Wikipedia su Winterbotham, aperta: il libro rivelò Ultra e la lettura di Enigma; conferma P101"
+  ],
+  "inaccessible_sources": [
+    "C08: lettera di Newman a Church, 31 maggio 1936, e Hodges 1983, non aperti; la voce di Hodges (SEP) cita solo «a confirmed solitary»"
+  ],
+  "invalidated_claims": [],
+  "locked_findings": {},
+  "findings": []
+}

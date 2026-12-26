@@ -1,0 +1,273 @@
+{
+ "schema_version": 1,
+ "chapter": "15",
+ "phase": "book_light",
+ "input_sha256": "4fd9c0093cf3d46f737e016d34b471db826bd2aa948c10f346d59447482e954b",
+ "verdict": "PASS",
+ "repetitions": [
+  {
+   "kind": "opening",
+   "other_chapter": "13",
+   "justified": true,
+   "justification": "La prima frase fa paragrafo da sola e racconta un guasto: «Il bullone cedette mentre lo stringevano.»; qui «L'uomo che doveva presentare a Parigi la scoperta di Alan Turing era andato in Cina.» Fra il 13 e il 15 c'è il 14, che comincia dentro un paragrafo. Il guasto è di un altro tipo, un viaggio e una lettera persa, e porta il motivo della posta, che regge tutta la sezione. La riga da sola fa arrivare insieme il nome e la cattiva fortuna. È il quinto capitolo che comincia così: basta. (Anche con: 2, 3, 9.)"
+  },
+  {
+   "kind": "opening",
+   "other_chapter": "12",
+   "justified": true,
+   "justification": "L'attacco che sorride, come nei cinque capitoli dall'8 al 12. La voce 12 del registro chiedeva un altro tono per quelli dopo. Il 13 e il 14 aprono in un altro modo, e la fila è già interrotta. Qui il sorriso ha un compito: il lettore deve affezionarsi a Turing prima di vederlo in tribunale. E non si ride di lui, si ride della posta. (Anche con: 8, 9, 10, 11.)"
+  },
+  {
+   "kind": "opening",
+   "other_chapter": "6",
+   "justified": true,
+   "justification": "Si comincia da una cosa che non si trova: i pezzi della pressa di un morto; qui un uomo che è in Cina e una lettera persa. Nel 6 la ricerca è la storia della prima sezione, e dietro c'è un segreto da nascondere. Qui dura tre frasi ed è un contrattempo. Serve a far arrivare l'altra posta, quella che funziona, con dentro il testo di Church."
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "8",
+   "justified": true,
+   "justification": "La scoperta doppia, con un secondo inventore: Newton e Leibniz; qui Church e Turing. È la storia di Newton rovesciata. Là «i secondi inventori non hanno diritti», e il primo si scrive da solo la sentenza. Qui il secondo confronta i testi, nomina l'altro alla seconda pagina e pubblica. In mezza sezione è finita, senza una lite. Il testo non accosta i due casi, e fa bene."
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "5",
+   "justified": true,
+   "justification": "Un rivale vero nel controfattuale: Deng Xi, Teuda, Jamukha, Waldvogel; qui Church. La voce 5 del registro chiedeva di non aggiungerne un quinto. Negli altri il confronto lo porta il narratore. Qui è il fatto che apre la storia: è il protagonista a ricevere per posta la prova di poter essere sostituito, e pubblica lo stesso (REG-95, delegata alla redazione). Dopo la prima sezione Church sparisce. (Anche con: 1, 3, 6.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "10",
+   "justified": true,
+   "justification": "Il lavoro va avanti senza di lui: la poltrona vuota, e «gli articoli andavano avanti»; qui «La sezione passò ad Alexander, e andò avanti.» Nel 10 l'assenza serve a misurare quanto contasse lui. Qui sono due mezze frasi, messe dove cadono nei fatti, e dicono quello che il capitolo deve dire: l'opera era di molti. A Manchester, alla fine, la macchina che aveva immaginato è già accesa quando lui arriva. (Anche con: 8, 14.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "6",
+   "justified": true,
+   "justification": "Un segreto che passa di mano: quello che Gutenberg vende ai soci; qui quello che i polacchi consegnano nel bosco. La voce 6 chiedeva un altro filo, e c'è. Là il segreto è una merce, e chi lo ha si fa pagare. I polacchi lo regalano, perché la guerra sta per arrivare a casa loro. Da lì in poi è un obbligo, e pesa su chi lo tiene."
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "14",
+   "justified": true,
+   "justification": "Il protagonista esce di scena per una sezione intera: Józefów e la cantina di Varsavia; qui «Il ragazzo della mensa» e quasi tutta «Qui Norvegia». Il disegno è lo stesso in due capitoli di fila, il senso no. Hitler sparisce perché gli altri fanno quello che voleva lui. Turing sparisce perché il suo lavoro dipende da persone che non lo hanno mai visto. È il titolo del capitolo. (Anche con: 6.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "13",
+   "justified": true,
+   "justification": "La sezione più corta è quella dove la voce non scherza: «La casa di Dahlem»; qui «Il ragazzo della mensa», 205 parole. Il 14 aveva interrotto la fila. Qui la brevità è quella della scena: due uomini dentro uno scafo che affonda, un ragazzo che li aspetta fuori. E non è il punto più freddo del capitolo, che sono i rapporti della polizia tedesca e poi Knutsford. È comunque il nono capitolo con questa forma. (Anche con: 2, 5, 7, 8, 10, 11, 12.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "13",
+   "justified": true,
+   "justification": "Uno scienziato al servizio di un paese in guerra: Haber a Ypres; qui Turing a Bletchley. Haber propone l'arma e ne ha una promozione. Turing lavora dove ognuno conosce un pezzo, e di quello che ha fatto non può parlare. Il testo non conta le vite salvate e non accosta i due uomini."
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "13",
+   "justified": true,
+   "justification": "Una donna con gli stessi studi, messa da parte: Clara Immerwahr, dottore in chimica; qui Joan Clarke, matematica, promossa linguista. Clara è una tragedia, e torna in più sezioni. Joan scherza per prima, su un questionario: «Grado: linguista. Lingue: nessuna!». Ha un paragrafo solo, che resta commedia finché può e si chiude in tre parole, «Poi non più.»"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "13",
+   "justified": true,
+   "justification": "Una morte su cui si discute ancora, scoperta da qualcuno di casa: Clara Haber, trovata dal figlio; qui Turing, trovato dalla signora Clayton. La voce 13 chiedeva che il dubbio non tornasse uguale. Per Clara il fatto è certo e si discute il motivo. Qui si discute il fatto, in un paragrafo, con una risposta sola: «Una prova che decida non c'è.» La mela manca. Poi la sezione passa a chi scrive di lui. (Anche con: 12.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "10",
+   "justified": true,
+   "justification": "Un tribunale: il processo di notte a Vincennes, Chaloner, Trapp; qui Knutsford. E un uomo dello Stato che perde il posto, come il giudice Kreyssig nel 14. A Vincennes il verdetto è pronto prima, Chaloner supplica chi lo accusa, Trapp è giudicato per un'altra cosa. Qui ognuno dice la verità sulla propria parte, compreso l'imputato, e non basta. È il culmine del capitolo, e lo impone la vita di Turing. (Anche con: 8, 14.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "11",
+   "justified": true,
+   "justification": "Agenti in casa e un inventario: la stanza di Dean Street; qui gli orologi, i rasoi, le posate da pesce. La voce 11 avvertiva. Là l'agente descrive quello che c'è, e la casa fa ridere e poi pena. Qui l'elenco è di quello che manca, dura una riga, e gli agenti vengono per l'uomo. Senza il furto il processo non si capisce."
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "11",
+   "justified": true,
+   "justification": "Chi sorveglia scrive rapporti e non vede la cosa principale, quasi con la stessa battuta in fondo al paragrafo: «Delle carte sul tavolo, che cosa ci fosse scritto, l'agente non dice.»; qui «Che quell'uomo dei conti avesse aperto Enigma non lo capì.» Il piano non lo segnalava. Il sorvegliato dell'11 sta scrivendo un libro che l'agente ha sotto gli occhi. Rejewski è uno che leggeva la posta di tutti, e adesso qualcuno legge la sua senza capire chi è. È il motivo del capitolo, la casella e il foglio, applicato alla polizia. La cadenza però si può cambiare: L2."
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "14",
+   "justified": true,
+   "justification": "Una lettera d'ufficio mandata in alto per avere personale: Lohse «scrisse a Berlino con un problema d'ufficio», perché «la manodopera gli serviva»; qui i quattro che scrivono a Churchill per delle impiegate di terzo livello. Il piano non lo segnalava. È l'eco più dura fra i due capitoli, ed è rovesciata. A Lohse, dopo un mese, rispondono che «Della manodopera non bisognava tenere conto.»; ai quattro, il giorno dopo, di dare loro «tutto quello che vogliono». Le due lettere sono documenti, e nessuna parola le collega. Va lasciata così, senza sottolinearla."
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "14",
+   "justified": true,
+   "justification": "Il dopoguerra di chi può raccontare e di chi no: «La guerra, intanto, trovò chi la raccontasse.»; qui «La guerra finì, e a tutti fu ricordato che non era successo niente.» Le due frasi si rispondono a un capitolo di distanza, ed è un bene. Halder ha perso, e per anni racconta la guerra a modo suo. Flowers, Rejewski e Turing l'hanno vinta e devono tacere. La stessa stagione vista da due parti, con due battute diverse."
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "8",
+   "justified": true,
+   "justification": "Un tratto di penna su parole già scritte: Newton che «Tirò una riga sull'illustrissimo, e un'altra su Hooke»; qui la madre sulla lettera di Alexander. Con l'8 anche le parole: «Newton conservò la lettera»; «La signora Turing conservò la lettera.» Newton cancella un rivale. Qui cancella chi gli voleva più bene, su righe che lo lodano, e la lettera la tiene lo stesso. Dopo settant'anni quelle righe si rileggono, e negli altri non succede. Il verbo in comune è di servizio. (Anche con: 10.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "8",
+   "justified": true,
+   "justification": "Donne che fanno i calcoli per un'impresa con il nome di un uomo: Lepaute e la cometa; qui le ragazze delle bombe e Joan Clarke. La voce 8 lo segnalava. Lepaute sa che cosa sta calcolando, e il torto è un nome tolto da un libro. A Ruth non dicono a che cosa serva la sua telefonata. È l'impiegato della prima sezione visto da dentro."
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "12",
+   "justified": true,
+   "justification": "Il racconto fatto molti anni dopo: Adrien Loir e i due conigli, «Mezzo secolo più tardi»; qui Ruth Bourne nel 2015. La voce 12 chiedeva di non rifare la contesa fra il testimone tardo e la carta firmata. Qui non c'è contesa, perché nessuna carta smentisce Ruth. La nota dice quando parlò, e il testo aggiunge «o così lei lo ricordava» dove serve."
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "5",
+   "justified": true,
+   "justification": "Il lavoro di molti messo sul conto di uno, quasi con le stesse parole: «si mette in conto al nonno il lavoro dei nipoti» (5); «Da morto risultò che aveva fatto tutto da solo.» (14); qui «mettere tutto in conto a uno solo». È la funzione che BOOK_ARCHITECTURE.md dà a questo capitolo, e una volta va detta. Arriva dopo nove sezioni passate a conoscere gli altri, e la frase accanto la mostra: una signora che a Bletchley c'era davvero gli attribuisce la macchina di Flowers. Le parole si possono allontanare dal 5: L4. (Anche con: 9, 14.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "9",
+   "justified": true,
+   "justification": "Gli onori in fila, dopo la morte: il monumento, l'unità di misura; qui il premio, la grazia, la legge, la banconota. È l'andamento di quasi tutto il libro. Qui la fama nasce due volte, prima dall'articolo e poi dalla guerra, e fra le due c'è un segreto. A dirlo è una cucina, con un marito che pensa al tè. (Anche con: 1, 5, 8, 13.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "11",
+   "justified": true,
+   "justification": "Carte che per anni nessuno vuole: i fogli di economia di Marx, «che nessuno aveva mai portato in fondo»; qui le cento pagine di Rejewski, «Per anni non interessarono a nessuno.» Il piano non lo segnalava. Nell'11 è la chiusa, e a rinunciare sono gli eredi delle idee. Qui è una riga in mezzo a un paragrafo, e chi ha scritto quelle pagine è vivo, in pensione, e il suo segreto non è ancora uscito. Il lettore pensa a lui e non alle carte. (Anche con: 8.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "14",
+   "justified": true,
+   "justification": "Il silenzio con l'argomento in testa, in fondo al paragrafo: «Degli ebrei non aveva detto una parola.»; «Di Józefów, in aula, non si parlò.» Qui quattro volte: «Che cosa avessero tirato fuori da quello scafo, la gazzetta non lo diceva.»; «Che le vittime erano ebree non lo disse.»; «Che quell'uomo dei conti avesse aperto Enigma non lo capì.»; «Che cosa avesse fatto in quei sei anni, non lo disse.» Al limite: è la somiglianza più debole fra quelle ammesse. Regge perché una storia di segreti non si racconta senza qualcuno che tace, e la voce 8 lo prevedeva, «Il silenzio là è un obbligo». E le quattro righe non dicono la stessa cosa: la gazzetta e Newman sanno e obbediscono a un ordine, la polizia polacca guarda e non vede, Churchill sceglie. Sono tre risposte alla domanda del capitolo, chi vede il foglio intero. Il piano escludeva la forma con «Di» in testa, e alla lettera è rispettato; la cadenza con «Che» però è la stessa. Due delle quattro si possono variare senza perdere niente: L1 e L2. (Anche con: 3, 4, 6, 11, 12.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "11",
+   "justified": true,
+   "justification": "Un documento che non dà il motivo: «Quale, la lettera non lo dice.»; «Il verbale non dice chi ce l'avesse rimessa.»; qui i verbali degli informatici. La formula non c'è più. La frase afferma, «Il motivo della scelta rimase fuori dai verbali.», come chiedevano le voci 6, 10 e 11. Resta il fatto, che va detto: non si sa perché scelsero Turing, e la guerra non poteva entrarci. (Anche con: 6, 10.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "8",
+   "justified": true,
+   "justification": "Il nome che manca da una pagina: Lepaute, «Nel libro il suo nome non c'era.»; qui «Mancava il ragazzo della mensa.» La voce 10 lo dava per consumato. Qui il lettore Tommy Brown lo conosce già, con la sua età e la bugia per imbarcarsi, e riconosce l'assenza senza spiegazioni. A saltarlo non è un rivale ma un giornalino per ragazzi, che del resto sa quasi tutto. (Anche con: 6, 10.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "11",
+   "justified": true,
+   "justification": "Il paragrafo che finisce su una negazione o un'assenza. Con un conto largo, uguale per tutti: 30 su 96 qui, 22 su 63 nell'11, 21 su 67 nel 9, 22 su 84 nel 14. In «Una targa sulla porta» sono i primi quattro di fila. È un'abitudine del libro, e la quota è nella media. Qui ha più ragione che altrove, perché quasi tutti hanno qualcosa che non sanno o non possono dire. I quattro di fila sono quattro persone che la guerra ha lasciato senza parola; si sentono, e L2 li interrompe. (Anche con: 6, 9, 14.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "14",
+   "justified": true,
+   "justification": "Persone che tornano con un altro peso: Gürtner, Halder; qui Newman, Rejewski, Alexander, Flowers, Ruth, Tommy Brown. Nel 14 tornano con un grado più alto, e fa paura. Qui tornano per dire la loro parte di verità o per non poterla dire. È il modo in cui un capitolo su molti resta un racconto solo. (Anche con: 10.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "14",
+   "justified": true,
+   "justification": "Una cosa sepolta e poi cercata: le casse di Varsavia; qui l'argento di Shenley. La voce 14 chiedeva i lingotti lontani dall'inizio e dalla chiusa. Lo sono: due frasi nella terza sezione, senza uno scavo raccontato. L'esito è opposto, perché non si trova niente, e fa ridere. (Anche con: 11.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "14",
+   "justified": true,
+   "justification": "Due cose accostate senza commento: più volte lo stesso giorno, nel 14; qui il furto e il processo nella stessa sessione e sulla stessa pagina di giornale. Nel 14 l'accostamento accusa. Qui è una beffa che i documenti offrono da soli, e il testo si limita a dire chi viene prima e chi dopo. Capita una volta."
+  },
+  {
+   "kind": "device",
+   "other_chapter": "2",
+   "justified": true,
+   "justification": "La risposta giusta scartata da chi ne sapeva di più: Aristotele e i pescatori; qui Knox e l'ordine alfabetico. Aristotele trova un ragionamento per avere torto, e il torto dura secoli. Knox l'aveva pensata anche lui e l'aveva giudicata troppo stupida: si infuria, poi scrive un biglietto di ringraziamento. Ci sono tredici capitoli in mezzo."
+  },
+  {
+   "kind": "device",
+   "other_chapter": "10",
+   "justified": true,
+   "justification": "L'età corretta per un vantaggio: quella degli sposi nell'atto di nozze; qui Tommy Brown, che «aveva mentito sull'età». Nel 10 fa sorridere, e torna più avanti come un conto. Qui è mezza frase, in una sezione dove non si scherza, e dice quanto era giovane chi teneva i libretti all'asciutto."
+  },
+  {
+   "kind": "explanation",
+   "other_chapter": "11",
+   "justified": true,
+   "justification": "Un'idea astratta spiegata con una persona al lavoro: nel 10 un campo e tre figli; qui l'impiegato con la matita e la carta a quadretti. Negli altri l'esempio lo porta il narratore. Questo è di Turing, sta nel suo articolo, ed è la cosa che lo distingue da Church. Poi diventa la figura di tutto il capitolo. (Anche con: 1, 9, 10.)"
+  },
+  {
+   "kind": "explanation",
+   "other_chapter": "14",
+   "justified": true,
+   "justification": "Le uccisioni a est nell'estate del 1941, a un capitolo di distanza. Nel 14 «al centro tornavano i rapporti, con le cifre»; qui i messaggi della polizia tedesca «erano rapporti di servizio, con le cifre». Non sono spiegate due volte. Nel 14 si vede chi decide e chi spara. Qui si vede che quei rapporti, mentre viaggiavano, qualcuno in Inghilterra li leggeva. Le tre parole uguali, «con le cifre», fanno da ponte e vanno lasciate. Serve alla domanda del capitolo: che cosa succede a chi una parte del foglio la vede. Sono due paragrafi senza una battuta."
+  },
+  {
+   "kind": "metaphor",
+   "other_chapter": "10",
+   "justified": true,
+   "justification": "Il foglio: i testi dettati e copiati del 10, la carta con l'aquila del 14; qui la carta a quadretti, lo schema delle bombe, la lettera a Churchill. Nel 10 e nel 14 un foglio comanda. Qui è quello che nessuno vede intero, e la casella è la parte di ciascuno. L'immagine è di Turing, e il testo la dice una volta sola: «Del foglio intero non sa niente». (Anche con: 14.)"
+  },
+  {
+   "kind": "metaphor",
+   "other_chapter": "9",
+   "justified": true,
+   "justification": "Un oggetto che torna e cambia senso: il bollitore; qui il biglietto, che è le istruzioni dell'impiegato, il grazie di Knox, le cinquanta sterline. Il testo non lo fa notare. Le cinquanta sterline sono anche il valore della refurtiva, più dieci scellini, e la cauzione: cifre dei documenti, mai collegate. Così deve restare. (Anche con: 5, 7.)"
+  },
+  {
+   "kind": "metaphor",
+   "other_chapter": "9",
+   "justified": true,
+   "justification": "James Watt e il suo socio, sulla banconota di prima. La voce 9 l'aveva lasciata libera proprio per questo capitolo. Sono due righe, e dicono la differenza: «Su quello di prima erano in due, James Watt e il suo socio. Turing è da solo.»"
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "9",
+   "justified": true,
+   "justification": "La più vicina fra le chiuse. Lo stesso percorso nell'ultima sezione: gli onori, il nome, un oggetto di tutti i giorni. Là la parola sotto il bollitore, qui la faccia sul biglietto. Eco voluta dal piano, e distinta. La voce 9 l'ammetteva a una condizione, «conti il gesto della macchina e non la faccia», ed è rispettata. Là una persona cerca un'etichetta; qui una macchina esamina un uomo senza sapere chi sia, come l'impiegato della prima sezione. Il testo non lo dice. Le due chiuse vanno rilette insieme nella revisione globale."
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "13",
+   "justified": true,
+   "justification": "La chiusa che arriva a oggi: il contadino e i proiettili, la statua, il cosmonauta, il bollitore. La voce 9 chiedeva di non farne una quinta. Il 14 si ferma nel 1946 e separa questa da quella del 13. Qui di oggi c'è una cassa automatica, cioè una macchina con le istruzioni nella memoria, quella che Turing aveva immaginato. Nessun altro capitolo ha una ragione così per arrivare al presente. È la quinta, e deve restare l'ultima. (Anche con: 1, 5, 9.)"
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "10",
+   "justified": true,
+   "justification": "L'ultima frase lunga, 52 parole, con un'azione in corso. La voce 10 diceva basta, e il piano chiedeva un respiro medio. Mancano l'orbita, la scena immaginata e la gente che fa conti. La frase segue la macchina una casella dopo l'altra, quindi la lunghezza imita la cosa, e finisce su parole corte, «lo prende per buono». Si può comunque dividere in due: L3. (Anche con: 5, 8.)"
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "1",
+   "justified": true,
+   "justification": "L'immagine dell'inizio che torna nell'ultimo paragrafo: nell'1 il cane senza casa; qui la macchina che guarda un pezzetto per volta, come l'impiegato del 1936. Nell'1 il testo richiama l'immagine per nome. Qui tace, e chi non la riconosce legge lo stesso una buona scena. Non è neppure la scena d'apertura, che era una lettera persa. (Anche con: 2, 7.)"
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "6",
+   "justified": true,
+   "justification": "Un controllo che va a buon fine: il giurista con gli attrezzi di Gutenberg, «Non mancava niente.»; qui la macchina, «se tutto corrisponde, lo prende per buono». Il piano non lo segnalava. Il giurista controlla le cose di un morto e chiude la sua vita. La macchina controlla una faccia e non chiude niente: può approvare Turing soltanto perché non sa chi è. Il lettore ricorda chi, a Knutsford, sapeva e non lo ha preso per buono. Nove capitoli in mezzo."
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "4",
+   "justified": true,
+   "justification": "Si finisce sul denaro: il califfo che «tolse le figure dalle sue monete d'oro»; qui un biglietto da cinquanta sterline. Nel 4 dalle monete si toglie una figura e resta la scrittura. Qui sul biglietto una figura si mette. Nel 4 il denaro porta una fede, qui una macchina lo legge. Undici capitoli in mezzo, nessuna parola uguale."
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "12",
+   "justified": true,
+   "justification": "In fondo c'è qualcuno al lavoro, in un gesto di tutti i giorni: il custode con le api; qui il biglietto infilato nella cassa. La voce 12 chiedeva di non rifarlo. Al lavoro, qui, c'è una macchina. Della persona che paga non si dice niente. È il rovescio della prima sezione, dove a lavorare era un uomo e si chiamava computer. (Anche con: 2, 10, 13.)"
+  }
+ ]
+}

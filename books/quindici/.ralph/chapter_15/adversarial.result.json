@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "chapter": "15",
+  "phase": "adversarial",
+  "input_sha256": "7396e1addc9779e5351a4e298a7dc36c10407b87c793665092c392f099abd834",
+  "verdict": "BLOCKING",
+  "blocking": 1,
+  "advisory": 3,
+  "findings_by_class": {
+    "manuscript_error": 2,
+    "dossier_misreading": 2,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 0
+  },
+  "sources_checked": [
+    "C01, C02: lettera di Turing del 29 maggio 1936, scansione AMT/K/1/40: conferma",
+    "C04, C76, C106, C107, C152, C178: Newman 1955, PDF: conferma",
+    "C05-C07, C10-C13, C15, C16: On Computable Numbers, PDF: conferma; il capitolo ricava male luogo e mese dell'appendice",
+    "C18, C19: Copeland, Stanford Encyclopedia: conferma",
+    "C22: lettera del 1 gennaio 1937, scansione AMT/K/1/51: la conferenza di Birkhoff era scadente e ne risero dopo; il claim è monco",
+    "C23, C24: lettere AMT/K/1/56 e K/1/48, scansioni: confermano",
+    "C32, C35, C37: Welchman 1986, PDF: conferma",
+    "C41-C44: opuscolo IPN su Rejewski, in polacco: conferma",
+    "C46-C50: rapporto di Alexander, trascrizione: conferma",
+    "C51-C53: Mahon 1945, trascrizione: conferma",
+    "C57-C60: lettera a Churchill e risposta, trascrizioni: conferma",
+    "C64-C67, C159, C175-C177: intervista a Ruth Bourne, PDF: conferma",
+    "C78: Irish Times 20 maggio 1997 e Hanyok: conferma le due cifre",
+    "C79: Irish Times e JTA: le cifre sono «evidence of a policy», non registrate come tale; smentisce il registro",
+    "C80: Hanyok, pp. 48-49: conferma",
+    "C81-C85, C90: National Museums Scotland, copia d'archivio: conferma",
+    "C91, C93, C94: Copeland, Colossus: conferma",
+    "C100, C101: Computer 50, Manchester: conferma",
+    "C108, C110: Turing 1950, PDF: conferma",
+    "C115-C118, C123, C124, C134-C136, C139: Leavitt 2026, copia d'archivio: conferma",
+    "C119, C131, C137, C179: lettere trascritte da Swinton: confermano",
+    "C125, C126, C130, C138: Copeland, Crime and Punishment: conferma",
+    "C127: profilo GCHQ 2019: conferma",
+    "C140, C142, C145: deposizioni e referto AMT/K/6, scansioni: confermano",
+    "C148, C149: BBC 2012: conferma",
+    "C155: Vardi 2017, copia d'archivio: conferma",
+    "C164, C167, C168: Ministry of Justice e Hansard: confermano",
+    "C169, C170, C180-C182: Bank of England e brevetto US 6142284: confermano"
+  ],
+  "inaccessible_sources": [
+    "C08, C09: lettera di Newman a Church e Hodges 1983 non aperti; letta solo una trascrizione in rete",
+    "C118, C123, C125, C134: giornale locale del 1952 non visto; letto in Leavitt e Copeland",
+    "C114: dattiloscritto della trasmissione non letto; frase letta in Leavitt",
+    "C124, C133: fotografia del registro delle condanne non trascritta",
+    "C78, C79: documenti del 1941 non visti; letti in Irish Times, JTA e Hanyok",
+    "C85: London Gazette non accessibile; letta nel museo scozzese",
+    "C91: General Report on Tunny non aperto; citato da Copeland",
+    "C29, C31, C37: articolo di Rejewski del 1980 non aperto"
+  ],
+  "invalidated_claims": [
+    {
+      "claim_id": "C79",
+      "reason": "Il documento citato dall'Irish Times dice che le cifre sono «no less conclusive as evidence of a policy of savage intimidation, if not of ultimate extermination»: sono la prova di quella politica. Il registro dice che gli analisti registrarono le uccisioni come quella politica."
+    }
+  ],
+  "findings": [
+    {
+      "id": "B-01",
+      "kind": "FACT",
+      "severity": "P0",
+      "class": "dossier_misreading",
+      "claim_ids": [
+        "C79"
+      ],
+      "paragraphs": [
+        "P55"
+      ],
+      "quote": "Bastava registrarle, scrissero, come «una politica di intimidazione selvaggia, se non addirittura di sterminio».",
+      "problem": "Gli analisti non scrissero che bastava registrare le uccisioni sotto quella formula. Scrissero che le cifre, pur tolte dal riassunto, erano prova conclusiva di quella politica (Irish Times, 20 maggio 1997; JTA). La frase rovescia il senso della fonte e il giudizio su chi la scrisse.",
+      "fix": "Restavano la prova, scrissero, di «una politica di intimidazione selvaggia, se non addirittura di sterminio». In C79: «le cifre restano la prova di» al posto di «la registrarono come»."
+    }
+  ]
+}

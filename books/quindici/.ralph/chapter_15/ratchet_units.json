@@ -1,0 +1,38 @@
+{
+  "iteration": 1,
+  "units": [
+    {
+      "unit": "U1",
+      "findings": [
+        {
+          "id": "B-01",
+          "class": "dossier_misreading",
+          "claim_ids": [
+            "C79"
+          ],
+          "quote": "Bastava registrarle, scrissero, come «una politica di intimidazione selvaggia, se non addirittura di sterminio».",
+          "problem": "Gli analisti non scrissero che bastava registrare le uccisioni sotto quella formula. Scrissero che le cifre, pur tolte dal riassunto, erano prova conclusiva di quella politica (Irish Times, 20 maggio 1997; JTA). La frase rovescia il senso della fonte e il giudizio su chi la scrisse.",
+          "fix": "Restavano la prova, scrissero, di «una politica di intimidazione selvaggia, se non addirittura di sterminio». In C79: «le cifre restano la prova di» al posto di «la registrarono come».",
+          "review_section": "### B-01 — P55\n- **Citazione:** «Bastava registrarle, scrissero, come «una politica di intimidazione selvaggia, se non addirittura di sterminio».»\n- **Tipo:** FACT. **Gravità:** P0. **Classe:** `dossier_misreading`. **Claim:** C79.\n- **Prova.** L'*Irish Times* trascrive il documento: «the execution of `Jews' is so recurrent a feature of these reports that the figures have been omitted from the daily transcripts. Whether all those executed as `Jews' are indeed such is of course doubtful, but the figures are no less conclusive as evidence of a policy of savage intimidation, if not of ultimate extermination». La JTA cita lo stesso passo: «evidence of a policy of savage intimidation». Il registro ha trasformato «sono la prova di» in «la registrarono come», e il capitolo ne ha fatto una frase scritta da loro: «bastava registrarle».\n- **Certezza:** alta sul testo inglese, concorde in due giornali. Meno netta sulla gravità: un'altra nota di quei giorni, di Nigel de Grey (Hanyok), propone davvero di non riferire più «these butcheries», perché il fatto è ormai noto. Ma è un altro testo, e non dice che basti un'etichetta.\n- **Che cosa crede il lettore:** che davanti alle uccisioni gli analisti abbiano sostituito i numeri con una formula d'archivio. Avevano scritto il contrario: che quei numeri, da soli, provavano quella politica. Cambia il senso della fonte e il giudizio su chi la scrisse, nella riga che chiude la sezione.\n- **Intervento minimo:** «Restavano la prova, scrissero, di «una politica di intimidazione selvaggia, se non addirittura di sterminio».» In C79: «le cifre restano la prova di», al posto di «la registrarono come».\n- **Costo:** nessuno. Stessa lunghezza, stessa chiusa; si perde la freddezza d'ufficio, che non era loro.\n- **Esito:** (aperto)"
+        }
+      ],
+      "rejected_before": [],
+      "paragraphs": [
+        {
+          "id": "P55",
+          "current": "In settembre gli analisti avvertirono che nel riassunto quotidiano quelle cifre non le avrebbero più messe. Comparivano troppo spesso. Bastava registrarle, scrissero, come «una politica di intimidazione selvaggia, se non addirittura di sterminio».",
+          "proposed": "In settembre gli analisti avvertirono che nel riassunto quotidiano quelle cifre non le avrebbero più messe. Comparivano troppo spesso. Ma restavano la prova, scrissero, di «una politica di intimidazione selvaggia, se non addirittura di sterminio»."
+        }
+      ],
+      "context_before": {
+        "id": "P54",
+        "text": "Altri, a Bletchley, avevano visto fin troppo bene. Nell'estate del 1941, su un altro tavolo, si leggevano i messaggi radio della polizia tedesca, cifrati a mano. Venivano da est, dalle terre appena invase, ed erano rapporti di servizio, con le cifre. Un reparto comunicava di avere ucciso in un giorno 1.153 ebrei. Un altro, in agosto, 3.274 fra «partigiani ed ebrei bolscevichi». Il 24 di quel mese Churchill parlò dei massacri alla radio. Che le vittime erano ebree non lo disse."
+      },
+      "context_after": {
+        "id": "P56",
+        "text": "## Una targa sulla porta"
+      }
+    }
+  ],
+  "notes_dropped": []
+}

@@ -1,0 +1,625 @@
+{
+  "schema_version": 1,
+  "status": "converged",
+  "base_chapter": "6d02bedf6f2d684d758fb18a9e8958a941104f88ddece50abb1f8b3052a9577b",
+  "chapter_sha": "c9f68d91ede708bc8972f5d8c2c1e15b259231492f32976833ac1f63f2357c42",
+  "review_at": "2026-12-26T00:26:16+0100",
+  "started": "2026-12-26T00:26:16+0100",
+  "review": "adversarial",
+  "segments": [
+    {
+      "id": "P01",
+      "text": "# Turing. L'emblema di un'opera collettiva",
+      "locked": true
+    },
+    {
+      "id": "P02",
+      "text": "## Due poste",
+      "locked": true
+    },
+    {
+      "id": "P03",
+      "text": "L'uomo che doveva presentare a Parigi la scoperta di Alan Turing era andato in Cina.",
+      "locked": true
+    },
+    {
+      "id": "P04",
+      "text": "La lettera con la richiesta si era persa. Una seconda era arrivata, ma alla figlia. Turing lo raccontò alla madre da Cambridge, alla fine di maggio del 1936, con il tono di chi ha perso un ombrello. Aveva ventitré anni e aveva appena risolto uno dei problemi più famosi della matematica. Per farlo sapere al mondo gli serviva soltanto un po' di fortuna con la posta.",
+      "locked": true
+    },
+    {
+      "id": "P05",
+      "text": "L'altra posta, quella che funzionava, veniva dall'America. Portava un estratto a stampa di Alonzo Church, professore a Princeton. Stesso problema, stessa risposta, un'altra strada. Arrivò a Cambridge mentre il manoscritto di Turing stava per partire.",
+      "locked": true
+    },
+    {
+      "id": "P06",
+      "text": "Il problema lo aveva posto David Hilbert, il matematico più autorevole del tempo: esiste un procedimento sicuro, da seguire a occhi chiusi, che di ogni formula della logica dica se si può dimostrare oppure no? Church rispondeva che non esiste. Turing pure. Church lo aveva già stampato.",
+      "locked": true
+    },
+    {
+      "id": "P07",
+      "text": "Turing portò la faccenda a Max Newman, il professore che lo seguiva e che lo chiamava «un solitario incallito». C'erano due testi da confrontare, e uno dei due era di troppo. Decisero che il metodo era abbastanza diverso da poter pubblicare lo stesso, e avevano ragione, perché nel testo di Turing c'era una persona che in quello di Church non si vedeva.",
+      "locked": true
+    },
+    {
+      "id": "P08",
+      "text": "Era un impiegato.",
+      "locked": true
+    },
+    {
+      "id": "P09",
+      "text": "Per dire che un procedimento non esiste bisogna prima dire che cos'è un procedimento. Turing non cominciò dai simboli. Cominciò da qualcuno che fa i conti. Nel 1936 in inglese *computer* era questo, un mestiere, e chi lo faceva aveva una matita e la pausa per il pranzo. Il computer di Turing lavora su una carta a quadretti, come quella dei quaderni di aritmetica dei bambini. Guarda una casella, legge che cosa c'è scritto, scrive o cancella, si sposta a quella accanto. Del foglio intero non sa niente, e per fare bene il suo lavoro non gli serve.",
+      "locked": true
+    },
+    {
+      "id": "P10",
+      "text": "È anche piuttosto svogliato. In qualsiasi momento, scrive Turing, può piantare lì, andarsene e «dimenticare tutto». Gli si chiede solo di lasciare un biglietto con le istruzioni per continuare. Anzi, supponiamo che sia così incostante da non fare mai più di un passo per volta: ogni biglietto deve bastare a fare un passo, e a scrivere il biglietto dopo.",
+      "locked": true
+    },
+    {
+      "id": "P11",
+      "text": "E se il biglietto basta, a riprendere il lavoro può essere chiunque. Può essere uno che non ha idea di che cosa si stia calcolando. Può essere una macchina.",
+      "locked": true
+    },
+    {
+      "id": "P12",
+      "text": "Da qui in poi l'impiegato lavora gratis. Si può immaginare una macchina che somma, un'altra che moltiplica, un'altra ancora per ogni conto che si sappia spiegare passo per passo, ciascuna con le sue istruzioni. Turing si accorse che ne bastava una. Le istruzioni di qualunque macchina si possono scrivere su un nastro, come si scrivono i numeri; e una macchina capace di leggerle, e di eseguirle, fa quello che farebbe l'altra. Per cambiarle lavoro non si tocca un ingranaggio. Si cambia il nastro. Oggi ne abbiamo una in tasca, e la usiamo per vedere che tempo fa.",
+      "locked": true
+    },
+    {
+      "id": "P13",
+      "text": "Restava un ultimo passaggio, il più perfido: ci sono domande a cui nemmeno quella macchina, in tutti i casi, può rispondere. Quella di Hilbert è una.",
+      "locked": true
+    },
+    {
+      "id": "P14",
+      "text": "Il mondo senza Alan Turing, insomma, gli era arrivato per posta, e il teorema c'era. Quello che lì dentro mancava era l'impiegato. Forse prima o poi sarebbe venuto in mente a un altro; intanto era venuto in mente a lui, che alla seconda pagina nominò Church, come si fa entrare per primo chi è arrivato per primo, e pubblicò.[^1]",
+      "locked": true
+    },
+    {
+      "id": "P15",
+      "text": "A Princeton ci andò di persona. In ottobre scrisse alla madre che aveva trovato il modo di fare cifrari quasi impossibili da rompere: avrebbe potuto venderli al governo per una bella somma, solo che aveva qualche dubbio sulla moralità di queste cose. In dicembre tenne una conferenza sui suoi risultati, e la sala era mezza vuota. Per essere ascoltati, osservò, bisogna avere una reputazione. La settimana dopo un professore famoso la riempì, e fece ridere tutti.",
+      "locked": true
+    },
+    {
+      "id": "P16",
+      "text": "Aveva una lista di ventotto indirizzi a cui spedire l'articolo. A chiederglielo, per quanto ne scrisse a casa, furono in due.",
+      "locked": true
+    },
+    {
+      "id": "P17",
+      "text": "Ma uno che contava si convinse. Kurt Gödel, il logico più temuto della sua generazione, aveva trovato la definizione di Church «del tutto insoddisfacente». Davanti a quella di Turing cedette. Church aveva ragione quanto lui. Però bisognava credergli. L'impiegato, invece, lo si vedeva lavorare.",
+      "locked": true
+    },
+    {
+      "id": "P18",
+      "text": "## In ordine alfabetico",
+      "locked": true
+    },
+    {
+      "id": "P19",
+      "text": "In un bosco vicino a Varsavia, alla fine di luglio del 1939, un inglese fece a un polacco la domanda che lo tormentava da anni. Come sono collegati i tasti?",
+      "locked": true
+    },
+    {
+      "id": "P20",
+      "text": "L'inglese era Dilly Knox, il miglior decifratore che Londra avesse. Il polacco era Marian Rejewski, matematico. Parlavano di Enigma, la macchina con cui i tedeschi cifravano i messaggi: sembra una macchina da scrivere, si batte una lettera e se ne accende un'altra, e a ogni colpo dentro gira un rotore e cambiano tutte le corrispondenze. Per ricostruirla da lontano bisognava sapere come i fili andavano dai tasti ai rotori, e le possibilità sono di quelle che fanno perdere il sonno. Knox lo aveva perso. Rejewski gli diede la risposta. La A va con la A, la B va con la B, la C va con la C.",
+      "locked": true
+    },
+    {
+      "id": "P21",
+      "text": "In ordine alfabetico. I tedeschi erano gente ordinata, lui ci aveva provato, e funzionava.",
+      "locked": true
+    },
+    {
+      "id": "P22",
+      "text": "Knox, pare, si infuriò. Quella soluzione l'aveva considerata anche lui, e l'aveva scartata. Troppo stupida.",
+      "locked": true
+    },
+    {
+      "id": "P23",
+      "text": "Rejewski in Enigma c'era entrato alla fine del 1932, con le equazioni e con certe tabelle che i francesi avevano avuto da una spia. Per quasi sette anni i polacchi avevano tenuto la cosa per sé. Adesso la guerra stava per arrivare a casa loro, e loro sapevano di non poter continuare. Così, in quel bosco, consegnarono agli inglesi e ai francesi tutto: i metodi, i trucchi, e una copia della macchina, costruita da loro senza averne mai chiesta una ai proprietari.",
+      "locked": true
+    },
+    {
+      "id": "P24",
+      "text": "Tornato a casa, Knox mandò un biglietto di ringraziamento. Lo scrisse in polacco, per la collaborazione e la pazienza, e ci aggiunse i listelli di carta del metodo su cui aveva lavorato lui. Rejewski li studiò. Non riuscì a capire come avrebbero potuto funzionare.",
+      "locked": true
+    },
+    {
+      "id": "P25",
+      "text": "Cinque settimane dopo i tedeschi entrarono in Polonia. Londra dichiarò guerra il 3 settembre; il 4 Turing si presentò a Bletchley Park, una villa di campagna a nord della capitale, dove si raccoglieva chi doveva leggere la posta del nemico. Dei dubbi sulla moralità non si parlò più.",
+      "locked": true
+    },
+    {
+      "id": "P26",
+      "text": "In gennaio andò a Parigi, a incontrare i polacchi che erano riusciti a scappare. Rejewski era fra loro. Avevano la stessa materia, e il lavoro dell'uno cominciava dove quello dell'altro era stato interrotto.",
+      "locked": true
+    },
+    {
+      "id": "P27",
+      "text": "## Tutto quello che vogliono",
+      "locked": true
+    },
+    {
+      "id": "P28",
+      "text": "C'erano, a Bletchley, probabilmente due persone convinte che l'Enigma della marina tedesca si potesse rompere. Una era Frank Birch, che dirigeva la sezione navale, e ne era convinto perché si doveva. L'altra era Turing, perché sarebbe stato interessante.",
+      "locked": true
+    },
+    {
+      "id": "P29",
+      "text": "Era il cifrario peggiore di tutti, quello dei sommergibili che affondavano i convogli. Turing se lo prese proprio per questo. «Non ci stava lavorando nessun altro», spiegò, «e potevo averlo tutto per me.» Un solitario incallito, appunto. Alla fine dell'anno aveva capito in che modo ogni messaggio diceva a chi lo riceveva come regolare la macchina, che era la porta d'ingresso. Per passarci tutti i giorni ci volle più di un anno, e dei documenti catturati ai tedeschi in mare.",
+      "locked": true
+    },
+    {
+      "id": "P30",
+      "text": "Intanto c'era da costruire la bomba. Si chiamava così anche se non esplodeva: era un armadio pieno di rotori, con una decina di miglia di filo dentro. Si partiva da una parola che nel messaggio, con ogni probabilità, c'era, e la macchina passava in rassegna le posizioni di Enigma scartando quelle in cui la parola non poteva starci. A furia di impossibili restava qualcosa da controllare. L'idea di partenza l'avevano avuta i polacchi. Turing la rifece da capo, Gordon Welchman, un altro matematico di Cambridge, ci aggiunse una trovata che ne moltiplicò la potenza, e un ingegnere, Harold Keen, la fece esistere, che fra gli inventori di solito è quello che ci si dimentica.",
+      "locked": true
+    },
+    {
+      "id": "P31",
+      "text": "Birch, nel frattempo, si metteva le mani nei capelli. Nell'agosto del 1940 scrisse a un superiore che Turing e il suo collega Peter Twinn erano come chi aspetta un miracolo senza credere nei miracoli. «Sono disordinati, perdono le cose, non riescono a copiare giusto.» Dentro l'ufficio si spiegò poi che Birch il problema non l'aveva capito. Ma si aggiunse che la colpa era anche di Turing, che aveva una «quasi totale incapacità di farsi capire». L'uomo che aveva spiegato il calcolo a Gödel con un impiegato svogliato non riusciva a spiegarsi con il capoufficio.",
+      "locked": true
+    },
+    {
+      "id": "P32",
+      "text": "Quell'anno, casomai i tedeschi sbarcassero, seppellì dell'argento vicino a Shenley. Tornò a cercarlo tre volte, la prima nel 1944 e l'ultima nel 1952, e non lo trovò mai: dei segreti di guerra fu quello custodito meglio.",
+      "locked": true
+    },
+    {
+      "id": "P33",
+      "text": "Nella sua sezione lavorava Joan Clarke, matematica, brava. Una donna matematica, però, nella tabella degli stipendi non era prevista, e per pagarla un po' di più la promossero linguista. Sul questionario lei scrisse: «Grado: linguista. Lingue: nessuna!». Nella primavera del 1941 Turing le chiese di sposarlo, e nel giro di poco le disse anche che gli piacevano gli uomini. In Inghilterra per una cosa simile si finiva in tribunale. Restarono fidanzati fin quasi alla fine dell'estate. Poi non più.",
+      "locked": true
+    },
+    {
+      "id": "P34",
+      "text": "In ottobre si trovarono in quattro intorno a una lettera. C'erano Turing, Welchman, Hugh Alexander, che lavorava con Turing sulla marina, e Stuart Milner-Barry. Per mesi avevano chiesto quello che serviva a chi andava chiesto, seguendo la via gerarchica in tutte le sue curve. Adesso scrivevano a Winston Churchill, di loro iniziativa.",
+      "locked": true
+    },
+    {
+      "id": "P35",
+      "text": "Le chiavi della marina, spiegavano al primo ministro, si trovavano ogni giorno con almeno dodici ore di ritardo. In dodici ore un sommergibile fa molta strada. E che cosa mancava, per recuperarle? Al signor Freeborn, che mandava avanti le macchine a schede perforate, mancava «una ventina di impiegate di terzo livello», subito, anche senza preparazione. Altrove mancavano una ventina di dattilografe. Alle bombe mancavano le ausiliarie della marina, promesse a luglio. Nell'elenco non c'era nemmeno un genio.",
+      "locked": true
+    },
+    {
+      "id": "P36",
+      "text": "A portare la busta a Downing Street fu Milner-Barry. Da vecchio, quando era diventato un alto funzionario anche lui, l'idea che quattro sottoposti si rivolgessero così, dal fondo alla cima, lo riempiva di orrore e di incredulità.",
+      "locked": true
+    },
+    {
+      "id": "P37",
+      "text": "Churchill rispose il giorno dopo, con un foglietto al suo capo di gabinetto militare. «Assicuratevi che abbiano tutto quello che vogliono, con precedenza assoluta, e riferitemi che è stato fatto.» Sopra c'era l'etichetta delle cose che non dormivano sulla scrivania: *Action This Day*, da fare oggi.",
+      "locked": true
+    },
+    {
+      "id": "P38",
+      "text": "Il capo dei servizi segreti andò a lamentarsi con Welchman. Gli avevano fatto perdere, disse, un quarto d'ora del primo ministro.",
+      "locked": true
+    },
+    {
+      "id": "P39",
+      "text": "## Il ragazzo della mensa",
+      "locked": true
+    },
+    {
+      "id": "P40",
+      "text": "Un sommergibile tedesco stava affondando nel Mediterraneo, di notte, e l'equipaggio lo aveva abbandonato. Era il 30 ottobre 1942, e il cifrario degli U-Boot era di nuovo illeggibile da mesi.",
+      "locked": true
+    },
+    {
+      "id": "P41",
+      "text": "Dalla nave inglese che lo aveva costretto a emergere, il tenente Anthony Fasson e il marinaio Colin Grazier andarono a bordo e scesero. Fasson aveva ventinove anni, Grazier ventidue. L'acqua entrava. Frugarono dove potevano e cominciarono a passare fuori dei libretti.",
+      "locked": true
+    },
+    {
+      "id": "P42",
+      "text": "A riceverli c'era Tommy Brown, aiuto della mensa, venuto con la barca. Aveva sedici anni: per imbarcarsi aveva mentito sull'età. I libretti erano stampati con un inchiostro che nell'acqua si scioglie, e lui li tenne all'asciutto. Poi gridò ai due di uscire.",
+      "locked": true
+    },
+    {
+      "id": "P43",
+      "text": "Il sommergibile andò giù, e li portò con sé.",
+      "locked": true
+    },
+    {
+      "id": "P44",
+      "text": "I libretti arrivarono a Bletchley il 24 novembre. Erano codici per trasmettere il tempo che fa, brevi, noiosi, sempre uguali, e da lì il cifrario dei sommergibili si riaprì.",
+      "locked": true
+    },
+    {
+      "id": "P45",
+      "text": "Brown non aveva ancora vent'anni quando morì, nel 1945, nell'incendio di casa sua, mentre cercava di salvare la sorella.",
+      "locked": true
+    },
+    {
+      "id": "P46",
+      "text": "Le decorazioni per i tre erano uscite sulla gazzetta ufficiale nel settembre del 1943. Parlavano di coraggio e di dedizione al dovere. Che cosa avessero tirato fuori da quello scafo, la gazzetta non lo diceva.",
+      "locked": true
+    },
+    {
+      "id": "P47",
+      "text": "## Qui Norvegia",
+      "locked": true
+    },
+    {
+      "id": "P48",
+      "text": "In quello stesso novembre Turing partì per l'America. Sull'Enigma della marina non lavorò più. La sezione passò ad Alexander, e andò avanti.",
+      "locked": true
+    },
+    {
+      "id": "P49",
+      "text": "Andavano avanti anche le bombe, che alla fine furono circa duecento, e intorno alle bombe c'erano migliaia di ragazze. Una si chiamava Ruth Henry; il cognome con cui la si conosce, Bourne, venne con il matrimonio. Aveva diciotto anni. A scuola aveva studiato francese, tedesco e spagnolo, e lo aveva scritto sul modulo. La misero davanti a un armadio di rotori, a Eastcote, fuori Londra, a turni: mattina, pomeriggio, notte.",
+      "locked": true
+    },
+    {
+      "id": "P50",
+      "text": "Un sottufficiale le disse subito che cosa facevano lì: decifravano codici tedeschi. Il resto lo imparò con le mani. Arrivava un foglio con uno schema, da chi e da dove non si sapeva. Si montavano i rotori, si infilavano le spine, si faceva partire la macchina e si aspettava. Ogni bomba portava il nome di una città occupata. Quando si fermava, si controllava la fermata, e se era buona si alzava il telefono. «Qui il controllo della Norvegia», diceva Ruth. «Ho una buona fermata per voi su Stavanger.»",
+      "locked": true
+    },
+    {
+      "id": "P51",
+      "text": "«Non avevo idea del perché lo dicessi», raccontò molto tempo dopo, «né di che cosa volesse dire.»[^2]",
+      "locked": true
+    },
+    {
+      "id": "P52",
+      "text": "Poi si ricominciava. Un giorno in bacheca comparve un biglietto di Churchill, o così lei lo ricordava: era lieto di sapere che le galline facevano tante uova senza chiocciare. Una collega, Joyce Aylard, sapeva anche lei di Enigma. A non saperne niente, le dissero, era l'ufficiale che comandava la base.",
+      "locked": true
+    },
+    {
+      "id": "P53",
+      "text": "Nel settembre del 1942 a Bletchley era arrivato anche Max Newman, il professore di Cambridge. Lavorava a un altro cifrario tedesco, più complicato, quello degli alti comandi, e per farlo aveva macchine nuove e una sezione piena di ragazze. Newman riteneva che dovessero essere tenute al corrente. Ogni due settimane circa raccontava loro a che cosa era servito quello che avevano fatto: non tutto, sceglieva; ma quello che diceva era vero, e pieno di particolari. Una di loro, settant'anni dopo, gli dava ancora ragione.",
+      "locked": true
+    },
+    {
+      "id": "P54",
+      "text": "Altri, a Bletchley, avevano visto fin troppo bene. Nell'estate del 1941, su un altro tavolo, si leggevano i messaggi radio della polizia tedesca, cifrati a mano. Venivano da est, dalle terre appena invase, ed erano rapporti di servizio, con le cifre. Un reparto comunicava di avere ucciso in un giorno 1.153 ebrei. Un altro, in agosto, 3.274 fra «partigiani ed ebrei bolscevichi». Il 24 di quel mese Churchill parlò dei massacri alla radio. Che le vittime erano ebree non lo disse.",
+      "locked": true
+    },
+    {
+      "id": "P55",
+      "text": "In settembre gli analisti avvertirono che nel riassunto quotidiano quelle cifre non le avrebbero più messe. Comparivano troppo spesso. Ma restavano la prova, scrissero, di «una politica di intimidazione selvaggia, se non addirittura di sterminio».",
+      "locked": true
+    },
+    {
+      "id": "P56",
+      "text": "## Una targa sulla porta",
+      "locked": true
+    },
+    {
+      "id": "P57",
+      "text": "La guerra finì, e a tutti fu ricordato che non era successo niente.",
+      "locked": true
+    },
+    {
+      "id": "P58",
+      "text": "Tommy Flowers aveva il conto in rosso. Era un ingegnere delle Poste, e per la sezione di Newman aveva ideato Colossus, una macchina elettronica, piena di valvole, che prima di allora non esisteva. Ci aveva messo anche soldi suoi. «Colossus», si legge in un rapporto interno del 1945, «fu interamente un'idea del signor Flowers.» Il rapporto era segreto. L'anno dopo i giornali celebrarono una macchina americana, l'ENIAC, come una meraviglia mai vista, e Flowers, che ne aveva fatta funzionare una prima, ascoltò gli elogi e stette zitto. Si racconta che andò a chiedere un prestito per costruirne un'altra del genere. Glielo negarono: una macchina simile, gli dissero, non era possibile.",
+      "locked": true
+    },
+    {
+      "id": "P59",
+      "text": "Marian Rejewski faceva fatture. In Inghilterra ci era arrivato nel 1943, dopo la Francia e tre mesi di prigione in Spagna, e lo avevano messo su cifrari di poco conto; di Enigma non gli permisero più di occuparsi. Tornato in Polonia, andò a dirigere l'ufficio fatture di una fabbrica di cavi; poi lo licenziarono, e fece l'impiegato altrove. La polizia politica lo sorvegliò per nove anni, scrisse rapporti, cercò perfino di farne un informatore. Che quell'uomo dei conti avesse aperto Enigma non lo capì.",
+      "locked": true
+    },
+    {
+      "id": "P60",
+      "text": "Turing disegnava un calcolatore. Glielo aveva chiesto un laboratorio nazionale, a Teddington, alle porte di Londra, e nel progetto ricompare una vecchia conoscenza. La macchina, scrive, saprà risolvere i problemi che può risolvere un impiegato umano che lavora «secondo regole fisse, e senza capire». Il progetto fu approvato nel 1946. Poi passò un anno, ne passò un altro, e di costruito non c'era nulla. Che macchine elettroniche di quella taglia funzionassero, Turing lo sapeva: ne aveva viste. Solo che non poteva dirlo.",
+      "locked": true
+    },
+    {
+      "id": "P61",
+      "text": "Per la guerra gli avevano dato un'onorificenza, l'Ordine dell'Impero Britannico, tre lettere da mettere dopo il cognome. Un giorno qualcuno gliele scrisse sulla porta dell'ufficio, OBE. Turing andò su tutte le furie. Che cosa avesse fatto per meritarsele, i colleghi lo seppero negli anni Settanta.",
+      "locked": true
+    },
+    {
+      "id": "P62",
+      "text": "In attesa del calcolatore, correva. Quando i mezzi erano scomodi andava di corsa anche alle riunioni, nove miglia fino al centro di ricerca delle Poste, e arrivava come si può arrivare. Nel 1947 finì quinto nel campionato di maratona. Il suo tempo era di due ore e quarantasei minuti, che per un logico è notevole, e lo è anche per un maratoneta.",
+      "locked": true
+    },
+    {
+      "id": "P63",
+      "text": "Il primo calcolatore elettronico con il programma nella memoria, la macchina che cambia lavoro se le si cambiano le istruzioni, si accese a Manchester il 21 giugno 1948. L'avevano costruito Freddie Williams, Tom Kilburn e Geoff Tootill, soprattutto per provare un tipo di memoria che avevano inventato loro. A Manchester insegnava adesso Newman, che aveva ottenuto dei pezzi di Colossus e non poteva dire da dove venissero. Turing arrivò in ottobre. Una macchina come quella che aveva immaginato a ventitré anni era già accesa.",
+      "locked": true
+    },
+    {
+      "id": "P64",
+      "text": "## Il gioco",
+      "locked": true
+    },
+    {
+      "id": "P65",
+      "text": "Un uomo e una donna stanno in una stanza. In un'altra c'è chi fa le domande, per iscritto, e legge le risposte, battute a macchina. Deve indovinare chi dei due è la donna. L'uomo fa di tutto per farsi prendere per lei.",
+      "locked": true
+    },
+    {
+      "id": "P66",
+      "text": "E se al posto dell'uomo, chiedeva Turing in un saggio del 1950, mettessimo una macchina?",
+      "locked": true
+    },
+    {
+      "id": "P67",
+      "text": "Che una macchina pensi, a dirlo così, fa litigare e basta. Lui proponeva di farla giocare. Se chi interroga ci casca quanto prima, di che cosa stiamo ancora discutendo? Un chirurgo illustre, Geoffrey Jefferson, aveva dichiarato che ci avrebbe creduto il giorno in cui una macchina avesse scritto un sonetto per qualcosa che aveva sentito, e non mettendo simboli a caso. Turing lo citava con cortesia, e faceva notare che, a essere così esigenti, nemmeno del vicino di casa possiamo giurare che pensi.",
+      "locked": true
+    },
+    {
+      "id": "P68",
+      "text": "Nel gennaio del 1952 ne discussero alla radio. C'erano Jefferson, Newman e Richard Braithwaite, uno dei due che quindici anni prima gli avevano chiesto l'estratto. Che cos'è pensare?, gli domandarono. Non voleva dare definizioni, disse Turing. Se proprio doveva, era «una specie di ronzio» che gli andava avanti nella testa.",
+      "locked": true
+    },
+    {
+      "id": "P69",
+      "text": "La trasmissione fu replicata il 23. Quella sera, pare, Turing rientrò a casa, a Wilmslow, e trovò che erano passati i ladri. Avevano preso orologi, rasoi, un paio di pantaloni, una bussola, le posate da pesce e una bottiglia di sherry già cominciata. In tutto, avrebbe calcolato l'accusa, cinquanta sterline e dieci scellini.",
+      "locked": true
+    },
+    {
+      "id": "P70",
+      "text": "Turing un sospetto ce l'aveva, e gli veniva da Arnold Murray, un ragazzo di diciannove anni, senza lavoro, con cui aveva una relazione. Il 3 febbraio andò alla polizia a raccontare quello che sapeva. Murray lo accompagnò, e aspettò in strada.",
+      "locked": true
+    },
+    {
+      "id": "P71",
+      "text": "Il 7 gli agenti si presentarono a casa sua, in due. Volevano sapere chi gli avesse dato quelle informazioni. Turing descrisse un uomo di venticinque anni con i capelli neri.",
+      "locked": true
+    },
+    {
+      "id": "P72",
+      "text": "«Abbiamo motivo di credere che la sua descrizione sia falsa», gli dissero. «Perché mente?»",
+      "locked": true
+    },
+    {
+      "id": "P73",
+      "text": "Resistette pochissimo. Disse la verità, tutta, anche quella che nessuno gli aveva chiesto. Domandò se non ci fosse una commissione reale che stava per renderla legale, quella cosa. Pare che la confessione gliela scrivesse lui, di suo pugno, cinque pagine, e che gli agenti ne parlassero poi con ammirazione.",
+      "locked": true
+    },
+    {
+      "id": "P74",
+      "text": "Era stato il ladro, una volta preso, a tradirli. Così almeno Turing scrisse a un amico.",
+      "locked": true
+    },
+    {
+      "id": "P75",
+      "text": "## Knutsford",
+      "locked": true
+    },
+    {
+      "id": "P76",
+      "text": "Murray aspettò il processo in carcere, dalla fine di febbraio. A Turing bastò una cauzione di cinquanta sterline.",
+      "locked": true
+    },
+    {
+      "id": "P77",
+      "text": "In quelle settimane scrisse a un amico, Norman Routledge. Ne sarebbe uscito un altro uomo, diceva, senza dubbio; quale, non lo aveva ancora scoperto. Un'altra cosa lo preoccupava, e gliela mise in forma di sillogismo:",
+      "locked": true
+    },
+    {
+      "id": "P78",
+      "text": "*Turing crede che le macchine pensino.*\\\n*Turing va a letto con gli uomini.*\\\n*Dunque le macchine non pensano.*[^3]",
+      "locked": true
+    },
+    {
+      "id": "P79",
+      "text": "E firmò: «Tuo, nei guai».",
+      "locked": true
+    },
+    {
+      "id": "P80",
+      "text": "Il tribunale si riunì a Knutsford, nel Cheshire, il 31 marzo 1952. Nella stessa sessione si giudicava il furto. Il ladro si chiamava Harold Thacker, aveva vent'anni e nessuna casa: riformatorio. Poi toccò al derubato. Il giornale locale mise le due notizie sulla stessa pagina.",
+      "locked": true
+    },
+    {
+      "id": "P81",
+      "text": "Turing e Murray avevano sei capi d'accusa a testa: tre per quello che avevano fatto, tre per averlo fatto fare all'altro. Che fossero d'accordo tutti e due, e in casa propria, per la legge non faceva differenza. Si dichiararono colpevoli di tutti.",
+      "locked": true
+    },
+    {
+      "id": "P82",
+      "text": "Per Turing parlò Max Newman. Disse alla corte che era una delle menti matematiche «più profonde e originali della sua generazione».",
+      "locked": true
+    },
+    {
+      "id": "P83",
+      "text": "Parlò anche Hugh Alexander, secondo quanto racconta oggi il servizio segreto. Gli avevano dato il permesso di testimoniare, e definì Turing un patrimonio della nazione.",
+      "locked": true
+    },
+    {
+      "id": "P84",
+      "text": "L'avvocato si rivolse al giudice: «Vi chiedo di considerare che non si farebbe l'interesse pubblico, se quest'uomo fosse portato via dal lavoro molto importante che sta svolgendo». Parlava del calcolatore di Manchester.",
+      "locked": true
+    },
+    {
+      "id": "P85",
+      "text": "L'avvocato di Murray disse che la colpa era di Turing.",
+      "locked": true
+    },
+    {
+      "id": "P86",
+      "text": "Turing ebbe dodici mesi di libertà vigilata, a condizione che si facesse curare. Murray fu condannato a una pena più lieve; un mese di cella lo aveva già fatto. In quell'anno i procedimenti per reati sessuali fra uomini furono millequattrocentoquarantaquattro.",
+      "locked": true
+    },
+    {
+      "id": "P87",
+      "text": "La cura erano ormoni. Doveva spegnere il desiderio finché durava, e poi, gli avevano assicurato, si tornava normali. «Spero che abbiano ragione», scrisse Turing a un altro amico, in aprile.",
+      "locked": true
+    },
+    {
+      "id": "P88",
+      "text": "Per i servizi segreti non poté più lavorare.",
+      "locked": true
+    },
+    {
+      "id": "P89",
+      "text": "## Martedì",
+      "locked": true
+    },
+    {
+      "id": "P90",
+      "text": "La cura finì nel 1953. Turing aveva ripreso da tempo un problema che lo incantava: come fanno gli esseri viventi a prendere forma. All'inizio c'è un grumo di cellule tutte uguali, e da qualche parte, senza che nessuna di loro abbia il disegno, spunta un tentacolo, una corona di foglie. Lui cercava le equazioni. Scriveva di un polipo d'acqua dolce e di una piantina dei boschi, e i conti li faceva fare al calcolatore. Erano ancora aperti nel giugno del 1954.",
+      "locked": true
+    },
+    {
+      "id": "P91",
+      "text": "La domenica mattina un vicino lo vide. Era molto spettinato, dichiarò poi, come al solito.",
+      "locked": true
+    },
+    {
+      "id": "P92",
+      "text": "Il martedì, verso le cinque del pomeriggio, arrivò la signora Clayton, che gli teneva la casa quattro giorni alla settimana. La luce era accesa. Le scarpe erano fuori dalla porta, e questo era insolito. Lui era a letto. La signora Clayton andò dai vicini, a chiamare la polizia.",
+      "locked": true
+    },
+    {
+      "id": "P93",
+      "text": "Era morto il giorno prima, o nella notte, avvelenato dal cianuro. Aveva quarantun anni. L'inchiesta si tenne il giovedì e concluse per il suicidio. La madre non ci credette mai: il figlio faceva esperimenti in casa, con i prodotti chimici, e secondo lei era stata una disgrazia. Fra chi ha riletto le carte c'è chi pensa che un incidente sia altrettanto probabile, e chi no. Una prova che decida non c'è.",
+      "locked": true
+    },
+    {
+      "id": "P94",
+      "text": "Toccò a Newman scrivere la sua vita per la Royal Society. Raccontò della bicicletta che Turing usava a Bletchley: la catena stava su soltanto se si contavano i giri dei pedali, e ogni diciassette si faceva una certa manovra. A farla aggiustare, a quanto pare, non aveva pensato. Arrivato alla guerra, scrisse che era stato occupato a tempo pieno per conto del ministero degli Esteri, e che quegli anni erano stati felici, «forse i più felici della sua vita». Per la scienza invece era una perdita crudele: gliene avevano portati via sei, dai ventisette ai trentatré. Che cosa avesse fatto in quei sei anni, non lo disse.",
+      "locked": true
+    },
+    {
+      "id": "P95",
+      "text": "Alla madre scrisse anche un amico di Bletchley. Era Alexander, a quanto pare. Voleva spiegarle com'era andata con il tribunale, dal lato di suo figlio. Per cavarsela Alan avrebbe dovuto ammettere di avere sbagliato; e lui, a torto o a ragione, non credeva di avere fatto niente di sbagliato. Avrebbe preferito la prigione. «Semplicemente, non avrebbe mentito per scamparla.»",
+      "locked": true
+    },
+    {
+      "id": "P96",
+      "text": "La signora Turing conservò la lettera. Ma prese una penna, tornò su quelle righe e le coprì d'inchiostro, finché non si poterono più leggere.",
+      "locked": true
+    },
+    {
+      "id": "P97",
+      "text": "Si leggono di nuovo dal 2020.[^4]",
+      "locked": true
+    },
+    {
+      "id": "P98",
+      "text": "## Che cosa c'è per tè",
+      "locked": true
+    },
+    {
+      "id": "P99",
+      "text": "Alla fine del 1965 l'associazione degli informatici americani decise di intitolare a qualcuno una serie di lezioni, e scelse Turing. Sarebbe diventato il premio più importante del loro mestiere. Perché proprio lui, i verbali non lo spiegano. Della guerra, comunque, non potevano avere letto niente, perché non c'era niente da leggere.",
+      "locked": true
+    },
+    {
+      "id": "P100",
+      "text": "Qualcuno aveva cominciato a scriverne. In Polonia, nel 1967, Marian Rejewski andò in pensione dall'ufficio e batté a macchina più di cento pagine: le equazioni, i rotori, il bosco. Le consegnò a un istituto storico militare. Per anni non interessarono a nessuno. In Inghilterra, due anni dopo, una storia quasi identica a quella del sommergibile uscì su un giornalino per ragazzi, fra un'avventura e l'altra. Chi avesse parlato non si è mai saputo. Il tenente Fasson c'era, e anche Grazier, con i loro nomi. Mancava il ragazzo della mensa.",
+      "locked": true
+    },
+    {
+      "id": "P101",
+      "text": "Poi, nel 1974, un ex ufficiale dei servizi raccontò tutto in un libro, e in Inghilterra il segreto finì. Lo lesse anche Ruth Bourne, che adesso aveva una casa e un marito. Era stata zitta quasi trent'anni. Glielo disse: in guerra decifrava codici.",
+      "locked": true
+    },
+    {
+      "id": "P102",
+      "text": "«Interessante, cara», rispose lui. «Che cosa c'è per tè?»",
+      "locked": true
+    },
+    {
+      "id": "P103",
+      "text": "E per altri vent'anni non se ne parlò. Nel 1994 lei andò a una conferenza su Bletchley Park, a Londra, e sul tavolo c'era una macchina Enigma. Era la prima che vedeva. Di storie così ce n'erano migliaia, una per cucina.",
+      "locked": true
+    },
+    {
+      "id": "P104",
+      "text": "Si fece presto, a quel punto, a mettere tutto in conto a uno solo. Nel 2013, alla Camera dei Lord, si discuteva se concedere la grazia ad Alan Turing. Prese la parola Lady Trumpington, che a Bletchley c'era stata davvero. Ricordò che una volta gli aveva portato un foglio. E spiegò ai colleghi che aveva inventato Colossus. Tommy Flowers era morto da quindici anni, e non poté protestare.",
+      "locked": true
+    },
+    {
+      "id": "P105",
+      "text": "La grazia arrivò la vigilia di Natale. Di regola si dà a chi risulta innocente, e su richiesta di un parente; per Turing si fece a meno dell'una e dell'altra cosa, perché i suoi meriti erano eccezionali. Gli altri condannati erano decine di migliaia, di meriti nella media. Per quelli morti la grazia venne nel 2017, con una legge che tutti chiamano con il nome di Turing. Quelli vivi devono prima fare domanda.",
+      "locked": true
+    },
+    {
+      "id": "P106",
+      "text": "Nel giugno del 2021, il giorno del suo compleanno, uscì il biglietto da cinquanta sterline con la sua faccia. Ci sono le formule del 1936 e un disegno della bomba. Su quello di prima erano in due, James Watt e il suo socio. Turing è da solo.",
+      "locked": true
+    },
+    {
+      "id": "P107",
+      "text": "Prima di metterlo in circolazione, la Banca d'Inghilterra ne aveva distribuiti dei campioni ai fabbricanti, perché nel paese ci sono centinaia di migliaia di macchine che prendono soldi, distributori, biglietterie, casse automatiche, e un biglietto nuovo non lo conoscono finché qualcuno non glielo insegna. Adesso lo conoscono. Lo si appoggia alla fessura, la macchina sente che c'è qualcosa e lo tira dentro, se lo fa scorrere davanti ai sensori un pezzetto dopo l'altro e, senza sapere chi sia quel signore, confronta quello che passa con il modello che ha in memoria; e se tutto corrisponde, lo prende per buono.",
+      "locked": true
+    },
+    {
+      "id": "P108",
+      "text": "[^1]: L'articolo arrivò alla rivista il 28 maggio 1936. In agosto, da Princeton, Turing aggiunse un'appendice per dimostrare che la sua definizione e quella di Church, partite da così lontano, dicevano la stessa cosa.",
+      "locked": true
+    },
+    {
+      "id": "P109",
+      "text": "[^2]: Lo raccontò nel 2015, una settantina d'anni dopo. Anche il biglietto di Churchill è citato a memoria.",
+      "locked": true
+    },
+    {
+      "id": "P110",
+      "text": "[^3]: In inglese *lies with men*, «giace con gli uomini». Ma *lies* vuol dire anche «mente».",
+      "locked": true
+    },
+    {
+      "id": "P111",
+      "text": "[^4]: Anche la firma era stata cancellata. L'attribuzione ad Alexander, e la trascrizione delle righe coperte, sono di uno studioso che ha lavorato su immagini speciali del foglio.",
+      "locked": true
+    }
+  ],
+  "findings": {
+    "B-01": {
+      "claim_ids": [
+        "C79"
+      ],
+      "class": "dossier_misreading",
+      "fix": "Restavano la prova, scrissero, di «una politica di intimidazione selvaggia, se non addirittura di sterminio». In C79: «le cifre restano la prova di» al posto di «la registrarono come».",
+      "id": "B-01",
+      "kind": "FACT",
+      "paragraphs": [
+        "P55"
+      ],
+      "problem": "Gli analisti non scrissero che bastava registrare le uccisioni sotto quella formula. Scrissero che le cifre, pur tolte dal riassunto, erano prova conclusiva di quella politica (Irish Times, 20 maggio 1997; JTA). La frase rovescia il senso della fonte e il giudizio su chi la scrisse.",
+      "quote": "Bastava registrarle, scrissero, come «una politica di intimidazione selvaggia, se non addirittura di sterminio».",
+      "severity": "P0",
+      "status": "closed",
+      "review_section": "### B-01 — P55\n- **Citazione:** «Bastava registrarle, scrissero, come «una politica di intimidazione selvaggia, se non addirittura di sterminio».»\n- **Tipo:** FACT. **Gravità:** P0. **Classe:** `dossier_misreading`. **Claim:** C79.\n- **Prova.** L'*Irish Times* trascrive il documento: «the execution of `Jews' is so recurrent a feature of these reports that the figures have been omitted from the daily transcripts. Whether all those executed as `Jews' are indeed such is of course doubtful, but the figures are no less conclusive as evidence of a policy of savage intimidation, if not of ultimate extermination». La JTA cita lo stesso passo: «evidence of a policy of savage intimidation». Il registro ha trasformato «sono la prova di» in «la registrarono come», e il capitolo ne ha fatto una frase scritta da loro: «bastava registrarle».\n- **Certezza:** alta sul testo inglese, concorde in due giornali. Meno netta sulla gravità: un'altra nota di quei giorni, di Nigel de Grey (Hanyok), propone davvero di non riferire più «these butcheries», perché il fatto è ormai noto. Ma è un altro testo, e non dice che basti un'etichetta.\n- **Che cosa crede il lettore:** che davanti alle uccisioni gli analisti abbiano sostituito i numeri con una formula d'archivio. Avevano scritto il contrario: che quei numeri, da soli, provavano quella politica. Cambia il senso della fonte e il giudizio su chi la scrisse, nella riga che chiude la sezione.\n- **Intervento minimo:** «Restavano la prova, scrissero, di «una politica di intimidazione selvaggia, se non addirittura di sterminio».» In C79: «le cifre restano la prova di», al posto di «la registrarono come».\n- **Costo:** nessuno. Stessa lunghezza, stessa chiusa; si perde la freddezza d'ufficio, che non era loro.\n- **Esito:** (aperto)",
+      "closed_in": 1
+    }
+  },
+  "invalidated_open": [],
+  "iterations": [
+    {
+      "n": 1,
+      "open_before": 1,
+      "open_after": 0,
+      "accepted": [
+        {
+          "unit": "U1",
+          "findings": [
+            "B-01"
+          ],
+          "paragraphs": [
+            "P55"
+          ]
+        }
+      ],
+      "rejected": [],
+      "at": "2026-12-26T00:32:11+0100",
+      "notes_dropped": [],
+      "notes": "# Ratchet review, capitolo 15, iterazione 1\n\n## U1 (P55)\n\n**B-01: chiuso.**\n\nFonti riaperte in questa sessione:\n\n- *The Irish Times*, 20 maggio 1997 (pagina scaricata, passo letto): «the execution of `Jews' is so recurrent a feature of these reports that the figures have been omitted from the daily transcripts [...] but the figures are no, less conclusive as evidence of a policy of savage intimidation, if not of ultimate extermination». La virgola dopo «no» è un refuso della pagina in rete.\n- JTA, 22 maggio 1997 (pagina scaricata, passo letto): un rapporto del 12 settembre 1941 parla di «evidence of a policy of savage intimidation if not of ultimate extermination». Conferma la data e la formula, non il resto del passo.\n- Hanyok, *Eavesdropping on Hell* (PDF scaricato, cercato il passo): la nota di de Grey sulle «butcheries» è un testo distinto. Il paragrafo proposto non la confonde con questo.\n\nNon visto: il documento originale del 1941. Il testo è verificato solo attraverso i due giornali.\n\nFrase per frase:\n\n- «In settembre gli analisti avvertirono che nel riassunto quotidiano quelle cifre non le avrebbero più messe.» Regge. La fonte dice «have been omitted»: le cifre erano già state tolte. La differenza di tempo non cambia né il fatto né il senso, e la frase è identica a quella di prima. Non è un rilievo bloccante.\n- «Comparivano troppo spesso.» Regge: «so recurrent a feature».\n- «Ma restavano la prova, scrissero, di «una politica di intimidazione selvaggia, se non addirittura di sterminio».» Regge: «no less conclusive as evidence of». Il soggetto sono le cifre, come nella fonte. Il «Ma» rende il «but» dell'originale. La citazione tradotta è fedele.\n\nIl dubbio degli analisti sull'identità di tutti gli uccisi non è nel testo: è un dettaglio lasciato fuori, non un rilievo.\n\nC79, nella forma corretta, corrisponde alle due fonti.\n\n**Nuovi P0:** nessuno. **Note rimosse:** nessuna."
+    }
+  ],
+  "invalidated_left": [],
+  "researched": [
+    "B-01"
+  ],
+  "extra_researched": [],
+  "research": [
+    {
+      "iteration": 1,
+      "at": "2026-12-26T00:31:01+0100",
+      "changed": [
+        "C79"
+      ],
+      "added": [],
+      "second_pass": []
+    }
+  ]
+}

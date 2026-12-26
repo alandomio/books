@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "chapter": "15",
+  "phase": "editor",
+  "input_sha256": "7aa332b6dbd80f3885bbad88fdd4730693a4db04687d1a991c902537491164d3",
+  "verdict": "PASS",
+  "factual_gates": {
+    "unsupported_claims": 0,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 0,
+    "misleading_attributions": 0,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 0
+  },
+  "nufs": [
+    {
+      "id": "N1",
+      "category": "factual",
+      "score": 1,
+      "note": "Arrivano l'impiegato, la macchina che legge le altre, il problema di Hilbert senza soluzione e Church primo. Non bloccano, quattro P1. (1) «che lo chiamava «un solitario incallito»»: Newman scriveva che non lo diventasse (C08); minimo: «che temeva di vederlo diventare «un solitario incallito»». (2) Nota 1, «In agosto, da Princeton»: il 28 agosto non era ancora partito (adversarial A-03, ancora nel testo); minimo: togliere «da Princeton». (3) «un professore famoso la riempì, e fece ridere tutti»: per Turing la conferenza era scadente (adversarial A-02); minimo: «la riempì, con una conferenza di cui poi risero tutti». (4) «Qualche mese dopo, a un altro ne venne in mente uno molto simile»: di Post si sa quando il saggio arrivò, non quando ebbe l'idea (editorial_check A-01); minimo: «un altro ne presentò uno molto simile»."
+    },
+    {
+      "id": "N2",
+      "category": "factual",
+      "score": 1,
+      "note": "Chiaro che cosa è di Turing (indicatore navale, bomba rifatta) e che cosa di Rejewski, Welchman, Keen, Alexander e dei tre dell'U-559. P2, fuori dal registro: «il lavoro dell'uno cominciava dove quello dell'altro era stato interrotto» può far credere che nel gennaio 1940 Rejewski non lavorasse più a Enigma, mentre per quanto so i polacchi in Francia ci lavoravano ancora (fonte non aperta in questo controllo)."
+    },
+    {
+      "id": "N3",
+      "category": "factual",
+      "score": 1,
+      "note": "Colossus è di Flowers; il calcolatore di Manchester di Williams, Kilburn e Tootill; il progetto di Turing resta sulla carta. P2, da aggiungere al registro o alleggerire: «ne aveva viste» (C98 non lo dice; minimo: toglierlo); «migliaia di ragazze» intorno alle bombe (il registro conta le bombe, non le operatrici)."
+    },
+    {
+      "id": "N4",
+      "category": "factual",
+      "score": 1,
+      "note": "Reati sessuali fra uomini, sei capi, libertà vigilata con cura ormonale, morte nel giugno 1954 per cianuro, verdetto di suicidio, dubbio della madre e di altri, nessuna prova decisiva. P2: «Poi toccò al derubato» dà un ordine fra le due cause che il registro non ha (C123); minimo: «Toccò anche al derubato»."
+    },
+    {
+      "id": "N5",
+      "category": "understanding",
+      "score": 1,
+      "note": "Carta a quadretti, biglietto, istruzioni sul nastro, «Si cambia il nastro»: il lettore sa rifare la spiegazione e dire perché una macchina sola basta."
+    },
+    {
+      "id": "N6",
+      "category": "understanding",
+      "score": 1,
+      "note": "La divisione è tenuta per tutto il capitolo (teorema già stampato, polacchi prima, bomba di più persone, Colossus e Manchester di altri) e torna rovesciata con Lady Trumpington."
+    },
+    {
+      "id": "N7",
+      "category": "understanding",
+      "score": 1,
+      "note": "Si vede che cosa il segreto impedì di dire (gazzetta, Flowers, OBE, Newman) e che cosa fece al racconto (premio senza la guerra, fumetto senza Brown, merito dato a uno solo). Due P1. «raccontò tutto in un libro»: il registro dice solo che da allora molti poterono parlare (C157); minimo: «ruppe il silenzio con un libro». «E per altri vent'anni non se ne parlò»: vale per la casa di Bourne, non per il paese; minimo: «in casa non se ne parlò». P2: «sapeva anche lei di Enigma», mentre di Ruth il testo e C64 dicono solo «codici tedeschi» (minimo: «sapeva che si trattava di Enigma»); «In quello stesso novembre» è lontano dal suo novembre, con il 1943 e il 1945 in mezzo (minimo: «Nel novembre del 1942»); «morto da quindici anni» torna con Flowers morto nel 1998 ma non è nel registro."
+    },
+    {
+      "id": "N8",
+      "category": "narrative",
+      "score": null,
+      "note": "Riuscito. La posta persa, l'impiegato svogliato, l'argento mai ritrovato, l'OBE sulla porta e la maratona lo rendono caro e fanno ridere molto prima del 1952. Avviso di varietà: «pare» e «a quanto pare» tornano cinque volte, più un «Si racconta»."
+    },
+    {
+      "id": "N9",
+      "category": "narrative",
+      "score": null,
+      "note": "Riuscito in parte: la casella e il foglio si capiscono dai fatti (Stavanger, le spie di Rejewski, Newman, la macchina finale), ma il passaggio dal capitolo al lavoro di chi legge resta suggerito. Avvisi di varietà: quattro paragrafi chiudono con la stessa forma («la gazzetta non lo diceva», «non lo disse», «non lo capì», «non lo disse»), parente del silenzio ripetuto del capitolo 14; la chiusa arriva a oggi, come in 1, 5, 9 e 13, e il registro narrativo chiedeva di non farlo una quinta volta; è una frase lunga con un gesto che si ripete, due soluzioni già usate in altre chiuse. La parentela con il bollitore del capitolo 9 è contenuta: conta il gesto della macchina, non la faccia."
+    }
+  ]
+}

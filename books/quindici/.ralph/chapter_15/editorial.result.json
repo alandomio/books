@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "chapter": "15",
+  "phase": "editorial",
+  "input_sha256": "c841b432f262663dd4b9b6d327df1bbe637108b6e96dd708e9849d0ff3f1cf68",
+  "verdict": "DONE",
+  "outcomes": {
+    "B-01": "accettato: già corretto nel testo ricevuto («Ma restavano la prova, scrissero, di...»), lasciato com'è",
+    "A-01": "accettato",
+    "A-02": "accettato",
+    "A-03": "accettato",
+    "V15-01": "accettato: «un altro ne descrisse uno molto simile» (è lo stesso rilievo A-01 di editorial_check_15.md)",
+    "R-01": "accettato: distinti l'eseguire istruzioni e l'esistenza di istruzioni che portino sempre alla risposta",
+    "R-02": "accettato: detto che si confronta quante volte sbaglia chi interroga",
+    "R-03": "accettato: nominata la condotta che la legge puniva",
+    "R-04": "accettato: il gruppo e il ritorno al 1941 aprono il paragrafo",
+    "R-05": "accettato in parte: detto che il progetto di Teddington era ancora sulla carta; la differenza tecnica con Colossus avrebbe chiesto una spiegazione nuova",
+    "R-06": "respinto: i quattro nomi stanno in una frase, e il paragrafo sale fino a Churchill; anticiparlo toglie l'arrivo",
+    "R-07": "accettato in parte: «L'avvocato di Turing» ora fa da contrappeso a «L'avvocato di Murray», che resta un paragrafo da solo; le deposizioni non si stringono, ognuna dice una cosa diversa",
+    "R-08": "accettato: la promessa è attribuita dall'inizio della frase",
+    "R-09": "accettato: il libro del 1974 racconta che a Bletchley si leggeva Enigma, non tutto",
+    "R-10": "accettato",
+    "R-T1": "respinto: il secondo impiegato porta il controfattuale della scena; corretto solo il verbo (V15-01)",
+    "R-T2": "respinto: l'argento introvabile è comico e mostra Turing; aggiunto il soggetto, che dopo Birch era ambiguo",
+    "R-T3": "respinto: senza quella frase il dubbio sembrerebbe solo della madre"
+  },
+  "cuts": []
+}

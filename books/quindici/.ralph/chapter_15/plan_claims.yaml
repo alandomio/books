@@ -1,0 +1,187 @@
+- claim_id: C175
+  claim: Ruth Henry, poi Bourne, si offre volontaria per il servizio navale femminile a diciassette anni e mezzo ed è accettata a diciotto. Dopo circa quattro settimane di addestramento in Scozia la mandano alle bombe di Eastcote.
+  claim_type: fatto
+  sources:
+  - ref: Ruth Bourne, nata Henry, operatrice e controllora delle bombe, Eastcote e Stanmore, intervista, Bletchley Park Trust, ottobre 2015
+    type: primaria
+    temporal_proximity: circa 70 anni dopo
+    independence: testimone; racconta un'esperienza propria
+    locator: 'p. 1: «I volunteered for the WRNS when I was seventeen and half»; «I was accepted when I was eighteen and sent to Tullichewan in Scotland»; «I was there for about four weeks» — https://bletchleypark.org.uk/wp-content/uploads/record_attachments/1493.pdf'
+    access: aperta
+  - ref: Tessa Dunlop, articolo su Ruth Bourne, Sky HISTORY, history.co.uk
+    type: secondaria
+    temporal_proximity: oltre 80 anni dopo
+    independence: storica e amica della testimone; si basa sulle loro conversazioni
+    locator: «Aged 18, in 1944, she swapped her school uniform for a Wren uniform» — https://www.history.co.uk/articles/tessa-dunlop-ruth-bourne-guest-article
+    access: aperta
+  - ref: Wikipedia (inglese), voce Ruth Bourne
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: compilazione; cita la stampa
+    locator: «Ruth June Henry was born on 2 June 1926»; «Aged 17 at the time» — https://en.wikipedia.org/wiki/Ruth_Bourne
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'beat 5: l''età di chi sta alla macchina'
+  limitations: 'Letto direttamente: l''intervista e le due pagine. Solo tramite altri: il giorno di nascita. L''età è quella che dice lei, ma le date non tornano: l''intestazione dell''intervista e il Roll of Honour la danno a Eastcote dall''agosto 1943, quando, nata il 2 giugno 1926, aveva 17 anni; anche il matrimonio a «twenty and a half» nel dicembre 1946 porta alla nascita nel 1926. Dunlop dà il 1944. Non scrivere l''anno accanto ai diciotto anni: il «dal 1943» di C64 è in dubbio.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C176
+  claim: A scuola Ruth Bourne aveva studiato tre lingue, francese, tedesco e spagnolo, fino all'esame di ammissione all'università. Lo scrisse sul modulo; lei stessa dice solo che forse le lingue aiutarono.
+  claim_type: fatto
+  sources:
+  - ref: Ruth Bourne, nata Henry, operatrice e controllora delle bombe, Eastcote e Stanmore, intervista, Bletchley Park Trust, ottobre 2015
+    type: primaria
+    temporal_proximity: circa 70 anni dopo
+    independence: testimone; racconta un'esperienza propria
+    locator: 'p. 1: «my qualifications, which were French, German and Spanish to matric level and distinctions in English, and it may be that my interest in languages helped» — https://bletchleypark.org.uk/wp-content/uploads/record_attachments/1493.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'beat 5: chi sa tre lingue sta a una macchina che non le chiede di leggerne nessuna'
+  limitations: 'Letto direttamente: l''intervista, in inglese. Solo tramite altri: nulla. Testimonianza unica, circa 70 anni dopo. Che fosse stata scelta per le lingue è una sua supposizione («it may be»), non un fatto.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C177
+  claim: 'Ruth Bourne vede una macchina Enigma per la prima volta a una conferenza su Bletchley Park, a Kensington, nel 1994 secondo il suo racconto: vent''anni dopo la frase detta al marito.'
+  claim_type: fatto
+  sources:
+  - ref: Ruth Bourne, nata Henry, operatrice e controllora delle bombe, Eastcote e Stanmore, intervista, Bletchley Park Trust, ottobre 2015
+    type: primaria
+    temporal_proximity: circa 70 anni dopo
+    independence: testimone; racconta un'esperienza propria
+    locator: 'p. 6: «nothing really happened after that until 1994. I saw an advertisement for a talk about Bletchley, probably by Michael Smith, in Kensington. I went to the talk and there was a chap with an Enigma machine, I''d never seen one!»; più sotto: «I started in 1994» — https://bletchleypark.org.uk/wp-content/uploads/record_attachments/1493.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'beat 10: la macchina per cui aveva lavorato, vista vent''anni dopo il tè'
+  limitations: 'Letto direttamente: l''intervista, in inglese. Solo tramite altri: nulla. L''anno della conferenza si ricava dalla frase «until 1994» e dal volontariato cominciato nel 1994: non è una data scritta per la conferenza. Il nome del relatore è incerto anche per lei («probably»). Testimonianza unica.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C178
+  claim: Negli ultimi anni Turing studia come si formano gli esseri viventi, piante e animali, con la chimica e il calcolatore di Manchester. Quando muore, nel giugno 1954, sta ancora cercando di risolverne le equazioni.
+  claim_type: fatto
+  sources:
+  - ref: M. H. A. Newman, Alan Mathison Turing, 1912-1954, Biographical Memoirs of Fellows of the Royal Society, 1, 1955, pp. 253-263
+    type: primaria
+    temporal_proximity: un anno dopo la morte
+    independence: maestro, collega e amico; per questa parte ringrazia N. E. Hoskin, che curava le carte
+    locator: 'pp. 261-262: «morphogenesis (growth and form of living things)»; «He was attempting to solve the equations in two dimensions on the computer at the time of his death» — https://web.archive.org/web/20171127165021/http://rsbm.royalsocietypublishing.org/content/roybiogmem/1/253.full.pdf'
+    access: aperta
+  - ref: A. M. Turing, The Chemical Basis of Morphogenesis, Philosophical Transactions of the Royal Society B, 237, 1952, pp. 37-72
+    type: primaria
+    temporal_proximity: due anni prima della morte
+    independence: è il suo articolo
+    locator: 'p. 37: «the tentacle patterns on Hydra and for whorled leaves»; p. 68: Hydra e «plants such as Woodruff» — https://www.mit.edu/~kardar/research/seminars/EPB/Turing.pdf'
+    access: aperta
+  - ref: Andrew Hodges, voce Alan Turing, Stanford Encyclopedia of Philosophy, 2002, revisione 2013
+    type: secondaria
+    temporal_proximity: decenni dopo
+    independence: biografo
+    locator: '§ 8: «From 1950 Turing worked on a new mathematical theory of morphogenesis» — https://plato.stanford.edu/entries/turing/'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'beat 9: a che cosa lavorava nel giugno 1954'
+  limitations: 'Letto direttamente: Newman, l''articolo del 1952 e il § 8 di Hodges. Solo tramite altri: le carte inedite, che Newman descrive da Hoskin e Richards. Il § 8 di Hodges da solo non basta: non nomina gli animali e, per il giugno 1954, riferisce da Gandy un problema di fisica quantistica. Non era dunque la sua sola occupazione. L''animale dell''articolo è l''idra, un polipo d''acqua dolce; la pianta è la stellina odorosa.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C179
+  claim: Nel brano cancellato della lettera alla madre, Alexander scrive che Turing, a torto o a ragione, non pensava di avere fatto qualcosa di sbagliato.
+  claim_type: citazione
+  sources:
+  - ref: Hugh Alexander, lettera a Sara Turing dopo la morte del figlio, King's College, AMT/A/17, brano cancellato e recuperato nel 2020, trascritto da Jonathan Swinton, 14 giugno 2025
+    type: primaria
+    temporal_proximity: dopo il giugno 1954
+    independence: collega di guerra; scrive alla madre
+    locator: 'brano recuperato: «Rightly or wrongly he himself did not think he had done wrong and that being so he himself would rather have been imprisoned than admit to it ; and it wasn''t obstinacy, he just would not have lied in order to escape» — https://www.manturing.net/manufacturing-blog/2025/6/14/i-need-a-hero'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'beat 9: la riga che la madre copre'
+  limitations: 'Letto direttamente: la trascrizione di Swinton, in inglese. Solo tramite altri: il foglio e l''immagine multispettrale. «Wrong» è «sbagliato», non «del male», e «rightly or wrongly» riguarda il giudizio di Turing, non l''atto. È Alexander che riferisce il pensiero di Turing. Swinton avverte di avere saltato alcune parole illeggibili prima del brano; per la paternità vedi C137.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C180
+  claim: 'Sul biglietto da 50 sterline precedente, emesso il 2 novembre 2011, c''erano due persone insieme: l''imprenditore Matthew Boulton e l''ingegnere James Watt, soci in affari.'
+  claim_type: fatto
+  sources:
+  - ref: Bank of England, New-style £50 banknote issued today, comunicato, 2 novembre 2011
+    type: primaria
+    temporal_proximity: stesso giorno
+    independence: chi emette il biglietto
+    locator: 'testo: «The note features the renowned 18th century business partnership of entrepreneur Matthew Boulton and engineer James Watt» — https://www.bankofengland.co.uk/news/2011/november/new-style-50-banknote-issued-today'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'beat 10: prima di lui, sullo stesso taglio, erano in due'
+  limitations: 'Letto direttamente: la pagina del comunicato, in inglese. Solo tramite altri: nulla. Completa C172, che dava le date ma non i volti. Il biglietto con Turing uscì mentre questo aveva ancora corso legale (C172).'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C181
+  claim: Una macchina che accetta banconote riconosce che un biglietto è stato inserito, lo tira dentro e lo fa scorrere davanti a una serie di sensori.
+  claim_type: fatto
+  sources:
+  - ref: Leon Saltsov, Modular bill acceptor, brevetto US 6.142.284, Cashcode Co. Inc., depositato il 22 marzo 1999, concesso il 7 novembre 2000
+    type: primaria
+    temporal_proximity: vent'anni prima del biglietto
+    independence: fabbricante di accettatori; descrive anche quelli già in uso
+    locator: 'descrizione, Background of the Invention: «The known bill acceptors move a banknote along a predetermined path, past a series of sensors provided in the walls of the path»; descrizione delle figure: «The acceptor recognizes an inserted banknote and then pulls the banknote into the acceptor» — https://patents.google.com/patent/US6142284A/en'
+    access: aperta
+  - ref: Bank of England, Framework for the Testing of Automatic Banknote Handling Machines, ottobre 2022
+    type: primaria
+    temporal_proximity: un anno dopo il biglietto
+    independence: chi emette il biglietto e fissa le prove per le macchine vendute nel Regno Unito
+    locator: '§ 3.3 e Appendice 1, punto 4: «Note acceptors/bill validators»; «checking the number and type of sensors used in the machine» — https://www.bankofengland.co.uk/-/media/boe/files/banknotes/framework-for-testing-banknote-handling-machines.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'beat 10: il gesto della macchina nella chiusa'
+  limitations: 'Letto direttamente: il brevetto e il documento della banca, in inglese. Solo tramite altri: nulla. Il brevetto descrive gli accettatori in genere, non un modello usato nelle casse britanniche; che anche le macchine per le sterline abbiano sensori lo dice la banca, che ne controlla numero e tipo.'
+  supports_hypotheses:
+  - controluce
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C182
+  claim: La macchina confronta quello che i sensori rilevano con un modello di biglietto autentico, e in base a quello decide se accettarlo. Un biglietto che non riconosce o che non corrisponde al modello non viene accettato come buono.
+  claim_type: fatto
+  sources:
+  - ref: Leon Saltsov, Modular bill acceptor, brevetto US 6.142.284, Cashcode Co. Inc., depositato il 22 marzo 1999, concesso il 7 novembre 2000
+    type: primaria
+    temporal_proximity: vent'anni prima del biglietto
+    independence: fabbricante di accettatori; descrive anche quelli già in uso
+    locator: 'descrizione, Background of the Invention: «These sensors produce signals which are processed and compared to a standard to determine whether the banknote should be accepted» — https://patents.google.com/patent/US6142284A/en'
+    access: aperta
+  - ref: Bank of England, Framework for the Testing of Automatic Banknote Handling Machines, ottobre 2022
+    type: primaria
+    temporal_proximity: un anno dopo il biglietto
+    independence: chi emette il biglietto e fissa le prove per le macchine vendute nel Regno Unito
+    locator: 'Appendice 1, tabella delle categorie: «Machine does not recognise the image as a Bank of England banknote»; «it does not conform to the template for a genuine banknote» — https://www.bankofengland.co.uk/-/media/boe/files/banknotes/framework-for-testing-banknote-handling-machines.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'beat 10: il confronto e la decisione, ultima immagine del capitolo'
+  limitations: 'Letto direttamente: il brevetto e il documento della banca, in inglese. Solo tramite altri: nulla. Le fonti parlano di un modello («standard», «template»), non di istruzioni. Riconosce il disegno del biglietto; che non sappia chi vi è ritratto è una lettura del narratore. Nulla dice se una cassa data accetti i 50 (C171).'
+  supports_hypotheses:
+  - controluce
+  challenges_hypotheses: []
+  verification_status: verificato
