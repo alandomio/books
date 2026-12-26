@@ -70,7 +70,7 @@ Una sera, mentre spostavano il campo, Jamukha disse una cosa sui pascoli. Se ci 
 
 Viaggiarono fino all'alba. L'amicizia più bella della steppa era finita su una frase intorno alle pecore, e può anche darsi che Jamukha stesse parlando di pecore.
 
-L'anno prima dei Tatari, nel 1201, quelli che di Temujin non volevano saperne si allearono ed elessero lui, Jamukha, khan di tutti. Un capo solo, la steppa lo stava già cercando; altri ci avevano provato prima, e a sud gli imperatori Jin, padroni della Cina del nord, si davano da fare perché nessuno ci riuscisse. Per un momento quel capo sembrò lui. Avesse vinto, forse la sua alleanza si sarebbe sciolta alla prima estate, forse avrebbe retto.
+L'anno prima dei Tatari, nel 1201, quelli che di Temujin non volevano saperne si allearono ed elessero lui, Jamukha, khan di tutti. Un capo solo, la steppa lo stava già cercando; altri ci avevano provato prima, e a sud gli imperatori Jin, padroni della Cina del nord, si davano da fare perché nessuno ci riuscisse. Per un momento quel capo sembrò lui. Avesse vinto, forse la sua alleanza si sarebbe sciolta alla prima estate, forse avrebbe retto. Di Jamukha sappiamo quello che ha voluto raccontare la famiglia di chi lo sconfisse.
 
 Perse, e poi continuò a perdere. Alla fine gli erano rimasti cinque compagni, sui monti, e quei cinque lo legarono e lo consegnarono. Si aspettavano un premio. Ma sui servi che consegnano il padrone Temujin aveva un'idea precisa: chi l'ha fatto una volta sa come si fa. Li fece uccidere davanti a Jamukha, con i loro figli.
 
@@ -146,7 +146,7 @@ Il monaco arrivò all'accampamento, fra le montagne dell'Hindu Kush, nel maggio 
 
 L'interprete tradusse. Il khan lo lodò per la franchezza, e gli fece piantare una tenda vicino alla sua.
 
-Presero l'abitudine di parlare. L'inverno passò, e in marzo, a caccia, Gengis Khan tirò a un grosso cinghiale; il cavallo inciampò e lui finì per terra, davanti alla bestia, che per qualche ragione rimase a guardarlo. Il monaco andò a trovarlo. Alla tua età, gli disse, dovresti cacciare meno. Consiglio eccellente, rispose lui; solo che noi Mongoli impariamo a cavalcare e a tirare da bambini, e smettere così, di colpo, non è facile. Per due mesi, annota il discepolo, non andò a caccia.
+Presero l'abitudine di parlare. L'inverno passò, e in marzo, a caccia, Gengis Khan tirò a un grosso cinghiale; il cavallo inciampò e lui finì per terra, davanti alla bestia, che per qualche ragione rimase a guardarlo. Il monaco andò a trovarlo. Alla tua età, gli disse, dovresti cacciare meno. Consiglio eccellente, rispose lui; solo che noi Mongoli impariamo a cavalcare e a tirare da bambini, e smettere così, di colpo, non è facile. Comunque ci avrebbe pensato. Per due mesi, annota il discepolo, non andò a caccia.
 
 Qiu Chuji ripartì in primavera. Non volle bestiame; accettò un decreto con il sigillo che liberava dalle imposte i maestri del Tao. Alla morte non c'era rimedio. Alle tasse, per i taoisti, sì.[^3]
 

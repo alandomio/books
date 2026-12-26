@@ -1,0 +1,29 @@
+# Capitolo 5: i punti accettati della revisione critica (REG-118), messi senza un nuovo giro di controlli (REG-129).
+edits:
+- decision: REG-118
+  find: "in unità di mille, e a comandarle mise un po' chi voleva: un pastore,"
+  replace: "in unità di mille: gruppi di famiglie che dovevano dare, più o meno, mille uomini in armi. A comandarle mise chi gli era stato fedele, da qualunque parte venisse: un pastore,"
+- decision: REG-118
+  find: "per i padri, un motivo di riflettere prima di farsi venire delle idee."
+  replace: "per i padri, un motivo di riflettere prima di farsi venire delle idee.\n\nPoi c'erano da tenere i conti. Shigi Qutuqu era un tataro, preso da bambino fra i vinti e cresciuto in famiglia. Il khan, che lo chiamava fratello minore, gli affidò i tribunali e gli ordinò di scrivere in un libro azzurro come era stata divisa la gente, e le sentenze. Nessuno, neppure fra i discendenti, avrebbe dovuto cambiarci una parola. Lo racconta il libro della famiglia. Il registro non è arrivato fino a noi."
+- decision: REG-118
+  find: "Alla madre e al fratello più piccolo, insieme, toccarono diecimila persone. Hoelun,"
+  replace: "A Khasar toccarono quattromila persone; alla madre e al fratello più piccolo, insieme, diecimila. Hoelun,"
+- decision: REG-118
+  find: "Prima della guerra ci vivevano più di centomila famiglie. Ne era rimasta la quarta parte."
+  replace: "Prima della guerra, scrive ancora, ci vivevano più di centomila famiglie. Ne era rimasta la quarta parte."
+- decision: REG-118
+  find: "Comunque ci avrebbe pensato. Per due mesi,"
+  replace: "Quelle parole, comunque, le avrebbe tenute a mente. Per due mesi,"
+- decision: REG-118
+  find: "e messo insieme un elenco di 1.260 nomi."
+  replace: "e messo insieme un elenco di nomi."
+- decision: REG-118
+  find: "e poi c'è il rischio che glielo dicano."
+  replace: "e poi c'è il rischio che glielo dicano.[^5]"
+- decision: REG-118
+  find: "Le pagine della lite, però, diversi studiosi le ritengono ritoccate."
+  replace: "Le pagine della lite, però, diversi studiosi, da Igor de Rachewiltz a Christopher Atwood, le ritengono ritoccate."
+- decision: REG-118
+  find: "[^4]: Che Jochi e Chagatai non si sopportassero lo racconta anche Rashid al-Din. Le pagine della lite, però, diversi studiosi, da Igor de Rachewiltz a Christopher Atwood, le ritengono ritoccate."
+  replace: "[^4]: Che Jochi e Chagatai non si sopportassero lo racconta anche Rashid al-Din. Le pagine della lite, però, diversi studiosi, da Igor de Rachewiltz a Christopher Atwood, le ritengono ritoccate.\n\n[^5]: Serjee lo raccontò a Mark Magnier, del *Los Angeles Times* (23 ottobre 2004)."

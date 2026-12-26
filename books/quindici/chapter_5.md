@@ -86,11 +86,13 @@ Chiese di morire senza che si versasse il suo sangue, e fu accontentato. Era il 
 
 Nel 1206, alle sorgenti dell'Onon, sotto uno stendardo bianco a nove code, un'assemblea di tutta la steppa lo proclamò Gengis Khan. Il fiume era quello del pesce.
 
-Contare la gente per dieci, per cento e per mille era un'usanza vecchia di secoli. Lui contò tutti, famiglie comprese, e lo fece per smontare i nemici. I popoli vinti finirono a pezzi, mescolati, in unità di mille, e a comandarle mise un po' chi voleva: un pastore, un carpentiere, Sorqan Shira, quello della lana. Chi si era alleato in tempo e aveva sposato una sua figlia, invece, si tenne la sua gente tutta intera. Conveniva molto essere un genero.
+Contare la gente per dieci, per cento e per mille era un'usanza vecchia di secoli. Lui contò tutti, famiglie comprese, e lo fece per smontare i nemici. I popoli vinti finirono a pezzi, mescolati, in unità di mille: gruppi di famiglie che dovevano dare, più o meno, mille uomini in armi. A comandarle mise chi gli era stato fedele, da qualunque parte venisse: un pastore, un carpentiere, Sorqan Shira, quello della lana. Chi si era alleato in tempo e aveva sposato una sua figlia, invece, si tenne la sua gente tutta intera. Conveniva molto essere un genero.
 
 I figli dei comandanti se li prese accanto, nella sua guardia: diecimila uomini, con un rango superiore a quello di chi, fuori, ne comandava mille. Per i ragazzi era un onore; per i padri, un motivo di riflettere prima di farsi venire delle idee.
 
-Restava la famiglia, che ebbe una fetta enorme della gente. Alla madre e al fratello più piccolo, insieme, toccarono diecimila persone. Hoelun, che era partita dalle radici, trovò che fossero poche, e tacque.
+Poi c'erano da tenere i conti. Shigi Qutuqu era un tataro, preso da bambino fra i vinti e cresciuto in famiglia. Il khan, che lo chiamava fratello minore, gli affidò i tribunali e gli ordinò di scrivere in un libro azzurro come era stata divisa la gente, e le sentenze. Nessuno, neppure fra i discendenti, avrebbe dovuto cambiarci una parola. Lo racconta il libro della famiglia. Il registro non è arrivato fino a noi.
+
+Restava la famiglia, che ebbe una fetta enorme della gente. A Khasar toccarono quattromila persone; alla madre e al fratello più piccolo, insieme, diecimila. Hoelun, che era partita dalle radici, trovò che fossero poche, e tacque.
 
 Non tacque a lungo. Uno sciamano molto ascoltato andò a riferire un messaggio del Cielo: una volta avrebbe regnato Temujin, un'altra Khasar. Khasar era quello dell'altra freccia. Il khan montò a cavallo la notte stessa e andò ad arrestarlo.
 
@@ -134,7 +136,7 @@ Poi partirono per la guerra, tutti insieme.
 
 Dietro alla guerra, a un anno o due di distanza, viaggiava un monaco. Si chiamava Qiu Chuji, era un maestro taoista, aveva settantadue anni. Gengis Khan lo aveva mandato a chiamare dalla Cina, e la strada per raggiungerlo si allungava, perché il khan intanto andava avanti a conquistare. Un discepolo teneva il diario.
 
-A nord della frontiera cinese passarono per un campo di battaglia «coperto di ossa umane sbiancate». Arrivarono a Samarcanda alla fine del 1221. L'acqua, scrive il discepolo, correva nei canali fino alle case. Prima della guerra ci vivevano più di centomila famiglie. Ne era rimasta la quarta parte.
+A nord della frontiera cinese passarono per un campo di battaglia «coperto di ossa umane sbiancate». Arrivarono a Samarcanda alla fine del 1221. L'acqua, scrive il discepolo, correva nei canali fino alle case. Prima della guerra, scrive ancora, ci vivevano più di centomila famiglie. Ne era rimasta la quarta parte.
 
 Samarcanda l'aveva presa Gengis Khan. A Urgench mandò Jochi e Chagatai, che sotto le mura ricominciarono a litigare, finché il comando passò a Ogodei. Davanti a Bamiyan una freccia uccise un ragazzo, figlio di Chagatai, e Gengis Khan, che era il nonno, ordinò che in quella valle non restasse vivo niente. Le cronache spiegano così la strage, con il lutto. Ma le città che resistevano, o che si ribellavano, facevano quella fine anche quando in famiglia non era morto nessuno.
 
@@ -146,7 +148,7 @@ Il monaco arrivò all'accampamento, fra le montagne dell'Hindu Kush, nel maggio 
 
 L'interprete tradusse. Il khan lo lodò per la franchezza, e gli fece piantare una tenda vicino alla sua.
 
-Presero l'abitudine di parlare. L'inverno passò, e in marzo, a caccia, Gengis Khan tirò a un grosso cinghiale; il cavallo inciampò e lui finì per terra, davanti alla bestia, che per qualche ragione rimase a guardarlo. Il monaco andò a trovarlo. Alla tua età, gli disse, dovresti cacciare meno. Consiglio eccellente, rispose lui; solo che noi Mongoli impariamo a cavalcare e a tirare da bambini, e smettere così, di colpo, non è facile. Comunque ci avrebbe pensato. Per due mesi, annota il discepolo, non andò a caccia.
+Presero l'abitudine di parlare. L'inverno passò, e in marzo, a caccia, Gengis Khan tirò a un grosso cinghiale; il cavallo inciampò e lui finì per terra, davanti alla bestia, che per qualche ragione rimase a guardarlo. Il monaco andò a trovarlo. Alla tua età, gli disse, dovresti cacciare meno. Consiglio eccellente, rispose lui; solo che noi Mongoli impariamo a cavalcare e a tirare da bambini, e smettere così, di colpo, non è facile. Quelle parole, comunque, le avrebbe tenute a mente. Per due mesi, annota il discepolo, non andò a caccia.
 
 Qiu Chuji ripartì in primavera. Non volle bestiame; accettò un decreto con il sigillo che liberava dalle imposte i maestri del Tao. Alla morte non c'era rimedio. Alle tasse, per i taoisti, sì.[^3]
 
@@ -178,7 +180,7 @@ Per sé tenne un titolo più modesto, *güregen*, e ci teneva moltissimo. Combat
 
 Nel 1925 il governo comunista della Mongolia abolì i nomi di clan, anche per farla finita con quella nobiltà. Per settant'anni ognuno ebbe il suo nome e quello del padre. Poi il comunismo finì, gli omonimi non si contavano più, e una legge ordinò che ciascuno si riprendesse il nome degli antenati. Verso il 2004 serviva per la carta d'identità. Moltissimi non avevano idea di quale fosse.
 
-Andarono a chiedere al direttore della biblioteca di Stato, il linguista Serjee, che aveva girato per gli archivi e messo insieme un elenco di 1.260 nomi. Lui li metteva in guardia. Parecchi di quelli autentici volevano dire «Ladro», oppure «Famiglia dei sette ubriachi». Uno passa la vita a domandarsi da chi discende, e poi c'è il rischio che glielo dicano.
+Andarono a chiedere al direttore della biblioteca di Stato, il linguista Serjee, che aveva girato per gli archivi e messo insieme un elenco di nomi. Lui li metteva in guardia. Parecchi di quelli autentici volevano dire «Ladro», oppure «Famiglia dei sette ubriachi». Uno passa la vita a domandarsi da chi discende, e poi c'è il rischio che glielo dicano.[^5]
 
 A chi non trovava niente, o trovava i sette ubriachi, Serjee consigliava di avere coraggio e di inventarsene uno. Oggi sembrerà nuovo, diceva, ma fra cinquant'anni sarà vecchio.
 
@@ -192,4 +194,6 @@ Dovette scegliere anche un certo Gurragchaa. Scelse Sansar, che vuol dire Cosmo.
 
 [^3]: Il diario del discepolo, Li Zhichang, uscì nel 1228, un anno dopo la morte di Gengis Khan. È scritto per far fare bella figura al maestro, ma la strada l'autore l'aveva fatta davvero.
 
-[^4]: Che Jochi e Chagatai non si sopportassero lo racconta anche Rashid al-Din. Le pagine della lite, però, diversi studiosi le ritengono ritoccate.
+[^4]: Che Jochi e Chagatai non si sopportassero lo racconta anche Rashid al-Din. Le pagine della lite, però, diversi studiosi, da Igor de Rachewiltz a Christopher Atwood, le ritengono ritoccate.
+
+[^5]: Serjee lo raccontò a Mark Magnier, del *Los Angeles Times* (23 ottobre 2004).
