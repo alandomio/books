@@ -46,7 +46,9 @@ Durante quel secondo viaggio, racconta Las Casas, a Hispaniola un uomo si presen
 
 ## Terraferma
 
-Le navi del secondo viaggio erano diciassette, con 1.200 uomini. Al loro arrivo il forte era bruciato e i trentanove erano morti. L'oro c'era, ma a cercarlo bisognava chinarsi, e gli uomini si ammalavano, avevano fame e si aspettavano la Cina. Nel gennaio del 1494 Colombo mandò ai sovrani una proposta: il bestiame che serviva alla colonia si poteva pagare in schiavi. Cannibali, precisava, e per il bene delle loro anime. Non era un'idea nuova: alle Canarie la Castiglia vendeva già i vinti. I sovrani presero tempo.
+Le navi del secondo viaggio erano diciassette, con 1.200 uomini. Alle Canarie caricarono vitelle, capre, pecore, galline, semi di arancia e di melone. Qualcuno, già che c'era, comprò otto scrofe, a settanta maravedí l'una. Da quelle otto, scrive Las Casas, sono venuti tutti i maiali delle Indie, che ai suoi tempi erano infiniti.
+
+Quando arrivarono, il forte era bruciato e i trentanove erano morti. L'oro c'era, ma a cercarlo bisognava chinarsi, e gli uomini si ammalavano, avevano fame e si aspettavano la Cina. Nel gennaio del 1494 Colombo mandò ai sovrani una proposta: il bestiame che serviva alla colonia si poteva pagare in schiavi. Cannibali, precisava, e per il bene delle loro anime. Non era un'idea nuova: alle Canarie la Castiglia vendeva già i vinti. I sovrani presero tempo.
 
 Gli restava da trovare l'Asia. In primavera prese tre caravelle e andò a vedere dove finiva la costa sud di Cuba.
 
@@ -54,13 +56,13 @@ Non finiva. L'acqua era bassa e bianca come il latte, le chiglie toccavano, il b
 
 Allora Colombo chiamò il notaio.
 
-Il 12 giugno Fernán Pérez de Luna passò da una caravella all'altra con la carta e il calamaio. A bordo di ciascuna fece venire ufficiali, marinai e mozzi, e domandò se avessero dubbi. Dovevano giurare che quella era terraferma, e che volendo da lì si poteva tornare in Spagna a piedi. Chi in seguito avesse detto il contrario avrebbe pagato diecimila maravedí, un anno esatto di candelina. Per marinai e mozzi, che non li avevano, cento frustate. E a tutti si sarebbe tagliata la lingua.
+Il 12 giugno Fernán Pérez de Luna passò da una caravella all'altra con la carta e il calamaio. A bordo di ciascuna fece venire ufficiali, marinai e mozzi, e domandò se avessero dubbi. Dovevano giurare che quella era terraferma, e che volendo da lì si poteva tornare in Spagna a piedi. Chi in seguito avesse detto il contrario avrebbe pagato diecimila maravedí, un anno esatto di candelina. Per i mozzi, e per chi quei soldi non li aveva, cento frustate. E a tutti si sarebbe tagliata la lingua.
 
 Che fosse un'isola l'aveva scritto lui, un anno prima, e l'Europa lo stava ancora leggendo.
 
 Giurarono. Giurò anche Juan de la Cosa, che di mestiere faceva carte geografiche. Un abate che si era imbarcato per suo piacere, molto ricco e molto esperto di stelle, sostenne invece che era un'isola, grandissima, ma un'isola. Quando fu il momento di rimandare le navi in Spagna, Colombo trovò più sicuro che l'abate non salisse.
 
-Pazzo non era. Le caravelle facevano acqua, bisognava tornare indietro, e con quel foglio poteva farlo senza rimetterci: l'Asia promessa ai sovrani l'aveva raggiunta, c'erano le firme. Non risulta che la lingua sia mai stata tagliata a qualcuno, per questo.
+Pazzo non era. La spiegazione più probabile è pratica: le caravelle facevano acqua, bisognava tornare indietro, e con quel foglio poteva farlo senza rimetterci: l'Asia promessa ai sovrani l'aveva raggiunta, c'erano le firme. Non risulta che la lingua sia mai stata tagliata a qualcuno, per questo.
 
 Voltarono le prue. La punta dell'isola era a poche decine di miglia.
 
@@ -76,7 +78,7 @@ Diego Colón tradusse anche questo.[^1]
 
 ## La misura
 
-Nel febbraio del 1495, a Hispaniola, gli uomini di Colombo radunarono circa milleseicento prigionieri. Ne imbarcarono cinquecentocinquanta, uomini e donne, per venderli in Spagna. Durante la traversata ne morirono circa duecento, e furono gettati in mare. Lo scrive un passeggero, Michele da Cuneo, di Savona. Nella stessa lettera racconta di avere violentato una donna che l'Ammiraglio gli aveva regalato.
+Nel febbraio del 1495, a Hispaniola, gli uomini di Colombo radunarono circa milleseicento prigionieri. Ne imbarcarono cinquecentocinquanta, uomini e donne, per venderli in Spagna. Durante la traversata ne morirono circa duecento, e furono gettati in mare. Lo scrive un passeggero, Michele da Cuneo, di Savona.[^2] Nella stessa lettera racconta di avere violentato una donna che l'Ammiraglio gli aveva regalato.
 
 In aprile i sovrani autorizzarono la vendita. Quattro giorni dopo la sospesero: volevano prima sapere dai teologi se era lecita. Altri prigionieri partirono negli anni seguenti.
 
@@ -112,13 +114,13 @@ A maggio, tre mesi prima, Vasco da Gama era arrivato in India per i portoghesi, 
 
 ## Millecinquecento
 
-Nell'aprile del 1500 un altro portoghese, Pedro Álvares Cabral, partito per la stessa India, si allargò tanto nell'Atlantico che finì in Brasile. Se ci sia arrivato per caso si discute ancora. In quell'oceano ormai si andava e si veniva, e molto probabilmente, prima o poi, qualcuno quelle terre le avrebbe toccate anche se Colombo non fosse mai nato. Quando, dove, e che cosa avrebbe preteso da chi stava sulla spiaggia, è un'altra faccenda: un sonaglio pieno d'oro ogni tre mesi non era scritto nei venti.
+Nell'aprile del 1500 un altro portoghese, Pedro Álvares Cabral, partito per la stessa India, si allargò tanto nell'Atlantico che finì in Brasile. Se ci sia arrivato per caso si discute ancora. Nel 1486, sei anni prima di Colombo, il re del Portogallo aveva già concesso a un capitano delle Azzorre, Fernão Dulmo, l'isola o la terraferma che fosse riuscito a trovare; che cosa ne sia stato non si sa. In quell'oceano ormai si andava e si veniva, e molto probabilmente, prima o poi, qualcuno quelle terre le avrebbe toccate anche se Colombo non fosse mai nato. Quando, dove, e che cosa avrebbe preteso da chi stava sulla spiaggia, è un'altra faccenda: un sonaglio pieno d'oro ogni tre mesi non era scritto nei venti.
 
 Quell'anno Juan de la Cosa, il cartografo del giuramento, firmò una grande carta del mondo. Ci mise Cuba, e intorno a Cuba, da ogni parte, ci mise il mare. La lingua la conservò.
 
 In agosto arrivò a Santo Domingo Francisco de Bobadilla, mandato dai sovrani a vedere che cosa stessero combinando i Colombo. Era ancora al largo quando una canoa portò le notizie: quella settimana avevano impiccato sette spagnoli, e altri cinque aspettavano il turno. Entrando in porto vide due forche, e due impiccati ancora appesi.
 
-Aprì un'inchiesta e ascoltò ventitré testimoni. Raccontarono che l'Ammiraglio e i suoi fratelli affamavano gli spagnoli, frustavano gli spagnoli e impiccavano gli spagnoli. Saltarono fuori anche i cani e le aste degli schiavi, un po' di passaggio. Qualcuno rinfacciò a Colombo di avere punito dei bravi coloni solo perché maltrattavano gli indiani. I testimoni erano tutti spagnoli. Di isolani non ne fu sentito uno, e sì che un interprete c'era.
+Aprì un'inchiesta e ascoltò ventitré testimoni. Raccontarono che l'Ammiraglio e i suoi fratelli affamavano gli spagnoli, frustavano gli spagnoli e impiccavano gli spagnoli. Saltarono fuori anche i cani e le aste degli schiavi, un po' di passaggio. Qualcuno rinfacciò a Colombo di avere punito dei bravi coloni solo perché maltrattavano gli indiani. I testimoni erano tutti spagnoli. Di isolani non ne fu sentito uno, e sì che un interprete c'era.[^3]
 
 I tre fratelli finirono ai ferri. Per l'Ammiraglio, si racconta, nessuno se la sentiva di chiudere i ceppi, finché si fece avanti il suo cuoco. Lo rimandarono in Spagna così. I sovrani, dispiaciutissimi, lo fecero liberare subito, gli restituirono molte belle parole, e il governo di Hispaniola lo diedero a un altro.
 
@@ -128,7 +130,7 @@ Con lui non finì niente. Nicolás de Ovando, che arrivò nel 1502, prese il lav
 
 Gli concessero un quarto viaggio. Fra il 1502 e il 1503 risalì e ridiscese la costa dell'America centrale, sotto la pioggia, in cerca di un passaggio. La gente del posto gli disse che a nove giorni di cammino, verso ponente, c'era una provincia bagnata dal mare. Lui capì perfettamente. Le due coste, annotò, stavano fra loro come Pisa e Venezia: di qua un mare, di là un altro.
 
-Era il Pacifico. Glielo avevano descritto con la distanza e la direzione, e questa volta non aveva frainteso nemmeno una parola. Aggiunse soltanto che da lì, sempre a sentire loro, in dieci giorni si arrivava al Gange.
+Doveva essere il Pacifico. Glielo avevano descritto con la distanza e la direzione, e questa volta, a quanto pare, non aveva frainteso. Aggiunse soltanto che da lì, sempre a sentire loro, in dieci giorni si arrivava al Gange.
 
 Le navi, bucate dai vermi, lo portarono fino in Giamaica e lì si lasciarono andare. Ci rimase un anno. Gli isolani all'inizio gli davano da mangiare, poi si stancarono. Colombo, racconta suo figlio, che era con lui e aveva quindici anni, aveva un almanacco. Convocò i capi e disse che il suo Dio era in collera con loro, e che quella notte ne avrebbero visto il segno nella Luna. Era il 29 febbraio 1504. La Luna sorse, diventò color sangue e si spense. Portarono da mangiare di corsa.
 
@@ -142,7 +144,7 @@ L'anno dopo un cartografo tedesco dovette dare un nome alla terra nuova a sud, e
 
 Nel 1508 Ovando si stancò di non saperlo e mandò un capitano, Sebastián de Ocampo, a costeggiare Cuba con due navi. Ocampo partì da un lato e dopo circa otto mesi rientrò dall'altro. Era un'isola.
 
-A Hispaniola, quello stesso anno, si contarono circa sessantamila nativi. Nel 1514 erano ventiseimila. Quanti fossero prima di Colombo non lo aveva contato nessuno. Erano morti nella guerra, per il tributo, nelle miniere, di fame, e nascevano sempre meno bambini. Il vaiolo, la prima epidemia di cui siamo certi, doveva ancora arrivare: sbarcò alla fine del 1518, e trovò quelli che restavano.
+A Hispaniola, quello stesso anno, si contarono circa sessantamila nativi. Nel 1514 erano ventiseimila. Quanti fossero prima di Colombo non lo aveva contato nessuno. Erano morti nella guerra, per il tributo, nelle miniere, di fame, e nascevano sempre meno bambini. Altre malattie potevano essere arrivate già con il secondo viaggio, e su questo gli storici non sono d'accordo. Il vaiolo, la prima epidemia di cui siamo certi, doveva ancora arrivare: sbarcò alla fine del 1518, e trovò quelli che restavano.
 
 Alle miniere mancavano le braccia. A nord c'erano le isole di Guanahaní, quelle dei berretti rossi. Oro non ne avevano, e il re Ferdinando le chiamò «isole inutili». Autorizzò ad andare a prenderne gli abitanti. Dal 1509 il governatore era Diego Colón, il figlio dell'Ammiraglio.
 
@@ -155,3 +157,7 @@ Dopo i primi non ci fu più bisogno di raccontare niente. Secondo i cronisti ne 
 A Hispaniola c'era anche l'altro Diego Colón, quello che il nome lo aveva ricevuto in Spagna. Las Casas, sbarcato nel 1502, scrive che visse sull'isola per molti anni, «conversando con noi». Nello spagnolo di allora voleva dire soprattutto stare insieme, frequentarsi; ma qualche parola, in molti anni, ci sarà scappata. E se una volta, una sera qualsiasi, il discorso cadde su Guanahaní, da che parte indicò?
 
 [^1]: Lo raccontano Pietro Martire d'Anghiera, umanista di corte, e poi Las Casas. Fra il vecchio e noi ci sono almeno un interprete, un umanista e un frate, e ciascuno può averci messo del suo.
+
+[^2]: La lettera è dell'ottobre 1495, otto mesi dopo i fatti, ed è indirizzata a Gerolamo Annari. Cuneo era a bordo.
+
+[^3]: Gli atti dell'inchiesta sono nell'archivio di Simancas, in Spagna. Li hanno pubblicati Consuelo Varela e Isabel Aguirre nel 2006.

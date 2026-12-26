@@ -46,7 +46,7 @@ Durante quel secondo viaggio, racconta Las Casas, a Hispaniola un uomo si presen
 
 ## Terraferma
 
-Le navi del secondo viaggio erano diciassette, con 1.200 uomini. Alle Canarie caricarono vitelle, capre, pecore, galline, semi di arancia e di melone. Qualcuno, già che c'era, comprò otto scrofe, a settanta maravedí l'una. Da quelle otto, scrive Las Casas, sono venuti tutti i maiali delle Indie, che ai suoi tempi erano infiniti.
+Le navi del secondo viaggio erano diciassette, con 1.200 uomini. Alle Canarie caricarono vitelle, capre, pecore, galline, semi di arancia e di melone. C'era anche la canna da zucchero. Qualcuno, già che c'era, comprò otto scrofe, a settanta maravedí l'una. Da quelle otto, scrive Las Casas, sono venuti tutti i maiali delle Indie, che ai suoi tempi erano infiniti.
 
 Quando arrivarono, il forte era bruciato e i trentanove erano morti. L'oro c'era, ma a cercarlo bisognava chinarsi, e gli uomini si ammalavano, avevano fame e si aspettavano la Cina. Nel gennaio del 1494 Colombo mandò ai sovrani una proposta: il bestiame che serviva alla colonia si poteva pagare in schiavi. Cannibali, precisava, e per il bene delle loro anime. Non era un'idea nuova: alle Canarie la Castiglia vendeva già i vinti. I sovrani presero tempo.
 
@@ -138,7 +138,7 @@ Con la stessa eclissi si poteva anche misurare quanto fosse lontana la Spagna: b
 
 Morì a Valladolid nel maggio del 1506, con buone rendite, mentre reclamava ancora i suoi titoli.
 
-L'anno dopo un cartografo tedesco dovette dare un nome alla terra nuova a sud, e la chiamò America, da Amerigo Vespucci, che c'era andato dopo. Poi ci ripensò, tolse il nome e scrisse che l'aveva scoperta Colombo, genovese. Ma la carta di prima aveva già fatto il giro.
+L'anno dopo un cartografo tedesco dovette dare un nome alla terra nuova a sud, e la chiamò America, da Amerigo Vespucci, che c'era andato dopo. In una lettera uscita a stampa con il suo nome quella terra era detta un mondo nuovo. Poi il cartografo ci ripensò, tolse il nome e scrisse che l'aveva scoperta Colombo, genovese. Ma la carta di prima aveva già fatto il giro.
 
 ## Isole inutili
 
