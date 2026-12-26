@@ -231,9 +231,16 @@
       "status": "ok",
       "summary": "INSERTION DONE (16 exact edits; 3885 -> 3985 words in the text)",
       "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T14:34:38+0100",
+      "phase": "insert",
+      "status": "ok",
+      "summary": "INSERTION DONE (1 exact edits; 3985 -> 3985 words in the text)",
+      "verdict": "DONE"
     }
   ],
-  "inserted_spec": "9a46f0929b035583b9f713617fd243f7522954105dd056891046ad5a334335b9",
+  "inserted_spec": "3eeab214592c259e439845df9c971b177561bb7e5069990478250c78dc17c6ae",
   "ledger_additions": {
     "at": "2026-12-25T17:07:11+0100",
     "base": "844d95404d001cbc4dfbe4ee6502acc985ddfc5d48784f38bc74852cbb9fd41c",
@@ -274,6 +281,11 @@
       "at": "2026-12-26T14:25:27+0100",
       "by": "inserted",
       "sha": "491b76d87fa61460515eae511dd094efab3b53fa95b958b3033c3dd412d31222"
+    },
+    {
+      "at": "2026-12-26T14:34:38+0100",
+      "by": "inserted",
+      "sha": "28dab4f1a1df135b07df57035670802cae31437118b6808b55cdddd394eca6a4"
     }
   ],
   "phases": {
@@ -378,21 +390,21 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-26T14:25:27+0100",
+      "at": "2026-12-26T14:34:38+0100",
       "details": {
         "mode": "insert",
-        "summary": "INSERTION DONE (16 exact edits; 3885 -> 3985 words in the text)",
+        "summary": "INSERTION DONE (1 exact edits; 3985 -> 3985 words in the text)",
         "words_after": 3985,
-        "words_before": 3885
+        "words_before": 3985
       },
       "inputs": {
         "dossier": "daf37232626651b23c46436012a984413de3c7a68a2a29c7a1ce548259259a27",
-        "evidence": "2d9556ad02b227d09a52b402cf791c33ecbd0077cc6176bc1bb46d96a57bce07",
+        "evidence": "b3dea08713240a95aa67312babd25cec721fe38678684aa29f414667dba16e38",
         "reader_review": "7176e271c56f8e8eeb7ef5169b41b8bce4942fa19495c21eebf464ffcbaec8ae",
         "validata": "29075ae3352a79bc06320faa8b2044aa7f9bb790d88f18f7da4d60f6fcb46a55"
       },
       "outputs": {
-        "chapter": "491b76d87fa61460515eae511dd094efab3b53fa95b958b3033c3dd412d31222"
+        "chapter": "28dab4f1a1df135b07df57035670802cae31437118b6808b55cdddd394eca6a4"
       },
       "status": "ok",
       "verdict": "DONE"
@@ -575,7 +587,7 @@
       },
       "outputs": {
         "dossier": "1da8c07276125855ec0a7e4102c154295c67ca1f9175b0eb235495a522a95aac",
-        "evidence": "2d9556ad02b227d09a52b402cf791c33ecbd0077cc6176bc1bb46d96a57bce07"
+        "evidence": "b3dea08713240a95aa67312babd25cec721fe38678684aa29f414667dba16e38"
       },
       "status": "ok",
       "verdict": "DONE"
@@ -657,7 +669,8 @@
       "5e4447775722ba7f8332b69781974f8dbe8352ee7820055ef8c37b383b424a8f",
       "1cfe456db6c1792a99c1d661bc5a6ce630adbfceeda80d5b92ad7c0d3fea08d4",
       "3cf14d321f3197636a65dcdb459a9358bd96284dbd7c06c8ed2f4e014c292b8e",
-      "491b76d87fa61460515eae511dd094efab3b53fa95b958b3033c3dd412d31222"
+      "491b76d87fa61460515eae511dd094efab3b53fa95b958b3033c3dd412d31222",
+      "28dab4f1a1df135b07df57035670802cae31437118b6808b55cdddd394eca6a4"
     ],
     "dossier": [
       "1da8c07276125855ec0a7e4102c154295c67ca1f9175b0eb235495a522a95aac",
@@ -676,7 +689,8 @@
       "844d95404d001cbc4dfbe4ee6502acc985ddfc5d48784f38bc74852cbb9fd41c",
       "8d1899a4f784f65c205ab56f8ff4c4073389c92bff9f6dd33ace9396869ea92a",
       "b687e31dc28b4bcf27a522cbfd200081168b3b0c966875b76af9204f878a76f7",
-      "2d9556ad02b227d09a52b402cf791c33ecbd0077cc6176bc1bb46d96a57bce07"
+      "2d9556ad02b227d09a52b402cf791c33ecbd0077cc6176bc1bb46d96a57bce07",
+      "b3dea08713240a95aa67312babd25cec721fe38678684aa29f414667dba16e38"
     ],
     "glossary_entry": [
       "fbaa883d32df9e20c0002193a1073435adcea6f243c9c23b7b98eaf3e46eba94"

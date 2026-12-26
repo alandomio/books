@@ -1,0 +1,60 @@
+- claim_id: C61
+  claim: Una dichiarazione dell'Aia del 1899 impegnava a non usare proiettili fatti per spargere gas asfissianti o deleteri; il regolamento del 1907, all'articolo 23, vietava di usare veleno o armi avvelenate.
+  claim_type: fatto
+  sources:
+  - ref: Dichiarazione dell'Aia sui gas asfissianti, 29 luglio 1899
+    type: primaria
+    temporal_proximity: testo del trattato
+    independence: trattato internazionale
+    locator: testo — https://avalon.law.yale.edu/19th_century/dec99-02.asp
+    access: aperta
+  - ref: Convenzione dell'Aia IV, 18 ottobre 1907, regolamento
+    type: primaria
+    temporal_proximity: testo del trattato
+    independence: trattato internazionale
+    locator: art. 23 — https://avalon.law.yale.edu/20th_century/hague04.asp
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cosa vietavano le convenzioni
+  limitations: Letti in inglese. Quale argomento esatto Haber ne ricavasse non è verificato.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C62
+  claim: Le stime dei colpiti dal gas nella prima guerra mondiale arrivano a circa 1,3 milioni, compresi circa novantamila morti.
+  claim_type: numero
+  sources:
+  - ref: Wikipedia, Chemical weapons in World War I
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: enciclopedia collettiva
+    locator: introduzione e tabella Casualties — https://en.wikipedia.org/wiki/Chemical_weapons_in_World_War_I
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: accanto ai morti
+  limitations: Stima; i dati di Russia e Austria-Ungheria sono poco sicuri.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C63
+  claim: Il premio Nobel per la chimica del 1931 andò a Carl Bosch e Friedrich Bergius per i metodi chimici ad alta pressione.
+  claim_type: fatto
+  sources:
+  - ref: NobelPrize.org, The Nobel Prize in Chemistry 1931
+    type: primaria
+    temporal_proximity: pagina della fondazione
+    independence: istituzione che assegna il premio
+    locator: motivazione — https://www.nobelprize.org/prizes/chemistry/1931/summary/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il Nobel di Bosch
+  limitations: nessun limite particolare emerso
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato

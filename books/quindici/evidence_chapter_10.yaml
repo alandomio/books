@@ -3385,3 +3385,22 @@
   supports_hypotheses: []
   challenges_hypotheses: []
   verification_status: verificato
+
+- claim_id: C150
+  claim: La lite fra gli esecutori e la banca Laffitte, fra processi e arbitrati, si chiuse nel 1826 con un accordo sostenuto da garanzie ipotecarie date da Montholon.
+  claim_type: fatto
+  sources:
+  - ref: Fondation Napoléon, Napoleon's last will and testament, documento commentato
+    type: secondaria
+    temporal_proximity: commento recente
+    independence: istituto di studi napoleonici
+    locator: parte sull'esecuzione del testamento — https://www.napoleon.org/en/history-of-the-two-empires/articles/napoleons-last-will-and-testament/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: nota sulla lite
+  limitations: Letto il commento della fondazione, non l'accordo.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato

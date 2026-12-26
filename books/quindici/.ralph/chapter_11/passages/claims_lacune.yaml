@@ -1,0 +1,66 @@
+- claim_id: C201
+  claim: Nella prefazione al libro del 1899, firmata a Londra in gennaio, Bernstein nega che il crollo della società borghese sia vicino; scrive che i membri delle classi possidenti sono di più, non di meno; e ripete che per lui il movimento è tutto e quello che si chiama lo scopo finale del socialismo è niente.
+  claim_type: citazione
+  sources:
+  - ref: Eduard Bernstein, Evolutionary Socialism (Die Voraussetzungen des Sozialismus und die Aufgaben der Sozialdemokratie), 1899
+    type: primaria
+    temporal_proximity: anno stesso
+    independence: autore
+    locator: prefazione — https://www.marxists.org/reference/archive/bernstein/works/1899/evsoc/preface.htm
+    access: aperta
+  - ref: Eduard Bernstein, Evolutionary Socialism
+    type: primaria
+    temporal_proximity: anno stesso
+    independence: autore
+    locator: conclusione — https://www.marxists.org/reference/archive/bernstein/works/1899/evsoc/ch04-conc.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: lo scolaro che dà torto al maestro (REG-124)
+  limitations: Letto in traduzione inglese. Bernstein precisa che la frase non è indifferenza verso i princìpi.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C202
+  claim: Kautsky rispose a Bernstein nel 1899, prima con articoli, in aprile, poi con un libro, la cui prefazione è datata settembre; difendeva fra l'altro la tesi della concentrazione del capitale.
+  claim_type: fatto
+  sources:
+  - ref: Karl Kautsky, Bernstein und das sozialdemokratische Programm. Eine Antikritik, 1899
+    type: primaria
+    temporal_proximity: anno stesso
+    independence: autore
+    locator: Vorwort — https://www.marxists.org/deutsch/archiv/kautsky/1899/bernstein/vorwort.htm
+    access: aperta
+  - ref: V. I. Lenin, recensione del libro di Kautsky, fine del 1899
+    type: primaria
+    temporal_proximity: anno stesso
+    independence: avversario di Bernstein
+    locator: parte sulla concentrazione — https://www.marxists.org/archive/lenin/works/1899/dec/kautsky.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la risposta dell'altro scolaro
+  limitations: Lette la prefazione, in tedesco, e la recensione di Lenin, che è di parte; non il libro intero.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C203
+  claim: 'La sorella di Rubin racconta che lui dovette confessare cose mai esistite: l''appartenenza a un centro dei menscevichi e un pacchetto sigillato di documenti.'
+  claim_type: citazione
+  sources:
+  - ref: Spartacus Educational, Isaak Illich Rubin, che cita il ricordo della sorella
+    type: terziaria
+    temporal_proximity: ricordo di decenni dopo
+    independence: sito didattico; la fonte è una familiare
+    locator: «He had to confess to what had never existed» — https://spartacus-educational.com/Isaak_Rubin.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il complotto che non c'era
+  limitations: Ricordo della sorella, citato in un sito di storia.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato

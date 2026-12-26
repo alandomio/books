@@ -172,4 +172,4 @@ Lo scrupolo più serio, però, era il primo che gli era venuto, e riguardava il 
 
 [^5]: Lo racconta lui, che del testamento era il primo beneficiario.
 
-[^6]: La lite andò avanti fino al 1826. Le ragioni della banca le racconta soprattutto Dupin, che era l'avvocato degli esecutori.
+[^6]: La lite finì nel 1826 con un accordo, e Montholon ci mise in garanzia delle ipoteche. Le ragioni della banca le racconta soprattutto Dupin, che era l'avvocato degli esecutori.

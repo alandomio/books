@@ -2210,3 +2210,22 @@
   supports_hypotheses: []
   challenges_hypotheses: []
   verification_status: verificato
+
+- claim_id: C66
+  claim: La tregua di Hudaybiyya si ruppe quando i Banu Bakr, alleati dei Quraysh, attaccarono i Banu Khuza'a, alleati di Maometto.
+  claim_type: fatto
+  sources:
+  - ref: Wikipedia, Conquest of Mecca
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: enciclopedia collettiva
+    locator: parte sulla rottura del trattato — https://en.wikipedia.org/wiki/Conquest_of_Mecca
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: chi ruppe la tregua, secondo i racconti
+  limitations: I racconti sono di parte musulmana. Letta solo la voce, non Ibn Ishaq.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato

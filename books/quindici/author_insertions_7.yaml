@@ -1,33 +1,9 @@
 # Capitolo 7: i punti accettati della revisione critica (REG-120), messi senza un nuovo giro di controlli (REG-129).
-sources: .ralph/chapter_7/passages/claims_revisione.yaml
+sources: .ralph/chapter_7/passages/claims_lacune.yaml
 edits:
 - decision: REG-120
-  find: "Le navi del secondo viaggio erano diciassette, con 1.200 uomini. Al loro arrivo il forte"
-  replace: "Le navi del secondo viaggio erano diciassette, con 1.200 uomini. Alle Canarie caricarono vitelle, capre, pecore, galline, semi di arancia e di melone. Qualcuno, già che c'era, comprò otto scrofe, a settanta maravedí l'una. Da quelle otto, scrive Las Casas, sono venuti tutti i maiali delle Indie, che ai suoi tempi erano infiniti.\n\nQuando arrivarono, il forte"
+  find: "semi di arancia e di melone. Qualcuno,"
+  replace: "semi di arancia e di melone. C'era anche la canna da zucchero. Qualcuno,"
 - decision: REG-120
-  find: "Era il Pacifico. Glielo avevano descritto con la distanza e la direzione, e questa volta non aveva frainteso nemmeno una parola."
-  replace: "Doveva essere il Pacifico. Glielo avevano descritto con la distanza e la direzione, e questa volta, a quanto pare, non aveva frainteso."
-- decision: REG-120
-  find: "e nascevano sempre meno bambini. Il vaiolo,"
-  replace: "e nascevano sempre meno bambini. Altre malattie potevano essere arrivate già con il secondo viaggio, e su questo gli storici non sono d'accordo. Il vaiolo,"
-- decision: REG-120
-  find: "Se ci sia arrivato per caso si discute ancora."
-  replace: "Se ci sia arrivato per caso si discute ancora. Nel 1486, sei anni prima di Colombo, il re del Portogallo aveva già concesso a un capitano delle Azzorre, Fernão Dulmo, l'isola o la terraferma che fosse riuscito a trovare; che cosa ne sia stato non si sa."
-- decision: REG-120
-  find: "Pazzo non era. Le caravelle"
-  replace: "Pazzo non era. La spiegazione più probabile è pratica: le caravelle"
-- decision: REG-120
-  find: "Per marinai e mozzi, che non li avevano, cento frustate."
-  replace: "Per i mozzi, e per chi quei soldi non li aveva, cento frustate."
-- decision: REG-120
-  find: "Lo scrive un passeggero, Michele da Cuneo, di Savona."
-  replace: "Lo scrive un passeggero, Michele da Cuneo, di Savona.[^2]"
-- decision: REG-120
-  find: "Di isolani non ne fu sentito uno, e sì che un interprete c'era."
-  replace: "Di isolani non ne fu sentito uno, e sì che un interprete c'era.[^3]"
-- decision: REG-120
-  find: "[^1]: Lo raccontano Pietro Martire d'Anghiera, umanista di corte, e poi Las Casas. Fra il vecchio e noi ci sono almeno un interprete, un umanista e un frate, e ciascuno può averci messo del suo."
-  replace: "[^1]: Lo raccontano Pietro Martire d'Anghiera, umanista di corte, e poi Las Casas. Fra il vecchio e noi ci sono almeno un interprete, un umanista e un frate, e ciascuno può averci messo del suo.\n\n[^2]: La lettera è dell'ottobre 1495, otto mesi dopo i fatti, ed è indirizzata a Gerolamo Annari. Cuneo era a bordo."
-- decision: REG-120
-  find: "[^2]: La lettera è dell'ottobre 1495, otto mesi dopo i fatti, ed è indirizzata a Gerolamo Annari. Cuneo era a bordo."
-  replace: "[^2]: La lettera è dell'ottobre 1495, otto mesi dopo i fatti, ed è indirizzata a Gerolamo Annari. Cuneo era a bordo.\n\n[^3]: Gli atti dell'inchiesta sono nell'archivio di Simancas, in Spagna. Li hanno pubblicati Consuelo Varela e Isabel Aguirre nel 2006."
+  find: "da Amerigo Vespucci, che c'era andato dopo. Poi ci ripensò,"
+  replace: "da Amerigo Vespucci, che c'era andato dopo. In una lettera uscita a stampa con il suo nome quella terra era detta un mondo nuovo. Poi il cartografo ci ripensò,"

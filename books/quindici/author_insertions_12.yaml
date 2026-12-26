@@ -1,44 +1,15 @@
 # Capitolo 12: i punti accettati della revisione critica (REG-126), messi senza un nuovo giro di controlli (REG-129).
+sources: .ralph/chapter_12/passages/claims_lacune.yaml
 edits:
 - decision: REG-126
-  find: "[^2]: Morì nel giugno del 194"
-  replace: "[^3]: Morì nel giugno del 194"
+  find: "dalla sala delle autopsie. E Émile Roux,"
+  replace: "dalla sala delle autopsie. Gliele aveva fatte lavare con il cloruro di calce, e le morti erano scese da diciotto su cento a meno di due. E Émile Roux,"
 - decision: REG-126
-  find: "zo. Dopo la guerra gli diedero la portineria.[^2]"
-  replace: "zo. Dopo la guerra gli diedero la portineria.[^3]"
+  find: "e per vederlo ci sarebbero voluti strumenti del secolo dopo."
+  replace: "e per vederlo ci sarebbero voluti strumenti del secolo dopo: era quello che oggi si chiama virus, molto più piccolo di un batterio."
 - decision: REG-126
-  find: "[^1]: I due casi si conoscono"
-  replace: "[^2]: I due casi si conoscono"
+  find: "dall'altra il ricordo di un vecchio, e i conigli sono gli stessi."
+  replace: "dall'altra il ricordo di un vecchio, e i conigli sono gli stessi.\n\nA controllare, da fuori, ci avevano pensato gli inglesi. Il governo nominò una commissione, con il chirurgo Joseph Lister fra i suoi; a Parigi esaminarono novanta persone, fra le prime curate, e il segretario, Victor Horsley, rifece gli esperimenti sugli animali. Nel giugno del 1887 scrissero di ritenere certo che le inoculazioni avessero salvato un gran numero di persone che, senza, sarebbero morte di rabbia. Aggiunsero anche un'altra cosa. Nei casi più gravi si usava una cura più forte, e qualcuno era morto in un modo che faceva sospettare della cura."
 - decision: REG-126
-  find: " anni ed era già malata. Morì il giorno dopo.[^1]"
-  replace: " anni ed era già malata. Morì il giorno dopo.[^2]"
-- decision: REG-126
-  find: "La teoria dei germi, vent'anni di lavoro e una firma"
-  replace: "La reputazione di Pasteur, vent'anni di lavoro e una firma"
-- decision: REG-126
-  find: "Una malattia la si poteva addomesticare apposta,"
-  replace: "È l'immunità. E una malattia la si poteva addomesticare apposta,"
-- decision: REG-126
-  find: "Del disinfettante non fece parola."
-  replace: "Del disinfettante non fece parola.[^1]"
-- decision: REG-126
-  find: "Restavano gli uomini, e in giugno, in un discorso,"
-  replace: "Restavano gli uomini, e già in maggio, in un discorso,"
-- decision: REG-126
-  find: "In settembre, tre mesi dopo quel discorso,"
-  replace: "In settembre, quattro mesi dopo quel discorso,"
-- decision: REG-126
-  find: "fu trattato un uomo di sessantun anni che si credeva ammalato di rabbia. Migliorò e fu dimesso."
-  replace: "fu trattato un uomo di sessantun anni che si credeva ammalato di rabbia. Che lo fosse davvero è dubbio. Migliorò e fu dimesso."
-- decision: REG-126
-  find: "studiati nel Novecento. Che l'uomo avesse davvero la rabbia è dubbio."
-  replace: "studiati nel Novecento."
-- decision: REG-126
-  find: "Di che umore fosse Pasteur quell'autunno lo scoprì"
-  replace: "Di che umore fosse Pasteur nell'autunno del 1880 lo scoprì"
-- decision: REG-126
-  find: "In quello stesso autunno morì un ragazzo di dodici anni,"
-  replace: "Nell'autunno del 1886 morì un ragazzo di dodici anni,"
-- decision: REG-126
-  find: "[^2]: I due casi si conoscono dai quaderni di laboratorio di Pasteur, studiati nel Novecento."
-  replace: "[^1]: Lo dicono i quaderni di laboratorio studiati da Gerald Geison, che parla di inganno. Max Perutz ha difeso Pasteur, ma sul disinfettante non lo smentisce.\n\n[^2]: I due casi si conoscono dai quaderni di laboratorio di Pasteur, studiati nel Novecento."
+  find: "Una delle vaccinate, gravida, morì un giorno o due più tardi,"
+  replace: "In agosto, al congresso di medicina di Londra, Pasteur spiegò una parola. «Vaccinazione» voleva dire il male delle vacche, con cui Edward Jenner, alla fine del Settecento, proteggeva la gente dal vaiolo. Lui l'aveva allargata a tutti i casi di quel genere, e sperava che la scienza la conservasse così, in omaggio a «uno dei più grandi uomini dell'Inghilterra». L'idea, insomma, c'era già. Di nuovo c'era che il male addomesticato si poteva fabbricare in laboratorio.\n\nUna delle vaccinate, gravida, morì un giorno o due più tardi,"

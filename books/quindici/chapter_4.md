@@ -94,7 +94,7 @@ Tornarono a Medina con un foglio in cui il loro profeta era soltanto il figlio d
 
 ## La porta chiusa
 
-La tregua non durò due anni. Fu dichiarata rotta, e Maometto riprese la strada della Mecca, questa volta in armi. Nel gennaio del 630 ci entrò, quasi senza combattere. Fece togliere gli idoli dal santuario, vietò il saccheggio e perdonò quasi tutti. Fra i notabili le conversioni furono svelte, come succede quando c'è un esercito in strada.
+La tregua non durò due anni. Secondo i racconti, che sono dei musulmani, degli alleati della Mecca assalirono degli alleati di Maometto. Fu dichiarata rotta, e Maometto riprese la strada della Mecca, questa volta in armi. Nel gennaio del 630 ci entrò, quasi senza combattere. Fece togliere gli idoli dal santuario, vietò il saccheggio e perdonò quasi tutti. Fra i notabili le conversioni furono svelte, come succede quando c'è un esercito in strada.
 
 Suhayl, si racconta, si chiuse in casa e sbarrò la porta. Aveva un altro figlio, Abdallah, che da tempo stava con Maometto, e mandò lui a chiedere protezione. La parola era la stessa che una decina d'anni prima un passante aveva portato a quella casa.
 

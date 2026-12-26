@@ -3363,3 +3363,76 @@
   supports_hypotheses: []
   challenges_hypotheses: []
   verification_status: verificato
+
+- claim_id: C154
+  claim: 'La commissione nominata dal governo britannico sulla cura della rabbia riferì nel giugno del 1887. Ne facevano parte Paget e Lister; il segretario, Victor Horsley, rifece gli esperimenti sugli animali; a Parigi furono esaminati novanta dei primi curati. Conclusione: è certo che le inoculazioni hanno impedito la rabbia in un gran numero di persone che altrimenti ne sarebbero morte. Del metodo intensivo si dice che alcune morti fecero sospettare delle inoculazioni.'
+  claim_type: citazione
+  sources:
+  - ref: Popular Science Monthly, 31, ottobre 1887, pp. 718-719, brani del rapporto
+    type: primaria
+    temporal_proximity: quattro mesi dopo
+    independence: rivista favorevole a Pasteur; cita il rapporto
+    locator: «we think it certain»; parte sul metodo intensivo — https://en.wikisource.org/wiki/Page:Popular_Science_Monthly_Volume_31.djvu/736 e /737
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il controllo da fuori, scelto dall'autore (REG-126)
+  limitations: Letti i brani del rapporto stampati nell'ottobre del 1887, non il rapporto intero. La commissione lascia aperto se l'inoculazione avesse solo cambiato forma a una rabbia già cominciata.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C155
+  claim: Al congresso di medicina di Londra, nell'agosto del 1881, Pasteur dice di avere dato alla parola vaccinazione un'estensione che spera la scienza consacri come omaggio a Jenner, «un des plus grands hommes de l'Angleterre».
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Maladies virulentes, virus-vaccins et prophylaxie de la rage, Masson, 1933
+    type: primaria
+    temporal_proximity: discorso dello stesso anno
+    independence: Pasteur
+    locator: p. 378 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: da dove viene la parola
+  limitations: Letto nel testo riconosciuto a macchina delle Œuvres.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C156
+  claim: Nel 1847, a Vienna, Semmelweis fece lavare le mani con il cloruro di calce, e la mortalità delle partorienti scese da circa 18 su cento a meno di 2.
+  claim_type: numero
+  sources:
+  - ref: Wikipedia, Ignaz Semmelweis
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: enciclopedia collettiva
+    locator: introduzione — https://en.wikipedia.org/wiki/Ignaz_Semmelweis
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il predecessore
+  limitations: Letta solo la voce.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C157
+  claim: La rabbia è causata da un virus, nel senso di oggi. I virus in generale sono molto più piccoli dei batteri.
+  claim_type: fatto
+  sources:
+  - ref: Wikipedia, Virus
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: enciclopedia collettiva
+    locator: parti sulle malattie e sulla struttura — https://en.wikipedia.org/wiki/Virus
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: perché non lo trovavano
+  limitations: nessun limite particolare emerso
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato

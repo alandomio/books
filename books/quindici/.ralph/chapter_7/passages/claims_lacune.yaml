@@ -1,0 +1,36 @@
+- claim_id: C76
+  claim: Nel 1493, con il secondo viaggio, Colombo portò a Hispaniola la canna da zucchero.
+  claim_type: fatto
+  sources:
+  - ref: Wikipedia, History of sugar
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: enciclopedia collettiva
+    locator: Caribbean and South America — https://en.wikipedia.org/wiki/History_of_sugar
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il carico delle navi
+  limitations: Las Casas, nel passo sul carico, non la nomina. Letta solo la voce.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C77
+  claim: La lettera stampata con il nome di Vespucci, Mundus Novus, dice delle terre a sud che è lecito chiamarle un mondo nuovo, perché gli antichi non le conoscevano.
+  claim_type: citazione
+  sources:
+  - ref: Wikipedia, New World
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: enciclopedia collettiva
+    locator: 'passo di Mundus Novus in inglese: «it is lawful to call it a new world» — https://en.wikipedia.org/wiki/Mundus_Novus'
+    access: aperta
+  confidence: alta
+  historiographical_status: dibattuta
+  narrative_label: documentato
+  narrative_usage: perché il cartografo scelse il suo nome
+  limitations: Se la lettera, come fu stampata, sia tutta di Vespucci si discute. Letta in traduzione, nella voce.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato

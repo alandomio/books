@@ -1,50 +1,6 @@
 # Capitolo 10: i punti accettati della revisione critica (REG-123), messi senza un nuovo giro di controlli (REG-129).
+sources: .ralph/chapter_10/passages/claims_lacune.yaml
 edits:
 - decision: REG-123
-  find: "[^4]: Lo racconta lui, che de"
-  replace: "[^5]: Lo racconta lui, che de"
-- decision: REG-123
-  find: "ta e dettò per due ore al generale Montholon.[^4]"
-  replace: "ta e dettò per due ore al generale Montholon.[^5]"
-- decision: REG-123
-  find: "[^3]: Le stesure sono due. Hu"
-  replace: "[^4]: Le stesure sono due. Hu"
-- decision: REG-123
-  find: "eguenza lo ha condannato alla pena di morte».[^3]"
-  replace: "eguenza lo ha condannato alla pena di morte».[^4]"
-- decision: REG-123
-  find: "bastano un campo e tre figli, inventati tutti e quattro. Il padre muore, e il campo si divide in tre."
-  replace: "bastano un campo e tre figli, inventati tutti e quattro. Il campo è del padre, e vuol dire che ne fa quello che vuole, nei limiti della legge. Lo Stato non glielo può togliere, se non per un'utilità pubblica e pagandolo prima. Se lo affitta, il contratto, per chi l'ha firmato, vale come una legge.\n\nPoi il padre muore, e il campo si divide in tre."
-- decision: REG-123
-  find: "Il permesso, in Francia, servirà fino al 1938."
-  replace: "Il permesso sarà la regola fino al 1938, quando in Francia la moglie smetterà di essere, per legge, un'incapace."
-- decision: REG-123
-  find: "metteva sul trono un fratello o un cognato, e gli spediva il Codice insieme alle istruzioni."
-  replace: "metteva sul trono un fratello o un cognato, e gli spediva il Codice insieme alle istruzioni. A Giuseppe toccò Napoli, a Luigi l'Olanda, a Girolamo la Vestfalia."
-- decision: REG-123
-  find: "Il Consiglio tenne i vent'anni e gli concesse il resto: la regola dell'età fu cancellata. Dieci mesi dopo,"
-  replace: "Il Consiglio tenne i vent'anni e gli concesse il resto: da quell'articolo la regola dell'età fu cancellata. In un altro, qualche pagina più avanti, restò, e quel giorno nessuno ne parlò. Dieci mesi dopo,"
-- decision: REG-123
-  find: "Per gli schiavi non valeva. Aspettarono il 1848."
-  replace: "Per gli schiavi non valeva. Aspettarono il 1848, quando la schiavitù finì."
-- decision: REG-123
-  find: "Prima che a Napoli, Murat era stato a Madrid."
-  replace: "Con il Codice arrivavano anche i soldati, e c'era chi rispondeva. Prima che a Napoli, Murat era stato a Madrid."
-- decision: REG-123
-  find: "i parenti possono chiedere a un giudice di dichiararlo tale."
-  replace: "i parenti possono chiedere a un giudice di dichiararlo assente."
-- decision: REG-123
-  find: "Il matrimonio non si scioglie mai. Se lei"
-  replace: "L'assenza, da sola, non scioglie il matrimonio. Se lei"
-- decision: REG-123
-  find: "La vendeva lo Stato francese."
-  replace: "La vendeva lo Stato francese.[^3]"
-- decision: REG-123
-  find: "qualunque cosa il padre abbia scritto e chiunque il padre sia stato."
-  replace: "qualunque cosa il padre abbia scritto e chiunque il padre sia stato.[^6]"
-- decision: REG-123
-  find: "[^2]: Lo scambio lo riferisce il consigliere Antoine Thibaudeau, che pubblicò i ricordi di quelle sedute un quarto di secolo dopo. Nei verbali le parole erano state messe in ordine."
-  replace: "[^2]: Lo scambio lo riferisce il consigliere Antoine Thibaudeau, che pubblicò i ricordi di quelle sedute un quarto di secolo dopo. Nei verbali le parole erano state messe in ordine.\n\n[^3]: Il registro è fra le carte coloniali degli archivi francesi. Lo ha trascritto lo storico Laurent Dubois, in un articolo del 2003."
-- decision: REG-123
-  find: "[^5]: Lo racconta lui, che del testamento era il primo beneficiario."
-  replace: "[^5]: Lo racconta lui, che del testamento era il primo beneficiario.\n\n[^6]: La lite andò avanti fino al 1826. Le ragioni della banca le racconta soprattutto Dupin, che era l'avvocato degli esecutori."
+  find: "La lite andò avanti fino al 1826. Le ragioni"
+  replace: "La lite finì nel 1826 con un accordo, e Montholon ci mise in garanzia delle ipoteche. Le ragioni"

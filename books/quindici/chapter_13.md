@@ -44,7 +44,7 @@ Adesso doveva prendere un apparecchio che stava su un banco e farne una fabbrica
 
 Restava l'osmio. Al mondo ce n'era qualche decina di chili, e la BASF pensò perfino di comprarlo tutto; ma non si dà da mangiare a un continente con un metallo che sta in una cassa. A cercare un sostituto si mise Mittasch, quello che era rimasto a guardare le gocce. Provò una sostanza, poi un'altra, poi le miscele. Ne fece oltre ventimila, di prove. Alla fine funzionò un ferro poroso, con qualche aggiunta. Il ferro che aveva ingannato Ostwald, trattato con pazienza, era quello buono.
 
-Nel settembre del 1913, a Oppau, vicino a Ludwigshafen, la fabbrica cominciò a produrre. Di Haber non aveva più bisogno. Lui del resto era a Berlino da due anni, nel quartiere di Dahlem, direttore di un istituto nuovo di zecca con la villa accanto. Ma il procedimento si chiama ancora processo Haber-Bosch, con i nomi di tutti e due. A Bosch, molti anni dopo, diedero un Nobel, per le alte pressioni.
+Nel settembre del 1913, a Oppau, vicino a Ludwigshafen, la fabbrica cominciò a produrre. Di Haber non aveva più bisogno. Lui del resto era a Berlino da due anni, nel quartiere di Dahlem, direttore di un istituto nuovo di zecca con la villa accanto. Ma il procedimento si chiama ancora processo Haber-Bosch, con i nomi di tutti e due. A Bosch, nel 1931, diedero mezzo Nobel, per le alte pressioni.
 
 Da Oppau uscivano concimi. Per meno di un anno il pane fu soltanto pane.
 
@@ -94,11 +94,11 @@ Si racconta che Clara sia morta per protesta contro il gas. Lo si racconta da qu
 
 ## Un'arma umana
 
-La guerra durò altri tre anni e mezzo. L'istituto di Dahlem passò all'esercito e arrivò ad avere più di millecinquecento persone. Nel 1917 i tedeschi usarono per la prima volta l'iprite, che brucia la pelle e gli occhi e prende il nome proprio da Ypres. Ormai il gas lo usavano tutti. Uccise circa novantamila uomini, meno di uno su cento fra i caduti.
+La guerra durò altri tre anni e mezzo. L'istituto di Dahlem passò all'esercito e arrivò ad avere più di millecinquecento persone. Nel 1917 i tedeschi usarono per la prima volta l'iprite, che brucia la pelle e gli occhi e prende il nome proprio da Ypres. Ormai il gas lo usavano tutti. Uccise circa novantamila uomini, meno di uno su cento fra i caduti. Quelli che aveva colpito, contando i vivi, furono circa un milione e trecentomila.
 
 Nel novembre del 1919, a guerra persa, da Stoccolma annunciarono che il premio Nobel per la chimica andava a Fritz Haber. Per l'ammoniaca, naturalmente. Molti scienziati francesi e inglesi protestarono. Lui, in quei mesi, temeva di finire accusato di crimini di guerra. Con la stessa posta potevano arrivargli un premio e un mandato di cattura.
 
-Davanti a una commissione del Reichstag, il parlamento, si difese. I francesi avevano cominciato per primi. A decidere era Falkenhayn. E il gas, a conti fatti, era un'arma più umana delle granate. Si appoggiò anche alle convenzioni dell'Aia, del 1899 e del 1907, che mettevano dei limiti alle armi: le leggeva alla lettera. In uno scritto di quegli anni chiamò a testimone Archimede: ecco un grande scienziato che in pace aveva lavorato per tutti e in guerra per la sua città. Archimede, racconta Plutarco, fu ucciso da un soldato, a città ormai presa. Come precedente si poteva trovare di meglio.
+Davanti a una commissione del Reichstag, il parlamento, si difese. I francesi avevano cominciato per primi. A decidere era Falkenhayn. E il gas, a conti fatti, era un'arma più umana delle granate. C'erano, è vero, gli accordi dell'Aia: quello del 1899 vietava i proiettili fatti per spargere gas asfissianti, quello del 1907 il veleno. Haber si difese anche con quelli, leggendoli alla lettera. In uno scritto di quegli anni chiamò a testimone Archimede: ecco un grande scienziato che in pace aveva lavorato per tutti e in guerra per la sua città. Archimede, racconta Plutarco, fu ucciso da un soldato, a città ormai presa. Come precedente si poteva trovare di meglio.
 
 Su un punto, però, Haber aveva ragione: non era stato il solo. L'ammoniaca la cercavano in tanti, e in Norvegia l'azoto dell'aria lo si prendeva già, con molta più energia: senza di lui sarebbe probabilmente arrivata lo stesso, magari anni dopo e con un altro nome sul brevetto. E Falkenhayn voleva già un gas che uccidesse, e può darsi che qualcuno, prima o poi, glielo procurasse. Ma la nube di Ypres la propose lui, a un comandante che non ci credeva.
 

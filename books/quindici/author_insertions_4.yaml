@@ -1,30 +1,6 @@
 # Capitolo 4: i punti accettati della revisione critica (REG-115), messi senza un nuovo giro di controlli (REG-129).
-sources: .ralph/chapter_4/passages/claims_revisione.yaml
+sources: .ralph/chapter_4/passages/claims_lacune.yaml
 edits:
 - decision: REG-115
-  find: "Quello che non andava giù era l'idea di togliere gli altri. La predica"
-  replace: "Quello che non andava giù era l'idea di togliere gli altri. Nelle parole che recitava, e che per lui e per i suoi erano parole di Dio, c'era anche un giorno in cui ciascuno avrebbe reso conto, e fra quelli che ne uscivano male c'era chi scaccia l'orfano e chi non pensa a dare da mangiare al povero. La predica"
-- decision: REG-115
-  find: "Bastava essere dentro il patto, e la parola"
-  replace: "Bastava essere uno dei credenti, e la parola"
-- decision: REG-115
-  find: "Lui domandò se accettavano che a giudicare fosse uno di loro."
-  replace: "Lui domandò se accettavano che a giudicare fosse un uomo degli Aws."
-- decision: REG-115
-  find: "Entrò turbato da Umm Salama, sua moglie. Esci,"
-  replace: "Andò da Umm Salama, sua moglie, e le raccontò che cosa era successo. Esci,"
-- decision: REG-115
-  find: "I sunniti credono che non avesse scelto nessuno."
-  replace: "I sunniti credono che non avesse scelto nessuno. Ci sono parole sue in favore di Ali che tramandano gli uni e gli altri: gli sciiti ci leggono una nomina, i sunniti una prova di amicizia."
-- decision: REG-115
-  find: "ma a Medina non avrebbero più pagato quello che pagavano a Maometto."
-  replace: "ma a Medina non avrebbero più pagato il contributo dovuto alla comunità, quello che pagavano a Maometto."
-- decision: REG-115
-  find: "[^2]: C'è chi ha sostenuto che l'uccisione in massa sia stata inventata o molto ingrandita più tardi. La maggior parte"
-  replace: "[^2]: Il racconto viene dalla biografia di Ibn Ishaq e da chi scrisse dopo di lui. W. N. Arafat, nel 1976, ha sostenuto che l'uccisione in massa sia stata inventata o molto ingrandita più tardi; M. J. Kister, nel 1986, gli ha risposto difendendola. La maggior parte"
-- decision: REG-115
-  find: "[^3]: Le raccolte più autorevoli dell'islam sunnita dicono che Aisha aveva sei anni al matrimonio e nove quando fu consumato. L'origine di quelle cifre è oggi discussa fra gli studiosi."
-  replace: "[^3]: La morte e le parole di Abu Bakr vengono dalle raccolte di detti, prima fra tutte quella di al-Bukhari, che è del IX secolo."
-- decision: REG-115
-  find: "[^4]: La frase intera comincia con «Nel nome di Dio»."
-  replace: "[^4]: La frase intera comincia con «Nel nome di Dio». La moneta, battuta a Bishapur nell'anno 66, è al British Museum. Il papiro è alla Biblioteca nazionale austriaca, con la sigla PERF 558."
+  find: "La tregua non durò due anni. Fu dichiarata rotta, e Maometto"
+  replace: "La tregua non durò due anni. Secondo i racconti, che sono dei musulmani, degli alleati della Mecca assalirono degli alleati di Maometto. Fu dichiarata rotta, e Maometto"
