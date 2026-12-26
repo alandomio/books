@@ -770,9 +770,16 @@
       "status": "ok",
       "summary": "READER BLOCKING (overall 8,5/10; 0 alta, 5 media, 4 bassa; read by GPT 6.2 Sol)",
       "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-26T14:18:44+0100",
+      "phase": "insert",
+      "status": "ok",
+      "summary": "INSERTION DONE (13 exact edits; 3431 -> 3439 words in the text)",
+      "verdict": "DONE"
     }
   ],
-  "inserted_spec": "7cb72d426c678c51e87766d33cf08cc9200cdb6b8e99e459c054c78109e996f9",
+  "inserted_spec": "dbcd050c1b0361a9e01f079ec75bff5f0ede53b959bf71b241885876bcd94543",
   "lineage": [
     {
       "at": "2026-12-09T19:33:07+0100",
@@ -838,6 +845,11 @@
       "at": "2026-12-26T13:10:31+0100",
       "by": "inserted",
       "sha": "6922e1f32cb548da5ffd79d32a52f5ef74a669b2ee970c33cba6d1b3b374e8b6"
+    },
+    {
+      "at": "2026-12-26T14:18:44+0100",
+      "by": "inserted",
+      "sha": "42d3056e0d338e1d7e2d50f69362d55353bcd3803e6548bc7e2da316aae9db8a"
     }
   ],
   "phases": {
@@ -930,12 +942,12 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-26T13:10:31+0100",
+      "at": "2026-12-26T14:18:44+0100",
       "details": {
         "mode": "insert",
-        "summary": "INSERTION DONE (16 exact edits; 3172 -> 3431 words in the text)",
-        "words_after": 3431,
-        "words_before": 3172
+        "summary": "INSERTION DONE (13 exact edits; 3431 -> 3439 words in the text)",
+        "words_after": 3439,
+        "words_before": 3431
       },
       "inputs": {
         "dossier": "c5f56690dc9dea9e4d5a7ebd3d5cc7551bfb1a3338d4d7ff0cdb8aba70ff50f5",
@@ -944,7 +956,7 @@
         "validata": "64dc8d01e58ed378b507e663db79fd2c6807a7470222d92d526b137cb783deaa"
       },
       "outputs": {
-        "chapter": "6922e1f32cb548da5ffd79d32a52f5ef74a669b2ee970c33cba6d1b3b374e8b6"
+        "chapter": "42d3056e0d338e1d7e2d50f69362d55353bcd3803e6548bc7e2da316aae9db8a"
       },
       "status": "ok",
       "verdict": "DONE"
@@ -1261,7 +1273,8 @@
       "b27417be72c61e0cc54022a1da36d2e58c9ceb002d4c25b3db229aec72429e5e",
       "bf542e0d162d2a238316ab0e880e81d63b31131e860433a087a3e1cfd978cbcb",
       "752e7041a9f0de495d058cdcf12ed73fe4c1690dff516c3ff88d28d8aa7dcf53",
-      "6922e1f32cb548da5ffd79d32a52f5ef74a669b2ee970c33cba6d1b3b374e8b6"
+      "6922e1f32cb548da5ffd79d32a52f5ef74a669b2ee970c33cba6d1b3b374e8b6",
+      "42d3056e0d338e1d7e2d50f69362d55353bcd3803e6548bc7e2da316aae9db8a"
     ],
     "dossier": [
       "3f034d1d9966ac4a0c00fbee58e199b40382bbfbfd0e3c0e8a5b572736093ccd",

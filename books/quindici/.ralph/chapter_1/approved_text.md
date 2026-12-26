@@ -5,7 +5,7 @@ Fu un passante a dare l'indicazione giusta a uno di loro, Zigong. Sì, disse, un
 
 Zigong era un uomo di mondo, commerciava, sapeva quando tacere. Quella volta non tacque. Trovò il maestro e gli riferì tutto, parola per parola, forse aspettandosi uno scatto d'orgoglio. Il vecchio si mise a ridere. Sulla fronte e sulle spalle, disse, quell'uomo esagera. Ma il cane senza casa, quello sì. Quello è proprio vero.[^1]
 
-Aveva passato i cinquantacinque, aveva perso il posto e cercava un principe disposto ad ascoltarlo. Ne avrebbe incontrati parecchi, e nessuno lo avrebbe assunto. Duemila anni dopo, dalla Corea al Vietnam, milioni di giovani avrebbero imparato a memoria le sue parole per ottenere un impiego statale. L'uomo che non trovava lavoro sarebbe diventato il più grande ufficio di collocamento della storia.
+Aveva passato i cinquantacinque, aveva perso il posto e cercava, nella Cina di cinque secoli prima di Cristo, un principe disposto ad ascoltarlo. Ne avrebbe incontrati parecchi, e nessuno lo avrebbe assunto. Duemila anni dopo, dalla Corea al Vietnam, milioni di giovani avrebbero imparato a memoria le sue parole per ottenere un impiego statale. L'uomo che non trovava lavoro sarebbe diventato il più grande ufficio di collocamento della storia.
 
 ## Il figlio del gigante
 Suo padre, dicono, era un soldato alto come una porta, capace di reggere sulle spalle la saracinesca di una fortezza mentre i compagni scappavano di sotto. Aveva nove figlie e un maschio zoppo, che per i riti degli antenati non bastava.[^2] Così, vecchio e ostinato, si prese una ragazza di nemmeno vent'anni. Lei salì a pregare sul monte Ni, e il bambino nacque con una conca in cima alla testa, come una collina che raccoglie la pioggia. Lo chiamarono Qiu, collina. Kong Qiu. Kongfuzi, il maestro Kong, lo dissero poi; e Confucio lo dissero i gesuiti, duemila anni più tardi, perché un sapiente senza nome latino, a Roma, non si sapeva dove metterlo.
@@ -21,6 +21,12 @@ A trent'anni cominciò a insegnare, e fece la cosa più sovversiva della sua vit
 A questa compagnia male assortita insegnava una parola: junzi. Fino ad allora voleva dire figlio di principe. Uno ci nasceva, oppure no. Nella sua scuola prese a indicare un uomo che si comporta come un principe dovrebbe, chiunque fosse suo padre. Era una parola vecchia con dentro una bomba, e lui la maneggiava con la massima innocenza, assicurando a tutti che gli antichi avevano sempre inteso così.
 
 Un giorno Zilu gli chiese: quando sento una cosa giusta, devo farla subito? Aspetta, rispose il maestro, hai un padre e dei fratelli, chiedi prima a loro. Poco dopo entrò Ran You e fece la stessa domanda. Subito, disse il maestro. Un terzo allievo, che aveva sentito tutto, non ci capiva più niente. Confucio glielo spiegò come si spiega una cosa ovvia: quello si tira indietro, e io lo spingo; Zilu ha coraggio per due, e io lo tengo.
+
+Zigong, che di mestiere trattava sui prezzi, chiese uno sconto: c'era una parola sola da mettere in pratica per tutta la vita? Reciprocità, rispose il maestro. Quello che non vuoi per te, non farlo agli altri.
+
+Un altro allievo gli domandò che cosa fosse l'umanità, e si sentì dare la stessa regola, preceduta da un consiglio per chi comanda: fai lavorare il popolo come se celebrassi un grande sacrificio. Per un mercante voleva dire non barare sul peso. Per un signore che poteva togliere mille contadini dal raccolto e mandarli a scavare un fossato, voleva dire immaginarsi con la pala in mano.
+
+Una volta Zigong annunciò, con una certa soddisfazione, che quello che non voleva dagli altri lui non voleva farlo a nessuno. Il maestro lo ascoltò fino in fondo. Lì, disse, non ci sei ancora arrivato.
 
 ## Ottanta ballerine
 Il potere lo assaggiò tardi, e durò poco. Aveva una cinquantina d'anni quando il duca di Lu lo volle accanto a sé all'incontro di Jiagu, faccia a faccia con il potente vicino di Qi. Doveva curare il cerimoniale. Si racconta che quelli di Qi avessero preparato una sorpresa: una danza di guerrieri, lance e tamburi, sempre più vicini al duca. Confucio salì i gradini della terrazza, più in fretta di quanto l'etichetta permettesse, e chiese con voce ferma che cosa ci facessero dei barbari armati a un incontro fra gentiluomini. Il signore di Qi arrossì e li mandò via.
@@ -40,7 +46,7 @@ Viaggiò per quasi quattordici anni.
 
 A Kuang lo scambiarono per un avventuriero che aveva devastato la città, e lo circondarono per giorni. Gli allievi tremavano. Lui prese il liuto e disse che, se il Cielo voleva salvare la civiltà, quelli di Kuang non potevano fargli niente. Nel paese di Song faceva provare un rito all'ombra di un grande albero; un generale che lo detestava fece abbattere l'albero.
 
-A Wei la bella Nanzi, moglie del duca, chiacchierata da tutti, volle conoscerlo. Lui andò. Lei stava dietro una tenda, e quando si inchinò si sentirono tintinnare le giade. Non accadde altro, ma quando uscì trovò Zilu nero in volto, e il più grande maestro di compostezza della Cina si ritrovò a giurare come un marito in ritardo: se ho fatto qualcosa di male, che il Cielo mi fulmini, che il Cielo mi fulmini!
+A Wei la bella Nanzi, moglie del duca, chiacchierata da tutti, volle conoscerlo. Lui andò. Lei stava dietro una tenda, e quando si inchinò si sentirono tintinnare le giade. Non accadde altro, a quanto si racconta, ma quando uscì trovò Zilu nero in volto, e il più grande maestro di compostezza della Cina si ritrovò a giurare come un marito in ritardo: se ho fatto qualcosa di male, che il Cielo mi fulmini, che il Cielo mi fulmini!
 
 Fra Chen e Cai finirono i viveri. Per giorni la compagnia restò bloccata in mezzo al nulla. Qualcuno non si reggeva più in piedi. Il maestro cantava. Zilu, che aveva fame e non sopportava le ingiustizie, gli si piantò davanti: dunque anche l'uomo nobile può ridursi così? Certo, disse Confucio. Ma l'uomo da poco, quando si riduce così, perde la testa.
 
@@ -71,12 +77,12 @@ La primavera dopo, una mattina, il vecchio si alzò presto e camminò davanti al
 
 Gli allievi portarono il lutto per tre anni, come per un padre. Poi piansero ancora, fecero i fagotti e se ne andarono. Zigong, il mercante, quello che sapeva sempre quanto costava una cosa, li accompagnò alla strada, tornò indietro, si costruì una capanna accanto al tumulo e rimase altri tre anni, da solo.
 
-Qui la vita finisce. Un uomo aveva cercato un impiego e non l'aveva trovato. Non lasciava un libro, né uno Stato, né una chiesa. Lasciava alcune decine di persone che, quando dovevano decidere qualcosa, si chiedevano che cosa avrebbe detto lui.
+Qui la vita finisce. Un uomo era partito in cerca di un principe disposto ad ascoltarlo, e non l'aveva trovato. Non lasciava un libro, né uno Stato, né una chiesa. Lasciava alcune decine di persone che, quando dovevano decidere qualcosa, si chiedevano che cosa avrebbe detto lui.
 
 E cominciarono a scriverlo. Ciascuno il suo pezzo, su strisce di bambù legate con lo spago. Il maestro disse. Il maestro disse. Ci volle qualche secolo perché le strisce diventassero un libro, i Dialoghi, e nel frattempo il maestro continuò a dire cose, anche parecchie che da vivo non gli erano venute in mente. Di sé aveva detto: io trasmetto, non creo. I suoi trasmettitori furono meno scrupolosi.
 
 ## Il cappello dell'imperatore
-Il primo imperatore della Cina non sapeva che farsene. Aveva unito il paese con la spada e con il codice penale, e i letterati che citavano gli antichi per criticare i moderni gli davano sui nervi. Fece bruciare i libri. Quanto ai letterati, si racconta che ne seppellì alcune centinaia.[^7] Quattro anni dopo la sua morte, della dinastia che doveva durare diecimila generazioni non restava nulla.
+Il primo imperatore della Cina, Qin Shi Huang, non sapeva che farsene. Aveva unito il paese con la spada e con il codice penale, e i letterati che citavano gli antichi per criticare i moderni gli davano sui nervi. Fece bruciare i libri. Quanto ai letterati, si racconta che ne seppellì alcune centinaia.[^7] Quattro anni dopo la sua morte, della dinastia che doveva durare diecimila generazioni non restava nulla.
 
 Vinse un ex poliziotto di villaggio, Liu Bang, bevitore, simpatico, sboccato. Anche lui aveva un'opinione sui confuciani. Quando gliene presentavano uno, gli sfilava il cappello a punta e ci faceva la pipì dentro.
 
@@ -93,6 +99,8 @@ Il gioco del bambino con le ciotole aveva finalmente trovato un cliente. Pochi a
 Ci vollero però più di sessant'anni, e un altro imperatore, Wu, perché i classici dei letterati avessero cattedre e allievi a spese dello Stato. Da allora il patto fu questo, e resse quasi ogni volta. L'imperatore prendeva da Confucio l'obbedienza dei figli ai padri e dei sudditi al sovrano. I letterati tenevano da parte il resto, la pagina in cui il sovrano deve meritarsela, e ogni tanto uno di loro la leggeva ad alta voce e ci rimetteva la testa.
 
 ## La cella
+Gli esami di Stato nacquero circa sette secoli dopo le cattedre di Wu, sotto un'altra dinastia. Solo con i Song, qualche secolo più tardi ancora, diventarono la via principale per fare carriera.
+
 Mettiamo che si chiami Chen. Non è mai esistito, ma ce ne furono milioni come lui.
 
 Ha ventisei anni, è il figlio intelligente di una famiglia che ha venduto un campo per farlo studiare. È l'alba, siamo in una città di provincia, sotto gli ultimi imperatori. Lo perquisiscono fino alle suole delle scarpe, perché c'è chi si cuce i classici nella fodera, scritti così piccoli che un chicco di riso copre una frase. Poi lo chiudono in una cella larga poco più delle sue braccia. Due assi: di giorno una fa da sedia e l'altra da tavolo, di notte insieme fanno il letto. Ci resterà tre giorni, poi altri tre, poi altri tre. Intorno, a migliaia, celle identiche. Qualcuno, nel buio, piange. Qualcuno, ogni volta, impazzisce.
@@ -103,9 +111,11 @@ Chen verrà bocciato. Succede quasi a tutti. Tornerà fra tre anni, e poi ancora
 
 Eppure quella macchina crudele manteneva una promessa. Il figlio di un contadino, in teoria, e qualche volta in pratica, poteva superare il figlio di un ministro perché aveva studiato di più. In Europa, per secoli, i posti si erano ereditati o comprati. Dentro la cella, schiacciata dai regolamenti, c'era ancora la bomba del vecchio maestro: junzi si diventa.
 
-Uno dei bocciati, un maestro di campagna del Sud che si chiamava Hong Xiuquan, dopo il terzo fallimento si ammalò. Delirò per giorni e vide il cielo, e in cielo un vecchio dalla barba d'oro, e Confucio, trascinato davanti a lui e preso a frustate per aver insegnato male. Quando guarì ritentò l'esame. Bocciato di nuovo. Allora lesse un opuscolo di missionari, concluse di essere il fratello minore di Gesù e fece a pezzi le tavolette del maestro. La guerra che ne seguì durò quattordici anni e uccise almeno venti milioni di persone.
+Uno dei bocciati, un maestro di campagna del Sud che si chiamava Hong Xiuquan, dopo il terzo fallimento si ammalò. Delirò per giorni e vide il cielo, e in cielo un vecchio dalla barba d'oro, e Confucio, trascinato davanti a lui e preso a frustate per aver insegnato male.[^9] Quando guarì ritentò l'esame. Bocciato di nuovo. Poi lesse un opuscolo di missionari, concluse di essere il fratello minore di Gesù e fece a pezzi le tavolette del maestro. La guerra dei Taiping, che lui e i suoi seguaci mossero all'impero, ebbe cause più grandi di lui: nella provincia dove scoppiò giravano già bande armate e i villaggi si combattevano fra loro. Durò quattordici anni e uccise almeno venti milioni di persone.
 
-Gli esami furono aboliti nel 1905, con un editto di poche righe. Sei anni dopo cadde anche l'impero. Si era retto a lungo anche su una scala, e quando la tolsero molti non ebbero più motivo di guardare in su.
+Candidati come Chen non ce n'erano soltanto in Cina. In Corea gli esami cominciarono nel 958 e finirono nel 1894. In Vietnam cominciarono nel 1075, e l'ultimo si tenne nel 1919, quattordici anni dopo la fine di quelli cinesi.
+
+In Cina gli esami furono aboliti nel 1905, con un editto di poche righe. Sei anni dopo cadde anche l'impero. Si era retto a lungo anche su una scala, e quando la tolsero molti non ebbero più motivo di guardare in su.
 
 ## L'altro maestro
 
@@ -113,9 +123,9 @@ Fino a qualche anno prima che Confucio si perdesse davanti alla porta orientale,
 
 Si racconta che un ricco annegò nel fiume in piena e che un tale ripescò il corpo. Per restituirlo chiedeva troppo, e la famiglia andò da Deng Xi. State tranquilli, disse lui: a chi altro può venderlo? Allora ci andò anche quello che aveva il corpo. Sta' tranquillo, gli disse: da chi altro possono comprarlo?
 
-La storia ci arriva da gente che non lo poteva soffrire e scriveva più di due secoli dopo. Finì ucciso, e le fonti non sono d'accordo su chi lo volle morto. La più antica aggiunge che chi lo uccise adottò il codice scritto da Deng Xi. Quando arrivò Confucio, in cerca di ascolto, forse in città si giudicava ancora secondo quelle leggi.
+La storia ci arriva da gente che non lo poteva soffrire e scriveva più di due secoli dopo. Finì ucciso, e le fonti non sono d'accordo su chi lo volle morto.[^10] La più antica aggiunge che chi lo uccise adottò il codice scritto da Deng Xi. Quando arrivò Confucio, in cerca di ascolto, forse in città si giudicava ancora secondo quelle leggi.
 
-Mettiamo che dei due maestri fosse mancato Confucio. Gli Stati in guerra avrebbero cercato lo stesso uomini capaci di tenere un registro e di riscuotere una tassa, e qualcuno glieli avrebbe preparati. Magari in una scuola come quella di Zheng. Forse sarebbe arrivato perfino un esame, su altri libri. Non è detto che avrebbe funzionato peggio.
+Supponiamo che dei due maestri fosse mancato Confucio. Gli Stati in guerra avrebbero cercato lo stesso uomini capaci di tenere un registro e di riscuotere una tassa, e qualcuno glieli avrebbe preparati. Magari in una scuola come quella di Zheng. Forse sarebbe arrivato perfino un esame, su altri libri. Non è detto che avrebbe funzionato peggio.
 
 Può darsi che Deng Xi volesse davvero leggi migliori. Confucio voleva che di cause non ce ne fossero, e contava su uomini migliori. Che un uomo debba vincere sé stesso, a quanto pare, stava già in un libro antico, e a dirlo era proprio Confucio. Se lui non fosse nato, qualcun altro ci avrebbe aperto sopra una scuola?
 
@@ -126,7 +136,7 @@ Spezzarono le steli. Sfondarono il ventre delle statue e ne tirarono fuori i lib
 
 Il tumulo grande lo lasciarono come pezzo forte. C'era la folla. Scavarono per due giorni, poi usarono la dinamite; possiamo immaginare il momento in cui la polvere ricade e tutti si sporgono per vedere finalmente com'era fatto, l'uomo a cui davano la colpa di duemila anni.
 
-Dentro, a quanto si racconta, non c'era niente. Terra.[^9]
+Dentro, a quanto si racconta, non c'era niente. Terra.[^11]
 
 Forse le ossa si erano consumate, forse non erano mai state lì. In ogni caso quei ragazzi avevano cercato nel posto sbagliato, come quasi tutti prima di loro. L'imperatore ci aveva visto un trono, i funzionari uno stipendio, Hong un nemico da frustare. Ognuno aveva tirato fuori dal vecchio di Zheng il Confucio che gli serviva, e quello gli aveva dato retta, perché i morti sono allievi molto docili.
 
@@ -142,7 +152,7 @@ Oggi la statua è tornata al suo posto. Anche il cane, alla fine, ha trovato cas
 
 [^4]: I *Dialoghi* spiegano la partenza con le ragazze di Qi, Mencio con la carne mai arrivata. Sima Qian, che aveva davanti le due versioni, le tenne tutte e due.
 
-[^5]: *Dialoghi* 18.6. È un capitolo messo per iscritto, probabilmente, un paio di secoli dopo.
+[^5]: *Dialoghi* 18.6. È un capitolo messo per iscritto, probabilmente, un paio di secoli dopo. Sempre nei *Dialoghi*, con numeri che cambiano un poco da un'edizione all'altra, stanno la risposta a Zilu e a Ran You (11.22), la parola di Zigong (15.24) e il suo vanto (5.12), la regola per chi comanda (12.2), il giuramento dopo la visita a Nanzi (6.28) e il pianto per Yan Hui (11.10). Il lutto di Zigong è in Mencio.
 
 [^6]: La morte di Zilu, cappello compreso, è nello *Zuozhuan*, una cronaca composta un secolo o più dopo i fatti. L'anno è il 480 avanti Cristo.
 
@@ -150,4 +160,8 @@ Oggi la statua è tornata al suo posto. Anche il cane, alla fine, ha trovato cas
 
 [^8]: Anche il cappello, le spade nelle colonne e le prove nel campo vengono da Sima Qian, che scriveva un secolo dopo, sotto la dinastia fondata da Liu Bang.
 
-[^9]: Lo scavo è ricostruito da Zehao Zhou in una tesi dell'Università del Maryland (2011) e da Sang Ye e Geremie Barmé in «Commemorating Confucius in 1966-67». Della tomba si ricorda soltanto terra gialla.
+[^9]: Il sogno lo raccontarono Hong e i suoi, a cose fatte. Le frustate sono in un opuscolo stampato dalla sua corte nel 1862; nel racconto di un cugino, uscito nel 1854, Confucio viene soltanto rimproverato.
+
+[^10]: Le tariffe e l'annegato sono nel *Lüshi chunqiu*, una raccolta del III secolo avanti Cristo, che la morte di Deng Xi la attribuisce al ministro Zichan. Ma secondo lo *Zuozhuan*, più antico, Zichan era morto da una ventina d'anni, e l'ordine, nel 501, fu di Si Chuan, che allora governava Zheng.
+
+[^11]: Lo scavo è ricostruito da Zehao Zhou in una tesi dell'Università del Maryland (2011) e da Sang Ye e Geremie Barmé in «Commemorating Confucius in 1966-67». Della tomba si ricorda soltanto terra gialla.

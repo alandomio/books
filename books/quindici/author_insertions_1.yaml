@@ -1,55 +1,41 @@
-# Capitolo 1: gli undici punti della revisione critica (REG-111).
-sources: .ralph/chapter_1/passages/claims.yaml
+# Capitolo 1: i punti accettati della revisione critica (REG-130), messi senza un nuovo giro di controlli (REG-129).
 edits:
-- decision: REG-111
-  find: "[^9]: Lo scavo è ricostruito "
-  replace: "[^11]: Lo scavo è ricostruito "
-- decision: REG-111
-  find: " quanto si racconta, non c'era niente. Terra.[^9]"
-  replace: " quanto si racconta, non c'era niente. Terra.[^11]"
-- decision: REG-111
-  find: "Uno dei bocciati, un maestro di campagna del Sud che si chiamava Hong Xiuquan, dopo il terzo fallimento si ammalò. Delirò per giorni e vide il cielo, e in cielo un vecchio dalla barba d'oro, e Confucio, trascinato davanti a lui e preso a frustate per aver insegnato male. Quando guarì ritentò l'esame. Bocciato di nuovo. Allora lesse un opuscolo di missionari, concluse di essere il fratello minore di Gesù e fece a pezzi le tavolette del maestro. La guerra che ne seguì durò quattordici anni e uccise almeno venti milioni di persone."
-  passage: .ralph/chapter_1/passages/inserite/altrove.md
-  where: after
-- decision: REG-111
-  find: "## La cella\nMettiamo che si chiami Chen. Non è mai esistito, ma ce ne furono milioni come lui."
-  passage: .ralph/chapter_1/passages/inserite/esami.md
-- decision: REG-111
-  find: "Uno dei bocciati, un maestro di campagna del Sud che si chiamava Hong Xiuquan, dopo il terzo fallimento si ammalò. Delirò per giorni e vide il cielo, e in cielo un vecchio dalla barba d'oro, e Confucio, trascinato davanti a lui e preso a frustate per aver insegnato male. Quando guarì ritentò l'esame. Bocciato di nuovo. Allora lesse un opuscolo di missionari, concluse di essere il fratello minore di Gesù e fece a pezzi le tavolette del maestro. La guerra che ne seguì durò quattordici anni e uccise almeno venti milioni di persone."
-  passage: .ralph/chapter_1/passages/inserite/hong.md
-- decision: REG-111
-  find: "Mettiamo che dei due maestri fosse mancato Confucio. Gli Stati in guerra avrebbero cercato lo stesso uomini capaci di tenere un registro e di riscuotere una tassa, e qualcuno glieli avrebbe preparati. Magari in una scuola come quella di Zheng. Forse sarebbe arrivato perfino un esame, su altri libri. Non è detto che avrebbe funzionato peggio."
-  passage: .ralph/chapter_1/passages/inserite/mettiamo.md
-- decision: REG-111
-  find: "[^8]: Anche il cappello, le spade nelle colonne e le prove nel campo vengono da Sima Qian, che scriveva un secolo dopo, sotto la dinastia fondata da Liu Bang."
-  passage: .ralph/chapter_1/passages/inserite/nota_deng.md
-  where: after
-- decision: REG-111
-  find: "[^5]: *Dialoghi* 18.6. È un capitolo messo per iscritto, probabilmente, un paio di secoli dopo."
-  passage: .ralph/chapter_1/passages/inserite/nota_dialoghi.md
-- decision: REG-111
-  find: "[^8]: Anche il cappello, le spade nelle colonne e le prove nel campo vengono da Sima Qian, che scriveva un secolo dopo, sotto la dinastia fondata da Liu Bang."
-  passage: .ralph/chapter_1/passages/inserite/nota_hong.md
-  where: after
-- decision: REG-111
-  find: "Un giorno Zilu gli chiese: quando sento una cosa giusta, devo farla subito? Aspetta, rispose il maestro, hai un padre e dei fratelli, chiedi prima a loro. Poco dopo entrò Ran You e fece la stessa domanda. Subito, disse il maestro. Un terzo allievo, che aveva sentito tutto, non ci capiva più niente. Confucio glielo spiegò come si spiega una cosa ovvia: quello si tira indietro, e io lo spingo; Zilu ha coraggio per due, e io lo tengo."
-  passage: .ralph/chapter_1/passages/inserite/parola.md
-  where: after
-- decision: REG-111
-  find: "Aveva passato i cinquantacinque, aveva perso il posto e cercava un principe disposto ad ascoltarlo. Ne avrebbe incontrati parecchi, e nessuno lo avrebbe assunto. Duemila anni dopo, dalla Corea al Vietnam, milioni di giovani avrebbero imparato a memoria le sue parole per ottenere un impiego statale. L'uomo che non trovava lavoro sarebbe diventato il più grande ufficio di collocamento della storia."
-  passage: .ralph/chapter_1/passages/inserite/quando.md
-- decision: REG-111
-  find: "Qui la vita finisce. Un uomo aveva cercato un impiego e non l'aveva trovato. Non lasciava un libro, né uno Stato, né una chiesa. Lasciava alcune decine di persone che, quando dovevano decidere qualcosa, si chiedevano che cosa avrebbe detto lui."
-  passage: .ralph/chapter_1/passages/inserite/vita.md
-- decision: REG-111
-  find: "chi lo volle morto."
-  replace: "chi lo volle morto.[^10]"
-- decision: REG-111
-  find: "Gli esami furono aboliti nel 1905"
-  replace: "In Cina gli esami furono aboliti nel 1905"
-- decision: REG-111
-  find: "Non accadde altro, ma quando uscì"
-  replace: "Non accadde altro, a quanto si racconta, ma quando uscì"
-- decision: REG-111
-  find: "Il primo imperatore della Cina non sapeva"
-  replace: "Il primo imperatore della Cina, Qin Shi Huang, non sapeva"
+- decision: REG-130
+  find: "e cominciarono a scavare"
+  replace: "e, con trecento contadini del posto, cominciarono a scavare"
+- decision: REG-130
+  find: "fece a pezzi le tavolette del maestro"
+  replace: "tolse dalla scuola le tavolette del maestro"
+- decision: REG-130
+  find: "Fino ad allora voleva dire figlio di principe."
+  replace: "Fino ad allora voleva dire soprattutto figlio di principe."
+- decision: REG-130
+  find: "E cominciarono a scriverlo."
+  replace: "E cominciarono, dicono, a scriverlo."
+- decision: REG-130
+  find: "Diventò ministro della giustizia."
+  replace: "Fu ministro della giustizia."
+- decision: REG-130
+  find: "un opuscolo di missionari"
+  replace: "un opuscolo cristiano"
+- decision: REG-130
+  find: "Oggi la statua è tornata al suo posto."
+  replace: "Oggi la statua, rifatta, è tornata al suo posto."
+- decision: REG-130
+  find: "Il tumulo grande lo lasciarono come pezzo forte."
+  replace: "Il tumulo grande era il pezzo forte."
+- decision: REG-130
+  find: "che qualcuno, secoli prima, vi aveva nascosto"
+  replace: "che qualcuno, secoli prima, vi aveva chiuso"
+- decision: REG-130
+  find: "La storia ci arriva da gente"
+  replace: "Tutto questo ci arriva da gente"
+- decision: REG-130
+  find: "Studiava la sera, chiunque avesse"
+  replace: "Studiava la sera, con chiunque avesse"
+- decision: REG-130
+  find: "la lezione che l'altro aveva imparato meglio era quella."
+  replace: "la lezione che l'altro aveva imparato meglio era quella del cappello."
+- decision: REG-130
+  find: "Erano studenti, duecento circa, venuti da Pechino."
+  replace: "Erano studenti di Pechino, duecento circa."

@@ -14,11 +14,11 @@ Il gigante morì presto. Restarono una vedova giovane e un bambino, nello Stato 
 
 Possiamo immaginare la madre che lo guarda dalla soglia e si chiede che cosa ne sarà di lui. Era una domanda sensata. Quel gioco era tutto il suo programma politico, e non lo avrebbe più cambiato.
 
-Da ragazzo fece i conti in un magazzino di granaglie, poi badò alle bestie. Pare che i conti tornassero e che le bestie ingrassassero. Studiava la sera, chiunque avesse qualcosa da insegnargli. Più tardi lo avrebbe raccontato senza vergogna: da giovane ero povero, per questo so fare tante cose umili.
+Da ragazzo fece i conti in un magazzino di granaglie, poi badò alle bestie. Pare che i conti tornassero e che le bestie ingrassassero. Studiava la sera, con chiunque avesse qualcosa da insegnargli. Più tardi lo avrebbe raccontato senza vergogna: da giovane ero povero, per questo so fare tante cose umili.
 
 A trent'anni cominciò a insegnare, e fece la cosa più sovversiva della sua vita senza alzare la voce: prese chiunque. Bastava un fascio di carne secca, il regalo minimo della buona educazione.[^3] Arrivò Yan Hui, che viveva in un vicolo con una ciotola di riso e una zucca d'acqua, ed era felice. Arrivò Zigong, che era ricco e ci teneva. Arrivò Zilu, che portava la spada e, si dice, una piuma di gallo sul cappello, e che la prima volta era venuto per attaccare briga.
 
-A questa compagnia male assortita insegnava una parola: junzi. Fino ad allora voleva dire figlio di principe. Uno ci nasceva, oppure no. Nella sua scuola prese a indicare un uomo che si comporta come un principe dovrebbe, chiunque fosse suo padre. Era una parola vecchia con dentro una bomba, e lui la maneggiava con la massima innocenza, assicurando a tutti che gli antichi avevano sempre inteso così.
+A questa compagnia male assortita insegnava una parola: junzi. Fino ad allora voleva dire soprattutto figlio di principe. Uno ci nasceva, oppure no. Nella sua scuola prese a indicare un uomo che si comporta come un principe dovrebbe, chiunque fosse suo padre. Era una parola vecchia con dentro una bomba, e lui la maneggiava con la massima innocenza, assicurando a tutti che gli antichi avevano sempre inteso così.
 
 Un giorno Zilu gli chiese: quando sento una cosa giusta, devo farla subito? Aspetta, rispose il maestro, hai un padre e dei fratelli, chiedi prima a loro. Poco dopo entrò Ran You e fece la stessa domanda. Subito, disse il maestro. Un terzo allievo, che aveva sentito tutto, non ci capiva più niente. Confucio glielo spiegò come si spiega una cosa ovvia: quello si tira indietro, e io lo spingo; Zilu ha coraggio per due, e io lo tengo.
 
@@ -33,7 +33,7 @@ Il potere lo assaggiò tardi, e durò poco. Aveva una cinquantina d'anni quando 
 
 Per una volta le buone maniere avevano fermato le lance.
 
-Diventò ministro della giustizia. La leggenda, che gli vuole bene, assicura che in tre mesi i mercanti smisero di gonfiare i prezzi e che gli oggetti smarriti restavano per strada ad aspettare il padrone. A Qi si preoccuparono, e invece di un esercito mandarono un regalo: ottanta ragazze bellissime, che sapevano ballare, e centoventi cavalli.
+Fu ministro della giustizia. La leggenda, che gli vuole bene, assicura che in tre mesi i mercanti smisero di gonfiare i prezzi e che gli oggetti smarriti restavano per strada ad aspettare il padrone. A Qi si preoccuparono, e invece di un esercito mandarono un regalo: ottanta ragazze bellissime, che sapevano ballare, e centoventi cavalli.
 
 Il carico si fermò fuori dalla porta sud. L'uomo forte di Lu, Ji Huanzi, andò a dare un'occhiata in incognito. Poi tornò a darne una seconda, poi una terza. Per tre giorni a corte non si tenne udienza.
 
@@ -71,7 +71,7 @@ Gli restavano i ragazzi, che non erano più ragazzi. Yan Hui morì per primo, il
 
 Poi toccò a Zilu. Era al servizio di un signore di Wei quando scoppiò una rivolta di palazzo. Tutti uscivano, lui entrò. Lo ferirono, e un colpo gli tagliò il cordone del cappello. Zilu, che da ragazzo portava la piuma di gallo e voleva fare a pugni con il maestro, si fermò in mezzo alle lame. Un gentiluomo, disse, non muore senza cappello. Se lo riannodò sotto il mento, e così lo uccisero.[^6]
 
-Quando la notizia della rivolta arrivò a Lu, Confucio aveva detto subito: Zilu non torna. Lo conosceva. Per quarant'anni aveva cercato di trattenerlo, e la lezione che l'altro aveva imparato meglio era quella.
+Quando la notizia della rivolta arrivò a Lu, Confucio aveva detto subito: Zilu non torna. Lo conosceva. Per quarant'anni aveva cercato di trattenerlo, e la lezione che l'altro aveva imparato meglio era quella del cappello.
 
 La primavera dopo, una mattina, il vecchio si alzò presto e camminò davanti alla porta trascinando il bastone. Canticchiava: crolla la grande montagna, si spezza la trave, il saggio appassisce. Arrivò Zigong, di corsa. Perché ci hai messo tanto? gli chiese. Morì sette giorni dopo. Era il 479 avanti Cristo.
 
@@ -79,7 +79,7 @@ Gli allievi portarono il lutto per tre anni, come per un padre. Poi piansero anc
 
 Qui la vita finisce. Un uomo era partito in cerca di un principe disposto ad ascoltarlo, e non l'aveva trovato. Non lasciava un libro, né uno Stato, né una chiesa. Lasciava alcune decine di persone che, quando dovevano decidere qualcosa, si chiedevano che cosa avrebbe detto lui.
 
-E cominciarono a scriverlo. Ciascuno il suo pezzo, su strisce di bambù legate con lo spago. Il maestro disse. Il maestro disse. Ci volle qualche secolo perché le strisce diventassero un libro, i Dialoghi, e nel frattempo il maestro continuò a dire cose, anche parecchie che da vivo non gli erano venute in mente. Di sé aveva detto: io trasmetto, non creo. I suoi trasmettitori furono meno scrupolosi.
+E cominciarono, dicono, a scriverlo. Ciascuno il suo pezzo, su strisce di bambù legate con lo spago. Il maestro disse. Il maestro disse. Ci volle qualche secolo perché le strisce diventassero un libro, i Dialoghi, e nel frattempo il maestro continuò a dire cose, anche parecchie che da vivo non gli erano venute in mente. Di sé aveva detto: io trasmetto, non creo. I suoi trasmettitori furono meno scrupolosi.
 
 ## Il cappello dell'imperatore
 Il primo imperatore della Cina, Qin Shi Huang, non sapeva che farsene. Aveva unito il paese con la spada e con il codice penale, e i letterati che citavano gli antichi per criticare i moderni gli davano sui nervi. Fece bruciare i libri. Quanto ai letterati, si racconta che ne seppellì alcune centinaia.[^7] Quattro anni dopo la sua morte, della dinastia che doveva durare diecimila generazioni non restava nulla.
@@ -111,7 +111,7 @@ Chen verrà bocciato. Succede quasi a tutti. Tornerà fra tre anni, e poi ancora
 
 Eppure quella macchina crudele manteneva una promessa. Il figlio di un contadino, in teoria, e qualche volta in pratica, poteva superare il figlio di un ministro perché aveva studiato di più. In Europa, per secoli, i posti si erano ereditati o comprati. Dentro la cella, schiacciata dai regolamenti, c'era ancora la bomba del vecchio maestro: junzi si diventa.
 
-Uno dei bocciati, un maestro di campagna del Sud che si chiamava Hong Xiuquan, dopo il terzo fallimento si ammalò. Delirò per giorni e vide il cielo, e in cielo un vecchio dalla barba d'oro, e Confucio, trascinato davanti a lui e preso a frustate per aver insegnato male.[^9] Quando guarì ritentò l'esame. Bocciato di nuovo. Poi lesse un opuscolo di missionari, concluse di essere il fratello minore di Gesù e fece a pezzi le tavolette del maestro. La guerra dei Taiping, che lui e i suoi seguaci mossero all'impero, ebbe cause più grandi di lui: nella provincia dove scoppiò giravano già bande armate e i villaggi si combattevano fra loro. Durò quattordici anni e uccise almeno venti milioni di persone.
+Uno dei bocciati, un maestro di campagna del Sud che si chiamava Hong Xiuquan, dopo il terzo fallimento si ammalò. Delirò per giorni e vide il cielo, e in cielo un vecchio dalla barba d'oro, e Confucio, trascinato davanti a lui e preso a frustate per aver insegnato male.[^9] Quando guarì ritentò l'esame. Bocciato di nuovo. Poi lesse un opuscolo cristiano, concluse di essere il fratello minore di Gesù e tolse dalla scuola le tavolette del maestro. La guerra dei Taiping, che lui e i suoi seguaci mossero all'impero, ebbe cause più grandi di lui: nella provincia dove scoppiò giravano già bande armate e i villaggi si combattevano fra loro. Durò quattordici anni e uccise almeno venti milioni di persone.
 
 Candidati come Chen non ce n'erano soltanto in Cina. In Corea gli esami cominciarono nel 958 e finirono nel 1894. In Vietnam cominciarono nel 1075, e l'ultimo si tenne nel 1919, quattordici anni dopo la fine di quelli cinesi.
 
@@ -123,18 +123,18 @@ Fino a qualche anno prima che Confucio si perdesse davanti alla porta orientale,
 
 Si racconta che un ricco annegò nel fiume in piena e che un tale ripescò il corpo. Per restituirlo chiedeva troppo, e la famiglia andò da Deng Xi. State tranquilli, disse lui: a chi altro può venderlo? Allora ci andò anche quello che aveva il corpo. Sta' tranquillo, gli disse: da chi altro possono comprarlo?
 
-La storia ci arriva da gente che non lo poteva soffrire e scriveva più di due secoli dopo. Finì ucciso, e le fonti non sono d'accordo su chi lo volle morto.[^10] La più antica aggiunge che chi lo uccise adottò il codice scritto da Deng Xi. Quando arrivò Confucio, in cerca di ascolto, forse in città si giudicava ancora secondo quelle leggi.
+Tutto questo ci arriva da gente che non lo poteva soffrire e scriveva più di due secoli dopo. Finì ucciso, e le fonti non sono d'accordo su chi lo volle morto.[^10] La più antica aggiunge che chi lo uccise adottò il codice scritto da Deng Xi. Quando arrivò Confucio, in cerca di ascolto, forse in città si giudicava ancora secondo quelle leggi.
 
 Supponiamo che dei due maestri fosse mancato Confucio. Gli Stati in guerra avrebbero cercato lo stesso uomini capaci di tenere un registro e di riscuotere una tassa, e qualcuno glieli avrebbe preparati. Magari in una scuola come quella di Zheng. Forse sarebbe arrivato perfino un esame, su altri libri. Non è detto che avrebbe funzionato peggio.
 
 Può darsi che Deng Xi volesse davvero leggi migliori. Confucio voleva che di cause non ce ne fossero, e contava su uomini migliori. Che un uomo debba vincere sé stesso, a quanto pare, stava già in un libro antico, e a dirlo era proprio Confucio. Se lui non fosse nato, qualcun altro ci avrebbe aperto sopra una scuola?
 
 ## La tomba
-Nel novembre del 1966 arrivarono a Qufu, la città del maestro, le guardie rosse. Erano studenti, duecento circa, venuti da Pechino. Venivano da una scuola che formava insegnanti.
+Nel novembre del 1966 arrivarono a Qufu, la città del maestro, le guardie rosse. Erano studenti di Pechino, duecento circa. Venivano da una scuola che formava insegnanti.
 
-Spezzarono le steli. Sfondarono il ventre delle statue e ne tirarono fuori i libri antichi che qualcuno, secoli prima, vi aveva nascosto. Trascinarono per le strade il Confucio del tempio, con un cartello addosso, e lo bruciarono. Poi andarono al bosco dove riposa la famiglia Kong, oltre settanta generazioni, e cominciarono a scavare.
+Spezzarono le steli. Sfondarono il ventre delle statue e ne tirarono fuori i libri antichi che qualcuno, secoli prima, vi aveva chiuso. Trascinarono per le strade il Confucio del tempio, con un cartello addosso, e lo bruciarono. Poi andarono al bosco dove riposa la famiglia Kong, oltre settanta generazioni, e, con trecento contadini del posto, cominciarono a scavare.
 
-Il tumulo grande lo lasciarono come pezzo forte. C'era la folla. Scavarono per due giorni, poi usarono la dinamite; possiamo immaginare il momento in cui la polvere ricade e tutti si sporgono per vedere finalmente com'era fatto, l'uomo a cui davano la colpa di duemila anni.
+Il tumulo grande era il pezzo forte. C'era la folla. Scavarono per due giorni, poi usarono la dinamite; possiamo immaginare il momento in cui la polvere ricade e tutti si sporgono per vedere finalmente com'era fatto, l'uomo a cui davano la colpa di duemila anni.
 
 Dentro, a quanto si racconta, non c'era niente. Terra.[^11]
 
@@ -142,7 +142,7 @@ Forse le ossa si erano consumate, forse non erano mai state lì. In ogni caso qu
 
 Lui aveva detto soltanto che trasmetteva. Resta da capire che cosa trasmettiamo noi, quando ripetiamo le parole di qualcuno: se la domanda di un uomo bagnato sulla riva di un fiume, o la risposta che ci fa comodo.
 
-Oggi la statua è tornata al suo posto. Anche il cane, alla fine, ha trovato casa. Nessuno gli ha chiesto se fosse quella giusta.
+Oggi la statua, rifatta, è tornata al suo posto. Anche il cane, alla fine, ha trovato casa. Nessuno gli ha chiesto se fosse quella giusta.
 
 [^1]: La scena viene dalla biografia di Confucio scritta da Sima Qian, lo storico degli Han, quasi quattro secoli dopo la sua morte. Da lì arriva anche buona parte degli altri episodi.
 
