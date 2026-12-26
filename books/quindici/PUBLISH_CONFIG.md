@@ -46,6 +46,11 @@ manuscript is approved and the global review is current).
 
 ## Cover Brief (used by generate_cover.sh)
 
+**Not used for the current cover.** `cover.png` is the author's choice (REG-142): fifteen
+solid lines that open into threads, drawn by `draw_cover.py` without AI-generated artwork. To
+redraw it, run `draw_cover.py`; `generate_cover.sh --force` would replace it with the still
+life described below, which was one of the drafts not chosen.
+
 This is the actual creative brief for the AI-generated cover artwork.
 
 - **Visual style:** natura morta fotografica, luce radente da una sola finestra, grana leggera; oggetti veri su un tavolo di legno scuro, nessuna figura umana.
