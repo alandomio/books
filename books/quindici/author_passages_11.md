@@ -37,8 +37,9 @@ Due, e **entrano tutti e due**: `LENIN.md` e `MAO.md`. Non sono versioni alterna
 
 ## Ultimo ritocco
 
-Da qui vale solo questo. In questo giro si correggono soltanto i rilievi R2 di `check.md`, ciascuno con il cambiamento più piccolo; ogni altra parola dei due brani resta com'è.
+Da qui vale solo questo. I due brani sono già nel capitolo e hanno superato i controlli dei fatti. Il controllo delle ripetizioni ne ferma due frasi, perché sono formule che il libro ha consumato altrove (REG-100). Si cambiano soltanto i punti qui sotto, ciascuno con il cambiamento più piccolo; ogni altra parola resta com'è. `analysis.md` e `claims.yaml` restano come sono.
 
-- `LENIN.md`: R2-LEN1. «Non risulta» torna poco dopo «non risultano»: va bene così, o si trova un verbo che dica lo stesso limite.
-- `MAO.md`: R2-MAO1, R2-MAO2 e R2-MAO3. R2-MAO4 no: tocca una frase del capitolo, e la decide l'autore.
-- `analysis.md` e `claims.yaml`: R2-AN1, R2-AN2, R2-AN3 e R2-C1.
+- `MAO.md`, secondo paragrafo: «Il nome di Marx, in quelle pagine, non c'è.» Il nome che manca da un documento è nel 6 e nell'8, e qui toglie forza a «La riga sulla rivoluzione non c'era». Il controllo propone: «Nel rapporto Mao non nominò mai Marx. Fece un conto: divise in dieci parti i meriti della rivoluzione e ne diede tre a chi stava in città e ai militari, sette ai contadini.» Il paragrafo finisce sul conto.
+- `MAO.md`, ultimo paragrafo: «Dei morti, in quel discorso, non parlò.» Il silenzio con l'argomento in testa è nel 4, nel 12 e nel 14, e accanto al 14 sembra un confronto fra regimi. Il controllo propone: «disse che la responsabilità principale era sua, parlò della campagna dell'acciaio e delle comuni popolari, ma non della carestia, che era già cominciata, e aggiunse che una parte toccava ad altri»; cadono le ultime due frasi e si finisce su «Poi attaccò chi lo aveva criticato.» Nessuna frase che cominci con l'argomento e finisca con una negazione.
+- `MAO.md`, secondo paragrafo: «li organizzava un altro comunista, Peng Pai, figlio di un grande proprietario» diventa «li organizzava Peng Pai, comunista anche lui, figlio di un grande proprietario»: la data della sua iscrizione è discussa.
+- `LENIN.md`, prima frase: «il loro capo, Lenin» si può leggere come il capo dei proletari di Gramsci. Diventa «il capo dei bolscevichi, Lenin».

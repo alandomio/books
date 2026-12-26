@@ -1,40 +1,37 @@
 # Marx. Il critico e i suoi eredi — Verifica
 
-La spia avrebbe saputo rimettere al loro posto perfino i cucchiai. Le carte, a ottantacinque anni di distanza, danno ancora da fare. Fra i due tavoli ho seguito soprattutto le sorti di una pagina che tutti volevano e di cui nessuno si ricordava. È lì che gli eredi diventano interessanti quanto Marx.
+La spia conta persino i cucchiai. A me, quando esce, interessa ormai l'unica cosa che non ha guardato. È un bel credito da aprire a un libro di economia. Il capitolo lo riscuote due volte, quando finalmente ci fa leggere il libro e quando ci sorprende a cercare, in una lettera privata, la sorte dei villaggi russi.
 
 ## Criteri
 
-| Criterio | Esito | Riscontro |
+| Criterio | Giudizio | Riscontro |
 |---|---|---|
-| identita | soddisfatto | Marx passa la vita a rimandare la consegna di un libro e i suoi eredi si disputano il diritto di decidere che cosa ci sia scritto. La prima occasione perduta è della spia. «Delle carte sul tavolo, che cosa ci fosse scritto, l'agente non dice.» |
-| apertura | soddisfatto | «Il signore pensò ai propri pantaloni e si accomodò.» Ho già preso posto anch'io quando scopro per chi lavora. Casa, quartiere ed epoca arrivano nella stessa manciata di righe. |
-| protagonista | soddisfatto | «Io non sono uno di questi uomini importanti.» A Lassalle confida quanto gli manca Edgar. È proprio Lassalle l'uomo che insulterà scrivendo a Engels. La confidenza resta vera anche dopo. |
-| arco | soddisfatto | «La riga sulla rivoluzione non c'era.» Da qui ho cominciato a cercare anch'io la lettera. Dopo le fucilazioni lo stacco lascia passare il silenzio. Ad Amsterdam la prosa prende il passo di un verbale. La firma che chiudeva i conti di Gutenberg qui lascia il lavoro ancora da fare. |
-| ironia | soddisfatto | «Come recensione era feroce; come permesso di stampa andava benissimo.» La battuta fa capire il mestiere del censore. Quella sulle ferrovie guadagna invece la seconda volta, quando leggere la brutta copia diventa un impiego pagato. Davanti a Mary Anne la voce si ferma. |
-| contratto | soddisfatto | «A novembre Leske avrà controllato la posta.» Basta il futuro anteriore a far vedere l'editore senza inventargli una testimonianza. «La frase la sappiamo da lui» dà a Engels la responsabilità del Marx che si dichiara estraneo al marxismo (C93). |
-| fatti | in_parte | «Il *Capitale* non portava argomenti né a favore del villaggio russo né contro.» La pagina spedita, gli abbozzi e la prefazione conservano ciascuno il proprio significato (C68–C72). Una precisione di troppo in «morirono di fame» riguarda entrambe le stime, V11-01. |
-| concetti | soddisfatto | «A mezzogiorno ha reso la sua paga; il pomeriggio lavora lo stesso, perché la giornata è venduta». A quel punto si capisce perché la durata della giornata valga una battaglia. Mary Anne ha un nome e una storia sua quando si arriva a contare le ore. |
-| controfattuale | soddisfatto | «Un partito di operai, dunque, probabilmente si faceva anche senza di lui». L'Architect ha scelto di integrarlo nei «Geroglifici». Le letture dei deputati danno corpo a quel «probabilmente» (C98). L'«io non lo so» impedisce di trasferire il risultato inglese allo Stato sovietico. |
-| progresso | soddisfatto | Rispetto a draft_prose_11.md, «I tre volumi, adesso, si potevano leggere» porta più in fretta ai quattro prestiti. La chiusa conserva intatta la sua cortesia evasiva, «convennero che non sarebbero stati loro». |
-| note | soddisfatto | «Molti pensano che fosse Marx, e nessuno ha potuto provarlo.» Si può seguire Frederick senza scendere a piè di pagina. L'unica nota dà a chi lo desidera la storia della copia e l'obiezione di Bernstein (C36–C37). |
+| identita | soddisfatto | «Adesso bastava leggerla.» Un uomo continua a correggere le sue carte mentre chi ha fretta di dargli ragione ha già deciso che cosa dicono. |
+| apertura | soddisfatto | «Il signore pensò ai propri pantaloni e si accomodò.» Prima vedo la cucina dei bambini, poi scopro per chi lavora l'ospite. Nello stesso capoverso ho già casa, città ed epoca. |
+| protagonista | soddisfatto | «Io non sono uno di questi uomini importanti.» A Lassalle confida il dolore per Edgar. È proprio Lassalle l'uomo che insulterà per lettera. Ricordarmi il destinatario basta a farmi sentire il colpo. |
+| arco | soddisfatto | «quella mano la leggeva ormai soltanto lui» porta dalle cure di Jenny al mestiere degli eredi. Dopo le fucilazioni, lo stacco lascia passare il silenzio. Ad Amsterdam «convennero che non sarebbero stati loro». Per una volta il custode delle carte può permettersi di dire di no. |
+| ironia | soddisfatto | «Come recensione era feroce» fa capire il criterio del censore. «Altri, in quei casi, lasciano detto dove sono i soldi» fa conoscere Lenin in una riga. Davanti a Rubin la voce cambia e resta con lui. |
+| contratto | soddisfatto | «A novembre Leske avrà controllato la posta.» Il futuro anteriore fa sorridere e dice quanto sappiamo della mattina dell'editore. «Raccontava anche» consegna a Engels la battuta sul marxista (C10, C93). |
+| fatti | soddisfatto | «La riga sulla rivoluzione non c'era.» Abbozzi, risposta e prefazione restano distinti (C65–C72). «In Lenin sì, già dal 1906» restituisce a Lenin la formula sui limiti di legge (C149–C150). A Lushan «la responsabilità principale era sua» riguarda le scelte politiche di Mao, senza attribuirgli un bilancio dei morti (C181–C183). |
+| concetti | soddisfatto | «A mezzogiorno ha reso la sua paga» rende visibile la differenza fra comprare la capacità di lavorare e incassare il frutto di una giornata. Quando arriva Mary Anne Walkley so già perché contare le ore. |
+| controfattuale | soddisfatto | «Un partito di operai, dunque, probabilmente si faceva anche senza di lui». Come previsto dal piano, le letture dei deputati offrono un caso concreto (C98). Quel «più o meno» lascia spazio anche ai rapporti coi sindacati londinesi (C100). Sulla Russia l'«io non lo so» ferma l'inferenza al punto giusto. |
+| progresso | soddisfatto | Rispetto ad approved_text.md, «Quando l'autore era Marx, importava» dà una svolta alla battuta sul decreto. In Cina «Le parole sono arrivate dopo» riapre la questione di chi corregge chi. I due innesti reggono il passo. Identica la chiusa, con la sua lunga frase da verbale. |
+| note | soddisfatto | «conosciuta solo in una copia a macchina» dà a chi la cerca la misura della prova su Frederick (C36–C37). La storia della famiglia può proseguire. |
 
 ## Proposte per l'autore
 
-### V11-01 · FACT · P1 · «I villaggi», P63 e P64
+### V11-01 · P57 · COPY · P2
 
-- **P63** — «morirono di fame fra cinque e più di dieci milioni di persone» → «nella carestia morirono fra cinque e più di dieci milioni di persone».
-- **P64** — «morirono di fame fra sedici e quarantacinque milioni di persone» → «nella carestia morirono fra sedici e quarantacinque milioni di persone».
+- **Testo** «il loro capo, Lenin»
+- **Proposta** «il capo dei bolscevichi, Lenin»
+- **Prova e certezza** In P56 fra «bolscevichi» e «loro» passano «borghesi» e «proletari». La distanza è certa, l'inciampo possibile. C146 identifica il mittente del biglietto.
+- **Effetto e costo** Per un attimo ho letto Lenin come capo dei proletari di Gramsci. Ripetere «bolscevichi» mi risparmia il viaggio a ritroso nella citazione. Si rallenta appena la frase e si risente il nome del partito a breve distanza.
+- **Esito** Aperto.
 
-**Prova e certezza.** Alta per l'eterogeneità delle stime sovietiche. C109 segnala periodi e cause diversi e una stima che comprende la repressione. Media per l'estensione del rilievo alla Cina. C111 riporta stime delle vittime della carestia senza distinguere la causa immediata di ciascuna morte.
+## Per l'autore
 
-**Effetto e costo.** Letta due volte, la formula fa pensare che tutti abbiano contato i soli morti per fame. Si perde la parola più fisica, «fame». Restano il grano appena portato via, le due frasi gemelle e le cifre, senza attribuire la strage a una causa unica.
-
-**Esito** — aperto al Writer per l'ultimo passaggio.
-
-## All'autore
-
-Nessuna scelta di poetica in sospeso. Il punto che terrei fermo è il salto dalla Cina alla cella di Rubin. Dopo i milioni, tornano due uomini uccisi davanti a un terzo. Si capisce quanto sia costato fabbricare una busta vuota di prove.
+Nessuna scelta di poetica in sospeso. V11-01 resta al vaglio del Writer.
 
 ## Verdetto
 
-**PASS**. Un rilievo P1, nessun P0.
+**PASS**. Il capitolo può proseguire così com'è.

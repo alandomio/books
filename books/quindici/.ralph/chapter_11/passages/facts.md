@@ -1,6 +1,6 @@
 # Fatti dei passaggi
 
-I claim da C145 a C188 sono in `claims.yaml`, gli altri in `evidence_chapter_11.yaml`.
+I claim da C145 a C200 sono in `claims.yaml`, gli altri in `evidence_chapter_11.yaml`.
 
 ## LENIN (dopo P56)
 
@@ -20,7 +20,7 @@ I claim da C145 a C188 sono in `claims.yaml`, gli altri in `evidence_chapter_11.
 - Luglio 1920, la domanda sui popoli arretrati, il no della commissione e la condizione, l'aiuto degli operai che hanno già vinto, Russia dei soviet compresa: C164.
 - La prefazione del 1882: C72. Che le due cose si somiglino, e che la domanda somigli a quella di Zasulich (C65), è un accostamento del narratore.
 - Zasulich e Lenin: lo stesso giornale, Monaco e Londra, le parole dette alla moglie: C156. «Vicini» perché la fonte non chiarisce se nella stessa casa.
-- Nessuno racconta che gli abbia parlato della lettera: C156, limitatamente alle fonti aperte.
+- Che lei gli abbia parlato della lettera non risulta: C156, limitatamente alle fonti aperte.
 
 ### Fuori registro
 
@@ -31,17 +31,17 @@ I claim da C145 a C188 sono in `claims.yaml`, gli altri in `evidence_chapter_11.
 ## MAO (dopo P62)
 
 - Malato, tornato a casa nello Hunan nel 1925 per riposarsi: C167. I sei mesi in campagna: C173.
-- Da studente difendeva le scuole di tipo straniero contro i contadini; i libri parlavano solo di città; «Solo allora ho capito che avevo torto»; le ragioni dei contadini giustissime: C173. La citazione è tradotta dal cinese del testo del 1927 («才明白我是错了»), non dalle Opere scelte.
+- Da studente difendeva le scuole di tipo straniero contro i contadini; i libri parlavano solo di città (lo dice Mao, non i contadini); «Solo allora ho capito che avevo torto»; le ragioni dei contadini giustissime: C173. La citazione è tradotta dal cinese del testo del 1927 («才明白我是错了»), non dalle Opere scelte.
 - Peng Pai a Haifeng dal 1922, figlio di un grande proprietario: C169.
 - Le guardie armate, gli affitti, i vestiti dei bambini, il grano da semina: C168. Dato come racconto di Peng Pai, che è la fonte di Marks.
 - Tre parti a chi stava in città e ai militari, sette ai contadini: C171.
 - Il nome di Marx manca nel testo del 1927: C174.
 - Nell'edizione riveduta delle Opere scelte, uscita con Mao al governo, il conto non c'è: C172. Una prima edizione, con il rapporto, era del 1944: C188; il testo dice perciò «edizione riveduta», non che il rapporto entrò allora nella raccolta.
-- Le parole aggiunte, «il punto di vista marxista», e Mao comunista già allora: C173.
+- Le parole aggiunte, «il punto di vista marxista», e Mao comunista già allora: C173. Dopo sono arrivate le parole, non il marxismo: a Snow Mao disse di averne avuto la fede dal 1920 (C166).
 - Gli editori avvertivano che i testi li aveva riveduti l'autore: C172, C173 (nota del 25 agosto 1951). Che quelle parole siano di sua mano non è provato, e il testo non lo dice.
 - I tre libri, detti a un giornalista americano nel 1936: C166.
 - 1955, le cooperative e la donna dai piedi fasciati: C180 (testo ufficiale).
-- Lushan, 23 luglio 1959: la responsabilità principale, l'acciaio, le comuni popolari, una parte agli altri, il silenzio sui morti: C181 (testo non ufficiale).
+- Lushan, 23 luglio 1959: la responsabilità principale, una parte agli altri, il silenzio sui morti: C181 (testo non ufficiale). Dell'acciaio e delle comuni popolari il testo dice solo che ne parlò: l'ammissione esplicita è per il 1958 e il 1959 in generale e per l'acciaio.
 - Anche Marx sbagliò per fretta: C182.
 - Attaccò poi chi lo aveva criticato: C181, C183.
 - La carestia era già cominciata: C111, C182.

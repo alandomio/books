@@ -214,7 +214,7 @@
   historiographical_status: consenso
   narrative_label: documentato
   narrative_usage: 'da dire: nessuno lo lesse, allora'
-  limitations: 'Letto direttamente: introduzione, lettera citata e note di Köpke. Solo tramite altri: il manoscritto. Köpke data il testo a fine aprile o primi di maggio 1809, dalle allusioni ai Tirolesi e dal silenzio sulla vittoria di Aspern. I fogli perduti non toccano il primo capitolo. La lettera è stampata con la data del 17 giugno, ma parla della battaglia di Wagram, che è di luglio: la data non si usa. Non risulta che un bambino l''abbia recitato. Qualcuno può averlo sentito: Kleist dice di avere letto i suoi scritti in casa del conte Kollowrat, a Praga, senza dire quali.'
+  limitations: 'Letto direttamente: introduzione, lettera citata e note di Köpke. Solo tramite altri: il manoscritto. Köpke data il testo a fine aprile o primi di maggio 1809, dalle allusioni ai Tirolesi e dal silenzio sulla vittoria di Aspern. I fogli perduti non toccano il primo capitolo. La lettera è stampata con la data del 17 giugno, ma parla della battaglia di Wagram, che è di luglio: la data non si usa. Non risulta che un bambino l''abbia recitato. Qualcuno può averlo sentito: Kleist dice di avere letto i suoi scritti in casa del conte Kollowrat, a Praga, senza dire quali. Che il catechismo fosse fra quegli scritti lo deduce Köpke; la lettera non dà titoli.'
   supports_hypotheses: []
   challenges_hypotheses: []
   verification_status: verificato
@@ -622,5 +622,89 @@
   limitations: 'Letto direttamente: i tre studi. Solo tramite altri: García Cárcel (C134) e il libro di Planert (C140). Che cosa volesse chi combatteva non risulta da nessuna fonte aperta qui: parlano re, scrittori e autori di catechismi, cioè chi cercava di convincerlo. Distinguere la parte di Napoleone da quella della Rivoluzione non è possibile con queste fonti.'
   supports_hypotheses:
   - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C147
+  claim: Il 24 marzo 1794, a Cracovia, un atto di insurrezione nomina Tadeusz Kościuszko capo della «zbrojnej siły narodowej», la forza armata nazionale. Lo scopo è liberare la Polonia dai soldati stranieri, riaverne intere le frontiere e fondare «wolności narodowej i niepodległości Rzeczypospolitej». I nemici che nomina sono Caterina II e Federico Guglielmo di Prussia.
+  claim_type: citazione
+  sources:
+  - ref: Akt powstania kościuszkowskiego (Akt Powstania Obywatelów, Mieszkańców Województwa Krakowskiego), Cracovia, 24 marzo 1794, trascrizione Wikisource
+    type: primaria
+    temporal_proximity: coevo; trascrizione moderna
+    independence: gli insorti che chiamano alle armi; parlano come «my Polacy, Obywatele, mieszkańcy województwa krakowskiego»
+    locator: 'preambolo: «Katarzyna II, w zmowie z wiarołomnym Fryderykiem Gwilhelmem»; «Uwolnienie Polski od obcego żołnierza, przywrócenie i zabezpieczenie całości jej granic […] ugruntowanie wolności narodowej i niepodległości Rzeczypospolitej»; «Naczelnika powszechnego zbrojnej siły narodowej»; punto 3: «jako Naczelnika prosto z woli narodu wezwanego i wybranego» — https://pl.wikisource.org/wiki/Akt_powstania_kościuszkowskiego'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: una guerra in nome della nazione prima di lui, e non contro la Francia
+  limitations: 'Letto direttamente: il testo intero, in polacco. Solo tramite altri: l''originale; la trascrizione non dice da quale stampa viene, e chiude con «tysiączne podpisy», migliaia di firme, senza riportarle. È la voce di chi insorge: dice che cosa voleva chi scrisse l''atto, non che cosa volesse chi combatté. Quanti contadini presero parte, e per che cosa, non è stato studiato qui. L''Austria, che aveva preso parte alla prima spartizione, fra i nemici non è nominata.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C148
+  claim: 'Nell''inverno 1807-08, a Berlino, Fichte tiene i «Reden an die deutsche Nation», stampati nel 1808. Parla da vinto: «Wir haben mit einander Krieg geführt; wir unsers Theils sind die Ueberwundenen, jene die Sieger». Dice di parlare «für Deutsche schlechtweg», e chiede un''educazione nuova, non una rivolta.'
+  claim_type: citazione
+  sources:
+  - ref: Johann Gottlieb Fichte, Reden an die deutsche Nation, Reclam, Leipzig, 1878 (Projekt Gutenberg-DE)
+    type: primaria
+    temporal_proximity: discorsi del 1807-08; edizione di settant'anni dopo
+    independence: filosofo, parte in causa; parlava sotto la censura
+    locator: 'prima orazione: «Blos von Deutschen und für Deutsche schlechtweg», e la nota: «im Jahre 1808 zum ersten Mal im Druck erschienen»; tredicesima: «wir unsers Theils sind die Ueberwundenen, jene die Sieger»; quattordicesima: «Auch sollt ihr nun […] sie nicht besiegen mit leiblichen Waffen; nur euer Geist soll sich ihnen gegenüber erheben» — https://projekt-gutenberg.org/authors/johann-gottlieb-fichte/books/johann-gottlieb-fichte-reden-an-die-deutsche-nation/'
+    access: aperta
+  - ref: Johann Gottlieb Fichte, Addresses to the German Nation, a cura di Gregory Moore, Cambridge University Press, estratto dell'editore
+    type: primaria
+    temporal_proximity: discorsi del 1807-08; traduzione moderna con note
+    independence: traduzione inglese; le note sono del curatore
+    locator: 'premessa di Fichte, Berlino, aprile 1808: «delivered as a series of lectures in Berlin during the winter of 1807–8»; nota 6, su una parola resa più vaga «on the insistence of the censors»; nota 7: la potenza straniera è l''egemonia francese dopo «Ulm, Austerlitz and Jena-Auerstedt» — https://assets.cambridge.org/97805214/48734/excerpt/9780521448734_excerpt.pdf'
+    access: aperta
+  - ref: «Johann Gottlieb Fichte, Reden an die deutsche Nation (1807/08)», German History in Documents and Images, scheda introduttiva
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: scheda dell'Istituto storico tedesco di Washington, senza note
+    locator: «Ausdrucksformen des frühen deutschen Nationalismus»; «obwohl er keinen einheitlichen deutschen Nationalstaat befürwortet» — https://germanhistorydocs.org/de/das-heilige-roemische-reich-1648-1815/johann-gottlieb-fichte-reden-an-die-deutsche-nation-1807-08
+    access: aperta
+  - ref: Frederick C. Schneid, «The French Revolutionary and Napoleonic Wars», EGO, European History Online
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico militare; voce di sintesi, sul nazionalismo rinvia ad altri (Rowe, Grab)
+    locator: 'sulla sconfitta prussiana: «having crushed its armies at Jena and Auerstedt on October 14, 1806» — https://ego-ploneui.uni-trier.de/en/threads/alliances-and-wars/war-as-an-agent-of-transfer/frederick-c-schneid-the-french-revolutionary-and-napoleonic-wars'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un colto che parla alla nazione, fra la sconfitta e il 1813; nel passaggio non serve
+  limitations: 'Letto direttamente: la prima, la tredicesima e la quattordicesima orazione nei passi citati, gli estratti della settima e dell''ottava nella raccolta tedesca, la premessa in inglese e la scheda. Solo tramite altri: l''intervento della censura, dalle note di Moore; il testo critico. Una ricerca nel testo del 1878 non trova mai il nome di Napoleone. Se volesse uno Stato nazionale è conteso: per la raccolta tedesca no, per una scheda del Freies Deutsches Hochstift sì («a German nation-state», https://freies-deutsches-hochstift.de/en/mediaguide/romantik-ausstellung/2-obergeschoss/germania/reden-an-die-deutsche-nation-durch-johann-gottlieb-fichte/). Quanti lo ascoltarono, e quanto pesò allora, non è stato trovato in una fonte aperta.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C149
+  claim: Con la pace di Tilsit, nel luglio 1807, nasce il ducato di Varsavia, ricavato soprattutto dalla Polonia prussiana e dato al re di Sassonia. Per Schneid è uno Stato polacco; per Senkowska-Gluck non era sovrano, e l'assenza del nome «Polonia» fu sentita con dolore.
+  claim_type: fatto
+  sources:
+  - ref: Frederick C. Schneid, «The French Revolutionary and Napoleonic Wars», EGO, European History Online
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico militare; voce di sintesi, sul nazionalismo rinvia ad altri (Rowe, Grab)
+    locator: 'sezione su Tilsit e il Grande Impero: «the establishment of a Polish state carved largely from Prussian Poland»; «The Poles remained the most steadfast supporters of Napoleon''s empire […] This can be attributed both to the emergence of modern nationalism and to the historical relationship between France and Poland» — https://ego-ploneui.uni-trier.de/en/threads/alliances-and-wars/war-as-an-agent-of-transfer/frederick-c-schneid-the-french-revolutionary-and-napoleonic-wars'
+    access: aperta
+  - ref: Monika Senkowska-Gluck, «Poland through the ages», napoleon.org, Fondation Napoléon, edizione inglese
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storica polacca, sul sito della Fondation Napoléon; senza note nella pagina
+    locator: «The Duchy of Warsaw was not a sovereign state, but rather a Slavic stepping-stone in the Great Empire»; «The solutions adopted in Tilsit did not satisfy national aspirations. The fact that the name “Poland” had not been officially restored was painfully felt» — https://www.napoleon.org/en/history-of-the-two-empires/articles/poland-through-the-ages/
+    access: aperta
+  - ref: Trattato di Tilsit tra Francia e Russia, 7 luglio 1807, traduzione polacca su Wikisource
+    type: primaria
+    temporal_proximity: coevo; traduzione moderna
+    independence: testo diplomatico, deciso fra due imperatori
+    locator: 'art. 5: le province già polacche passate alla Prussia «będzie posiadał król saski […] pod nazwą Księstwa Warszawskiego» — https://pl.wikisource.org/wiki/Traktat_tylżycki_7_lipca_1807'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: ad alcuni non diede un nemico, ma quasi uno Stato
+  limitations: 'Letto direttamente: i passi di Schneid e di Senkowska-Gluck e l''articolo 5 del trattato in polacco. Solo tramite altri: il trattato in francese. I fatti sono pacifici; che i polacchi gli restassero fedeli per nazionalismo è un giudizio di Schneid, che vi affianca i vecchi rapporti con la Francia. Senkowska-Gluck ricorda che già prima del 1806 c''erano società segrete per l''indipendenza, anche con reduci di Kościuszko, che non toccavano i contadini poveri né il popolo delle città.'
+  supports_hypotheses: []
   challenges_hypotheses: []
   verification_status: verificato

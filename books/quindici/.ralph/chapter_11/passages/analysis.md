@@ -1,6 +1,6 @@
 # Marx secondo Lenin e Mao: analisi
 
-Le fonti aperte in questo giro sono in `claims.yaml` [C145-C188].
+Le fonti aperte in questo giro sono in `claims.yaml` [C145-C200].
 
 ## Sopravvivenza
 
@@ -8,15 +8,15 @@ Sì, per tutti e due: è documentato. Lenin morì nel gennaio 1924 [C145]; negli
 
 ## Sostituibilità
 
-**1. Il mondo prima.** In Russia guerra, poco cibo, un monopolio statale del grano, creato nel marzo 1917 dal governo che i bolscevichi rovesciarono [C160]. In Cina, a Haifeng, affitti riscossi con le armi (Marks, da Peng Pai) [C168].
+**1. Il mondo prima.** In Russia guerra, poco cibo [C199], un monopolio statale del grano, creato nel marzo 1917 dal governo che i bolscevichi rovesciarono [C160]. In Cina, a Haifeng, affitti riscossi con le armi (Marks, da Peng Pai) [C168].
 
 **3. Che cosa c'era già.** La «dittatura» è parola di Marx [C78, C79], ed era nel programma russo del 1903 [C155]. Il «rivoluzionario di professione», per Lih, ha il nome da Lenin, ma l'idea era nell'aria [C153]. Di soviet contadini parlava Lenin nel 1920 [C165].
 
-**4. Chi altro.** Kamenev e Zinov'ev votarono contro l'insurrezione [C161]; secondo Lenin, che li attacca, volevano l'opposizione nella Costituente [C162]. Kautsky voleva un potere nato dal suffragio universale [C82]. Per Mao il rivale più forte è Peng Pai: dal 1922, con un fonografo e giochi di prestigio, organizzava i villaggi di Haifeng (Marks, dai rapporti di Peng) [C169]. Mao disse a Snow di averne capito la forza nel 1925 [C167]; ma già nel 1919 invitava i giovani nei villaggi, sull'esempio dei russi, sotto l'influenza di Li Dazhao, uno dei primi marxisti cinesi (Schram) [C186, C187]. Non sono indipendenti: stesso partito.
+**4. Chi altro.** Kamenev e Zinov'ev votarono contro l'insurrezione [C161]; puntavano sulla Costituente, per una forte opposizione o per un governo con i socialisti rivoluzionari di sinistra [C198]; Lenin, che li attacca, parla dell'opposizione [C162]. Fuori dal partito c'erano i socialisti rivoluzionari: il programma della terra era loro [C159, C191], e alle elezioni della Costituente le loro varie correnti presero circa metà dei voti, i bolscevichi il 24 per cento [C189]. Kautsky voleva un potere nato dal suffragio universale [C82]. Per Mao il rivale più forte è Peng Pai: dal 1922, con un fonografo e giochi di prestigio, organizzava i villaggi di Haifeng (Marks, dai rapporti di Peng) [C169]. Mao disse a Snow di averne capito la forza nel 1925 [C167]; ma già nel 1919 invitava i giovani nei villaggi, sull'esempio dei russi, sotto l'influenza di Li Dazhao, uno dei primi marxisti cinesi (Schram) [C186, C187]. Non sono indipendenti: stesso partito, almeno in seguito, e nel 1926 Mao porta Haifeng come esempio [C170].
 
-**5. Che cosa sarebbe venuto comunque.** Deduco io, probabilmente: in Russia uno Stato che requisiva grano; in Cina, leghe contadine con dei comunisti dentro. Lo Stato a partito unico: indecidibile.
+**5. Che cosa sarebbe venuto comunque.** Deduco io, probabilmente: in Russia uno Stato che requisiva grano e, forse, la terra ai villaggi; in Cina, leghe contadine con dei comunisti dentro. Lo Stato a partito unico: indecidibile; ma un governo di più partiti socialisti lo volevano in molti, anche fra i bolscevichi [C197], e Lenin no, benché dicesse di averne invitati alcuni [C192]. Cinque, per questo, lasciarono il Comitato centrale [C193, C194]; Zinov'ev poi ci ripensò, dando la colpa ai menscevichi [C195]. Da dicembre a marzo i socialisti rivoluzionari di sinistra governarono con i bolscevichi [C196].
 
-**6. Che cosa poteva cambiare.** I tempi. Senza l'arrivo di Lenin in aprile, scrive Trotsky, il partito poteva perdere l'occasione per anni [C163]. Nel 1955 Mao derise chi voleva collettivizzare più piano (testo ufficiale) [C180].
+**6. Che cosa poteva cambiare.** I tempi. Senza l'arrivo di Lenin in aprile, scrive Trotsky, il partito poteva perdere l'occasione per anni [C163]; dell'ottobre, nel diario del 1935, dubita che senza Lenin ce l'avrebbe fatta [C190]. Nel 1955 Mao derise chi voleva collettivizzare più piano (testo ufficiale) [C180].
 
 ## Specificità
 
@@ -30,7 +30,7 @@ Sì, per tutti e due: è documentato. Lenin morì nel gennaio 1924 [C145]; negli
 
 ## Contro questa lettura
 
-*Dà loro troppo poco?* Nel 1959, a carestia iniziata, Mao attaccò chi criticava. Il giudizio del 1981 dice che sbagliò, e per quegli anni incolpa lui con molti altri dirigenti, le calamità e l'Unione Sovietica [C183]; la responsabilità principale gliela dà per la Rivoluzione culturale [C184].
+*Dà loro troppo poco?* Nel 1959, a carestia iniziata, Mao attaccò chi criticava. Il giudizio del 1981 dice che sbagliò, e che così interruppe una correzione già cominciata e guidata anche da lui. Per quegli anni incolpa lui con molti altri dirigenti, le calamità e l'Unione Sovietica [C183]; la responsabilità principale gliela dà per la Rivoluzione culturale [C184].
 
 *Dà loro troppo?* Per Lih, e per Draper, militante socialista, il Lenin del 1902 è vicino a Kautsky [C153, C154]. Anche il potere d'emergenza di Marx stava fuori dalla legge [C81]. Per Schram, nel 1926 dire importanti i contadini era già un luogo comune; notevole era come Mao lo argomentava, fino a metterli davanti agli operai [C170]. Trotsky, poi, parla di una vittoria anche sua.
 

@@ -1,0 +1,11 @@
+# Capitolo 11: Lenin e Mao fra gli eredi (REG-98). L'autore ha approvato l'aggiunta, non le parole: le ha scritte lo scrittore (REG-68).
+sources: .ralph/chapter_11/passages/claims.yaml
+edits:
+- decision: REG-98
+  find: 'Nel 1917 la rivoluzione scoppiò, e scoppiò in Russia, dove Zasulich aveva chiesto se bisognava aspettare. A Torino un giornalista di ventisei anni, Antonio Gramsci, ne fu entusiasta, e scrisse che quella dei bolscevichi era «la rivoluzione contro il *Capitale* di Carlo Marx». In Russia, spiegava, il *Capitale* era stato «il libro dei borghesi, più che dei proletari»: serviva a dimostrare che bisognava aspettare.'
+  where: after
+  passage: .ralph/chapter_11/passages/LENIN.md
+- decision: REG-98
+  find: 'Nella carestia del 1932 e del 1933, in Unione Sovietica, morirono fra cinque e più di dieci milioni di persone. Di queste, in Kazakistan, fra un milione e un milione e mezzo.'
+  where: after
+  passage: .ralph/chapter_11/passages/MAO.md

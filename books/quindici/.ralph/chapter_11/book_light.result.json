@@ -2,9 +2,21 @@
   "schema_version": 1,
   "chapter": "11",
   "phase": "book_light",
-  "input_sha256": "ff45015495adc4902cd3d5dc73273ec90ae1eb44757fa4dc049a616aa5fc01c1",
-  "verdict": "PASS",
+  "input_sha256": "0e400a59f81debdbde68d0391fdf87c8a8da85f16c911a56d6c1940d2c88e650",
+  "verdict": "BLOCKING",
   "repetitions": [
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": false,
+      "justification": "Il nome o la parola che manca da un documento, in fondo al paragrafo: «La parola stampare non c'è.» (6); «Il nome di Leibniz non c'era più.» e «Nel libro il suo nome non c'era.» (8); qui «Il nome di Marx, in quelle pagine, non c'è.» Non giustificata nelle parole, giustificata nel fatto. Che Marx non sia nominato conta, perché nel paragrafo dopo il suo «punto di vista» compare (C174). La formula però è esclusa dalla struttura validata di questo capitolo, «la parola che manca da un documento», e la voce 11 del registro mette «non c'era» fra quelle da non riprendere. Una frase così ha già fermato il 10. Nel capitolo ce ne sono già due simili, il padre sull'atto e la riga sulla rivoluzione. Correzione: «Nel rapporto Mao non nominò mai Marx. Fece un conto: […]», così il paragrafo finisce sul conto. (Anche con: 8.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "14",
+      "justified": false,
+      "justification": "Il silenzio con l'argomento in testa, in fondo al paragrafo: «Di Józefów, in aula, non si parlò.» e «Degli ebrei non aveva detto una parola.» (14); «Di rami della tribù, quella volta, non si parlò.» (4); «Del disinfettante non fece parola.» (12); qui «Dei morti, in quel discorso, non parlò.» Non giustificata. La voce 14 del registro dice «Non se ne aggiungano», la 15 «è consumato. Non torni.», e una frase con la stessa forma ha fermato il 15. Con il 14 coincide anche il caso: un capo tiene un discorso, e il narratore dice di chi non ha parlato. Il testo non vuole confronti fra regimi, e la cadenza ne suggerisce uno. Il fatto è provato e serve: il discorso è stato riletto apposta (controllo delle regressioni, P71). Correzione: «[…] parlò della campagna dell'acciaio e delle comuni popolari, ma non della carestia, che era già cominciata, e aggiunse […]», così il paragrafo finisce su «Poi attaccò chi lo aveva criticato.» (Anche con: 4, 12 e 15.)"
+    },
     {
       "kind": "opening",
       "other_chapter": "1",
@@ -21,7 +33,7 @@
       "kind": "opening",
       "other_chapter": "9",
       "justified": true,
-      "justification": "Una scena comica al chiuso, in una casa, con la battuta entro poche righe: Wilson che non dorme, lo sposo in ritardo. È la terza di fila. Wilson è il padrone di casa disturbato dall'ospite, qui è l'ospite a rischiare i pantaloni. La scena serve al capitolo: pianta il tavolo, le carte e la domanda su che cosa ci sia scritto. La prima frase non fa paragrafo da sola, come chiedeva il 9. Il 12 cominci in un altro modo. (Anche con: 10.)"
+      "justification": "L'attacco che sorride: così tutti i capitoli dall'8 al 12. Con il 9 e il 10 in comune anche la scena al chiuso, in una casa. Wilson è il padrone di casa disturbato dall'ospite, qui è l'ospite a rischiare i pantaloni. La scena pianta il tavolo, le carte e la domanda su che cosa ci sia scritto. La prima frase non fa paragrafo da sola, come chiedeva il 9. Il 13 e il 14 interrompono la fila. (Anche con: 10, 8 e 12.)"
     },
     {
       "kind": "structure",
@@ -33,7 +45,7 @@
       "kind": "structure",
       "other_chapter": "6",
       "justified": true,
-      "justification": "Chi paga l'impresa di un altro: Fust, Halley, Boulton, e adesso Engels. È il quarto. Il registro avvertiva che tre bastavano. Engels però non compra una quota: ci crede, ci rimette e fa il lavoro al posto dell'altro. Dopo la morte un'intera sezione è sua, e l'uomo che pagava diventa quello che pubblica. (Anche con: 8 e 9.)"
+      "justification": "Chi paga l'impresa di un altro: Fust, Halley, Boulton, e qui Engels. È il quarto. Il registro avvertiva che tre bastavano. Engels però non compra una quota: ci crede, ci rimette e fa il lavoro al posto dell'altro. Dopo la morte un'intera sezione è sua, e l'uomo che pagava diventa quello che pubblica. (Anche con: 8 e 9.)"
     },
     {
       "kind": "structure",
@@ -51,37 +63,103 @@
       "kind": "structure",
       "other_chapter": "9",
       "justified": true,
-      "justification": "Il lutto o la lettera privata in fondo alla seconda sezione, dove la voce smette di scherzare: Margaret e la soglia di casa, la lettera di Clara, Edgar e la lettera a Lassalle. Il piano non l'aveva visto. Regge perché la morte del bambino è il punto a cui portano le promesse, e perché la frase finale è sua, su di sé. Poi serve ancora: Lassalle torna nella settima sezione, insultato. Il posto però ora è di tre capitoli, e un quarto non lo usi. (Anche con: 13.)"
+      "justification": "Il lutto o la lettera privata in fondo alla seconda sezione, dove la voce smette di scherzare: Margaret e la soglia di casa, la lettera di Clara, Edgar e la lettera a Lassalle. La morte del bambino è il punto a cui portano le promesse, e la frase finale è sua, su di sé. Poi serve ancora: Lassalle torna nella settima sezione, insultato. Il posto è di tre capitoli: basta. (Anche con: 13.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "12",
+      "justified": true,
+      "justification": "Un bambino che muore, raccontato piano: Edgar; Louise Pelletier. Louise è una paziente, e la sua morte è il risultato che Pasteur deve riferire. Edgar è un figlio, e la lettera è privata. Il solo gesto in comune è la voce che si ferma."
     },
     {
       "kind": "structure",
       "other_chapter": "2",
       "justified": true,
-      "justification": "Le carte di un pensatore dopo la morte: la cantina, i vermi, chi riempie i buchi, chi mette ordine; la cassa di Newton. Anche là quello che si legge è diverso da quello che lui aveva scritto per il pubblico. È la somiglianza di materia più forte, e il viaggio delle carte era la storia assegnata al 2. Là dura una sezione, e i rotoli marciscono in mano a chi non li studia. Qui le carte sono il filo dalla prima pagina all'ultima, chi le cerca ha un motivo preciso per volerle, e il centro è un lavoro che nessuno porta in fondo. (Anche con: 6 e 8.)"
+      "justification": "Le carte di un pensatore dopo la morte: la cantina, i vermi, chi riempie i buchi, chi mette ordine; la cassa di Newton; le cento pagine di Rejewski, che «Per anni non interessarono a nessuno.» È la somiglianza di materia più forte, e il viaggio delle carte era la storia assegnata al 2. Là dura una sezione, e i rotoli marciscono in mano a chi non li studia. Qui le carte sono il filo dalla prima pagina all'ultima, e chi le cerca ha un motivo preciso per volerle. Il quaderno blu di Lenin aggiunge un lettore che ne ha bisogno subito. (Anche con: 6, 8 e 15.)"
     },
     {
       "kind": "structure",
       "other_chapter": "1",
       "justified": true,
-      "justification": "Prima lui, poi gli eredi. È la funzione che BOOK_ARCHITECTURE.md dà a questo capitolo. Qui gli eredi non litigano sulla successione, come nel 3, nel 4 e nel 5, e la loro infedeltà non è la battuta, come chiedeva il registro dell'1. Sono poche persone, una alla volta, davanti agli stessi fogli. La frase «io non sono marxista» viene subito corretta dal programma che lui aveva aiutato a scrivere. (Anche con: 2, 3, 4 e 5.)"
+      "justification": "Prima lui, poi gli eredi. Con Lenin e Mao le due metà sono quasi uguali: dalla morte in poi c'è il 49% delle parole, e prima dell'aggiunta era meno del 40%. È la funzione che `BOOK_ARCHITECTURE.md` dà a questo capitolo, e Lenin e Mao entrano per REG-98. Il disegno si avvicina a quello dell'1. Restano due differenze: il filo sono le carte e non la successione, e il protagonista resta in scena per cinque sezioni intere. Più di così la seconda metà non può crescere. (Anche con: 2, 3, 4 e 5.)"
     },
     {
       "kind": "structure",
       "other_chapter": "3",
       "justified": true,
-      "justification": "Una lite che una frase del maestro chiuderebbe: Paolo che non la cita perché non c'è; gli allievi che si chiedono che cosa avrebbe detto lui. È il rovescio esatto. Il maestro è vivo, glielo chiedono, risponde, e la risposta va persa perché chi l'ha ricevuta non se ne ricorda. Il registro del 3 temeva la domanda «che cosa avrebbe detto lui?» per la terza volta, e il testo la evita facendola fare a lui. (Anche con: 1.)"
-    },
-    {
-      "kind": "structure",
-      "other_chapter": "7",
-      "justified": true,
-      "justification": "La sezione fredda, con le cifre e senza battute: «I villaggi». È l'ottavo capitolo, e il 10 aveva chiesto di farne a meno. Il capitolo non può tacere quanto costò una scelta fatta in nome di Marx. La sezione è la più corta, sta quasi in fondo e non a metà strada, e per la prima volta il protagonista è già morto e gli ordini sono di altri. Il testo mette vicini la riga di Marx sui contadini e il decreto, e non lega l'una all'altro. (Anche con: 2, 4, 5, 8, 10 e 13.)"
+      "justification": "La lite fra eredi: Paolo e Cefa a tavola; la successione di Maometto; i figli di Gengis Khan; qui Kautsky e Lenin sulla dittatura del proletariato. È la novità che pesa di più, perché fino a ieri questo capitolo non aveva nessuna lite fra eredi. Qui però nessuno si contende un posto: si litiga su come si legge una pagina. Paolo la frase del maestro non la cita. A Marx se ne attribuisce una che nei suoi testi non risulta e in quelli di Lenin sì, dal 1906 (C149, C150). È la domanda del capitolo, che cosa c'è scritto, lì? (Anche con: 4 e 5.)"
     },
     {
       "kind": "structure",
       "other_chapter": "1",
       "justified": true,
-      "justification": "Un governo comunista che cancella per decreto una cosa antica: le guardie rosse a Qufu, i nomi di clan in Mongolia, le comunità di villaggio. Nell'1 e nel 5 è l'ultimo episodio di una storia cominciata altrove, e nel 5 si sorride. Qui è materia del capitolo, e non fa sorridere. Che cosa fossero quei governi gli altri due non lo spiegavano, quindi niente è detto due volte. (Anche con: 5.)"
+      "justification": "Parole messe sul conto del maestro dopo la morte: «il maestro continuò a dire cose, anche parecchie che da vivo non gli erano venute in mente»; qui Lenin sulle leggi, e «il punto di vista marxista» aggiunto a Mao. Nell'1 è una battuta su secoli di trasmissione, senza un colpevole. Qui ci sono le date, i testi e le due versioni, e il lettore vede la parola entrare. La voce 1 chiedeva che l'infedeltà degli eredi non fosse la battuta, e il testo si limita a dire che cosa risulta."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "3",
+      "justified": true,
+      "justification": "Una lite che una frase del maestro chiuderebbe: Paolo che non la cita; gli allievi che si chiedono che cosa avrebbe detto lui. È il rovescio esatto. Il maestro è vivo, glielo chiedono, risponde, e la risposta va persa perché chi l'ha ricevuta non se ne ricorda. Nel 1920 una domanda simile torna a Mosca, mentre la lettera è ancora fra le carte di un vecchio compagno di Zasulich. Il testo mette vicine le due cose e non trae la conclusione. (Anche con: 1.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "Un testo ritoccato in un'edizione successiva: Leibniz tolto dai *Principia*; la scena del 1219, forse ritoccata da un altro ramo della famiglia; il foglio con la data del 1° settembre; qui le *Opere scelte* di Mao. Newton toglie il nome di un rivale. Qui al testo di Mao si aggiunge il nome di Marx e si toglie un conto che dava troppo ai contadini. Il lettore sa chi rivide i testi, e il capitolo non dice di più: «Le parole sono arrivate dopo». (Anche con: 5 e 14.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "L'uomo istruito che dà ragione a chi non ha studiato: «Avevano ragione i pescatori.»; «Avevano ragione loro.»; qui «Solo allora ho capito che avevo torto». Negli altri due la ragione la distribuisce il narratore, a secoli di distanza. Qui lo scrive lui di sé, ed è il punto da cui parte una caduta: trent'anni dopo, al governo, il passo ai contadini lo dà lui. Senza quella frase il paragrafo del 1955 non avrebbe peso. (Anche con: 7.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "12",
+      "justified": true,
+      "justification": "Qualcuno che c'era già arrivato: Toussaint con il microbo, Church con il teorema, Leibniz, Jamukha, Deng Xi; qui Peng Pai, «Non era il primo ad andarli a cercare.» Peng Pai non è un rivale e non serve al controfattuale. Porta nella pagina quello che i contadini subivano, le guardie armate, i vestiti dei bambini, il grano da semina, e lo racconta uno che era figlio di un proprietario. Dopo quel paragrafo non torna più. (Anche con: 15, 8, 5 e 1.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "10",
+      "justified": true,
+      "justification": "Una legge preparata da altri e portata in assemblea dal capo: il Codice di Cambacérès e del Consiglio di Stato; il decreto sulla terra scritto dai socialisti rivoluzionari. Nel 10 la domanda è quanto conti chi presiede. Qui è di chi siano le parole, e la risposta di Lenin, «che importa chi l'ha scritto?», viene rovesciata dalla prima riga del paragrafo dopo: «Quando l'autore era Marx, importava.» Tolto questo passo, la lite con Kautsky perderebbe il suo attacco."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "10",
+      "justified": true,
+      "justification": "Le ultime disposizioni di un uomo che può morire: i testamenti di Napoleone, di Aristotele e di Haber, la dettatura di Hitler; qui il biglietto a Kamenev. La battuta, «Altri, in quei casi, lasciano detto dove sono i soldi.», cade un capitolo dopo i milioni di Sant'Elena, e l'eco giova: Napoleone distribuisce denaro, Lenin un quaderno di citazioni. Non è un testamento e non muore nessuno. In una riga il lettore sa chi è Lenin e che cosa vuole dalle carte di Marx. (Anche con: 2, 13 e 14.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "14",
+      "justified": true,
+      "justification": "Fogli affidati ad altri da chi teme di essere ucciso: la cantina di Varsavia, il quaderno con la copertina blu. A Varsavia si salva la memoria di persone che non torneranno, ed è la chiusa del capitolo. Qui si salvano delle citazioni, chi le ha raccolte sopravvive e ne fa un libro. In mezzo ci sono due capitoli, e niente accosta i due passi."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "13",
+      "justified": true,
+      "justification": "La difesa di chi divide la colpa: Haber davanti alla commissione, «A decidere era Falkenhayn.»; i generali e i funzionari dopo la guerra; Mao a Lushan. Haber e i generali parlano a cose finite, davanti a chi li giudica, e dicono che decideva un altro. Mao governa ancora, dice che la responsabilità principale è sua e poi attacca chi lo ha criticato. Il testo riferisce e non commenta (C181, C182). (Anche con: 14.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "7",
+      "justified": true,
+      "justification": "La sezione fredda, con le cifre e senza battute: «I villaggi». Il capitolo non può tacere quanto costarono delle scelte fatte in nome di Marx. Con Mao la sezione è cambiata: ha 583 parole, non è più la più corta, e in mezzo alle due carestie ci sono delle persone. Così esce dallo schema della sezione più breve che è anche la più fredda, contato dal registro in nove capitoli. Il prezzo è la brevità che il piano chiedeva: lo segnalo sotto. (Anche con: 2, 4, 5, 8, 10 e 13.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Un governo comunista che cancella per decreto una cosa antica: le guardie rosse a Qufu, i nomi di clan in Mongolia, le comunità di villaggio. Nell'1 e nel 5 è l'ultimo episodio di una storia cominciata altrove, e nel 5 si sorride. Qui è materia del capitolo. Le guardie rosse dell'1 sono del 1966 e questo testo si ferma prima: niente è detto due volte. (Anche con: 5.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "7",
+      "justified": true,
+      "justification": "Gente armata che va a riscuotere dai poveri: il tributo di Hispaniola; gli affitti di Haifeng e poi il grano dello Stato. Il tributo di Colombo è una regola sua, con una misura precisa. Qui le riscossioni sono due, prima dei proprietari e poi dello Stato che li ha sostituiti. Il testo mette vicine le due cose e lascia che le veda il lettore."
     },
     {
       "kind": "structure",
@@ -91,9 +169,15 @@
     },
     {
       "kind": "structure",
+      "other_chapter": "15",
+      "justified": true,
+      "justification": "Un agente in una casa e l'inventario di una stanza: Dean Street; gli orologi e le posate da pesce di Turing. Qui l'agente descrive quello che c'è, e il rapporto fa da apertura. Nel 15 l'elenco è di quello che manca e dura una riga. L'ha già giudicato il passaggio su quel capitolo."
+    },
+    {
+      "kind": "structure",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Uno studioso a cui lo Stato dà un istituto, e che lo stesso Stato poi caccia: Haber a Dahlem, Riazanov a Mosca. Haber aveva servito lo Stato in guerra, e se ne va da sé. Riazanov serviva delle carte, e lo fucilano. Haber è il protagonista, Riazanov il lettore più fedele di un altro. In mezzo c'è un capitolo solo, ma il motivo per cui si perde il posto è opposto."
+      "justification": "Uno studioso con un istituto: Haber a Dahlem, Pasteur a Parigi, Riazanov a Mosca. Haber lo riceve dallo Stato, lo serve in guerra e se ne va con una lettera. Quello di Pasteur lo pagano le offerte. Riazanov lo riceve per leggere delle carte, e per quelle carte finisce fucilato. Haber e Pasteur sono protagonisti, Riazanov il lettore più fedele di un altro. (Anche con: 12.)"
     },
     {
       "kind": "structure",
@@ -105,7 +189,7 @@
       "kind": "structure",
       "other_chapter": "4",
       "justified": true,
-      "justification": "Il controfattuale concesso e poi fermato: «Se ne sarebbe nato qualcosa di più duraturo, non si può dire.»; «un partito di operai […] si faceva anche senza di lui»; «io non lo so». Il 10 chiedeva di cambiare forma dopo quattro fatti della trama, e la forma è cambiata: una rivista, una trentina abbondante di risposte, Marx nominato in due, e una conseguenza che il narratore trae e limita in prima persona (REG-89, delegata alla redazione). Nel disegno torna però vicino al 4. Dopo questo la concessione con il limite è in quattro capitoli: basta. (Anche con: 7 e 13.)"
+      "justification": "Il controfattuale concesso e poi fermato: «probabilmente si faceva anche senza di lui»; «io non lo so». Anche il 12 e il 14 si fermano su un «non si sa». L'ipotesi parte da un'inchiesta vera, e il limite lo dice il narratore in prima persona (REG-89, delegata alla redazione). Lenin, che nella sezione dopo si porta dietro le citazioni, potrebbe sembrare una risposta: il testo non lo usa così, e «io non lo so» resta vero. La forma resta in quattro capitoli, e il 15 l'ha già lasciata. (Anche con: 7, 13, 12 e 14.)"
     },
     {
       "kind": "structure",
@@ -117,7 +201,7 @@
       "kind": "structure",
       "other_chapter": "13",
       "justified": true,
-      "justification": "La moglie nel lavoro del marito: la «silenziosa collaborazione» di Clara, il foglio che Giuseppina deve copiare; Jenny che ricopia le pagine di lui. Clara ci perde il mestiere, Giuseppina la voce. Jenny, a sentire lei, in quello studiolo fu felice. È mezzo paragrafo, e serve anche a spiegare la calligrafia. Il registro del 13 avvertiva, e il testo non ne fa un'altra Clara. (Anche con: 10.)"
+      "justification": "La moglie nel lavoro del marito: la «silenziosa collaborazione» di Clara, il foglio che Giuseppina deve copiare; Jenny che ricopia le pagine di lui. Clara ci perde il mestiere, Giuseppina la voce. Jenny, a sentire lei, in quello studiolo fu felice. È mezzo paragrafo, e serve anche a spiegare la calligrafia. (Anche con: 10.)"
     },
     {
       "kind": "structure",
@@ -129,37 +213,43 @@
       "kind": "device",
       "other_chapter": "6",
       "justified": true,
-      "justification": "La frase che dice che cosa manca da una pagina: «La parola stampare non c'è.»; «Il nome di Leibniz non c'era più.»; «La riga sulla rivoluzione non c'era.» È il punto da guardare con più attenzione, perché una frase simile ha fermato il 10. Qui il compito è un altro: non è una battuta su un documento che tace. Il lettore quella riga l'ha appena letta negli abbozzi, e scopre che Marx non l'ha spedita. È il culmine, lo prescrive la struttura (C71), e senza saperlo il paragrafo dopo non si capisce. Restano le parole, troppo vicine a Gutenberg: L1. (Anche con: 8 e 10.)"
+      "justification": "La frase che dice che cosa manca da una pagina, usata sul culmine: «La riga sulla rivoluzione non c'era.» Al limite, come il 25 dicembre. Qui non è una battuta su un documento che tace. Il lettore quella riga l'ha appena letta negli abbozzi, e scopre che Marx non l'ha spedita. Lo prescrive la struttura (C71), e senza saperlo il paragrafo dopo non si capisce. È anche la ragione per cui la riga 1 va cambiata: usata di nuovo per Mao, la stessa forma toglie forza a questa. Le parole restano vicine a Gutenberg: L1. (Anche con: 8 e 10.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "14",
+      "justified": true,
+      "justification": "«Non risulta», per dire dove finiscono le prove: «Che qualcuno di loro sia stato punito, non risulta.» (14); qui «Se lei gli abbia mai parlato di una lettera di Marx, non risulta.» e «In Marx quelle parole non risultano.» Al limite. Sono due limiti veri. Senza il primo il lettore concluderebbe che Lenin sapesse della lettera; il secondo è il punto della lite con Kautsky, e la frase dopo afferma. Con i due silenzi delle righe 1 e 2 la stessa cadenza chiude tre paragrafi nuovi. Corretti quelli, qui ne resta uno solo: L8. (Anche con: 5, 7 e 2.)"
     },
     {
       "kind": "device",
       "other_chapter": "10",
       "justified": true,
-      "justification": "Il nome che manca da un atto: la nascita di Giuseppina, Lepaute fuori dal libro di Clairaut; il padre sull'atto di Frederick Demuth. Nel 10 è commedia, nell'8 un'ingiustizia. Qui è un dato d'anagrafe, detto piano, e serve a non dare per certa una paternità che nessuno ha provato. Dirlo in un altro modo sarebbe più ambiguo. (Anche con: 8.)"
+      "justification": "Il nome che manca da un atto: la nascita di Giuseppina, Lepaute fuori dal libro di Clairaut; il padre sull'atto di Frederick Demuth. Nel 10 è commedia, nell'8 un'ingiustizia. Qui è un dato d'anagrafe, detto piano a metà paragrafo, e serve a non dare per certa una paternità che nessuno ha provato. Dirlo in un altro modo sarebbe più ambiguo. (Anche con: 8.)"
     },
     {
       "kind": "device",
       "other_chapter": "6",
       "justified": true,
-      "justification": "Il documento che riporta tutto tranne la cosa che conta: l'atto del notaio, il testamento senza i libri, il verbale senza il canapè; il rapporto dell'agente, il quaderno su Bakunin. Il rapporto è l'apertura, e il suo silenzio è la domanda del capitolo: che cosa c'è scritto, lì? Il quaderno tace sull'unico caso che poi si presenterà. Sono due silenzi con un lavoro da fare. Il 12 e il 15 ne facciano a meno. (Anche con: 2 e 10.)"
+      "justification": "Il documento che riporta tutto tranne la cosa che conta: l'atto del notaio, il testamento senza i libri, il verbale senza il canapè, la gazzetta; qui il rapporto dell'agente, la lettera del «mystère», il quaderno su Bakunin, la pagina del 1875. Il rapporto è l'apertura, e il suo silenzio è la domanda del capitolo. Il quaderno tace sull'unico caso che poi si presenterà. Gli altri due sono limiti delle fonti su punti delicati. Sono di prima dell'aggiunta, e la materia li regge. Proprio perché sono già tanti, i nuovi si sentono: con l'atto di nascita e la riga sulla rivoluzione erano sei, e adesso sono undici. (Anche con: 2, 10 e 15.)"
     },
     {
       "kind": "device",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Un testo che non prevede il caso che poi capita: «Su una patria che in tempo di pace ti chiede dodici nomi non diceva niente.»; «il quaderno non dice che cosa fare». In Haber la regola lascia solo chi l'ha scritta. In Marx il vuoto riguarda gli altri, e il conto arriva quasi mezzo secolo dopo la sua morte. È il punto in cui il capitolo dice che cosa gli si può chiedere, senza dirlo."
+      "justification": "Un testo che non prevede il caso che poi capita: «Su una patria che in tempo di pace ti chiede dodici nomi non diceva niente.»; «il quaderno non dice che cosa fare». In Haber la regola lascia solo chi l'ha scritta. In Marx il vuoto riguarda gli altri, e il conto arriva dopo la sua morte. Adesso è più forte, perché due sezioni dopo si legge di un partito «maestro, guida e capo»."
     },
     {
       "kind": "device",
       "other_chapter": "10",
       "justified": true,
-      "justification": "«Dieci mesi dopo», per una riga tolta che ricompare in un altro testo: la regola dell'età nel Codice; la rivoluzione russa nella prefazione del 1882. Il fatto è vero in tutti e due i casi, e ha un peso diverso: là la regola torna contro Napoleone, qui la condizione arriva in stampa e non a chi l'aveva chiesta. Però sono le stesse tre parole nello stesso meccanismo, in due capitoli che si leggono di seguito: L2."
+      "justification": "«Dieci mesi dopo», per una riga tolta che ricompare in un altro testo: la regola dell'età nel Codice; la rivoluzione russa nella prefazione del 1882. Il fatto è vero in tutti e due i casi, e ha un peso diverso: là la regola torna contro Napoleone, qui la condizione arriva in stampa e non a chi l'aveva chiesta. Sono però le stesse tre parole nello stesso meccanismo, in due capitoli che si leggono di seguito: L2."
     },
     {
       "kind": "device",
       "other_chapter": "9",
       "justified": true,
-      "justification": "La battuta «Come [un nome], [un giudizio]»: «Come recupero crediti non pareva un affare.»; «Come complimento, da un professore, è piuttosto esplicito.»; «Come recensione era feroce; come permesso di stampa andava benissimo.» Il registro del 9 chiedeva che non tornasse, e il 10 l'aveva evitata. Qui la forma doppia ha una ragione: lo stesso parere è insieme una stroncatura e un'autorizzazione, ed è così che il libro passa. Il contenuto serve, lo stampo è al quarto capitolo: L3. (Anche con: 13 e 4.)"
+      "justification": "La battuta «Come [un nome], [un giudizio]»: «Come recupero crediti non pareva un affare.»; «Come complimento, da un professore, è piuttosto esplicito.»; «Come recensione era feroce; come permesso di stampa andava benissimo.» Il registro del 9 chiedeva che non tornasse. La forma doppia ha una ragione: lo stesso parere è insieme una stroncatura e un'autorizzazione, ed è così che il libro passa. Il contenuto serve, lo stampo è al quarto capitolo: L3. (Anche con: 13 e 4.)"
     },
     {
       "kind": "device",
@@ -177,7 +267,7 @@
       "kind": "device",
       "other_chapter": "9",
       "justified": true,
-      "justification": "Un'idea astratta spiegata con una cosa di casa: la pentola, il campo e i tre figli, la palla di cannone; il cappotto. È il quarto capitolo di fila. Il «Mettiamo che» è dell'1. Il cappotto non lo sceglie il narratore: è l'esempio con cui comincia il *Capitale*, ed è anche quello impegnato nel 1852. La spiegazione è breve, e finisce su una ragazza vera. Il 12 spieghi in un altro modo. (Anche con: 10, 8 e 1.)"
+      "justification": "Un'idea astratta spiegata con una cosa di casa o con una persona inventata: la pentola, il campo e i tre figli, la palla di cannone, Chen, l'impiegato con la matita; il cappotto e la donna che cuce. Il cappotto non lo sceglie il narratore: è l'esempio con cui comincia il *Capitale*, ed è anche quello impegnato nel 1852. La spiegazione è breve, e finisce su una ragazza vera. L'impiegato del 15 è di Turing come il cappotto è di Marx. (Anche con: 10, 8, 1 e 15.)"
     },
     {
       "kind": "device",
@@ -189,19 +279,19 @@
       "kind": "device",
       "other_chapter": "6",
       "justified": true,
-      "justification": "La congettura al futuro: «avrà chiesto di vedere»; «avranno riso con prudenza»; «A novembre Leske avrà controllato la posta.» È uno dei modi con cui il contratto dichiara una ricostruzione. Qui è uno solo in tutto il capitolo, e chiude la prima promessa. «Immagino» e «Possiamo immaginare», che il registro chiedeva di non riusare, non ci sono. (Anche con: 10 e 2.)"
+      "justification": "La congettura al futuro: «avrà chiesto di vedere»; «avranno riso con prudenza»; «A novembre Leske avrà controllato la posta.» È uno dei modi con cui il contratto dichiara una ricostruzione. Qui è uno solo in tutto il capitolo, e chiude la prima promessa. I paragrafi nuovi non ne hanno aggiunte. (Anche con: 10 e 2.)"
     },
     {
       "kind": "device",
-      "other_chapter": "13",
+      "other_chapter": "14",
       "justified": true,
-      "justification": "La data in testa al paragrafo. Sono diciotto su 63, contando anche «Quella primavera»; con lo stesso conto nel 7 e nel 13, i più alti finora, sono dieci. Nella prima metà le date sono la battuta: 1846, 1851, 1860, 1862, 1865, e il libro non c'è mai. Dopo la morte sono soltanto cronaca, e il passo si sente. La materia lo permette, ma due o tre si possono spostare: L7. (Anche con: 7.)"
+      "justification": "La data in testa al paragrafo: 24 su 71, il 34%. Con lo stesso conto il 13 e il 14 sono al 22%. Cinque dei nove paragrafi nuovi cominciano così. Nella prima metà le date sono la battuta: 1846, 1851, 1862, 1865, e il libro non c'è mai. Dopo la morte sono soltanto cronaca. Il capitolo passa da un uomo a un secolo, e senza date ci si perde: il lettore indipendente chiedeva più orientamento, non meno. Due o tre si possono spostare: L7. (Anche con: 13 e 7.)"
     },
     {
       "kind": "device",
       "other_chapter": "6",
       "justified": true,
-      "justification": "Il paragrafo che finisce su una negazione o un'assenza: una dozzina di chiuse vere su 63. Contando ogni negazione nell'ultima frase sono diciotto, come nel 6, e in proporzione è il valore più alto del libro. Qui manca sempre qualcosa, ed è il tema: un libro, una risposta, una busta, una firma. Le più esposte sono «L'incaricato non venne.» e «Non era vero.», e stanno nel racconto freddo, dove una frase più ricca stonerebbe. Se ne cade una con L1, il conto migliora. (Anche con: 1, 7, 9 e 10.)"
+      "justification": "Il paragrafo che finisce su una negazione o un'assenza: contando ogni negazione nell'ultima frase, 25 su 71, il 35%. È il valore più alto del libro; il 6 e il 9 sono al 33%, il 15 al 31%. Qui manca sempre qualcosa, ed è il tema: un libro, una risposta, una busta, una firma. Fino a ieri bastava a spiegarlo. I nove paragrafi nuovi ne portano tre con la stessa caduta, «non risulta», «non c'è», «non parlò», e lo ha notato anche l'Editor. Con le due correzioni si scende a 23, il 32%, sotto il 6 e il 9; con L1 a 22. (Anche con: 9, 15, 14 e 10.)"
     },
     {
       "kind": "device",
@@ -211,33 +301,45 @@
     },
     {
       "kind": "device",
+      "other_chapter": "5",
+      "justified": true,
+      "justification": "Un personaggio richiamato con quello che ha fatto: «quello dei geroglifici»; e adesso Kautsky, «che quella calligrafia l'aveva imparata per cento sterline». Serve al lettore: Kautsky è uscito di scena quasi trent'anni prima, e chi litiga con Lenin su che cosa voleva dire Marx è uno che Marx lo sa decifrare. Torna una terza volta nella «Busta», e a ogni ritorno la calligrafia pesa in un altro modo. (Anche con: 6, 7 e 13.)"
+    },
+    {
+      "kind": "device",
       "other_chapter": "13",
       "justified": true,
       "justification": "I morti in fila, con la data e senza commento: i parenti di Haber; Riazanov, Arosev, Bucharin. In Haber sono vittime che il lettore incontra lì per la prima volta. Qui sono tre personaggi, uno dei quali ha trattato il prezzo delle carte poche righe sopra. Lo stacco che segue lascia passare il silenzio."
     },
     {
+      "kind": "device",
+      "other_chapter": "14",
+      "justified": true,
+      "justification": "I milioni di morti detti con una forbice di cifre: le due carestie; le vittime nel 14. Le stime divergono davvero, e la forbice è il modo onesto di dirlo. Il 14 lo fa una volta sola. Nessuno dei due capitoli mette le cifre accanto a quelle dell'altro."
+    },
+    {
       "kind": "metaphor",
       "other_chapter": "1",
       "justified": true,
-      "justification": "Una cosa che torna e cambia senso: il cappello, il sonaglio, il polpo, il perno, la regola dell'età; qui la calligrafia, il cappotto, il «quasi finito». La calligrafia fa ridere alle ferrovie, fa felice Jenny, rovina gli occhi a Engels, diventa una scuola, e in fondo è ancora lì, sui fogli che nessuno vuole finire. Il testo non lo fa notare mai, e senza questo ritorno le nove sezioni sarebbero episodi. (Anche con: 7, 2, 5 e 10.)"
+      "justification": "Una cosa che torna e cambia senso: il cappello, il sonaglio, il polpo, il perno, la regola dell'età; qui la calligrafia, il cappotto, il «quasi finito», e adesso le citazioni. La calligrafia fa ridere alle ferrovie, fa felice Jenny, rovina gli occhi a Engels, diventa una scuola, e in fondo è ancora lì, sui fogli che nessuno vuole finire. Il testo non lo fa notare mai, e senza questo ritorno le nove sezioni sarebbero episodi. (Anche con: 7, 2, 5 e 10.)"
     },
     {
       "kind": "metaphor",
       "other_chapter": "10",
       "justified": true,
-      "justification": "La brutta scrittura e la copia in bella: Napoleone, «nessuno riusciva a leggerlo», e Montholon che ricopia; Marx, Jenny, Engels. Il registro lo aveva previsto e lasciava la calligrafia a questo capitolo: nel 10 è mezza frase, qui compare cinque volte e fa da motivo. I due testi si leggono di seguito, e l'eco è tollerabile perché là si copia per obbedire a una regola, qui per capire."
+      "justification": "La brutta scrittura e la copia in bella: Napoleone, «nessuno riusciva a leggerlo», e Montholon che ricopia; Marx, Jenny, Engels, Kautsky. Il registro lo aveva previsto e lasciava la calligrafia a questo capitolo: nel 10 è mezza frase, qui fa da motivo. I due testi si leggono di seguito, e l'eco è tollerabile perché là si copia per obbedire a una regola, qui per capire."
     },
     {
       "kind": "ending",
       "other_chapter": "10",
       "justified": true,
-      "justification": "Anni dopo la morte, gente d'ufficio con le carte davanti: la ricevuta di Magonza, il banchiere con il Codice, i dirigenti di Amsterdam. È la terza volta, e il 10 si legge subito prima. È il punto più debole del disegno, e la struttura l'aveva messo in conto. Regge perché il gesto è un altro: il giurista controlla che ci sia tutto, il banchiere lavora ogni giorno per non pagare, questi hanno pagato e decidono di non lavorarci. È la risposta all'apertura, le carte sul tavolo davanti a chi non le legge, ed è l'arrivo del «quasi finito». Una quarta chiusa così non si può fare. (Anche con: 6.)"
+      "justification": "Anni dopo la morte, gente con le carte davanti: la ricevuta di Magonza, il banchiere con il Codice, i dirigenti di Amsterdam; poi la cantina di Varsavia. È il punto più debole del disegno, e la struttura l'aveva messo in conto. Il gesto è un altro: il giurista controlla che ci sia tutto, il banchiere lavora ogni giorno per non pagare, questi hanno pagato e decidono di non lavorarci. È la risposta all'apertura, le carte sul tavolo davanti a chi non le legge. Dopo Lenin e Mao, che da quelle carte volevano moltissimo, il rifiuto di Amsterdam si capisce meglio. (Anche con: 6 e 14.)"
     },
     {
       "kind": "ending",
       "other_chapter": "6",
       "justified": true,
-      "justification": "L'ultima frase finisce su una negazione: «Non mancava niente.»; «Nessuno gli ha chiesto se fosse quella giusta.»; «[…] convennero che non sarebbero stati loro.» Quelle sono brevi e chiudono un conto. Questa è di misura media, ventidue parole, ha il tono di un verbale e lascia il conto aperto, che è il senso del capitolo. Nessuna domanda, nessuna tomba, nessun arrivo a oggi. (Anche con: 1.)"
+      "justification": "L'ultima frase finisce su una negazione: «Non mancava niente.»; «Nessuno gli ha chiesto se fosse quella giusta.»; «[…] convennero che non sarebbero stati loro.» Quelle sono brevi e chiudono un conto. Questa è di misura media, venticinque parole, ha il tono di un verbale e lascia il conto aperto, che è il senso del capitolo. Nessuna domanda, nessuna tomba, nessun arrivo a oggi. (Anche con: 1.)"
     }
   ]
 }

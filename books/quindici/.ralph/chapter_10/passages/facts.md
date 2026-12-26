@@ -1,6 +1,6 @@
 # Fatti dei passaggi
 
-I claim da C119 a C146 sono in `claims.yaml`, gli altri in `evidence_chapter_10.yaml`.
+I claim da C119 a C149 sono in `claims.yaml`, gli altri in `evidence_chapter_10.yaml`.
 
 ## A (dopo P43)
 
@@ -13,7 +13,7 @@ Il posto: l'analisi indica lo spazio fra il giudice Tramaglia (P42) e la lettera
 - Il re di Napoli che non avrebbe avuto da obiettare: battuta del narratore; il richiamo è alla lettera sul divorzio (C54, C57).
 - Il catechismo di Kleist, 1809, «secondo lo spagnolo»; il padre, Meissen, la Sassonia, «Sulla carta», la carta del 1805: C125. Omesso «Qui, padre mio. Non mi confondere», che viene prima di «Sulla carta».
 - La Germania fatta a pezzi, «Certo!», «da quando?», Francesco che si è rialzato per ristabilirla: C126. Il «Certo!» e la risposta sono tenuti, perché il testo di Kleist tende al sì.
-- Kleist voleva la guerra: C125 (limitations).
+- Kleist voleva la guerra: C125 (limitations). Quando scrisse, la guerra c'era già: C127 (limitations, la datazione di Köpke).
 - La sconfitta austriaca, il settimanale mai uscito, la prima stampa del 1862, nessun bambino che risulti averlo recitato: C127.
 - Le tre domande finali: C146. Il narratore non risponde. Le ultime due frasi sono un'ipotesi dichiarata: che cosa pensasse chi non scriveva non risulta dalle fonti aperte (C146, limitations).
 - Le citazioni sono tradotte dallo spagnolo e dal tedesco. Le battute senza virgolette sono parafrasi.

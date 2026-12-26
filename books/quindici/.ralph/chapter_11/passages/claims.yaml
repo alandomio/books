@@ -376,7 +376,7 @@
   historiographical_status: consenso
   narrative_label: documentato
   narrative_usage: la strada non presa
-  limitations: 'Letto direttamente: la risposta di Lenin, in inglese, nell''estratto del sito. Solo tramite altri: la dichiarazione dei due, conosciuta qui per bocca del loro avversario, che la chiama argomento da filisteo.'
+  limitations: 'Letto direttamente: la risposta di Lenin, in inglese, nell''estratto del sito. Solo tramite altri: il testo intero della risposta. La lettera dei due è aperta in C198, e l''opposizione era solo uno dei due sbocchi che indicavano (C198). Lenin lo chiama argomento da filisteo.'
   supports_hypotheses: []
   challenges_hypotheses: []
   verification_status: verificato
@@ -505,7 +505,7 @@
   historiographical_status: consenso
   narrative_label: documentato
   narrative_usage: chi altro
-  limitations: 'Letto direttamente: l''articolo di Marks. Solo tramite altri: il rapporto di Peng Pai. In quel punto Marks non mette una nota, ma avverte che si fonda soprattutto sui rapporti dei capi del movimento. Da tenere lontano dalle righe sui morti.'
+  limitations: 'Letto direttamente: l''articolo di Marks. Solo tramite altri: il rapporto di Peng Pai. In quel punto Marks non mette una nota, ma avverte che si fonda soprattutto sui rapporti dei capi del movimento. Marks scrive che Peng entrò nel partito nel 1921, ma altre voci, non aperte, danno il 1924: che nel 1922 agisse già da comunista non è sicuro. Da tenere lontano dalle righe sui morti.'
   supports_hypotheses: []
   challenges_hypotheses: []
   verification_status: verificato
@@ -517,7 +517,7 @@
     type: secondaria
     temporal_proximity: mezzo secolo dopo
     independence: biografo ed editore accademico di Mao; lavora sui testi dell'epoca raccolti a Tokyo (Mao Tse-tung chi)
-    locator: 'p. 35: «the case of Mao Tse-tung is unique … because he formulated as early as 1926 theoretical propositions foreshadowing the future course of the Chinese revolution»; pp. 39-41: «a bow in the direction of the peasant movement had become a cliché»; «Mao''s argument demonstrating the importance of the peasantry in terms of the structure of Chinese society was, on the other hand, very remarkable indeed»; «Never afterwards was Mao to go so far in explicitly putting the peasants in the place of the workers» — https://archive.org/details/69872233 (testo OCR del volume)'
+    locator: 'p. 35: «the case of Mao Tse-tung is unique … because he formulated as early as 1926 theoretical propositions foreshadowing the future course of the Chinese revolution»; pp. 39-41: «a bow in the direction of the peasant movement had become a cliché»; «Mao''s argument demonstrating the importance of the peasantry in terms of the structure of Chinese society was, on the other hand, very remarkable indeed»; «Never afterwards was Mao to go so far in explicitly putting the peasants in the place of the workers» — https://archive.org/details/69872233 (file «Stuart Schram. The Thought of Mao Tse-Tung», testo OCR)'
     access: aperta
   confidence: alta
   historiographical_status: maggioritaria
@@ -541,7 +541,7 @@
     type: secondaria
     temporal_proximity: mezzo secolo dopo
     independence: biografo ed editore accademico di Mao; lavora sui testi dell'epoca raccolti a Tokyo (Mao Tse-tung chi)
-    locator: 'p. 41: «The famous phrase attributing 70 per cent of the achievements of the revolution to date to the peasants» — https://archive.org/details/69872233 (testo OCR del volume)'
+    locator: 'p. 41: «The famous phrase attributing 70 per cent of the achievements of the revolution to date to the peasants» — https://archive.org/details/69872233 (file «Stuart Schram. The Thought of Mao Tse-Tung», testo OCR)'
     access: aperta
   confidence: alta
   historiographical_status: consenso
@@ -650,7 +650,7 @@
     type: secondaria
     temporal_proximity: mezzo secolo dopo
     independence: biografo ed editore accademico di Mao; lavora sui testi dell'epoca raccolti a Tokyo (Mao Tse-tung chi)
-    locator: 'p. 41: «consisted not in replacing this axiom by its opposite, but in weaving together the principle of working-class leadership and his conviction …» — https://archive.org/details/69872233 (testo OCR del volume)'
+    locator: 'p. 41: «consisted not in replacing this axiom by its opposite, but in weaving together the principle of working-class leadership and his conviction …» — https://archive.org/details/69872233 (file «Stuart Schram. The Thought of Mao Tse-Tung», testo OCR)'
     access: aperta
   confidence: alta
   historiographical_status: contesa
@@ -722,7 +722,7 @@
     type: secondaria
     temporal_proximity: quarant'anni dopo
     independence: storico accademico; il libro sostiene il peso di Chen Boda su Mao
-    locator: 'pp. 85 e 88-90: «Ch''en had first used these terms as early as May 4 the same year»; «There is no such thing as abstract Marxism, but only concrete Marxism» — https://archive.org/details/88446622'
+    locator: 'pp. 85 e 88-90: «Ch''en had first used these terms as early as May 4 the same year»; «There is no such thing as abstract Marxism, but only concrete Marxism» — https://archive.org/details/88446622 (file «Raymond Wylie. The Emergence of Maoism», testo OCR)'
     access: aperta
   confidence: media
   historiographical_status: maggioritaria
@@ -751,20 +751,20 @@
   challenges_hypotheses: []
   verification_status: verificato
 - claim_id: C181
-  claim: Il 23 luglio 1959, a Lushan, Mao disse che nel 1958 e nel 1959 la responsabilità principale era sua, per la campagna dell'acciaio, che aveva mobilitato novanta milioni di persone, e per le comuni popolari.
+  claim: Il 23 luglio 1959, a Lushan, Mao disse che nel 1958 e nel 1959 la responsabilità principale era sua, e lo ripeté per la campagna dell'acciaio, che aveva mobilitato novanta milioni di persone; delle comuni popolari disse di averle proposte.
   claim_type: citazione
   sources:
   - ref: Mao Tse-tung, discorso alla conferenza di Lushan, 23 luglio 1959, in Stuart Schram (a cura di), Chairman Mao Talks to the People, traduzione di John Chinnery e Tieyun, Pantheon, 1974
     type: primaria
     temporal_proximity: coevo; testo cinese circolato nelle raccolte delle guardie rosse
     independence: parte in causa; testo non ufficiale, uscito senza il controllo del partito, che Schram giudica attendibile
-    locator: 'pp. 143-146: «in 1958 and 1959 the main responsibility was mine»; «we rushed into a great catastrophe, and ninety million people went into battle» — https://archive.org/details/69872233 (testo OCR del volume Chairman Mao talks to the people)'
+    locator: 'pp. 143-146: «in 1958 and 1959 the main responsibility was mine»; «we rushed into a great catastrophe, and ninety million people went into battle» — https://archive.org/details/69872233 (file «Chairman Mao talks to the people», testo OCR)'
     access: aperta
   - ref: Lo stesso discorso, Selected Works of Mao Tse-tung, vol. VIII, Maoist Documentation Project
     type: primaria
     temporal_proximity: coevo
     independence: raccolta non ufficiale, stessa traduzione
-    locator: https://www.marxists.org/reference/archive/mao/selected-works/volume-8/mswv8_34.htm
+    locator: '«I do not claim to have invented the people''s communes, only to have proposed them»; «the main responsibility is mine», sull''acciaio — https://www.marxists.org/reference/archive/mao/selected-works/volume-8/mswv8_34.htm'
     access: aperta
   confidence: alta
   historiographical_status: consenso
@@ -782,7 +782,7 @@
     type: primaria
     temporal_proximity: coevo; testo cinese circolato nelle raccolte delle guardie rosse
     independence: parte in causa; testo non ufficiale, uscito senza il controllo del partito, che Schram giudica attendibile
-    locator: 'p. 146: «If you want to talk about haste, Marx also made many mistakes. Every day he hoped that a European revolution would arrive, but it did not arrive» — https://archive.org/details/69872233 (testo OCR del volume Chairman Mao talks to the people)'
+    locator: 'p. 146: «If you want to talk about haste, Marx also made many mistakes. Every day he hoped that a European revolution would arrive, but it did not arrive» — https://archive.org/details/69872233 (file «Chairman Mao talks to the people», testo OCR)'
     access: aperta
   confidence: alta
   historiographical_status: consenso
@@ -806,7 +806,7 @@
   historiographical_status: consenso
   narrative_label: documentato
   narrative_usage: come il partito giudicò il suo capo
-  limitations: 'Letto direttamente: la risoluzione, in inglese. Solo tramite altri: il testo cinese. Parla di «serious losses», non di carestia né di morti. Riconosce che a Lushan Mao sbagliò ad attaccare Peng Dehuai e che la campagna prolungò gli errori. Qui non dà a Mao la responsabilità principale: quella è per la Rivoluzione culturale (C184).'
+  limitations: 'Letto direttamente: la risoluzione, in inglese. Solo tramite altri: il testo cinese. Parla di «serious losses», non di carestia né di morti. Riconosce che a Lushan Mao sbagliò ad attaccare Peng Dehuai, e che la campagna interruppe la correzione degli errori, in corso dalla fine del 1958 e guidata anche da lui («it cut short the process of the rectification of "Left" errors, thus prolonging their influence»). Qui non dà a Mao la responsabilità principale: quella è per la Rivoluzione culturale (C184).'
   supports_hypotheses: []
   challenges_hypotheses: []
   verification_status: verificato
@@ -860,7 +860,7 @@
     type: secondaria
     temporal_proximity: oltre mezzo secolo dopo
     independence: biografo ed editore accademico di Mao
-    locator: 'pp. 35-36: «this article called for young Chinese to follow the example of Russian youth in entering the villages to preach socialism»; «reflected Li Ta-chao''s influence» — https://archive.org/details/69872233 (testo OCR del volume)'
+    locator: 'pp. 35-36: «this article called for young Chinese to follow the example of Russian youth in entering the villages to preach socialism»; «reflected Li Ta-chao''s influence» — https://archive.org/details/69872233 (file «Stuart Schram. The Thought of Mao Tse-Tung», testo OCR)'
     access: aperta
   - ref: Maurice Meisner, Li Ta-chao and the Origins of Chinese Marxism, Harvard University Press, 1967
     type: secondaria
@@ -902,7 +902,7 @@
     type: secondaria
     temporal_proximity: una trentina d'anni dopo
     independence: storico accademico
-    locator: 'p. 217: «In December 1944 the Shansi-Ch''ahar-Hopei Border Region published the first edition of Mao''s Selected Works»; p. 268: «only the "Hunan Report" and the "Kut''ien Resolutions" were included from among the early texts» — https://archive.org/details/88446622'
+    locator: 'p. 217: «In December 1944 the Shansi-Ch''ahar-Hopei Border Region published the first edition of Mao''s Selected Works»; p. 268: «only the "Hunan Report" and the "Kut''ien Resolutions" were included from among the early texts» — https://archive.org/details/88446622 (file «Raymond Wylie. The Emergence of Maoism», testo OCR)'
     access: aperta
   - ref: Commissione del Comitato centrale per l'edizione delle Opere scelte di Mao, nota di pubblicazione, 25 agosto 1951
     type: primaria
@@ -915,6 +915,318 @@
   narrative_label: documentato
   narrative_usage: con Mao al governo è nuova l'edizione, non la raccolta
   limitations: 'Letto direttamente: le pagine di Wylie, in inglese; la nota del 1951, in una trascrizione cinese e in portoghese. Solo tramite altri: l''edizione del 1944. Non è verificato quale testo del rapporto vi fosse stampato, né se il conto dei meriti ci fosse ancora (C172).'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C189
+  claim: 'Alle elezioni per la Costituente, nel novembre 1917, i bolscevichi presero circa il 24 per cento dei voti. Le liste dei socialisti rivoluzionari russi ne presero circa il 38; con le liste affini delle altre nazionalità, soprattutto ucraine, si arriva a circa metà.'
+  claim_type: numero
+  sources:
+  - ref: Oliver H. Radkey, The Election to the Russian Constituent Assembly of 1917, Harvard University Press, 1950
+    type: secondaria
+    temporal_proximity: una trentina d'anni dopo
+    independence: storico accademico americano, studioso dei socialisti rivoluzionari; confronta i dati di Svjatickij, quelli sovietici e la stampa locale
+    locator: 'pp. 16-17, tabella «The Vote by Parties for the Whole Country», colonna «Present Study»: SR 15.848.004, bolscevichi 9.844.637, blocco socialista ucraino 3.556.581, SR ucraini 1.286.157, liste comuni di SR e SR ucraini 1.203.135, totale 41.686.876; nota: «most votes cast for the Ukrainian socialist bloc were undoubtedly SR rather than SD» — https://archive.org/details/dli.ernet.504284 (testo OCR)'
+    access: aperta
+  - ref: V. I. Lenin, The Constituent Assembly Elections and the Dictatorship of the Proletariat, dicembre 1919, Collected Works, vol. 30, traduzione inglese
+    type: primaria
+    temporal_proximity: due anni dopo
+    independence: 'il vincitore, che aveva sciolto l''assemblea: non ha interesse a gonfiare i voti degli avversari; prende i dati dal socialista rivoluzionario Svjatickij'
+    locator: «the Russian Socialist-Revolutionaries polled 16.5 million votes; if we add the votes polled by the Socialist-Revolutionaries of the other nations (Ukrainians, Moslems, and others), the total will be 20.9 million, i.e., 58 per cent»; bolscevichi 9,02 milioni, 25 per cento — https://www.marxists.org/archive/lenin/works/1919/dec/16.htm
+    access: aperta
+  - ref: «Constituent Assembly», Seventeen Moments in Soviet History, Michigan State University
+    type: terziaria
+    temporal_proximity: un secolo dopo
+    independence: sito didattico di storici universitari
+    locator: «the various factions of the SRs received approximately half of the 42 million votes cast, the Bolsheviks polled about ten million (24 percent)» — https://soviethistory.msu.edu/1917/constituent-assembly/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'chi altro, fuori dal partito di Lenin'
+  limitations: 'Letto direttamente: la tabella e le pp. 49-50 e 72 di Radkey, l''articolo di Lenin e la pagina del sito, in inglese. Solo tramite altri: i dati di Svjatickij e quelli sovietici. Le percentuali sulla tabella di Radkey sono calcolate qui: 38,0 le sole liste russe, 44 con i socialisti rivoluzionari ucraini, quasi 54 contando per intero anche il blocco socialista ucraino, le liste musulmane di sinistra e quella estone; dire sempre che cosa si conta. I totali sono incompleti: Lenin ha 54 circoscrizioni su 79, e per questo la sua quota è più alta. Le liste furono fatte prima della scissione dei socialisti rivoluzionari di sinistra, vicini ai bolscevichi: il voto non dice quanti stessero con loro (Radkey, p. 72). È un voto, non la prova che quel partito avrebbe governato, né di come.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C190
+  claim: 'Nel diario, il 25 marzo 1935, Trotsky scrive che senza di lui la rivoluzione d''ottobre ci sarebbe stata lo stesso, purché ci fosse Lenin a guidarla; senza tutti e due no, perché i capi bolscevichi l''avrebbero impedita; senza Lenin, lui difficilmente avrebbe vinto la loro resistenza.'
+  claim_type: interpretazione
+  sources:
+  - ref: L. D. Trockij, Dnevniki i pis'ma, a cura di Ju. G. Fel'štinskij, Mosca, Izdatel'stvo gumanitarnoj literatury, 1994
+    type: primaria
+    temporal_proximity: diciotto anni dopo
+    independence: 'protagonista e parte in causa, in esilio: ha interesse a legarsi a Lenin e a sminuire gli altri capi, che poi stettero con Stalin'
+    locator: '25 marzo 1935: «Не будь меня в 1917 г. в Петербурге, Окт[ябрьская] рев[олюция] произошла бы -- при условии наличности и руководства Ленина. Если б в Петербурге не было ни Ленина, ни меня, не было бы и Окт[ябрьской] революции»; «Если б в Петербурге не было Ленина, я вряд ли справился бы с сопротивлением большевистских верхов»; «исход революции оказался бы под знаком вопроса» — http://lib.ru/TROCKIJ/dnewniki.txt'
+    access: aperta
+  - ref: Léon Trotsky, Journal d'exil, traduzione francese, Marxists Internet Archive
+    type: primaria
+    temporal_proximity: diciotto anni dopo
+    independence: lo stesso testo, in un'altra lingua
+    locator: '25 marzo: «S''il n''y avait eu à Pétersbourg ni Lénine ni moi, il n''y aurait pas eu non plus de Révolution d''Octobre» — https://www.marxists.org/francais/trotsky/livres/journal/journal25_03.htm'
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: quanto contò la persona, nell'ottobre
+  limitations: 'Letto direttamente: la pagina del diario, in russo nella trascrizione in rete dell''edizione 1994 e in francese. Solo tramite altri: il manoscritto, a Harvard. Alta è la sicurezza su ciò che scrive, non sul fatto che avesse ragione: è un controfattuale di un testimone interessato. Con C163, che parla dell''aprile, è la stessa voce due volte, non due conferme. Senza Lenin ma con lui dice «esito in dubbio», non rivoluzione impossibile.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C191
+  claim: 'Nel dicembre 1919 Lenin scrisse che nel decreto sulla terra i bolscevichi non avevano messo una sola parola loro: l''avevano copiato dai mandati dei contadini pubblicati dai socialisti rivoluzionari, che gridarono al furto del programma e fecero soltanto ridere.'
+  claim_type: citazione
+  sources:
+  - ref: V. I. Lenin, The Constituent Assembly Elections and the Dictatorship of the Proletariat, dicembre 1919, Collected Works, vol. 30, traduzione inglese
+    type: primaria
+    temporal_proximity: due anni dopo
+    independence: 'l''autore del decreto; ammette la copia perché la considera una vittoria'
+    locator: «the victorious Bolsheviks did not put a single word of their own into that “decree on land”, but copied it, word for word, from the peasant mandates … which the Socialist-Revolutionaries had published in the Socialist-Revolutionary newspaper»; «protested and howled that “the Bolsheviks had stolen their programme”, but they were only laughed at for that» — https://www.marxists.org/archive/lenin/works/1919/dec/16.htm
+    access: aperta
+  - ref: Oliver H. Radkey, The Election to the Russian Constituent Assembly of 1917, Harvard University Press, 1950
+    type: secondaria
+    temporal_proximity: una trentina d'anni dopo
+    independence: storico accademico americano, studioso dei socialisti rivoluzionari e severo con i bolscevichi
+    locator: 'p. 72: «Lenin''s barefaced appropriation, without changing so much as a word, of the SR land program» — https://archive.org/details/dli.ernet.504284 (testo OCR)'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il programma della terra era di altri
+  limitations: 'Letto direttamente: l''articolo di Lenin e la pagina di Radkey, in inglese. Solo tramite altri: il testo russo e il giornale dei socialisti rivoluzionari; tradurre dall''inglese senza virgolette. «Parola per parola» vale per il mandato contadino inserito nel decreto (C158), non è stato confrontato con il giornale. Lenin dice mandati dei contadini, Radkey dice programma del partito: non è la stessa cosa. Che i socialisti rivoluzionari l''avrebbero applicato, e quando, non lo dice nessuno dei due.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C192
+  claim: Il 2 novembre 1917 (15 novembre) il Comitato centrale bolscevico, su testo di Lenin, dichiarò che a un governo soltanto bolscevico non si poteva rinunciare senza tradire il potere dei soviet. Lo stesso testo dice che i socialisti rivoluzionari di sinistra erano stati invitati al governo e avevano rifiutato, per il momento.
+  claim_type: citazione
+  sources:
+  - ref: V. I. Lenin, Resolution of C.C. of the R.S.D.L.P.(B.) on the Opposition within the C.C., 2 novembre 1917, Collected Works, vol. 26, pp. 277-279, traduzione inglese
+    type: primaria
+    temporal_proximity: coevo
+    independence: 'parte in causa: scrive contro la minoranza del suo partito'
+    locator: 'punto 3: «the purely Bolshevik government cannot be renounced without betraying the slogan of Soviet power»; punto 6: «fully prepared to permit the return of those who walked out and to agree to a coalition within the Soviets»; punto 7: «The refusal of the Left Socialist-Revolutionaries, although it was provisional and conditional» — https://www.marxists.org/archive/lenin/works/1917/nov/02.htm'
+    access: aperta
+  - ref: V. I. Lenin, interventi alla riunione del Comitato centrale del 1 (14) novembre 1917, Collected Works, vol. 26, p. 276, con nota degli editori
+    type: primaria
+    temporal_proximity: coevo; nota posteriore
+    independence: verbale per riassunto; la nota è di editori sovietici, ostili alla minoranza
+    locator: «the negotiations were to serve as diplomatic cover for military operations» — https://www.marxists.org/archive/lenin/works/1917/nov/01.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cosa voleva Lenin, dopo la presa del potere
+  limitations: 'Letto direttamente: la risoluzione, il riassunto degli interventi e la nota, in inglese. Solo tramite altri: il testo russo; il verbale completo del 1 novembre è stato letto in parte, in traduzione spagnola. I punti 1-3, con la frase sul governo soltanto bolscevico, nel 1917 non furono stampati: uscirono nel 1932, dice la nota dell''edizione. Che l''invito ai socialisti rivoluzionari di sinistra fosse sincero è discusso: Jur''ev ne dubita (C197). Le trattative le aveva chieste il sindacato dei ferrovieri, il Vikžel.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C193
+  claim: 'Il 4 novembre 1917 (17 novembre) Kamenev, Rykov, Miljutin, Zinov''ev e Nogin lasciarono il Comitato centrale bolscevico: volevano un governo dei partiti presenti nei soviet, e accusavano il gruppo dirigente di difendere a ogni costo un governo soltanto bolscevico.'
+  claim_type: citazione
+  sources:
+  - ref: Kamenev i Zinov'ev v 1917 g. Fakty i dokumenty, Moskovskij rabočij, Mosca-Leningrado, 1927, testo russo
+    type: primaria
+    temporal_proximity: coevo; raccolta di dieci anni dopo
+    independence: 'le parole sono degli autori; la raccolta è ostile: esce nel 1927 per accusarli mentre sono all''opposizione, ed è stampata dalla tipografia della polizia politica'
+    locator: 'pp. 57-59: «отстаивать чисто большевистское правительство во что бы то ни стало, и каких бы жертв рабочим и солдатам это ни стоило»; «Да здравствует правительство из советских партий!» — https://www.istmat.org/files/uploads/59967/kamenev_i_zinovev_v_1917_g._fakty_i_dokumenty.pdf'
+    access: aperta
+  - ref: Resignations from the Bolshevik Central Committee, da Delo naroda, n. 201, 6 (19) novembre 1917, in James Bunyan e H. H. Fisher, The Bolshevik Revolution, 1917-1918, Stanford University Press, 1934, pp. 203-204
+    type: primaria
+    temporal_proximity: coevo
+    independence: lo stesso testo, da un giornale dei socialisti rivoluzionari, avversari dei bolscevichi
+    locator: '«to insist on a purely Bolshevik government regardless of the sacrifices to the workers and soldiers»; firme: Kamenev, Rykov, Miliutin, Zinoviev, Nogin — https://www.marxists.org/archive/zinoviev/works/1917/11/04.htm'
+    access: aperta
+  - ref: V. I. Lenin, From the Central Committee of the R.S.D.L.P.(B.), 5-6 novembre 1917, Collected Works, vol. 26, pp. 304-308
+    type: primaria
+    temporal_proximity: due giorni dopo
+    independence: 'l''avversario, che li chiama disertori: conferma nomi e data'
+    locator: «yesterday, November 4, several members … Kamenev, Zinoviev, Nogin, Rykov, Milyutin and a few others—resigned» — https://www.marxists.org/archive/lenin/works/1917/nov/06a.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la strada non presa, detta da chi la voleva
+  limitations: 'Letto direttamente: la dichiarazione, in russo e in inglese, e l''appello di Lenin, in inglese. Solo tramite altri: il giornale del 1917. Chiedono i partiti dei soviet, non tutti i partiti socialisti senza condizioni. Uscivano dal Comitato centrale, non dal partito. Kamenev è lo stesso del quaderno (C146). Dicono di avere con sé gran parte degli operai e dei soldati: è una loro affermazione, non un conteggio. Zinov''ev tornò indietro pochi giorni dopo (C195).'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C194
+  claim: 'Lo stesso giorno Nogin, Rykov, Miljutin e Teodorovič si dimisero da commissari del popolo: un governo soltanto bolscevico, scrissero, si poteva conservare unicamente con il terrore politico.'
+  claim_type: citazione
+  sources:
+  - ref: A. I. Jur'ev, Raskol v rjadach bol'ševikov i zaveršenie formirovanija pervogo sovetskogo pravitel'stva (načalo nojabrja - dekabr' 1917 goda), Vestnik MGPU, serie Istoričeskie nauki, 2018, pp. 37-44
+    type: secondaria
+    temporal_proximity: un secolo dopo; cita la dichiarazione del 4 novembre 1917
+    independence: storico accademico russo, su carte d'archivio (RGASPI) che qui si leggono solo attraverso di lui; severo con Lenin e in polemica dichiarata con altri storici
+    locator: 'p. 37: «вне этого есть только один путь: сохранения чисто большевистского правительства средствами политического террора» (da una raccolta del 1989) — https://vestnik-historicalsciences.mgpu.ru/wp-content/uploads/sites/2/2021/08/1530.pdf'
+    access: aperta
+  - ref: Disintegration of the Soviet Government, da Novaja Žizn', n. 173, 5 (18) novembre 1917, in Bunyan e Fisher, The Bolshevik Revolution, 1917-1918, 1934, pp. 202-203
+    type: primaria
+    temporal_proximity: coevo
+    independence: parte in causa; stampato da un giornale socialista critico dei bolscevichi
+    locator: «a purely Bolshevik government which can maintain itself only by means of political terror»; «an irresponsible regime» — https://www.marxists.org/history/ussr/publications/novaya-zhizn/1917/11/resignations.htm
+    access: aperta
+  - ref: Actas del Comité Central del POSDR(b), verbale 32 con allegati, traduzione spagnola dell'edizione sovietica, Marxists Internet Archive
+    type: primaria
+    temporal_proximity: coevo; edizione sovietica posteriore
+    independence: ristampa la dichiarazione dalle Izvestija del 5 novembre 1917
+    locator: 'allegato 3: «mantener un gobierno puramente bolchevique por medio del Terror politico» — https://www.marxists.org/espanol/tematica/histsov/actas/acta32.htm'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un avvertimento da dentro il partito
+  limitations: 'Letto direttamente: la dichiarazione intera in inglese e in spagnolo; in russo soltanto la frase citata da Jur''ev. Solo tramite altri: il giornale e le Izvestija. Firmarono o aderirono anche altri funzionari, fra cui Rjazanov; Šljapnikov condivideva il giudizio ma non si dimise. Kamenev e Zinov''ev non sono fra i firmatari di questo testo. È una previsione di chi se ne andava, non la prova di una causa: non usarla come profezia.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C195
+  claim: 'Zinov''ev ritirò poi le dimissioni dal Comitato centrale: l''accordo, scrisse, l''avevano respinto i menscevichi, e lui preferiva sbagliare con milioni di operai e di soldati piuttosto che farsi da parte.'
+  claim_type: citazione
+  sources:
+  - ref: Actas del Comité Central del POSDR(b), verbale 32 con allegati, traduzione spagnola dell'edizione sovietica, Marxists Internet Archive
+    type: primaria
+    temporal_proximity: coevo; edizione sovietica posteriore
+    independence: 'Zinov''ev si giustifica davanti al partito in cui vuole rientrare: ha interesse a dare la colpa agli altri'
+    locator: 'allegato 10, «Carta a los camaradas»: «este acuerdo ha sido rechazado por nuestros adversarios»; «preferiremos cometer errores con millones de obreros y soldados y morir con ellos, antes que retirarnos» — https://www.marxists.org/espanol/tematica/histsov/actas/acta32.htm'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: come finì la dissidenza
+  limitations: 'Letto direttamente: la lettera, in traduzione spagnola. Solo tramite altri: il testo russo, quindi niente virgolette in italiano. La pagina non dà la data della lettera; sta fra le carte dei giorni successivi al 7 novembre: dire «poi», non un giorno. La nota degli editori aggiunge che Kamenev, Rykov e Miljutin scrissero lettere simili, esaminate il 29 novembre: quelle lettere non sono state lette. Che la colpa fosse dei menscevichi è la sua versione; Jur''ev dice che a rompere furono i bolscevichi (C197).'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C196
+  claim: I socialisti rivoluzionari di sinistra entrarono nel governo con i bolscevichi nel dicembre 1917 e ne uscirono nel marzo 1918, contro la pace di Brest-Litovsk.
+  claim_type: fatto
+  sources:
+  - ref: A. I. Jur'ev, Raskol v rjadach bol'ševikov i zaveršenie formirovanija pervogo sovetskogo pravitel'stva (načalo nojabrja - dekabr' 1917 goda), Vestnik MGPU, serie Istoričeskie nauki, 2018, pp. 37-44
+    type: secondaria
+    temporal_proximity: un secolo dopo
+    independence: storico accademico russo, su carte d'archivio (RGASPI) che qui si leggono solo attraverso di lui; severo con Lenin e in polemica dichiarata con altri storici
+    locator: 'p. 42: «Окончательно соглашение о вхождении левых эсеров в советское правительство было достигнуто в ночь с 9 на 10 декабря … в его состав вошли семь представителей этой партии» — https://vestnik-historicalsciences.mgpu.ru/wp-content/uploads/sites/2/2021/08/1530.pdf'
+    access: aperta
+  - ref: I. N. Steinberg, The Workshop of the Revolution, Rinehart, 1953, tavola cronologica
+    type: primaria
+    temporal_proximity: trentacinque anni dopo
+    independence: 'socialista rivoluzionario di sinistra, commissario alla Giustizia in quel governo, poi esule: parte in causa'
+    locator: '«December 10: Seven Left Social-Revolutionaries join eleven Bolsheviks»; «March 4: Left Social-Revolutionaries resign from the Soviet Government» — https://www.marxists.org/archive/steinberg/1953/workshop/chronology.htm'
+    access: aperta
+  - ref: Lewis Siegelbaum, Destruction of the Non-Bolshevik Left, Seventeen Moments in Soviet History, Michigan State University
+    type: terziaria
+    temporal_proximity: un secolo dopo
+    independence: storico universitario, saggio didattico
+    locator: «On December 12, three Left SRs took up positions … only to resign as a protest against the Treaty of Brest-Litovsk in March 1918» — https://soviethistory.msu.edu/1917/destruction-of-the-left/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: per tre mesi i partiti al governo furono due
+  limitations: 'Letto direttamente: l''articolo, la tavola cronologica e il saggio. Solo tramite altri: l''accordo di dicembre. Del libro di Steinberg è stata letta solo la tavola. Le fonti non concordano su giorno e numero (sette il 10 dicembre, tre il 12); un loro commissario all''Agricoltura c''era già da novembre, dice Jur''ev. Dire i mesi, non il giorno. Non era un governo di tutti i socialisti: menscevichi e socialisti rivoluzionari di destra restavano fuori.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C197
+  claim: 'Un governo di più partiti socialisti lo volevano in molti anche fra i bolscevichi, al centro e nelle province: per Siegelbaum, prima dell''insurrezione, la maggior parte. Perché le trattative fallirono è discusso.'
+  claim_type: interpretazione
+  sources:
+  - ref: Lewis Siegelbaum, Bolsheviks Seize Power, Seventeen Moments in Soviet History, Michigan State University
+    type: terziaria
+    temporal_proximity: un secolo dopo
+    independence: storico universitario, saggio didattico senza note
+    locator: «the more radical elements of the SR and Menshevik parties committed to the establishment of an all-socialist coalition government. While most Bolsheviks also favored such an arrangement … Lenin was adamant that only an insurrection could deal a decisive blow» — https://soviethistory.msu.edu/1917/bolsheviks-seize-power/
+    access: aperta
+  - ref: A. I. Jur'ev, Raskol v rjadach bol'ševikov i zaveršenie formirovanija pervogo sovetskogo pravitel'stva (načalo nojabrja - dekabr' 1917 goda), Vestnik MGPU, serie Istoričeskie nauki, 2018, pp. 37-44
+    type: secondaria
+    temporal_proximity: un secolo dopo
+    independence: storico accademico russo, su carte d'archivio (RGASPI) che qui si leggono solo attraverso di lui; severo con Lenin e in polemica dichiarata con altri storici
+    locator: 'p. 38, Comitato centrale del 29 ottobre, assente Lenin: «необходимым расширение базы правительства», votato all''unanimità; pp. 40-41, bolscevichi di Šuja, Rybinsk, Nižnij Novgorod e Kinešma favorevoli all''accordo; p. 39, contro Zlokazov, che divide la colpa del fallimento fra le due parti — https://vestnik-historicalsciences.mgpu.ru/wp-content/uploads/sites/2/2021/08/1530.pdf'
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: che cosa volevano gli altri bolscevichi
+  limitations: 'Letto direttamente: il saggio e l''articolo intero, in russo. Solo tramite altri: le carte d''archivio e Zlokazov, letti in Jur''ev; Rabinowitch, The Bolsheviks in Power, che secondo una recensione aperta parla anche lui di una maggioranza, non è stato aperto e qui non conta. Scrivere «molti», non «la maggioranza»: il solo che la afferma è un saggio breve. In senso contrario, alla conferenza della regione di Mosca, nel dicembre 1917, si disse che i favorevoli erano pochi e soltanto in alto; Jur''ev lo riporta e non ci crede. Lenin parlava di ultimatum dei menscevichi. Se quel governo avrebbe retto non lo dice nessuna fonte.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C198
+  claim: 'Nella loro lettera dell''11 ottobre 1917 contro l''insurrezione, Kamenev e Zinov''ev vedevano due sbocchi nella Costituente: un''opposizione forte, a cui gli avversari avrebbero dovuto cedere a ogni passo, oppure un blocco di governo con i socialisti rivoluzionari di sinistra e i contadini senza partito, che applicasse in sostanza il programma bolscevico.'
+  claim_type: citazione
+  sources:
+  - ref: Kamenev i Zinov'ev v 1917 g. Fakty i dokumenty, Moskovskij rabočij, Mosca-Leningrado, 1927, testo russo
+    type: primaria
+    temporal_proximity: coevo; raccolta di dieci anni dopo
+    independence: 'le parole sono degli autori; la raccolta è ostile: esce nel 1927 per accusarli mentre sono all''opposizione, ed è stampata dalla tipografia della polizia politica'
+    locator: 'pp. 35-43, a p. 41: «В Учредительном Собрании мы будем настолько сильной оппозиционной партией, что … наши противники вынуждены будут уступать нам на каждом шагу. Либо мы составим вместе с левыми эсерами, беспартийными крестьянами и пр. правящий блок, который в основном должен будет проводить нашу программу» — https://www.istmat.org/files/uploads/59967/kamenev_i_zinovev_v_1917_g._fakty_i_dokumenty.pdf'
+    access: aperta
+  - ref: G. Zinoviev e L. Kamenev, On the Present Situation, 11 (24) ottobre 1917, estratti, in Bunyan e Fisher, The Bolshevik Revolution, 1917-1918, 1934, pp. 59-62
+    type: primaria
+    temporal_proximity: coevo
+    independence: lo stesso testo, in un'altra lingua
+    locator: data e firme; il passo sul blocco di governo non è fra gli estratti — https://www.marxists.org/archive/zinoviev/works/1917/10/11.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la strada non presa, detta da chi la voleva
+  limitations: 'Letto direttamente: la lettera, in russo nella raccolta del 1927 (scansione con riconoscimento automatico del testo) e in estratti inglesi. Solo tramite altri: il manoscritto. Corregge la lettura che viene da C162, dove parla Lenin: l''opposizione era una delle due possibilità. Contavano su un terzo dei seggi «o anche più» (p. 36); i voti furono circa il 24 per cento (C189). Il blocco doveva portare avanti il loro programma: non è una rinuncia al potere, né un governo di tutti i socialisti.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C199
+  claim: Nell'ottobre 1917 nelle città russe il cibo scarseggiava già; nel maggio 1918 Lenin scriveva che la fame era a Pietrogrado e in molte province industriali, e il 29 luglio che il paese era di nuovo in guerra, civile ed esterna.
+  claim_type: fatto
+  sources:
+  - ref: V. I. Lenin, On the Famine. A Letter to the Workers of Petrograd, 22 maggio 1918, Collected Works, vol. 27, pp. 391-398
+    type: primaria
+    temporal_proximity: coevo
+    independence: 'capo del governo: descrive la fame e ne dà la colpa a borghesia e contadini ricchi'
+    locator: «famine is knocking just as cruelly at the door of the workers and the poor generally» — https://www.marxists.org/archive/lenin/works/1918/may/22b.htm
+    access: aperta
+  - ref: V. I. Lenin, discorso alla seduta comune del 29 luglio 1918, Collected Works, vol. 28, pp. 17-33
+    type: primaria
+    temporal_proximity: coevo
+    independence: capo del governo, in un discorso di mobilitazione
+    locator: «We have again been plunged into war, we are in a state of war; and it is not only civil war» — https://www.marxists.org/archive/lenin/works/1918/jul/29.htm
+    access: aperta
+  - ref: Lewis Siegelbaum, Food Supply, Seventeen Moments in Soviet History, Michigan State University
+    type: terziaria
+    temporal_proximity: un secolo dopo
+    independence: storico universitario, saggio didattico
+    locator: «By October, normally a month of food abundance, supplies had dwindled further … lengthy food lines had become ubiquitous in the cities»; «The Soviet government continued many of the same food supply policies … with a different ideological justification and greater ruthlessness» — https://soviethistory.msu.edu/1917/food-supply/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la Russia che Lenin governava nel 1918
+  limitations: 'Letto direttamente: i due testi di Lenin nei passi citati, in inglese, e il saggio. Solo tramite altri: il testo russo; nessuno studio sulla fame del 1918 è stato aperto. Le cause che ne dà Lenin sono la sua accusa agli avversari. «Di nuovo» in guerra: con la Germania la pace era del marzo 1918 (C196). Non è la carestia del 1932-33, né quella del 1921. Le circostanze spiegano una pressione, non assolvono chi decise.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C200
+  claim: Il decreto sulla terra fu letto il giorno dopo la caduta del governo provvisorio, dichiarata la mattina del 25 ottobre 1917.
+  claim_type: data
+  sources:
+  - ref: V. I. Lenin, To the Citizens of Russia!, 25 ottobre 1917, Collected Works, vol. 26, p. 236
+    type: primaria
+    temporal_proximity: coevo
+    independence: proclama dei vincitori
+    locator: «The Provisional Government has been deposed»; «10 a.m., October 25, 1917» — https://www.marxists.org/archive/lenin/works/1917/oct/25.htm
+    access: aperta
+  - ref: V. I. Lenin, Report on Land, Secondo congresso dei soviet, 26 ottobre (8 novembre) 1917, Collected Works, vol. 26
+    type: primaria
+    temporal_proximity: coevo
+    independence: atto di governo
+    locator: titolo e data; «The government that has been overthrown» — https://www.marxists.org/archive/lenin/works/1917/oct/25-26/26d.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: appena preso il potere, il decreto
+  limitations: 'Letto direttamente: il proclama e la relazione, in inglese. Solo tramite altri: il testo russo. Date del calendario russo di allora: 7 e 8 novembre nel nostro. Alle dieci del 25 il governo era dichiarato deposto, ma il Palazzo d''Inverno non era ancora preso: il proclama anticipa. Il contenuto del decreto è in C158.'
   supports_hypotheses: []
   challenges_hypotheses: []
   verification_status: verificato

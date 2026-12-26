@@ -35,7 +35,6 @@ Una sola, **A**.
 
 ## Ultimo ritocco
 
-Da qui vale solo questo. In questo giro si correggono soltanto i rilievi R1 di `check.md`, ciascuno con il cambiamento più piccolo; ogni altra parola del brano resta com'è.
+Da qui vale solo questo. Il brano ha superato il controllo dei fatti. Si cambia soltanto il punto qui sotto, con il cambiamento più piccolo (REG-100); ogni altra parola resta com'è. `analysis.md` e `claims.yaml` restano come sono.
 
-- `A.md`: R1-A1.
-- `analysis.md` e `claims.yaml`: R1-AN1, R1-AN2, R1-AN3, R1-AN4, R1-AN5 e R1-CL1.
+- `A.md`, fine del terzo paragrafo: «Che un bambino le abbia recitate a suo padre non risulta.» Il silenzio con l'argomento in testa, con «Di» o con «Che», è una formula che il registro dà per consumata, e «non risulta» torna in altri cinque capitoli. Il fatto resta: non si conosce nessun bambino che abbia recitato quelle pagine a suo padre. Va detto in un'altra forma, che non cominci con l'argomento per finire su una negazione e che non chiuda su un'assenza. Serve al paragrafo dopo, che chiede che cosa avrebbe risposto un bambino vero.

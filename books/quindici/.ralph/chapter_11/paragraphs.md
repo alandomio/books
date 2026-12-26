@@ -169,55 +169,82 @@ In mezzo, in effetti, c'era stata una conversione. Un paio d'anni dopo avere avu
 Nel 1917 la rivoluzione scoppiò, e scoppiò in Russia, dove Zasulich aveva chiesto se bisognava aspettare. A Torino un giornalista di ventisei anni, Antonio Gramsci, ne fu entusiasta, e scrisse che quella dei bolscevichi era «la rivoluzione contro il *Capitale* di Carlo Marx». In Russia, spiegava, il *Capitale* era stato «il libro dei borghesi, più che dei proletari»: serviva a dimostrare che bisognava aspettare.
 
 [P57]
-I bolscevichi, che non avevano aspettato, a Marx tenevano moltissimo: nel 1921 diedero a Riazanov un istituto. Dev'essere stato un uomo felice. In dieci anni raccolse a Mosca quindicimila documenti originali e centosettantacinquemila fotocopie, e avviò la stampa di tutto quello che Marx aveva scritto, finito o no. In quel tutto c'è anche una lettera del luglio 1862, in cui Marx, che veniva da una famiglia ebraica, copre di insulti razzisti e antiebraici Lassalle, lo stesso a cui aveva scritto di Edgar.
+Nel luglio di quell'anno il loro capo, Lenin, aveva mandato un biglietto a un compagno, Kamenev. La cosa doveva restare fra loro: se lo facevano fuori, c'era un quaderno da pubblicare. Era rimasto a Stoccolma, aveva la copertina blu, e dentro c'erano tutte le citazioni di Marx e di Engels sullo Stato. Altri, in quei casi, lasciano detto dove sono i soldi.
 
 [P58]
-La lettera a Zasulich saltò fuori nel 1923, a Berlino, fra le carte di un vecchio compagno di lei. Ad avvertire Riazanov fu un esule russo, Boris Nicolaevsky, che aveva la sua stessa malattia. Era partita, era arrivata, qualcuno l'aveva messa via con cura. Adesso bastava leggerla.
+Non lo fecero fuori, e dal quaderno venne un libro. C'erano gli eletti di Parigi, revocabili e pagati quanto un operaio. C'era anche, in un altro capitolo, il partito, che di tutti gli sfruttati doveva essere «maestro, guida e capo». Un eletto si revoca con un voto; con un maestro è più complicato, soprattutto per gli allievi. L'ultimo capitolo, sulle rivoluzioni russe, rimase un titolo e basta. Era capitato anche a Marx, ma Lenin aveva una scusa migliore: lo aveva «disturbato» la vigilia della rivoluzione d'ottobre. Farne una, aggiunse, era più piacevole che scriverne.
 
 [P59]
-## I villaggi
+Appena preso il potere, lesse in assemblea il decreto sulla terra. Toglieva la terra ai proprietari, e a ogni villaggio lasciava decidere come tenerla: una famiglia per conto suo, in cooperativa, in comune. Qualcuno protestò che quel testo non era dei bolscevichi, l'avevano scritto i socialisti rivoluzionari, che erano un altro partito. E che importa chi l'ha scritto?, rispose Lenin. Detto da uno che le citazioni le teneva rilegate, faceva un certo effetto.
 
 [P60]
-La lettera fu pubblicata nel 1924. Nel 1926 uscì il quaderno su Bakunin, con la domanda su che cosa avrebbero fatto gli ex operai una volta al governo, e con un'altra riga, che riguardava i contadini: un governo operaio deve migliorare subito la loro condizione e fare in modo che alla proprietà collettiva arrivino da sé, e non deve urtarli, per esempio proclamando abolita la loro.
+Quando l'autore era Marx, importava. Nel 1918 Kautsky, che quella calligrafia l'aveva imparata per cento sterline, scrisse che per Marx la dittatura del proletariato nasceva dal voto di tutti, e non serviva ad abolirlo. Lenin gli rispose con un libro, e gli diede del rinnegato fin dal titolo. La dittatura, spiegò, è un potere conquistato con la violenza e «non vincolato da nessuna legge», e chi sapeva leggere Marx ce lo trovava. In Marx quelle parole non risultano. In Lenin sì, già dal 1906, quando non governava nessuno. Adesso governava un paese in guerra e affamato, dove il monopolio del grano lo Stato se l'era preso qualche mese prima di lui, e di motivi per passare sopra a una legge se ne trovavano anche senza citazioni.
 
 [P61]
-Nel 1927 le comunità di villaggio coltivavano ancora il novantacinque per cento della terra contadina russa. Nella lettera di Marx erano un punto d'appoggio. Il 30 luglio del 1930, nella Repubblica russa, un decreto le abolì. La terra andò alle aziende collettive, e del grano decideva lo Stato, che venne a prenderlo. A capo di quello Stato c'era Stalin, che si diceva marxista.
+Nel luglio del 1920, all'Internazionale comunista, riferì su una domanda: i popoli arretrati dovevano passare per forza dal capitalismo? La commissione aveva risposto di no, purché li aiutassero gli operai che a casa loro avevano già vinto. Somigliava a quello che Marx ed Engels avevano fatto stampare nel 1882. La domanda, poi, somigliava a quella di Vera Zasulich, e Zasulich Lenin l'aveva conosciuta bene. All'inizio del secolo avevano lavorato allo stesso giornale, avevano abitato vicini a Monaco e a Londra, e alla moglie lui l'aveva descritta come una persona limpida come il cristallo. Se lei gli abbia mai parlato di una lettera di Marx, non risulta.
 
 [P62]
-Nella carestia del 1932 e del 1933, in Unione Sovietica, morirono fra cinque e più di dieci milioni di persone. Di queste, in Kazakistan, fra un milione e un milione e mezzo.
+I bolscevichi, che non avevano aspettato, a Marx tenevano moltissimo: nel 1921 diedero a Riazanov un istituto. Dev'essere stato un uomo felice. In dieci anni raccolse a Mosca quindicimila documenti originali e centosettantacinquemila fotocopie, e avviò la stampa di tutto quello che Marx aveva scritto, finito o no. In quel tutto c'è anche una lettera del luglio 1862, in cui Marx, che veniva da una famiglia ebraica, copre di insulti razzisti e antiebraici Lassalle, lo stesso a cui aveva scritto di Edgar.
 
 [P63]
-Negli anni Cinquanta un terzo dell'umanità viveva sotto governi comunisti. Anche in Cina fu lo Stato a mettere la terra in comune, e a venire a prendere il grano. Nella carestia, fra il 1959 e il 1961, morirono fra sedici e quarantacinque milioni di persone.
+La lettera a Zasulich saltò fuori nel 1923, a Berlino, fra le carte di un vecchio compagno di lei. Ad avvertire Riazanov fu un esule russo, Boris Nicolaevsky, che aveva la sua stessa malattia. Era partita, era arrivata, qualcuno l'aveva messa via con cura. Adesso bastava leggerla.
 
 [P64]
-## La busta
+## I villaggi
 
 [P65]
-All'istituto, con Riazanov, lavorava l'economista Isaak Rubin. Alla fine di gennaio del 1931 era a Suzdal', in prigione da settimane, e gli si chiedeva di accusare il suo direttore. Lui rifiutava. Gli portarono davanti un detenuto e lo uccisero, e poi un altro. Allora Rubin dichiarò di avere consegnato a Riazanov una busta sigillata, piena di documenti dei menscevichi, i vecchi rivali dei bolscevichi. La busta non era mai esistita. Gli era sembrato, disse, di parlare contro suo padre.
+La lettera fu pubblicata nel 1924. Nel 1926 uscì il quaderno su Bakunin, con la domanda su che cosa avrebbero fatto gli ex operai una volta al governo, e con un'altra riga, che riguardava i contadini: un governo operaio deve migliorare subito la loro condizione e fare in modo che alla proprietà collettiva arrivino da sé, e non deve urtarli, per esempio proclamando abolita la loro.
 
 [P66]
-Riazanov fu arrestato il 16 febbraio. A marzo la *Pravda* aggiunse un'accusa: aveva tenuto nascosta una lettera di Marx. Questa esisteva. Era dell'aprile del 1881, un mese dopo la pagina per Zasulich; Marx scriveva a una figlia di avere conosciuto il giovane Kautsky, un mediocre, un saccente, in fondo una brava persona. Kautsky, quello dei geroglifici, era diventato un avversario di Mosca, e a Mosca avrebbe fatto comodo sapere prima che Marx lo trovava mediocre. Riazanov aveva messo insieme quasi duecentomila carte, ed era accusato di averne tenuta da parte una. Lo mandarono a Saratov, sul Volga, dove trovò lavoro in una biblioteca.
+Nel 1927 le comunità di villaggio coltivavano ancora il novantacinque per cento della terra contadina russa. Nella lettera di Marx erano un punto d'appoggio. Il 30 luglio del 1930, nella Repubblica russa, un decreto le abolì. La terra andò alle aziende collettive, e del grano decideva lo Stato, che venne a prenderlo. A capo di quello Stato c'era Stalin, che si diceva marxista.
 
 [P67]
-Il grosso degli originali di Marx, però, a Mosca non c'era. Era dei socialdemocratici tedeschi, che lo avevano salvato dai nazisti, erano finiti in esilio e avevano bisogno di soldi. Nell'autunno del 1935 un inviato sovietico, Aleksandr Arosev, andò a vedere e riferì a Stalin in segreto. C'era un concorrente, il direttore di un istituto di Amsterdam: un agente, sospettava, della polizia di Hitler. Non era vero.
+Nella carestia del 1932 e del 1933, in Unione Sovietica, morirono fra cinque e più di dieci milioni di persone. Di queste, in Kazakistan, fra un milione e un milione e mezzo.
 
 [P68]
-A Parigi le carte le custodiva Nicolaevsky, in casa. Un altro inviato andò a trovarlo, si fece mostrare i tesori e fece la mossa di infilarsi in tasca due biglietti scritti da Marx. Nicolaevsky rise, e glieli regalò.
+Nel 1925 un comunista cinese, Mao Zedong, era malato e tornò a casa, nello Hunan, a riposarsi. Restò in campagna sei mesi. Da studente, quando i contadini non volevano saperne delle scuole di tipo straniero, lui aveva difeso le scuole. I libri parlavano soltanto di città. Due anni dopo, in un rapporto, scrisse che era stato in mezzo a loro e che le loro ragioni erano giustissime: «Solo allora ho capito che avevo torto».
 
 [P69]
-In marzo arrivò la delegazione vera, guidata da Nikolaj Bucharin, che era stato fra i capi della rivoluzione. Controllò, contò, e offrì una cifra concordata con Stalin. Ai venditori parve poco. A giugno i sovietici salirono a settecentocinquantamila fiorini, i venditori accettarono, e si misero ad aspettare l'incaricato che doveva venire a firmare. Passò giugno, passò luglio. Ad agosto, a Mosca, si aprì il primo dei grandi processi. L'incaricato non venne.
+Non era il primo ad andarli a cercare. Dal 1922, a Haifeng, nel Sud, li organizzava un altro comunista, Peng Pai, figlio di un grande proprietario. Raccontava che nei villaggi le guardie andavano armate a riscuotere gli affitti, e che in un'annata cattiva avevano portato via i vestiti dei bambini e il grano da semina. Mao, nel rapporto, fece un conto: divise in dieci parti i meriti della rivoluzione e ne diede tre a chi stava in città e ai militari, sette ai contadini. Il nome di Marx, in quelle pagine, non c'è.
 
 [P70]
-Riazanov fu arrestato di nuovo nell'estate del 1937. Non confessò niente. Fu fucilato il 21 gennaio del 1938. Arosev fu fucilato il 10 febbraio, Bucharin il 15 marzo.
+Quando Mao fu al governo le sue *Opere scelte* uscirono in un'edizione riveduta, e lì il conto non si trova più. Dove si parla dei sei mesi in campagna, invece, c'è qualche parola nuova: a quel tempo lui era già comunista, e aveva «il punto di vista marxista». Comunista lo era davvero. Le parole sono arrivate dopo, e a rivedere i testi, avvertivano gli editori, era stato l'autore. A un giornalista americano, nel 1936, Mao aveva detto che a dargli fede nel marxismo erano stati tre libri: il *Manifesto*, uno di Kautsky e una storia del socialismo.
 
 [P71]
-* * *
+Nel 1955 il passo ai contadini lo dava lui. Certi compagni trovavano che con le cooperative si corresse troppo, e Mao li paragonò a una donna dai piedi fasciati, che barcolla e si lamenta di chi va svelto. Quattro anni dopo, nel luglio del 1959, davanti ai dirigenti riuniti a Lushan, disse che la responsabilità principale era sua, parlò della campagna dell'acciaio e delle comuni popolari, e aggiunse che una parte toccava ad altri. Quanto alla fretta, disse, anche Marx aveva fatto molti sbagli: ogni giorno sperava che arrivasse la rivoluzione europea, e non arrivava. Poi attaccò chi lo aveva criticato. La carestia era già cominciata. Dei morti, in quel discorso, non parlò.
 
 [P72]
-Quella primavera i tedeschi in esilio, che erano rimasti con le carte e senza i soldi, si rivolsero ad Amsterdam. Uno di loro lasciò cadere nel discorso il nome di un'università americana, e l'offerta salì a settantaduemila fiorini. A pagare era una compagnia di assicurazioni per operai. Il contratto è del 19 maggio, e stavolta chi doveva firmare si presentò.
+Negli anni Cinquanta un terzo dell'umanità viveva sotto governi comunisti. Anche in Cina fu lo Stato a mettere la terra in comune, e a venire a prendere il grano. Nella carestia, fra il 1959 e il 1961, morirono fra sedici e quarantacinque milioni di persone.
 
 [P73]
-Fra le lettere e i quaderni c'era una gran quantità di fogli di economia, scritti in quella calligrafia, che nessuno aveva mai portato in fondo. Il 16 giugno i dirigenti dell'istituto si riunirono per decidere che cosa farne. Discussa la parte economica, e ricordato che l'istituto si occupava di storia sociale, si chiesero chi dovesse lavorarci, e convennero che non sarebbero stati loro.
+## La busta
 
 [P74]
+All'istituto, con Riazanov, lavorava l'economista Isaak Rubin. Alla fine di gennaio del 1931 era a Suzdal', in prigione da settimane, e gli si chiedeva di accusare il suo direttore. Lui rifiutava. Gli portarono davanti un detenuto e lo uccisero, e poi un altro. Allora Rubin dichiarò di avere consegnato a Riazanov una busta sigillata, piena di documenti dei menscevichi, i vecchi rivali dei bolscevichi. La busta non era mai esistita. Gli era sembrato, disse, di parlare contro suo padre.
+
+[P75]
+Riazanov fu arrestato il 16 febbraio. A marzo la *Pravda* aggiunse un'accusa: aveva tenuto nascosta una lettera di Marx. Questa esisteva. Era dell'aprile del 1881, un mese dopo la pagina per Zasulich; Marx scriveva a una figlia di avere conosciuto il giovane Kautsky, un mediocre, un saccente, in fondo una brava persona. Kautsky, quello dei geroglifici, era diventato un avversario di Mosca, e a Mosca avrebbe fatto comodo sapere prima che Marx lo trovava mediocre. Riazanov aveva messo insieme quasi duecentomila carte, ed era accusato di averne tenuta da parte una. Lo mandarono a Saratov, sul Volga, dove trovò lavoro in una biblioteca.
+
+[P76]
+Il grosso degli originali di Marx, però, a Mosca non c'era. Era dei socialdemocratici tedeschi, che lo avevano salvato dai nazisti, erano finiti in esilio e avevano bisogno di soldi. Nell'autunno del 1935 un inviato sovietico, Aleksandr Arosev, andò a vedere e riferì a Stalin in segreto. C'era un concorrente, il direttore di un istituto di Amsterdam: un agente, sospettava, della polizia di Hitler. Non era vero.
+
+[P77]
+A Parigi le carte le custodiva Nicolaevsky, in casa. Un altro inviato andò a trovarlo, si fece mostrare i tesori e fece la mossa di infilarsi in tasca due biglietti scritti da Marx. Nicolaevsky rise, e glieli regalò.
+
+[P78]
+In marzo arrivò la delegazione vera, guidata da Nikolaj Bucharin, che era stato fra i capi della rivoluzione. Controllò, contò, e offrì una cifra concordata con Stalin. Ai venditori parve poco. A giugno i sovietici salirono a settecentocinquantamila fiorini, i venditori accettarono, e si misero ad aspettare l'incaricato che doveva venire a firmare. Passò giugno, passò luglio. Ad agosto, a Mosca, si aprì il primo dei grandi processi. L'incaricato non venne.
+
+[P79]
+Riazanov fu arrestato di nuovo nell'estate del 1937. Non confessò niente. Fu fucilato il 21 gennaio del 1938. Arosev fu fucilato il 10 febbraio, Bucharin il 15 marzo.
+
+[P80]
+* * *
+
+[P81]
+Quella primavera i tedeschi in esilio, che erano rimasti con le carte e senza i soldi, si rivolsero ad Amsterdam. Uno di loro lasciò cadere nel discorso il nome di un'università americana, e l'offerta salì a settantaduemila fiorini. A pagare era una compagnia di assicurazioni per operai. Il contratto è del 19 maggio, e stavolta chi doveva firmare si presentò.
+
+[P82]
+Fra le lettere e i quaderni c'era una gran quantità di fogli di economia, scritti in quella calligrafia, che nessuno aveva mai portato in fondo. Il 16 giugno i dirigenti dell'istituto si riunirono per decidere che cosa farne. Discussa la parte economica, e ricordato che l'istituto si occupava di storia sociale, si chiesero chi dovesse lavorarci, e convennero che non sarebbero stati loro.
+
+[P83]
 [^1]: Il racconto viene soprattutto da una lettera del 1898, scritta da una ex governante di Engels e conosciuta solo in una copia a macchina. Bernstein, che la vide, la giudicò un'invenzione.

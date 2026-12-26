@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": "11",
   "phase": "editor",
-  "input_sha256": "a5007e855df27662b8294e16485535dc30a71ca4d4a8217ae19c2bf45496dccd",
+  "input_sha256": "0adbb7f87e5f805551af824452373c2b8dcd88361246be8eb87e24bfde958b4e",
   "verdict": "PASS",
   "factual_gates": {
     "unsupported_claims": 0,
@@ -18,25 +18,25 @@
       "id": "N1",
       "category": "factual",
       "score": 1,
-      "note": "Si porta via chi era (giornalista tedesco cacciato da tre paesi), dove viveva (Londra, Dean Street), che cosa pubblicò (il Manifesto, il primo volume) e che cosa uscì dopo (secondo e terzo, a cura di Engels). Non bloccante, P1 (A-05): «Le pagine scarabocchiate» nel ricordo di Jenny sono gli articoli, e messe dopo la bella copia sembrano il Capitale; basta «Gli articoli scarabocchiati di lui li ricopiava lei»."
+      "note": "Si porta via chi era (giornalista tedesco messo alla porta da tre paesi), dove viveva (Londra, Dean Street), che cosa pubblicò (il Manifesto, il primo volume) e che cosa uscì dopo (secondo e terzo volume, il quaderno su Bakunin, la lettera). P2: «Ci pensava Jenny» subito dopo la bella copia del 1862 può far credere che la bella copia del Capitale la facesse lei, mentre la fonte di C33 parla degli articoli; basta «Di solito ci pensava Jenny»."
     },
     {
       "id": "N2",
       "category": "factual",
       "score": 1,
-      "note": "Engels paga, aspetta, scopre di non avere saputo a che punto era il libro e lo finisce. P2: dopo «E Marx lo sapeva», la frase «Aveva sessantadue anni» per un attimo sembra di Marx (stessa età detta prima); basta «Engels aveva sessantadue anni». P2: «Bernstein imparò gratis» dà per avvenuto ciò che C88 registra come intenzione. P2, da aggiungere al registro: «Engels mandò i soldi» nel 1867 (per conoscenza generale regge; non riaperto in questo giro)."
+      "note": "Engels paga, aspetta, scopre di non avere saputo a che punto era il libro e lo finisce. P2: «Bernstein imparò gratis» dà per avvenuto ciò che C88 registra come intenzione («avrebbe imparato»); basta «e Bernstein si offrì di imparare gratis». P3: «l'aveva imparata per cento sterline» dà per riscossa una somma che C87 conosce come proposta."
     },
     {
       "id": "N3",
       "category": "factual",
       "score": 1,
-      "note": "Un terzo dell'umanità sotto governi comunisti, il decreto del 1930, la terra collettivizzata, il grano preso, poi i morti con la forbice: il costo di una scelta arriva. P1 (A-02): le due uccisioni davanti a Rubin furono a fine gennaio a Suzdal', non a febbraio a Mosca; basta «Alla fine di gennaio del 1931, a Suzdal',» e «Riazanov fu arrestato il 16 febbraio». P2: il decreto abolì le comunità dove la collettivizzazione era completa (limite di C108); il capitolo dice tutta la Repubblica russa. I morti del Kazakistan dentro il 1932-33 seguono la fonte di C110, riaperta."
+      "note": "Il decreto del 1930, il grano preso, le due carestie con le forbici delle stime, un terzo dell'umanità sotto governi comunisti: il costo di una scelta arriva. P2: il decreto del 30 luglio 1930 valeva dove la collettivizzazione era completa (limite di C108, non riaperto in questo giro). P2: «su una trentina abbondante lo nominarono in due» (C98): secondo la revisione avversaria la rivista dichiara 45 risposte; il senso non cambia e anzi si rafforza, basta «su quarantacinque lo nominarono in due»."
     },
     {
       "id": "N4",
       "category": "factual",
       "score": 1,
-      "note": "La paternità resta non provata (testo e nota) e la frase sul non essere marxista è data come riferita da Engels. P1, non nella revisione avversaria: nella lettera del 31 marzo 1851, riaperta su marxists.org, la parte nel «mystère» è di Engels («in which you also figure»); «nel quale una parte l'aveva pure lui» si può leggere come Marx, cioè come un'ammissione sulla paternità. Basta «nel quale una parte l'aveva pure l'amico»."
+      "note": "La paternità resta non provata (testo e nota) e la frase sul non essere marxista è data come riferita da Engels. P1: in «nel quale una parte l'aveva pure lui», «lui» si può leggere come Marx, cioè come un'ammissione; il controllo del giro precedente riportava dalla lettera del 31 marzo 1851 che la parte è di Engels (non riaperta ora). Basta «nel quale una parte l'aveva pure l'amico»."
     },
     {
       "id": "N5",
@@ -48,25 +48,25 @@
       "id": "N6",
       "category": "understanding",
       "score": 1,
-      "note": "Si distinguono il primo volume, i due composti da Engels e gli ordini dello Stato di Stalin. P1 (A-03): la riga sul contadino tace che Marx voleva portarlo alla proprietà collettiva senza forzarlo; basta «e portarli alla proprietà collettiva senza urtarli, per esempio proclamando abolita la loro». P1 (A-01), ultima frase: «constatato che era rimasta incompiuta» mette a verbale un motivo che Sanders non riporta; basta «Discussa la parte economica, si chiesero chi dovesse lavorarci, e convennero che non sarebbero stati loro»."
+      "note": "Si distinguono il primo volume, i due composti da Engels, le letture di Lenin e di Mao e gli ordini degli Stati. P1, il rilievo più serio ancora aperto (A-01 della revisione avversaria, fonte riaperta in questo giro): «gli si chiedeva di accusare il suo direttore. Lui rifiutava» precede le due uccisioni, ma nel racconto della sorella la minaccia è «se Rubin non confessa», e il nome di Riazanov emerge nell'interrogatorio e nelle trattative, senza una data che lo metta prima. Non P0: è una scorciatoia fra due passaggi della stessa coercizione, e restano veri chi uccise, la confessione estorta e la busta inventata contro Riazanov. Basta «e gli si chiedeva di confessare un complotto che non c'era». P2: «li organizzava un altro comunista, Peng Pai», data di iscrizione incerta (C169); basta «Peng Pai, comunista anche lui». P2: «il loro capo, Lenin» segue «dei borghesi, più che dei proletari»; basta «il capo dei bolscevichi, Lenin»."
     },
     {
       "id": "N7",
       "category": "understanding",
       "score": 1,
-      "note": "Due casi concreti: a Bakunin risponde in un quaderno (l'ufficio che non dà potere, e che cosa resta senza risposta), a Zasulich con una pagina da cui manca la riga sulla rivoluzione. P2 (A-04): Zasulich parlava di decenni e di secoli; basta «chissà quanti decenni, o secoli,»."
+      "note": "Due casi concreti: a Bakunin risponde in un quaderno (l'ufficio che non dà potere, e che cosa resta senza risposta), a Zasulich con una pagina da cui manca la riga sulla rivoluzione."
     },
     {
       "id": "N8",
       "category": "narrative",
       "score": null,
-      "note": "Riuscito: le scadenze fanno ridere, Engels che aspetta si fa voler bene, con Edgar e poi con i villaggi il riso si ferma. La comicità torna nella trattativa, dopo i morti, ma colpisce le istituzioni e non chi soffre. Avvisi di varietà: «Mettiamo che basti mezza» riprende la formula del capitolo 1 («Mettiamo che si chiami Chen»); molte chiuse di paragrafo su una negazione o un'assenza, già frequenti negli altri capitoli (non dice, non c'era, non lo so, non venne, non sarebbero stati loro); la riunione davanti a delle carte in chiusa è parente del 10, dove in ogni sezione c'è gente intorno a un foglio."
+      "note": "Riuscito: le scadenze fanno ridere, Engels che aspetta si fa voler bene, con Edgar e poi con le carestie il riso si ferma. L'ironia dei brani su Lenin e su Mao colpisce il potere, non le vittime; con Mao «I villaggi» perde però la brevità che la struttura validata chiedeva. Avvisi di varietà: le chiuse di paragrafo su una negazione o un'assenza, già molte, aumentano («non risulta», «non c'è», «non parlò»); «Mettiamo che basti mezza» riprende la formula del capitolo 1 («Mettiamo che si chiami Chen»); la riunione davanti a delle carte in chiusa è parente del capitolo 10."
     },
     {
       "id": "N9",
       "category": "narrative",
       "score": null,
-      "note": "Riuscito: la domanda su di chi sia un'idea lasciata a metà nasce dal quaderno, dalla riga tolta, dal capitolo scritto da Engels e dai fogli che i compratori non vogliono finire; il testo non la formula."
+      "note": "Riuscito: la domanda su di chi sia un'idea lasciata a metà nasce dal quaderno, dalla riga tolta, dal capitolo scritto da Engels, da ciò che Lenin e Mao ne fanno e dai fogli che i compratori non vogliono finire; il testo non la formula."
     }
   ]
 }

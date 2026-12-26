@@ -1,0 +1,7 @@
+# Capitolo 10: i nazionalismi, come domanda aperta (REG-99). L'autore ha approvato la domanda, non le parole: le ha scritte lo scrittore (REG-68).
+sources: .ralph/chapter_10/passages/claims.yaml
+edits:
+- decision: REG-99
+  find: 'In Friuli il Codice toccò al podestà di Udine, che a trentasei anni voleva sposarsi e aveva contro il padre e la madre. Doveva chiedere il loro consenso. Lo chiese, e quelli dichiararono davanti a un notaio che non lo davano. Alla sua età, però, bisognava chiederlo, non ottenerlo, e il podestà, che le leggi doveva pur farle rispettare, si sposò.'
+  where: after
+  passage: .ralph/chapter_10/passages/A.md
