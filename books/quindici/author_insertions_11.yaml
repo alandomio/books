@@ -1,11 +1,44 @@
-# Capitolo 11: le parole di Lenin e Mao che cambiano prima della lettura dell'autore (REG-98 per l'aggiunta, REG-100 per le frasi). I due brani, con le loro fonti, sono già nel capitolo.
+# Capitolo 11: i punti accettati della revisione critica (REG-124), messi senza un nuovo giro di controlli (REG-129).
 edits:
-- decision: REG-98
-  find: 'Nel luglio di quell''anno il loro capo, Lenin, aveva mandato un biglietto a un compagno, Kamenev. La cosa doveva restare fra loro: se lo facevano fuori, c''era un quaderno da pubblicare. Era rimasto a Stoccolma, aveva la copertina blu, e dentro c''erano tutte le citazioni di Marx e di Engels sullo Stato. Altri, in quei casi, lasciano detto dove sono i soldi.'
-  replace: 'Nel luglio di quell''anno il capo dei bolscevichi, Lenin, aveva mandato un biglietto a un compagno, Kamenev. La cosa doveva restare fra loro: se lo facevano fuori, c''era un quaderno da pubblicare. Era rimasto a Stoccolma, aveva la copertina blu, e dentro c''erano tutte le citazioni di Marx e di Engels sullo Stato. Altri, in quei casi, lasciano detto dove sono i soldi.'
-- decision: REG-98
-  find: 'Non era il primo ad andarli a cercare. Dal 1922, a Haifeng, nel Sud, li organizzava un altro comunista, Peng Pai, figlio di un grande proprietario. Raccontava che nei villaggi le guardie andavano armate a riscuotere gli affitti, e che in un''annata cattiva avevano portato via i vestiti dei bambini e il grano da semina. Mao, nel rapporto, fece un conto: divise in dieci parti i meriti della rivoluzione e ne diede tre a chi stava in città e ai militari, sette ai contadini. Il nome di Marx, in quelle pagine, non c''è.'
-  replace: 'Non era il primo ad andarli a cercare. Dal 1922, a Haifeng, nel Sud, li organizzava Peng Pai, comunista anche lui, figlio di un grande proprietario. Raccontava che nei villaggi le guardie andavano armate a riscuotere gli affitti, e che in un''annata cattiva avevano portato via i vestiti dei bambini e il grano da semina. Nel rapporto Mao non nominò mai Marx. Fece un conto: divise in dieci parti i meriti della rivoluzione e ne diede tre a chi stava in città e ai militari, sette ai contadini.'
-- decision: REG-98
-  find: 'Nel 1955 il passo ai contadini lo dava lui. Certi compagni trovavano che con le cooperative si corresse troppo, e Mao li paragonò a una donna dai piedi fasciati, che barcolla e si lamenta di chi va svelto. Quattro anni dopo, nel luglio del 1959, davanti ai dirigenti riuniti a Lushan, disse che la responsabilità principale era sua, parlò della campagna dell''acciaio e delle comuni popolari, e aggiunse che una parte toccava ad altri. Quanto alla fretta, disse, anche Marx aveva fatto molti sbagli: ogni giorno sperava che arrivasse la rivoluzione europea, e non arrivava. Poi attaccò chi lo aveva criticato. La carestia era già cominciata. Dei morti, in quel discorso, non parlò.'
-  replace: 'Nel 1955 il passo ai contadini lo dava lui. Certi compagni trovavano che con le cooperative si corresse troppo, e Mao li paragonò a una donna dai piedi fasciati, che barcolla e si lamenta di chi va svelto. Quattro anni dopo, nel luglio del 1959, davanti ai dirigenti riuniti a Lushan, disse che la responsabilità principale era sua, parlò della campagna dell''acciaio e delle comuni popolari, ma non della carestia, che era già cominciata, e aggiunse che una parte toccava ad altri. Quanto alla fretta, disse, anche Marx aveva fatto molti sbagli: ogni giorno sperava che arrivasse la rivoluzione europea, e non arrivava. Poi attaccò chi lo aveva criticato.'
+- decision: REG-124
+  find: "Engels gli spiegò che poteva pagarne uno solo, e Bernstein imparò gratis, contento."
+  replace: "Engels gli spiegò che poteva pagarne uno solo, e Bernstein accettò di imparare gratis, contento."
+- decision: REG-124
+  find: "Marx risponde: il lavoro che c'è voluto a farle."
+  replace: "Marx risponde: il lavoro che normalmente ci vuole a farle."
+- decision: REG-124
+  find: "e quello che cuce nel pomeriggio è di chi la paga. Il profitto, dice Marx, è lì."
+  replace: "e quello che cuce nel pomeriggio è di chi la paga. Marx lo chiama *plusvalore*. Il profitto, dice, è lì."
+- decision: REG-124
+  find: "Per la maggior parte di chi l'ha studiata, la parola"
+  replace: "Per molti di quelli che l'hanno studiata, la parola"
+- decision: REG-124
+  find: "nel quale una parte l'aveva pure lui. Quale,"
+  replace: "nel quale una parte l'aveva anche l'amico. Quale,"
+- decision: REG-124
+  find: "e scoppiò in Russia, dove Zasulich aveva chiesto se bisognava aspettare."
+  replace: "e scoppiò in Russia, il paese per cui Zasulich aveva chiesto se bisognava aspettare."
+- decision: REG-124
+  find: "«il libro dei borghesi, più che dei proletari»: serviva a dimostrare che bisognava aspettare."
+  replace: "«il libro dei borghesi, più che dei proletari»: lo si leggeva come l'obbligo di aspettare."
+- decision: REG-124
+  find: "La seconda domanda arrivò per posta,"
+  replace: "Un'altra domanda arrivò per posta,"
+- decision: REG-124
+  find: "Nella lettera di Marx erano un punto d'appoggio. Il 30 luglio del 1930, nella Repubblica russa, un decreto le abolì."
+  replace: "Nella lettera di Marx potevano essere un punto d'appoggio. Il 30 luglio del 1930, nella Repubblica russa, un decreto le abolì dove la collettivizzazione era arrivata."
+- decision: REG-124
+  find: "Anche in Cina fu lo Stato a mettere"
+  replace: "In Cina, come in Russia, fu lo Stato a mettere"
+- decision: REG-124
+  find: "All'istituto, con Riazanov, lavorava l'economista Isaak Rubin."
+  replace: "All'istituto di Mosca, con Riazanov, lavorava l'economista Isaak Rubin."
+- decision: REG-124
+  find: "Allora Rubin dichiarò di avere consegnato"
+  replace: "Allora Rubin accettò di dichiarare di avere consegnato"
+- decision: REG-124
+  find: "C'era un concorrente, il direttore di un istituto di Amsterdam: un agente, sospettava, della polizia di Hitler. Non era vero."
+  replace: "C'era un concorrente, il direttore di un istituto di Amsterdam."
+- decision: REG-124
+  find: "Il 16 giugno i dirigenti dell'istituto si riunirono per decidere che cosa farne."
+  replace: "Il 16 giugno i dirigenti dell'Istituto internazionale di storia sociale, dove gran parte di quelle carte è ancora oggi, si riunirono per decidere che cosa farne."
