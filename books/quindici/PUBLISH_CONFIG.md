@@ -23,6 +23,14 @@ sha256 `PILOT_REVIEW.md` records, and copies it to the Kobo folder as `QUINDICI_
 - **Preview:** Anteprima: 3 capitoli su 15
 - **Preview description:** Anteprima di Quindici: tre dei quindici capitoli, Confucio, Gutenberg e Haber. Gli altri capitoli sono in lavorazione e non fanno parte di questa edizione.
 
+## Bozza di lettura (used by publish_kobo.sh --bozza)
+
+`publish_kobo.sh --bozza` builds the whole book, in the same order as `publish.sh`, for the
+author to read on the Kobo, and copies it there as `QUINDICI_BOZZA`. Approval is not required.
+
+- **Draft:** Bozza di lettura
+- **Draft description:** Il libro intero in bozza: prefazione, introduzione, quindici capitoli e conclusione. I testi aspettano ancora l'approvazione dell'autore e possono cambiare.
+
 ## Metadata (not yet read by publish.sh)
 
 `publish.sh` does not read these fields yet: filling them in does not change
@@ -57,7 +65,7 @@ This is the actual creative brief for the AI-generated cover artwork.
 - If you regenerate the cover after editing the brief, run
   `./generate_cover.sh --force` (the script skips generation if `cover.png`
   already exists).
-- `publish.sh` assembles `chapter_N.md` in numeric order, so the introduction
-  (`chapter_0.md`) comes first and the conclusion (`chapter_16.md`) last.
+- `publish.sh` puts the preface (`chapter_prefazione.md`) first, then `chapter_N.md` in
+  numeric order, from the introduction (`chapter_0.md`) to the conclusion (`chapter_16.md`).
 - `publish.sh` looks for `cover.png` (the finished, typeset cover) — always
   the *composited* output of `generate_cover.sh`, never `cover_art.png`.

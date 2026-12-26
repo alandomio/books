@@ -1,21 +1,28 @@
 #!/bin/bash
 # ══════════════════════════════════════════════════════════════════════════════
-# publish_kobo.sh — reader preview of Quindici (3 of 15 chapters) for the Kobo
+# publish_kobo.sh — Quindici for the Kobo: the 3-chapter preview or the whole draft
 # ══════════════════════════════════════════════════════════════════════════════
 #
 # Usage:
 #   ./publish_kobo.sh              Build dist/anteprima.epub and dist/anteprima.pdf
 #   ./publish_kobo.sh --epub-only  Build only the EPUB
 #   ./publish_kobo.sh --pdf-only   Build only the PDF
+#   ./publish_kobo.sh --bozza      Build dist/bozza.epub and dist/bozza.pdf: the whole book
+#                                  (preface, introduction, fifteen lives, conclusion) as a
+#                                  reading copy; combines with --epub-only / --pdf-only
 #
 # Same pattern as the other books' publish.sh (pandoc EPUB + weasyprint PDF, then a
 # copy to the Google Drive Kobo folder as <KOBO_PREFIX>.<ext>), restricted to the
 # three pilot chapters, in this order: 1 (Confucio), 6 (Gutenberg), 13 (Haber).
 # The book's own publish.sh (--draft / --release, all 18 manuscripts) is unchanged.
 #
-# Before building, every chapter must be APPROVED and its sha256 must match the one
+# --bozza is the author's own reading copy: it needs all 18 manuscripts but no approval,
+# says so on its first page, lists what is not approved, and goes to the Kobo folder under
+# another name (QUINDICI_BOZZA). It never replaces the preview or a release.
+#
+# Before building the preview, every chapter must be APPROVED and its sha256 must match the one
 # recorded in PILOT_REVIEW.md («Versioni lette»): the preview prints only the texts
-# the pilot gate recorded. The output has no HTML or review comments, and the build
+# the pilot gate recorded. In both modes the output has no HTML or review comments, and the build
 # stops if a chapter holds a claim id, a [CONTINUE]/[BLOCKED] marker, a local path or
 # a phrase about the research process.
 #
@@ -41,12 +48,27 @@ PDF_ENGINE="${PDF_ENGINE:-weasyprint}"
 
 DO_EPUB=true
 DO_PDF=true
-case "${1:-}" in
-  --epub-only) DO_PDF=false ;;
-  --pdf-only)  DO_EPUB=false ;;
-  "") ;;
-  *) echo "[PUBLISH] ERROR: unknown argument $1" >&2; exit 1 ;;
-esac
+DRAFT=false
+for arg in "$@"; do
+  case "$arg" in
+    --epub-only) DO_PDF=false ;;
+    --pdf-only)  DO_EPUB=false ;;
+    --bozza)     DRAFT=true ;;
+    *) echo "[PUBLISH] ERROR: unknown argument $arg" >&2; exit 1 ;;
+  esac
+done
+
+NOTICE_TITLE="Questa anteprima"
+PREVIEW_FIELD="Preview"
+if $DRAFT; then
+  # Same reading order as publish.sh.
+  CHAPTERS=("chapter_prefazione.md")
+  for n in $(seq 0 16); do CHAPTERS+=("chapter_${n}.md"); done
+  KOBO_PREFIX="QUINDICI_BOZZA"
+  OUT_BASE="bozza"
+  NOTICE_TITLE="Questa bozza"
+  PREVIEW_FIELD="Draft"
+fi
 
 log()  { echo "[PUBLISH] $*"; }
 err()  { echo "[PUBLISH] ERROR: $*" >&2; }
@@ -63,28 +85,38 @@ TITLE="$(field Title "$INSTRUCTION")"
 SUBTITLE="$(field Subtitle "$INSTRUCTION")"
 AUTHOR="$(field Author "$PUBLISH_CONFIG")"
 LANGUAGE="$(field Language "$INSTRUCTION")"
-PREVIEW="$(field Preview "$PUBLISH_CONFIG")"
-PREVIEW_DESCRIPTION="$(field 'Preview description' "$PUBLISH_CONFIG")"
+PREVIEW="$(field "$PREVIEW_FIELD" "$PUBLISH_CONFIG")"
+PREVIEW_DESCRIPTION="$(field "$PREVIEW_FIELD description" "$PUBLISH_CONFIG")"
 
 [[ -n "$TITLE" ]] || { err "Could not read '**Title:**' from INSTRUCTION.md."; exit 1; }
 [[ -n "$AUTHOR" ]] || { err "Could not read '**Author:**' from PUBLISH_CONFIG.md."; exit 1; }
-[[ -n "$PREVIEW" ]] || { err "Could not read '**Preview:**' from PUBLISH_CONFIG.md."; exit 1; }
+[[ -n "$PREVIEW" ]] || { err "Could not read '**${PREVIEW_FIELD}:**' from PUBLISH_CONFIG.md."; exit 1; }
 LANG_CODE="it"
 [[ "$LANGUAGE" =~ [Ee]nglish ]] && LANG_CODE="en"
 
 # ─── Only the recorded, approved texts ──────────────────────────────────────
-log "Checking the three chapters against PILOT_REVIEW.md..."
-for f in "${CHAPTERS[@]}"; do
-  [[ -f "$f" ]] || { err "${f} missing."; exit 1; }
-  id="${f#chapter_}"; id="${id%.md}"
-  recorded="$(grep -E "^- ${f}: [0-9a-f]{64}\s*$" "$PILOT_REVIEW" | awk '{print $3}')"
-  actual="$(sha256sum "$f" | awk '{print $1}')"
-  [[ -n "$recorded" ]] || { err "PILOT_REVIEW.md records no sha256 for ${f}."; exit 1; }
-  [[ "$recorded" == "$actual" ]] || { err "${f} changed after the pilot review (sha256 ${actual})."; exit 1; }
-  st_now="$(python3 "${PROJECT_DIR}/ralph_state.py" --root "$PROJECT_DIR" state "$id")"
-  [[ "$st_now" == "APPROVED" ]] || { err "${f} is ${st_now}, not APPROVED."; exit 1; }
-  log "  ok ${f} (${actual:0:12}…, APPROVED)"
-done
+if $DRAFT; then
+  log "Reading copy of the whole book: approval is not required, only reported."
+  for f in "${CHAPTERS[@]}"; do
+    [[ -f "$f" ]] || { err "${f} missing."; exit 1; }
+    id="${f#chapter_}"; id="${id%.md}"
+    st_now="$(python3 "${PROJECT_DIR}/ralph_state.py" --root "$PROJECT_DIR" state "$id")"
+    [[ "$st_now" == "APPROVED" ]] || log "  Warning: ${f} is ${st_now}, not APPROVED"
+  done
+else
+  log "Checking the three chapters against PILOT_REVIEW.md..."
+  for f in "${CHAPTERS[@]}"; do
+    [[ -f "$f" ]] || { err "${f} missing."; exit 1; }
+    id="${f#chapter_}"; id="${id%.md}"
+    recorded="$(grep -E "^- ${f}: [0-9a-f]{64}\s*$" "$PILOT_REVIEW" | awk '{print $3}')"
+    actual="$(sha256sum "$f" | awk '{print $1}')"
+    [[ -n "$recorded" ]] || { err "PILOT_REVIEW.md records no sha256 for ${f}."; exit 1; }
+    [[ "$recorded" == "$actual" ]] || { err "${f} changed after the pilot review (sha256 ${actual})."; exit 1; }
+    st_now="$(python3 "${PROJECT_DIR}/ralph_state.py" --root "$PROJECT_DIR" state "$id")"
+    [[ "$st_now" == "APPROVED" ]] || { err "${f} is ${st_now}, not APPROVED."; exit 1; }
+    log "  ok ${f} (${actual:0:12}…, APPROVED)"
+  done
+fi
 
 # Nothing for the public edition but the prose and its notes.
 python3 - "$PROJECT_DIR" "${CHAPTERS[@]}" <<'PY'
@@ -138,7 +170,7 @@ append_with_pagebreak() {
 
 # A short notice before the chapters: what this edition is.
 {
-  echo "# Questa anteprima {.unnumbered}"
+  echo "# ${NOTICE_TITLE} {.unnumbered}"
   echo
   echo "${PREVIEW_DESCRIPTION:-$PREVIEW}"
   printf '\n\n<div style="page-break-after: always;"></div>\n\n'
