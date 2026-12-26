@@ -6,7 +6,7 @@ Un uomo della Mecca faceva il giro delle case che contavano, e portava una doman
 
 Alla Mecca la vita di un uomo valeva quanto quelli disposti a risponderne. Se lo ammazzavano, toccava al suo clan vendicarlo o farsi pagare. Chi un clan alle spalle non lo aveva, o ne aveva uno che non si sarebbe mosso, poteva chiedere a un notabile di garantire per lui, e da quel momento chi lo toccava se la vedeva con il garante. Maometto un garante l'aveva avuto per anni. Era lo zio Abu Talib, che lo aveva cresciuto da orfano, lo aveva visto diventare mercante e sposare una vedova ricca, Khadija, e poi, sui quarant'anni, mettersi a predicare che c'è un Dio solo.
 
-Di quel Dio, alla Mecca, avevano già sentito parlare. A quanto pare lo mettevano perfino sopra tutti gli altri. Quello che non andava giù era l'idea di togliere gli altri. La predica durava da una decina d'anni, i notabili ne avevano abbastanza, e finché ci fu Abu Talib dovettero sopportarla. Poi, a poca distanza, morirono Khadija e lo zio. Maometto andò a cercare appoggio a Ta'if, in montagna, e da Ta'if lo cacciarono. Adesso era per strada fra una città che lo aveva appena mandato via e un'altra in cui, senza qualcuno che rispondesse di lui, non poteva rientrare.
+Di quel Dio, alla Mecca, avevano già sentito parlare. A quanto pare lo mettevano perfino sopra tutti gli altri. Quello che non andava giù era l'idea di togliere gli altri. Nelle parole che recitava, e che per lui e per i suoi erano parole di Dio, c'era anche un giorno in cui ciascuno avrebbe reso conto, e fra quelli che ne uscivano male c'era chi scaccia l'orfano e chi non pensa a dare da mangiare al povero. La predica durava da una decina d'anni, i notabili ne avevano abbastanza, e finché ci fu Abu Talib dovettero sopportarla. Poi, a poca distanza, morirono Khadija e lo zio. Maometto andò a cercare appoggio a Ta'if, in montagna, e da Ta'if lo cacciarono. Adesso era per strada fra una città che lo aveva appena mandato via e un'altra in cui, senza qualcuno che rispondesse di lui, non poteva rientrare.
 
 Il messaggero bussò da al-Akhnas. Al-Akhnas rispose che lui, della tribù, era soltanto un alleato, e un alleato non può garantire contro chi ne è per sangue. Il messaggero tornò indietro, riferì, ripartì. Bussò da Suhayl ibn Amr, che alla Mecca era famoso per come parlava. Quella volta gli bastò una frase: il suo ramo della tribù non dava garanzie contro quello di Maometto. Erano due no impeccabili. Nessuno dei due aveva detto di volerlo morto; era una questione di procedura.
 
@@ -30,7 +30,7 @@ Lì fece mettere per iscritto un patto. L'originale è perduto; il testo ci è a
 
 A leggerlo in fretta sembra che non cambi molto. Ogni clan continua a pagare il prezzo del sangue come ha sempre fatto, e a riscattare i suoi prigionieri. Poi arriva una riga diversa. «La protezione di Dio è una sola», e anche il più piccolo di loro può concederla a nome di tutti.
 
-Con una riga così al-Akhnas, l'alleato, avrebbe dovuto cercarsi un'altra scusa. Per dare una garanzia non serviva più il sangue giusto, né un seguito di nipoti armati. Bastava essere dentro il patto, e la parola dell'ultimo impegnava anche il primo. Quanto alle liti che minacciavano di finire male, si portavano davanti a Dio e a Maometto. Pochi anni prima era lui a mandare un passante di porta in porta.
+Con una riga così al-Akhnas, l'alleato, avrebbe dovuto cercarsi un'altra scusa. Per dare una garanzia non serviva più il sangue giusto, né un seguito di nipoti armati. Bastava essere uno dei credenti, e la parola dell'ultimo impegnava anche il primo. Quanto alle liti che minacciavano di finire male, si portavano davanti a Dio e a Maometto. Pochi anni prima era lui a mandare un passante di porta in porta.
 
 Nel patto c'erano anche degli ebrei, quelli legati ai clan arabi dell'oasi. Le tre tribù ebraiche più grandi per nome non ci sono.
 
@@ -54,7 +54,7 @@ Delle tre grandi tribù ebraiche, a Medina ne restava una. Maometto aveva caccia
 
 Nel 627 i Meccani e i loro alleati assediarono Medina, poi se ne andarono. Allora Maometto assediò la terza tribù, i Qurayza. L'accusa era di essersi intesi con gli assedianti. Lo dicono i vincitori, e altre voci non ci sono.
 
-Dopo circa venticinque giorni i Qurayza si arresero. Gli Aws erano loro alleati da prima che Maometto arrivasse, e gli chiesero clemenza. Lui domandò se accettavano che a giudicare fosse uno di loro. Dissero di sì. Scelse Sa'd ibn Mu'adh, che nell'assedio di Medina era stato ferito. Lo portarono su un asino, e lungo la strada i suoi gli chiedevano di essere buono con loro.
+Dopo circa venticinque giorni i Qurayza si arresero. Gli Aws erano loro alleati da prima che Maometto arrivasse, e gli chiesero clemenza. Lui domandò se accettavano che a giudicare fosse un uomo degli Aws. Dissero di sì. Scelse Sa'd ibn Mu'adh, che nell'assedio di Medina era stato ferito. Lo portarono su un asino, e lungo la strada i suoi gli chiedevano di essere buono con loro.
 
 Sa'd decise che gli uomini fossero uccisi, e le donne e i bambini fatti schiavi. Maometto disse che era il giudizio di Dio, e lo fece eseguire. Gli uomini uccisi furono centinaia, da quattrocento a novecento secondo i racconti.[^2] Le donne e i bambini furono ridotti in schiavitù.
 
@@ -88,7 +88,7 @@ Omar andò da Maometto. Non sei davvero il messaggero di Dio? E allora perché d
 
 La tregua era conclusa. Maometto disse ai suoi di sacrificare gli animali e di radersi il capo, che è il modo di chiudere il rito. Nessuno si alzò. Lo disse una seconda volta, poi una terza.
 
-Entrò turbato da Umm Salama, sua moglie. Esci, gli disse lei, non dire una parola a nessuno, sacrifica il tuo animale e chiama il tuo barbiere. Lui uscì, non parlò con nessuno, sacrificò il suo animale e si fece radere. Allora si alzarono tutti.
+Andò da Umm Salama, sua moglie, e le raccontò che cosa era successo. Esci, gli disse lei, non dire una parola a nessuno, sacrifica il tuo animale e chiama il tuo barbiere. Lui uscì, non parlò con nessuno, sacrificò il suo animale e si fece radere. Allora si alzarono tutti.
 
 Tornarono a Medina con un foglio in cui il loro profeta era soltanto il figlio di suo padre. Per averlo, però, la Mecca aveva dovuto mandare qualcuno a trattare, e trattare da pari con un uomo che una volta, per rientrare a casa, aveva dovuto farsi prestare un garante.
 
@@ -114,9 +114,9 @@ Morì a Medina nel giugno del 632. Lo racconta Aisha, la più giovane delle sue 
 
 Il corpo non era ancora sepolto. Mentre Ali, che era suo cugino e suo genero, se ne occupava con la famiglia, gli uomini di Medina si erano già riuniti sotto una tettoia, e avevano una proposta per quelli venuti dalla Mecca: un capo per noi e uno per voi. Abu Bakr e Omar corsero là. Si discusse, e ne uscì un capo solo, Abu Bakr. Lo dissero califfo, cioè successore. Ali non c'era. Anni dopo Omar avrebbe ammesso che era stata una cosa fatta di colpo, e che dal male che poteva venirne li aveva salvati Dio.
 
-Gli sciiti credono che Maometto avesse già scelto, e che avesse scelto Ali. I sunniti credono che non avesse scelto nessuno.
+Gli sciiti credono che Maometto avesse già scelto, e che avesse scelto Ali. I sunniti credono che non avesse scelto nessuno. Ci sono parole sue in favore di Ali che tramandano gli uni e gli altri: gli sciiti ci leggono una nomina, i sunniti una prova di amicizia.
 
-Poi si fecero vive le tribù. Molte avrebbero continuato a pregare, dicevano, ma a Medina non avrebbero più pagato quello che pagavano a Maometto. L'accordo lo avevano fatto con lui. Secondo le vecchie regole era un discorso sensato: a garantire è un uomo, e quando muore si ricomincia da capo.
+Poi si fecero vive le tribù. Molte avrebbero continuato a pregare, dicevano, ma a Medina non avrebbero più pagato il contributo dovuto alla comunità, quello che pagavano a Maometto. L'accordo lo avevano fatto con lui. Secondo le vecchie regole era un discorso sensato: a garantire è un uomo, e quando muore si ricomincia da capo.
 
 Omar, stavolta, esitava. Come si fa la guerra a chi dice che c'è un Dio solo? Abu Bakr no. «Se mi rifiuteranno anche solo una corda per legare i cammelli che consegnavano al Messaggero di Dio, li combatterò per questo».
 
@@ -142,8 +142,8 @@ Vinse il califfo della Siria. Pochi anni dopo tolse le figure dalle sue monete d
 
 [^1]: Il giro delle tre case è in al-Tabari, che scrive all'inizio del X secolo e non dice da chi l'abbia saputo.
 
-[^2]: C'è chi ha sostenuto che l'uccisione in massa sia stata inventata o molto ingrandita più tardi. La maggior parte degli storici la ritiene avvenuta, e considera incerte le cifre.
+[^2]: Il racconto viene dalla biografia di Ibn Ishaq e da chi scrisse dopo di lui. W. N. Arafat, nel 1976, ha sostenuto che l'uccisione in massa sia stata inventata o molto ingrandita più tardi; M. J. Kister, nel 1986, gli ha risposto difendendola. La maggior parte degli storici la ritiene avvenuta, e considera incerte le cifre.
 
-[^3]: Le raccolte più autorevoli dell'islam sunnita dicono che Aisha aveva sei anni al matrimonio e nove quando fu consumato. L'origine di quelle cifre è oggi discussa fra gli studiosi.
+[^3]: La morte e le parole di Abu Bakr vengono dalle raccolte di detti, prima fra tutte quella di al-Bukhari, che è del IX secolo.
 
-[^4]: La frase intera comincia con «Nel nome di Dio».
+[^4]: La frase intera comincia con «Nel nome di Dio». La moneta, battuta a Bishapur nell'anno 66, è al British Museum. Il papiro è alla Biblioteca nazionale austriaca, con la sigla PERF 558.

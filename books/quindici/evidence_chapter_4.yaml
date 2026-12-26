@@ -2192,3 +2192,21 @@
   - H5
   challenges_hypotheses: []
   verification_status: verificato
+
+- claim_id: C65
+  claim: Una delle sure che la cronologia di Rodwell mette fra le più antiche della Mecca (107, quattordicesima nel suo ordine) rimprovera chi tratta il giudizio come una menzogna, scaccia l'orfano, non spinge gli altri a dare da mangiare al povero e rifiuta un aiuto a chi ne ha bisogno. Il giorno del rendiconto torna in altre sure dello stesso periodo.
+  claim_type: citazione
+  sources:
+  - ref: J. M. Rodwell (trad.) e D. S. Margoliouth (intr.), The Koran, J. M. Dent / E. P. Dutton, Londra-New York, 1909 (Project Gutenberg 2800)
+    type: primaria
+    temporal_proximity: testo attribuito agli anni della Mecca, prima del 622; traduzione del XIX secolo
+    independence: testo coranico, indipendente dalla biografia
+    locator: 'Sura CVII, "Religion" [XIV.], Mecca, 7 versetti: «He it is who trusteth away the orphan, And stirreth not others up to feed the poor»; «the day of reckoning» nelle sure della Mecca'
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: che cosa diceva la predica, oltre al Dio unico
+  limitations: L'ordine cronologico delle sure è una ricostruzione degli studiosi. Letta la traduzione di Rodwell, non l'originale.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
