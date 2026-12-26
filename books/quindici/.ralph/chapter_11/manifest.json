@@ -140,9 +140,58 @@
       "status": "ok",
       "summary": "BOOK LIGHT BLOCKING (2 unjustified repetitions)",
       "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-26T06:08:03+0100",
+      "phase": "insert",
+      "status": "ok",
+      "summary": "INSERTION DONE (3 exact edits; 5029 -> 5021 words in the text)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T06:17:37+0100",
+      "phase": "adversarial",
+      "status": "ok",
+      "summary": "ADVERSARIAL PASS (0 blocking, 4 advisory, 0 claims invalidated, 6 sources inaccessible)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T06:19:45+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 2 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 0, cut 0, regressed 0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T06:21:44+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=10.0/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T06:24:02+0100",
+      "phase": "reviewer_verify",
+      "status": "ok",
+      "summary": "REVIEWER VERIFY PASS 10/11 criteria met; for the last pass: controfattuale",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T06:33:07+0100",
+      "phase": "book_light",
+      "status": "ok",
+      "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T06:35:48+0100",
+      "phase": "reader",
+      "status": "ok",
+      "summary": "READER BLOCKING (overall 8/10; 1 alta, 8 media, 3 bassa; read by GPT 6.2 Sol)",
+      "verdict": "BLOCKING"
     }
   ],
-  "inserted_spec": "f3c0ad26237b0b49d6701a3e12b5299c007a37ccfca701ae41a92d381d3a3afe",
+  "inserted_spec": "8e5872a4000e35ee556d78ba4b3eb333ccf8d019e44b576a1f81063d4e81f519",
   "ledger_additions": {
     "at": "2026-12-25T18:46:39+0100",
     "base": "7ad46a80cbf7828a8ed09f608de7b794ffac17a0496767e52200bc11cf7f4f10",
@@ -163,35 +212,39 @@
       "at": "2026-12-26T05:18:36+0100",
       "by": "inserted",
       "sha": "a6981f9b120a701969d6d8c56772908839d6839a995e8a79f12588910e06c837"
+    },
+    {
+      "at": "2026-12-26T06:08:03+0100",
+      "by": "inserted",
+      "sha": "3dcfe1104fa16549a63e9df387d11aad77d7f4ac90a260e2a2b331937719ad24"
     }
   ],
   "phases": {
     "adversarial": {
-      "at": "2026-12-26T05:29:03+0100",
+      "at": "2026-12-26T06:17:37+0100",
       "details": {
-        "advisory": 3,
+        "advisory": 4,
         "blocking": 0,
         "findings": [],
         "inaccessible_sources": [
-          "C51: The Spectator, 27 June 1863, page not returned, so not verified",
-          "C138: German text of Das Kapital not reached; only the 1852 letter was verified",
-          "C116: Pravda of 12 March 1931 read only through Trotsky",
-          "C57: the original opinion of the Russian censors read only through Harker",
-          "C168: Peng Pai's report read only through Marks",
-          "C109, C111: the original demographic studies were not opened, only the papers that cite them",
-          "C37: the Freyberger letter itself was not opened, only Andersen's study"
+          "C107: Lewin, disponibile solo in prestito, il 95 per cento non verificato",
+          "C108: Lewin e testo del decreto del 30 luglio 1930 non aperti, non verificato",
+          "C138: testi tedeschi del 1852 e del 1867 non scaricati, non verificato",
+          "C17: McLellan non raggiunto, tiratura e quattro anni non verificati",
+          "C33: McLellan e memorie di Jenny Marx non aperti, non verificato",
+          "C42: McLellan non raggiunto, le due sterline non verificate"
         ],
         "invalidated": [],
-        "summary": "ADVERSARIAL PASS (0 blocking, 3 advisory, 0 claims invalidated, 7 sources inaccessible)"
+        "summary": "ADVERSARIAL PASS (0 blocking, 4 advisory, 0 claims invalidated, 6 sources inaccessible)"
       },
       "inputs": {
-        "chapter": "a6981f9b120a701969d6d8c56772908839d6839a995e8a79f12588910e06c837",
+        "chapter": "3dcfe1104fa16549a63e9df387d11aad77d7f4ac90a260e2a2b331937719ad24",
         "dossier": "d0fe2942c280b98ac14b78d1b39192474c251d1f32b81ebb5e13a0d2f4904934",
         "evidence": "ad2c266c89bc5c662923a478a7115d45fdb8dc857568f5b35d72c20b4a59be25",
         "validata": "9111d843afc1def335ccbb63ec4f675e0d2caaffe35e3f32e0bfeb620215e538"
       },
       "outputs": {
-        "adversarial": "a23fcdbbe318fc3ea3567f8aaf0512a2a905135a99632490e2c1d3da85759e57"
+        "adversarial": "96ca638b544b9d2156aee91cfc80ae598a03c46276915b99b1b8ab6b0e6778e2"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -226,36 +279,23 @@
       "verdict": "DONE"
     },
     "book_light": {
-      "at": "2026-12-26T05:49:05+0100",
+      "at": "2026-12-26T06:33:07+0100",
       "details": {
-        "summary": "BOOK LIGHT BLOCKING (2 unjustified repetitions)",
-        "unjustified": [
-          {
-            "justification": "Il nome o la parola che manca da un documento, in fondo al paragrafo: «La parola stampare non c'è.» (6); «Il nome di Leibniz non c'era più.» e «Nel libro il suo nome non c'era.» (8); qui «Il nome di Marx, in quelle pagine, non c'è.» Non giustificata nelle parole, giustificata nel fatto. Che Marx non sia nominato conta, perché nel paragrafo dopo il suo «punto di vista» compare (C174). La formula però è esclusa dalla struttura validata di questo capitolo, «la parola che manca da un documento», e la voce 11 del registro mette «non c'era» fra quelle da non riprendere. Una frase così ha già fermato il 10. Nel capitolo ce ne sono già due simili, il padre sull'atto e la riga sulla rivoluzione. Correzione: «Nel rapporto Mao non nominò mai Marx. Fece un conto: […]», così il paragrafo finisce sul conto. (Anche con: 8.)",
-            "justified": false,
-            "kind": "device",
-            "other_chapter": "6"
-          },
-          {
-            "justification": "Il silenzio con l'argomento in testa, in fondo al paragrafo: «Di Józefów, in aula, non si parlò.» e «Degli ebrei non aveva detto una parola.» (14); «Di rami della tribù, quella volta, non si parlò.» (4); «Del disinfettante non fece parola.» (12); qui «Dei morti, in quel discorso, non parlò.» Non giustificata. La voce 14 del registro dice «Non se ne aggiungano», la 15 «è consumato. Non torni.», e una frase con la stessa forma ha fermato il 15. Con il 14 coincide anche il caso: un capo tiene un discorso, e il narratore dice di chi non ha parlato. Il testo non vuole confronti fra regimi, e la cadenza ne suggerisce uno. Il fatto è provato e serve: il discorso è stato riletto apposta (controllo delle regressioni, P71). Correzione: «[…] parlò della campagna dell'acciaio e delle comuni popolari, ma non della carestia, che era già cominciata, e aggiunse […]», così il paragrafo finisce su «Poi attaccò chi lo aveva criticato.» (Anche con: 4, 12 e 15.)",
-            "justified": false,
-            "kind": "device",
-            "other_chapter": "14"
-          }
-        ]
+        "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+        "unjustified": []
       },
       "inputs": {
-        "chapter": "a6981f9b120a701969d6d8c56772908839d6839a995e8a79f12588910e06c837"
+        "chapter": "3dcfe1104fa16549a63e9df387d11aad77d7f4ac90a260e2a2b331937719ad24"
       },
       "outputs": {
-        "book_note": "0f43083821e4d4d0c8811ea854c08e053deafa175174cf4d7527c236c7bc94a4",
-        "ledger_entry": "2aae7a257b993c0270ac07cf377200fb465f195d66e3afd916c1147700f1537e"
+        "book_note": "c774a5b44ed4f4f6a0e4c8345a6eaa20c4fac9b0605ee9ce253871731fa92e9c",
+        "ledger_entry": "0c65d4806d40c557f003b233f97140141dd66b97245869ea6a24b52203386b37"
       },
       "status": "ok",
-      "verdict": "BLOCKING"
+      "verdict": "PASS"
     },
     "editor": {
-      "at": "2026-12-26T05:36:22+0100",
+      "at": "2026-12-26T06:21:44+0100",
       "details": {
         "gates": {
           "fabricated_quotes": 0,
@@ -271,8 +311,8 @@
         "summary": "EDITOR PASS score=10.0/10 gates=0"
       },
       "inputs": {
-        "adversarial": "a23fcdbbe318fc3ea3567f8aaf0512a2a905135a99632490e2c1d3da85759e57",
-        "chapter": "a6981f9b120a701969d6d8c56772908839d6839a995e8a79f12588910e06c837",
+        "adversarial": "96ca638b544b9d2156aee91cfc80ae598a03c46276915b99b1b8ab6b0e6778e2",
+        "chapter": "3dcfe1104fa16549a63e9df387d11aad77d7f4ac90a260e2a2b331937719ad24",
         "dossier": "d0fe2942c280b98ac14b78d1b39192474c251d1f32b81ebb5e13a0d2f4904934",
         "evidence": "ad2c266c89bc5c662923a478a7115d45fdb8dc857568f5b35d72c20b4a59be25",
         "validata": "9111d843afc1def335ccbb63ec4f675e0d2caaffe35e3f32e0bfeb620215e538"
@@ -282,12 +322,12 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-26T05:18:36+0100",
+      "at": "2026-12-26T06:08:03+0100",
       "details": {
         "mode": "insert",
-        "summary": "INSERTION DONE (2 exact edits; 4191 -> 5029 words in the text)",
-        "words_after": 5029,
-        "words_before": 4191
+        "summary": "INSERTION DONE (3 exact edits; 5029 -> 5021 words in the text)",
+        "words_after": 5021,
+        "words_before": 5029
       },
       "inputs": {
         "dossier": "d0fe2942c280b98ac14b78d1b39192474c251d1f32b81ebb5e13a0d2f4904934",
@@ -296,47 +336,44 @@
         "validata": "9111d843afc1def335ccbb63ec4f675e0d2caaffe35e3f32e0bfeb620215e538"
       },
       "outputs": {
-        "chapter": "a6981f9b120a701969d6d8c56772908839d6839a995e8a79f12588910e06c837"
+        "chapter": "3dcfe1104fa16549a63e9df387d11aad77d7f4ac90a260e2a2b331937719ad24"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "editorial_check": {
-      "at": "2026-12-26T05:32:35+0100",
+      "at": "2026-12-26T06:19:45+0100",
       "details": {
-        "advisory": 3,
+        "advisory": 2,
         "blocking": 0,
         "findings": [],
-        "inaccessible_sources": [
-          "C168: rapporto di Peng Pai, letto solo attraverso Marks",
-          "C171, C172, C173: edizioni a stampa del rapporto di Mao, lette solo in trascrizioni in rete"
-        ],
+        "inaccessible_sources": [],
         "invalidated": [],
         "locked_findings": {},
-        "summary": "EDITORIAL CHECK PASS (0 blocking, 3 advisory, 0 claims invalidated, 2 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
+        "summary": "EDITORIAL CHECK PASS (0 blocking, 2 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
       },
       "inputs": {
-        "approved_text": "4a1cb4d73378a4aaf783c60e4eb084459c74f6f0bf5ada51ba6fc0ef72674665",
-        "chapter": "a6981f9b120a701969d6d8c56772908839d6839a995e8a79f12588910e06c837",
+        "approved_text": "a6981f9b120a701969d6d8c56772908839d6839a995e8a79f12588910e06c837",
+        "chapter": "3dcfe1104fa16549a63e9df387d11aad77d7f4ac90a260e2a2b331937719ad24",
         "dossier": "d0fe2942c280b98ac14b78d1b39192474c251d1f32b81ebb5e13a0d2f4904934",
         "evidence": "ad2c266c89bc5c662923a478a7115d45fdb8dc857568f5b35d72c20b4a59be25",
-        "locked_findings": "0decaccd59e2f48c2976eab4e4ff3049eba25fe3e9b8aac2784a208dc78f65c9",
+        "locked_findings": "d9ae64925e07c9d106f96f286a2b88f6227de38180fecda8366aae7cdef5eada",
         "validata": "9111d843afc1def335ccbb63ec4f675e0d2caaffe35e3f32e0bfeb620215e538"
       },
       "outputs": {
-        "editorial_check": "dc4e6eb9f23c6e9250647c996b1fac409c2149c4464b427734a9adec12a866c9"
+        "editorial_check": "07174fa836aae8bf29daa9251980fe72dc2b88b568031e08bfba07f0f182325f"
       },
       "status": "ok",
       "verdict": "PASS"
     },
     "reader": {
-      "at": "2026-12-25T19:26:06+0100",
+      "at": "2026-12-26T06:35:48+0100",
       "details": {
-        "blocking": 8,
+        "blocking": 9,
         "gravity": {
           "alta": 1,
-          "bassa": 2,
-          "media": 7
+          "bassa": 3,
+          "media": 8
         },
         "invalidated": [],
         "scores": {
@@ -350,13 +387,13 @@
           "struttura": 7.0,
           "voce": 9.0
         },
-        "summary": "READER BLOCKING (overall 8/10; 1 alta, 7 media, 2 bassa; read by GPT 6.2 Sol)"
+        "summary": "READER BLOCKING (overall 8/10; 1 alta, 8 media, 3 bassa; read by GPT 6.2 Sol)"
       },
       "inputs": {
-        "chapter": "16799f1bd966dcd128cddfaa8c0dab1d9ede9e849deb3075c9be5974229881f9"
+        "chapter": "3dcfe1104fa16549a63e9df387d11aad77d7f4ac90a260e2a2b331937719ad24"
       },
       "outputs": {
-        "reader_check": "17a9c2ce92210b18f54a87e8f1e096f5f0491b58550d3834ca2257934dbcc4ba"
+        "reader_check": "cd4512d73313f961068b60d9ce9321e14fe76c40c0f2a67e72b848bd343db1a9"
       },
       "status": "ok",
       "verdict": "BLOCKING"
@@ -420,7 +457,7 @@
       "verdict": "DONE"
     },
     "reviewer_verify": {
-      "at": "2026-12-26T05:38:23+0100",
+      "at": "2026-12-26T06:24:02+0100",
       "details": {
         "changed": false,
         "criteria": {
@@ -428,7 +465,7 @@
           "arco": "soddisfatto",
           "concetti": "soddisfatto",
           "contratto": "soddisfatto",
-          "controfattuale": "soddisfatto",
+          "controfattuale": "in_parte",
           "fatti": "soddisfatto",
           "identita": "soddisfatto",
           "ironia": "soddisfatto",
@@ -436,15 +473,15 @@
           "progresso": "soddisfatto",
           "protagonista": "soddisfatto"
         },
-        "summary": "REVIEWER VERIFY PASS 11/11 criteria met"
+        "summary": "REVIEWER VERIFY PASS 10/11 criteria met; for the last pass: controfattuale"
       },
       "inputs": {
-        "chapter": "a6981f9b120a701969d6d8c56772908839d6839a995e8a79f12588910e06c837",
+        "chapter": "3dcfe1104fa16549a63e9df387d11aad77d7f4ac90a260e2a2b331937719ad24",
         "evidence": "ad2c266c89bc5c662923a478a7115d45fdb8dc857568f5b35d72c20b4a59be25",
         "validata": "9111d843afc1def335ccbb63ec4f675e0d2caaffe35e3f32e0bfeb620215e538"
       },
       "outputs": {
-        "review_verify": "0b11d768aa929c30059bb2527a9011c31891bc5203375bb5bcf44174f0422ef6"
+        "review_verify": "4a0de45b515300bd33b9ec1797b5a07dadd09ba74adf068c3a547755da926055"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -484,16 +521,19 @@
   "produced": {
     "adversarial": [
       "6cd7b16cd0bb510476ddacb77e94e4fa639a951fe4a7a9c28b2f77c1ae310bb0",
-      "a23fcdbbe318fc3ea3567f8aaf0512a2a905135a99632490e2c1d3da85759e57"
+      "a23fcdbbe318fc3ea3567f8aaf0512a2a905135a99632490e2c1d3da85759e57",
+      "96ca638b544b9d2156aee91cfc80ae598a03c46276915b99b1b8ab6b0e6778e2"
     ],
     "book_note": [
       "0a3871b59afe67be90309cf90a4b889952682adfb7211dc07ba760bbea0b7d5d",
-      "0f43083821e4d4d0c8811ea854c08e053deafa175174cf4d7527c236c7bc94a4"
+      "0f43083821e4d4d0c8811ea854c08e053deafa175174cf4d7527c236c7bc94a4",
+      "c774a5b44ed4f4f6a0e4c8345a6eaa20c4fac9b0605ee9ce253871731fa92e9c"
     ],
     "chapter": [
       "16799f1bd966dcd128cddfaa8c0dab1d9ede9e849deb3075c9be5974229881f9",
       "4a1cb4d73378a4aaf783c60e4eb084459c74f6f0bf5ada51ba6fc0ef72674665",
-      "a6981f9b120a701969d6d8c56772908839d6839a995e8a79f12588910e06c837"
+      "a6981f9b120a701969d6d8c56772908839d6839a995e8a79f12588910e06c837",
+      "3dcfe1104fa16549a63e9df387d11aad77d7f4ac90a260e2a2b331937719ad24"
     ],
     "dossier": [
       "d0fe2942c280b98ac14b78d1b39192474c251d1f32b81ebb5e13a0d2f4904934"
@@ -503,7 +543,8 @@
     ],
     "editorial_check": [
       "e61d1d0e37ef1698e48904cdac1c338f1cef5834f30ccf0d3bcdee883f51cc77",
-      "dc4e6eb9f23c6e9250647c996b1fac409c2149c4464b427734a9adec12a866c9"
+      "dc4e6eb9f23c6e9250647c996b1fac409c2149c4464b427734a9adec12a866c9",
+      "07174fa836aae8bf29daa9251980fe72dc2b88b568031e08bfba07f0f182325f"
     ],
     "evidence": [
       "7ad46a80cbf7828a8ed09f608de7b794ffac17a0496767e52200bc11cf7f4f10",
@@ -512,17 +553,20 @@
     ],
     "ledger_entry": [
       "5769ae3af341b55bb8ed4eb72043b74d05a6d6a0eb925ff156470553e9f3b155",
-      "2aae7a257b993c0270ac07cf377200fb465f195d66e3afd916c1147700f1537e"
+      "2aae7a257b993c0270ac07cf377200fb465f195d66e3afd916c1147700f1537e",
+      "0c65d4806d40c557f003b233f97140141dd66b97245869ea6a24b52203386b37"
     ],
     "reader_check": [
-      "17a9c2ce92210b18f54a87e8f1e096f5f0491b58550d3834ca2257934dbcc4ba"
+      "17a9c2ce92210b18f54a87e8f1e096f5f0491b58550d3834ca2257934dbcc4ba",
+      "cd4512d73313f961068b60d9ce9321e14fe76c40c0f2a67e72b848bd343db1a9"
     ],
     "reader_score": [
       "86806720fd8349635f4c9aa61eceaf08aa7cf5b544b9e086c7934f097da6211f"
     ],
     "review_verify": [
       "615464d2b651e016ab13449da0e2c39a62a5c31038689bcce6c73706c43dbf64",
-      "0b11d768aa929c30059bb2527a9011c31891bc5203375bb5bcf44174f0422ef6"
+      "0b11d768aa929c30059bb2527a9011c31891bc5203375bb5bcf44174f0422ef6",
+      "4a0de45b515300bd33b9ec1797b5a07dadd09ba74adf068c3a547755da926055"
     ],
     "struttura": [
       "fbe0219caf73e194bf4129fb73688c961d32a55826d6e8bfb89c970cf3790109"

@@ -2556,7 +2556,8 @@ run_passages() {
     [[ "$(sha256sum "$EVIDENCE" 2>/dev/null)" == "$ledger" ]] || { err "${step} changed ${EVIDENCE##*/}: restore it."; exit 1; }
     file_exists "${PASSAGES_DIR}/claims.yaml" || continue
     st validate-evidence "${PASSAGES_DIR}/claims.yaml" || { err "claims.yaml is not in the format of the ledger."; exit 1; }
-    twice=$(grep -hoE 'claim_id: *C[0-9]+' "$EVIDENCE" "${PASSAGES_DIR}/claims.yaml" 2>/dev/null | sort | uniq -d | tr '\n' ' ') || true
+    # An entry the ledger holds word for word is no clash: the passage went in with it, and this round rewords the passage.
+    twice=$(st claim-clashes "$EVIDENCE" "${PASSAGES_DIR}/claims.yaml") || { err "claims.yaml could not be compared with the ledger."; exit 1; }
     [[ -z "$twice" ]] || { err "claims.yaml takes ids the ledger already has: ${twice}"; exit 1; }
   done
   $DRY_RUN && return 0

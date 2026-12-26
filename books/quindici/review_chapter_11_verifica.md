@@ -1,37 +1,41 @@
 # Marx. Il critico e i suoi eredi — Verifica
 
-La spia conta persino i cucchiai. A me, quando esce, interessa ormai l'unica cosa che non ha guardato. È un bel credito da aprire a un libro di economia. Il capitolo lo riscuote due volte, quando finalmente ci fa leggere il libro e quando ci sorprende a cercare, in una lettera privata, la sorte dei villaggi russi.
+**PASS.** La spia potrebbe riconsegnarci la stanza di Soho cucchiaio per cucchiaio. Del libro non sa dirci nulla. Alla fine abbiamo pagato per avere tutte le carte, e tocca ancora trovare chi le legga. In mezzo, la volta che una donna ha chiesto a Marx che cosa intendesse, lui ha risposto. È la sorte di quella risposta che mi porterei via.
 
 ## Criteri
 
-| Criterio | Giudizio | Riscontro |
-|---|---|---|
-| identita | soddisfatto | «Adesso bastava leggerla.» Un uomo continua a correggere le sue carte mentre chi ha fretta di dargli ragione ha già deciso che cosa dicono. |
-| apertura | soddisfatto | «Il signore pensò ai propri pantaloni e si accomodò.» Prima vedo la cucina dei bambini, poi scopro per chi lavora l'ospite. Nello stesso capoverso ho già casa, città ed epoca. |
-| protagonista | soddisfatto | «Io non sono uno di questi uomini importanti.» A Lassalle confida il dolore per Edgar. È proprio Lassalle l'uomo che insulterà per lettera. Ricordarmi il destinatario basta a farmi sentire il colpo. |
-| arco | soddisfatto | «quella mano la leggeva ormai soltanto lui» porta dalle cure di Jenny al mestiere degli eredi. Dopo le fucilazioni, lo stacco lascia passare il silenzio. Ad Amsterdam «convennero che non sarebbero stati loro». Per una volta il custode delle carte può permettersi di dire di no. |
-| ironia | soddisfatto | «Come recensione era feroce» fa capire il criterio del censore. «Altri, in quei casi, lasciano detto dove sono i soldi» fa conoscere Lenin in una riga. Davanti a Rubin la voce cambia e resta con lui. |
-| contratto | soddisfatto | «A novembre Leske avrà controllato la posta.» Il futuro anteriore fa sorridere e dice quanto sappiamo della mattina dell'editore. «Raccontava anche» consegna a Engels la battuta sul marxista (C10, C93). |
-| fatti | soddisfatto | «La riga sulla rivoluzione non c'era.» Abbozzi, risposta e prefazione restano distinti (C65–C72). «In Lenin sì, già dal 1906» restituisce a Lenin la formula sui limiti di legge (C149–C150). A Lushan «la responsabilità principale era sua» riguarda le scelte politiche di Mao, senza attribuirgli un bilancio dei morti (C181–C183). |
-| concetti | soddisfatto | «A mezzogiorno ha reso la sua paga» rende visibile la differenza fra comprare la capacità di lavorare e incassare il frutto di una giornata. Quando arriva Mary Anne Walkley so già perché contare le ore. |
-| controfattuale | soddisfatto | «Un partito di operai, dunque, probabilmente si faceva anche senza di lui». Come previsto dal piano, le letture dei deputati offrono un caso concreto (C98). Quel «più o meno» lascia spazio anche ai rapporti coi sindacati londinesi (C100). Sulla Russia l'«io non lo so» ferma l'inferenza al punto giusto. |
-| progresso | soddisfatto | Rispetto ad approved_text.md, «Quando l'autore era Marx, importava» dà una svolta alla battuta sul decreto. In Cina «Le parole sono arrivate dopo» riapre la questione di chi corregge chi. I due innesti reggono il passo. Identica la chiusa, con la sua lunga frase da verbale. |
-| note | soddisfatto | «conosciuta solo in una copia a macchina» dà a chi la cerca la misura della prova su Frederick (C36–C37). La storia della famiglia può proseguire. |
+- **identita — soddisfatto.** «Delle carte sul tavolo, che cosa ci fosse scritto, l'agente non dice.» Marx continua a rifare il libro mentre gli eredi hanno già bisogno di sapere che cosa dice.
+- **apertura — soddisfatto.** «Il signore pensò ai propri pantaloni e si accomodò.» Prima temo per i pantaloni, poi scopro per conto di chi il signore è venuto. Alla fine del capoverso ho anche nome, quartiere ed epoca.
+- **protagonista — soddisfatto.** «Io non sono uno di questi uomini importanti.» A Lassalle può dire quanto gli manca Edgar. È proprio Lassalle che più avanti insulterà per lettera. Riconosco l'uomo in tutti e due i momenti.
+- **arco — soddisfatto.** «La riga sulla rivoluzione non c'era.» Qui per la prima volta m'importa sapere quale foglio sia uscito di casa. Dopo la busta estorta a Rubin, il verbale di Amsterdam riporta la lettura delle carte fra le occupazioni facoltative. Il freddo della chiusa è tutto in «non sarebbero stati loro».
+- **ironia — soddisfatto.** «Per un giorno o due non serve neanche a chi la riceve» fa durare l'attesa della seconda metà della banconota. «Altri, in quei casi, lasciano detto dove sono i soldi» misura l'affetto di Lenin per le citazioni. Fra le due battute c'è spazio per il dolore, senza battuta di congedo.
+- **contratto — soddisfatto.** «A novembre Leske avrà controllato la posta» si sente come una congettura. «Pare che abbia osservato un censore» basta per C57. Di «Quel che è certo è che io non sono marxista» sappiamo subito chi ce l'ha raccontato (C93).
+- **fatti — soddisfatto.** «In Marx quelle parole non risultano. In Lenin sì, già dal 1906» distingue la formula di Gotha dalla definizione di Lenin (C79, C149–C150). «La terra dei villaggi […] può essere il punto di partenza» conserva la condizione del 1882 e la distingue dalla risposta privata (C68–C72). A Lushan «la responsabilità principale era sua» resta riferita alle campagne di cui Mao parla nel [discorso del 23 luglio](https://www.marxists.org/reference/archive/mao/selected-works/volume-8/mswv8_34.htm) (C181–C182).
+- **concetti — soddisfatto.** «A mezzogiorno ha reso la sua paga» dà al lettore un orologio. Quando arriva Mary Anne Walkley sa già perché contare le ore (C49–C53).
+- **controfattuale — in_parte.** «Probabilmente si faceva anche senza di lui» e «io non lo so» rispettano i due diversi gradi di fiducia previsti dalla struttura. Sull'Inghilterra il narratore fa anche un passo dal possibile all'accaduto. Vedi V11-01.
+- **progresso — soddisfatto.** Rispetto ad `approved_text.md`, «il capo dei bolscevichi, Lenin» scioglie il rinvio incerto dopo «borghesi» e «proletari». A Lushan «ma non della carestia» avvicina la precisazione all'oggetto dell'ammissione. La chiusa conserva il passo da verbale, diverso sia dal ritorno al cane di Confucio sia dalla corsa della cometa di Newton.
+- **note — soddisfatto.** «Molti pensano che fosse Marx, e nessuno ha potuto provarlo.» La frase regge da sola. L'unica nota lascia a chi vuole la storia della copia a macchina (C36–C37).
 
 ## Proposte per l'autore
 
-### V11-01 · P57 · COPY · P2
+### V11-01 · COUNTERFACTUAL · P2
 
-- **Testo** «il loro capo, Lenin»
-- **Proposta** «il capo dei bolscevichi, Lenin»
-- **Prova e certezza** In P56 fra «bolscevichi» e «loro» passano «borghesi» e «proletari». La distanza è certa, l'inciampo possibile. C146 identifica il mittente del biglietto.
-- **Effetto e costo** Per un attimo ho letto Lenin come capo dei proletari di Gramsci. Ripetere «bolscevichi» mi risparmia il viaggio a ritroso nella citazione. Si rallenta appena la frase e si risente il nome del partito a breve distanza.
-- **Esito** Aperto.
+**Dove** — «I geroglifici», ultimo capoverso, riga 101.
 
-## Per l'autore
+**Testo** — «Un partito di operai, dunque, probabilmente si faceva anche senza di lui, e in Inghilterra più o meno si fece.»
 
-Nessuna scelta di poetica in sospeso. V11-01 resta al vaglio del Writer.
+**Proposta** — «Un partito di operai, dunque, probabilmente si faceva anche senza di lui.»
+
+**Prova e ragione** — C98 documenta due menzioni nelle risposte sulle letture. C100 documenta un rapporto concreto fra l'Internazionale e i sindacati londinesi. Alta certezza sul diverso oggetto delle due prove, media sull'effetto della frase. Anche con «più o meno», al lettore può restare che sappiamo quanto poco Marx abbia contato nella nascita del partito. Il primo mezzo periodo basta a far sentire la possibilità, e lascia subito la parola al narratore sulla Russia.
+
+**Costo** — Si perde la scrollata di spalle di «più o meno si fece».
+
+**Esito** — Aperto al Writer.
+
+## Resta all'autore
+
+Se resta aperta V11-01, la scelta è quanto far sentire la sicurezza del narratore sul caso inglese in quel «più o meno». Nessun altro punto in sospeso.
 
 ## Verdetto
 
-**PASS**. Il capitolo può proseguire così com'è.
+**PASS** — Nessun P0 o P1. Il capitolo può proseguire così com'è.

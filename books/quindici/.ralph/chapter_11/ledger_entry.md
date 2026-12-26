@@ -2,12 +2,12 @@
 
 ## Capitolo 11 — Marx. Il critico e i suoi eredi
 
-> Questa voce descrive il testo del 26 dicembre 2026, 5.029 parole, con i nove paragrafi su Lenin e Mao (REG-98), e sostituisce quella del 25 dicembre. Le voci 1, 2, 3, 4, 5, 6, 8, 9, 10 e 13 presentano ancora questo capitolo come da scrivere. I punti segnati con [§] citano due frasi per cui il passaggio leggero ha chiesto un'altra forma: se cambiano, vanno aggiornati.
+> Questa voce descrive il testo del 26 dicembre 2026, 5.021 parole, con i nove paragrafi su Lenin e Mao (REG-98) e le tre frasi che la redazione vi ha corretto (REG-100, delegata). Sostituisce quella del 25 dicembre. Le voci 1, 2, 3, 4, 5, 6, 8, 9, 10 e 13 presentano ancora questo capitolo come da scrivere.
 
 - **Architettura usata:**
   - **Che cosa c'è scritto, lì?** Un uomo promette per decenni un libro che non finisce. Chi ne ha bisogno comincia a parlare in suo nome senza aspettare di leggerlo. Quando le carte trovano finalmente chi le vuole leggere tutte, leggerle costa la vita.
   - **Che cosa resta di `BOOK_ARCHITECTURE.md`.** La funzione, prima lui e poi gli eredi, è confermata. «Il padre che non riconobbe i figli» è caduto (REG-90, delegata alla redazione). Lenin e Mao, che quella decisione lasciava fuori, adesso ci sono (REG-98).
-  - **La forma.** «La sedia intera», «Quasi finito», «Il cappotto», «Un tutto artistico», «Questione di vita o di morte», «I geroglifici», «Nessuno se ne ricordava», «I villaggi», «La busta». Una nota (`./ralph.sh 11 lint`), 71 paragrafi. È il capitolo più lungo del libro. La sezione più lunga è la settima, 830 parole; la più corta è la prima, 321. Nell'ultima c'è uno stacco con tre asterischi.
+  - **La forma.** «La sedia intera», «Quasi finito», «Il cappotto», «Un tutto artistico», «Questione di vita o di morte», «I geroglifici», «Nessuno se ne ricordava», «I villaggi», «La busta». Una nota (`./ralph.sh 11 lint`), 71 paragrafi. È il capitolo più lungo del libro. La sezione più lunga è la settima, circa 830 parole; la più corta è la prima, 321. «I villaggi» ne ha 574. Nell'ultima c'è uno stacco con tre asterischi.
   - **La cosa piantata:** le carte sul tavolo, nella prima sezione. L'agente le nota e non dice che cosa ci sia scritto.
   - **Il culmine** è la risposta a Vera Zasulich, nella quinta sezione: quattro abbozzi, una pagina spedita, una riga rimasta fuori. Il punto più buio sono «I villaggi» e la prima parte della «Busta».
   - **Dopo la morte** resta il 49% del testo.
@@ -48,9 +48,10 @@
   - **le mille copie:** quattro anni in Germania, meno di due mesi in Russia;
   - **i villaggi:** la domanda di Zasulich, la risposta, la prefazione, il decreto sulla terra, la risposta del 1920, lo Hunan, i due Stati che vengono a prendere il grano.
 - **Espedienti e costruzioni usati più di una volta:**
-  - **La data in testa al paragrafo**, 24 volte su 71: il valore più alto del libro.
-  - **La chiusa di paragrafo su una negazione o un'assenza**, 25 su 71 contando ogni negazione nell'ultima frase: anche questo è il valore più alto. [§]
-  - **Il documento o la persona che tace**, undici volte. Il rapporto dell'agente, la lettera del «mystère», l'atto di nascita, il quaderno, la pagina del 1875, la lettera a Zasulich; nei paragrafi nuovi le parole che in Marx non risultano, Zasulich e Lenin, il nome di Marx nel rapporto [§], il conto sparito, il discorso di Lushan [§].
+  - **La data o l'indicazione di tempo in testa al paragrafo**, 27 volte su 71 contando le prime otto parole: il 38%, il valore più alto del libro. Con lo stesso conto il 12 è al 35%, il 14 al 34%.
+  - **La chiusa di paragrafo su una negazione o un'assenza**, 23 su 71 contando ogni negazione nell'ultima frase: il 32%, come il 6 e poco sotto il 9.
+  - **Il documento o la persona che tace**, undici volte. Il rapporto dell'agente, la lettera del «mystère», l'atto di nascita, il quaderno, la pagina del 1875, la lettera a Zasulich; nei paragrafi nuovi le parole che in Marx non risultano, Zasulich e Lenin, il nome di Marx nel rapporto, il conto sparito, il discorso di Lushan. In questi ultimi cinque, tolto quello di Zasulich e Lenin, il silenzio è detto dentro il paragrafo e non lo chiude.
+  - **Il silenzio con l'argomento in testa**, quattro volte: le carte sul tavolo, chi ha cucito il cappotto, le istituzioni nella pagina del 1875, Zasulich e Lenin.
   - **La battuta secca in fondo al paragrafo**, fitta fino al 1867 e di nuovo con Lenin: «A novembre Leske avrà controllato la posta.»; «Altri, in quei casi, lasciano detto dove sono i soldi.» Tace su Edgar, su Mary Anne Walkley, su Mao, sulle carestie e sulle fucilazioni.
   - **Il paragrafo che comincia rovesciando quello prima**, una volta: «che importa chi l'ha scritto?», poi «Quando l'autore era Marx, importava.»
   - **La lettera riassunta con la sua data**, che fa da passo a tutta la prima metà.
@@ -100,11 +101,13 @@
     - dal capitolo 9, chi paga l'impresa di un altro: Engels è il quarto, e fa molto di più;
     - dal capitolo 6, debiti e pegni: servono al *Capitale*;
     - dal capitolo 13, la moglie nel lavoro di lui: mezzo paragrafo;
-    - dal capitolo 14, «non risulta»: due volte, per dire dove finiscono le prove.
-  - **Non rispettate:** «Come [un nome], [un giudizio]», dal 9; «prendere sul serio», dal 10; la parola che manca da un documento, dal suo stesso piano [§]; il silenzio con l'argomento in testa, dal 14 e dal 15 [§].
+    - dal capitolo 9, l'uomo che si lamenta per lettera: una riga, che prepara il cappotto;
+    - dal capitolo 14, «non risulta»: due volte, per dire dove finiscono le prove;
+    - dai capitoli 14 e 15, il silenzio con l'argomento in testa: una volta sola nei paragrafi nuovi, tre in quelli di prima.
+  - **Non rispettate:** «Come [un nome], [un giudizio]», dal 9; «prendere sul serio», dal 10.
   - **Capitolo 8 (Newton), il più vicino per disegno.** Un libro che non esce, le lettere con le date, un amico che lo tira fuori. Là il risultato esiste ed è trattenuto, qui non c'è. Là un nome sparisce da un'edizione successiva, qui se ne aggiunge uno.
   - **Capitolo 2 (Aristotele), il più vicino per materia.** Il viaggio delle carte dopo la morte e chi le mette in ordine: là una sezione, qui il filo.
-  - **Capitolo 10 (Napoleone), il più vicino per la chiusa e per qualche frase.** Gente d'ufficio con le carte di un morto; «Dieci mesi dopo»; la brutta calligrafia; il nome che manca da un atto di nascita; una legge preparata da altri; le ultime disposizioni e i soldi. I due capitoli si leggono di seguito.
+  - **Capitolo 10 (Napoleone), il più vicino per la chiusa e per qualche frase.** Gente d'ufficio con le carte di un morto; «Dieci mesi dopo»; la brutta calligrafia; il nome che manca da un atto di nascita; una legge preparata da altri; le ultime disposizioni e i soldi; l'edizione corretta in cui qualcosa «non si trova», il canapè là, il conto di Mao qui. I due capitoli si leggono di seguito.
   - **Capitolo 1 (Confucio), più vicino di prima.** Gli eredi occupano metà del capitolo, e il maestro continua a dire cose dopo morto. Un governo comunista che cancella una cosa antica è anche nel 5.
   - **Capitolo 3 (Gesù):** la frase del maestro che chiuderebbe una lite, qui richiesta a lui da vivo; poi una lite vera fra chi lo legge.
   - **Capitolo 6 (Gutenberg):** chi paga, il pegno, l'attesa di uno che non viene, le carte controllate dopo la morte; la frase «La parola stampare non c'è.»
@@ -113,24 +116,28 @@
   - **Capitolo 7 (Colombo):** il testimone con il taccuino, rovesciato; la dichiarazione estorta; la gente armata che riscuote; «Avevano ragione loro.»
   - **Capitolo 5 (Gengis Khan):** un testo forse ritoccato da chi venne dopo.
   - **Capitolo 4 (Maometto):** la concessione con il limite nel controfattuale.
-  - **Capitolo 12 (Pasteur), che si legge subito dopo.** Un bambino che muore, chi era arrivato prima, un uomo che riferisce e lascia fuori qualcosa.
-  - **Capitolo 14 (Hitler).** Le carte messe via e ritrovate; i milioni di morti detti con una forchetta; un capo che parla, e il testo che dice che cosa manca dal discorso [§]. Nessun confronto fra regimi, qui né là.
-  - **Capitolo 15 (Turing).** Un agente in una casa e l'inventario di una stanza; le carte che per anni non interessano a nessuno.
+  - **Capitolo 12 (Pasteur), che si legge subito dopo.** Un bambino che muore, chi era arrivato prima, un uomo che riferisce e lascia fuori qualcosa, lo studioso che come ospite è un problema.
+  - **Capitolo 14 (Hitler).** Le carte messe via e ritrovate; i milioni di morti detti con una forchetta; un foglio che «saltò fuori» dopo anni; un capo che parla ai suoi, senza più la frase a parte su quello che ha taciuto. Nessun confronto fra regimi, qui né là.
+  - **Capitolo 15 (Turing).** Un agente in una casa e l'inventario di una stanza; le carte che per anni non interessano a nessuno; una cosa decisiva che arriva per posta; «i più felici della sua vita», detto da due testimoni diversi.
   - **La gente d'ufficio con le carte di un morto, in chiusa,** è in tre capitoli, 6, 10 e 11. Non torni.
   - **L'ultima frase su una negazione** è in tre capitoli, 1, 6 e 11. Non torni.
   - **Il lutto in fondo alla seconda sezione** è in tre capitoli, 9, 11 e 13. Non torni.
   - **Chi paga l'impresa di un altro** è in quattro capitoli, 6, 8, 9 e 11. Non torni.
   - **La concessione con il limite** nel controfattuale è in quattro capitoli, 4, 7, 11 e 13. Non torni.
   - **Un altro erede in questo capitolo** non ci sta: la seconda metà è già lunga come la prima.
-  - **Le formule che non devono tornare:** «Come [un nome], [un giudizio]», «aveva il pregio di», gli economisti che litigano, «non c'era» come frase a sé, la congettura al futuro, il silenzio con l'argomento in testa.
+  - **Le formule che non devono tornare:** «Come [un nome], [un giudizio]», «aveva il pregio di», gli economisti che litigano, «non c'era» come frase a sé, la congettura al futuro, il silenzio con l'argomento in testa, la parola o il nome che manca da un documento, l'edizione corretta in cui qualcosa «non si trova».
   - **Capitolo 0 e capitolo 16:** si può richiamare l'opera lasciata a metà, accanto a Confucio che non scrisse niente, e le parole messe in bocca a un maestro. La riunione di Amsterdam e il quaderno blu restano qui.
 - **Domande aperte:**
   - **REG-98 approva che Lenin e Mao ci siano, non le parole.** I nove paragrafi e il capitolo aspettano la lettura dell'autore.
-  - **Dal passaggio leggero** (`book_review.md`), due frasi da cambiare, in fondo al paragrafo su Peng Pai e in fondo a quello su Lushan [§]; e otto ritocchi facoltativi, da L1 a L8.
-  - **Dal controllo dei fatti** (`adversarial_review_11.md`), tre rilievi non bloccanti: A-01, a Rubin si chiedeva di confessare e non di accusare il direttore (P1); A-02, la data di Peng Pai nel partito; A-03, i deputati che risposero nel 1906 furono quarantacinque.
-  - **Dal controllo dopo l'aggiunta** (`editorial_check_11.md`): Peng Pai; «il loro capo, Lenin»; le cento sterline di Kautsky.
-  - **Dal Reviewer** (`review_chapter_11_verifica.md`), V11-01: «il capo dei bolscevichi, Lenin».
-  - **Dall'Editor:** «una parte l'aveva pure lui», che si può leggere riferito a Marx (P1); «Ci pensava Jenny»; «Bernstein imparò gratis»; i limiti del decreto del 1930; la brevità perduta dei «Villaggi».
+  - **Dal controllo dei fatti** (`adversarial_review_11.md`), quattro rilievi non bloccanti:
+    - A-01 (P1): le risposte del 1906 furono quarantacinque, non «una trentina abbondante»; va corretto anche C98;
+    - A-02 (P2): il decreto del 1930 abolì le comunità dove la collettivizzazione era arrivata;
+    - A-03 (P2): Rubin accettò di dichiarare la consegna della busta, e la deposizione stampata è di dopo;
+    - A-04 (P2): «la maggior parte di chi l'ha studiata» è più di quanto la fonte dica.
+  - **Dal controllo delle regressioni** (`editorial_check_11.md`): una fonte da aggiungere al registro delle prove per l'inizio della carestia cinese; «una parte» → «una parte della colpa».
+  - **Dal Reviewer** (`review_chapter_11_verifica.md`), V11-01: togliere «e in Inghilterra più o meno si fece». Se passa, cambia la frase del controfattuale citata qui sopra.
+  - **Dall'Editor:** le cento sterline di Kautsky, offerte e non si sa se pagate; «comunista anche lui» accanto a «Dal 1922»; «i meriti della rivoluzione». Dal suo giro precedente, su frasi che non sono cambiate: «una parte l'aveva pure lui», che si può leggere riferito a Marx; «Ci pensava Jenny»; «Bernstein imparò gratis».
+  - **Dal passaggio leggero** (`book_review.md`), dieci ritocchi facoltativi, da L1 a L10. L8 e L9 sono nei paragrafi nuovi, che la redazione può ancora cambiare (REG-100, delegata).
   - Nessuno di questi rilievi è ancora in `CORREZIONI_APERTE.md` (REG-56).
   - **Il lettore indipendente** ha dato 8 su 10 al testo di prima. I nove paragrafi nuovi non li ha letti.
 - **Storia delle revisioni:**
@@ -141,4 +148,6 @@
   - 2026-12-25, Book-level Reviewer, primo passaggio leggero: PASS, 39 somiglianze, tutte giustificate;
   - 2026-12-25, corrette le inesattezze trovate dai controlli, compresa l'ultima frase; lettore indipendente, 8 su 10;
   - 2026-12-26, nove paragrafi nuovi, cinque su Lenin e quattro su Mao (REG-98), con le loro fonti; Adversarial Reviewer PASS, tre rilievi non bloccanti; controllo delle regressioni PASS, tre note; Editor PASS; Reviewer in sola verifica PASS, 11 criteri su 11;
-  - 2026-12-26, Book-level Reviewer, secondo passaggio leggero: BLOCKING per due frasi dei paragrafi su Mao; 56 somiglianze, 54 giustificate.
+  - 2026-12-26, Book-level Reviewer, secondo passaggio leggero: BLOCKING per due frasi dei paragrafi su Mao; 56 somiglianze, 54 giustificate;
+  - 2026-12-26, tre frasi corrette nei paragrafi su Lenin e Mao (REG-100, delegata alla redazione): chi è Lenin, il nome di Marx nel rapporto di Mao, la carestia nel discorso di Lushan; Adversarial Reviewer PASS, quattro rilievi non bloccanti; controllo delle regressioni PASS, due note; Editor PASS; Reviewer in sola verifica PASS, 10 criteri su 11, «controfattuale» in parte;
+  - 2026-12-26, Book-level Reviewer, terzo passaggio leggero: PASS, 60 somiglianze, tutte giustificate.

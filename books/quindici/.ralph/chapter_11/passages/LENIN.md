@@ -1,7 +1,7 @@
 AFTER: P56
 SEAM: none
 
-Nel luglio di quell'anno il loro capo, Lenin, aveva mandato un biglietto a un compagno, Kamenev. La cosa doveva restare fra loro: se lo facevano fuori, c'era un quaderno da pubblicare. Era rimasto a Stoccolma, aveva la copertina blu, e dentro c'erano tutte le citazioni di Marx e di Engels sullo Stato. Altri, in quei casi, lasciano detto dove sono i soldi.
+Nel luglio di quell'anno il capo dei bolscevichi, Lenin, aveva mandato un biglietto a un compagno, Kamenev. La cosa doveva restare fra loro: se lo facevano fuori, c'era un quaderno da pubblicare. Era rimasto a Stoccolma, aveva la copertina blu, e dentro c'erano tutte le citazioni di Marx e di Engels sullo Stato. Altri, in quei casi, lasciano detto dove sono i soldi.
 
 Non lo fecero fuori, e dal quaderno venne un libro. C'erano gli eletti di Parigi, revocabili e pagati quanto un operaio. C'era anche, in un altro capitolo, il partito, che di tutti gli sfruttati doveva essere «maestro, guida e capo». Un eletto si revoca con un voto; con un maestro è più complicato, soprattutto per gli allievi. L'ultimo capitolo, sulle rivoluzioni russe, rimase un titolo e basta. Era capitato anche a Marx, ma Lenin aveva una scusa migliore: lo aveva «disturbato» la vigilia della rivoluzione d'ottobre. Farne una, aggiunse, era più piacevole che scriverne.
 

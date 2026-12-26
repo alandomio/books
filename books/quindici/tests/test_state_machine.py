@@ -189,7 +189,8 @@ class Pipeline(unittest.TestCase):
         self.author_text()
         self.file("author_passages_1.md").write_text("# Una versione\n")
         ledger = self.file("evidence_chapter_1.yaml").read_text()
-        self.set_scenario({"passages_sources": [{"claim": "C01"}, {"claim": "C90", "fields": {"limitations": ""}},
+        self.set_scenario({"passages_sources": [{"claim": "C01", "fields": {"claim": "Un'altra cosa."}},
+                                                {"claim": "C90", "fields": {"limitations": ""}},
                                                 {"touch_ledger": True}, {"claim": "C90"}]})
         self.assertIn("takes ids the ledger already has", self.ralph("1", "passages").out)
         self.assertIn("not in the format of the ledger", self.ralph("1", "passages").out)
@@ -200,6 +201,21 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(p.returncode, 0, p.out)
         self.assertTrue(self.file(".ralph/chapter_1/passages/claims.yaml").is_file())
         self.assertEqual(self.file("evidence_chapter_1.yaml").read_text(), ledger)
+
+    def test_a_passage_already_in_the_chapter_can_be_reworded_with_the_same_sources(self):
+        self.author_text()
+        self.file("author_passages_1.md").write_text("# Una versione\n")
+        self.set_scenario({"passages_sources": [{"claim": "C90"}]})
+        self.assertEqual(self.ralph("1", "passages").returncode, 0)
+        claims = self.file(".ralph/chapter_1/passages/claims.yaml").read_text()
+        ledger = self.file("evidence_chapter_1.yaml")
+        ledger.write_text(ledger.read_text().rstrip("\n") + "\n\n" + claims)
+        p = self.ralph("1", "passages", "--force")
+        self.assertEqual(p.returncode, 0, p.out)
+        written = len(self.calls("passages_write"))
+        self.set_scenario({"passages_sources": [{"claim": "C90", "fields": {"claim": "Un'altra cosa."}}]})
+        self.assertIn("takes ids the ledger already has: C90", self.ralph("1", "passages", "--force").out)
+        self.assertEqual(len(self.calls("passages_write")), written, "the same id for something else still stops")
 
     def insertion(self, ch, find, replace, decision="REG-01", **spec):
         self.file(f"author_insertions_{ch}.yaml").write_text(json.dumps(
@@ -258,7 +274,7 @@ class Pipeline(unittest.TestCase):
         reg = self.file("REGISTRO_DECISIONI.md")
         good = reg.read_text()
         self.assertEqual(self.ralph("registro").returncode, 0, self.ralph("registro").out)
-        row = "| REG-99 | {} | Libro | Prova. | Autore | {} | {} | no |\n"
+        row = "| REG-999 | {} | Libro | Prova. | Autore | {} | {} | no |\n"
         said = "«sì». Domanda: va bene?"
         for date, status, basis, why in (
                 ("23/12/2026", "APPROVATA DALL'AUTORE", "Lo ha detto. Domanda: va bene?", "without their words"),
@@ -269,7 +285,7 @@ class Pipeline(unittest.TestCase):
             reg.write_text(good + row.format(date, status, basis))
             p = self.ralph("registro")
             self.assertNotEqual(p.returncode, 0)
-            self.assertIn("REG-99", p.out)
+            self.assertIn("REG-999", p.out)
             self.assertIn(why, p.out)
         self.assertNotEqual(self.ralph("1", "researcher").returncode, 0, "nothing runs on a register out of order")
         self.assertEqual(self.calls("researcher"), [])
@@ -278,7 +294,7 @@ class Pipeline(unittest.TestCase):
         text = rules.read_text()
         rules.write_text(text + "\nNiente rime, per decisione dell'autore.\n")
         self.assertIn("no register id", self.ralph("registro").out)
-        rules.write_text(text + "\nNiente rime, per decisione dell'autore (REG-98).\n")
+        rules.write_text(text + "\nNiente rime, per decisione dell'autore (REG-998).\n")
         self.assertIn("no register id", self.ralph("registro").out, "an id the register does not have is no id")
         rules.write_text(text + "\nNiente rime, per decisione dell'autore (REG-08). Il resto è a scelta dell'autore.\n")
         self.assertEqual(self.ralph("registro").returncode, 0)

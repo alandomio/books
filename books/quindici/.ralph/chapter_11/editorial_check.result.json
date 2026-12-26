@@ -2,36 +2,25 @@
   "schema_version": 1,
   "chapter": "11",
   "phase": "editorial_check",
-  "input_sha256": "4cf347df6f40c406d04e6f67799b6499bbb60d64be0af685ae45d8e92038c226",
+  "input_sha256": "db1e4824e6422570644d5c957e7fd52a558ffd3a5a16ab3386330e7c4487f6d3",
   "verdict": "PASS",
   "blocking": 0,
-  "advisory": 3,
+  "advisory": 2,
   "findings_by_class": {
-    "manuscript_error": 2,
+    "manuscript_error": 1,
     "dossier_misreading": 0,
     "inadequate_source": 1,
     "inaccessible_source": 0,
     "contested_interpretation": 0
   },
   "sources_checked": [
-    "C146: nota di Lenin a Kamenev, luglio 1917, aperta in inglese: conferma P57",
-    "C147, C148: Stato e rivoluzione, aperto in russo e in inglese: guida e capo, revocabili, titolo del settimo capitolo, «disturbato»; conferma P58",
-    "C158, C159: relazione e decreto sulla terra, aperti in inglese: conferma P59",
-    "C82: Kautsky, 1918, cap. 5, aperto in inglese: conferma P60",
-    "C149, C150: Il rinnegato Kautsky e l'opuscolo del 1906, aperti in inglese: conferma P60",
-    "C160, C199: Food Supply (Seventeen Moments) e Lenin, 22 maggio 1918, aperti; il discorso del 29 luglio 1918 non riaperto: conferma P60 per il grano e la fame",
-    "C164, C72: rapporto del 26 luglio 1920 e prefazione del 1882, aperti in inglese: conferma P61",
-    "C156: Krupskaja, p. 243, aperta in russo e in inglese: conferma P61",
-    "C166, C167: Snow, Red Star Over China, aperto: conferma P68 e P70",
-    "C168, C169: Marks 1977, pp. 67-68, aperto: conferma P69; sulla data di iscrizione di Peng Pai al partito altre due voci aperte si contraddicono (A-01)",
-    "C171, C172, C173, C174: rapporto sullo Hunan nelle due versioni cinesi e in inglese, e nota degli editori in portoghese, aperti: conferma P68, P69 e P70",
-    "C180: Mao, 31 luglio 1955, aperto in inglese: conferma P71",
-    "C181, C182: Mao a Lushan, 23 luglio 1959, aperto in inglese: conferma P71, compreso il silenzio sui morti"
+    "C146: nota di Lenin a Kamenev, luglio 1917, in inglese, conferma",
+    "C168, C169: Marks 1977, pp. 67-68, conferma; il rapporto di Peng Pai letto solo attraverso Marks",
+    "C171, C172, C174: rapporto sullo Hunan, testo del 1927 e versione delle Opere scelte, in cinese, trascrizioni in rete: tre e sette decimi, conto sparito, nessun Marx nel testo del 1927",
+    "C181, C182: discorso di Lushan, 23 luglio 1959, in inglese, conferma; nomina verdure, forcine, sapone e mense, non la carestia",
+    "C111, C182: Smil, BMJ 1999, fonte fuori registro: carestia in un terzo delle province nella primavera del 1959, conferma"
   ],
-  "inaccessible_sources": [
-    "C168: rapporto di Peng Pai, letto solo attraverso Marks",
-    "C171, C172, C173: edizioni a stampa del rapporto di Mao, lette solo in trascrizioni in rete"
-  ],
+  "inaccessible_sources": [],
   "invalidated_claims": [],
   "locked_findings": {},
   "findings": []

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": "11",
   "phase": "editor",
-  "input_sha256": "0adbb7f87e5f805551af824452373c2b8dcd88361246be8eb87e24bfde958b4e",
+  "input_sha256": "c511c513ea690c4e382e5bc012ea9710d8b7f0dc21c7f396c58693abe5fb4be5",
   "verdict": "PASS",
   "factual_gates": {
     "unsupported_claims": 0,
@@ -18,55 +18,55 @@
       "id": "N1",
       "category": "factual",
       "score": 1,
-      "note": "Si porta via chi era (giornalista tedesco messo alla porta da tre paesi), dove viveva (Londra, Dean Street), che cosa pubblicò (il Manifesto, il primo volume) e che cosa uscì dopo (secondo e terzo volume, il quaderno su Bakunin, la lettera). P2: «Ci pensava Jenny» subito dopo la bella copia del 1862 può far credere che la bella copia del Capitale la facesse lei, mentre la fonte di C33 parla degli articoli; basta «Di solito ci pensava Jenny»."
+      "note": "Giornalista tedesco, a Londra dal 1849, due stanze in Dean Street; il Manifesto e il primo volume del Capitale usciti da lui, il secondo (1885) e il terzo (1894) dopo la morte."
     },
     {
       "id": "N2",
       "category": "factual",
       "score": 1,
-      "note": "Engels paga, aspetta, scopre di non avere saputo a che punto era il libro e lo finisce. P2: «Bernstein imparò gratis» dà per avvenuto ciò che C88 registra come intenzione («avrebbe imparato»); basta «e Bernstein si offrì di imparare gratis». P3: «l'aveva imparata per cento sterline» dà per riscossa una somma che C87 conosce come proposta."
+      "note": "Engels aspetta, manda i soldi, riceve il grazie del 16 agosto, poi decifra, completa un capitolo e chiarisce passi senza avvertire sempre. P2, P59: Kautsky «l'aveva imparata per cento sterline», ma di provato c'è l'offerta, non quanto riscosse (C87)."
     },
     {
       "id": "N3",
       "category": "factual",
       "score": 1,
-      "note": "Il decreto del 1930, il grano preso, le due carestie con le forbici delle stime, un terzo dell'umanità sotto governi comunisti: il costo di una scelta arriva. P2: il decreto del 30 luglio 1930 valeva dove la collettivizzazione era completa (limite di C108, non riaperto in questo giro). P2: «su una trentina abbondante lo nominarono in due» (C98): secondo la revisione avversaria la rivista dichiara 45 risposte; il senso non cambia e anzi si rafforza, basta «su quarantacinque lo nominarono in due»."
+      "note": "Il decreto del 1930, il grano preso dallo Stato, le due carestie con le forchette, un terzo dell'umanità. P1, P66: il decreto del 30 luglio 1930 sciolse le comunità nelle zone di collettivizzazione integrale (C108, limiti); manca la precisazione. Riparazione minima: «un decreto le abolì dove la collettivizzazione era arrivata»."
     },
     {
       "id": "N4",
       "category": "factual",
       "score": 1,
-      "note": "La paternità resta non provata (testo e nota) e la frase sul non essere marxista è data come riferita da Engels. P1: in «nel quale una parte l'aveva pure lui», «lui» si può leggere come Marx, cioè come un'ammissione; il controllo del giro precedente riportava dalla lettera del 31 marzo 1851 che la parte è di Engels (non riaperta ora). Basta «nel quale una parte l'aveva pure l'amico»."
+      "note": "«Molti pensano che fosse Marx, e nessuno ha potuto provarlo», con la nota; «La frase la sappiamo da lui»."
     },
     {
       "id": "N5",
       "category": "understanding",
       "score": 1,
-      "note": "Il cappotto, la giornata divisa in due e il profitto nel pomeriggio si possono ridire a parole proprie; «dice Marx» e «molti lo ritengono sbagliato» separano la tesi dal fatto che sia vera."
+      "note": "Il cappotto e la giornata divisa in due dicono la tesi come sua («Marx risponde», «dice Marx»); «Su questo conto gli economisti litigano da allora» la separa dal vero. P2, P37: «la maggior parte di chi l'ha studiata» è più largo di quanto la fonte mostri (C81); «molti di quelli» basta."
     },
     {
       "id": "N6",
       "category": "understanding",
       "score": 1,
-      "note": "Si distinguono il primo volume, i due composti da Engels, le letture di Lenin e di Mao e gli ordini degli Stati. P1, il rilievo più serio ancora aperto (A-01 della revisione avversaria, fonte riaperta in questo giro): «gli si chiedeva di accusare il suo direttore. Lui rifiutava» precede le due uccisioni, ma nel racconto della sorella la minaccia è «se Rubin non confessa», e il nome di Riazanov emerge nell'interrogatorio e nelle trattative, senza una data che lo metta prima. Non P0: è una scorciatoia fra due passaggi della stessa coercizione, e restano veri chi uccise, la confessione estorta e la busta inventata contro Riazanov. Basta «e gli si chiedeva di confessare un complotto che non c'era». P2: «li organizzava un altro comunista, Peng Pai», data di iscrizione incerta (C169); basta «Peng Pai, comunista anche lui». P2: «il loro capo, Lenin» segue «dei borghesi, più che dei proletari»; basta «il capo dei bolscevichi, Lenin»."
+      "note": "Distinti il volume di Marx, i due composti da Engels, la formula di Lenin («In Marx quelle parole non risultano»), il conto e le aggiunte nei testi di Mao, i decreti e le requisizioni. P1, P51: «una trentina abbondante» per le risposte del 1906, mentre il controllo sulla rivista ne conta 45; «su quarantacinque» regge meglio anche la frase, e C98 va corretto. P2, P69: «comunista anche lui» accanto a «Dal 1922», data di adesione discussa (C169); «i meriti della rivoluzione» sono quelli della rivoluzione democratica. P3, P71: «una parte» lontano da «responsabilità»."
     },
     {
       "id": "N7",
       "category": "understanding",
       "score": 1,
-      "note": "Due casi concreti: a Bakunin risponde in un quaderno (l'ufficio che non dà potere, e che cosa resta senza risposta), a Zasulich con una pagina da cui manca la riga sulla rivoluzione."
+      "note": "Bakunin e il quaderno; Zasulich, i quattro abbozzi, la pagina spedita, la riga rimasta fuori e la condizione aggiunta nel 1882. P2, P74: Rubin «dichiarò» prima dell'arresto di Riazanov, ma la deposizione stampata è successiva; «accettò di dichiarare» (C115) è più esatto."
     },
     {
       "id": "N8",
       "category": "narrative",
       "score": null,
-      "note": "Riuscito: le scadenze fanno ridere, Engels che aspetta si fa voler bene, con Edgar e poi con le carestie il riso si ferma. L'ironia dei brani su Lenin e su Mao colpisce il potere, non le vittime; con Mao «I villaggi» perde però la brevità che la struttura validata chiedeva. Avvisi di varietà: le chiuse di paragrafo su una negazione o un'assenza, già molte, aumentano («non risulta», «non c'è», «non parlò»); «Mettiamo che basti mezza» riprende la formula del capitolo 1 («Mettiamo che si chiami Chen»); la riunione davanti a delle carte in chiusa è parente del capitolo 10."
+      "note": "Riesce: Leske che controlla la posta, le mezze banconote, le bozze alle due fanno ridere e affezionare; Edgar ferma il riso, carestie e fucilazioni restano senza battute. I brani su Lenin e Mao riportano il sorriso dopo Edgar e lo spengono prima dei morti; allungano però la sezione fra la dimenticanza e la lettera ritrovata, e il filo di Riazanov si riprende a distanza. Varietà, solo avvisi: la battuta secca in fondo al paragrafo torna fitta nel brano su Lenin («dove sono i soldi», «un certo effetto») e in «Dev'essere stato un uomo felice»."
     },
     {
       "id": "N9",
       "category": "narrative",
       "score": null,
-      "note": "Riuscito: la domanda su di chi sia un'idea lasciata a metà nasce dal quaderno, dalla riga tolta, dal capitolo scritto da Engels, da ciò che Lenin e Mao ne fanno e dai fogli che i compratori non vogliono finire; il testo non la formula."
+      "note": "Riesce senza domanda esplicita: la riga sulla rivoluzione non spedita, il «E che importa chi l'ha scritto?», le parole aggiunte a Mao e la riunione che lascia il libro da finire portano il lettore a chiedersi di chi sia l'idea. Varietà, solo avvisi: la data in testa al paragrafo, già la più fitta del libro, aumenta con i brani nuovi; la voce del capitolo 11 nel NARRATIVE_LEDGER è superata (dice che Lenin e Mao non sono trattati e riporta un'altra ultima frase)."
     }
   ]
 }

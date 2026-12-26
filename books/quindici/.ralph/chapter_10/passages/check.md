@@ -1,52 +1,34 @@
 BLOCKING: 0
 
-# Controllo del passaggio del capitolo 10: i nazionalismi, come domanda (secondo giro)
+# Controllo del passaggio del capitolo 10: i nazionalismi, come domanda (terzo giro)
 
-Nessun rilievo nuovo, di nessuna severità. I sette rilievi del primo giro sono chiusi. Rispetto alla versione controllata allora sono cambiati soltanto i punti chiesti, più il rimando in `facts.md`.
+Nessun rilievo, di nessuna severità. Dal secondo giro è cambiata una frase sola di `A.md`, la fine del terzo paragrafo, con la riga corrispondente di `facts.md`. `analysis.md` e `claims.yaml` sono identici a quelli già controllati.
 
 ## analysis.md
 
-Nessun rilievo. Sopravvivenza, sostituibilità e specificità restano separate, e la certezza dichiarata non supera le fonti.
-
-- **R1-AN1, chiuso.** Il ducato di Varsavia c'è, con il suo limite: non sovrano e senza il nome «Polonia». La conclusione distingue chi ebbe un nemico da chi ebbe uno Stato o un esercito.
-- **R1-AN2, chiuso.** La risposta vale ora per la sola Germania. Per l'Italia e la Polonia è detto che non è stato studiato. I 345 processi non misurano più il numero dei seguaci.
-- **R1-AN3, chiuso.** C'è l'insurrezione polacca del 1794. Le parole «forza armata nazionale» e i due nemici, Russia e Prussia, sono nell'atto.
-- **R1-AN4, chiuso.** Fichte è al suo posto, dopo la sconfitta prussiana e prima del 1813. La frase dice «dopo la sconfitta»: non lo presenta come un'alternativa indipendente da Napoleone.
-- **R1-AN5, chiuso.** «Come nessuna guerra fra dinastie prima» è il confronto che fa Álvarez Junco.
+Nessun rilievo. Riletta per intero. Sopravvivenza, sostituibilità e specificità restano separate. Il rivale più forte, la Rivoluzione, c'è, e la parte che non si può separare da lei è dichiarata indecidibile. Niente di decisivo poggia sulle due opere lette solo tramite recensioni.
 
 ## A.md
 
 Nessun rilievo.
 
-- **R1-A1, chiuso.** «La guerra c'era già, Francesco la perse» rispetta l'ordine dei fatti. Köpke data il testo a fine aprile o ai primi di maggio del 1809, dopo l'insurrezione dei Tirolesi del 9 aprile; la sconfitta di Wagram viene dopo.
+- **La frase nuova**, terzo paragrafo: «Se qualche bambino le recitò a suo padre, la cosa restò in famiglia.» Regge. Il «se» non afferma che sia successo, e il lettore capisce che non se ne ha notizia: è quello che dice C127 nei limiti. Non contraddice la sola lettura nota, quella che Kleist fece dei suoi scritti in casa del conte Kollowrat, a Praga: là leggeva l'autore, non un bambino al padre. In una breve ricerca in rete non ho trovato notizie di bambini che abbiano recitato il testo, né allora né dopo il 1862; la ricerca non basta a escluderlo, e la frase non lo esclude.
+- **Il paragrafo dopo** si lega come prima: nessun bambino vero ha risposto, e il testo chiede che cosa avrebbe risposto. La domanda resta aperta, con le tre possibilità alla pari.
+- **Il resto** è identico al testo del secondo giro. Ho ricontrollato sulle fonti le parole fra virgolette dei due dialoghi, la gloria della Nazione, Murat a Madrid, la stampa del 1862 e l'ordine dei fatti del 1809: tengono. Nessuna contraddizione con il capitolo.
 
-Il resto del brano è identico a quello già controllato. Ho riletto sulle fonti i due dialoghi: le parole fra virgolette ci sono, e le parafrasi non ne cambiano il senso. La domanda resta aperta: il «Certo!» del bambino è attribuito subito a Kleist e al suo scopo, e le tre possibilità finali stanno alla pari. Nessuna contraddizione con il capitolo.
+## facts.md
+
+Nessun rilievo. La riga cambiata rimanda a C127 e descrive la frase per quello che è, una battuta su una cosa di cui non si ha notizia.
 
 ## claims.yaml
 
-Nessun rilievo. Il file si legge senza errori e contiene 31 voci, da C119 a C149.
+Nessun rilievo. Il file si legge senza errori e contiene 31 voci, da C119 a C149. Per le voci che il brano usa di più (C119, C120, C121, C124, C125, C126, C127) ho riaperto una fonte: le citazioni ci sono e dicono quello che dice il claim. Per le altre vale il controllo del secondo giro, non ripetuto.
 
-- **R1-CL1, chiuso.** I limiti di C127 dicono che la destinazione del catechismo al settimanale la deduce Köpke.
-- **C147, C148, C149, nuovi.** Le citazioni sono nelle fonti indicate e dicono quello che dice il claim. Ciò che è letto tramite altri è dichiarato, e così il disaccordo sullo Stato nazionale in Fichte.
-- **C122.** Nel primo giro la risposta tedesca sull'uccidere francesi non era stata ritrovata. Ora sì, a p. 109 della raccolta del 1809: «Ja Herr, ausgenommen die unter Napoleons Fahnen sind». Il claim è confermato; il passaggio non lo usa.
+## Fonti aperte in questo giro
 
-## Fonti aperte
+- Kleist, «Politische Schriften», a cura di Köpke, 1862, Project Gutenberg (https://www.gutenberg.org/ebooks/50979): frontespizio, primo capitolo del catechismo, lettera sul settimanale e sulla lettura in casa Kollowrat, datazione a fine aprile o ai primi di maggio del 1809.
+- Catechismo spagnolo del 1808, trascrizione (https://www.nodulo.org/bib/drio/18081814.htm): i passi citati.
+- Scheda di Murat, napoleon.org (https://www.napoleon.org/en/history-of-the-two-empires/biographies/murat-joachim/): Madrid e il 2 maggio, re di Napoli dal 15 luglio 1808.
+- Due ricerche in rete sulla fortuna del catechismo di Kleist, nelle scuole e fuori: niente di utile. Letti solo i risultati, non le pagine.
 
-**Per le correzioni di questo giro**
-- Atto dell'insurrezione di Kościuszko, 24 marzo 1794, Wikisource polacca: preambolo e primi tre punti.
-- Fichte, «Reden an die deutsche Nation», edizione del 1878, Projekt Gutenberg-DE: i passi citati della prima, della tredicesima e della quattordicesima orazione. In nessuna delle quattordici compaiono i nomi «Napoleon» e «Bonaparte».
-- Fichte, estratto della traduzione di Moore (Cambridge): premessa e note su censura e sconfitte. Schede di German History in Documents and Images e del Freies Deutsches Hochstift.
-- Schneid (EGO): ducato di Varsavia, Jena e Auerstedt, nazionalismo in Italia e in Germania.
-- Senkowska-Gluck (napoleon.org): ducato non sovrano, nome «Polonia», società segrete.
-- Trattato di Tilsit, 7 luglio 1807, traduzione polacca su Wikisource: articolo 5.
-- Hagemann (estratto), Planert (bpb), Álvarez Junco: i passi su cui poggiano le frasi corrette.
-- Kleist, «Politische Schriften», a cura di Köpke, 1862, Project Gutenberg: primo capitolo del catechismo, ritrovamento della copia, lettera sul settimanale, datazione.
-
-**Riaperte per riscontro**
-- Catechismo spagnolo, trascrizione di nodulo.org: testo intero.
-- Raccolta tedesca del 1809, archive.org: solo il testo ricavato automaticamente dalle immagini, guasto in più punti ma leggibile nei passi citati.
-- Passi citati di Perrupato, Capmany, Ortiz de Orruño, Hernández Sandoica, Brophy, Colletta; appello prussiano del 1813, costituzione polacca del 1791, proclama di Rimini, lettera a Paoli.
-- napoleon.org: scheda di Murat. Fuori dal registro, «Murat et le Dos de Mayo»: https://www.napoleon.org/histoire-des-2-empires/articles/murat-et-le-dos-de-mayo
-
-**Non aperti**
-- I libri di García Cárcel e di Planert, che il registro dichiara letti solo tramite recensioni; gli opuscoli originali e i manoscritti.
+**Non riaperti in questo giro:** la traduzione tedesca del 1809, Perrupato, e le fonti delle voci che il brano non usa. **Mai aperti:** i libri di García Cárcel e di Planert, gli opuscoli originali, i manoscritti.

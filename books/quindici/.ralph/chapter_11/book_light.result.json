@@ -2,21 +2,9 @@
   "schema_version": 1,
   "chapter": "11",
   "phase": "book_light",
-  "input_sha256": "0e400a59f81debdbde68d0391fdf87c8a8da85f16c911a56d6c1940d2c88e650",
-  "verdict": "BLOCKING",
+  "input_sha256": "527a7b4351a93b47cf2f573baa217001f9510aed50c2cfda190106e07e846c88",
+  "verdict": "PASS",
   "repetitions": [
-    {
-      "kind": "device",
-      "other_chapter": "6",
-      "justified": false,
-      "justification": "Il nome o la parola che manca da un documento, in fondo al paragrafo: «La parola stampare non c'è.» (6); «Il nome di Leibniz non c'era più.» e «Nel libro il suo nome non c'era.» (8); qui «Il nome di Marx, in quelle pagine, non c'è.» Non giustificata nelle parole, giustificata nel fatto. Che Marx non sia nominato conta, perché nel paragrafo dopo il suo «punto di vista» compare (C174). La formula però è esclusa dalla struttura validata di questo capitolo, «la parola che manca da un documento», e la voce 11 del registro mette «non c'era» fra quelle da non riprendere. Una frase così ha già fermato il 10. Nel capitolo ce ne sono già due simili, il padre sull'atto e la riga sulla rivoluzione. Correzione: «Nel rapporto Mao non nominò mai Marx. Fece un conto: […]», così il paragrafo finisce sul conto. (Anche con: 8.)"
-    },
-    {
-      "kind": "device",
-      "other_chapter": "14",
-      "justified": false,
-      "justification": "Il silenzio con l'argomento in testa, in fondo al paragrafo: «Di Józefów, in aula, non si parlò.» e «Degli ebrei non aveva detto una parola.» (14); «Di rami della tribù, quella volta, non si parlò.» (4); «Del disinfettante non fece parola.» (12); qui «Dei morti, in quel discorso, non parlò.» Non giustificata. La voce 14 del registro dice «Non se ne aggiungano», la 15 «è consumato. Non torni.», e una frase con la stessa forma ha fermato il 15. Con il 14 coincide anche il caso: un capo tiene un discorso, e il narratore dice di chi non ha parlato. Il testo non vuole confronti fra regimi, e la cadenza ne suggerisce uno. Il fatto è provato e serve: il discorso è stato riletto apposta (controllo delle regressioni, P71). Correzione: «[…] parlò della campagna dell'acciaio e delle comuni popolari, ma non della carestia, che era già cominciata, e aggiunse […]», così il paragrafo finisce su «Poi attaccò chi lo aveva criticato.» (Anche con: 4, 12 e 15.)"
-    },
     {
       "kind": "opening",
       "other_chapter": "1",
@@ -58,6 +46,12 @@
       "other_chapter": "6",
       "justified": true,
       "justification": "Debiti, anticipi e banco dei pegni: l'anello di Dritzehn, i cappotti di Marx. In Gutenberg il pegno misura quanto Dritzehn ci crede, e finisce lì. Qui il cappotto impegnato torna nella sezione dopo come primo esempio del *Capitale*, con la stessa parola tedesca. Il denaro è un disturbo e non il filo."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "9",
+      "justified": true,
+      "justification": "L'uomo che si lamenta per lettera: Watt con gli amici e con il socio; Marx con Engels, i cappotti in pegno e la carne che non mangia più. La voce 9 del registro lo segnalava apposta per questo capitolo. In Watt il lamento è il carattere del protagonista, e le battute migliori sono nelle sue lettere. Qui è una riga dentro le lettere che portano le promesse e le date, e il cappotto di quella riga serve nella sezione dopo a spiegare il valore."
     },
     {
       "kind": "structure",
@@ -105,7 +99,7 @@
       "kind": "structure",
       "other_chapter": "8",
       "justified": true,
-      "justification": "Un testo ritoccato in un'edizione successiva: Leibniz tolto dai *Principia*; la scena del 1219, forse ritoccata da un altro ramo della famiglia; il foglio con la data del 1° settembre; qui le *Opere scelte* di Mao. Newton toglie il nome di un rivale. Qui al testo di Mao si aggiunge il nome di Marx e si toglie un conto che dava troppo ai contadini. Il lettore sa chi rivide i testi, e il capitolo non dice di più: «Le parole sono arrivate dopo». (Anche con: 5 e 14.)"
+      "justification": "Un testo ritoccato in un'edizione successiva: Leibniz tolto dai *Principia*; il verbale di Napoleone, dove «il canapè non si trova»; la scena del 1219, forse ritoccata da un altro ramo della famiglia; il foglio con la data del 1° settembre; qui le *Opere scelte* di Mao, dove «il conto non si trova più». Newton toglie il nome di un rivale, il verbale di Napoleone una parola da ridere. Qui al testo di Mao si aggiunge il nome di Marx e si toglie un conto che dava troppo ai contadini, e il lettore sa chi rivide i testi. Con il 10, che si legge subito prima, è uguale anche il verbo. Là però chiude una battuta, qui apre il paragrafo e introduce il fatto che conta, le parole «arrivate dopo». Si può variare: L9. (Anche con: 10, 5 e 14.)"
     },
     {
       "kind": "structure",
@@ -141,13 +135,13 @@
       "kind": "structure",
       "other_chapter": "13",
       "justified": true,
-      "justification": "La difesa di chi divide la colpa: Haber davanti alla commissione, «A decidere era Falkenhayn.»; i generali e i funzionari dopo la guerra; Mao a Lushan. Haber e i generali parlano a cose finite, davanti a chi li giudica, e dicono che decideva un altro. Mao governa ancora, dice che la responsabilità principale è sua e poi attacca chi lo ha criticato. Il testo riferisce e non commenta (C181, C182). (Anche con: 14.)"
+      "justification": "La difesa di chi divide la colpa: Haber davanti alla commissione, «A decidere era Falkenhayn.»; i generali e i funzionari dopo la guerra; Mao a Lushan. Haber e i generali parlano a cose finite, davanti a chi li giudica, e dicono che decideva un altro. Mao governa ancora, dice che la responsabilità principale è sua e poi attacca chi lo ha criticato. Il testo riferisce, dice in mezzo alla frase che della carestia non parlò, e non commenta (C181, C182). (Anche con: 14.)"
     },
     {
       "kind": "structure",
       "other_chapter": "7",
       "justified": true,
-      "justification": "La sezione fredda, con le cifre e senza battute: «I villaggi». Il capitolo non può tacere quanto costarono delle scelte fatte in nome di Marx. Con Mao la sezione è cambiata: ha 583 parole, non è più la più corta, e in mezzo alle due carestie ci sono delle persone. Così esce dallo schema della sezione più breve che è anche la più fredda, contato dal registro in nove capitoli. Il prezzo è la brevità che il piano chiedeva: lo segnalo sotto. (Anche con: 2, 4, 5, 8, 10 e 13.)"
+      "justification": "La sezione fredda, con le cifre e senza battute: «I villaggi». Il capitolo non può tacere quanto costarono delle scelte fatte in nome di Marx. Con Mao la sezione è cambiata: ha 574 parole, non è più la più corta, e in mezzo alle due carestie ci sono delle persone. Così esce dallo schema della sezione più breve che è anche la più fredda, contato dal registro in nove capitoli. Il prezzo è la brevità che il piano chiedeva: la nota lo segnala. (Anche con: 2, 4, 5, 8, 10 e 13.)"
     },
     {
       "kind": "structure",
@@ -213,13 +207,13 @@
       "kind": "device",
       "other_chapter": "6",
       "justified": true,
-      "justification": "La frase che dice che cosa manca da una pagina, usata sul culmine: «La riga sulla rivoluzione non c'era.» Al limite, come il 25 dicembre. Qui non è una battuta su un documento che tace. Il lettore quella riga l'ha appena letta negli abbozzi, e scopre che Marx non l'ha spedita. Lo prescrive la struttura (C71), e senza saperlo il paragrafo dopo non si capisce. È anche la ragione per cui la riga 1 va cambiata: usata di nuovo per Mao, la stessa forma toglie forza a questa. Le parole restano vicine a Gutenberg: L1. (Anche con: 8 e 10.)"
+      "justification": "La frase che dice che cosa manca da una pagina, usata sul culmine: «La riga sulla rivoluzione non c'era.» Al limite, come nei due passaggi precedenti. Qui non è una battuta su un documento che tace. Il lettore quella riga l'ha appena letta negli abbozzi, e scopre che Marx non l'ha spedita. Lo prescrive la struttura (C71), e senza saperlo il paragrafo dopo non si capisce. Adesso è più forte: la stessa caduta, usata di nuovo per il nome di Marx nel rapporto di Mao, è stata tolta. Le parole restano vicine a Gutenberg: L1. (Anche con: 8 e 10.)"
     },
     {
       "kind": "device",
       "other_chapter": "14",
       "justified": true,
-      "justification": "«Non risulta», per dire dove finiscono le prove: «Che qualcuno di loro sia stato punito, non risulta.» (14); qui «Se lei gli abbia mai parlato di una lettera di Marx, non risulta.» e «In Marx quelle parole non risultano.» Al limite. Sono due limiti veri. Senza il primo il lettore concluderebbe che Lenin sapesse della lettera; il secondo è il punto della lite con Kautsky, e la frase dopo afferma. Con i due silenzi delle righe 1 e 2 la stessa cadenza chiude tre paragrafi nuovi. Corretti quelli, qui ne resta uno solo: L8. (Anche con: 5, 7 e 2.)"
+      "justification": "«Non risulta», per dire dove finiscono le prove, e il silenzio con l'argomento in testa: «Che qualcuno di loro sia stato punito, non risulta.» (14); «Di rami della tribù, quella volta, non si parlò.» (4); «Del disinfettante non fece parola.» (12); qui «Se lei gli abbia mai parlato di una lettera di Marx, non risulta.» e, nel paragrafo prima, «In Marx quelle parole non risultano.» Al limite, perché le voci 14 e 15 del registro considerano la forma consumata. Sono però due limiti veri. Senza il primo il lettore concluderebbe che Lenin sapesse della lettera; il secondo è il punto della lite con Kautsky, sta a metà paragrafo e la frase dopo afferma. Nei paragrafi nuovi è rimasta l'unica chiusa di questo tipo: le altre due sono state riscritte. Si può variare senza perdere niente: L8. (Anche con: 4, 12, 5, 7 e 2.)"
     },
     {
       "kind": "device",
@@ -231,7 +225,7 @@
       "kind": "device",
       "other_chapter": "6",
       "justified": true,
-      "justification": "Il documento che riporta tutto tranne la cosa che conta: l'atto del notaio, il testamento senza i libri, il verbale senza il canapè, la gazzetta; qui il rapporto dell'agente, la lettera del «mystère», il quaderno su Bakunin, la pagina del 1875. Il rapporto è l'apertura, e il suo silenzio è la domanda del capitolo. Il quaderno tace sull'unico caso che poi si presenterà. Gli altri due sono limiti delle fonti su punti delicati. Sono di prima dell'aggiunta, e la materia li regge. Proprio perché sono già tanti, i nuovi si sentono: con l'atto di nascita e la riga sulla rivoluzione erano sei, e adesso sono undici. (Anche con: 2, 10 e 15.)"
+      "justification": "Il documento che riporta tutto tranne la cosa che conta: l'atto del notaio, il testamento senza i libri, il verbale senza il canapè, la gazzetta; qui il rapporto dell'agente, la lettera del «mystère», il quaderno su Bakunin, la pagina del 1875. Il rapporto è l'apertura, e il suo silenzio è la domanda del capitolo. Il quaderno tace sull'unico caso che poi si presenterà. Gli altri due sono limiti delle fonti su punti delicati. In tutto il capitolo i silenzi sono undici, e la materia li regge: racconta di carte in cui manca sempre qualcosa. Nei due che sono stati riscritti, il nome di Marx nel rapporto di Mao e la carestia a Lushan, il fatto adesso sta dentro il paragrafo e non lo chiude più. Uno dei più vecchi si può ancora alleggerire: L10. (Anche con: 2, 10 e 15.)"
     },
     {
       "kind": "device",
@@ -283,15 +277,15 @@
     },
     {
       "kind": "device",
-      "other_chapter": "14",
+      "other_chapter": "12",
       "justified": true,
-      "justification": "La data in testa al paragrafo: 24 su 71, il 34%. Con lo stesso conto il 13 e il 14 sono al 22%. Cinque dei nove paragrafi nuovi cominciano così. Nella prima metà le date sono la battuta: 1846, 1851, 1862, 1865, e il libro non c'è mai. Dopo la morte sono soltanto cronaca. Il capitolo passa da un uomo a un secolo, e senza date ci si perde: il lettore indipendente chiedeva più orientamento, non meno. Due o tre si possono spostare: L7. (Anche con: 13 e 7.)"
+      "justification": "La data o l'indicazione di tempo in testa al paragrafo: 27 su 71, il 38%, contando le prime otto parole. Con lo stesso conto il 12 è al 35%, il 14 al 34%, il 9 al 30%, il 10 al 28%, il 13 al 27%. È il valore più alto del libro, di poco. Nella prima metà le date sono la battuta: 1846, 1851, 1862, 1865, e il libro non c'è mai. Dopo la morte sono soltanto cronaca. Il capitolo passa da un uomo a un secolo, e senza date ci si perde: il lettore indipendente chiedeva più orientamento, non meno. Una si può spostare: L7. (Anche con: 14, 9, 10 e 13.)"
     },
     {
       "kind": "device",
-      "other_chapter": "6",
+      "other_chapter": "9",
       "justified": true,
-      "justification": "Il paragrafo che finisce su una negazione o un'assenza: contando ogni negazione nell'ultima frase, 25 su 71, il 35%. È il valore più alto del libro; il 6 e il 9 sono al 33%, il 15 al 31%. Qui manca sempre qualcosa, ed è il tema: un libro, una risposta, una busta, una firma. Fino a ieri bastava a spiegarlo. I nove paragrafi nuovi ne portano tre con la stessa caduta, «non risulta», «non c'è», «non parlò», e lo ha notato anche l'Editor. Con le due correzioni si scende a 23, il 32%, sotto il 6 e il 9; con L1 a 22. (Anche con: 9, 15, 14 e 10.)"
+      "justification": "Il paragrafo che finisce su una negazione o un'assenza: contando ogni negazione nell'ultima frase, 23 su 71, il 32%. Il 9 è al 33%, il 6 al 32%, il 15 al 31%, l'1 al 29%, il 10 e il 14 al 26%. Prima delle correzioni era il valore più alto del libro, 25 su 71; adesso sta nel gruppo di testa con altri tre. Qui manca sempre qualcosa, ed è il tema: un libro, una risposta, una busta, una firma. Diverse di queste chiuse non dicono un'assenza, come la frase sulla proprietà privata o quella sul contadino da non urtare. Con L1 e L8 le chiuse su un silenzio calano ancora. (Anche con: 6, 15, 1, 10 e 14.)"
     },
     {
       "kind": "device",
@@ -318,6 +312,36 @@
       "justification": "I milioni di morti detti con una forbice di cifre: le due carestie; le vittime nel 14. Le stime divergono davvero, e la forbice è il modo onesto di dirlo. Il 14 lo fa una volta sola. Nessuno dei due capitoli mette le cifre accanto a quelle dell'altro."
     },
     {
+      "kind": "device",
+      "other_chapter": "12",
+      "justified": true,
+      "justification": "Lo studioso appassionato come ospite scomodo: «a cena è un ospite difficile» (Pasteur); «Era il genere di ospite che la sera bisogna mandare a dormire.» (Riazanov), in due capitoli che si leggono di seguito. Pasteur guasta la cena agli altri perché cerca lo sporco; Riazanov non se ne va perché vuole leggere anche i fogli cancellati. In questo capitolo gli ospiti sono già un motivo: la spia sulla sedia, Riazanov, l'inviato che fa la mossa di infilarsi in tasca due biglietti. È una riga per parte, e nel 12 arriva dopo."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "La battuta su una cosa quasi pronta a cui manca l'essenziale: «Mancava solo la matematica.» (8); «Mancava soltanto che i ministri smettessero di litigare.» (14); qui «mancava solo la bella copia». Nell'8 e nel 14 la battuta è del narratore e chiude il paragrafo. Qui riferisce quello che Marx scrive in una lettera, sta a metà frase, e prepara la calligrafia respinta dalle ferrovie poche righe dopo. È anche il «quasi finito», che è il tema. (Anche con: 14.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "14",
+      "justified": true,
+      "justification": "Una carta perduta che «saltò fuori», con l'anno: il verbale di Elser nel 1964; la lettera a Zasulich nel 1923. Nel 14 è l'ultima riga di una storia laterale. Qui risolve il mistero della sezione, che ha chiesto per due pagine se la risposta fosse mai partita. L'espressione è di uso comune e i due punti sono lontani."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "15",
+      "justified": true,
+      "justification": "Una cosa decisiva arriva per posta: il teorema di Church, che a Newman «gli era arrivato per posta»; la domanda di Zasulich, «La seconda domanda arrivò per posta». Nel 15 la posta porta la notizia che un altro è arrivato prima. Qui porta una domanda, e la differenza con la prima, quella di Bakunin a cui Marx rispose in un quaderno, è che stavolta qualcuno aspetta una risposta."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "15",
+      "justified": true,
+      "justification": "Le stesse sei parole di fila, «i più felici della sua vita»: Jenny Marx sui giorni passati a ricopiare; Newman sugli anni di guerra. Sono parole riferite, di due persone diverse, a quattro capitoli di distanza. È la sola coincidenza di sei parole con il resto del libro, e cambiarne una vorrebbe dire correggere un testimone."
+    },
+    {
       "kind": "metaphor",
       "other_chapter": "1",
       "justified": true,
@@ -327,7 +351,7 @@
       "kind": "metaphor",
       "other_chapter": "10",
       "justified": true,
-      "justification": "La brutta scrittura e la copia in bella: Napoleone, «nessuno riusciva a leggerlo», e Montholon che ricopia; Marx, Jenny, Engels, Kautsky. Il registro lo aveva previsto e lasciava la calligrafia a questo capitolo: nel 10 è mezza frase, qui fa da motivo. I due testi si leggono di seguito, e l'eco è tollerabile perché là si copia per obbedire a una regola, qui per capire."
+      "justification": "La brutta scrittura e la copia in bella: Napoleone, «nessuno riusciva a leggerlo», e Montholon che ricopia; Marx, Jenny, Engels, Kautsky. Il registro l'aveva previsto e lasciava la calligrafia a questo capitolo: nel 10 è mezza frase, qui fa da motivo. I due testi si leggono di seguito, e l'eco è tollerabile perché là si copia per obbedire a una regola, qui per capire."
     },
     {
       "kind": "ending",

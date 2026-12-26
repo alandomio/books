@@ -3002,6 +3002,9 @@ def main(argv=None) -> int:
     s.add_argument("exit_code", type=int)
     s = sub.add_parser("validate-evidence")
     s.add_argument("path")
+    s = sub.add_parser("claim-clashes")
+    s.add_argument("path")
+    s.add_argument("other")
     s = sub.add_parser("append-shared")
     s.add_argument("path")
     for name in ("route", "ratchet-start", "ratchet-resume", "ratchet-needs-research", "ratchet-brief",
@@ -3071,6 +3074,11 @@ def main(argv=None) -> int:
             if not errors:
                 print(f"{len(ids)} claims valid")
             return 1 if errors else 0
+        elif a.cmd == "claim-clashes":
+            # Ids both files use for different entries; the same entry in both is not one.
+            held = {c.get("claim_id"): c for c in load_yaml(Path(a.path)) or []} if Path(a.path).is_file() else {}
+            print(" ".join(c["claim_id"] for c in load_yaml(Path(a.other)) or []
+                           if c["claim_id"] in held and held[c["claim_id"]] != c))
         elif a.cmd == "append-shared":
             book.append_shared(Path(a.path), sys.stdin.read())
         elif a.cmd == "route":
