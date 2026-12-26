@@ -1,4 +1,4 @@
-# Capitolo 15 — Struttura: «Turing. L'emblema di un'opera collettiva»
+# Capitolo 15 — Struttura: «Turing. L'impiegato e la macchina»
 
 **Stato struttura:** SCAFFOLDED
 

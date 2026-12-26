@@ -1,0 +1,5 @@
+# Capitolo 16: i punti accettati della revisione critica (REG-132), messi senza un nuovo giro di controlli (REG-129).
+edits:
+- decision: REG-132
+  find: "# Conclusione. Quindici linee"
+  replace: "# Conclusione. Il giorno che avanza"

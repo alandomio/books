@@ -1,4 +1,4 @@
-# Dossier Capitolo 15 — Turing. L'emblema di un'opera collettiva
+# Dossier Capitolo 15 — Turing. L'impiegato e la macchina
 
 ## In breve, per chi disegna il capitolo
 

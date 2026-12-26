@@ -1,4 +1,4 @@
-# Capitolo 16 — Struttura validata: «Conclusione. Quindici linee»
+# Capitolo 16 — Struttura validata: «Conclusione. Il giorno che avanza»
 
 **Stato struttura:** RESEARCH_VALIDATED
 
@@ -177,7 +177,7 @@ utility(narrative) [QUALITATIVO]: Il libro finisce, e il lettore non ha la sensa
 - **La signora** è una positivista, non per forza una lettrice; dell'altro reclamo non si sa chi lo fece (C12, C17).
 - **Il controllo automatico** respinge «in questo libro», «di questo libro», «questo capitolo», «resta fuori».
 - **Da segnalare all'autore con la consegna:**
-  - il titolo: «Quindici linee» usa una parola che nessun capitolo spiega. Due proposte: «Tredici mesi», «Il giorno che avanza»;
+  - il titolo, poi deciso dall'autore con «Il giorno che avanza» (REG-132): «Quindici linee» usa una parola che nessun capitolo spiega. Due proposte: «Tredici mesi», «Il giorno che avanza»;
   - Comte come filo della conclusione;
   - Haber, Hitler e Turing nominati una volta sola, come non ancora nati;
   - la domanda di `PRD.md` sui «grandi» di oggi, che riceve una risposta raccontata e non detta;

@@ -1,4 +1,4 @@
-# Capitolo 15 — Struttura validata: «Turing. L'emblema di un'opera collettiva»
+# Capitolo 15 — Struttura validata: «Turing. L'impiegato e la macchina»
 
 **Stato struttura:** RESEARCH_VALIDATED
 

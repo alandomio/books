@@ -1,4 +1,4 @@
-# Capitolo 16 — Struttura: «Conclusione. Quindici linee»
+# Capitolo 16 — Struttura: «Conclusione. Il giorno che avanza»
 
 **Stato struttura:** SCAFFOLDED
 
@@ -16,7 +16,7 @@
   - la rassegna delle quindici linee, la regola che le spiega, le «quattro misure», le «tre domande» consegnate al lettore. Sono una lezione, e `PRD.md` § 6 vuole gli strumenti «mai annunciati nella prosa»;
   - il 1905 in apertura: la fine degli esami è già nel capitolo 1;
   - la consegna del metodo in chiusa.
-- **Il titolo è un problema aperto.** «Quindici linee» promette una parola, la linea, che nessun capitolo spiega e che l'introduzione non usa. `PRD.md` lo dice titolo di lavoro. Due alternative da portare all'autore: «Tredici mesi»; «Il giorno che avanza».
+- **Il titolo era un problema aperto; l'autore ha scelto «Il giorno che avanza» (REG-132).** «Quindici linee» promette una parola, la linea, che nessun capitolo spiega e che l'introduzione non usa. `PRD.md` lo dice titolo di lavoro. Due alternative da portare all'autore: «Tredici mesi»; «Il giorno che avanza».
 - **Che cosa la conclusione può dare per letto.** Ogni vita si legge da sola, ma chi arriva qui di solito ne ha lette parecchie. Un fatto richiamato deve capirsi in una riga anche da chi ha saltato quel capitolo.
 - **Con l'introduzione.** Là il narratore ha quindici posti e ammette che un altro avrebbe fatto un altro elenco. Qui un altro elenco c'è davvero. **L'eco è voluta, e la domanda è diversa:** là «chi decide quale nome resta?», qui «una volta che il nome resta, chi comanda, lui o noi?». Non si rispiega come sono stati dati i posti, chi manca, perché Alessandro è fuori. «Faceva il mio mestiere» è già detto di Teopompo.
 - **Condizioni poste dal registro narrativo, capitolo per capitolo** (si richiama in una riga, non si racconta di nuovo):

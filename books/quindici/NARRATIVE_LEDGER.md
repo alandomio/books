@@ -1829,7 +1829,7 @@ Copiare questo blocco per ogni capitolo approvato.
 <!-- /ralph:ledger:chapter_14 -->
 
 <!-- ralph:ledger:chapter_15 -->
-## Capitolo 15 — Turing. L'emblema di un'opera collettiva
+## Capitolo 15 — Turing. L'impiegato e la macchina
 
 > Prima voce su questo capitolo. Descrive il testo del 26 dicembre 2026, 4.611 parole. Le voci dall'1 al 14 lo presentano ancora come da scrivere.
 
@@ -2103,7 +2103,7 @@ Copiare questo blocco per ogni capitolo approvato.
 <!-- /ralph:ledger:chapter_0 -->
 
 <!-- ralph:ledger:chapter_16 -->
-## Capitolo 16 — Conclusione. Quindici linee
+## Capitolo 16 — Conclusione. Il giorno che avanza
 
 > Prima voce su questo testo. Descrive la versione del 26 dicembre 2026 con la frase di REG-113: 2.827 parole, 4 note (`./ralph.sh 16 lint`). I confronti valgono per gli altri capitoli come sono oggi; le revisioni già decise per loro, e non ancora scritte, possono spostarne qualcuno.
 
@@ -2214,7 +2214,7 @@ Copiare questo blocco per ogni capitolo approvato.
   - **Dal Reviewer** (`review_chapter_16_verifica.md`): V16-01, «In quattro, insomma»; V16-02, «Qualcuno l'ha festeggiato».
   - **Dall'Editor:** «Così il giorno andò all'abate» dovrebbe dire «il posto».
   - **La riga di REG-105**, delegata alla redazione, parla di tre o quattro frasi di controfattuale. Adesso ci sono i fatti e nessuna ipotesi.
-  - **Il titolo:** «Quindici linee» usa una parola che nessun testo spiega. Il piano aveva due alternative, «Tredici mesi» e «Il giorno che avanza».
+  - **Il titolo, deciso dall'autore con «Il giorno che avanza» (REG-132):** «Quindici linee» usa una parola che nessun testo spiega. Il piano aveva due alternative, «Tredici mesi» e «Il giorno che avanza».
   - **Dal passaggio leggero** (`book_review.md`), cinque ritocchi facoltativi, da L1 a L5.
   - **Il lettore indipendente** non ha ancora letto questo testo.
 - **Storia delle revisioni:**

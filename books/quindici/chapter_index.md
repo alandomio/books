@@ -350,7 +350,7 @@ L’iniziativa di chi anticipa Hitler lascia intatta la sua responsabilità. Els
 <!-- /ralph:index:chapter_14 -->
 
 <!-- ralph:index:chapter_15 -->
-## Capitolo 15 — Turing. L'emblema di un'opera collettiva
+## Capitolo 15 — Turing. L'impiegato e la macchina
 
 ### Termini canonici
 
@@ -392,7 +392,7 @@ Il narratore tace il nome dell'incendiario e vorrebbe pronunciare quello perduto
 <!-- /ralph:index:chapter_0 -->
 
 <!-- ralph:index:chapter_16 -->
-## Capitolo 16 — Conclusione. Quindici linee
+## Capitolo 16 — Conclusione. Il giorno che avanza
 
 ### Termini canonici
 

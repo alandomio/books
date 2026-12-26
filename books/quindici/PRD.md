@@ -41,8 +41,8 @@ Una prefazione, un'introduzione, quindici vite in ordine cronologico, una conclu
 | 12 | Pasteur. Il laboratorio contro la morte | Come un chimico che studiava i cristalli e il vino cambia la durata della vita umana, e che cosa della teoria dei germi appartiene a lui e che cosa a Koch, Lister e ai suoi collaboratori? |
 | 13 | Haber. Il pane e il gas | Come lo stesso chimico rende possibile nutrire metà dell'umanità e inaugura la guerra chimica, e che cosa della sintesi dell'ammoniaca appartiene a Bosch e alla BASF? |
 | 14 | Hitler. Volontà e apparato | Quanto della guerra europea e dello sterminio dipese dalla volontà di una persona e quanto dall'apparato che la eseguì, e perché misurarlo non è un omaggio? |
-| 15 | Turing. L'emblema di un'opera collettiva | Che cosa si deve all'articolo di Turing del 1936 e a Bletchley Park, e che cosa a Church, Post, von Neumann, ai crittografi polacchi e a Welchman? |
-| 16 | Conclusione. Quindici linee | Messe accanto, che cosa insegnano le quindici seconde vite su come guardare i "grandi" di oggi? |
+| 15 | Turing. L'impiegato e la macchina | Che cosa si deve all'articolo di Turing del 1936 e a Bletchley Park, e che cosa a Church, Post, von Neumann, ai crittografi polacchi e a Welchman? |
+| 16 | Conclusione. Il giorno che avanza | Messe accanto, che cosa insegnano le quindici seconde vite su come guardare i "grandi" di oggi? |
 
 ### 4.1 Che cosa deve restare al lettore
 

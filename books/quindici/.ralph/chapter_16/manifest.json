@@ -224,8 +224,16 @@
       "status": "ok",
       "summary": "READER RE-SCORE overall 8/10 (was 8); 1 alta, 6 media, 3 bassa; read by GPT 6.2 Sol",
       "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T14:29:59+0100",
+      "phase": "insert",
+      "status": "ok",
+      "summary": "INSERTION DONE (1 exact edits; 2887 -> 2889 words in the text)",
+      "verdict": "DONE"
     }
   ],
+  "inserted_spec": "7c93c71763aea09f9e233cf6a8d6039fd2ef2cd7c2786cdf09907ef3353ad985",
   "ledger_additions": {
     "at": "2026-12-26T09:09:00+0100",
     "base": "2dd93bc249efc54576dd36df48efac6dc200d4b13725af22dde5b454b1975d64",
@@ -261,6 +269,11 @@
       "at": "2026-12-26T12:12:18+0100",
       "by": "cut",
       "sha": "45cabc69c2c5d3bd28203c015a1b86045f06f16222d1911035830836ff82e08b"
+    },
+    {
+      "at": "2026-12-26T14:29:59+0100",
+      "by": "inserted",
+      "sha": "bb276748e471011b85b7e87e35222f66d55a79a4f02627471d82dc7158ca63cc"
     }
   ],
   "phases": {
@@ -364,30 +377,12 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-26T12:12:18+0100",
+      "at": "2026-12-26T14:29:59+0100",
       "details": {
-        "cuts": [
-          {
-            "loss": "un raccordo con Marx; l'ostacolo di Gengis Khan basta a far capire il rapporto",
-            "quote": "A Tamerlano era successo il contrario.",
-            "reason": "transizione che annuncia un contrasto che l'episodio non mantiene"
-          },
-          {
-            "loss": "il confronto secco fra sette e nove, che si può ancora fare",
-            "quote": "Per lui ne passarono quasi nove.",
-            "reason": "faceva sembrare Marx e Pasteur parte della procedura prevista da Comte; i nove anni restano nella frase dopo"
-          },
-          {
-            "loss": "l'oggetto lettera; restano la ricerca e il villaggio",
-            "quote": "con una lettera per il Gran Khan",
-            "reason": "dettaglio che faceva credere la lettera in mano ai messaggeri"
-          }
-        ],
-        "mode": "cut",
-        "notes": 4,
-        "summary": "LAST SUBTRACTION DONE (2827 -> 2887 words in the text, 4 notes)",
-        "words_after": 2887,
-        "words_before": 2827
+        "mode": "insert",
+        "summary": "INSERTION DONE (1 exact edits; 2887 -> 2889 words in the text)",
+        "words_after": 2889,
+        "words_before": 2887
       },
       "inputs": {
         "dossier": "04d50a627b194653ffe204992a0aef1491969861bf70bf4e5f087f600289b371",
@@ -396,7 +391,7 @@
         "validata": "20b4f53162bcb45032b258e51dab3272e80181294b922dc881e63705055cc6b8"
       },
       "outputs": {
-        "chapter": "45cabc69c2c5d3bd28203c015a1b86045f06f16222d1911035830836ff82e08b"
+        "chapter": "bb276748e471011b85b7e87e35222f66d55a79a4f02627471d82dc7158ca63cc"
       },
       "status": "ok",
       "verdict": "DONE"
@@ -658,7 +653,8 @@
       "a4d827e052b2119ce995c1c4d0c4145ddb2852f289a77c481de262d3191c0ea9",
       "8efe7e7c8d1eefd450d9f596829e3939b43284521cd14e226cd77a91de2e95b6",
       "498d10782af4619f4b621a0ad53138d05885baa278d927462a6d75f48bd8eccd",
-      "45cabc69c2c5d3bd28203c015a1b86045f06f16222d1911035830836ff82e08b"
+      "45cabc69c2c5d3bd28203c015a1b86045f06f16222d1911035830836ff82e08b",
+      "bb276748e471011b85b7e87e35222f66d55a79a4f02627471d82dc7158ca63cc"
     ],
     "dossier": [
       "04d50a627b194653ffe204992a0aef1491969861bf70bf4e5f087f600289b371"

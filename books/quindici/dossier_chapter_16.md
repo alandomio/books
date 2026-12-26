@@ -1,4 +1,4 @@
-# Dossier Capitolo 16 — Conclusione. Quindici linee
+# Dossier Capitolo 16 — Conclusione. Il giorno che avanza
 
 ## In breve, per chi disegna il capitolo
 
