@@ -1,0 +1,78 @@
+- claim_id: C183
+  claim: Il Pilot ACE, versione ridotta del progetto di Turing, fu costruito dai colleghi al National Physical Laboratory dopo che lui se n'era andato, ed eseguì il primo programma il 10 maggio 1950.
+  claim_type: fatto
+  sources:
+  - ref: Wikipedia, Pilot ACE
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: enciclopedia collettiva
+    locator: introduzione e History — https://en.wikipedia.org/wiki/Pilot_ACE
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che fine fece il progetto
+  limitations: Letta solo la voce di enciclopedia.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C184
+  claim: Nel saggio del 1950 Turing propone, invece di un programma che imiti la mente adulta, uno che imiti quella di un bambino, da educare poi con un corso di studi.
+  claim_type: citazione
+  sources:
+  - ref: A. M. Turing, Computing Machinery and Intelligence, Mind, 59, 1950, pp. 433-460
+    type: primaria
+    temporal_proximity: anno stesso
+    independence: autore
+    locator: '§ 7, Learning Machines: «Instead of trying to produce a programme to simulate the adult mind, why not rather try to produce one which simulates the child''s?» — https://courses.cs.umbc.edu/471/papers/turing.pdf'
+    access: aperta
+  - ref: Stanford Encyclopedia of Philosophy, Alan Turing
+    type: secondaria
+    temporal_proximity: decenni dopo
+    independence: biografo
+    locator: § 7 — https://plato.stanford.edu/entries/turing/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: come arrivarci
+  limitations: Letta una copia trascritta dell'articolo.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C185
+  claim: Dal 1° febbraio 1942 gli U-Boot dell'Atlantico usano una Enigma con un quarto rotore, e i loro messaggi tornano illeggibili a Bletchley.
+  claim_type: fatto
+  sources:
+  - ref: Wikipedia, Cryptanalysis of the Enigma
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: enciclopedia collettiva
+    locator: M4 (German Navy 4-rotor Enigma) — https://en.wikipedia.org/wiki/Cryptanalysis_of_the_Enigma
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: da quando il cifrario era di nuovo chiuso
+  limitations: Letta solo la voce di enciclopedia.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C186
+  claim: La legge del 2017 vale per i condannati per reati sessuali oggi aboliti; per i vivi la condotta non deve essere più reato.
+  claim_type: fatto
+  sources:
+  - ref: Ministry of Justice, Thousands officially pardoned under 'Turing's Law', 31 gennaio 2017
+    type: primaria
+    temporal_proximity: stesso giorno
+    independence: governo britannico
+    locator: 'testo: «now abolished sexual offences»; «the conduct is no longer criminal» — https://www.gov.uk/government/news/thousands-officially-pardoned-under-turings-law'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: limite della legge
+  limitations: Letto il comunicato, non la legge.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato

@@ -10,7 +10,7 @@ L'altra posta, quella che funzionava, veniva dall'America. Portava un estratto a
 
 Il problema lo aveva posto David Hilbert, il matematico più autorevole del tempo: esiste un procedimento sicuro, da seguire a occhi chiusi, che di ogni formula della logica dica se si può dimostrare oppure no? Church rispondeva che non esiste. Turing pure. Church lo aveva già stampato.
 
-Turing portò la faccenda a Max Newman, il professore che lo seguiva e che lo chiamava «un solitario incallito». C'erano due testi da confrontare, e uno dei due era di troppo. Decisero che il metodo era abbastanza diverso da poter pubblicare lo stesso, e avevano ragione, perché nel testo di Turing c'era una persona che in quello di Church non si vedeva.
+Turing portò la faccenda a Max Newman, il professore che lo seguiva e che temeva di vederlo diventare «un solitario incallito». C'erano due testi da confrontare, e uno dei due era di troppo. Decisero che il metodo era abbastanza diverso da poter pubblicare lo stesso, e avevano ragione, perché nel testo di Turing c'era una persona che in quello di Church non si vedeva.
 
 Era un impiegato.
 
@@ -22,11 +22,11 @@ E se il biglietto basta, a riprendere il lavoro può essere chiunque. Può esser
 
 Da qui in poi l'impiegato lavora gratis. Si può immaginare una macchina che somma, un'altra che moltiplica, un'altra ancora per ogni conto che si sappia spiegare passo per passo, ciascuna con le sue istruzioni. Turing si accorse che ne bastava una. Le istruzioni di qualunque macchina si possono scrivere su un nastro, come si scrivono i numeri; e una macchina capace di leggerle, e di eseguirle, fa quello che farebbe l'altra. Per cambiarle lavoro non si tocca un ingranaggio. Si cambia il nastro. Oggi ne abbiamo una in tasca, e la usiamo per vedere che tempo fa.
 
-Restava un ultimo passaggio, il più perfido: ci sono domande a cui nemmeno quella macchina, in tutti i casi, può rispondere. Quella di Hilbert è una.
+Restava un ultimo passaggio, il più perfido. Quella macchina esegue qualunque elenco di istruzioni; ma ci sono domande per le quali un elenco che porti sempre alla risposta non si può scrivere. Quella di Hilbert è una.
 
-Il teorema senza Alan Turing, insomma, gli era arrivato per posta. Quello che lì dentro mancava era l'impiegato. Qualche mese dopo, a un altro ne venne in mente uno molto simile; intanto era venuto in mente a lui, che alla seconda pagina nominò Church, come si fa entrare per primo chi è arrivato per primo, e pubblicò.[^1]
+Il teorema senza Alan Turing, insomma, gli era arrivato per posta. Quello che lì dentro mancava era l'impiegato. Qualche mese dopo, un altro ne descrisse uno molto simile; intanto lo aveva descritto lui, che alla seconda pagina nominò Church, come si fa entrare per primo chi è arrivato per primo, e pubblicò.[^1]
 
-A Princeton ci andò di persona. In ottobre scrisse alla madre che aveva trovato il modo di fare cifrari quasi impossibili da rompere: avrebbe potuto venderli al governo per una bella somma, solo che aveva qualche dubbio sulla moralità di queste cose. In dicembre tenne una conferenza sui suoi risultati, e la sala era mezza vuota. Per essere ascoltati, osservò, bisogna avere una reputazione. La settimana dopo un professore famoso la riempì, e fece ridere tutti.
+A Princeton ci andò di persona. In ottobre scrisse alla madre che aveva trovato il modo di fare cifrari quasi impossibili da rompere: avrebbe potuto venderli al governo per una bella somma, solo che aveva qualche dubbio sulla moralità di queste cose. In dicembre tenne una conferenza sui suoi risultati, e la sala era mezza vuota. Per essere ascoltati, osservò, bisogna avere una reputazione. La settimana dopo un professore famoso la riempì, con una conferenza così scadente che poi ne risero tutti.
 
 Aveva una lista di ventotto indirizzi a cui spedire l'articolo. A chiederglielo, per quanto ne scrisse a casa, furono in due.
 
@@ -56,13 +56,13 @@ C'erano, a Bletchley, probabilmente due persone convinte che l'Enigma della mari
 
 Era il cifrario peggiore di tutti, quello dei sommergibili che affondavano i convogli. Turing se lo prese proprio per questo. «Non ci stava lavorando nessun altro», spiegò, «e potevo averlo tutto per me.» Un solitario incallito, appunto. Alla fine dell'anno aveva capito in che modo ogni messaggio diceva a chi lo riceveva come regolare la macchina, che era la porta d'ingresso. Per passarci tutti i giorni ci volle più di un anno, e dei documenti catturati ai tedeschi in mare.
 
-Intanto c'era da costruire la bomba. Si chiamava così anche se non esplodeva: era un armadio pieno di rotori, con una decina di miglia di filo dentro. Si partiva da una parola che nel messaggio, con ogni probabilità, c'era, e la macchina passava in rassegna le posizioni di Enigma scartando quelle in cui la parola non poteva starci. A furia di impossibili restava qualcosa da controllare. L'idea di partenza l'avevano avuta i polacchi. Turing la rifece da capo, Gordon Welchman, un altro matematico di Cambridge, ci aggiunse una trovata che ne moltiplicò la potenza, e un ingegnere, Harold Keen, la fece esistere, che fra gli inventori di solito è quello che ci si dimentica.
+Intanto c'era da costruire la bomba. Si chiamava così anche se non esplodeva: era un armadio pieno di rotori, con una decina di miglia di filo dentro. Si partiva da una parola che nel messaggio, con ogni probabilità, c'era, e la macchina passava in rassegna le posizioni di Enigma scartando quelle in cui la parola non poteva starci. A furia di impossibili restava qualcosa da controllare. L'idea di partenza l'avevano avuta i polacchi. Turing la rifece da capo, Gordon Welchman, un altro matematico di Cambridge, ci aggiunse una trovata che ne moltiplicò la potenza, e un ingegnere, Harold Keen, la fece esistere: fra gli inventori, di solito, è quello che ci si dimentica.
 
 Birch, nel frattempo, si metteva le mani nei capelli. Nell'agosto del 1940 scrisse a un superiore che Turing e il suo collega Peter Twinn erano come chi aspetta un miracolo senza credere nei miracoli. «Sono disordinati, perdono le cose, non riescono a copiare giusto.» Dentro l'ufficio si spiegò poi che Birch il problema non l'aveva capito. Ma si aggiunse che la colpa era anche di Turing, che aveva una «quasi totale incapacità di farsi capire». Con un impiegato svogliato aveva convinto Gödel. Il capoufficio era più difficile.
 
-Quell'anno, casomai i tedeschi sbarcassero, seppellì dell'argento vicino a Shenley. Tornò a cercarlo tre volte, la prima nel 1944 e l'ultima nel 1952, e non lo trovò mai: dei segreti di guerra fu quello custodito meglio.
+Quell'anno, casomai i tedeschi sbarcassero, Turing seppellì dell'argento vicino a Shenley. Tornò a cercarlo tre volte, la prima nel 1944 e l'ultima nel 1952, e non lo trovò mai: dei segreti di guerra fu quello custodito meglio.
 
-Nella sua sezione lavorava Joan Clarke, matematica, brava. Una donna matematica, però, nella tabella degli stipendi non era prevista, e per pagarla un po' di più la promossero linguista. Sul questionario lei scrisse: «Grado: linguista. Lingue: nessuna!». Nella primavera del 1941 Turing le chiese di sposarlo, e nel giro di poco le disse anche che gli piacevano gli uomini. In Inghilterra per una cosa simile si finiva in tribunale. Restarono fidanzati fin quasi alla fine dell'estate. Poi non più.
+Nella sua sezione lavorava Joan Clarke, matematica, brava. Una donna matematica, però, nella tabella degli stipendi non era prevista, e per pagarla un po' di più la promossero linguista. Sul questionario lei scrisse: «Grado: linguista. Lingue: nessuna!». Nella primavera del 1941 Turing le chiese di sposarlo, e nel giro di poco le disse anche che gli piacevano gli uomini. In Inghilterra un uomo che andava a letto con un altro uomo poteva finire in tribunale. Restarono fidanzati fin quasi alla fine dell'estate. Poi non più.
 
 In ottobre si trovarono in quattro intorno a una lettera. C'erano Turing, Welchman, Hugh Alexander, che lavorava con Turing sulla marina, e Stuart Milner-Barry. Per mesi avevano chiesto quello che serviva a chi andava chiesto, seguendo la via gerarchica in tutte le sue curve. Adesso scrivevano a Winston Churchill, di loro iniziativa.
 
@@ -92,11 +92,11 @@ Le decorazioni per i tre erano uscite sulla gazzetta ufficiale nel settembre del
 
 ## Qui Norvegia
 
-In quello stesso novembre Turing partì per l'America. Sull'Enigma della marina non lavorò più. La sezione passò ad Alexander, e andò avanti.
+In quello stesso novembre del 1942 Turing partì per l'America. Sull'Enigma della marina non lavorò più. La sezione passò ad Alexander, e andò avanti.
 
 Andavano avanti anche le bombe, che alla fine furono circa duecento, e intorno alle bombe c'erano migliaia di ragazze. Una si chiamava Ruth Henry; il cognome con cui la si conosce, Bourne, venne con il matrimonio. Aveva diciotto anni. A scuola aveva studiato francese, tedesco e spagnolo, e lo aveva scritto sul modulo. La misero davanti a un armadio di rotori, a Eastcote, fuori Londra, a turni: mattina, pomeriggio, notte.
 
-Un sottufficiale le disse subito che cosa facevano lì: decifravano codici tedeschi. Il resto lo imparò con le mani. Arrivava un foglio con uno schema, da chi e da dove non si sapeva. Si montavano i rotori, si infilavano le spine, si faceva partire la macchina e si aspettava. Ogni bomba portava il nome di una città occupata. Quando si fermava, si controllava la fermata, e se era buona si alzava il telefono. «Qui il controllo della Norvegia», diceva Ruth. «Ho una buona fermata per voi su Stavanger.»
+Un sottufficiale le disse subito che cosa facevano lì: decifravano codici tedeschi. Il resto lo imparò con le mani. Arrivava un foglio con uno schema, da chi e da dove non si sapeva. Si montavano i rotori, si infilavano le spine, si faceva partire la macchina e si aspettava. Ogni bomba portava il nome di una città occupata. Quando si fermava, forse aveva trovato qualcosa: si controllava la fermata, e se era buona si alzava il telefono. «Qui il controllo della Norvegia», diceva Ruth. «Ho una buona fermata per voi su Stavanger.»
 
 «Non avevo idea del perché lo dicessi», raccontò molto tempo dopo, «né di che cosa volesse dire.»[^2]
 
@@ -104,7 +104,7 @@ Poi si ricominciava. Un giorno in bacheca comparve un biglietto di Churchill, o 
 
 Nel settembre del 1942 a Bletchley era arrivato anche Max Newman, il professore di Cambridge. Lavorava a un altro cifrario tedesco, più complicato, quello degli alti comandi, e per farlo aveva macchine nuove e una sezione piena di ragazze. Newman riteneva che dovessero essere tenute al corrente. Ogni due settimane circa raccontava loro a che cosa era servito quello che avevano fatto: non tutto, sceglieva; ma quello che diceva era vero, e pieno di particolari. Una di loro, settant'anni dopo, gli dava ancora ragione.
 
-Altri, a Bletchley, avevano visto fin troppo bene. Nell'estate del 1941, su un altro tavolo, si leggevano i messaggi radio della polizia tedesca, cifrati a mano. Venivano da est, dalle terre appena invase, ed erano rapporti di servizio, con le cifre. Un reparto comunicava di avere ucciso in un giorno 1.153 ebrei. Un altro, in agosto, 3.274 fra «partigiani ed ebrei bolscevichi». Il 24 di quel mese Churchill parlò dei massacri alla radio. Che le vittime erano ebree non lo disse.
+Su un altro tavolo di Bletchley, già nell'estate del 1941, c'era chi vedeva fin troppo bene. Leggeva i messaggi radio della polizia tedesca, cifrati a mano. Venivano da est, dalle terre appena invase, ed erano rapporti di servizio, con le cifre. Un reparto comunicava di avere ucciso in un giorno 1.153 ebrei. Un altro, in agosto, 3.274 fra «partigiani ed ebrei bolscevichi». Il 24 di quel mese Churchill parlò dei massacri alla radio. Che le vittime erano ebree non lo disse.
 
 In settembre gli analisti avvertirono che nel riassunto quotidiano quelle cifre non le avrebbero più messe. Comparivano troppo spesso. Ma restavano la prova, scrissero, di «una politica di intimidazione selvaggia, se non addirittura di sterminio».
 
@@ -122,7 +122,7 @@ Per la guerra gli avevano dato un'onorificenza, l'Ordine dell'Impero Britannico,
 
 In attesa del calcolatore, correva. Quando i mezzi erano scomodi andava di corsa anche alle riunioni, nove miglia fino al centro di ricerca delle Poste, e arrivava come si può arrivare. Nel 1947 finì quinto nel campionato di maratona. Il suo tempo era di due ore e quarantasei minuti, che per un logico è notevole, e lo è anche per un maratoneta.
 
-Il primo calcolatore elettronico con il programma nella memoria, la macchina che cambia lavoro se le si cambiano le istruzioni, si accese a Manchester il 21 giugno 1948. L'avevano costruito Freddie Williams, Tom Kilburn e Geoff Tootill, soprattutto per provare un tipo di memoria che avevano inventato loro. A Manchester insegnava adesso Newman, che aveva ottenuto dei pezzi di Colossus e non poteva dire da dove venissero. Turing arrivò in ottobre. Una macchina come quella che aveva immaginato a ventitré anni era già accesa.
+Il progetto di Teddington era ancora sulla carta quando a Manchester, il 21 giugno 1948, si accese il primo calcolatore elettronico con il programma nella memoria, la macchina che cambia lavoro se le si cambiano le istruzioni. L'avevano costruito Freddie Williams, Tom Kilburn e Geoff Tootill, soprattutto per provare un tipo di memoria che avevano inventato loro. A Manchester insegnava adesso Newman, che aveva ottenuto dei pezzi di Colossus e non poteva dire da dove venissero. Turing arrivò in ottobre. Una macchina come quella che aveva immaginato a ventitré anni era già accesa.
 
 ## Il gioco
 
@@ -130,7 +130,7 @@ Un uomo e una donna stanno in una stanza. In un'altra c'è chi fa le domande, pe
 
 E se al posto dell'uomo, chiedeva Turing in un saggio del 1950, mettessimo una macchina?
 
-Che una macchina pensi, a dirlo così, fa litigare e basta. Lui proponeva di farla giocare. Se chi interroga ci casca quanto prima, di che cosa stiamo ancora discutendo? Un chirurgo illustre, Geoffrey Jefferson, aveva dichiarato che ci avrebbe creduto il giorno in cui una macchina avesse scritto un sonetto per qualcosa che aveva sentito, e non mettendo simboli a caso. Turing lo citava con cortesia, e faceva notare che, a essere così esigenti, nemmeno del vicino di casa possiamo giurare che pensi.
+Che una macchina pensi, a dirlo così, fa litigare e basta. Lui proponeva di farla giocare. Se chi interroga sbaglia tante volte quante ne sbagliava con l'uomo, di che cosa stiamo ancora discutendo? Un chirurgo illustre, Geoffrey Jefferson, aveva dichiarato che ci avrebbe creduto il giorno in cui una macchina avesse scritto un sonetto per qualcosa che aveva sentito, e non mettendo simboli a caso. Turing lo citava con cortesia, e faceva notare che, a essere così esigenti, nemmeno del vicino di casa possiamo giurare che pensi.
 
 Nel gennaio del 1952 ne discussero alla radio. C'erano Jefferson, Newman e Richard Braithwaite, uno dei due che quindici anni prima gli avevano chiesto l'estratto. Che cos'è pensare?, gli domandarono. Non voleva dare definizioni, disse Turing. Se proprio doveva, era «una specie di ronzio» che gli andava avanti nella testa.
 
@@ -166,13 +166,13 @@ Per Turing parlò Max Newman. Disse alla corte che era una delle menti matematic
 
 Parlò anche Hugh Alexander, secondo quanto racconta oggi il servizio segreto. Gli avevano dato il permesso di testimoniare, e definì Turing un patrimonio della nazione.
 
-L'avvocato si rivolse al giudice: «Vi chiedo di considerare che non si farebbe l'interesse pubblico, se quest'uomo fosse portato via dal lavoro molto importante che sta svolgendo». Parlava del calcolatore di Manchester.
+L'avvocato di Turing si rivolse al giudice: «Vi chiedo di considerare che non si farebbe l'interesse pubblico, se quest'uomo fosse portato via dal lavoro molto importante che sta svolgendo». Parlava del calcolatore di Manchester.
 
 L'avvocato di Murray disse che la colpa era di Turing.
 
 Turing ebbe dodici mesi di libertà vigilata, a condizione che si facesse curare. Murray fu condannato a una pena più lieve; un mese di cella lo aveva già fatto. In quell'anno i procedimenti per reati sessuali fra uomini furono millequattrocentoquarantaquattro.
 
-La cura erano ormoni. Doveva spegnere il desiderio finché durava, e poi, gli avevano assicurato, si tornava normali. «Spero che abbiano ragione», scrisse Turing a un altro amico, in aprile.
+La cura erano ormoni. Gli avevano assicurato che avrebbe spento il desiderio finché durava, e che poi si tornava normali. «Spero che abbiano ragione», scrisse Turing a un altro amico, in aprile.
 
 Per i servizi segreti non poté più lavorare.
 
@@ -200,7 +200,7 @@ Alla fine del 1965 l'associazione degli informatici americani decise di intitola
 
 Qualcuno aveva cominciato a scriverne. In Polonia, nel 1967, Marian Rejewski andò in pensione dall'ufficio e batté a macchina più di cento pagine: le equazioni, i rotori, il bosco. Le consegnò a un istituto storico militare. Per anni non interessarono a nessuno. In Inghilterra, due anni dopo, una storia quasi identica a quella del sommergibile uscì su un giornalino per ragazzi, fra un'avventura e l'altra. Chi avesse parlato non si è mai saputo. Il tenente Fasson c'era, e anche Grazier, con i loro nomi. Mancava il ragazzo della mensa.
 
-Poi, nel 1974, un ex ufficiale dei servizi raccontò tutto in un libro, e in Inghilterra il segreto finì. Lo lesse anche Ruth Bourne, che adesso aveva una casa e un marito. Era stata zitta quasi trent'anni. Glielo disse: in guerra decifrava codici.
+Poi, nel 1974, un ex ufficiale dei servizi raccontò in un libro che a Bletchley si leggeva Enigma, e in Inghilterra il segreto finì. Lo lesse anche Ruth Bourne, che adesso aveva una casa e un marito. Era stata zitta quasi trent'anni. Glielo disse: in guerra decifrava codici.
 
 «Interessante, cara», rispose lui. «Che cosa c'è per tè?»
 
@@ -214,7 +214,7 @@ Nel giugno del 2021, il giorno del suo compleanno, uscì il biglietto da cinquan
 
 Prima di metterlo in circolazione, la Banca d'Inghilterra ne aveva distribuiti dei campioni ai fabbricanti, perché nel paese ci sono centinaia di migliaia di macchine che prendono soldi, distributori, biglietterie, casse automatiche, e un biglietto nuovo non lo conoscono finché qualcuno non glielo insegna. Adesso lo conoscono. Lo si appoggia alla fessura, la macchina sente che c'è qualcosa e lo tira dentro, se lo fa scorrere davanti ai sensori un pezzetto dopo l'altro e, senza sapere chi sia quel signore, confronta quello che passa con il modello che ha in memoria; e se tutto corrisponde, lo prende per buono.
 
-[^1]: L'articolo arrivò alla rivista il 28 maggio 1936. In agosto, da Princeton, Turing aggiunse un'appendice per dimostrare che la sua definizione e quella di Church, partite da così lontano, dicevano la stessa cosa.
+[^1]: L'articolo arrivò alla rivista il 28 maggio 1936. In agosto, prima di partire per Princeton, Turing aggiunse un'appendice per dimostrare che la sua definizione e quella di Church, partite da così lontano, dicevano la stessa cosa.
 
 [^2]: Lo raccontò nel 2015, una settantina d'anni dopo. Anche il biglietto di Churchill è citato a memoria.
 

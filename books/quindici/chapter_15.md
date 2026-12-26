@@ -1,4 +1,4 @@
-# Turing. L'emblema di un'opera collettiva
+# Turing. L'impiegato e la macchina
 
 ## Due poste
 
@@ -20,9 +20,9 @@ Per dire che un procedimento non esiste bisogna prima dire che cos'è un procedi
 
 E se il biglietto basta, a riprendere il lavoro può essere chiunque. Può essere uno che non ha idea di che cosa si stia calcolando. Può essere una macchina.
 
-Da qui in poi l'impiegato lavora gratis. Si può immaginare una macchina che somma, un'altra che moltiplica, un'altra ancora per ogni conto che si sappia spiegare passo per passo, ciascuna con le sue istruzioni. Turing si accorse che ne bastava una. Le istruzioni di qualunque macchina si possono scrivere su un nastro, come si scrivono i numeri; e una macchina capace di leggerle, e di eseguirle, fa quello che farebbe l'altra. Per cambiarle lavoro non si tocca un ingranaggio. Si cambia il nastro. Oggi ne abbiamo una in tasca, e la usiamo per vedere che tempo fa.
+Da qui in poi l'impiegato lavora gratis. Si può immaginare una macchina che somma, un'altra che moltiplica, un'altra ancora per ogni conto che si sappia spiegare passo per passo, ciascuna con le sue istruzioni: oggi si chiamano macchine di Turing. Turing si accorse che ne bastava una. Le istruzioni di qualunque macchina si possono scrivere su un nastro, come si scrivono i numeri; e una macchina capace di leggerle, e di eseguirle, fa quello che farebbe l'altra. Per cambiarle lavoro non si tocca un ingranaggio. Si cambia il nastro. Ne abbiamo una in tasca, e la usiamo per vedere che tempo fa.
 
-Restava un ultimo passaggio, il più perfido. Quella macchina esegue qualunque elenco di istruzioni; ma ci sono domande per le quali un elenco che porti sempre alla risposta non si può scrivere. Quella di Hilbert è una.
+Restava un ultimo passaggio, il più perfido. Quella macchina esegue tutte le istruzioni che le si danno, ma qualcuno gliele deve dare; e per certe domande le istruzioni che portino sempre alla risposta non esistono, e non esisteranno mai. Quella di Hilbert è una di queste domande.
 
 Il teorema senza Alan Turing, insomma, gli era arrivato per posta. Quello che lì dentro mancava era l'impiegato. Qualche mese dopo, un altro ne descrisse uno molto simile; intanto lo aveva descritto lui, che alla seconda pagina nominò Church, come si fa entrare per primo chi è arrivato per primo, e pubblicò.[^1]
 
@@ -56,7 +56,7 @@ C'erano, a Bletchley, probabilmente due persone convinte che l'Enigma della mari
 
 Era il cifrario peggiore di tutti, quello dei sommergibili che affondavano i convogli. Turing se lo prese proprio per questo. «Non ci stava lavorando nessun altro», spiegò, «e potevo averlo tutto per me.» Un solitario incallito, appunto. Alla fine dell'anno aveva capito in che modo ogni messaggio diceva a chi lo riceveva come regolare la macchina, che era la porta d'ingresso. Per passarci tutti i giorni ci volle più di un anno, e dei documenti catturati ai tedeschi in mare.
 
-Intanto c'era da costruire la bomba. Si chiamava così anche se non esplodeva: era un armadio pieno di rotori, con una decina di miglia di filo dentro. Si partiva da una parola che nel messaggio, con ogni probabilità, c'era, e la macchina passava in rassegna le posizioni di Enigma scartando quelle in cui la parola non poteva starci. A furia di impossibili restava qualcosa da controllare. L'idea di partenza l'avevano avuta i polacchi. Turing la rifece da capo, Gordon Welchman, un altro matematico di Cambridge, ci aggiunse una trovata che ne moltiplicò la potenza, e un ingegnere, Harold Keen, la fece esistere: fra gli inventori, di solito, è quello che ci si dimentica.
+Intanto c'era da costruire la bomba. Si chiamava così anche se non esplodeva: era un armadio pieno di rotori, con una decina di miglia di filo dentro. Si partiva da una parola che nel messaggio, con ogni probabilità, c'era, e la macchina passava in rassegna le posizioni di Enigma scartando quelle in cui la parola non poteva starci. A furia di impossibili restava qualcosa da controllare. L'idea di una macchina che cercasse le chiavi l'avevano avuta i polacchi. Turing la rifece da capo, con un altro metodo, Gordon Welchman, un altro matematico di Cambridge, ci aggiunse una trovata che ne moltiplicò la potenza, e un ingegnere, Harold Keen, la fece esistere: fra gli inventori, di solito, è quello che ci si dimentica.
 
 Birch, nel frattempo, si metteva le mani nei capelli. Nell'agosto del 1940 scrisse a un superiore che Turing e il suo collega Peter Twinn erano come chi aspetta un miracolo senza credere nei miracoli. «Sono disordinati, perdono le cose, non riescono a copiare giusto.» Dentro l'ufficio si spiegò poi che Birch il problema non l'aveva capito. Ma si aggiunse che la colpa era anche di Turing, che aveva una «quasi totale incapacità di farsi capire». Con un impiegato svogliato aveva convinto Gödel. Il capoufficio era più difficile.
 
@@ -76,7 +76,7 @@ Il capo dei servizi segreti andò a lamentarsi con Welchman. Gli avevano fatto p
 
 ## Il ragazzo della mensa
 
-Un sommergibile tedesco stava affondando nel Mediterraneo, di notte, e l'equipaggio lo aveva abbandonato. Era il 30 ottobre 1942, e il cifrario degli U-Boot era di nuovo illeggibile da mesi.
+Un sommergibile tedesco stava affondando nel Mediterraneo, di notte, e l'equipaggio lo aveva abbandonato. Era il 30 ottobre 1942, e il cifrario degli U-Boot era di nuovo illeggibile da febbraio, quando i tedeschi avevano aggiunto un rotore alla macchina.
 
 Dalla nave inglese che lo aveva costretto a emergere, il tenente Anthony Fasson e il marinaio Colin Grazier andarono a bordo e scesero. Fasson aveva ventinove anni, Grazier ventidue. L'acqua entrava. Frugarono dove potevano e cominciarono a passare fuori dei libretti.
 
@@ -116,7 +116,7 @@ Tommy Flowers aveva il conto in rosso. Era un ingegnere delle Poste, e per la se
 
 Marian Rejewski faceva fatture. In Inghilterra ci era arrivato nel 1943, dopo la Francia e tre mesi di prigione in Spagna, e lo avevano messo su cifrari di poco conto; di Enigma non gli permisero più di occuparsi. Tornato in Polonia, andò a dirigere l'ufficio fatture di una fabbrica di cavi; poi lo licenziarono, e fece l'impiegato altrove. La polizia politica lo sorvegliò per nove anni, scrisse rapporti, cercò perfino di farne un informatore. Che quell'uomo dei conti avesse aperto Enigma non lo capì.
 
-Turing disegnava un calcolatore. Glielo aveva chiesto un laboratorio nazionale, a Teddington, alle porte di Londra, e nel progetto ricompare una vecchia conoscenza. La macchina, scrive, saprà risolvere i problemi che può risolvere un impiegato umano che lavora «secondo regole fisse, e senza capire». Il progetto fu approvato nel 1946. Poi passò un anno, ne passò un altro, e di costruito non c'era nulla. Che macchine elettroniche di quella taglia funzionassero, Turing lo sapeva: ne aveva viste. Solo che non poteva dirlo.
+Turing disegnava un calcolatore. Glielo aveva chiesto un laboratorio nazionale, a Teddington, alle porte di Londra, e nel progetto ricompare una vecchia conoscenza. La macchina, scrive, saprà risolvere i problemi che può risolvere un impiegato umano che lavora «secondo regole fisse, e senza capire». Il progetto fu approvato nel 1946. Poi passò un anno, ne passò un altro, e di costruito non c'era nulla. Una versione ridotta, il Pilot ACE, partì nel 1950: la costruirono i colleghi, quando lui se n'era già andato. Che macchine elettroniche di quella taglia funzionassero, Turing lo sapeva: ne aveva viste. Solo che non poteva dirlo.
 
 Per la guerra gli avevano dato un'onorificenza, l'Ordine dell'Impero Britannico, tre lettere da mettere dopo il cognome. Un giorno qualcuno gliele scrisse sulla porta dell'ufficio, OBE. Turing andò su tutte le furie. Che cosa avesse fatto per meritarsele, i colleghi lo seppero negli anni Settanta.
 
@@ -130,7 +130,9 @@ Un uomo e una donna stanno in una stanza. In un'altra c'è chi fa le domande, pe
 
 E se al posto dell'uomo, chiedeva Turing in un saggio del 1950, mettessimo una macchina?
 
-Che una macchina pensi, a dirlo così, fa litigare e basta. Lui proponeva di farla giocare. Se chi interroga sbaglia tante volte quante ne sbagliava con l'uomo, di che cosa stiamo ancora discutendo? Un chirurgo illustre, Geoffrey Jefferson, aveva dichiarato che ci avrebbe creduto il giorno in cui una macchina avesse scritto un sonetto per qualcosa che aveva sentito, e non mettendo simboli a caso. Turing lo citava con cortesia, e faceva notare che, a essere così esigenti, nemmeno del vicino di casa possiamo giurare che pensi.
+Che una macchina pensi, a dirlo così, fa litigare e basta. Lui proponeva di farla giocare. Se chi interroga sbaglia tante volte quante ne sbagliava con l'uomo, di che cosa stiamo ancora discutendo? È quello che oggi si chiama test di Turing. Un chirurgo illustre, Geoffrey Jefferson, aveva dichiarato che ci avrebbe creduto il giorno in cui una macchina avesse scritto un sonetto per qualcosa che aveva sentito, e non mettendo simboli a caso. Turing lo citava con cortesia, e faceva notare che, a essere così esigenti, nemmeno del vicino di casa possiamo giurare che pensi.
+
+Aveva anche un'idea su come arrivarci. Invece di imitare la mente di un adulto, perché non provare con quella di un bambino, e poi mandarla a scuola?
 
 Nel gennaio del 1952 ne discussero alla radio. C'erano Jefferson, Newman e Richard Braithwaite, uno dei due che quindici anni prima gli avevano chiesto l'estratto. Che cos'è pensare?, gli domandarono. Non voleva dare definizioni, disse Turing. Se proprio doveva, era «una specie di ronzio» che gli andava avanti nella testa.
 
@@ -138,7 +140,7 @@ La trasmissione fu replicata il 23. Quella sera, pare, Turing rientrò a casa, a
 
 Turing un sospetto ce l'aveva, e gli veniva da Arnold Murray, un ragazzo di diciannove anni, senza lavoro, con cui aveva una relazione. Il 3 febbraio andò alla polizia a raccontare quello che sapeva. Murray lo accompagnò, e aspettò in strada.
 
-Il 7 gli agenti si presentarono a casa sua, in due. Volevano sapere chi gli avesse dato quelle informazioni. Turing descrisse un uomo di venticinque anni con i capelli neri.
+Il 7 gli agenti si presentarono a casa sua, in due. Volevano sapere chi gli avesse dato quelle informazioni. Era stato Murray. Turing descrisse un uomo di venticinque anni con i capelli neri.
 
 «Abbiamo motivo di credere che la sua descrizione sia falsa», gli dissero. «Perché mente?»
 
@@ -178,7 +180,7 @@ Per i servizi segreti non poté più lavorare.
 
 ## Martedì
 
-La cura finì nel 1953. Turing aveva ripreso da tempo un problema che lo incantava: come fanno gli esseri viventi a prendere forma. All'inizio c'è un grumo di cellule tutte uguali, e da qualche parte, senza che nessuna di loro abbia il disegno, spunta un tentacolo, una corona di foglie. Lui cercava le equazioni. Scriveva di un polipo d'acqua dolce e di una piantina dei boschi, e i conti li faceva fare al calcolatore. Erano ancora aperti nel giugno del 1954.
+La cura finì nel 1953. Turing aveva ripreso da tempo un problema che lo incantava: come fanno gli esseri viventi a prendere forma. All'inizio c'è un grumo di cellule tutte uguali, e da qualche parte, senza che nessuna di loro abbia il disegno, spunta un tentacolo, una corona di foglie. Una risposta l'aveva pubblicata nel 1952: sostanze chimiche che reagiscono fra loro e intanto si diffondono, e da sole fanno un disegno. Lui andava avanti con le equazioni. Scriveva di un polipo d'acqua dolce e di una piantina dei boschi, e i conti li faceva fare al calcolatore. Erano ancora aperti nel giugno del 1954.
 
 La domenica mattina un vicino lo vide. Era molto spettinato, dichiarò poi, come al solito.
 
@@ -188,7 +190,7 @@ Era morto il giorno prima, o nella notte, avvelenato dal cianuro. Aveva quarantu
 
 Toccò a Newman scrivere la sua vita per la Royal Society. Raccontò della bicicletta che Turing usava a Bletchley: la catena stava su soltanto se si contavano i giri dei pedali, e ogni diciassette si faceva una certa manovra. A farla aggiustare, a quanto pare, non aveva pensato. Arrivato alla guerra, scrisse che era stato occupato a tempo pieno per conto del ministero degli Esteri, e che quegli anni erano stati felici, «forse i più felici della sua vita». Per la scienza invece era una perdita crudele: gliene avevano portati via sei, dai ventisette ai trentatré. Che cosa avesse fatto in quei sei anni, non lo disse.
 
-Alla madre scrisse anche un amico di Bletchley. Era Alexander, a quanto pare. Voleva spiegarle com'era andata con il tribunale, dal lato di suo figlio. Per cavarsela Alan avrebbe dovuto ammettere di avere sbagliato; e lui, a torto o a ragione, non credeva di avere fatto niente di sbagliato. Avrebbe preferito la prigione. «Semplicemente, non avrebbe mentito per scamparla.»
+Alla madre scrisse anche un amico di Bletchley. Era Alexander, a quanto pare. Voleva spiegarle com'era andata con il tribunale, dal lato di suo figlio. I fatti Alan li aveva ammessi. Ma per cavarsela avrebbe dovuto dire che si sentiva in colpa; e lui, a torto o a ragione, non credeva di avere fatto niente di sbagliato. Avrebbe preferito la prigione. «Semplicemente, non avrebbe mentito per scamparla.»
 
 La signora Turing conservò la lettera. Ma prese una penna, tornò su quelle righe e le coprì d'inchiostro, finché non si poterono più leggere.
 
@@ -208,7 +210,7 @@ E per altri vent'anni non se ne parlò. Nel 1994 lei andò a una conferenza su B
 
 Si fece presto, a quel punto, a mettere tutto in conto a uno solo. Nel 2013, alla Camera dei Lord, si discuteva se concedere la grazia ad Alan Turing. Prese la parola Lady Trumpington, che a Bletchley c'era stata davvero. Ricordò che una volta gli aveva portato un foglio. E spiegò ai colleghi che aveva inventato Colossus. Tommy Flowers era morto da quindici anni, e non poté protestare.
 
-La grazia arrivò la vigilia di Natale. Di regola si dà a chi risulta innocente, e su richiesta di un parente; per Turing si fece a meno dell'una e dell'altra cosa, perché i suoi meriti erano eccezionali. Gli altri condannati erano decine di migliaia, di meriti nella media. Per quelli morti la grazia venne nel 2017, con una legge che tutti chiamano con il nome di Turing. Quelli vivi devono prima fare domanda.
+La grazia arrivò la vigilia di Natale. Di regola si dà a chi risulta innocente, e su richiesta di chi ha un interesse diretto, per esempio un parente; per Turing si fece a meno dell'una e dell'altra cosa, perché i suoi meriti erano eccezionali. Gli altri condannati erano decine di migliaia, di meriti nella media. Per quelli morti la grazia venne nel 2017, con una legge che tutti chiamano con il nome di Turing, e solo per quello che oggi non è più reato. Quelli vivi devono prima fare domanda.
 
 Nel giugno del 2021, il giorno del suo compleanno, uscì il biglietto da cinquanta sterline con la sua faccia. Ci sono le formule del 1936 e un disegno della bomba. Su quello di prima erano in due, James Watt e il suo socio. Turing è da solo.
 

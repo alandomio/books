@@ -1,0 +1,45 @@
+# Capitolo 15: i punti accettati della revisione critica (REG-131), messi senza un nuovo giro di controlli (REG-129).
+sources: .ralph/chapter_15/passages/claims_revisione.yaml
+edits:
+- decision: REG-131
+  find: "# Turing. L'emblema di un'opera collettiva"
+  replace: "# Turing. L'impiegato e la macchina"
+- decision: REG-131
+  find: "ciascuna con le sue istruzioni. Turing si accorse che ne bastava una."
+  replace: "ciascuna con le sue istruzioni: oggi si chiamano macchine di Turing. Turing si accorse che ne bastava una."
+- decision: REG-131
+  find: "Si cambia il nastro. Oggi ne abbiamo una in tasca,"
+  replace: "Si cambia il nastro. Ne abbiamo una in tasca,"
+- decision: REG-131
+  find: "Quella macchina esegue qualunque elenco di istruzioni; ma ci sono domande per le quali un elenco che porti sempre alla risposta non si può scrivere. Quella di Hilbert è una."
+  replace: "Quella macchina esegue tutte le istruzioni che le si danno, ma qualcuno gliele deve dare; e per certe domande le istruzioni che portino sempre alla risposta non esistono, e non esisteranno mai. Quella di Hilbert è una di queste domande."
+- decision: REG-131
+  find: "L'idea di partenza l'avevano avuta i polacchi. Turing la rifece da capo,"
+  replace: "L'idea di una macchina che cercasse le chiavi l'avevano avuta i polacchi. Turing la rifece da capo, con un altro metodo,"
+- decision: REG-131
+  find: "e il cifrario degli U-Boot era di nuovo illeggibile da mesi."
+  replace: "e il cifrario degli U-Boot era di nuovo illeggibile da febbraio, quando i tedeschi avevano aggiunto un rotore alla macchina."
+- decision: REG-131
+  find: "e di costruito non c'era nulla. Che macchine"
+  replace: "e di costruito non c'era nulla. Una versione ridotta, il Pilot ACE, partì nel 1950: la costruirono i colleghi, quando lui se n'era già andato. Che macchine"
+- decision: REG-131
+  find: "di che cosa stiamo ancora discutendo? Un chirurgo illustre,"
+  replace: "di che cosa stiamo ancora discutendo? È quello che oggi si chiama test di Turing. Un chirurgo illustre,"
+- decision: REG-131
+  find: "nemmeno del vicino di casa possiamo giurare che pensi."
+  replace: "nemmeno del vicino di casa possiamo giurare che pensi.\n\nAveva anche un'idea su come arrivarci. Invece di imitare la mente di un adulto, perché non provare con quella di un bambino, e poi mandarla a scuola?"
+- decision: REG-131
+  find: "Volevano sapere chi gli avesse dato quelle informazioni. Turing descrisse un uomo"
+  replace: "Volevano sapere chi gli avesse dato quelle informazioni. Era stato Murray. Turing descrisse un uomo"
+- decision: REG-131
+  find: "Lui cercava le equazioni. Scriveva"
+  replace: "Una risposta l'aveva pubblicata nel 1952: sostanze chimiche che reagiscono fra loro e intanto si diffondono, e da sole fanno un disegno. Lui andava avanti con le equazioni. Scriveva"
+- decision: REG-131
+  find: "Per cavarsela Alan avrebbe dovuto ammettere di avere sbagliato; e lui,"
+  replace: "I fatti Alan li aveva ammessi. Ma per cavarsela avrebbe dovuto dire che si sentiva in colpa; e lui,"
+- decision: REG-131
+  find: "e su richiesta di un parente;"
+  replace: "e su richiesta di chi ha un interesse diretto, per esempio un parente;"
+- decision: REG-131
+  find: "con una legge che tutti chiamano con il nome di Turing. Quelli vivi"
+  replace: "con una legge che tutti chiamano con il nome di Turing, e solo per quello che oggi non è più reato. Quelli vivi"
