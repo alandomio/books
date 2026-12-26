@@ -1,0 +1,163 @@
+- claim_id: C81
+  claim: Anche allargando il controllo a Girolamo, Gregorio di Nissa, Macrobio ed Eustazio, oltre ai testi di C08, la tortura dell'incendiario è soltanto in Valerio Massimo. Lo scrive anche uno studioso moderno, Borowitz.
+  claim_type: fatto
+  sources:
+  - ref: Valerio Massimo, Facta et dicta memorabilia, VIII 14, ext. 5
+    type: primaria
+    temporal_proximity: circa 385 anni dopo l'incendio (anni 30 d.C.)
+    independence: 'cita Teopompo come chi scrisse il nome; per il resto non dice da chi prende. Moralista: usa il caso come esempio di gloria cercata con il delitto'
+    locator: «inuentus est enim qui Dianae Ephesiae templum incendere uellet, ut opere pulcherrimo consumpto nomen eius per totum terrarum orbem dissiceretur, quem quidem mentis furorem eculeo inpositus detexit» — testo latino, http://www.thelatinlibrary.com/valmax8.html, 8.14.ext.5
+    access: aperta
+  - ref: Solino, Collectanea rerum memorabilium, XL 2-5
+    type: primaria
+    temporal_proximity: circa 600 anni dopo (III secolo d.C.)
+    independence: compilatore; dipende da autori precedenti che qui non nomina
+    locator: 'XL 3: «incendium nobilis fabricae manu sua struxit, sicut ipse fassus est, uoto adipiscendae famae latioris» — testo latino, http://www.thelatinlibrary.com/solinus5.html'
+    access: aperta
+  - ref: Girolamo, De perpetua virginitate beatae Mariae adversus Helvidium, 16 (18 nella traduzione inglese di W. H. Fremantle, 1893)
+    type: primaria
+    temporal_proximity: circa 740 anni dopo (verso il 383 d.C.)
+    independence: rimanda a una «Graeca historia» che non nomina; polemista cristiano, usa la storia per insultare Elvidio
+    locator: '«et nullo prodente sacrilegium, fertur ipse in medium processisse, clamitans sese incendium subjecisse: sciscitantibus Ephesi principibus, quam ob causam hoc facere voluisset, respondisse: Ut quia bene non poteram, male omnibus innotescerem. Et hoc quidem Graeca narrat historia» — latino: https://bkv.unifr.ch/works/cpl-609/compare/the-perpetual-virginity-of-blessed-mary/19/de-virginitate-b-mariae ; inglese: https://www.newadvent.org/fathers/3007.htm, § 18'
+    access: aperta
+  - ref: 'Gregorio di Nissa, Contro Eunomio, I (greco: ed. F. Oehler, tomo I, Halle 1865; Patrologia Graeca 45, 265; inglese: W. Moore e H. A. Wilson, fine del cap. 6)'
+    type: primaria
+    temporal_proximity: circa 735 anni dopo (verso il 380 d.C.)
+    independence: introduce con «dicono» (φασί) e non nomina la fonte; polemista cristiano, usa la storia contro i suoi avversari teologici
+    locator: '«τὸν δὲ ἄνθρωπον πυρὶ τὴν μεγαλουργίαν ἐκείνην ἐξαφανίσαντα ὁμολογῆσαι τὸ τῆς ψυχῆς πάθος ἐπὶ τῇ τόλμῃ κρινόμενον» — greco: https://archive.org/details/sgregoriiepisco02greggoog e https://archive.org/details/patrologiaecursu45mignuoft (col. 265); inglese: https://www.newadvent.org/fathers/290101.htm, § 6'
+    access: aperta
+  - ref: Macrobio, Saturnali, VI 7, 16
+    type: primaria
+    temporal_proximity: circa 780 anni dopo (V secolo d.C.)
+    independence: 'ripete quasi alla lettera Gellio: non è una voce indipendente'
+    locator: «sicuti quondam a communi consilio Asiae decretum est uti nomen eius qui templum Dianae Ephesiae incenderat ne quis ullo in tempore nominaret» — http://penelope.uchicago.edu/Thayer/L/Roman/Texts/Macrobius/Saturnalia/6*.html
+    access: aperta
+  - ref: Eustazio di Tessalonica, Commento a Dionigi Periegeta, ai versi su Efeso (ed. C. Müller, Geographi Graeci Minores, II)
+    type: primaria
+    temporal_proximity: circa 1500 anni dopo (XII secolo)
+    independence: erudito bizantino; non nomina la fonte
+    locator: «πρός τινος θελήσαντος οὕτως ἑαυτῷ περιποιήσασθαι τὸ ἐπ᾽ ὀνόματι ἀοίδιμον [...] ἀραὶ γὰρ ἐτέθησαν, μηδένα τῶν ἁπάντων τὸ ἐκείνου περιφέρειν ὄνομα» — https://archive.org/details/geographigraeci02mlgoog; la pagina 362 è data da Karwiese
+    access: aperta
+  - ref: Aulo Gellio, Notti attiche, II 6, 18
+    type: primaria
+    temporal_proximity: circa 530 anni dopo (II secolo d.C.)
+    independence: non nomina la fonte; può dipendere dalla stessa tradizione di Valerio
+    locator: «sicuti quondam a communi consilio Asiae decretum est, uti nomen eius, qui templum Dianae Ephesi incenderat, ne quis ullo in tempore nominaret» — http://www.thelatinlibrary.com/gellius/gellius2.shtml
+    access: aperta
+  - ref: 'Albert Borowitz, Terrorism for Self-Glorification, Kent State University Press, 2005, cap. 1 (sottotitolo omesso: contiene il nome)'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: rassegna delle fonti antiche; la tesi del libro, il delitto commesso per diventare famosi, ha bisogno di un colpevole che cercava la fama
+    locator: 'p. 6: «For the only time in known ancient sources, Valerius also refers to [...] confession under torture» — https://www.kentstateuniversitypress.com/wp-content/uploads/preview/9781612774152_preview.pdf'
+    access: aperta
+  - ref: 'Stefan Karwiese, saggio in Arkeoloji Dergisi 1, 1991, pp. 87-95 (titolo omesso: contiene il nome)'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: traduce in tedesco le testimonianze antiche; vuole scagionare l'uomo e attribuire l'incendio a un fulmine
+    locator: 'p. 92: la fonte della tortura sarebbe in «*Curtius, Val. Maximus, Solinus und Gregorius» — http://dlir.org/archive/archive/files/arkeoloji_dergisi_v-1_p87-95_0ea2fa9cbe.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'punto F: «sotto tortura lo dice soltanto Valerio» regge. «Soltanto» riguarda la tortura, non la confessione: che l''uomo ammise il movente lo dicono anche Solino, Gregorio e Girolamo'
+  limitations: 'Letto direttamente: Valerio, Solino, Gellio, Girolamo e Macrobio in latino; Gregorio in greco e in inglese ed Eustazio in greco e nel latino di Müller, da scansioni; riaperti anche Strabone, Plutarco e Cicerone (La natura degli dèi) nell''originale, Luciano, Eliano e Aristotele in inglese; Borowitz e Karwiese per le pagine citate. Solo tramite altri: Teopompo e Timeo, perduti. Karwiese dissente: conta la tortura anche in Solino e in Gregorio, ma i due testi, riletti, dicono solo che l''uomo confessò («fassus est», «ὁμολογῆσαι»). Il «Curzio» che cita è il supplemento moderno di Freinsheim (C09). Vale per i testi letti: un testo sfuggito non si può escludere.'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C82
+  claim: 'In Valerio Massimo quello che l''uomo rivelò sul cavalletto è il suo «furore della mente», cioè il proposito di bruciare il tempio perché il suo nome si spargesse in tutto il mondo: il movente, non solo il gesto.'
+  claim_type: citazione
+  sources:
+  - ref: Valerio Massimo, Facta et dicta memorabilia, VIII 14, ext. 5
+    type: primaria
+    temporal_proximity: circa 385 anni dopo l'incendio (anni 30 d.C.)
+    independence: 'cita Teopompo come chi scrisse il nome; per il resto non dice da chi prende. Moralista: usa il caso come esempio di gloria cercata con il delitto'
+    locator: «inuentus est enim qui Dianae Ephesiae templum incendere uellet, ut opere pulcherrimo consumpto nomen eius per totum terrarum orbem dissiceretur, quem quidem mentis furorem eculeo inpositus detexit» — testo latino, http://www.thelatinlibrary.com/valmax8.html, 8.14.ext.5
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'punto F: «confessò quella voglia di fama sotto tortura» è fedele al testo'
+  limitations: 'Letto direttamente: il testo latino. Solo tramite altri: nulla. Il verbo è «detexit», svelò; «eculeo inpositus» vuol dire messo sul cavalletto. «Quem mentis furorem» riprende la frase prima, dove c''è la voglia di fama. Valerio non mette in dubbio la confessione, anzi la prende per vera e approva il decreto. Nessuna fonte antica letta dice che fosse falsa.'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C83
+  claim: 'Girolamo racconta il contrario di Valerio: nessuno denunciava il sacrilegio, e l''uomo si fece avanti da sé, gridando di avere appiccato il fuoco. Ai capi di Efeso che gli chiedevano perché, rispose che, non potendo farsi conoscere da tutti per il bene, lo faceva per il male.'
+  claim_type: attribuzione
+  sources:
+  - ref: Girolamo, De perpetua virginitate beatae Mariae adversus Helvidium, 16 (18 nella traduzione inglese di W. H. Fremantle, 1893)
+    type: primaria
+    temporal_proximity: circa 740 anni dopo (verso il 383 d.C.)
+    independence: rimanda a una «Graeca historia» che non nomina; polemista cristiano, usa la storia per insultare Elvidio
+    locator: '«et nullo prodente sacrilegium, fertur ipse in medium processisse, clamitans sese incendium subjecisse: sciscitantibus Ephesi principibus, quam ob causam hoc facere voluisset, respondisse: Ut quia bene non poteram, male omnibus innotescerem. Et hoc quidem Graeca narrat historia» — latino: https://bkv.unifr.ch/works/cpl-609/compare/the-perpetual-virginity-of-blessed-mary/19/de-virginitate-b-mariae ; inglese: https://www.newadvent.org/fathers/3007.htm, § 18'
+    access: aperta
+  - ref: Valerio Massimo, Facta et dicta memorabilia, VIII 14, ext. 5
+    type: primaria
+    temporal_proximity: circa 385 anni dopo l'incendio (anni 30 d.C.)
+    independence: 'cita Teopompo come chi scrisse il nome; per il resto non dice da chi prende. Moralista: usa il caso come esempio di gloria cercata con il delitto'
+    locator: «inuentus est enim qui Dianae Ephesiae templum incendere uellet, ut opere pulcherrimo consumpto nomen eius per totum terrarum orbem dissiceretur, quem quidem mentis furorem eculeo inpositus detexit» — testo latino, http://www.thelatinlibrary.com/valmax8.html, 8.14.ext.5
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'tiene onesto il punto F: senza tortura, il movente è lo stesso. Attenzione al paragrafo «L''uomo che aveva appiccato il fuoco lo presero»: per Girolamo si presentò lui'
+  limitations: 'Letto direttamente: il paragrafo in latino e nella traduzione inglese. Solo tramite altri: la «storia greca» a cui Girolamo rimanda, non identificata. È alta la confidenza che Girolamo lo scriva, non che sia andata così: scrive oltre sette secoli dopo, e la scena gli serve contro Elvidio. Non nomina l''uomo. Né Karwiese né le pagine lette di Borowitz discutono questo passo. Non si può scegliere fra le due versioni.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C84
+  claim: 'Gregorio di Nissa racconta che l''uomo, giudicato per il suo gesto, confessò la passione che aveva nell''animo: teneva molto a essere conosciuto da tanti, e aveva pensato che la grandezza del male avrebbe fatto ricordare il nome di chi l''aveva osato. Di tortura non parla.'
+  claim_type: attribuzione
+  sources:
+  - ref: 'Gregorio di Nissa, Contro Eunomio, I (greco: ed. F. Oehler, tomo I, Halle 1865; Patrologia Graeca 45, 265; inglese: W. Moore e H. A. Wilson, fine del cap. 6)'
+    type: primaria
+    temporal_proximity: circa 735 anni dopo (verso il 380 d.C.)
+    independence: introduce con «dicono» (φασί) e non nomina la fonte; polemista cristiano, usa la storia contro i suoi avversari teologici
+    locator: '«τὸν δὲ ἄνθρωπον πυρὶ τὴν μεγαλουργίαν ἐκείνην ἐξαφανίσαντα ὁμολογῆσαι τὸ τῆς ψυχῆς πάθος ἐπὶ τῇ τόλμῃ κρινόμενον» — greco: https://archive.org/details/sgregoriiepisco02greggoog e https://archive.org/details/patrologiaecursu45mignuoft (col. 265); inglese: https://www.newadvent.org/fathers/290101.htm, § 6'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: un'altra voce tarda sul movente, con un giudizio e senza cavalletto; nel testo può restare fuori
+  limitations: 'Letto direttamente: il passo in greco, in due edizioni scansionate, e la traduzione inglese intera del paragrafo. Solo tramite altri: nulla. «Κρινόμενον» dice che era sotto giudizio o interrogato; il modo dell''interrogatorio non è detto. Il testo greco viene da scansioni con errori di lettura, corretti a confronto. Gregorio non nomina l''uomo e usa la storia contro avversari teologici.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C85
+  claim: Che la confessione sia venuta con la tortura è un problema per gli studiosi, perché un uomo in cerca di fama avrebbe parlato da sé; ma non prova che fosse falsa. Per Karwiese è illogico; Borowitz suppone che l'uomo fosse schiavo o straniero, o che la città cercasse dei mandanti.
+  claim_type: interpretazione
+  sources:
+  - ref: 'Stefan Karwiese, saggio in Arkeoloji Dergisi 1, 1991, pp. 87-95 (titolo omesso: contiene il nome)'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: traduce in tedesco le testimonianze antiche; vuole scagionare l'uomo e attribuire l'incendio a un fulmine
+    locator: 'p. 92: «was unlogisch ist: Denn wer seinen Namen solcherart unsterblich machen will, wird nicht zögern, ihn laut und freiwillig hinauszuposaunen» — http://dlir.org/archive/archive/files/arkeoloji_dergisi_v-1_p87-95_0ea2fa9cbe.pdf'
+    access: aperta
+  - ref: 'Albert Borowitz, Terrorism for Self-Glorification, Kent State University Press, 2005, cap. 1 (sottotitolo omesso: contiene il nome)'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: rassegna delle fonti antiche; la tesi del libro, il delitto commesso per diventare famosi, ha bisogno di un colpevole che cercava la fama
+    locator: 'pp. 13-15: «Since [...] needed to proclaim his guilt to achieve his objective of everlasting fame, why was his confession obtained under torture?» — https://www.kentstateuniversitypress.com/wp-content/uploads/preview/9781612774152_preview.pdf'
+    access: aperta
+  - ref: Valerio Massimo, Facta et dicta memorabilia, VIII 14, ext. 5
+    type: primaria
+    temporal_proximity: circa 385 anni dopo l'incendio (anni 30 d.C.)
+    independence: 'cita Teopompo come chi scrisse il nome; per il resto non dice da chi prende. Moralista: usa il caso come esempio di gloria cercata con il delitto'
+    locator: «inuentus est enim qui Dianae Ephesiae templum incendere uellet, ut opere pulcherrimo consumpto nomen eius per totum terrarum orbem dissiceretur, quem quidem mentis furorem eculeo inpositus detexit» — testo latino, http://www.thelatinlibrary.com/valmax8.html, 8.14.ext.5
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: 'punto F: «vale quel che vale» è un giudizio del narratore sulla prova, non un verdetto; niente accanto deve suggerire che la confessione fosse falsa'
+  limitations: 'Letto direttamente: le pagine citate di Karwiese e di Borowitz. Solo tramite altri: i passi greci sulla tortura che Borowitz prende da Antifonte e da duBois. Le spiegazioni di Borowitz sono congetture sue, senza un testo antico su questo caso. Karwiese ha una tesi da difendere: il fulmine e un capro espiatorio (C20, C21).'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato

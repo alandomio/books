@@ -1,4 +1,5 @@
 # Capitolo 0: le risposte dell'autore del 26 dicembre 2026 (REG-108, REG-109, REG-110).
+sources: .ralph/chapter_0/passages/claims.yaml
 edits:
 - decision: REG-109
   find: "Alessandro, per esempio, non c'è. Regnò tredici anni, li passò quasi tutti in guerra, e il mondo che porta il suo segno lo costruirono, dopo di lui e a modo loro, i suoi generali. Gli è andata male un'altra volta."

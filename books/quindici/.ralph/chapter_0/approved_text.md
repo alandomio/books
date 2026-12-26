@@ -30,9 +30,9 @@ A pagare la maggior parte delle colonne fu Creso, il re di Lidia, uno che a forz
 
 Poi venne la notte del fuoco, e la mattina dopo il tempio era senza tetto. Il marmo non brucia come il legno, ma ne esce cotto: era nero di fuliggine, e in certi punti si disfaceva. Bisognava ricominciare, e servivano soldi.
 
-Artemidoro, che era di Efeso, avrebbe raccontato una pagina commovente. I cittadini misero insieme gli ornamenti delle donne e i propri averi, e fecero un tempio più bello di prima. La raccontava per rispondere a un collega maligno, secondo il quale i lavori si erano pagati con il denaro che i Persiani avevano lasciato in deposito. C'è poi un trattatello sui modi in cui le città fanno cassa, arrivato fino a noi sotto il nome di Aristotele. Ricorda che gli Efesini, una volta che erano a corto, fecero una legge: le donne non portino oro, e quello che hanno lo prestino alla città. Può darsi che le due storie parlino degli stessi orecchini.
+Artemidoro, che era di Efeso, avrebbe raccontato una pagina commovente. I cittadini misero insieme gli ornamenti delle donne e i propri averi, e fecero un tempio più bello di prima. La raccontava per rispondere a un collega maligno, secondo il quale i lavori si erano pagati con il denaro che i Persiani avevano lasciato in deposito. C'è poi un trattatello sui modi in cui le città fanno cassa, arrivato fino a noi sotto il nome di Aristotele. Ricorda che gli Efesini, una volta che erano a corto, fecero una legge: le donne non portino oro, e quello che hanno lo prestino alla città. Può darsi che il dono e la legge parlino degli stessi orecchini.
 
-Si vendettero le colonne vecchie. Per quelle nuove, dice il trattatello, la città fissò una somma, e chi la versava faceva scrivere il proprio nome sulla pietra, come donatore. Era un listino, e valeva per chiunque avesse i soldi. Fra quelli che firmarono ci fu una donna di Sardi, la città che era stata di Creso.
+Si vendettero le colonne vecchie. Per quelle nuove, dice il trattatello, la città fissò una somma, e chi la versava faceva scrivere il proprio nome sulla pietra, come donatore. Era un listino, e valeva per chiunque avesse i soldi. Firmò anche una donna di Sardi, la città che era stata di Creso.
 
 Nell'estate del 334 arrivò il bambino di quella notte. Aveva ventidue anni scarsi e un esercito, e aveva appena cominciato a prendersi l'impero persiano. Vide il cantiere e fece un'offerta: avrebbe pagato tutto lui, quello che era stato speso e quello che restava da spendere. In cambio voleva l'iscrizione.[^3]
 
@@ -40,7 +40,7 @@ Gli altri compravano una colonna. Lui comprava il tempio.
 
 Dire di no a un giovane che ha appena vinto una battaglia, e ha i soldati in città, richiede un certo riguardo. Un cittadino si fece avanti e spiegò al re che non stava bene, per un dio, preparare offerte agli dèi. È il rifiuto più gentile che io conosca, e anche il più solido, perché per ribattere bisogna cominciare con l'ammettere di non essere un dio.
 
-Alessandro ordinò che andasse ad Artemide il tributo che Efeso pagava ai Persiani, sfilò in processione con tutto l'esercito e ripartì. Il denaro del re, insomma, al tempio arrivò; il nome no. A Priene, una trentina di chilometri più in là, costruivano un tempio ad Atena, e lì gli dissero di sì. Il blocco esiste ancora. Il re Alessandro, c'è scritto, ha dedicato il tempio ad Atena Poliade. Si legge benissimo.
+Alessandro ordinò che andasse ad Artemide il tributo che Efeso pagava ai Persiani, sfilò in processione con tutto l'esercito e ripartì. Il denaro, insomma, al tempio arrivò; il nome del re no. A Priene, una trentina di chilometri più in là, costruivano un tempio ad Atena, e lì gli dissero di sì. Il blocco esiste ancora. Il re Alessandro, c'è scritto, ha dedicato il tempio ad Atena Poliade. Si legge benissimo.
 
 ## Una lampada ad Argo
 
@@ -54,13 +54,13 @@ Andò così, invece. Alla casa di Artemide, quella che saliva alle nuvole e face
 
 Il divieto non tenne. Teopompo, uno storico di quegli anni, nelle sue storie il nome ce lo mise. Quasi quattro secoli dopo un romano, Valerio Massimo, glielo rimproverava ancora: gli Efesini avevano fatto tanto bene a cancellare la memoria di quell'uomo, ed ecco che arriva uno con la penna facile. Valerio il nome non lo scrive. Scrive però da chi andarlo a cercare.
 
-È sempre Valerio a dire che l'uomo rivelò di volere la fama sotto tortura, e della tortura parla soltanto lui. Aristotele, che di quell'incendio scrisse quando era un fatto recente, descrive come si muovevano le fiamme, e non nomina nessuno.
+È sempre Valerio a dire che l'uomo, quella voglia di fama, la rivelò sotto tortura, e della tortura parla soltanto lui. Aristotele, che di quell'incendio scrisse quando era un fatto recente, descrive come si muovevano le fiamme, e non nomina nessuno.
 
-Teopompo faceva il mio mestiere. Chi racconta la storia un nome lo mette e un altro lo lascia, e quasi mai può dare la colpa a una legge. Io avevo quindici posti, per quindici persone che hanno cambiato il mondo. Li ho dati guardando che cosa è successo dopo ciascuna di loro. Poi, siccome quindici vite devono anche stare bene una accanto all'altra, ho guardato i vicini, e qualcuno è rimasto in piedi per questo. Un altro, con gli stessi posti, avrebbe fatto un altro elenco, e avrebbe avuto le sue ragioni.
+Teopompo faceva il mio mestiere. Chi racconta la storia un nome lo mette e un altro lo lascia, e quasi mai può dare la colpa a una legge. Io avevo quindici posti, per quindici persone che hanno cambiato il mondo. Li ho dati guardando che cosa ha messo in moto ciascuna di loro, che lo volesse o no. Poi, siccome quindici vite devono anche stare bene una accanto all'altra, ho guardato i vicini, e qualcuno è rimasto in piedi per questo. Un altro, con gli stessi posti, avrebbe fatto un altro elenco, e avrebbe avuto le sue ragioni.
 
-Alessandro, per esempio, non c'è. Regnò tredici anni, li passò quasi tutti in guerra, e il mondo che porta il suo segno lo costruirono, dopo, i suoi generali. Gli è andata male un'altra volta.
+Alessandro, per esempio, non c'è. Regnò tredici anni, li passò quasi tutti in guerra, e il mondo che porta il suo segno lo costruirono, dopo di lui e a modo loro, i suoi generali. Gli è andata male un'altra volta.
 
-Non c'è nemmeno una donna. Undici dei quindici sono nati in Europa e quattro in Asia; nel resto del mondo, nessuno. Per finire in un elenco così servivano una scuola, o un potere, o qualcuno che prendesse nota, e quasi tutti quelli che sono vissuti non hanno avuto né l'una né gli altri.
+Non c'è nemmeno una donna. Undici dei quindici sono nati in Europa e quattro in Asia; nel resto del mondo, nessuno. Per finire in un elenco così, prima ancora che qualcuno scegliesse, servivano una scuola, o un potere, o qualcuno che prendesse nota, e quasi tutti quelli che sono vissuti non hanno avuto né l'una né gli altri.
 
 C'è Hitler, e questo basta a dire che l'elenco non è un premio.
 
@@ -68,9 +68,9 @@ C'è Hitler, e questo basta a dire che l'elenco non è un premio.
 
 Della donna di Sardi restano quattro frammenti di marmo. Stavano alla base di una colonna del tempio nuovo, nella fila esterna, sul lato nord. Le lettere sono alte più di cinque centimetri, e chi le ha incise sapeva fare il suo lavoro.
 
-Si legge la dea, Artemide. Si legge il dono, una soglia, la pietra su cui si mette il piede per entrare. Si legge da dove veniva lei: di Sardi, al femminile. Prima di quella parola il marmo è rotto, e di ciò che c'era scritto rimane una lettera, una gamma.[^4]
+Si legge la dea, Artemide. Si legge il dono, che non è una colonna ma una soglia, la pietra su cui si mette il piede per entrare. Si legge da dove veniva lei: di Sardi, al femminile. Prima di quella parola il marmo è rotto, e di ciò che c'era scritto rimangono due lettere.[^4]
 
-In tutta questa storia ho taciuto due nomi. Uno è proibito da più di ventitré secoli, e chiunque lo trova in un momento. L'altro era stato inciso a pagamento, in grande, perché lo leggessero tutti. Quello lo direi volentieri.
+In tutta questa storia ho taciuto due nomi. Uno è proibito da più di ventitré secoli, e chiunque lo trova in un momento. L'altro era stato inciso in grande, perché lo leggessero tutti. Quello lo direi volentieri.
 
 [^1]: Il divieto lo raccontano Valerio Massimo e Aulo Gellio, che scrivono secoli dopo. Il modo in cui volavano le fiamme è in Aristotele, *Meteorologici*, III 1.
 
@@ -78,4 +78,4 @@ In tutta questa storia ho taciuto due nomi. Uno è proibito da più di ventitré
 
 [^3]: L'offerta di Alessandro e la risposta vengono da Artemidoro, l'efesino dei gioielli, citato da Strabone, *Geografia*, XIV 1, 22. Arriano, che racconta il passaggio del re da Efeso, ricorda il tributo e la processione, e dell'offerta non parla. La legge sull'oro e il prezzo delle colonne sono nel secondo libro degli *Economici*.
 
-[^4]: La dedica fu pubblicata da E. L. Hicks nel 1890, fra le iscrizioni greche del British Museum, al numero 519.
+[^4]: La dedica si legge in E. L. Hicks, fra le iscrizioni greche del British Museum, 1890, al numero 519.

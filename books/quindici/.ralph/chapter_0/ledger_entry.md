@@ -1,15 +1,15 @@
-| 0 | Una città vieta un nome, e intanto altri nomi li regala, li vende, li rifiuta a un re e li perde; poi il narratore ammette di fare lo stesso mestiere, con quindici posti. Sei sezioni titolate, nessun paragrafo d'apertura fuori sezione, nessuna cronologia, 4 note. È il testo più breve del libro. Il controfattuale sta in un paragrafo della quarta, su una sacerdotessa di Argo che si addormentò, e riguarda l'incendiario e non uno dei quindici | Un incendio di notte, visto dalla strada, senza un protagonista; data e luogo al secondo paragrafo; il nome di chi appiccò il fuoco è vietato, e il testo non lo dirà mai: «Le fiamme si staccavano dal tempio e partivano per conto loro.» | Dalla notte del 356 a.C. indietro di due secoli, al cantiere; ritorno al fuoco al 38% del testo, poi avanti fino al 334 e alla meraviglia; un passo di lato ad Argo; gli scrittori che ne parlarono; il presente di chi scrive e quattro frammenti di marmo | Una notte, una corsa in città con una scheggia in mano, un rifiuto in poche frasi, due secoli di un tempio, più di ventitré secoli di un nome vietato | Su un desiderio del narratore, dopo una pietra rotta: due nomi taciuti, uno proibito e uno perduto; breve, affermativa, in prima persona: «Quello lo direi volentieri.» | APPROVATO |
+| 0 | Una città vieta un nome, e intanto altri nomi li regala, li vende, li rifiuta a un re e li perde; poi il narratore ammette di fare lo stesso mestiere, con quindici posti. Sei sezioni titolate, nessun paragrafo d'apertura fuori sezione, nessuna cronologia, 4 note. È il testo più breve del libro. Il controfattuale sta in un paragrafo della quarta, su una sacerdotessa di Argo che si addormentò, e riguarda l'incendiario e non uno dei quindici | Un incendio di notte, visto dalla strada, senza un protagonista; data e luogo al secondo paragrafo; il nome di chi appiccò il fuoco è vietato, il narratore dice perché lo tace, e il testo non lo dirà mai: «Le fiamme si staccavano dal tempio e partivano per conto loro.» | Dalla notte del 356 a.C. indietro di due secoli, al cantiere; ritorno al fuoco al 39% del testo, poi avanti fino al 334 e alla meraviglia; un passo di lato ad Argo; gli scrittori che ne parlarono; il presente di chi scrive e quattro frammenti di marmo | Una notte, una corsa in città con una scheggia in mano, un rifiuto in poche frasi, due secoli di un tempio, più di ventitré secoli di un nome vietato | Su un desiderio del narratore, dopo una pietra rotta: due nomi taciuti, uno proibito e uno perduto; breve, affermativa, in prima persona: «Quello lo direi volentieri.» | APPROVATO |
 
 ## Capitolo 0 — Introduzione. Il criterio
 
-> Prima voce su questo testo. Descrive la versione del 26 dicembre 2026, 1.725 parole, già corretta dopo il primo passaggio leggero. Le voci dall'1 al 15 presentano ancora l'introduzione come da scrivere. Il nome che la città vietò non compare nel racconto, nei titoli e nelle note, e non è scritto nemmeno qui.
+> Seconda voce, al posto di quella scritta la mattina dello stesso giorno. Descrive il testo del 26 dicembre 2026 dopo le undici modifiche di REG-108, REG-109 e REG-110: 1.714 parole, 4 note (`./ralph.sh 0 lint`). Le voci dall'1 al 15 presentano ancora l'introduzione come da scrivere; la 6 e la 16 la conoscono, nella versione di prima. Il nome che la città vietò non compare nel racconto, nei titoli e nelle note, e non è scritto nemmeno qui.
 
 - **Architettura usata:**
-  - **Chi decide quale nome resta?** Una città vieta il nome dell'uomo che le ha bruciato il tempio. La stessa città ne ha regalato uno a un pastore, ne vende su ogni colonna, ne rifiuta uno ad Alessandro. Il divieto non tiene, e il nome che si è perso è quello di una donna che aveva firmato.
-  - **Che cosa resta di `BOOK_ARCHITECTURE.md`.** Il breve racconto che pone la domanda c'è. La funzione è cambiata: là era «perché ricordiamo un nome solo quando il lavoro era di molti». A Efeso di nomi ne restano parecchi, e il racconto mostra che la fama e il lavoro seguono strade diverse.
-  - **La forma.** «Una dea fuori casa», «La buona notizia», «Il prezzo di una colonna», «Una lampada ad Argo», «Quindici posti», «La soglia». Quattro note, 30 paragrafi. La sezione più lunga è «Il prezzo di una colonna», 406 parole; la più corta «La soglia», 131.
-  - **Il culmine** è il grazie che nessuno ha detto, in fondo alla quarta sezione. Il punto più comico è il no ad Alessandro, il più serio la frase su Hitler, il più quieto la gamma.
-  - **I quindici** occupano una sezione, circa un sesto del testo: come sono stati dati i posti, Alessandro che non c'è, chi manca, Hitler. Nessun altro dei quindici è presentato.
+  - **Chi decide quale nome resta?** Una città vieta il nome dell'uomo che le ha bruciato il tempio. La stessa città ne ha regalato uno a un pastore, ne vende su ogni colonna, ne rifiuta uno ad Alessandro. Il divieto non tiene, e il nome che si è perso è quello di una donna che lo aveva fatto incidere.
+  - **Che cosa resta di `BOOK_ARCHITECTURE.md`.** Il breve racconto che pone la domanda c'è. La funzione è cambiata (REG-103, delegata alla redazione): là era «perché ricordiamo un nome solo quando il lavoro era di molti». A Efeso di nomi ne restano parecchi.
+  - **La forma.** «Una dea fuori casa», «La buona notizia», «Il prezzo di una colonna», «Una lampada ad Argo», «Quindici posti», «La soglia»: 30 paragrafi. La sezione più lunga è «La buona notizia», circa 400 parole; la più corta «La soglia», circa 130.
+  - **Il culmine** è il grazie che nessuno ha detto, in fondo alla quarta sezione. Il punto più comico è il no ad Alessandro, il più serio la frase su Hitler, il più quieto le due lettere sul marmo.
+  - **I quindici** occupano metà di una sezione: come sono stati dati i posti, Alessandro che non c'è, chi manca e di chi è la responsabilità, Hitler. Nessun altro dei quindici è presentato.
   - **La linea.** Non si dice dove cade per nessuno dei quindici. Sull'incendiario è mostrata: del tempio nuovo non c'è niente di suo.
   - **Il controfattuale** (REG-102, delegata alla redazione), nel secondo paragrafo di «Una lampada ad Argo»:
     - la persona da togliere è l'incendiario;
@@ -18,113 +18,122 @@
     - nessuna concessione, nessun «prima o poi», nessuna domanda.
 - **Tipo di apertura:** un incendio, visto da chi sta in strada.
   - Le fiamme si staccano e volano, le travi si spaccano. Luogo e data al secondo paragrafo, con la folla dichiarata come immaginata.
-  - L'uomo compare al terzo paragrafo, insieme al divieto. Il narratore si adegua, in prima persona.
+  - L'uomo compare al terzo paragrafo, insieme al divieto. Il narratore si adegua, e dice perché: se quello bruciò un tempio per farsi nominare, «non sarò io ad accontentarlo».
   - La sezione finisce sulla dea che era via, e su due antichi che giudicano la battuta.
   - **Prima frase:** «Le fiamme si staccavano dal tempio e partivano per conto loro.»
 - **Struttura temporale:** una scena, un passo indietro, poi in avanti.
   1. Efeso, una notte d'estate del 356 a.C.
-  2. «Due secoli prima»: il marmo, i buoi, la pietra sopra la porta, Creso.
+  2. «Due secoli prima»: il marmo, i buoi, la pietra sopra la porta, Creso. La prima frase della sezione dice perché si torna indietro: «Con i nomi quella città sapeva anche essere generosa.»
   3. «Poi venne la notte del fuoco»: la ricostruzione, il listino, Alessandro nel 334, Priene.
   4. Il tempio nuovo e il poeta; Argo, una settantina d'anni prima dell'incendio.
   5. Teopompo, Valerio Massimo quasi quattro secoli dopo, Aristotele; poi il presente di chi scrive.
   6. I frammenti di marmo, al presente.
 - **Scala:** una notte; una corsa in città; un rifiuto; due secoli di un edificio; più di ventitré secoli di un divieto; quindici posti.
 - **Tipo di chiusura:** un desiderio del narratore, davanti a una pietra rotta.
-  - **La sequenza:** quattro frammenti; la dea, la soglia, «di Sardi» al femminile; il marmo rotto e una gamma; i due nomi taciuti.
-  - **Che cosa fa:** il gioco cominciato come una cortesia finisce su qualcuno che si era fatto scrivere per farsi leggere. Nessuna domanda, nessun augurio, nessun confronto fra la donna e quelle che mancano dall'elenco.
+  - **La sequenza:** quattro frammenti; la dea, la soglia, «di Sardi» al femminile; il marmo rotto e due lettere; i due nomi taciuti.
+  - **Che cosa fa:** il gioco cominciato come una cortesia finisce su qualcuno che si era fatto scrivere per farsi leggere. A chi cercava la fama il nome è negato, a lei il narratore lo darebbe. Nessuna domanda, nessun augurio, nessun confronto fra la donna e quelle che mancano dall'elenco.
   - **Ultima frase:** «Quello lo direi volentieri.»
 - **Metafore e immagini ricorrenti** (appartengono a questo testo; sono quasi tutte cose vere):
   - **che cosa si fa di un nome:** vietato, cambiato per gratitudine, venduto, rifiutato, scritto lo stesso, perduto con un pezzo di pietra. Il testo non ne fa l'elenco;
   - **la dea:** fuori casa la notte del fuoco, in casa quando sistema la pietra, scusa per dire di no a un re, destinataria di una soglia;
   - **la porta:** la pietra sopra, la soglia sotto. Sono due templi diversi, e nessuno lo fa notare;
   - **il bambino di quella notte:** nasce, vuole firmare, non entra fra i quindici;
-  - **quello che resta di una scritta:** qualche sillaba di Creso, il blocco intero di Alessandro, la gamma della donna.
-- **Espedienti e costruzioni usati più di una volta:**
-  - **L'«io» del narratore**, in ogni sezione tranne la seconda: «Io sono una persona educata, e mi adeguo.»; «che io conosca»; «che io sappia»; «Teopompo faceva il mio mestiere.»; «Io avevo quindici posti»; «ho taciuto due nomi». È il testo dove si sente di più, e il solo in cui il narratore è un personaggio.
-  - **«Di» o «della» in testa alla frase, con l'argomento**, quattro volte: le pecore, la scritta di Creso, l'incendiario, la donna di Sardi. Solo la prima è un silenzio.
-  - **La battuta secca in fondo al paragrafo:** «Delle pecore non si è saputo più niente.»; «Si legge benissimo.»; «Gli è andata male un'altra volta.» Tace sulla tortura, su Hitler e nell'ultima sezione.
-  - **La chiusa di paragrafo su una negazione o un'assenza**, 9 su 30, il 30%.
-  - **Il fatto raccontato e poi ridimensionato dal suo stesso testimone:** Plinio e il peso della pietra, Artemidoro e il «collega maligno», Valerio e la tortura.
+  - **quello che resta di una scritta:** qualche sillaba di Creso, il blocco intero di Alessandro, due lettere della donna;
+  - **la luce:** quella del tetto aperto, quella che le altre meraviglie perdono, quella che due vite troppo simili si tolgono. Solo la prima è vera luce.
+- **Espedienti e costruzioni usati più di una volta** (o una volta sola, ma presenti anche altrove):
+  - **L'«io» del narratore**, in ogni sezione tranne la seconda: «Io sono una persona educata, e mi adeguo.»; «non sarò io ad accontentarlo»; «che io conosca»; «che io sappia»; «Teopompo faceva il mio mestiere.»; «Io avevo quindici posti»; «non l'ho scelta io»; «ho taciuto due nomi». È il testo dove si sente di più. La prima persona è confermata dall'autore (REG-107).
+  - **La chiusa di paragrafo su una negazione o un'assenza**, 10 su 30, il 33%. Con lo stesso conto per tutti è il valore più alto del libro, di poco sopra il 9 e l'11.
+  - **«Di», «della» o «delle» in testa alla frase, con l'argomento**, quattro volte: le pecore, la scritta di Creso, l'incendiario, la donna di Sardi. Solo la prima è un silenzio.
+  - **La battuta secca in fondo al paragrafo:** «Delle pecore non si è saputo più niente.»; «Si legge benissimo.»; «Gli è andata male un'altra volta.» Tace su Hitler e nell'ultima sezione.
+  - **Il fatto raccontato e poi ridimensionato:** Plinio e il peso della pietra, il dono e la legge sugli stessi orecchini, Valerio e la tortura.
   - **Il dubbio in una parola:** «dicono», «raccontavano», «si racconta», «a quanto si racconta», «Può darsi»; «che si sappia» e «che io sappia», in due paragrafi vicini.
   - **Il richiamo con ciò che è successo:** «il bambino di quella notte», «quell'uomo», «l'efesino dei gioielli» in nota.
-  - **«Possiamo immaginare»**, una volta, sulla folla.
-  - **L'età e un'altra cosa con un solo «aveva»**, una volta: «Aveva ventidue anni scarsi e un esercito».
-  - **Il paragrafo brevissimo**, due: il narratore che si adegua, e «Gli altri compravano una colonna. Lui comprava il tempio.»
-  - **La domanda del narratore**, una, con la risposta subito dopo: «Come mai?»
+  - **Una volta sola ciascuno:** «Possiamo immaginare», sulla folla; l'età e un'altra cosa con un solo «aveva»; «Restava» in testa a un paragrafo; la domanda del narratore, «Come mai?», con la risposta subito dopo; l'offerta raccontata con «avrebbe» e «In cambio».
+  - **Il paragrafo brevissimo**, due: «Gli altri compravano una colonna. Lui comprava il tempio.» e quello su Alessandro escluso.
   - **Le virgolette:** nessuna. Tutto è riferito in discorso indiretto.
 - **Concetti e fatti già spiegati al lettore:**
   - **L'incendio di Efeso**, il movente riferito, il divieto e chi non lo rispettò. **Nessun capitolo lo racconti di nuovo.**
-  - **Come si costruì il primo tempio:** il pastore, le colonne fatte rotolare, la pietra sopra la porta, Creso.
-  - **La ricostruzione:** gli ornamenti delle donne, la legge sull'oro, il listino delle firme.
+  - **Come si costruì il primo tempio:** il pastore, le colonne fatte rotolare, gli architravi, la pietra sopra la porta, Creso.
+  - **La ricostruzione:** gli ornamenti delle donne, la legge sull'oro, il listino dei donatori.
   - **Alessandro a Efeso e a Priene.**
   - **Quale tempio è la meraviglia:** quello rifatto.
-  - **Come sono stati dati i quindici posti:** gli effetti, e anche i vicini; perché Alessandro non c'è; nessuna donna, undici nati in Europa e quattro in Asia. **La prefazione e la conclusione non lo rispieghino.**
+  - **Quanto vale una confessione sotto tortura**, in mezza frase.
+  - **Come sono stati dati i quindici posti:** gli effetti, e anche i vicini; nessuna donna, undici nati in Europa e quattro in Asia; chi manca perché non ha lasciato tracce, e chi manca perché non è stata scelta. **La prefazione non lo rispieghi.** Il 16 non l'ha fatto.
   - **L'elenco non è un premio**, con Hitler.
-  - **Che cosa questo testo non spiega:** che cosa sia la linea, le parole «influenza» e «merito», Carlyle e Tolstoj, il genio solitario e le forze impersonali, come e da chi fu fatta la rosa dei nomi, gli altri esclusi. Il piano della conclusione dà per dette qui le prime tre cose, e non ci sono.
-- **Fonti principali usate:** Aristotele, *Meteorologici*; Valerio Massimo e Aulo Gellio; Cicerone e Plutarco sulla dea; Vitruvio e Plinio il Vecchio sul cantiere; Erodoto; Strabone, che cita Artemidoro; il secondo libro degli *Economici*; Arriano; Antipatro nell'*Antologia Palatina*; Tucidide e Pausania su Argo; Hicks (1890) per le pietre di Efeso e di Priene; Kerschner e Prochaska (2011) sugli scavi. Nel testo compaiono Erodoto, Cicerone, Plutarco, Plinio, Artemidoro, Antipatro, Teopompo, Valerio e Aristotele.
+  - **Che cosa questo testo non spiega:** che cosa sia la linea, le parole «influenza» e «merito», il genio solitario e le forze impersonali, come e da chi fu fatta la rosa dei nomi, perché Alessandro sia fuori (c'è solo la battuta), gli altri esclusi.
+- **Fonti principali usate:** Aristotele, *Meteorologici*; Valerio Massimo e Aulo Gellio; Cicerone e Plutarco sulla dea; Vitruvio e Plinio il Vecchio sul cantiere; Erodoto; Strabone, che cita Artemidoro; il secondo libro degli *Economici*; Arriano; Antipatro nell'*Antologia Palatina*; Tucidide e Pausania su Argo; Hicks (1890) per le pietre di Efeso e di Priene; Kerschner e Prochaska (2011) sugli scavi. Nel testo compaiono Erodoto, Cicerone, Plutarco, Plinio, Artemidoro, Antipatro, Teopompo, Valerio e Aristotele; il trattatello degli *Economici* adesso è solo in nota.
 - **Contributo al libro:**
   - **La domanda prima delle vite:** chi decide quale nome resta. È posta con una storia, e resta aperta.
   - **La differenza fra un effetto e un merito,** mostrata su uno sconosciuto prima che serva per Hitler.
-  - **Un narratore che si prende la responsabilità dell'elenco,** e lo dà per discutibile.
+  - **Un narratore che risponde dell'elenco,** anche per una donna che poteva esserci, e lo dà per discutibile.
   - **Le assenze dette subito,** come un fatto.
+  - **La prima metà di un arco:** qui un altro «avrebbe fatto un altro elenco», e nel 16 se ne legge uno.
   - **Il patto di lettura:** si sorride, si controlla chi racconta, qualche volta non si sa.
 - **Collegamenti con altri capitoli:**
   - **Condizioni poste dagli altri capitoli, rispettate:**
     - dal capitolo 1: la domanda su che cosa trasmettiamo resta sua; niente battuta con «L'uomo che [...]»: quello che ha appiccato il fuoco è una persona vera;
     - dal capitolo 2: i pescatori non sono raccontati né riformulati;
-    - dal capitolo 5: niente nonno e nipoti, nessuna persona di oggi in chiusa;
+    - dal capitolo 5: niente nonno e nipoti, e con i generali è uscita anche la frase che gli somigliava; nessuna persona di oggi in chiusa;
     - dal capitolo 6: l'ultima frase non è negativa;
     - dal capitolo 7: niente America, nessuna domanda in fondo;
     - dal capitolo 8: niente Lepaute, nessuna scena immaginata in fondo;
     - dal capitolo 9: niente watt; mancano «Per una volta» e «Il mondo senza di lui»;
     - dal capitolo 10: né la poltrona vuota né i nazionalismi; mancano «immagino», «Per capire» e «impeccabile»;
-    - dal capitolo 11: niente Amsterdam, niente quaderno blu; dopo la correzione, nessuna concessione con il limite;
+    - dal capitolo 11: niente Amsterdam, niente quaderno blu, nessuna concessione con il limite;
     - dal capitolo 12: Joseph Meister e le api non sono richiamati;
     - dal capitolo 14: niente frase sulla colpa scaricata su uno solo, niente cantina di Varsavia;
     - dal capitolo 15: niente busta di Church; la prima frase non fa paragrafo da sola.
   - **A metà:**
-    - dal capitolo 3, la scena d'apertura con il passo indietro: c'è, verso un cantiere e non verso una nascita;
+    - dal capitolo 3, la scena d'apertura con il passo indietro: c'è, verso un cantiere e non verso una nascita, e adesso una frase dice perché;
     - dal capitolo 7, nessun ritorno all'apertura nell'ultimo paragrafo: torna il gioco del nome, e non la scena;
     - dal capitolo 8, nessun quinto protagonista senza nome in apertura: qui il nome è vietato, e non arriva mai;
     - dal capitolo 9 e dal 14, nessuna chiusa breve e affermativa: c'è, ed è un desiderio;
     - dal capitolo 9, «Possiamo immaginare»: una volta;
     - dal capitolo 15, nessuna chiusa al presente: c'è, senza scena; il silenzio con l'argomento in testa: una volta, sulle pecore.
+  - **Capitolo 16 (Conclusione), il testo gemello.** Un elenco di nomi, un numero fisso di posti, le donne, Alessandro escluso qui e ritrovato là, i vicini, il silenzio negato o inflitto a chi cercava la fama, il narratore in prima persona. L'eco è voluta dal piano del 16. In comune anche il superlativo di cortesia per un rifiuto, che nessun piano prevedeva: se uno dei due cambia, è quello del 16.
   - **Capitolo 4 (Maometto), il più vicino per una scena.** Le parole rifiutate su un foglio, l'argomento di Suhayl, e poi le stesse parole su un oggetto che esiste ancora. Qui il rifiuto dell'iscrizione e il blocco di Priene.
   - **Capitolo 12 (Pasteur), il più vicino per una battuta.** I due grazie che nessuno ha detto, uno dovuto e uno impossibile. È un'eco voluta.
   - **Capitolo 1 (Confucio), che si legge subito dopo.** La madre sulla soglia, il nome cambiato da altri, la statua, «Possiamo immaginare», una scena e poi il passo indietro.
   - **Capitolo 2 (Aristotele):** Aristotele e Alessandro, qui in altre vesti; il divieto che non tiene; chi resta senza nome.
   - **Capitolo 3 (Gesù):** la tortura e il nome taciuto da chi riferisce.
-  - **Capitolo 5 (Gengis Khan):** il lavoro dei successori. Alessandro è escluso anche per questo, e Gengis Khan c'è.
-  - **Capitolo 6 (Gutenberg):** lo spazio per il nome di chi paga.
-  - **Capitolo 7 (Colombo):** il titolo «Due posti per le anime», vicino a «Quindici posti».
+  - **Capitolo 5 (Gengis Khan):** il personaggio ritrovato con «quello di». La domanda su perché lui c'è e Alessandro no è chiusa da REG-109.
+  - **Capitolo 6 (Gutenberg):** lo spazio per il nome di chi paga; la chiusa su una scritta, là completa e qui rotta.
+  - **Capitolo 7 (Colombo):** l'offerta di Guarionex, raccontata quasi con le parole di quella di Alessandro e rifiutata anche lei; il titolo «Due posti per le anime».
   - **Capitolo 8 (Newton):** «La buona notizia»; il nome tolto da una pagina.
   - **Capitolo 9 (Watt):** la chiusa su una lettera; l'incendio con la gente che guarda.
-  - **Capitolo 10 (Napoleone):** nessun legame da suggerire fra i due conquistatori.
-  - **Capitolo 11 (Marx):** la domanda messa in testa e poi il «non lo so»; le parole estorte.
+  - **Capitolo 10 (Napoleone):** «Può darsi che», là per finta e qui sul serio. Nessun legame da suggerire fra i due conquistatori.
+  - **Capitolo 11 (Marx):** la domanda messa in testa e poi il «non lo so»; la dichiarazione estorta.
   - **Capitolo 13 (Haber):** l'età e un'altra cosa con un solo «aveva».
   - **Capitolo 14 (Hitler):** l'effetto e il merito; qui una frase sola.
-  - **Capitolo 15 (Turing):** la chiusa al presente.
-  - **Quello che con questo testo cresce di uno, e non deve crescere ancora:**
+  - **Capitolo 15 (Turing):** la chiusa al presente; una confessione su cui ragionare.
+  - **Quello che con questo testo è già al limite, e non deve crescere ancora:**
     - il protagonista senza nome in apertura è in cinque testi, 0, 1, 2, 6 e 8;
     - la scena d'apertura con il passo indietro alle origini apre i primi quattro, 0, 1, 2 e 3;
     - il ritorno all'apertura nell'ultimo paragrafo è in quattro, 0, 1, 2 e 7;
     - la chiusa breve e affermativa è in sei, 0, 3, 4, 9, 13 e 14;
-    - la chiusa al presente è in sei, 0, 1, 5, 9, 13 e 15;
+    - la chiusa al presente, o che arriva all'oggi, è in sette, 0, 1, 5, 9, 13, 15 e 16;
     - la domanda in testa seguita da «non si sa», nel controfattuale, è in quattro, 0, 4, 11 e 14;
     - l'età e un'altra cosa con un solo «aveva» è in cinque, 0, 8, 9, 13 e 14;
-    - il grazie non detto è in due, 0 e 12.
-  - **Capitolo 16.** Il suo piano rimanda a cose che qui non ci sono: Carlyle e Tolstoj, i «due miti», «influenza» e «merito». Va rifatto su questo testo. Può richiamare la donna di Sardi in una riga. Non torni sul grazie, e non chiuda con una frase breve e affermativa.
-  - **Prefazione.** Le ragioni dell'elenco sono qui, in poche frasi. Le resta come il libro è stato fatto.
+    - «Restava» in testa a un paragrafo è in sei, 0, 3, 5, 13, 15 e 16;
+    - il grazie non detto è in due, 0 e 12;
+    - il superlativo di cortesia e la battuta su Alessandro escluso sono in due, 0 e 16.
+  - **Prefazione.** Le ragioni dell'elenco sono qui, in poche frasi. Le resta come il libro è stato fatto. Il narratore qui dice di avere dato lui i posti, e REG-116 racconta com'è nato l'elenco: le due cose vanno raccordate là. Non torni sul grazie, né su Alessandro.
 - **Domande aperte:**
-  - **Dal controllo dei fatti** (`adversarial_review_0.md`), quattro rilievi non bloccanti: A-01, dopo la gamma c'è la traccia di un'altra lettera; A-02, la dedica era già pubblicata prima di Hicks; A-03, «Il denaro del re», che pagava la città; A-04, una notizia tarda di un incendio verso il 398 a.C., da aggiungere al registro delle prove.
-  - **Dal Reviewer** (`review_chapter_0_verifica.md`): V0-01 (P1), «a pagamento», che per la soglia non è provato; V0-02, lo stesso punto di A-03. V0-01 è nell'ultimo paragrafo.
+  - **Lo stesso rilievo da tre controlli** (A-01 di `adversarial_review_0.md`, V0-01 di `review_chapter_0_verifica.md`, l'Editor): «la pietra su cui si mette il piede per entrare» fa pensare all'ingresso del tempio, mentre per Hicks era il gradino sotto la colonna. Proposte: fermarsi a «una soglia», oppure togliere «per entrare».
+  - **Dal controllo delle regressioni** (`editorial_check_0.md`): A-01, «lo dice soltanto Valerio», che vale per la tortura e non per la confessione; A-02, le colonne «nuove», che nella fonte sono una deduzione.
+  - **Dall'Editor:** i montoni e l'offerta di Alessandro, detti in pagina come fatti.
+  - **Nel registro delle prove:** la voce C50 parla di una lettera sola, e il capitolo dice giustamente due.
   - **L'edizione moderna della dedica** (*Die Inschriften von Ephesos*, n. 1519) non è stata aperta. Se leggesse il nome della donna, la chiusa cambia.
-  - **Dal passaggio leggero** (`book_review.md`), sei ritocchi facoltativi, da L1 a L6.
-  - **Da far notare all'autore con la consegna:** la funzione cambiata; il nome taciuto fino in fondo; la frase su Hitler; Alessandro escluso per una ragione che vale in parte anche per Gengis Khan; Carlyle e Tolstoj che non ci sono; il titolo «Il criterio», mentre il testo dice che un altro avrebbe fatto un altro elenco.
-  - **Il lettore indipendente** non ha ancora letto questo testo.
+  - **Dal passaggio leggero** (`book_review.md`), nove ritocchi facoltativi, da L1 a L9.
+  - Nessuno di questi rilievi è in `CORREZIONI_APERTE.md` (REG-56).
+  - **Da far notare all'autore con la consegna:** la funzione cambiata; le frasi nuove, di cui ha accettato il senso o le proposte, e che nella pagina finita non ha ancora letto. REG-107, REG-108, REG-109 e REG-110 non approvano il capitolo.
+  - **Il lettore indipendente** ha dato 8,5 su 10 al testo di 1.743 parole. Le undici modifiche non le ha lette.
 - **Storia delle revisioni:**
-  - 2026-12-26, primo piano rifatto con le regole nuove (REG-101, delegata alla redazione); ricerca, 79 voci nel registro delle prove; struttura validata: sei parti invece di cinque, il culmine passa dal re respinto al grazie mai detto;
+  - 2026-12-26, primo piano rifatto con le regole nuove (REG-101, delegata alla redazione); ricerca, 79 voci nel registro delle prove, oggi 85; struttura validata: sei parti invece di cinque, il culmine passa dal re respinto al grazie mai detto;
   - 2026-12-26, scrittura in due fasi, 1.734 parole; Adversarial Reviewer PASS, quattro rilievi non bloccanti; Editor e Reviewer PASS;
   - 2026-12-26, Book-level Reviewer, primo passaggio leggero: BLOCKING per una frase, «Forse, prima o poi, una lampada sarebbe bastata anche a Efeso.», formula già consumata; 29 somiglianze, 28 giustificate;
-  - 2026-12-26, corretto quel paragrafo: 1.725 parole; controllo delle regressioni PASS; Editor PASS; Reviewer PASS, 10 criteri su 11 soddisfatti, «fatti» in parte;
-  - 2026-12-26, Book-level Reviewer, secondo passaggio leggero: PASS, 33 somiglianze, tutte giustificate.
+  - 2026-12-26, corretto quel paragrafo: 1.725 parole; controlli PASS; secondo passaggio leggero PASS, 33 somiglianze;
+  - 2026-12-26, lettore indipendente, 8 su 10; ultima mano, 1.743 parole; nuovo punteggio, 8,5 su 10;
+  - 2026-12-26, undici modifiche dalle risposte dell'autore (REG-108, REG-109, REG-110): la ragione del silenzio, i nomi prima dei montoni, gli architravi spiegati, il trattatello in nota, Alessandro senza spiegazione, la tortura e il suo valore, i vicini, chi manca; 1.714 parole;
+  - 2026-12-26, sul testo nuovo: Adversarial Reviewer PASS, due rilievi non bloccanti; controllo delle regressioni PASS, tre note; Editor PASS; Reviewer in sola verifica PASS, 10 criteri su 11 soddisfatti, «fatti» in parte;
+  - 2026-12-26, Book-level Reviewer, terzo passaggio leggero: PASS, 40 somiglianze, tutte giustificate.

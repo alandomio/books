@@ -1,80 +1,88 @@
 ## Giudizio d'insieme
 
-Il testo funziona come un’introduzione che si legge anche da sola. L’incendio di Efeso dà subito qualcosa da vedere, il rifiuto ad Alessandro dà una scena da ricordare e la dedica mutila della donna di Sardi lascia una domanda su chi riesce a farsi ricordare. La voce tiene insieme curiosità e ironia, soprattutto quando lascia che una battuta chiuda la scena. Il limite maggiore emerge quando il racconto diventa il criterio delle quindici vite. A Efeso una conseguenza enorme può sfuggire alle intenzioni di chi l’ha provocata. Poco dopo, le conseguenze maturate sotto i generali servono a spiegare l’assenza di Alessandro. Il lettore arriva alla soglia con un’immagine nitida di come si perdono i nomi e con un’idea meno nitida di come il testo attribuisca a una persona il peso di ciò che è venuto dopo.
+Il testo funziona come un’introduzione autonoma. Parte da un incendio che si vede e si sente, fa passare il valore di un nome attraverso gesti concreti, dal divieto di pronunciarlo al prezzo per inciderlo, e arriva al criterio dei quindici posti senza chiedere al lettore conoscenze preliminari. Il narratore tiene viva la curiosità con battute brevi e restituisce ad Alessandro, in poche mosse, l’impazienza di farsi riconoscere e la capacità di assorbire un rifiuto. Il limite maggiore è l’orientamento nel tratto centrale. Il testo porta il lettore indietro al primo cantiere, poi avanti alla ricostruzione e di nuovo fuori da Efeso, mentre il legame fra le conseguenze di un gesto e il criterio dell’elenco resta ancora implicito. Il finale ripaga l’attesa con due nomi che il lettore ha ragioni opposte per voler conoscere.
 
 ## Punteggi qualitativi
 
-- **Incipit e domanda centrale — 8/10.** Le fiamme portano subito dentro la scena e il divieto accende la curiosità. La domanda su che cosa faccia entrare una vita nell’elenco emerge molto più avanti.
-- **Struttura e orientamento — 7/10.** Il ritorno di Alessandro e quello della donna di Sardi ripagano l’attenzione. Nel salto al primo cantiere è più difficile capire quale domanda seguire.
-- **Densità e selezione delle informazioni — 7/10.** Le ruote e le iscrizioni fanno avanzare il racconto. Le versioni sul finanziamento concentrano molte informazioni prima che si capisca quale servirà nella scena successiva.
-- **Ritmo — 8/10.** Le scene brevi e le chiuse secche danno slancio. La ricostruzione delle testimonianze lo rallenta in due punti.
-- **Chiarezza per il non specialista — 7/10.** I problemi materiali si capiscono al volo. Il rapporto fra colonna, soglia e pagamento richiede di tornare indietro.
-- **Voce e prosa — 9/10.** Il narratore passa dal calore dell’incendio alla battuta sulle pecore senza perdere il tono della conversazione.
-- **Presenza della persona — 8/10.** Pissodaro e il cittadino che risponde al re si ricordano per un gesto. La donna di Sardi acquista presenza attraverso ciò che resta della sua dedica.
-- **Conclusione — 9/10.** Una sola lettera sul marmo dà un peso concreto alla perdita di un nome. L’ultima frase lascia al lettore il tempo di sentirla.
-- **Complessivo — 8/10.** Il testo fa venire voglia di proseguire e lascia immagini che restano. Il passaggio dal racconto al criterio ha bisogno di una distinzione più chiara.
+- **Incipit e domanda centrale — 8/10.** Il testo aggancia con le travi che si spaccano e con il divieto sul nome. La domanda su che cosa renda una persona degna di un posto emerge più tardi.
+- **Struttura e orientamento — 7/10.** Il testo fa tornare il motivo dei nomi a ogni snodo importante, ma il passaggio fra il primo tempio e quello ricostruito chiede di rimettere in ordine le date.
+- **Densità e selezione delle informazioni — 7/10.** Il testo rende memorabili le informazioni quando servono a capire un gesto, come trasformare una colonna in un rotolo. Qualche dettaglio erudito interrompe invece l’azione.
+- **Ritmo — 8/10.** Il narratore alterna scene, spiegazioni e battute con buon tempismo. Il passaggio per Argo rallenta la corsa verso il criterio.
+- **Chiarezza per il non specialista — 8/10.** Il testo spiega architravi e tecniche di trasporto mentre entrano in gioco. Lascia più implicito il rapporto fra la colonna e la soglia nella dedica finale.
+- **Voce e prosa — 9/10.** Il narratore usa immagini fisiche, ironia asciutta e formule di cautela che in genere lasciano scorrere il racconto.
+- **Presenza della persona — 8/10.** Il testo rende riconoscibile Alessandro attraverso l’offerta, il rifiuto e la processione. Della donna di Sardi fa sentire la presenza attraverso ciò che resta della dedica.
+- **Conclusione — 9/10.** Il testo fa pesare la differenza fra un nome taciuto e un nome perduto, affidando all’ultima frase il desiderio di pronunciarlo.
+- **Complessivo — 8/10.** Il testo dà al lettore una storia da seguire e una domanda da portarsi via. Nei raccordi fra le storie secondarie e il criterio richiede più attenzione del necessario.
 
 ## Rilievi strutturati
 
-1. **Dove:** «Quindici posti», da «Teopompo faceva il mio mestiere» a «Alessandro, per esempio, non c'è».  
-   **Gravità:** alta.  
-   **Problema per il lettore:** «che cosa è successo dopo» può voler dire sia ciò che una persona ha messo in moto sia tutto ciò che è accaduto in seguito. L’incendio sembra dare peso anche a una conseguenza indiretta, mentre i generali sembrano sottrarre peso ad Alessandro proprio perché agiscono dopo di lui. Il lettore può ricavare due criteri diversi dalle scene che dovrebbero chiarirne uno.  
-   **Azione proposta:** precisare quale nesso con la persona conta e farlo vedere nel passaggio su Alessandro.  
-   **Da preservare:** il peso delle conseguenze impreviste, il ruolo autonomo dei generali e la possibilità di comporre un altro elenco ragionevole.
+1. **Dove:** *Quindici posti*, «Teopompo faceva il mio mestiere.»  
+   **Gravità:** media  
+   **Problema per il lettore:** Il testo rende esplicito solo qui il rapporto fra le conseguenze dell’incendio e il criterio dell’elenco. Fino a quel momento il lettore può seguire con piacere la storia del tempio e perdere di vista la promessa del titolo.  
+   **Azione proposta:** Richiamare il rapporto fra intenzione ed effetti quando compare il tempio delle meraviglie e lasciare qui la formulazione del criterio.  
+   **Da preservare:** Il passaggio da Teopompo al narratore attraverso il gesto concreto di mettere o lasciare fuori un nome.
 
-2. **Dove:** apertura di «La buona notizia», «Due secoli prima, la stessa città».  
-   **Gravità:** media.  
-   **Problema per il lettore:** dopo il divieto di pronunciare un nome e la nascita di Alessandro, il salto all’indietro sembra aprire una storia a parte. Solo più avanti si capisce quanto conti il contrasto fra chi perde il nome e chi ne riceve uno nuovo.  
-   **Azione proposta:** rendere percepibile già all’ingresso nel ritorno al passato che anche questa storia riguarda il destino di un nome.  
-   **Da preservare:** la sorpresa dei montoni e il tempo comico con cui arriva il nuovo nome di Pissodaro.
+2. **Dove:** *La buona notizia*, «Con i nomi quella città sapeva anche essere generosa.»  
+   **Gravità:** media  
+   **Problema per il lettore:** Il testo segnala il salto indietro con «Due secoli prima», ma «un tempio lo voleva» lascia per un momento incerto se il cantiere sia quello dell’edificio appena visto bruciare.  
+   **Azione proposta:** Identificare subito il cantiere come quello del tempio dell’incipit.  
+   **Da preservare:** L’accostamento fra il nome proibito all’incendiario e il nome conferito al pastore.
 
-3. **Dove:** «Il prezzo di una colonna», «Artemidoro, che era di Efeso, avrebbe raccontato una pagina commovente».  
-   **Gravità:** media.  
-   **Problema per il lettore:** prima di arrivare al prezzo delle colonne, il lettore deve tenere insieme la raccolta dei gioielli, il denaro persiano e la legge sull’oro. La battuta sugli orecchini arriva quando le versioni richiedono ancora di essere rimesse in ordine.  
-   **Azione proposta:** stringere nel corpo il passaggio sui soldi e sugli ornamenti e spostare in nota la disputa fra i resoconti.  
-   **Da preservare:** la differenza fra un’offerta spontanea e un prestito imposto, insieme al dubbio che si parli degli stessi orecchini.
+3. **Dove:** *Quindici posti*, «Poi, siccome quindici vite devono anche stare bene una accanto all'altra».  
+   **Gravità:** media  
+   **Problema per il lettore:** Il testo passa da ciò che ciascuna vita ha messo in moto alla varietà dell’insieme. Con «qualcuno è rimasto in piedi per questo» il lettore deve inferire quale effetto abbia avuto il secondo criterio sull’assegnazione dei posti.  
+   **Azione proposta:** Esplicitare come la somiglianza fra due vite incide sulla composizione dell’elenco.  
+   **Da preservare:** L’immagine delle vite che si tolgono la luce e la possibilità di un altro elenco ragionato.
 
-4. **Dove:** «Quindici posti», «Non c'è nemmeno una donna».  
-   **Gravità:** media.  
-   **Problema per il lettore:** il testo accosta la composizione dell’elenco alla scarsità delle tracce lasciate dal passato. Il lettore può prendere la seconda come spiegazione completa della prima e perdere il filo dei criteri appena enunciati, compreso il peso delle altre vite con cui ciascuna figura è accostata.  
-   **Azione proposta:** distinguere il problema di chi è documentato da quello di come si arriva a queste quindici presenze.  
-   **Da preservare:** la franchezza con cui il testo rende visibili le assenze e il ruolo di chi aveva i mezzi per lasciare o tramandare una traccia.
+4. **Dove:** *Quindici posti*, «Non c'è nemmeno una donna.»  
+   **Gravità:** media  
+   **Problema per il lettore:** Il testo accosta l’assenza di donne, la distribuzione geografica e le condizioni che rendono una vita visibile nei documenti. Il lettore può prendere quelle condizioni per la spiegazione completa delle assenze e deve aspettare l’ultima frase per ritrovare la responsabilità del narratore.  
+   **Azione proposta:** Avvicinare il riconoscimento della responsabilità del narratore al dato sull’assenza di donne e dare un passaggio proprio alla distribuzione geografica.  
+   **Da preservare:** I dati concreti sull’elenco e la distinzione fra lasciare una traccia ed entrare fra i quindici.
 
-5. **Dove:** «La soglia», «Si legge la dea, Artemide».  
-   **Gravità:** media.  
-   **Problema per il lettore:** la donna di Sardi è comparsa fra chi firmava sulle colonne. Nel finale la scritta si trova alla base di una colonna e il dono risulta essere una soglia. Il lettore può fermarsi a capire che cosa abbia pagato proprio mentre il racconto si stringe sulla lettera superstite.  
-   **Azione proposta:** chiarire il rapporto fra il meccanismo delle dediche a pagamento, il luogo della scritta e l’oggetto donato.  
-   **Da preservare:** la rivelazione della soglia, la gamma e la brevità dell’ultima frase.
+5. **Dove:** *Una lampada ad Argo*, «I templi, è vero, sapevano bruciare anche da soli.»  
+   **Gravità:** media  
+   **Problema per il lettore:** Il testo ha appena collegato l’incendio alla nascita di una meraviglia. Il lettore viene portato in un altro santuario e segue la sorte di Criside proprio quando si aspetta di capire che cosa conti, in quella catena di effetti, il gesto dell’incendiario.  
+   **Azione proposta:** Comprimere l’episodio di Argo attorno alla lampada e al sonno di Criside, poi tornare subito a Efeso.  
+   **Da preservare:** La differenza fra un incendio appiccato per farsi ricordare e uno provocato da una persona che aveva sonno.
 
-6. **Dove:** «Quindici posti», «È sempre Valerio a dire che l'uomo rivelò di volere la fama sotto tortura».  
-   **Gravità:** media.  
-   **Problema per il lettore:** la tortura cambia il peso della confessione, ma arriva incastonata in un altro confronto fra testimonianze. Dopo il paradosso di Valerio che indica dove cercare il nome, il lettore torna per un momento a seguire le fonti invece di cogliere quella riserva.  
-   **Azione proposta:** isolare in una breve inciso il dubbio sul movente e concentrare in nota le attribuzioni.  
-   **Da preservare:** la cautela sulla confessione e il paradosso di Valerio, che tace il nome e indica dove trovarlo.
+6. **Dove:** *La soglia*, «Si legge la dea, Artemide.»  
+   **Gravità:** media  
+   **Problema per il lettore:** Il testo ha introdotto la donna fra le persone che lasciano il nome su una pietra e ha poi collocato i frammenti alla base di una colonna. Quando compare la soglia, il lettore può fermarsi a capire quale pietra sia stata donata e dove fosse incisa la dedica.  
+   **Azione proposta:** Chiarire il rapporto fra il dono e il supporto dell’iscrizione nel passaggio che precede la lettura delle lettere.  
+   **Da preservare:** La scoperta per gradi di Artemide, del dono, della provenienza e delle due lettere superstiti.
 
-7. **Dove:** «La buona notizia», «C'era chi pensava al marmo di Paro».  
-   **Gravità:** bassa.  
-   **Problema per il lettore:** i quattro luoghi si presentano come informazioni da tenere a mente, mentre alla scena basta sapere che la scelta della pietra era aperta e che trasportarla costava.  
-   **Azione proposta:** comprimere la lista dei luoghi e mantenere il costo del trasporto come anticipo del problema affrontato dagli architetti.  
-   **Da preservare:** il contrasto fra le discussioni in città e la scheggia trovata per caso in campagna.
+7. **Dove:** *Quindici posti*, «Che l'uomo confessò quella voglia di fama sotto tortura lo dice soltanto Valerio».  
+   **Gravità:** bassa  
+   **Problema per il lettore:** Il testo ha appena fatto seguire il nome da Teopompo a Valerio Massimo. Il lettore deve ora ricostruire anche chi riferisce il movente, in quali condizioni emerge la confessione e che cosa tace Aristotele.  
+   **Azione proposta:** Tenere nel racconto il dubbio sul movente legato alla tortura e spostare in nota il confronto fra le testimonianze.  
+   **Da preservare:** La differenza fra la certezza con cui si tramanda la fama dell’incendiario e la fragilità della spiegazione del suo gesto.
 
-8. **Dove:** «Una lampada ad Argo», «Se una lampada sarebbe bastata anche a Efeso».  
-   **Gravità:** bassa.  
-   **Problema per il lettore:** «Criside non cercava niente, aveva sonno» ha già reso chiara la differenza fra i due incendi. L’ipotesi successiva apre un’altra domanda, sulla possibilità di un incidente a Efeso, che il testo lascia subito cadere.  
-   **Azione proposta:** chiudere l’episodio sul sonno di Criside e tornare direttamente a Efeso.  
-   **Da preservare:** la lampada accanto alle ghirlande e la differenza fra un incendio accidentale e uno appiccato per ottenere fama.
+8. **Dove:** *La buona notizia*, «Adesso il marmo c'era, a una dozzina di chilometri.»  
+   **Gravità:** bassa  
+   **Problema per il lettore:** Il testo fa visualizzare due soluzioni ingegnose, ma chiede di tenere insieme anche nomi, parentela, distanza e sorte del libro tecnico prima di arrivare alla pietra della porta.  
+   **Azione proposta:** Stringere il passaggio sui trasporti attorno ai due movimenti distinti, la colonna che rotola e l’architrave che fa da asse.  
+   **Da preservare:** Il terreno in cui sprofonderebbe un carro e l’idea che la forma della pietra suggerisca come muoverla.
+
+9. **Dove:** *Una lampada ad Argo*, «Un poeta, Antipatro, scrisse di avere visto le mura di Babilonia».  
+   **Gravità:** bassa  
+   **Problema per il lettore:** L’elenco fa attraversare sei monumenti prima di consegnare l’immagine che conta, quella del tempio che sale fino alle nuvole. La preparazione attenua l’immediatezza della sorpresa.  
+   **Azione proposta:** Abbreviare l’enumerazione, conservando pochi termini di paragone riconoscibili e il riferimento alle sette meraviglie.  
+   **Da preservare:** Lo stupore di Antipatro e il legame fra la meraviglia che vede e il tempio sorto dopo l’incendio.
 
 ## Da non toccare
 
-- «Le fiamme si staccavano dal tempio» e «Io sono una persona educata, e mi adeguo.» La scena fa sentire la minaccia prima di dare luogo e data. La battuta rende il divieto parte del racconto.
-- «Intanto, in campagna, due montoni si presero di petto.» Pissodaro diventa memorabile perché lo si vede raccogliere la scheggia e piantare lì le pecore. La chiusa sulle pecore conserva la misura della scena.
-- «Adesso il marmo c'era, a una dozzina di chilometri.» Il testo fa capire il problema del trasporto e permette di vedere la soluzione nel momento in cui prende forma.
-- «La pietra sopra la porta, invece, non voleva saperne.» Il sogno e il possibile assestamento della pietra convivono nello stesso passaggio, con una riserva breve che lascia intatto il racconto.
-- «Gli altri compravano una colonna. Lui comprava il tempio.» La sproporzione prepara il rifiuto. «Dire di no a un giovane che ha appena vinto una battaglia» dà alla risposta del cittadino il suo rischio e il suo umorismo.
-- «C'è Hitler, e questo basta a dire che l'elenco non è un premio.» Il testo chiarisce in una frase come leggere le inclusioni.
-- «In tutta questa storia ho taciuto due nomi.» La chiusa accosta il nome proibito, reperibile in un momento, a quello inciso in grande e ormai perduto. «Quello lo direi volentieri» dà alla perdita un peso personale.
+- «Le fiamme si staccavano dal tempio e partivano per conto loro.» Il testo mette il lettore in strada prima di fornirgli data e luogo.
+- «Io sono una persona educata, e mi adeguo.» Il narratore trasforma il divieto in un gesto che il lettore può osservare mentre legge.
+- «Delle pecore non si è saputo più niente.» Il narratore chiude la storia di Evangelo con una battuta che sta tutta nella sorte ordinaria del gregge.
+- «Può darsi che il dono e la legge parlino degli stessi orecchini.» Il testo rende tangibile il dubbio su quanto ci fosse di volontario nel dono.
+- «Gli altri compravano una colonna. Lui comprava il tempio.» Il testo fa capire la scala dell’offerta di Alessandro in due frasi.
+- «Dire di no a un giovane che ha appena vinto una battaglia». Il testo fa sentire il rischio del rifiuto e lascia alla risposta del cittadino tutta la sua efficacia.
+- «Alessandro, per esempio, non c'è.» Il narratore fa tornare la battuta sul nome mancato proprio quando l’elenco potrebbe assumere il tono di una lezione.
+- «C'è Hitler, e questo basta a dire che l'elenco non è un premio.» Il testo chiarisce il criterio attraverso un solo nome.
+- «In tutta questa storia ho taciuto due nomi.» Il narratore riunisce i due fili del racconto e lascia che «Quello lo direi volentieri» chiuda il capitolo.
 
 ## Tagli
 
-- «Se una lampada sarebbe bastata anche a Efeso». L’ipotesi riprende la possibilità di un incendio accidentale, già mostrata per intero ad Argo. Tenerla fa perdere alla battuta sul sonno di Criside la forza di chiusa e ritarda il ritorno alla fiamma di Efeso.
-- «Aristotele, che di quell'incendio scrisse quando era un fatto recente». La prima nota ha già attribuito ad Aristotele il movimento delle fiamme, e il paragrafo precedente ha già mostrato come una testimonianza possa tramandare l’episodio tacendo il nome. La frase rallenta il passaggio dal gesto di Teopompo al criterio delle quindici vite.
+- «Padre e figlio ne furono abbastanza contenti da scriverci un libro». Il testo apre e chiude in una frase la digressione sul libro perduto. Il lettore perde lo slancio del passaggio dalle pietre che i due riescono a muovere alla pietra che resiste.
+- «Se una lampada sarebbe bastata anche a Efeso, nessuno può dirlo». Il testo prolunga l’episodio di Criside con un’ipotesi che resta sospesa e ripete la possibilità di un incendio accidentale già resa concreta dalla scena. Il lettore perde la forza della battuta «aveva sonno» e la rapidità del ritorno a Efeso.

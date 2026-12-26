@@ -2,28 +2,29 @@
   "schema_version": 1,
   "chapter": "0",
   "phase": "editorial_check",
-  "input_sha256": "19675aed25db7199c87449f926e2154a30a70b772c7e63007b01d1436ee4f497",
+  "input_sha256": "9b1c04cbeec0a69d32dfc07526b3591c3baf6a6becd192ed562ac00851f71870",
   "verdict": "PASS",
   "blocking": 0,
-  "advisory": 2,
+  "advisory": 3,
   "findings_by_class": {
-    "manuscript_error": 0,
+    "manuscript_error": 1,
     "dossier_misreading": 1,
     "inadequate_source": 0,
     "inaccessible_source": 0,
     "contested_interpretation": 1
   },
   "sources_checked": [
-    "C50: Hicks 1890, no. 519 a, pp. 173-174 (page images): gamma plus the top of a second letter, 'either I or H'; the new 'due lettere' holds and the ledger's 'una lettera' is wrong (A-02); Hicks thinks she also gave the column (A-01); earlier editions cited, so the new note 4 holds",
-    "C50: Wood 1877, temple inscriptions no. 17 (OCR text only): dedication already printed, two signs before 'of Sardis'",
-    "C49: Hicks 1890, p. 174: link between the gold law and Strabo's jewels proposed with 'Perhaps'; P17 keeps 'Può darsi'",
-    "C55: Arrian I 17 (English, Wikisource): Alexander orders the Ephesians to pay Artemis the tribute they gave the Persians; the new P22 is more exact",
-    "C07: Valerius Maximus VIII 14 ext. 5 (Latin): 'quem quidem mentis furorem eculeo inpositus detexit'; the new P29 holds",
-    "C53: Strabo XIV 1, 22 (English Jones, Perseus): offer to pay all expenses for the inscription, refused; consistent with P22"
+    "C06, C07, C82: Valerio Massimo VIII 14 ext. 5, in latino: movente e cavalletto, concorda con P06 e P29",
+    "C16, C81: Solino XL 2-5, in latino: confessione del movente senza tortura",
+    "C83: Girolamo, Contro Elvidio 18, in inglese: si fa avanti da sé e dice il movente, nessuna tortura",
+    "C84: Gregorio di Nissa, Contro Eunomio I 6, in inglese: movente dichiarato, nessuna tortura",
+    "C28, C32, C33: Vitruvio X 2, 11-15, in latino: quattro marmi, architravi come assi, cambio di nome: concorda",
+    "C45, C46: Strabone XIV 1, 22, in greco e in inglese: ornamenti delle donne, colonne vendute, polemica con Timeo: concorda",
+    "C47, C48: Pseudo-Aristotele, Economici II 1349a, in greco e in inglese: legge sull'oro e somma per le colonne: concorda; il testo non dice «nuove» e non dà una data",
+    "C49, C50: Hicks 1890, n. 519 a, trascrizione automatica delle pp. 173-174: soglia, donna di Sardi, seconda lettera dopo la gamma, «Perhaps» sul legame fra legge e dono",
+    "C75, C77: PRD.md § 8: sovrapposizione fra vite, elenco dei quindici"
   ],
-  "inaccessible_sources": [
-    "C50: Die Inschriften von Ephesos no. 1519 (PHI copy on web.archive.org did not load)"
-  ],
+  "inaccessible_sources": [],
   "invalidated_claims": [],
   "locked_findings": {},
   "findings": []
