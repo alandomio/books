@@ -1,0 +1,207 @@
+{
+ "schema_version": 1,
+ "chapter": "0",
+ "phase": "book_light",
+ "input_sha256": "3dc5262336381f564b658886885136bde69ac6946e1e690f7650bb7db5b778d6",
+ "verdict": "PASS",
+ "repetitions": [
+  {
+   "kind": "opening",
+   "other_chapter": "8",
+   "justified": true,
+   "justification": "La figura della scena resta senza nome: lo studente con il punteruolo, il vecchio di Zheng, lo straniero sulla spiaggia, il padrone del falegname; qui l'uomo che ha appiccato il fuoco. La voce 8 chiedeva di non farlo una quinta volta. Eccezione discussa nel piano. Negli altri quattro il nome è una sorpresa rimandata, e arriva. Qui lo ha vietato una città, il testo lo dice subito, e il nome non arriva più. Il gioco regge tutto il testo, fino all'ultima riga. (Anche con: 1, 2, 6.)"
+  },
+  {
+   "kind": "opening",
+   "other_chapter": "7",
+   "justified": true,
+   "justification": "Si comincia da un gruppo di gente e non da un protagonista: gli isolani di Guanahaní, la tavola di Antiochia; qui la città in strada. Lo vuole il piano, per non doppiare il capitolo 1, che si legge subito dopo e apre su un uomo solo. Il soggetto della prima frase poi è il fuoco, e nessun altro capitolo comincia così. (Anche con: 3.)"
+  },
+  {
+   "kind": "opening",
+   "other_chapter": "9",
+   "justified": true,
+   "justification": "Un edificio brucia di notte e la gente guarda: il mulino di Londra, con «La gente rimase a guardare.»; le sinagoghe del novembre 1938; qui il tempio. Nel 9 sono poche frasi in fondo a una sezione, e la folla canta. Qui il fuoco è l'inizio di tutto, e la folla ha i bambini in braccio. Con il 14 non c'è una parola in comune, ed è bene che resti così. (Anche con: 14.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "1",
+   "justified": true,
+   "justification": "Prima una scena, poi un passo indietro alle origini: la porta di Zheng e la nascita, la spiaggia e Stagira, Antiochia e Nazareth; qui la notte del fuoco e poi «Due secoli prima». Con questo testo i primi quattro del libro cominciano tutti così. La voce 3 chiedeva di smettere. Al limite. Il piano dichiara l'ordine dei tempi e non lo confronta con gli altri tre. Tiene per tre ragioni. Non si torna alla nascita di nessuno, si torna a un cantiere. L'ordine è la storia: il nome regalato al pastore pesa perché il lettore ha appena visto vietarne un altro. E il fuoco torna presto, al 38% del testo: da lì in poi si va avanti. Con il cantiere per primo e l'incendio dopo, la domanda arriverebbe tardi. (Anche con: 2, 3.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "2",
+   "justified": true,
+   "justification": "Un divieto che non funziona: i libri di Aristotele a Parigi, «Il divieto era diventato pubblicità gratuita.»; qui «Il divieto non tenne.» Nel 2 il divieto fa pubblicità, e più tardi leggere quei libri diventa un obbligo. Qui il testo si guarda dal dire che il divieto rese famoso quell'uomo, e passa a chi il nome lo scrisse lo stesso. Le due battute sono diverse."
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "5",
+   "justified": true,
+   "justification": "Un'alternativa con un nome nel controfattuale: Jamukha, Deng Xi, Teuda, Waldvogel, Church; qui Criside. La voce 5 chiedeva di non aggiungerne. Criside non gareggia con nessuno: dormiva. La persona da togliere non è uno dei quindici (REG-102, delegata alla redazione). È un fatto raccontato da Tucidide, prepara il culmine, e porta il tema, perché a lei la città lasciò la statua. (Anche con: 1, 3, 6, 15.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "4",
+   "justified": true,
+   "justification": "La trattativa su quali parole scrivere. Suhayl non vuole «messaggero di Dio» sul foglio, e il narratore commenta: «Dal suo lato del foglio, il ragionamento filava.» Qui un cittadino nega al re l'iscrizione con un argomento sugli dèi, ed è un rifiuto «solido». In tutti e due, poi, le parole rifiutate si leggono altrove, su un oggetto che esiste ancora: la moneta, il blocco di Priene. È il parallelo più stretto, e il primo passaggio non lo segnalava. Tiene perché va in due direzioni opposte. Nel 4 chi chiede cede e toglie le parole, e quelle tornano mezzo secolo dopo sulla moneta di due nemici. Qui chi chiede se ne va, e le parole le ottiene in un'altra città: è commedia. Il testo dell'introduzione è costruito sui nomi scritti sulla pietra, e senza il rifiuto cade la terza sezione. Nessuna frase è uguale."
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "14",
+   "justified": true,
+   "justification": "Dire di no a chi può pretendere: Hugenberg davanti a Hitler; i notabili della Mecca, con i loro «due no impeccabili»; qui il cittadino davanti ad Alessandro. Nel 14 il no dura un'ora e apre la porta al peggio, nel 4 lascia un uomo senza riparo. Qui funziona e nessuno si fa male. La parola «impeccabile», consumata, manca. (Anche con: 4.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "6",
+   "justified": true,
+   "justification": "Chi paga fa mettere il proprio nome: l'indulgenza con «uno spazio bianco, per il nome di chi pagava»; qui il listino delle colonne. Là il nome serve al perdono, su un modulo uguale per tutti. Qui si compra la memoria, che è la materia del testo. Nessuna parola uguale oltre a «nome»."
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "5",
+   "justified": true,
+   "justification": "Il lavoro di chi viene dopo, messo sotto il nome di chi c'era prima: «si mette in conto al nonno il lavoro dei nipoti»; qui il mondo di Alessandro, che «lo costruirono, dopo, i suoi generali». Qui sta in una frase, spiega un'esclusione e chiude una storia cominciata nella prima sezione. Nel 5 è il giudizio sul protagonista. La domanda di coerenza che ne nasce è in fondo alla nota. (Anche con: 4.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "1",
+   "justified": true,
+   "justification": "Una persona a cui altri danno un nome nuovo: Kong Qiu che i gesuiti chiamano Confucio, Temujin, l'interprete battezzato Diego Colón; qui Pissodaro, che diventa Evangelo. Il piano lo prevedeva e lo teneva a una riga. Qui il nome è un regalo votato dalla città, e fa coppia con quello vietato: due decreti opposti, che il testo non accosta. (Anche con: 5, 7.)"
+  },
+  {
+   "kind": "structure",
+   "other_chapter": "3",
+   "justified": true,
+   "justification": "Parole ottenute con la violenza: le due schiave che Plinio fa torturare e non nomina, la confessione di Rubin; qui l'incendiario. Nel 3 e nell'11 la violenza è un fatto e colpisce innocenti. Qui è la notizia di un solo scrittore, quasi quattro secoli dopo, e serve a mettere in dubbio il movente. Due frasi, senza battute. (Anche con: 11.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "11",
+   "justified": true,
+   "justification": "La domanda messa in testa e poi «non si sa», nel controfattuale. «Se ne sarebbe nato qualcosa di più duraturo, non si può dire.» (4); «Se senza di lui sarebbe nato anche uno Stato […], io non lo so.» (11); «Che cosa sarebbe successo, […] non si sa.» (14); qui «Se una lampada sarebbe bastata anche a Efeso, nessuno può dirlo: […]». È la frase nata dalla correzione del primo passaggio. Al limite, ed è la riga su cui ho esitato di più. La formula che aveva bloccato il testo, la concessione con «prima o poi», è sparita. È rimasta la dichiarazione di non sapere, che nel libro è un dovere e non una battuta: il controfattuale si dà come ipotesi (STYLE_BIBLE.md) e qui non decide (REG-102, delegata alla redazione). E la frase finisce in un altro modo. Nel 4, nell'11 e nel 14 il «non si sa» è il punto d'arrivo; qui è un inciso, e l'accento cade sul fatto che pesa dall'altra parte, i due secoli senza una lampada riuscita. L5 propone una forma che non assomiglia a nessuna delle tre. (Anche con: 4, 14.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "12",
+   "justified": true,
+   "justification": "Il grazie che nessuno ha detto: «A nessuno venne in mente di ringraziare.»; qui «nessuno, che io sappia, ha mai pensato di dirgli grazie.» Tutte e due chiudono un paragrafo. Al limite. È quasi la stessa battuta con il senso rovesciato, e il rovescio è il tema del libro. Nel 12 il grazie era dovuto, e nessuno ci pensa perché una malattia che non viene non si vede. Qui l'effetto lo vedono tutti, e l'idea di ringraziare fa ridere. È anche il culmine di questo testo. Ci sono undici capitoli in mezzo. Da adesso è un'eco voluta, e non torni una terza volta."
+  },
+  {
+   "kind": "device",
+   "other_chapter": "6",
+   "justified": true,
+   "justification": "Chi scrive e non mette un nome: «Il nome Piccolomini non lo scrisse»; «I loro nomi Plinio non li scrive.»; qui «Valerio il nome non lo scrive.» La voce 11 dava la formula per consumata. Negli altri il silenzio è una mancanza della fonte. Qui è obbedienza a un divieto, cioè la storia che si sta raccontando, e la frase dopo la rovescia: «Scrive però da chi andarlo a cercare.» (Anche con: 3, 8, 11.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "14",
+   "justified": true,
+   "justification": "Il silenzio con l'argomento in testa, in fondo al paragrafo: «Di Józefów, in aula, non si parlò.»; «di Waldvogel più niente»; qui «Delle pecore non si è saputo più niente.» La voce 15 lo dava per consumato. Al limite. La cadenza è quella, la battuta no. Altrove tace un documento su qualcosa che conta; qui si scherza su delle pecore piantate lì tre frasi prima, e la frase chiude quel conto. La formula che aveva fermato il testo ripeteva le parole e il posto; questa ripete solo la cadenza. Una forma migliore c'è: L1. (Anche con: 6, 10, 15.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "13",
+   "justified": true,
+   "justification": "L'età e un'altra cosa rette da un solo «aveva»: «aveva quarant'anni e un contratto con la ditta» (13); «aveva poco più di vent'anni e una certa pratica di stanze vuote» (8); «aveva quarantun anni, un accento scozzese e un bel po' di mal di testa in arretrato» (9); «aveva ventinove anni, un marito e due bambini piccoli» (14); qui «Aveva ventidue anni scarsi e un esercito». La voce 8 la segnalava, e né il piano né il primo passaggio l'hanno vista qui. Tiene perché le due cose messe insieme sono quelle da cui dipende la scena: un ragazzo a cui bisogna dire di no, e i suoi soldati. Capita una volta sola, e la prossima è nel capitolo 8. Però con questo testo i casi sono in cinque capitoli, e per toglierla bastano tre parole in meno: L6. (Anche con: 8, 9, 14.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "9",
+   "justified": true,
+   "justification": "«Possiamo immaginare», per aprire una ricostruzione: la casa di Wilson, la madre di Confucio, il pane di Antiochia; qui mezza città in strada. Lo segnala anche l'Editor. È il modo in cui la voce del libro dichiara che sta ricostruendo. Qui compare una volta, sulla folla e non sull'incendiario. L'1 però si legge subito dopo e lo usa due volte: L2. (Anche con: 1, 3, 7.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "5",
+   "justified": true,
+   "justification": "Il richiamo di qualcuno con ciò che gli è successo: «Khasar era quello dell'altra freccia»; «quello della notte di ottobre»; qui «arrivò il bambino di quella notte», e in nota «l'efesino dei gioielli». Negli altri aiuta a ritrovare un personaggio. Qui è il ritorno su cui è costruita la terza sezione: il parto che aveva portato la dea fuori casa adesso si presenta alla porta del tempio. Detto con il nome, il lettore perderebbe il colpo. (Anche con: 6, 7, 13.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "8",
+   "justified": true,
+   "justification": "«La buona notizia», qui titolo della seconda sezione, là le prime parole del capitolo: «La buona notizia è che il punteruolo era smussato.» Qui traduce Evangelo, il nome che la città dà al pastore. Nell'8 è un modo di dire. Sette capitoli in mezzo. Per evitare l'incontro: L3."
+  },
+  {
+   "kind": "device",
+   "other_chapter": "2",
+   "justified": true,
+   "justification": "La battuta su Alessandro che Magno non lo è ancora: «tredici anni, non ancora Magno»; qui «quello che poi avrebbero chiamato Magno». Nel 2 è una battuta, qui serve a dire quale Alessandro sia. A due capitoli di distanza si nota, e si può togliere: L4."
+  },
+  {
+   "kind": "device",
+   "other_chapter": "6",
+   "justified": true,
+   "justification": "Due frasi corte, gli uni e l'altro, in un paragrafo da solo: «Gutenberg trattava. Dritzehn ci credeva.»; qui «Gli altri compravano una colonna. Lui comprava il tempio.» Capita una volta, dove il lettore deve vedere perché l'offerta del re è diversa da quella della donna di Sardi. Nel 6 sono due caratteri, qui due prezzi. (Anche con: 2, 15.)"
+  },
+  {
+   "kind": "device",
+   "other_chapter": "11",
+   "justified": true,
+   "justification": "Il paragrafo che finisce su una negazione o un'assenza. Con lo stesso conto per tutti: 9 su 30 qui, il 30%; il 31% nel 6, nel 9 e nell'11, il 30% nel 15. È un'abitudine del libro, e qui sta nella parte alta della media. In più casi la negazione è il fatto stesso: il divieto, il testimone che non fa nomi, il premio che non c'è. (Anche con: 6, 9, 15.)"
+  },
+  {
+   "kind": "metaphor",
+   "other_chapter": "8",
+   "justified": true,
+   "justification": "Il nome messo e tolto da una pagina: *clarissimus* e Lepaute, l'America sulla carta, il Codice; qui un nome vietato, uno regalato, uno rifiutato, uno rotto. È il compito dell'introduzione: mostrare su una città sola quello che nei capitoli succede una volta alla volta. Nessuno di quei casi è nominato, e il testo non fa mai l'elenco dei suoi. (Anche con: 7, 10, 11.)"
+  },
+  {
+   "kind": "metaphor",
+   "other_chapter": "9",
+   "justified": true,
+   "justification": "La porta e la soglia: Watt che si ferma prima di entrare, la porta di Zheng, le case dove si bussa; qui la pietra sopra la porta e quella sotto. Sono due pietre vere, e l'ultima l'ha donata una persona. Il testo non le collega. Poche pagine dopo la madre di Confucio guarda il figlio «dalla soglia»: è un caso, e non va toccato. (Anche con: 1, 4, 14.)"
+  },
+  {
+   "kind": "explanation",
+   "other_chapter": "14",
+   "justified": true,
+   "justification": "Un effetto enorme non è un merito, e l'elenco non è un premio. È anche il contributo che il registro riconosce al 14. Qui lo mostra uno sconosciuto con una fiamma, e su Hitler c'è una frase sola. Il 14 non lo dice con parole proprie, quindi non c'è una seconda spiegazione. Andava detto prima dei quindici. (Anche con: 13.)"
+  },
+  {
+   "kind": "explanation",
+   "other_chapter": "2",
+   "justified": true,
+   "justification": "Aristotele e Alessandro compaiono prima del capitolo che li racconta: il primo come testimone delle fiamme e nel titolo di un trattatello, il secondo come cliente respinto. Niente di quello che il 2 racconta è anticipato: né la scuola, né il maestro con l'allievo, né i pescatori. Il testo non avvisa che Aristotele tornerà."
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "9",
+   "justified": true,
+   "justification": "La chiusa su una scritta e su una lettera sola: «Watt è la lettera subito dopo.»; le parole sulla moneta; qui la dedica rotta e una gamma. Eco prevista dal piano, che ha tenuto la parola «lettera» fuori dall'ultima frase. Nel 9 di un nome famosissimo resta un'iniziale che tutti usano. Qui del nome non resta neppure quella, perché della gamma il testo non dice che fosse sua. (Anche con: 4.)"
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "8",
+   "justified": true,
+   "justification": "In fondo c'è qualcuno rimasto senza nome: Lepaute, «Nel libro il suo nome non c'era.»; i pescatori, «Di loro non è rimasto un nome, né una barca.»; qui la donna di Sardi. Lepaute il nome lo riebbe, dei pescatori nessuno lo aveva scritto. Questa donna lo aveva fatto incidere, e si è rotta la pietra: è il solo caso in cui a toglierlo non è stata una persona. Le parole del 2 e del 6 sono evitate, come chiedeva il piano. (Anche con: 2.)"
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "7",
+   "justified": true,
+   "justification": "L'ultimo paragrafo riprende l'inizio: le mani di Guanahaní, il cane senza casa, lo straniero sulla spiaggia; qui il nome vietato. La voce 7 chiedeva di non farlo in un quarto capitolo. Non torna la scena, torna il gioco, e in due frasi cambia bersaglio: dal nome che non si può dire a quello che non si può più leggere. Senza il richiamo l'ultima riga non si capirebbe. (Anche con: 1, 2.)"
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "14",
+   "justified": true,
+   "justification": "L'ultima frase è breve, affermativa e senza commento: «A tavola erano tutti ebrei.»; «Ne trovo ogni anno.»; qui «Quello lo direi volentieri.» Le voci 9 e 14 chiedevano di non rifarlo. Le altre danno un fatto e tacciono. Questa dice un desiderio, in prima persona, e il lettore si accorge da solo che non si può esaudire. È la sesta: nella conclusione no. (Anche con: 3, 4, 9, 13.)"
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "15",
+   "justified": true,
+   "justification": "La chiusa al presente: la cassa automatica, la statua, il bollitore, il contadino; qui i frammenti di marmo e il nome che «chiunque lo trova in un momento». La voce 15 chiedeva di non rifarlo. Non c'è una scena di oggi, né una persona, né un oggetto di casa. Il presente è quello di chi scrive, che in un'introduzione parla per forza da adesso. (Anche con: 1, 5, 9, 13.)"
+  },
+  {
+   "kind": "ending",
+   "other_chapter": "2",
+   "justified": true,
+   "justification": "Il narratore dice «io» nelle ultime righe: «Me lo immagino ancora là»; «Io me li vedo»; qui «Quello lo direi volentieri.» Negli altri due l'«io» dichiara una scena immaginata. Qui non si immagina niente: il narratore è un personaggio dalla prima pagina, e chiude il gioco aperto con «Io sono una persona educata, e mi adeguo.» (Anche con: 8.)"
+  }
+ ]
+}

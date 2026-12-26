@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "chapter": "0",
+  "phase": "editorial",
+  "input_sha256": "8244da128924d07c62b10e5aa5e331cdb861af7cb239f74dedf80166d4725982",
+  "verdict": "DONE",
+  "outcomes": {
+    "A-01": "accettato: «rimangono due lettere»; nel registro delle prove il C50 dice ancora una lettera e va corretto",
+    "A-02": "accettato: la nota 4 non presenta più Hicks come primo editore",
+    "A-03": "accettato: «Il denaro, insomma, al tempio arrivò; il nome del re no»",
+    "A-04": "respinto: il rilievo stesso non chiede interventi nel testo; la frase parla di lampade e regge. L'aggiunta al C68 spetta al registro delle prove",
+    "A-05": "respinto: «per salire» toglierebbe alla chiusa il gesto dell'entrare, e soglia è il significato della parola greca",
+    "V0-01": "accettato: tolto «a pagamento»; per la stessa ragione la donna di Sardi non è più detta «fra quelli che firmarono» pagando il listino",
+    "V0-02": "accettato: risolto con le parole di A-03, che tengono la battuta",
+    "lettore-1": "accettato: conta ciò che una persona ha messo in moto, anche senza volerlo; i generali costruirono «dopo di lui e a modo loro»",
+    "lettore-2": "respinto: annunciare che si parlerà di un nome brucerebbe la sorpresa del nome nuovo di Pissodaro",
+    "lettore-3": "accettato in parte: «il dono e la legge» rimette in ordine le due versioni prima della battuta; la disputa resta nel testo perché il collega maligno è parte della commedia",
+    "lettore-4": "accettato: «prima ancora che qualcuno scegliesse» separa chi lasciò una traccia da chi fu scelto",
+    "lettore-5": "accettato: il dono «non è una colonna ma una soglia»",
+    "lettore-6": "accettato in parte: la frase sulla tortura è sciolta e non è più ambigua; il dubbio resta nel testo perché pesa sul movente",
+    "lettore-7": "respinto: i quattro marmi in fila fanno sentire la discussione che la scheggia tronca, e non chiedono di essere ricordati",
+    "lettore-8": "respinto: la frase tiene la prova contraria, voluta da REG-102 (redazione, delegata)",
+    "lettore-taglio-Aristotele": "respinto: è il testimone più vicino e non nomina un colpevole; toglierlo leverebbe una riserva essenziale"
+  },
+  "cuts": [
+    {
+      "quote": "a pagamento",
+      "reason": "dice più di quanto si sa: il prezzo è attestato per le colonne, la dedica parla di una soglia",
+      "loss": "l'eco esplicita del listino; restano le lettere grandi e il nome perduto"
+    },
+    {
+      "quote": "una gamma",
+      "reason": "precisione smentita: le lettere rimaste sono due e proprio la gamma è incerta",
+      "loss": "il suono concreto della lettera greca; l'immagine del nome spezzato resta"
+    }
+  ]
+}

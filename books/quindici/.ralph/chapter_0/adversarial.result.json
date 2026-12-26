@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "chapter": "0",
+  "phase": "adversarial",
+  "input_sha256": "691de06c065deea1bbebffc5143d0b104c7e9076eca9ca357eadec02727197fd",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 5,
+  "findings_by_class": {
+    "manuscript_error": 1,
+    "dossier_misreading": 2,
+    "inadequate_source": 0,
+    "inaccessible_source": 0,
+    "contested_interpretation": 2
+  },
+  "sources_checked": [
+    "C01, C34, C41, C44, C68: Kerschner e Prochaska 2011, PDF: fuliggine, marmo che si disfa da circa 800 gradi, inizio 580/570, stessa pianta su base più alta; confermati",
+    "C03, C04, C21: Aristotele, Meteorologici III 1, inglese Webster; confermati",
+    "C06, C07, C10, C13, C15: Valerio Massimo VIII 14 ext. 5, latino; confermati",
+    "C11, C13: Gellio II 6, 18, latino; confermati",
+    "C02, C17, C18: Cicerone, ND II 69, e Plutarco, Alessandro 3; confermati",
+    "C08, C09, C16: Solino XL, Luciano Peregrino 22, Eliano VI 40, Karwiese 1991; confermati",
+    "C24, C26, C27, C28, C29, C32, C33: Vitruvio VII prefazione e X 2, 11-15; confermati",
+    "C31: Plinio XXXVI, inglese Bostock e Riley; confermato",
+    "C35, C38: Erodoto I 92 e II 148; confermati",
+    "C36: Inschriften von Ephesos 1518 nel testo PHI e Hicks n. 518; confermato",
+    "C39: Antologia Palatina IX 58; confermato",
+    "C45, C46, C53, C54: Strabone XIV 1, 22, greco e inglese; confermati",
+    "C47, C48: Economici II 1349a, inglese Armstrong, e greco citato da Hicks p. 174; confermati",
+    "C50: Inschriften von Ephesos 1519a nel testo PHI (copia web.archive.org), Hicks n. 519 in immagine, Wood 1877 n. 17: donna di Sardi e nome perduto confermati; le lettere superstiti sono due, non una (A-01)",
+    "C55: Arriano I 17-18, inglese Chinnock; confermato",
+    "C59: Hicks n. 399; confermato",
+    "C64, C65: Tucidide IV 133 e Pausania II 17, 7; confermati",
+    "C68: Girolamo, Cronaca, aggiunge un incendio al 398 a.C. (A-04)",
+    "C75, C76, C77, C78: PRD.md § 7-8; confermati",
+    "C80: Kerschner, saggio sui Lidi, sardisexpedition.org; confermato"
+  ],
+  "inaccessible_sources": [
+    "C50, C52: Die Inschriften von Ephesos, volume a stampa non accessibile; il n. 1519a è letto solo nella trascrizione PHI",
+    "C15: Teopompo, FGrHist 115 F 395, non aperto; noto da Valerio Massimo",
+    "C56, C57, C61: Hiller, Inschriften von Priene 1906, il file scaricato era una pagina d'errore, quindi non verificato",
+    "C60: scheda del British Museum, lettura automatica respinta, quindi non verificata",
+    "C05: Aristotele nell'edizione greca Fobes, non riaperta",
+    "C62: distanza fra Efeso e Priene, fonte non riaperta"
+  ],
+  "invalidated_claims": [],
+  "findings": []
+}

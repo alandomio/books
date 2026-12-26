@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "chapter": "0",
+  "phase": "editor",
+  "input_sha256": "9a8ddfbf6b0a2d7bc682d0c2957048145e97f5b3cd32a5ac8b6cc70759a093a4",
+  "verdict": "PASS",
+  "factual_gates": {
+    "unsupported_claims": 0,
+    "fabricated_quotes": 0,
+    "invented_scenes": 0,
+    "factual_errors": 0,
+    "misleading_attributions": 0,
+    "unsupported_causal_conclusions": 0,
+    "unresolved_adversarial_blocking": 0
+  },
+  "nufs": [
+    {
+      "id": "N1",
+      "category": "factual",
+      "score": 1,
+      "note": "The fire and the ban are clear in the first section. What is told is marked: 'dicono' on the motive, the torture attributed to Valerio alone, Aristotle naming nobody, and note 1 on the late writers who report the ban."
+    },
+    {
+      "id": "N2",
+      "category": "factual",
+      "score": 1,
+      "note": "Pissodaro is renamed, Alexander is refused his inscription, the woman of Sardis loses her name to the broken stone, and the arsonist's name is banned. P1, not blocking: 'rimane una lettera, una gamma' is more exact than the stone allows, since adversarial_review_0.md A-01 reports two traces (not reopened by the editor); smallest repair, 'rimane poco più di una gamma', and C50 in the ledger to be corrected. P1: 'inciso a pagamento' is not proved for a dedication of a threshold (V0-01); smallest repair, drop 'a pagamento'. P2: 'Il denaro del re' while the city paid the tribute (A-03); 'Il denaro, insomma, al tempio arrivò; il nome del re no.'"
+    },
+    {
+      "id": "N3",
+      "category": "factual",
+      "score": 1,
+      "note": "Stated outright: 'È questo il tempio delle sette meraviglie, quello rifatto.' The claim stops at that temple and does not say Ephesus would have had no wonder without the fire. P2, note 4: Hicks was not the first to publish the dedication (A-02); 'La dedica si legge in E. L. Hicks' repairs it."
+    },
+    {
+      "id": "N4",
+      "category": "factual",
+      "score": 1,
+      "note": "The narrator says another person would have made another list, leaves out Alexander with a reason, and says there is no woman, eleven born in Europe, four in Asia, nobody from elsewhere. The count matches C77."
+    },
+    {
+      "id": "N5",
+      "category": "understanding",
+      "score": 1,
+      "note": "The arsonist is the example: without that night the rebuilt temple would not exist, yet nobody has thought of thanking him. Chrysis and her lamp show the same effect with no intention at all. The reader can explain it although the words 'effetto' and 'merito' are not used there."
+    },
+    {
+      "id": "N6",
+      "category": "understanding",
+      "score": 1,
+      "note": "One plain sentence with no joke around it: Hitler's presence is enough to say the list is not a prize."
+    },
+    {
+      "id": "N7",
+      "category": "understanding",
+      "score": 1,
+      "note": "The text never asks the question and does not settle it: a city bans, a city renames, columns are sold, a king is refused, a writer ignores the ban, a stone breaks. 'Chi racconta la storia un nome lo mette e un altro lo lascia' is the nearest thing to an answer, and the broken stone at the end reopens it."
+    },
+    {
+      "id": "N8",
+      "category": "narrative",
+      "score": null,
+      "note": "Likely met. 'Io sono una persona educata, e mi adeguo' comes inside the first page, and the story retells easily: a banned name, a goddess away at a birth, a king who may not sign."
+    },
+    {
+      "id": "N9",
+      "category": "narrative",
+      "score": null,
+      "note": "Largely met. Only Hitler among the fifteen is named, so no life is spoiled and no conclusion is handed over. The pull towards the first life is indirect: the ending rests on the stone and announces nobody. Variety, warnings only, against NARRATIVE_LEDGER.md: nameless protagonist at the opening (chapters 0, 1, 2, 6, 8), opening scene followed by a step back (0 to 3), return to the opening at the end (0, 1, 2, 7), short affirmative closing (0, 3, 4, 9, 13, 14), counterfactual left at 'cannot be known' (0, 4, 11, 14). None of these should grow further."
+    }
+  ]
+}

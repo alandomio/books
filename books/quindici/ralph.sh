@@ -2708,6 +2708,9 @@ Write your review in Italian, in Markdown, with these parts:
 
 The chapter's length is not yours to judge: give no word count, no target and no total to cut, and never lower a score because the chapter is long or short.
 
+Say what the text does, not what whoever wrote it chose or decided: you cannot know that. The subject of your sentences is
+"il testo", "il narratore" or "l'elenco", never "l'autore": the program refuses a review that credits the author with a choice.
+
 Use one Markdown heading (##) for each part. Address no one: write the review impersonally.
 Do not modify any file. Your final message is the review itself, nothing else.
 ENDPROMPT
