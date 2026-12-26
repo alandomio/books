@@ -1720,3 +1720,21 @@
   supports_hypotheses: []
   challenges_hypotheses: []
   verification_status: verificato
+
+- claim_id: C75
+  claim: "All'inizio di ottobre del 1493, alla Gomera, nelle Canarie, le navi del secondo viaggio caricarono vitelle, capre, pecore, galline, semi di arance, limoni, cedri, meloni e ortaggi; alcuni di quelli che viaggiavano comprarono otto scrofe a settanta maravedí l'una. Da quelle otto, scrive Las Casas, si sono moltiplicati tutti i maiali che fino ai suoi tempi c'erano nelle Indie, «que han sido y son infinitos»."
+  claim_type: citazione
+  sources:
+    - ref: "Bartolomé de las Casas, Historia de las Indias, Libro I (ed. Madrid 1875, Project Gutenberg #50351)"
+      type: primaria
+      temporal_proximity: "composta ca. 1527-1561, da testimone vissuto a Hispaniola dal 1502"
+      independence: "racconto di Las Casas sul carico della flotta"
+      locator: "Libro I, partenza della flotta del 25 settembre 1493: «compraron ocho puercas á 70 maravedís la pieza. Destas ocho puercas se han multiplicado todos los puercos que, hasta hoy, ha habido y hay en todas estas Indias, que han sido y son infinitos»"
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: "il carico delle diciassette navi, detto con le parole di Las Casas"
+  limitations: "Che tutti i maiali delle Indie vengano da quelle otto è un'affermazione di Las Casas, da attribuire a lui."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
