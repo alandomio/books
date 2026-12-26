@@ -98,6 +98,8 @@ Il secondo volume uscì nel 1885, il terzo nel 1894, undici anni dopo la morte. 
 
 I tre volumi, adesso, si potevano leggere. In una biblioteca operaia tedesca, fra i conti del 1894, il primo volume del *Capitale* risulta preso in prestito quattro volte. Le idee di Marx la gente le trovava in un opuscolo di Engels, che era breve, era chiaro e aveva il pregio di finire.
 
+Dei due scolari, uno ci ripensò. Nel 1899, quando Engels era morto da quattro anni, Bernstein pubblicò un libro per dire che certe previsioni di Marx non si stavano avverando. Il crollo della società borghese, dato per vicino, lui non lo vedeva arrivare, e i proprietari, invece di diminuire, aumentavano. Al socialismo si poteva andare un passo alla volta, con il voto, i sindacati e le riforme: il movimento, per lui, era tutto, e quello che gli altri chiamavano lo scopo finale non era niente. Kautsky, l'altro scolaro, gli rispose entro l'anno con un libro intero, in difesa di Marx. Per dare torto a Marx, se non altro, Bernstein lo aveva letto.
+
 A Londra non ci fu bisogno neanche di quello. Nel 1906 una rivista chiese ai deputati operai, appena entrati in Parlamento, quali libri li avessero formati. Risposero la Bibbia, Dickens, Ruskin. Marx, che aveva abitato nella loro capitale per più di trent'anni e ci era sepolto da ventitré, su una trentina abbondante lo nominarono in due. Un partito di operai, dunque, probabilmente si faceva anche senza di lui, e in Inghilterra più o meno si fece. Se senza di lui sarebbe nato anche uno Stato come quello che stava per nascere in Russia, e fatto in quel modo, io non lo so.
 
 ## Nessuno se ne ricordava
@@ -144,7 +146,7 @@ Negli anni Cinquanta un terzo dell'umanità viveva sotto governi comunisti. In C
 
 ## La busta
 
-All'istituto di Mosca, con Riazanov, lavorava l'economista Isaak Rubin. Alla fine di gennaio del 1931 era a Suzdal', in prigione da settimane, e gli si chiedeva di accusare il suo direttore. Lui rifiutava. Gli portarono davanti un detenuto e lo uccisero, e poi un altro. Allora Rubin accettò di dichiarare di avere consegnato a Riazanov una busta sigillata, piena di documenti dei menscevichi, i vecchi rivali dei bolscevichi. La busta non era mai esistita. Gli era sembrato, disse, di parlare contro suo padre.
+All'istituto di Mosca, con Riazanov, lavorava l'economista Isaak Rubin. Alla fine di gennaio del 1931 era a Suzdal', in prigione da settimane, e gli si chiedeva di accusare il suo direttore. Lui rifiutava. Gli portarono davanti un detenuto e lo uccisero, e poi un altro. Allora Rubin confessò. Disse di avere fatto parte di un'organizzazione clandestina che non c'era, e accettò di dichiarare di avere consegnato a Riazanov una busta sigillata, piena di documenti dei menscevichi, i vecchi rivali dei bolscevichi. La busta non era mai esistita. Gli era sembrato, disse, di parlare contro suo padre.
 
 Riazanov fu arrestato il 16 febbraio. A marzo la *Pravda* aggiunse un'accusa: aveva tenuto nascosta una lettera di Marx. Questa esisteva. Era dell'aprile del 1881, un mese dopo la pagina per Zasulich; Marx scriveva a una figlia di avere conosciuto il giovane Kautsky, un mediocre, un saccente, in fondo una brava persona. Kautsky, quello dei geroglifici, era diventato un avversario di Mosca, e a Mosca avrebbe fatto comodo sapere prima che Marx lo trovava mediocre. Riazanov aveva messo insieme quasi duecentomila carte, ed era accusato di averne tenuta da parte una. Lo mandarono a Saratov, sul Volga, dove trovò lavoro in una biblioteca.
 

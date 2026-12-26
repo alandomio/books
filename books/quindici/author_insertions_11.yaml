@@ -1,9 +1,12 @@
 # Capitolo 11: i punti accettati della revisione critica (REG-124), messi senza un nuovo giro di controlli (REG-129).
-sources: .ralph/chapter_11/passages/claims_lacune.yaml
+sources: .ralph/chapter_11/passages/claims_45.yaml
 edits:
 - decision: REG-124
-  find: "e aveva il pregio di finire."
-  replace: "e aveva il pregio di finire.\n\nDei due scolari, uno ci ripensò. Nel 1899, quando Engels era morto da quattro anni, Bernstein pubblicò un libro per dire che certe previsioni di Marx non si stavano avverando. Il crollo della società borghese, dato per vicino, lui non lo vedeva arrivare, e i proprietari, invece di diminuire, aumentavano. Al socialismo si poteva andare un passo alla volta, con il voto, i sindacati e le riforme: il movimento, per lui, era tutto, e quello che gli altri chiamavano lo scopo finale non era niente. Kautsky, l'altro scolaro, gli rispose entro l'anno con un libro intero, in difesa di Marx. Per dare torto a Marx, se non altro, Bernstein lo aveva letto."
+  find: "su una trentina abbondante lo nominarono in due."
+  replace: "su quarantacinque lo nominarono in due."
 - decision: REG-124
-  find: "Allora Rubin accettò di dichiarare di avere consegnato"
-  replace: "Allora Rubin confessò. Disse di avere fatto parte di un'organizzazione clandestina che non c'era, e accettò di dichiarare di avere consegnato"
+  find: "e gli si chiedeva di accusare il suo direttore. Lui rifiutava."
+  replace: "e gli si chiedeva di confessare un complotto dei menscevichi, i vecchi rivali dei bolscevichi. Lui rifiutava."
+- decision: REG-124
+  find: "piena di documenti dei menscevichi, i vecchi rivali dei bolscevichi. La busta"
+  replace: "piena di documenti dei menscevichi. La busta"

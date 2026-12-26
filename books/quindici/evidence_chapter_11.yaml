@@ -4407,3 +4407,40 @@
   supports_hypotheses: []
   challenges_hypotheses: []
   verification_status: verificato
+
+- claim_id: C204
+  claim: Nel giugno del 1906 la Review of Reviews chiese ai 51 deputati operai britannici quali libri li avessero aiutati; le risposte furono 45. Marx vi è nominato due volte. Sostituisce il conteggio di C98.
+  claim_type: numero
+  sources:
+  - ref: «The Labour Party and the Books that Helped to Make It», Review of Reviews, vol. 33, giugno 1906
+    type: primaria
+    temporal_proximity: coeva
+    independence: risposte dei deputati raccolte dal direttore della rivista
+    locator: «Of the 51 Labour members I received replies from 45» — https://archive.org/download/TheReviewOfReviewsV33/TheReviewOfReviewsV33_djvu.txt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il numero delle risposte
+  limitations: 'Testo da scansione automatica: il totale è scritto dalla rivista, i due nomi sono contati da noi.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C205
+  claim: Secondo la sorella, a Rubin si chiedeva di confessarsi parte di un'organizzazione dei menscevichi; il nome di Riazanov emerse durante gli interrogatori e le trattative con l'inquirente, durate dal 2 al 21 febbraio 1931, e lui accettò allora di raccontare la storia della busta.
+  claim_type: fatto
+  sources:
+  - ref: B. I. Rubina, testimonianza raccolta da Roy Medvedev, 1971 circa
+    type: primaria
+    temporal_proximity: memoria di quarant'anni dopo
+    independence: sorella della vittima; racconto ricevuto dal fratello
+    locator: https://thecharnelhouse.org/2017/03/31/david-riazanov-and-the-tragic-fate-of-isaak-rubin/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cosa si chiedeva a Rubin prima delle due uccisioni
+  limitations: Testimonianza sola, letta in inglese.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
