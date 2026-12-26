@@ -5104,3 +5104,160 @@
   - H1
   challenges_hypotheses: []
   verification_status: verificato
+
+- claim_id: C234
+  claim: Dopo l'incendio del Reichstag, a fine febbraio 1933, un decreto sospende le libertà civili; prima del voto di marzo la maggior parte dei capi comunisti è arrestata. I nazisti prendono quasi il 44 per cento.
+  claim_type: fatto
+  sources:
+  - ref: United States Holocaust Memorial Museum, voce Adolf Hitler and the Nazi Rise to Power, 1918–1933
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: istituzione museale
+    locator: parti sulla crisi, sulla propaganda e sul marzo 1933 — https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le elezioni non più libere
+  limitations: Letta solo la voce del museo.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C235
+  claim: Il 23 marzo 1933 passa la legge che permette al governo di fare leggi senza il parlamento. Agli 81 comunisti e a 26 socialdemocratici è impedito di partecipare; in sala ci sono SA e SS; votano contro soltanto i socialdemocratici. I 52 deputati del partito di Hugenberg votano sì.
+  claim_type: fatto
+  sources:
+  - ref: United States Holocaust Memorial Museum, voce The Enabling Act of 1933
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: istituzione museale
+    locator: Key Facts e Background — https://encyclopedia.ushmm.org/content/en/article/the-enabling-act
+    access: aperta
+  - ref: Wikipedia tedesca, Ermächtigungsgesetz vom 24. März 1933
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: enciclopedia collettiva
+    locator: 'tabella Abstimmung: DNVP 52 seggi, 52 sì — https://de.wikipedia.org/wiki/Erm%C3%A4chtigungsgesetz_vom_24._M%C3%A4rz_1933'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: chi voleva incorniciarlo gli dà il potere di fare a meno di lui
+  limitations: Chi firmò la proposta non è stato verificato. La tabella dei voti per partito è letta su Wikipedia tedesca, non negli atti del Reichstag.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C236
+  claim: Il 15 settembre 1935, al raduno del partito a Norimberga, sono annunciate due leggi sulla razza. È ebreo chi ha tre o quattro nonni ebrei; un nonno conta come ebreo se apparteneva alla comunità religiosa; la discendenza va provata con registri di battesimo, carte delle comunità e lapidi.
+  claim_type: fatto
+  sources:
+  - ref: United States Holocaust Memorial Museum, voce The Nuremberg Race Laws
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: istituzione museale
+    locator: What were the Nuremberg Race Laws?; Who was Jewish according to the Nuremberg Laws? — https://encyclopedia.ushmm.org/content/en/article/the-nuremberg-race-laws
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: le leggi chieste nel 1919
+  limitations: 'Il conto dei nonni fu fissato dal regolamento di novembre: il testo non dice che stesse nelle due leggi.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C237
+  claim: Dal 2 agosto 1934 i militari tedeschi giurano obbedienza incondizionata a Hitler in persona. Molti generali dissero poi che l'idea era di Hitler, ma il giuramento lo avevano creato i vertici militari.
+  claim_type: fatto
+  sources:
+  - ref: United States Holocaust Memorial Museum, voce German Military Oaths
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: istituzione museale
+    locator: parti su Hindenburg e sul Führer Oath — https://encyclopedia.ushmm.org/content/en/article/german-military-oaths
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il peso della disobbedienza dei militari
+  limitations: Letta solo la voce del museo.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C238
+  claim: Il 20 luglio 1944 il colonnello Claus von Stauffenberg porta al quartier generale una borsa con due bombe da mettere sotto il tavolo di Hitler, che sopravvive. Ludwig Beck, che si era dimesso nel 1938 ed era diventato il centro della resistenza militare, è fra gli uccisi.
+  claim_type: fatto
+  sources:
+  - ref: United States Holocaust Memorial Museum, voce The July 20, 1944, Plot to Assassinate Adolf Hitler
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: istituzione museale
+    locator: Key Facts, didascalia su Beck e parte sul piano — https://encyclopedia.ushmm.org/content/en/article/the-july-20-1944-plot-to-assassinate-adolf-hitler
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: una frase, scelta dall'autore (REG-128)
+  limitations: 'I motivi dei congiurati sono discussi. Il museo dice che Beck fu giustiziato; altre fonti parlano di un suicidio tentato e poi di un colpo di grazia: il testo dice solo «uccisi».'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C239
+  claim: I morti ebrei della notte dei cristalli e dei giorni seguenti furono centinaia, contando i feriti morti dopo e i suicidi.
+  claim_type: numero
+  sources:
+  - ref: United States Holocaust Memorial Museum, voce Kristallnacht
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: istituzione museale
+    locator: parte sulle violenze del 9 e 10 novembre — https://encyclopedia.ushmm.org/content/en/article/kristallnacht
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: almeno novanta, e in realtà molti di più
+  limitations: Il museo non dà una cifra esatta.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C240
+  claim: Tutti i comandanti di Belzec, Sobibor e Treblinka venivano dal programma di uccisione dei malati.
+  claim_type: fatto
+  sources:
+  - ref: United States Holocaust Memorial Museum, voce Operation Reinhard
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: istituzione museale
+    locator: Connection with Operation T4 — https://encyclopedia.ushmm.org/content/en/article/operation-reinhard-einsatz-reinhard
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: tre campi, non tutti
+  limitations: Letta solo la voce del museo.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C241
+  claim: L'archivio clandestino del ghetto di Varsavia porta il nome di Emanuel Ringelblum, storico, che fondò il gruppo nel novembre del 1940; è iscritto nel registro Memory of the World dell'UNESCO.
+  claim_type: fatto
+  sources:
+  - ref: Istituto storico ebraico di Varsavia, About the Ringelblum Archive
+    type: secondaria
+    temporal_proximity: pagina recente
+    independence: istituto che conserva l'archivio
+    locator: testo della pagina — https://www.jhi.pl/en/research/the-ringelblum-archive-and-the-oneg-shabbat-group/about-the-ringelblum-archive
+    access: aperta
+  - ref: United States Holocaust Memorial Museum, voce Emanuel Ringelblum and the Creation of the Oneg Shabbat Archive
+    type: terziaria
+    temporal_proximity: voce recente
+    independence: istituzione museale
+    locator: Key Facts — https://encyclopedia.ushmm.org/content/en/article/emanuel-ringelblum-and-the-creation-of-the-oneg-shabbat-archive
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: nota sull'archivio
+  limitations: Letta la pagina dell'istituto, in inglese.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato

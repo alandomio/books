@@ -1,6 +1,51 @@
-# Capitolo 14: il paragrafo sull'estate del 1941, diviso e precisato (REG-96). L'autore ha approvato la correzione, non le parole: le ha scritte lo scrittore (REG-68).
-sources: .ralph/chapter_14/passages/claims.yaml
+# Capitolo 14: i punti accettati della revisione critica (REG-128), messi senza un nuovo giro di controlli (REG-129).
+sources: .ralph/chapter_14/passages/claims_revisione.yaml
 edits:
-- decision: REG-96
-  find: 'La Germania aveva invaso l''Unione Sovietica in giugno. A quel punto, a Berlino, si pensava ancora di cacciare gli ebrei da qualche parte, più a est. Dietro il fronte, però, reparti delle SS e della polizia cominciarono subito a fucilare: prima gli uomini che ritenevano dei capi, poi tutti quelli in età da soldato, e dalla fine di luglio anche le donne e i bambini. A Kamenec-Podol''skij, in Ucraina, a fine agosto, un rapporto tedesco conta ventitremilaseicento ebrei uccisi in tre giorni. Non erano comandanti che avevano perso il controllo. Le istruzioni venivano dal centro, e al centro tornavano i rapporti, con le cifre. In luglio Göring aveva firmato a Reinhard Heydrich, il capo degli apparati di polizia, l''incarico di preparare una soluzione complessiva per tutti gli ebrei nell''Europa tedesca.'
-  passage: .ralph/chapter_14/passages/A.md
+- decision: REG-128
+  find: "[^4]: Era il 18 settembre 194"
+  replace: "[^5]: Era il 18 settembre 194"
+- decision: REG-128
+  find: "a, finché una pala incontrò qualcosa di duro.[^4]"
+  replace: "a, finché una pala incontrò qualcosa di duro.[^5]"
+- decision: REG-128
+  find: "Adesso guidava il primo partito della Germania. Era un terzo dei voti,"
+  replace: "Adesso guidava il primo partito della Germania: con la crisi, i disoccupati che aumentavano e una propaganda senza soste, milioni di persone lo avevano votato. Era un terzo dei voti,"
+- decision: REG-128
+  find: "Le elezioni si fecero in marzo, e non erano più libere. Nemmeno così il suo partito arrivò alla metà dei voti. A fine giugno Hugenberg non era più ministro."
+  replace: "Alla fine di febbraio bruciò il Reichstag. Un decreto sospese le libertà, e i capi comunisti finirono quasi tutti in prigione. Le elezioni si fecero in marzo, e non erano più libere. Nemmeno così il suo partito arrivò alla metà dei voti.\n\nIl 23 marzo il parlamento votò una legge che dava al governo il potere di fare le leggi da solo. Agli ottantuno deputati comunisti avevano impedito di esserci, e in sala c'erano gli uomini delle SA e delle SS. Votarono contro soltanto i socialdemocratici. Il partito di Hugenberg votò sì: chi voleva incorniciare Hitler gli dava il potere di fare a meno di lui.\n\nA fine giugno Hugenberg non era più ministro."
+- decision: REG-128
+  find: "Il governo di quella mattina, intanto, si riuniva sempre meno."
+  replace: "Nel settembre del 1935, a Norimberga, durante il raduno del partito, furono annunciate due leggi sulla razza. Nel 1919 Hitler aveva scritto che ci volevano delle leggi. Chi fosse ebreo si decideva sui nonni: bastava che tre avessero fatto parte della comunità ebraica, e dei nonni bisognava portare le prove, cercandole nei registri dei battesimi, nelle carte delle comunità, sulle lapidi.\n\nIl governo di quella mattina, intanto, si riuniva sempre meno."
+- decision: REG-128
+  find: "Furono uccisi oltre novanta ebrei. Circa"
+  replace: "Furono uccisi almeno novanta ebrei, e in realtà i morti furono molti di più. Circa"
+- decision: REG-128
+  find: "qualcuno aveva provato a fermarlo. Hitler voleva la guerra"
+  replace: "qualcuno aveva provato a fermarlo. Erano militari, e dal 2 agosto 1934 i militari giuravano obbedienza a Hitler in persona, con una formula voluta dai loro stessi capi. Hitler voleva la guerra"
+- decision: REG-128
+  find: "e dalla fine di luglio anche le donne e i bambini."
+  replace: "e dalla fine di luglio, sempre più spesso, anche le donne e i bambini."
+- decision: REG-128
+  find: "Le istruzioni per le fucilazioni, nei territori appena invasi,"
+  replace: "Le istruzioni generali per le fucilazioni, nei territori appena invasi,"
+- decision: REG-128
+  find: "A dirigere i nuovi campi, in Polonia, andarono quelli che avevano ucciso i malati."
+  replace: "A dirigere tre dei nuovi campi, in Polonia, andarono uomini che avevano ucciso i malati."
+- decision: REG-128
+  find: "andavano prese nella vecchia Bulgaria. Anche a Kjustendil, dove"
+  replace: "andavano prese nella vecchia Bulgaria, cioè dentro i confini di prima dell'occupazione. Anche a Kjustendil, che ne faceva parte, e dove"
+- decision: REG-128
+  find: "Molti dissero che a quegli ordini non si poteva dire di no,"
+  replace: "Molti dissero che agli ordini di uccidere non si poteva dire di no,"
+- decision: REG-128
+  find: "Ne trovò ottantacinque. Qualcuno"
+  replace: "Ne documentò ottantacinque casi.[^4] Qualcuno"
+- decision: REG-128
+  find: "La guerra, intanto, trovò chi la raccontasse. Franz Halder, il generale del colpo di Stato mancato, l'aveva"
+  replace: "Anche i militari ci avevano riprovato: il 20 luglio 1944 il colonnello Claus von Stauffenberg portò due bombe in una borsa sotto il tavolo di Hitler, che ne uscì vivo, e fra i congiurati uccisi dopo ci fu Ludwig Beck, il generale che nel 1938 si era dimesso da solo.\n\nLa guerra, intanto, trovò chi la raccontasse. Franz Halder, il generale del colpo di Stato mancato, quello del 1938, l'aveva"
+- decision: REG-128
+  find: "[^5]: Era il 18 settembre 1946."
+  replace: "[^5]: L'archivio porta il nome di Emanuel Ringelblum, lo storico che aveva fondato il gruppo; l'UNESCO lo ha iscritto nel registro della Memoria del mondo. Era il 18 settembre 1946."
+- decision: REG-128
+  find: "[^3]: Dopo la guerra il nuovo regime comunista lo condannò a quindici anni. Ne scontò uno, e perse i beni e il diritto di lavorare. Nel 1973 Yad Vashem lo ha riconosciuto Giusto fra le nazioni."
+  replace: "[^3]: Dopo la guerra il nuovo regime comunista lo condannò a quindici anni. Ne scontò uno, e perse i beni e il diritto di lavorare. Nel 1973 Yad Vashem lo ha riconosciuto Giusto fra le nazioni.\n\n[^4]: David H. Kitterman, *Those Who Said \"No!\"*, «German Studies Review», 1988."

@@ -12,17 +12,23 @@ Poi entrò il segretario del presidente con l'orologio in mano. Erano già le un
 
 Era il 30 gennaio 1933, e chi stavano facendo passare lo sapevano benissimo. Era nato in Austria. Nel 1924, dopo un colpo di Stato fallito a Monaco, avrebbero dovuto espellerlo; ma il tribunale scrisse che per un uomo «che pensa e sente in modo così tedesco» quella norma non valeva. L'Austria, da parte sua, non lo rivoleva. Restava da dargli un passaporto. Nel 1929, in Baviera, il governo ne discusse, e il ministro della Giustizia, Franz Gürtner, osservò che un rifiuto sarebbe stato difficile da spiegare alla gente. Non se ne fece niente. L'anno dopo un ministro della Turingia, il nazista Wilhelm Frick, provò a nominarlo commissario di gendarmeria in una cittadina: bastava che prendesse servizio, diventasse tedesco e desse le dimissioni. Nemmeno quella andò. Alla fine ci riuscì il Brunswick, che aveva pensato anche a una cattedra di politica e ripiegò su un posto da consigliere di governo.
 
-Adesso guidava il primo partito della Germania. Era un terzo dei voti, non la maggioranza, e alle ultime elezioni, in novembre, ne aveva persi due milioni. A farlo cancelliere non erano gli elettori: era un presidente, convinto da gente come Papen. E Papen e Hugenberg avevano fatto i conti. In tutto il governo i nazisti erano tre: lui, Frick e Hermann Göring. «Lo incorniciamo», aveva detto Hugenberg quattro giorni prima. Theodor Duesterberg, un capo dei reduci che nel governo non entrò, assicura di avergli risposto che una notte sarebbe scappato in mutande per i giardini dei ministeri. Però lo scrisse nel 1946, quando era diventato più facile averlo detto.
+Adesso guidava il primo partito della Germania: con la crisi, i disoccupati che aumentavano e una propaganda senza soste, milioni di persone lo avevano votato. Era un terzo dei voti, non la maggioranza, e alle ultime elezioni, in novembre, ne aveva persi due milioni. A farlo cancelliere non erano gli elettori: era un presidente, convinto da gente come Papen. E Papen e Hugenberg avevano fatto i conti. In tutto il governo i nazisti erano tre: lui, Frick e Hermann Göring. «Lo incorniciamo», aveva detto Hugenberg quattro giorni prima. Theodor Duesterberg, un capo dei reduci che nel governo non entrò, assicura di avergli risposto che una notte sarebbe scappato in mutande per i giardini dei ministeri. Però lo scrisse nel 1946, quando era diventato più facile averlo detto.
 
 Quel pomeriggio i ministri si riunirono per la prima volta. La promessa del mattino finì a verbale: la riferì Göring, e Hitler la confermò. Hugenberg alle elezioni era sempre contrario, e aveva un'idea migliore: proibire il partito comunista. Hitler obiettò che sei milioni di elettori non si potevano mettere fuori legge. Per un pomeriggio, in quella stanza, il moderato sembrò lui.
 
 Che cosa volesse, non era un mistero. L'odio per gli ebrei era molto più vecchio di lui; lui ne aveva fatto uno scopo. Nel 1919, nel primo scritto politico che si conosce di lui, una lettera per l'ufficio propaganda dell'esercito, aveva spiegato che i pogrom erano uno sfogo e che ci volevano delle leggi, e che il fine ultimo doveva essere «l'allontanamento degli ebrei». Allontanamento: di ucciderli non parlava. E quattro giorni dopo il giuramento, in casa di un generale, finita la cena, disse ai comandanti dell'esercito e della marina a che cosa poteva servire il potere. Ancora non si poteva dire, premise. Forse a trovare nuovi mercati. Forse, e meglio, a conquistare nuova terra a est.
 
-Le elezioni si fecero in marzo, e non erano più libere. Nemmeno così il suo partito arrivò alla metà dei voti. A fine giugno Hugenberg non era più ministro. La sacra parola d'onore aveva tenuto cinque mesi.
+Alla fine di febbraio bruciò il Reichstag. Un decreto sospese le libertà, e i capi comunisti finirono quasi tutti in prigione. Le elezioni si fecero in marzo, e non erano più libere. Nemmeno così il suo partito arrivò alla metà dei voti.
+
+Il 23 marzo il parlamento votò una legge che dava al governo il potere di fare le leggi da solo. Agli ottantuno deputati comunisti avevano impedito di esserci, e in sala c'erano gli uomini delle SA e delle SS. Votarono contro soltanto i socialdemocratici. Il partito di Hugenberg votò sì: chi voleva incorniciare Hitler gli dava il potere di fare a meno di lui.
+
+A fine giugno Hugenberg non era più ministro. La sacra parola d'onore aveva tenuto cinque mesi.
 
 ## Al telefono
 
 Un anno dopo un funzionario del ministero dell'Agricoltura, Werner Willikens, spiegò ai colleghi come si lavora con un uomo del genere. Aspettare i suoi ordini non serviva: non poteva mica ordinare tutto. Ognuno doveva cercare di andargli incontro, di fare da solo quello che lui avrebbe voluto. Chi ci riusciva poteva sperare nella ricompensa più bella, e un giorno vedere la propria idea diventare legge.
+
+Nel settembre del 1935, a Norimberga, durante il raduno del partito, furono annunciate due leggi sulla razza. Nel 1919 Hitler aveva scritto che ci volevano delle leggi. Chi fosse ebreo si decideva sui nonni: bastava che tre avessero fatto parte della comunità ebraica, e dei nonni bisognava portare le prove, cercandole nei registri dei battesimi, nelle carte delle comunità, sulle lapidi.
 
 Il governo di quella mattina, intanto, si riuniva sempre meno. Una trentina di volte nei primi due mesi, poi di rado, e dopo il 5 febbraio 1938 mai più. Quell'autunno il capo della Cancelleria, che avrebbe dovuto portargli le carte dello Stato, gli chiese udienza per iscritto: l'ultima volta che gli aveva fatto rapporto erano i primi di settembre. Eppure in agosto Hitler il tempo lo aveva trovato, per ordinare al ministro della Propaganda, Joseph Goebbels, di lasciare un'attrice.
 
@@ -32,11 +38,11 @@ Era una conversazione, a un ricevimento. Subito dopo Goebbels fece un discorso a
 
 Il popolo fu avvertito per telefono.
 
-Quella notte bruciarono più di millequattrocento sinagoghe. Furono uccisi oltre novanta ebrei. Circa ventiseimila uomini vennero portati nei campi di concentramento, e molti morirono lì, nelle settimane dopo.
+Quella notte bruciarono più di millequattrocento sinagoghe. Furono uccisi almeno novanta ebrei, e in realtà i morti furono molti di più. Circa ventiseimila uomini vennero portati nei campi di concentramento, e molti morirono lì, nelle settimane dopo.
 
 ## La colonna
 
-Nell'estate del 1938, prima di quella notte, qualcuno aveva provato a fermarlo. Hitler voleva la guerra con la Cecoslovacchia, e il generale Ludwig Beck, capo di stato maggiore, era convinto che sarebbe finita in una catastrofe. Propose agli altri generali di minacciare le dimissioni, tutti insieme. Non lo seguirono, e si dimise da solo. Il suo successore, Franz Halder, preparò con altri un colpo di Stato: doveva scattare quando Hitler avesse dato l'ordine di attaccare. Ma a fine settembre, a Monaco, inglesi e francesi gli lasciarono la regione che voleva. L'ordine non venne. La gente era sollevata, e i congiurati tornarono in ufficio.
+Nell'estate del 1938, prima di quella notte, qualcuno aveva provato a fermarlo. Erano militari, e dal 2 agosto 1934 i militari giuravano obbedienza a Hitler in persona, con una formula voluta dai loro stessi capi. Hitler voleva la guerra con la Cecoslovacchia, e il generale Ludwig Beck, capo di stato maggiore, era convinto che sarebbe finita in una catastrofe. Propose agli altri generali di minacciare le dimissioni, tutti insieme. Non lo seguirono, e si dimise da solo. Il suo successore, Franz Halder, preparò con altri un colpo di Stato: doveva scattare quando Hitler avesse dato l'ordine di attaccare. Ma a fine settembre, a Monaco, inglesi e francesi gli lasciarono la regione che voleva. L'ordine non venne. La gente era sollevata, e i congiurati tornarono in ufficio.
 
 In quello stesso autunno, nel Württemberg, un falegname di trentacinque anni arrivò a una conclusione per conto suo. Si chiamava Georg Elser. Gli operai che conosceva si aspettavano la guerra, e lui pensò che le cose potessero cambiare solo togliendo di mezzo chi comandava: Hitler, Göring e Goebbels. Nessuno gli aveva chiesto niente.
 
@@ -90,9 +96,9 @@ La persecuzione degli ebrei, in pubblico, il vescovo non la condannò.
 
 A metà novembre del 1941 Hinrich Lohse, che da Riga governava i Paesi baltici per conto del Reich, scrisse a Berlino con un problema d'ufficio. Bisognava liquidare tutti gli ebrei? Tutti, qualunque età avessero, e anche quelli che lavoravano per l'esercito? Di uccidere, in sé, non discuteva. Ma aveva cercato una direttiva e non l'aveva trovata, e la manodopera gli serviva.
 
-La Germania aveva invaso l'Unione Sovietica in giugno. A quel punto, a Berlino, si pensava ancora di cacciare gli ebrei da qualche parte, più a est. Dietro il fronte, però, reparti delle SS e della polizia cominciarono subito a fucilare: prima gli uomini che ritenevano dei capi, poi tutti quelli in età da soldato, e dalla fine di luglio anche le donne e i bambini. A Kamenec-Podol'skij, in Ucraina, a fine agosto, un rapporto tedesco conta ventitremilaseicento ebrei uccisi in tre giorni.
+La Germania aveva invaso l'Unione Sovietica in giugno. A quel punto, a Berlino, si pensava ancora di cacciare gli ebrei da qualche parte, più a est. Dietro il fronte, però, reparti delle SS e della polizia cominciarono subito a fucilare: prima gli uomini che ritenevano dei capi, poi tutti quelli in età da soldato, e dalla fine di luglio, sempre più spesso, anche le donne e i bambini. A Kamenec-Podol'skij, in Ucraina, a fine agosto, un rapporto tedesco conta ventitremilaseicento ebrei uccisi in tre giorni.
 
-Non erano comandanti che avevano perso il controllo. Le istruzioni per le fucilazioni, nei territori appena invasi, venivano dal centro, e al centro tornavano i rapporti, con le cifre. Il 2 luglio Reinhard Heydrich, il capo della polizia di sicurezza, riassunse per iscritto agli alti comandanti delle SS e della polizia mandati in Unione Sovietica i principali ordini già dati ai suoi reparti: fucilare i funzionari comunisti, gli ebrei che avevano un posto nel partito o nello Stato, altri «elementi radicali». Il 1° agosto, nelle paludi del Pripjat', un reggimento delle SS trasmise ai suoi uomini un «ordine espresso» del capo delle SS: fucilare tutti gli ebrei della zona, e spingere le donne nelle paludi. Altre istruzioni, a quanto pare, scesero a voce, dai capi delle SS ai comandanti.
+Non erano comandanti che avevano perso il controllo. Le istruzioni generali per le fucilazioni, nei territori appena invasi, venivano dal centro, e al centro tornavano i rapporti, con le cifre. Il 2 luglio Reinhard Heydrich, il capo della polizia di sicurezza, riassunse per iscritto agli alti comandanti delle SS e della polizia mandati in Unione Sovietica i principali ordini già dati ai suoi reparti: fucilare i funzionari comunisti, gli ebrei che avevano un posto nel partito o nello Stato, altri «elementi radicali». Il 1° agosto, nelle paludi del Pripjat', un reggimento delle SS trasmise ai suoi uomini un «ordine espresso» del capo delle SS: fucilare tutti gli ebrei della zona, e spingere le donne nelle paludi. Altre istruzioni, a quanto pare, scesero a voce, dai capi delle SS ai comandanti.
 
 In luglio Göring aveva firmato a Heydrich un incarico diverso: preparare una soluzione complessiva per tutti gli ebrei nell'Europa tedesca. Di fucilazioni non parlava. Chiedeva un piano, ancora da presentare.
 
@@ -108,7 +114,7 @@ Lo stesso giorno partì la risposta per Lohse. La questione, gli scrivevano, dov
 
 Il 20 gennaio 1942, in una villa sul Wannsee, un lago di Berlino, quindici funzionari si riunirono sotto la guida di Heydrich per mettere d'accordo gli uffici su uno sterminio già cominciato. In un'ora e mezza avevano finito. Hitler non era fra i presenti. Il suo nome sta nel verbale. Lì gli ebrei d'Europa sono undici milioni, contati Paese per Paese, la parola usata è «evacuazione», e l'evacuazione risulta autorizzata dal Führer.
 
-A dirigere i nuovi campi, in Polonia, andarono quelli che avevano ucciso i malati. Al dottor Eberl toccò Treblinka, che serviva soltanto a uccidere.
+A dirigere tre dei nuovi campi, in Polonia, andarono uomini che avevano ucciso i malati. Al dottor Eberl toccò Treblinka, che serviva soltanto a uccidere.
 
 Un giorno in cui tutto fu deciso non si trova, e forse non c'è stato. Un ordine di sterminio firmato da Hitler non è mai stato trovato, ma ci sono il diario del suo ministro, l'agenda del capo delle SS, i rapporti dei comandi con le somme e circa sei milioni di ebrei uccisi.
 
@@ -156,7 +162,7 @@ Grzywacz aveva cominciato a scrivere qualche giorno prima, mentre i gendarmi blo
 
 A Kavala, sul mare della Tracia, Jacko Kabili aveva un negozio di alimentari, una moglie che chiamavano Doodoo e cinque figli: Israel, Rachel, Daniel, Albert e Nissim. La città era greca. Dal 1941 la occupavano i bulgari, alleati della Germania.
 
-All'inizio del 1943 la Bulgaria si impegnò a consegnare ai tedeschi ventimila ebrei. Si cominciava da quelli dei territori occupati, la Tracia e la Macedonia. Ma non bastavano a fare ventimila, e alcune migliaia andavano prese nella vecchia Bulgaria. Anche a Kjustendil, dove i treni erano già pronti.
+All'inizio del 1943 la Bulgaria si impegnò a consegnare ai tedeschi ventimila ebrei. Si cominciava da quelli dei territori occupati, la Tracia e la Macedonia. Ma non bastavano a fare ventimila, e alcune migliaia andavano prese nella vecchia Bulgaria, cioè dentro i confini di prima dell'occupazione. Anche a Kjustendil, che ne faceva parte, e dove i treni erano già pronti.
 
 Kjustendil era la città di Dimitar Peshev, vicepresidente del parlamento. Poco più di due anni prima si era votata una legge che toglieva agli ebrei buona parte dei diritti, e lui l'aveva sostenuta. Adesso vennero ad avvertirlo di che cosa si stava preparando. Il 9 marzo, con altri deputati, andò dal ministro dell'Interno. Il ministro negò. Gli misero davanti il testo dell'ordine. Allora disse che ne avrebbe parlato con il primo ministro, e più tardi fece sapere che le deportazioni dalla vecchia Bulgaria erano annullate.
 
@@ -182,15 +188,17 @@ Con chi aveva provato a fermarlo si fu più esigenti. Georg Elser era stato ucci
 
 Il maggiore Trapp fu processato in Polonia, in un giorno solo, e giustiziato nel 1948: soprattutto per una rappresaglia in cui i suoi uomini avevano fucilato degli abitanti polacchi. Di Józefów, in aula, non si parlò.
 
-Molti dissero che a quegli ordini non si poteva dire di no, perché si moriva. Molto più tardi uno studioso andò a cercare i tedeschi che si erano rifiutati di uccidere civili o prigionieri. Ne trovò ottantacinque. Qualcuno era stato trasferito, qualcuno aveva perso una promozione, un ufficiale era stato chiuso a Buchenwald fino alla fine, con il grado e lo stipendio. Più della metà non aveva passato nessun guaio. La prova che uno solo ci avesse rimesso la vita non la trovò.
+Molti dissero che agli ordini di uccidere non si poteva dire di no, perché si moriva. Molto più tardi uno studioso andò a cercare i tedeschi che si erano rifiutati di uccidere civili o prigionieri. Ne documentò ottantacinque casi.[^4] Qualcuno era stato trasferito, qualcuno aveva perso una promozione, un ufficiale era stato chiuso a Buchenwald fino alla fine, con il grado e lo stipendio. Più della metà non aveva passato nessun guaio. La prova che uno solo ci avesse rimesso la vita non la trovò.
 
 C'erano altri no, detti davanti a tutti, e per quelli si poteva morire. Bernhard Lichtenberg, prevosto della cattedrale di Berlino, dal novembre del 1938 pregava in pubblico per gli ebrei. Due studentesse lo denunciarono, e fu condannato a due anni. Verso la fine della pena la polizia segreta gli offrì la libertà, se smetteva di predicare. Lui chiese di essere mandato con gli ebrei deportati. Morì nel novembre del 1943, mentre lo portavano a Dachau.
 
-La guerra, intanto, trovò chi la raccontasse. Franz Halder, il generale del colpo di Stato mancato, l'aveva poi preparata e diretta per anni come capo di stato maggiore, e nel 1941 aveva avuto la sua parte nell'ordine di uccidere i commissari politici sovietici. In un opuscolo del 1949 spiegò che a sbagliarla era stato Hitler: un condottiero, concludeva, non era. Era una materia che conosceva bene. Dal 1946 l'esercito americano gli aveva affidato gli ufficiali tedeschi che dovevano scriverne la storia, e ci lavorò per quindici anni.
+Anche i militari ci avevano riprovato: il 20 luglio 1944 il colonnello Claus von Stauffenberg portò due bombe in una borsa sotto il tavolo di Hitler, che ne uscì vivo, e fra i congiurati uccisi dopo ci fu Ludwig Beck, il generale che nel 1938 si era dimesso da solo.
+
+La guerra, intanto, trovò chi la raccontasse. Franz Halder, il generale del colpo di Stato mancato, quello del 1938, l'aveva poi preparata e diretta per anni come capo di stato maggiore, e nel 1941 aveva avuto la sua parte nell'ordine di uccidere i commissari politici sovietici. In un opuscolo del 1949 spiegò che a sbagliarla era stato Hitler: un condottiero, concludeva, non era. Era una materia che conosceva bene. Dal 1946 l'esercito americano gli aveva affidato gli ufficiali tedeschi che dovevano scriverne la storia, e ci lavorò per quindici anni.
 
 Nel settembre di quel 1946, a Varsavia, si cercava una cantina. Del ghetto non restava in piedi quasi niente. I due ragazzi e l'insegnante erano morti, e morte erano Gela e Margolit. Del gruppo che aveva raccolto le carte erano vivi in tre. Uno solo, Hersz Wasser, che si era salvato saltando da un treno, sapeva dove scavare.
 
-Wasser era lì, ma non bastava. Un tempo si entrava da un'altra parte, e adesso, fra le macerie, nessuno si orientava più. Puntellarono il soffitto, perché non venisse giù. Scavarono ancora, finché una pala incontrò qualcosa di duro.[^4]
+Wasser era lì, ma non bastava. Un tempo si entrava da un'altra parte, e adesso, fra le macerie, nessuno si orientava più. Puntellarono il soffitto, perché non venisse giù. Scavarono ancora, finché una pala incontrò qualcosa di duro.[^5]
 
 [^1]: La scena la raccontarono due dei presenti, che non si amavano: Theodor Duesterberg nel 1946 e Papen nel 1952. La parola d'onore e l'orologio in mano sono di Duesterberg. La promessa di non cambiare i ministri sta anche nel verbale di quel pomeriggio.
 
@@ -198,4 +206,6 @@ Wasser era lì, ma non bastava. Un tempo si entrava da un'altra parte, e adesso,
 
 [^3]: Dopo la guerra il nuovo regime comunista lo condannò a quindici anni. Ne scontò uno, e perse i beni e il diritto di lavorare. Nel 1973 Yad Vashem lo ha riconosciuto Giusto fra le nazioni.
 
-[^4]: Era il 18 settembre 1946. Nelle casse, saldate male, era entrata l'acqua: i fogli furono staccati uno a uno e messi ad asciugare, e quasi tutti si leggono ancora. Una seconda parte dell'archivio, chiusa in due bidoni del latte, fu ritrovata nel 1950. Una terza non si è mai trovata.
+[^4]: David H. Kitterman, *Those Who Said "No!"*, «German Studies Review», 1988.
+
+[^5]: L'archivio porta il nome di Emanuel Ringelblum, lo storico che aveva fondato il gruppo; l'UNESCO lo ha iscritto nel registro della Memoria del mondo. Era il 18 settembre 1946. Nelle casse, saldate male, era entrata l'acqua: i fogli furono staccati uno a uno e messi ad asciugare, e quasi tutti si leggono ancora. Una seconda parte dell'archivio, chiusa in due bidoni del latte, fu ritrovata nel 1950. Una terza non si è mai trovata.
