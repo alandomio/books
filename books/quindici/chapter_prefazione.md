@@ -6,6 +6,8 @@ Nell'Ottocento Thomas Carlyle sosteneva che la storia universale fosse, in sosta
 
 Questo libro si colloca nello spazio che separa quelle due concezioni. E lo fa con un metodo apparentemente semplice: racconta quindici persone alle quali siamo abituati ad attribuire altrettante svolte nella vicenda dell'umanità, per poi verificare quanto di quelle svolte appartenga effettivamente a loro.
 
+Il risultato è, in più di un'occasione, sorprendente.
+
 Cristoforo Colombo sbagliò i calcoli sui quali aveva fondato la sua impresa. Gli esperti che gli avevano sconsigliato di partire avevano ragione. E tuttavia fu lui, non loro, a inaugurare una nuova epoca della storia mondiale. È uno di quei casi, tutt'altro che infrequenti, in cui avere ragione e cambiare la storia sono due cose completamente diverse.
 
 James Watt non inventò la macchina a vapore. Alan Turing non decifrò da solo i codici tedeschi. Le idee di Karl Marx ebbero conseguenze che il loro autore non avrebbe potuto prevedere e nelle quali, non di rado, avrebbe faticato a riconoscersi. Ciò non rende meno importanti questi uomini. Semmai ci obbliga a comprendere meglio in che cosa sia consistita la loro importanza.
@@ -18,15 +20,15 @@ E quello che vale per i meriti vale, a maggior ragione, per le colpe.
 
 Si leggano, a questo proposito, le pagine dedicate a Hitler. Il dittatore non vi appare meno responsabile dei suoi crimini per il fatto che altri uomini contribuirono a renderli possibili. Al contrario: la ricostruzione delle responsabilità di quanti collaborarono con lui consente di comprendere meglio la natura del suo potere. Attribuire ogni colpa a un solo uomo può essere, per gli altri, una soluzione assai comoda. Tanto più quando quell'uomo è morto e non può più contraddirli.
 
-Di particolare interesse è anche la vicenda di Fritz Haber, lo scienziato al cui lavoro dobbiamo una parte considerevole del cibo prodotto oggi nel mondo e che mise il proprio ingegno al servizio della guerra chimica. La tentazione di far prevalere uno dei due aspetti sull'altro è forte. Qui restano uno accanto all'altro. I benefici che Haber procurò all'umanità non costituiscono un'attenuante per le sue responsabilità, così come queste ultime non cancellano il valore delle sue scoperte.
+Di particolare interesse è anche la vicenda di Fritz Haber, lo scienziato al cui lavoro dobbiamo una parte considerevole del cibo prodotto oggi nel mondo e che mise il proprio ingegno al servizio della guerra chimica. La tentazione di far prevalere uno dei due aspetti sull'altro è forte. L'autore vi resiste. I benefici che Haber procurò all'umanità non costituiscono un'attenuante per le sue responsabilità, così come queste ultime non cancellano il valore delle sue scoperte.
 
 La storia, fortunatamente, non è un esercizio di contabilità morale.
 
-Queste pagine diffidano delle spiegazioni troppo perfette. Le biografie dei grandi personaggi sono spesso costruite a ritroso: conoscendo ciò che essi sarebbero diventati, si cercano nella loro infanzia, nelle loro abitudini, persino nei loro gesti più insignificanti, i segni anticipatori di un destino. Ma gli uomini del passato, a differenza dei loro biografi, non conoscevano il futuro. Esitavano, commettevano errori, cambiavano opinione. Talvolta ottenevano risultati opposti a quelli che si erano proposti.
+Un altro pregio di queste pagine sta nella scelta di diffidare delle spiegazioni troppo perfette. Le biografie dei grandi personaggi sono spesso costruite a ritroso: conoscendo ciò che essi sarebbero diventati, si cercano nella loro infanzia, nelle loro abitudini, persino nei loro gesti più insignificanti, i segni anticipatori di un destino. Ma gli uomini del passato, a differenza dei loro biografi, non conoscevano il futuro. Esitavano, commettevano errori, cambiavano opinione. Talvolta ottenevano risultati opposti a quelli che si erano proposti.
 
 Restituire loro questa fondamentale condizione umana significa restituire alla storia la sua autenticità.
 
-L'autore ha scelto di farlo ricorrendo frequentemente all'ironia. Una scelta non priva di rischi, soprattutto quando si affrontano vicende tragiche o questioni sulle quali, a distanza di secoli, gli animi continuano a dividersi. Ma l'ironia possiede una qualità: sottrae i personaggi alla solennità artificiale con cui siamo abituati a rappresentarli.
+L'autore ha scelto di farlo ricorrendo frequentemente all'ironia. Una scelta non priva di rischi, soprattutto quando si affrontano vicende tragiche o questioni sulle quali, a distanza di secoli, gli animi continuano a dividersi. Ma l'ironia, quando è esercitata con intelligenza, possiede una qualità di cui la divulgazione storica ha grande bisogno: sottrae i personaggi alla solennità artificiale con cui siamo abituati a rappresentarli.
 
 Non li rende necessariamente più piccoli. Li rende più comprensibili.
 
