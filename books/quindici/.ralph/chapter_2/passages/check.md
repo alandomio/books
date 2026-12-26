@@ -1,40 +1,99 @@
 BLOCKING: 0
 
-# Verifica storica del passaggio, capitolo 2 (Galileo e l'acqua)
+# Controllo dei fatti: capitolo 2, dodici versioni
 
-Nessun P0. Un P1 e un P2, entrambi nella nota 5 (`SEAM: P68`). Il paragrafo principale (`REPLACES: P57`) non ha rilievi. Le quattro voci nuove in `claims.yaml` (C61–C64) sono state riscontrate direttamente sulle fonti e reggono; i rinvii di seconda mano in C62 sono dichiarati correttamente.
+Nessun P0 e nessun P1. Tre rilievi minori: due P2 (delfino, schiavi) e un P3 (cantina).
+Nei nove file REPLACES il confronto parola per parola con il capitolo mostra solo i cambi richiesti dal foglio.
 
-## Versione A
+## quando
+Nessun rilievo.
+- «verso la metà del IV secolo a.C.» regge con il 345-343 circa.
+- «sposato da poco con una donna di nome Pizia» segue la versione corrente. Aristocle mette le nozze dopo la morte di Ermia; la divergenza è già in C77, e il testo non dà data né luogo. Va d'accordo con «che aveva sposato negli anni della laguna», più avanti.
+- Fonti aperte: Shields, «Aristotle», Stanford Encyclopedia, sez. 1; Aristocle in Eusebio, *Praeparatio evangelica* XV 2 (greco).
 
-### A1. Nella nota 5 manca la condizione «della stessa pietra» e «di peso»
-- **Dove:** Nota 5 (`SEAM: P68`), «di due sassi tondi, uno dieci volte l'altro, il più pesante scende a circa una volta e mezza la velocità del più leggero».
-- **Tipo e gravità:** FACT, P1 (parola mancante che lascia la frase esposta a letture fisicamente false).
-- **Prova:** Nella meccanica dei fluidi in regime di resistenza quadratica (C63: Southard § 3.9, eq. 3.22; OpenStax § 6.4; NASA Glenn, *Terminal Velocity*), il rapporto $10^{1/6} \approx 1{,}47$ («circa una volta e mezza»; 1,41–1,48 anche tenendo conto della variazione di $C_D$ con il numero di Reynolds per sassi da 1 g a 1 kg in acqua) vale solo se le due sfere sono della **stessa materia** (così densità e spinta di Archimede si semplificano nel rapporto) e stanno in rapporto **10:1 di peso** (diametro $\approx 2{,}15\times$, area $\approx 4{,}64\times$). Proprio prima dei due punti la nota avverte che il rapporto «dipende da forma, grandezza e materia», ma nell'esempio la materia non viene fissata e «uno dieci volte l'altro» resta senza «di peso» subito dopo «grandezza»: due sassi tondi di rocce diverse con peso 10:1 (per esempio pietra porosa $\rho \approx 1{,}5\text{ g/cm}^3$ e basalto $\rho \approx 3{,}0\text{ g/cm}^3$) danno un rapporto di circa 2,6×; due sfere della stessa grandezza e peso 10:1 in acqua danno un rapporto ben superiore a $\sqrt{10} \approx 3{,}16\times$ per effetto della spinta; e se «uno dieci volte l'altro» si legge riferito alla grandezza (diametro), il rapporto è $\sqrt{10} \approx 3{,}16\times$. Certezza alta.
-- **Effetto sul lettore:** Può intendere che il fattore di circa una volta e mezza valga per due sassi tondi qualsiasi nel rapporto dieci a uno (anche di rocce diverse, o con diametro decuplo), oppure chiedersi perché la materia appena dichiarata decisiva sia sparita dall'esempio.
-- **Modifica minima:** «di due sassi tondi, uno dieci volte l'altro,» → «di due sassi tondi della stessa pietra, uno di peso dieci volte l'altro,». Costo: cinque parole nella nota 5; nessun effetto sul paragrafo nel testo né sul ritmo.
-- **Esito:**
+## logica
+Nessun rilievo. Cambia una parola sola.
 
-### A2. Nella nota 5 il calcolo di «una volta e mezza» sembra attribuito all'articolo di Rovelli
-- **Dove:** Nota 5 (`SEAM: P68`), «È Carlo Rovelli, in un articolo del 2015. Vale per i corpi che affondano in un fluido quando hanno smesso di accelerare. Il quanto dipende da forma, grandezza e materia: di due sassi tondi, uno dieci volte l'altro, il più pesante scende a circa una volta e mezza la velocità del più leggero.»
-- **Tipo e gravità:** FACT, P2 (attribuzione implicita a una fonte che non contiene quella cifra).
-- **Prova:** Nel testo integrale di Carlo Rovelli (*Aristotle's Physics: a Physicist's Look*, `arXiv:1312.4057v2`, Sez. III, pp. 4–6, eqq. 12–13; C62), Rovelli trascura la spinta di Archimede e tiene fisso il coefficiente geometrico $c$ (forma e dimensione), ricavando $v = c(W/\rho)^{1/2}$ e concludendo «What Aristotle does not have is only the square root, namely $n = 1/2$» (che per un peso decuplo a pari dimensioni darebbe $\sqrt{10} \approx 3{,}16$, non 1,47). Rovelli non propone l'esempio dei due sassi tondi né la cifra di una volta e mezza: come dichiara `facts.md`, quel conto viene dalla fisica dei fluidi (C63), coerente con l'eq. (12) di Rovelli una volta esplicitata la dipendenza di $C$ dalla sezione, ma assente dall'articolo. Certezza alta.
-- **Effetto sul lettore:** Poiché la nota si apre con «È Carlo Rovelli, in un articolo del 2015» e prosegue senza stacco, il lettore è portato a credere che l'esempio dei due sassi e il fattore «circa una volta e mezza» stiano nell'articolo del 2015 (e chi apre Rovelli trova invece la radice quadrata $n = 1/2$).
-- **Modifica minima:** «Il quanto dipende da forma, grandezza e materia:» → «Per la fisica, il quanto dipende da forma, grandezza e materia:» (o «Per la fisica dei fluidi, il quanto dipende...»). Costo: tre parole nella nota 5; nessuna citazione o nota aggiuntiva.
-- **Esito:**
+## liceo
+Nessun rilievo.
+- Retorica, ragionamento, lavoro lungo e per tentativi, indulgenza e gratitudine sono tutti nella chiusa delle *Confutazioni sofistiche*, e la frase «non c'era niente» è attribuita a lui.
+- «dette certe cose, ne segue per forza un'altra, senza che serva aggiungere niente» rende bene la definizione degli *Analitici primi*.
+- «fu lui a scriverlo» regge: un ragionamento può avere premesse false (*Analitici primi* II 2) e senza premesse vere c'è ancora ragionamento, ma non dimostrazione (*Analitici secondi* I 2).
+- «si può arrivare» è giusto e va tenuto: dal falso si può arrivare anche al vero.
+- Il testo non dice che la logica nacque al Liceo. La cronologia degli scritti non si recupera per intero (Bobzien).
+- Fonti aperte: *Confutazioni sofistiche* 34, greco e inglese; *Analitici primi* I 1 e II 2, *Analitici secondi* I 2, greco; Shields, sez. 4.1; Bobzien, «Ancient Logic», sez. 2.
 
-### Controlli superati senza rilievi
-- **Paragrafo principale (`P57`):**
-  - «Galileo, però, scrive per vincere, e anche quella palla di cannone cade dentro un libro» regge su C59 e C64: la battuta di Sagredo (*Discorsi* 1638, p. 63) sulle duecento braccia e «nemmeno di un palmo» è polemicamente forzata (su ~117 m di caduta in aria una palla di ferro da 100–200 libbre precede una palla di moschetto in piombo da mezza libbra di circa 4,1–4,4 m, circa 0,09 s).
-  - «In aria ha ragione lui: fra due palle così la differenza quasi non si vede» regge su C63 e C64: «fra due palle così» restringe correttamente il caso a sfere pesanti e compatte in caduta terrestre (senza estenderlo a carta o piume, né ad altezze da aereo), e il «quasi» evita di avallare il «nemmeno di un palmo» sulle duecento braccia.
-  - «Un fisico di oggi, poi, si è preso la briga di rifare i conti della vecchia regola, e ha trovato che in acqua non è tutta da buttare: passato il primo tratto, di due sassi simili il più pesante va giù davvero più in fretta. Non dieci volte, però: la proporzione resta sbagliata.» regge su C23, C61, C62, C63 e C64: per due sassi simili in acqua, superato il transitorio iniziale (pochi decimetri per sassi ordinari), il più pesante affonda davvero più in fretta, ma non secondo la proporzione lineare di Aristotele (*Fisica* IV.8, *De caelo* I.6) illustrata da Galileo con le dieci volte (*Discorsi*, pp. 62–63).
-  - «Forse Aristotele aveva visto qualcosa, dopotutto. Era uno che stava molto vicino alle barche, e dalle barche le cose non cadono, affondano» resta dichiaratamente una congettura («Forse»), coerente con il soggiorno a Lesbo / laguna di Pirra (C04, C19) e con l'attacco del paragrafo seguente («A Simplicio questo avrebbe fatto piacere»).
-- **Coerenza con il capitolo e lettura da profano:** Nessuna contraddizione con `chapter_2.md` (in particolare P53–P56 e P58). Chi non conosce la materia ricava correttamente i tre punti del chiarimento: in aria tra quelle due palle la differenza quasi non si vede; in acqua tra due sassi simili il più pesante arriva davvero prima; la proporzione lineare resta sbagliata (con le due precisazioni P1/P2 nella nota 5).
-- **Verifica di `claims.yaml` (C61–C64):** Tutti i passi greci di Aristotele (C61), il testo integrale e le equazioni di Rovelli `arXiv:1312.4057v2` (C62, incluse la svista notazionale $V\rho$ vs $V\rho g$ e la dichiarazione dei rinvii letti solo tramite Rovelli: Bolton 1995, Natali 2014, revisore anonimo nota 8, Ugaglia 2004/2013), le formule e i conti della fisica dei fluidi (C63) e le citazioni dall'edizione di Leida 1638 dei *Discorsi* di Galileo (C64) corrispondono alle fonti originali. Nessun fatto fuori registro in `facts.md`.
+## delfino
 
-## Fonti aperte
-- **Aristotele, *Fisica* IV.8 (`215a24–29`, `216a13–21`) e *De caelo* I.6 (`273b29–274a3`), III.2 (`301a26–b16`), IV.4 (`311a19–21`), IV.6 (`313a14–b23`):** aperti nel testo greco integrale su Wikisource greca (`Φυσικής Ακροάσεως/4`, `Περί Ουρανού/1`, `3`, `4`) e nelle traduzioni inglesi di R. P. Hardie & R. K. Gaye (1930) e J. L. Stocks (1922) su MIT Internet Classics Archive.
-- **Carlo Rovelli, «Aristotle's Physics: a Physicist's Look», `arXiv:1312.4057v2` (18 agosto 2014, PDF integrale, 11 pp.):** letto integralmente, in particolare Sez. I (p. 1), Sez. II (pp. 2–3), Sez. III (pp. 4–6, eqq. 4–19), Sez. IV (pp. 7–9) e Sez. V (pp. 9–10); riscontrati i dati bibliografici della pubblicazione in *Journal of the American Philosophical Association*, vol. 1, n. 1, 2015, pp. 23–40 (`DOI: 10.1017/apa.2014.11`).
-- **Galileo Galilei, *Discorsi e dimostrazioni matematiche intorno a due nuove scienze* (Leida, Elsevirii, 1638), Giornata prima, pp. 62–77:** aperti direttamente nella trascrizione proofread da scansione originale su Wikisource italiana (`Galilei - Discorsi e dimostrazioni matematiche intorno a due nuove scienze - 1638.djvu`, pp. 71–86).
-- **Samuel J. Ling, Jeff Sanny & William Moebs, *University Physics Volume 1* (OpenStax, 2016):** aperte direttamente le sezioni 6.4 (*Drag Force and Terminal Speed*, Table 6.2 e *Stokes' Law*) e 14.4 (*Archimedes' Principle and Buoyancy*).
-- **Tom Benson (NASA Glenn Research Center), «Terminal Velocity» (`grc.nasa.gov/.../termv.html`):** aperto direttamente.
-- **John Southard, *Introduction to Fluid Motions and Sediment Transport* (MIT OCW 12.090 / Geosciences LibreTexts), § 3.9 (*Settling of Spheres*, eqq. 3.22 e 3.27):** riscontrate derivazione ed equazioni tramite ricerca mirata sulle pagine MIT OCW / LibreTexts, con verifica numerica indipendente dei rapporti di velocità terminale in acqua ($10^{1/6} \approx 1{,}47$, e 1,41–1,48 con curva empirica $C_D(\mathrm{Re})$ di Morrison per sfere di pietra da 1 g a 1 kg) e del ritardo in aria per le palle di Galileo su 100 e 200 braccia.
+### DEL-1
+- Dove: paragrafo unico, «Per decidere con chi metterlo contò le cose in comune».
+- Tipo: CAUSALITY. Gravità: P2.
+- Prove: il criterio è suo, ma lo espone parlando degli uccelli (*Parti degli animali* I 2). Dei cetacei dice che sono un genere a parte (*Storia degli animali* I 6), senza raccontare come lo decise. Sicurezza alta sui testi; il legame è un'interpretazione ragionevole, e facts.md la dichiara.
+- Che cosa crede il lettore: che Aristotele racconti di aver fatto quel conto per il delfino.
+- Cambio minimo: «contò» diventa «contavano». Il gesto diventa un criterio; si perde un poco di azione, il ritmo resta.
+- Esito: aperto.
+
+Il resto regge:
+- niente branchie, il polmone, la rete in cui soffoca presto, il muso fuori per respirare: *Storia degli animali* VI 12 e VIII 2; *Parti degli animali* IV 13;
+- niente uova, un piccolo e a volte due, il latte: VI 12;
+- la poppata vista da «alcuni»: II 13; il russare udito da «alcuni»: IV 10. Il testo distingue bene ciò che gli riferirono;
+- la definizione di animale d'acqua «da precisare»: VIII 2, quasi alla lettera.
+- «il suo posto sembrava quello», segnalato fuori registro, è voce del narratore e non attribuisce l'opinione a nessuno. Non serve una fonte.
+- Fonti aperte: i passi citati, in greco; *Storia degli animali* IV 10 e VI 12 e *Parti degli animali* IV 13 anche in inglese; Lennox e Leunissen, «Aristotle's Biology», Stanford Encyclopedia.
+
+## schiavi
+
+### SCH-1
+- Dove: ultima frase, «chi è schiavo soltanto per legge, perché lo hanno preso in guerra».
+- Tipo: FACT. Gravità: P2.
+- Prove: *Politica* I 6 ammette lo schiavo per legge e dice che fra lui e il padrone l'utilità comune non c'è. Ma la cattura da sola non basta a farne un'eccezione: in I 8 la guerra contro chi è nato per ubbidire e non vuole è giusta per natura. Sicurezza alta. «Soltanto» regge già la distinzione, per chi lo nota.
+- Che cosa crede il lettore: forse, che per Aristotele il discorso non valesse per nessun prigioniero di guerra.
+- Cambio minimo: «chi non era nato per servire ed è schiavo soltanto per legge, perché lo hanno preso in guerra». Costa sei parole e rallenta un poco la frase.
+- Esito: aperto.
+
+«Ammette subito dopo» rispetta l'ordine del testo (la conclusione chiude I 5, l'ammissione apre I 6), e «per gli altri resta com'è» non lo assolve.
+- Fonti aperte: *Politica* I 5, I 6 e I 8, nella traduzione di Rackham (Perseus).
+
+## ermia
+Nessun rilievo. «lo zio, o forse il padre» copre le due versioni principali: figlia o nipote per Demetrio di Magnesia, figlia del fratello per Strabone. La terza, sorella e figlia adottiva, sta in un'accusa riferita da Aristocle e può restare fuori.
+- Fonti aperte, in greco: Diogene Laerzio V 3; Strabone XIII 1, 57; Eusebio XV 2.
+
+## cantina
+
+### CAN-1
+- Dove: «altre copie giravano altrove. Poi Silla prese Atene, si prese anche la biblioteca».
+- Tipo: COPY. Gravità: P3.
+- Prove: in Strabone la biblioteca presa da Silla è quella del ricco, Apellicone. La frase nuova si infila fra lui e i suoi libri.
+- Che cosa crede il lettore: può chiedersi per un attimo di quale biblioteca si parli.
+- Cambio minimo: «quella biblioteca» al posto di «la biblioteca». Non costa niente.
+- Esito: aperto.
+
+Il fatto regge, e «pare» è la misura giusta: Ateneo racconta che Tolomeo Filadelfo comprò tutto da Neleo, Strabone che ai Peripatetici qualche libro era rimasto.
+- Fonti aperte, in greco: Strabone XIII 1, 54; Ateneo I 3a-b.
+
+## obbligo
+Nessun rilievo. Lo statuto elenca i libri e ne fissa i tempi; Hasse parla di programma obbligatorio, nel 1255, insieme alle opere di Aristotele.
+- Fonti aperte: *Chartularium*, vol. 1, n. 246, latino (OCR); Hasse, «Influence of Arabic and Islamic Philosophy on the Latin West», sez. 6.
+
+## cause
+Nessun rilievo. L'autore anonimo che scriveva in arabo, la rielaborazione di Proclo e la lunga attribuzione ad Aristotele sono in Hasse, sez. 6.
+- Non ho potuto riaprire il saggio di Taylor (C80, C81): i siti dell'editore e dell'università hanno risposto con una pagina di blocco. Ho visto solo la scheda bibliografica. Nemmeno il proemio di Tommaso è stato ritrovato nella pagina aperta. Il paragrafo regge senza di loro.
+
+## palmo
+Nessun rilievo. Ho rifatto il calcolo per conto mio, con ferro e pietra, cento e duecento libbre e tre valori di resistenza: scarto di 0,06-0,10 secondi, distacco di 2,7-4,6 metri. «Qualche metro» e «un batter d'occhio» sono giusti tutti e due. Resta un calcolo, non un esperimento, e C84 lo dichiara.
+
+## note
+Nessun rilievo. I rinvii a *Storia degli animali*, *Parti degli animali*, *Politica* I 5 e 6 e al *Chartularium* corrispondono ai testi aperti. Per l'uovo, le api, *Politica* I 13 e il frontespizio di Galileo mi sono basato sul registro (C43, C20, C24, C58). Le quattro frasi a cui le note si agganciano ci sono nel capitolo. «I libri in elenco erano di più» è vero: ci sono anche l'*Etica*, le piante e la logica.
+- Fonti aperte: *Chartularium*, vol. 1, n. 246 e lettera di Tolosa, p. 131.
+
+## nota_cuvier
+Nessun rilievo.
+- Il pezzo si staccò dall'argonauta, Delle Chiaje lo credette «qualche porzione de' cirri», dopo un'ora lo vide muoversi ancora, lo esaminò anche al microscopio e lo mise, con riserva, nel genere *Tricocephalus*.
+- «Qualche anno prima», senza data, è la scelta giusta: a p. 226 si legge 1827.
+- «fra i vermi» è una semplificazione lecita: lo dice parassita esterno, ma lo colloca in un genere di vermi.
+- Fuori registro, «argonauta, parente del polpo»: vero, è nell'ordine *Octopoda*. Fonte da aggiungere al registro: World Register of Marine Species, *Argonauta argo*, AphiaID 138803.
+- Fonti aperte: Delle Chiaje, *Memorie*, vol. II, pp. 223-226 (trascrizione Internet Archive); World Register of Marine Species.
+
+## claims.yaml
+Le voci da C65 a C84 dicono quello che dicono le fonti, per quanto ho potuto riaprire, e dichiarano che cosa è stato letto solo tramite altri.
+Non riaperti: Taylor (C80, C81), il proemio di Tommaso (C80), van der Hoeven (C82), OpenStax e la pagina della NASA (C84). Per C84 ho controllato il risultato, non le pagine.

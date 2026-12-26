@@ -1,14 +1,96 @@
-# Capitolo 2: i due passaggi che l'autore ha voluto di nuovo nel testo (REG-97), parola per parola come nella prima stesura. Le correzioni di REG-67 sono già nel testo.
+# Capitolo 2: i dieci punti della revisione critica e i quattro ritocchi (REG-112).
+sources: .ralph/chapter_2/passages/claims.yaml
 edits:
-- decision: REG-97
-  find: Gli altri avevano dalla loro qualche migliaio di polpi.
-  replace: Gli altri avevano dalla loro qualche migliaio di polpi. Nei suoi libri non hanno un nome, sono i pescatori e basta, e non risulta che qualcuno sia tornato sulla spiaggia ad avvertirli che si sbagliavano. Avranno continuato a pensarla a modo loro, disfacendo le reti.
-- decision: REG-97
-  find: fa il suo lavoro e torna indietro. Il lavoro,
-  replace: fa il suo lavoro e torna indietro.[^6] Il lavoro,
-- decision: REG-97
-  find: '[^5]: È Carlo Rovelli, in un articolo del 2015. Vale per i corpi che affondano in un fluido quando hanno smesso di accelerare. Per la fisica, il quanto dipende da forma, grandezza e materia: di due sassi tondi della stessa pietra, uno di peso dieci volte l''altro, il più pesante scende a circa una volta e mezza la velocità del più leggero.'
-  replace: '[^5]: È Carlo Rovelli, in un articolo del 2015. Vale per i corpi che affondano in un fluido quando hanno smesso di accelerare. Per la fisica, il quanto dipende da forma, grandezza e materia: di due sassi tondi della stessa pietra, uno di peso dieci volte l''altro, il più pesante scende a circa una volta e mezza la velocità del più leggero.
-
-
-    [^6]: I «vermi» di Nizza venivano da una sola specie, diversa dal polpo comune, e Cuvier lo aveva notato.'
+- decision: REG-112
+  find: "[^6]: I «vermi» di Nizza veni"
+  replace: "[^10]: I «vermi» di Nizza veni"
+- decision: REG-112
+  find: "l padrone, fa il suo lavoro e torna indietro.[^6]"
+  replace: "l padrone, fa il suo lavoro e torna indietro.[^10]"
+- decision: REG-112
+  find: "[^5]: È Carlo Rovelli, in un "
+  replace: "[^9]: È Carlo Rovelli, in un "
+- decision: REG-112
+  find: " volte, però: la proporzione resta sbagliata.[^5]"
+  replace: " volte, però: la proporzione resta sbagliata.[^9]"
+- decision: REG-112
+  find: "[^4]: L'episodio lo racconta "
+  replace: "[^6]: L'episodio lo racconta "
+- decision: REG-112
+  find: " ad aver mai cenato grazie alla *Metafisica*.[^4]"
+  replace: " ad aver mai cenato grazie alla *Metafisica*.[^6]"
+- decision: REG-112
+  find: "[^3]: La cantina la racconta "
+  replace: "[^5]: La cantina la racconta "
+- decision: REG-112
+  find: " mise a fare ordine, forse Andronico di Rodi.[^3]"
+  replace: " mise a fare ordine, forse Andronico di Rodi.[^5]"
+- decision: REG-112
+  find: "[^2]: Lo riporta Diogene Laer"
+  replace: "[^4]: Lo riporta Diogene Laer"
+- decision: REG-112
+  find: "più di sessant'anni. Resta il suo testamento.[^2]"
+  replace: "più di sessant'anni. Resta il suo testamento.[^4]"
+- decision: REG-112
+  find: "Dopo un paio di secoli quel che restava lo comprò un uomo ricco, che amava i libri più della filosofia. Dove trovava un buco lo riempiva di testa sua, e quasi sempre male. Poi Silla prese Atene, si prese anche la biblioteca e la spedì a Roma, dove finalmente qualcuno si mise a fare ordine, forse Andronico di Rodi.[^5]"
+  passage: .ralph/chapter_2/passages/inserite/cantina.md
+- decision: REG-112
+  find: "Sette settimane andavano alle *Cause*, quanto al sonno e alla memoria messi insieme. Il libro delle *Cause* non era suo. Veniva da un filosofo pagano di otto secoli più giovane, Proclo, era passato per l'arabo, e viaggiava da tempo sotto il nome più grosso che avesse trovato."
+  passage: .ralph/chapter_2/passages/inserite/cause.md
+- decision: REG-112
+  find: "Chissà quanta gente, prima di lui, aveva rotto un uovo a metà della cova, per sbaglio, e l'aveva buttato con una smorfia. Aristotele lo sbaglio lo faceva apposta, e il giorno dopo ricominciava. Descrisse il terzo giorno, il decimo, il ventesimo."
+  passage: .ralph/chapter_2/passages/inserite/delfino.md
+  where: after
+- decision: REG-112
+  find: "## La morte e la vita, una settimana\nNel 323 a.C. arrivò ad Atene la notizia che Alessandro era morto a Babilonia. In città c'era chi aspettava da anni di poter dire a voce alta che cosa pensava dei Macedoni, e Aristotele, fra i Macedoni, aveva amici, protettori e un ex allievo appena defunto. Gli arrivò un'accusa di empietà. Il motivo, dicono, era una poesia: per un amico morto, Ermia, lo zio di sua moglie, aveva composto un inno, e gli inni, secondo l'accusa, si cantano agli dèi."
+  passage: .ralph/chapter_2/passages/inserite/ermia.md
+- decision: REG-112
+  find: "Il maestro tornò ad Atene, verso i cinquanta, e aprì una scuola sua nel ginnasio del Liceo. Voleva tutto, e in ordine: gli animali, il cielo, i sogni, le tragedie, i modi in cui un discorso tiene e quelli in cui imbroglia. Con gli allievi mise insieme le costituzioni di centocinquantotto città greche, una per una, come aveva fatto con i pesci. C'era anche quella di Atene, la città che gli permetteva di spiegarle le leggi e, siccome era straniero, non di comprarci una casa."
+  passage: .ralph/chapter_2/passages/inserite/liceo.md
+  where: after
+- decision: REG-112
+  find: "Lo straniero si chiamava Aristotele e aveva dalla sua un ragionamento senza una crepa. Gli altri avevano dalla loro qualche migliaio di polpi. Nei suoi libri non hanno un nome, sono i pescatori e basta, e non risulta che qualcuno sia tornato sulla spiaggia ad avvertirli che si sbagliavano. Avranno continuato a pensarla a modo loro, disfacendo le reti."
+  passage: .ralph/chapter_2/passages/inserite/logica.md
+- decision: REG-112
+  find: "[^1]: Il braccio del polpo è nella *Storia degli animali*, il torto dato ai pescatori nella *Generazione degli animali*. Quale dei due passi sia stato scritto prima, non è provato."
+  passage: .ralph/chapter_2/passages/inserite/nota_a_politica.md
+  where: after
+- decision: REG-112
+  find: "[^1]: Il braccio del polpo è nella *Storia degli animali*, il torto dato ai pescatori nella *Generazione degli animali*. Quale dei due passi sia stato scritto prima, non è provato."
+  passage: .ralph/chapter_2/passages/inserite/nota_b_animali.md
+  where: after
+- decision: REG-112
+  find: "[^6]: L'episodio lo racconta Avicenna stesso, nell'autobiografia. Della propria bravura parla senza falsa modestia, il che rende più credibili le quaranta volte."
+  passage: .ralph/chapter_2/passages/inserite/nota_c_galileo.md
+  where: after
+- decision: REG-112
+  find: "[^10]: I «vermi» di Nizza venivano da una sola specie, diversa dal polpo comune, e Cuvier lo aveva notato."
+  passage: .ralph/chapter_2/passages/inserite/nota_cuvier.md
+- decision: REG-112
+  find: "[^6]: L'episodio lo racconta Avicenna stesso, nell'autobiografia. Della propria bravura parla senza falsa modestia, il che rende più credibili le quaranta volte."
+  passage: .ralph/chapter_2/passages/inserite/nota_d_statuto.md
+  where: after
+- decision: REG-112
+  find: "Era quasi tutto lui. C'erano anche i libri sulla natura, quelli della scomunica, e adesso insegnarli era un obbligo. L'uomo della palla di bronzo era diventato un calendario, e su quel calendario un ragazzo di quindici anni, a Parigi, misurava l'inverno. Non serviva più nemmeno il nome: si diceva «il Filosofo», e bastava. E siccome il Filosofo restava difficile, accanto gli misero chi lo spiegava meglio di tutti, un giudice musulmano di Cordova, Averroè. Quello era «il Commentatore»."
+  passage: .ralph/chapter_2/passages/inserite/obbligo.md
+- decision: REG-112
+  find: "Galileo, però, scrive per vincere, e anche quella palla di cannone cade dentro un libro. In aria ha ragione lui: fra due palle così la differenza quasi non si vede. Un fisico di oggi, poi, si è preso la briga di rifare i conti della vecchia regola, e ha trovato che in acqua non è tutta da buttare: passato il primo tratto, di due sassi simili il più pesante va giù davvero più in fretta. Non dieci volte, però: la proporzione resta sbagliata.[^9] Forse Aristotele aveva visto qualcosa, dopotutto. Era uno che stava molto vicino alle barche, e dalle barche le cose non cadono, affondano."
+  passage: .ralph/chapter_2/passages/inserite/palmo.md
+- decision: REG-112
+  find: "Quell'anno lo si vedeva spesso sulla riva della laguna di Pirra, nell'isola di Lesbo. Era vicino ai quaranta, sposato da poco, vestito meglio di quanto serva per stare in mezzo alle reti. Voleva sapere dove vanno i pesci d'inverno. Fuori, gli dicevano, perché qui dentro l'acqua è più fredda che in mare aperto; e in primavera rientrano. Tutti? Tutti tranne il ghiozzo. Lui segnava il ghiozzo. E le conchiglie, i pettini, che una volta c'erano e adesso no? Se li era portati via l'attrezzo con cui si raschia il fondo, e poi ci si erano messe le siccità. Segnava l'attrezzo, segnava le siccità."
+  passage: .ralph/chapter_2/passages/inserite/quando.md
+- decision: REG-112
+  find: "Il ragionamento ci passa accanto e prosegue. Se il corpo inganna, la differenza starà nell'anima, che è più difficile da vedere. Poche righe ancora ed ecco la conclusione: alcuni sono liberi per natura, altri sono schiavi, e per questi servire è utile ed è giusto."
+  passage: .ralph/chapter_2/passages/inserite/schiavi.md
+- decision: REG-112
+  find: "concorda con i fatti osservati»."
+  replace: "concorda con i fatti osservati».[^2]"
+- decision: REG-112
+  find: "La pagina procede con la calma di quelle sugli animali."
+  replace: "La pagina procede con la calma di quelle sugli animali.[^3]"
+- decision: REG-112
+  find: "La memoria, due. La morte e la vita, una."
+  replace: "La memoria, due. La morte e la vita, una.[^7]"
+- decision: REG-112
+  find: "lo pubblicò nel 1638, e dentro ci sono tre amici che conversano."
+  replace: "lo pubblicò nel 1638, e dentro ci sono tre amici che conversano.[^8]"

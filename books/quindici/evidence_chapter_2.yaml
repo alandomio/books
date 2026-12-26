@@ -1442,3 +1442,468 @@
   - H5
   challenges_hypotheses: []
   verification_status: verificato
+
+- claim_id: C65
+  claim: "Negli Analitici primi (I.1, 24b18-22) Aristotele definisce il sillogismo: un discorso in cui, poste certe cose, ne segue di necessità un'altra, diversa da quelle poste, per il solo fatto che quelle ci sono; non serve aggiungere niente da fuori."
+  claim_type: citazione
+  sources:
+  - ref: "Aristotele, Analitici primi e secondi (testo greco First1KGreek tlg0086.tlg001; trad. ingl. A. J. Jenkinson e G. R. G. Mure, MIT Classics)"
+    type: primaria
+    temporal_proximity: "coeva (IV secolo a.C., trasmessa nel corpus scolastico)"
+    independence: "fonte primaria diretta"
+    locator: "I.1, 24b18-22: «συλλογισμὸς δέ ἐστι λόγος ἐν ᾧ τεθέντων τινῶν ἕτερόν τι τῶν κειμένων ἐξ ἀνάγκης συμβαίνει τῷ ταῦτα εἶναι. λέγω δὲ τῷ ταῦτα εἶναι τὸ διὰ ταῦτα συμβαίνειν, τὸ δὲ διὰ ταῦτα συμβαίνειν τὸ μηδενὸς ἔξωθεν ὅρου προσδεῖν πρὸς τὸ γενέσθαι τὸ ἀναγκαῖον»."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "sostenere «mise in regola quando un ragionamento tiene», senza la parola sillogismo né schemi"
+  limitations: "Letto direttamente: il passo in greco e in traduzione inglese. Solo tramite altri: Robin Smith, «Aristotle's Logic», Stanford Encyclopedia of Philosophy (sez. 3, letta), avverte che «sillogismo» qui vuol dire deduzione in generale, non soltanto la forma in tre frasi dei manuali. Riguarda il nesso fra premesse e conclusione, non la verità delle premesse (C67, C68)."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C66
+  claim: "Alla fine delle Confutazioni sofistiche (34, 184a9-b8) Aristotele dice che sulla retorica esisteva già molto e da tempo, mentre sul ragionare prima non c'era nulla da citare, e che ci avevano lavorato a lungo per tentativi; chiede agli ascoltatori indulgenza per le lacune e gratitudine per le scoperte. Gli studiosi moderni gli riconoscono la prima trattazione sistematica del ragionamento corretto."
+  claim_type: attribuzione
+  sources:
+  - ref: "Aristotele, Confutazioni sofistiche (testo greco First1KGreek tlg0086.tlg040; trad. ingl. W. A. Pickard-Cambridge, MIT Classics)"
+    type: primaria
+    temporal_proximity: "coeva (IV secolo a.C., trasmessa nel corpus scolastico)"
+    independence: "parla di sé: è un'autovalutazione"
+    locator: "cap. 34, 184a9-b8: «Καὶ περὶ μὲν τῶν ῥητορικῶν ὑπῆρχε πολλὰ καὶ παλαιὰ τὰ λεγόμενα, περὶ δὲ τοῦ συλλογίζεσθαι παντελῶς οὐδὲν εἴχομεν πρότερον ἄλλο λέγειν, ἀλλ᾿ ἢ τριβῇ ζητοῦντες πολὺν χρόνον ἐπονοῦμεν... τοῖς μὲν παραλελειμμένοις τῆς μεθόδου συγγνώμην τοῖς δ᾿ εὑρημένοις πολλὴν ἔχειν χάριν»."
+  - ref: "Shields, Christopher, \"Aristotle\", Stanford Encyclopedia of Philosophy, rev. 2020"
+    type: terziaria
+    temporal_proximity: "sintesi accademica contemporanea"
+    independence: "giudizio moderno, che cita lo stesso passo"
+    locator: "Sez. 4.1 (Logic): «the first systematic treatment of the principles of correct reasoning, the first logic... No-one before Aristotle, however, developed a systematic treatment of the principles governing correct inference»."
+  - ref: "Bobzien, Susanne, \"Ancient Logic\", Stanford Encyclopedia of Philosophy"
+    type: terziaria
+    temporal_proximity: "sintesi accademica contemporanea"
+    independence: "specialista della logica antica"
+    locator: "Sez. 2: «Aristotle is the first great logician in the history of logic»; «The original chronology cannot be fully recovered»; i Topici sono un manuale per le dispute «as instituted in the Academy by Plato»."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "sostenere «fu lui a mettere in regola»; il vanto e la richiesta di indulgenza sono una scena possibile, da attribuire a lui"
+  limitations: "Letto direttamente: Confutazioni sofistiche 34 (greco e inglese); Shields sez. 4.1; Bobzien sez. 2. Solo tramite altri: nulla. Che prima non ci fosse niente lo dice l'interessato; gli studiosi concordano sul carattere sistematico, non sul fatto che prima nessuno ragionasse bene. La data degli scritti di logica non è recuperabile e una parte può risalire agli anni dell'Accademia: nella scena del Liceo si può dire che la logica faceva parte del suo lavoro, non che la inventò lì."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C67
+  claim: "Negli Analitici primi (II.2, 53b4-10) Aristotele osserva che un ragionamento può essere corretto anche con premesse false; da premesse vere non si può concludere il falso, mentre da premesse false si può arrivare anche a una conclusione vera, che però non ha lì la sua ragione."
+  claim_type: citazione
+  sources:
+  - ref: "Aristotele, Analitici primi e secondi (testo greco First1KGreek tlg0086.tlg001; trad. ingl. A. J. Jenkinson e G. R. G. Mure, MIT Classics)"
+    type: primaria
+    temporal_proximity: "coeva (IV secolo a.C., trasmessa nel corpus scolastico)"
+    independence: "fonte primaria diretta"
+    locator: "II.2, 53b4-10: «Ἔστι μὲν οὖν οὕτως ἔχειν ὥστʼ ἀληθεῖς εἶναι τὰς προτάσεις διʼ ὧν ὁ συλλογισμός, ἔστι δʼ ὥστε ψευδεῖς... ἐξ ἀληθῶν μὲν οὖν οὐκ ἔστι ψεῦδος συλλογίσασθαι, ἐκ ψευδῶν δʼ ἔστιν ἀληθές, πλὴν οὐ διότι ἀλλʼ ὅτι»."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "correggere la frase del foglio: da un inizio sbagliato un ragionamento perfetto «può» portare dritto nel posto sbagliato, non ci porta sempre"
+  limitations: "Letto direttamente: il passo in greco e in traduzione inglese. Solo tramite altri: nulla. Aristotele qui non parla del polpo né dei propri errori: l'accostamento con C18 è del libro. Scritto senza «può», il punto contraddice il testo."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C68
+  claim: "Negli Analitici secondi (I.2, 71b20-26) Aristotele chiede che la dimostrazione, quella che dà vera conoscenza, parta da premesse vere, prime e più note della conclusione. Senza queste condizioni un ragionamento può esserci lo stesso, ma non sarà una dimostrazione, perché non produce conoscenza."
+  claim_type: citazione
+  sources:
+  - ref: "Aristotele, Analitici primi e secondi (testo greco First1KGreek tlg0086.tlg001; trad. ingl. A. J. Jenkinson e G. R. G. Mure, MIT Classics)"
+    type: primaria
+    temporal_proximity: "coeva (IV secolo a.C., trasmessa nel corpus scolastico)"
+    independence: "fonte primaria diretta"
+    locator: "Analitici secondi I.2, 71b20-26: «ἀνάγκη καὶ τὴν ἀποδεικτικὴν ἐπιστήμην ἐξ ἀληθῶν τʼ εἶναι καὶ πρώτων καὶ ἀμέσων καὶ γνωριμωτέρων καὶ προτέρων καὶ αἰτίων τοῦ συμπεράσματος... συλλογισμὸς μὲν γὰρ ἔσται καὶ ἄνευ τούτων, ἀπόδειξις δʼ οὐκ ἔσται· οὐ γὰρ ποιήσει ἐπιστήμην. ἀληθῆ μὲν οὖν δεῖ εἶναι»."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "sostenere che la regola non garantisce il punto di partenza, e che lui lo sapeva e lo scrisse"
+  limitations: "Letto direttamente: il passo in greco e in traduzione inglese. Solo tramite altri: nulla. È falso che Aristotele trascurasse la verità delle premesse: la richiede. È la forma corretta del ragionamento, da sola, a non garantirla."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C69
+  claim: "Aristotele scrive che il delfino e gli altri cetacei non hanno branchie ma uno sfiatatoio, hanno il polmone e respirano aria: il delfino preso nelle reti soffoca presto perché non può respirare, e dorme tenendo il muso fuori dall'acqua."
+  claim_type: citazione
+  sources:
+  - ref: "Aristotele, Historia animalium (testo greco First1KGreek tlg0086.tlg014; trad. ingl. D'Arcy W. Thompson, MIT Classics)"
+    type: primaria
+    temporal_proximity: "coeva (IV secolo a.C., trasmessa nel corpus scolastico)"
+    independence: "fonte primaria diretta"
+    locator: "VI.12, 566b2-15: «δελφὶς δὲ καὶ φάλαινα καὶ τὰ ἄλλα κήτη, ὅσα μὴ ἔχει βράγχια ἀλλὰ φυσητῆρα... Ἀναπνεῖ δὲ πάντα ὅσα ἔχει φυσητῆρα, καὶ δέχεται τὸν ἀέρα· πλεύμονα γὰρ ἔχουσιν»; VIII.2, 589a31-b11: «λαμβανόμενος ὁ δελφὶς ἐν τοῖς δικτύοις ἀποπνίγεται ταχέως διὰ τὸ μὴ ἀναπνεῖν... καθεύδων ὑπερέχει τὸ ῥύγχος, ὅπως ἀναπνέῃ»; I.5, 489a34-b5."
+  - ref: "Aristotele, De partibus animalium (testo greco First1KGreek tlg0086.tlg030; trad. ingl. W. Ogle, MIT Classics)"
+    type: primaria
+    temporal_proximity: "coeva (IV secolo a.C., trasmessa nel corpus scolastico)"
+    independence: "fonte primaria diretta"
+    locator: "IV.13, 697a15-29: «οἱ δὲ δελφῖνες καὶ αἱ φάλαιναι καὶ πάντα τὰ τοιαῦτα τῶν κητῶν βράγχια μὲν οὐκ ἔχουσιν, αὐλὸν δὲ διὰ τὸ πνεύμονα ἔχειν»."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "il primo elemento della scena; il delfino che soffoca nelle reti riporta senza dirlo fra le barche dei pescatori"
+  limitations: "Letto direttamente: i passi in greco e nelle traduzioni inglesi integrali. Solo tramite altri: nulla. Accanto ci sono cose sbagliate: crede che lo sfiatatoio serva anche a espellere l'acqua inghiottita col cibo e che il delfino abbia la bocca nella parte inferiore (VIII.2, 591b). La scena non deve far credere che sul delfino avesse ragione in tutto."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C70
+  claim: "Aristotele scrive che il delfino partorisce piccoli vivi, di solito uno e a volte due, senza uova, «come l'uomo e i quadrupedi vivipari»; ha due mammelle vicino ai genitali, senza capezzoli visibili, e il latte esce da due fessure ai lati; i piccoli lo seguono e poppano."
+  claim_type: citazione
+  sources:
+  - ref: "Aristotele, Historia animalium (testo greco First1KGreek tlg0086.tlg014; trad. ingl. D'Arcy W. Thompson, MIT Classics)"
+    type: primaria
+    temporal_proximity: "coeva (IV secolo a.C., trasmessa nel corpus scolastico)"
+    independence: "fonte primaria diretta"
+    locator: "VI.12, 566b2-26: «οὐδὲν γὰρ τούτων φαίνεται ἔχον ᾠά, ἀλλ’ εὐθέως κύημα... καθάπερ ἄνθρωπος καὶ τῶν τετραπόδων τὰ ζῳοτόκα. Τίκτει δ’ ὁ μὲν δελφὶς τὰ μὲν πολλὰ ἕν, ἐνίοτε δὲ καὶ δύο... Ἔχει δ’ ὁ δελφὶς καὶ ἡ φώκαινα γάλα, καὶ θηλάζονται... ἔστι τὸ ζῷον φιλότεκνον»; II.13, 504b21-26: «ὁ δελφὶς ζῳοτοκεῖ, διὸ ἔχει μαστοὺς δύο, οὐκ ἄνω δ’ ἀλλὰ πλησίον τῶν ἄρθρων... οἷον ῥύακας δύο... ἐξ ὧν τὸ γάλα ῥεῖ»."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "il secondo elemento della scena: partorisce e allatta"
+  limitations: "Letto direttamente: i passi in greco e nella traduzione integrale di Thompson. Solo tramite altri: nulla. Partorire piccoli vivi da solo non basta a distinguerlo: Aristotele sa che lo fanno anche gli squali, che però per lui formano prima l'uovo dentro di sé e non hanno latte (II.13; III.20), e restano pesci."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C71
+  claim: "Aristotele non mette il delfino fra i pesci: elenca i cetacei come un grande genere a parte, accanto agli uccelli e ai pesci, e nelle Parti degli animali chiude il discorso sui pesci prima di passare a delfini e balene."
+  claim_type: citazione
+  sources:
+  - ref: "Aristotele, Historia animalium (testo greco First1KGreek tlg0086.tlg014; trad. ingl. D'Arcy W. Thompson, MIT Classics)"
+    type: primaria
+    temporal_proximity: "coeva (IV secolo a.C., trasmessa nel corpus scolastico)"
+    independence: "fonte primaria diretta"
+    locator: "I.6, 490b7-9: «Γένη δὲ μέγιστα τῶν ζῴων... τάδ’ ἐστίν, ἓν μὲν ὀρνίθων, ἓν δ’ ἰχθύων, ἄλλο δὲ κήτους»; III.20, 521b21-26: hanno mammelle e latte l'uomo, il cavallo «καὶ τὰ κήτη, οἷον δελφὶς καὶ φώκη καὶ φάλαινα», non li hanno «ἰχθὺς καὶ ὄρνις»."
+  - ref: "Aristotele, De partibus animalium (testo greco First1KGreek tlg0086.tlg030; trad. ingl. W. Ogle, MIT Classics)"
+    type: primaria
+    temporal_proximity: "coeva (IV secolo a.C., trasmessa nel corpus scolastico)"
+    independence: "fonte primaria diretta"
+    locator: "IV.13, 697a14-16: «τὸ μὲν οὖν τῶν ἰχθύων γένος πρὸς τἆλλα ζῷα ταύτας ἔχει τὰς διαφοράς, οἱ δὲ δελφῖνες καὶ αἱ φάλαιναι...»."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "la frase centrale della scena: vive in mare e lui non lo mette fra i pesci"
+  limitations: "Letto direttamente: i passi in greco e nelle traduzioni inglesi. Solo tramite altri: nulla. Non lo chiama mammifero e non lo unisce ai quadrupedi: ne fa un genere a sé. L'uso non è sempre rigido: parlando di come cacciano (VIII.2, 591b) nomina i delfini subito dopo «gli altri pesci». In VI.12 la traduzione di Thompson li chiama «fishes», ma nel greco la parola non c'è."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C72
+  claim: "In Historia animalium VIII.2 (589a31-b13) Aristotele dice che il delfino è il caso più singolare di tutti: non è facile metterlo soltanto fra gli animali d'acqua o soltanto fra quelli di terra, perché respira aria come questi e prende il cibo in acqua come quelli. Conclude che la definizione di animale acquatico va precisata."
+  claim_type: citazione
+  sources:
+  - ref: "Aristotele, Historia animalium (testo greco First1KGreek tlg0086.tlg014; trad. ingl. D'Arcy W. Thompson, MIT Classics)"
+    type: primaria
+    temporal_proximity: "coeva (IV secolo a.C., trasmessa nel corpus scolastico)"
+    independence: "fonte primaria diretta"
+    locator: "VIII.2, 589a31-b13: «Περιττότατα δὲ πάντων ὁ δελφὶς ἔχει τῶν ζῴων... Οὐ γὰρ ῥᾴδιον οὔτ’ ἔνυδρον θεῖναι μόνον τούτων ἕκαστον οὔτε πεζόν... Ἀμφοτέρων γὰρ μετείληφεν... ἀλλ’ ἔοικεν εἶναι τὸ ἔνυδρον ἔτι προσδιοριστέον»."
+  - ref: "Aristotele, De partibus animalium (testo greco First1KGreek tlg0086.tlg030; trad. ingl. W. Ogle, MIT Classics)"
+    type: primaria
+    temporal_proximity: "coeva (IV secolo a.C., trasmessa nel corpus scolastico)"
+    independence: "fonte primaria diretta"
+    locator: "IV.13, 697a29-b1: «ἔστι δὲ ταῦτα τρόπον τινὰ πεζὰ καὶ ἔνυδρα· τὸν μὲν γὰρ ἀέρα δέχεται ὡς πεζά, ἄποδα δʼ ἐστὶ καὶ λαμβάνει ἐκ τοῦ ὑγροῦ τὴν τροφὴν ὥσπερ τὰ ἔνυδρα»."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "il gesto della scena: davanti all'animale che non sta nella casella, rimette mano alla casella"
+  limitations: "Letto direttamente: i passi in greco e, per Historia animalium, in traduzione inglese. Solo tramite altri: nulla. Sull'autenticità e sull'ordine degli ultimi libri della Historia animalium si discute (questione non aperta in questa ricerca); lo stesso punto è però nelle Parti degli animali."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C73
+  claim: "Sul delfino Aristotele riporta anche osservazioni altrui: la poppata «è stata vista apertamente da alcuni»; «alcuni» lo hanno sentito russare; i pescatori intaccano la coda a certi delfini e li liberano, e così se ne conosce l'età, venticinque o trent'anni. In questi passi non dice mai di aver visto lui."
+  claim_type: citazione
+  sources:
+  - ref: "Aristotele, Historia animalium (testo greco First1KGreek tlg0086.tlg014; trad. ingl. D'Arcy W. Thompson, MIT Classics)"
+    type: primaria
+    temporal_proximity: "coeva (IV secolo a.C., trasmessa nel corpus scolastico)"
+    independence: "fonte primaria diretta, che rinvia a testimoni anonimi"
+    locator: "II.13, 504b25-26: «τοῦτο ὦπται ἤδη ὑπό τινων φανερῶς»; IV.10, 537b2-4: «δελφῖνός γε καὶ ῥέγχοντος ἤδη ἠκρόανταί τινες»; VI.12, 566b24-26: «ἀποκόπτοντες γὰρ ἐνίων τὸ οὐραῖον οἱ ἁλιεῖς ἀφιᾶσιν, ὥστε τούτῳ γνωρίζεσθαι τοὺς χρόνους αὐτῶν»."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "distinguere nella scena ciò che gli raccontarono; i pescatori della coda intaccata sono una fonte che qui prende per buona"
+  limitations: "Letto direttamente: i passi in greco e in traduzione inglese. Solo tramite altri: nulla. Non risulta che abbia aperto o visto lui un delfino: i dettagli anatomici lo fanno pensare, ma non lo dichiara. Una scena in cui lo esamina va presentata come messa in scena. I «marinai» che lo sentono russare sono di Thompson: il greco dice solo «alcuni». Nessun luogo è indicato: non collocarla a Lesbo."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C74
+  claim: "Nelle Parti degli animali (I.2, 642b10-20) Aristotele critica chi classifica dividendo sempre in due: così si spezzano gruppi che stanno insieme, per esempio mettendo alcuni uccelli con gli animali d'acqua e altri altrove. Uccelli e pesci, dice, hanno un nome per la somiglianza che li unisce, e i gruppi affini non vanno spezzati."
+  claim_type: citazione
+  sources:
+  - ref: "Aristotele, De partibus animalium (testo greco First1KGreek tlg0086.tlg030; trad. ingl. W. Ogle, MIT Classics)"
+    type: primaria
+    temporal_proximity: "coeva (IV secolo a.C., trasmessa nel corpus scolastico)"
+    independence: "fonte primaria diretta"
+    locator: "I.2, 642b10-20: «προσήκει μὴ διασπᾶν ἕκαστον γένος, οἷον τοὺς ὄρνιθας τοὺς μὲν ἐν τῇδε τοὺς δʼ ἐν ἄλλῃ διαιρέσει, καθάπερ ἔχουσιν αἱ γεγραμμέναι διαιρέσεις· ἐκεῖ γὰρ τοὺς μὲν μετὰ τῶν ἐνύδρων συμβαίνει διῃρῆσθαι... ταύτῃ μὲν οὖν τῇ ὁμοιότητι ὄρνις ὄνομα κεῖται, ἑτέρᾳ δʼ ἰχθύς»."
+  - ref: "Lennox, James e Leunissen, Mariska, \"Aristotle's Biology\", Stanford Encyclopedia of Philosophy"
+    type: terziaria
+    temporal_proximity: "sintesi accademica contemporanea"
+    independence: "lettura di uno specialista del metodo zoologico"
+    locator: "il metodo raccomandato procede «simultaneously on as many differentiae as are correlated»; la Historia animalium cerca di «identify groups by means of discovering co-extensive differentiae»; il criticato combina «dichotomy and division by non-essentials», forse di Platone o dell'Accademia."
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: "sostenere che conta le cose in comune e non il posto dove gli animali abitano"
+  limitations: "Letto direttamente: Parti degli animali I.2 in greco e in inglese; i passi citati della voce della Stanford Encyclopedia. Solo tramite altri: che il bersaglio sia Platone o un accademico (il testo dice solo «le divisioni scritte»). Qui l'esempio sono gli uccelli, non il delfino: l'accostamento è del libro. Il luogo non è per lui irrilevante: in Historia animalium VIII.2 terra e acqua restano una divisione vera, ma da precisare."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C75
+  claim: "In Politica I.6 (1255a3-b15) Aristotele ammette che chi nega la schiavitù naturale ha in parte ragione: c'è anche chi è schiavo soltanto per legge, la convenzione per cui i vinti in guerra appartengono ai vincitori. Una guerra può essere ingiusta, e chi non merita di servire non si può dire davvero schiavo. Fra padrone e schiavo per natura servire è utile a tutti e due; fra quelli che lo sono per legge e per forza è il contrario."
+  claim_type: citazione
+  sources:
+  - ref: "Aristotele, Politica, Libro I (testo greco Perseus tlg0086.tlg035.perseus-grc2; trad. ingl. H. Rackham, Loeb, Perseus)"
+    type: primaria
+    temporal_proximity: "coeva (IV secolo a.C., trasmessa nel corpus scolastico)"
+    independence: "fonte primaria diretta"
+    locator: "I.6, 1255a3-7: «οἱ τἀναντία φάσκοντες τρόπον τινὰ λέγουσιν ὀρθῶς... ἔστι γάρ τις καὶ κατὰ νόμον δοῦλος καὶ δουλεύων· ὁ γὰρ νόμος ὁμολογία τίς ἐστιν ἐν ᾧ τὰ κατὰ πόλεμον κρατούμενα τῶν κρατούντων εἶναί φασιν»; 1255a24-26: «τήν τε γὰρ ἀρχὴν ἐνδέχεται μὴ δικαίαν εἶναι τῶν πολέμων, καὶ τὸν ἀνάξιον δουλεύειν οὐδαμῶς ἂν φαίη τις δοῦλον εἶναι»; 1255b12-15: «τοῖς δὲ μὴ τοῦτον τὸν τρόπον, ἀλλὰ κατὰ νόμον καὶ βιασθεῖσι, τοὐναντίον»."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "la frase in più della sezione sugli schiavi e la nota sulla Politica; va detta senza assolverlo, perché nello stesso capitolo ribadisce la schiavitù naturale (1255b5-9)"
+  limitations: "Letto direttamente: Politica I.6 intero, in greco e nella traduzione di Rackham. Solo tramite altri: nulla. Non condanna la schiavitù di guerra in blocco: poco dopo chiama giusta per natura la guerra contro gli uomini nati per ubbidire che non vogliono farlo (I.8, 1256b23-26, letto in greco). L'eccezione viene subito dopo la conclusione già riassunta nel capitolo (1255a1-3), non prima: attenzione all'ordine. Parte del passo riferisce opinioni altrui."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C76
+  claim: "Le fonti antiche non concordano su che cosa fosse Pizia per Ermia: figlia o nipote, secondo Demetrio di Magnesia in Diogene Laerzio; figlia del fratello, secondo Strabone; sorella di nascita e figlia adottiva, secondo l'accusa riportata da Aristocle. Per un certo Aristippo, sempre in Diogene Laerzio, Aristotele sposò una concubina di Ermia."
+  claim_type: attribuzione
+  sources:
+  - ref: "Diogene Laerzio, Vite e dottrine dei filosofi illustri, Libro V (testo greco Perseus tlg0004.tlg001.perseus-grc2)"
+    type: primaria
+    temporal_proximity: "III secolo d.C., circa 550 anni dopo"
+    independence: "riporta Demetrio di Magnesia (I sec. a.C.) e Aristippo, Sulla lussuria degli antichi"
+    locator: "V.3-4: «κηδεῦσαι αὐτῷ δόντα τὴν θυγατέρα ἢ ἀδελφιδῆν, ὥς φησι Δημήτριος ὁ Μάγνης... Ἀρίστιππος δʼ... φησιν ἐρασθῆναι τὸν Ἀριστοτέλην παλλακίδος τοῦ Ἑρμίου. τοῦ δὲ συγχωρήσαντος ἔγημέ τʼ αὐτήν»."
+  - ref: "Strabone, Geografia, Libro XIII (testo greco Perseus tlg0099.tlg001.perseus-grc2)"
+    type: primaria
+    temporal_proximity: "I secolo a.C.-I secolo d.C., oltre 300 anni dopo"
+    independence: "fonte non dichiarata"
+    locator: "XIII.1.57: «τῷ δʼ Ἀριστοτέλει καὶ θυγατέρα ἀδελφοῦ συνῴκισε»."
+  - ref: "Aristocle di Messene in Eusebio di Cesarea, Praeparatio evangelica, Libro XV (testo greco First1KGreek tlg2018.tlg001; trad. ingl. E. H. Gifford, 1903)"
+    type: primaria
+    temporal_proximity: "Aristocle I sec. a.C.-II sec. d.C. (datazione discussa), citato da Eusebio nel IV secolo d.C."
+    independence: "difensore di Aristotele, che riferisce l'accusa per respingerla"
+    locator: "XV.2.12: «Ἐρμείου γήμειε φύσει μὲν ἀδελφὴν, θετὴν δὲ θυγατέρα Πυθιάδα, κολακεύων αὐτόν»; XV.2.14: le sventure «τὸν ἀδελφὸν αὐτῆς»."
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "al posto di «lo zio di sua moglie»: «parente di sua moglie», oppure «zio, o forse padre adottivo, di sua moglie»; «parente» è la forma breve e sicura"
+  limitations: "Letto direttamente: i tre passi in greco, e Eusebio anche in inglese. Solo tramite altri: Demetrio di Magnesia, Aristippo e Aristocle, le cui opere sono perdute. Strabone chiama tiranno Ermia e lo dice eunuco e schiavo di un banchiere; la tradizione ostile (Teocrito di Chio, citato in Diogene e in Eusebio) usa la parentela contro Aristotele. «Nipote» è la versione scelta di solito dai moderni (così Shields, Stanford Encyclopedia of Philosophy, sez. 1)."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C77
+  claim: "Le fonti non concordano nemmeno su quando Aristotele sposò Pizia. Per Diogene Laerzio e Strabone gliela diede Ermia, quindi da vivo; per Aristocle, che rinvia alle lettere di Aristotele ad Antipatro, la sposò dopo la morte di Ermia, per affetto verso di lui. Una sintesi moderna colloca il matrimonio a Lesbo."
+  claim_type: attribuzione
+  sources:
+  - ref: "Aristocle di Messene in Eusebio di Cesarea, Praeparatio evangelica, Libro XV (testo greco First1KGreek tlg2018.tlg001; trad. ingl. E. H. Gifford, 1903)"
+    type: primaria
+    temporal_proximity: "Aristocle I sec. a.C.-II sec. d.C. (datazione discussa), citato da Eusebio nel IV secolo d.C."
+    independence: "rinvia a lettere attribuite ad Aristotele, oggi perdute"
+    locator: "XV.2.14: «αὐτὸς ἐν ταῖς πρὸς Ἀντίπατρον ἐπιστολαῖς ἀπολελόγηται. τεθνεῶτος γὰρ Ἑρμείου, διὰ τὴν πρὸς ἐκεῖνον εὔνοιαν ἔγημεν αὐτὴν, ἄλλως μὲν σώφρονα καὶ ἀγαθὴν οὖσαν»."
+  - ref: "Diogene Laerzio, Vite, V.3-4; Strabone, Geografia, XIII.1.57 (testi greci Perseus)"
+    type: primaria
+    temporal_proximity: "rispettivamente circa 550 e oltre 300 anni dopo"
+    independence: "tradizioni distinte da Aristocle"
+    locator: "Diogene V.3-4: «δόντα», «συγχωρήσαντος»; Strabone XIII.1.57: «συνῴκισε», soggetto Ermia."
+  - ref: "Shields, Christopher, \"Aristotle\", Stanford Encyclopedia of Philosophy, rev. 2020"
+    type: terziaria
+    temporal_proximity: "sintesi accademica contemporanea"
+    independence: "ricostruzione moderna"
+    locator: "Sez. 1: «While in Lesbos, Aristotle married Pythias, the niece of Hermeias»."
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: "sostenere «sposato da poco con Pizia» nella scena di Lesbo, che resta compatibile con la versione corrente (C04); non dare luogo né data delle nozze"
+  limitations: "Letto direttamente: Eusebio, Diogene Laerzio e Strabone nei passi citati; Shields sez. 1. Solo tramite altri: le lettere ad Antipatro. Se si segue Aristocle e si data la morte di Ermia al 341 circa, come si fa di solito (data non verificata qui), le nozze cadrebbero dopo gli anni di Lesbo e «sposato da poco» sarebbe in anticipo. La scena è già dichiarata messa in scena dall'autore."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C78
+  claim: "Contro il racconto della cantina c'è una versione antica diversa: secondo Ateneo (I, 3a-b) il re Tolomeo Filadelfo comprò da Neleo tutti i libri di Aristotele e Teofrasto e li portò ad Alessandria. Strabone stesso dice che ai Peripatetici di Atene qualche libro era rimasto: pochi, soprattutto quelli scritti per il pubblico."
+  claim_type: attribuzione
+  sources:
+  - ref: "Ateneo, Deipnosofisti, Libro I (testo greco Perseus tlg0008.tlg001.perseus-grc3; trad. ingl. C. D. Yonge)"
+    type: primaria
+    temporal_proximity: "II-III secolo d.C., circa 500 anni dopo"
+    independence: "versione incompatibile con quella di Strabone"
+    locator: "I, 3a-b: «Ἀριστοτέλην τε τὸν φιλόσοφον καὶ Θεόφραστον καὶ τὸν τὰ τούτων διατηρήσαντα βιβλία Νηλέα· παρ’ οὗ πάντα, φησί, πριάμενος ὁ ἡμεδαπὸς βασιλεὺς Πτολεμαῖος, Φιλάδελφος δὲ ἐπίκλην... εἰς τὴν καλὴν Ἀλεξάνδρειαν μετήγαγε»."
+  - ref: "Strabone, Geografia, Libro XIII (testo greco Perseus tlg0099.tlg001.perseus-grc2)"
+    type: primaria
+    temporal_proximity: "I secolo a.C.-I secolo d.C., oltre 300 anni dopo"
+    independence: "è la fonte del racconto della cantina"
+    locator: "XIII.1.54: «οὐκ ἔχουσιν ὅλως τὰ βιβλία πλὴν ὀλίγων, καὶ μάλιστα τῶν ἐξωτερικῶν»."
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: "sostenere nel racconto, in poche parole, che non tutto Aristotele passò dalla cantina: altre copie giravano altrove, almeno secondo altri"
+  limitations: "Letto direttamente: i due passi in greco, Ateneo anche in inglese. Solo tramite altri: il giudizio degli studiosi (Barnes 1997, Primavesi 2007, vedi C16), qui non riaperti. Ateneo prova che circolava un'altra versione, non che sia quella vera; il testo è un'epitome e parla per iperbole di un collezionista. «Improbabile che tutto sia passato di lì» resta il giudizio moderno già in nota 3."
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C79
+  claim: "Lo statuto parigino del 1255 non ordina in modo esplicito a ogni maestro di insegnare Aristotele: elenca i libri dei corsi e vieta di finirli prima del tempo. L'obbligo di averli seguiti riguarda gli studenti: nel 1252 lo statuto della nazione inglese chiede al candidato al baccellierato di aver ascoltato i libri di logica e il libro dell'Anima, o di starlo ascoltando."
+  claim_type: citazione
+  sources:
+  - ref: "Denifle, Heinrich e Chatelain, Émile (edd.), Chartularium Universitatis Parisiensis, vol. 1, Parigi, 1889 (testo OCR Internet Archive chartulariumuniv01univuoft)"
+    type: primaria
+    temporal_proximity: "documenti coevi (1252 e 1255)"
+    independence: "fonte primaria diretta"
+    locator: "n. 246 (19 marzo 1255), pp. 277-279: «omnes et singuli magistri nostre facultatis imposterum libros, quos in festo beati Remigii inceperint, temporibus inferius annotatis absolvere, non ante, teneantur»; n. 201 (1252, nazione inglese): «Item librum de anima semel audiverit vel sit in audiendo»."
+  - ref: "Hasse, Dag Nikolaus, \"Influence of Arabic and Islamic Philosophy on the Latin West\", Stanford Encyclopedia of Philosophy, rev. 2025"
+    type: terziaria
+    temporal_proximity: "sintesi accademica contemporanea"
+    independence: "lettura dello studioso"
+    locator: "Sez. 6: «In 1255, the Latin text became part of the required curriculum of study in the Faculty of Arts in Paris, together with the works of Aristotle»."
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: "correggere «insegnarli era un obbligo»: erano ormai corsi obbligatori, parte del programma"
+  limitations: "Letto direttamente: i due statuti in latino, nel testo OCR dell'edizione Denifle-Chatelain; il passo di Hasse. Solo tramite altri: nulla. Che il programma fosse obbligatorio è la conclusione degli studiosi, ragionevole: lo statuto fissa tempi per ciascun libro e il titolo degli editori moderni parla di «libris qui legendi essent». Il 1252 riguarda una sola delle nazioni, e fra i libri di scienza naturale nomina soltanto l'Anima."
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C80
+  claim: "Il Libro delle cause fu composto in arabo, probabilmente a Baghdad nel IX secolo, nella cerchia del filosofo al-Kindi, da un autore di cui non sappiamo il nome. Rielabora, riordina e cambia proposizioni prese dagli Elementi di teologia di Proclo: non è una semplice traduzione. In latino lo tradusse nel XII secolo Gerardo da Cremona."
+  claim_type: fatto
+  sources:
+  - ref: "Taylor, Richard C., \"Contextualizing the Kalām fī maḥḍ al-khair / Liber de causis\", in D. Calma (a cura di), Reading Proclus and the Book of Causes, vol. 2, Brill, 2021, pp. 211-232 (accesso aperto)"
+    type: secondaria
+    temporal_proximity: "saggio specialistico contemporaneo"
+    independence: "editore del testo arabo"
+    locator: "pp. 211-212 e 228-229: «by no means merely a collection of excerpts from Proclus»; «unquestionably a work of the \"Aristotelian\" Circle of al-Kindi»; «the unknown author of the Arabic De causis»; «Gerard of Cremona's twelfth century Latin translation»."
+  - ref: "Hasse, Dag Nikolaus, \"Influence of Arabic and Islamic Philosophy on the Latin West\", Stanford Encyclopedia of Philosophy, rev. 2025"
+    type: terziaria
+    temporal_proximity: "sintesi accademica contemporanea"
+    independence: "indipendente da Taylor nella formulazione"
+    locator: "Sez. 6: «The anonymous Arabic author of the treatise rearranged passages from Proclus' Elements of Theology from a monotheistic, creationist and Plotinian perspective»."
+  - ref: "Tommaso d'Aquino, Super librum De causis expositio, proemio (Corpus Thomisticum)"
+    type: primaria
+    temporal_proximity: "1272 circa"
+    independence: "primo a scriverlo, sulla traduzione di Proclo fatta da Moerbeke nel 1268"
+    locator: "«in Arabico vero invenitur hic liber qui apud Latinos de causis dicitur, quem constat de Arabico esse translatum et in Graeco penitus non haberi: unde videtur ab aliquo philosophorum Arabum ex praedicto libro Procli excerptus»."
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: "dire che qualcuno che scriveva in arabo lo ricavò da Proclo, dopo la sorpresa che non era di Aristotele"
+  limitations: "Letto direttamente: Taylor, le parti introduttiva e conclusiva del saggio; Hasse, il passo citato; Tommaso, il proemio in latino. Solo tramite altri: il testo arabo; Endress 1973 e D'Ancona 1995, a cui Taylor rinvia. Taylor ha interesse a mostrare l'originalità dell'autore arabo, contro chi (come l'Aquinate) ne fa un estratto di Proclo; anche per Wakelnig, riassunta da Calma nella stessa opera, prima delle versioni note ci sarebbe un testo più antico, forse dello stesso al-Kindi: ipotesi. «Qualcuno che scriveva in arabo» è più sicuro di «un arabo»."
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C81
+  claim: "Il Libro delle cause portava il nome di Aristotele già in arabo: un manoscritto lo intitola «Libro dell'Esposizione di Aristotele sul bene puro». Anche la tradizione latina di solito glielo attribuisce."
+  claim_type: attribuzione
+  sources:
+  - ref: "Taylor, Richard C., \"Contextualizing the Kalām fī maḥḍ al-khair / Liber de causis\", in D. Calma (a cura di), Reading Proclus and the Book of Causes, vol. 2, Brill, 2021"
+    type: secondaria
+    temporal_proximity: "saggio specialistico contemporaneo"
+    independence: "editore del testo arabo, descrive i manoscritti"
+    locator: "p. 212, nota 6: Leida, Oriental 209, «Kitāb al-īḍāḥ li-Arisṭūṭālis fī al-khair al-maḥḍ»; «The Latin tradition generally ascribes it to Aristotle»; un altro manoscritto arabo lo dice invece di Platone, estratto da Proclo."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "sostenere «viaggiava da tempo sotto il nome più grosso che avesse trovato»"
+  limitations: "Letto direttamente: la nota di Taylor. Solo tramite altri: i manoscritti arabi e latini, descritti da Taylor. L'attribuzione non è unanime nemmeno in arabo, e non si sa chi la fece per primo né se in buona fede: non parlare di falsario. Dopo il 1255 fu Tommaso a collegarlo a Proclo per iscritto (C32)."
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C82
+  claim: "Prima di Cuvier, il naturalista napoletano Stefano Delle Chiaje aveva descritto un braccio staccato di questo tipo, trovato su un Argonauta, come un parassita: lo chiamò Trichocephalus acetabularis e lo mise, con riserva, in un genere di vermi. Il volume è datato 1825; Cuvier scrisse nel 1829."
+  claim_type: fatto
+  sources:
+  - ref: "Delle Chiaje, Stefano, Memorie sulla storia e notomia degli animali senza vertebre del regno di Napoli, vol. II, Napoli, Stamperia della Società tipografica, 1825 (Internet Archive memoriesullastor02dell, memoriesullastor02chia, bub_gb_IqiMQ0Io614C)"
+    type: primaria
+    temporal_proximity: "coeva"
+    independence: "descrizione originale, anteriore a Cuvier"
+    locator: "pp. 223-226 e tav. XVI, fig. 1: «Io intanto sulla considerazione che non amo di gravare la scienza di un genere nuovo, lo considero come un Tricocefalo, sebbene irregolarmente vi appartenga» (p. 225); «T. acetabularis — Tricocefalo acetabolario» (p. 225); «tale vivente non sia un verme intestinale... ma uno epizoo» (p. 224); trovato in un solo esemplare, che crede femmina (p. 226)."
+  - ref: "Van der Hoeven, Jan, saggio sull'anatomia del Nautilus, trad. ingl. di William Clark, Annals and Magazine of Natural History, 1856 o poco dopo (BioStor 90587)"
+    type: secondaria
+    temporal_proximity: "circa trent'anni dopo"
+    independence: "zoologo olandese, rinvia al volume"
+    locator: "nota: «Delle Chiaje, Memorie sulla Storia, &c., ii. 1825, p. 225»; l'oggetto «was regarded as a parasitic animal form»."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "la nota su Cuvier: «qualche anno prima un naturalista napoletano, Stefano Delle Chiaje, l'aveva già preso per un parassita, e messo fra i vermi»"
+  limitations: "Letto direttamente: le pp. 223-226 di Delle Chiaje (trascrizione; pp. 225 e 226 anche sull'immagine) e la spiegazione della tavola; il passo del saggio di van der Hoeven. Solo tramite altri: la citazione di Cuvier, già in C18. Attenzione alla data: frontespizio e dedica sono del 1825, ma a p. 226 è stampato che trovò l'animale il primo luglio 1827 («Kal. Julii anno 1827»), uguale nelle tre copie. O è un refuso, o quel foglio fu stampato dopo: scrivere «qualche anno prima», senza anno. Per lui non era un verme intestinale ma un parassita esterno: «descritto come un verme» è lecito solo perché lo colloca in quel genere. Il suo veniva da un Argonauta, non dai polpi di Nizza. Il nome dato da Cuvier non va scritto prima dell'ultima sezione; quello di Delle Chiaje sta solo in questa nota."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C83
+  claim: "Delle Chiaje racconta che, quando il pezzo si staccò e continuò a muoversi nell'acqua, sul momento lo credette «qualche porzione de' cirri», cioè delle braccia, dell'animale. Un'ora dopo si muoveva ancora: lo esaminò al microscopio e si convinse che fosse un parassita."
+  claim_type: citazione
+  sources:
+  - ref: "Delle Chiaje, Stefano, Memorie sulla storia e notomia degli animali senza vertebre del regno di Napoli, vol. II, Napoli, 1825 (Internet Archive memoriesullastor02dell)"
+    type: primaria
+    temporal_proximity: "coeva"
+    independence: "fonte primaria diretta"
+    locator: "pp. 223-224: «debbo eziandio confessare, che credei il suddetto corpicciuolo qualche porzione de' cirri di simil vivente, che separata dal medesimo continuasse a godere la proprietà contrattile... dopo un'ora... il corpicino suddetto continuava a muoversi... Allora fu che rivolsi tutte le mie cure all'esame di tale epizoo»."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "facoltativo, se la nota resta breve: la prima impressione era quella giusta, e la scartò"
+  limitations: "Letto direttamente: pp. 223-224 nella trascrizione di due copie. Solo tramite altri: nulla. È il racconto dell'autore sul proprio esame. Non dice che riconobbe un braccio del maschio: pensò a un pezzo delle braccia dell'animale che aveva davanti, e non sapeva che cosa facesse. Non fargli attribuire più di questo."
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C84
+  claim: "Con le due palle di Sagredo, cento o duecento libbre contro mezza libbra da duecento braccia (circa 117 metri), l'aria frena di più la piccola: la grossa tocca terra circa un decimo di secondo prima, quando l'altra è ancora in alto di qualche metro, all'incirca fra due e mezzo e quattro e mezzo. Molto più di un palmo, e pochissimo rispetto a quello che chiederebbe la proporzione fra i pesi."
+  claim_type: numero
+  sources:
+  - ref: "Calcolo di questa ricerca, dall'equazione della resistenza in Ling, Sanny e Moebs, University Physics Volume 1, OpenStax, 2016, sez. 6.4"
+    type: secondaria
+    temporal_proximity: "manuale contemporaneo, calcolo del 26 dicembre 2026"
+    independence: "la formula è del manuale, i numeri sono calcolati qui"
+    locator: "F_D = (1/2) C ρ A v²; m dv/dt = mg(1 - ρ/ρ_s) - F_D, integrata numericamente. Dati: ρ aria 1,2 kg/m³; libbra 0,3395 kg; braccio 0,5836 m; palla piccola di piombo (11.300 kg/m³, 3,1 cm), grossa di ferro (7.200) o di pietra (2.700); C = 0,45 e 0,50 per tutte e due, oppure più basso per la grossa ad alta velocità. Caduta 4,89-4,93 s contro 4,99-5,00 s; scarto 0,06-0,10 s; distacco 2,7-4,6 m. Da 110 m: 2,4-4,1 m."
+  - ref: "Hall, Nancy (NASA Glenn Research Center), \"Drag of a Sphere\", Beginner's Guide to Aeronautics"
+    type: terziaria
+    temporal_proximity: "risorsa tecnica istituzionale contemporanea"
+    independence: "indipendente dal manuale"
+    locator: "«for a simple sphere, the value of the drag coefficient varies widely with Reynolds number»: per questo il calcolo prova più valori."
+  - ref: "Galileo Galilei, Discorsi e dimostrazioni matematiche intorno a due nuove scienze, Leida, 1638, Giornata prima, p. 63 (vedi C59)"
+    type: primaria
+    temporal_proximity: "XVII secolo (1638)"
+    independence: "è l'affermazione da controllare"
+    locator: "«non anticiperà di un palmo solamente l'arrivo in terra... venendo anco dall'altezza di dugento braccia»; a p. 65 Salviati ammette un anticipo di «due dita» (vedi C64)."
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: ricostruzione
+  narrative_usage: "sostenere «ha ragione lui, ma non al palmo»; se serve una misura, «qualche metro», senza decimali"
+  limitations: "Letto direttamente: OpenStax sez. 6.4; la pagina della NASA. Solo tramite altri: le misure fiorentine di braccio e libbra, prese da risultati di ricerca concordi (circa 0,584 m e 0,339 kg) e non da un repertorio aperto. È un calcolo nostro, non un esperimento né uno studio pubblicato, che non è stato trovato: vale come ordine di grandezza. Galileo non dice di che materia sia la palla grossa; con ferro o pietra il risultato resta di metri. Il «quasi non si vede» del testo regge per il tempo, un decimo di secondo, non per la distanza."
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato

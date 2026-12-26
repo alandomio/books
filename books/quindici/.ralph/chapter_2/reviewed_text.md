@@ -3,7 +3,7 @@
 ## Gli animali, fino a San Giovanni
 Lo straniero era di nuovo sulla spiaggia, e faceva domande.
 
-Quell'anno lo si vedeva spesso sulla riva della laguna di Pirra, nell'isola di Lesbo. Era vicino ai quaranta, sposato da poco, vestito meglio di quanto serva per stare in mezzo alle reti. Voleva sapere dove vanno i pesci d'inverno. Fuori, gli dicevano, perché qui dentro l'acqua è più fredda che in mare aperto; e in primavera rientrano. Tutti? Tutti tranne il ghiozzo. Lui segnava il ghiozzo. E le conchiglie, i pettini, che una volta c'erano e adesso no? Se li era portati via l'attrezzo con cui si raschia il fondo, e poi ci si erano messe le siccità. Segnava l'attrezzo, segnava le siccità.
+Quell'anno, verso la metà del IV secolo a.C., lo si vedeva spesso sulla riva della laguna di Pirra, nell'isola di Lesbo. Era vicino ai quaranta, sposato da poco con una donna di nome Pizia, vestito meglio di quanto serva per stare in mezzo alle reti. Voleva sapere dove vanno i pesci d'inverno. Fuori, gli dicevano, perché qui dentro l'acqua è più fredda che in mare aperto; e in primavera rientrano. Tutti? Tutti tranne il ghiozzo. Lui segnava il ghiozzo. E le conchiglie, i pettini, che una volta c'erano e adesso no? Se li era portati via l'attrezzo con cui si raschia il fondo, e poi ci si erano messe le siccità. Segnava l'attrezzo, segnava le siccità.
 
 I pescatori avevano le reti da stendere e il pesce da vendere finché era fresco. Un uomo che chiede perché, a quell'ora del mattino, è un ingombro. Ma questo ascoltava le risposte, e in una persona istruita la cosa doveva sembrare abbastanza insolita da meritare un po' di pazienza.
 
@@ -13,7 +13,7 @@ Qualcuno avrà riso. Lui prese il braccio fra le dita, lo girò dalla parte dell
 
 L'incontro lo metto in scena io. La notizia invece è sua: i pescatori, scrisse, dicono così. In un altro libro ci ragiona sopra, e spiega che hanno torto. Il seme passa per un condotto, e quel braccio sta fuori dal condotto, anzi fuori dal corpo. Nell'accoppiamento il maschio lo usa, certo: per tenersi stretto alla femmina. A generare non serve.[^1]
 
-Lo straniero si chiamava Aristotele e aveva dalla sua un ragionamento senza una crepa. Gli altri avevano dalla loro qualche migliaio di polpi. Nei suoi libri non hanno un nome, sono i pescatori e basta, e non risulta che qualcuno sia tornato sulla spiaggia ad avvertirli che si sbagliavano. Avranno continuato a pensarla a modo loro, disfacendo le reti.
+Lo straniero si chiamava Aristotele e aveva dalla sua un ragionamento senza una crepa. Gli altri avevano dalla loro qualche migliaio di polpi. Nei suoi libri non hanno un nome, sono i pescatori e basta, e non risulta che qualcuno sia tornato sulla spiaggia ad avvertirli che si sbagliavano. Avranno continuato a pensarla a modo loro, districando le reti.
 
 ## Il sonno e la veglia, cinque settimane
 Suo padre era medico, e amico del re dei Macedoni. Il ragazzo nacque a Stagira, nel nord, in una casa dove è facile immaginare che a tavola si parlasse di febbri e di ferite. A diciassette anni lo mandarono ad Atene, alla scuola di Platone. Ci restò vent'anni.
@@ -26,35 +26,39 @@ Diciamo che ne ha messi a covare una ventina tutti insieme, e che ogni giorno ne
 
 Chissà quanta gente, prima di lui, aveva rotto un uovo a metà della cova, per sbaglio, e l'aveva buttato con una smorfia. Aristotele lo sbaglio lo faceva apposta, e il giorno dopo ricominciava. Descrisse il terzo giorno, il decimo, il ventesimo.
 
+Poi c'era il delfino. Vive in mare, finisce nelle reti insieme ai pesci, e il suo posto sembrava quello. Aristotele mise in fila il resto. Non ha branchie, ha il polmone, e nella rete soffoca in fretta, perché gli manca l'aria. Non depone uova: partorisce un piccolo, qualche volta due, e ha il latte per nutrirli. La poppata l'avevano vista altri, e lui lo scrive. Per decidere con chi metterlo contavano le cose in comune, e l'indirizzo non bastò: delfini e balene ebbero un posto loro, fuori dai pesci. Restava un animale che respira come quelli di terra e mangia come quelli d'acqua. Da precisare, concluse, era che cosa si intende per animale d'acqua. Il delfino, intanto, dorme con il muso fuori, per respirare. Qualcuno, annotò, lo aveva sentito russare.
+
 Con tutto quello che restava da aprire, dormire era un inconveniente. Si racconta che si coricasse tenendo in mano una palla di bronzo, sopra una bacinella: quando il sonno gli allentava le dita la palla cadeva, e il fracasso lo rimetteva in piedi.
 
 Filippo di Macedonia lo chiamò a insegnare a suo figlio Alessandro, tredici anni, non ancora Magno. Anche all'allievo interessava il mondo intero, ma aveva in mente un altro modo di raccoglierlo.
 
 Il maestro tornò ad Atene, verso i cinquanta, e aprì una scuola sua nel ginnasio del Liceo. Voleva tutto, e in ordine: gli animali, il cielo, i sogni, le tragedie, i modi in cui un discorso tiene e quelli in cui imbroglia. Con gli allievi mise insieme le costituzioni di centocinquantotto città greche, una per una, come aveva fatto con i pesci. C'era anche quella di Atene, la città che gli permetteva di spiegarle le leggi e, siccome era straniero, non di comprarci una casa.
 
-Con le api si fermò. Come nascessero, chi fra loro fosse maschio e chi femmina: ci aveva costruito sopra un ragionamento lungo e bello, che filava. In fondo aggiunse che i fatti «non sono ancora stati abbastanza accertati»; se mai lo saranno, «bisognerà dar credito all'osservazione più che alle teorie, e alle teorie solo se ciò che affermano concorda con i fatti osservati».
+Dei discorsi andava fiero. Sulla retorica, diceva a chi lo ascoltava, c'era già molto, e da tempo; su come si ragiona, prima di lui, non c'era niente. Ci aveva lavorato a lungo, per tentativi. Per quello che mancava chiedeva indulgenza, per quello che aveva trovato molta gratitudine. Se la meritava. Aveva messo in regola quando un ragionamento tiene: dette certe cose, ne segue per forza un'altra, senza che serva aggiungere niente. Se siano vere le prime, la regola non lo dice, e fu lui a scriverlo. Da un inizio sbagliato si può arrivare, un passo dopo l'altro e senza una crepa, dritti nel posto sbagliato.
+
+Con le api si fermò. Come nascessero, chi fra loro fosse maschio e chi femmina: ci aveva costruito sopra un ragionamento lungo e bello, che filava. In fondo aggiunse che i fatti «non sono ancora stati abbastanza accertati»; se mai lo saranno, «bisognerà dar credito all'osservazione più che alle teorie, e alle teorie solo se ciò che affermano concorda con i fatti osservati».[^2]
 
 Aveva riempito pagine sulle api, e avvertiva chi veniva dopo di fidarsi più delle api che delle pagine.
 
 ## L'anima, fino all'Ascensione
 La stessa mano scrive della casa.
 
-Una casa, spiega, è fatta di liberi e di schiavi, e ciascuno ha il posto che gli spetta. Chi è schiavo per natura capisce la ragione quando la sente da un altro, ma non ha la facoltà di deliberare, cioè di decidere da sé che cosa fare. La donna ce l'ha, ma «senza autorità». Il padrone ce l'ha intera, e quindi comanda. La pagina procede con la calma di quelle sugli animali.
+Una casa, spiega, è fatta di liberi e di schiavi, e ciascuno ha il posto che gli spetta. Chi è schiavo per natura capisce la ragione quando la sente da un altro, ma non ha la facoltà di deliberare, cioè di decidere da sé che cosa fare. La donna ce l'ha, ma «senza autorità». Il padrone ce l'ha intera, e quindi comanda. La pagina procede con la calma di quelle sugli animali.[^3]
 
 Poi arriva ai corpi. La natura, scrive, vorrebbe farli diversi: robusti quelli degli schiavi, per i lavori necessari; diritti quelli dei liberi, inadatti a quelle fatiche. Spesso però succede il contrario. Ci sono schiavi che hanno il corpo di un uomo libero, e altri che ne hanno l'anima.
 
 In casa sua gli schiavi c'erano. Per vederne uno gli bastava alzare gli occhi.
 
-Il ragionamento ci passa accanto e prosegue. Se il corpo inganna, la differenza starà nell'anima, che è più difficile da vedere. Poche righe ancora ed ecco la conclusione: alcuni sono liberi per natura, altri sono schiavi, e per questi servire è utile ed è giusto.
+Il ragionamento ci passa accanto e prosegue. Se il corpo inganna, la differenza starà nell'anima, che è più difficile da vedere. Poche righe ancora ed ecco la conclusione: alcuni sono liberi per natura, altri sono schiavi, e per questi servire è utile ed è giusto. C'è anche, ammette subito dopo, chi è schiavo soltanto per legge, perché lo hanno preso in guerra, e per lui il discorso non vale; per gli altri resta com'è.
 
 Sul polpo aveva almeno chiesto ai pescatori.
 
 ## La morte e la vita, una settimana
-Nel 323 a.C. arrivò ad Atene la notizia che Alessandro era morto a Babilonia. In città c'era chi aspettava da anni di poter dire a voce alta che cosa pensava dei Macedoni, e Aristotele, fra i Macedoni, aveva amici, protettori e un ex allievo appena defunto. Gli arrivò un'accusa di empietà. Il motivo, dicono, era una poesia: per un amico morto, Ermia, lo zio di sua moglie, aveva composto un inno, e gli inni, secondo l'accusa, si cantano agli dèi.
+Nel 323 a.C. arrivò ad Atene la notizia che Alessandro era morto a Babilonia. In città c'era chi aspettava da anni di poter dire a voce alta che cosa pensava dei Macedoni, e Aristotele, fra i Macedoni, aveva amici, protettori e un ex allievo appena defunto. Gli arrivò un'accusa di empietà. Il motivo, dicono, era una poesia: per un amico morto, Ermia, lo zio, o forse il padre, di sua moglie, aveva composto un inno, e gli inni, secondo l'accusa, si cantano agli dèi.
 
 Ad Atene un filosofo lo avevano già condannato, tre quarti di secolo prima, e si chiamava Socrate. Aristotele se ne andò a Calcide, sull'isola di Eubea. Si racconta che lo facesse perché gli Ateniesi non peccassero due volte contro la filosofia.
 
-L'anno dopo morì. Aveva poco più di sessant'anni. Resta il suo testamento.[^2]
+L'anno dopo morì. Aveva poco più di sessant'anni. Resta il suo testamento.[^4]
 
 A Erpillide, la donna con cui viveva da quando Pizia era morta, lascia la scelta della casa. Se vorrà stare a Calcide avrà la foresteria, quella vicino al giardino; se preferisce Stagira, la vecchia casa della famiglia di lui. Quale che sia, gli esecutori gliela arredino in modo decoroso, e che a lei vada bene.
 
@@ -73,7 +77,7 @@ I libri passarono a Teofrasto, l'amico di Lesbo, che li lasciò a un certo Neleo
 
 Ci pensarono l'umidità e i vermi. In uno dei suoi libri Aristotele aveva descritto anche le bestioline che vivono nei libri: certe somigliano alle tarme dei vestiti, altre a scorpioni piccolissimi, senza coda. Può darsi che abbiano mangiato la pagina che parlava di loro.
 
-Dopo un paio di secoli quel che restava lo comprò un uomo ricco, che amava i libri più della filosofia. Dove trovava un buco lo riempiva di testa sua, e quasi sempre male. Poi Silla prese Atene, si prese anche la biblioteca e la spedì a Roma, dove finalmente qualcuno si mise a fare ordine, forse Andronico di Rodi.[^3]
+Dopo un paio di secoli quel che restava lo comprò un uomo ricco, che amava i libri più della filosofia. Dove trovava un buco lo riempiva di testa sua, e quasi sempre male. Per fortuna, pare, non tutto Aristotele era passato di lì: altre copie giravano altrove. Poi Silla prese Atene, si prese anche quella biblioteca e la spedì a Roma, dove finalmente qualcuno si mise a fare ordine, forse Andronico di Rodi.[^5]
 
 Aveva davanti appunti. Lezioni, abbozzi, cose scritte per chi era in aula e poteva alzare la mano. C'erano dei quaderni difficilissimi sulle cause prime e sull'essere, che Aristotele chiamava filosofia prima; furono messi dopo quelli di fisica, e si chiamarono «le cose dopo la fisica», in greco *ta metà ta physikà*. Uno dei nomi più solenni del pensiero occidentale, *Metafisica*, all'inizio diceva forse soltanto che cosa veniva dopo, sullo scaffale o nel programma.
 
@@ -87,7 +91,7 @@ Un pomeriggio passava per il mercato dei librai. Un venditore gli mise sotto il 
 
 Era un trattato di al-Farabi, un filosofo morto da qualche decennio, e spiegava a che cosa servisse la *Metafisica*. Il ragazzo corse a casa e si mise a leggere. Le quaranta volte erano tutte lì, in fila nella testa, e una dopo l'altra le frasi si accesero.
 
-In Europa lo avrebbero chiamato Avicenna, e tradotto, e studiato per secoli. Quella sera era soltanto felice. Il giorno dopo uscì e distribuì molte elemosine, per ringraziare Dio. I poveri di Bukhara sono forse gli unici ad aver mai cenato grazie alla *Metafisica*.[^4]
+In Europa lo avrebbero chiamato Avicenna, e tradotto, e studiato per secoli. Quella sera era soltanto felice. Il giorno dopo uscì e distribuì molte elemosine, per ringraziare Dio. I poveri di Bukhara sono forse gli unici ad aver mai cenato grazie alla *Metafisica*.[^6]
 
 ## Le cause, sette settimane
 A Parigi, nel 1210, un sinodo di vescovi fece dissotterrare e gettare fuori dalla terra consacrata un maestro morto da qualche anno, giudicato eretico. Dei suoi seguaci, dieci furono consegnati al braccio secolare.
@@ -98,18 +102,18 @@ A Tolosa presero nota. Nel 1229 aprirono un'università, avevano bisogno di stud
 
 Il 19 marzo 1255 i maestri delle arti di Parigi si riunirono per affrontare quello che il loro verbale chiama un pericolo «nuovo e incalcolabile». Stavolta l'eresia non c'entrava. Certi professori correvano. Saltavano, tagliavano, e gli studenti si ritrovavano a primavera con un libro spiegato a metà. Si decise di fissare i tempi, uno per uno: chi voleva metterci di più era libero di farlo; di regola, di meno no. Il verbale tiene a precisare che nessuno fu contrario, e trattandosi di una riunione di professori si capisce la precisazione.
 
-Si comincia a San Remigio, il primo di ottobre. L'anima dura fino all'Ascensione, gli animali fino a San Giovanni. Il senso e le cose sentite, sei settimane. Il sonno e la veglia, cinque. La memoria, due. La morte e la vita, una.
+Si comincia a San Remigio, il primo di ottobre. L'anima dura fino all'Ascensione, gli animali fino a San Giovanni. Il senso e le cose sentite, sei settimane. Il sonno e la veglia, cinque. La memoria, due. La morte e la vita, una.[^7]
 
-Era quasi tutto lui. C'erano anche i libri sulla natura, quelli della scomunica, e adesso insegnarli era un obbligo. L'uomo della palla di bronzo era diventato un calendario, e su quel calendario un ragazzo di quindici anni, a Parigi, misurava l'inverno. Non serviva più nemmeno il nome: si diceva «il Filosofo», e bastava. E siccome il Filosofo restava difficile, accanto gli misero chi lo spiegava meglio di tutti, un giudice musulmano di Cordova, Averroè. Quello era «il Commentatore».
+Era quasi tutto lui. C'erano anche i libri sulla natura, quelli della scomunica, e adesso erano corsi obbligatori. L'uomo della palla di bronzo era diventato un calendario, e su quel calendario un ragazzo di quindici anni, a Parigi, misurava l'inverno. Non serviva più nemmeno il nome: si diceva «il Filosofo», e bastava. E siccome il Filosofo restava difficile, accanto gli misero chi lo spiegava meglio di tutti, un giudice musulmano di Cordova, Averroè. Quello era «il Commentatore».
 
-Sette settimane andavano alle *Cause*, quanto al sonno e alla memoria messi insieme. Il libro delle *Cause* non era suo. Veniva da un filosofo pagano di otto secoli più giovane, Proclo, era passato per l'arabo, e viaggiava da tempo sotto il nome più grosso che avesse trovato.
+Sette settimane andavano alle *Cause*, quanto al sonno e alla memoria messi insieme. Il libro delle *Cause* non era suo. Veniva da un filosofo pagano di otto secoli più giovane, Proclo, rimaneggiato da qualcuno che scriveva in arabo, e viaggiava da tempo sotto il nome più grosso che avesse trovato.
 
 Verso la fine di giugno, con il caldo, arrivavano in fondo agli animali. Fra quelle pagine c'erano anche il polpo, e i pescatori, e la spiegazione del perché avessero torto. Il maestro leggeva, gli studenti ascoltavano. Il mare, da Parigi, è a parecchi giorni di cammino.
 
 ## Il senso e le cose sentite, sei settimane
 Di spiegarlo non si smise più. Fra il 1500 e il 1650 si scrissero in latino più commenti ad Aristotele che in tutto il millennio precedente. C'erano i commenti ai commenti, e cattedre, e carriere, e uomini rispettabili che avevano dedicato gli occhi a una pagina di *Fisica* e ci tenevano, comprensibilmente, che fosse vera.
 
-Uno di loro si chiama Simplicio e vive in un libro. Galileo Galilei lo pubblicò nel 1638, e dentro ci sono tre amici che conversano. Si parla di cose che cadono. Aristotele ha scritto che un corpo più è pesante e più cade in fretta, in proporzione: dieci volte il peso, dieci volte la velocità. Salviati, che è il più vicino all'autore, dubita che Aristotele abbia mai provato, con due pietre, a vedere se fosse vero.
+Uno di loro si chiama Simplicio e vive in un libro. Galileo Galilei lo pubblicò nel 1638, e dentro ci sono tre amici che conversano.[^8] Si parla di cose che cadono. Aristotele ha scritto che un corpo più è pesante e più cade in fretta, in proporzione: dieci volte il peso, dieci volte la velocità. Salviati, che è il più vicino all'autore, dubita che Aristotele abbia mai provato, con due pietre, a vedere se fosse vero.
 
 Simplicio si sente chiamato in causa, e difende il maestro. Certo che ha provato. Basta leggere: scrive «Veggiamo il più grave». E «quel vedersi», osserva Simplicio, «accenna l'averne fatta l'esperienza».
 
@@ -117,14 +121,14 @@ Simplicio si sente chiamato in causa, e difende il maestro. Certo che ha provato
 
 Il terzo, Sagredo, ha ascoltato con pazienza. «Ma io, signor Simplicio, che n'ho fatto la prova», comincia, e il tono è quello di chi torna dal mare. Una palla di cannone di cento libbre, di duecento, anche di più, e una palla di moschetto che ne pesa mezza. Si lasciano cadere insieme da duecento braccia. Quella grossa non arriva a terra prima dell'altra nemmeno di un palmo.
 
-Galileo, però, scrive per vincere, e anche quella palla di cannone cade dentro un libro. In aria ha ragione lui: fra due palle così la differenza quasi non si vede. Un fisico di oggi, poi, si è preso la briga di rifare i conti della vecchia regola, e ha trovato che in acqua non è tutta da buttare: passato il primo tratto, di due sassi simili il più pesante va giù davvero più in fretta. Non dieci volte, però: la proporzione resta sbagliata.[^5] Forse Aristotele aveva visto qualcosa, dopotutto. Era uno che stava molto vicino alle barche, e dalle barche le cose non cadono, affondano.
+Galileo, però, scrive per vincere, e anche quella palla di cannone cade dentro un libro. In aria ha ragione lui, ma non al palmo: fra due palle così la differenza è di qualche metro, un batter d'occhio. Un fisico di oggi, poi, si è preso la briga di rifare i conti della vecchia regola, e ha trovato che in acqua non è tutta da buttare: passato il primo tratto, di due sassi simili il più pesante va giù davvero più in fretta. Non dieci volte, però: la proporzione resta sbagliata.[^9] Forse Aristotele aveva visto qualcosa, dopotutto. Era uno che stava molto vicino alle barche, e dalle barche le cose non cadono, affondano.
 
 A Simplicio questo avrebbe fatto piacere. Ma per saperlo sarebbe dovuto uscire di casa.
 
 ## Fuori programma
 Nel 1829 Georges Cuvier, il grande naturalista di Parigi, ricevette da Nizza dei vermi. Li mandava un suo collaboratore, che li aveva trovati addosso a dei polpi. Sembravano parassiti mai visti, coperti di ventose. Cuvier li studiò e assegnò loro un genere nuovo, *Hectocotylus*, che vuol dire più o meno cento coppette. Un verme con le ventose, trovato su un polpo, qualche sospetto poteva darlo. Ma Cuvier era Cuvier, e il verme entrò nella scienza.
 
-Ci vollero più di vent'anni perché altri zoologi guardassero meglio. Il verme era un braccio. In certi polpi il maschio lo carica del seme e lo lascia nella femmina, dove continua a muoversi per conto suo; in quelli comuni rimane attaccato al padrone, fa il suo lavoro e torna indietro.[^6] Il lavoro, in tutti e due i casi, è lo stesso. Serve a fare i figli.
+Ci vollero più di vent'anni perché altri zoologi guardassero meglio. Il verme era un braccio. In certi polpi il maschio lo carica del seme e lo lascia nella femmina, dove continua a muoversi per conto suo; in quelli comuni rimane attaccato al padrone, fa il suo lavoro e torna indietro.[^10] Il lavoro, in tutti e due i casi, è lo stesso. Serve a fare i figli.
 
 Avevano ragione i pescatori.
 
@@ -134,12 +138,20 @@ Me lo immagino ancora là, seduto su una barca tirata in secco, con il polpo che
 
 [^1]: Il braccio del polpo è nella *Storia degli animali*, il torto dato ai pescatori nella *Generazione degli animali*. Quale dei due passi sia stato scritto prima, non è provato.
 
-[^2]: Lo riporta Diogene Laerzio, che scriveva più di cinque secoli dopo; per la maggior parte degli studiosi è autentico nella sostanza. Vengono da lui anche il puledro, la palla di bronzo e l'inno: degli aneddoti si può sorridere e dubitare.
+[^2]: L'uovo è nella *Storia degli animali* (VI 3), le api sono nella *Generazione degli animali* (III 10). Il delfino torna in più punti della *Storia*, soprattutto in VI 12 e VIII 2, e nelle *Parti degli animali* (IV 13).
 
-[^3]: La cantina la racconta Strabone, tre secoli dopo la morte di Aristotele; Andronico lo aggiunge Plutarco. Che tutto il suo pensiero sia passato di lì è improbabile, e quanto si debba ad Andronico è discusso.
+[^3]: È il primo libro della *Politica*. I corpi e la conclusione sono nel capitolo 5, chi è schiavo soltanto per legge nel 6, la facoltà di deliberare, dello schiavo e della donna, nel 13.
 
-[^4]: L'episodio lo racconta Avicenna stesso, nell'autobiografia. Della propria bravura parla senza falsa modestia, il che rende più credibili le quaranta volte.
+[^4]: Lo riporta Diogene Laerzio, che scriveva più di cinque secoli dopo; per la maggior parte degli studiosi è autentico nella sostanza. Vengono da lui anche il puledro, la palla di bronzo e l'inno: degli aneddoti si può sorridere e dubitare.
 
-[^5]: È Carlo Rovelli, in un articolo del 2015. Vale per i corpi che affondano in un fluido quando hanno smesso di accelerare. Per la fisica, il quanto dipende da forma, grandezza e materia: di due sassi tondi della stessa pietra, uno di peso dieci volte l'altro, il più pesante scende a circa una volta e mezza la velocità del più leggero.
+[^5]: La cantina la racconta Strabone, tre secoli dopo la morte di Aristotele; Andronico lo aggiunge Plutarco. Che tutto il suo pensiero sia passato di lì è improbabile, e quanto si debba ad Andronico è discusso.
 
-[^6]: I «vermi» di Nizza venivano da una sola specie, diversa dal polpo comune, e Cuvier lo aveva notato.
+[^6]: L'episodio lo racconta Avicenna stesso, nell'autobiografia. Della propria bravura parla senza falsa modestia, il che rende più credibili le quaranta volte.
+
+[^7]: Lo statuto del 1255 e la circolare di Tolosa si leggono, in latino, nel primo volume del *Chartularium Universitatis Parisiensis* (1889). I libri in elenco erano di più.
+
+[^8]: Sono i *Discorsi e dimostrazioni matematiche intorno a due nuove scienze*, stampati a Leida. Delle due pietre si parla nella prima giornata.
+
+[^9]: È Carlo Rovelli, in un articolo del 2015. Vale per i corpi che affondano in un fluido quando hanno smesso di accelerare. Per la fisica, il quanto dipende da forma, grandezza e materia: di due sassi tondi della stessa pietra, uno di peso dieci volte l'altro, il più pesante scende a circa una volta e mezza la velocità del più leggero.
+
+[^10]: I «vermi» di Nizza venivano da una sola specie, diversa dal polpo comune, e Cuvier lo aveva notato. Qualche anno prima un naturalista napoletano, Stefano Delle Chiaje, ne aveva trovato uno simile su un argonauta, parente del polpo, e l'aveva messo anche lui fra i vermi. Sul momento gli era parso un pezzo di braccio; poi lo guardò al microscopio e cambiò idea.
