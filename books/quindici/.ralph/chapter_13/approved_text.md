@@ -6,7 +6,7 @@ Il bullone cedette mentre lo stringevano.
 
 A Karlsruhe, il 2 luglio 1909, in un laboratorio del politecnico, c'erano tre uomini venuti apposta dalla BASF, la grande fabbrica di coloranti sul Reno, e un apparecchio che avrebbe dovuto convincerli. A mostrarglielo erano in due. Fritz Haber, il professore, aveva quarant'anni e un contratto con la ditta. Robert Le Rossignol, britannico, aveva costruito a mano le valvole. Prima che si potesse accendere qualunque cosa, bisognò ripararlo.
 
-Passarono ore. Uno dei tre, Carl Bosch, a un certo punto ripartì. Rimasero il capo meccanico e un chimico, Alwin Mittasch.
+Passarono ore, e in un laboratorio non c'è molto da fare, per un ospite, se non guardare gli altri che lavorano. Uno dei tre, Carl Bosch, a un certo punto ripartì. Rimasero il capo meccanico e un chimico, Alwin Mittasch.
 
 Poi l'apparecchio si mise in moto, e non successe niente.
 
@@ -14,7 +14,7 @@ L'aria è fatta per quattro quinti di azoto. Le piante ne hanno bisogno per cres
 
 Cominciarono a cadere delle gocce.
 
-Haber ne prese un campione e mostrò ai due della BASF che cos'era. Andò avanti per cinque ore. Ne veniva un cucchiaino ogni due o tre minuti, e veniva dall'aria.
+Haber ne prese un campione e mostrò ai due della BASF che cos'era. Forse bastava il naso: l'ammoniaca sa di stalla chiusa, e chi l'ha sentita una volta non la confonde. Andò avanti per cinque ore. Ne veniva un cucchiaino ogni due o tre minuti, e veniva dall'aria.
 
 Non era ancora un sacco di concime. Ma la cosa che si cercava da anni adesso gocciolava in un recipiente, e chiunque poteva chiedersi a chi sarebbe andata.
 
@@ -128,7 +128,7 @@ Haber era morto molto prima, il 29 gennaio 1934, a Basilea, in viaggio. Dopo Cla
 
 ## Nel campo
 
-Il cucchiaino di Karlsruhe, intanto, è diventato un fiume. Di ammoniaca oggi se ne producono ogni anno più di centocinquanta milioni di tonnellate, e la maggior parte finisce nei campi. Senza quei concimi, si stima, circa metà dell'umanità non avrebbe da mangiare.[^2] È opera di Bosch, di Mittasch e di un secolo di operai, di agronomi e di fabbriche.
+Il cucchiaino di Karlsruhe, intanto, è diventato un fiume. Di ammoniaca oggi se ne producono ogni anno più di centocinquanta milioni di tonnellate, e la maggior parte finisce nei campi. Senza quei concimi, si stima, circa metà dell'umanità non avrebbe da mangiare.[^2] È opera di Bosch, di Mittasch e di un secolo di operai, di agronomi e di fabbriche. Costa molta energia, e una parte dell'azoto non si ferma nelle piante: scappa nell'aria e nell'acqua, e fa danni anche lì.
 
 I campi intorno a Ypres si coltivano come tutti gli altri, con una differenza. La terra continua a restituire proiettili della prima guerra mondiale. Di ordigni inesplosi, in Belgio, se ne raccolgono in media più di centocinquanta tonnellate all'anno, e da fuori non si capisce quali siano pieni di esplosivo e quali di gas. Molti contadini ci hanno fatto l'abitudine: li prendono, li posano sul bordo e tornano a lavorare.
 

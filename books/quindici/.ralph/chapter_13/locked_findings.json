@@ -1,7 +1,21 @@
 {
-  "approved_sha": "23340240a8dc1e9e660e5e62f6d6e381195b940e9da78566cfea0493c6a91182",
-  "approved_words": 2723,
-  "findings": [],
+  "approved_sha": "225c2c64a768c1c265c732b65ca8bf9f9d47137f176b9806be32fc9b860556f7",
+  "approved_words": 2781,
+  "findings": [
+    {
+      "id": "B-01",
+      "class": "manuscript_error",
+      "claim_ids": [
+        "C10"
+      ],
+      "quote": "Doveva fare caldo, e in un laboratorio di luglio non c'è molto da fare, per un ospite, se non guardare gli altri che lavorano.",
+      "problem": "The restored sentence, absent from the approved text, infers heat from the month, but the reconstruction contradicts the record: the Deutscher Wetterdienst daily series for Karlsruhe gives a maximum of 14.0 °C, a mean of 12.1 °C and an overcast sky on 2 July 1909, against an average July maximum of 23.9 °C in 1881-1910.",
+      "fix": "Faceva freddo, per essere luglio, e in un laboratorio non c'è molto da fare, per un ospite, se non guardare gli altri che lavorano.",
+      "accepted_text": [
+        "Passarono ore, e in un laboratorio non c'è molto da fare, per un ospite, se non guardare gli altri che lavorano. Uno dei tre, Carl Bosch, a un certo punto ripartì. Rimasero il capo meccanico e un chimico, Alwin Mittasch."
+      ]
+    }
+  ],
   "invalidated_claims": [
     "C02",
     "C09",

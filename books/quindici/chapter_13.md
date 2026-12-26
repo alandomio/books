@@ -44,7 +44,7 @@ Adesso doveva prendere un apparecchio che stava su un banco e farne una fabbrica
 
 Restava l'osmio. Al mondo ce n'era qualche decina di chili, e la BASF pensò perfino di comprarlo tutto; ma non si dà da mangiare a un continente con un metallo che sta in una cassa. A cercare un sostituto si mise Mittasch, quello che era rimasto a guardare le gocce. Provò una sostanza, poi un'altra, poi le miscele. Ne fece oltre ventimila, di prove. Alla fine funzionò un ferro poroso, con qualche aggiunta. Il ferro che aveva ingannato Ostwald, trattato con pazienza, era quello buono.
 
-Nel settembre del 1913, a Oppau, vicino a Ludwigshafen, la fabbrica cominciò a produrre. Di Haber non aveva più bisogno. Lui del resto era a Berlino da due anni, nel quartiere di Dahlem, direttore di un istituto nuovo di zecca con la villa accanto.
+Nel settembre del 1913, a Oppau, vicino a Ludwigshafen, la fabbrica cominciò a produrre. Di Haber non aveva più bisogno. Lui del resto era a Berlino da due anni, nel quartiere di Dahlem, direttore di un istituto nuovo di zecca con la villa accanto. Ma il procedimento si chiama ancora processo Haber-Bosch, con i nomi di tutti e due. A Bosch, molti anni dopo, diedero un Nobel, per le alte pressioni.
 
 Da Oppau uscivano concimi. Per meno di un anno il pane fu soltanto pane.
 
@@ -90,7 +90,7 @@ Nella notte Clara prese la pistola di servizio del marito, andò in giardino e s
 
 La sera dopo Haber partì per il fronte orientale. Quattro giorni più tardi la fisica Lise Meitner riferì in una lettera quello che si diceva: che avesse chiesto di rinviare, e che non glielo avessero permesso. Se fosse vero, aggiungeva, lei non lo sapeva.
 
-Si racconta che Clara sia morta per protesta contro il gas. Lo si racconta da quando erano passati più di quarant'anni. Una lettera d'addio non è rimasta. Nel 1934, facendo a Hermann le condoglianze per il padre, il suo vecchio preside si ricordava invece di quando la signora era venuta da lui, subito dopo un telegramma dal fronte, ad annunciargli il successo di Ypres. Le ragioni possono essere state tante, tutte insieme, e il gas può essere fra queste.
+Si racconta che Clara sia morta per protesta contro il gas. Lo si racconta da quando erano passati più di quarant'anni. Una lettera d'addio non è rimasta. Nel 1934, facendo a Hermann le condoglianze per il padre, il suo vecchio preside si ricordava invece di quando la signora era venuta da lui, subito dopo un telegramma dal fronte, ad annunciargli il successo di Ypres. Le ragioni possono essere state tante, tutte insieme, e il gas può essere fra queste.[^2]
 
 ## Un'arma umana
 
@@ -98,15 +98,15 @@ La guerra durò altri tre anni e mezzo. L'istituto di Dahlem passò all'esercito
 
 Nel novembre del 1919, a guerra persa, da Stoccolma annunciarono che il premio Nobel per la chimica andava a Fritz Haber. Per l'ammoniaca, naturalmente. Molti scienziati francesi e inglesi protestarono. Lui, in quei mesi, temeva di finire accusato di crimini di guerra. Con la stessa posta potevano arrivargli un premio e un mandato di cattura.
 
-Davanti a una commissione del Reichstag, il parlamento, si difese. I francesi avevano cominciato per primi. A decidere era Falkenhayn. E il gas, a conti fatti, era un'arma più umana delle granate. In uno scritto di quegli anni chiamò a testimone Archimede: ecco un grande scienziato che in pace aveva lavorato per tutti e in guerra per la sua città. Archimede, racconta Plutarco, fu ucciso da un soldato, a città ormai presa. Come precedente si poteva trovare di meglio.
+Davanti a una commissione del Reichstag, il parlamento, si difese. I francesi avevano cominciato per primi. A decidere era Falkenhayn. E il gas, a conti fatti, era un'arma più umana delle granate. Si appoggiò anche alle convenzioni dell'Aia, del 1899 e del 1907, che mettevano dei limiti alle armi: le leggeva alla lettera. In uno scritto di quegli anni chiamò a testimone Archimede: ecco un grande scienziato che in pace aveva lavorato per tutti e in guerra per la sua città. Archimede, racconta Plutarco, fu ucciso da un soldato, a città ormai presa. Come precedente si poteva trovare di meglio.
 
-Su un punto, però, Haber aveva ragione: non era stato il solo. L'ammoniaca la cercavano in tanti: senza di lui sarebbe probabilmente arrivata lo stesso, magari anni dopo e con un altro nome sul brevetto. E Falkenhayn voleva già un gas che uccidesse, e può darsi che qualcuno, prima o poi, glielo avrebbe procurato. Ma la nube di Ypres la propose lui, a un comandante che non ci credeva.
+Su un punto, però, Haber aveva ragione: non era stato il solo. L'ammoniaca la cercavano in tanti, e in Norvegia l'azoto dell'aria lo si prendeva già, con molta più energia: senza di lui sarebbe probabilmente arrivata lo stesso, magari anni dopo e con un altro nome sul brevetto. E Falkenhayn voleva già un gas che uccidesse, e può darsi che qualcuno, prima o poi, glielo procurasse. Ma la nube di Ypres la propose lui, a un comandante che non ci credeva.
 
 Albert Einstein era suo amico, e durante la guerra aveva avuto un ufficio nel suo istituto. La guerra, disse, non si può umanizzare: «si può solo abolire».
 
 Intanto la Germania doveva pagare le riparazioni, e il conto era in oro. Haber dall'aria aveva tirato fuori il pane; provò a tirare fuori l'oro dal mare. Ci lavorò sei anni. L'oro c'era davvero, ma troppo diluito per pescarlo. Era patriottismo da alchimista, e quando dovette rinunciare ci rimase molto male.
 
-Il gas, invece, un impiego di pace lo aveva trovato. Già negli ultimi tempi della guerra le squadre di Haber andavano a gassare mulini e granai, contro i parassiti che mangiavano la farina. Non era cloro, era acido cianidrico, e funzionava. Era anche un buon modo di continuare, sotto un'altra etichetta, certe ricerche militari che i vincitori avevano vietato. La porta fra le due stanze si apriva anche dall'altro lato. Nel suo istituto fu messo a punto un prodotto che si chiamava Zyklon A. Haber fece anche nascere una società per la disinfestazione, e nel 1920 ne lasciò la gestione. Lo Zyklon B, diverso e più maneggevole, venne qualche anno dopo, in quella società che lui non gestiva più, e lo ideò un altro chimico, Walter Heerdt. Nei mulini proteggeva la farina.
+Il gas, invece, un impiego di pace lo aveva trovato. Già negli ultimi tempi della guerra le squadre di Haber andavano a gassare mulini e granai, contro i parassiti che mangiavano la farina. Non era cloro, era acido cianidrico, e funzionava. Sotto quell'etichetta Haber continuò anche, di nascosto e con fondi segreti dell'esercito, certe ricerche militari che i vincitori avevano vietato. La porta fra le due stanze si apriva anche dall'altro lato. Nel suo istituto fu messo a punto un prodotto che si chiamava Zyklon A. Haber fece anche nascere una società per la disinfestazione, e nel 1920 ne lasciò la gestione. Lo Zyklon B, diverso e più maneggevole, venne qualche anno dopo, in quella società che lui non gestiva più, e lo ideò un altro chimico, Walter Heerdt. Nei mulini proteggeva la farina.
 
 Nel settembre del 1941, ad Auschwitz, le SS lo provarono su circa seicento prigionieri di guerra sovietici e duecentocinquanta detenuti polacchi malati. Li uccisero. Poi lo adottarono per lo sterminio degli ebrei. Haber era morto da più di sette anni.
 
@@ -128,14 +128,18 @@ Haber era morto molto prima, il 29 gennaio 1934, a Basilea, in viaggio. Dopo Cla
 
 ## Nel campo
 
-Il cucchiaino di Karlsruhe, intanto, è diventato un fiume. Di ammoniaca oggi se ne producono ogni anno più di centocinquanta milioni di tonnellate, e la maggior parte finisce nei campi. Senza quei concimi, si stima, circa metà dell'umanità non avrebbe da mangiare.[^2] È opera di Bosch, di Mittasch e di un secolo di operai, di agronomi e di fabbriche. Costa molta energia, e una parte dell'azoto non si ferma nelle piante: scappa nell'aria e nell'acqua, e fa danni anche lì.
+Il cucchiaino di Karlsruhe, intanto, è diventato un fiume. Di ammoniaca oggi se ne producono ogni anno più di centottanta milioni di tonnellate, e la maggior parte finisce nei campi. Senza quei concimi, si stima, circa metà dell'umanità non avrebbe da mangiare.[^3] È opera di Bosch, di Mittasch e di un secolo di operai, di agronomi e di fabbriche. Costa molta energia, e una parte dell'azoto non si ferma nelle piante: scappa nell'aria e nell'acqua, e fa danni anche lì.
 
 I campi intorno a Ypres si coltivano come tutti gli altri, con una differenza. La terra continua a restituire proiettili della prima guerra mondiale. Di ordigni inesplosi, in Belgio, se ne raccolgono in media più di centocinquanta tonnellate all'anno, e da fuori non si capisce quali siano pieni di esplosivo e quali di gas. Molti contadini ci hanno fatto l'abitudine: li prendono, li posano sul bordo e tornano a lavorare.
 
-Nel luglio del 2025, vicino a Diksmuide, a nord di Ypres, un agricoltore stava arando e ne trovò uno. Lo raccolse e lo tenne un momento contro la pancia. Tre giorni dopo aveva la pelle bruciata, con le vesciche. Dentro c'era iprite, ancora buona dopo più di un secolo.
+Nel luglio del 2025, vicino a Diksmuide, a nord di Ypres, un agricoltore stava arando e ne trovò uno. Lo raccolse e lo tenne un momento contro la pancia. Tre giorni dopo aveva la pelle bruciata, con le vesciche. Dentro c'era iprite, ancora buona dopo più di un secolo.[^4]
 
 Una cosa così, raccontò, non gli era mai capitata. I proiettili sì. «Ne trovo ogni anno.»
 
 [^1]: Mordacq, che era colonnello e comandava una brigata, pubblicò il suo racconto nel 1933.
 
-[^2]: Il conto più citato dice il 48 per cento, per il 2008. È il risultato di un modello: nessuno può misurare davvero quanta gente ci sarebbe con un'altra agricoltura.
+[^2]: Lo studio di Bretislav Friedrich e Dieter Hoffmann, del 2016, separa i documenti dai racconti venuti dopo.
+
+[^3]: Il conto più citato dice il 48 per cento, per il 2008. È il risultato di un modello: nessuno può misurare davvero quanta gente ci sarebbe con un'altra agricoltura.
+
+[^4]: La notizia è della VRT, la televisione pubblica fiamminga, 16 luglio 2025.

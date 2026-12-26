@@ -371,8 +371,16 @@
       "status": "ok",
       "summary": "RATCHET ITERATION 1 CONVERGED: open blocking findings 1 -> 0 (accepted U1, rejected none)",
       "verdict": "CONVERGED"
+    },
+    {
+      "at": "2026-12-26T14:26:20+0100",
+      "phase": "insert",
+      "status": "ok",
+      "summary": "INSERTION DONE (12 exact edits; 2781 -> 2843 words in the text)",
+      "verdict": "DONE"
     }
   ],
+  "inserted_spec": "2a9895fc9e6fa0ae2914ee5aa68b05763ee9f8ce29960f9b82c65a86d7063a62",
   "ledger_additions": {
     "at": "2026-12-24T13:25:40+0100",
     "base": "31689b327767b4436fa2c36b19be0f21afb391a4aeb0e7fcf22007190bddcc4c",
@@ -398,6 +406,11 @@
       "at": "2026-12-25T21:56:23+0100",
       "by": "ratchet",
       "sha": "225c2c64a768c1c265c732b65ca8bf9f9d47137f176b9806be32fc9b860556f7"
+    },
+    {
+      "at": "2026-12-26T14:26:20+0100",
+      "by": "inserted",
+      "sha": "b0da0e79af7dc301b4dd8d5300b10207f7ac8758a832154f7a8259b0b1ed2692"
     }
   ],
   "phases": {
@@ -494,12 +507,12 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-25T21:51:07+0100",
+      "at": "2026-12-26T14:26:20+0100",
       "details": {
-        "mode": "restore",
-        "summary": "RESTORED (3 passages; 2723 -> 2786 words in the text)",
-        "words_after": 2786,
-        "words_before": 2723
+        "mode": "insert",
+        "summary": "INSERTION DONE (12 exact edits; 2781 -> 2843 words in the text)",
+        "words_after": 2843,
+        "words_before": 2781
       },
       "inputs": {
         "dossier": "0f73a90831b0855bf592364841511a7195b7256c8635956405f6c3d7ce7f9f54",
@@ -508,7 +521,7 @@
         "validata": "e79e441226b94039313f2856ca16ae9361829b811b54231b5182f6de684a75ac"
       },
       "outputs": {
-        "chapter": "5cc165fdef8c1941b0d637527b94ddbee461b31df7d4236b367ce05ebc8e0fba"
+        "chapter": "b0da0e79af7dc301b4dd8d5300b10207f7ac8758a832154f7a8259b0b1ed2692"
       },
       "status": "ok",
       "verdict": "DONE"
@@ -808,7 +821,8 @@
       "ab9c74ad0f39fa5a86e5133acb8bc80fd8218f48001433d6aa3a32ae91703b70",
       "5ff44edcb80026144a7bfe8eee68761b6e3141a91eea76ce99b009e8ea46f21c",
       "cfe41188149a935da17e511560930c96b2c56bc865cfbae2e39b6e0cd89cdb0d",
-      "23340240a8dc1e9e660e5e62f6d6e381195b940e9da78566cfea0493c6a91182"
+      "23340240a8dc1e9e660e5e62f6d6e381195b940e9da78566cfea0493c6a91182",
+      "b0da0e79af7dc301b4dd8d5300b10207f7ac8758a832154f7a8259b0b1ed2692"
     ],
     "dossier": [
       "0aa76f3b77200f2aaec7a6d60bc045df2ce7d97bbe084d8be7bf83fc88d8f467",
