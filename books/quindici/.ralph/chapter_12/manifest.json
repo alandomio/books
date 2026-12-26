@@ -168,8 +168,16 @@
       "status": "ok",
       "summary": "READER RE-SCORE overall 8,5/10 (was 8); 2 alta, 10 media, 1 bassa; read by GPT 6.2 Sol",
       "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T14:26:19+0100",
+      "phase": "insert",
+      "status": "ok",
+      "summary": "INSERTION DONE (14 exact edits; 4618 -> 4629 words in the text)",
+      "verdict": "DONE"
     }
   ],
+  "inserted_spec": "50a7f5837c830d613fe4a814edcd069c5ad4313b7ef0bcd914691ab32b2af43a",
   "ledger_additions": {
     "at": "2026-12-25T20:15:37+0100",
     "base": "6f17f0d51e6ff6213c33093fe470191fd18fbcf24dffc6e23159c695fec98503",
@@ -195,6 +203,11 @@
       "at": "2026-12-25T21:22:59+0100",
       "by": "cut",
       "sha": "962d11bfdc593e0a388ba6ad0aa0272e654431cdb801c805559639e9b83e7f86"
+    },
+    {
+      "at": "2026-12-26T14:26:19+0100",
+      "by": "inserted",
+      "sha": "a44ccfa54dd1aada6b3e23c54ade685c0b332de9ed3f3a325825cc8fa8c48d39"
     }
   ],
   "phases": {
@@ -315,25 +328,12 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-25T21:22:59+0100",
+      "at": "2026-12-26T14:26:19+0100",
       "details": {
-        "cuts": [
-          {
-            "loss": "l'annuncio della difficoltà, che la domanda successiva pone comunque",
-            "quote": "Pasteur in giugno spiegò in un discorso qual era la difficoltà",
-            "reason": "attribuiva a Pasteur un ragionamento sull'uomo che è del narratore; sostituita dalla cifra che Pasteur diede davvero"
-          },
-          {
-            "loss": "il ritorno del dito",
-            "quote": "le si punse un dito un'altra volta",
-            "reason": "inesattezza: le coroncine si videro in colture di giorni diversi, e non solo dal dito; sostituita da «la si punse ancora»"
-          }
-        ],
-        "mode": "cut",
-        "notes": 2,
-        "summary": "LAST SUBTRACTION DONE (4560 -> 4618 words in the text, 2 notes)",
-        "words_after": 4618,
-        "words_before": 4560
+        "mode": "insert",
+        "summary": "INSERTION DONE (14 exact edits; 4618 -> 4629 words in the text)",
+        "words_after": 4629,
+        "words_before": 4618
       },
       "inputs": {
         "dossier": "74d735c6e8ef67f332d3ae0b4cca8753037996d892d46ba5fc7dc7e9b739bde4",
@@ -342,7 +342,7 @@
         "validata": "c187f8e186375621a2eb282a378465cee6df14751b85903582f53182870a30b7"
       },
       "outputs": {
-        "chapter": "962d11bfdc593e0a388ba6ad0aa0272e654431cdb801c805559639e9b83e7f86"
+        "chapter": "a44ccfa54dd1aada6b3e23c54ade685c0b332de9ed3f3a325825cc8fa8c48d39"
       },
       "status": "ok",
       "verdict": "DONE"
@@ -618,7 +618,8 @@
     "chapter": [
       "527fc73f3cc27bd2a52d1e499f2a1ac75e882a76ddf8a7c40478eab1e2182c3c",
       "380b6d3acf0b663f682650700587bb108fcf0101fc4914fd8de129395d87db91",
-      "962d11bfdc593e0a388ba6ad0aa0272e654431cdb801c805559639e9b83e7f86"
+      "962d11bfdc593e0a388ba6ad0aa0272e654431cdb801c805559639e9b83e7f86",
+      "a44ccfa54dd1aada6b3e23c54ade685c0b332de9ed3f3a325825cc8fa8c48d39"
     ],
     "dossier": [
       "74d735c6e8ef67f332d3ae0b4cca8753037996d892d46ba5fc7dc7e9b739bde4"

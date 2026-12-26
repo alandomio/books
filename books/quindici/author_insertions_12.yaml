@@ -1,0 +1,44 @@
+# Capitolo 12: i punti accettati della revisione critica (REG-126), messi senza un nuovo giro di controlli (REG-129).
+edits:
+- decision: REG-126
+  find: "[^2]: Morì nel giugno del 194"
+  replace: "[^3]: Morì nel giugno del 194"
+- decision: REG-126
+  find: "zo. Dopo la guerra gli diedero la portineria.[^2]"
+  replace: "zo. Dopo la guerra gli diedero la portineria.[^3]"
+- decision: REG-126
+  find: "[^1]: I due casi si conoscono"
+  replace: "[^2]: I due casi si conoscono"
+- decision: REG-126
+  find: " anni ed era già malata. Morì il giorno dopo.[^1]"
+  replace: " anni ed era già malata. Morì il giorno dopo.[^2]"
+- decision: REG-126
+  find: "La teoria dei germi, vent'anni di lavoro e una firma"
+  replace: "La reputazione di Pasteur, vent'anni di lavoro e una firma"
+- decision: REG-126
+  find: "Una malattia la si poteva addomesticare apposta,"
+  replace: "È l'immunità. E una malattia la si poteva addomesticare apposta,"
+- decision: REG-126
+  find: "Del disinfettante non fece parola."
+  replace: "Del disinfettante non fece parola.[^1]"
+- decision: REG-126
+  find: "Restavano gli uomini, e in giugno, in un discorso,"
+  replace: "Restavano gli uomini, e già in maggio, in un discorso,"
+- decision: REG-126
+  find: "In settembre, tre mesi dopo quel discorso,"
+  replace: "In settembre, quattro mesi dopo quel discorso,"
+- decision: REG-126
+  find: "fu trattato un uomo di sessantun anni che si credeva ammalato di rabbia. Migliorò e fu dimesso."
+  replace: "fu trattato un uomo di sessantun anni che si credeva ammalato di rabbia. Che lo fosse davvero è dubbio. Migliorò e fu dimesso."
+- decision: REG-126
+  find: "studiati nel Novecento. Che l'uomo avesse davvero la rabbia è dubbio."
+  replace: "studiati nel Novecento."
+- decision: REG-126
+  find: "Di che umore fosse Pasteur quell'autunno lo scoprì"
+  replace: "Di che umore fosse Pasteur nell'autunno del 1880 lo scoprì"
+- decision: REG-126
+  find: "In quello stesso autunno morì un ragazzo di dodici anni,"
+  replace: "Nell'autunno del 1886 morì un ragazzo di dodici anni,"
+- decision: REG-126
+  find: "[^2]: I due casi si conoscono dai quaderni di laboratorio di Pasteur, studiati nel Novecento."
+  replace: "[^1]: Lo dicono i quaderni di laboratorio studiati da Gerald Geison, che parla di inganno. Max Perutz ha difeso Pasteur, ma sul disinfettante non lo smentisce.\n\n[^2]: I due casi si conoscono dai quaderni di laboratorio di Pasteur, studiati nel Novecento."
