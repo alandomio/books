@@ -23,7 +23,7 @@ Qualcuno avrà riso. Lui prese il braccio fra le dita, lo girò dalla parte dell
 L'incontro lo metto in scena io. La notizia invece è sua: i pescatori, scrisse, dicono così. In un altro libro ci ragiona sopra, e spiega che hanno torto. Il seme passa per un condotto, e quel braccio sta fuori dal condotto, anzi fuori dal corpo. Nell'accoppiamento il maschio lo usa, certo: per tenersi stretto alla femmina. A generare non serve.[^1]
 
 [P08]
-Lo straniero si chiamava Aristotele e aveva dalla sua un ragionamento senza una crepa. Gli altri avevano dalla loro qualche migliaio di polpi.
+Lo straniero si chiamava Aristotele e aveva dalla sua un ragionamento senza una crepa. Gli altri avevano dalla loro qualche migliaio di polpi. Nei suoi libri non hanno un nome, sono i pescatori e basta, e non risulta che qualcuno sia tornato sulla spiaggia ad avvertirli che si sbagliavano. Avranno continuato a pensarla a modo loro, disfacendo le reti.
 
 [P09]
 ## Il sonno e la veglia, cinque settimane
@@ -186,7 +186,7 @@ A Simplicio questo avrebbe fatto piacere. Ma per saperlo sarebbe dovuto uscire d
 Nel 1829 Georges Cuvier, il grande naturalista di Parigi, ricevette da Nizza dei vermi. Li mandava un suo collaboratore, che li aveva trovati addosso a dei polpi. Sembravano parassiti mai visti, coperti di ventose. Cuvier li studiò e assegnò loro un genere nuovo, *Hectocotylus*, che vuol dire più o meno cento coppette. Un verme con le ventose, trovato su un polpo, qualche sospetto poteva darlo. Ma Cuvier era Cuvier, e il verme entrò nella scienza.
 
 [P60]
-Ci vollero più di vent'anni perché altri zoologi guardassero meglio. Il verme era un braccio. In certi polpi il maschio lo carica del seme e lo lascia nella femmina, dove continua a muoversi per conto suo; in quelli comuni rimane attaccato al padrone, fa il suo lavoro e torna indietro. Il lavoro, in tutti e due i casi, è lo stesso. Serve a fare i figli.
+Ci vollero più di vent'anni perché altri zoologi guardassero meglio. Il verme era un braccio. In certi polpi il maschio lo carica del seme e lo lascia nella femmina, dove continua a muoversi per conto suo; in quelli comuni rimane attaccato al padrone, fa il suo lavoro e torna indietro.[^6] Il lavoro, in tutti e due i casi, è lo stesso. Serve a fare i figli.
 
 [P61]
 Avevano ragione i pescatori.
@@ -211,3 +211,6 @@ Me lo immagino ancora là, seduto su una barca tirata in secco, con il polpo che
 
 [P68]
 [^5]: È Carlo Rovelli, in un articolo del 2015. Vale per i corpi che affondano in un fluido quando hanno smesso di accelerare. Per la fisica, il quanto dipende da forma, grandezza e materia: di due sassi tondi della stessa pietra, uno di peso dieci volte l'altro, il più pesante scende a circa una volta e mezza la velocità del più leggero.
+
+[P69]
+[^6]: I «vermi» di Nizza venivano da una sola specie, diversa dal polpo comune, e Cuvier lo aveva notato.

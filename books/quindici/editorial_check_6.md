@@ -1,41 +1,55 @@
 # Controllo delle regressioni editoriali — Capitolo 6 («Gutenberg. Il debitore di Magonza»)
 
-**Verdetto:** PASS (0 rilievi bloccanti, 1 nota consultiva P2)
+**Verdetto:** PASS (0 rilievi bloccanti, 2 note consultive P3)
 
 ## Ambito del confronto
 
-Il confronto riga per riga fra `.ralph/chapter_6/approved_text.md` e `chapter_6.md` rileva una sola modifica, nel paragrafo **P59** (sezione *Il segreto in viaggio*), inserita per sostituzione esatta da `author_insertions_6.yaml` su approvazione dell'autore (REG-72):
+Il confronto fra `.ralph/chapter_6/approved_text.md` e `chapter_6.md` trova tre sole modifiche, le tre di `author_insertions_6.yaml` (REG-97), inserite alla lettera. Gli altri paragrafi e le cinque note sono identici al testo approvato e non si ridiscutono.
 
-- **Testo approvato precedente (P59):** «Il mestiere lo aveva imparato bene, il resto anche. A Parigi c'è un trattatello uscito forse dai torchi di Gutenberg, e una nota avverte che un Heinrich Keffer di Magonza, con ogni probabilità lui, lo ha lasciato in pegno per dodici giorni. Non era più passato a riprenderlo.»
-- **Testo nuovo (P59):** «Il mestiere lo aveva imparato bene. A Parigi c'è un trattatello uscito forse dai torchi di Gutenberg, e una nota avverte che un Heinrich Keffer di Magonza, con ogni probabilità lui, ne aveva prestati i due fascicoli al proprietario e non era più passato a riprenderseli.»
-
-Tutti gli altri paragrafi (**P01–P58**, **P60–P78**, comprese le cinque note finali `[^1]`–`[^5]`) sono identici al testo approvato e non vengono ridiscussi. Il taglio dell'inciso «, il resto anche» rimuove un'allusione ironica ai debiti che poggiava sulla traduzione errata precedente e non rende fuorviante ciò che resta.
+| Paragrafo | Prima | Adesso | Tipo | Esito |
+|---|---|---|---|---|
+| P37 | «Il nome, Piccolomini non lo scrisse.» | «Il nome Piccolomini non lo scrisse, forse non lo sapeva, forse contava di dirlo a voce.» | F, poi I dichiarata da due «forse» | Nessuna regressione. Che il nome manchi resta vero (C07); i motivi sono dati come ipotesi. Vedi A-01. |
+| P60 | (la frase non c'era) | «Vista da lontano è un'epopea, vista dalla contabilità è una fila di gente che ha anticipato i soldi della carta.» | I | Nessuna regressione. È un commento, e va d'accordo con la supplica del 1472: capitale fermo nei libri invenduti. Vedi A-02. |
+| P63 | «Poi venne la lite su chi fosse stato il primo.» | «Quando una cosa la sanno fare tutti, comincia la lite su chi l'abbia fatta per primo.» | I | Nessuna regressione. L'ordine dei fatti non cambia: il racconto di Schöffer a Tritemio è di una trentina d'anni prima del 1514 circa, quando la stampa era già diffusa. La frase non afferma una causa. |
 
 ## Rilievi chiusi (`locked_findings.json`)
 
-Il file `.ralph/chapter_6/locked_findings.json` contiene **0 rilievi chiusi** (`"findings": []`): `kept: 0`, `cut: 0`, `regressed: 0`. I dieci claim storicamente invalidati elencati nel file (`C02`, `C03`, `C06`, `C16`, `C17`, `C18`, `C19`, `C22`, `C25`, `C29`) non sono stati toccati da questa modifica e restano coerenti con il testo e con il registro delle prove.
+L'elenco `findings` è vuoto: nessun rilievo da giudicare (kept 0, cut 0, regressed 0). Dei claim che il file dà come invalidati e poi corretti nel registro, le tre modifiche toccano solo l'argomento di C29 (Tritemio): il seguito di P63 e la nota P78 sono immutati e coincidono con il passo riaperto.
 
 ## Rilievi bloccanti (regressioni P0)
 
-Nessuno. La modifica in **P59** non introduce alcuna regressione; al contrario, corregge un errore fattuale ereditato da Theodore Low De Vinne (*The Invention of Printing*, 1876, cap. XXII, che aveva reso *duos sexternos accommodavit* come «put this book in pledge for twelve days»).
+Nessuno.
 
-## Note consultive (ADVISORY, P1–P3)
+## Note consultive (ADVISORY)
 
-### A-01 · C06, C21 (claim assente nel registro) · inadequate_source · ADVISORY
+### A-01 · C07 · contested_interpretation · ADVISORY
 
-- **ID:** `A-01`
-- **Paragrafo:** `P59`
-- **Citazione minima:** «A Parigi c'è un trattatello uscito forse dai torchi di Gutenberg, e una nota avverte che un Heinrich Keffer di Magonza, con ogni probabilità lui, ne aveva prestati i due fascicoli al proprietario e non era più passato a riprenderseli.»
-- **Tipo:** `FACT`
-- **Gravità:** `P2`
-- **Classe:** `inadequate_source`
-- **Prova e grado di certezza:** Alta certezza sul tenore della nota manoscritta nell'esemplare parigino del *Tractatus racionis et conscientiae* (*Dialogus rationis et conscientiae de frequenti usu communionis*) di Matteo da Cracovia (Magonza, tipi del *Catholicon*, ca. 1459–1460, 22 carte in-4°, ISTC `im00367000`, Hain `*5803`, Bibliothèque nationale de France, segnatura `Rés. D-7225`). La nota latina coeva, verificata tramite le trascrizioni bibliografiche accessibili (E. Gordon Duff, *Early Printed Books*; letteratura bibliografica su BnF/ISTC e Heidelberg; confrontata con la traduzione errata di De Vinne 1876, cap. XXII), recita: *«Hos duos sexternos accomidauit [accommodavit] mihi henrycus Keppfer de moguncia, numquam reuenit, ut reacciperetur etc.»*. Il testo inserito in P59 (approvato dall'autore in REG-72) rende fedelmente il senso dell'annotazione (prestito di due fascicoli/sesternioni non più ritirati, non pegno per dodici giorni) e conserva le cautele necessarie sia sull'attribuzione della stampa («forse dai torchi di Gutenberg») sia sull'identificazione dello stampatore («con ogni probabilità lui»). L'episodio della nota parigina, tuttavia, non è ancora registrato come voce in `evidence_chapter_6.yaml`, dove Keffer compare soltanto in `C06` (atto Helmasperger del 1455) e in `C21` (attività tipografica a Norimberga c. 1469–1473). (Nota metodologica: è stata verificata la trascrizione latina nelle fonti bibliografiche pubblicate, non la scansione diretta della pagina manoscritta alla BnF.)
-- **Conseguenza sul lettore:** Nessuna distorsione nel capitolo: il lettore riceve un fatto vero e più accurato rispetto al testo approvato precedente. Resta scoperta soltanto la tracciabilità documentaria della frase nel registro delle prove.
-- **Intervento minimo e costo:** Nessun ritocco a `chapter_6.md`. Aggiungere una nuova voce a `evidence_chapter_6.yaml` con il testo latino della nota nell'esemplare BnF `Rés. D-7225` (ISTC `im00367000`), la distinzione dall'errata resa di De Vinne (1876) e il limite della verifica su trascrizioni bibliografiche. Costo sulla prosa: nullo.
+- **Paragrafo e citazione:** P37, «forse non lo sapeva, forse contava di dirlo a voce»
+- **Tipo e gravità:** FACT, P3
+- **Prova e certezza:** la lettera comincia dicendo che su quell'uomo mirabile visto a Francoforte non era stato scritto niente di falso. Di lui, dunque, si era già scritto, e P35 dice che il cardinale ne aveva già sentito parlare. Una terza spiegazione, che il nome Carvajal lo conoscesse già, è almeno altrettanto plausibile. Le fonti non permettono di scegliere. Certezza alta sul passo, letto in traduzione inglese; nessuna sul motivo del silenzio.
+- **Che cosa crede il lettore:** che i motivi possibili siano due. Non è un inganno: i «forse» ci sono.
+- **Intervento minimo e costo:** facoltativo, «forse non lo sapeva, forse lo sapeva già il cardinale». Si perde «a voce», che torna in P44 («Glielo aveva detto a voce»). La frase può restare com'è.
+- **Esito:** aperto
+
+### A-02 · C21 · manuscript_error · ADVISORY
+
+- **Paragrafo e citazione:** P60, «Vista da lontano è un'epopea»
+- **Tipo e gravità:** COPY, P3
+- **Prova e certezza:** il soggetto è sottinteso, e il femminile singolare più vicino è «la casa» della frase prima. Il senso voluto è la diffusione della stampa. Certezza media: il contesto di solito basta.
+- **Che cosa crede il lettore:** per un istante, che l'epopea sia la casa dei due stampatori. Nessun fatto cambia.
+- **Intervento minimo e costo:** facoltativo, «Da lontano è un'epopea, dalla contabilità è una fila di gente che ha anticipato i soldi della carta». Si perde la ripresa di «vista»; immagine e battuta restano.
 - **Esito:** aperto
 
 ## Fonti verificate
 
-- **P59 (fuori registro, connesso a C06/C21):** trascrizione latina della nota manoscritta nella copia parigina (BnF `Rés. D-7225`, ISTC `im00367000`, Hain `*5803`) del *Tractatus racionis et conscientiae* di Matteo da Cracovia (*«Hos duos sexternos accomidauit mihi henrycus Keppfer de moguncia, numquam reuenit, ut reacciperetur etc.»*), verificata tramite E. Gordon Duff (*Early Printed Books*), schede bibliografiche BnF/ISTC e repertori universitari (Heidelberg), e messa a confronto con Theodore Low De Vinne (*The Invention of Printing*, 1876, cap. XXII) per accertare l'origine della versione precedente («in pledge for twelve days»).
-- **C06:** riscontrato nel registro e nella letteratura sull'atto Helmasperger (6 novembre 1455, SUB Göttingen) il ruolo di Heinrich Keffer come *diner vnd knecht* inviato da Gutenberg a sentire e vedere.
-- **C21:** riscontrata la successiva attività tipografica di Heinrich Keffer a Norimberga (c. 1469–1473, con Johann Sensenschmidt).
+- **C07 (P37):** il brano della lettera di Piccolomini a Carvajal del 12 marzo 1455, nella traduzione di Eric White (2025, p. 90, basata su Davies 1996, p. 196) riportata dalla [John Rylands Library](https://rylandscollections.com/2025/07/31/introducing-the-early-european-print-collection/). Il brano è abbreviato: non vi compare alcun nome.
+- **C21 (P60):** sulla supplica del marzo 1472, la scheda della [John Rylands Library](https://rylandscollections.com/2023/11/30/incunabula-cataloguing-project-3/) (12.475 volumi, molti invenduti, denaro finito, spesa troppo alta per il libro in corso) e [De Vinne 1876, p. 501](https://en.wikisource.org/wiki/Page:De_Vinne,_Invention_of_Printing_(1876).djvu/511), che ha la cifra 11.475 già corretta nel registro.
+- **C29 (P63, P78):** il passo di Tritemio tradotto in [De Vinne 1876, pp. 474-476](https://en.wikisource.org/wiki/Page:De_Vinne,_Invention_of_Printing_(1876).djvu/484): Gutenberg inventore, gli averi spesi, il consiglio e il denaro di Fust, il modo più facile di fondere trovato da Schöffer, «nearly thirty years ago», Fust «first inventor».
+
+## Fonti non aperte
+
+- **C07:** l'articolo di Martin Davies (1996) e il testo latino integrale della lettera.
+- **C21:** il testo latino della supplica del 1472; letti solo i riassunti indicati sopra.
+- **C29:** gli *Annales Hirsaugienses* in latino; letta solo la traduzione di De Vinne.
+
+Nessuna delle fonti aperte smentisce il registro.

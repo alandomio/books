@@ -2,23 +2,27 @@
   "schema_version": 1,
   "chapter": "6",
   "phase": "editorial_check",
-  "input_sha256": "969633243768da3e8fd460260274a0945a9bf8ddd4af0c2e58c6852e715151ef",
+  "input_sha256": "10e67e54bff6d5957640ccade068cc4a306c374210ab5540bcf83522fc3536c9",
   "verdict": "PASS",
   "blocking": 0,
-  "advisory": 1,
+  "advisory": 2,
   "findings_by_class": {
-    "manuscript_error": 0,
+    "manuscript_error": 1,
     "dossier_misreading": 0,
-    "inadequate_source": 1,
+    "inadequate_source": 0,
     "inaccessible_source": 0,
-    "contested_interpretation": 0
+    "contested_interpretation": 1
   },
   "sources_checked": [
-    "P59 (fuori registro, connesso a C06/C21): nota latina manoscritta nell'esemplare BnF (Parigi, Rés. D-7225, ISTC im00367000, Hain *5803) del Tractatus racionis et conscientiae di Matteo da Cracovia («Hos duos sexternos accomidauit mihi henrycus Keppfer de moguncia, numquam reuenit, ut reacciperetur etc.») tramite E. Gordon Duff (Early Printed Books), schede BnF/ISTC e letteratura bibliografica (uni-heidelberg.de), confrontata con De Vinne (1876, cap. XXII, «put this book in pledge for twelve days»)",
-    "C06: atto Helmasperger del 6 novembre 1455 (SUB Göttingen) sul ruolo di Heinrich Keffer come diner vnd knecht di Gutenberg",
-    "C21: attività tipografica successiva di Heinrich Keffer a Norimberga (c. 1469-1473, con Johann Sensenschmidt)"
+    "C07: brano della lettera di Piccolomini a Carvajal (12 marzo 1455) nella traduzione di White 2025, basata su Davies 1996, riportata dalla John Rylands Library: nel brano, abbreviato, nessun nome",
+    "C21: supplica del marzo 1472 di Sweynheym e Pannartz tramite la scheda della John Rylands Library (12.475 volumi, molti invenduti, denaro finito) e De Vinne 1876, p. 501",
+    "C29: passo di Tritemio (Annales Hirsaugienses) nella traduzione di De Vinne 1876, pp. 474-476"
   ],
-  "inaccessible_sources": [],
+  "inaccessible_sources": [
+    "C07: Martin Davies, The Library, 1996, e testo latino integrale della lettera, non aperti",
+    "C21: testo latino della supplica del 1472, non aperto",
+    "C29: testo latino degli Annales Hirsaugienses, non aperto"
+  ],
   "invalidated_claims": [],
   "locked_findings": {},
   "findings": []

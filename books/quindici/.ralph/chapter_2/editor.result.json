@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": "2",
   "phase": "editor",
-  "input_sha256": "ce1bb50a58b5b3bb2c01e234428e7740eb6b23c9c5b3ab4bf9df9800bbdaadf1",
+  "input_sha256": "c46edadd0ed4513d79b7bd030b322cd33ea2ccbf38573c3f4a9e2269a2c22c75",
   "verdict": "PASS",
   "factual_gates": {
     "unsupported_claims": 0,
@@ -18,49 +18,49 @@
       "id": "N1",
       "category": "factual",
       "score": 1,
-      "note": "Ci sono tutti: il padre medico, i vent'anni con Platone, la laguna di Lesbo, il Liceo ad Atene da straniero, l'accusa, Calcide e la morte. P1, non conta nei cancelli: «L'ultimo pensiero è per la sepoltura» non regge sul documento, perché in Diogene Laerzio V.16, dopo le ossa di Pizia, il testamento ordina ancora le statue a Zeus e Atena a Stagira per il ritorno di Nicanore (passo riaperto su Wikisource, traduzione di Hicks). Minimo cambiamento: «E c'è la sepoltura.»"
+      "note": "Ci sono tutti: il padre medico, i vent'anni da Platone, Lesbo, la scuola ad Atene da straniero, la fuga e la morte a Calcide. P1, non blocca: «L'ultimo pensiero è per la sepoltura» non è esatto. In Diogene Laerzio V.16 (greco e inglese aperti in questo controllo) dopo le ossa di Pizia il testamento dispone ancora le statue a Zeus e Atena a Stagira, per il voto su Nicanore. Riparazione minima: «Poi c'è la sepoltura.»"
     },
     {
       "id": "N2",
       "category": "factual",
       "score": 1,
-      "note": "Appunti di scuola, ordine dato a Roma «forse» da Andronico, libri per il pubblico perduti: «L'Aristotele che abbiamo è quello che parlava in classe» si capisce alla prima lettura, e la nota 3 tiene il dubbio su cantina e Andronico."
+      "note": "Appunti di lezione ordinati da altri, titolo Metafisica dal posto che occupava, libri per il pubblico perduti: detto in chiaro."
     },
     {
       "id": "N3",
       "category": "factual",
       "score": 1,
-      "note": "La strada è intera: copie greche a Bisanzio, siriaco e arabo a Baghdad, al-Farabi e Avicenna, latino dal greco e dall'arabo, divieto del 1210, statuto del 1255, Averroè come Commentatore. P2: «non si dovevano leggere» traduce il «legere» universitario, cioè fare lezione; possibile «non si dovevano insegnare». P2 (A-01 della revisione avversaria): «insegnarli era un obbligo» può far pensare che ogni maestro dovesse spiegarli tutti."
+      "note": "Bisanzio, Baghdad, Bukhara, il divieto del 1210 e l'obbligo del 1255 si seguono senza salti. P2: «con un libro spiegato a metà» va oltre lo statuto del 1255 come lo riporta il registro (maestri che chiudevano i corsi troppo presto). Riparazione minima: «con un libro spiegato di corsa»."
     },
     {
       "id": "N4",
       "category": "understanding",
       "score": 1,
-      "note": "Voleva tutto, e in ordine. Davanti a un fatto contrario il lettore vede tre comportamenti: sulle api avverte di credere all'osservazione, sugli schiavi la teoria prosegue, sul polpo dà torto ai pescatori e intanto scrive che cosa dicono. P1, fuori dal registro e non riaperto in questo controllo: «Chissà quanta gente, prima di lui... Aristotele lo sbaglio lo faceva apposta» lascia credere che sia stato il primo ad aprire uova apposta, mentre il trattato ippocratico Sulla natura del bambino, anteriore, propone già di aprire un uovo al giorno da una covata di venti. Minimo cambiamento: togliere «prima di lui». P2: il passo di Politica I.5 sui corpi e le anime degli schiavi si legge anche in un altro modo; il testo segue il registro (C46)."
+      "note": "Voleva tutto e in ordine. Davanti al fatto contrario si vede che fa tre cose: dà torto ai pescatori, passa oltre i corpi degli schiavi, sulle api sospende il giudizio. P2: «altri che ne hanno l'anima» attribuisce anche il secondo gruppo agli schiavi; il passo di Politica I.5 si legge anche «c'è chi ha il corpo di un uomo libero, e chi ne ha l'anima»."
     },
     {
       "id": "N5",
       "category": "understanding",
       "score": 1,
-      "note": "I pescatori dicono che il braccio serve a generare, Aristotele risponde che sta fuori dal condotto e serve a tenersi, la chiusa dice che avevano ragione i pescatori. Le tre cose si prendono alla prima lettura, e la nota 1 non dà per certo un ordine fra i due passi."
+      "note": "La tesi dei pescatori, la risposta di Aristotele (verificata su Generazione degli animali I.15, greco) e l'esito finale si capiscono alla prima lettura. P3, dal controllo delle regressioni, aperto: «disfacendo le reti» può far pensare che le smontino («districando»). P2, dalla revisione avversaria, aperto: «nemmeno di un palmo» in aria è forzato."
     },
     {
       "id": "N6",
       "category": "understanding",
       "score": 1,
-      "note": "Il lettore ha di che giudicare: sue le osservazioni e le regole, di altri l'ordine, il titolo, il divieto, il programma, il nome di «Filosofo», un libro non suo e i commenti; Simplicio mostra l'autorità fatta di sole parole. P2 (A-01 del controllo delle regressioni, A-02 della revisione avversaria): «In aria ha ragione lui: fra due palle così la differenza quasi non si vede» regge in tempo, ma da duecento braccia lo scarto è di qualche metro; possibile «da una torre». Il chiarimento su acqua e proporzione non dà a Rovelli il conto della nota 5."
+      "note": "Il lettore ha i pezzi: le osservazioni e gli errori suoi, l'ordine di altri, i commentatori, il programma di Parigi, il libro delle Cause non suo, l'uso che ne fa Simplicio."
     },
     {
       "id": "N7",
       "category": "narrative",
       "score": null,
-      "note": "La lite si apre sulla prima pagina con due forze pari, torna sugli schiavi e nell'aula di Parigi e si scioglie in «Fuori programma». I titoli si spiegano da sé quando il lettore incontra il programma del 1255, senza che il testo lo faccia notare. Varietà, solo avvisi e tutti già nel registro narrativo: la formula «L'uomo della palla di bronzo era diventato un calendario» è in tre capitoli; «né un nome, né una barca» ripete l'elenco di ciò che manca dei capitoli 1 e 6; la morte alla quarta sezione su otto e il maestro dissotterrato avvicinano il capitolo 1."
+      "note": "La lite sul polpo apre, torna alla pagina sugli schiavi e nell'aula di Parigi, e si scioglie in fondo; i titoli si riconoscono nel programma del 1255. Avviso di varietà: il passo rientrato con REG-97 («Nei suoi libri non hanno un nome») anticipa la chiusa («Di loro non è rimasto un nome»). Le somiglianze con gli altri capitoli sono quelle già descritte nel registro narrativo."
     },
     {
       "id": "N8",
       "category": "narrative",
       "score": null,
-      "note": "Si sorride spesso (le api e le pagine, i professori che corrono, i poveri di Bukhara, Simplicio e la finestra). La pagina sugli schiavi colpisce solo chi ragiona, i condannati del 1210 restano senza sorriso. La chiusa è un gesto, «intanto scrive tutto», senza lezione."
+      "note": "Si sorride spesso (calci di puledro, riunione di professori, i sassi di Simplicio), mai degli schiavi né dei condannati del 1210. La chiusa è un gesto, scuotere la testa e scrivere, senza morale."
     }
   ]
 }

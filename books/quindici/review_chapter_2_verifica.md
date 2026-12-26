@@ -1,43 +1,41 @@
 # Aristotele. Il catalogo del mondo — Verifica
 
-**PASS.** Per sapere chi avesse ragione sul polpo ho attraversato di buon grado una cantina, un mercato e una riunione di professori. Al ritorno sulla spiaggia mi interessava di più un'altra cosa. Che ne sapremmo dei pescatori se Aristotele, così sicuro di averli smentiti, avesse risparmiato una riga?
+L’uomo che dà torto ai pescatori si prende la briga di tramandarci la loro obiezione. Per sapere chi avesse ragione ho aspettato fino a Nizza. A quel punto mi interessava altrettanto sapere come mai, di tutta quella gente sulla spiaggia, conoscessi il nome di uno solo.
 
 ## Criteri
 
-| Criterio | Giudizio | Ragione |
-|---|---|---|
-| identita | soddisfatto | «Lui segnava il ghiozzo.» L'uomo che prende appunti da tutti diventa l'autorità che tutti consultano, perfino per scoprire dove ha sbagliato. |
-| apertura | soddisfatto | «Tutti? Tutti tranne il ghiozzo.» A Pirra so già chi ha fretta e chi ha tempo per un'altra domanda. Appena il polpo passa di mano, voglio dire la mia anch'io. |
-| protagonista | soddisfatto | «E il giovane Pirreo.» Due righe prima si facevano i conti con chi avrebbe ottenuto la libertà. Adesso un ragazzo passa di mano insieme alle ancelle. Resta in mente anche quando arriva la tenerezza per Pizia. |
-| arco | soddisfatto | «L'uomo della palla di bronzo era diventato un calendario». A Parigi capisco finalmente i titoli. «Fuori programma» restituisce la parola ai pescatori. Rispetto a Confucio cambia il senso del ritorno al principio. Qui rivedo l'errore mentre si forma e la mano che ne conserva la prova. |
-| ironia | soddisfatto | «È una prova per via di grammatica.» In sette parole capisco perché a Simplicio basti un verbo. «Il divieto era diventato pubblicità gratuita» dà invece a Tolosa un interesse preciso. Nelle ultime volontà sulle ossa di Pizia il narratore sa tacere. |
-| contratto | soddisfatto | «L'incontro lo metto in scena io.» La distinzione arriva appena serve, prima di confrontare i due libri. «Si racconta» introduce la sveglia di bronzo. Simplicio «vive in un libro» fin dal suo ingresso. |
-| fatti | in_parte | «In aria ha ragione lui» può estendere l'assenso al palmo di Sagredo (V2-01). Tengono la distinzione fra i polpi che perdono il braccio e quelli che lo conservano (C18), le libertà condizionate del testamento (C50–C51) e la successione fra divieto e programma, affidata a due assemblee diverse (C55–C57). |
-| concetti | soddisfatto | «Come facesse una forma che sta altrove a mettere al mondo un puledro» porta in stalla il problema della generazione. Il lettore può seguire la lite con Platone anche se delle Idee sente parlare qui per la prima volta. |
-| controfattuale | soddisfatto | «Sappiamo che lo dicevano perché l'uomo convinto che sbagliassero lo mise per iscritto.» Il piano validato omette il confronto perché anticiperebbe questa scoperta e di Democrito ha solo un titolo pertinente (C60). Il racconto lascia che ci si arrivi da soli. |
-| progresso | soddisfatto | Rispetto alla versione in Git, «dal sasso che cade al moto del cielo» prepara Galileo senza anticipare a Parigi il pulcino. «Non dieci volte, però» dà una risposta più netta. Intatti il passo e la chiusa «Lui scuote la testa, e intanto scrive tutto.» |
-| note | soddisfatto | «Quale dei due passi sia stato scritto prima, non è provato.» La prima nota scioglie un dubbio sulla cronologia senza interrompere la lite. La quinta lascia a chi vuole fare i conti il rapporto fra i due sassi (C63). |
+- **identita — soddisfatto.** «Lui scuote la testa, e intanto scrive tutto.» In quel gesto convivono la sicurezza del professore e la curiosità che gli sopravvive.
+- **apertura — soddisfatto.** «Tutti? Tutti tranne il ghiozzo.» Siamo già a Pirra, fra persone che lavorano. In tre battute si capisce quanto sarà difficile liberarsi dello straniero.
+- **protagonista — soddisfatto.** «Per vederne uno gli bastava alzare gli occhi.» L’uomo capace di aspettare che si schiuda il segreto di un uovo riesce a passare oltre la difficoltà che ha in casa. Il testamento dà poi un nome a chi gli stava davanti.
+- **arco — soddisfatto.** «La morte e la vita, una.» Dopo «Lo aveva chiesto lei», fa un certo effetto scoprire quanto poco tempo tocchi a quelle due cose. Il calendario parigino spiega i titoli e riporta il polpo in aula. A differenza del cane di Confucio, il polpo ha una lite da far decidere, e la decide prima del congedo.
+- **ironia — soddisfatto.** «Anche all'allievo interessava il mondo intero» liquida una conquista in mezza riga. «È una prova per via di grammatica» apre invece una scena comica che dura finché a Simplicio tocca uscire di casa. Nel testamento la voce si ritira.
+- **contratto — soddisfatto.** «L'incontro lo metto in scena io.» Il lettore sa che cosa appartiene al narratore e che cosa Aristotele abbia riferito dei pescatori (C18). «Diciamo che» fa lo stesso lavoro per le uova (C43).
+- **fatti — in_parte.** «In aria ha ragione lui» si porta dietro l’altezza appena indicata da Sagredo. Vedi V2-01. Regge la distinzione decisiva fra i due tipi di braccio (C18 e nota 6).
+- **concetti — soddisfatto.** «come facesse una forma che sta altrove a mettere al mondo un puledro» dà anche a chi non ha mai letto Platone il gusto di fargli un’obiezione.
+- **controfattuale — soddisfatto.** Il piano validato sceglie «OMETTERE» per non consumare la scoperta finale e perché manca un rivale indipendente documentato. «Sappiamo che lo dicevano perché l'uomo convinto che sbagliassero lo mise per iscritto.» Basta il fatto.
+- **progresso — soddisfatto.** Rispetto alla versione in HEAD, dopo «qualche migliaio di polpi» ora si indugia sulle reti. «Avranno continuato a pensarla a modo loro» restituisce ai pescatori una vita dopo la discussione. La pausa vale il rallentamento e l’ultima riga conserva la sua sorpresa.
+- **note — soddisfatto.** «e Cuvier lo aveva notato.» La sesta nota restituisce al naturalista l’occhio che la battuta sul verme rischiava di negargli. Si legge dopo il congedo.
 
 ## Proposte per l'autore
 
 ### V2-01 · FACT · P1
 
-**Dove.** «Il senso e le cose sentite, sei settimane», sesto paragrafo, riga 120.
+**Il senso e le cose sentite, sei settimane**, § 6, riga 120.
 
-**Testo esatto.** «In aria ha ragione lui: fra due palle così la differenza quasi non si vede.»
+**Testo** «In aria ha ragione lui: fra due palle così la differenza quasi non si vede.»
 
-**Proposta.** «In aria, per una caduta di pochi metri, ha ragione lui: fra due palle così la differenza quasi non si vede.»
+**Proposta** «In aria, dall’altezza della finestra di Simplicio, ha ragione lui: fra due palle così la differenza quasi non si vede.»
 
-**Prova e certezza.** Alta sulla distinzione, indicativa sulla distanza effettiva. C59 attesta la battuta di Sagredo. C64 distingue le cadute ordinarie dalle duecento braccia appena evocate, dove la palla di moschetto può restare indietro di qualche metro. Il confronto con la proporzione di Aristotele resta a favore di Galileo.
+**Prova e certezza.** Alta sul dato fisico, media sull’equivoco di lettura. C59 attribuisce a Sagredo il palmo su duecento braccia. C63 e C64 distinguono una caduta ordinaria dai circa 117 metri del dialogo, dove il distacco può essere di qualche metro. La nota 5 chiarisce il caso dell’acqua. Per l’aria il lettore ha ancora in mente le duecento braccia e può prendere la misura del personaggio per buona anche agli occhi del narratore.
 
-**Effetto e costo.** Ho ancora in mente «nemmeno di un palmo» quando il narratore dà ragione a Galileo. Posso credergli anche sulla misura, benché la frase sulla palla che cade dentro un libro mi abbia già messo sull'avviso. L'inciso rallenta la replica di un respiro e salva il passaggio dall'aria all'acqua.
+**Costo.** Un inciso rallenta la replica e richiama la finestra già immaginata due paragrafi prima. In compenso dà al lettore un’altezza da cui guardare e lascia intatta la battuta sulle barche.
 
-**Esito.** Aperto al prossimo passaggio.
+**Esito** aperto per l’ultimo passaggio del Writer.
 
-## Per l'autore
+## Resta all’autore
 
-Nessuna scelta di poetica in sospeso. Terrei «e il tono è quello di chi torna dal mare». Per un istante Sagredo è dalla parte dei pescatori, prima che anche lui debba rendere conto della sua misura.
+Nessuna scelta di poetica in sospeso. La finestra è una proposta di formulazione per il Writer.
 
 ## Verdetto
 
-**PASS** — un P1, nessun P0. Il capitolo prosegue invariato.
+**PASS**. Un P1, nessun P0.

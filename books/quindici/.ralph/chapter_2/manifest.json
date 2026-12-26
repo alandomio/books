@@ -399,9 +399,58 @@
       "status": "ok",
       "summary": "READER BLOCKING (overall 9/10; 1 alta, 6 media, 2 bassa; read by GPT 6.2 Sol)",
       "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-26T01:53:19+0100",
+      "phase": "insert",
+      "status": "ok",
+      "summary": "INSERTION DONE (3 exact edits; 3000 -> 3036 words in the text)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T02:00:02+0100",
+      "phase": "adversarial",
+      "status": "ok",
+      "summary": "ADVERSARIAL PASS (0 blocking, 1 advisory, 0 claims invalidated, 6 sources inaccessible)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T02:01:49+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 1 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 0, cut 0, regressed 0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T02:29:35+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=10.0/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T02:31:58+0100",
+      "phase": "reviewer_verify",
+      "status": "ok",
+      "summary": "REVIEWER VERIFY PASS 10/11 criteria met; for the last pass: fatti",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T02:39:12+0100",
+      "phase": "book_light",
+      "status": "ok",
+      "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T02:41:45+0100",
+      "phase": "reader",
+      "status": "ok",
+      "summary": "READER BLOCKING (overall 8,5/10; 1 alta, 6 media, 2 bassa; read by GPT 6.2 Sol)",
+      "verdict": "BLOCKING"
     }
   ],
-  "inserted_spec": "d42de421300f4da00f1cec96d150a72fde9b3392b7bca4c0158406248cb6cce5",
+  "inserted_spec": "4ad25f13417b1577283ff00812fb832e6fa71461b4892dfb6814bb5b2171f8f9",
   "ledger_additions": {
     "at": "2026-12-23T19:45:05+0100",
     "base": "5fd43a90e19e34824be8cdac6228f16da3bc80b4822be2de2f64a10a12790a83",
@@ -422,34 +471,39 @@
       "at": "2026-12-24T07:34:26+0100",
       "by": "inserted",
       "sha": "772c2f789bda040ee50a8bf25ea79bf77c1d35721d83b7756bcfb0e7b7c13b45"
+    },
+    {
+      "at": "2026-12-26T01:53:19+0100",
+      "by": "inserted",
+      "sha": "233754927d71e279b0d96d790457440496a69131646a6829b649425341c55334"
     }
   ],
   "phases": {
     "adversarial": {
-      "at": "2026-12-24T09:09:37+0100",
+      "at": "2026-12-26T02:00:02+0100",
       "details": {
-        "advisory": 3,
+        "advisory": 1,
         "blocking": 0,
         "findings": [],
         "inaccessible_sources": [
-          "C01, C06: Carlo Natali, Aristotle: His Life and School (Princeton UP, 2013) non accessibile direttamente, quindi non verificata (fatti usati nel capitolo verificati tramite Diogene Laerzio V e Shields 2020).",
-          "C04, C18, C19: Armand Marie Leroi, The Lagoon (Bloomsbury, 2014) non accessibile direttamente, quindi non verificata (fatti primari verificati direttamente in Aristotele HA/GA e Cuvier 1829).",
-          "C16: Jonathan Barnes, Roman Aristotle (1997) e Oliver Primavesi, Ein Blick in den Stollen von Skepsis (2007) non accessibili direttamente, quindi non verificati.",
-          "C18: Japetus Steenstrup, Hectocotyldannelsen hos Octopod slaegterne Argonauta og Tremoctopus (1856) non aperto direttamente, quindi non verificato.",
-          "C26: codici Vindobonensis phil. gr. 100 e Parisinus gr. 1853 / schede codicologiche CAGB (Fazzo) non ispezionati direttamente, quindi non verificati.",
-          "C27: Dimitri Gutas, Greek Thought, Arabic Culture (Routledge, 1998, cap. 2, pp. 53-60) non accessibile direttamente, quindi non verificato."
+          "C18: Steenstrup 1856, trascrizione illeggibile, non verificato; Leroi non aperto",
+          "C26: codici di Vienna e di Parigi e studi di Fazzo non aperti; solo sostegno parziale dalla voce SEP Byzantine Philosophy",
+          "C27: Gutas 1998 non aperto",
+          "C39: Lohr 1974 non aperto, letto solo come citato da Lines",
+          "C06: Natali 2013 non aperto",
+          "C15, C16: Barnes 1997 e Primavesi 2007 non aperti"
         ],
         "invalidated": [],
-        "summary": "ADVERSARIAL PASS (0 blocking, 3 advisory, 0 claims invalidated, 6 sources inaccessible)"
+        "summary": "ADVERSARIAL PASS (0 blocking, 1 advisory, 0 claims invalidated, 6 sources inaccessible)"
       },
       "inputs": {
-        "chapter": "772c2f789bda040ee50a8bf25ea79bf77c1d35721d83b7756bcfb0e7b7c13b45",
+        "chapter": "233754927d71e279b0d96d790457440496a69131646a6829b649425341c55334",
         "dossier": "d736976ba061855abc42392c093ff92f886d0ef9a2ff18e4e701b0ae49bd90db",
         "evidence": "5ef70ab7d8d251f143562be96a4c89160ce4d659aad0155b46d81cfa33721062",
         "validata": "7d3f4867224ca8ef5829a8dfd3fab2dd8f614f11f15676503f54bfa8fa6abc52"
       },
       "outputs": {
-        "adversarial": "6ab320e007541550fba3d50038a78d457e46332caf5cd9c86aadb80a416149b0"
+        "adversarial": "4922b1ff5addcfceafb8e281f5ae93fcdc05f01e221256b6a5ce2634ea494f3e"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -472,23 +526,23 @@
       "verdict": "DONE"
     },
     "book_light": {
-      "at": "2026-12-24T09:25:21+0100",
+      "at": "2026-12-26T02:39:12+0100",
       "details": {
         "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
         "unjustified": []
       },
       "inputs": {
-        "chapter": "772c2f789bda040ee50a8bf25ea79bf77c1d35721d83b7756bcfb0e7b7c13b45"
+        "chapter": "233754927d71e279b0d96d790457440496a69131646a6829b649425341c55334"
       },
       "outputs": {
-        "book_note": "beca57064d3b306695cad54a28c7b188cfa2dc8672f1e7d1404490e797ca72c0",
-        "ledger_entry": "7bd08b16a0382b64adb89a4b6e8de109fdff8ec0f2c12a1eb4323c12a5a600dc"
+        "book_note": "6616fef41dbcaceb5a0a9599b23f5779709e4b404a4a39f65677d1847d420a31",
+        "ledger_entry": "40a3e8df9111399e0586a2eaf7d6a2d3f89d822566eb03b29e3ad336d1341cc5"
       },
       "status": "ok",
       "verdict": "PASS"
     },
     "editor": {
-      "at": "2026-12-24T09:19:14+0100",
+      "at": "2026-12-26T02:29:35+0100",
       "details": {
         "gates": {
           "fabricated_quotes": 0,
@@ -504,8 +558,8 @@
         "summary": "EDITOR PASS score=10.0/10 gates=0"
       },
       "inputs": {
-        "adversarial": "6ab320e007541550fba3d50038a78d457e46332caf5cd9c86aadb80a416149b0",
-        "chapter": "772c2f789bda040ee50a8bf25ea79bf77c1d35721d83b7756bcfb0e7b7c13b45",
+        "adversarial": "4922b1ff5addcfceafb8e281f5ae93fcdc05f01e221256b6a5ce2634ea494f3e",
+        "chapter": "233754927d71e279b0d96d790457440496a69131646a6829b649425341c55334",
         "dossier": "d736976ba061855abc42392c093ff92f886d0ef9a2ff18e4e701b0ae49bd90db",
         "evidence": "5ef70ab7d8d251f143562be96a4c89160ce4d659aad0155b46d81cfa33721062",
         "validata": "7d3f4867224ca8ef5829a8dfd3fab2dd8f614f11f15676503f54bfa8fa6abc52"
@@ -515,12 +569,12 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-24T07:34:26+0100",
+      "at": "2026-12-26T01:53:19+0100",
       "details": {
         "mode": "insert",
-        "summary": "INSERTION DONE (4 exact edits; 2980 -> 3000 words in the text)",
-        "words_after": 3000,
-        "words_before": 2980
+        "summary": "INSERTION DONE (3 exact edits; 3000 -> 3036 words in the text)",
+        "words_after": 3036,
+        "words_before": 3000
       },
       "inputs": {
         "dossier": "d736976ba061855abc42392c093ff92f886d0ef9a2ff18e4e701b0ae49bd90db",
@@ -529,13 +583,13 @@
         "validata": "7d3f4867224ca8ef5829a8dfd3fab2dd8f614f11f15676503f54bfa8fa6abc52"
       },
       "outputs": {
-        "chapter": "772c2f789bda040ee50a8bf25ea79bf77c1d35721d83b7756bcfb0e7b7c13b45"
+        "chapter": "233754927d71e279b0d96d790457440496a69131646a6829b649425341c55334"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "editorial_check": {
-      "at": "2026-12-24T09:16:04+0100",
+      "at": "2026-12-26T02:01:49+0100",
       "details": {
         "advisory": 1,
         "blocking": 0,
@@ -546,15 +600,15 @@
         "summary": "EDITORIAL CHECK PASS (0 blocking, 1 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
       },
       "inputs": {
-        "approved_text": "4878e59ecaa1b28f3f5534a4e558674fae9ed5932d99f4840c6c6d5815034bb1",
-        "chapter": "772c2f789bda040ee50a8bf25ea79bf77c1d35721d83b7756bcfb0e7b7c13b45",
+        "approved_text": "772c2f789bda040ee50a8bf25ea79bf77c1d35721d83b7756bcfb0e7b7c13b45",
+        "chapter": "233754927d71e279b0d96d790457440496a69131646a6829b649425341c55334",
         "dossier": "d736976ba061855abc42392c093ff92f886d0ef9a2ff18e4e701b0ae49bd90db",
         "evidence": "5ef70ab7d8d251f143562be96a4c89160ce4d659aad0155b46d81cfa33721062",
-        "locked_findings": "ef246d469a923317aa09e1aa215ccb61bd154f59d66eb8c58477700dea92f4ec",
+        "locked_findings": "3be4e006a5d75dbdd9e79f6d97d943631d07f48b5d9fb53ac5f3a3a8ca7d0704",
         "validata": "7d3f4867224ca8ef5829a8dfd3fab2dd8f614f11f15676503f54bfa8fa6abc52"
       },
       "outputs": {
-        "editorial_check": "d770ea917e58f147c1583f85489d84ed403872cedac764fea71e16f4740e6808"
+        "editorial_check": "139ce374e7aba70ab2defd6e62845b6f46a0936fcbbed0c1ba0953ed6bc1ca7a"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -644,7 +698,7 @@
       "verdict": "DONE"
     },
     "reader": {
-      "at": "2026-12-24T09:27:27+0100",
+      "at": "2026-12-26T02:41:45+0100",
       "details": {
         "blocking": 7,
         "gravity": {
@@ -655,22 +709,22 @@
         "invalidated": [],
         "scores": {
           "chiarezza": 8.0,
-          "complessivo": 9.0,
-          "conclusione": 10.0,
-          "densita": 8.0,
+          "complessivo": 8.5,
+          "conclusione": 9.5,
+          "densita": 7.5,
           "incipit": 9.0,
-          "persona": 8.0,
-          "ritmo": 8.0,
-          "struttura": 8.0,
+          "persona": 8.5,
+          "ritmo": 8.5,
+          "struttura": 7.5,
           "voce": 9.0
         },
-        "summary": "READER BLOCKING (overall 9/10; 1 alta, 6 media, 2 bassa; read by GPT 6.2 Sol)"
+        "summary": "READER BLOCKING (overall 8,5/10; 1 alta, 6 media, 2 bassa; read by GPT 6.2 Sol)"
       },
       "inputs": {
-        "chapter": "772c2f789bda040ee50a8bf25ea79bf77c1d35721d83b7756bcfb0e7b7c13b45"
+        "chapter": "233754927d71e279b0d96d790457440496a69131646a6829b649425341c55334"
       },
       "outputs": {
-        "reader_check": "e4642316081f5e10e5069d9b545237e97cdf67d1976e4819810b3404ac0e2fe7"
+        "reader_check": "3e4e6488e633ce0910b8541dd220a9ed734773dc88b37c7a2663dfd9b780d4e0"
       },
       "status": "ok",
       "verdict": "BLOCKING"
@@ -734,7 +788,7 @@
       "verdict": "DONE"
     },
     "reviewer_verify": {
-      "at": "2026-12-24T09:21:06+0100",
+      "at": "2026-12-26T02:31:58+0100",
       "details": {
         "changed": false,
         "criteria": {
@@ -753,12 +807,12 @@
         "summary": "REVIEWER VERIFY PASS 10/11 criteria met; for the last pass: fatti"
       },
       "inputs": {
-        "chapter": "772c2f789bda040ee50a8bf25ea79bf77c1d35721d83b7756bcfb0e7b7c13b45",
+        "chapter": "233754927d71e279b0d96d790457440496a69131646a6829b649425341c55334",
         "evidence": "5ef70ab7d8d251f143562be96a4c89160ce4d659aad0155b46d81cfa33721062",
         "validata": "7d3f4867224ca8ef5829a8dfd3fab2dd8f614f11f15676503f54bfa8fa6abc52"
       },
       "outputs": {
-        "review_verify": "2e44e0b0ad58aed3ba4c6ac94d9d9801a2bf285719bf63b37fb6264f430f0d62"
+        "review_verify": "b90584735c603d05e6aeea51e084bef48d92934ca05fadb3a08d3260266d1e58"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -800,21 +854,24 @@
       "19c4406ed152e38d9fd8c92271660c53fdddb0e2437ff163861aa8d56ad3eec8",
       "97a74dad6e1995358bfa37ba083e16b3ff26e491dac34e55a808b79ef36242a8",
       "491099d6b77d0babd23f1a95f0ab515dc7f2ef9d29f65ba91e6f40905472b0fb",
-      "6ab320e007541550fba3d50038a78d457e46332caf5cd9c86aadb80a416149b0"
+      "6ab320e007541550fba3d50038a78d457e46332caf5cd9c86aadb80a416149b0",
+      "4922b1ff5addcfceafb8e281f5ae93fcdc05f01e221256b6a5ce2634ea494f3e"
     ],
     "book_note": [
       "8591a322a4138dc327adfce23227f04a5cc1cd67beeb6af97b56f559ba398a75",
       "71074531e4456169e22df789d71697be6b10152900d0045d62942a0b41d50a6a",
       "5f25c6f6b46fbdc0a596a8c7e3d9cbb5ef63eddef48bbacf43011807b4fc1aa5",
       "39b6e5a97de45e079307cec92ad7318a4a10a40e639eedc73f8d8794b4ce6c5f",
-      "beca57064d3b306695cad54a28c7b188cfa2dc8672f1e7d1404490e797ca72c0"
+      "beca57064d3b306695cad54a28c7b188cfa2dc8672f1e7d1404490e797ca72c0",
+      "6616fef41dbcaceb5a0a9599b23f5779709e4b404a4a39f65677d1847d420a31"
     ],
     "chapter": [
       "0d1bfc8a8a25a565377633784f6b9356cfec8b2ff54777c3b107f1fb20c38c22",
       "a00f17ace7ac4fa31c0fccc70b6460a831dca3cf04bcb38dfa3ac637f7425125",
       "5fc08fb08cd4e616bb9aad03f2ba20b21aff67894a3b41821175cb4b75de5e66",
       "4878e59ecaa1b28f3f5534a4e558674fae9ed5932d99f4840c6c6d5815034bb1",
-      "772c2f789bda040ee50a8bf25ea79bf77c1d35721d83b7756bcfb0e7b7c13b45"
+      "772c2f789bda040ee50a8bf25ea79bf77c1d35721d83b7756bcfb0e7b7c13b45",
+      "233754927d71e279b0d96d790457440496a69131646a6829b649425341c55334"
     ],
     "dossier": [
       "d94fcc2eebe9b67a5aa7498a49bf4755eeb9db950046605e518e21aa5a02db9c",
@@ -828,7 +885,8 @@
     "editorial_check": [
       "a37a6b6a03266f7f96c18499f7a4f35e1f9b9e5ff2534da66e285b4c35f7063e",
       "6e8c3fecbc4529e5e990aa3ae51573ee469c78a30aca0ad4c65d03e08874bc91",
-      "d770ea917e58f147c1583f85489d84ed403872cedac764fea71e16f4740e6808"
+      "d770ea917e58f147c1583f85489d84ed403872cedac764fea71e16f4740e6808",
+      "139ce374e7aba70ab2defd6e62845b6f46a0936fcbbed0c1ba0953ed6bc1ca7a"
     ],
     "evidence": [
       "32d794674dc5551b10e45a2d75cb0e63ea27e225c16ac46a2656fc669833465a",
@@ -848,7 +906,8 @@
       "b334a0b5c43cbe0a5f914a33884684a3880bc9c0dc1bc83fe089472ea49319de",
       "30b98e2c7527dbe2580b38b32c1a2cb4542ed7532afdceb069cf35e52ae29e69",
       "d066f6400f50d38e6bdef3f2692be31240b8c3bdc8bb27c1a2736e3bb6571f45",
-      "7bd08b16a0382b64adb89a4b6e8de109fdff8ec0f2c12a1eb4323c12a5a600dc"
+      "7bd08b16a0382b64adb89a4b6e8de109fdff8ec0f2c12a1eb4323c12a5a600dc",
+      "40a3e8df9111399e0586a2eaf7d6a2d3f89d822566eb03b29e3ad336d1341cc5"
     ],
     "patch": [
       "cd843122353a668dc4e87162dad8635eb23bde7699ab9c398f96117a78a43fc4",
@@ -869,7 +928,8 @@
     "reader_check": [
       "895a304063b58d0ce856f7ae84336808964e066c29046967fe3b41f43a8794c4",
       "5a5ee4d7f4ac5ccd091cce116b0f24980d5496982eb0ae30cb38ca9b4f359bbc",
-      "e4642316081f5e10e5069d9b545237e97cdf67d1976e4819810b3404ac0e2fe7"
+      "e4642316081f5e10e5069d9b545237e97cdf67d1976e4819810b3404ac0e2fe7",
+      "3e4e6488e633ce0910b8541dd220a9ed734773dc88b37c7a2663dfd9b780d4e0"
     ],
     "reader_score": [
       "805517c9d54abc2b09127490615a6cb8077eee1600e77e34a6838e657d5f2dd3",
@@ -880,7 +940,8 @@
       "6100a46ef77abd04c4046def2ba1137bdbfb6bf33db9ffe29a537a9bcd6105eb",
       "5465280fddaab91b38ab3e59d3ac6e47e00d9d1ee9cc1ccea82bfd14f3ea71cc",
       "77bd79c2b6bff0eb0265567a0077f03e7660c6e6a54e9152cd45df2e0cccbca9",
-      "2e44e0b0ad58aed3ba4c6ac94d9d9801a2bf285719bf63b37fb6264f430f0d62"
+      "2e44e0b0ad58aed3ba4c6ac94d9d9801a2bf285719bf63b37fb6264f430f0d62",
+      "b90584735c603d05e6aeea51e084bef48d92934ca05fadb3a08d3260266d1e58"
     ],
     "validata": [
       "a7d250a22f8e7c4f69804fee2b4edd2a6262ea3fe8bcdb023b82f3741df2e94d",

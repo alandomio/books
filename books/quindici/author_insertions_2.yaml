@@ -1,15 +1,14 @@
-# Capitolo 2: i tre punti che l'autore ha chiesto di sistemare (REG-67). Del primo ha approvato la correzione, non le parole: le ha scritte lo scrittore (REG-68).
-sources: .ralph/chapter_2/passages/claims.yaml
+# Capitolo 2: i due passaggi che l'autore ha voluto di nuovo nel testo (REG-97), parola per parola come nella prima stesura. Le correzioni di REG-67 sono già nel testo.
 edits:
-- decision: REG-67
-  find: 'Galileo, però, scrive per vincere, e anche quella palla di cannone cade dentro un libro. Un fisico di oggi, poi, si è preso la briga di rifare i conti della vecchia regola, e ha trovato che in acqua, presa alla buona, non funziona poi male: passato il primo tratto, il corpo più pesante va giù davvero più in fretta. Le dieci volte sono un altro discorso.[^5] Forse Aristotele aveva visto qualcosa, dopotutto. Era uno che stava molto vicino alle barche, e dalle barche le cose non cadono, affondano.'
-  passage: .ralph/chapter_2/passages/A.md
-- decision: REG-67
-  find: dal sasso che cade al pulcino nell'uovo
-  replace: dal sasso che cade al moto del cielo
-- decision: REG-67
-  find: chi voleva metterci di più era libero di farlo, di meno no.
-  replace: chi voleva metterci di più era libero di farlo; di regola, di meno no.
-- decision: REG-67
-  find: quando hanno smesso di accelerare.
-  replace: 'quando hanno smesso di accelerare. Per la fisica, il quanto dipende da forma, grandezza e materia: di due sassi tondi della stessa pietra, uno di peso dieci volte l''altro, il più pesante scende a circa una volta e mezza la velocità del più leggero.'
+- decision: REG-97
+  find: Gli altri avevano dalla loro qualche migliaio di polpi.
+  replace: Gli altri avevano dalla loro qualche migliaio di polpi. Nei suoi libri non hanno un nome, sono i pescatori e basta, e non risulta che qualcuno sia tornato sulla spiaggia ad avvertirli che si sbagliavano. Avranno continuato a pensarla a modo loro, disfacendo le reti.
+- decision: REG-97
+  find: fa il suo lavoro e torna indietro. Il lavoro,
+  replace: fa il suo lavoro e torna indietro.[^6] Il lavoro,
+- decision: REG-97
+  find: '[^5]: È Carlo Rovelli, in un articolo del 2015. Vale per i corpi che affondano in un fluido quando hanno smesso di accelerare. Per la fisica, il quanto dipende da forma, grandezza e materia: di due sassi tondi della stessa pietra, uno di peso dieci volte l''altro, il più pesante scende a circa una volta e mezza la velocità del più leggero.'
+  replace: '[^5]: È Carlo Rovelli, in un articolo del 2015. Vale per i corpi che affondano in un fluido quando hanno smesso di accelerare. Per la fisica, il quanto dipende da forma, grandezza e materia: di due sassi tondi della stessa pietra, uno di peso dieci volte l''altro, il più pesante scende a circa una volta e mezza la velocità del più leggero.
+
+
+    [^6]: I «vermi» di Nizza venivano da una sola specie, diversa dal polpo comune, e Cuvier lo aveva notato.'

@@ -121,7 +121,7 @@ Nella notte fra il 27 e il 28 ottobre 1462 qualcuno, dall'interno, aprì la stra
 Fra loro c'erano dei lavoranti. Qualcuno aveva già preso la strada prima: a Strasburgo si stampava da un paio d'anni. Adesso partirono in parecchi. Non portavano quasi niente. Sapevano incidere l'acciaio, battere il rame, regolare la forma per una *m* e per una *i*. Un tempo, per nascondere quella cosa, bastava girare due bottoni.
 
 ## Il segreto in viaggio
-Heinrich Keffer, quello mandato a sentire e a vedere, si fermò a Norimberga e si mise a stampare. Il mestiere lo aveva imparato bene, il resto anche. A Parigi c'è un trattatello uscito forse dai torchi di Gutenberg, e una nota avverte che un Heinrich Keffer di Magonza, con ogni probabilità lui, lo ha lasciato in pegno per dodici giorni. Non era più passato a riprenderlo.
+Heinrich Keffer, quello mandato a sentire e a vedere, si fermò a Norimberga e si mise a stampare. Il mestiere lo aveva imparato bene. A Parigi c'è un trattatello uscito forse dai torchi di Gutenberg, e una nota avverte che un Heinrich Keffer di Magonza, con ogni probabilità lui, ne aveva prestati i due fascicoli al proprietario e non era più passato a riprenderseli.
 
 Konrad Sweynheym e Arnold Pannartz attraversarono le Alpi. Stamparono i classici a Subiaco, poi a Roma, bene e tanti. Troppi. Nel 1472 fecero scrivere al papa una supplica: avevano tirato più di dodicimila volumi, e la casa era piena di fogli stampati e vuota di tutto il necessario.
 

@@ -113,7 +113,7 @@ In marzo ne scrisse a un cardinale, Juan de Carvajal, che ne aveva già sentito 
 Provate a stare un momento dietro le spalle del cardinale. Ha passato la vita con il naso sulle pagine, come tutti gli uomini del suo mestiere, e ogni anno le tiene un po' più lontane. Nessuno gli sta annunciando la fine del Medioevo. Gli stanno dicendo che esiste un libro in cui le lettere si vedono bene.
 
 [P37]
-Lo si vedeva benissimo, ormai, il segreto. Stava in mano a un vescovo, su un banco di Francoforte. L'uomo che lo mostrava, nella lettera, è un «uomo mirabile». Il nome, Piccolomini non lo scrisse.
+Lo si vedeva benissimo, ormai, il segreto. Stava in mano a un vescovo, su un banco di Francoforte. L'uomo che lo mostrava, nella lettera, è un «uomo mirabile». Il nome Piccolomini non lo scrisse, forse non lo sapeva, forse contava di dirlo a voce.
 
 [P38]
 ## Mezzogiorno
@@ -185,7 +185,7 @@ Fra loro c'erano dei lavoranti. Qualcuno aveva già preso la strada prima: a Str
 Heinrich Keffer, quello mandato a sentire e a vedere, si fermò a Norimberga e si mise a stampare. Il mestiere lo aveva imparato bene. A Parigi c'è un trattatello uscito forse dai torchi di Gutenberg, e una nota avverte che un Heinrich Keffer di Magonza, con ogni probabilità lui, ne aveva prestati i due fascicoli al proprietario e non era più passato a riprenderseli.
 
 [P60]
-Konrad Sweynheym e Arnold Pannartz attraversarono le Alpi. Stamparono i classici a Subiaco, poi a Roma, bene e tanti. Troppi. Nel 1472 fecero scrivere al papa una supplica: avevano tirato più di dodicimila volumi, e la casa era piena di fogli stampati e vuota di tutto il necessario.
+Konrad Sweynheym e Arnold Pannartz attraversarono le Alpi. Stamparono i classici a Subiaco, poi a Roma, bene e tanti. Troppi. Nel 1472 fecero scrivere al papa una supplica: avevano tirato più di dodicimila volumi, e la casa era piena di fogli stampati e vuota di tutto il necessario. Vista da lontano è un'epopea, vista dalla contabilità è una fila di gente che ha anticipato i soldi della carta.
 
 [P61]
 Altri fecero meglio. Un mercante inglese portò un torchio fino a Westminster. Prima della fine del secolo si stampava in più di duecento città, e un libro costava circa un terzo di quanto costava ai tempi di Dritzehn.
@@ -194,7 +194,7 @@ Altri fecero meglio. Un mercante inglese portò un torchio fino a Westminster. P
 I torchi stampavano quello che si portava loro. Portarono ancora indulgenze, a pacchi, sempre con lo spazio bianco per il nome. Poi, una sessantina d'anni dopo quelle di Magonza, un frate agostiniano di Wittenberg ebbe da ridire sulle indulgenze, e portarono anche lui. In tre anni gli scritti di Martin Lutero girarono in più di trecentomila copie. Gli stampatori composero il perdono e la protesta contro il perdono con le stesse lettere, la stessa cura e, quando si poteva, il pagamento anticipato. Lutero, dalla sua, aveva ragioni, principi, contadini, un'epoca intera. Ma nessun eretico prima di lui era riuscito a essere in tanti posti nello stesso giorno.
 
 [P63]
-Poi venne la lite su chi fosse stato il primo. Peter Schöffer disse la sua a un abate curioso, Tritemio. L'inventore era Gutenberg, certo; ma aveva speso ogni avere e stava per lasciar perdere, quando Fust lo salvò con il consiglio e con il denaro. E il modo facile di fondere le lettere lo aveva trovato un giovane pieno d'ingegno. Era lui.[^5]
+Quando una cosa la sanno fare tutti, comincia la lite su chi l'abbia fatta per primo. Peter Schöffer disse la sua a un abate curioso, Tritemio. L'inventore era Gutenberg, certo; ma aveva speso ogni avere e stava per lasciar perdere, quando Fust lo salvò con il consiglio e con il denaro. E il modo facile di fondere le lettere lo aveva trovato un giovane pieno d'ingegno. Era lui.[^5]
 
 [P64]
 A Haarlem, in Olanda, andarono oltre, e si fecero una leggenda con un inventore tutto loro, Laurens Coster. Una notte di Natale, mentre la città era a messa, un lavorante gli aveva rubato caratteri e attrezzi ed era scappato. A Magonza, naturalmente. E si chiamava Johann, naturalmente.

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": "6",
   "phase": "editor",
-  "input_sha256": "13b4205f59b8b553d2f1509e8a3e37c45a9afc8d118cb25daeed42d18e9d0fe4",
+  "input_sha256": "3756c3294529ffbb1f2834c79e25a77d1dbd6d25304004daad751821b5fca516",
   "verdict": "PASS",
   "factual_gates": {
     "unsupported_claims": 0,
@@ -18,49 +18,49 @@
       "id": "N1",
       "category": "factual",
       "score": 1,
-      "note": "Il lettore ha tutto il percorso: patrizio di Magonza, i 410 fiorini dei soci, il ritorno nel 1448, il denaro di Fust, il rendiconto del 1455, la livrea del 1465, la morte nel febbraio 1468. Non bloccanti. P1: «da uno che aveva appena venduto il grano al mercato» come prestatore: secondo il rilievo A-03 dell'Adversarial Reviewer (originale del 1439 in Schorbach, non riaperto qui) era un affittuario che pagava Dritzehn; minimo: «da un affittuario che dovette vendere il grano». P1: «non li può regalare»: per A-04 la formula vieta di vendere e di mescere, è la traduzione di De Vinne a dire «regalare»; minimo: «non li può vendere, e il vino non lo può nemmeno mescere». P2: «Gutenberg pagò la differenza» (C03 dà la sentenza, non il pagamento: «dovette pagare»). P2: «ai tempi di Dritzehn» sposta al 1438 un confronto di prezzi che C23 fa dal 1450 («cinquant'anni prima»)."
+      "note": "Il lettore ha tutto il percorso: patrizio di Magonza, i segreti pagati dai soci a Strasburgo, il ritorno nel 1448, il denaro di Fust, il rendiconto del 1455, la livrea del 1465, la morte nel 1468. Non bloccanti. P1: «da uno che aveva appena venduto il grano al mercato» come prestatore: secondo A-01 dell'Adversarial Reviewer (originale in Schorbach, non riaperto qui) era un affittuario che saldava un debito; minimo: «da un affittuario che dovette vendere il grano». P2: «dalla moglie di un amico» per lo stesso rilievo è la domestica di un testimone. P2: «non li può regalare» è conteso, può voler dire «mescere» (A-04). P2: «ne aveva prestati i due fascicoli al proprietario» si contraddice; minimo: «a chi scrive la nota». P2: «per un uomo solo», mentre l'assegnazione è per i bisogni di casa."
     },
     {
       "id": "N2",
       "category": "factual",
       "score": 1,
-      "note": "Si stampava in Cina da secoli, caratteri di terracotta, lettere di metallo in Corea nel 1377, nessun contatto dimostrato, e la novità detta chiaramente: «un modo di fabbricare lettere». P2: «il più antico libro con una data» regge nel contesto, ma è «il più antico libro stampato» (C18). P2: «le stesse lettere si scioglievano» si può leggere «si fondevano», anche se «le stesse lettere si rimettevano in fila» chiarisce; minimo: «si sfilavano»."
+      "note": "Si stampava in Cina da secoli, caratteri di terracotta, lettere di metallo in Corea nel 1377, nessun contatto dimostrato, e la novità è detta chiaramente: «un modo di fabbricare lettere». P2: «le stesse lettere si scioglievano» si può leggere «si fondevano»; minimo: «si sfilavano»."
     },
     {
       "id": "N3",
       "category": "factual",
       "score": 1,
-      "note": "Fust e Schöffer firmano il Salterio, Keffer e gli stampatori di Roma portano via il mestiere, poi indulgenze e Lutero; si vede che comincia mentre Gutenberg è vivo. P1: «per la prima volta in un libro a stampa» data e nomi vale per l'Europa, non per i libri d'Asia che il capitolo stesso cita (C08, C18); manca una parola: «in un libro a stampa europeo». P2: «Poi venne la lite» dopo Lutero, mentre il racconto di Schöffer a Tritemio è di decenni prima («Intanto era cominciata la lite»). P2, da aggiungere al registro: l'ingresso aperto «dall'interno» nel 1462, i manifesti stampati per i due arcivescovi, la nota su Keffer, il Cicerone composto a Roma nel 1468 (quest'ultimo non verificato qui)."
+      "note": "Fust e Schöffer firmano il Salterio, Keffer e gli stampatori di Roma portano il mestiere fuori, poi indulgenze e Lutero; si vede che comincia mentre Gutenberg è vivo. P1: «per la prima volta in un libro a stampa» data e nomi vale per l'Europa, non per i libri d'Asia citati dal capitolo stesso (C08, C18); manca una parola: «in un libro stampato in Europa». P1: «il perdono dei peccati per iscritto» accorcia che cosa dava l'indulgenza; minimo: «il perdono delle pene per iscritto». P2: «Qualcuno aveva già preso la strada prima: a Strasburgo si stampava» lascia intendere un legame con i lavoranti di Magonza che per quella città il registro dà solo in blocco (C21). I tre passaggi rimessi (REG-97) non aggiungono errori: il silenzio sul nome è dato con due «forse», le altre due frasi sono giudizi del narratore."
     },
     {
       "id": "N4",
       "category": "understanding",
       "score": 1,
-      "note": "Vuole fare la sua opera tenendo il modo per sé, ha bisogno del denaro altrui, e chi paga guarda: i soci che chiedono quanto costa sapere, Fust che «poteva guardare quando voleva», il rendiconto. P3: «si era fatto pagare per non spiegare» è una battuta, ma i soci di Strasburgo pagavano per farsi spiegare."
+      "note": "Vuole i soldi senza gli occhi e vuole fare la sua opera; ha bisogno del denaro altrui, e chi paga guarda: i soci che chiedono quanto costa sapere, Fust che «poteva guardare quando voleva», il rendiconto. P3: «si era fatto pagare per non spiegare» è una battuta, ma i soci di Strasburgo pagavano per farsi spiegare."
     },
     {
       "id": "N5",
       "category": "understanding",
       "score": 1,
-      "note": "Si capisce alla prima lettura: fare i conti, restituire ciò che non è andato nell'opera comune, con interessi se Fust giura; 1.550 fiorini giurati, non ancora la somma dovuta; non detto l'esito dei conti e chi tenne le lettere (C06, nota 4). P2: «aveva risposto che il denaro era per gli attrezzi» vale per i primi ottocento (C05). P2: «Li prendeva a prestito a sua volta» dà per fatto ciò che Fust sostiene e giura (C06). P2: per l'atto i frati sono nella sala del convento, non nel refettorio (A-05)."
+      "note": "Si capisce alla prima lettura: fare i conti, restituire ciò che non è andato nell'opera comune, con interessi se Fust giura; 1.550 fiorini giurati, che non sono ancora la somma dovuta; restano non detti l'esito dei conti e chi tenne le lettere (C06, nota 4). P2: «aveva risposto che il denaro era per gli attrezzi» vale per i primi ottocento (C05). P2: «Li prendeva a prestito a sua volta» dà per fatto ciò che Fust sostiene e giura (C06). P2: «alza le dita» dove per A-05 l'atto ha le dita posate sulle reliquie."
     },
     {
       "id": "N6",
       "category": "understanding",
       "score": 1,
-      "note": "Il lettore ha di che pesare: i precedenti asiatici, il modo di fabbricare lettere, il denaro di Fust, le idee del Salterio che «può darsi» fossero sue, la rivendicazione di Schöffer sul modo di fondere, il caso di Avignone dato come ipotesi con i suoi «forse»."
+      "note": "Il lettore ha di che pesare: i precedenti asiatici, il modo di fabbricare lettere, il denaro di Fust, le idee del Salterio che «può darsi» fossero sue, la rivendicazione di Schöffer sul modo di fondere, il caso di Avignone dato come ipotesi con i suoi «forse». P2: «L'uomo che lo mostrava, nella lettera» attribuisce alla lettera una deduzione (A-03); minimo: «L'uomo di Francoforte, nella lettera»."
     },
     {
       "id": "N7",
       "category": "narrative",
       "score": null,
-      "note": "Riuscito: i quattro pezzi spariti aprono la domanda dalla prima pagina e i due bottoni tornano alla diaspora; la vista passa dal segreto a Fust, al vescovo senza occhiali, ai tre mandati «a sentire e a vedere»; il vino passa dal dono dell'allievo alla rendita da bere in casa. Avvisi di varietà, non bloccanti: il nome del protagonista arriva in fondo alla prima sezione come nel capitolo 2; la corsa nei secoli con ritorno all'uomo vivo è anche nel capitolo 2; la scena immaginata in prima persona («io me la figuro così») ha un parallelo in «Me lo immagino ancora là» del capitolo 2."
+      "note": "Riuscito: i quattro pezzi spariti aprono la domanda dalla prima pagina e i due bottoni tornano con la fuga dei lavoranti; la vista passa dai soci a Fust, al vescovo senza occhiali, ai tre mandati «a sentire e a vedere»; il vino passa dal dono dell'allievo alla rendita da bere in casa. Avvisi di varietà, non bloccanti: il nome del protagonista arriva in fondo alla prima sezione come nel capitolo 2; la corsa nei secoli con ritorno all'uomo vivo è anche nel capitolo 2; la scena immaginata in prima persona («io me la figuro così») ha un parallelo nel capitolo 2; la coppia «forse..., forse...» sul nome taciuto richiama quella sulle ossa nel capitolo 1."
     },
     {
       "id": "N8",
       "category": "narrative",
       "score": null,
-      "note": "Riuscito: si sorride spesso, non di Dritzehn che muore né dei morti del 1462, e l'ultima riga è un inventario che chiude senza lezione. Avvisi di varietà, non bloccanti: ultima frase breve e negativa («Non mancava niente») come nel capitolo 1; dentro il capitolo è frequente il paragrafo che finisce su una negazione o un silenzio."
+      "note": "Riuscito: si sorride spesso, non di Dritzehn che muore né dei morti del 1462, e l'ultima riga è un inventario che chiude senza lezione. Avvisi di varietà, non bloccanti: ultima frase breve e negativa («Non mancava niente») come nel capitolo 1; la formula «L'uomo che» in fondo a una scena è anche nei capitoli 1 e 2; dentro il capitolo è frequente il paragrafo che finisce su una negazione o un silenzio."
     }
   ]
 }

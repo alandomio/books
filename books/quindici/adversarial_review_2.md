@@ -1,85 +1,67 @@
-# Revisione avversaria — Capitolo 2 («Aristotele. Il catalogo del mondo»)
+# Revisione avversaria — Capitolo 2: «Aristotele. Il catalogo del mondo»
 
-**Verdetto:** PASS (0 rilievi bloccanti P0, 3 rilievi consultivi P2–P3, 0 claim invalidati).
+**Verdetto:** `PASS`
+**Rilievi bloccanti (P0):** 0
+**Rilievi consultivi (P1–P3):** 1 (`A-01`, P2)
+**Claim invalidati nel registro delle prove:** 0
 
-**Nota sugli inserimenti approvati:** sono stati controllati con lo stesso rigore del resto del testo i passaggi introdotti via `author_insertions_2.yaml`: P45 e P47 (formulazioni approvate dall'autore in REG-67) e P57 con nota 5 in P68 (correzione richiesta dall'autore in REG-67, formulazione redatta dallo scrittore secondo la procedura delegata in REG-68). Nessuno di questi passaggi contiene falsità sostanziali (P0).
+## Verifica indipendente delle fonti
 
----
+Testi scaricati in una cartella temporanea fuori dal progetto e cercati parola per parola. I volumi di archive.org sono trascrizioni automatiche di scansioni. «Opera di consultazione» vuol dire che ho letto quella voce, non gli studi che cita.
 
-## Verifica indipendente delle fonti originali
+| Claim | Fonte | Edizione o URL | Aperta da me | Che cosa dice rispetto al registro |
+|---|---|---|---|---|
+| C18 (pescatori) | Aristotele, *Storia degli animali* IV.1, V.6, V.12 | greco, First1KGreek tlg0086.tlg014 | sì | Conferma: braccio più appuntito, il solo biancastro, usato nell'accoppiamento; «il cosiddetto, dai pescatori, pene» |
+| C18 (il torto) | *Generazione degli animali* I.15 | greco, First1KGreek tlg0086.tlg012 | sì | Conferma: serve all'allacciamento, non alla generazione; è fuori dal condotto e dal corpo |
+| C18 (Cuvier) | Memoria letta il 12 ottobre 1829 | *Annales des sciences naturelles* 18, pp. 147-156, archive.org annalesdesscienc18natr | sì | Conferma: Laurillard, Nizza, solo il «Poulpe granuleux», né il polpo comune né l'Eledone; nome da «cento» e «coppetta» |
+| C18 (braccio staccabile) | *Encyclopaedia Britannica* 1911, «Cephalopoda» | Wikisource | sì (opera di consultazione) | Conferma: si stacca in Argonauta, Ocythoe e Tremoctopus, non in Octopus; Cuvier lo prese per un verme |
+| C18 (dimostrazione) | Steenstrup 1856 | archive.org hectocotyldannel0000johj | no | Scaricato, ma la trascrizione è illeggibile: non verificato qui |
+| C41, C42, C43, C52 | *Storia degli animali*: Pirra, pettini, uovo, bestioline dei libri | come sopra | sì | Conferma, compresi il ghiozzo, le siccità, l'assenza di polpi nella laguna, il terzo, decimo e ventesimo giorno |
+| C20 | *Generazione degli animali* III.10 | come sopra | sì | Conferma: le due citazioni sulle api rendono bene il greco |
+| C01, C02, C07-C10, C44, C45, C47-C51 | Diogene Laerzio V | inglese di Hicks, Perseus tlg0004.tlg001 | sì | Conferma: medico e amico di Aminta, diciassette anni, puledro, palla di bronzo, inno, 158 costituzioni, tutto il testamento; dei libri il testamento non parla |
+| C08, C47 | Ateneo XV | inglese, Perseus tlg0008.tlg001 | sì | Conferma: l'accusa verteva su un peana cantato a Ermia |
+| C24, C46 | *Politica* I.3, I.5, I.13 | inglese, Perseus tlg0086.tlg035 | sì | Conferma: casa di liberi e schiavi, corpi scambiati, anima meno visibile, «utile e giusta», donna «senza autorità» |
+| C06 (la casa vietata) | Senofonte, *Entrate* 2 | inglese, Perseus tlg0032.tlg011 | sì | Conferma indiretta: propone di concedere a stranieri scelti la proprietà del suolo per costruirsi casa, che dunque non avevano |
+| C14, C53 | Strabone XIII.1.54 | greco, Perseus tlg0099.tlg001 | sì | Conferma: eredi non colti, re di Pergamo, fossa sotterranea, umidità e tarme, lacune riempite male, Silla |
+| C14 | Plutarco, *Silla* 26 | inglese, Perseus tlg0007.tlg033 | sì | Conferma: Andronico compare qui, e come «si dice» |
+| C12 | Cicerone, *Academica priora* | latino, Wikisource | sì | Conferma: «flumen orationis aureum fundens Aristoteles» |
+| C15 | «Aristotle's Metaphysics», SEP, rev. 2025 | plato.stanford.edu | sì (opera di consultazione) | Conferma: titolo non suo, dovuto a un ordinatore posteriore |
+| C54 | Avicenna, autobiografia, ed. Gohlman 1974, pp. 33-35 | archive.org | sì | Conferma: quaranta volte, a memoria, tre dirham, elemosine il giorno dopo |
+| C54 | trad. Arberry 1951 | archive.org in.gov.ignca.7274 | sì | «Oltre quaranta», «quattro dirham»; il registro segue Gohlman, che segnala l'errore sui dirham |
+| C33, C55 | Decreto del 1210 | *Chartularium Univ. Paris.* I, n. 11, archive.org | sì | Conferma: corpo in terra non benedetta, dieci nomi al braccio secolare, lettura vietata in pubblico e in segreto sotto scomunica |
+| C56 | Circolare di Tolosa, 1229 | stesso volume, p. 131 | sì | Conferma: «nature sinum medullitus perscrutari» |
+| C36, C57 | Statuto del 19 marzo 1255 | stesso volume, n. 246 | sì | Conferma tutti i tempi citati, il pericolo «novum et inestimabile», «nullo contradicente» |
+| C22, C58, C59, C64 | Galileo, *Discorsi*, 1638, pp. 62-63 | Wikisource italiana | sì | Conferma: Salviati, Simplicio e Sagredo; l'esempio delle dieci volte è di Galileo |
+| C21, C61 | *Fisica* IV.8; *De caelo* I.6 | inglese, classics.mit.edu | sì | Conferma la proporzione fra peso e velocità |
+| C23, C62 | Rovelli | arXiv:1312.4057v2 | sì | Conferma: regime stazionario, radice quadrata e non proporzione |
+| C04, C05, C08, C09, C12, C17 | Shields, «Aristotle», SEP | plato.stanford.edu | sì (opera di consultazione) | Conferma: Asso, Lesbo, Pizia nipote di Ermia, Alessandro tredicenne, la frase sulla filosofia come racconto antico, appunti di lezione |
+| C39 | Lines, SEP | plato.stanford.edu | sì (opera di consultazione) | Conferma, citando Lohr 1974: i commenti latini del 1500-1650 superano quelli dell'intero millennio precedente |
+| C28, C32, C36 | Hasse, SEP | plato.stanford.edu | sì (opera di consultazione) | Conferma: Averroè nelle università, le *Cause* da Proclo attraverso l'arabo |
+| C27 | «Greek Sources in Arabic and Islamic Philosophy», SEP | plato.stanford.edu | sì (opera di consultazione) | Conferma Hunayn, il figlio Ishaq, il siriaco e l'arabo; Gutas 1998 non aperto |
+| C26 | «Byzantine Philosophy», SEP | plato.stanford.edu | sì (opera di consultazione) | Sostegno parziale: copie e commenti di Aristotele a Bisanzio; i codici di Vienna e di Parigi non li ho visti |
 
-Per non fidarmi del registro delle prove, ho riaperto e controllato direttamente **17 fonti originali** (14 testi primari/saggi citati nel registro + 3 voci accademiche della *Stanford Encyclopedia of Philosophy*):
+**Conteggio.** Diciassette testi citati direttamente aperti: Aristotele (cinque opere), Diogene Laerzio, Ateneo, Senofonte, Strabone, Plutarco, Cicerone, Avicenna in due traduzioni, il *Chartularium*, Cuvier, Galileo, Rovelli. In più, sette voci di opere di consultazione. **Nessuno dice cosa diversa dal registro** su un punto che il capitolo usa.
 
-1. **Aristotele, *Historia animalium*** (IV.1, 524a; V.6, 541b; V.12, 544a12–13; VI.3, 561a–562a; VIII.20, 603a21–24; IX.37, 621b12–17 nella traduzione di D'Arcy W. Thompson; V.32, 557b8–13, VIII.20 e IX.37 nel testo greco dell'edizione Bekker) — **C18, C19, C41, C42, C43, C52**: confermati.
-2. **Aristotele, *De generatione animalium*** (I.15, 720b32–36; III.10, 760b27–33, traduzione integrale di A. Platt) — **C18, C20**: confermati (inclusa la citazione letterale sulle api in P17 e il rifiuto anatomico del racconto dei pescatori sul polpo in P07).
-3. **Aristotele, *Politica*** (I.5, 1254b20–1255a2; I.13, 1260a12–14, traduzione di B. Jowett) — **C24, C46**: confermati (corpi degli schiavi, facoltà deliberativa «senza autorità» della donna, conclusione sull'utilità e giustizia della schiavitù).
-4. **Aristotele, *Fisica* IV.8 (215a–216b) e *De caelo* I.6 (273b29–274a3)** (traduzioni Hardie & Gaye e J. L. Stocks) — **C21, C61**: confermati (proporzionalità diretta peso/velocità; esempio aristotelico del doppio, non dieci volte).
-5. **Diogene Laerzio, *Vite e dottrine dei filosofi illustri*, Libro V (V.1–16, V.27)** (traduzione di R. D. Hicks, Loeb) — **C01, C02, C07, C08, C09, C10, C44, C45, C47, C48, C49, C50, C51**: confermati (cronologia di massima, puledro, accusa di empietà per l'inno a Ermia, testamento integrale con tutti i nomi e le clausole senza menzione dei libri, palla di bronzo, 158 costituzioni).
-6. **Ateneo, *Deipnosophistae*, XV.696a–b** (traduzione inglese integrale) — **C08, C47**: confermato (accusa di empietà mossa da Demofilo istigato da Eurimedonte per il presunto peana dedicato a Ermia).
-7. **Strabone, *Geografia*, XIII.1.54** (testo greco originale) — **C14, C53**: confermati (cantina di Scepsi, umidità e tarme, Apellicone «filobiblo più che filosofo» che riempie male le lacune, confisca di Silla; nessuna menzione di Andronico).
-8. **Plutarco, *Vita di Silla*, 26.1–2** (traduzione inglese integrale) — **C14, C15**: confermati (confisca della biblioteca di Apellicone al ritorno da Efeso, Tirannione e Andronico di Rodi).
-9. **Cicerone, *Academica Priora (Lucullus)*, 38.119** (testo latino originale) — **C12**: confermato (`flumen orationis aureum fundens Aristoteles`).
-10. **Ibn Sina (Avicenna), *The Life of Ibn Sina*, a cura di W. E. Gohlman (SUNY Press, 1974)** (testo integrale su Internet Archive, pp. 11 e 33–35) — **C54**: confermato (quaranta letture, tre dirham con dimostrazione dell'errore «four dirhams» di Arberry, trattato di al-Farabi, elemosine il giorno seguente).
-11. ***Chartularium Universitatis Parisiensis*, vol. 1, a cura di H. Denifle e É. Chatelain (1889)** (testo latino integrale su Internet Archive):
-    - **n. 11 (1210, p. 70)** — **C33, C55**: confermati (esumazione di Amalrico, dieci seguaci al braccio secolare, rogo dei soli quaderni di Davide di Dinant, divieto dei *libri naturales* di Aristotele sotto pena di scomunica).
-    - **n. 72 (1229, p. 131)** — **C56**: confermato (circolare di Tolosa: `Libros naturales, qui fuerant Parisius prohibiti, poterunt illic audire qui volunt nature sinum medullitus perscrutari`).
-    - **n. 246 (19 marzo 1255, pp. 277–279)** — **C36, C57**: confermati (`nullo contradicente`, `novum et inestimabile periculum`, tutte le date e durate citate in P48 e nei titoli, e clausola di dimezzamento se letto da solo che giustifica «di regola» in P47).
-12. **Galileo Galilei, *Discorsi e dimostrazioni matematiche intorno a due nuove scienze* (Leida, 1638, Giornata prima, pp. 62–64)** (trascrizione rivista su scansione 1638) — **C22, C58, C59, C64**: confermati (citazioni letterali di Simplicio e Sagredo in P54 e P56; esempio delle «dieci volte» introdotto da Galileo a p. 62).
-13. **Carlo Rovelli, *"Aristotle's Physics: a Physicist's Look"*, `arXiv:1312.4057v2` (2014; *JAPA* 2015)** (sorgente LaTeX originale su arXiv) — **C23, C62**: confermati (prospettiva dichiaratamente anacronistica, velocità terminale nei fluidi, radice quadrata $n=1/2$, assenza di proporzione lineare). Verificati inoltre analiticamente i conti di fluidodinamica di **C63** ($10^{1/6} \approx 1{,}47$, «circa una volta e mezza» per sfere della stessa pietra in regime di resistenza quadratica in acqua, e ritardo in aria di una palla di moschetto da mezza libbra rispetto a una palla di cannone da 100 libbre).
-14. **Georges Cuvier, *"Mémoire sur un ver parasite d'un nouveau genre (Hectocotylus octopodis)"*, *Annales des sciences naturelles*, vol. 18 (1829), pp. 147–156** (testo francese integrale su Internet Archive) — **C18**: confermato (Laurillard a Nizza, *Poulpe granuleux* di Lamarck, 5 esemplari descritti come parassiti «demi-extérieur» trovati «sur l'espèce de Poulpe», più di cento ventose, contrazione *Hectocotyle*, nota finale su Delle Chiaje a p. 156).
-15. **David A. Lines, *"Aristotelianism in the Renaissance"*, SEP (2024)** — **C39**: confermato (citazione di Lohr 1974: più commenti latini nel 1500–1650 che nel millennio precedente).
-16. **Dag Nikolaus Hasse, *"Influence of Arabic and Islamic Philosophy on the Latin West"*, SEP (2025)** — **C28, C32, C36**: confermati (statuti del 1255, Averroè «Commentatore», *Liber de causis* da Proclo via arabo, traduzione di Moerbeke del 1268).
-17. **Christopher Shields, *"Aristotle"*, SEP (2020)** — **C01, C02, C04, C05, C06, C12, C17**: confermati.
+**Non aperti, quindi non verificati da me:** Steenstrup 1856, Leroi, Natali, Barnes, Primavesi, Gutas, Lohr, i manoscritti bizantini. Nessuna frase del capitolo resta appoggiata solo a loro, salvo la continuità della copia a Bisanzio, che ho potuto confermare solo in parte.
 
-**Esito della verifica indipendente:** su 17 fonti riaperte direttamente, **0 contraddicono il registro delle prove** (`invalidated_claims` vuoto).
+**Limite di questa revisione.** Il risultato è quasi tutto una conferma, e chi ha scritto il registro è lo stesso modello. Non ho letto il dossier né la revisione precedente di questo capitolo. Ho però visto, aprendo i file di servizio, l'elenco dei claim corretti in passato, senza le motivazioni.
 
-### Fonti del registro non accessibili direttamente (non contate come verificate)
-- **C01, C06:** Carlo Natali, *Aristotle: His Life and School* (Princeton UP, 2013) — monografia non accessibile (i dati usati nel testo sono coperti da Diogene Laerzio V e Shields 2020).
-- **C04, C18, C19:** Armand Marie Leroi, *The Lagoon* (Bloomsbury, 2014) — monografia non accessibile (i fatti usati nel testo sono verificati direttamente in Aristotele *HA*/*GA* e Cuvier 1829).
-- **C16:** Jonathan Barnes, *"Roman Aristotle"* (OUP, 1997) e Oliver Primavesi, *"Ein Blick in den Stollen von Skepsis"* (*Philologus* 151, 2007) — saggi non accessibili direttamente (richiamati solo per l'esistenza del dibattito in nota 3).
-- **C18:** Japetus Steenstrup, *Hectocotyldannelsen hos Octopod slægterne Argonauta og Tremoctopus* (1856) — testo originale non aperto direttamente.
-- **C26:** Codici bizantini *Vindobonensis phil. gr. 100* e *Parisinus gr. 1853* / schede CAGB (Fazzo) — non ispezionati direttamente.
-- **C27:** Dimitri Gutas, *Greek Thought, Arabic Culture* (Routledge, 1998, cap. 2, pp. 53–60) — monografia non accessibile direttamente.
+## I passaggi rientrati (REG-97)
 
----
+- **P08, i pescatori senza nome.** Regge: Aristotele scrive solo «i pescatori» (οἱ ἁλιεῖς). «Non risulta» e «avranno continuato» dicono da soli che il resto è supposizione.
+- **P60 e P69, la nota sui vermi di Nizza.** Regge alla lettera: Cuvier scrive che né il polpo comune, né l'Eledone, né altri cefalopodi ne avevano forniti.
 
-## Rilievi bloccanti (P0)
+## Rilievi bloccanti
 
-Nessun rilievo bloccante.
+Nessuno.
 
----
+## Rilievi consultivi
 
-## Rilievi consultivi (P1–P3 — proposte per l'autore)
-
-### A-01
-- **Paragrafo:** P49
-- **Citazione:** «C'erano anche i libri sulla natura, quelli della scomunica, e adesso insegnarli era un obbligo.»
-- **Tipo:** FACT
-- **Gravità:** P2
-- **Classe:** `manuscript_error` (claim coinvolti: C36, C57)
-- **Prova e grado di certezza:** Alta. Nel testo latino dello statuto parigino del 19 marzo 1255 (*CUP* I, n. 246, pp. 277–279), la Facoltà delle Arti rende i testi aristotelici parte del programma obbligatorio del corso di studi (Hasse 2025: «mandatory reading for the students») e impone ai maestri tempi minimi vincolanti per i libri che scelgono di leggere, limitando però ciascun maestro a non più di due lezioni ordinarie contemporanee. Nessun singolo professore era obbligato a insegnarli tutti.
-- **Conseguenza sul lettore:** Marginale: il lettore capisce correttamente il ribaltamento fra il divieto del 1210 e l'obbligo istituzionale del 1255, ma potrebbe intendere che ogni singolo maestro fosse tenuto a spiegare tutti quei libri.
-- **Intervento minimo e costo:** Sostituire «e adesso insegnarli era un obbligo» con «e adesso erano diventati obbligatori» (o «e adesso erano parte dell'obbligo»). Costo: quasi nullo sul ritmo; conserva il contrasto secco con la scomunica.
-- **Esito:** [aperto]
-
-### A-02
-- **Paragrafo:** P57 (passaggio redatto secondo REG-68 su richiesta dell'autore in REG-67)
-- **Citazione:** «In aria ha ragione lui: fra due palle così la differenza quasi non si vede.»
-- **Tipo:** FACT
-- **Gravità:** P2
-- **Classe:** `manuscript_error` (claim coinvolti: C59, C63, C64)
-- **Prova e grado di certezza:** Alta. Per una palla di cannone in ferro da 100 libbre (~34 kg) e una palla di moschetto in piombo da mezza libbra (~0,17 kg) lasciate cadere in aria dall'altezza estrema indicata da Sagredo in P56 (duecento braccia, ~117 m), la resistenza quadratica dell'aria accumula circa 4 metri di scarto spaziale all'arrivo (pur corrispondendo a meno di un decimo di secondo, ~0,09 s, e restando minuscola rispetto ai ~116 m previsti dalla regola aristotelica); su altezze ordinarie (20–50 m) lo scarto è invece di pochi decimetri. Il periodo precedente («anche quella palla di cannone cade dentro un libro») mette già sull'avviso rispetto all'iperbole di Sagredo, quindi la frase non inganna.
-- **Conseguenza sul lettore:** Quasi nulla per il lettore comune; solo un lettore con formazione fisica che applichi «due palle così» alla lettera ai 117 metri di P56 noterebbe che 4 metri di distanza si vedono, benché 0,09 secondi siano quasi impercettibili.
-- **Intervento minimo e costo:** Volendo blindare la frase anche rispetto all'altezza di P56: «In aria ha ragione lui: da una torre, fra due palle così la differenza quasi non si vede.» Costo: tre parole in più; se si preferisce la secchezza attuale, la frase regge comunque sul piano dell'intervallo di tempo.
-- **Esito:** [aperto]
-
-### A-03
-- **Paragrafo:** P53
-- **Citazione:** «Aristotele ha scritto che un corpo più è pesante e più cade in fretta, in proporzione: dieci volte il peso, dieci volte la velocità.»
-- **Tipo:** FACT
-- **Gravità:** P3
-- **Classe:** `manuscript_error` (claim coinvolti: C21, C61, C64)
-- **Prova e grado di certezza:** Alta. Aristotele formula effettivamente la proporzionalità diretta fra peso e velocità (inversa fra peso e tempo) in *De caelo* I.6 (273b29–274a3) e *Fisica* IV.8 (216a13–16), ma usa come esempio numerico «il doppio» (peso doppio, metà tempo); l'esempio delle «dieci volte» è introdotto da Galileo nei *Discorsi* (1638, Giornata prima, p. 62). Qui i due punti esplicano correttamente il significato di «in proporzione» e preparano il «Non dieci volte» di P57 e la nota 5 (P68), senza alterare la legge fisica né la responsabilità storica.
-- **Conseguenza sul lettore:** Minima: al più il lettore può credere che l'esempio numerico «dieci volte» ricorra letteralmente in Aristotele invece che nella parafrasi galileiana.
-- **Intervento minimo e costo:** Preferenza pura; si può lasciare invariato (soluzione più fluida per il richiamo con P57 e P68), oppure scrivere «per dire, dieci volte il peso, dieci volte la velocità» se si vuole segnalare con due parole che è un esempio illustrativo. Costo: due parole che leggermente rallentano l'inciso.
-- **Esito:** [aperto]
+### A-01 — Il palmo di Sagredo
+- **Dove:** P57, «In aria ha ragione lui»; si riferisce a P56, «nemmeno di un palmo».
+- **Tipo e gravità:** FACT, P2. **Classe:** manuscript_error (il registro, C64, avverte già che il palmo è una forzatura). **Claim:** C59, C64.
+- **Prova:** conto mio, con la resistenza quadratica dell'aria: palla di ferro da 34 kg, palla di piombo da 170 g, coefficiente 0,45, caduta da circa 117 metri. La palla piccola resta indietro di quasi 4 metri, cioè meno di un decimo di secondo. Sicurezza alta sull'ordine di grandezza, non sulla cifra.
+- **Che cosa crede il lettore:** che anche il palmo sia giusto. La frase dopo, «la differenza quasi non si vede», resta vera.
+- **Intervento minimo:** «In aria ha ragione lui, anche se non al palmo: fra due palle così la differenza quasi non si vede.»
+- **Costo:** cinque parole; in cambio il palmo torna come battuta.
+- **Esito:** aperto.

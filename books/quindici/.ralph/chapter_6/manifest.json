@@ -658,9 +658,44 @@
       "status": "ok",
       "summary": "READER BLOCKING (overall 8/10; 1 alta, 7 media, 2 bassa; read by GPT 6.2 Sol)",
       "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-26T02:01:53+0100",
+      "phase": "insert",
+      "status": "ok",
+      "summary": "INSERTION DONE (3 exact edits; 3694 -> 3730 words in the text)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T02:12:00+0100",
+      "phase": "adversarial",
+      "status": "ok",
+      "summary": "ADVERSARIAL PASS (0 blocking, 7 advisory, 0 claims invalidated, 5 sources inaccessible)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T02:14:05+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 2 advisory, 0 claims invalidated, 3 sources inaccessible); closed findings kept 0, cut 0, regressed 0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T02:46:13+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=10.0/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T02:48:59+0100",
+      "phase": "reviewer_verify",
+      "status": "rewrite",
+      "summary": "REVIEWER VERIFY REWRITE 9/11 criteria met; blocking: contratto; for the last pass: fatti",
+      "verdict": "REWRITE"
     }
   ],
-  "inserted_spec": "5a361f3fa66cfc26f29a6e3987568d72d6fcbe127f8dab051db42db4f73efc8c",
+  "inserted_spec": "ad57218d934a88ec8ee8b07eebdbb1013de43c60df7ce0372c3c66f08baa36a1",
   "lineage": [
     {
       "at": "2026-12-23T13:08:12+0100",
@@ -681,33 +716,38 @@
       "at": "2026-12-24T07:47:37+0100",
       "by": "inserted",
       "sha": "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c"
+    },
+    {
+      "at": "2026-12-26T02:01:53+0100",
+      "by": "inserted",
+      "sha": "b22923948577a30bfc86753b56b01fdda2a6183fef718a7a91c70a15df6cf566"
     }
   ],
   "phases": {
     "adversarial": {
-      "at": "2026-12-24T08:00:08+0100",
+      "at": "2026-12-26T02:12:00+0100",
       "details": {
-        "advisory": 6,
+        "advisory": 7,
         "blocking": 0,
         "findings": [],
         "inaccessible_sources": [
-          "C01, C03, C11, C17: Seymour de Ricci, voce Gutenberg, Enciclopedia Italiana (1933) non aperta direttamente",
-          "C07: Martin Davies, The Library (1996) e scheda Open University (HTTP 403) sulla lettera di Piccolomini del 12 marzo 1455 non aperte direttamente (estratto latino confrontato solo tramite citazioni web secondarie)",
-          "C16, C17: schede dirette GW 6555/6556, ISTC e Library of Congress non aperte direttamente (verificate solo tramite sintesi web)",
-          "C18, C20, C25: British Library Or.8210/P.2 (Sutra del Diamante 868), Shen Kuo (Mengxi bitan) e PDF integrale UNESCO Memory of the World Nomination Form per il Jikji (2001) non aperti direttamente",
-          "C21, C22, C23, C24, C27: Dittmar (2009/2011), Rubin (2012 MPRA / 2014 REStat, HTTP 404/403), Baten & van Zanden (2007), Dittmar & Seabold (2019) e testo integrale della supplica di Bussi (1472) non aperti direttamente"
+          "C07: articolo di Davies 1996 non aperto; lettera letta in un'altra edizione",
+          "C17: schede GW 6555 e 6556 e spazio bianco per il nome non aperti, quindi non verificati",
+          "C18: Sutra del Diamante e Shen Kuo non aperti, quindi non verificati",
+          "C21: testo della supplica del 1472 non aperto, quindi le sue parole non sono verificate",
+          "C44: Liebenau 1900 illeggibile nell'OCR del gotico, quindi non verificato"
         ],
         "invalidated": [],
-        "summary": "ADVERSARIAL PASS (0 blocking, 6 advisory, 0 claims invalidated, 5 sources inaccessible)"
+        "summary": "ADVERSARIAL PASS (0 blocking, 7 advisory, 0 claims invalidated, 5 sources inaccessible)"
       },
       "inputs": {
-        "chapter": "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c",
+        "chapter": "b22923948577a30bfc86753b56b01fdda2a6183fef718a7a91c70a15df6cf566",
         "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
         "evidence": "2c72542ed4e15b9f53f1287bb4929ebf8b3c39a212100c48163e94a5c516e6fb",
         "validata": "53c3e5c36f25a2bc4bde7e254f3722df6451685a8f21f3e456c41f44c7491839"
       },
       "outputs": {
-        "adversarial": "a96936bf962a196a324e94019ec94371973280d41657518ea5cb5e89d5b2ce15"
+        "adversarial": "4501c240a36452dcfaa927645a7d45373d9f35c113736c712bd96b0951fcb7ca"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -746,7 +786,7 @@
       "verdict": "PASS"
     },
     "editor": {
-      "at": "2026-12-24T08:13:43+0100",
+      "at": "2026-12-26T02:46:13+0100",
       "details": {
         "gates": {
           "fabricated_quotes": 0,
@@ -762,8 +802,8 @@
         "summary": "EDITOR PASS score=10.0/10 gates=0"
       },
       "inputs": {
-        "adversarial": "a96936bf962a196a324e94019ec94371973280d41657518ea5cb5e89d5b2ce15",
-        "chapter": "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c",
+        "adversarial": "4501c240a36452dcfaa927645a7d45373d9f35c113736c712bd96b0951fcb7ca",
+        "chapter": "b22923948577a30bfc86753b56b01fdda2a6183fef718a7a91c70a15df6cf566",
         "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
         "evidence": "2c72542ed4e15b9f53f1287bb4929ebf8b3c39a212100c48163e94a5c516e6fb",
         "validata": "53c3e5c36f25a2bc4bde7e254f3722df6451685a8f21f3e456c41f44c7491839"
@@ -773,12 +813,12 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-24T07:47:37+0100",
+      "at": "2026-12-26T02:01:53+0100",
       "details": {
         "mode": "insert",
-        "summary": "INSERTION DONE (1 exact edits; 3696 -> 3694 words in the text)",
-        "words_after": 3694,
-        "words_before": 3696
+        "summary": "INSERTION DONE (3 exact edits; 3694 -> 3730 words in the text)",
+        "words_after": 3730,
+        "words_before": 3694
       },
       "inputs": {
         "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
@@ -787,32 +827,36 @@
         "validata": "53c3e5c36f25a2bc4bde7e254f3722df6451685a8f21f3e456c41f44c7491839"
       },
       "outputs": {
-        "chapter": "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c"
+        "chapter": "b22923948577a30bfc86753b56b01fdda2a6183fef718a7a91c70a15df6cf566"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "editorial_check": {
-      "at": "2026-12-24T08:09:27+0100",
+      "at": "2026-12-26T02:14:05+0100",
       "details": {
-        "advisory": 1,
+        "advisory": 2,
         "blocking": 0,
         "findings": [],
-        "inaccessible_sources": [],
+        "inaccessible_sources": [
+          "C07: Martin Davies, The Library, 1996, e testo latino integrale della lettera, non aperti",
+          "C21: testo latino della supplica del 1472, non aperto",
+          "C29: testo latino degli Annales Hirsaugienses, non aperto"
+        ],
         "invalidated": [],
         "locked_findings": {},
-        "summary": "EDITORIAL CHECK PASS (0 blocking, 1 advisory, 0 claims invalidated, 0 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
+        "summary": "EDITORIAL CHECK PASS (0 blocking, 2 advisory, 0 claims invalidated, 3 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
       },
       "inputs": {
-        "approved_text": "3d7d29eaf8ef5a433eb4a128d0d4c072e00af342e38412b8f38ceff4911e3c89",
-        "chapter": "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c",
+        "approved_text": "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c",
+        "chapter": "b22923948577a30bfc86753b56b01fdda2a6183fef718a7a91c70a15df6cf566",
         "dossier": "370cc6317e7924ac3892818dffb1da55e3c94bb7fd7547968d1335d689335c63",
         "evidence": "2c72542ed4e15b9f53f1287bb4929ebf8b3c39a212100c48163e94a5c516e6fb",
-        "locked_findings": "2ff2a7603a4465a94d408584d6b18a863276cd79a00dd2e626e7c0f0e66369a3",
+        "locked_findings": "2011bc18359b81eea511190c251b87340c9b28c86480e81a6d267168c6b9f00e",
         "validata": "53c3e5c36f25a2bc4bde7e254f3722df6451685a8f21f3e456c41f44c7491839"
       },
       "outputs": {
-        "editorial_check": "6d328f20fe82dddd60ec6762f63382f50071d90608b0bcdb3d3ee53954c8bd69"
+        "editorial_check": "55bbe4969f0d4f6c43e2dbd538a57648f9b64f81d672d977eddf9d0f6af13fe2"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -1022,14 +1066,14 @@
       "verdict": "PASS"
     },
     "reviewer_verify": {
-      "at": "2026-12-24T08:17:23+0100",
+      "at": "2026-12-26T02:48:59+0100",
       "details": {
         "changed": false,
         "criteria": {
           "apertura": "soddisfatto",
           "arco": "soddisfatto",
-          "concetti": "in_parte",
-          "contratto": "soddisfatto",
+          "concetti": "soddisfatto",
+          "contratto": "non_soddisfatto",
           "controfattuale": "soddisfatto",
           "fatti": "in_parte",
           "identita": "soddisfatto",
@@ -1038,18 +1082,18 @@
           "progresso": "soddisfatto",
           "protagonista": "soddisfatto"
         },
-        "summary": "REVIEWER VERIFY PASS 9/11 criteria met; for the last pass: fatti, concetti"
+        "summary": "REVIEWER VERIFY REWRITE 9/11 criteria met; blocking: contratto; for the last pass: fatti"
       },
       "inputs": {
-        "chapter": "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c",
+        "chapter": "b22923948577a30bfc86753b56b01fdda2a6183fef718a7a91c70a15df6cf566",
         "evidence": "2c72542ed4e15b9f53f1287bb4929ebf8b3c39a212100c48163e94a5c516e6fb",
         "validata": "53c3e5c36f25a2bc4bde7e254f3722df6451685a8f21f3e456c41f44c7491839"
       },
       "outputs": {
-        "review_verify": "e4ebb83c7201b9deb30494e649d531ac5b14b3f8fa75c0c008fc27fd4657aa28"
+        "review_verify": "df9078b4cf21eab8164e86ce2cd9c84d6355646d998352938bc0714b3f52ddb9"
       },
-      "status": "ok",
-      "verdict": "PASS"
+      "status": "rewrite",
+      "verdict": "REWRITE"
     },
     "writer1": {
       "at": "2026-12-23T13:06:35+0100",
@@ -1091,7 +1135,8 @@
       "c0c682e0a9e002b7592dcfdcca921a0dd55f5b3facd17db04b8e45147bceb36a",
       "1bdbf59b3cbaf18ffc3d800af22c00d495b9c985767f0b99b005912340506843",
       "611cff10fa9cbaccda325dc67c61ae368ebb03bb19a434b4e14f9a7d65ea0efe",
-      "a96936bf962a196a324e94019ec94371973280d41657518ea5cb5e89d5b2ce15"
+      "a96936bf962a196a324e94019ec94371973280d41657518ea5cb5e89d5b2ce15",
+      "4501c240a36452dcfaa927645a7d45373d9f35c113736c712bd96b0951fcb7ca"
     ],
     "book_note": [
       "af4bbe15f7af5736435915064854ed982e909d309745e4aa393ab7474fcb92ed",
@@ -1113,7 +1158,8 @@
       "8cd7a1bec418c2935b815f5e937cffed0de87369be099112980f9f2ca54b9a86",
       "2c251ebae54bfa1770b7381a0ffb157939f30d8d240cdacc4e227069955d5f6c",
       "3d7d29eaf8ef5a433eb4a128d0d4c072e00af342e38412b8f38ceff4911e3c89",
-      "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c"
+      "5c3f81d6e99d8b542cf837bf2a06ab0c654b6046c44c26406e7dc258643c4d5c",
+      "b22923948577a30bfc86753b56b01fdda2a6183fef718a7a91c70a15df6cf566"
     ],
     "dossier": [
       "c1bb0bcdcfc37da7f52960d7c69d59b20ddcd99b6a804427b687472dbe82112b",
@@ -1135,7 +1181,8 @@
       "209eae1261c441be21010a2ca27661eaea75587625b8f6638306a13e150e8904",
       "0f3310fc2c8f01c416aa08692fe51b8b88b8792f1c4812bed798fa1acc74818a",
       "6da4faa3909b0028750e570df2329d8357a535840bd8751aba3b6f76e6b18db6",
-      "6d328f20fe82dddd60ec6762f63382f50071d90608b0bcdb3d3ee53954c8bd69"
+      "6d328f20fe82dddd60ec6762f63382f50071d90608b0bcdb3d3ee53954c8bd69",
+      "55bbe4969f0d4f6c43e2dbd538a57648f9b64f81d672d977eddf9d0f6af13fe2"
     ],
     "evidence": [
       "2052482e06429f0c63b4ba52793be82fc5fa966ed85adae6f781da9e92f883bd",
@@ -1204,7 +1251,8 @@
       "9c0ed090bbff2a2ff37178df661bd3ab2a437f8ce1a44f858f725a4615ff4353",
       "c111529bacc402562fd131bf7860c704e1a97367bd35745e019a37d6547464f2",
       "7863e1647e20c121fb0b0cf48b0a9f010e2ba11d0e09674de135a9be2563c59b",
-      "e4ebb83c7201b9deb30494e649d531ac5b14b3f8fa75c0c008fc27fd4657aa28"
+      "e4ebb83c7201b9deb30494e649d531ac5b14b3f8fa75c0c008fc27fd4657aa28",
+      "df9078b4cf21eab8164e86ce2cd9c84d6355646d998352938bc0714b3f52ddb9"
     ],
     "validata": [
       "db99b703bfd8c399dde04770f376e7b9a530f276399bd5db45862d0181003f8b",

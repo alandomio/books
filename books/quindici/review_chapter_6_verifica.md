@@ -1,45 +1,59 @@
 # Gutenberg. Il debitore di Magonza — Verifica
 
-Gutenberg sa farsi pagare per un segreto e non sa impedirgli di uscire dalla bottega sulle gambe di chi ci lavora. Il momento in cui l'ho sentito più vicino è l'ora che passa senza che si decida a entrare in refettorio. Due inciampi locali, nessun P0.
+Di Gutenberg mi ricorderò che, davanti al giudice, si ricordò delle pere. Di Fust, che aspettò fino a mezzogiorno. Quando il denaro passa di mano si può ancora chiamare un notaio. Quando passa di mano il mestiere, il notaio arriva tardi.
+
+La chiusa funziona. Proprio lì, fra due date di febbraio, entra per una riga un ragazzo inventato. Manca il segnale che lo faccia entrare per la porta dell’immaginazione. È l’unico rilievo bloccante.
 
 ## Criteri
 
 | Criterio | Esito | Ragione |
 |---|---|---|
-| identita | soddisfatto | «Un tempo, per nascondere quella cosa, bastava girare due bottoni.» Adesso bisognerebbe fermare tutti i lavoranti. |
-| apertura | soddisfatto | «Il giorno di Santo Stefano del 1438, a Strasburgo» mi orienta subito. «I quattro pezzi non c'erano più» mi fa cercare il padrone prima ancora di conoscere l'oggetto. |
-| protagonista | soddisfatto | «In compenso Andreas aveva mangiato spesso a casa sua». L'uomo che ha appena perso un socio tiene a mettere a verbale anche i pranzi. |
-| arco | soddisfatto | «Non mancava niente.» La seconda vita ha già fatto il giro d'Europa quando Humery ritira gli attrezzi. Il conto torna, e in casa del primo morto mancava tutto quello che interessava. Una chiusa tutta sua, lontana dal ritorno del cane di Confucio. |
-| ironia | soddisfatto | «una quantità di miracoli in magazzino» fa sentire il costo di un rinvio. «A trentuno, si suppone, poteva parlare» misura in leghe il segreto. Al capezzale di Andreas il sorriso si spegne. |
-| contratto | soddisfatto | «La scena non l'ha raccontata nessuno, e io me la figuro così.» Il gesto del fonditore nasce qui e torna in «Da qualche parte» come immagine di mestiere, senza dare al ragazzo anonimo una biografia o una parte negli avvenimenti. A Haarlem la «leggenda» è dichiarata. |
-| fatti | in_parte | «Non è la somma da restituire» distingue con esattezza il giuramento dal saldo (C06). «riceveva il perdono» accorcia troppo il percorso dal banco al confessionale (V6-01). |
-| concetti | in_parte | «si allargano se c'è da fare una *m*, si stringono per una *i*» mi fa capire la forma con le mani. A «si scioglievano» rischio di rimettere il metallo sul fuoco (V6-02). |
-| controfattuale | soddisfatto | «Su una Bibbia di milletrecento pagine non scommetterei.» Dopo il Salterio, come prevede il piano, Waldvogel dà corpo alla distanza fra imprimere una lettera e produrre un libro. Restano aperti sia l'uso degli strumenti sia la strada da Strasburgo (C30–C44, C46). |
-| progresso | soddisfatto | Rispetto a 55d046f, «Funzionava.» ha ora una pausa tutta sua. Avignone la sfrutta bene. Il taglio della statua avvicina il doppio «naturalmente» al ritorno del vivo. La ricevuta conserva l'ultima parola. |
-| note | soddisfatto | «Li leggiamo perché qualcuno, nel Settecento, li aveva fatti stampare.» Anche la prima delle cinque note ripaga la curiosità del lettore senza interrompere la ricerca dei pezzi. |
+| identita | soddisfatto | «Così, a guardarli, nessuno capirà che cosa sono.» Un uomo si fa pagare per insegnare un segreto che vorrebbe tenere per sé. |
+| apertura | soddisfatto | «una cosa che aveva costruito a metà» mi fa cercare la metà che il falegname ignora. So già dove sono, quando e perché c’è fretta. |
+| protagonista | soddisfatto | «In compenso Andreas aveva mangiato spesso a casa sua» lascia vedere insieme l’ospitalità e la meschinità di chi se la mette in conto. |
+| arco | soddisfatto | «I quattro pezzi non c'erano più.» Alla fine «Non mancava niente.» Fra le due case di morti il lettore ha imparato quanto poco basti possedere tutti gli attrezzi. |
+| ironia | soddisfatto | «una quantità di miracoli in magazzino» fa sentire il costo di un rinvio. «Per tutti e due.» fa riconoscere i clienti dei tipografi appena prima che cominci la strage. Lì il sorriso si ferma. |
+| contratto | non_soddisfatto | «La scena non l'ha raccontata nessuno, e io me la figuro così» regge tutta la dimostrazione. Nel finale «un ragazzo che di Gutenberg non aveva mai sentito il nome» introduce anche una biografia minima, data per vera. V6-01. |
+| fatti | in_parte | «Non è la somma da restituire» distingue il giuramento dal saldo (C06). «Qualcuno aveva già preso la strada prima» evita di far nascere la diffusione dal sacco (C21). Il foglio di Cipro accorcia troppo la strada dall’offerta all’assoluzione. V6-02. |
+| concetti | soddisfatto | «si allargano se c'è da fare una *m*, si stringono per una *i*» mi mette in mano la forma. Capisco perché conviene ripetere il gesto e perché le lettere possono poi «dire il contrario». |
+| controfattuale | soddisfatto | Il piano validato sceglie di integrarlo dopo il Salterio. «Forse non cercava la stampa» lascia aperta perfino la natura dell’arte di Waldvogel. «Su una Bibbia di milletrecento pagine non scommetterei» dà la misura del salto dalle grammatiche (C30–C38, C40–C42, C44, C46). |
+| progresso | soddisfatto | Rispetto a draft_prose_6.md, «Le forme, che erano un'altra faccenda» separa subito ciò che fu ritirato dai quattro pezzi introvabili. La voce resta parlata, la pausa prima di «Non mancava niente» è intatta. A differenza della porta di Zheng, qui è un inventario a chiudere il cerchio. |
+| note | soddisfatto | «Li leggiamo perché qualcuno, nel Settecento, li aveva fatti stampare.» La prima nota regala una seconda vita ai verbali. Le altre quattro lasciano scorrere la storia, compresa la versione interessata di Schöffer. |
 
 ## Proposte per l'autore
 
-### V6-01 · CAUSALITY · P1
+### V6-01 · VOICE · P0
 
-**Senza occhiali, § 3, riga 69.** «riceveva il perdono dei peccati per iscritto» → «riceveva per iscritto il diritto di scegliersi il confessore che poteva assolverlo».
+**La ricevuta**, penultimo paragrafo, r. 151.
 
-C17 identifica i fogli. Il [testo dell'indulgenza per Cipro riportato da De Vinne](https://en.wikisource.org/wiki/The_Invention_of_Printing/Chapter_21) distingue l'offerta, la scelta del confessore e l'assoluzione dopo la confessione. Certezza alta. Nella corsa della frase sembra che basti versare il denaro. La scorciatoia riguarda il modo in cui si usava il foglio e lascia intatto il ruolo dei torchi. Si spendono alcune parole e si perde la secchezza di «perdono». Resta al suo posto il modulo per andare in paradiso.
+**Testo** «Da qualche parte, in quello stesso momento, un ragazzo che di Gutenberg non aveva mai sentito il nome stava dando uno strattone verso l'alto e contava fino a due.»
 
-**Esito** aperto al Writer.
+**Proposta** «Da qualche parte, in quello stesso momento, m’immagino un ragazzo che di Gutenberg non ha mai sentito il nome. Dà uno strattone verso l'alto e conta fino a due.»
 
-### V6-02 · COPY · P2
+**Prova e certezza alta.** C11 documenta la ricevuta, C21 la circolazione del mestiere. Il gesto quotidiano riprende liberamente la dimostrazione di C13. Il punto è ciò che il narratore sa del ragazzo. Gli assegna una storia personale precisa, l’ignoranza del nome, e proprio a lui affida la prova finale che il mestiere può fare a meno della fama. «Da qualche parte» lascia indeterminato il luogo. Dopo i due stampatori di Roma, l’indicativo fa prendere per storico anche il terzo. Vale la clausola della *Style Bible* sulla figura inventata.
 
-**La lettera, § 5, riga 52.** «Poi le stesse lettere si scioglievano e si rimettevano in fila per dire il contrario.» → «Poi le stesse lettere rompevano le righe e si rimettevano in fila per dire il contrario.»
+**Costo** Rientra per un istante la voce dell’io. Il presente avvicina le mani del ragazzo e la ricevuta conserva l’ultima parola.
 
-C13 e la pagina appena composta. Certezza alta sul riuso dei caratteri, media sull'equivoco. Ho ancora davanti il mestolino e per un attimo vedo le lettere liquefarsi. Il doppio senso di «righe» salva la battuta e introduce una cadenza militare che prima non c'era.
+**Esito** Aperto per il giro di correzione.
 
-**Esito** aperto al Writer.
+### V6-02 · FACT · P1
 
-## Resta all'autore
+**Senza occhiali**, terzo paragrafo, r. 69.
 
-Se resta in dubbio la cadenza di «rompevano le righe», la scelta di registro è dell'autore. Nessuna questione di poetica impedisce il passaggio.
+**Testo** «chi versava un'offerta per difendere Cipro dai turchi riceveva il perdono dei peccati per iscritto.»
+
+**Proposta** «chi versava un'offerta per difendere Cipro dai turchi riceveva un foglio da portare al confessore per farsi assolvere.»
+
+**Prova e certezza alta.** C17 identifica le due serie. Nel [testo della lettera per Cipro tradotto da De Vinne](https://en.wikisource.org/wiki/The_Invention_of_Printing/Chapter_21) il confessore scelto dal fedele ascolta la confessione e può impartire l’assoluzione. La frase fa sembrare sufficiente il versamento. È una scorciatoia locale nella spiegazione del modulo. Rimangono veri l’offerta, lo spazio per il nome e l’uso del torchio.
+
+**Costo** Si perde la secchezza di «per iscritto» e si ripete «foglio». Resta intera la battuta sul modulo per andare in paradiso.
+
+**Esito** Aperto per l’ultima passata.
+
+## Per l’autore
+
+Resta una scelta di voce in V6-01, quanto far sentire l’io a un passo dalla firma. La proposta richiama la prima fusione davanti a Fust. Il richiamo decisivo rimane il conto fino a due.
 
 ## Verdetto
 
-**PASS**. Nessun intervento obbligatorio sul capitolo.
+**REWRITE** per V6-01 soltanto. V6-02 non blocca.

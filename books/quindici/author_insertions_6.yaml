@@ -1,5 +1,11 @@
-# Capitolo 6: la frase su Keffer (REG-72), parola per parola. I passaggi di REG-61 e REG-62 sono già nel testo.
+# Capitolo 6: i tre passaggi che l'autore ha voluto di nuovo nel testo (REG-97), parola per parola come nella prima stesura. Quelli di REG-61, REG-62 e REG-72 sono già nel testo.
 edits:
-- decision: REG-72
-  find: Il mestiere lo aveva imparato bene, il resto anche. A Parigi c'è un trattatello uscito forse dai torchi di Gutenberg, e una nota avverte che un Heinrich Keffer di Magonza, con ogni probabilità lui, lo ha lasciato in pegno per dodici giorni. Non era più passato a riprenderlo.
-  replace: Il mestiere lo aveva imparato bene. A Parigi c'è un trattatello uscito forse dai torchi di Gutenberg, e una nota avverte che un Heinrich Keffer di Magonza, con ogni probabilità lui, ne aveva prestati i due fascicoli al proprietario e non era più passato a riprenderseli.
+- decision: REG-97
+  find: Il nome, Piccolomini non lo scrisse.
+  replace: Il nome Piccolomini non lo scrisse, forse non lo sapeva, forse contava di dirlo a voce.
+- decision: REG-97
+  find: la casa era piena di fogli stampati e vuota di tutto il necessario.
+  replace: la casa era piena di fogli stampati e vuota di tutto il necessario. Vista da lontano è un'epopea, vista dalla contabilità è una fila di gente che ha anticipato i soldi della carta.
+- decision: REG-97
+  find: Poi venne la lite su chi fosse stato il primo.
+  replace: Quando una cosa la sanno fare tutti, comincia la lite su chi l'abbia fatta per primo.

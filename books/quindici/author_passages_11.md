@@ -1,0 +1,36 @@
+# Capitolo 11: Lenin e Mao fra gli eredi (26 dicembre 2026)
+
+## Le parole dell'autore
+
+> Aggiungili
+
+Rispondeva alla proposta di mettere Lenin e Mao fra gli eredi di Marx, che oggi nel capitolo non sono nominati (REG-98). Vuole che la ricerca, con le fonti aperte, venga prima del testo. Il resto di questo foglio sono istruzioni di lavorazione, non parole sue.
+
+## Che cosa manca
+
+Il progetto del libro chiede quanto di ciò che si chiama marxismo sia di Marx e quanto di chi venne dopo: Engels, Kautsky, Lenin, Stalin, Mao. Il capitolo risponde per Engels, fa di Kautsky e di Stalin due personaggi, e tace sugli altri due. Il registro delle prove non ha nessuna loro pagina aperta.
+
+## L'analisi
+
+Per ciascuno dei due, con le tre domande tenute separate:
+
+- che cosa prese da Marx, e da quale Marx: quali testi leggeva davvero, e quali non poteva conoscere (gli abbozzi per Zasulich e il quaderno su Bakunin uscirono dopo la rivoluzione);
+- che cosa aggiunse o cambiò, con parole sue, in un testo aperto: per Lenin il partito di rivoluzionari di professione e la dittatura del proletariato, per Mao i contadini al posto degli operai. Sono piste, non risposte già date;
+- che cosa, nei loro Stati, viene dalla guerra, dalle istituzioni e dalle circostanze, e non da un libro.
+
+Pesare anche il contrario: gli studiosi che vedono una continuità forte e quelli che vedono una rottura.
+
+## Le fonti
+
+Testi di Lenin e di Mao in un'edizione che si può aprire, con la pagina o il paragrafo. Poi almeno uno studio serio per ciascuno, aperto. Dire sempre se il testo di Mao è la versione dell'epoca o quella riveduta delle *Opere scelte*: spesso sono diverse. Cercare un episodio concreto per ciascuno, un gesto, un oggetto, una scena attestata, perché il capitolo racconta persone.
+
+## I brani
+
+Due, e **entrano tutti e due**: `LENIN.md` e `MAO.md`. Non sono versioni alternative.
+
+- Posto e lunghezza sono quelli che servono alla storia. Lenin sta probabilmente in «Nessuno se ne ricordava», dove i bolscevichi entrano già in scena; Mao in «I villaggi», dove si parla della Cina. Se l'analisi trova posti migliori, si dice perché.
+- Il filo del capitolo è una lettera che dava una risposta e che nessuno ricordava. Gli eredi rispondono per conto di Marx: il lettore deve vedere che cosa ci mettono di loro, senza che il narratore lo annunci.
+- Una persona che fa qualcosa, prima di una tesi. Le parole fra virgolette solo se attestate.
+- Vicino alle carestie, nessuna battuta. Una successione di fatti non diventa una causa: nessun testo di Marx, di Lenin o di Mao si dà come la causa unica dei morti, e nemmeno si assolve chi decise.
+- Il capitolo non deve sembrare un elenco di successori. Restano come sono la chiusa, la sezione «La busta» e la frase «io non lo so» in fondo ai «Geroglifici».
+- Nessun'altra parola del capitolo cambia; un eventuale raccordo si dichiara nella riga SEAM.
