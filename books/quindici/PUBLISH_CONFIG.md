@@ -29,7 +29,7 @@ sha256 `PILOT_REVIEW.md` records, and copies it to the Kobo folder as `QUINDICI_
 author to read on the Kobo, and copies it there as `QUINDICI_BOZZA`. Approval is not required.
 
 - **Draft:** Bozza di lettura
-- **Draft description:** Il libro intero in bozza: prefazione, introduzione, quindici capitoli e conclusione. I testi aspettano ancora l'approvazione dell'autore e possono cambiare.
+- **Draft description:** Il libro intero in bozza: prefazione, introduzione, quindici capitoli e conclusione. Tranne la prefazione, i testi aspettano ancora l'approvazione dell'autore e possono cambiare.
 
 ## Metadata (not yet read by publish.sh)
 
