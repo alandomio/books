@@ -1,0 +1,104 @@
+{
+  "chapter": "0",
+  "history": [
+    {
+      "at": "2026-12-26T07:10:01+0100",
+      "phase": "architect",
+      "status": "ok",
+      "summary": "ARCHITECT DONE (SCAFFOLDED)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T07:22:05+0100",
+      "phase": "researcher",
+      "status": "ok",
+      "summary": "RESEARCHER DONE (79 claims)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T07:27:20+0100",
+      "phase": "architect2",
+      "status": "ok",
+      "summary": "ARCHITECT2 DONE (70 claims cited; counterfactual: INTEGRARE)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T07:28:37+0100",
+      "phase": "sources",
+      "status": "ok",
+      "summary": "SOURCES DONE (1 entries added, 80 in the ledger); ARCHITECT2 DONE (71 claims cited; counterfactual: INTEGRARE)",
+      "verdict": "DONE"
+    }
+  ],
+  "ledger_additions": {
+    "at": "2026-12-26T07:28:37+0100",
+    "base": "e94549a1ffa1f093bdd7fe44c00663913323814c7b2899f206bd93edae3dbac9",
+    "sha": "f31b06d78983be2bb9dc75e238975a103377a8f3a2353ba72b037e982534e179"
+  },
+  "lineage": [],
+  "phases": {
+    "architect": {
+      "at": "2026-12-26T07:10:01+0100",
+      "details": {
+        "summary": "ARCHITECT DONE (SCAFFOLDED)"
+      },
+      "inputs": {},
+      "outputs": {
+        "struttura": "02030ba6be06c56eaa96ffef5092165c6e3be3ffcc4670d96ab4530ffdf1cbf9"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "architect2": {
+      "at": "2026-12-26T07:27:20+0100",
+      "details": {
+        "counterfactual": "INTEGRARE",
+        "summary": "ARCHITECT2 DONE (71 claims cited; counterfactual: INTEGRARE)"
+      },
+      "inputs": {
+        "dossier": "691efc67d9cee261c22c426f3109bb39419e01654920afc9525cb9dee10c0038",
+        "evidence": "f31b06d78983be2bb9dc75e238975a103377a8f3a2353ba72b037e982534e179",
+        "struttura": "02030ba6be06c56eaa96ffef5092165c6e3be3ffcc4670d96ab4530ffdf1cbf9"
+      },
+      "outputs": {
+        "validata": "6a125cb3c0be98a3223d8e68a68a50e75f6d332f7f4de0db41cca19ffa7b94d9"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    },
+    "researcher": {
+      "at": "2026-12-26T07:22:05+0100",
+      "details": {
+        "claims": 79,
+        "summary": "RESEARCHER DONE (79 claims)"
+      },
+      "inputs": {
+        "invalidated": "absent",
+        "struttura": "02030ba6be06c56eaa96ffef5092165c6e3be3ffcc4670d96ab4530ffdf1cbf9"
+      },
+      "outputs": {
+        "dossier": "691efc67d9cee261c22c426f3109bb39419e01654920afc9525cb9dee10c0038",
+        "evidence": "f31b06d78983be2bb9dc75e238975a103377a8f3a2353ba72b037e982534e179"
+      },
+      "status": "ok",
+      "verdict": "DONE"
+    }
+  },
+  "produced": {
+    "dossier": [
+      "691efc67d9cee261c22c426f3109bb39419e01654920afc9525cb9dee10c0038"
+    ],
+    "evidence": [
+      "e94549a1ffa1f093bdd7fe44c00663913323814c7b2899f206bd93edae3dbac9",
+      "f31b06d78983be2bb9dc75e238975a103377a8f3a2353ba72b037e982534e179"
+    ],
+    "struttura": [
+      "02030ba6be06c56eaa96ffef5092165c6e3be3ffcc4670d96ab4530ffdf1cbf9"
+    ],
+    "validata": [
+      "6a7a105fdf81fe4bb28dc44a5bd3fb480f72d603dd47e931d66108cc5483031e",
+      "6a125cb3c0be98a3223d8e68a68a50e75f6d332f7f4de0db41cca19ffa7b94d9"
+    ]
+  },
+  "schema_version": 1
+}

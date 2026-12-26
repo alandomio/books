@@ -1,0 +1,1835 @@
+- claim_id: C01
+  claim: 'Il grande tempio arcaico di Artemide a Efeso fu distrutto da un incendio, e lo scavo lo conferma: marmo annerito dalla fuliggine e strati con marmo bruciato.'
+  claim_type: fatto
+  sources:
+  - ref: Michael Kerschner e Walter Prochaska, «Die Tempel und Altäre der Artemis in Ephesos und ihre Baumaterialien», Jahreshefte des Österreichischen Archäologischen Institutes 80, 2011, pp. 73-153
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: scavo e analisi dei marmi; indipendente dagli scrittori antichi per i dati materiali
+    locator: pp. 108, 121, 137 e 143, figg. 45-46 — https://austriaca.at/0xc1aa5572%200x003f6a87.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'incendio è un fatto, non una leggenda
+  limitations: Lo scavo prova il fuoco, non chi lo accese.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C02
+  claim: Nelle fonti antiche controllate (Timeo in Cicerone, Plutarco, Solino) la data dell'incendio arriva dalla coincidenza con la nascita di Alessandro, nel 356 a.C.; Plutarco dà il sesto giorno del mese di Ecatombeone, circa luglio.
+  claim_type: data
+  sources:
+  - ref: 'Plutarco, Vita di Alessandro, 3, 5-7 (greco e inglese: B. Perrin, 1919)'
+    type: primaria
+    temporal_proximity: circa 450 anni dopo
+    independence: cita Egesia di Magnesia
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0129:chapter=3 (greco); 1999.01.0243:chapter=3 (inglese, con nota sulla data)
+    access: aperta
+  - ref: Cicerone, La natura degli dèi, II 69
+    type: primaria
+    temporal_proximity: circa 310 anni dopo (45 a.C.)
+    independence: cita Timeo di Tauromenio (IV-III secolo a.C.)
+    locator: testo latino, http://www.thelatinlibrary.com/cicero/nd2.shtml, § 69
+    access: aperta
+  - ref: Solino, Collectanea rerum memorabilium, XL 2-5
+    type: primaria
+    temporal_proximity: circa 600 anni dopo (III secolo d.C.)
+    independence: compilatore; dipende da autori precedenti che qui non nomina
+    locator: testo latino, http://www.thelatinlibrary.com/solinus5.html, XL 2-5
+    access: aperta
+  - ref: Michael Kerschner e Walter Prochaska, «Die Tempel und Altäre der Artemis in Ephesos und ihre Baumaterialien», Jahreshefte des Österreichischen Archäologischen Institutes 80, 2011, pp. 73-153
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: scavo e analisi dei marmi; indipendente dagli scrittori antichi per i dati materiali
+    locator: p. 108 — https://austriaca.at/0xc1aa5572%200x003f6a87.pdf
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: «un'estate del 356 a.C.»; la notte esatta è tradizione
+  limitations: La nota dell'edizione Perrin avverte che il giorno della nascita è stato probabilmente spostato per farlo coincidere con altri eventi.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C03
+  claim: 'Aristotele parla dell''incendio del tempio di Efeso come di un fatto dei suoi giorni, visibile: la fiamma si staccava e volava via, le travi si spaccavano, e il fuoco sembrava cadere sulle case.'
+  claim_type: fatto
+  sources:
+  - ref: 'Aristotele, Meteorologici, III 1, 371a 30-371b 8 (greco: ed. F. H. Fobes; inglese: E. W. Webster)'
+    type: primaria
+    temporal_proximity: 'coevo: scrive pochi anni dopo'
+    independence: indipendente da tutta la tradizione su un colpevole
+    locator: 'greco: https://archive.org/details/aristotelismeteo00arisuoft, 371a 30 - 371b 8 e apparato; inglese: http://classics.mit.edu/Aristotle/meteorology.3.iii.html'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il testimone più vicino; dà il fuoco che si vede
+  limitations: È un esempio in un discorso su vento, fumo e fulmini, non un racconto dell'incendio.
+  supports_hypotheses:
+  - H1
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C04
+  claim: Nel passo di Aristotele sull'incendio non ci sono un colpevole, un movente o una data.
+  claim_type: fatto
+  sources:
+  - ref: 'Aristotele, Meteorologici, III 1, 371a 30-371b 8 (greco: ed. F. H. Fobes; inglese: E. W. Webster)'
+    type: primaria
+    temporal_proximity: 'coevo: scrive pochi anni dopo'
+    independence: indipendente da tutta la tradizione su un colpevole
+    locator: 'greco: https://archive.org/details/aristotelismeteo00arisuoft, 371a 30 - 371b 8 e apparato; inglese: http://classics.mit.edu/Aristotle/meteorology.3.iii.html'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: «Aristotele, dello stesso incendio, annotò come si muovevano le fiamme»
+  limitations: 'Il silenzio non prova che ignorasse un colpevole: l''argomento era un altro.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C05
+  claim: 'I manoscritti di Aristotele non concordano sul verbo: l''edizione Fobes stampa «lo osservavamo» (etheoroumen), altri codici hanno «accadeva» (synebaine). Non si può dire con certezza che Aristotele vide l''incendio.'
+  claim_type: interpretazione
+  sources:
+  - ref: 'Aristotele, Meteorologici, III 1, 371a 30-371b 8 (greco: ed. F. H. Fobes; inglese: E. W. Webster)'
+    type: primaria
+    temporal_proximity: 'coevo: scrive pochi anni dopo'
+    independence: indipendente da tutta la tradizione su un colpevole
+    locator: 'greco: https://archive.org/details/aristotelismeteo00arisuoft, 371a 30 - 371b 8 e apparato; inglese: http://classics.mit.edu/Aristotle/meteorology.3.iii.html'
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: scrivere «parla di com'erano le fiamme», non «era lì»
+  limitations: Anche il «noi» può voler dire i contemporanei, non lui in persona.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C06
+  claim: Valerio Massimo racconta che si trovò uno che volle incendiare il tempio di Diana a Efeso perché il suo nome si spargesse in tutto il mondo.
+  claim_type: attribuzione
+  sources:
+  - ref: Valerio Massimo, Facta et dicta memorabilia, VIII 14, ext. 5
+    type: primaria
+    temporal_proximity: circa 385 anni dopo l'incendio (anni 30 d.C.)
+    independence: cita Teopompo come chi scrisse il nome; per il resto non dice da chi prende
+    locator: testo latino, http://www.thelatinlibrary.com/valmax8.html, 8.14.ext.5
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'il movente, da raccontare come riferito: «dicono»'
+  limitations: Prima fonte conservata per il movente, quasi quattro secoli dopo.
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C07
+  claim: 'Valerio Massimo dice che l''uomo rivelò la sua follia «messo sul cavalletto» (eculeo inpositus): cioè sotto tortura.'
+  claim_type: citazione
+  sources:
+  - ref: Valerio Massimo, Facta et dicta memorabilia, VIII 14, ext. 5
+    type: primaria
+    temporal_proximity: circa 385 anni dopo l'incendio (anni 30 d.C.)
+    independence: cita Teopompo come chi scrisse il nome; per il resto non dice da chi prende
+    locator: testo latino, http://www.thelatinlibrary.com/valmax8.html, 8.14.ext.5
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'una volta, senza ironia: il movente viene da una confessione sotto tortura'
+  limitations: Il passo dice che lo rivelò, non che confessò il falso.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C08
+  claim: Fra i testi antichi controllati (Valerio Massimo, Strabone, Gellio, Luciano, Eliano, Solino, Plutarco, Cicerone, Aristotele) la tortura è solo in Valerio Massimo. Solino dice soltanto che l'uomo confessò.
+  claim_type: fatto
+  sources:
+  - ref: Valerio Massimo, Facta et dicta memorabilia, VIII 14, ext. 5
+    type: primaria
+    temporal_proximity: circa 385 anni dopo l'incendio (anni 30 d.C.)
+    independence: cita Teopompo come chi scrisse il nome; per il resto non dice da chi prende
+    locator: testo latino, http://www.thelatinlibrary.com/valmax8.html, 8.14.ext.5
+    access: aperta
+  - ref: 'Strabone, Geografia, XIV 1, 22 (greco: ed. Meineke, 1877; inglese: H. L. Jones, 1924)'
+    type: primaria
+    temporal_proximity: circa 375 anni dopo l'incendio; la sua fonte, Artemidoro di Efeso, circa 250 anni dopo
+    independence: deriva da Artemidoro, efesino, che polemizza con Timeo e difende la sua città
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0197:book=14:chapter=1:section=22 (greco); 1999.01.0198 (inglese)
+    access: aperta
+  - ref: Aulo Gellio, Notti attiche, II 6, 18
+    type: primaria
+    temporal_proximity: circa 530 anni dopo (II secolo d.C.)
+    independence: non nomina la fonte; può dipendere dalla stessa tradizione di Valerio
+    locator: testo latino, http://www.thelatinlibrary.com/gellius/gellius2.shtml, II 6, 16-18
+    access: aperta
+  - ref: Luciano, La morte di Peregrino, 22 (trad. inglese)
+    type: primaria
+    temporal_proximity: circa 520 anni dopo
+    independence: non nomina la fonte
+    locator: https://www.tertullian.org/rpearse/lucian/peregrinus.htm, § 22
+    access: aperta
+  - ref: Claudio Eliano, La natura degli animali, VI 40 (trad. inglese A. F. Scholfield)
+    type: primaria
+    temporal_proximity: circa 560 anni dopo
+    independence: non dice da dove prende il nome
+    locator: https://www.attalus.org/translate/animals6.html, VI 40; nome controllato nel greco dell’ed. Hercher, archive.org/details/aellianidenatur00hercgoog
+    access: aperta
+  - ref: Solino, Collectanea rerum memorabilium, XL 2-5
+    type: primaria
+    temporal_proximity: circa 600 anni dopo (III secolo d.C.)
+    independence: compilatore; dipende da autori precedenti che qui non nomina
+    locator: testo latino, http://www.thelatinlibrary.com/solinus5.html, XL 2-5
+    access: aperta
+  - ref: 'Plutarco, Vita di Alessandro, 3, 5-7 (greco e inglese: B. Perrin, 1919)'
+    type: primaria
+    temporal_proximity: circa 450 anni dopo
+    independence: cita Egesia di Magnesia
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0129:chapter=3 (greco); 1999.01.0243:chapter=3 (inglese, con nota sulla data)
+    access: aperta
+  - ref: Cicerone, La natura degli dèi, II 69
+    type: primaria
+    temporal_proximity: circa 310 anni dopo (45 a.C.)
+    independence: cita Timeo di Tauromenio (IV-III secolo a.C.)
+    locator: testo latino, http://www.thelatinlibrary.com/cicero/nd2.shtml, § 69
+    access: aperta
+  - ref: 'Aristotele, Meteorologici, III 1, 371a 30-371b 8 (greco: ed. F. H. Fobes; inglese: E. W. Webster)'
+    type: primaria
+    temporal_proximity: 'coevo: scrive pochi anni dopo'
+    independence: indipendente da tutta la tradizione su un colpevole
+    locator: 'greco: https://archive.org/details/aristotelismeteo00arisuoft, 371a 30 - 371b 8 e apparato; inglese: http://classics.mit.edu/Aristotle/meteorology.3.iii.html'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la tortura ha una fonte sola
+  limitations: Vale per i testi elencati. Gregorio di Nissa, letto nella traduzione di Karwiese, parla di confessione e non di tortura.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C09
+  claim: 'La confessione sotto tortura attribuita a Curzio Rufo non è antica: sta nei supplementi con cui J. Freinsheim, nel Seicento, colmò i libri perduti.'
+  claim_type: attribuzione
+  sources:
+  - ref: 'Stefan Karwiese, «Herostratos: Versuch einer Ehrenrettung», Arkeoloji Dergisi 1, 1991, pp. 87-95'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: raccoglie e traduce in tedesco dodici testimonianze antiche; la tesi è sua
+    locator: http://dlir.org/archive/archive/files/arkeoloji_dergisi_v-1_p87-95_0ea2fa9cbe.pdf
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: non usare Curzio come fonte
+  limitations: Karwiese lo segnala a p. 87, ma poi lo conta fra le fonti con un asterisco.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C10
+  claim: Valerio Massimo dice che gli Efesini avevano fatto bene a cancellare per decreto la memoria dell'uomo, se Teopompo, con la sua eloquenza, non lo avesse messo nelle sue storie.
+  claim_type: attribuzione
+  sources:
+  - ref: Valerio Massimo, Facta et dicta memorabilia, VIII 14, ext. 5
+    type: primaria
+    temporal_proximity: circa 385 anni dopo l'incendio (anni 30 d.C.)
+    independence: cita Teopompo come chi scrisse il nome; per il resto non dice da chi prende
+    locator: testo latino, http://www.thelatinlibrary.com/valmax8.html, 8.14.ext.5
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: il divieto e chi lo ruppe, nella stessa frase
+  limitations: Il decreto si conosce solo da scrittori.
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C11
+  claim: 'Gellio attribuisce il divieto a un consiglio comune dell''Asia: che nessuno, in nessun tempo, nominasse chi aveva incendiato il tempio.'
+  claim_type: attribuzione
+  sources:
+  - ref: Aulo Gellio, Notti attiche, II 6, 18
+    type: primaria
+    temporal_proximity: circa 530 anni dopo (II secolo d.C.)
+    independence: non nomina la fonte; può dipendere dalla stessa tradizione di Valerio
+    locator: testo latino, http://www.thelatinlibrary.com/gellius/gellius2.shtml, II 6, 16-18
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: il divieto di dire il nome, nella forma più chiara
+  limitations: Valerio dice «gli Efesini»; Karwiese corregge Gellio nello stesso senso. Per l'apertura è più sicuro dire «la città».
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C12
+  claim: 'Del decreto contro l''incendiario non è stato trovato un testo su pietra nelle fonti qui controllate: Karwiese nel 1991 scrive che una pietra con il nome cancellato sarebbe la prova ancora da trovare.'
+  claim_type: fatto
+  sources:
+  - ref: 'Stefan Karwiese, «Herostratos: Versuch einer Ehrenrettung», Arkeoloji Dergisi 1, 1991, pp. 87-95'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: raccoglie e traduce in tedesco dodici testimonianze antiche; la tesi è sua
+    locator: http://dlir.org/archive/archive/files/arkeoloji_dergisi_v-1_p87-95_0ea2fa9cbe.pdf
+    access: aperta
+  - ref: Valerio Massimo, Facta et dicta memorabilia, VIII 14, ext. 5
+    type: primaria
+    temporal_proximity: circa 385 anni dopo l'incendio (anni 30 d.C.)
+    independence: cita Teopompo come chi scrisse il nome; per il resto non dice da chi prende
+    locator: testo latino, http://www.thelatinlibrary.com/valmax8.html, 8.14.ext.5
+    access: aperta
+  - ref: Aulo Gellio, Notti attiche, II 6, 18
+    type: primaria
+    temporal_proximity: circa 530 anni dopo (II secolo d.C.)
+    independence: non nomina la fonte; può dipendere dalla stessa tradizione di Valerio
+    locator: testo latino, http://www.thelatinlibrary.com/gellius/gellius2.shtml, II 6, 16-18
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: il decreto si racconta come riferito
+  limitations: Controllati Karwiese, Valerio, Gellio e il volume III delle iscrizioni del British Museum (ricerca del nome). Le Inschriften von Ephesos non sono state aperte.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C13
+  claim: Valerio Massimo, Gellio e Luciano raccontano la storia senza scrivere il nome dell'uomo. Valerio dice che Teopompo l'ha scritto e non lo ripete.
+  claim_type: fatto
+  sources:
+  - ref: Valerio Massimo, Facta et dicta memorabilia, VIII 14, ext. 5
+    type: primaria
+    temporal_proximity: circa 385 anni dopo l'incendio (anni 30 d.C.)
+    independence: cita Teopompo come chi scrisse il nome; per il resto non dice da chi prende
+    locator: testo latino, http://www.thelatinlibrary.com/valmax8.html, 8.14.ext.5
+    access: aperta
+  - ref: Aulo Gellio, Notti attiche, II 6, 18
+    type: primaria
+    temporal_proximity: circa 530 anni dopo (II secolo d.C.)
+    independence: non nomina la fonte; può dipendere dalla stessa tradizione di Valerio
+    locator: testo latino, http://www.thelatinlibrary.com/gellius/gellius2.shtml, II 6, 16-18
+    access: aperta
+  - ref: Luciano, La morte di Peregrino, 22 (trad. inglese)
+    type: primaria
+    temporal_proximity: circa 520 anni dopo
+    independence: non nomina la fonte
+    locator: https://www.tertullian.org/rpearse/lucian/peregrinus.htm, § 22
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il narratore che tace il nome è in buona compagnia antica
+  limitations: Che tacessero per rispetto del divieto è una lettura; per Luciano non c'è indizio.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C14
+  claim: 'Il nome Erostrato si legge in Strabone, Eliano e Solino. Strabone è il più antico testo conservato che lo scrive: «un certo Erostrato».'
+  claim_type: fatto
+  sources:
+  - ref: 'Strabone, Geografia, XIV 1, 22 (greco: ed. Meineke, 1877; inglese: H. L. Jones, 1924)'
+    type: primaria
+    temporal_proximity: circa 375 anni dopo l'incendio; la sua fonte, Artemidoro di Efeso, circa 250 anni dopo
+    independence: deriva da Artemidoro, efesino, che polemizza con Timeo e difende la sua città
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0197:book=14:chapter=1:section=22 (greco); 1999.01.0198 (inglese)
+    access: aperta
+  - ref: Claudio Eliano, La natura degli animali, VI 40 (trad. inglese A. F. Scholfield)
+    type: primaria
+    temporal_proximity: circa 560 anni dopo
+    independence: non dice da dove prende il nome
+    locator: https://www.attalus.org/translate/animals6.html, VI 40; nome controllato nel greco dell’ed. Hercher, archive.org/details/aellianidenatur00hercgoog
+    access: aperta
+  - ref: Solino, Collectanea rerum memorabilium, XL 2-5
+    type: primaria
+    temporal_proximity: circa 600 anni dopo (III secolo d.C.)
+    independence: compilatore; dipende da autori precedenti che qui non nomina
+    locator: testo latino, http://www.thelatinlibrary.com/solinus5.html, XL 2-5
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'solo per chi scrive: nella proposta A il nome non compare'
+  limitations: Il più antico fra quelli controllati; Teopompo lo aveva scritto prima, ma il testo è perduto.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C15
+  claim: Teopompo di Chio, storico del IV secolo a.C., scrisse il nome dell'incendiario; il passo è perduto e lo sappiamo da Valerio Massimo.
+  claim_type: attribuzione
+  sources:
+  - ref: Valerio Massimo, Facta et dicta memorabilia, VIII 14, ext. 5
+    type: primaria
+    temporal_proximity: circa 385 anni dopo l'incendio (anni 30 d.C.)
+    independence: cita Teopompo come chi scrisse il nome; per il resto non dice da chi prende
+    locator: testo latino, http://www.thelatinlibrary.com/valmax8.html, 8.14.ext.5
+    access: aperta
+  - ref: 'Stefan Karwiese, «Herostratos: Versuch einer Ehrenrettung», Arkeoloji Dergisi 1, 1991, pp. 87-95'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: raccoglie e traduce in tedesco dodici testimonianze antiche; la tesi è sua
+    locator: http://dlir.org/archive/archive/files/arkeoloji_dergisi_v-1_p87-95_0ea2fa9cbe.pdf
+    access: aperta
+  - ref: Teopompo di Chio, FGrHist 115 F 395
+    type: primaria
+    temporal_proximity: coevo o di pochi decenni
+    independence: perduto; noto da Valerio Massimo
+    locator: frammento, edizione Jacoby
+    access: non_aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: «uno storico conosceva il divieto e scrisse il nome lo stesso»
+  limitations: Che Teopompo conoscesse il divieto non è detto da Valerio in modo esplicito. In quale opera stesse il passo non è verificato.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C16
+  claim: Solino dice che l'uomo accese il fuoco di sua mano per rendere più larga la propria fama, «come confessò lui stesso», e che il tempio bruciò il giorno in cui nacque Alessandro.
+  claim_type: attribuzione
+  sources:
+  - ref: Solino, Collectanea rerum memorabilium, XL 2-5
+    type: primaria
+    temporal_proximity: circa 600 anni dopo (III secolo d.C.)
+    independence: compilatore; dipende da autori precedenti che qui non nomina
+    locator: testo latino, http://www.thelatinlibrary.com/solinus5.html, XL 2-5
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: conferma tarda della tradizione
+  limitations: 'Compilatore di sei secoli dopo: non è una prova indipendente.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C17
+  claim: 'Timeo, storico del IV-III secolo a.C., scrisse che non c''era da stupirsi se il tempio era bruciato: Diana era fuori casa, perché aveva voluto assistere al parto di Olimpiade. Cicerone, che lo riferisce, trova la battuta elegante (concinne).'
+  claim_type: attribuzione
+  sources:
+  - ref: Cicerone, La natura degli dèi, II 69
+    type: primaria
+    temporal_proximity: circa 310 anni dopo (45 a.C.)
+    independence: cita Timeo di Tauromenio (IV-III secolo a.C.)
+    locator: testo latino, http://www.thelatinlibrary.com/cicero/nd2.shtml, § 69
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: la battuta sulla dea levatrice
+  limitations: Il testo di Timeo è perduto.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C18
+  claim: Plutarco attribuisce la stessa battuta a Egesia di Magnesia e la trova tanto fredda da poter spegnere quell'incendio.
+  claim_type: attribuzione
+  sources:
+  - ref: 'Plutarco, Vita di Alessandro, 3, 5-7 (greco e inglese: B. Perrin, 1919)'
+    type: primaria
+    temporal_proximity: circa 450 anni dopo
+    independence: cita Egesia di Magnesia
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0129:chapter=3 (greco); 1999.01.0243:chapter=3 (inglese, con nota sulla data)
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'due antichi, una battuta: a uno piace, all''altro gela'
+  limitations: Chi dei due l'abbia detta per primo non si può stabilire da questi testi.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C19
+  claim: Plutarco e Cicerone raccontano che i Magi presenti a Efeso gridarono che quella notte era nata la rovina dell'Asia.
+  claim_type: attribuzione
+  sources:
+  - ref: 'Plutarco, Vita di Alessandro, 3, 5-7 (greco e inglese: B. Perrin, 1919)'
+    type: primaria
+    temporal_proximity: circa 450 anni dopo
+    independence: cita Egesia di Magnesia
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0129:chapter=3 (greco); 1999.01.0243:chapter=3 (inglese, con nota sulla data)
+    access: aperta
+  - ref: Cicerone, La divinazione, I 47
+    type: primaria
+    temporal_proximity: circa 310 anni dopo (44 a.C.)
+    independence: non nomina la fonte
+    locator: testo latino, http://www.thelatinlibrary.com/cicero/divinatione1.shtml, § 47
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: dettaglio di scena, da dire leggenda
+  limitations: Una profezia raccontata dopo le conquiste di Alessandro.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C20
+  claim: Karwiese sostiene che il tempio fu incendiato da un fulmine e che Erostrato era un addetto del tempio, forse un custode, a cui fu data la colpa.
+  claim_type: interpretazione
+  sources:
+  - ref: 'Stefan Karwiese, «Herostratos: Versuch einer Ehrenrettung», Arkeoloji Dergisi 1, 1991, pp. 87-95'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: raccoglie e traduce in tedesco dodici testimonianze antiche; la tesi è sua
+    locator: http://dlir.org/archive/archive/files/arkeoloji_dergisi_v-1_p87-95_0ea2fa9cbe.pdf
+    access: aperta
+  confidence: bassa
+  historiographical_status: minoritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'al massimo: «c''è chi pensa a un fulmine»'
+  limitations: Ipotesi senza documento. Lui stesso scrive di avere solo seminato un dubbio fondato.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C21
+  claim: 'Aristotele non dice che un fulmine colpì il tempio: porta l''incendio come esempio di fumo che brucia e si muove, e poi torna ai fulmini in generale.'
+  claim_type: interpretazione
+  sources:
+  - ref: 'Aristotele, Meteorologici, III 1, 371a 30-371b 8 (greco: ed. F. H. Fobes; inglese: E. W. Webster)'
+    type: primaria
+    temporal_proximity: 'coevo: scrive pochi anni dopo'
+    independence: indipendente da tutta la tradizione su un colpevole
+    locator: 'greco: https://archive.org/details/aristotelismeteo00arisuoft, 371a 30 - 371b 8 e apparato; inglese: http://classics.mit.edu/Aristotle/meteorology.3.iii.html'
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: non scrivere che Aristotele parla di un fulmine sul tempio
+  limitations: Karwiese legge il contesto come un indizio di fulmine; il testo non lo afferma.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C22
+  claim: Karwiese osserva che è illogico dover torturare uno che voleva far sapere il proprio nome.
+  claim_type: interpretazione
+  sources:
+  - ref: 'Stefan Karwiese, «Herostratos: Versuch einer Ehrenrettung», Arkeoloji Dergisi 1, 1991, pp. 87-95'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: raccoglie e traduce in tedesco dodici testimonianze antiche; la tesi è sua
+    locator: http://dlir.org/archive/archive/files/arkeoloji_dergisi_v-1_p87-95_0ea2fa9cbe.pdf
+    access: aperta
+  confidence: media
+  historiographical_status: minoritaria
+  narrative_label: ricostruzione
+  narrative_usage: argomento forte e leggibile, se serve il dubbio
+  limitations: È un ragionamento moderno, non una prova.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C23
+  claim: Dieter Knibbe avrebbe proposto che l'incendio fosse voluto dai responsabili del tempio, perché le fondamenta cedevano, e che Erostrato fosse un «utile idiota».
+  claim_type: interpretazione
+  sources:
+  - ref: Dieter Knibbe, Ephesus, 1998, pp. 88-89
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: ipotesi dello studioso
+    locator: pp. 88-89, citate dalla voce Herostratus di Wikipedia
+    access: non_aperta
+  - ref: Wikipedia in inglese, voce «Herostratus»
+    type: terziaria
+    temporal_proximity: compilazione moderna
+    independence: deriva dalla bibliografia della voce
+    locator: https://en.wikipedia.org/wiki/Herostratus
+    access: aperta
+  confidence: bassa
+  historiographical_status: minoritaria
+  narrative_label: ricostruzione
+  narrative_usage: non usare finché il libro non è stato letto
+  limitations: 'Letta solo attraverso Wikipedia. Karwiese, p. 94, respinge un''idea vicina: Erostrato strumento di altri.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C24
+  claim: Vitruvio dice che il tempio di Efeso fu cominciato da Chersifrone di Cnosso e da suo figlio Metagene, e che lo avrebbero finito Demetrio, «servo della stessa Diana», e Peonio di Efeso.
+  claim_type: attribuzione
+  sources:
+  - ref: 'Vitruvio, De architectura, VII, prefazione, 12 e 16 (latino: ed. Krohn, 1912)'
+    type: primaria
+    temporal_proximity: circa 550 anni dopo il tempio arcaico
+    independence: cita un libro scritto da Chersifrone e Metagene, oggi perduto
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0072:book=7:chapter=preface
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: i costruttori hanno un nome, e uno è un servo della dea
+  limitations: Per la parte finale Vitruvio stesso dice «si dice» (dicuntur). La traduzione Morgan fa Peonio milesio; il latino dell'edizione Krohn dice Ephesius.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C25
+  claim: 'Chersifrone e Metagene appartengono al tempio arcaico, quello che bruciò: Strabone chiama Chersifrone il primo architetto e mette l''incendio dopo un ampliamento fatto da un altro.'
+  claim_type: fatto
+  sources:
+  - ref: 'Strabone, Geografia, XIV 1, 22 (greco: ed. Meineke, 1877; inglese: H. L. Jones, 1924)'
+    type: primaria
+    temporal_proximity: circa 375 anni dopo l'incendio; la sua fonte, Artemidoro di Efeso, circa 250 anni dopo
+    independence: deriva da Artemidoro, efesino, che polemizza con Timeo e difende la sua città
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0197:book=14:chapter=1:section=22 (greco); 1999.01.0198 (inglese)
+    access: aperta
+  - ref: 'Vitruvio, De architectura, VII, prefazione, 12 e 16 (latino: ed. Krohn, 1912)'
+    type: primaria
+    temporal_proximity: circa 550 anni dopo il tempio arcaico
+    independence: cita un libro scritto da Chersifrone e Metagene, oggi perduto
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0072:book=7:chapter=preface
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: ruote, architrave e pastore stanno PRIMA dell'incendio
+  limitations: 'Plinio attribuisce a Chersifrone il tempio che descrive come ancora in piedi: confonde i due edifici.'
+  supports_hypotheses:
+  - H2
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C26
+  claim: Chersifrone e Metagene scrissero un libro sul loro tempio; Vitruvio lo elenca fra le sue fonti, ed è perduto.
+  claim_type: fatto
+  sources:
+  - ref: 'Vitruvio, De architectura, VII, prefazione, 12 e 16 (latino: ed. Krohn, 1912)'
+    type: primaria
+    temporal_proximity: circa 550 anni dopo il tempio arcaico
+    independence: cita un libro scritto da Chersifrone e Metagene, oggi perduto
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0072:book=7:chapter=preface
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: gli architetti avevano firmato anche con un libro
+  limitations: Vitruvio dà il tema, non il titolo; che il libro sia perduto è un dato comune, non detto da lui.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C27
+  claim: 'Per portare i fusti delle colonne su una pianura dal suolo molle, Chersifrone non si fidò dei carri: li chiuse in un telaio di legno con perni di ferro e li fece rotolare, tirati dai buoi.'
+  claim_type: fatto
+  sources:
+  - ref: 'Vitruvio, De architectura, X 2, 11-15 (latino: ed. Krohn, 1912; inglese: M. H. Morgan, 1914)'
+    type: primaria
+    temporal_proximity: circa 550 anni dopo il tempio arcaico; per Paconio parla dei propri tempi
+    independence: forse dal libro perduto di Chersifrone e Metagene
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0072:book=10:chapter=2 (latino); https://www.gutenberg.org/cache/epub/20239/pg20239.txt (inglese)
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: la scena delle colonne che rotolano
+  limitations: Vitruvio scrive cinque secoli dopo, forse dal libro dei due architetti.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C28
+  claim: Per gli architravi il figlio Metagene montò ruote di circa dodici piedi alle due estremità, con la pietra al posto dell'asse.
+  claim_type: fatto
+  sources:
+  - ref: 'Vitruvio, De architectura, X 2, 11-15 (latino: ed. Krohn, 1912; inglese: M. H. Morgan, 1914)'
+    type: primaria
+    temporal_proximity: circa 550 anni dopo il tempio arcaico; per Paconio parla dei propri tempi
+    independence: forse dal libro perduto di Chersifrone e Metagene
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0072:book=10:chapter=2 (latino); https://www.gutenberg.org/cache/epub/20239/pg20239.txt (inglese)
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: il figlio migliora l'idea del padre
+  limitations: Stessa fonte del precedente.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C29
+  claim: Dalle cave al tempio, dice Vitruvio, non c'erano più di otto miglia, tutte in piano. La cava è identificata con quella di Belevi, e il marmo del tempio arcaico viene di là.
+  claim_type: fatto
+  sources:
+  - ref: 'Vitruvio, De architectura, X 2, 11-15 (latino: ed. Krohn, 1912; inglese: M. H. Morgan, 1914)'
+    type: primaria
+    temporal_proximity: circa 550 anni dopo il tempio arcaico; per Paconio parla dei propri tempi
+    independence: forse dal libro perduto di Chersifrone e Metagene
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0072:book=10:chapter=2 (latino); https://www.gutenberg.org/cache/epub/20239/pg20239.txt (inglese)
+    access: aperta
+  - ref: Michael Kerschner e Walter Prochaska, «Die Tempel und Altäre der Artemis in Ephesos und ihre Baumaterialien», Jahreshefte des Österreichischen Archäologischen Institutes 80, 2011, pp. 73-153
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: scavo e analisi dei marmi; indipendente dagli scrittori antichi per i dati materiali
+    locator: pp. 125-126, 137 e 143 — https://austriaca.at/0xc1aa5572%200x003f6a87.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il racconto di Vitruvio regge alla geologia
+  limitations: Otto miglia romane sono circa 11,8 km; il percorso ricostruito differisce di circa un chilometro.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C30
+  claim: 'Ai tempi di Vitruvio un appaltatore, Paconio, volle portare un blocco dalle stesse cave con un metodo suo: la macchina sbandava, bisognava tornare indietro, e finì insolvente.'
+  claim_type: fatto
+  sources:
+  - ref: 'Vitruvio, De architectura, X 2, 11-15 (latino: ed. Krohn, 1912; inglese: M. H. Morgan, 1914)'
+    type: primaria
+    temporal_proximity: circa 550 anni dopo il tempio arcaico; per Paconio parla dei propri tempi
+    independence: forse dal libro perduto di Chersifrone e Metagene
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0072:book=10:chapter=2 (latino); https://www.gutenberg.org/cache/epub/20239/pg20239.txt (inglese)
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: comico e poco noto, se serve un nome dimenticato in più
+  limitations: Riguarda la base di una statua di Apollo, non il tempio.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C31
+  claim: Plinio racconta che la pietra sopra la porta non andava a posto, che l'architetto pensò di uccidersi, che la dea gli apparve in sogno e gli disse di averla sistemata; al mattino era così, e sembrava essersi assestata per il proprio peso.
+  claim_type: attribuzione
+  sources:
+  - ref: Plinio il Vecchio, Storia naturale, XXXVI 95-97 (trad. inglese Bostock e Riley, 1855, cap. 21)
+    type: primaria
+    temporal_proximity: circa 430 anni dopo l’incendio, oltre 600 dopo Chersifrone
+    independence: non dice da chi prende il sogno; mescola i due templi
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=36:chapter=21
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: da raccontare come leggenda; la spiegazione del peso è già in Plinio
+  limitations: 'Non è un architrave qualunque: è quello sopra la porta.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C32
+  claim: Vitruvio racconta che due montoni del pastore Pissodaro si caricarono e si mancarono, che un corno scheggiò la roccia e ne uscì una crosta bianchissima, e che lui lasciò le pecore e corse a Efeso con la scheggia mentre la città discuteva dove comprare il marmo.
+  claim_type: attribuzione
+  sources:
+  - ref: 'Vitruvio, De architectura, X 2, 11-15 (latino: ed. Krohn, 1912; inglese: M. H. Morgan, 1914)'
+    type: primaria
+    temporal_proximity: circa 550 anni dopo il tempio arcaico; per Paconio parla dei propri tempi
+    independence: forse dal libro perduto di Chersifrone e Metagene
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0072:book=10:chapter=2 (latino); https://www.gutenberg.org/cache/epub/20239/pg20239.txt (inglese)
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: la scena del pastore; gli Efesini pensavano a Paro, Proconneso, Eraclea e Taso
+  limitations: Vitruvio stesso scrive «si dice».
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C33
+  claim: Gli Efesini decretarono onori a Pissodaro e gli cambiarono nome in Evangelo. Ancora ai tempi di Vitruvio il magistrato andava ogni mese sul posto a offrirgli un sacrificio, e se non lo faceva era punito.
+  claim_type: attribuzione
+  sources:
+  - ref: 'Vitruvio, De architectura, X 2, 11-15 (latino: ed. Krohn, 1912; inglese: M. H. Morgan, 1914)'
+    type: primaria
+    temporal_proximity: circa 550 anni dopo il tempio arcaico; per Paconio parla dei propri tempi
+    independence: forse dal libro perduto di Chersifrone e Metagene
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0072:book=10:chapter=2 (latino); https://www.gutenberg.org/cache/epub/20239/pg20239.txt (inglese)
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: l'unico a cui il tempio dà un nome; il culto era obbligatorio
+  limitations: Vitruvio non dice che cosa si offrisse. Il significato «che porta la buona notizia» viene dalla parola greca, non da lui.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C34
+  claim: 'Per Kerschner e Prochaska la scoperta per caso, proprio mentre la città discuteva, è un''invenzione drammatica: una cava vicina era la premessa del progetto, e forse la leggenda spiegava un culto più antico.'
+  claim_type: interpretazione
+  sources:
+  - ref: Michael Kerschner e Walter Prochaska, «Die Tempel und Altäre der Artemis in Ephesos und ihre Baumaterialien», Jahreshefte des Österreichischen Archäologischen Institutes 80, 2011, pp. 73-153
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: scavo e analisi dei marmi; indipendente dagli scrittori antichi per i dati materiali
+    locator: pp. 128-129 — https://austriaca.at/0xc1aa5572%200x003f6a87.pdf
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: il pastore resta tradizione
+  limitations: L'ipotesi del culto più antico è di Otto Benndorf, riferita dagli autori.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C35
+  claim: Erodoto dice che a Efeso erano doni di Creso le vacche d'oro e la maggior parte delle colonne.
+  claim_type: attribuzione
+  sources:
+  - ref: Erodoto, Storie, I 92 (trad. inglese A. D. Godley, 1920)
+    type: primaria
+    temporal_proximity: circa un secolo dopo Creso
+    independence: dice che i doni esistevano ancora ai suoi tempi
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=1:chapter=92
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il re che paga le colonne
+  limitations: «La maggior parte», non tutte.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C36
+  claim: Su frammenti di basi di colonna del tempio arcaico restano gruppi di lettere integrati come «Il re Creso ha dedicato».
+  claim_type: fatto
+  sources:
+  - ref: E. L. Hicks, The Collection of Ancient Greek Inscriptions in the British Museum, III, Oxford, 1890, n. 518
+    type: primaria
+    temporal_proximity: pubblicazione della pietra; commento del 1890
+    independence: documento diretto; le integrazioni e la lettura sono di Hicks
+    locator: p. 173 — https://archive.org/details/GIBMIIIAsiaMinorHicks
+    access: aperta
+  - ref: Michael Kerschner, «The Lydians and Their Ionian and Aiolian Neighbours», sito della spedizione di Sardi
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: riassume i ritrovamenti
+    locator: https://sardisexpedition.org/en/essays/latw-kerschner-lydians-ionian-neighbors
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: Creso firmò le colonne; dire «quello che resta della firma»
+  limitations: 'Nei cinque pezzi di Hicks si leggono solo KR, ThK, BA, ANE, EN: il nome intero è integrato, sostenuto da Erodoto.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C37
+  claim: Plinio dice che il tempio ebbe 127 colonne, ciascuna offerta da un re, che tutta l'Asia vi partecipò e che ci vollero 120 anni.
+  claim_type: numero
+  sources:
+  - ref: Plinio il Vecchio, Storia naturale, XXXVI 95-97 (trad. inglese Bostock e Riley, 1855, cap. 21)
+    type: primaria
+    temporal_proximity: circa 430 anni dopo l’incendio, oltre 600 dopo Chersifrone
+    independence: non dice da chi prende il sogno; mescola i due templi
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=36:chapter=21
+    access: aperta
+  - ref: Plinio il Vecchio, Storia naturale, XVI 213-215 (latino)
+    type: primaria
+    temporal_proximity: circa 430 anni dopo l’incendio
+    independence: cita Muciano, che aveva visto il tempio
+    locator: https://la.wikisource.org/wiki/Naturalis_Historia/Liber_XVI, § 213-215
+    access: aperta
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: meglio evitare le cifre
+  limitations: I 120 anni sono riferiti di solito al tempio arcaico; Plinio unisce i due edifici, e i re per ogni colonna sono smentiti dalle dediche di privati.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C38
+  claim: 'Il tempio bruciato era già famoso: Erodoto lo mette, con quello di Samo, fra le opere greche degne di nota.'
+  claim_type: fatto
+  sources:
+  - ref: Erodoto, Storie, II 148 (trad. inglese A. D. Godley, 1920)
+    type: primaria
+    temporal_proximity: circa un secolo prima dell’incendio
+    independence: indipendente
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=148
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il fuoco colpì qualcosa di grande già allora
+  limitations: Erodoto non parla di sette meraviglie.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H3
+  verification_status: verificato
+- claim_id: C39
+  claim: 'L''epigramma che mette il tempio di Artemide sopra Babilonia, lo Zeus, i giardini, il Colosso, le piramidi e il Mausoleo è successivo all''incendio: il poeta dice di avere visto un tempio che saliva alle nuvole, e poteva vedere solo quello ricostruito.'
+  claim_type: fatto
+  sources:
+  - ref: Antologia Palatina, IX 58, epigramma sotto il nome di Antipatro
+    type: primaria
+    temporal_proximity: almeno due secoli dopo l’incendio
+    independence: voce poetica indipendente; il sito lo dà ad Antipatro di Tessalonica
+    locator: https://www.attalus.org/poetry/antipater2.html, 9.58
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la meraviglia lodata è il tempio nuovo
+  limitations: Discusso quale Antipatro sia l'autore, di Sidone o di Tessalonica; entrambi vivono dopo il 356 a.C.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C40
+  claim: Anche Filone, nel libretto sulle sette meraviglie, descrive il tempio di Efeso, con una base alzata su dieci gradini; il testo si interrompe lì.
+  claim_type: fatto
+  sources:
+  - ref: Filone di Bisanzio, Le sette meraviglie del mondo, 6 (trad. inglese riprodotta da Roger Pearse)
+    type: primaria
+    temporal_proximity: data discussa, comunque dopo la ricostruzione
+    independence: retore; testo mutilo
+    locator: https://roger-pearse.com/weblog/2019/08/23/philo-of-byzantium-on-the-seven-wonders-of-the-world-an-english-translation-and-some-notes/
+    access: aperta
+  - ref: Michael Kerschner e Walter Prochaska, «Die Tempel und Altäre der Artemis in Ephesos und ihre Baumaterialien», Jahreshefte des Österreichischen Archäologischen Institutes 80, 2011, pp. 73-153
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: scavo e analisi dei marmi; indipendente dagli scrittori antichi per i dati materiali
+    locator: pp. 123 e 145 — https://austriaca.at/0xc1aa5572%200x003f6a87.pdf
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: seconda conferma che la meraviglia è il tempio nuovo
+  limitations: La data di Filone è discussa. Kerschner e Prochaska dicono che il tempio nuovo si distingue per la base molto più alta; il legame con i dieci gradini è un accostamento di questa ricerca.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C41
+  claim: 'Gli archeologi chiamano «tempio della meraviglia» quello costruito dopo l''incendio: ricalca in gran parte la pianta del precedente, su una base molto più alta.'
+  claim_type: fatto
+  sources:
+  - ref: Michael Kerschner e Walter Prochaska, «Die Tempel und Altäre der Artemis in Ephesos und ihre Baumaterialien», Jahreshefte des Österreichischen Archäologischen Institutes 80, 2011, pp. 73-153
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: scavo e analisi dei marmi; indipendente dagli scrittori antichi per i dati materiali
+    locator: pp. 117, 123 e 145 — https://austriaca.at/0xc1aa5572%200x003f6a87.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'H3 regge: edificio nuovo, disegno vecchio'
+  limitations: Gli autori scrivono «sog. Weltwunder-Tempel», cioè così detto.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C42
+  claim: 'Senza l''incendio quel tempio non ci sarebbe stato. Non segue che Efeso non avrebbe avuto una meraviglia: il tempio di prima era già celebre e aveva quasi la stessa pianta.'
+  claim_type: causalità
+  sources:
+  - ref: Michael Kerschner e Walter Prochaska, «Die Tempel und Altäre der Artemis in Ephesos und ihre Baumaterialien», Jahreshefte des Österreichischen Archäologischen Institutes 80, 2011, pp. 73-153
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: scavo e analisi dei marmi; indipendente dagli scrittori antichi per i dati materiali
+    locator: pp. 123 e 145 — https://austriaca.at/0xc1aa5572%200x003f6a87.pdf
+    access: aperta
+  - ref: Antologia Palatina, IX 58, epigramma sotto il nome di Antipatro
+    type: primaria
+    temporal_proximity: almeno due secoli dopo l’incendio
+    independence: voce poetica indipendente; il sito lo dà ad Antipatro di Tessalonica
+    locator: https://www.attalus.org/poetry/antipater2.html, 9.58
+    access: aperta
+  - ref: Erodoto, Storie, II 148 (trad. inglese A. D. Godley, 1920)
+    type: primaria
+    temporal_proximity: circa un secolo prima dell’incendio
+    independence: indipendente
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=148
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: dire «quel tempio», non «la meraviglia»
+  limitations: Ragionamento controfattuale su dati solidi.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses:
+  - H3
+  verification_status: verificato
+- claim_id: C43
+  claim: Il tempio arcaico poggiava su un basamento di circa 112 per 57 metri. Pausania dirà del tempio di Efeso che superava per grandezza ogni costruzione umana.
+  claim_type: numero
+  sources:
+  - ref: Michael Kerschner e Walter Prochaska, «Die Tempel und Altäre der Artemis in Ephesos und ihre Baumaterialien», Jahreshefte des Österreichischen Archäologischen Institutes 80, 2011, pp. 73-153
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: scavo e analisi dei marmi; indipendente dagli scrittori antichi per i dati materiali
+    locator: p. 108 — https://austriaca.at/0xc1aa5572%200x003f6a87.pdf
+    access: aperta
+  - ref: Pausania, Guida della Grecia, IV 31, 8 (trad. inglese W. H. S. Jones)
+    type: primaria
+    temporal_proximity: II secolo d.C., tempio ancora in piedi
+    independence: viaggiatore
+    locator: https://www.theoi.com/Text/Pausanias4B.html, 4.31.8
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: «enorme» basta
+  limitations: Pausania parla del tempio nuovo. «Il più grande del mondo greco» nel 356 non è detto da una fonte aperta qui.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C44
+  claim: 'Il marmo non resta intatto nel fuoco: a circa 800 gradi comincia a disfarsi, e pezzi del tempio arcaico mostrano fuliggine e questa alterazione.'
+  claim_type: fatto
+  sources:
+  - ref: Michael Kerschner e Walter Prochaska, «Die Tempel und Altäre der Artemis in Ephesos und ihre Baumaterialien», Jahreshefte des Österreichischen Archäologischen Institutes 80, 2011, pp. 73-153
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: scavo e analisi dei marmi; indipendente dagli scrittori antichi per i dati materiali
+    locator: p. 137, figg. 45-46 — https://austriaca.at/0xc1aa5572%200x003f6a87.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'corregge «il marmo non brucia, il tetto sì»: bruciò il tetto, e il marmo ne uscì cotto'
+  limitations: La temperatura raggiunta punto per punto non è nota.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C45
+  claim: Strabone dice che i cittadini fecero un tempio migliore mettendo insieme gli ornamenti delle donne e i beni propri, e vendendo le colonne di prima; prova ne sono, dice, i decreti fatti allora.
+  claim_type: attribuzione
+  sources:
+  - ref: 'Strabone, Geografia, XIV 1, 22 (greco: ed. Meineke, 1877; inglese: H. L. Jones, 1924)'
+    type: primaria
+    temporal_proximity: circa 375 anni dopo l'incendio; la sua fonte, Artemidoro di Efeso, circa 250 anni dopo
+    independence: deriva da Artemidoro, efesino, che polemizza con Timeo e difende la sua città
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0197:book=14:chapter=1:section=22 (greco); 1999.01.0198 (inglese)
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'gli orecchini: la fonte dice «ornamenti» (kosmos)'
+  limitations: La fonte è Artemidoro, efesino. I decreti non ci sono arrivati attraverso di lui.
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C46
+  claim: Artemidoro raccoglie queste notizie per rispondere a Timeo, che accusava gli Efesini di avere rifatto il tempio con il denaro depositato dai Persiani.
+  claim_type: fatto
+  sources:
+  - ref: 'Strabone, Geografia, XIV 1, 22 (greco: ed. Meineke, 1877; inglese: H. L. Jones, 1924)'
+    type: primaria
+    temporal_proximity: circa 375 anni dopo l'incendio; la sua fonte, Artemidoro di Efeso, circa 250 anni dopo
+    independence: deriva da Artemidoro, efesino, che polemizza con Timeo e difende la sua città
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0197:book=14:chapter=1:section=22 (greco); 1999.01.0198 (inglese)
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la storia dei gioielli nasce dentro una lite: conviene a Efeso'
+  limitations: Il testo di Timeo si conosce solo da chi lo contesta. Karwiese crede ai depositi, senza un documento.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C47
+  claim: 'Un trattato attribuito ad Aristotele racconta che gli Efesini, a corto di denaro, fecero una legge: le donne non portassero oro, e quello che avevano lo prestassero alla città.'
+  claim_type: attribuzione
+  sources:
+  - ref: 'Pseudo-Aristotele, Economici, II 2, 19 (II 20 in altre edizioni), 1349a (greco: ed. Susemihl; inglese: G. C. Armstrong)'
+    type: primaria
+    temporal_proximity: forse pochi decenni dopo; data e autore discussi
+    independence: raccolta di espedienti finanziari, indipendente da Artemidoro
+    locator: 'greco: https://archive.org/details/aristotelisquae00susegoog; inglese: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0048:book=2:section=1349a'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'CAMBIA IL CENTRO: non un dono spontaneo, ma un prestito imposto per legge'
+  limitations: Hicks lo cita già come pseudo-aristotelico; il passo non dà una data e per quella legge non nomina l'incendio.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C48
+  claim: Lo stesso trattato dice che gli Efesini fissarono una somma per le colonne del tempio, e a chi la pagava lasciavano scrivere il nome come donatore.
+  claim_type: attribuzione
+  sources:
+  - ref: 'Pseudo-Aristotele, Economici, II 2, 19 (II 20 in altre edizioni), 1349a (greco: ed. Susemihl; inglese: G. C. Armstrong)'
+    type: primaria
+    temporal_proximity: forse pochi decenni dopo; data e autore discussi
+    independence: raccolta di espedienti finanziari, indipendente da Artemidoro
+    locator: 'greco: https://archive.org/details/aristotelisquae00susegoog; inglese: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0048:book=2:section=1349a'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il nome sulle colonne era in vendita: fa coppia con il no ad Alessandro'
+  limitations: La traduzione inglese aggiunge «a ogni cittadino»; il greco dice solo «chi dava il denaro».
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C49
+  claim: 'Che la legge sull''oro e i gioielli di Strabone siano lo stesso episodio è probabile ma non detto dalle fonti: Hicks lo propone con un «forse».'
+  claim_type: interpretazione
+  sources:
+  - ref: E. L. Hicks, The Collection of Ancient Greek Inscriptions in the British Museum, III, Oxford, 1890, n. 519
+    type: primaria
+    temporal_proximity: pubblicazione della pietra; commento del 1890
+    independence: documento diretto; le integrazioni e la lettura sono di Hicks
+    locator: p. 174 — https://archive.org/details/GIBMIIIAsiaMinorHicks
+    access: aperta
+  - ref: 'Pseudo-Aristotele, Economici, II 2, 19 (II 20 in altre edizioni), 1349a (greco: ed. Susemihl; inglese: G. C. Armstrong)'
+    type: primaria
+    temporal_proximity: forse pochi decenni dopo; data e autore discussi
+    independence: raccolta di espedienti finanziari, indipendente da Artemidoro
+    locator: 'greco: https://archive.org/details/aristotelisquae00susegoog; inglese: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0048:book=2:section=1349a'
+    access: aperta
+  - ref: 'Strabone, Geografia, XIV 1, 22 (greco: ed. Meineke, 1877; inglese: H. L. Jones, 1924)'
+    type: primaria
+    temporal_proximity: circa 375 anni dopo l'incendio; la sua fonte, Artemidoro di Efeso, circa 250 anni dopo
+    independence: deriva da Artemidoro, efesino, che polemizza con Timeo e difende la sua città
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0197:book=14:chapter=1:section=22 (greco); 1999.01.0198 (inglese)
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: si possono accostare; non dire che la legge fu fatta per il tempio
+  limitations: Anche la nota della traduzione Armstrong collega il tempio del passo alla ricostruzione dopo il 356.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C50
+  claim: 'Su una base di colonna del tempio ricostruito si legge la dedica di una donna di Sardi ad Artemide: «... di Sardi ad Artemide dedicò la soglia». Il nome della donna è perduto; prima di «di Sardi» resta una lettera, una gamma.'
+  claim_type: fatto
+  sources:
+  - ref: E. L. Hicks, The Collection of Ancient Greek Inscriptions in the British Museum, III, Oxford, 1890, n. 519 a
+    type: primaria
+    temporal_proximity: pubblicazione della pietra; commento del 1890
+    independence: documento diretto; le integrazioni e la lettura sono di Hicks
+    locator: pp. 173-174 — https://archive.org/details/GIBMIIIAsiaMinorHicks
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'LA SCOPERTA: una donna firmò; la pietra ha tenuto la città e perso il nome'
+  limitations: Quattro frammenti, integrazioni di Hicks. Le lettere sono datate alla seconda metà del IV secolo a.C. Che offrisse anche la colonna, oltre alla soglia, lo pensa Hicks. Manca il confronto con I.Ephesos 1519.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C51
+  claim: 'Altri frammenti di basi del tempio nuovo portano resti di nomi di donatori: uno è letto, con un punto interrogativo, Aristoanax.'
+  claim_type: fatto
+  sources:
+  - ref: E. L. Hicks, The Collection of Ancient Greek Inscriptions in the British Museum, III, Oxford, 1890, n. 519 b-h
+    type: primaria
+    temporal_proximity: pubblicazione della pietra; commento del 1890
+    independence: documento diretto; le integrazioni e la lettura sono di Hicks
+    locator: pp. 174-175 — https://archive.org/details/GIBMIIIAsiaMinorHicks
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: i donatori firmavano, e delle firme restano briciole
+  limitations: I nomi sono spezzati.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C52
+  claim: 'Elenchi di donatori e donatrici della ricostruzione, cittadinanze concesse a chi pagò e somme raccolte: niente è stato trovato nelle fonti aperte. Le Inschriften von Ephesos non sono state consultate.'
+  claim_type: fatto
+  sources:
+  - ref: Die Inschriften von Ephesos, Bonn, 1979-1984
+    type: primaria
+    temporal_proximity: edizione moderna delle pietre
+    independence: corpus
+    locator: nn. 1518-1519 e decreti di cittadinanza
+    access: non_aperta
+  - ref: E. L. Hicks, The Collection of Ancient Greek Inscriptions in the British Museum, III, Oxford, 1890, nn. 447-476 e 518-519
+    type: primaria
+    temporal_proximity: pubblicazione della pietra; commento del 1890
+    independence: documento diretto; le integrazioni e la lettura sono di Hicks
+    locator: indice e pp. 173-175 — https://archive.org/details/GIBMIIIAsiaMinorHicks
+    access: aperta
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: non affermare che non esistono
+  limitations: Il sito PHI delle iscrizioni ha rifiutato la lettura automatica. Hicks elenca concessioni di cittadinanza ai nn. 447-476, non lette una per una.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: bloccato
+- claim_id: C53
+  claim: Artemidoro, in Strabone, racconta che Alessandro promise agli Efesini di pagare le spese fatte e quelle future, a patto di avere l'iscrizione, e che loro non vollero.
+  claim_type: attribuzione
+  sources:
+  - ref: 'Strabone, Geografia, XIV 1, 22 (greco: ed. Meineke, 1877; inglese: H. L. Jones, 1924)'
+    type: primaria
+    temporal_proximity: circa 375 anni dopo l'incendio; la sua fonte, Artemidoro di Efeso, circa 250 anni dopo
+    independence: deriva da Artemidoro, efesino, che polemizza con Timeo e difende la sua città
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0197:book=14:chapter=1:section=22 (greco); 1999.01.0198 (inglese)
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'il re respinto: riferito da un efesino di due secoli dopo'
+  limitations: Arriano, nei capitoli su Efeso, non ne parla.
+  supports_hypotheses:
+  - H1
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C54
+  claim: Un cittadino di Efeso, che Strabone non nomina, disse al re che non era conveniente per un dio preparare offerte agli dèi.
+  claim_type: citazione
+  sources:
+  - ref: 'Strabone, Geografia, XIV 1, 22 (greco: ed. Meineke, 1877; inglese: H. L. Jones, 1924)'
+    type: primaria
+    temporal_proximity: circa 375 anni dopo l'incendio; la sua fonte, Artemidoro di Efeso, circa 250 anni dopo
+    independence: deriva da Artemidoro, efesino, che polemizza con Timeo e difende la sua città
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0197:book=14:chapter=1:section=22 (greco); 1999.01.0198 (inglese)
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: il no più gentile; in discorso indiretto, senza virgolette
+  limitations: 'In greco: hos ou prepoi theo theois anathemata kataskeuazein. Anche l''uomo della battuta migliore è rimasto senza nome.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C55
+  claim: Arriano, che racconta il passaggio di Alessandro a Efeso, non parla dell'offerta né del rifiuto. Dice che ordinò di versare ad Artemide il tributo che si pagava ai Persiani, e che sfilò in processione con l'esercito.
+  claim_type: fatto
+  sources:
+  - ref: Arriano, Anabasi di Alessandro, I 17-18 (trad. inglese E. J. Chinnock)
+    type: primaria
+    temporal_proximity: circa 470 anni dopo
+    independence: dichiara altrove di seguire Tolemeo e Aristobulo; qui non nomina la fonte
+    locator: https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_I/Chapter_XVII e Chapter_XVIII
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il re non poté firmare, ma al tempio i soldi li fece avere
+  limitations: Il silenzio riguarda Anabasi I 17-18, i capitoli controllati.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C56
+  claim: Quando arrivò a Efeso, nell'estate del 334 a.C., Alessandro aveva ventun anni o ne compiva appena ventidue.
+  claim_type: numero
+  sources:
+  - ref: 'Plutarco, Vita di Alessandro, 3, 5-7 (greco e inglese: B. Perrin, 1919)'
+    type: primaria
+    temporal_proximity: circa 450 anni dopo
+    independence: cita Egesia di Magnesia
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0129:chapter=3 (greco); 1999.01.0243:chapter=3 (inglese, con nota sulla data)
+    access: aperta
+  - ref: Friedrich Hiller von Gaertringen, Inschriften von Priene, Berlino, 1906, introduzione
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: lettura storica dell’editore delle iscrizioni
+    locator: introduzione, storia di Priene sotto Alessandro — https://archive.org/details/FredrichInschriftenVonPriene1906
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: «a ventidue anni appena» o «non ancora ventidue»
+  limitations: Nato verso luglio del 356; la battaglia del Granico è di circa maggio 334 secondo Hiller, e a Efeso arrivò poco dopo. Il giorno preciso non c'è. La data dell'offerta non è in Strabone.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C57
+  claim: A che punto fosse il cantiere nel 334 è discusso. Artemidoro parla di spese già fatte e da fare; Hiller scrive che il tempio era appena finito; Kerschner e Prochaska dicono che si ricostruì poco dopo l'incendio, senza dare una fine.
+  claim_type: interpretazione
+  sources:
+  - ref: 'Strabone, Geografia, XIV 1, 22 (greco: ed. Meineke, 1877; inglese: H. L. Jones, 1924)'
+    type: primaria
+    temporal_proximity: circa 375 anni dopo l'incendio; la sua fonte, Artemidoro di Efeso, circa 250 anni dopo
+    independence: deriva da Artemidoro, efesino, che polemizza con Timeo e difende la sua città
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0197:book=14:chapter=1:section=22 (greco); 1999.01.0198 (inglese)
+    access: aperta
+  - ref: Friedrich Hiller von Gaertringen, Inschriften von Priene, Berlino, 1906, introduzione
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: lettura storica dell’editore delle iscrizioni
+    locator: introduzione, storia di Priene sotto Alessandro — https://archive.org/details/FredrichInschriftenVonPriene1906
+    access: aperta
+  - ref: Michael Kerschner e Walter Prochaska, «Die Tempel und Altäre der Artemis in Ephesos und ihre Baumaterialien», Jahreshefte des Österreichischen Archäologischen Institutes 80, 2011, pp. 73-153
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: scavo e analisi dei marmi; indipendente dagli scrittori antichi per i dati materiali
+    locator: p. 145 — https://austriaca.at/0xc1aa5572%200x003f6a87.pdf
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: «si costruiva ancora» segue Artemidoro
+  limitations: La data di inizio nel 323, che circola in rete, contraddice Artemidoro e gli archeologi.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C58
+  claim: Artemidoro attribuisce il tempio finito all'architetto di Alessandria, lo stesso che voleva scolpire il monte Athos in forma di Alessandro. I codici di Strabone hanno Chirocrate, corretto in Dinocrate; Solino scrive Dinocrate.
+  claim_type: attribuzione
+  sources:
+  - ref: 'Strabone, Geografia, XIV 1, 23 (greco: ed. Meineke, 1877; inglese: H. L. Jones, 1924)'
+    type: primaria
+    temporal_proximity: circa 375 anni dopo
+    independence: deriva da Artemidoro di Efeso
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=14:chapter=1:section=23 (inglese, con nota); 1999.01.0197 (greco)
+    access: aperta
+  - ref: Solino, Collectanea rerum memorabilium, XL 2-5
+    type: primaria
+    temporal_proximity: circa 600 anni dopo (III secolo d.C.)
+    independence: compilatore; dipende da autori precedenti che qui non nomina
+    locator: testo latino, http://www.thelatinlibrary.com/solinus5.html, XL 2-5
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: 'facoltativo: anche il nome dell''architetto è incerto'
+  limitations: 'Vitruvio nomina altri due, Demetrio e Peonio, come chi finì il tempio: di solito riferiti all''arcaico.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C59
+  claim: 'A Priene un blocco del tempio di Atena dice: «Il re Alessandro ha dedicato il tempio ad Atena Poliade».'
+  claim_type: citazione
+  sources:
+  - ref: E. L. Hicks, The Collection of Ancient Greek Inscriptions in the British Museum, III, Oxford, 1890, n. 399
+    type: primaria
+    temporal_proximity: pubblicazione della pietra; commento del 1890
+    independence: documento diretto; le integrazioni e la lettura sono di Hicks
+    locator: p. 8 — https://archive.org/details/GIBMIIIAsiaMinorHicks
+    access: aperta
+  - ref: Friedrich Hiller von Gaertringen, Inschriften von Priene, Berlino, 1906, introduzione
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: lettura storica dell’editore delle iscrizioni
+    locator: introduzione, storia di Priene sotto Alessandro — https://archive.org/details/FredrichInschriftenVonPriene1906
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'dove gli dissero di sì; tre righe di greco: Basileus Alexandros / anetheke ton naon / Athenaiei Poliadi'
+  limitations: Traduzione di servizio.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C60
+  claim: Il blocco di Priene e i frammenti con la dedica di Creso sono nella raccolta del British Museum.
+  claim_type: fatto
+  sources:
+  - ref: E. L. Hicks, The Collection of Ancient Greek Inscriptions in the British Museum, III, Oxford, 1890, nn. 399 e 518
+    type: primaria
+    temporal_proximity: pubblicazione della pietra; commento del 1890
+    independence: documento diretto; le integrazioni e la lettura sono di Hicks
+    locator: pp. 8 e 173 — https://archive.org/details/GIBMIIIAsiaMinorHicks
+    access: aperta
+  - ref: Wikipedia in inglese, voce «Priene inscription of Alexander the Great»
+    type: terziaria
+    temporal_proximity: compilazione moderna
+    independence: deriva dalla bibliografia della voce
+    locator: https://en.wikipedia.org/wiki/Priene_inscription_of_Alexander_the_Great
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: possibile la forma delle due pietre
+  limitations: 'Se siano esposti oggi, e a quante sale di distanza, non è verificato: il sito del museo ha rifiutato la lettura.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C61
+  claim: La dedica di Priene è datata per tradizione al 334 a.C., ma l'anno in cui fu incisa è incerto.
+  claim_type: data
+  sources:
+  - ref: Wikipedia in inglese, voce «Priene inscription of Alexander the Great»
+    type: terziaria
+    temporal_proximity: compilazione moderna
+    independence: deriva dalla bibliografia della voce
+    locator: https://en.wikipedia.org/wiki/Priene_inscription_of_Alexander_the_Great
+    access: aperta
+  - ref: Friedrich Hiller von Gaertringen, Inschriften von Priene, Berlino, 1906, introduzione
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: lettura storica dell’editore delle iscrizioni
+    locator: introduzione, storia di Priene sotto Alessandro — https://archive.org/details/FredrichInschriftenVonPriene1906
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: non dire «pochi giorni dopo»
+  limitations: Hiller immagina che Priene accettò ciò che Efeso aveva rifiutato; è una ricostruzione dell'editore.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C62
+  claim: Fra Priene ed Efeso ci sono circa 33 chilometri in linea d'aria.
+  claim_type: numero
+  sources:
+  - ref: Wikipedia in inglese, voce «Priene»
+    type: terziaria
+    temporal_proximity: compilazione moderna
+    independence: deriva dalla bibliografia della voce
+    locator: https://en.wikipedia.org/wiki/Priene
+    access: aperta
+  - ref: Wikipedia in inglese, voce «Temple of Artemis»
+    type: terziaria
+    temporal_proximity: compilazione moderna
+    independence: deriva dalla bibliografia della voce
+    locator: https://en.wikipedia.org/wiki/Temple_of_Artemis
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: «a una trentina di chilometri»
+  limitations: Calcolo sulle coordinate delle due voci; la strada antica era più lunga.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C63
+  claim: Priene onorò con una corona d'oro e una statua Megabizo, custode del tempio di Artemide a Efeso, per il suo impegno nel completare il tempio di Atena.
+  claim_type: fatto
+  sources:
+  - ref: Decreto di Priene per Megabizo, Syll.³ 282 = I.Priene 3 e 231 (trad. inglese, attalus.org)
+    type: primaria
+    temporal_proximity: documento coevo
+    independence: documento della città
+    locator: https://www.attalus.org/docs/sig1/s282.html
+    access: aperta
+  - ref: Friedrich Hiller von Gaertringen, Inschriften von Priene, Berlino, 1906, introduzione
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: lettura storica dell’editore delle iscrizioni
+    locator: introduzione, storia di Priene sotto Alessandro — https://archive.org/details/FredrichInschriftenVonPriene1906
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: 'facoltativo: l''uomo di Efeso aiuta il tempio dei vicini'
+  limitations: 'Datato un tempo al 333 circa, oggi per lo più verso il 296/295 a.C.: se è così, non c''entra con Alessandro.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C64
+  claim: Nell'estate del 423 a.C. il tempio di Era ad Argo bruciò tutto perché la sacerdotessa Criside mise una lampada accesa vicino alle ghirlande e si addormentò.
+  claim_type: fatto
+  sources:
+  - ref: Tucidide, La guerra del Peloponneso, IV 133
+    type: primaria
+    temporal_proximity: coevo
+    independence: indipendente
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0199:book=4:chapter=133 (greco); 1999.01.0200 (inglese)
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: stesso effetto, nessuna intenzione; il nome in Tucidide è Chrysis, in Pausania Chryseis
+  limitations: La parola è lychnon, lampada; la traduzione inglese dice torcia.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C65
+  claim: 'Criside scappò la notte stessa, per paura degli Argivi: a Fliunte secondo Tucidide, a Tegea secondo Pausania. Gli Argivi nominarono un''altra sacerdotessa, e secondo Pausania lasciarono in piedi la statua di Criside.'
+  claim_type: fatto
+  sources:
+  - ref: Tucidide, La guerra del Peloponneso, IV 133
+    type: primaria
+    temporal_proximity: coevo
+    independence: indipendente
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0199:book=4:chapter=133 (greco); 1999.01.0200 (inglese)
+    access: aperta
+  - ref: Pausania, Guida della Grecia, II 17, 7 (trad. inglese W. H. S. Jones)
+    type: primaria
+    temporal_proximity: circa 570 anni dopo
+    independence: dice di avere visto la statua
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0160:book=2:chapter=17
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: a lei lasciarono la statua, a lui tolsero il nome
+  limitations: Vale Tucidide, coevo, per la fuga; i due luoghi possono essere due tappe, ma nessuno dei due lo dice.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C66
+  claim: Il tempio di Delfi bruciò «da sé», per caso, secondo Erodoto; Pausania dà l'anno della 58ª Olimpiade (548/547 a.C.).
+  claim_type: fatto
+  sources:
+  - ref: Erodoto, Storie, II 180 (trad. inglese A. D. Godley, 1920)
+    type: primaria
+    temporal_proximity: circa un secolo dopo
+    independence: indipendente
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=180
+    access: aperta
+  - ref: Pausania, Guida della Grecia, X 5, 13
+    type: primaria
+    temporal_proximity: circa sette secoli dopo
+    independence: usa liste di arconti e olimpiadi
+    locator: https://www.theoi.com/Text/Pausanias10A.html, 10.5.13
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: i templi bruciavano anche senza colpevoli
+  limitations: La traduzione Godley dice «by accident».
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C67
+  claim: I Persiani bruciarono i templi di Era a Samo e di Atena a Focea; ad Atene, fra il 406 e la metà del IV secolo, bruciarono un vecchio tempio di Atena e la camera del tesoro del Partenone.
+  claim_type: fatto
+  sources:
+  - ref: Pausania, Guida della Grecia, VII 5, 4
+    type: primaria
+    temporal_proximity: circa sette secoli dopo
+    independence: viaggiatore
+    locator: https://www.theoi.com/Text/Pausanias7A.html, 7.5.4
+    access: aperta
+  - ref: 'Stefan Karwiese, «Herostratos: Versuch einer Ehrenrettung», Arkeoloji Dergisi 1, 1991, pp. 87-95'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: raccoglie e traduce in tedesco dodici testimonianze antiche; la tesi è sua
+    locator: http://dlir.org/archive/archive/files/arkeoloji_dergisi_v-1_p87-95_0ea2fa9cbe.pdf
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'quanto spesso bruciavano i templi: abbastanza'
+  limitations: I casi ateniesi sono letti in Karwiese, p. 93, che cita Senofonte e Demostene. Non è una statistica.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C68
+  claim: Il tempio arcaico, cominciato verso il 580-570 a.C., era in piedi o in cantiere da circa due secoli quando bruciò.
+  claim_type: numero
+  sources:
+  - ref: Michael Kerschner e Walter Prochaska, «Die Tempel und Altäre der Artemis in Ephesos und ihre Baumaterialien», Jahreshefte des Österreichischen Archäologischen Institutes 80, 2011, pp. 73-153
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: scavo e analisi dei marmi; indipendente dagli scrittori antichi per i dati materiali
+    locator: p. 107 — https://austriaca.at/0xc1aa5572%200x003f6a87.pdf
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'contro il sospetto: in due secoli nessuna lampada lo aveva bruciato'
+  limitations: Non si sa di incendi minori.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H3
+  verification_status: verificato
+- claim_id: C69
+  claim: 'Dopo l''incendio il luogo restò sacro e il lavoro ricominciò: stessa pianta, blocchi del tempio vecchio riusati, un nuovo altare. Il marmo del tempio nuovo viene da un''altra cava, probabilmente Ketli Çiftlik.'
+  claim_type: fatto
+  sources:
+  - ref: Michael Kerschner e Walter Prochaska, «Die Tempel und Altäre der Artemis in Ephesos und ihre Baumaterialien», Jahreshefte des Österreichischen Archäologischen Institutes 80, 2011, pp. 73-153
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: scavo e analisi dei marmi; indipendente dagli scrittori antichi per i dati materiali
+    locator: pp. 121, 123 e 143-145 — https://austriaca.at/0xc1aa5572%200x003f6a87.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il tempio andò avanti. La cava del pastore servì il tempio che bruciò
+  limitations: La cava è identificata dalle analisi su un numero limitato di campioni.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C70
+  claim: 'In Aristotele, in Strabone e in Plinio il legno è la parte che brucia o che regge: travi che si spaccano, tetto distrutto, tetto di cedro nel tempio nuovo.'
+  claim_type: fatto
+  sources:
+  - ref: 'Aristotele, Meteorologici, III 1, 371a 30-371b 8 (greco: ed. F. H. Fobes; inglese: E. W. Webster)'
+    type: primaria
+    temporal_proximity: 'coevo: scrive pochi anni dopo'
+    independence: indipendente da tutta la tradizione su un colpevole
+    locator: 'greco: https://archive.org/details/aristotelismeteo00arisuoft, 371a 30 - 371b 8 e apparato; inglese: http://classics.mit.edu/Aristotle/meteorology.3.iii.html'
+    access: aperta
+  - ref: 'Strabone, Geografia, XIV 1, 22 (greco: ed. Meineke, 1877; inglese: H. L. Jones, 1924)'
+    type: primaria
+    temporal_proximity: circa 375 anni dopo l'incendio; la sua fonte, Artemidoro di Efeso, circa 250 anni dopo
+    independence: deriva da Artemidoro, efesino, che polemizza con Timeo e difende la sua città
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0197:book=14:chapter=1:section=22 (greco); 1999.01.0198 (inglese)
+    access: aperta
+  - ref: Plinio il Vecchio, Storia naturale, XVI 213-215 (latino)
+    type: primaria
+    temporal_proximity: circa 430 anni dopo l’incendio
+    independence: cita Muciano, che aveva visto il tempio
+    locator: https://la.wikisource.org/wiki/Naturalis_Historia/Liber_XVI, § 213-215
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dettagli per la scena del fuoco
+  limitations: Il cedro è attestato per il tempio nuovo; per il vecchio non lo dice nessuno di questi tre.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C71
+  claim: 'Che il divieto abbia reso famoso l''incendiario non è documentato: a trasmettere il nome furono gli scrittori, e fra i testi conservati il primo è Strabone, che non parla del divieto.'
+  claim_type: causalità
+  sources:
+  - ref: 'Strabone, Geografia, XIV 1, 22 (greco: ed. Meineke, 1877; inglese: H. L. Jones, 1924)'
+    type: primaria
+    temporal_proximity: circa 375 anni dopo l'incendio; la sua fonte, Artemidoro di Efeso, circa 250 anni dopo
+    independence: deriva da Artemidoro, efesino, che polemizza con Timeo e difende la sua città
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0197:book=14:chapter=1:section=22 (greco); 1999.01.0198 (inglese)
+    access: aperta
+  - ref: Valerio Massimo, Facta et dicta memorabilia, VIII 14, ext. 5
+    type: primaria
+    temporal_proximity: circa 385 anni dopo l'incendio (anni 30 d.C.)
+    independence: cita Teopompo come chi scrisse il nome; per il resto non dice da chi prende
+    locator: testo latino, http://www.thelatinlibrary.com/valmax8.html, 8.14.ext.5
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: evitare «il divieto lo rese immortale»
+  limitations: Il ruolo di Teopompo è noto solo da Valerio.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C72
+  claim: Thomas Browne, nel 1658, scrisse che Erostrato vive, lui che bruciò il tempio di Diana, e che quasi perduto è chi lo costruì.
+  claim_type: citazione
+  sources:
+  - ref: Thomas Browne, Hydriotaphia, Urn Burial, 1658, cap. V
+    type: primaria
+    temporal_proximity: due millenni dopo
+    independence: riusa un luogo comune
+    locator: https://www.gutenberg.org/cache/epub/586/pg586.txt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la morale è già stata tratta: non presentarla come nuova'
+  limitations: L'anno viene dalla conoscenza comune dell'opera, non dal file aperto.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C73
+  claim: Nel Don Chisciotte, parte II, cap. 8, si racconta di un pastore che bruciò il tempio di Diana per lasciare vivo il suo nome, e che malgrado il divieto si seppe che si chiamava Eróstrato. Subito dopo viene la storia del Pantheon.
+  claim_type: fatto
+  sources:
+  - ref: Miguel de Cervantes, Don Quijote de la Mancha, parte II, 1615, cap. 8
+    type: primaria
+    temporal_proximity: quasi due millenni dopo
+    independence: riusa la tradizione
+    locator: https://www.gutenberg.org/cache/epub/2000/pg2000.txt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: da non ripetere
+  limitations: 'Cervantes ne fa un pastore e chiama meraviglia il tempio bruciato: due aggiunte senza base antica fra i testi controllati.'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H3
+  verification_status: verificato
+- claim_id: C74
+  claim: Jean-Paul Sartre intitolò a Erostrato un racconto, dove un uomo vuole essere un eroe nero.
+  claim_type: fatto
+  sources:
+  - ref: Jean-Paul Sartre, «Érostrate», in Le Mur, 1939
+    type: primaria
+    temporal_proximity: moderna
+    independence: opera letteraria
+    locator: racconto non aperto
+    access: non_aperta
+  - ref: Wikipedia in inglese, voce «Herostratus»
+    type: terziaria
+    temporal_proximity: compilazione moderna
+    independence: deriva dalla bibliografia della voce
+    locator: https://en.wikipedia.org/wiki/Herostratus
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: solo per chi scrive
+  limitations: Letto solo attraverso Wikipedia.
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C75
+  claim: 'I documenti del libro motivano gli esclusi con ragioni di effetto e con ragioni di composizione: per Darwin parlano di scelta di composizione, per Berners-Lee e Alessandro anche di sovrapposizione con altre vite.'
+  claim_type: fatto
+  sources:
+  - ref: Quindici, PRD.md, § 7 e § 8
+    type: primaria
+    temporal_proximity: documento del libro, 8 dicembre 2026
+    independence: documento interno, attribuzione da confermare (REG-40)
+    locator: PRD.md, § 7-8; REGISTRO_DECISIONI.md, REG-40
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: «scelti guardando che cosa successe dopo, e perché insieme facessero un libro»
+  limitations: PRD.md non contiene un criterio enunciato. L'impianto è attribuito, da confermare (REG-40).
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+- claim_id: C76
+  claim: 'Alessandro è escluso per tre ragioni scritte: tredici anni di regno (336-323 a.C.), undici in campagna in Asia; un mondo ellenistico costruito dai successori; vicinanza ad Aristotele e Gengis Khan.'
+  claim_type: fatto
+  sources:
+  - ref: Quindici, PRD.md, § 7 e § 8
+    type: primaria
+    temporal_proximity: documento del libro, 8 dicembre 2026
+    independence: documento interno, attribuzione da confermare (REG-40)
+    locator: PRD.md, § 7-8; REGISTRO_DECISIONI.md, REG-40
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: una riga nel quarto beat
+  limitations: Le date del regno vengono dal documento, non ricontrollate altrove.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C77
+  claim: 'Dei quindici, undici sono nati in Europa e quattro in Asia: Confucio, Gesù, Maometto e Gengis Khan. Sono tutti uomini.'
+  claim_type: numero
+  sources:
+  - ref: Quindici, PRD.md, § 7 e § 8
+    type: primaria
+    temporal_proximity: documento del libro, 8 dicembre 2026
+    independence: documento interno, attribuzione da confermare (REG-40)
+    locator: PRD.md, § 7-8; REGISTRO_DECISIONI.md, REG-40
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: '«quasi tutti in Europa» è troppo: undici su quindici'
+  limitations: Conteggio sull'elenco del PRD, con i luoghi di nascita dei capitoli.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses:
+  - H6
+  verification_status: verificato
+- claim_id: C78
+  claim: Il PRD dice che la rosa non è una conseguenza oggettiva dell'impatto, e che la visibilità dipende da istruzione, potere, istituzioni e memoria; e che la presenza di Hitler non è un omaggio.
+  claim_type: fatto
+  sources:
+  - ref: Quindici, PRD.md, § 7 e § 8
+    type: primaria
+    temporal_proximity: documento del libro, 8 dicembre 2026
+    independence: documento interno, attribuzione da confermare (REG-40)
+    locator: PRD.md, § 7-8; REGISTRO_DECISIONI.md, REG-40
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: base per la frase sullo squilibrio e per quella su Hitler
+  limitations: Documento interno.
+  supports_hypotheses:
+  - H5
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C79
+  claim: 'Le donne di Efeso che cedono l''oro e quelle che mancano dalla lista non sono lo stesso caso: le prime ebbero una parte e non un nome, e almeno una donna, di Sardi, un nome sulla pietra lo ebbe.'
+  claim_type: interpretazione
+  sources:
+  - ref: 'Pseudo-Aristotele, Economici, II 2, 19 (II 20 in altre edizioni), 1349a (greco: ed. Susemihl; inglese: G. C. Armstrong)'
+    type: primaria
+    temporal_proximity: forse pochi decenni dopo; data e autore discussi
+    independence: raccolta di espedienti finanziari, indipendente da Artemidoro
+    locator: 'greco: https://archive.org/details/aristotelisquae00susegoog; inglese: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0048:book=2:section=1349a'
+    access: aperta
+  - ref: 'Strabone, Geografia, XIV 1, 22 (greco: ed. Meineke, 1877; inglese: H. L. Jones, 1924)'
+    type: primaria
+    temporal_proximity: circa 375 anni dopo l'incendio; la sua fonte, Artemidoro di Efeso, circa 250 anni dopo
+    independence: deriva da Artemidoro, efesino, che polemizza con Timeo e difende la sua città
+    locator: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0197:book=14:chapter=1:section=22 (greco); 1999.01.0198 (inglese)
+    access: aperta
+  - ref: E. L. Hicks, The Collection of Ancient Greek Inscriptions in the British Museum, III, Oxford, 1890, n. 519 a
+    type: primaria
+    temporal_proximity: pubblicazione della pietra; commento del 1890
+    independence: documento diretto; le integrazioni e la lettura sono di Hicks
+    locator: pp. 173-174 — https://archive.org/details/GIBMIIIAsiaMinorHicks
+    access: aperta
+  - ref: Quindici, PRD.md, § 7 e § 8
+    type: primaria
+    temporal_proximity: documento del libro, 8 dicembre 2026
+    independence: documento interno, attribuzione da confermare (REG-40)
+    locator: PRD.md, § 7-8; REGISTRO_DECISIONI.md, REG-40
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: accostare senza dire «allo stesso modo»
+  limitations: È una lettura di questa ricerca.
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses:
+  - H6
+  verification_status: verificato
+
+- claim_id: C80
+  claim: 'Sardi era stata la città di Creso, l''ultimo re di Lidia: lì aveva la reggia e i tesori, e la tenne finché i Persiani di Ciro la presero e lo fecero prigioniero.'
+  claim_type: fatto
+  sources:
+  - ref: 'Erodoto, Storie, I 29-30, 84 e 86 (greco e inglese: A. D. Godley, 1920)'
+    type: primaria
+    temporal_proximity: circa un secolo dopo Creso
+    independence: greco d'Asia; racconta la Lidia da fuori, con materiale in parte leggendario
+    locator: 'I 29, 1: «ἀπικνέονται ἐς Σάρδις ἀκμαζούσας πλούτῳ»; I 30, 1: «ἐς Σάρδις παρὰ Κροῖσον. ἀπικόμενος δὲ ἐξεινίζετο ἐν τοῖσι βασιληίοισι ὑπὸ τοῦ Κροίσου»; I 86, 1: «οἱ δὲ Πέρσαι τάς τε δὴ Σάρδις ἔσχον καὶ αὐτὸν Κροῖσον ἐζώγρησαν» — greco: https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml; inglese: stesso indirizzo, tlg0016.tlg001.perseus-eng2.xml'
+    access: aperta
+  - ref: Michael Kerschner, «The Lydians and Their Ionian and Aiolian Neighbours», sito della spedizione di Sardi
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: archeologo; per i re di Lidia la sua fonte principale è Erodoto, per la città usa anche gli scavi
+    locator: '«the booming capital of Lydia», detto di Sardi sotto Aliatte e Creso; «Croesus, the last of the Lydian kings»; «the capture of Sardis and the fall of Croesus» — https://sardisexpedition.org/en/essays/latw-kerschner-lydians-ionian-neighbors'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'l''inciso del terzo beat: la donna viene dalla città che era stata di Creso, il re delle colonne del tempio vecchio'
+  limitations: 'Letto direttamente: Erodoto in greco e in inglese nei passi citati, e il saggio di Kerschner. Solo tramite altri: nulla. Erodoto non usa la parola «capitale»: dice che a Sardi c''era la reggia; «capital» è di Kerschner. La visita di Solone è un racconto, e qui serve solo per dire dove stava Creso. La città esisteva prima di lui ed ebbe altri re: «era stata di Creso» vuol dire che vi regnò, non che la fondò. Fra Creso e la donna della dedica (C50) passano circa due secoli: nessuna fonte aperta mette in rapporto i due doni.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato

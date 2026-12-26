@@ -1,0 +1,24 @@
+- claim_id: C80
+  claim: 'Sardi era stata la città di Creso, l''ultimo re di Lidia: lì aveva la reggia e i tesori, e la tenne finché i Persiani di Ciro la presero e lo fecero prigioniero.'
+  claim_type: fatto
+  sources:
+  - ref: 'Erodoto, Storie, I 29-30, 84 e 86 (greco e inglese: A. D. Godley, 1920)'
+    type: primaria
+    temporal_proximity: circa un secolo dopo Creso
+    independence: greco d'Asia; racconta la Lidia da fuori, con materiale in parte leggendario
+    locator: 'I 29, 1: «ἀπικνέονται ἐς Σάρδις ἀκμαζούσας πλούτῳ»; I 30, 1: «ἐς Σάρδις παρὰ Κροῖσον. ἀπικόμενος δὲ ἐξεινίζετο ἐν τοῖσι βασιληίοισι ὑπὸ τοῦ Κροίσου»; I 86, 1: «οἱ δὲ Πέρσαι τάς τε δὴ Σάρδις ἔσχον καὶ αὐτὸν Κροῖσον ἐζώγρησαν» — greco: https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml; inglese: stesso indirizzo, tlg0016.tlg001.perseus-eng2.xml'
+    access: aperta
+  - ref: Michael Kerschner, «The Lydians and Their Ionian and Aiolian Neighbours», sito della spedizione di Sardi
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: archeologo; per i re di Lidia la sua fonte principale è Erodoto, per la città usa anche gli scavi
+    locator: '«the booming capital of Lydia», detto di Sardi sotto Aliatte e Creso; «Croesus, the last of the Lydian kings»; «the capture of Sardis and the fall of Croesus» — https://sardisexpedition.org/en/essays/latw-kerschner-lydians-ionian-neighbors'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'l''inciso del terzo beat: la donna viene dalla città che era stata di Creso, il re delle colonne del tempio vecchio'
+  limitations: 'Letto direttamente: Erodoto in greco e in inglese nei passi citati, e il saggio di Kerschner. Solo tramite altri: nulla. Erodoto non usa la parola «capitale»: dice che a Sardi c''era la reggia; «capital» è di Kerschner. La visita di Solone è un racconto, e qui serve solo per dire dove stava Creso. La città esisteva prima di lui ed ebbe altri re: «era stata di Creso» vuol dire che vi regnò, non che la fondò. Fra Creso e la donna della dedica (C50) passano circa due secoli: nessuna fonte aperta mette in rapporto i due doni.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato

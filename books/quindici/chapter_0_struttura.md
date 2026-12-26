@@ -1,135 +1,235 @@
-# Capitolo 0 — Struttura: "Introduzione. Il criterio"
+# Capitolo 0 — Struttura: «Introduzione. Il criterio»
 
-**Core question (da PRD.md § 4):** Che cosa vuol dire "cambiare il mondo", e perché l'influenza non è un merito?
-**Audience tag capitolo (PRD.md § 4):** [ALL]
-**Stato struttura:** SCAFFOLDED — ipotesi d'impianto dell'8 dicembre 2026, scritta prima di qualunque dossier e prima del notebook NotebookLM. Diventa RESEARCH_VALIDATED solo dopo l'Architect fase 2 (INSTRUCTION.md § Architect). Tesi, linea e beat sono ipotesi: il Researcher può smentirle.
-**Architettura suggerita (BOOK_ARCHITECTURE.md, non vincolante):** breve saggio narrativo sul problema dell'attribuzione: l'introduzione non racconta una vita, ragiona su una domanda (a chi appartiene un effetto storico?) e presenta gli strumenti del libro senza anticiparne i risultati.
-**Target indicativo:** circa 3000 parole
-L'introduzione si scrive **dopo** i capitoli biografici approvati (almeno i tre capitoli pilota: Confucio, Gutenberg, Haber), così può citare linee già stabilite in `chapter_index.md` invece di prometterle.
+**Stato struttura:** SCAFFOLDED
 
-## Pre-flight checks (Architect)
-- **Continuity check:** non applicabile all'impianto (`chapter_index.md` non esiste ancora). Quando l'introduzione si scrive davvero, ogni esempio di linea che cita deve coincidere con la posizione stabilita nel capitolo corrispondente; se un capitolo non ha ancora una linea stabilita, l'introduzione non la cita.
-- **Glossary check:** non applicabile all'impianto. L'introduzione è il luogo dove nascono le tre voci canoniche del glossario: *seconda vita*, *la linea*, *grado di certezza* (con le tre etichette documentato / tradizione / ricostruzione). Le definizioni devono coincidere parola per parola con PRD.md § 6.
-- **Repertorio di metodo:** qui i tre strumenti si definiscono; nei capitoli si usano.
-- **Forma diversa:** l'introduzione non ha la doppia dimensione vita/seconda vita e non ha una persona sola. È più corta di un capitolo biografico. Soglia dell'Editor assoluta (INSTRUCTION.md § Editor, capitoli 0 e 16).
+**Che cos'è:** il piano prima della ricerca. Tutto ciò che segue è ipotesi, comprese le scene, le date e le frasi degli antichi: vengono dalla conoscenza generale, nessuna fonte è stata aperta per questo piano, e il Researcher può smentirle. Sostituisce il piano dell'8 dicembre 2026, che era un saggio.
+
+**Domanda del capitolo (`PRD.md` § 4):** che cosa vuol dire «cambiare il mondo», e perché l'influenza non è un merito?
+
+**Funzione nel libro (`BOOK_ARCHITECTURE.md`):** perché ricordiamo un nome solo quando il lavoro era di molti. Storia proposta: un breve racconto che pone la domanda.
+
+## Pre-flight checks
+
+- **Mandato di questo rifacimento.** Il piano vecchio viene da prima della nuova voce (REG-14). REG-71, che ha fatto rifare i piani nati allora, elenca altri capitoli e non lo 0. Manca quindi una riga nel registro delle decisioni: la aggiunga chi consegna.
+- **Rispetto al piano vecchio cadono:**
+  - Carlyle e Tolstoj in apertura, con Spencer: due testi a confronto sono una lezione. I due miti restano, dentro il racconto e senza nome;
+  - la definizione di «seconda vita», «linea» e «grado di certezza». `PRD.md` § 6 li vuole «mai annunciati nella prosa»;
+  - la rassegna dei cinque esclusi con una ragione ciascuno. Ne resta uno, Alessandro, perché è un personaggio della storia. Gli altri sono materia della prefazione;
+  - Wallace come ragione per escludere Darwin: `PRD.md` § 8 dice il contrario;
+  - gli esempi presi dai capitoli (il brevetto di Watt, la mela, Haber). Qui il lettore non ha ancora letto niente, e un richiamo diventa un'anticipazione.
+- **Il criterio di scelta non ha un documento dietro.** Il piano vecchio lo formulava così: portata, durata e profondità dell'effetto, quanto dipende dalla persona, equilibrio del libro, tenuta narrativa. Quella frase sta soltanto lì. `PRD.md` § 8 dà i nomi, le esclusioni e lo squilibrio, e l'impianto è attribuito, da confermare (REG-40). **Il testo non deve inventare un metodo che nessuno ha registrato.** Vedi il punto conteso 8.
+- **Con la prefazione,** che nel libro viene prima e si scrive dopo: là si racconta come sono stati scelti i nomi e si fa il patto con il lettore. Qui si racconta una storia, e la voce è quella dello storico narratore. Il suo «io» non è quello dell'autore della prefazione.
+- **Con la conclusione:** il piano del 16 torna su «Carlyle e Tolstoj, di nuovo». Se questo piano regge, quel beat va cambiato. Il 16 potrebbe tornare a Efeso; decide chi lo rifà, e qui non si promette niente.
+- **Condizioni poste dal registro narrativo e da `book_review.md`:**
+  - dal 2: i pescatori non si anticipano, e di nessuno si dice con parole simili che «non è rimasto un nome». **È il vincolo più stretto,** perché la storia proposta ha dentro una folla che paga;
+  - dal 5: «si mette in conto al nonno il lavoro dei nipoti» è già la formulazione più esplicita del nome solo. Qui la domanda si mostra e non si formula;
+  - dal 14: si può richiamare che a un nome solo si scarica anche la colpa; frase e nomi restano là. Nessun elenco di meriti con Hitler dentro;
+  - dal 15: niente busta di Church;
+  - da 7, 8 e 9: il nome America, quello di Lepaute e il watt restano dove sono.
+- **Apertura e chiusa rispetto alle quindici già scritte:**
+  - un protagonista senza nome in apertura c'è già, e il caso che conta è l'1, che si legge **subito dopo**. Là il nome è una sorpresa rimandata. Qui è vietato da una legge, il divieto è dichiarato subito, e il nome non arriva. L'eco è voluta; se letta di seguito stanca, si passa alla variante del TARGET;
+  - in chiusa sono già usati l'animale che trova casa (1), l'uomo che scrive tutto (2), la scritta su un oggetto (4, 9), l'inventario (6), la domanda (7), lo scavo (14). Qui si propone un'assenza che il lettore può colmare da solo;
+  - l'uomo a cui altri cambiano il nome è nell'1 e nel 7. Qui c'è un pastore, e la cosa gli va bene.
+- **Il controllo automatico** respinge «in questo libro», «di questo libro» e «questo capitolo». Un'introduzione ci casca facilmente: si può dire «i quindici», «le storie che seguono», «queste pagine».
+- **Termini per il glossario:** nessuno.
+- **Voce:** complice, svelta, divertita. Una sola frase scura, sui quindici, e senza battute intorno.
 
 ## Ipotesi di lavoro [HYPOTHESIS]
-Ipotesi: "cambiare il mondo" è un'affermazione su quello che è successo dopo una persona, non sulla persona; per misurarla bisogna separare la vita dalla seconda vita, dichiarare quanto sappiamo di ciascuna, e tenere distinti contributo causale, merito intellettuale, influenza storica e responsabilità morale, che non si deducono l'uno dall'altro.
 
-**Domanda di ricerca:** con quali strumenti, verificabili sulle fonti, si può dire per una persona che cosa di un effetto storico appartiene a lei e che cosa ad altri, senza far discendere il merito o la colpa dall'influenza?
+**In una frase:** una città vieta di nominare l'uomo che le ha bruciato il tempio, e di tutti quelli che ebbero a che fare con quel tempio lui è l'unico che si ricorda.
 
-**Che cosa la smentirebbe o la correggerebbe:**
-- Capitoli biografici in cui vita e seconda vita non si separano nemmeno in linea di principio (per esempio perché le uniche fonti sulla vita sono già seconda vita): l'introduzione dovrebbe presentare la separazione come uno strumento con limiti, non come un dato.
-- Linee, nei capitoli scritti, che non si spostano nel modo atteso: l'introduzione descrive lo spostamento che i capitoli hanno trovato, non quello previsto nell'impianto.
-- Testi di Carlyle e Tolstoj che, letti nel contesto, non sostengono le posizioni nette che qui si attribuiscono loro: cambia l'apertura e cambia il modo di presentare i due miti.
+**La domanda che il lettore dovrebbe avere dalle prime pagine:** e quelli che l'avevano costruito, come si chiamavano?
+
+- **H1, una storia basta.** Nel tempio di Artemide a Efeso ci sono già tutte le parti che il libro distribuirà in quindici vite: chi ha l'idea, chi trascina le pietre, chi paga, chi firma, chi distrugge, chi scrive. Una storia sola pone la domanda meglio di una rassegna di esempi.
+- **H2, il nome e il lavoro si separano.** Che cosa resta di qualcuno dipende dal potere, dallo scandalo e da chi scrive, più che da quanto ha fatto. **La controprova è nella storia stessa:** alcuni costruttori un nome ce l'hanno, e fra loro, pare, un servo della dea.
+- **H3, avere un effetto non è un merito.** Il tempio che finì tra le sette meraviglie sarebbe quello **ricostruito**. Senza l'incendio non ci sarebbe stato. L'incendiario ha dunque una parte vera in una meraviglia del mondo, e a nessuno è venuto in mente di ringraziarlo. Il lettore capisce la differenza prima che qualcuno gliela spieghi.
+- **H4, anche la colpa ama un nome solo.** Il movente, la voglia di diventare famoso, sarebbe stato confessato sotto tortura. Chi scrisse in quegli anni e possiamo ancora leggere, Aristotele, parlerebbe dell'incendio e non di un colpevole. Può darsi che un uomo solo sia stato una spiegazione comoda.
+- **H5, i quindici non sono un premio.** Sono nomi scelti per quello che successe dopo di loro, a gente che spesso non li aveva mai sentiti. Dentro ci sono benefattori, conquistatori e un criminale.
+- **H6, chi manca è una domanda.** Nella lista non c'è una donna, e quasi tutti sono nati in Europa. Il libro lo dice da sé, senza scusarsi e senza spacciarlo per una misura oggettiva: per arrivare in una lista bisognava aver avuto accesso alla scuola, al potere, alle istituzioni e alla memoria (`PRD.md` § 8). Lo storico che scrive il nome sbagliato e il narratore che compila l'elenco fanno lo stesso mestiere.
+
+**I due miti, senza nominarli.** L'uomo con la torcia, che fa tutto da solo, è il primo. La palude che forse stava già inghiottendo il tempio, o un fulmine, è il secondo. Il lettore li incontra come due versioni dello stesso incendio.
+
+**Domanda di ricerca:** che cosa dicono davvero le fonti antiche dell'incendio, del divieto, dei costruttori, dei donatori e dell'offerta di Alessandro? Chi lo racconta, quanto dopo e con quale interesse? E che cosa, di tutto questo, regge il peso di un'introduzione?
+
+**Che cosa le smentirebbe o le correggerebbe:**
+- **H1:** se le parti migliori vengono tutte da raccoglitori di aneddoti di tre o quattro secoli dopo, senza niente di più vicino ai fatti. La storia si può ancora raccontare, come tradizione, ma non può reggere da sola.
+- **H2, la più esposta:** se iscrizioni di Efeso conservano i nomi di chi contribuì alla ricostruzione, e magari di una donna. **Sarebbe una scoperta, non un guaio:** quel nome entrerebbe nel testo, e la domanda diventerebbe perché non lo conosce nessuno.
+- **H3:** se il tempio lodato come meraviglia era già quello di prima, o se le fonti non distinguono i due edifici. Il centro dell'introduzione cadrebbe.
+- **H4:** se una fonte di quegli anni nomina il colpevole, oppure se la confessione sotto tortura è un'aggiunta tarda. Le ipotesi moderne (i sacerdoti, un fulmine, il terreno che cedeva) potrebbero non avere prove.
+- **H5:** se anche per uno solo dei quindici la scelta dipendesse in realtà da un giudizio di merito. Va controllato su `PRD.md` § 8.
+- **H6:** se il confronto con le donne di Efeso è forzato. Chi dona e non viene nominata e chi non può studiare non sono lo stesso caso.
+- **L'insieme:** se il racconto regge ma il passaggio ai quindici sembra una morale appiccicata, la forma è sbagliata anche con tutti i fatti giusti.
+
+**Se il disegno cade:** senza H3 il centro diventa Alessandro che non riesce a comprarsi un'iscrizione, e l'introduzione parla di firme. Senza il divieto cade il gioco del nome taciuto, e si va alla riserva B.
 
 ## Grado di certezza
-L'introduzione non racconta una vita, ma deve mostrare in piccolo come il libro tratta le fonti. Per questo il suo esempio d'apertura deve avere un grado di certezza dichiarato e verificabile.
-- **Documentato:** le liste dei "grandi" esistono e hanno autori e date (per esempio la classifica di Michael H. Hart, *The 100*, 1978; le liste di Carlyle in *On Heroes, Hero-Worship, and the Heroic in History*, 1841); la tesi opposta ha i suoi testi (Herbert Spencer contro Carlyle, 1873; Tolstoj nell'epilogo di *Guerra e pace*, 1869).
-- **Tradizione:** le frasi celebri sui grandi uomini spesso attribuite senza fonte (da verificare caso per caso; l'introduzione non ne usa nessuna senza fonte).
-- **Ricostruzione:** il criterio del libro stesso, che è una scelta argomentata e va presentato come tale.
+
+Attese prima della ricerca; ogni voce è da verificare.
+
+- **Documentato, probabilmente:** il tempio arcaico, grandissimo, e la parte di Creso, che secondo Erodoto donò quasi tutte le colonne; frammenti con la sua dedica; l'incendio nel IV secolo a.C.; un tempio nuovo sullo stesso posto; Alessandro a Efeso nel 334 a.C.; a Priene, lì vicino, un blocco che dice che il re Alessandro ha dedicato il tempio ad Atena.
+- **Riferito da autori antichi, più tardi o interessati:** il movente, la tortura e il decreto (Valerio Massimo, Aulo Gellio); Teopompo che scrive il nome (il suo testo è perduto, lo sappiamo da altri); i gioielli delle donne, la vendita delle colonne vecchie e l'offerta di Alessandro (Strabone, che la prende da Artemidoro, **un efesino**).
+- **Tradizione da raccontare come tale:** l'incendio nella stessa notte in cui nacque Alessandro; l'architetto disperato e la dea che gli sistema l'architrave; il pastore e i due montoni.
+- **Discusso:** se l'incendiario agì da solo, se fu lui, se fu un incidente; quanto durarono i lavori; chi fu architetto di quale dei due templi.
+- **Nel testo:** «dicono», «si racconta», e una volta, dove conta, la tortura. Il resto sta nel registro delle prove.
 
 ## Aperture possibili
-Opzioni, non obblighi. Tipo suggerito per questo capitolo: **la domanda**, posta attraverso due testi (nessuna scena datata ricostruita).
-- **Opzione A, due testi in disaccordo:** Tolstoj che, in *Guerra e pace* (1865-1869), si chiede chi abbia mosso davvero centinaia di migliaia di uomini da ovest a est nel 1812, e risponde che Napoleone era meno libero dell'ultimo dei suoi soldati: la formula più netta ("il re è schiavo della storia") è nel volume III, parte prima, capitolo 1; l'epilogo la riprende e la teorizza. Accanto, Carlyle che nel 1840 tiene a Londra le sue sei conferenze sugli eroi e afferma che la storia universale è in fondo la storia dei grandi uomini. Due uomini dell'Ottocento, due miti opposti, entrambi documentati nei loro testi. **Grado di certezza:** documentato (i testi, le date delle conferenze di Carlyle, maggio 1840, da verificare nel giorno esatto). **Perché può funzionare:** sono i due nemici del libro (PRD.md § 1) detti con le parole di chi li credeva; e Napoleone, l'esempio di Tolstoj, ha un capitolo in questo libro, dove la linea cadrà nel punto che il dossier indicherà, non necessariamente in quello che Carlyle o Tolstoj avrebbero scelto.
-- **Opzione B, una lista:** una lista dei "più influenti" con il suo criterio (Hart 1978, o un sondaggio giornalistico documentato), per mostrare che ogni lista nasconde un criterio non detto. Da usare solo con il documento in mano, senza ricostruire la stanza in cui fu composta.
-- Se il dossier non permette una scena, si apre sul documento, sulla tradizione o sulla lacuna.
+
+Opzioni, non obblighi.
+
+- **A, il divieto (proposta).** Una notte d'estate del 356 a.C. brucia il tempio più grande del mondo greco. Prendono un uomo. Voleva diventare famoso, dice. Gli Efesini trovano la pena giusta: nessuno dovrà mai più pronunciare il suo nome. Il narratore, che è una persona educata, si adegua.
+  - **Perché può funzionare:** si entra in un incendio, e in una riga c'è già tutta la domanda. Il lettore vuole sapere quel nome, e volendolo diventa complice. Il narratore fa vedere che chi racconta decide chi resta, senza dirlo.
+  - **Certezza:** l'incendio è solido; decreto e movente sono riferiti. **Rischi:** l'eco con l'apertura dell'1; il vezzo, se il gioco viene ripetuto più di due o tre volte; l'aneddoto è vecchio, e altri ne hanno già tratto la stessa morale (punto conteso 7).
+- **B, la scritta sbagliata.** Sulla facciata del Pantheon c'è scritto in lettere enormi che lo fece Marco Agrippa. Quando il tempio che vediamo fu finito, Agrippa era morto da più di un secolo. Dentro i muri, dove non li legge nessuno, i mattoni hanno i bolli delle fornaci, con i nomi di proprietari, di schiavi e, pare, di qualche donna. **È la riserva, ed è forte:** molti lettori ci sono passati davanti. Pone benissimo la domanda sul nome solo. Non dice niente su influenza e merito, non ha una notte né un conflitto, e somiglia a una visita guidata.
+- **C, il re che voleva firmare.** Alessandro a Efeso offre di pagare tutto, in cambio del nome sull'edificio. Commedia di diplomatici. Sta meglio al centro.
+- **Sconsigliate:** Carlyle e Tolstoj; una classifica dei più influenti; i diciotto candidati, che sono della prefazione; la dedica dell'*Eroica*, perché è di Napoleone; la legge di Stigler, che è una battuta per professori; una statua abbattuta (è nell'1); una domanda rivolta al lettore nella prima riga.
 
 ## Persona e seconda vita
-Non applicabile come nei capitoli biografici. L'introduzione definisce i termini:
-- **La vita:** quello che una persona ha fatto, scelto e scritto finché ne aveva il controllo.
-- **La seconda vita:** quello che accade al suo nome, alle idee e alle opere dopo che non le controlla più (PRD.md § 6), opera di scuole, Stati, chiese, imprese, collaboratori, avversari.
-- **La linea:** il punto in cui, per una certa conseguenza, il contributo della persona finisce e comincia quello di altri (PRD.md § 6).
-- **Ipotesi sulla linea [HYPOTHESIS]:** l'impianto prevede che la linea si sposti da capitolo a capitolo, lontana dalla persona per alcune figure (forse Confucio), vicinissima per altre (forse Hitler). L'introduzione può dire che la linea si sposta solo se i capitoli scritti lo mostrano, e cita come esempi soltanto linee già stabilite in `chapter_index.md`. Vita e seconda vita sono categorie di analisi, non due metà obbligate del racconto: l'introduzione lo dice, perché i capitoli hanno architetture diverse.
-- **Quattro categorie da non confondere:** contributo causale, merito intellettuale, influenza storica, responsabilità morale. Molti contributori non riducono la responsabilità di chi volle un esito; non essere responsabili degli usi successivi non rende tutti gli usi equivalenti. L'introduzione presenta la distinzione con un esempio, senza anticipare il giudizio dei capitoli.
+
+Non c'è un protagonista fra i quindici. C'è un uomo di cui si sa una sola cosa, con un nome (per il Researcher: Erostrato; nel testo, in questa proposta, mai) che ha avuto una seconda vita lunghissima.
+
+- **L'incendiario:** voleva che si parlasse di lui. Non se ne fa un personaggio psicologico e non lo si rende simpatico. Di lui non si sa altro, ed è giusto che si veda.
+- **Quelli con un nome e un gesto ciascuno, tre o quattro in tutto:**
+  - **Chersifrone,** l'architetto, che per portare le colonne attraverso un terreno molle le fa rotolare come ruote, e che davanti all'architrave più grande pensa di uccidersi. Una mattina la pietra è a posto. Dicono che sia stata la dea; altri diranno il peso;
+  - **il pastore Pissodaro:** due suoi montoni si scontrano, uno sbaglia, il corno scheggia la roccia, ed è marmo bianchissimo. Gli Efesini lo ringraziano cambiandogli nome: Evangelo, quello della buona notizia. È l'unico a cui il tempio il nome lo dà, e gli toglie il suo;
+  - **Creso,** che paga le colonne e le firma;
+  - **Alessandro,** che offre di pagare e non gli lasciano firmare. La risposta sarebbe di una cortesia perfetta: non sta bene che un dio faccia offerte agli dèi;
+  - **Teopompo,** lo storico, che conosce il divieto e scrive il nome lo stesso.
+- **Quelli che pagano:** gli Efesini, e le donne con i gioielli. **Si vedono fare qualcosa,** e non si dice che di loro non sappiamo il nome: lo noterà il lettore, dopo tanti nomi.
+- **Il narratore** è l'ultimo della fila: ha quindici posti e deve decidere chi ci mette.
+
+### Ipotesi sulla linea [HYPOTHESIS]
+
+Applicata al tempio, e solo per chi scrive: nel testo non se ne parla. È vicinissima all'incendiario per una notte, lontanissima per tutto quello che viene dopo.
+
+- **Origine:** l'idea di bruciarlo, se il racconto regge, è sua. Quella del tempio non è di nessuno in particolare.
+- **Realizzazione:** per l'incendio basta una persona, o nemmeno quella. Per l'edificio ci vogliono generazioni di gente che cava, trascina, scolpisce e paga.
+- **Diffusione:** la fama dell'incendio la fanno gli scrittori, a cominciare da uno che non doveva.
+- **Controllo:** nessuno. La città non controlla il nome, lui non controlla la pena, Alessandro non controlla l'iscrizione.
+- **Conseguenze:** un tempio nuovo e, forse, una meraviglia. Conseguenza vera, che nessuno aveva voluto.
+- **Memoria:** rovesciata rispetto al lavoro. È il motivo per cui la storia sta qui.
+
+**Dei quindici non si dice dove cade la linea.** La sposteranno i capitoli, uno per uno; generalizzare in apertura sarebbe falso per almeno metà di loro.
+
+## Il mondo senza di lui [HYPOTHESIS]
+
+**Che cosa c'era prima.** Templi di pietra con il tetto di legno, pieni di stoffe, olio e lampade. Bruciavano. Quello di Delfi era bruciato nel VI secolo a.C., pare per caso.
+
+**Chi altro poteva, e che cosa cercava di preciso.** Il caso migliore è una donna che non cercava niente. Ad Argo, nel 423 a.C., la sacerdotessa Criseide appoggiò una lampada vicino a delle ghirlande e si addormentò. Il tempio di Era bruciò tutto. Lo racconta Tucidide, che è di quegli anni. Lei scappò la notte stessa, e gli Argivi, secondo Pausania, lasciarono al suo posto la statua che la ritraeva. È un'alternativa vera e indipendente: stesso effetto, nessuna intenzione, e nessun divieto.
+
+**Domande per il Researcher:**
+1. **Sopravvivenza:** dopo l'incendio che cosa andò avanti? Il culto, il cantiere, i soldi; quanto ci volle; se il tempio nuovo ricalcava il vecchio.
+2. **Sostituibilità:** quanto spesso bruciavano i templi, e per che cosa? Il tempio arcaico era già in difficoltà per il terreno? Chi sostiene che fu un incidente o una scelta dei sacerdoti, e con quali prove?
+3. **Specificità:** che cosa cambiò perché a bruciarlo fu uno che voleva essere ricordato? Il decreto, e poi la parola che in varie lingue si usa per chi distrugge in cerca di fama.
+
+**Sospetto da mettere alla prova:** il fuoco non aveva bisogno di lui; la storia sì. **Contro il sospetto:** quel tempio stava in piedi da circa due secoli, e in due secoli nessuna lampada l'aveva fatto cadere.
+
+**Nel testo:** al massimo due frasi sulla sacerdotessa che si addormenta, nel punto in cui l'incendiario sembra più importante. Basta a far nascere la domanda che poi il lettore porterà con sé, quanto sarebbe successo comunque, senza annunciarla. **Se la storia diventa affollata, è la prima cosa che esce.** `BOOK_ARCHITECTURE.md` per l'introduzione non chiede nessun controfattuale. Decide la fase 2.
 
 ## Punti contesi
-Ogni punto si usa nella forma che i capitoli scritti e il dossier confermano.
-1. **Perché questi quindici.** La scelta viene da una ventina di candidati (una prima rosa di diciotto, poi Confucio e il Buddha messi a confronto per l'ultimo posto) e da una revisione argomentata. L'introduzione dichiara il criterio (portata, durata e profondità dell'effetto sulla vita delle persone, misurata su fatti verificabili; quanto l'effetto dipende dalla persona; equilibrio del libro; tenuta narrativa) e nomina gli esclusi con la loro ragione in una riga ciascuno: Darwin (Wallace arrivò alla selezione naturale nello stesso 1858), Alessandro Magno (tredici anni di regno, undici in campagna in Asia; ellenismo dei Diadochi), Tim Berners-Lee (stessa svolta di Turing, alternative coeve documentate), Cai Lun (perfezionò una tecnica già esistente), il Buddha (il più forte degli esclusi, messo a confronto con Confucio per l'ultimo posto). Il capitolo deve trattare l'elenco come una scelta discutibile, non come una verità.
-2. **Lo squilibrio.** La rosa è in larga parte europea, tutta maschile, senza Africa, Americhe od Oceania come luoghi d'origine; l'Asia meridionale non ha un capitolo. L'introduzione lo dice nelle prime pagine e spiega che è un dato sulla storia del potere e della documentazione (chi poteva lasciare tracce misurabili), non un giudizio sul valore delle persone o dei popoli esclusi. Non deve scusarsene in modo rituale né nasconderlo.
-3. **Influenza e merito (incognita nota della genesi).** Hitler è nell'elenco per influenza, non per merito. L'introduzione separa i concetti con un esempio chirurgico prima di arrivare a Hitler, e poi dice esplicitamente che il capitolo 14 non è un omaggio. Il criterio vale anche per gli altri: Colombo e Gengis Khan sono nel libro per gli effetti, compresi quelli pagati da milioni di persone.
-4. **Le fonti tarde (incognita nota della genesi).** Per Confucio, Gesù e Maometto la linea può non essere misurabile con la stessa precisione degli altri. L'introduzione lo dichiara e presenta le tre etichette di certezza come la soluzione del libro: dire sempre quanto sappiamo, con lo stesso metro per tutti (la distanza delle fonti vale per Gesù quanto per Confucio).
-5. **Contro i due miti.** Il genio solitario (Carlyle) e le forze impersonali (Tolstoj, e in altra forma una certa lettura del materialismo storico) hanno ciascuno una parte di ragione; il libro non media fra i due, misura caso per caso. L'introduzione non deve trasformare questa posizione in uno slogan.
 
-## NUF — Narrative Utility Functions
-```
-utility(factual) [BLOCCANTE]: Carlyle (conferenze del 1840, pubblicate nel 1841) e Tolstoj (Guerra e pace, 1865-1869: volume III, parte prima, capitolo 1, ed epilogo) sono citati con testo, data e traduzione italiana citabile come portavoce dei due miti → score += 1
+1. **L'incendio.** Anno, stagione, da dove viene la data. La coincidenza con la nascita di Alessandro: chi la racconta per primo. La battuta sulla dea che non c'era perché faceva da levatrice, e Plutarco che la trova tanto fredda da poter spegnere l'incendio: è di Egesia o di Timeo?
+2. **Il colpevole.** Quali autori lo nominano, quali tacciono il nome apposta, quali non sanno di un colpevole. Che cosa si sa del passo di Teopompo. **La tortura:** chi la riferisce, con quali parole.
+3. **Il divieto.** Di Efeso o di un'assemblea dell'Asia; un decreto vero o un modo di dire degli scrittori; se se ne è trovata traccia su pietra.
+4. **Aristotele.** Nei *Meteorologici* parlerebbe delle fiamme del tempio di Efeso, che si staccavano e volavano via, come di un fatto recente. Se è così, che cosa dice, che cosa non dice, e se lascia capire di averlo visto.
+5. **I due templi.** A quale appartengono Chersifrone, Metagene, Peonio e Demetrio, «servo di Diana». Quale dei due è la meraviglia, e in quale lista. **È la prova di H3.**
+6. **Chi pagò.** Il passo di Strabone, parola per parola, sui gioielli delle donne. La lite antica sul denaro dei Persiani, da cui quel passo nasce. **Le iscrizioni:** se esistono nomi di donatori o donatrici, o elenchi di quanto fu raccolto. L'offerta di Alessandro e la risposta: chi la racconta, e quanto conviene a Efeso.
+7. **Un aneddoto già usato.** Che si ricordi chi bruciò il tempio e non chi lo costruì lo hanno già notato in molti: Thomas Browne, Sartre in un racconto, Cervantes di passaggio. Il testo non lo presenta come una scoperta. La parte meno consumata sono i gioielli, il pastore, il re respinto e la meraviglia nata dal fuoco. E la frase «nessuno sa chi lo costruì» è falsa: qualche nome c'è, basta cercarlo.
+8. **I quindici.** Con quale criterio furono scelti, detto con parole vere. In mancanza di un documento il testo dice solo ciò che regge: che sono stati scelti per gli effetti, che altri avrebbero scelto altri nomi, che la scelta si può discutere. **Domanda da portare all'autore nella consegna:** il criterio del piano vecchio è suo?
+9. **Alessandro escluso.** `PRD.md` § 8: tredici anni di regno, undici dei quali in campagna in Asia, un mondo costruito dai suoi generali, troppo vicino ad Aristotele e a Gengis Khan. Nel testo una riga, con le ragioni della prefazione.
+10. **Hitler.** Va detto che è fra i quindici, e perché non è un omaggio: una frase, asciutta. **Il paragone fra lui e l'incendiario non si fa,** né detto né suggerito: un tempio non è un popolo.
+11. **Gesù e Maometto.** Sono nella lista per ciò che accadde nella storia. Il libro non giudica la verità delle fedi. Se serve dirlo, mezza frase.
 
-utility(factual) [BLOCCANTE]: Il criterio di scelta dei quindici e i cinque esclusi principali sono presentati con una ragione verificabile ciascuno (per esempio Wallace e Darwin, Linnean Society, 1° luglio 1858; il regno di Alessandro, 336-323 a.C.), insieme allo squilibrio dichiarato della rosa → score += 1
+## NUF — Che cosa il lettore porta via
 
-utility(understanding) [BLOCCANTE]: Il lettore può definire con parole sue "seconda vita", "la linea" e le tre etichette del grado di certezza (documentato, tradizione, ricostruzione), e sa che ogni capitolo dirà che cosa si può sapere e che cosa no, con lo stesso metro per tutti → score += 1
+utility(factual) [BLOCCANTE]: Il lettore sa che cosa successe nella storia che apre il libro, e distingue ciò che gli viene dato come fatto da ciò che gli viene dato come racconto.
 
-utility(understanding) [BLOCCANTE]: Il lettore sa che ogni capitolo distingue il contributo della persona da quello di predecessori, collaboratori e successori, e che il punto di separazione va argomentato capitolo per capitolo, non presupposto → score += 1
+utility(factual) [BLOCCANTE]: Il lettore sa di almeno tre persone o gruppi che in quella storia ebbero una parte diversa, e che cosa fece ciascuno.
 
-utility(understanding) [BLOCCANTE]: Il lettore può distinguere con un esempio contributo causale, merito intellettuale, influenza storica e responsabilità morale, e capisce perché la presenza di Hitler nel libro non è un omaggio → score += 1
+utility(factual) [BLOCCANTE]: Il lettore sa che i quindici sono una scelta discutibile, chi è un escluso importante e perché, e chi nella lista manca del tutto; niente di ciò che legge sulla scelta contraddice i documenti del libro.
 
-utility(narrative) [QUALITATIVO, non bloccante]: il lettore chiude l'introduzione con la curiosità di chi ha ricevuto un metodo e vuole vederlo all'opera, non con la sazietà di chi ha già letto le conclusioni.
-```
+utility(understanding) [BLOCCANTE]: Il lettore saprebbe spiegare con un esempio preso dal racconto perché avere avuto un grande effetto non è un merito.
 
-## BEAT LIST (proposta per l'Architect fase 2, non vincolante)
-Numero, ordine e proporzione dei beat sono una proposta coerente con l'architettura suggerita; l'Architect fase 2 li ridisegna dal dossier. I tag [VITA] e [SECONDA VITA] indicano la dimensione analitica prevalente, non un ordine: vita e seconda vita possono alternarsi, procedere in parallelo o all'indietro.
+utility(understanding) [BLOCCANTE]: Il lettore capisce perché Hitler è fra i quindici, e che la sua presenza non è un omaggio.
 
-Nel saggio i beat sono passaggi di un ragionamento, non scene: possono fondersi, e l'ordine può cambiare se l'argomento lo chiede (per esempio lo squilibrio prima della lista).
+utility(understanding) [BLOCCANTE]: Il lettore si chiede perché di un lavoro di molti resti spesso un nome solo, e chi lo decide, senza che il testo gli abbia già dato la risposta.
 
-### Beat 1 — "Due risposte opposte"
-**Core question:** Che cosa credevano Carlyle e Tolstoj su chi fa la storia, e che cosa insegnano le loro due risposte?
-**Tag:** [ALL]
-**Target:** 600 parole
-**Funzione:** porre la domanda attraverso due testi; Napoleone come esempio comune ai due, senza anticipare il capitolo 10.
-**Key facts da cercare (Researcher):**
-- Testo esatto e contesto delle conferenze di Carlyle del 1840 e della frase sulla storia universale come storia dei grandi uomini.
-- Passi di *Guerra e pace* sulla libertà di Napoleone e sui movimenti dei popoli (volume III, parte prima, capitolo 1, ed epilogo), in traduzione italiana citabile.
-- La risposta di Herbert Spencer a Carlyle (*The Study of Sociology*, 1873), una riga.
+utility(narrative) [QUALITATIVO]: Il lettore sorride entro la prima pagina, e più tardi racconta a qualcuno la storia del tempio.
 
-### Beat 2 — "Una lista è un criterio nascosto"
-**Core question:** Come si sceglie chi ha "cambiato il mondo", e quali scelte stanno dietro questi quindici?
-**Tag:** [ALL]
-**Target:** 700 parole
-**Funzione:** dichiarare il criterio, poi metterlo alla prova sugli esclusi, uno per riga, con la ragione; l'elenco resta discutibile e il testo lo dice.
-**Key facts da cercare (Researcher):**
-- Michael H. Hart, *The 100* (1978): criterio e primi nomi, come esempio di lista con criterio dichiarato.
-- Wallace e Darwin, 1858 (lettura alla Linnean Society del 1° luglio 1858).
-- Una riga di fatti verificabili per ciascun escluso (Alessandro, Berners-Lee, Cai Lun, il Buddha).
+utility(narrative) [QUALITATIVO]: Finita l'introduzione, il lettore ha voglia di conoscere il primo dei quindici, e non la sensazione di avere già letto le conclusioni.
 
-### Beat 3 — "Quindici uomini, quasi tutti europei"
-**Core question:** Che cosa dice sulla storia il fatto che il criterio produca una rosa così sbilanciata?
-**Tag:** [ALL]
-**Target:** 450 parole
-**Funzione:** nominare lo squilibrio con i numeri della rosa prima che il lettore lo noti, e leggerlo come dato sul potere e sulle fonti.
-**Key facts da cercare (Researcher):**
-- Il conteggio della rosa per area d'origine, epoca e ambito (religione, pensiero, scienza, tecnica, politica, guerra).
-- Un fatto verificabile sulla distribuzione delle fonti scritte sopravvissute per area (da usare solo se solido; altrimenti [BLOCKED]).
+## BEAT LIST
 
-### Beat 4 — "Vita, seconda vita, linea, certezza"
-**Core question:** Con quali strumenti il libro misura la parte della persona e quella degli altri, e quanto sappiamo davvero di ciascuna?
-**Tag:** [ALL]
-**Target:** 700 parole
-**Funzione:** definire i tre strumenti con le parole di PRD.md § 6; un esempio breve per ciascuna etichetta di certezza, preso da tre capitoli diversi senza anticiparne la linea.
-**Key facts da cercare (Researcher):**
-- Un esempio per etichetta: documentato (per esempio il brevetto di Watt del 1769), tradizione (la mela di Newton, raccontata da William Stukeley nel 1752), ricostruzione (la cronologia di Confucio in Sima Qian, quasi quattro secoli dopo).
-- Verifica delle date di ciascun esempio.
+Proposta per la fase 2: cinque beat, l'ultimo brevissimo. I titoli sono segnaposto. L'arco: un nome vietato; tutti i nomi che nessuno chiede; un effetto senza merito; quindici nomi da scegliere; il nome vietato, di nuovo.
 
-### Beat 5 — "Influenza non è merito"
-**Core question:** Perché un libro sulle persone più influenti deve dire chiaramente che non sta premiando nessuno?
-**Tag:** [ALL]
-**Target:** 550 parole
-**Funzione:** separare le quattro categorie (contributo causale, merito, influenza, responsabilità) con un esempio non controverso, poi arrivare a Hitler; la fine resta aperta sul metodo, senza slogan e senza eco della chiusura della conclusione.
-**Key facts da cercare (Researcher):**
-- Un esempio non controverso in cui un'influenza enorme non coincide con un merito (scelto dai capitoli del libro, per esempio la doppia eredità di Haber, nella forma stabilita dal capitolo 13).
-- Nessuna citazione sulla "banalità" o sul "male" senza fonte esatta.
+1. **Il divieto.** Efeso, di notte. Il marmo non brucia, il tetto sì. Un uomo vuole che si parli di lui; la città vuole che non se ne parli mai. Il narratore obbedisce, e lo dice. La dea protettrice, quella notte, sarebbe stata altrove ad assistere a un parto; era il parto di Alessandro, e già gli antichi trovavano la battuta gelida. Cambia questo: il lettore vuole sapere un nome, e gli viene negato. **Svelto, comico, con il fuoco che si vede.**
+2. **Quelli che l'avevano fatto.** Indietro. Le colonne che rotolano, l'architetto che non dorme, i due montoni, il pastore che si ritrova con un altro nome, il re che paga e firma. Qui il narratore i nomi li fa tutti, uno dopo l'altro, con un certo gusto. Cambia questo: il lettore si accorge che c'erano, e che non li aveva mai sentiti. **Affollato, allegro. Se serve, qui sta la sacerdotessa di Argo.**
+3. **Gli orecchini.** Si ricostruisce. Le donne portano i gioielli, le colonne vecchie si vendono. Arriva Alessandro, ventidue anni, padrone di quasi tutto quello che vede, e offre di pagare ogni cosa: vuole soltanto l'iscrizione. Qualcuno trova il no più gentile dell'antichità. A Priene, poco lontano, dicono di sì. Il tempio nuovo entra fra le meraviglie del mondo. Senza quella notte non ci sarebbe stato, e nessuno ha mai pensato di dire grazie. Cambia questo: il lettore ha davanti un effetto enorme e non ci trova dentro nessun merito. **Il centro. L'ultima constatazione si dà e non si spiega.**
+4. **Quelli che scrivono.** Come facciamo a sapere tutto questo? Perché uno storico, Teopompo, conosceva il divieto e scrisse il nome. Aristotele, dello stesso incendio, aveva annotato come si muovevano le fiamme. Il narratore ha lo stesso mestiere e quindici posti. Li ha riempiti guardando quello che successe dopo, non chi lo meritava: fra i quindici c'è Hitler, e tacerne il nome farebbe un favore soltanto a lui e a chi lo aiutò. Alessandro non c'è: gli è andata male un'altra volta. Non c'è una donna, e quasi tutti vengono dalla stessa parte del mondo; gli orecchini, di solito, non arrivano nelle liste. Cambia questo: il lettore guarda l'elenco con sospetto, e il sospetto è quello giusto. **Il beat in cui si vince o si perde il capitolo: può diventare una lezione in due frasi.**
+5. **Il posto vuoto.** Poche righe. I nomi li abbiamo fatti tutti: l'architetto, il pastore, i due re, lo storico. Ne manca uno. Chi vuole lo trova in un momento. **Il narratore non commenta.**
+
+**Filo:** chi firma che cosa. Il testo non usa la parola «eredità» e non dice «un nome solo».
+
+**Se è troppo:** esce prima la sacerdotessa di Argo, poi Creso, poi la battuta sulla dea. Il pastore, gli orecchini e Alessandro restano.
+
+**Forma alternativa, da valutare in fase 2: due pietre in un museo.** Pare che al British Museum ci siano sia un pezzo di colonna con la dedica di Creso, da Efeso, sia il blocco di Priene con quella di Alessandro. Due re che firmarono, a poche sale di distanza. Il racconto partirebbe da lì. È elegante, e più fredda: perde l'incendio in apertura.
+
+**Da tenere fuori, salvo sorprese:** le misure del tempio; la lista delle sette meraviglie; i Goti e la fine; gli scavi dell'Ottocento; san Paolo a Efeso; la colonna che si vede oggi; le teorie della storia con i loro autori; la parola «influencer»; gli attentatori di oggi in cerca di fama, a cui il lettore penserà da solo.
 
 ## REVIEWER READINESS NOTES
-- **Tension points:** (1) il lettore arriva aspettandosi una classifica e riceve un metodo: la tensione va tenuta viva, non risolta subito; (2) la presenza di Hitler deve sembrare necessaria al criterio, non una provocazione; (3) lo squilibrio della rosa va detto prima che il lettore lo noti da solo.
-- **Catene da rendere esplicite:** criterio → elenco → squilibrio → che cosa dice lo squilibrio; influenza → effetti misurabili → nessun giudizio di merito implicito.
-- **Guardie di proporzionalità:** nessun giudizio sulla verità delle fedi (Gesù e Maometto sono nel libro per gli effetti storici); nessuna scusa rituale per lo squilibrio, nessuna minimizzazione; le violenze legate a Colombo, Gengis Khan, Napoleone e Hitler nominate come parte degli effetti, senza graduatoria morale fra loro. Nessun risultato dei capitoli anticipato se il capitolo non è ancora scritto.
+
+- **Dove può rompersi:**
+  - **il passaggio dal tempio ai quindici.** Se comincia con «Anche noi» o «Allo stesso modo», è una predica. Deve passare per una persona: Teopompo che scrive;
+  - **il quarto beat,** se elenca i criteri o difende la rosa;
+  - **il gioco del nome,** se il narratore se ne compiace. Due allusioni in tutto, oltre alla prima;
+  - **gli orecchini,** se diventano commozione a comando, o la frase dei pescatori del 2;
+  - **la frase su Hitler,** se ha vicino una battuta, se somiglia a una scusa o se lo mette accanto all'incendiario.
+- **Successioni che non sono cause:** l'incendio e la nascita di Alessandro; il divieto e la fama. Che il divieto l'abbia reso famoso è una bella frase, e forse è falsa: a renderlo famoso fu chi scrisse.
+- **Contributo, merito, influenza, responsabilità:** il testo tiene distinte le quattro cose e non le nomina in fila.
+- **Lo squilibrio della rosa** si dice una volta, da fatto. Niente scuse, niente vanto. Non si afferma che la lista misuri chi ha contato di più.
+- **Nessun fatto dei quindici capitoli** oltre ai nomi. Se una frase ha bisogno di un esempio, lo prende da Efeso.
+- **Citazioni:** virgolette solo per parole attestate, in una traduzione controllata. La risposta ad Alessandro è riferita da una fonte efesina, e si racconta senza virgolette se il testo non è sicuro.
+- **Ironia:** sulla dea assente, sul pastore, sulla diplomazia, sul mestiere di chi scrive. Mai sulla tortura.
+- **Da leggere di seguito prima di chiudere:** la prefazione, l'introduzione e la prima pagina di Confucio. È lì che si vede se due uomini senza nome uno dopo l'altro sono troppi.
+- **Punti da far vedere all'autore nella consegna:** il nome taciuto fino in fondo; la frase su Hitler; Alessandro come unico escluso nominato; il criterio di scelta, che non ha un documento; Carlyle e Tolstoj che escono anche dalla conclusione. Sono proposte dell'Architect.
 
 ## RESEARCHER BRIEF
-- **Web search terms:** "Carlyle On Heroes 1840 lectures history of great men"; "Tolstoy War and Peace epilogue Napoleon free will history"; "Herbert Spencer Study of Sociology great man theory"; "Michael Hart The 100 ranking criteria 1978"; "Wallace Darwin Linnean Society 1 July 1858"; "William Stukeley Newton apple 1752 memoirs".
-- **Document types to prioritize:** testi originali di Carlyle e Tolstoj in edizione critica o traduzione italiana corrente; voci di Stanford Encyclopedia of Philosophy sulla filosofia della storia; storiografia sul dibattito "great man theory".
-- **Specific facts:** date esatte delle conferenze di Carlyle; anno di pubblicazione dell'epilogo; data della lettura Wallace-Darwin; data del manoscritto di Stukeley.
-- Oltre al dossier, scrivere `evidence_chapter_0.yaml` (INSTRUCTION.md § Researcher): ogni claim materiale con fonti, prossimità temporale, indipendenza, confidenza, etichetta per il lettore (documentato/tradizione/ricostruzione) e quali ipotesi di questa struttura sostiene o smentisce.
+
+Il notebook del libro ha fonti con i prefissi da C1 a C15 e nessuna per l'introduzione: si parte dai testi antichi in edizione accessibile e dagli studi archeologici. I fatti sulla rosa vengono da `PRD.md` § 8 e dal registro delle decisioni, non dal web.
+
+**Prima di tutto, le sei verifiche da cui dipende il disegno:**
+1. **Il divieto e il movente:** Valerio Massimo VIII 14, Aulo Gellio II 6, Strabone XIV 1, Solino, Eliano, nel testo originale. Chi dice che cosa, e chi copia da chi. **È la prova dell'apertura.**
+2. **Quale tempio è la meraviglia:** le fonti che lo lodano e a quale edificio si riferiscono. **È la prova di H3, il centro.**
+3. **Strabone XIV 1, 22 per intero:** gioielli, colonne vendute, soldi dei Persiani, Alessandro, la risposta; il ruolo di Artemidoro.
+4. **Le iscrizioni di Efeso legate alla ricostruzione:** nomi di donatori o donatrici, cittadinanze concesse a chi pagò, elenchi di oro e argento pesato. **Può smentire H2.**
+5. **Aristotele, *Meteorologici* III 1:** il passo sulle fiamme, parola per parola. **È la prova di H4 e di una frase del quarto beat.**
+6. **Priene:** testo, data e collocazione della dedica di Alessandro; la distanza da Efeso. E la dedica di Creso: che cosa resta e quanto è integrata.
+
+**Poi:**
+- Chersifrone, Metagene, le ruote, l'architrave: Vitruvio X 2 e VII, prefazione; Plinio XXXVI 95-97;
+- Pissodaro, poi Evangelo: Vitruvio X 2, 15. Che cosa gli offrivano ogni mese, e chi;
+- l'incendio e la nascita di Alessandro: Plutarco, *Alessandro* 3; Cicerone, *La natura degli dèi* II 69;
+- Criseide: Tucidide IV 133; Pausania II 17. Dove scappò, e la statua;
+- Delfi, VI secolo: Erodoto II 180;
+- Teopompo: che cosa resta del passo, e dove;
+- le ipotesi moderne sull'incendio, ciascuna con la sua prova separata dall'opinione di chi la sostiene;
+- la fortuna dell'aneddoto: Browne, Cervantes, Sartre, in due righe, per non ripeterli;
+- le tre domande sul mondo senza di lui;
+- per la riserva B, solo se la A cade: l'iscrizione del Pantheon, la data della costruzione, i bolli sui mattoni e i nomi che portano.
+
+**Fonti da cui partire:** i testi antichi in greco e in latino con una traduzione italiana citabile; Anton Bammer e Ulrike Muss sull'Artemision; Guy MacLean Rogers su Efeso; Stefan Karwiese e Dieter Knibbe sull'incendio; il catalogo in linea del British Museum per Creso e Priene; le raccolte di iscrizioni di Efeso e di Priene. Titoli, anni e pagine vanno controllati.
+
+**Termini di ricerca:** "Herostratus Valerius Maximus 8.14 ext. 5", "Herostratus decree name forbidden Gellius inlaudatus", "Strabo 14.1.22 Ephesus temple women ornaments Alexander inscription", "Artemidorus Ephesus Timaeus Persian deposits temple", "Aristotle Meteorologica 371a temple Ephesus burning", "Artemision Ephesus late classical temple donors inscriptions", "Ephesus citizenship grants temple rebuilding fourth century", "Ephesus silver plate inscription Artemision gold silver weighed", "Croesus dedication column Ephesus British Museum", "Priene Alexander dedication Athena Polias British Museum", "Pixodarus Evangelus Vitruvius marble rams", "Chersiphron architrave Pliny 36.96", "Chryseis priestess Argos Heraion fire Thucydides 4.133", "Hegesias Timaeus Artemis absent birth of Alexander", "Herostratus Karwiese Knibbe temple fire priests", "Pantheon Agrippa inscription brick stamps Domitia Lucilla".
+
+**Regole:** ogni notizia antica porta l'autore, quanti anni dopo scrive e da chi dipende; dieci autori che ripetono Teopompo sono una fonte sola; il documento e la lettura dello studioso si riportano separati; di ogni frase citata servono testo originale, traduzione e collocazione. Se un'ipotesi cade, lo si scrive in testa alla sezione «Ipotesi della struttura». Sul criterio di scelta dei quindici il Researcher non congettura: se `PRD.md` non basta, lo segnala. Oltre al dossier, `evidence_chapter_0.yaml` nel formato di `INSTRUCTION.md` § 3.
 
 ## TARGET
-- **Word count:** circa 3000 parole (indicativo)
-- **Apertura:** come opzione, la domanda di Tolstoj su chi abbia davvero spinto l'esercito di Napoleone verso Mosca, messa accanto alla risposta opposta che Carlyle aveva dato quasi trent'anni prima.
-- **Chiusura:** naturale, decisa dall'Architect fase 2 e dal Writer; nessuna sintesi imposta, nessuna frase memorabile per effetto. Il lettore dovrebbe uscire con le domande del metodo, non con le risposte dei capitoli.
+
+- **Lunghezza:** decide la storia (REG-91). L'attesa è un testo più breve di una vita: un racconto e una svolta.
+- **Apertura:** proposta A, il divieto. Se decreto e movente non reggono nemmeno come tradizione, la riserva B, il Pantheon.
+- **Centro:** gli orecchini, il re respinto, la meraviglia. **Punto più comico:** il no ad Alessandro. **Punto più serio:** la frase sui quindici.
+- **Chiusa, tre possibilità:**
+  - **il nome che manca (proposta).** Il narratore ha nominato tutti e ha rispettato il divieto. Il lettore può romperlo da solo, in un momento. Mette in mano a lui la domanda su chi decide chi resta. **Rischi:** è un gesto affidato a chi legge, come nel 9; può irritare chi si aspetta di saperlo. **Variante:** il nome arriva, tardi, per bocca di Teopompo, e il divieto cade sotto gli occhi del lettore;
+  - **Priene.** Il re che a Efeso non ha potuto firmare firma altrove, e la pietra c'è ancora. Affermativa e asciutta. **Rischi:** una scritta su un oggetto, come nel 4 e nel 9; l'ultima parola va a un re;
+  - **la sacerdotessa.** Una lampada, le ghirlande, il sonno. Porta fuori con la domanda su quanto sarebbe successo comunque. **Rischi:** risale nel tempo, e lascia indietro i quindici.
+- **Sconsigliate in chiusa:** la colonna di oggi con la cicogna, gemella del cane dell'1; uno che scrive, come nel 2; una mano che depone un orecchino, parente dei pescatori del 2; una domanda diretta al lettore; qualunque frase che annunci le quindici vite.
+- **Dopo l'ultima riga** il lettore gira pagina e trova un vecchio fermo a una porta. L'introduzione non lo prepara.
