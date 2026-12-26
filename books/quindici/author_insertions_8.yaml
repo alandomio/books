@@ -1,0 +1,30 @@
+# Capitolo 8: i punti accettati della revisione critica (REG-121), messi senza un nuovo giro di controlli (REG-129).
+sources: .ralph/chapter_8/passages/claims_revisione.yaml
+edits:
+- decision: REG-121
+  find: "mandò anche la sua idea sui colori: la luce bianca non è pura, è un miscuglio, e i colori ci stanno dentro tutti fin dal principio. Questa non la festeggiarono."
+  replace: "mandò anche la sua idea sui colori.\n\nIn una stanza al buio aveva lasciato entrare un raggio di sole da un buco nello scuro della finestra. Lungo la strada gli aveva messo un prisma di vetro, e sul muro di fronte era comparsa una striscia di colori. Si poteva pensare che a fabbricarli fosse il vetro. Allora aveva fatto passare un colore solo, da un buco in una tavola, e lo aveva mandato in un secondo prisma. Il rosso si piegava e restava rosso. Rimessi insieme, tutti i colori ridavano il bianco. La luce bianca, dunque, non è pura, è un miscuglio, e i colori ci stanno dentro tutti fin dal principio.\n\nQuesta non la festeggiarono."
+- decision: REG-121
+  find: "come la velocità di un corpo che accelera. Si fece"
+  replace: "come la velocità di un corpo che accelera. Oggi si chiama calcolo infinitesimale, perché le divide in pezzetti piccoli quanto si vuole. Si fece"
+- decision: REG-121
+  find: "che Newton sapeva trovare la velocità delle cose che cambiano, e viceversa. Come, no."
+  replace: "che Newton, delle cose che cambiano, sapeva trovare la velocità partendo dalla strada percorsa, e la strada partendo dalla velocità. Come, no."
+- decision: REG-121
+  find: "Ci riuscì, infatti. A Hooke"
+  replace: "Ci riuscì, infatti, a quanto raccontò lui anni dopo, quando con Hooke litigava. A Hooke"
+- decision: REG-121
+  find: "Il calcolo l'aveva trovato davvero, da solo, e nel 1675. Si concesse lo stesso due anni in più."
+  replace: "Perché l'abbia fatto non è sicuro. Il calcolo l'aveva trovato davvero, da solo, e nel 1675. Con quella correzione, intanto, si ritrovava due anni in più."
+- decision: REG-121
+  find: "lasciati insieme da una finestra?"
+  replace: "lasciati insieme da una finestra, aria a parte?"
+- decision: REG-121
+  find: "un libro da quaranta scellini, la paga di un bracciante per quaranta giornate: a chi"
+  replace: "un libro da quaranta scellini, più di un mese di paga per un bracciante: a chi"
+- decision: REG-121
+  find: "i *Principi matematici della filosofia naturale*. Poi"
+  replace: "i *Principi matematici della filosofia naturale*, che tutti chiamano *Principia*. Poi"
+- decision: REG-121
+  find: "Per tutta quella parte della matematica l'Europa faceva a meno di Newton,"
+  replace: "Per tutta quella parte della matematica il resto d'Europa faceva a meno di Newton,"

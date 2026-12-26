@@ -1472,3 +1472,21 @@
     - H7
   challenges_hypotheses: []
   verification_status: verificato
+
+- claim_id: C60
+  claim: "Nella lettera sui colori del 6 febbraio 1671/2 Newton racconta di avere fatto entrare nella stanza oscurata un raggio di sole da un buco nello scuro della finestra e di averlo fatto passare in un prisma; poi isolò con una tavola forata una parte dei raggi e la mandò in un secondo prisma. Un tipo di raggi ben separato dagli altri conserva ostinatamente il suo colore anche rifratto da altri prismi, e tutti i colori fatti convergere di nuovo ridanno una luce bianca: la luce bianca è un aggregato di raggi di ogni colore."
+  claim_type: fatto
+  sources:
+    - ref: "Isaac Newton, A Letter ... containing his New Theory about Light and Colors, Philosophical Transactions 80, 19 febbraio 1671/2, pp. 3075-3087 (The Newton Project, NATP00006)"
+      type: primaria
+      temporal_proximity: "coeva (1672)"
+      independence: "resoconto dell'autore stesso"
+      locator: "pp. 3075-3083: «having darkened my chamber, and made a small hole in my window-shuts»; «Experimentum Crucis»; «it hath afterwards obstinately retained its colour, notwithstanding my utmost endeavours to change it»; «reproduced light, intirely and perfectly white»"
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: "il passaggio sulla luce, in poche righe"
+  limitations: "È il racconto ordinato che Newton ne fa anni dopo gli esperimenti; la successione reale delle prove può essere stata diversa."
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
