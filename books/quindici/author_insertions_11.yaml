@@ -1,12 +1,5 @@
-# Capitolo 11: i punti accettati della revisione critica (REG-124), messi senza un nuovo giro di controlli (REG-129).
-sources: .ralph/chapter_11/passages/claims_45.yaml
+# Capitolo 11: i punti accettati della revisione critica (REG-141), messi senza un nuovo giro di controlli (REG-129).
 edits:
-- decision: REG-124
-  find: "su una trentina abbondante lo nominarono in due."
-  replace: "su quarantacinque lo nominarono in due."
-- decision: REG-124
-  find: "e gli si chiedeva di accusare il suo direttore. Lui rifiutava."
-  replace: "e gli si chiedeva di confessare un complotto dei menscevichi, i vecchi rivali dei bolscevichi. Lui rifiutava."
-- decision: REG-124
-  find: "piena di documenti dei menscevichi, i vecchi rivali dei bolscevichi. La busta"
-  replace: "piena di documenti dei menscevichi. La busta"
+- decision: REG-141
+  find: "e in Inghilterra più o meno si fece."
+  replace: "e in Inghilterra, a giudicare dagli scaffali, più o meno si fece."

@@ -210,9 +210,16 @@
       "status": "ok",
       "summary": "INSERTION DONE (3 exact edits; 5169 -> 5168 words in the text)",
       "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T22:21:12+0100",
+      "phase": "insert",
+      "status": "ok",
+      "summary": "INSERTION DONE (1 exact edits; 5168 -> 5172 words in the text)",
+      "verdict": "DONE"
     }
   ],
-  "inserted_spec": "9dc87cbb5c1f92f73a0090cd47200e4a58a998181b7c0e15dd643a5ccbd2420c",
+  "inserted_spec": "2b7ad19921367959957b396029078874d04d920e1d11e4b7b282720c9062f4e8",
   "ledger_additions": {
     "at": "2026-12-25T18:46:39+0100",
     "base": "7ad46a80cbf7828a8ed09f608de7b794ffac17a0496767e52200bc11cf7f4f10",
@@ -253,6 +260,11 @@
       "at": "2026-12-26T22:19:18+0100",
       "by": "inserted",
       "sha": "bf7bd5a621d6dff85bca16927e9c267bed9a578fd2b348ff1118b8ea3c5fc5b7"
+    },
+    {
+      "at": "2026-12-26T22:21:12+0100",
+      "by": "inserted",
+      "sha": "8e4519e7f868364df947a28503025e70c1be620084849a2269baea2380d78841"
     }
   ],
   "phases": {
@@ -358,12 +370,12 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-26T22:19:18+0100",
+      "at": "2026-12-26T22:21:12+0100",
       "details": {
         "mode": "insert",
-        "summary": "INSERTION DONE (3 exact edits; 5169 -> 5168 words in the text)",
-        "words_after": 5168,
-        "words_before": 5169
+        "summary": "INSERTION DONE (1 exact edits; 5168 -> 5172 words in the text)",
+        "words_after": 5172,
+        "words_before": 5168
       },
       "inputs": {
         "dossier": "d0fe2942c280b98ac14b78d1b39192474c251d1f32b81ebb5e13a0d2f4904934",
@@ -372,7 +384,7 @@
         "validata": "9111d843afc1def335ccbb63ec4f675e0d2caaffe35e3f32e0bfeb620215e538"
       },
       "outputs": {
-        "chapter": "bf7bd5a621d6dff85bca16927e9c267bed9a578fd2b348ff1118b8ea3c5fc5b7"
+        "chapter": "8e4519e7f868364df947a28503025e70c1be620084849a2269baea2380d78841"
       },
       "status": "ok",
       "verdict": "DONE"
@@ -572,7 +584,8 @@
       "3dcfe1104fa16549a63e9df387d11aad77d7f4ac90a260e2a2b331937719ad24",
       "2eb0f9a352a1d305c833ea777d0708ae47b53d4545d3604400a9253bb4a81370",
       "33bfd34b9be762dbb8eaef9bae54f347e8bbd91e738b512c23793da17f1fa24f",
-      "bf7bd5a621d6dff85bca16927e9c267bed9a578fd2b348ff1118b8ea3c5fc5b7"
+      "bf7bd5a621d6dff85bca16927e9c267bed9a578fd2b348ff1118b8ea3c5fc5b7",
+      "8e4519e7f868364df947a28503025e70c1be620084849a2269baea2380d78841"
     ],
     "dossier": [
       "d0fe2942c280b98ac14b78d1b39192474c251d1f32b81ebb5e13a0d2f4904934"
