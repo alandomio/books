@@ -224,9 +224,16 @@
       "status": "ok",
       "summary": "READER BLOCKING (overall 8/10; 2 alta, 6 media, 1 bassa; read by GPT 6.2 Sol)",
       "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-26T14:25:27+0100",
+      "phase": "insert",
+      "status": "ok",
+      "summary": "INSERTION DONE (16 exact edits; 3885 -> 3985 words in the text)",
+      "verdict": "DONE"
     }
   ],
-  "inserted_spec": "0d13d2be2e8c19ee0b9d8de03323d2c1830e3a9f6f10d1667d19ec843ac6da11",
+  "inserted_spec": "9a46f0929b035583b9f713617fd243f7522954105dd056891046ad5a334335b9",
   "ledger_additions": {
     "at": "2026-12-25T17:07:11+0100",
     "base": "844d95404d001cbc4dfbe4ee6502acc985ddfc5d48784f38bc74852cbb9fd41c",
@@ -262,6 +269,11 @@
       "at": "2026-12-26T06:36:19+0100",
       "by": "inserted",
       "sha": "3cf14d321f3197636a65dcdb459a9358bd96284dbd7c06c8ed2f4e014c292b8e"
+    },
+    {
+      "at": "2026-12-26T14:25:27+0100",
+      "by": "inserted",
+      "sha": "491b76d87fa61460515eae511dd094efab3b53fa95b958b3033c3dd412d31222"
     }
   ],
   "phases": {
@@ -366,12 +378,12 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-26T06:36:19+0100",
+      "at": "2026-12-26T14:25:27+0100",
       "details": {
         "mode": "insert",
-        "summary": "INSERTION DONE (1 exact edits; 3558 -> 3885 words in the text)",
-        "words_after": 3885,
-        "words_before": 3558
+        "summary": "INSERTION DONE (16 exact edits; 3885 -> 3985 words in the text)",
+        "words_after": 3985,
+        "words_before": 3885
       },
       "inputs": {
         "dossier": "daf37232626651b23c46436012a984413de3c7a68a2a29c7a1ce548259259a27",
@@ -380,7 +392,7 @@
         "validata": "29075ae3352a79bc06320faa8b2044aa7f9bb790d88f18f7da4d60f6fcb46a55"
       },
       "outputs": {
-        "chapter": "3cf14d321f3197636a65dcdb459a9358bd96284dbd7c06c8ed2f4e014c292b8e"
+        "chapter": "491b76d87fa61460515eae511dd094efab3b53fa95b958b3033c3dd412d31222"
       },
       "status": "ok",
       "verdict": "DONE"
@@ -644,7 +656,8 @@
       "9cafc81d0d9f43f6cccd2eaae3fbfe645548e221baa566be1089e1cd4eeb1028",
       "5e4447775722ba7f8332b69781974f8dbe8352ee7820055ef8c37b383b424a8f",
       "1cfe456db6c1792a99c1d661bc5a6ce630adbfceeda80d5b92ad7c0d3fea08d4",
-      "3cf14d321f3197636a65dcdb459a9358bd96284dbd7c06c8ed2f4e014c292b8e"
+      "3cf14d321f3197636a65dcdb459a9358bd96284dbd7c06c8ed2f4e014c292b8e",
+      "491b76d87fa61460515eae511dd094efab3b53fa95b958b3033c3dd412d31222"
     ],
     "dossier": [
       "1da8c07276125855ec0a7e4102c154295c67ca1f9175b0eb235495a522a95aac",
