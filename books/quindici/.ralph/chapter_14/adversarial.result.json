@@ -2,63 +2,58 @@
   "schema_version": 1,
   "chapter": "14",
   "phase": "adversarial",
-  "input_sha256": "2232dd94b3fa8f9ea796c82fa85031f7e707a4164f311cb1e9d1de535d70a9d1",
-  "verdict": "BLOCKING",
-  "blocking": 1,
-  "advisory": 3,
+  "input_sha256": "ec7022718f41a285e3d8dc2960f7bc7094bbb61f0c109d63d39bab347892edb0",
+  "verdict": "PASS",
+  "blocking": 0,
+  "advisory": 4,
   "findings_by_class": {
-    "manuscript_error": 3,
-    "dossier_misreading": 1,
+    "manuscript_error": 1,
+    "dossier_misreading": 2,
     "inadequate_source": 0,
     "inaccessible_source": 0,
-    "contested_interpretation": 0
+    "contested_interpretation": 1
   },
   "sources_checked": [
-    "C02, C03, C05, C09, C10, C11: Duesterberg 1946 (IfZ ZS 1700), scansione letta; conferma",
-    "C04, C12: verbale del 30 gennaio 1933 nel documento 351-PS (Harvard), trad. inglese; conferma",
-    "C23, C24, C25: Morsey 1960; conferma i claim, ma la cattedra era di «organische Gesellschaftslehre und Politik», non di pedagogia (nota di C25)",
-    "C27, C28, C201: lettera a Gemlich e appunti Liebmann, testo tedesco; conferma",
-    "C41, C42, C43: Hermann 2008, testo tedesco del diario di Goebbels; conferma",
-    "C49: Baumgart 1968; conferma",
-    "C57, C58, C61, C62: verbale Elser, testo tedesco; conferma",
-    "C71, C72, C73, C75, C76, C78, C82, C99, C100: Gruchmann 1972; conferma",
-    "C95, C97, C98, C101, C102: Gruchmann 1984 con i documenti 5-7; conferma il registro e smentisce P40 sull'ordine dei fatti",
-    "C89, C90, C91, C92: Falkenstein, con la cartella clinica; conferma",
-    "C108, C109, C111, C112, C113: Longerich, perizia; conferma",
-    "C114: Brayard 2008; conferma",
-    "C118: lettere Lohse, Yad Vashem, copia in web.archive.org; conferma",
-    "C120, C121: protocollo di Wannsee in tedesco e pagina della Gedenkstätte; conferma",
-    "C122, C124: discorsi del 30 settembre 1942 e del 1° settembre 1939, in inglese; conferma",
-    "C126, C127, C80: museo di Washington, conteggio delle vittime; conferma",
-    "C130, C131: Kitterman 1988; conferma",
-    "C142, C143, C144, C145, C146, C147, C151: Hoebel, appendice, caso H; conferma",
-    "C157: Szurek 2013, in polacco; conferma",
-    "C162, C164, C165, C166, C167: Yad Vashem, museo di Washington, Wikipedia; conferma",
-    "C185, C186, C187, C188, C190, C191: Jewish Historical Institute; conferma",
-    "C204, C205: opuscolo Avni, pp. 2 e 6; conferma"
+    "C02, C03, C05, C10, C11: Duesterberg typescript (IfZ ZS 1700) read as page images; confirmed",
+    "C06, C09: Papen, Memoirs, pp. 243-244, full text; pleading confirmed. The question the ledger gives Papen is a paraphrase, not Duesterberg's words (A-04)",
+    "C04, C12: cabinet minutes of 30 January 1933 in English (PS-351, Harvard); Hugenberg's proposal, the six million and the promise reported by Goering and confirmed by Hitler: confirmed",
+    "C23, C24, C25: Morsey 1960 with the printed documents; confirmed",
+    "C201: Liebmann notes in Vogelsang 1954, in German; confirmed",
+    "C33, C38: Kershaw 1993; confirmed",
+    "C41, C42, C43: Goebbels diary as quoted by Hermann 2008; confirmed",
+    "C44: Evans report, Hermann 2008 p. 609, USHMM; synagogues and arrests confirmed; Evans calls the figure of 91 dead the Nazis' own and far too low (A-01)",
+    "C49, C51, C52, C53, C56, C124: Baumgart 1968, Schmidt extract, Shirer diary, speech of 1 September 1939; confirmed",
+    "C57, C58, C60, C61, C62: Elser interrogation in German; confirmed",
+    "C64, C66, C67, C70: Steinweis lecture and the list of victims; confirmed",
+    "C71-C76, C78, C82: Gruchmann 1972; confirmed with the German text of the authorisation",
+    "C95, C97-C102: Gruchmann 1972 and 1984; confirmed",
+    "C89-C92: Falkenstein with the patient file; confirmed",
+    "C88: Wikipedia and a Foreign Policy article; holds, with a caveat (A-03)",
+    "C208, C209, C211, C218, C223: VEJ vol. 7 in German (Dok. 15, 70, 213, introduction); confirmed",
+    "C215: Longerich par. 3.5.2; confirmed",
+    "C119, C219: Goering to Heydrich, PS-710 in English; confirmed",
+    "C118, C224: Lohse exchange, Yad Vashem text; confirmed",
+    "C112, C113, C114: Goebbels 13 December 1941 in Longerich note 278, Himmler note in Brayard 2008; confirmed",
+    "C121: Wannsee protocol, German and English; confirmed",
+    "C122: speech of 30 September 1942 in English; confirmed",
+    "C106: USHMM Operation Reinhard; holds only for the Reinhard camps (A-02)",
+    "C142-C147, C149, C151: Hoebel case H, Browning 1996; confirmed",
+    "C204, C205: Avni booklet, text and photograph; confirmed, single source",
+    "C185-C191, C193, C207: Jewish Historical Institute pages, 70 Voices, USHMM; confirmed in English",
+    "C159, C160, C162, C164-C167, C170: Yad Vashem, USHMM, Wikipedia; confirmed",
+    "C130, C131, C133, C134, C157: Kitterman 1988, Yad Vashem and GDW, Szurek; confirmed",
+    "C173, C176, C178, C180-C182: political testament, Halder 1949, Wikipedia, bpb; confirmed"
   ],
   "inaccessible_sources": [
-    "C107: studio di Acemoglu, Hassan e Robinson non raggiunto, quindi non verificato",
-    "C119: letta solo la scheda dell'archivio di Harvard, non il testo della lettera di Göring",
-    "C117: intervista a Mommsen non aperta, quindi non verificata",
-    "C175: memorie di Traudl Junge non aperte, lette solo attraverso Wikipedia"
+    "C01, C04, C12: German edition of the minutes (Akten der Reichskanzlei) returned error 503; only the English PS-351 was read",
+    "C19: the 1924 judgment itself; read only as quoted in an article",
+    "C112, C113: Froehlich edition of the Goebbels diaries; read only as quoted in Longerich",
+    "C114: Himmler's appointment diary; read only as quoted in Brayard",
+    "C109: the German report that gives the three days; not opened, only Jeckeln's telegram with the figure",
+    "C155: the plaque at Jozefow; known only from a Wikipedia caption",
+    "C175: Traudl Junge's memoirs; read only second hand",
+    "C207: Kermish volume; read only as quoted by 70 Voices"
   ],
   "invalidated_claims": [],
-  "findings": [
-    {
-      "id": "B-01",
-      "kind": "FACT",
-      "severity": "P0",
-      "class": "manuscript_error",
-      "claim_ids": [
-        "C102"
-      ],
-      "paragraphs": [
-        "P40"
-      ],
-      "quote": "Ci furono interrogatori della polizia segreta e un procedimento disciplinare, ma di farne un martire non aveva voglia nessuno.",
-      "problem": "Gli interrogatori della polizia segreta sono del maggio 1939 e il procedimento disciplinare è del 16 dicembre 1939, per faccende di chiesa: vengono prima della protesta del luglio 1940 e non ne sono la conseguenza (Gruchmann 1984, pp. 468-473, documenti 5-7). Il ministero tenne anzi le uccisioni fuori dall'istruttoria. Il testo rovescia l'ordine e suggerisce una causa falsa; il registro (C102) dice «prima».",
-      "fix": "Dalla polizia segreta era già stato interrogato, e un procedimento disciplinare lo aveva addosso da un anno, per faccende di chiesa; ma di farne un martire non aveva voglia nessuno."
-    }
-  ]
+  "findings": []
 }

@@ -1,20 +1,6 @@
 {
-  "approved_sha": "d0381247f9e0cc92d6f3bfa2c4d9530895db24cdc66efe3db3a63d7ffee76d2c",
-  "approved_words": 4398,
-  "findings": [
-    {
-      "id": "B-01",
-      "class": "manuscript_error",
-      "claim_ids": [
-        "C102"
-      ],
-      "quote": "Ci furono interrogatori della polizia segreta e un procedimento disciplinare, ma di farne un martire non aveva voglia nessuno.",
-      "problem": "Gli interrogatori della polizia segreta sono del maggio 1939 e il procedimento disciplinare è del 16 dicembre 1939, per faccende di chiesa: vengono prima della protesta del luglio 1940 e non ne sono la conseguenza (Gruchmann 1984, pp. 468-473, documenti 5-7). Il ministero tenne anzi le uccisioni fuori dall'istruttoria. Il testo rovescia l'ordine e suggerisce una causa falsa; il registro (C102) dice «prima».",
-      "fix": "Dalla polizia segreta era già stato interrogato, e un procedimento disciplinare lo aveva addosso da un anno, per faccende di chiesa; ma di farne un martire non aveva voglia nessuno.",
-      "accepted_text": [
-        "Il ministero gli cercò una via d'uscita che salvasse la faccia a tutti. Lui la rifiutò, e chiese di andare in pensione. Già l'anno prima, per faccende di chiesa, la polizia segreta lo aveva interrogato e gli avevano aperto un procedimento disciplinare; ma di farne un martire non aveva voglia nessuno. Alla fine Hitler lo mandò in pensione con l'assegno intero."
-      ]
-    }
-  ],
+  "approved_sha": "e2f789097c7936855dc0f48b19cbae86352de299ffe42dc11f425ae8f00c987d",
+  "approved_words": 4433,
+  "findings": [],
   "invalidated_claims": []
 }

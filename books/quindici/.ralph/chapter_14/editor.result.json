@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": "14",
   "phase": "editor",
-  "input_sha256": "e6607c6382b33f8c6db5b03bc1522a69df1748216406ad34547e182a64387cb4",
+  "input_sha256": "5636156968cd04305ace7634e0bc69e283ea4a7efd0f4dd4b8d8ba47209a2c4d",
   "verdict": "PASS",
   "factual_gates": {
     "unsupported_claims": 0,
@@ -18,55 +18,55 @@
       "id": "N1",
       "category": "factual",
       "score": 1,
-      "note": "The quarrel, the word of honour, Papen, Hindenburg, the three Nazis, 'Lo incorniciamo' and the vote loss give how he got in, who opened the door and what they expected. Non-blocking, severity P1: 'una cattedra di pedagogia' (the subject in Morsey is politics and social theory, see A-01); smallest repair 'una cattedra di politica'. Severity P2: Hugenberg leaving under pressure holds but is not in the ledger."
+      "note": "The quarrel over elections, the word of honour, Papen, Hindenburg, the three Nazis, 'Lo incorniciamo' and the lost votes give how he got in, who opened the door and what they expected. Non-blocking, severity P2: 'gli avrebbe chiesto' turns into a question what Duesterberg gives as an exclamation (A-04), same sense, conditional and without quote marks; optional repair 'Un tedesco, gli avrebbe detto, aveva dato la sua parola d'onore davanti a tutti.'"
     },
     {
       "id": "N2",
       "category": "factual",
       "score": 1,
-      "note": "The 1919 letter, the 1938 order by voice, 22 August, the signed sheet, the 1939 threat, Goebbels and Himmler are all there. Non-blocking, severity P1: 'il capo degli apparati di polizia' is loose for Heydrich, repair 'il capo della polizia di sicurezza'; 'Degli ebrei, in pubblico, il vescovo non parlò' says more than the source (A-02), repair 'Di quello che si faceva agli ebrei, in pubblico, il vescovo non parlò.'"
+      "note": "The 1919 letter, 3 February 1933, the order by voice in 1938, 22 August, the signed sheet, the 1939 threat, Goebbels and Himmler are all there and hold against the ledger. Non-blocking, severity P2: 'Le istruzioni per le fucilazioni' follows Kamenec-Podol'skij, for which no order from Berlin appears (C230); repair 'Le istruzioni generali per le fucilazioni'. 'Non lo presentò nessuno in tempo' is better as 'Nessun piano lo fermò'. 'certi colleghi' is clearer as 'certi medici'."
     },
     {
       "id": "N3",
       "category": "factual",
       "score": 1,
-      "note": "Kreyssig, the Hamburg policemen and Peshev with Gabrovski show who acted, what was asked and what could be chosen. Non-blocking, severity P1, to fix before the reading: (a) 'dove i treni erano già pronti': the ledger (C161) and the pages that could be opened speak of trains or a deportation being prepared, none of trains already waiting at Kjustendil; repair 'dove i treni si stavano già preparando'. (b) 'E ricordava la propria' lets the judge seem to answer the minister's sentence; in Gruchmann 1972 p. 253 (opened) Kreyssig objects first and Gürtner replies; repair 'E ricordava la frase a cui il ministro rispondeva'."
+      "note": "Kreyssig, the Hamburg policemen and Peshev with Gabrovski show who acted, what was asked and what could be chosen. The order of the exchange between Kreyssig and Gürtner matches Gruchmann 1972 (opened). Non-blocking, severity P2: 'dove i treni erano già pronti' is not in the ledger (C161 speaks of the office preparing the trains); popular accounts speak of trains waiting, but no primary or scholarly page confirming it for Kjustendil was read; repair 'dove i treni si stavano già preparando', or add a source to the ledger."
     },
     {
       "id": "N4",
       "category": "factual",
       "score": 1,
-      "note": "Anna Lehnkering, Lipa and Hanna Majmon, the Kabili family and Grzywacz are named with something of their lives; about six million is stated. Severity P2: the Majmon deaths rest on one family booklet (C204)."
+      "note": "Anna Lehnkering, Lipa and Hanna Majmon, the Kabili family and Grzywacz are named with something of their lives; about six million is stated. The family booklet (opened) gives the murder of Lipa and Hanna on 13 July 1942, and the Jewish Historical Institute (opened) gives the death of Grzywacz in summer 1942. Non-blocking, severity P1: 'oltre novanta ebrei' is the official count of the time and the true toll was higher (A-01); repair 'almeno novanta ebrei, e in realtà molti di più'. Severity P2: 'fatta in paese nel 1936 per mandarla a una figlia' adds a purpose; the booklet says taken and sent; repair 'fatta in paese nel 1936 e mandata a una figlia'."
     },
     {
       "id": "N5",
       "category": "understanding",
       "score": 1,
-      "note": "What he pushed, what others proposed or asked (Willikens, Goebbels, Lohse) and what others did (doctors, police, Bulgarian officials) stay distinct. Non-blocking, severity P1: 'A dirigere i nuovi campi, in Polonia' reads as every new camp, while C106 covers the Operation Reinhard camps; repair 'A dirigere alcuni dei nuovi campi'. Severity P2: Elser's 'allora' is dropped from 'Abolire il nazismo... non era quello che voleva'; 'certi colleghi' is clearer as 'certi medici'; 'Non lo presentò nessuno in tempo' is better as 'Nessun piano lo fermò'."
+      "note": "What he pushed, what others proposed or asked (Willikens, Goebbels, Lohse) and what others did (doctors, police, Bulgarian officials) stay distinct. Non-blocking, severity P1: 'A dirigere i nuovi campi, in Polonia, andarono quelli che avevano ucciso i malati' can be read as every camp in Poland, while C106 covers the Operation Reinhard camps (A-02); repair 'A dirigere tre dei nuovi campi, in Polonia, andarono uomini che avevano ucciso i malati'."
     },
     {
       "id": "N6",
       "category": "understanding",
       "score": 1,
-      "note": "No signed order was found, and in the same sentence come the diary, the agenda, the reports and the dead; the answer to Lohse by voice and the Wannsee record show what the missing signature does not mean."
+      "note": "No day of decision and no signed order, and in the same sentence the diary, the agenda, the reports and the dead; the answer to Lohse by voice and the Wannsee record show what the missing signature does not mean."
     },
     {
       "id": "N7",
       "category": "understanding",
       "score": 1,
-      "note": "His weight is large from the facts, and the last section sets it against the alibis ('Da morto risultò che aveva fatto tutto da solo', Halder, the certificates, Kitterman's cases)."
+      "note": "His weight is large from the facts, and the last section sets it against the alibis ('Da morto risultò che aveva fatto tutto da solo', Halder, the certificates, the refusals). Non-blocking, severity P2: 'per rispondere bene occorrevano dei testimoni' ties the certificates to filling in the questionnaire; repair 'per cavarsela occorrevano dei testimoni'."
     },
     {
       "id": "N8",
       "category": "narrative",
       "score": null,
-      "note": "Works: the smile is at Hugenberg, the clock and the word of honour, and it stops inside the second section without an announcement. Severity P2 for the reading: 'Andavano a Treblinka, dal dottor Eberl' can be heard as 'going to the doctor's', a pun next to victims; 'Andavano a Treblinka, dove comandava Eberl' avoids it."
+      "note": "Works: the smile is at Hugenberg, the clock and the word of honour, and it stops inside the second section without an announcement. Severity P2: 'Andavano a Treblinka, dal dottor Eberl' can be heard as going to the doctor's, next to victims; 'Andavano a Treblinka, dove comandava Eberl' avoids it."
     },
     {
       "id": "N9",
       "category": "narrative",
       "score": null,
-      "note": "Likely to work through the clock at the door and the policeman who thought he could cope; the text does not prompt the reader. Variety warnings only: 'Nessuno gli aveva chiesto niente' is close to the last line of chapter 1 ('Nessuno gli ha chiesto se fosse quella giusta'); the one-line paragraph as punch is frequent here, as in several earlier chapters; the buried object at the end echoes chapter 13 on purpose, as the validated struttura says."
+      "note": "Likely to work through the clock at the door and the policeman who thought he could cope; the text does not prompt the reader. Variety warnings only, from the ledger: many paragraphs open on a date, several end on a negation or absence, and the short affirmative ending on a buried thing is close to chapter 13 (the validated struttura wants that echo)."
     }
   ]
 }

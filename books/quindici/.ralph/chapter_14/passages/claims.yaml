@@ -1,0 +1,716 @@
+- claim_id: C208
+  claim: 'Il 2 luglio 1941 Heydrich, capo della polizia di sicurezza, scrive ai quattro alti comandanti delle SS e della polizia mandati nei territori sovietici e riassume gli ordini più importanti già dati ai suoi reparti: fucilare i funzionari comunisti, gli «ebrei in posizioni di partito e di Stato» e altri «elementi radicali». L''elenco non dice tutti gli ebrei e non nomina donne e bambini.'
+  claim_type: fatto
+  sources:
+  - ref: Dok. 15, Heydrich agli alti comandanti Jeckeln, von dem Bach, Prützmann e Korsemann, 2 luglio 1941, in Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011
+    type: primaria
+    temporal_proximity: lettera del 1941, in copia d'epoca
+    independence: parola di chi dà gli ordini, in un segreto di Stato interno
+    locator: 'pp. 145-147: «[…] den von mir den Einsatzgruppen und -kommandos der Sicherheitspolizei und des SD gegebenen wichtigsten Weisungen»; punto 4: «Zu exekutieren sind alle Funktionäre der Komintern […], Volkskommissare, Juden in Partei- und Staatsstellungen, sonstigen radikalen Elemente (Saboteure, Propagandeure, Heckenschützen, Attentäter, Hetzer usw.)» — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011, introduzione e note dei curatori
+    type: secondaria
+    temporal_proximity: 70 anni dopo, sui documenti
+    independence: storici che curano l'edizione promossa da archivio federale e istituti di ricerca
+    locator: 'p. 29: il «usw.» lascia ai comandanti la scelta di allargare la cerchia; p. 32: gli ordini a voce di metà giugno andavano, secondo più indizi, «weit über seine schriftlichen Befehle vom 27. Juni und 2. Juli» — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Peter Longerich, The Systematic Character of the National Socialist Policy for the Extermination of the Jews, perizia per il processo Irving contro Lipstadt
+    type: secondaria
+    temporal_proximity: circa 59 anni dopo, su rapporti e atti giudiziari
+    independence: storico, perito della difesa
+    locator: parte A, Orders, parr. 5-7 — https://www.hdot.org/longSys/
+    access: aperta
+  - ref: 'Alex J. Kay, Transition to Genocide, July 1941: Einsatzkommando 9 and the Annihilation of Soviet Jewry, Holocaust and Genocide Studies 27 (2013), 3, pp. 411-442'
+    type: secondaria
+    temporal_proximity: 72 anni dopo, su atti giudiziari del 1959-1971
+    independence: storico; sostiene una tesi propria sulla data e su chi diede l'ordine
+    locator: 'pp. 413-416: la lettera «claimed to summarize the instructions Heydrich had already issued verbally to the Einsatzgruppen on June 17»; a voce, conclude, erano compresi gli ebrei maschi in età da soldato — https://onethousandchildren.yivo.org/cimages/alex_kay_transition_to_genocide_ek_9_27.3._see_p_425.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la prima istruzione scritta: chi, a chi, contro chi, e solo dietro il fronte sovietico'
+  limitations: 'Letto direttamente: il testo tedesco completo dei punti 1-7 nell''edizione. Solo tramite altri: l''originale d''archivio (Mosca, RGVA). Il documento elenca categorie; che fossero volutamente elastiche è la conclusione concorde di Longerich e dei curatori. Non è l''elenco di tutto ciò che era stato ordinato: la lettera dice «wichtigsten», le più importanti, e per i curatori e per Kay gli ordini dati a voce prima dell''invasione (Kay: il 17 giugno) andavano oltre. Di quelle riunioni non resta verbale: il contenuto si ricava dai fatti. Chi legge solo le categorie può credere, a torto, che i reparti le superassero di testa loro. Nella stessa lettera Heydrich chiede di favorire i pogrom senza lasciare tracce.'
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C209
+  claim: 'Nella stessa lettera Heydrich fissa il cammino dei rapporti: per ordine di Himmler ogni risultato dei reparti di sicurezza deve arrivare a un ufficio centrale di Berlino, che dipende direttamente da lui.'
+  claim_type: fatto
+  sources:
+  - ref: Dok. 15, Heydrich agli alti comandanti delle SS e della polizia, 2 luglio 1941, in Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011
+    type: primaria
+    temporal_proximity: lettera del 1941, in copia d'epoca
+    independence: parola di chi dà gli ordini
+    locator: 'p. 146, punto 2: «Der RFSS und Chef der Deutschen Polizei muß laufend über alle Einsatzergebnisse der Sicherheitspolizei und des SD unterrichtet sein» — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011, introduzione e note dei curatori
+    type: secondaria
+    temporal_proximity: 70 anni dopo, sui documenti
+    independence: storici che curano l'edizione promossa da archivio federale e istituti di ricerca
+    locator: 'p. 36: i rapporti sono mandati a Berlino e riuniti in riepiloghi quotidiani, prima per pochi, a fine 1941 in 70 copie — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: sostiene «al centro tornavano i rapporti»
+  limitations: 'Letto direttamente: la lettera in tedesco e l''introduzione dei curatori. Solo tramite altri: i riepiloghi quotidiani, che i curatori descrivono.'
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C210
+  claim: L'11 luglio 1941 il comandante del reggimento di polizia Centro trasmette, per ordine dell'alto comandante delle SS e della polizia della zona, di fucilare subito tutti gli ebrei maschi fra i 17 e i 45 anni «riconosciuti colpevoli di saccheggio», e vuole ogni giorno il numero delle esecuzioni.
+  claim_type: fatto
+  sources:
+  - ref: Dok. 22, ordine del comandante del reggimento di polizia Centro, Montua, ai battaglioni 307, 316 e 322, 11 luglio 1941, in Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011
+    type: primaria
+    temporal_proximity: ordine del 1941, in copia
+    independence: parola di chi dà l'ordine
+    locator: 'pp. 160-161: «alle als Plünderer überführten männlichen Juden im Alter von 17 – 45 Jahren sofort standrechtlich zu erschießen»; punto 3: «Durchgeführte Exekutionen sind mir täglich bis 20 Uhr in kürzester Form zu melden»; nota 5 dei curatori su Himmler — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Peter Longerich, The Systematic Character of the National Socialist Policy for the Extermination of the Jews, perizia per il processo Irving contro Lipstadt
+    type: secondaria
+    temporal_proximity: circa 59 anni dopo, su rapporti e atti giudiziari
+    independence: storico, perito della difesa
+    locator: 'parr. 2.2.5 e 2.6.2: i poliziotti trovavano facilmente il modo di dichiarare saccheggiatori gli ebrei — https://www.hdot.org/longSys/'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'dai capi agli uomini in età da soldato: un ordine scritto, in Bielorussia'
+  limitations: 'Letto direttamente: l''ordine in tedesco e le note. Solo tramite altri: che dietro ci fosse una istruzione a voce di Himmler dell''8 luglio a Białystok, affermato dai curatori e da Longerich sulla deposizione di Bach-Zelewski del 1966, venticinque anni dopo e da uno dei responsabili. L''istruzione di Himmler riferita da Bach-Zelewski è che ogni ebreo va considerato un partigiano. L''ordine vale per tre battaglioni, non per tutto il fronte. «Saccheggiatore» è un pretesto secondo gli storici.'
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C211
+  claim: 'Il 1° agosto 1941 un reggimento di cavalleria delle SS, nelle paludi del Pripjat'', trasmette ai suoi reparti: «Ordine espresso del capo delle SS. Tutti gli ebrei devono essere fucilati. Spingere le donne ebree nelle paludi». È un ordine di Himmler per quella operazione.'
+  claim_type: citazione
+  sources:
+  - ref: Funkspruch del 2° reggimento di cavalleria delle SS al reparto a cavallo, 1° agosto 1941, ore 10 (BArch, RS 3-8/36), citato nelle note ai Dok. 51 e 58 e nell'introduzione, in Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011
+    type: primaria
+    temporal_proximity: messaggio radio del 1941
+    independence: 'il reggimento riferisce l''ordine di Himmler: non è una carta firmata da lui'
+    locator: 'pp. 35-36, 228 nota 10, 246 nota 9: «Ausdrücklicher Befehl des RFSS. Sämtliche Juden müssen erschossen werden. Judenweiber in die Sümpfe treiben.» — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Henning Pieper, The SS Cavalry Brigade and its operations in the Soviet Union, 1941-1942, tesi di dottorato, University of Sheffield, 2012
+    type: secondaria
+    temporal_proximity: 71 anni dopo, su carte del reparto e atti giudiziari
+    independence: storico, tesi universitaria
+    locator: 'p. 138 e note 442-443: il messaggio, e la deposizione di un portaordini del reggimento, per il quale nelle paludi andavano spinti donne e bambini — https://etheses.whiterose.ac.uk/id/eprint/2911/1/Dissertation.pdf'
+    access: aperta
+  - ref: Peter Longerich, The Systematic Character of the National Socialist Policy for the Extermination of the Jews, perizia per il processo Irving contro Lipstadt
+    type: secondaria
+    temporal_proximity: circa 59 anni dopo, su rapporti e atti giudiziari
+    independence: storico, perito della difesa
+    locator: par. 3.1.1 e nota 119 — https://www.hdot.org/longSys/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'l''ordine più esplicito che resti di quell''estate: di chi, a chi, dove'
+  limitations: 'Letto direttamente: le parole tedesche complete, citate dai curatori, e i due studi. Solo tramite altri: il foglio d''archivio. Il messaggio nomina le donne, non i bambini, e per le donne non dice fucilare; i bambini li nomina un portaordini, dopo la guerra. Secondo la sentenza contro Magill, citata da Pieper, l''ordine raggiunse il reparto il 2 agosto o il giorno dopo. «Tutti gli ebrei» vale per la zona del rastrellamento, non per l''Unione Sovietica né per l''Europa. Longerich parla di un ordine a voce del 30 luglio; i curatori pongono la visita di Himmler il giorno prima del messaggio, il 31.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C212
+  claim: Il 12 agosto 1941 il comandante del reparto a cavallo riferisce che spingere donne e bambini nelle paludi non ha funzionato, perché l'acqua era troppo bassa, e conta 6.526 fucilati.
+  claim_type: fatto
+  sources:
+  - ref: Dok. 58, rapporto del reparto a cavallo del 2° reggimento di cavalleria delle SS (Magill), 12 agosto 1941, in Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011
+    type: primaria
+    temporal_proximity: rapporto del 1941
+    independence: parola degli uccisori per i superiori
+    locator: 'p. 246: «Weiber und Kinder in die Sümpfe zu treiben, hatte nicht den Erfolg, den es haben sollte, denn die Sümpfe waren nicht so tief, daß ein Einsinken erfolgen konnte»; p. 247: «erschossenen Plünderer usw. beträgt: 6526» — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Henning Pieper, The SS Cavalry Brigade and its operations in the Soviet Union, 1941-1942, tesi di dottorato, University of Sheffield, 2012
+    type: secondaria
+    temporal_proximity: 71 anni dopo, su carte del reparto e atti giudiziari
+    independence: storico, tesi universitaria
+    locator: pp. 139-140 — https://etheses.whiterose.ac.uk/id/eprint/2911/1/Dissertation.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: mostra che l'ordine fu inteso anche per i bambini
+  limitations: 'Letto direttamente: il rapporto in tedesco. Solo tramite altri: nulla. «Saccheggiatori» nel linguaggio del reparto vuol dire ebrei maschi (nota 8); per i curatori i 6.526 erano quasi tutti ragazzi e uomini ebrei (p. 247, nota 10). Secondo Pieper questo reparto fucilò in agosto soprattutto uomini, mentre il 1° reggimento uccise anche donne e bambini. Materiale crudo: usarlo solo se serve.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C213
+  claim: 'In Ucraina l''ordine passa da Jeckeln, alto comandante delle SS e della polizia: il 25 luglio 1941 ordina alla 1ª brigata delle SS di trattare «in modo adeguato» anche le donne, agenti o ebree; nell''azione dei giorni seguenti sono uccise anche donne.'
+  claim_type: fatto
+  sources:
+  - ref: Dok. 49, rapporto di Jeckeln al comando della 6ª armata, 1° agosto 1941, in Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011
+    type: primaria
+    temporal_proximity: rapporto del 1941, due giorni dopo l'azione
+    independence: parola di chi comandava la strage, con copia a Himmler
+    locator: 'pp. 223-225: azione «vom 28. 7. bis 30. 7. 41»; «erschossen: […] 165 Funktionäre und sonstige Personen […], darunter 4 Frauen, 1658 Juden» — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011, introduzione e note dei curatori
+    type: secondaria
+    temporal_proximity: 70 anni dopo, sui documenti
+    independence: storici che curano l'edizione promossa da archivio federale e istituti di ricerca
+    locator: 'p. 223, nota 4 al Dok. 49: «ordnete Jeckeln an, dass weibliche Agenten oder Juden „zweckentsprechend“ zu behandeln seien»; p. 225, nota 6: nella sola Zwiahel fino a 2.000 uomini, donne e bambini ebrei — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Peter Longerich, The Systematic Character of the National Socialist Policy for the Extermination of the Jews, perizia per il processo Irving contro Lipstadt
+    type: secondaria
+    temporal_proximity: circa 59 anni dopo, su rapporti e atti giudiziari
+    independence: storico, perito della difesa
+    locator: 'parr. 3.2.1-3.2.2 e note 137-138: 800 «Jewish men and women from 16 to 60 years old» fucilati — https://www.hdot.org/longSys/'
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: il passaggio alle donne avviene in più luoghi negli stessi giorni, per ordini diversi
+  limitations: 'Letto direttamente: la nota dei curatori, il rapporto di Jeckeln del 1° agosto e la perizia di Longerich. Solo tramite altri: l''ordine del 25 luglio. La formula è velata. Il rapporto di Jeckeln non dice che fra gli ebrei uccisi ci fossero donne: lo dicono il rapporto della brigata, letto in Longerich, e i curatori. Le cifre non coincidono: Jeckeln scrive 1.658 ebrei fucilati, il rapporto della brigata in Longerich 1.658 arrestati e 800 fucilati. Non dare cifre.'
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C214
+  claim: Due ufficiali dell'Einsatzkommando 9 deposero fra il 1959 e il 1961 che a Vilejka, in Bielorussia, il loro comandante Filbert aveva annunciato un ordine dall'alto di fucilare anche donne e bambini; il 30 luglio 1941 il reparto uccise le prime donne.
+  claim_type: fatto
+  sources:
+  - ref: 'Alex J. Kay, Transition to Genocide, July 1941: Einsatzkommando 9 and the Annihilation of Soviet Jewry, Holocaust and Genocide Studies 27 (2013), 3, pp. 411-442'
+    type: secondaria
+    temporal_proximity: 72 anni dopo, su atti giudiziari del 1959-1971
+    independence: storico; sostiene una tesi propria sulla data e su chi diede l'ordine
+    locator: 'pp. 420-424 e 428-429: «women and children were now also to be included in the measures against Jewish residents»; Filbert lo ammise il 17 marzo 1960 — https://onethousandchildren.yivo.org/cimages/alex_kay_transition_to_genocide_ek_9_27.3._see_p_425.pdf'
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: un caso in cui la catena dell'ordine è raccontata da chi c'era
+  limitations: 'Letto direttamente: l''articolo completo, con le deposizioni in traduzione inglese. Solo tramite altri: gli atti originali. Chi parla è imputato o indagato, circa vent''anni dopo, e ha interesse a dire che obbediva; riferiscono parole di Filbert, non l''ordine. Che venisse da Heydrich in persona, a Berlino fra il 23 e il 29 luglio, è la conclusione di Kay. Longerich, sulla parola di Filbert, scrive che l''ordine venne da Nebe all''inizio di agosto; Kay (p. 423) risponde che Nebe arrivò a Smolensk il 5 agosto, quando il reparto aveva già lasciato Vilejka. Filbert sostenne quasi sempre un ordine totale dato prima dell''invasione: era la sua difesa.'
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C215
+  claim: 'Un solo ordine scritto, mandato a tutti i reparti, di uccidere anche donne e bambini non è stato trovato. Longerich conclude che non ci fu: istruzioni ripetute a voce dai capi delle SS, che ogni comandante doveva tradurre in iniziativa propria.'
+  claim_type: interpretazione
+  sources:
+  - ref: Peter Longerich, The Systematic Character of the National Socialist Policy for the Extermination of the Jews, perizia per il processo Irving contro Lipstadt
+    type: secondaria
+    temporal_proximity: circa 59 anni dopo, su rapporti e atti giudiziari
+    independence: storico, perito della difesa
+    locator: 'parr. 3.5.1-3.5.4: «this was not done by means of a single written order sent to all units at the same time; rather, repeated verbal instructions must have come from the SS leaders» — https://www.hdot.org/longSys/'
+    access: aperta
+  - ref: Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011, introduzione e note dei curatori
+    type: secondaria
+    temporal_proximity: 70 anni dopo, sui documenti
+    independence: storici che curano l'edizione promossa da archivio federale e istituti di ricerca
+    locator: 'pp. 32-33: le istruzioni a voce di Heydrich erano «Leitlinien, die flexibel der jeweiligen Situation angepasst werden sollten»; pp. 36 e 53 — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: 'Alex J. Kay, Transition to Genocide, July 1941: Einsatzkommando 9 and the Annihilation of Soviet Jewry, Holocaust and Genocide Studies 27 (2013), 3, pp. 411-442'
+    type: secondaria
+    temporal_proximity: 72 anni dopo, su atti giudiziari del 1959-1971
+    independence: storico; sostiene una tesi propria sulla data e su chi diede l'ordine
+    locator: 'pp. 411 e 426: «only limited consensus has been reached» su quando, da chi e a chi furono dati gli ordini; ordini passati a voce lungo la catena di comando — https://onethousandchildren.yivo.org/cimages/alex_kay_transition_to_genocide_ek_9_27.3._see_p_425.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'la forma delle istruzioni: dal centro, a voce, con margine per i comandanti'
+  limitations: 'Letto direttamente: i tre testi. Solo tramite altri: le deposizioni e i rapporti su cui poggiano. Il margine dei comandanti non contraddice la responsabilità del centro: per Longerich si muovevano in una cornice fissata dai capi delle SS. I reparti cominciarono in date diverse, da fine luglio a settembre o ottobre.'
+  supports_hypotheses:
+  - H1
+  - H3
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C216
+  claim: 'Gli storici non sono d''accordo su quando fu dato l''ordine di uccidere anche donne e bambini: per Krausnick c''era fin dall''invasione, per Streim arrivò fra l''inizio di agosto e settembre, per Kay a fine luglio.'
+  claim_type: interpretazione
+  sources:
+  - ref: Helmut Krausnick, lettera di risposta a Streim, Simon Wiesenthal Center Annual 6 (1989), trad. inglese
+    type: secondaria
+    temporal_proximity: 48 anni dopo
+    independence: 'storico, già direttore dell''Institut für Zeitgeschichte e perito nei processi: difende la propria tesi'
+    locator: 'sul processo di Ulm: «These statements provide circumstantial evidence that the order transmitted by Stahlecker on 23 June also demanded the shooting of women and children»; conclusione: non è plausibile che tutti i capi agissero così «without a corresponding order that was issued about the same time as they arrived in the area of operations» — https://www.museumoftolerance.com/education/archives-and-reference-library/online-resources/simon-wiesenthal-center-annual-volume-6/correspondence-helmut-krausnick.html (letta nella copia di web.archive.org)'
+    access: aperta
+  - ref: Alfred Streim, The Tasks of the SS Einsatzgruppen, Simon Wiesenthal Center Annual 4 (1987), pp. 309-328, trad. inglese
+    type: secondaria
+    temporal_proximity: 46 anni dopo, su centinaia di interrogatori
+    independence: 'procuratore, direttore dell''ufficio centrale di Ludwigsburg per i crimini nazisti: dalla data dell''ordine dipende se gli imputati sono autori o complici'
+    locator: 'tesi: «the general order for the destruction of the Jews was not issued to the Einsatzgruppen prior to the invasion of the Soviet Union; rather, it was issued weeks later, approximately between the beginning of August 1941 at the earliest and September 1941 at the latest» — https://www.museumoftolerance.com/education/archives-and-reference-library/online-resources/simon-wiesenthal-center-annual-volume-4/annual-4-chapter-9.html (letto nella copia di web.archive.org)'
+    access: aperta
+  - ref: 'Alex J. Kay, Transition to Genocide, July 1941: Einsatzkommando 9 and the Annihilation of Soviet Jewry, Holocaust and Genocide Studies 27 (2013), 3, pp. 411-442'
+    type: secondaria
+    temporal_proximity: 72 anni dopo, su atti giudiziari del 1959-1971
+    independence: storico; sostiene una tesi propria sulla data e su chi diede l'ordine
+    locator: 'pp. 411, 416 e 430: l''ordine «was not issued until the campaign was well under way»; a Filbert fra il 23 e il 29 luglio — https://onethousandchildren.yivo.org/cimages/alex_kay_transition_to_genocide_ek_9_27.3._see_p_425.pdf'
+    access: aperta
+  - ref: Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011, introduzione e note dei curatori
+    type: secondaria
+    temporal_proximity: 70 anni dopo, sui documenti
+    independence: storici che curano l'edizione promossa da archivio federale e istituti di ricerca
+    locator: 'p. 33: la versione di Ohlendorf, un ordine totale prima dell''invasione, è una difesa processuale — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: il testo può dire da quando accadde, non in che giorno fu ordinato
+  limitations: 'Letto direttamente: Streim, la risposta di Krausnick e Kay, per intero. Solo tramite altri: Ogorreck, Gerlach e Dieckmann. La tesi di un ordine totale già prima dell''invasione poggia in gran parte su imputati, che così si dicevano esecutori; Streim racconta che Ohlendorf convinse gli altri a sostenerla. Il disaccordo riguarda data e forma, non il fatto che le istruzioni venissero dall''alto.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C217
+  claim: 'Donne e bambini erano stati uccisi anche prima della fine di luglio 1941: a Białystok, il 27 giugno, un battaglione di polizia bruciò nella sinagoga circa 800 ebrei. Da fine luglio, in tempi diversi secondo i reparti, diventa la regola.'
+  claim_type: fatto
+  sources:
+  - ref: Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011, introduzione e note dei curatori
+    type: secondaria
+    temporal_proximity: 70 anni dopo, sui documenti
+    independence: storici che curano l'edizione promossa da archivio federale e istituti di ricerca
+    locator: 'pp. 29 e 36: «Bis dahin hatte es nur ein großes Massaker gegeben, bei dem auch Frauen und Kinder umgekommen waren» — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Peter Longerich, The Systematic Character of the National Socialist Policy for the Extermination of the Jews, perizia per il processo Irving contro Lipstadt
+    type: secondaria
+    temporal_proximity: circa 59 anni dopo, su rapporti e atti giudiziari
+    independence: storico, perito della difesa
+    locator: 'parr. 3.2.16, 3.4.2 e 3.5.1: famiglie intere il 22 luglio vicino a Kovel''; donne, in numero minore, fin dall''inizio in Lituania — https://www.hdot.org/longSys/'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: evita di far leggere «dalla fine di luglio» come «mai prima»
+  limitations: 'Letto direttamente: introduzione dei curatori e perizia. Solo tramite altri: il rapporto Jäger e il diario del battaglione 314. I curatori pongono la seconda fase in agosto; Longerich a fine luglio. «Dalla fine di luglio» regge se non sembra un giorno valido per tutti.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C218
+  claim: Il 30 agosto 1941 Jeckeln telegrafa a Himmler, e ai capi delle due polizie, che gli ebrei uccisi a Kamenec-Podol'skij sono saliti a 23.600.
+  claim_type: fatto
+  sources:
+  - ref: Dok. 70, telegramma di Jeckeln a Himmler, 30 agosto 1941, in Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011
+    type: primaria
+    temporal_proximity: telegramma del 1941, arrivato il 31 agosto
+    independence: parola di chi comandava la strage
+    locator: 'pp. 270-271: «die Zahl der durch [die] Staatskomp. [des] HSSUPF. Rußl.-Süd in Kamenez Podolskj liquidierten Juden erhöht sich auf 23600»; nota 5: nei tre giorni precedenti Jeckeln aveva mandato ogni giorno il numero degli uccisi (27, 28 e 29 agosto) — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011, introduzione e note dei curatori
+    type: secondaria
+    temporal_proximity: 70 anni dopo, sui documenti
+    independence: storici che curano l'edizione promossa da archivio federale e istituti di ricerca
+    locator: p. 43 (8.000 erano del posto) e p. 266, nota 17 al Dok. 67 (26-30 agosto) — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content
+    access: aperta
+  - ref: Riepilogo degli avvenimenti in URSS n. 80, 11 settembre 1941, trascritto in Holocaust Controversies, The Kamenets-Podolsky Massacre, 2013
+    type: primaria
+    temporal_proximity: riepilogo del 1941, letto in una trascrizione in rete
+    independence: blog contro il negazionismo, che cita Yad Vashem TR.3/1468
+    locator: «Von einem Kommando des Höheren SS- und Polizeifuehrers sind in Kamenez-Podolsk in drei Tagen 23 600 Juden erschossen worden» — https://holocaustcontroversies.blogspot.com/2013/02/the-kamenets-podolsky-massacre_12.html
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la cifra che torna al centro, con mittente e destinatario
+  limitations: 'Letto direttamente: il telegramma in tedesco. Solo tramite altri: il riepilogo n. 80, da cui viene «in tre giorni», in trascrizione. Precisa C109: i documenti sono due e i «tre giorni» stanno nel secondo. Longerich data il rapporto 22 agosto: è una svista, la strage è di fine mese. I tre messaggi giornalieri di Jeckeln, citati dai curatori, vanno d''accordo con i tre giorni, ma non sono stati letti. Per le date i curatori danno 26-30 agosto, il museo di Washington 26-28. Molte vittime erano ebrei espulsi dall''Ungheria. La cifra che arriva a Himmler prova che il centro sapeva, non che l''ordine per questa strage fosse partito da lì: come ci si arrivò è in C230.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C219
+  claim: L'incarico di Göring a Heydrich del 31 luglio 1941 riguarda tutta la zona d'influenza tedesca in Europa e chiede preparativi e un piano complessivo da presentare. Non dà ordini di fucilazione e non nomina i reparti in Unione Sovietica.
+  claim_type: fatto
+  sources:
+  - ref: Hermann Göring a Reinhard Heydrich, 31 luglio 1941 (PS-710), trad. inglese, Harvard Law School Nuremberg Project
+    type: primaria
+    temporal_proximity: lettera del 1941
+    independence: documento d'accusa a Norimberga
+    locator: «making all necessary preparations in regard to organizational and financial matters for bringing about a complete solution of the Jewish question in the German sphere of influence in Europe»; «send me, before long, an overall plan» — https://nuremberg.law.harvard.edu/documents/542-instructions-to-heydrich-to-prepare?mode=text
+    access: aperta
+  - ref: Jan Erik Schulte, conferenza alla Haus der Wannsee-Konferenz, 20 gennaio 2003
+    type: secondaria
+    temporal_proximity: 62 anni dopo
+    independence: storico, per l'istituzione che custodisce la casa di Wannsee
+    locator: 'p. 5: «zu diesem Zeitpunkt noch kein konkreter Plan für die „Endlösung“ existierte - denn sonst hätte Göring Heydrich nicht am 31. Juli beauftragen müssen» — https://www.ghwk.de/fileadmin/Redaktion/PDF/Jahrestage/2003-schulte.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'l''incarico è un''altra cosa dalle istruzioni: un piano da fare, per l''Europa'
+  limitations: 'Letto direttamente: la lettera in traduzione inglese e la conferenza di Schulte, che cita il testo tedesco («alle erforderlichen Vorbereitungen in organisatorischer, sachlicher und materieller Hinsicht zu treffen für eine Gesamtlösung der Judenfragen im deutschen Einflussgebiet in Europa»; «in Bälde einen Gesamtentwurf»). Solo tramite altri: l''originale tedesco intero; il fac-simile nella scheda della Haus der Bayerischen Geschichte (C119) è troppo piccolo per leggerlo. Precisa C119. La lettera dice preparare; che cosa intendesse per soluzione è un''altra voce. La vicinanza di date con l''ordine alla cavalleria non è una prova di legame.'
+  supports_hypotheses:
+  - H3
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C220
+  claim: 'Sul significato dell''incarico di Göring gli storici si dividono: per Broszat non era ancora una decisione di uccidere gli ebrei d''Europa, per Browning era almeno l''invito a preparare un piano di sterminio.'
+  claim_type: interpretazione
+  sources:
+  - ref: Christopher R. Browning, Zur Genesis der "Endlösung". Eine Antwort an Martin Broszat, Vierteljahrshefte für Zeitgeschichte 29 (1981), 1, pp. 97-109
+    type: secondaria
+    temporal_proximity: 40 anni dopo
+    independence: storico; polemizza con Broszat
+    locator: 'pp. 98, 105 e 108-109: «eher um einen Auftrag oder einen Befehl, einen Vernichtungsplan auszuarbeiten»; «Wir wissen nicht, ob Himmler und Heydrich von Hitler eine präzisere […] mündliche Weisung erhielten» — https://www.ifz-muenchen.de/heftarchiv/1981_1_5_browning.pdf'
+    access: aperta
+  - ref: Jan Erik Schulte, conferenza alla Haus der Wannsee-Konferenz, 20 gennaio 2003
+    type: secondaria
+    temporal_proximity: 62 anni dopo
+    independence: storico, per l'istituzione che custodisce la casa di Wannsee
+    locator: 'p. 5: «zu diesem Zeitpunkt noch kein konkreter Plan für die „Endlösung“ existierte - denn sonst hätte Göring Heydrich nicht am 31. Juli beauftragen müssen» — https://www.ghwk.de/fileadmin/Redaktion/PDF/Jahrestage/2003-schulte.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: il testo dice «preparare» e non decide che cosa c'era dietro la parola
+  limitations: 'Letto direttamente: Browning 1981 e Schulte, che scrive che la meta del piano non era ancora decisa con chiarezza. Solo tramite altri: Broszat, riassunto da Browning, suo avversario in quella disputa. Browning ammette che si tratta di probabilità. Posizione del 1981: gli scritti successivi non sono stati aperti.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C221
+  claim: Un progetto sulla «soluzione della questione ebraica» Heydrich lo aveva già sottoposto a Göring il 26 marzo 1941, tre mesi prima dell'invasione; Göring lo approvò con una modifica e chiese di rivederlo.
+  claim_type: fatto
+  sources:
+  - ref: Dok. 1, appunto di Heydrich per Himmler sul colloquio con Göring, 26 marzo 1941, in Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011
+    type: primaria
+    temporal_proximity: appunto dello stesso giorno
+    independence: parola di Heydrich, che riferisce al suo superiore
+    locator: 'punto 10, p. 116: «Bezüglich der Lösung der Judenfrage berichtete ich kurz dem Reichsmarschall und legte ihm meinen Entwurf vor, den er mit einer Änderung bezüglich der Zuständigkeit Rosenbergs zustimmte und Wiedervorlage befahl» — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011, introduzione e note dei curatori
+    type: secondaria
+    temporal_proximity: 70 anni dopo, sui documenti
+    independence: storici che curano l'edizione promossa da archivio federale e istituti di ricerca
+    locator: 'nota 21 al Dok. 1: piano di deportazione; il progetto non è stato ritrovato; nota 123 all''introduzione, p. 53: una stesura della lettera di luglio porta la data dell''8 luglio — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: l'incarico di luglio viene da un filo diverso, precedente alle fucilazioni
+  limitations: 'Letto direttamente: l''appunto in tedesco e le note. Solo tramite altri: la stesura dell''8 luglio. Che il progetto di marzo e la lettera di luglio siano lo stesso filo è una deduzione, non lo dice il documento. Per i curatori il progetto riguardava la deportazione.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C222
+  claim: Il piano di deportare gli ebrei più a est era allo studio dal principio del 1941; ancora il 6 agosto l'Einsatzgruppe A scriveva di un futuro trasporto in una riserva fuori dall'Europa.
+  claim_type: fatto
+  sources:
+  - ref: Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011, introduzione e note dei curatori
+    type: secondaria
+    temporal_proximity: 70 anni dopo, sui documenti
+    independence: storici che curano l'edizione promossa da archivio federale e istituti di ricerca
+    locator: 'p. 26 e nota 21 al Dok. 1: il 20 marzo 1941 Eichmann parla di deportare gli ebrei d''Europa nei territori orientali da occupare — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Dok. 181, parere dell'Einsatzgruppe A (Stahlecker) sulle direttive di Lohse, 6 agosto 1941, in Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011
+    type: primaria
+    temporal_proximity: documento del 1941
+    independence: chi scrive dirige già le stragi e avverte che ci sono ordini da non mettere per iscritto
+    locator: 'pp. 511-514: «eine wesentliche Erleichterung des späteren gesammelten Abtransportes in ein außereuropäisches Judenreservat»; «grundsätzliche, schriftlich nicht zu erörternde Befehle von höherer Stelle an die Sicherheitspolizei» — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: rafforza C107 con un'edizione di documenti
+  limitations: 'Letto direttamente: il parere del 6 agosto, l''introduzione e le note. Solo tramite altri: la nota del 21 marzo 1941. La riserva può essere un linguaggio di copertura: lo stesso foglio rinvia a ordini che non si scrivono. A quali ordini si riferisse per i curatori non è chiaro. Aly e Brechtken, citati dai curatori, pensano a zone di fame e di morte: cacciare non voleva dire salvare.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C223
+  claim: 'La domanda di Lohse del 15 novembre 1941 riguarda «tutti gli ebrei nell''Ostland», cioè nel territorio che governa, senza riguardo a età, sesso ed economia: non tutti gli ebrei d''Europa.'
+  claim_type: citazione
+  sources:
+  - ref: Dok. 213, il commissario del Reich per l'Ostland al ministero per i territori orientali, 15 novembre 1941, in Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011
+    type: primaria
+    temporal_proximity: minuta della lettera, del 15 novembre 1941
+    independence: carteggio d'ufficio; Lohse deve giustificare un divieto contestato dalla polizia
+    locator: 'pp. 578-579: «Ich bitte, mich zu unterrichten, ob Ihre Anfrage vom 31. Oktober als dahingehende Weisung aufzufassen ist, daß alle Juden im Ostland liquidiert werden sollen? Soll dies ohne Rücksicht auf Alter und Geschlecht und wirtschaftliche Interessen […] geschehen?»; «Weder aus den Anordnungen zur Judenfrage in der „braunen Mappe“ noch aus anderen Erlassen konnte ich bisher eine solche Weisung entnehmen» — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Hinrich Lohse, lettera del 15 novembre 1941 (PS-3663), trad. inglese, Yad Vashem
+    type: primaria
+    temporal_proximity: lettera del 1941
+    independence: carteggio d'ufficio
+    locator: «a directive to liquidate all the Jews in Ostland? Is this to be done regardless of age, sex, and economic requirements» — https://www.yadvashem.org/docs/letters-concerning-final-solution.html (letta nella copia di web.archive.org)
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'corregge la formula «tutti e dappertutto»: tutti sì, dappertutto no'
+  limitations: 'Letto direttamente: la minuta in tedesco e la traduzione inglese. Solo tramite altri: nulla. Precisa C118. La minuta porta la sigla di Lohse e quella del relatore, Trampedach, con la data dell''8 novembre: la domanda era pronta una settimana prima. La lettera nasce da un rimprovero: Berlino gli chiedeva conto del divieto delle esecuzioni a Libau. Non provare con questa lettera che cosa fosse o non fosse deciso per l''Europa.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C224
+  claim: 'A metà novembre Lohse non ha trovato nessuna direttiva scritta che ordini di uccidere tutti gli ebrei del suo territorio. La risposta di Berlino, del 18 dicembre, non la fornisce: dice che la cosa sarà ormai chiarita da colloqui a voce, che l''economia non conta, e di rivolgersi all''alto comandante delle SS e della polizia.'
+  claim_type: fatto
+  sources:
+  - ref: Dok. 213, il commissario del Reich per l'Ostland al ministero per i territori orientali, 15 novembre 1941, in Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011
+    type: primaria
+    temporal_proximity: minuta della lettera, del 15 novembre 1941
+    independence: carteggio d'ufficio; Lohse deve giustificare un divieto contestato dalla polizia
+    locator: 'pp. 578-579: «Ich bitte, mich zu unterrichten, ob Ihre Anfrage vom 31. Oktober als dahingehende Weisung aufzufassen ist, daß alle Juden im Ostland liquidiert werden sollen? Soll dies ohne Rücksicht auf Alter und Geschlecht und wirtschaftliche Interessen […] geschehen?»; «Weder aus den Anordnungen zur Judenfrage in der „braunen Mappe“ noch aus anderen Erlassen konnte ich bisher eine solche Weisung entnehmen» — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Dok. 221, il ministero per i territori orientali (Bräutigam) a Lohse, 18 dicembre 1941, in Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011
+    type: primaria
+    temporal_proximity: lettera del 1941, segreto di Stato
+    independence: carteggio d'ufficio fra autorità di occupazione
+    locator: 'p. 586: «In der Judenfrage dürfte inzwischen durch mündliche Besprechungen Klarheit geschaffen sein. Wirtschaftliche Belange sollen bei der Regelung des Problems grundsätzlich unberücksichtigt bleiben» — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il terzo punto: una risposta scritta a novembre non c''era'
+  limitations: 'Letto direttamente: le due lettere in tedesco. Solo tramite altri: la lettera di Berlino del 31 ottobre. Vale per una risposta scritta: a voce, un ordine per il ghetto di Riga sembra averlo portato Jeckeln in quelle settimane (C228). Che non trovasse una direttiva non vuol dire che non sapesse: in agosto aveva già lasciato alla polizia di sicurezza mano libera per «altre misure» (nota 5 al Dok. 181), e donne e bambini nei Baltici venivano uccisi da mesi.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C225
+  claim: Interrogato dai sovietici a Riga il 14 dicembre 1945, Jeckeln disse che Lohse era stato tre volte alle fucilazioni degli ebrei del ghetto, come lui. Per i curatori dell'edizione tedesca fu quella, a Rumbula, la risposta che Lohse ebbe nei fatti.
+  claim_type: fatto
+  sources:
+  - ref: Verbale dell'interrogatorio di Friedrich Jeckeln, Riga, 14 dicembre 1945, pp. 8-13, trad. inglese in Gerald Fleming, Hitler and the Final Solution, University of California Press, Berkeley, 1984, pp. 95-98
+    type: primaria
+    temporal_proximity: 4 anni dopo
+    independence: 'imputato, prigioniero dei sovietici, poi condannato a morte: ha interesse a dividere la colpa'
+    locator: «I, Jeckeln, took part in the shootings on three occasions; the same holds for Lange, Knecht, Lohse, and Lieutenant Colonel Osis» — https://phdn.org/archives/einsatzgruppenarchives.com/jeckeln.html
+    access: aperta
+  - ref: Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011, introduzione e note dei curatori
+    type: secondaria
+    temporal_proximity: 70 anni dopo, sui documenti
+    independence: storici che curano l'edizione promossa da archivio federale e istituti di ricerca
+    locator: 'p. 56: «Jeckeln nahm Lohse mit in den Rumbula-Wald bei Riga und sah sich mit ihm gemeinsam an, wie die SS dort 26 000 lettische Juden ermordete» — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: avvertenza per il paragrafo dopo, dove Lohse aspetta un mese la risposta scritta; se si usa, va detto che lo racconta Jeckeln
+  limitations: 'Letto direttamente: il passo dell''interrogatorio, nella traduzione inglese stampata da Fleming e trascritta in rete, e la frase dei curatori. Solo tramite altri: il verbale di Riga e la pagina di Fleming. È la parola di un solo uomo, sotto processo, contro un altro. «Took part» non dice se Lohse guardasse o altro. Nei tre documenti a cui i curatori rinviano (Dok. 256, 261, 283), dove il nome è stato cercato, Lohse non compare. Che cosa dicesse Lohse non è stato letto.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C226
+  claim: 'La sera del 1° agosto 1941 Lombard, che comanda il reparto a cavallo dell''altro reggimento di cavalleria delle SS, richiama il messaggio sulle fucilazioni degli ebrei arrivato quel giorno e lo traduce per i suoi: nessun ebreo maschio resti in vita, «nessuna famiglia restante» nei paesi.'
+  claim_type: citazione
+  sources:
+  - ref: Dok. 51, ordine di reparto n. 28 del comandante del reparto a cavallo del 1° reggimento di cavalleria delle SS (Lombard), 1° agosto 1941, ore 18.03, in Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011
+    type: primaria
+    temporal_proximity: ordine del 1941, in copia
+    independence: parola di chi dà l'ordine ai suoi
+    locator: 'pp. 227-228: «Der heut. Funkspruch des Kdr. betr. Judenerschießung soll nicht als Rüge gelten»; «Es bleibt kein männl. Jude leben, keine Restfamilie i. d. Ortschaften» — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Henning Pieper, The SS Cavalry Brigade and its operations in the Soviet Union, 1941-1942, tesi di dottorato, University of Sheffield, 2012
+    type: secondaria
+    temporal_proximity: 71 anni dopo, su carte del reparto e atti giudiziari
+    independence: storico, tesi universitaria
+    locator: 'p. 140 e note 446-448: in due settimane quel reparto uccise anche donne e bambini, in tutta la zona — https://etheses.whiterose.ac.uk/id/eprint/2911/1/Dissertation.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: come un'istruzione del centro passa da un comandante ai suoi uomini, e si allarga
+  limitations: 'Letto direttamente: l''ordine in tedesco, le note dei curatori e le pagine di Pieper. Solo tramite altri: le deposizioni dei soldati. L''ordine non nomina donne e bambini: «Restfamilie» è una formula coperta, e che volesse dire anche loro si ricava dai fatti. Che il messaggio richiamato sia l''ordine di Himmler lo dicono i curatori (nota 10). Vale per un reparto e una zona.'
+  supports_hypotheses:
+  - H1
+  - H3
+  challenges_hypotheses: &id001 []
+  verification_status: verificato
+- claim_id: C227
+  claim: Bradfisch, capo dell'Einsatzkommando 8, depose nel 1971 che nell'agosto 1941, durante una fucilazione a Minsk, Himmler gli disse che c'era un ordine del Führer di fucilare tutti gli ebrei e che andava eseguito.
+  claim_type: fatto
+  sources:
+  - ref: Peter Longerich, The Systematic Character of the National Socialist Policy for the Extermination of the Jews, perizia per il processo Irving contro Lipstadt
+    type: secondaria
+    temporal_proximity: circa 59 anni dopo, su rapporti e atti giudiziari
+    independence: storico, perito della difesa
+    locator: 'parr. 3.1.4 e 3.5.2, note 123-125: «since an order from the Führer existed calling for the shooting of all Jews, this order had to be carried out, as difficult as this may be for us»; la data del 15 agosto è nel par. 3.5.2 — https://www.hdot.org/longSys/'
+    access: aperta
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: 'gli ordini di Himmler in agosto: ci sono solo deposizioni; se si usa, va detto chi parla e quando'
+  limitations: 'Letto direttamente: la perizia di Longerich, che cita la deposizione. Solo tramite altri: la deposizione. Chi parla era già stato condannato, trent''anni dopo, e ha interesse a dire che obbediva a Hitler; nel 1958 aveva messo lo stesso colloquio a Mogilev (nota 125). Per il suo reparto l''uccisione di donne e bambini senza distinzione è documentata solo da settembre (par. 3.1.5). Un ordine scritto di Himmler ai reparti in agosto non è stato trovato nei testi aperti.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: *id001
+  verification_status: verificato
+- claim_id: C228
+  claim: 'L''ordine di uccidere gli ebrei del ghetto di Riga Jeckeln lo ebbe da Himmler a voce, a Berlino, il 10 o l''11 novembre 1941, e a Riga ne informò Lohse: così ricostruisce il tribunale di Amburgo nel 1973.'
+  claim_type: fatto
+  sources:
+  - ref: Landgericht Hamburg, sentenza del 23 febbraio 1973 contro Jahnke, Tuchel, Neumann e Dietrich, negli estratti di Winfried Nachtwei, 2016
+    type: secondaria
+    temporal_proximity: 32 anni dopo, su atti giudiziari
+    independence: tribunale; estratti di un ex deputato impegnato nella memoria di Riga
+    locator: '2.5.1: «Jeckeln erhielt den ausdrücklichen Befehl, das Ghetto zu liquidieren. In Riga informierte Jeckeln Reichskommissar Lohse» (parole di Nachtwei, che riassume) — http://nachtwei.de/index.php?module=articles&func=display&catid=107&aid=1439&theme=print'
+    access: aperta
+  - ref: Verbale dell'interrogatorio di Friedrich Jeckeln, Riga, 14 dicembre 1945, pp. 8-13, trad. inglese in Gerald Fleming, Hitler and the Final Solution, University of California Press, Berkeley, 1984, pp. 95-98
+    type: primaria
+    temporal_proximity: 4 anni dopo
+    independence: 'imputato, prigioniero dei sovietici, poi condannato a morte: ha interesse a dividere la colpa'
+    locator: 'alla domanda se avesse riferito a Himmler l''esecuzione dell''ordine: «Yes, indeed. I notified Himmler by phone that the ghetto in Riga had been liquidated» — https://phdn.org/archives/einsatzgruppenarchives.com/jeckeln.html'
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: 'non usare: spiega perché il testo deve dire risposta «scritta», e non risposta e basta'
+  limitations: 'Letto direttamente: gli estratti di Nachtwei e il passo dell''interrogatorio in traduzione inglese. Solo tramite altri: la sentenza, e in questo punto è un riassunto; la fonte prima sembra Jeckeln stesso, imputato, che scarica su Himmler e su Hitler. Il giorno in cui parlò con Lohse non è detto: non si sa se prima o dopo la lettera del 15 novembre. L''ordine riguarda Riga, non tutto l''Ostland. Non aperto: Angrick e Klein, Die „Endlösung" in Riga.'
+  supports_hypotheses:
+  - H1
+  - H4
+  challenges_hypotheses: *id001
+  verification_status: da_verificare
+- claim_id: C229
+  claim: 'Il 6 ottobre 1943, a Posen, Himmler disse ai capi del partito che per le donne e i bambini la decisione l''aveva presa lui: «Mi sono deciso a trovare anche qui una soluzione del tutto chiara».'
+  claim_type: citazione
+  sources:
+  - ref: Heinrich Himmler, discorso ai Reichsleiter e Gauleiter, Posen, 6 ottobre 1943, in Bradley F. Smith e Agnes F. Peterson, Heinrich Himmler. Geheimreden 1933 bis 1945, Propyläen, Frankfurt am Main, 1974, p. 169, citato in h-ref.de
+    type: primaria
+    temporal_proximity: 2 anni dopo
+    independence: il responsabile, che rivendica davanti ai suoi pari e li rende complici
+    locator: '«Es trat an uns die Frage heran: Wie ist es mit den Frauen und Kindern? – Ich habe mich entschlossen, auch hier eine ganz klare Lösung zu finden» — https://www.h-ref.de/personen/himmler-heinrich/himmler-in-posen.php'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'non usare in questo paragrafo: serve a sapere che la responsabilità del passaggio il centro se la prese'
+  limitations: 'Letto direttamente: nulla dell''edizione. Solo tramite altri: il passo tedesco, uguale in h-ref.de e nella voce Posener Reden di Wikipedia. Himmler non dice quando decise né parla dell''estate del 1941: legare la frase a quelle settimane è una deduzione. Altrove, nel 1944, parla di un ordine ricevuto.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: *id001
+  verification_status: da_verificare
+- claim_id: C230
+  claim: 'Alla strage di Kamenec-Podol''skij, nei documenti letti, si arriva da una richiesta sul posto e da un impegno di Jeckeln: il 31 luglio 1941 il comando militare della città chiede di portare via gli ebrei espulsi dall''Ungheria; il 25 agosto, in una riunione dell''esercito, si riferisce che Jeckeln conta di finire di ucciderli entro il 1° settembre. Un''istruzione di Berlino per questa strage non vi compare.'
+  claim_type: fatto
+  sources:
+  - ref: Dok. 47, il comandante militare di Kamenec-Podol'skij alla divisione di sicurezza 444, 31 luglio 1941, in Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011
+    type: primaria
+    temporal_proximity: lettera del 1941
+    independence: parola di chi chiede di liberarsi degli ebrei
+    locator: 'p. 221: «Ihre Ernährung stößt auf große Schwierigkeiten; auch besteht Seuchengefahr. Sofortiger Befehl über ihren Abtransport ist dringend erwünscht» — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Dok. 67, appunto del ministero per i territori orientali (Labs) sulla riunione del 25 agosto 1941, 27 agosto 1941 (PS-197), in Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011
+    type: primaria
+    temporal_proximity: appunto di due giorni dopo la riunione
+    independence: funzionario presente; Jeckeln non è fra i partecipanti elencati
+    locator: 'pp. 264-266: «Der Höhere SS- und Polizeiführer (SS-Obergruppenführer Jeckeln) hoffe jedoch, die Liquidation dieser Juden bis zum 1.9. 1941 durchgeführt zu haben» — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011, introduzione e note dei curatori
+    type: secondaria
+    temporal_proximity: 70 anni dopo, sui documenti
+    independence: storici che curano l'edizione promossa da archivio federale e istituti di ricerca
+    locator: 'p. 43: il comandante «ließ sich einen Monat später vom HSSPF Jeckeln zusichern, dass die SS diese Menschen noch vor der Übergabe der Stadt an die Zivilverwaltung am 1. September umbringen werde» — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: Peter Longerich, The Systematic Character of the National Socialist Policy for the Extermination of the Jews, perizia per il processo Irving contro Lipstadt
+    type: secondaria
+    temporal_proximity: circa 59 anni dopo, su rapporti e atti giudiziari
+    independence: storico, perito della difesa
+    locator: 'par. 3.2.4: l''appunto è la prova che la strage fu preparata con metodo; par. 3.5.3: gli alti comandanti di Russia centro e sud, «directly subordinate to Himmler», «took the decisive initiative» — https://www.hdot.org/longSys/'
+    access: aperta
+  - ref: Ádám Gellért e János Gellért, Egy tömeggyilkosság anatómiája – Kamenyec-Podolszkij, 1941. augusztus, Betekintő 2015/4
+    type: secondaria
+    temporal_proximity: 74 anni dopo, sugli atti del processo al battaglione 320
+    independence: studiosi ungheresi delle deportazioni del 1941
+    locator: 'p. 2: la catena delle richieste fra il 28 luglio e il 25 agosto; p. 6: le deposizioni sul comando di Jeckeln — https://www.betekinto.hu/sites/default/files/betekinto-szamok/2015_4_gellert_gellert.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'impedisce di leggere «le istruzioni per quelle fucilazioni venivano dal centro» come un ordine di Berlino per i 23.600: la frase sul centro vale in generale'
+  limitations: 'Letto direttamente: i due documenti in tedesco, l''introduzione dei curatori, la perizia e lo studio ungherese (letto in ungherese, solo nelle parti sulla decisione e sul comando). Solo tramite altri: le deposizioni degli uomini del battaglione 320 e del comandante militare, imputati o testimoni interessati dopo la guerra. Che un''istruzione non compaia nei testi aperti non prova che non ci fu: Jeckeln dipendeva da Himmler e gli mandò il numero degli uccisi ogni giorno (C218). «Abtransport» vuol dire portare via: che il comandante militare volesse la morte di quegli ebrei il documento non lo dice. Non aperti: Mallmann 2001 e Braham 1973, gli studi su questa strage.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses:
+  - H3
+  verification_status: verificato
+- claim_id: C231
+  claim: Il 28 luglio 1941 un ordine scritto di Himmler per il rastrellamento delle paludi del Pripjat' prescrive di fucilare gli abitanti «razzialmente e umanamente inferiori» sospettati di aiutare i partigiani, di portare via donne e bambini e di bruciare i villaggi. Gli ebrei non sono nominati, e le donne e i bambini non vi sono condannati a morte.
+  claim_type: fatto
+  sources:
+  - ref: Henning Pieper, The SS Cavalry Brigade and its operations in the Soviet Union, 1941-1942, tesi di dottorato, University of Sheffield, 2012
+    type: secondaria
+    temporal_proximity: 71 anni dopo, sugli atti dei reparti e dei processi
+    independence: tesi universitaria
+    locator: 'pp. 127-129 e note 411-413: «Jews were not mentioned explicitly but the order demanded that if the inhabitants of the area were ‘racially and humanly inferior’ they were to be shot ‘if they were suspected of supporting the partisans’. Moreover, women and children were to be deported» — https://etheses.whiterose.ac.uk/id/eprint/2911/1/Dissertation.pdf'
+    access: aperta
+  - ref: Kommandosonderbefehl. Richtlinien für die Durchkämmung und Durchstreifung von Sumpfgebieten durch Reitereinheiten, 28 luglio 1941, in Unsere Ehre heißt Treue, pp. 210-213
+    type: primaria
+    temporal_proximity: ordine del 1941
+    independence: parola di chi dà gli ordini
+    locator: 'volume non consultato: riassunto e citato in inglese da Pieper'
+    access: non_aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'l''ordine scritto di fine luglio: quattro giorni prima del messaggio del 1° agosto le donne erano ancora da portare via, non da uccidere'
+  limitations: 'Letto direttamente: le pagine di Pieper, in inglese. Solo tramite altri: l''ordine di Himmler, riassunto da Pieper; il testo tedesco non è stato trovato in rete. Non citare le parole fra virgolette come testo dell''ordine: sono una traduzione dall''inglese. Il comandante Fegelein ne ricavò un ordine ai reggimenti che voleva quasi tutti gli ebrei maschi trattati da saccheggiatori, cioè uccisi, e le donne e i bambini cacciati via; Pieper lo dice dello stesso giorno, ma in nota gli dà la data del 27 luglio. Vale per quella zona.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C232
+  claim: All'inizio di agosto del 1941 Himmler fa sapere per telegramma al comandante della cavalleria delle SS nelle paludi del Pripjat' che i civili uccisi fino ad allora sono troppo pochi, che bisogna agire in modo radicale, e che vuole ogni giorno il numero dei fucilati.
+  claim_type: fatto
+  sources:
+  - ref: Henning Pieper, The SS Cavalry Brigade and its operations in the Soviet Union, 1941-1942, tesi di dottorato, University of Sheffield, 2012
+    type: secondaria
+    temporal_proximity: 71 anni dopo, sugli atti dei reparti e dei processi
+    independence: tesi universitaria
+    locator: 'pp. 137-138 e nota 441: il numero è «too insignificant»; è «necessary to act radically»; «the detachment commanders display too much leniency in carrying out their operations» — https://etheses.whiterose.ac.uk/id/eprint/2911/1/Dissertation.pdf'
+    access: aperta
+  - ref: Soviet Government Statements on Nazi Atrocities, London, 1946, p. 46, messaggio radio n. 37 ai reparti a cavallo
+    type: primaria
+    temporal_proximity: testo del 1941, stampato dai sovietici nel 1946
+    independence: 'documento tedesco catturato, pubblicato dal governo sovietico in guerra: parte in causa'
+    locator: 'volume non consultato: fonte del telegramma citata da Pieper, nota 441'
+    access: non_aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il centro non si limita ad approvare: spinge ad allargare e chiede le cifre'
+  limitations: 'Letto direttamente: le pagine di Pieper, in inglese. Solo tramite altri: il messaggio, che Pieper cita da una raccolta sovietica; il testo tedesco non è stato visto, e le parole non vanno date come citazione. La data non è nel documento: Cüppers lo mette al 1° agosto, Gerlach al 2 (nota 441). Il messaggio conservato è del comandante della brigata ai suoi reparti e riferisce la volontà di Himmler. Il telegramma parla di civili, non nomina gli ebrei.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C233
+  claim: 'Nel 1941 Heydrich comanda la polizia di sicurezza e il servizio di sicurezza delle SS, non tutta la polizia: quella in divisa dipende da Daluege. Gli alti comandanti delle SS e della polizia mandati in Unione Sovietica, ai quali scrive il 2 luglio, sono rappresentanti di Himmler, non suoi sottoposti.'
+  claim_type: fatto
+  sources:
+  - ref: Dok. 15, Heydrich agli alti comandanti delle SS e della polizia, 2 luglio 1941, in Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945 (VEJ), 7, Sowjetunion mit annektierten Gebieten I, a cura di Bert Hoppe e Hildrun Glass, Oldenbourg, München, 2011
+    type: primaria
+    temporal_proximity: lettera del 1941, in copia d'epoca
+    independence: parola di Heydrich sul proprio ufficio
+    locator: 'p. 145: «Nachdem der Chef der Ordnungspolizei […] eingeladen hatte, ohne mich hiervon rechtzeitig zu unterrichten»; «für den Geschäftsbereich der Sicherheitspolizei und des SD»; nota 7 su Daluege — https://open.ifz-muenchen.de/server/api/core/bitstreams/9e2b3bdf-44ee-4e96-9aea-36d974e3bb20/content'
+    access: aperta
+  - ref: 'Alex J. Kay, Transition to Genocide, July 1941: Einsatzkommando 9 and the Annihilation of Soviet Jewry, Holocaust and Genocide Studies 27 (2013), 3, pp. 411-442'
+    type: secondaria
+    temporal_proximity: 72 anni dopo, sugli atti dei processi
+    independence: storico, rivista scientifica
+    locator: 'p. 412: gli alti comandanti sono «Himmler’s most senior representatives in the occupied Soviet territories» — https://onethousandchildren.yivo.org/cimages/alex_kay_transition_to_genocide_ek_9_27.3._see_p_425.pdf'
+    access: aperta
+  - ref: Hermann Göring a Reinhard Heydrich, 31 luglio 1941 (PS-710), trad. inglese, Harvard Law School Nuremberg Project
+    type: primaria
+    temporal_proximity: lettera del 1941
+    independence: documento d'accusa a Norimberga
+    locator: 'indirizzo: «The Chief of the Security Police and the Security Service» — https://nuremberg.law.harvard.edu/documents/542-instructions-to-heydrich-to-prepare?mode=text'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il titolo giusto è «capo della polizia di sicurezza»; «capo degli apparati di polizia» è troppo largo
+  limitations: 'Letto direttamente: la lettera in tedesco con le note, l''articolo di Kay e la lettera di Göring in inglese. Solo tramite altri: nulla. Heydrich chiede agli alti comandanti di fare proprie le sue istruzioni («sich dieselben zu eigen zu machen»): non glielo ordina. Battaglioni della polizia in divisa fucilarono anch''essi, per ordine degli alti comandanti (C210).'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato

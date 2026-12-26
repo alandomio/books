@@ -1,0 +1,626 @@
+- claim_id: C119
+  claim: 'Un catechismo antifrancese stampato in Spagna nel 1808 comincia così: «Decidme niño, ¿cómo os llamáis? – Español.» Gli obblighi dello spagnolo sono tre: essere cristiano cattolico, «defender su Religión, su Patria y su Rey», e morire prima di essere vinto.'
+  claim_type: citazione
+  sources:
+  - ref: Catecismo civil, y breve compendio de las obligaciones del español, 1808, trascrizione in Nódulo materialista (nodulo.org), col titolo «Un catecismo patriótico español ante el invasor francés»
+    type: primaria
+    temporal_proximity: coevo; trascrizione moderna
+    independence: opuscolo anonimo di propaganda antifrancese; la trascrizione non dice da quale esemplare viene
+    locator: 'cap. I: «Decidme niño, ¿cómo os llamáis? – Español. ¿Qué quiere decir español? – Hombre de bien. ¿Cuántas y cuáles son sus obligaciones? – Tres: ser cristiano, católico, apostólico, romano; defender su Religión, su Patria y su Rey; y morir antes que ser vencido» — https://www.nodulo.org/bib/drio/18081814.htm'
+    access: aperta
+  - ref: Sebastián Perrupato, «El catecismo en la encrucijada», Studia Historica. Historia Contemporánea, 40, 2022, pp. 197-221
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico dell'Università di Mar del Plata; cita gli opuscoli
+    locator: 'p. 209, cap. I citato quasi per intero; nota 24 per il titolo: «Madrid. 1808. Anónimo» — https://revistas.usal.es/uno/index.php/0213-2087/article/download/27101/29066/115508'
+    access: aperta
+  - ref: «Bürger-Katechismus, und kurzer Inbegriff der Pflichten eines Spaniers», in Sammlung der Actenstücke über die spanische Thronveränderung, Vierte Abtheilung, «Germanien», 1809 (esemplare della Bayerische Staatsbibliothek)
+    type: primaria
+    temporal_proximity: 'coeva: traduzione tedesca a stampa, entro un anno dall''originale'
+    independence: raccolta anonima di documenti sulla Spagna, con un luogo di stampa di fantasia; propaganda antifrancese tradotta
+    locator: 'pp. 103-104: «Sprich Kind, wer bist du? Ein Spanier. Was heißt das: ein Spanier? Ein rechtschaffener Mann»; «seine Religion, sein Vaterland und seine Gesetze» — https://archive.org/details/10718956bsb'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la carta: il bambino che si chiama Spagnolo'
+  limitations: 'Letto direttamente: il testo spagnolo intero in trascrizione, la traduzione tedesca del 1809 sulle immagini delle pagine, le citazioni di Perrupato. Solo tramite altri: l''opuscolo spagnolo originale, mai visto. La traduzione tedesca mette «le sue leggi» dove lo spagnolo ha «il suo Re». Il luogo di stampa non è sicuro: Madrid per Perrupato, Siviglia per la versione tedesca («Gedruckt zu Sevilla und für die Schulen der Provinzen vertheilt»). Perrupato, p. 203, assegna a Siviglia un altro catechismo del 1808. Meglio non nominare la città.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C120
+  claim: 'Per quel catechismo l''imperatore è uno solo, ma trino in tre persone false: «Napoleón, Murat y Godoy». Napoleone procede dall''inferno e dal peccato, Murat da Napoleone, Godoy dall''intrigo di tutti e due. In Spagna è venuta «la segunda persona de la Trinidad endemoniada».'
+  claim_type: citazione
+  sources:
+  - ref: Catecismo civil, y breve compendio de las obligaciones del español, 1808, trascrizione in Nódulo materialista (nodulo.org), col titolo «Un catecismo patriótico español ante el invasor francés»
+    type: primaria
+    temporal_proximity: coevo; trascrizione moderna
+    independence: opuscolo anonimo di propaganda antifrancese; la trascrizione non dice da quale esemplare viene
+    locator: 'cap. I: «¿Cuántos emperadores hay? – Uno verdadero, pero trino en tres personas falsas. ¿Cuáles son? – Napoleón, Murat y Godoy»; «¿Y Murat? – De Napoleón»; cap. III: «¿Quién ha venido a España? – La segunda Persona de la Trinidad endemoniada» — https://www.nodulo.org/bib/drio/18081814.htm'
+    access: aperta
+  - ref: «Bürger-Katechismus, und kurzer Inbegriff der Pflichten eines Spaniers», in Sammlung der Actenstücke über die spanische Thronveränderung, Vierte Abtheilung, «Germanien», 1809 (esemplare della Bayerische Staatsbibliothek)
+    type: primaria
+    temporal_proximity: 'coeva: traduzione tedesca a stampa, entro un anno dall''originale'
+    independence: raccolta anonima di documenti sulla Spagna, con un luogo di stampa di fantasia; propaganda antifrancese tradotta
+    locator: 'p. 105: «Einen wahrhaften, aber dreyfach in drey lügenhaften Personen. Welche sind es? Napoleon, Murat und Godoy»; p. 108: «Die zweyte Person in der satanischen Dreyfaltigkeit» — https://archive.org/details/10718956bsb'
+    access: aperta
+  - ref: Sebastián Perrupato, «El catecismo en la encrucijada», Studia Historica. Historia Contemporánea, 40, 2022, pp. 197-221
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico dell'Università di Mar del Plata; cita gli opuscoli
+    locator: p. 209 — https://revistas.usal.es/uno/index.php/0213-2087/article/download/27101/29066/115508
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il ponte con Napoli: la seconda persona è Murat'
+  limitations: 'Letto direttamente: la trascrizione spagnola intera, le pagine della versione tedesca, Perrupato. Solo tramite altri: l''opuscolo originale. Che la «seconda persona» sia Murat si ricava dall''ordine dei nomi nel capitolo I: il capitolo III non fa il nome. Godoy era il ministro spagnolo caduto in marzo, non un francese.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C121
+  claim: 'Nello stesso catechismo la parola nazione c''è: in battaglia devono guidarci la salute della patria, la difesa dello Stato e dei fratelli, «y la gloria inmortal de la Nación». La patria è l''unione di molti popoli «regidos por el Rey, y gobernados por unas mismas leyes». La Spagna sola ha il diritto di riordinare il proprio governo, senza stranieri.'
+  claim_type: citazione
+  sources:
+  - ref: Catecismo civil, y breve compendio de las obligaciones del español, 1808, trascrizione in Nódulo materialista (nodulo.org), col titolo «Un catecismo patriótico español ante el invasor francés»
+    type: primaria
+    temporal_proximity: coevo; trascrizione moderna
+    independence: opuscolo anonimo di propaganda antifrancese; la trascrizione non dice da quale esemplare viene
+    locator: 'cap. V: «La salud de la Patria, la defensa del Estado, y de nuestros hermanos, y la gloria inmortal de la Nación»; cap. II: «El conjunto o congregación de muchos pueblos regidos por el Rey»; cap. VI: «La España, a quien sólo pertenece este derecho privativamente con absoluta inhibición de todo extranjero» — https://www.nodulo.org/bib/drio/18081814.htm'
+    access: aperta
+  - ref: «Bürger-Katechismus, und kurzer Inbegriff der Pflichten eines Spaniers», in Sammlung der Actenstücke über die spanische Thronveränderung, Vierte Abtheilung, «Germanien», 1809 (esemplare della Bayerische Staatsbibliothek)
+    type: primaria
+    temporal_proximity: 'coeva: traduzione tedesca a stampa, entro un anno dall''originale'
+    independence: raccolta anonima di documenti sulla Spagna, con un luogo di stampa di fantasia; propaganda antifrancese tradotta
+    locator: 'p. 111: «und der unsterbliche Ruhm der Nation»; p. 107: «Die Vereinigung, oder Versammlung mehrerer Völker unter der Herrschaft des Königs, und der gleichen Gesetze» — https://archive.org/details/10718956bsb'
+    access: aperta
+  - ref: Sebastián Perrupato, «El catecismo en la encrucijada», Studia Historica. Historia Contemporánea, 40, 2022, pp. 197-221
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico dell'Università di Mar del Plata; cita gli opuscoli
+    locator: 'p. 208: «en ellos no se hablaba de “ciudadanos”, así como tampoco de “nación”»; nota 27: dedica alla nazione spagnola «que te has armado contra el bruto de la Francia» — https://revistas.usal.es/uno/index.php/0213-2087/article/download/27101/29066/115508'
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: contro chi dice che nel 1808 di nazione non si parlava; e contro chi vi legge già il nazionalismo
+  limitations: 'Letto direttamente: i tre passi, in spagnolo e nella versione tedesca del 1809, che è un testimone indipendente dalla trascrizione moderna. Solo tramite altri: la dedica, citata da Perrupato, che la prende da Ramos Santana. Perrupato scrive che nei primi catechismi non si parlava né di cittadini né di nazione: in questo ci sono tutte e due le parole («honrados y valerosos ciudadanos», cap. II). Che cosa volesse dire «nazione» per chi scriveva resta discusso: Ortiz de Orruño (C129) riferisce chi la legge come regno o patria e chi in senso moderno.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C122
+  claim: 'Alla domanda se sia peccato ammazzare francesi il catechismo spagnolo risponde di no, anzi se ne ha molto merito, se così si libera la patria. La traduzione tedesca dice il contrario: è peccato, tranne quelli sotto le bandiere di Napoleone.'
+  claim_type: citazione
+  sources:
+  - ref: Catecismo civil, y breve compendio de las obligaciones del español, 1808, trascrizione in Nódulo materialista (nodulo.org), col titolo «Un catecismo patriótico español ante el invasor francés»
+    type: primaria
+    temporal_proximity: coevo; trascrizione moderna
+    independence: opuscolo anonimo di propaganda antifrancese; la trascrizione non dice da quale esemplare viene
+    locator: 'cap. III: «¿Será pecado matar franceses? – No señor, antes bien se merece mucho si con esto se libra la Patria de sus insultos, robos y engaños» — https://www.nodulo.org/bib/drio/18081814.htm'
+    access: aperta
+  - ref: «Bürger-Katechismus, und kurzer Inbegriff der Pflichten eines Spaniers», in Sammlung der Actenstücke über die spanische Thronveränderung, Vierte Abtheilung, «Germanien», 1809 (esemplare della Bayerische Staatsbibliothek)
+    type: primaria
+    temporal_proximity: 'coeva: traduzione tedesca a stampa, entro un anno dall''originale'
+    independence: raccolta anonima di documenti sulla Spagna, con un luogo di stampa di fantasia; propaganda antifrancese tradotta
+    locator: 'p. 109: «Ist es eine Sünde einen Franzosen todt zu schlagen? Ja Herr, ausgenommen die unter Napoleons Fahnen sind» — https://archive.org/details/10718956bsb'
+    access: aperta
+  - ref: Sebastián Perrupato, «El catecismo en la encrucijada», Studia Historica. Historia Contemporánea, 40, 2022, pp. 197-221
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico dell'Università di Mar del Plata; cita gli opuscoli
+    locator: p. 209 — https://revistas.usal.es/uno/index.php/0213-2087/article/download/27101/29066/115508
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'facoltativo: il tono del catechismo'
+  limitations: 'Letto direttamente: tutti e tre i testi. Solo tramite altri: niente di decisivo. Perché le due versioni differiscano non si sa: può averla addolcita il traduttore, o può venire da un''altra stampa spagnola.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C123
+  claim: Un catechismo spagnolo del 1809 dichiara nemici della patria i padri, le madri e i parenti che chiedono la dispensa dei figli dal servizio con scuse false, e i magistrati, i curati, i medici e i chirurghi che le autorizzano.
+  claim_type: citazione
+  sources:
+  - ref: Sebastián Perrupato, «El catecismo en la encrucijada», Studia Historica. Historia Contemporánea, 40, 2022, pp. 197-221
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico dell'Università di Mar del Plata; cita gli opuscoli
+    locator: 'p. 212, dal Catecismo civil de España, Madrid, 1809: «¿Los padres, Madres y parientes, pueden lícitamente solicitar que si hijo o pariente sean dispensados de servir alegando excepciones falsas? No pueden, y si lo hacen son enemigos de la Patria» — https://revistas.usal.es/uno/index.php/0213-2087/article/download/27101/29066/115508'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'chi scriveva doveva convincere: non tutti volevano partire'
+  limitations: 'Letto direttamente: la citazione in Perrupato. Solo tramite altri: l''opuscolo, citato soltanto da lui. Che le dispense false fossero frequenti lo deduce Perrupato dall''insistenza del testo; il catechismo non lo dice.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C124
+  claim: Nel 1808 Murat fu luogotenente dell'imperatore in Spagna e represse la rivolta del 2 maggio a Madrid; il 15 luglio dello stesso anno fu nominato re di Napoli.
+  claim_type: fatto
+  sources:
+  - ref: «Murat, Joachim», napoleon.org, Fondation Napoléon, edizione inglese
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: scheda biografica della Fondation Napoléon, senza note
+    locator: 'cronologia: «Emperor''s lieutenant in Spain, 1808, quashing of the ‘Dos de Mayo’ uprising»; «Decreed Joachim-Napoleon (Gioacchino-Napoleone) I, king of Naples, 15 July 1808» — https://www.napoleon.org/en/history-of-the-two-empires/biographies/murat-joachim/'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il ponte: il re di Napoli del capitolo è l''uomo di Madrid'
+  limitations: 'Letto direttamente: la scheda. Solo tramite altri: il decreto. Dati non controversi. Il Codice a Napoli e la lettera di Napoleone sono in C54 e C57.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C125
+  claim: 'Nel 1809 Kleist scrive un «Katechismus der Deutschen, abgefaßt nach dem Spanischen, zum Gebrauch für Kinder und Alte». Il padre chiede: chi sei? Un tedesco, dice il figlio. Scherzi, sei nato a Meissen, e quel paese si chiama Sassonia: dov''è questa Germania? «Auf der Karte.» La carta è del 1805.'
+  claim_type: citazione
+  sources:
+  - ref: Heinrich von Kleist, «Katechismus der Deutschen, abgefaßt nach dem Spanischen, zum Gebrauch für Kinder und Alte», in Politische Schriften, a cura di Rudolf Köpke, Charisius, Berlin, 1862 (Project Gutenberg)
+    type: primaria
+    temporal_proximity: scritto nella primavera del 1809; prima stampa 1862
+    independence: parole di Kleist, propaganda antifrancese; testo dalla copia di uno scrivano
+    locator: 'cap. I: «Sprich, Kind, wer bist Du? Ich bin ein Deutscher. Ein Deutscher? Du scherzest. Du bist in Meißen gebohren, und das Land, dem Meißen angehört, heißt Sachsen!»; «Wo find ich es, dies Deutschland, von dem Du sprichst, und wo liegt es? Hier, mein Vater. -- Verwirre mich nicht. Wo? Auf der Karte. Ja, auf der Karte! -- Diese Karte ist vom Jahr 1805» — https://www.gutenberg.org/ebooks/50979'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la domanda portata da una carta geografica
+  limitations: 'Letto direttamente: il testo nell''edizione del 1862. Solo tramite altri: la copia manoscritta e le edizioni critiche moderne. A interrogare è un padre, non un maestro. Prima di «sulla carta» il bambino dice «Qui, padre mio. Non mi confondere». Il dialogo è inventato da uno scrittore che voleva la guerra: non prova che cosa pensassero i bambini, né i sassoni.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C126
+  claim: Il dialogo sulla carta continua. Napoleone ha fatto a pezzi la Germania dopo la pace di Presburgo; eppure ci sarebbe ancora? «Gewiß!» risponde il bambino. Da quando? «Seit Franz der Zweite, der alte Kaiser der Deutschen, wieder aufgestanden ist, um es herzustellen.»
+  claim_type: citazione
+  sources:
+  - ref: Heinrich von Kleist, «Katechismus der Deutschen, abgefaßt nach dem Spanischen, zum Gebrauch für Kinder und Alte», in Politische Schriften, a cura di Rudolf Köpke, Charisius, Berlin, 1862 (Project Gutenberg)
+    type: primaria
+    temporal_proximity: scritto nella primavera del 1809; prima stampa 1862
+    independence: parole di Kleist, propaganda antifrancese; testo dalla copia di uno scrivano
+    locator: 'cap. I: «Napoleon, der korsische Kaiser, hat es nach dem Frieden durch eine Gewaltthat zertrümmert. Nun? Und gleichwohl wäre es noch vorhanden? Gewiß! -- Was fragst Du mich doch! Seit wann? Seit Franz der Zweite […] wieder aufgestanden ist» — https://www.gutenberg.org/ebooks/50979'
+    access: aperta
+  - ref: Frederick C. Schneid, «The French Revolutionary and Napoleonic Wars», EGO, European History Online
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico militare; voce di sintesi, sul nazionalismo rinvia ad altri (Rowe, Grab)
+    locator: 'sezione sulla terza e quarta coalizione: «The Treaty of Pressburg led to the dissolution of the Holy Roman Empire and the establishment of the French-controlled Confederation of the Rhine» — https://ego-ploneui.uni-trier.de/en/threads/alliances-and-wars/war-as-an-agent-of-transfer/frederick-c-schneid-the-french-revolutionary-and-napoleonic-wars'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'dove fermarsi: chi si ferma a «da quando?» lascia fuori un «certo!»'
+  limitations: 'Letto direttamente: Kleist e Schneid. Solo tramite altri: niente di decisivo. Il bambino risponde «Certo!» prima della domanda «da quando?»: chi taglia deve saperlo, perché il testo di Kleist tende al sì. La Germania che ha in mente è quella dell''antico imperatore, non uno Stato nazionale moderno: fra i beni più alti mette «Gott, Vaterland, Kaiser, Freyheit» (cap. VIII).'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C127
+  claim: 'Il catechismo di Kleist fu stampato per la prima volta nel 1862, da Rudolf Köpke, che lo trovò fra carte in disordine, in una copia di mano di uno scrivano sassone, con fogli mancanti. Era destinato a un settimanale patriottico che non uscì mai: la sconfitta austriaca lo fece cadere.'
+  claim_type: fatto
+  sources:
+  - ref: Rudolf Köpke, introduzione e note a Heinrich von Kleist's Politische Schriften, Berlin, 1862
+    type: secondaria
+    temporal_proximity: 53 anni dopo
+    independence: l'editore che trovò la copia; ammira il testo
+    locator: 'frontespizio: «zum ersten Mal herausgegeben», Berlin, 1862; introduzione: «die altmodisch steife Hand eines sächsischen Schreibers», «daß der dritte und sechste Halbbogen fehle»; lettera di Kleist alla sorella: «meine Aufsätze, die ich für ein patriotisches Wochenblatt bestimmt hatte […] nun vernichten die letzten Vorfälle nicht nur diese Unternehmung»; note 61 e 62 sui fogli perduti — https://www.gutenberg.org/ebooks/50979'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'da dire: nessuno lo lesse, allora'
+  limitations: 'Letto direttamente: introduzione, lettera citata e note di Köpke. Solo tramite altri: il manoscritto. Köpke data il testo a fine aprile o primi di maggio 1809, dalle allusioni ai Tirolesi e dal silenzio sulla vittoria di Aspern. I fogli perduti non toccano il primo capitolo. La lettera è stampata con la data del 17 giugno, ma parla della battaglia di Wagram, che è di luglio: la data non si usa. Non risulta che un bambino l''abbia recitato. Qualcuno può averlo sentito: Kleist dice di avere letto i suoi scritti in casa del conte Kollowrat, a Praga, senza dire quali.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C128
+  claim: 'Il catechismo spagnolo era già stampato in tedesco nel 1809, in una raccolta di documenti sulla Spagna. Comincia «Sprich Kind, wer bist du? Ein Spanier», e chiama Napoleone «der Anfang alles Uebels, und das Ende alles Guten». Kleist ha quasi le stesse parole: «Sprich, Kind, wer bist Du?» e «den Anfang alles Bösen und das Ende alles Guten».'
+  claim_type: interpretazione
+  sources:
+  - ref: «Bürger-Katechismus, und kurzer Inbegriff der Pflichten eines Spaniers», in Sammlung der Actenstücke über die spanische Thronveränderung, Vierte Abtheilung, «Germanien», 1809 (esemplare della Bayerische Staatsbibliothek)
+    type: primaria
+    temporal_proximity: 'coeva: traduzione tedesca a stampa, entro un anno dall''originale'
+    independence: raccolta anonima di documenti sulla Spagna, con un luogo di stampa di fantasia; propaganda antifrancese tradotta
+    locator: 'frontespizio: «Germanien, 1809»; p. 103: «Sprich Kind, wer bist du? Ein Spanier»; p. 104: «der Anfang alles Uebels, und das Ende alles Guten» — https://archive.org/details/10718956bsb'
+    access: aperta
+  - ref: Heinrich von Kleist, «Katechismus der Deutschen, abgefaßt nach dem Spanischen, zum Gebrauch für Kinder und Alte», in Politische Schriften, a cura di Rudolf Köpke, Charisius, Berlin, 1862 (Project Gutenberg)
+    type: primaria
+    temporal_proximity: scritto nella primavera del 1809; prima stampa 1862
+    independence: parole di Kleist, propaganda antifrancese; testo dalla copia di uno scrivano
+    locator: 'cap. I e cap. VII: «Für einen verabscheuungswürdigen Menschen, für den Anfang alles Bösen und das Ende alles Guten» — https://www.gutenberg.org/ebooks/50979'
+    access: aperta
+  - ref: Catecismo civil, y breve compendio de las obligaciones del español, 1808, trascrizione in Nódulo materialista (nodulo.org), col titolo «Un catecismo patriótico español ante el invasor francés»
+    type: primaria
+    temporal_proximity: coevo; trascrizione moderna
+    independence: opuscolo anonimo di propaganda antifrancese; la trascrizione non dice da quale esemplare viene
+    locator: 'cap. I: «Decidme niño, ¿cómo os llamáis?»; «principio de todos los males, y fin de todos los bienes» — https://www.nodulo.org/bib/drio/18081814.htm'
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: la domanda fatta a un bambino passa da un paese all'altro, contro lo stesso nemico
+  limitations: 'Letto direttamente: tutti e tre i testi; le pagine tedesche sulle immagini. Solo tramite altri: nessuno studio su questo confronto è stato aperto, e per questo lo stato è segnato con prudenza. Che Kleist lavorasse su un modello spagnolo lo dice il suo titolo; che avesse davanti questa traduzione lo deduco io dalle parole uguali: «wer bist du» sta nel tedesco, mentre lo spagnolo chiede «come ti chiami». Nessun documento letto dice che possedesse il volume. L''indicazione «Germanien» nasconde il vero luogo di stampa.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C129
+  claim: 'Capmany, nel 1808, chiama quella contro i francesi «guerra de nación» e «guerra de religión», e descrive la Spagna come una «gran Nación» composta di «pequeñas naciones»: aragonesi, valenzani, catalani, castigliani e altri.'
+  claim_type: citazione
+  sources:
+  - ref: Antonio de Capmany, Centinela contra franceses, 1808, trascrizione (Biblioteca Antológica)
+    type: primaria
+    temporal_proximity: coevo
+    independence: intellettuale conservatore di origine catalana, antifrancese dichiarato; scrive per incitare
+    locator: 'prima parte: «es guerra casera, es guerra de nación, es guerra de religión, es, finalmente, guerra de valientes antes de ser soldados»; «de estas pequeñas naciones se compone la masa de la gran Nación» — https://www.biblioteca-antologica.org/es/wp-content/uploads/2020/10/CAPMANY-Centinela-contra-franceses.pdf'
+    access: aperta
+  - ref: 'José María Ortiz de Orruño, «A propósito de la ocupación napoleónica: guerra, historia y memoria», Historia Contemporánea, 40, pp. 163-185'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico dell'Università dei Paesi Baschi; rassegna di studi altrui
+    locator: 'p. 167: «no en su sentido moderno, sino como sinónimo de reino, patria o territorio particular», per alcuni storici; Capmany invece «en un sentido inequívocamente actual» — https://ojs.ehu.eus/index.php/HC/article/download/2145/1765/6697'
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: chi parlava di nazione nel 1808, e di che cosa insieme
+  limitations: 'Letto direttamente: Capmany in trascrizione moderna, i passi e il loro contesto; la rassegna di Ortiz de Orruño. Solo tramite altri: la stampa del 1808. Religione e nazione stanno nella stessa frase: la citazione tagliata a «guerra de nación» inganna. È uno solo, colto, e scrive per incitare: non dice che cosa volesse chi combatteva.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C130
+  claim: 'Capmany stampa nel 1808 un foglio che dice di avere mandato a Godoy nel novembre 1806: l''Italia e la Germania «son grandes regiones, descritas y señaladas en el mapa, pero no son naciones»; il grido «¡Alemanes!, ¡Italianos!» non infiamma nessuno, «porque ninguno de ellos pertenece a un todo».'
+  claim_type: citazione
+  sources:
+  - ref: Antonio de Capmany, Centinela contra franceses, 1808, trascrizione (Biblioteca Antológica)
+    type: primaria
+    temporal_proximity: coevo
+    independence: intellettuale conservatore di origine catalana, antifrancese dichiarato; scrive per incitare
+    locator: 'prima parte, secondo foglio a Godoy, «a los cuatro días» da quello datato «Madrid, 8 de noviembre de 1806»: «¿Qué le importaría a un Rey tener vasallos, si no tuviese nación?»; «Si los italianos y los alemanes […] hubiesen formado un solo pueblo, no hubieran sido invadidos ni desmembrados» — https://www.biblioteca-antologica.org/es/wp-content/uploads/2020/10/CAPMANY-Centinela-contra-franceses.pdf'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'in alternativa o accanto a Kleist: la stessa carta, vista da uno spagnolo, che risponde di no'
+  limitations: 'Letto direttamente: il passo e il suo contesto, in trascrizione. Solo tramite altri: la stampa del 1808; l''originale del 1806 non è noto da altre fonti lette. La data 1806 la dà lui, due anni dopo, quando gli conveniva apparire buon profeta: sicura è solo la stampa del 1808. Nessun legame documentato con Kleist: la somiglianza della carta è una coincidenza da non presentare come eco.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C131
+  claim: 'Per Álvarez Junco la guerra di Spagna del 1808-1814 fu più guerre insieme: fra Francia e Inghilterra, civile, contro i francesi come stranieri, per Ferdinando contro Godoy, per la religione contro la Rivoluzione. Buona parte di chi si sollevò difendeva, secondo lui, la religione e la monarchia tradizionale.'
+  claim_type: interpretazione
+  sources:
+  - ref: José Álvarez Junco, «La invención de la Guerra de la Independencia», Studia Historica. Historia Contemporánea, XII, 1994, pp. 75-99
+    type: secondaria
+    temporal_proximity: quasi due secoli dopo
+    independence: storico della Complutense; tesi propria, discussa da García Cárcel
+    locator: 'pp. 79-81: «un fenómeno de enorme complejidad»; «al menos buena parte de los movilizados contra José Bonaparte, lo que defendían era la religión y la monarquía tradicional y no las reformas liberales» — https://revistas.usal.es/index.php/0213-2087/article/download/5802/5830'
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: contro che cosa ci si ribellò
+  limitations: 'Letto direttamente: l''articolo intero. Solo tramite altri: le fonti che cita. È la tesi di uno dei contendenti: García Cárcel gli si oppone (C134). Anche lui parla di una xenofobia «pre-nacional» e di un''identità spagnola più antica, fusa con quella religiosa.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C132
+  claim: Durante la guerra il nome più usato in Spagna fu «revolución»; «Guerra de la Independencia» compare nelle discussioni politiche del 1821-22, nei titoli dei libri dal 1833, e si impone nella seconda metà degli anni Quaranta.
+  claim_type: fatto
+  sources:
+  - ref: José Álvarez Junco, «La invención de la Guerra de la Independencia», Studia Historica. Historia Contemporánea, XII, 1994, pp. 75-99
+    type: secondaria
+    temporal_proximity: quasi due secoli dopo
+    independence: storico della Complutense; tesi propria, discussa da García Cárcel
+    locator: 'pp. 81-86 e 91: «No surgió durante los sucesos de 1808-1814, sino más tarde, en los primeros años veinte […] no llegó a estar consagrado definitivamente hasta la segunda mitad de los cuarenta»; appendice bibliografica, pp. 93-99 — https://revistas.usal.es/index.php/0213-2087/article/download/5802/5830'
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'il nome venne dopo: non usarlo come parola dell''epoca'
+  limitations: 'Letto direttamente: l''articolo e il suo elenco di titoli. Solo tramite altri: i libri elencati. La parola «independencia» circolava già fra i motivi della guerra (p. 83, nota 24, Flórez Estrada, 1810): tardo è il nome della guerra, non la parola. Per il 1840 l''elenco registra anche un capitolo di Tapia con quel titolo.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C133
+  claim: Già la guerra del 1793-1795 contro la Francia rivoluzionaria aveva coinvolto gli spagnoli più di ogni precedente conflitto fra dinastie.
+  claim_type: interpretazione
+  sources:
+  - ref: José Álvarez Junco, «La invención de la Guerra de la Independencia», Studia Historica. Historia Contemporánea, XII, 1994, pp. 75-99
+    type: secondaria
+    temporal_proximity: quasi due secoli dopo
+    independence: storico della Complutense; tesi propria, discussa da García Cárcel
+    locator: 'p. 77: «la guerra de 1793-1795 contra la Francia revolucionaria, que logró una implicación popular incomparables con cualquiera de los anteriores conflictos dinásticos» — https://revistas.usal.es/index.php/0213-2087/article/download/5802/5830'
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'il rivale più forte: la Rivoluzione prima di lui'
+  limitations: 'Letto direttamente: la frase di Álvarez Junco. Solo tramite altri: lo studio di Aymes su quella guerra, che egli cita in nota. È un giudizio in un inciso, senza cifre.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C134
+  claim: 'García Cárcel sostiene che nel 1808 né la nazione spagnola né la guerra nazionale furono inventate: si sarebbero rimaneggiate costruzioni più antiche. L''occasione sarebbe stato il vuoto di potere aperto dalla partenza della corte per Bayona.'
+  claim_type: interpretazione
+  sources:
+  - ref: Elena Hernández Sandoica, recensione di Ricardo García Cárcel, El sueño de la nación indomable (Temas de Hoy, 2007), Cuadernos de Historia Moderna, 33, 2008, pp. 195-198
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storica; recensione favorevole; il libro polemizza con Álvarez Junco
+    locator: 'p. 196: «encuentra ocasión para constituirse con la crisis y deslegitimación de la monarquía, con el vacío de poder que abre la salida a Bayona y la respuesta del motín madrileño»; p. 197, parole di García Cárcel: «la generación de 1808 ni inventó la guerra nacional ni una nación española de la noche a la mañana. Más que de invención habría que hablar de recreación, de reacomodación de construcciones históricas previas» — https://revistas.ucm.es/index.php/CHMO/article/download/CHMO0808110195A/21803/22964'
+    access: aperta
+  - ref: 'José María Ortiz de Orruño, «A propósito de la ocupación napoleónica: guerra, historia y memoria», Historia Contemporánea, 40, pp. 163-185'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico dell'Università dei Paesi Baschi; rassegna di studi altrui
+    locator: 'p. 181: «precisamente porque la nación existía antes de 1808, en su nombre se sostuvo la guerra y se convocaron las cortes» — https://ojs.ehu.eus/index.php/HC/article/download/2145/1765/6697'
+    access: aperta
+  - ref: Ricardo García Cárcel, El sueño de la nación indomable. Los mitos de la Guerra de la Independencia, Temas de Hoy, Madrid, 2007
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico modernista; polemizza apertamente con Álvarez Junco
+    locator: visto soltanto nelle recensioni e nella rassegna qui citate
+    access: non_aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: la voce di segno opposto sulla Spagna; non reggerci una frase del testo
+  limitations: 'Letto direttamente: la recensione di Hernández Sandoica e la rassegna di Ortiz de Orruño. Solo tramite altri: il libro, mai aperto; la frase fra virgolette è sua ma citata dalla recensione. Il «vuoto di potere» è nelle parole di chi recensisce. I due lettori non lo riassumono allo stesso modo: per l''una la nazione si forma allora con materiali vecchi, per l''altro esisteva già.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C135
+  claim: Secondo Planert, alla fine del Settecento in Germania c'erano già tutti gli elementi del nazionalismo moderno, ma dentro le élite colte. Il nemico comune che mancava venne, dice, con la Rivoluzione francese e con l'espansione di Napoleone.
+  claim_type: interpretazione
+  sources:
+  - ref: Ute Planert, «Nation und Nationalismus in der deutschen Geschichte», Aus Politik und Zeitgeschichte, 13 settembre 2004
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storica; tesi propria, contro il racconto della sollevazione nazionale
+    locator: «Am Ende des 18. Jahrhunderts waren bereits alle Faktoren vorhanden»; «bedurfte es eines gemeinsamen äußeren Feindes, der in Gestalt der Französischen Revolution und der napoleonischen Expansion erstand» — https://www.bpb.de/apuz/28089/nation-und-nationalismus-in-der-deutschen-geschichte
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: che cosa c'era prima, e che cosa aggiunse un nemico
+  limitations: 'Letto direttamente: l''articolo. Solo tramite altri: gli studi che riassume. Planert nomina insieme la Rivoluzione e Napoleone: la frase non può essere usata per lui solo.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C136
+  claim: Per Planert nel 1813 i volontari prussiani e chi dava denaro si muovevano per la Prussia, non per la nazione tedesca, e lo slancio nazionale dei colti in molti casi non toccò la popolazione.
+  claim_type: interpretazione
+  sources:
+  - ref: Ute Planert, «Nation und Nationalismus in der deutschen Geschichte», Aus Politik und Zeitgeschichte, 13 settembre 2004
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storica; tesi propria, contro il racconto della sollevazione nazionale
+    locator: «richteten sich diese Aktivitäten auf den preußischen Einzelstaat und nicht auf die deutsche Nation. Der nationale Impetus der Bildungseliten ging an der breiten Bevölkerung auch 1813 noch vielfach vorbei» — https://www.bpb.de/apuz/28089/nation-und-nationalismus-in-der-deutschen-geschichte
+    access: aperta
+  - ref: 'Karen Hagemann, Revisiting Prussia''s Wars Against Napoleon: History, Culture and Memory, Cambridge University Press, estratto dell''editore'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storica; cita Brandt per i volontari e Düding per i processi
+    locator: 'pp. 4-5: l''idea nazionale tedesca «competed […] with a far more widespread notion of a Christian-conservative regional patriotism» — https://assets.cambridge.org/97805211/90138/excerpt/9780521190138_excerpt.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: la voce del no sulla Germania
+  limitations: 'Letto direttamente: l''articolo di Planert e le prime pagine di Hagemann. Solo tramite altri: le fonti dei volontari. Le due storiche concordano: il patriottismo di territorio era più diffuso. Hagemann aggiunge che le due idee convivevano e si contendevano la guerra.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C137
+  claim: Il corpo franco di Lützow contava 3.666 uomini nell'agosto 1813, per tre quinti venuti da terre tedesche fuori della Prussia. Era stato però creato apposta per arruolare loro.
+  claim_type: numero
+  sources:
+  - ref: 'Karen Hagemann, Revisiting Prussia''s Wars Against Napoleon: History, Culture and Memory, Cambridge University Press, estratto dell''editore'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storica; cita Brandt per i volontari e Düding per i processi
+    locator: 'p. 2: «The corps was to enlist into its ranks mainly “young men from abroad” – that is, from German regions outside Prussia»; p. 3: «By August 1813, the corps had grown to 3,666 men, with three-fifths of them from German-speaking “foreign countries”»; appello di Körner, 5 aprile 1813: «In our company there is no distinction of birth, station or country» — https://assets.cambridge.org/97805211/90138/excerpt/9780521190138_excerpt.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'chi partì davvero da fuori: pochi, e molto raccontati'
+  limitations: 'Letto direttamente: le prime pagine del libro, nell''estratto dell''editore. Solo tramite altri: lo studio di Brandt da cui viene il numero; l''appello di Körner, citato in inglese. Il corpo non è un campione dei volontari tedeschi: per i contemporanei e per la memoria fu un simbolo (p. 2).'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C138
+  claim: 'Dopo il 1815 il movimento nazionale tedesco fu perseguitato: con i decreti di Karlsbad del settembre 1819 ginnasti e associazioni studentesche furono messi fuori legge, e nella sola Prussia si tennero 345 processi.'
+  claim_type: fatto
+  sources:
+  - ref: 'Karen Hagemann, Revisiting Prussia''s Wars Against Napoleon: History, Culture and Memory, Cambridge University Press, estratto dell''editore'
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storica; cita Brandt per i volontari e Düding per i processi
+    locator: 'p. 5: «were outlawed and their leading proponents persecuted following the Carlsbad Decrees of September 1819. In Prussia alone, 345 trials were held in the wake of these decrees» — https://assets.cambridge.org/97805211/90138/excerpt/9780521190138_excerpt.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'che cosa resta dopo: pochi, e sorvegliati'
+  limitations: 'Letto direttamente: la pagina di Hagemann. Solo tramite altri: Düding, da cui viene il numero. Sono processi, non condanne; e i governi che li tennero erano quelli che avevano vinto Napoleone.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C139
+  claim: Il 17 marzo 1813 il re di Prussia chiama alle armi «Brandenburger, Preußen, Schlesier, Pommern, Litthauer», per la patria e per il loro re naturale, contro un sovrano straniero. Ricorda i campi, le città e i commerci rovinati, porta a esempio russi, spagnoli e portoghesi, e dice che si combatte per non cessare di essere «Preußen und Deutsche».
+  claim_type: citazione
+  sources:
+  - ref: Federico Guglielmo III di Prussia, «An mein Volk», Breslavia, 17 marzo 1813, in German History in Documents and Images
+    type: primaria
+    temporal_proximity: 'coevo: dalla Schlesische privilegirte Zeitung del 20 marzo 1813'
+    independence: il re che chiama alle armi; dice che cosa muove i sudditi secondo lui
+    locator: «für das Vaterland, für euren angeborenen König»; «der Akkerbau ward gelähmt […] Die Freiheit des Handels ward gehemmt»; «gedenkt der Spanier und Portugiesen»; «wenn wir nicht aufhören wollen Preußen und Deutsche zu seyn» — https://germanhistorydocs.org/de/das-heilige-roemische-reich-1648-1815/aufruf-friedrich-wilhelms-iii-zur-nationalen-erhebung-an-mein-volk-17-maerz-1813
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'le parole di chi chiamava: provincia per provincia, e il re'
+  limitations: 'Letto direttamente: il testo intero, in tedesco. Solo tramite altri: il giornale del 1813. È la voce di chi arruola, non di chi parte. La nota moderna che lo accompagna lo chiama appello alla «sollevazione nazionale»: il titolo del documento è soltanto «An Mein Volk».'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C140
+  claim: 'Nel sud della Germania, secondo il libro di Planert, l''idea di nazione contò poco: villaggi saccheggiati da ogni esercito temevano nel 1814 i liberatori alleati quanto i francesi, e nel 1813-14 molti disertarono.'
+  claim_type: interpretazione
+  sources:
+  - ref: James M. Brophy, recensione di Ute Planert, Der Mythos vom Befreiungskrieg (Schöningh, 2007), H-German, aprile 2009
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico dell'Università del Delaware; recensione molto favorevole
+    locator: 'pp. 1-2: «“the idea of the nation” exerted little influence on everyday life in southern Germany (p. 659)»; «southern Germans feared their Allied liberators in 1814 as much as they did the French»; «desertion, which was particularly high in 1813-14» — https://www.geschichte.uni-wuppertal.de/fileadmin/geschichte/Sammlungen/Planert/Planert-Rez_Brophy.pdf'
+    access: aperta
+  - ref: Ute Planert, Der Mythos vom Befreiungskrieg. Frankreichs Kriege und der deutsche Süden, Schöningh, Paderborn, 2007
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storica; usa diari, cronache e libri parrocchiali di gente comune
+    locator: visto soltanto nella recensione di Brophy
+    access: non_aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: contro l'idea di una sollevazione generale; non reggerci una frase del testo
+  limitations: 'Letto direttamente: la recensione. Solo tramite altri: il libro, con la frase fra virgolette in traduzione inglese. Vale per Svevia, Baviera e parte del Baden, non per tutta la Germania. Brophy obietta che l''indifferenza alla retorica nazionale non prova indifferenza alla politica.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C141
+  claim: 'Per Schneid gli anni di Napoleone furono decisivi nel mutare il nazionalismo da movimento di intellettuali del Settecento nella forma che ebbe nell''Ottocento: favorito apposta dai francesi nel Regno d''Italia, soprattutto con l''esercito, e nato in Germania come reazione all''occupazione. Ma attirò una minoranza.'
+  claim_type: interpretazione
+  sources:
+  - ref: Frederick C. Schneid, «The French Revolutionary and Napoleonic Wars», EGO, European History Online
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico militare; voce di sintesi, sul nazionalismo rinvia ad altri (Rowe, Grab)
+    locator: 'sezione su Tilsit e il Grande Impero: «deliberately fostered by the French in the kingdom of Italy, and emerging in Germany as a reaction to French occupation»; «a pivotal period in the transformation of nationalism from an intellectual movement in the eighteenth century to its nineteenth-century manifestation»; «German and Italian nationalism appealed to a minority» — https://ego-ploneui.uni-trier.de/en/threads/alliances-and-wars/war-as-an-agent-of-transfer/frederick-c-schneid-the-french-revolutionary-and-napoleonic-wars'
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: la voce del sì, con il suo limite
+  limitations: 'Letto direttamente: la voce. Solo tramite altri: Rowe e Grab, a cui Schneid rinvia in nota per la Germania e per l''Italia. È una sintesi di storia militare, non uno studio sul nazionalismo. Scrive anche che ogni rivolta popolare ebbe ragioni locali e che la guerriglia comparve a Napoli nel 1799, prima che in Spagna.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C142
+  claim: 'La costituzione polacca del 3 maggio 1791 dice che ogni potere nella società ha origine dalla volontà della nazione: «Wszelka władza w społeczności ludzkiej początek swój bierze z woli narodu».'
+  claim_type: citazione
+  sources:
+  - ref: Konstytucja 3 maja, 1791, trascrizione Wikisource
+    type: primaria
+    temporal_proximity: coevo
+    independence: testo costituzionale
+    locator: 'articolo sul governo: «Wszelka władza w społeczności ludzkiej początek swój bierze z woli narodu»; intestazione: «z bożej łaski i woli narodu król polski» — https://pl.wikisource.org/wiki/Konstytucja_3_maja'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: di nazione si parlava prima di lui
+  limitations: 'Letto direttamente: il testo polacco. Solo tramite altri: niente di decisivo. Il re lo è «per grazia di Dio e volontà della nazione», insieme. Chi fosse compreso in «naród» nel 1791 (nobili, borghesi, contadini) non è stato studiato qui.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C143
+  claim: Paoli portava dal 1755 il titolo di «général de la nation» corsa. In una lettera a lui datata 12 giugno 1789 il giovane Bonaparte scrive «Je naquis quand la patrie périssait», contro i trentamila francesi «vomis sur nos côtes». L'originale non si è mai trovato.
+  claim_type: attribuzione
+  sources:
+  - ref: Lettera di Bonaparte a Pasquale Paoli, Auxonne, 12 giugno 1789, n. 29 della Correspondance générale, t. I, Fayard / Fondation Napoléon, 2004, su napoleon.org
+    type: primaria
+    temporal_proximity: testo noto da una stampa del 1840 e da copie
+    independence: gli editori ne discutono l'autenticità
+    locator: 'testo e note: «L''authentification de cette lettre […] est problématique : l''original n''a pu être localisé, s''il existe»; «Paoli est “général de la nation”, titre qui lui a été octroyé par la consulta de San Antonio de la Casabianca en 1755» — https://www.napoleon.org/histoire-des-2-empires/articles/sources-lettre-a-pascal-paoli-n29-juin-1789/'
+    access: aperta
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: tradizione
+  narrative_usage: 'se mai, un inciso: anche lui era stato di una patria piccola'
+  limitations: 'Letto direttamente: la lettera e le note degli editori. Solo tramite altri: le copie. I primi che la stamparono indicano provenienze diverse, dove poi non si è trovata. Il titolo di Paoli è sicuro, la lettera no: se si usa, va detto.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C144
+  claim: Il 30 marzo 1815 Murat, re di Napoli in guerra con l'Austria, proclama agli italiani che la Provvidenza li chiama «ad essere una nazione indipendente», dalle Alpi allo stretto di Scilla. Promette un governo di loro scelta e una costituzione.
+  claim_type: citazione
+  sources:
+  - ref: Proclama di Gioacchino Murat agl'Italiani, Rimini, 30 marzo 1815, Wikisource
+    type: primaria
+    temporal_proximity: coevo
+    independence: il re che cerca alleati contro l'Austria; trascrizione senza la stampa a fronte
+    locator: «La Provvidenza vi chiama infine ad essere una nazione indipendente. Dall'Alpi allo stretto di Scilla odasi un grido solo “L'indipendenza d'Italia!”» — https://it.wikisource.org/wiki/Proclama_di_Rimini
+    access: aperta
+  - ref: Pietro Colletta, Storia del reame di Napoli dal 1734 sino al 1825, libro VII, capo V (Wikisource)
+    type: primaria
+    temporal_proximity: 'scritta anni dopo: il racconto arriva al 1825'
+    independence: era con quell'esercito e lo racconta al «noi»; spiega una sconfitta ed è severo con Murat
+    locator: 'par. LXXIX: «Altro editto agl''Italiani numerava le loro sventure, rammentava i beni della indipendenza, prometteva libera costituzione, diceva mossi a combattere ottantamila Napoletani» — https://it.wikisource.org/wiki/Storia_del_reame_di_Napoli_dal_1734_sino_al_1825/Libro_VII/Capo_V'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la riserva: Murat che chiama una nazione'
+  limitations: 'Letto direttamente: il proclama in trascrizione e Colletta. Solo tramite altri: la stampa del 1815. Colletta conferma giorno e contenuto. La «finta data di Rimini 30 marzo» di cui parla (par. XCV) riguarda la costituzione mandata a Napoli il 12 maggio, non il proclama.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C145
+  claim: 'Al proclama di Murat risposero applausi e versi, ma quasi nessun soldato: Colletta racconta che si aprì un «registro di volontarii e restò quasi vuoto».'
+  claim_type: fatto
+  sources:
+  - ref: Pietro Colletta, Storia del reame di Napoli dal 1734 sino al 1825, libro VII, capo V (Wikisource)
+    type: primaria
+    temporal_proximity: 'scritta anni dopo: il racconto arriva al 1825'
+    independence: era con quell'esercito e lo racconta al «noi»; spiega una sconfitta ed è severo con Murat
+    locator: 'par. LXXXIII: «gli editti e i discorsi del re non altro avean prodotto che voti, applausi, rime pubblicate, orazioni al popolo, ma non armi e non opere […]; sì aprì registro di volontarii e restò quasi vuoto» — https://it.wikisource.org/wiki/Storia_del_reame_di_Napoli_dal_1734_sino_al_1825/Libro_VII/Capo_V'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la riserva: un registro quasi vuoto; da solo risponde no'
+  limitations: 'Letto direttamente: Colletta. Solo tramite altri: il registro, che nessuna fonte aperta mostra. È un solo testimone, che spiega una sconfitta. «Quasi vuoto», non vuoto. Un registro vuoto dice che pochi si fidarono di Murat in quel momento, con gli austriaci vicini: non che nessuno volesse una nazione.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C146
+  claim: Se le guerre di Napoleone abbiano fatto nascere i nazionalismi è una domanda a cui gli studiosi rispondono in modi opposti. Di nazione si parlava già prima di lui; e molte delle parole con cui si raccontarono quelle guerre vennero dopo.
+  claim_type: interpretazione
+  sources:
+  - ref: Frederick C. Schneid, «The French Revolutionary and Napoleonic Wars», EGO, European History Online
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storico militare; voce di sintesi, sul nazionalismo rinvia ad altri (Rowe, Grab)
+    locator: «a pivotal period in the transformation of nationalism» — https://ego-ploneui.uni-trier.de/en/threads/alliances-and-wars/war-as-an-agent-of-transfer/frederick-c-schneid-the-french-revolutionary-and-napoleonic-wars
+    access: aperta
+  - ref: Ute Planert, «Nation und Nationalismus in der deutschen Geschichte», Aus Politik und Zeitgeschichte, 13 settembre 2004
+    type: secondaria
+    temporal_proximity: due secoli dopo
+    independence: storica; tesi propria, contro il racconto della sollevazione nazionale
+    locator: «Am Ende des 18. Jahrhunderts waren bereits alle Faktoren vorhanden»; «auch 1813 noch vielfach vorbei» — https://www.bpb.de/apuz/28089/nation-und-nationalismus-in-der-deutschen-geschichte
+    access: aperta
+  - ref: José Álvarez Junco, «La invención de la Guerra de la Independencia», Studia Historica. Historia Contemporánea, XII, 1994, pp. 75-99
+    type: secondaria
+    temporal_proximity: quasi due secoli dopo
+    independence: storico della Complutense; tesi propria, discussa da García Cárcel
+    locator: 'p. 91: «una creación cultural» — https://revistas.usal.es/index.php/0213-2087/article/download/5802/5830'
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: 'il fondamento della domanda aperta: il narratore non risponde'
+  limitations: 'Letto direttamente: i tre studi. Solo tramite altri: García Cárcel (C134) e il libro di Planert (C140). Che cosa volesse chi combatteva non risulta da nessuna fonte aperta qui: parlano re, scrittori e autori di catechismi, cioè chi cercava di convincerlo. Distinguere la parte di Napoleone da quella della Rivoluzione non è possibile con queste fonti.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato

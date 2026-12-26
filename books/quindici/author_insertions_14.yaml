@@ -1,0 +1,6 @@
+# Capitolo 14: il paragrafo sull'estate del 1941, diviso e precisato (REG-96). L'autore ha approvato la correzione, non le parole: le ha scritte lo scrittore (REG-68).
+sources: .ralph/chapter_14/passages/claims.yaml
+edits:
+- decision: REG-96
+  find: 'La Germania aveva invaso l''Unione Sovietica in giugno. A quel punto, a Berlino, si pensava ancora di cacciare gli ebrei da qualche parte, più a est. Dietro il fronte, però, reparti delle SS e della polizia cominciarono subito a fucilare: prima gli uomini che ritenevano dei capi, poi tutti quelli in età da soldato, e dalla fine di luglio anche le donne e i bambini. A Kamenec-Podol''skij, in Ucraina, a fine agosto, un rapporto tedesco conta ventitremilaseicento ebrei uccisi in tre giorni. Non erano comandanti che avevano perso il controllo. Le istruzioni venivano dal centro, e al centro tornavano i rapporti, con le cifre. In luglio Göring aveva firmato a Reinhard Heydrich, il capo degli apparati di polizia, l''incarico di preparare una soluzione complessiva per tutti gli ebrei nell''Europa tedesca.'
+  passage: .ralph/chapter_14/passages/A.md

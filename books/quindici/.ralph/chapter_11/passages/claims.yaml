@@ -1,0 +1,920 @@
+- claim_id: C145
+  claim: Lenin morì a Gorki il 21 gennaio 1924, alle 18.50.
+  claim_type: data
+  sources:
+  - ref: Cronologia della vita e delle opere di Lenin, 1924, Lenin Internet Archive
+    type: terziaria
+    temporal_proximity: compilazione posteriore
+    independence: archivio marxista; dato non controverso
+    locator: «January 21, 6.50 p.m., Gorki. Lenin dies.» — https://www.marxists.org/archive/lenin/works/lifework/worklife/1924.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: data della morte
+  limitations: 'Letto direttamente: la cronologia, in inglese. Solo tramite altri: il bollettino medico. Morì pochi mesi dopo il ritrovamento della lettera a Zasulich, nel 1923 (C77): se ne avesse avuto notizia, nessuna fonte aperta lo dice.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C146
+  claim: 'Fra il 5 e il 7 luglio 1917 del calendario russo Lenin scrive a Kamenev: se lo ammazzano, pubblichi il suo quaderno «Il marxismo sullo Stato», rimasto a Stoccolma, rilegato, con la copertina blu, dove ha raccolto tutte le citazioni di Marx e di Engels. Chiede che la cosa resti fra loro.'
+  claim_type: citazione
+  sources:
+  - ref: V. I. Lenin, nota a L. B. Kamenev, luglio 1917, Collected Works, vol. 36
+    type: primaria
+    temporal_proximity: coeva; pubblicata nel 1924
+    independence: parole sue, in un biglietto privato
+    locator: 'p. 454: «if they do me in, I ask you to publish my notebook … It''s bound in a blue cover» — https://www.marxists.org/archive/lenin/works/1917/jul/07d.htm'
+    access: aperta
+  - ref: Lev Trotsky, Istorija russkoj revoljucii, vol. II, parte 2, 1930-33, cap. 5, che cita la nota in russo
+    type: primaria
+    temporal_proximity: tredici anni dopo
+    independence: avversario di Stalin; qui riproduce il documento
+    locator: «Entre nous, если меня укокошат, я вас прошу издать мою тетрадку "Марксизм о государстве" (застряла в Стокгольме). Синяя обложка переплетенная. Собраны все цитаты из Маркса и Энгельса, равно из Каутского против Паннекука» — https://www.marxists.org/russkij/trotsky/1930/hrr_v2_p2/05.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la scena di Lenin: il quaderno'
+  limitations: 'Letto direttamente: la nota in inglese e il testo russo citato da Trotsky. Solo tramite altri: l''autografo e l''edizione russa delle opere. «Sinjaja» è blu, non azzurra. «Ukokošat» è parola familiare: «se mi fanno fuori». Il quaderno contiene anche brani di Kautsky contro Pannekoek. Secondo la nota editoriale l''aveva scritto a Zurigo in gennaio e febbraio 1917.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C147
+  claim: 'Da quel quaderno Lenin ricavò Stato e rivoluzione, scritto in agosto e settembre 1917. Del settimo capitolo, sulle rivoluzioni russe del 1905 e del 1917, scrisse soltanto il titolo: lo aveva «disturbato», spiega, la vigilia della rivoluzione d''ottobre.'
+  claim_type: fatto
+  sources:
+  - ref: V. I. Lenin, Gosudarstvo i revoljucija, scritto nell'agosto-settembre 1917
+    type: primaria
+    temporal_proximity: coevo
+    independence: parte in causa
+    locator: 'poscritto del 30 novembre 1917: «кроме заглавия, я не успел написать из этой главы ни строчки: "помешал" политический кризис, канун октябрьской революции»; «приятнее и полезнее "опыт революции" проделывать, чем о нем писать» — https://www.marxists.org/russkij/lenin/works/lenin007.htm'
+    access: aperta
+  - ref: Nota editoriale alla lettera a Kamenev, Lenin Collected Works, vol. 36, p. 454
+    type: terziaria
+    temporal_proximity: posteriore
+    independence: editori sovietici
+    locator: il quaderno usato per il libro — https://www.marxists.org/archive/lenin/works/1917/jul/07d.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il capitolo rimasto un titolo
+  limitations: 'Letto direttamente: il poscritto, in russo e in inglese. Solo tramite altri: che il libro nasca dal quaderno, detto dalla nota editoriale; il piano manoscritto. Le virgolette di «disturbato» sono di Lenin. Aggiunge che è più piacevole e più utile fare l''esperienza della rivoluzione che scriverne.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C148
+  claim: In Stato e rivoluzione Lenin riprende da Marx i funzionari eletti e revocabili, pagati come operai, ma scrive anche che il partito operaio deve essere «maestro, guida e capo» di tutti gli sfruttati.
+  claim_type: citazione
+  sources:
+  - ref: V. I. Lenin, Gosudarstvo i revoljucija, scritto nell'agosto-settembre 1917
+    type: primaria
+    temporal_proximity: coevo
+    independence: parte in causa
+    locator: 'cap. II, § 1: «быть учителем, руководителем, вождем всех трудящихся и эксплуатируемых»; cap. III, § 2: «полная выборность и сменяемость всех должностных лиц» — https://www.marxists.org/russkij/lenin/works/lenin007.htm'
+    access: aperta
+  - ref: V. I. Lenin, The State and Revolution, traduzione inglese
+    type: primaria
+    temporal_proximity: coevo
+    independence: parte in causa
+    locator: «the teacher, the guide, the leader of all the working and exploited people» — https://www.marxists.org/archive/lenin/works/1917/staterev/ch02.htm; «elected and subject to recall at any time» — https://www.marxists.org/archive/lenin/works/1917/staterev/ch03.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cosa mette accanto alla Comune
+  limitations: 'Letto direttamente: i due passi, in russo e in inglese. Solo tramite altri: nulla. I due passi stanno in capitoli diversi: accostarli è una scelta nostra. Nel cap. III parla anche di «disciplina ferrea» sostenuta dallo Stato degli operai armati. I revocabili sono in Marx (C80).'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C149
+  claim: Nel 1918, rispondendo a Kautsky, Lenin definisce la dittatura del proletariato un potere conquistato e mantenuto con la violenza contro la borghesia, «non vincolato da nessuna legge».
+  claim_type: citazione
+  sources:
+  - ref: V. I. Lenin, Proletarskaja revoljucija i renegat Kautskij, 1918
+    type: primaria
+    temporal_proximity: coevo
+    independence: parte in causa, in polemica aperta
+    locator: 'primo capitolo: «Диктатура есть власть, опирающаяся непосредственно на насилие, не связанная никакими законами» — https://ru.wikisource.org/wiki/Пролетарская_революция_и_ренегат_Каутский_(Ленин)'
+    access: aperta
+  - ref: V. I. Lenin, The Proletarian Revolution and the Renegade Kautsky, traduzione inglese
+    type: primaria
+    temporal_proximity: coevo
+    independence: parte in causa
+    locator: «rule that is unrestricted by any laws» — https://www.marxists.org/archive/lenin/works/1918/prrk/common_liberal.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la formula di Marx come la legge Lenin
+  limitations: 'Letto direttamente: il capitolo, in russo e in inglese. Solo tramite altri: nulla. Lenin sostiene che la definizione si ricava da Marx ed Engels: è la sua lettura, e in Marx quelle parole non risultano. L''espressione l''aveva appena usata Kautsky, parlando della dittatura di uno solo; Lenin lo paragona a un cucciolo cieco che annusando a caso ha trovato un''idea giusta. È la risposta che in C82 risulta non aperta.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C150
+  claim: 'La definizione della dittatura come potere senza limiti di legge non nasce nel 1917: Lenin la scrive già nel 1906.'
+  claim_type: fatto
+  sources:
+  - ref: V. I. Lenin, Pobeda kadetov i zadači rabočej partii, opuscolo datato 28 marzo 1906, in Sočinenija, 2ª edizione, vol. 9
+    type: primaria
+    temporal_proximity: coevo
+    independence: parte in causa, in polemica con i liberali e con i menscevichi
+    locator: 'p. 119 (PDF p. 253): «Научное понятие диктатуры означает не что иное, как ничем не ограниченную, никакими законами, никакими абсолютно правилами не стесненную, непосредственно на насилие опирающуюся власть» — https://www.marxists.org/russkij/lenin/lcw/sochinenija-2-ye-izdaniye/sochinenijat09.pdf'
+    access: aperta
+  - ref: V. I. Lenin, The Victory of the Cadets and the Tasks of the Workers' Party, 1906, Collected Works, vol. 10, traduzione inglese
+    type: primaria
+    temporal_proximity: coevo
+    independence: come sopra
+    locator: 'digressione: «authority untrammeled by any laws, absolutely unrestricted by any rules whatever, and based directly on force» — https://www.marxists.org/archive/lenin/works/1906/victory/digress.htm'
+    access: aperta
+  - ref: V. I. Lenin, A Contribution to the History of the Question of the Dictatorship, 20 ottobre 1920, Collected Works, vol. 31, traduzione inglese
+    type: primaria
+    temporal_proximity: quattordici anni dopo
+    independence: Lenin ristampa le proprie pagine del 1906
+    locator: la stessa frase, ripresa dall'opuscolo del 1906 — https://www.marxists.org/archive/lenin/works/1920/oct/20.htm
+    access: aperta
+  - ref: Leszek Kołakowski, Main Currents of Marxism, traduzione di P. S. Falla, edizione in un volume, Norton, 2005 (prima edizione inglese 1978)
+    type: secondaria
+    temporal_proximity: sessant'anni dopo la rivoluzione
+    independence: 'filosofo polacco, ex marxista andato in esilio: critico severo di Lenin'
+    locator: 'pp. 754-755, con citazioni da Lenin, Works, vol. 10, pp. 216, 244 e 246: «authority untrammelled by any laws, absolutely unrestricted by any rules whatever, and based directly on violence» — https://archive.org/details/main-currents-of-marxism-its-rise-growth-and-dissolution-leszek-kolakowski'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la guerra non basta a spiegarla
+  limitations: 'Letto direttamente: il passo del 1906 in russo (scansione) e in inglese, la ristampa del 1920 in inglese, le pagine di Kołakowski. Solo tramite altri: nulla. L''inglese delle Collected Works dice «force»; il russo dice «насилие», violenza, come traduce Kołakowski. Nel 1906 parla della dittatura del popolo rivoluzionario, non del solo proletariato. Pesa contro chi attribuisce la formula alla sola guerra civile; non dimostra che lo Stato sia nato da quella frase.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C151
+  claim: Per Kołakowski non ci sono motivi sufficienti per dire che Lenin, affidando al partito la coscienza rivoluzionaria, abbia deformato il marxismo; ma sarebbe difficile sostenere che lo Stato totalitario fosse già tutto nella sua dottrina del 1902.
+  claim_type: interpretazione
+  sources:
+  - ref: Leszek Kołakowski, Main Currents of Marxism, traduzione di P. S. Falla, edizione in un volume, Norton, 2005 (prima edizione inglese 1978)
+    type: secondaria
+    temporal_proximity: sessant'anni dopo la rivoluzione
+    independence: 'filosofo polacco, ex marxista andato in esilio: critico severo di Lenin'
+    locator: 'p. 674: «there is insufficient ground for holding that Lenin''s opinion on the point was a ''distortion'' of Marxism»; p. 669: «hard to maintain that the whole system of the totalitarian state was preformed, let alone consciously intended» — https://archive.org/details/main-currents-of-marxism-its-rise-growth-and-dissolution-leszek-kolakowski'
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: la voce della continuità, con il suo limite
+  limitations: 'Letto direttamente: le due pagine. Solo tramite altri: nulla. Subito dopo Kołakowski aggiunge che l''evoluzione del partito conferma in parte una «logica» di quella dottrina, e più avanti che essa pose le fondamenta del sistema totalitario. Nota che Marx non si espresse mai in quei termini. Lo contraddicono, dall''altra parte, Lih e Draper (C153, C154).'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C152
+  claim: Nel Che fare?, del 1902, Lenin scrive che la coscienza socialista può arrivare agli operai solo da fuori, e a sostegno cita un lungo passo di Kautsky.
+  claim_type: citazione
+  sources:
+  - ref: V. I. Lenin, What Is to Be Done?, 1902, Collected Works, traduzione inglese
+    type: primaria
+    temporal_proximity: coevo
+    independence: parte in causa, in polemica con altri socialisti russi
+    locator: 'cap. II: «It would have to be brought to them from without»; il passo di Kautsky, dalla Neue Zeit: «something introduced into the proletarian class struggle from without [von Aussen Hineingetragenes]» — https://www.marxists.org/archive/lenin/works/1901/witbd/ii.htm'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: Kautsky, quello dei geroglifici, dietro Lenin
+  limitations: 'Letto direttamente: il capitolo, in inglese. Solo tramite altri: l''originale russo e l''articolo di Kautsky. È il Kautsky di C87 e C117. In nota Lenin precisa che gli operai possono partecipare a creare quella dottrina, ma come teorici.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C153
+  claim: Secondo Lars Lih l'espressione «rivoluzionario di professione» fu coniata da Lenin, ma l'idea era nell'aria e la adottarono tutti i clandestini russi, avversari compresi.
+  claim_type: interpretazione
+  sources:
+  - ref: Lars T. Lih, «Scotching the myths about Lenin's What is to be done?», Weekly Worker, 21 ottobre 2010, ripreso da Links
+    type: secondaria
+    temporal_proximity: un secolo dopo
+    independence: storico, autore di uno studio sul Che fare?; vuole correggere l'immagine di un Lenin elitario
+    locator: 'sezione «Professionalism»: «the least important thing about the term ''professional revolutionary'' is that it was coined by Lenin»; «it was in the air» — https://links.org.au/node/1953'
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: che cosa c'era già
+  limitations: 'Letto direttamente: la conferenza trascritta, per intero. Solo tramite altri: il libro di Lih (Lenin Rediscovered), non aperto. Il termine compare nel solo capitolo 4. Per Lih «professionista» vale «di mestiere», come un operaio che conosce il proprio.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C154
+  claim: Per Hal Draper la teoria della coscienza portata da fuori, creduta il cuore del leninismo, era in realtà di Kautsky, e Lenin la attenuò con due note.
+  claim_type: interpretazione
+  sources:
+  - ref: Hal Draper, «The Myth of Lenin's 'Concept of the Party'», 1990
+    type: secondaria
+    temporal_proximity: quasi un secolo dopo
+    independence: 'militante socialista e studioso di Marx: difende Lenin dagli storici occidentali'
+    locator: 'sezione 1: «the crucial ''Leninist'' theory was really Kautsky''s» — https://www.marxists.org/archive/draper/1990/myth/myth.htm'
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: la voce che toglie peso a Lenin
+  limitations: 'Letto direttamente: il saggio, nella parte sul 1902. Solo tramite altri: nulla. Draper polemizza con chi vede nel libro del 1902 il seme di Stalin. Nega anche che Lenin volesse un partito di soli professionisti.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C155
+  claim: La dittatura del proletariato era già nel programma che il partito operaio socialdemocratico russo approvò nel 1903, come condizione necessaria della rivoluzione sociale.
+  claim_type: citazione
+  sources:
+  - ref: Programma del Partito operaio socialdemocratico russo, 1903, traduzione inglese
+    type: primaria
+    temporal_proximity: coevo
+    independence: documento di tutto il partito, non dei soli bolscevichi
+    locator: «A necessary condition for this social revolution is the dictatorship of the proletariat» — https://www.marxists.org/history/international/social-democracy/rsdlp/1903/program.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: che cosa c'era già
+  limitations: 'Letto direttamente: il programma, in inglese. Solo tramite altri: l''originale russo e i verbali del congresso. Il testo la definisce il potere politico che permette di vincere ogni resistenza degli sfruttatori. Lo votarono anche i futuri menscevichi.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C156
+  claim: Vera Zasulich, che nel 1881 aveva scritto a Marx, lavorò con Lenin all'Iskra e visse vicino a lui e a Krupskaja a Monaco e a Londra. Lenin la descrisse alla moglie come una persona limpida come il cristallo.
+  claim_type: citazione
+  sources:
+  - ref: Nadežda Krupskaja, Vospominanija o Lenine, in Vospominanija o Vladimire Il'iče Lenine, vol. 1, Mosca
+    type: primaria
+    temporal_proximity: una trentina d'anni dopo i fatti
+    independence: 'moglie di Lenin e segretaria dell''Iskra: affettuosa verso di lui, testimone diretta'
+    locator: 'p. 243: «Вот ты увидишь Веру Ивановну,— сказал мне Владимир Ильич в первый вечер моего приезда в Мюнхен,— это кристально-чистый человек»; «Она жила вместе с нами в Мюнхене и в Лондоне» — https://leninism.su/images/PDF/Vospominania1.pdf'
+    access: aperta
+  - ref: N. K. Krupskaya, Reminiscences of Lenin, traduzione inglese, cap. 3
+    type: primaria
+    temporal_proximity: una trentina d'anni dopo
+    independence: come sopra
+    locator: «She is true to the core» — https://www.marxists.org/archive/krupskaya/works/rol/rol03.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: chi aveva fatto la domanda gli stava accanto
+  limitations: 'Letto direttamente: le pagine, in russo e in inglese. Solo tramite altri: le parole di Lenin, riferite dalla moglie. «Žila vmeste s nami», viveva insieme a noi, può voler dire nella stessa casa o nella stessa città. Nessuna fonte aperta dice che i due abbiano mai parlato della lettera di Marx: il silenzio non prova che lei la nascondesse né che lui non la conoscesse.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C157
+  claim: 'Nell''estate del 1903 Lenin propose di ridurre la redazione dell''Iskra da sei persone a tre: Plechanov, Martov e lui. Restavano fuori Zasulich, Aksel''rod e Potresov, e il congresso gli diede ragione.'
+  claim_type: fatto
+  sources:
+  - ref: V. I. Lenin, Account of the Second Congress of the R.S.D.L.P., settembre 1903, Collected Works, vol. 7
+    type: primaria
+    temporal_proximity: di poche settimane
+    independence: 'parte in causa: si difende'
+    locator: «the trio would mean Plekhanov+Martov+Lenin»; «Zasulich and Starover only contributed and advised, they never did any actual editorial work» — https://www.marxists.org/archive/lenin/works/1903/sep/15a.htm
+    access: aperta
+  - ref: Nadežda Krupskaja, Vospominanija o Lenine, in Vospominanija o Vladimire Il'iče Lenine, vol. 1, Mosca
+    type: primaria
+    temporal_proximity: una trentina d'anni dopo i fatti
+    independence: 'moglie di Lenin e segretaria dell''Iskra: affettuosa verso di lui, testimone diretta'
+    locator: 'pp. 271-272: Martov convinto che, entrando nella terna, avrebbe tradito Zasulich, Potresov e Aksel''rod; «Аксельрод и Засулич волновались до крайности» — https://leninism.su/images/PDF/Vospominania1.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la redazione a tre
+  limitations: 'Letto direttamente: il resoconto di Lenin in inglese, Krupskaja in russo. Solo tramite altri: i verbali del congresso. Due voci dalla stessa casa: manca quella degli esclusi. Lenin dice di averne avvisato Martov e Potresov settimane prima e di avere previsto che i tre potessero chiamarne altri. Martov rifiutò il posto. Non fu un gesto contro Zasulich in particolare. Starover è Potresov.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C158
+  claim: 'Il decreto sulla terra letto da Lenin il 26 ottobre 1917 (8 novembre) aboliva la proprietà privata della terra e lasciava decidere a ogni villaggio in che forma tenerla: per famiglia, a podere, in comune o in cooperativa.'
+  claim_type: fatto
+  sources:
+  - ref: V. I. Lenin, relazione e decreto sulla terra, Secondo congresso dei soviet, 26 ottobre 1917, Collected Works, vol. 26, traduzione inglese
+    type: primaria
+    temporal_proximity: coevo
+    independence: atto di governo
+    locator: 'mandato contadino, punto 7: «absolutely no restriction on the forms of land tenure — household, farm, communal, or co-operative, as shall be decided in each individual village» — https://www.marxists.org/archive/lenin/works/1917/oct/25-26/26d.htm'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la comune sotto Lenin, prima del 1930
+  limitations: 'Letto direttamente: relazione e decreto, in inglese. Solo tramite altri: il testo russo. Vale fino all''Assemblea costituente, dice il decreto. Il punto è nel mandato dei contadini, che il decreto adotta. È ciò che la norma dice, non come fu applicata.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C159
+  claim: 'Quando gli obiettarono che il decreto l''avevano scritto i socialisti rivoluzionari, Lenin rispose: che importa chi l''ha scritto?'
+  claim_type: citazione
+  sources:
+  - ref: V. I. Lenin, relazione e decreto sulla terra, Secondo congresso dei soviet, 26 ottobre 1917, Collected Works, vol. 26, traduzione inglese
+    type: primaria
+    temporal_proximity: coevo
+    independence: parole sue in assemblea
+    locator: «Voices are being raised here that the decree itself and the Mandate were drawn up by the Socialist-Revolutionaries. What of it? Does it matter who drew them up?» — https://www.marxists.org/archive/lenin/works/1917/oct/25-26/26d.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: una scena in assemblea
+  limitations: 'Letto direttamente: la relazione, in inglese. Solo tramite altri: il testo russo; tradurre dall''inglese senza virgolette. Aggiunge che un governo democratico non può ignorare la decisione delle masse, anche se non è d''accordo.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C160
+  claim: Il monopolio statale del grano, a prezzi fissi, fu creato il 25 marzo 1917 dal governo provvisorio, e il governo sovietico ne continuò molte misure.
+  claim_type: fatto
+  sources:
+  - ref: «Food Supply», Seventeen Moments in Soviet History, Michigan State University
+    type: terziaria
+    temporal_proximity: un secolo dopo
+    independence: sito didattico di storici universitari
+    locator: «establish a state grain monopoly with fixed prices (March 25)»; «The Soviet government continued many of the same food supply policies (e.g., rationing, state monopoly, requisitioning)» — https://soviethistory.msu.edu/1917/food-supply/
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: lo Stato che cerca il grano prima di Lenin
+  limitations: 'Letto direttamente: la pagina, in inglese. Solo tramite altri: la legge del 1917. Una sola fonte, divulgativa ma accademica. Continuità di misure non vuol dire uguale violenza.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C161
+  claim: Il 10 ottobre 1917 del calendario russo il comitato centrale bolscevico approvò, dieci voti contro due, la risoluzione di Lenin per l'insurrezione; contrari Kamenev e Zinov'ev.
+  claim_type: numero
+  sources:
+  - ref: Riunione del Comitato centrale del POSDR(b), 10 ottobre 1917, Lenin Collected Works, vol. 26, pp. 188-190, con note degli editori
+    type: primaria
+    temporal_proximity: coeva; note posteriori
+    independence: il testo di Lenin viene dai verbali; il voto lo danno le note degli editori sovietici, ostili ai due
+    locator: 'nota 1: «Only Zinoviev and Kamenev voted against the proposal»; «adopted by 10 to 2» — https://www.marxists.org/archive/lenin/works/1917/oct/10a.htm'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: altri bolscevichi volevano altro
+  limitations: 'Letto direttamente: il resoconto e la nota, in inglese. Solo tramite altri: il verbale completo. Kamenev è lo stesso a cui in luglio Lenin affidava il quaderno (C146). La nota dice che Trotsky si astenne: non è confermato da altre fonti aperte, da non usare.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C162
+  claim: 'Fra gli argomenti contro l''insurrezione, Lenin riporta questo: il partito si rafforza ogni giorno e può entrare nella Costituente come forte opposizione; perché rischiare tutto?'
+  claim_type: attribuzione
+  sources:
+  - ref: V. I. Lenin, risposta a Zinov'ev e Kamenev, ottobre 1917, traduzione inglese, Seventeen Moments in Soviet History
+    type: primaria
+    temporal_proximity: coeva
+    independence: Lenin cita gli avversari per confutarli
+    locator: «We can enter the Constituent Assembly as a strong opposition; why should we stake everything?» — https://soviethistory.msu.edu/1917/bolsheviks-seize-power/bolsheviks-seize-power-texts/lenins-reply-to-zinoviev-and-kamenev/
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la strada non presa
+  limitations: 'Letto direttamente: la risposta di Lenin, in inglese, nell''estratto del sito. Solo tramite altri: la dichiarazione dei due, conosciuta qui per bocca del loro avversario, che la chiama argomento da filisteo.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C163
+  claim: Trotsky si chiede che cosa sarebbe successo se Lenin non fosse arrivato in Russia nell'aprile del 1917, e risponde che il partito, disorientato e diviso, avrebbe potuto perdere l'occasione per anni.
+  claim_type: interpretazione
+  sources:
+  - ref: Leon Trotsky, The History of the Russian Revolution, vol. I, cap. 16, 1930, traduzione inglese
+    type: primaria
+    temporal_proximity: tredici anni dopo
+    independence: 'protagonista accanto a Lenin, poi esiliato da Stalin: ha interesse a legarsi a Lenin e a sminuire gli altri capi'
+    locator: «it is by no means excluded that a disoriented and split party might have let slip the revolutionary opportunity for years» — https://www.marxists.org/archive/trotsky/1930/hrr/ch16.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: quanto contò la persona
+  limitations: 'Letto direttamente: il capitolo, in inglese. Solo tramite altri: l''originale russo di questo capitolo. Parla dell''aprile, non dell''ottobre. Nello stesso passo dice che Lenin non fu il creatore del processo, ma un grande anello di una catena.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C164
+  claim: Nel luglio 1920, all'Internazionale comunista, Lenin riferisce che la commissione ha risposto di no alla domanda se lo stadio capitalistico sia inevitabile per i popoli arretrati, purché li aiutino il proletariato vittorioso e i governi dei soviet.
+  claim_type: citazione
+  sources:
+  - ref: V. I. Lenin, rapporto della commissione sulle questioni nazionale e coloniale, 26 luglio 1920, Collected Works, vol. 31, traduzione inglese
+    type: primaria
+    temporal_proximity: coevo
+    independence: parla a nome della commissione
+    locator: «We replied in the negative. If the victorious revolutionary proletariat conducts systematic propaganda among them, and the Soviet governments come to their aid»; «with the aid of the proletariat of the advanced countries … without having to pass through the capitalist stage» — https://www.marxists.org/archive/lenin/works/1920/jul/x03.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: una risposta data senza conoscere quella di Marx
+  limitations: 'Letto direttamente: il rapporto, in inglese. Solo tramite altri: il testo russo. Parla delle colonie e dei paesi arretrati, non del villaggio russo, e mette una condizione: l''aiuto viene da chi ha già vinto, Russia dei soviet compresa; i paesi avanzati li nomina a parte. La lettera di Marx riapparve nel 1923 (C77), ma un''idea vicina era pubblica dal 1882, nella prefazione al Manifesto (C72): l''accostamento con Zasulich è nostro, non di Lenin.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C165
+  claim: Nello stesso rapporto Lenin propone soviet di contadini nei paesi dove gli operai quasi non ci sono.
+  claim_type: citazione
+  sources:
+  - ref: V. I. Lenin, interventi al Secondo congresso dell'Internazionale comunista, 19 e 26 luglio 1920, Collected Works, vol. 31, traduzione inglese
+    type: primaria
+    temporal_proximity: coevi
+    independence: parte in causa
+    locator: '19 luglio: «they will not be workers'' Soviets, but peasants'' Soviets, or Soviets of working people»; 26 luglio: «propaganda for the organisation of peasants'' Soviets» — https://www.marxists.org/archive/lenin/works/1920/jul/x03.htm'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: i contadini, prima di Mao
+  limitations: 'Letto direttamente: i due interventi, in inglese. Solo tramite altri: il testo russo. Aggiunge che anche lì i comunisti devono assumere il ruolo di guida.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C166
+  claim: 'Nel 1936 Mao raccontò al giornalista Edgar Snow che nel 1920 tre libri gli avevano dato la fede nel marxismo: il Manifesto, La lotta di classe di Kautsky e una storia del socialismo di Kirkup.'
+  claim_type: citazione
+  sources:
+  - ref: Edgar Snow, Red Star Over China, edizione Modern Library, Random House, 1944
+    type: primaria
+    temporal_proximity: colloqui del 1936, da nove a sedici anni dopo i fatti
+    independence: giornalista americano favorevole; riporta il racconto che Mao fa di sé, attraverso un interprete
+    locator: 'p. 155: «Three books especially deeply carved my mind, and built up in me a faith in Marxism» — https://archive.org/details/in.ernet.dli.2015.52426'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: quale Marx leggeva Mao
+  limitations: 'Letto direttamente: la pagina, in inglese. Solo tramite altri: nulla. È il ricordo di un capo che si racconta a un ospite straniero, sedici anni dopo. Di Marx, nell''elenco, c''è soltanto il Manifesto, in traduzione cinese; il Capitale non è nominato. Ancora una volta c''è Kautsky. Snow scrive «Kirkupp».'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C167
+  claim: Mao disse a Snow di non avere capito fino in fondo, prima del 1925, quanto fosse forte la lotta di classe fra i contadini; tornato a casa nello Hunan per riposarsi, in pochi mesi organizzò più di venti leghe contadine.
+  claim_type: attribuzione
+  sources:
+  - ref: Edgar Snow, Red Star Over China, edizione Modern Library, Random House, 1944
+    type: primaria
+    temporal_proximity: colloqui del 1936, da nove a sedici anni dopo i fatti
+    independence: giornalista americano favorevole; riporta il racconto che Mao fa di sé, attraverso un interprete
+    locator: 'pp. 159-160: «Formerly I had not fully realized the degree of class struggle among the peasantry»; «In a few months we had formed more than twenty peasant unions» — https://archive.org/details/in.ernet.dli.2015.52426'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la conversione in campagna
+  limitations: 'Letto direttamente: le due pagine, in inglese. Solo tramite altri: nulla. Racconto suo, undici anni dopo; il numero delle leghe non è verificato altrove. Era malato ed era andato a riposare: furono i contadini, dice, a diventare combattivi dopo i fatti del 30 maggio.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C168
+  claim: Nella contea di Haifeng, nel Guangdong, guardie o poliziotti andavano armati a riscuotere gli affitti nei villaggi; in un'annata cattiva portarono via ornamenti per capelli, vestiti dei bambini e il grano da semina.
+  claim_type: fatto
+  sources:
+  - ref: Robert B. Marks, «The World Can Change! Guangdong Peasants in Revolution», Modern China, 3/1, 1977, pp. 65-100
+    type: secondaria
+    temporal_proximity: mezzo secolo dopo
+    independence: storico, partecipe della causa contadina; si fonda soprattutto sui rapporti dei capi del movimento, Peng Pai per primo
+    locator: 'p. 67, citando Peng Pai: «guards or police were always sent under arms to collect rent in the villages» — https://en.lishiyushehui.cn/article/download/60'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il mondo prima
+  limitations: 'Letto direttamente: la pagina di Marks. Solo tramite altri: il rapporto di Peng Pai (traduzione Holoch, 1973). Vale per Haifeng, non per tutta la Cina. Il testimone è il capo del movimento contro quei proprietari, e figlio di uno di loro.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C169
+  claim: 'Nel 1922, prima di Mao, il comunista Peng Pai, figlio di un grande proprietario, cominciò a organizzare i contadini di Haifeng: vinse la diffidenza vestendosi da contadino, facendo suonare un fonografo e giochi di prestigio.'
+  claim_type: fatto
+  sources:
+  - ref: Robert B. Marks, «The World Can Change! Guangdong Peasants in Revolution», Modern China, 3/1, 1977, pp. 65-100
+    type: secondaria
+    temporal_proximity: mezzo secolo dopo
+    independence: storico, partecipe della causa contadina; si fonda soprattutto sui rapporti dei capi del movimento, Peng Pai per primo
+    locator: 'pp. 67-68: «donning peasant clothing, playing a phonograph, and giving magic shows» — https://en.lishiyushehui.cn/article/download/60'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: chi altro
+  limitations: 'Letto direttamente: l''articolo di Marks. Solo tramite altri: il rapporto di Peng Pai. In quel punto Marks non mette una nota, ma avverte che si fonda soprattutto sui rapporti dei capi del movimento. Da tenere lontano dalle righe sui morti.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C170
+  claim: Nel settembre 1926 Mao scrisse che la questione contadina era quella centrale della rivoluzione nazionale. Secondo Schram, dirla importante era ormai un luogo comune; notevole era come Mao lo argomentava, dalla struttura della società cinese, fino a mettere i contadini davanti agli operai. Così lontano non si spinse più.
+  claim_type: interpretazione
+  sources:
+  - ref: Stuart R. Schram, The Thought of Mao Tse-tung, Cambridge University Press, Contemporary China Institute Publications
+    type: secondaria
+    temporal_proximity: mezzo secolo dopo
+    independence: biografo ed editore accademico di Mao; lavora sui testi dell'epoca raccolti a Tokyo (Mao Tse-tung chi)
+    locator: 'p. 35: «the case of Mao Tse-tung is unique … because he formulated as early as 1926 theoretical propositions foreshadowing the future course of the Chinese revolution»; pp. 39-41: «a bow in the direction of the peasant movement had become a cliché»; «Mao''s argument demonstrating the importance of the peasantry in terms of the structure of Chinese society was, on the other hand, very remarkable indeed»; «Never afterwards was Mao to go so far in explicitly putting the peasants in the place of the workers» — https://archive.org/details/69872233 (testo OCR del volume)'
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: ricostruzione
+  narrative_usage: che cosa è suo e che cosa era di tutti
+  limitations: 'Letto direttamente: le pagine di Schram, con ampi passi dell''articolo tradotti. Solo tramite altri: l''articolo di Mao, in cinese. Nello stesso testo Mao chiama comunque la classe operaia guida delle classi rivoluzionarie. Come esempio porta Haifeng, cioè il lavoro di Peng Pai (C169).'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C171
+  claim: 'Nel rapporto del 1927 sui contadini dello Hunan Mao divide in dieci parti i meriti della rivoluzione: tre ai cittadini e ai militari, sette ai contadini.'
+  claim_type: citazione
+  sources:
+  - ref: Mao Zedong, Hunan nongmin yundong kaocha baogao, testo dell'epoca (Zhongyang fukan n. 7, 28 marzo 1927), trascritto dal Mao Zedong ji con il confronto delle varianti
+    type: primaria
+    temporal_proximity: coevo
+    independence: parte in causa; trascrizione in rete su un sito marxista che segnala tagli e aggiunte delle Opere scelte
+    locator: 'cap. I: «如果把完成民主革命的功绩作十分，则市民及军事的功绩只占三分，农民在乡村革命的功绩要占七分» — https://www.marxists.org/chinese/maozedong/collect/01-038.htm'
+    access: aperta
+  - ref: Stuart R. Schram, The Thought of Mao Tse-tung, Cambridge University Press, Contemporary China Institute Publications
+    type: secondaria
+    temporal_proximity: mezzo secolo dopo
+    independence: biografo ed editore accademico di Mao; lavora sui testi dell'epoca raccolti a Tokyo (Mao Tse-tung chi)
+    locator: 'p. 41: «The famous phrase attributing 70 per cent of the achievements of the revolution to date to the peasants» — https://archive.org/details/69872233 (testo OCR del volume)'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: i sette meriti su dieci
+  limitations: 'Letto direttamente: il testo cinese dell''epoca in una trascrizione in rete, e Schram. Solo tramite altri: la pagina del giornale e il volume giapponese da cui viene la trascrizione. Per Schram la frase può riguardare la forza più che la guida, e una situazione passeggera. Mao dice di avere girato cinque contee in trentadue giorni.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C172
+  claim: Nella versione delle Opere scelte la frase sui sette meriti su dieci non c'è più.
+  claim_type: fatto
+  sources:
+  - ref: Mao Zedong, Hunan nongmin yundong kaocha baogao, testo dell'epoca (Zhongyang fukan n. 7, 28 marzo 1927), trascritto dal Mao Zedong ji con il confronto delle varianti
+    type: primaria
+    temporal_proximity: coevo
+    independence: parte in causa; trascrizione in rete su un sito marxista che segnala tagli e aggiunte delle Opere scelte
+    locator: passo segnato fra quelli soppressi — https://www.marxists.org/chinese/maozedong/collect/01-038.htm
+    access: aperta
+  - ref: Mao Zedong, Hunan nongmin yundong kaocha baogao, versione delle Opere scelte (Mao Zedong xuanji, vol. I)
+    type: primaria
+    temporal_proximity: testo riveduto dopo la presa del potere
+    independence: edizione ufficiale del partito
+    locator: il passo «论功行赏» manca — https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-192703.htm
+    access: aperta
+  - ref: Mao Tse-tung, Report on an Investigation of the Peasant Movement in Hunan, Selected Works, vol. I, traduzione ufficiale inglese
+    type: primaria
+    temporal_proximity: testo riveduto dopo la presa del potere
+    independence: edizione ufficiale del partito
+    locator: il passo manca — https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_2.htm
+    access: aperta
+  - ref: Commissione del Comitato centrale per l'edizione delle Opere scelte di Mao, nota di pubblicazione, 25 agosto 1951
+    type: primaria
+    temporal_proximity: coeva all'edizione riveduta
+    independence: 'editori del partito: dichiarano la revisione dell''autore, non la documentano'
+    locator: 'cinese, in una trascrizione in rete: «选集中的各篇著作，都经著者校阅过，其中有些地方著者曾作了一些文字上的修正，也有个别的文章曾作了一些内容上的补充和修改» — https://www.douban.com/group/704982/; portoghese, Obras Escolhidas, tomo I, Pechino, 1975: «Todos os textos foram examinados pelo autor» — https://www.marxists.org/portugues/mao/obras/nota.htm'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il conto sparito
+  limitations: 'Letto direttamente: le due versioni cinesi e quella inglese ufficiale, confrontate; la nota del 1951, in una trascrizione cinese e in portoghese. Solo tramite altri: le edizioni a stampa. La nota dice che Mao riguardò tutti i testi e che in qualche articolo ne ritoccò anche il contenuto, senza dire quali. Che il taglio l''abbia fatto lui, e perché, non è documentato. Le trascrizioni confrontate non dicono di che anno è la stampa; se il conto mancasse già nell''edizione del 1944 (C188) non è verificato.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C173
+  claim: Nel testo del 1927 Mao racconta che da studente difendeva le scuole di tipo straniero contro i contadini, e che capì di avere torto dopo sei mesi in campagna, nel 1925. Nelle Opere scelte la frase dice in più che allora era già comunista e aveva il punto di vista marxista.
+  claim_type: fatto
+  sources:
+  - ref: Mao Zedong, Hunan nongmin yundong kaocha baogao, testo dell'epoca (Zhongyang fukan n. 7, 28 marzo 1927), trascritto dal Mao Zedong ji con il confronto delle varianti
+    type: primaria
+    temporal_proximity: coevo
+    independence: parte in causa; trascrizione in rete su un sito marxista che segnala tagli e aggiunte delle Opere scelte
+    locator: 'cap. sulle scuole contadine: «民十四在乡下住了半年，才明白我是错了，农民的道理是极对»; nota 493, aggiunta: «这时我是一个共产党员，有了马克思主义的观点» — https://www.marxists.org/chinese/maozedong/collect/01-038.htm'
+    access: aperta
+  - ref: Mao Zedong, Hunan nongmin yundong kaocha baogao, versione delle Opere scelte (Mao Zedong xuanji, vol. I)
+    type: primaria
+    temporal_proximity: testo riveduto dopo la presa del potere
+    independence: edizione ufficiale del partito
+    locator: «民国十四年在乡下住了半年，这时我是一个共产党员，有了马克思主义的观点，方才明白我是错了» — https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-192703.htm
+    access: aperta
+  - ref: Mao Tse-tung, Report on an Investigation of the Peasant Movement in Hunan, Selected Works, vol. I, traduzione ufficiale inglese
+    type: primaria
+    temporal_proximity: testo riveduto dopo la presa del potere
+    independence: edizione ufficiale del partito
+    locator: «when I lived in the countryside for six months and was already a Communist and had acquired the Marxist viewpoint» — https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_2.htm
+    access: aperta
+  - ref: Commissione del Comitato centrale per l'edizione delle Opere scelte di Mao, nota di pubblicazione, 25 agosto 1951
+    type: primaria
+    temporal_proximity: coeva all'edizione riveduta
+    independence: 'editori del partito: dichiarano la revisione dell''autore, non la documentano'
+    locator: 'cinese, in una trascrizione in rete: «选集中的各篇著作，都经著者校阅过，其中有些地方著者曾作了一些文字上的修正，也有个别的文章曾作了一些内容上的补充和修改» — https://www.douban.com/group/704982/; portoghese, Obras Escolhidas, tomo I, Pechino, 1975: «Todos os textos foram examinados pelo autor» — https://www.marxists.org/portugues/mao/obras/nota.htm'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la scena di Mao: il punto di vista arrivato dopo'
+  limitations: 'Letto direttamente: le due versioni cinesi e quella inglese ufficiale; la nota del 1951, in una trascrizione cinese e in portoghese. Solo tramite altri: le edizioni a stampa. Attenzione: qui dà ragione ai contadini sulle scuole, i cui libri parlavano solo di città, non sulla rivoluzione in generale. Comunista nel 1925 lo era davvero: l''aggiunta non inventa il fatto, sposta il merito. Nel 1927 diceva di avere creduto i contadini «popolo ignorante e odioso» (愚民可恶); la versione ufficiale dice «un po'' in torto». La nota del 25 agosto 1951 dice che Mao riguardò tutti i testi e che in qualche articolo ne ritoccò anche il contenuto, senza dire quali: l''edizione si dichiara riveduta da lui, ma che queste parole siano di sua mano non è provato. Schram (p. 39) data al 1951 un''aggiunta simile in un altro testo di Mao.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C174
+  claim: Nel rapporto del 1927, nella versione dell'epoca, il nome di Marx non compare.
+  claim_type: fatto
+  sources:
+  - ref: Mao Zedong, Hunan nongmin yundong kaocha baogao, testo dell'epoca (Zhongyang fukan n. 7, 28 marzo 1927), trascritto dal Mao Zedong ji con il confronto delle varianti
+    type: primaria
+    temporal_proximity: coevo
+    independence: parte in causa; trascrizione in rete su un sito marxista che segnala tagli e aggiunte delle Opere scelte
+    locator: 'ricerca di 马克思 e 马克斯 nel corpo del testo: nessun risultato; il nome sta solo nell''intestazione del sito e nella nota 493 sulle aggiunte — https://www.marxists.org/chinese/maozedong/collect/01-038.htm'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un'assenza da mostrare, non da commentare
+  limitations: 'Letto direttamente: la trascrizione in rete, con ricerca del nome. Solo tramite altri: la stampa del 1927. Uscì in anni di alleanza con i nazionalisti: il silenzio può essere prudenza e non prova che Mao non ci pensasse.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C175
+  claim: 'Per Schram è un assioma del marxismo, che risale a Marx, che i contadini debbano seguire la guida degli operai o della borghesia. Mao non lo rovesciò: lo intrecciò con la convinzione che la sorte della rivoluzione cinese dipendesse dalle campagne.'
+  claim_type: interpretazione
+  sources:
+  - ref: Stuart R. Schram, The Thought of Mao Tse-tung, Cambridge University Press, Contemporary China Institute Publications
+    type: secondaria
+    temporal_proximity: mezzo secolo dopo
+    independence: biografo ed editore accademico di Mao; lavora sui testi dell'epoca raccolti a Tokyo (Mao Tse-tung chi)
+    locator: 'p. 41: «consisted not in replacing this axiom by its opposite, but in weaving together the principle of working-class leadership and his conviction …» — https://archive.org/details/69872233 (testo OCR del volume)'
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: che cosa cambia Mao, letto con misura
+  limitations: 'Letto direttamente: la pagina. Solo tramite altri: nulla. Schram aggiunge che il ruolo dato ai contadini resta a stento compatibile con l''ortodossia. Non è la lettura di Kołakowski (C176).'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C176
+  claim: Per Kołakowski mettere i contadini al posto degli operai come classe più rivoluzionaria contraddice apertamente tutta la tradizione marxista.
+  claim_type: interpretazione
+  sources:
+  - ref: Leszek Kołakowski, Main Currents of Marxism, vol. III, The Breakdown, traduzione di P. S. Falla
+    type: secondaria
+    temporal_proximity: contemporaneo agli ultimi anni di Mao
+    independence: 'filosofo polacco, ex marxista andato in esilio: ostile al maoismo'
+    locator: 'pp. 499 e 516: «The substitution of the peasantry for the proletariat as the most revolutionary class is flagrantly at variance with the whole Marxist tradition» — https://archive.org/details/kolakowski-main-currents-of-marxism-vol-iii'
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: la voce della rottura
+  limitations: 'Letto direttamente: le pagine sul maoismo, in inglese. Solo tramite altri: i testi di Mao che discute. Guarda soprattutto al Mao al potere. Alla stessa pagina 499 scrive che la guida degli operai restò come parola d''ordine.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C177
+  claim: Per Benjamin Schwartz la strategia di Mao, un partito costruito secondo Lenin sopra una base tutta contadina, fu un'eresia nei fatti, mai dichiarata in teoria.
+  claim_type: interpretazione
+  sources:
+  - ref: Benjamin I. Schwartz, Chinese Communism and the Rise of Mao, Harvard University Press, 1951
+    type: secondaria
+    temporal_proximity: coevo alla vittoria di Mao
+    independence: storico di Harvard, scrive all'inizio della guerra fredda
+    locator: 'pp. 189-191, la frase a p. 191: «a heresy in act never made explicit in theory» — https://archive.org/details/chinese-communism-and-the-rise-of-mao-schwartz-benjamin-i'
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: il partito di Lenin nei villaggi
+  limitations: 'Letto direttamente: le pagine sulla strategia maoista, in inglese. Solo tramite altri: i documenti che usa.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C178
+  claim: Per Karl Wittfogel l'originalità di Mao è una leggenda.
+  claim_type: interpretazione
+  sources:
+  - ref: Karl A. Wittfogel, «The Legend of 'Maoism' (concluded)», The China Quarterly, 1960
+    type: secondaria
+    temporal_proximity: una trentina d'anni dopo il rapporto del 1927
+    independence: ex comunista diventato anticomunista militante
+    locator: 'solo l''estratto in rete: «the ''Maoist'' thesis is a ''Maoist'' legend» — https://www.cambridge.org/core/journals/china-quarterly/article/legend-of-maoism-concluded/83D3FEE33F63F855FCFB028C8DF22391'
+    access: non_aperta
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: da non usare finché l'articolo non è aperto
+  limitations: 'Letto direttamente: solo l''estratto dell''editore. Solo tramite altri: il resto. Per lo stesso punto usare Schram (C170).'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C179
+  claim: La parola «sinizzazione» fu usata da Chen Boda il 4 maggio 1938 e ripresa da Mao nell'ottobre dello stesso anno, nel rapporto in cui chiedeva un marxismo in forma cinese.
+  claim_type: fatto
+  sources:
+  - ref: 'Raymond F. Wylie, The Emergence of Maoism: Mao Tse-tung, Ch''en Po-ta, and the Search for Chinese Theory, Stanford University Press, 1980'
+    type: secondaria
+    temporal_proximity: quarant'anni dopo
+    independence: storico accademico; il libro sostiene il peso di Chen Boda su Mao
+    locator: 'pp. 85 e 88-90: «Ch''en had first used these terms as early as May 4 the same year»; «There is no such thing as abstract Marxism, but only concrete Marxism» — https://archive.org/details/88446622'
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: una parola di un altro
+  limitations: 'Letto direttamente: le pagine di Wylie. Solo tramite altri: i testi di Chen e di Mao. Wylie è prudente: i termini «appear to have originated with him»; le idee di fondo, aggiunge, erano di Qu Qiubai.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C180
+  claim: 'Il 31 luglio 1955 Mao derise i compagni che frenavano le cooperative agricole: camminano barcollando come una donna con i piedi fasciati e si lamentano che si va troppo in fretta.'
+  claim_type: citazione
+  sources:
+  - ref: Mao Tse-tung, On the Co-operative Transformation of Agriculture, 31 luglio 1955, Selected Works, vol. V, traduzione inglese ufficiale
+    type: primaria
+    temporal_proximity: coevo nel discorso; testo pubblicato dal partito
+    independence: parte in causa
+    locator: 'apertura: «tottering along like a woman with bound feet, are complaining all the time, ''You''re going too fast, much too fast''» — https://www.marxists.org/reference/archive/mao/selected-works/volume-5/mswv5_44.htm'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il ritmo lo mise lui
+  limitations: 'Letto direttamente: il testo ufficiale, in inglese. Solo tramite altri: il cinese, e la versione pronunciata, che può essere diversa. Riguarda le cooperative del 1955, non le comuni del 1958. Vicino alla carestia l''immagine non va usata per fare spirito.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C181
+  claim: Il 23 luglio 1959, a Lushan, Mao disse che nel 1958 e nel 1959 la responsabilità principale era sua, per la campagna dell'acciaio, che aveva mobilitato novanta milioni di persone, e per le comuni popolari.
+  claim_type: citazione
+  sources:
+  - ref: Mao Tse-tung, discorso alla conferenza di Lushan, 23 luglio 1959, in Stuart Schram (a cura di), Chairman Mao Talks to the People, traduzione di John Chinnery e Tieyun, Pantheon, 1974
+    type: primaria
+    temporal_proximity: coevo; testo cinese circolato nelle raccolte delle guardie rosse
+    independence: parte in causa; testo non ufficiale, uscito senza il controllo del partito, che Schram giudica attendibile
+    locator: 'pp. 143-146: «in 1958 and 1959 the main responsibility was mine»; «we rushed into a great catastrophe, and ninety million people went into battle» — https://archive.org/details/69872233 (testo OCR del volume Chairman Mao talks to the people)'
+    access: aperta
+  - ref: Lo stesso discorso, Selected Works of Mao Tse-tung, vol. VIII, Maoist Documentation Project
+    type: primaria
+    temporal_proximity: coevo
+    independence: raccolta non ufficiale, stessa traduzione
+    locator: https://www.marxists.org/reference/archive/mao/selected-works/volume-8/mswv8_34.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: chi decideva
+  limitations: 'Letto direttamente: il discorso, in traduzione inglese. Solo tramite altri: il testo cinese, che viene dalle raccolte delle guardie rosse e non dalle Opere scelte ufficiali. Non parla dei morti di fame, e nello stesso discorso divide la colpa con altri e parla di un fallimento solo parziale. Subito dopo attaccò chi aveva criticato (C183). È un''ammissione politica, non una stima.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C182
+  claim: 'Nello stesso discorso di Lushan Mao disse che, quanto alla fretta, anche Marx aveva fatto molti sbagli: ogni giorno sperava che arrivasse la rivoluzione europea, e non arrivò.'
+  claim_type: citazione
+  sources:
+  - ref: Mao Tse-tung, discorso alla conferenza di Lushan, 23 luglio 1959, in Stuart Schram (a cura di), Chairman Mao Talks to the People, traduzione di John Chinnery e Tieyun, Pantheon, 1974
+    type: primaria
+    temporal_proximity: coevo; testo cinese circolato nelle raccolte delle guardie rosse
+    independence: parte in causa; testo non ufficiale, uscito senza il controllo del partito, che Schram giudica attendibile
+    locator: 'p. 146: «If you want to talk about haste, Marx also made many mistakes. Every day he hoped that a European revolution would arrive, but it did not arrive» — https://archive.org/details/69872233 (testo OCR del volume Chairman Mao talks to the people)'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: Marx chiamato a testimone, con cautela
+  limitations: 'Letto direttamente: la pagina, in traduzione inglese. Solo tramite altri: il testo cinese. Lo dice mentre difende le proprie scelte e la carestia è cominciata: nessuna ironia intorno. Marx vi è usato come scusa, non come istruzione.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C183
+  claim: La risoluzione del partito del 1981 attribuisce le gravi difficoltà del 1959-61 soprattutto agli errori del Grande balzo e della lotta contro la «destra», insieme alle calamità naturali e ai contratti rotti dall'Unione Sovietica; fra i responsabili nomina Mao e molti altri dirigenti.
+  claim_type: citazione
+  sources:
+  - ref: Risoluzione su alcune questioni della storia del nostro partito dalla fondazione della Repubblica popolare, Comitato centrale del Partito comunista cinese, 27 giugno 1981, traduzione inglese
+    type: primaria
+    temporal_proximity: vent'anni dopo la carestia, cinque dopo la morte di Mao
+    independence: 'il partito giudica sé stesso: ha interesse a salvare Mao e a dividere le colpe'
+    locator: 'sezione sul 1956-66: «Comrade Mao Zedong and many leading comrades … had become smug about their successes, were impatient for quick results»; «It was mainly due to the errors of the Great Leap Forward and of the struggle against ''Right opportunism'' together with a succession of natural calamities and the perfidious scrapping of contracts by the Soviet Government» — https://www.marxists.org/subject/china/documents/cpc/history/01.htm'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: come il partito giudicò il suo capo
+  limitations: 'Letto direttamente: la risoluzione, in inglese. Solo tramite altri: il testo cinese. Parla di «serious losses», non di carestia né di morti. Riconosce che a Lushan Mao sbagliò ad attaccare Peng Dehuai e che la campagna prolungò gli errori. Qui non dà a Mao la responsabilità principale: quella è per la Rivoluzione culturale (C184).'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C184
+  claim: La risoluzione del 1981 dà a Mao la responsabilità principale della Rivoluzione culturale.
+  claim_type: citazione
+  sources:
+  - ref: Risoluzione su alcune questioni della storia del nostro partito dalla fondazione della Repubblica popolare, Comitato centrale del Partito comunista cinese, 27 giugno 1981, traduzione inglese
+    type: primaria
+    temporal_proximity: vent'anni dopo la carestia, cinque dopo la morte di Mao
+    independence: 'il partito giudica sé stesso: ha interesse a salvare Mao e a dividere le colpe'
+    locator: '§ 22: «Chief responsibility for the grave ''Left'' error of the ''cultural revolution'' … does indeed lie with Comrade Mao Zedong» — https://www.marxists.org/subject/china/documents/cpc/history/01.htm'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: da non spostare sulla carestia
+  limitations: 'Letto direttamente: il paragrafo, in inglese. Solo tramite altri: il testo cinese. Lo stesso paragrafo lo chiama errore di un grande rivoluzionario proletario e ricorda che Mao credeva marxiste la sua teoria e la sua pratica: «Herein lies his tragedy».'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C185
+  claim: Al Secondo congresso del partito, nel 1903, Plechanov disse che il successo della rivoluzione è la legge suprema, e che anche il suffragio universale andava guardato da lì; se le elezioni fossero andate male, il parlamento si sarebbe dovuto provare a scioglierlo dopo due settimane.
+  claim_type: citazione
+  sources:
+  - ref: Secondo congresso del Partito operaio socialdemocratico russo, 1903, verbali, sedicesima seduta, traduzione inglese di Brian Pearce, New Park, 1978
+    type: primaria
+    temporal_proximity: coevo
+    independence: verbale di tutto il congresso, con applausi, fischi e obiezioni
+    locator: '«the success of the revolution is the highest law»; «even the principle of universal suffrage must be looked at from the standpoint of what I have called the basic principle of democracy»; «not after two years but, if possible, after two weeks» — https://www.marxists.org/history/international/social-democracy/rsdlp/1903/ch16.htm'
+    access: aperta
+  - ref: N. K. Krupskaya, Reminiscences of Lenin, traduzione inglese, capitolo sul Secondo congresso
+    type: primaria
+    temporal_proximity: una trentina d'anni dopo
+    independence: 'moglie di Lenin, presente a quegli anni: scrive dopo la vittoria dei bolscevichi'
+    locator: «made a profound impression on Vladimir Ilyich. He recollected it fourteen years later, when the Bolsheviks were faced with the question of dismissing the Constituent Assembly» — https://www.marxists.org/archive/krupskaya/works/rol/rol06.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la rivoluzione sopra il voto, prima di Lenin e non da lui
+  limitations: 'Letto direttamente: la seduta e la pagina di Krupskaja, in inglese. Solo tramite altri: gli originali russi. Plechanov parla di limiti temporanei e di un caso ipotetico, e appoggia Posadovskij, che aveva parlato prima di lui. In sala ci furono applausi e fischi; Egorov e Goldblatt lo contestarono. Non è la formula di Lenin sul potere senza leggi (C149, C150). Che Lenin ne fosse colpito lo dice solo la moglie, molto dopo.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C186
+  claim: Alla fine del 1919 Mao invitava i giovani cinesi ad andare nei villaggi a predicare il socialismo, sull'esempio dei giovani russi. Per Schram in questo si vede l'influenza di Li Dazhao.
+  claim_type: attribuzione
+  sources:
+  - ref: Stuart R. Schram, The Thought of Mao Tse-tung, Cambridge University Press, Contemporary China Institute Publications
+    type: secondaria
+    temporal_proximity: oltre mezzo secolo dopo
+    independence: biografo ed editore accademico di Mao
+    locator: 'pp. 35-36: «this article called for young Chinese to follow the example of Russian youth in entering the villages to preach socialism»; «reflected Li Ta-chao''s influence» — https://archive.org/details/69872233 (testo OCR del volume)'
+    access: aperta
+  - ref: Maurice Meisner, Li Ta-chao and the Origins of Chinese Marxism, Harvard University Press, 1967
+    type: secondaria
+    temporal_proximity: mezzo secolo dopo
+    independence: storico accademico, biografo di Li; su questo punto si appoggia a Schram
+    locator: 'epilogo, p. 262: «Nor is it likely that Mao was uninfluenced by the heretical Populist notions intermingled with Li''s Marxist ideas»; «Mao did not rediscover the peasantry until 1925» — https://www.marxists.org/chinese/reference-books/meisner1967/meisner1967e.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: i villaggi prima del 1925 e prima di Peng Pai
+  limitations: 'Letto direttamente: le pagine di Schram e di Meisner, in inglese. Solo tramite altri: l''articolo di Mao, uscito a Changsha nel dicembre 1919, che Schram cita da uno studio cinese del 1980. L''influenza di Li è un giudizio dei due studiosi, che non sono indipendenti fra loro: Meisner la dice probabile. Schram dà più peso all''esperienza che Mao aveva della vita contadina, e colloca verso la fine del 1925 la sua vera svolta (C167).'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C187
+  claim: 'Nel febbraio 1919 Li Dazhao, uno dei primi marxisti cinesi, chiese ai giovani istruiti di andare nei villaggi, come avevano fatto in Russia i giovani populisti: la Cina, scriveva, è un paese rurale, e se i contadini non sono liberati non lo è nessuno.'
+  claim_type: citazione
+  sources:
+  - ref: Maurice Meisner, Li Ta-chao and the Origins of Chinese Marxism, Harvard University Press, 1967
+    type: secondaria
+    temporal_proximity: mezzo secolo dopo
+    independence: storico accademico, biografo di Li; traduce lunghi passi degli articoli
+    locator: 'pp. 80-86: «our youth ought to go to the villages, adopt the spirit of the Russian youth in the Russian village propaganda movement of those years»; «If they are not liberated, then our whole nation will not be liberated» — https://www.marxists.org/chinese/reference-books/meisner1967/meisner1967e.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: chi altro, prima di Mao e di Peng Pai
+  limitations: 'Letto direttamente: le pagine di Meisner, in inglese. Solo tramite altri: gli articoli di Li, «La gioventù e i villaggi», in cinese, letti nei passi tradotti da Meisner. Per Li erano i giovani istruiti a dover svegliare i contadini, non i contadini a guidare. Meisner nota che, a differenza dei populisti russi, Li non credeva che i contadini fossero socialisti per tradizione. Mao lavorò nella sua biblioteca, a Pechino, nell''inverno 1918-19.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C188
+  claim: Una prima edizione delle Opere scelte di Mao uscì nel dicembre 1944, prima che fosse al governo, e comprendeva già il rapporto sullo Hunan.
+  claim_type: fatto
+  sources:
+  - ref: 'Raymond F. Wylie, The Emergence of Maoism: Mao Tse-tung, Ch''en Po-ta, and the Search for Chinese Theory, Stanford University Press, 1980'
+    type: secondaria
+    temporal_proximity: una trentina d'anni dopo
+    independence: storico accademico
+    locator: 'p. 217: «In December 1944 the Shansi-Ch''ahar-Hopei Border Region published the first edition of Mao''s Selected Works»; p. 268: «only the "Hunan Report" and the "Kut''ien Resolutions" were included from among the early texts» — https://archive.org/details/88446622'
+    access: aperta
+  - ref: Commissione del Comitato centrale per l'edizione delle Opere scelte di Mao, nota di pubblicazione, 25 agosto 1951
+    type: primaria
+    temporal_proximity: sette anni dopo
+    independence: 'editori del partito: hanno interesse a far valere la propria edizione sulle precedenti'
+    locator: 'parla di edizioni uscite in varie parti del paese, «nenhuma tinha sido revista pelo autor» — https://www.marxists.org/portugues/mao/obras/nota.htm; in cinese, trascrizione in rete: «都是没有经过著者审查的» — https://www.douban.com/group/704982/'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: con Mao al governo è nuova l'edizione, non la raccolta
+  limitations: 'Letto direttamente: le pagine di Wylie, in inglese; la nota del 1951, in una trascrizione cinese e in portoghese. Solo tramite altri: l''edizione del 1944. Non è verificato quale testo del rapporto vi fosse stampato, né se il conto dei meriti ci fosse ancora (C172).'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato

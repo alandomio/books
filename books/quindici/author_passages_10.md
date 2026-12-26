@@ -32,3 +32,10 @@ Una sola, **A**.
 - Il capitolo segue le carte e non ha battaglie: la domanda ci entra con una carta, una persona, un gesto, non con un paragrafo di storiografia. Nessuno studioso nominato.
 - Lunghezza: quella che serve.
 - Nessun'altra parola del capitolo cambia; un eventuale raccordo si dichiara nella riga SEAM.
+
+## Ultimo ritocco
+
+Da qui vale solo questo. In questo giro si correggono soltanto i rilievi R1 di `check.md`, ciascuno con il cambiamento più piccolo; ogni altra parola del brano resta com'è.
+
+- `A.md`: R1-A1.
+- `analysis.md` e `claims.yaml`: R1-AN1, R1-AN2, R1-AN3, R1-AN4, R1-AN5 e R1-CL1.

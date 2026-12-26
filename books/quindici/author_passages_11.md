@@ -34,3 +34,11 @@ Due, e **entrano tutti e due**: `LENIN.md` e `MAO.md`. Non sono versioni alterna
 - Vicino alle carestie, nessuna battuta. Una successione di fatti non diventa una causa: nessun testo di Marx, di Lenin o di Mao si dà come la causa unica dei morti, e nemmeno si assolve chi decise.
 - Il capitolo non deve sembrare un elenco di successori. Restano come sono la chiusa, la sezione «La busta» e la frase «io non lo so» in fondo ai «Geroglifici».
 - Nessun'altra parola del capitolo cambia; un eventuale raccordo si dichiara nella riga SEAM.
+
+## Ultimo ritocco
+
+Da qui vale solo questo. In questo giro si correggono soltanto i rilievi R2 di `check.md`, ciascuno con il cambiamento più piccolo; ogni altra parola dei due brani resta com'è.
+
+- `LENIN.md`: R2-LEN1. «Non risulta» torna poco dopo «non risultano»: va bene così, o si trova un verbo che dica lo stesso limite.
+- `MAO.md`: R2-MAO1, R2-MAO2 e R2-MAO3. R2-MAO4 no: tocca una frase del capitolo, e la decide l'autore.
+- `analysis.md` e `claims.yaml`: R2-AN1, R2-AN2, R2-AN3 e R2-C1.

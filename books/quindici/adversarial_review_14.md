@@ -1,111 +1,119 @@
-# Adversarial Review — Capitolo 14: «Hitler. Volontà e apparato»
+# Capitolo 14, controllo dei fatti
 
-- **Verdetto:** `BLOCKING`
-- **Rilievi bloccanti (P0):** 1
-- **Rilievi advisory (P1–P3):** 3 (1 × P1, 2 × P2, 0 × P3)
-- **Claim invalidati:** 0
-- **Manoscritto verificato:** `chapter_14.md`, paragrafi `P01`–`P96` di `.ralph/chapter_14/paragraphs.md`; non modificato.
-- **Base di controllo:** `evidence_chapter_14.yaml`, `chapter_14_struttura_validata.md`, `PRD.md` § 7, `INSTRUCTION.md` § 3, `STYLE_BIBLE.md`. Vale il cancello più stretto (REG-23, delegata). Il dossier e i registri di lavorazione non sono stati letti.
+**Esito: PASS.** Rilievi bloccanti: 0. Rilievi consultivi: 4 (due P1, due P2). Claim smentiti dalla fonte: 0.
 
-## Verifica indipendente dei claim centrali
+Testo controllato: `chapter_14.md`, con i paragrafi P01-P101 di `.ralph/chapter_14/paragraphs.md`. Non sono stati letti il dossier, i registri di lavorazione, le note della cartella `passages` né la revisione precedente. Ogni rilievo è una proposta per l'autore: qui non si corregge niente.
 
-«Aperta» vuol dire che in questa sessione il testo della fonte è stato scaricato o letto come immagine, e il passo cercato lì.
+## Affermazioni centrali e fonti riaperte
 
-| Claim | Fonte | Dove | Aperta | Che cosa dice rispetto al registro |
+«Aperta» vuol dire che il testo della fonte è stato scaricato in questa sessione, in una cartella fuori dal progetto, e che le parole sono state cercate lì.
+
+| Claim | Fonte | Indirizzo o edizione | Aperta | Che cosa dice rispetto al registro |
 |---|---|---|---|---|
-| C02, C03, C05, C09–C11 | Duesterberg, 27 aprile 1946 | IfZ, ZS 1700, pp. 1–3 (scansione) | sì | Conferma: elezioni subito, il no di Hugenberg, «heiliges Ehrenwort», l'orologio, «wir rahmen ihn ein», le mutande. A Papen dà altre parole («Ein deutscher Mann hat Ihnen vor uns allen sein Ehrenwort verpfändet!»): la domanda di P04 ne è una parafrasi fedele. |
-| C02, C06, C08 | Papen, *Memoirs*, 1952 | archive.org, dli.ernet.241414 | sì | Conferma: «long past eleven o'clock». |
-| C01, C04, C12 | Verbale del 30 gennaio 1933, ore 17 | documento 351-PS, Harvard Law School Nuremberg Project, trad. inglese | sì, in questa edizione | Conferma: Göring riferisce la promessa, Hitler la conferma; «flatly impossible to suppress the 6,000,000 people»; Hugenberg preferisce proibire il partito comunista. La pagina dell'edizione tedesca non si è caricata. |
-| C19, C20 | Beck-aktuell; Watt, 1958 | beck-aktuell.de; IfZ | sì | Confermano la motivazione del tribunale e il rifiuto austriaco. |
-| C23–C25 | Morsey, 1960 | IfZ, pp. 419–448 | sì | Conferma Gürtner, la gendarmeria e il Brunswick. **Diversa la materia della cattedra**, che sta nel campo `limitations` di C25: vedi A-01. |
-| C27–C29 | Lettera a Gemlich, 1919 | germanhistorydocs.org | sì | Conferma, pogrom e leggi compresi. |
-| C201 | Appunti Liebmann in Vogelsang, 1954 | IfZ, pp. 434–435 | sì | Conferma «vielleicht — und wohl besser», dopo la cena, in casa Hammerstein. |
-| C33, C34 | Willikens, 1934 | Univ. of Oregon, trad. inglese | sì | Conferma. |
-| C38, C39 | Kershaw, 1993; Dewiki | gwern.net; dewiki.de | sì | Confermano 21 ottobre e 4 settembre 1938, 31 riunioni, 5 febbraio 1938. |
-| C41–C43 | Hermann, 2008 | IfZ, pp. 604–609 | sì | Conferma le due citazioni di Goebbels e le violenze cominciate prima. |
-| C44 | Evans, perizia; museo di Washington | hdot.org; encyclopedia.ushmm.org | sì | Confermano oltre novanta uccisi, 26.000 nei campi, più di 1.400 sinagoghe distrutte. |
-| C46, C47 | bpb, Militärischer Widerstand | bpb.de | sì | Conferma Beck, Halder e il momento previsto per il colpo di Stato. |
-| C49 | Baumgart, 1968 | IfZ | sì | Conferma la frase e il dubbio di un presente. «Secondo gli appunti di uno di loro» è giusto. |
-| C51–C53 | Schmidt; Shirer | eyewitnesstohistory.com; archive.org | sì | Confermano, in inglese. |
-| C56, C124 | Discorso del 1° settembre 1939 | Avalon | sì | Conferma Göring successore. La parola «Jew» non compare. |
-| C57–C62, C202 | Verbale Elser | georg-elser-arbeitskreis.de | sì | Conferma i tre nomi, lo scopo dichiarato, le 30–35 notti, lo scarico ogni dieci minuti circa. |
-| C64, C66–C70 | Steinweis; scheda sulle vittime | ushmm.org; georg-elser-arbeitskreis.de | sì | Confermano i tredici minuti, gli otto morti, Maria Henle, il fermo prima dello scoppio, il 1964. |
-| C71–C76, C78, C82 | Gruchmann, 1972 | IfZ, pp. 235–279 | sì | Conferma il foglio, la retrodatazione, il 24 luglio e il 27 agosto 1940, la fotocopia, lo stop a voce. |
-| C99, C100 | Gruchmann, 1972 | IfZ, p. 253 | sì | Conferma le parole. L'ordine delle due battute è l'inverso di quello che il lettore capisce: vedi A-03. |
-| C94–C98, C101, C102, C104 | Gruchmann, 1984 | IfZ, pp. 463–488, documenti 5–7 | sì | Conferma il registro. **Smentisce il capitolo in P40**: vedi B-01. |
-| C79–C81, C84, C86, C105, C106 | Museo di Washington; memoriale di Brandeburgo; LpB | siti rispettivi | sì | Confermano cifre, Eberl, personale dei campi, incertezza sulle proteste. |
-| C89–C92 | Falkenstein, *Annas Geschichte* | sigrid-falkenstein.de | sì | Conferma cartella, treno, data falsa. |
-| C108, C109, C111–C113 | Longerich, perizia | hdot.org | sì | Conferma le fasi, 23.600 in tre giorni e il testo tedesco di Goebbels. |
-| C114 | Brayard, 2008 | warwick.ac.uk | sì | Conferma «als Partisanen auszurotten». |
-| C118 | Lohse e risposta | Yad Vashem, copia in web.archive.org | sì | Conferma domanda, manodopera, rinvio a un chiarimento a voce. |
-| C30, C122 | Discorsi del 30 gennaio 1939 e del 30 settembre 1942 | germanhistorydocs.org; ibiblio.org | sì | Confermano, in inglese. |
-| C120, C121 | Protocollo di Wannsee, testo tedesco; Haus der Wannsee-Konferenz | ns-archiv.de; ghwk.de | sì | Confermano «nach entsprechender vorheriger Genehmigung durch den Führer», undici milioni, novanta minuti. |
-| C126, C127, C80 | Museo di Washington, conteggio delle vittime | encyclopedia.ushmm.org | sì | Conferma le cifre di P42 e P51. |
-| C203 | Museo di Washington, Riga | encyclopedia.ushmm.org | sì | Conferma date e «at least 25,000». |
-| C130, C131 | Kitterman, 1988 | gwern.net | sì | Conferma 85 casi, 49 senza conseguenze, l'ufficiale a Buchenwald con grado e paga. |
-| C133, C134 | Yad Vashem, Lichtenberg | copia in web.archive.org | sì | Conferma. |
-| C136–C140 | Pinkas Hakehillot; World Jewish Congress; Holocaust Historical Society | siti rispettivi | sì | Confermano. |
-| C142–C147, C151 | Hoebel, appendice, caso H | uni-bielefeld.de | sì | Conferma l'offerta controversa, il primo uomo, i dieci o dodici, il tenente, le ore 21, i 1.500. |
-| C149 | Browning, dibattito del 1996 | ushmm.org | sì | Conferma. |
-| C157 | Szurek, 2013 | zagladazydow.pl | sì | Conferma un giorno di processo, Talczyn, Józefów mai sollevata, 18 dicembre 1948. |
-| C204, C205 | Opuscolo Avni | bloodandfrogs.com, pp. 2 e 6 | sì | Conferma nomi, data, fotografia. |
-| C184 | Bajohr, 1998 | copia in web.archive.org | sì | Conferma le aste dal febbraio 1941. |
-| C185–C188, C190, C191, C193, C194, C206 | Jewish Historical Institute, tre pagine; Kassow | jhi.pl; berghahnbooks.com | sì | Confermano testi, date, ritrovamento. |
-| C189, C207 | Museo di Washington; 70 Voices | siti rispettivi | sì | Confermano contenuto dell'archivio e Margalit. |
-| C159, C160, C162, C164, C165, C170–C172 | Yad Vashem, Peshev; museo di Washington; Stille Helden; Wikipedia | siti rispettivi | sì | Confermano. L'incontro in due tempi con il ministro e la frase del re stanno solo in Wikipedia. |
-| C166, C167 | Yad Vashem, Kabili | copia in web.archive.org | sì | Conferma famiglia, 17 marzo, «long journey». |
-| C173 | Testamento politico | ns-archiv.de | sì | Conferma. |
-| C176, C178 | Halder, 1949; Wikipedia in tedesco | archive.org; de.wikipedia.org | sì | Confermano la chiusa («erst recht kein Feldherr»), i commissari, il 1946–1961. |
-| C180–C182 | Wikipedia; bpb | siti rispettivi | sì | Confermano. |
+| C02, C03, C05, C10, C11 | Duesterberg, 27 aprile 1946 | ifz-muenchen.de, ZS 1700 (scansione letta come immagine) | sì | Conferma: elezioni subito, «heiliges Ehrenwort», l'orologio in mano, «wir rahmen ihn ein», la fuga in mutande |
+| C09 | Duesterberg; Papen, *Memoirs*, pp. 243-244 | ZS 1700; archive.org, dli.ernet.241414 | sì | Papen prega Hugenberg: conferma. La domanda «come si può dubitare» in Duesterberg non c'è: vedi A-04 |
+| C06 | Papen, *Memoirs* | archive.org | sì | Conferma: le undici passate da un pezzo, Hindenburg non aspetta oltre |
+| C04, C12 | Verbale del 30 gennaio 1933, ore 17 | Akten der Reichskanzlei: errore 503. Letto in inglese come PS-351, nuremberg.law.harvard.edu | sì, in traduzione | Conferma: Hugenberg preferisce proibire il partito comunista; i sei milioni; Göring riferisce la parola data, Hitler la conferma |
+| C19 | Sentenza del 1924 | beck-aktuell.de, che la cita | sì, l'articolo; no, la sentenza | Conferma la citazione |
+| C23, C24, C25 | Morsey, VfZ 1960, con i documenti | ifz-muenchen.de | sì | Conferma. Sulla cattedra il capitolo è più preciso del registro: vedi le note in fondo |
+| C27, C28, C29 | Lettera a Gemlich, 16 settembre 1919 | germanhistorydocs.org | sì | Conferma |
+| C201 | Appunti di Liebmann, in Vogelsang, VfZ 1954 | ifz-muenchen.de | sì, in tedesco | Conferma la casa di Hammerstein, il dopocena e «vielleicht — und wohl besser — Eroberung neuen Lebensraums im Osten» |
+| C33, C34, C38 | Kershaw 1993 | gwern.net | sì | Conferma Willikens, il 21 ottobre e il 4 settembre 1938 |
+| C41, C42, C43 | Diario di Goebbels, in Hermann, VfZ 2008 | ifz-muenchen.de | sì, nello studio che lo cita | Conferma le parole tedesche e i pogrom già cominciati |
+| C44 | Evans, perizia; museo di Washington, Kristallnacht; Hermann, p. 609 | hdot.org/evans; encyclopedia.ushmm.org; ifz-muenchen.de | sì | Sinagoghe e arrestati: conferma. Uccisi: la fonte aggiunge una riserva che il registro tace, vedi A-01 |
+| C46, C47 | bpb, Militärischer Widerstand | bpb.de | sì | Conferma |
+| C49 | Baumgart, VfZ 1968 | ifz-muenchen.de | sì | Conferma la frase e che qualcuno la negò |
+| C51, C52 | Schmidt, estratto inglese | eyewitnesstohistory.com | sì | Conferma |
+| C53 | Shirer, *Berlin Diary* | archive.org, dli.2015.178047 | sì | Conferma: circa 250 persone, «not a murmur» |
+| C56, C124 | Discorso del 1° settembre 1939, trad. inglese | avalon.law.yale.edu | sì | Conferma: Göring successore; la parola «Jew» non compare |
+| C57, C58, C60, C61, C62 | Verbale di Elser | georg-elser-arbeitskreis.de, cinque pagine | sì | Conferma, parola per parola |
+| C64, C66, C67, C70 | Steinweis; elenco delle vittime | ushmm.org; georg-elser-arbeitskreis.de | sì | Conferma |
+| C71, C72, C73, C74, C75, C76, C78, C82 | Gruchmann 1972 | ifz-muenchen.de | sì | Conferma, con il testo tedesco del foglio |
+| C95, C97, C98, C99, C100, C101, C102 | Gruchmann 1972 e 1984 | ifz-muenchen.de | sì | Conferma. La scena del 13 novembre viene dal ricordo del 1969, e il testo lo dice |
+| C89, C90, C91, C92 | Falkenstein, con la cartella clinica | sigrid-falkenstein.de | sì | Conferma date e citazione |
+| C84 | Centro politico del Baden-Württemberg | lpb-bw.de | sì | Conferma: «heute schwer zu sagen» |
+| C88 | Wikipedia; H. Wolf (articolo su Foreign Policy) | en.wikipedia.org; foreignpolicy.com | sì | Conferma, con una riserva: vedi A-03 |
+| C208, C209 | Heydrich, 2 luglio 1941, Dok. 15 | VEJ 7, open.ifz-muenchen.de | sì, in tedesco | Conferma: «wichtigsten Weisungen», categorie, rapporti al centro |
+| C211 | Messaggio del 1° agosto 1941 | VEJ 7, pp. 35-36 e Dok. 51, nota 10; Pieper, p. 138 | sì, nelle opere che lo stampano | Conferma: «Ausdrücklicher Befehl des RF-SS» |
+| C109, C218 | Jeckeln, 30 agosto 1941, Dok. 70 | VEJ 7 | sì, in tedesco | Conferma 23.600. I «tre giorni» stanno in un altro rapporto, che non ho aperto |
+| C215 | Longerich, par. 3.5.2; Kay | hdot.org/longSys; onethousandchildren.yivo.org | sì | Conferma: istruzioni ripetute a voce, nessun ordine scritto unico |
+| C119, C219 | Göring a Heydrich, 31 luglio 1941, PS-710 | nuremberg.law.harvard.edu | sì, in inglese | Conferma: preparare e presentare un piano; di fucilazioni non parla |
+| C118, C223, C224 | Lohse, 15 novembre, e risposta del 18 dicembre | VEJ 7, Dok. 213 (tedesco); yadvashem.org (inglese) | sì | Conferma |
+| C203 | Museo di Washington, Riga | encyclopedia.ushmm.org | sì | Conferma date e cifra |
+| C112, C113 | Goebbels, 13 dicembre 1941 | nota 278 di Longerich | sì, nello studio che lo cita | Conferma entrambe le frasi |
+| C114 | Himmler, 18 dicembre 1941 | Brayard 2008, warwick.ac.uk | sì, nello studio che lo cita | Conferma |
+| C120, C121 | Protocollo del Wannsee | ghwk.de (tedesco); avalon.law.yale.edu (inglese) | sì | Conferma: «vorheriger Genehmigung durch den Führer», undici milioni |
+| C122 | Discorso del 30 settembre 1942 | ibiblio.org | sì, in inglese | Conferma: Hitler dà la data del 1° settembre 1939 |
+| C105, C106 | Museo di Washington, Operation Reinhard; Eberl | encyclopedia.ushmm.org; jewishvirtuallibrary.org | sì | Conferma, ma soltanto per i campi dell'operazione Reinhard: vedi A-02 |
+| C126, C127 | Museo di Washington, le cifre | encyclopedia.ushmm.org | sì | Conferma |
+| C142-C147, C151 | Hoebel, caso H | uni-bielefeld.de | sì | Conferma ogni passaggio del beat |
+| C149 | Browning, dibattito del 1996 | ushmm.org | sì | Conferma |
+| C204, C205 | Avni, opuscolo di famiglia, pp. 2 e 6 | bloodandfrogs.com | sì, fotografia compresa | Conferma. È l'unica fonte |
+| C136-C140 | Pinkas; Holocaust Historical Society; Operation Reinhard | jewishgen.org; holocausthistoricalsociety.org.uk; aboutholocaust.org | sì | Conferma |
+| C185-C191, C193, C207 | Istituto storico ebraico; 70 Voices; museo di Washington | jhi.pl; 70voices.org.uk; encyclopedia.ushmm.org | sì, in inglese | Conferma, citazioni comprese |
+| C159, C160, C162, C164, C165, C170 | Yad Vashem; museo di Washington; Wikipedia | yadvashem.org; encyclopedia.ushmm.org; en.wikipedia.org | sì | Conferma. I particolari del colloquio con il ministro stanno solo in Wikipedia |
+| C166, C167 | Lettera di Albert Kabili | wwv.yadvashem.org | sì, in inglese | Conferma |
+| C173, C175 | Testamento politico; ricordi di Traudl Junge | ns-archiv.de; en.wikipedia.org | sì il primo; i ricordi solo di seconda mano | Conferma |
+| C130, C131 | Kitterman 1988 | gwern.net | sì | Conferma 85, 49, Buchenwald, grado e stipendio |
+| C133, C134 | Yad Vashem; Memoriale della Resistenza tedesca | yadvashem.org; gdw-berlin.de | sì | Conferma |
+| C157 | Szurek, il processo Trapp | zagladazydow.pl | sì, in polacco | Conferma: un giorno, Talczyn, Józefów non sollevata |
+| C176, C178 | Halder 1949; Wikipedia tedesca | archive.org; de.wikipedia.org | sì | Conferma: «erst recht kein Feldherr», 1946-1961 |
+| C180, C181, C182 | Wikipedia; bpb | en.wikipedia.org; de.wikipedia.org; bpb.de | sì | Conferma |
 
-**Conto.** Ho aperto 74 testi; una parte sono voci di musei e di enciclopedie, non fonti prime. Uno solo dice una cosa diversa dal registro: Morsey, sulla materia della cattedra. Riguarda una nota di C25, non il claim, che regge: per questo nessun claim è invalidato. Il rilievo bloccante nasce dal capitolo, non dal registro.
+**Il conto.** Le fonti aperte sono quelle segnate «sì» nella tabella. Alcune sono documenti originali. Altre sono studi o schede che li citano, e la tabella lo dice. Nessuna rovescia un claim. Due dicono qualcosa che il registro non riporta, o riporta con altre parole: Evans e Hermann per C44, Duesterberg per C09.
 
-**Fonti non aperte, mai contate come verificate:**
-- C107 (Acemoglu, Hassan, Robinson, 2010): il testo del corpus non è stato raggiunto. La prima parte di P46, su Berlino che pensa ancora a cacciare gli ebrei, non è verificata su quella fonte.
-- C119: aperta la scheda dell'archivio di Harvard (data, firmatario, oggetto), non il testo della lettera di Göring.
-- C31, C32, C116, C117, C183: l'intervista a Mommsen. Per C116 il capitolo regge su Longerich e Brayard.
-- C175: le memorie di Traudl Junge, lette solo attraverso Wikipedia.
-- C01, C04, C12: l'edizione tedesca del verbale, sostituita dal documento 351-PS.
-- Gli originali di Willikens, di Schmidt, di Lohse, di Albert Kabili e dei tre testi di Varsavia: letti in inglese.
+**Non aperte, quindi non verificate da me:** l'edizione tedesca del verbale del 30 gennaio 1933 (errore 503); la sentenza del 1924 nell'originale; l'agenda di Himmler e i diari di Goebbels nelle loro edizioni; le memorie di Traudl Junge; Browning 1992; Kassow 2007; il volume di Kermish; il rapporto tedesco con i «tre giorni» di Kamenec-Podol'skij; la lapide di Józefów, che risulta soltanto da una didascalia di Wikipedia.
 
 ## Rilievi bloccanti
 
-### B-01 — P40
-- **Citazione:** «Ci furono interrogatori della polizia segreta e un procedimento disciplinare, ma di farne un martire non aveva voglia nessuno.»
-- **Tipo:** FACT. **Gravità:** P0. **Classe:** `manuscript_error`. **Claim:** C102.
-- **Prova.** Gruchmann 1984, pp. 468–473 e documenti 5–7. La polizia segreta interrogò Kreyssig nel maggio del 1939, per una funzione impedita nella chiesa di San Gottardo a Brandeburgo. Il procedimento disciplinare fu aperto il 16 dicembre 1939, per quella e per altre faccende di chiesa. Tutto questo viene prima della lettera del luglio 1940. Nel dicembre 1940 si aggiunse l'istruttoria per il pensionamento, e il ministero volle tenerne fuori le uccisioni, «um nicht von hier aus den Anstoß zur Erörterung gewisser Vorgänge im Brandenburger Bezirk zu geben». Il registro dice giusto: «Prima ci furono interrogatori».
-- **Certezza:** alta; le date stanno in documenti del tempo stampati da Gruchmann.
-- **Che cosa crede il lettore:** che la polizia segreta e il procedimento siano la risposta al suo no sui malati. È l'ordine rovesciato e una causa falsa, nella scena che misura quanto costò un rifiuto.
-- **Intervento minimo:** «Dalla polizia segreta era già stato interrogato, e un procedimento disciplinare lo aveva addosso da un anno, per faccende di chiesa; ma di farne un martire non aveva voglia nessuno.»
-- **Costo:** una decina di parole. La battuta resta, e si capisce meglio perché il ministero ci andasse piano.
-- **Esito:** (aperto)
+Nessuno.
 
-## Rilievi advisory
+I quattro paragrafi nuovi di «A voce» (P47-P50, correzione decisa con REG-96, che non approva le parole) reggono sui testi tedeschi. Le categorie del 2 luglio sono quelle della lettera. L'«ordine espresso» è riportato alla lettera e limitato alla sua zona. L'incarico di Göring resta distinto dalle fucilazioni.
 
-### A-01 — P07
-- **Citazione:** «aveva pensato anche a una cattedra di pedagogia»
-- **Tipo:** FACT. **Gravità:** P1. **Classe:** `dossier_misreading` (campo `limitations` di C25).
-- **Prova.** Morsey, documento 6: il ministro Klagges voleva dargli l'insegnamento di «organische Gesellschaftslehre und Politik». La pedagogia è una voce che un deputato socialdemocratico ripeté in parlamento, fra le risate. Certezza alta.
-- **Che cosa crede il lettore:** che la materia prevista fosse la pedagogia.
-- **Intervento minimo:** «una cattedra di politica». **Costo:** nessuno; la battuta regge. Va corretta anche la nota di C25.
-- **Esito:** (aperto)
+## Rilievi consultivi
 
-### A-02 — P43
-- **Citazione:** «Degli ebrei, in pubblico, il vescovo non parlò.»
-- **Tipo:** FACT. **Gravità:** P2. **Classe:** `manuscript_error` (C88).
-- **Prova.** Il registro e la voce citata dicono che non condannò in pubblico la persecuzione. Degli ebrei in pubblico aveva parlato, male, in una predica del 1935. Certezza media: fonte terziaria.
-- **Che cosa crede il lettore:** quasi certamente la cosa giusta, il silenzio sulla persecuzione; alla lettera la frase dice di più.
-- **Intervento minimo:** «Di quello che si faceva agli ebrei, in pubblico, il vescovo non parlò.» **Costo:** cinque parole in una riga che vive di brevità.
-- **Esito:** (aperto)
+### A-01 (P1)
+- **Dove:** P18, «Furono uccisi oltre novanta ebrei.»
+- **Tipo e classe:** FACT; dossier_misreading. Claim: C44.
+- **Prova:** Evans, la fonte del registro, in un punto scrive «over ninety». Più avanti spiega che 91 è la cifra ufficiale dei nazisti, «still far too low», e che quella vera è «significantly higher still». Hermann, p. 609, che il registro usa per C41, attribuisce le 91 uccisioni al tribunale del partito e parla di 1.300-1.500 persone uccise o spinte alla morte. Certezza alta sulla riserva, media sul totale.
+- **Che cosa crede il lettore:** che i morti di quella notte siano stati una novantina. È il conto di chi li uccise, e il testo non lo dice. Non è falso, perché «oltre» regge come minimo: per questo non blocca.
+- **Modifica minima:** «Furono uccisi almeno novanta ebrei, e in realtà molti di più.»
+- **Costo:** sei parole; la fila dei tre numeri perde un po' di secchezza.
+- **Esito:** aperto.
 
-### A-03 — P39
-- **Citazione:** «E ricordava la propria»
-- **Tipo:** FACT. **Gravità:** P2. **Classe:** `manuscript_error` (C99, C100).
-- **Prova.** Gruchmann 1972, p. 253: prima Kreyssig dice che un'ingiustizia non diventa diritto, poi il ministro gli risponde che allora non può restare giudice. Certezza alta sul resoconto, che resta il ricordo di uno solo.
-- **Che cosa crede il lettore:** che l'ultima parola sia stata del giudice.
-- **Intervento minimo:** «E ricordava la frase a cui il ministro rispondeva: un'ingiustizia…». **Costo:** la chiusa del paragrafo perde un poco di slancio.
-- **Esito:** (aperto)
+### A-02 (P1)
+- **Dove:** P56, «A dirigere i nuovi campi, in Polonia, andarono quelli che avevano ucciso i malati.»
+- **Tipo e classe:** FACT; manuscript_error. Claim: C106.
+- **Prova:** il museo di Washington lo afferma, «without exception», per i comandanti dei campi dell'operazione Reinhard: Bełżec, Sobibór e Treblinka. Il registro ha lo stesso limite, il capitolo no. Certezza alta.
+- **Che cosa crede il lettore:** che valga per tutti i campi, compreso Auschwitz, il primo a cui penserà.
+- **Modifica minima:** «A dirigere tre dei nuovi campi, in Polonia, andarono uomini che avevano ucciso i malati.»
+- **Costo:** quasi nullo.
+- **Esito:** aperto.
 
-## Quello che regge
+### A-03 (P2)
+- **Dove:** P44, «La persecuzione degli ebrei, in pubblico, il vescovo non la condannò.»
+- **Tipo e classe:** FACT; contested_interpretation. Claim: C88.
+- **Prova:** la frase regge. L'articolo dello storico Hubert Wolf su Foreign Policy parla del suo silenzio su leggi di Norimberga, notte dei cristalli e sterminio. Il registro però si appoggia solo a Wikipedia, e la stessa voce ricorda la lettera dei vescovi tedeschi del settembre 1943, letta dai pulpiti: condannava l'uccisione di innocenti, anche «di razza o origine straniera», senza nominare gli ebrei. Certezza media.
+- **Che cosa crede il lettore:** che non ne sia mai uscita una parola. È quasi esatto.
+- **Modifica minima:** lasciare la frase e aggiungere al registro la seconda fonte. Se l'autore la vuole inattaccabile: «Degli ebrei perseguitati, in pubblico, il vescovo non fece parola.»
+- **Costo:** nessuno nel primo caso; nel secondo si perde il verbo «condannò».
+- **Esito:** aperto.
 
-Sulle vittime (Anna Lehnkering, Lipa e Hanna Majmon, la famiglia Kabili, i tre di Varsavia) non ho trovato gesti, pensieri o dialoghi aggiunti: ogni dettaglio controllato sta nella fonte. Nessuna ironia le tocca. Le frasi sull'ordine firmato che manca, sul 18 dicembre 1941, sullo stop del gas e sul novembre 1939 non affermano più di quanto le fonti permettano.
+### A-04 (P2)
+- **Dove:** P04, «Come si poteva dubitare, gli avrebbe chiesto, della parola d'onore di un tedesco?»
+- **Tipo e classe:** FACT; dossier_misreading. Claim: C09.
+- **Prova:** in Duesterberg, p. 3, Papen non fa questa domanda. Chiede se l'unità tedesca debba rompersi per la resistenza di Hugenberg, e aggiunge: «Ein deutscher Mann hat Ihnen vor uns allen sein Ehrenwort verpfändet!», un tedesco le ha dato la sua parola d'onore davanti a tutti noi. Il senso è lo stesso e il testo usa il condizionale senza virgolette. Certezza alta.
+- **Che cosa crede il lettore:** che Papen abbia posto quella domanda. Conta perché il cancello di questo capitolo è più stretto sui dialoghi nei momenti decisivi.
+- **Modifica minima:** «Un tedesco, gli avrebbe detto, aveva dato la sua parola d'onore davanti a tutti.»
+- **Costo:** si perde la domanda; la battuta che segue, «Hitler era tedesco da undici mesi», resta e poggia su parole attestate.
+- **Esito:** aperto.
+
+## Per il registro, senza effetto sul testo
+
+- **C25, limiti:** parla di una cattedra di pedagogia, che in Morsey è una voce di giornale. Il documento parla di un incarico in «organische Gesellschaftslehre und Politik». Il capitolo scrive «cattedra di politica», ed è giusto.
+- **C139, limiti:** la pagina della Holocaust Historical Society dà il nome di chi scrisse la lettera da Józefów, M. Furszt, rappresentante degli ebrei di Konin.
+- **C04 e C12:** si può aggiungere PS-351, la traduzione inglese del verbale, finché il sito dell'edizione tedesca non risponde.
+
+## Nota sul metodo
+
+Chi ha scritto il registro e chi lo controlla sono lo stesso modello: l'accordo fra i due vale poco. Vale quello che si è letto nelle fonti elencate. Le fonti in polacco, yiddish, ladino e bulgaro sono state lette in traduzione, tranne lo studio di Szurek, letto in polacco.

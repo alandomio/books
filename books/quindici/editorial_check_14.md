@@ -2,36 +2,28 @@
 
 - **Esito:** `PASS`
 - **Rilievi bloccanti (P0):** 0
-- **Note consultive (P1–P3):** 2 (A-01, A-02), tutte e due sul registro delle prove, nessuna sul testo
+- **Note consultive (P1–P3):** 1 (A-01, P2)
 - **Claim del registro smentiti:** nessuno
-- **Ambito:** confronto parola per parola fra `.ralph/chapter_14/approved_text.md` e `chapter_14.md`. Le differenze stanno in P07, P10, P15, P20, P36, P37, P40, P44, P52, P54–P56, P77, P78 e P91. Tutto il resto, note comprese, è identico al testo già controllato e non è stato riaperto. Vale il cancello più stretto dei capitoli delicati (REG-23, delegata).
+- **Ambito:** confronto, paragrafo per paragrafo, fra `.ralph/chapter_14/approved_text.md` e `chapter_14.md`. È cambiato un solo paragrafo, quello sull'estate del 1941 in «A voce», che ora è diviso in quattro: P47, P48, P49 e P50. Gli altri 97 blocchi, note comprese, sono identici e non sono stati riaperti. Il cambiamento è quello elencato in `author_insertions_14.yaml` (REG-96: approvata la correzione, non le parole). Vale il cancello più stretto dei capitoli delicati (REG-23, delegata).
 
 ## 1. Rilievi bloccati
 
-| Id | Claim | Esito | Frase del testo nuovo che lo conserva |
-|---|---|---|---|
-| B-01 | C102 | **kept** | P41: «Già l'anno prima, per faccende di chiesa, la polizia segreta lo aveva interrogato e gli avevano aperto un procedimento disciplinare; ma di farne un martire non aveva voglia nessuno.» |
-
-P41 è identico al testo accettato, parola per parola. I paragrafi attorno, cambiati o spostati, non riaprono il problema: gli interrogatori restano prima della protesta e legati alla chiesa.
+`locked_findings.json` non ne contiene: il testo approvato è passato senza rilievi bloccanti. Non c'è quindi niente da giudicare come conservato, tagliato o regredito.
 
 ## 2. Le frasi cambiate
 
-| Paragrafo | Che cosa cambia | Prova | Esito |
+| Paragrafo | Che cosa dice il testo nuovo | Prova | Esito |
 |---|---|---|---|
-| P07 | «una cattedra di politica» al posto di «pedagogia» | Morsey 1960, documento 6, aperto: insegnamento di «organische Gesellschaftslehre und Politik»; la pedagogia è una voce riferita in parlamento da Jasper | corretto: più esatto di prima |
-| P10 | la lettera del 1919 è «il primo scritto politico che si conosce di lui» | Deuerlein 1959, p. 185, aperto: «das erste Schriftstück der politischen Laufbahn Hitlers» | regge: A-01 |
-| P15, P20 | l'anno 1938; «prima di quella notte» | Date già nel testo approvato e nel registro; estate e settembre vengono prima del 9 novembre | regge |
-| P36, P37 | l'istituto di Eberl ha un paragrafo suo, prima del giudice | Gruchmann 1984, pp. 470-471, aperto: i tutelati portati a Hartheim. «A quanto gli risultava» conserva la cautela e il testo non dice che furono uccisi a Brandeburgo (C96) | regge |
-| P40 | le due battute sono nell'ordine del resoconto | Gruchmann 1972, p. 253, aperto: prima il giudice sull'ingiustizia, poi «entgegnete ihm Gürtner». Resta detto che è un ricordo di ventinove anni dopo | corretto: più esatto di prima |
-| P44 | il vescovo non condannò in pubblico la persecuzione | Voce citata in C88, aperta: «he did not publicly condemn the Nazi persecution of Jews». Fonte terziaria | corretto: più esatto di prima |
-| P52 | Wannsee mette d'accordo gli uffici «su uno sterminio già cominciato» | C120, nel suo limite dichiarato; nel capitolo stesso, P47 e P48 | regge |
-| P54, P55 | la sintesi viene dopo Wannsee ed Eberl; «ma ci sono» al posto di «e ci sono» | Nessun dato nuovo. Le cautele («forse non c'è stato», «non è mai stato trovato») e le cifre sono le stesse; «Con loro» rimanda ancora agli ebrei uccisi | regge |
-| P56 | l'anno 1942 e la data vera della minaccia | Discorso del 30 settembre 1942, trascrizione inglese dell'ascolto radio, aperta: «On the first of September, 1939» | regge |
-| P77 | «prese» al posto di «presi» | Solo lingua | regge |
-| P78 | annullate «le deportazioni dalla vecchia Bulgaria» | Voci citate in C162, aperte: l'ordine revocato riguarda la vecchia Bulgaria. Yad Vashem, in copia d'archivio, conferma la visita al ministro e dice che gli ebrei di Tracia e Macedonia furono deportati lo stesso | regge: toglie un equivoco con P80 |
-| P91 | «C'erano altri no, detti davanti a tutti, e per quelli si poteva morire» | C133 e C134: preghiera pubblica, condanna, morte durante il trasferimento. «Si poteva» afferma meno di «si moriva» | regge |
+| P47 | Le stesse frasi di prima, fino ai ventitremilaseicento | Nessuna parola cambiata. Il telegramma di Jeckeln del 30 agosto (VEJ 7, Dok. 70) dà 23.600 | regge |
+| P48 | Le istruzioni «per le fucilazioni, nei territori appena invasi» venivano dal centro, e al centro tornavano i rapporti | VEJ 7, Dok. 15, punto 2: per ordine di Himmler tutti i rapporti vanno a un ufficio di Berlino che dipende da Heydrich | regge, più preciso di prima: A-01 |
+| P48 | La lettera di Heydrich del 2 luglio | VEJ 7, Dok. 15, pp. 145-147: «gegebenen wichtigsten Weisungen»; «Juden in Partei- und Staatsstellungen, sonstigen radikalen Elemente». Destinatari, mittente e categorie coincidono | regge |
+| P48 | Heydrich «capo della polizia di sicurezza», non più «capo degli apparati di polizia» | Dok. 15: la polizia in divisa ha un altro capo, Daluege. Così è intestata anche la lettera di Göring | corretto: più esatto di prima |
+| P48 | Il messaggio del 1° agosto nelle paludi del Pripjat' | VEJ 7, pp. 35-36, 228 e 246; Pieper, p. 138: «Ausdrücklicher Befehl des RFSS. Sämtliche Juden müssen erschossen werden. Judenweiber in die Sümpfe treiben». «Della zona» sta fuori dalle virgolette ed è giusto | regge |
+| P48 | Altre istruzioni, «a quanto pare», a voce | VEJ 7, p. 32; Longerich, par. 3.5.2: «repeated verbal instructions must have come from the SS leaders». È una ricostruzione, e il testo la dà come tale | regge |
+| P49 | L'incarico di Göring è «diverso», non parla di fucilazioni e chiede un piano | Lettera del 31 luglio 1941 (PS-710), in inglese; passi tedeschi in Schulte 2003. Il testo non decide che cosa intendesse Göring per soluzione, punto su cui gli storici si dividono | corretto: prima l'incarico poteva sembrare una delle istruzioni per le fucilazioni |
+| P50 | Nessuna di quelle carte rispondeva a Lohse, e a novembre una risposta scritta non c'era | VEJ 7, Dok. 213: chiede di «alle Juden im Ostland»; Dok. 221: la risposta scritta è del 18 dicembre. «Scritta» è la parola che serve, perché a voce qualcosa poteva essergli già arrivato | regge |
 
-Nessun gesto, pensiero o dialogo è stato aggiunto. Nessuna ironia nuova tocca le vittime. Lo spostamento della sintesi non attenua la responsabilità di Hitler e non rende il Wannsee il giorno della decisione (PRD, § 7).
+Non è stato aggiunto nessun gesto, pensiero o dialogo ricostruito. Le parole fra virgolette sono nei documenti. Nessuna ironia tocca le vittime. La responsabilità del centro non è attenuata: ora poggia su due documenti nominati, con mittente e data (PRD, § 7).
 
 ## 3. Rilievi bloccanti
 
@@ -39,27 +31,17 @@ Nessuno.
 
 ## 4. Note consultive
 
-### A-01 · C27 · dossier_misreading (la classe più vicina: registro incompleto) · ADVISORY
+### A-01 · C208, C211, C230 · manuscript_error · ADVISORY
 
-- **Paragrafo e citazione:** P10, «nel primo scritto politico che si conosce di lui»
-- **Tipo e gravità:** FACT, P2 (solo da aggiungere al registro)
-- **Prova:** Deuerlein 1959, p. 185, dice la stessa cosa e ricorda un rapporto di Hitler sulla colonizzazione, dello stesso periodo, che non si è conservato: per questo «che si conosce» è la parola giusta. Nel registro «primo testo politico» sta solo nel campo `narrative_usage` di C27. Certezza alta.
-- **Che cosa crede il lettore:** che non si conoscano scritti politici suoi più vecchi. È ciò che dice lo studioso che pubblicò la lettera.
-- **Intervento minimo:** nessuno sul testo; portare la frase di Deuerlein nel claim C27. Costo: nessuno.
-- **Esito:** (aperto)
-
-### A-02 · C25 · dossier_misreading · ADVISORY
-
-- **Paragrafo e citazione:** P07, «una cattedra di politica»
-- **Tipo e gravità:** FACT, P2 (solo registro)
-- **Prova:** il testo ora è giusto, ma il campo `limitations` di C25 dice ancora «una cattedra di pedagogia». Morsey, documento 6, lo corregge. Il claim, cioè la nomina del 25 febbraio 1932, non ne è toccato. Certezza alta.
-- **Che cosa crede il lettore:** la cosa giusta. Il rischio è che una revisione futura riporti l'errore dal registro al testo.
-- **Intervento minimo:** nel registro, «una cattedra di politica (organische Gesellschaftslehre und Politik)». Costo: nessuno.
+- **Paragrafo e citazione:** P48, «Le istruzioni per le fucilazioni»
+- **Tipo e gravità:** CAUSALITY, P2
+- **Prova:** la frase vale in generale, ma viene subito dopo i ventitremilaseicento di Kamenec-Podol'skij. Per quella strage il registro (C230) non conosce un'istruzione di Berlino: nei documenti letti ci sono una richiesta sul posto e l'impegno di Jeckeln, che a Himmler mandò la cifra. Certezza media: che l'istruzione non compaia non prova che non ci fu, e Jeckeln dipendeva da Himmler.
+- **Che cosa crede il lettore:** può credere che l'ordine per quella strage sia partito da Berlino. Il testo non lo dice, e l'a capo nuovo aiuta. La stessa vicinanza c'era già nel testo approvato: non è una regressione.
+- **Intervento minimo:** «Le istruzioni generali per le fucilazioni». Costo: una parola, e la frase perde un poco di secchezza. Si può anche lasciare com'è.
 - **Esito:** (aperto)
 
 ## 5. Fonti
 
-- **Aperte in questa sessione, nei passi che servivano:** Morsey 1960; Deuerlein 1959; Gruchmann 1972 e 1984; lettera a Gemlich su germanhistorydocs.org; discorso del 30 settembre 1942 (ibiblio.org); Yad Vashem su Peshev (copia in web.archive.org); le voci di Wikipedia su Galen, su Peshev, sulla Shoah in Bulgaria e sulla lettera a Gemlich.
-- **Non riaperte, e quindi non contate come verificate qui:** il protocollo di Wannsee e le schede su Lichtenberg. Per P52 e P91 ho confrontato il testo con il registro e con il resto del capitolo.
-- **Limite:** l'annullamento comunicato dal ministro in un secondo momento (P78) sta solo in voci di enciclopedia; Yad Vashem conferma la visita, non i due tempi. Era già così nel testo approvato.
-- **Bilancio:** nessuna fonte aperta smentisce un claim; una, Morsey, corregge una nota di C25, come già risultava dal controllo precedente. Tre cambiamenti (P07, P40, P44) rendono il testo più fedele alle fonti di quanto fosse quello approvato.
+- **Aperte in questa sessione, nei passi che servivano:** VEJ 7 in tedesco (introduzione, Dok. 15, 70, 213, 221 e le note ai Dok. 51 e 58); la perizia di Longerich; Pieper 2012, p. 138; la lettera di Göring in inglese (Harvard); Schulte 2003.
+- **Non aperte, e quindi non contate come verificate:** Kay 2013 (lo scaricamento è tornato vuoto); i fogli d'archivio del messaggio del 1° agosto e della lettera del 2 luglio, letti solo nell'edizione; l'originale tedesco intero della lettera di Göring; il riepilogo n. 80, da cui vengono i «tre giorni» di P47, frase non cambiata. I documenti di C230 (Dok. 47 e 67) non sono stati riaperti: A-01 si appoggia al registro.
+- **Bilancio:** nessuna fonte aperta smentisce un claim. Due cambiamenti (il titolo di Heydrich e l'incarico di Göring separato dalle fucilazioni) rendono il testo più fedele alle fonti di quello approvato.
