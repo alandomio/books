@@ -1,0 +1,2045 @@
+- claim_id: C01
+  claim: Auguste Comte pubblicò a Parigi il Calendrier positiviste nell'aprile del 1849. Seguirono altre edizioni nell'aprile 1850, nel febbraio 1851 e nel maggio 1852; il frontespizio della quarta le elenca e data il libro «Soixante-quatrième année de la grande révolution».
+  claim_type: data
+  sources:
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: frontespizio e verso — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  - ref: Auguste Comte, Système de politique positive, t. IV, 1854
+    type: primaria
+    temporal_proximity: contemporanea; è l'ultima versione data da Comte
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: 'p. 398: «la première de ses quatre éditions, publiée en 1849» — https://archive.org/details/systmedepolitiqu04comt'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'apre il primo beat: il calendario è suo e la data è sicura'
+  limitations: 'La prima edizione non è stata aperta: il mese viene dalla quarta. L''anno della seconda è guasto nella scansione («18W») e si legge 1850 per posizione fra le altre due.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C02
+  claim: L'anno di Comte ha tredici mesi di ventotto giorni. Ogni mese comincia di lunedì e finisce di domenica; l'anno comincia e finisce con quello cristiano; restano fuori conto un giorno, e due nei bisestili, senza nome di giorno della settimana.
+  claim_type: fatto
+  sources:
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: Explication préliminaire, pp. 3-6 — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  - ref: Auguste Comte, Système de politique positive, t. IV, 1854
+    type: primaria
+    temporal_proximity: contemporanea; è l'ultima versione data da Comte
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: pp. 133-134 — https://archive.org/details/systmedepolitiqu04comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'aritmetica del calendario e il giorno che avanza
+  limitations: Descrive la regola, non un uso effettivo.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C03
+  claim: 'Comte non chiese una legge: la riforma doveva venire «d''un libre assentiment graduel», «sans aucune vaine prescription temporelle». Dichiarò il calendario provvisorio, utile per un secolo circa a preparare un culto astratto.'
+  claim_type: fatto
+  sources:
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: p. 6 — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  - ref: Auguste Comte, Système de politique positive, t. IV, 1854
+    type: primaria
+    temporal_proximity: contemporanea; è l'ultima versione data da Comte
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: 'p. 398: «destination provisoire, bornée au siècle exceptionnel» — https://archive.org/details/systmedepolitiqu04comt'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'toglie la caricatura del dittatore dei martedì: si affidava alla persuasione, e non lo credeva eterno'
+  limitations: È quello che Comte dichiara; non dice nulla di che cosa avrebbero fatto i suoi se avessero avuto il potere.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C04
+  claim: 'I nomi stanno su tre gradini: un nome per mese, uno per domenica, uno per ogni altro giorno. Comte parla di «environ cinq cents noms d''élite»; l''edizione commentata di Harrison, nel 1892, conta 558 persone.'
+  claim_type: numero
+  sources:
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: p. 20 — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  - ref: Frederic Harrison (a cura di), The New Calendar of Great Men, London, 1892
+    type: secondaria
+    temporal_proximity: 40 anni dopo la 4ª edizione
+    independence: 'commento scritto da positivisti inglesi: vicino alla fonte, non neutrale'
+    locator: frontespizio — https://archive.org/details/newcalendargreat00harriala
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la scala dell'impresa; «più di cinquecento» si può dire
+  limitations: 'I due numeri contano cose diverse: Harrison comprende i sostituti degli anni bisestili.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C05
+  claim: Sette dei quindici sono nella tavola del 1852. Aristotele dà il nome al terzo mese e Gutenberg («Guttemberg») al nono. Hanno una domenica Confucio e Maometto nel mese di Mosè, Colombo e Watt in quello di Gutenberg, Newton in quello di Bichat, la scienza moderna.
+  claim_type: fatto
+  sources:
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: pp. 20-21 e tavole finali, pp. 31-43 — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il secondo beat: chi c''è e dove'
+  limitations: Letto nella quarta edizione. Per le precedenti si veda C10.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C06
+  claim: 'In un anno non bisestile le domeniche cadono così: Confucio il 21 gennaio, Maometto il 28, Colombo il 19 agosto, Watt il 2 settembre, Newton il 16 dicembre. Il mese di Aristotele va dal 26 febbraio al 25 marzo, quello di Gutenberg dal 13 agosto al 9 settembre.'
+  claim_type: numero
+  sources:
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: conto fatto sulla tavola, pp. 31-43; controllato con la data doppia dell'autore, «28 César 64 (mercredi 19 mai 1852)» — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: ricostruzione
+  narrative_usage: serve se si sceglie la forma del calendario mese per mese
+  limitations: Il conto è della ricerca, non di Comte. Negli anni bisestili, da marzo in poi, la data cristiana arriva un giorno prima.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C07
+  claim: Nella stessa tavola Mosè dà il nome al primo mese e san Paolo al sesto; Budda ha una domenica nel mese di Mosè; Alessandro Magno ne ha una nel mese di Cesare, che negli anni comuni cade il 6 maggio.
+  claim_type: fatto
+  sources:
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: pp. 20-21 e tavole finali — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: Alessandro, lasciato fuori dalle quindici vite, qui ha la sua domenica
+  limitations: La data del 6 maggio è un conto della ricerca, come in C06.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C08
+  claim: Nella tavola della quarta edizione (1852), scorsa per intero, non compaiono Gesù, Gengis Khan, Marx e Pasteur. Napoleone vi compare soltanto come «Bonaparte», nella riga della riprovazione.
+  claim_type: fatto
+  sources:
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: tavole finali, pp. 31-43 — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: chi manca; il silenzio vale per questa edizione e si dice come fatto, senza spiegarlo
+  limitations: È un silenzio della sola quarta edizione. La lettura è su una scansione con errori di riconoscimento, controllata mese per mese.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C09
+  claim: 'Comte spiega altrove perché dà il mese a Paolo e non a Gesù: chiama san Paolo «seul fondateur réel du catholicisme», e parla del fondatore creduto tale in termini sprezzanti, senza farne il nome.'
+  claim_type: attribuzione
+  sources:
+  - ref: Auguste Comte, Système de politique positive, t. III, 1853
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: p. XL per la frase su Paolo; pp. 409-410 e p. 556 per il resto — https://archive.org/details/systmedepolitiqu03comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'serve all''Architect per decidere: il testo può dire dove sta Paolo e che Gesù non c''è, e fermarsi'
+  limitations: 'I termini di Comte offendono chi crede: riportarli in una riga non è possibile. È un''opinione di Comte, non un dato storico su Gesù.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C10
+  claim: Le edizioni cambiarono poco, e quasi solo fra i nomi minori. Comte scrive che l'unica sostituzione di una domenica fu quella di Aristofane al posto di Plauto, nel 1852, e che una cosa simile «probablement ne se reproduira jamais». I posti dei sette, quindi, non cambiarono.
+  claim_type: fatto
+  sources:
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: pp. 22-28, in particolare 26-27 — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'risponde al dubbio su H1: l''elenco dei quindici è stabile'
+  limitations: È il racconto dell'autore. Le edizioni del 1849, 1850 e 1851 non sono state aperte per il confronto.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C11
+  claim: 'Comte mise Newton di domenica e Lagrange in un giorno feriale, pur giudicando Lagrange «très-supérieur… soit comme penseur, soit même comme homme»: a Newton, scrive, era toccata l''occasione migliore.'
+  claim_type: citazione
+  sources:
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: pp. 18-19 — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'un dettaglio comico e utile: il posto non misura il valore della persona, ma quello che le riuscì di fare'
+  limitations: È il giudizio di Comte, da matematico di formazione.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C12
+  claim: Un lettore reclamò perché mancava l'abbé de l'Épée. Comte lo mise e tolse Fléchier. Precisò che il metodo per i sordi non era suo, ma che l'onore non si poteva «faire remonter jusqu'à l'inventeur ignoré».
+  claim_type: fatto
+  sources:
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: p. 27 — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'elenco ammette da sé che sotto un nome può starci qualcuno di ignoto
+  limitations: Comte non dice chi fosse il lettore.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C13
+  claim: Il calendario onorò anche dei vivi. Nel 1852 Comte aggiunse l'economista Dunoyer e scrisse di essere felice di «réparer, pendant sa vie, l'ingratitude et l'oubli» del pubblico e del governo.
+  claim_type: citazione
+  sources:
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: p. 26 — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: smentisce l'idea che per entrare nel calendario bisognasse essere morti
+  limitations: Dunoyer entra come sostituto di Adam Smith negli anni bisestili, non come nome principale.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H6
+  verification_status: verificato
+- claim_id: C14
+  claim: 'Il commento positivista del 1892 lo conferma: Manzoni è «one of the two or three names of living persons» compresi nel calendario; gli altri sono Wheatstone, Rossini e Blainville. Manzoni morì nel 1873, Rossini nel 1868.'
+  claim_type: fatto
+  sources:
+  - ref: Frederic Harrison (a cura di), The New Calendar of Great Men, London, 1892
+    type: secondaria
+    temporal_proximity: 40 anni dopo la 4ª edizione
+    independence: 'commento scritto da positivisti inglesi: vicino alla fonte, non neutrale'
+    locator: voce Manzoni, p. 348; voce Rossini, pp. 473-474 — https://archive.org/details/newcalendargreat00harriala
+    access: aperta
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: 'tavole finali: Manzoni nel mese di Dante, Rossini in quello di Shakespeare — https://archive.org/details/calendrierpositi00comt'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'Manzoni aveva un giorno suo mentre era vivo: per un lettore italiano è il caso più vicino'
+  limitations: Harrison non nomina Dunoyer. Blainville morì nel 1850, quindi era vivo solo per la prima edizione.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H6
+  verification_status: verificato
+- claim_id: C15
+  claim: Nella tavola del 1852 il conto dà sedici donne fra i nomi principali dei giorni feriali e undici fra i sostituti. Fra le prime ci sono Eloisa, Teresa d'Avila, Giovanna d'Arco e Isabella di Castiglia, fra le seconde Saffo e Sophie Germain. Nessuna donna ha un mese o una domenica.
+  claim_type: numero
+  sources:
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: tavole finali, pp. 31-43, conto nome per nome — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la frase «le donne avevano un giorno ogni quattro anni» è falsa; vera è: nessuna ha un mese o una domenica'
+  limitations: 'Il conto è della ricerca, su una scansione con errori: può sbagliare di una o due unità. L''edizione del 1854 aggiunge almeno un nome.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C16
+  claim: La tavola del 1852 assegna il giorno in più dei bisestili alla «réprobation solennelle des deux principaux rétrogradateurs (Julien et Bonaparte)», per le prime quattro volte soltanto. Dopo, il giorno sarebbe passato alla «Fête générale des Saintes Femmes».
+  claim_type: citazione
+  sources:
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: p. 43 per la riprovazione; p. 8 per la festa delle sante donne — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il fatto più comico del capitolo è vero: un giorno ogni quattro anni per dire male di due morti'
+  limitations: È un progetto a stampa. Il Calendrier del 1852, il Système del 1854 e le pagine del museo non dicono che la festa sia mai stata celebrata.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C17
+  claim: All'inizio i maledetti erano tre. Filippo II di Spagna fu tolto nella terza edizione, nel 1851, dopo «la réclamation d'une dame positiviste»; Comte riconobbe che il torto del re, in Spagna, era solo la durezza dei mezzi.
+  claim_type: fatto
+  sources:
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: pp. 23-24 — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  - ref: Auguste Comte, Système de politique positive, t. IV, 1854
+    type: primaria
+    temporal_proximity: contemporanea; è l'ultima versione data da Comte
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: 'p. 404: «une réclamation féminine» — https://archive.org/details/systmedepolitiqu04comt'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un re graziato su reclamo di una lettrice
+  limitations: Il nome della signora non è dato.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C18
+  claim: 'Nel 1854 Comte abolì del tutto la festa, dopo «les dignes remontrances d''un positiviste britannique»: vide il pericolo di «cultiver régulièrement les sentiments haineux» e scrisse che verso capi mossi da «un besoin déréglé de célébrité, le silence constitue la meilleure punition».'
+  claim_type: citazione
+  sources:
+  - ref: Auguste Comte, Système de politique positive, t. IV, 1854
+    type: primaria
+    temporal_proximity: contemporanea; è l'ultima versione data da Comte
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: pp. 404-405 — https://archive.org/details/systmedepolitiqu04comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'corregge «esecrazione perpetua»: durò sulla carta cinque anni. È anche la stessa pena scelta a Efeso nell''introduzione, il silenzio sul nome'
+  limitations: Comte non nomina Efeso, e nelle pagine lette non dà il nome dell'inglese. L'eco con l'introduzione è un'osservazione della ricerca.
+  supports_hypotheses:
+  - H1
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C19
+  claim: 'Il giorno fuori conto di ogni anno è la «Fête universelle des Morts». Nel 1854 Comte la spiega così: serve «à glorifier l''ensemble des morts, dominateurs nécessaires des vivants», riprende «l''initiative catholique» e la supera, perché solo lui può istituire «l''entière universalité des commémorations».'
+  claim_type: citazione
+  sources:
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: pp. 8 e 43 — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  - ref: Auguste Comte, Système de politique positive, t. IV, 1854
+    type: primaria
+    temporal_proximity: contemporanea; è l'ultima versione data da Comte
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: p. 153 — https://archive.org/details/systmedepolitiqu04comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'regge il finale: nelle sue parole la festa è di tutti i morti, e la parola è «ensemble»'
+  limitations: Sull'ampiezza di «ensemble» si veda C23.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C20
+  claim: 'Negli anni comuni la festa di tutti i morti cade il 31 dicembre, vigilia della festa dell''Umanità. Nei bisestili i giorni fuori conto sono due: i morti scendono al 30 dicembre e il 31 tocca alle sante donne. Il 2027 è un anno comune, il 2028 è bisestile.'
+  claim_type: data
+  sources:
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: p. 8, ordine dei due giorni; il resto è un conto — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  - ref: R. Teixeira Mendes, A Bandeira Nacional, n. 110 delle pubblicazioni della Chiesa positivista del Brasile, 3ª ed., 1958
+    type: primaria
+    temporal_proximity: articoli del 1889 e del 1920
+    independence: scritto da uno degli autori della bandiera, in polemica con chi la voleva cambiare
+    locator: 'avviso delle conferenze pubbliche: «30 (nos anos bissestos) e 31 de Dezembro» — https://archive.org/details/n.110abandeiranacional'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: ricostruzione
+  narrative_usage: «il prossimo 31 dicembre» è giusto solo se quell'anno non è bisestile
+  limitations: 'La data cristiana dei bisestili è un conto della ricerca, coerente con l''avviso di Rio del 1920. A Parigi non si faceva sempre così: il 1904 era bisestile, e la festa dei morti fu annunciata per il 31 (C42).'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C21
+  claim: 'Nel Catechismo Comte esclude dall''Umanità chi passa senza dare niente: cita Ariosto, «venuto al mondo sol per far letame», e Dante, «guarda e passa», e chiama quelle persone «ces producteurs de fumier».'
+  claim_type: citazione
+  sources:
+  - ref: Auguste Comte, Catéchisme positiviste, Paris, 1852
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: pp. 30-31 — https://archive.org/details/catchismeposit00comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'è l''obiezione prevista dal piano, ed è scritta: per lui non tutti gli uomini fanno parte dell''Umanità'
+  limitations: Il passo parla dell'appartenenza all'Umanità, non della festa dei morti.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H7
+  verification_status: verificato
+- claim_id: C22
+  claim: 'Nella stessa pagina, per «juste compensation», Comte ammette nell''Umanità gli animali che aiutano volentieri: cavalli, cani, buoi.'
+  claim_type: fatto
+  sources:
+  - ref: Auguste Comte, Catéchisme positiviste, Paris, 1852
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: pp. 30-31 — https://archive.org/details/catchismeposit00comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: dettaglio comico e affettuoso, se il beat finale lo regge
+  limitations: Come C21, riguarda l'appartenenza e non la festa.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H7
+  verification_status: verificato
+- claim_id: C23
+  claim: 'Il Catechismo del 1852 e il quarto tomo del Système, nelle pagine lette, non dicono se la festa dei morti comprenda anche gli esclusi: il primo restringe l''Umanità, il secondo dichiara universale la festa.'
+  claim_type: interpretazione
+  sources:
+  - ref: Auguste Comte, Catéchisme positiviste, Paris, 1852
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: pp. 30-31 — https://archive.org/details/catchismeposit00comt
+    access: aperta
+  - ref: Auguste Comte, Système de politique positive, t. IV, 1854
+    type: primaria
+    temporal_proximity: contemporanea; è l'ultima versione data da Comte
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: p. 153 — https://archive.org/details/systmedepolitiqu04comt
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: il finale regge se dice «tutti i morti», come dice Comte; non regge se aggiunge che per lui ogni vita contava
+  limitations: Silenzio delle sole pagine indicate. Gli studi su questo punto non sono stati cercati.
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses:
+  - H7
+  verification_status: verificato
+- claim_id: C24
+  claim: Nel Catechismo la donna obietta che il giudizio finale sembra escludere il suo sesso, perché premia una vita pubblica a lei vietata. Il sacerdote risponde che ogni uomo accolto porta con sé chi l'ha aiutato, comprese le donne e «sans même excepter nos adjoints animaux».
+  claim_type: fatto
+  sources:
+  - ref: Auguste Comte, Catéchisme positiviste, Paris, 1852
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: pp. 201-202 — https://archive.org/details/catchismeposit00comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: mostra chi, per Comte, entra da solo e chi entra al seguito
+  limitations: 'È un dialogo scritto da Comte: anche l''obiezione è sua.'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H7
+  verification_status: verificato
+- claim_id: C25
+  claim: 'La legge dei morti, nel Catechismo del 1852, suona così: «Les vivants sont toujours, et de plus en plus, gouvernés nécessairement par les morts : telle est la loi fondamentale de l''ordre humain.»'
+  claim_type: citazione
+  sources:
+  - ref: Auguste Comte, Catéchisme positiviste, Paris, 1852
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: p. 32 — https://archive.org/details/catchismeposit00comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: è la frase da citare nel culmine, con opera e pagina
+  limitations: Nel libro serve una traduzione propria o una controllata.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C26
+  claim: 'Comte la ripete con parole un po'' diverse: «essentiellement gouvernés par les morts» nel 1852, «essentiellement et de plus en plus gouvernés par les morts» nel 1853, «les morts gouvernent de plus en plus les vivants» nel 1854. Anche «dominateurs» è parola sua, ma sta nella pagina sulla festa.'
+  claim_type: citazione
+  sources:
+  - ref: Auguste Comte, Système de politique positive, t. II, 1852
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: p. 448 — https://archive.org/details/systmedepolitiqu02comt
+    access: aperta
+  - ref: Auguste Comte, Système de politique positive, t. III, 1853
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: p. XXXIV — https://archive.org/details/systmedepolitiqu03comt
+    access: aperta
+  - ref: Auguste Comte, Système de politique positive, t. IV, 1854
+    type: primaria
+    temporal_proximity: contemporanea; è l'ultima versione data da Comte
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: pp. 106 e 153 — https://archive.org/details/systmedepolitiqu04comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: chiude il dubbio sulle due versioni che circolano
+  limitations: Nessun limite rilevante per la frase; la pagina del t. II è letta da una testatina guasta.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C27
+  claim: 'L''attesa dopo la morte è di sette anni, non di tre: «Sept ans après la mort, quand toutes les passions perturbatrices sont assez éteintes», un giudizio solenne «vient irrévocablement fixer le sort de chacun». I degni vanno nel bosco sacro, gli indegni nel «désert des réprouvés».'
+  claim_type: citazione
+  sources:
+  - ref: Auguste Comte, Catéchisme positiviste, Paris, 1852
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: p. 201 — https://archive.org/details/catchismeposit00comt
+    access: aperta
+  - ref: Auguste Comte, Système de politique positive, t. IV, 1854
+    type: primaria
+    temporal_proximity: contemporanea; è l'ultima versione data da Comte
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: p. 130 — https://archive.org/details/systmedepolitiqu04comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la cifra giusta per il sesto beat, se si usa
+  limitations: 'Il giudizio riguarda i fedeli: si veda C28.'
+  supports_hypotheses:
+  - H6
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C28
+  claim: La regola dei sette anni è l'ultimo dei sacramenti e vale per i fedeli della nuova religione. Nelle pagine lette Comte non la applica ai nomi del calendario, dove anzi mise dei vivi.
+  claim_type: interpretazione
+  sources:
+  - ref: Auguste Comte, Catéchisme positiviste, Paris, 1852
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: pp. 200-201 — https://archive.org/details/catchismeposit00comt
+    access: aperta
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: p. 26 — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  confidence: alta
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: la frase «per entrare nell'elenco bisognava essere morti da qualche anno» è falsa e va riscritta
+  limitations: Silenzio delle sole pagine indicate.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H6
+  verification_status: verificato
+- claim_id: C29
+  claim: Comte abitò al 10 di rue Monsieur-le-Prince, al secondo piano, dal 1841 alla morte, avvenuta lì il 5 settembre 1857. Il calendario del 1849 uscì mentre abitava in quella casa.
+  claim_type: fatto
+  sources:
+  - ref: Maison d'Auguste Comte, sito del museo, pagina di storia della casa
+    type: terziaria
+    temporal_proximity: oggi
+    independence: museo
+    locator: pagina di storia — https://www.augustecomte.org/musee/histoire/
+    access: aperta
+  - ref: Maison d'Auguste Comte, sito del museo, pagina della visita
+    type: terziaria
+    temporal_proximity: oggi
+    independence: museo gestito dall'associazione internazionale Auguste Comte
+    locator: pagina della visita — https://www.augustecomte.org/musee/visite/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: stanza e indirizzo del primo beat
+  limitations: Che ci abbia scritto proprio il calendario è probabile, non detto dalle pagine lette.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C30
+  claim: Il museo racconta che Comte «écrivait, fait étonnant, devant son miroir», dicendosi circondato dai suoi tre angeli. Il tavolo e uno specchio alto sono oggi nello studio.
+  claim_type: fatto
+  sources:
+  - ref: Maison d'Auguste Comte, sito del museo, «Les objets de la maison»
+    type: terziaria
+    temporal_proximity: oggi
+    independence: museo; non cita il documento da cui prende la notizia
+    locator: voce sullo scrittoio — https://www.augustecomte.org/musee/visite/les-objets-de-la-maison/
+    access: aperta
+  - ref: Paris ZigZag, articolo sull'appartamento di Auguste Comte
+    type: terziaria
+    temporal_proximity: oggi
+    independence: guida turistica
+    locator: descrizione dello studio — https://www.pariszigzag.fr/insolite/lieux-insolites/maison-musee-auguste-comte-odeon/
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: lo specchio si può mettere in scena come cosa raccontata dalla casa
+  limitations: Il museo non cita il documento. Nessuna delle due pagine data l'abitudine al 1849.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C31
+  claim: 'Che lo specchio fosse lì nel 1849 non risulta. La biografia di Robinet e il Testamento, cercati per intero in scansione, non nominano uno specchio come arredo. L''appartamento fu ricomposto nel Novecento: Paris ZigZag dice nel 1960.'
+  claim_type: fatto
+  sources:
+  - ref: Docteur Robinet, Notice sur l'œuvre et sur la vie d'Auguste Comte
+    type: secondaria
+    temporal_proximity: pochi anni dopo la morte
+    independence: scritto dal suo medico e discepolo
+    locator: ricerca delle parole «miroir» e «glace» nel testo — testo letto in scansione OCR da archive.org
+    access: aperta
+  - ref: Testament d'Auguste Comte, avec les documents qui s'y rapportent, 1896
+    type: primaria
+    temporal_proximity: testi del 1855 e degli anni vicini, stampati dopo la morte
+    independence: stampato dagli esecutori testamentari, cioè dai discepoli
+    locator: ricerca delle stesse parole; «miroir» compare solo in senso figurato — https://archive.org/details/testamentdaugust00comt
+    access: aperta
+  - ref: Paris ZigZag, articolo sull'appartamento di Auguste Comte
+    type: terziaria
+    temporal_proximity: oggi
+    independence: guida turistica
+    locator: ricostruzione del 1960 — https://www.pariszigzag.fr/insolite/lieux-insolites/maison-musee-auguste-comte-odeon/
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: 'nella pagina: «lo specchio, dicono nella casa, stava lì»; non «alzò gli occhi e si vide»'
+  limitations: 'Scansioni con errori: una parola può essere sfuggita. L''inventario dopo la morte non è stato raggiunto.'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+- claim_id: C32
+  claim: 'Il 7 luglio 1866 Marx scrive a Engels che sta studiando Comte «nebenbei», perché inglesi e francesi fanno tanto chiasso «von dem Kerl»; lo trova «jammervoll gegen Hegel» e chiude: «Und dieser Scheißpositivismus erschien 1832!»'
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx a Friedrich Engels, Londra, 7 luglio 1866, in Marx/Engels, Werke, vol. 31, Dietz
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: lettera privata
+    locator: p. 234 (pagina 266 del pdf) — https://marxwirklichstudieren.wordpress.com/wp-content/uploads/2012/11/mew_band31.pdf
+    access: aperta
+  - ref: Karl Marx a Friedrich Engels, 7 luglio 1866, traduzione inglese, MECW vol. 42
+    type: primaria
+    temporal_proximity: contemporanea; traduzione moderna
+    independence: stessa lettera di MEW 31, non è una seconda prova
+    locator: poscritto — https://www.marxists.org/archive/marx/works/1866/letters/66_07_07.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il giudizio di Marx, con la parola tedesca esatta
+  limitations: È una battuta privata. Marx riconosce a Comte la superiorità nei particolari di matematica e fisica.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C33
+  claim: Marx era a Parigi il 7 giugno 1849, in rue de Lille 45, e il 23 agosto annunciava a Engels che partiva il giorno dopo per Londra. In aprile, quando uscì il calendario, non c'era ancora arrivato.
+  claim_type: fatto
+  sources:
+  - ref: Karl Marx a Friedrich Engels, Parigi, 7 giugno 1849, MECW vol. 38, p. 198
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: lettera privata
+    locator: indirizzo e data — https://www.marxists.org/archive/marx/works/1849/letters/49_06_07.htm
+    access: aperta
+  - ref: Karl Marx a Friedrich Engels, Parigi, 23 agosto 1849, MECW vol. 38
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: lettera privata
+    locator: testo della lettera — https://www.marxists.org/archive/marx/works/1849/letters/49_08_23.htm
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'corregge «chi abita a Parigi in quei mesi»: Marx ci passò l''estate'
+  limitations: Le due lettere provano giugno e agosto. Che in aprile fosse in Germania viene dal capitolo 11 (C134, C135), qui non riaperto.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C34
+  claim: 'Nel 1849 Pasteur non era a Parigi: insegnava chimica a Strasburgo, dove si sposò il 29 maggio.'
+  claim_type: fatto
+  sources:
+  - ref: Wikipedia in francese, voce «Louis Pasteur»
+    type: terziaria
+    temporal_proximity: oggi
+    independence: enciclopedia collettiva
+    locator: sezioni su matrimonio e carriera — https://fr.wikipedia.org/wiki/Louis_Pasteur
+    access: aperta
+  - ref: René Vallery-Radot, La vie de Pasteur, Paris, Hachette, 1900
+    type: secondaria
+    temporal_proximity: 51 anni dopo i fatti del 1849
+    independence: scritta dal genero di Pasteur
+    locator: 'sommario del capitolo II, 1844-1849: professore di chimica a Strasburgo, matrimonio — https://archive.org/details/laviedepasteu00vall'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il piano non deve mettere Pasteur fra i vicini di casa di Comte
+  limitations: La data del 29 maggio viene dalla sola voce di enciclopedia.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H1
+  verification_status: verificato
+- claim_id: C35
+  claim: 'Il 27 aprile 1882 Pasteur entrò all''Académie française al posto di Littré, il più noto dei seguaci di Comte. Nel discorso disse di avere cercato nel positivismo l''invenzione: «Je ne l''y ai pas trouvée… Le positivisme, ne m''offrant aucune idée neuve, me laisse réservé et défiant.»'
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Discours de réception à l'Académie française, 27 aprile 1882
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: parole di Pasteur; elogio d'obbligo del predecessore
+    locator: testo del discorso — https://www.academie-francaise.fr/discours-de-reception-de-louis-pasteur
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il giudizio di Pasteur, in pubblico e con le parole sue
+  limitations: Pasteur loda la persona di Littré e critica la dottrina. «Il più noto dei seguaci» è una valutazione della ricerca.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C36
+  claim: 'Comte divise lui stesso il proprio motto. La formula intera è «L''Amour pour principe, l''Ordre pour base, et le Progrès pour but»; sulla bandiera politica, scrive, essa «s''y décompose» in due motti: «l''une politique et scientifique, Ordre et Progrès; l''autre morale et esthétique, Vivre pour autrui».'
+  claim_type: citazione
+  sources:
+  - ref: Auguste Comte, Système de politique positive, t. I, 1851 (ristampa 1880)
+    type: primaria
+    temporal_proximity: contemporanea; il discorso preliminare riprende un testo del 1848
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: pp. 387-388 — https://archive.org/details/systmedepoliti01comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'nessuno tolse l''amore di nascosto: il motto corto era già suo'
+  limitations: Il primo motto gli pare adatto agli uomini, il secondo alle donne.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+- claim_id: C37
+  claim: 'Comte previde anche l''ordine dei tempi: nella prima fase politica si adotta «Ordre et Progrès» senza cambiare la bandiera, nella seconda si aggiunge il motto morale.'
+  claim_type: fatto
+  sources:
+  - ref: Auguste Comte, Système de politique positive, t. IV, 1854
+    type: primaria
+    temporal_proximity: contemporanea; è l'ultima versione data da Comte
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: p. 422 — https://archive.org/details/systmedepolitiqu04comt
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il Brasile fece alla lettera la prima fase, e lì si fermò
+  limitations: Comte parlava della bandiera francese. Che il Brasile «si fermò» è vero per la bandiera adottata nel 1889.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+- claim_id: C38
+  claim: 'Il 17 novembre 1889, due giorni dopo la proclamazione della repubblica, i positivisti Miguel Lemos e Raimundo Teixeira Mendes chiesero al generale Deodoro, tramite Benjamin Constant, di adottare «a fórmula de Augusto Comte: Ordem e Progresso».'
+  claim_type: fatto
+  sources:
+  - ref: R. Teixeira Mendes, A Bandeira Nacional, n. 110 delle pubblicazioni della Chiesa positivista del Brasile, 3ª ed., 1958
+    type: primaria
+    temporal_proximity: articoli del 1889 e del 1920
+    independence: scritto da uno degli autori della bandiera, in polemica con chi la voleva cambiare
+    locator: p. 57 — https://archive.org/details/n.110abandeiranacional
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: chi scelse le parole della bandiera, e da chi le prese
+  limitations: 'Fonte di parte: sono i richiedenti a raccontarlo.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C39
+  claim: 'Il decreto n. 4 del 19 novembre 1889 stabilisce la bandiera: rombo giallo in campo verde, sfera celeste e una fascia bianca «com a legenda - Ordem e Progresso». Il decreto non nomina Comte.'
+  claim_type: fatto
+  sources:
+  - ref: Brasile, Decreto n. 4 del 19 novembre 1889, pubblicazione originale
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: atto del governo provvisorio
+    locator: art. 1 e firme — https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-4-19-novembro-1889-508296-publicacaooriginal-1-pe.html
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'atto ufficiale
+  limitations: L'attribuzione a Comte viene da chi propose la bandiera (C38), non dal decreto.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C40
+  claim: Teixeira Mendes racconta che «Ordem e Progresso» circolava in Brasile già nel 1872, in una pagina della Semana Ilustrada, diciassette anni prima della repubblica.
+  claim_type: fatto
+  sources:
+  - ref: R. Teixeira Mendes, A Bandeira Nacional, n. 110 delle pubblicazioni della Chiesa positivista del Brasile, 3ª ed., 1958
+    type: primaria
+    temporal_proximity: articoli del 1889 e del 1920
+    independence: scritto da uno degli autori della bandiera, in polemica con chi la voleva cambiare
+    locator: p. 58 — https://archive.org/details/n.110abandeiranacional
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: il motto non arrivò dal nulla con la bandiera
+  limitations: La rivista del 1872 non è stata aperta.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C41
+  claim: Il vescovo di Rio rifiutò di benedire una bandiera di un battaglione perché portava il motto di una «seita». I positivisti risposero che adottarlo non voleva dire aderire al loro sistema.
+  claim_type: fatto
+  sources:
+  - ref: R. Teixeira Mendes, A Bandeira Nacional, n. 110 delle pubblicazioni della Chiesa positivista del Brasile, 3ª ed., 1958
+    type: primaria
+    temporal_proximity: articoli del 1889 e del 1920
+    independence: scritto da uno degli autori della bandiera, in polemica con chi la voleva cambiare
+    locator: prime pagine, testo del 1892 circa — https://archive.org/details/n.110abandeiranacional
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: le parole di Comte continuano senza di lui, difese da chi dice che non sono più solo sue
+  limitations: Racconto della parte positivista. La data esatta non è stata fissata.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C42
+  claim: Il calendario fu usato davvero, da pochi. A Parigi, nel 1904, i positivisti annunciavano per il 31 dicembre, alle otto e mezzo di sera, in rue Monsieur-le-Prince 10, la «Fête Universelle des Morts», e datavano un verbale «24 César 116».
+  claim_type: fatto
+  sources:
+  - ref: La Revue occidentale, annata 1904
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: 'rivista ufficiale dei positivisti di Parigi: annuncia le feste, non dice quanti ci andarono'
+    locator: annata 1904, annuncio delle feste e verbale del 15 maggio — https://archive.org/details/larevueoccident14laffgoog
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'corregge «non lo adottò nessuno», e dà una scena: la festa dei morti a casa sua, l''ultima sera dell''anno'
+  limitations: 'È un annuncio: non dice quanti ci andarono. Il 1904 era bisestile: per la regola di Comte la festa sarebbe toccata al 30 dicembre. Il 24 César è un mercoledì nella tavola di Comte, mentre il verbale lo chiama domenica, come il calendario di tutti: le due settimane non coincidevano.'
+  supports_hypotheses:
+  - H7
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+- claim_id: C43
+  claim: In Brasile il calendario ebbe qualche uso. Un giornale dello Spirito Santo lo adottò nel 1882, un professore di meccanica e astronomia ci datava il registro di classe, e a Rio la Chiesa positivista teneva conferenze pubbliche il 31 dicembre ancora nel 1920.
+  claim_type: fatto
+  sources:
+  - ref: Ivan Lins, História do Positivismo no Brasil
+    type: secondaria
+    temporal_proximity: circa 80 anni dopo
+    independence: storico vicino al positivismo
+    locator: passi su «A Província do Espírito Santo» e su Coelho Barreto — https://archive.org/details/ivan-lins-historia-do-positivismo-no-brasil-1981
+    access: aperta
+  - ref: R. Teixeira Mendes, A Bandeira Nacional, n. 110 delle pubblicazioni della Chiesa positivista del Brasile, 3ª ed., 1958
+    type: primaria
+    temporal_proximity: articoli del 1889 e del 1920
+    independence: scritto da uno degli autori della bandiera, in polemica con chi la voleva cambiare
+    locator: avviso delle conferenze, novembre 1920 — https://archive.org/details/n.110abandeiranacional
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: chi lo adoperò davvero per contare i giorni
+  limitations: Nessuno Stato risulta averlo adottato nelle fonti aperte (Lins, il museo, Wikipedia).
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H5
+  verification_status: verificato
+- claim_id: C44
+  claim: 'Comte morì senza indicare un successore: aveva nominato tredici esecutori testamentari, che tennero in vita la società e la casa. Il Brasile è il paese dove il positivismo ebbe più seguito, secondo il museo.'
+  claim_type: fatto
+  sources:
+  - ref: Maison d'Auguste Comte, sito del museo, pagina sulla diffusione del positivismo
+    type: terziaria
+    temporal_proximity: oggi
+    independence: museo
+    locator: sezione sulla successione — https://augustecomte.org/maison-auguste-comte/diffusion-du-positivisme/
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: dopo di lui decidono altri
+  limitations: 'Pagina di museo, senza note. Il numero tredici è lo stesso dei mesi: la pagina del museo non dice se fu voluto.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C45
+  claim: La cappella dell'Umanità, al 5 di rue Payenne, a Parigi, fu aperta nel 1905 in un immobile comprato dalla Chiesa positivista del Brasile, con una sottoscrizione, per 83.000 franchi.
+  claim_type: fatto
+  sources:
+  - ref: Wikipedia in francese, voce «Chapelle de l'Humanité»
+    type: terziaria
+    temporal_proximity: oggi
+    independence: enciclopedia collettiva; cita Edger 1933 e Labreure 2017, non aperti
+    locator: sezione storica — https://fr.wikipedia.org/wiki/Chapelle_de_l%27Humanit%C3%A9
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: il quinto beat, se la casa entra
+  limitations: Sola voce di enciclopedia. L'atto d'acquisto non è stato raggiunto. Per la voce le trattative cominciano nel 1903.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C46
+  claim: La casa potrebbe essere quella sbagliata. Le lettere di Comte a Clotilde de Vaux portano il numero 7, non il 5. La voce chiama l'errore l'ipotesi oggi più plausibile e cita uno studio di Edger del 1933; altri hanno pensato a un cambio di numeri civici.
+  claim_type: fatto
+  sources:
+  - ref: Wikipedia in francese, voce «Chapelle de l'Humanité»
+    type: terziaria
+    temporal_proximity: oggi
+    independence: enciclopedia collettiva; cita Edger 1933 e Labreure 2017, non aperti
+    locator: sezione sulla casa — https://fr.wikipedia.org/wiki/Chapelle_de_l%27Humanit%C3%A9
+    access: aperta
+  - ref: Auguste-Paul Edger, «Identification de la demeure de Clotilde de Vaux», 1933, pp. 745-751
+    type: secondaria
+    temporal_proximity: circa 88 anni dopo
+    independence: positivista
+    locator: 'noto attraverso la voce — nota solo dalla voce di Wikipedia: testo non raggiunto'
+    access: non_aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: si può raccontare con un «forse», come fa già il piano
+  limitations: Edger 1933 non è stato letto e la fonte aperta è una sola.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C47
+  claim: Prima di Comte ci aveva pensato Sylvain Maréchal. Il 7 gennaio 1788 il Parlamento di Parigi condannò al fuoco il suo Almanach des honnêtes gens, che toglieva i santi dai giorni e metteva uomini celebri, Mosè accanto a Maometto e Gesù in mezzo agli altri, e ordinò l'arresto dell'autore.
+  claim_type: fatto
+  sources:
+  - ref: Arrêt de la cour de Parlement, qui condamne un imprimé… Almanach des honnêtes gens, 7 gennaio 1788
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: 'è la condanna: descrive il libro da avversaria'
+    locator: pp. 1-7 — https://archive.org/details/arrtdelacourdepa00fran_3
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un precedente vero, sessantun anni prima, e più vicino a Comte del calendario della Rivoluzione
+  limitations: 'L''almanacco non è stato aperto: lo descrive chi lo condannò. Il Calendrier e il Catéchisme del 1852 e i quattro tomi del Système, cercati in scansione, non nominano né lui né il libro.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C48
+  claim: Il calendario della Rivoluzione dava a ogni giorno il nome di una pianta, di un animale o di un attrezzo. Fabre d'Églantine spiegò che i santi erano «objets fantastiques» e che il popolo doveva amare «les présens réels & effectifs de la nature».
+  claim_type: citazione
+  sources:
+  - ref: Fabre d'Églantine, Rapport sur le calendrier, alla Convenzione nazionale, 1793
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: parole dell'autore dei nomi
+    locator: rapporto alla Convenzione — https://fr.wikisource.org/wiki/Rapport_sur_le_calendrier_r%C3%A9publicain
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'anno senza persone, accanto a quello di sole persone
+  limitations: 'Il rapporto è un progetto e una difesa: non dice come lo accolse la gente.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C49
+  claim: Napoleone abolì il calendario repubblicano il 9 settembre 1805; quello gregoriano tornò il 1° gennaio 1806. Quello nuovo era stato in uso poco più di dodici anni.
+  claim_type: data
+  sources:
+  - ref: Fondation Napoléon, «Calendrier républicain (1792-1805)»
+    type: terziaria
+    temporal_proximity: oggi
+    independence: istituto specializzato
+    locator: sezione 2 — https://www.napoleon.org/histoire-des-2-empires/calendrier-republicain
+    access: aperta
+  - ref: napoleon-empire.org, «The Republican Calendar»
+    type: terziaria
+    temporal_proximity: oggi
+    independence: sito di divulgazione
+    locator: «Posterity» — https://www.napoleon-empire.org/en/republican-calendar.php
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il primo lo abolì Napoleone, il secondo mise al bando Napoleone: i fatti ci sono'
+  limitations: L'atto del 1805 non è stato letto. Le fonti lo chiamano ora decreto, ora senatoconsulto.
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C50
+  claim: 'I tredici mesi uguali non sono un''idea di Comte: un progetto simile fu pubblicato nel 1745 da Hugh Jones, un pastore del Maryland, sotto pseudonimo. Comte stesso parla di desideri e tentativi precedenti, «toujours stériles».'
+  claim_type: fatto
+  sources:
+  - ref: Wikipedia in inglese, voce «International Fixed Calendar»
+    type: terziaria
+    temporal_proximity: oggi
+    independence: enciclopedia collettiva
+    locator: sezione storica — https://en.wikipedia.org/wiki/International_Fixed_Calendar
+    access: aperta
+  - ref: Auguste Comte, Culte systématique de l'Humanité. Calendrier positiviste, ou Système général de commémoration publique, 4ª ed., Paris, Mathias, maggio 1852
+    type: primaria
+    temporal_proximity: tre anni dopo la prima edizione (aprile 1849); è il testo dell'autore
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: p. 5 — https://archive.org/details/calendrierpositi00comt
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: l'aritmetica era di altri; suo è l'elenco
+  limitations: L'articolo del 1745 non è stato aperto. Comte non dice a quali tentativi pensa.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C51
+  claim: Moses Cotsworth propose nel 1902 il calendario poi usato alla Kodak. Nel suo libro, cercato per intero in scansione, il nome di Comte non compare; nell'introduzione, il 24 novembre 1902, scrive di avere appena saputo che certi americani proponevano tredici mesi.
+  claim_type: fatto
+  sources:
+  - ref: Moses B. Cotsworth, The Rational Almanac, York, 1902
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: parole dell'autore del progetto
+    locator: introduzione e ricerca di «Comte» e «positivis» nel testo — https://archive.org/details/rationalalmanact00cotsuoft
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: nessuna prova che la Kodak debba qualcosa a Comte
+  limitations: Silenzio del solo libro del 1902, su una scansione con errori.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C52
+  claim: La Eastman Kodak tenne i conti su tredici periodi di ventotto giorni per una sessantina d'anni, fin verso il 1989. Il calendario serviva a bilanci e produzione; i dipendenti, fuori, vivevano con quello di tutti.
+  claim_type: fatto
+  sources:
+  - ref: 99% Invisible, «The Calendar»
+    type: terziaria
+    temporal_proximity: oggi
+    independence: trasmissione radiofonica, con interviste a ex dipendenti della Kodak
+    locator: testo della puntata — https://99percentinvisible.org/episode/the-calendar/
+    access: aperta
+  - ref: Calendar Collective, pagina sull'International Fixed Calendar
+    type: terziaria
+    temporal_proximity: oggi
+    independence: sito di divulgazione, da un articolo di M. Byrnes del 2014
+    locator: testo — https://www.calendarcollective.com/fixed
+    access: aperta
+  - ref: Wikipedia in inglese, voce «International Fixed Calendar»
+    type: terziaria
+    temporal_proximity: oggi
+    independence: enciclopedia collettiva
+    locator: introduzione — https://en.wikipedia.org/wiki/International_Fixed_Calendar
+    access: aperta
+  - ref: Wikipedia in inglese, voce «Moses B. Cotsworth»
+    type: terziaria
+    temporal_proximity: oggi
+    independence: enciclopedia collettiva; la data finale è segnata «citation needed»
+    locator: sezione sul calendario — https://en.wikipedia.org/wiki/Moses_B._Cotsworth
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'il tredicesimo mese senza nomi: funzionava'
+  limitations: 'Le fonti non concordano: inizio 1924 (99% Invisible) o 1928 (le altre); fine 1989 o 1982 (Wikipedia su Cotsworth). Sono tutte terziarie.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C53
+  claim: Il calendario di Comte ebbe un seguito in America, senza i nomi. Lo storico della Camera dei rappresentanti lega a lui il «Liberty Calendar», un progetto di legge discusso a Washington il 9 febbraio 1922. Eastman ne sostenne poi un altro nel 1928.
+  claim_type: fatto
+  sources:
+  - ref: U.S. House of Representatives, History, Art & Archives, «Liberty Calendar», 28 febbraio 2020
+    type: secondaria
+    temporal_proximity: circa un secolo dopo
+    independence: ufficio storico della Camera degli Stati Uniti; scrive «Compte»
+    locator: testo intero — https://history.house.gov/Blog/2020/February/2-28-Liberty-Calendar/
+    access: aperta
+  confidence: media
+  historiographical_status: minoritaria
+  narrative_label: documentato
+  narrative_usage: la parte che viaggiò fu l'aritmetica, non i grandi
+  limitations: La pagina chiama Comte primo inventore dei tredici mesi, e C50 la smentisce. Dice che il progetto somigliava al suo, non che ne fosse copiato.
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C54
+  claim: Negli stessi anni altri allineavano i grandi. Il Walhalla di Ludovico I di Baviera aprì nel 1842 con 96 busti di lingua tedesca. Nel 1848 Paul Chenavard ebbe l'incarico di dipingere nel Panthéon di Parigi la storia dell'umanità; non finì.
+  claim_type: fatto
+  sources:
+  - ref: Wikipedia in inglese, voce «Walhalla (memorial)»
+    type: terziaria
+    temporal_proximity: oggi
+    independence: enciclopedia collettiva
+    locator: sezione storica — https://en.wikipedia.org/wiki/Walhalla_(memorial)
+    access: aperta
+  - ref: Wikipedia in francese, voce «Paul Chenavard»
+    type: terziaria
+    temporal_proximity: oggi
+    independence: enciclopedia collettiva
+    locator: sezione sul Panthéon — https://fr.wikipedia.org/wiki/Paul_Chenavard
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'Comte era in compagnia: metteva in fila i grandi anche un re, per una nazione'
+  limitations: 'Voci di enciclopedia. Gli scopi erano diversi: uno nazionale, uno filosofico.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C55
+  claim: 'Nella lettera ai sovrani sul terzo viaggio (1498) Colombo si appoggia ad Aristotele: «Aristotle says that the world is small, and the water very limited in extent, and that it is easy to pass from Spain to the Indies». Lo prende dal cardinale Pierre d''Ailly.'
+  claim_type: citazione
+  sources:
+  - ref: Cristoforo Colombo, lettera del terzo viaggio (1498), in R. H. Major, Select Letters of Christopher Columbus, London, Hakluyt Society, 1847
+    type: primaria
+    temporal_proximity: contemporanea; traduzione del 1847
+    independence: parole di Colombo ai sovrani, per convincerli
+    locator: p. 140 — https://archive.org/details/selectlettersofc00colu_0
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'primo legame: Colombo usa Aristotele come autorità, sei anni dopo essere partito'
+  limitations: 'Non prova che avesse letto Aristotele, né che Aristotele lo avesse convinto a partire: il passo è del 1498. La Filosofia morale di Aristotele che si trova nello stesso volume, p. 232, è di Diego Méndez.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C56
+  claim: Nel prologo del Diario Colombo dice di andare verso le terre di un principe «called Gran Can, which means in our language King of Kings», i cui antenati avevano chiesto a Roma maestri della fede. A Cuba, il 2 novembre 1492, gli manda due messaggeri con una lettera.
+  claim_type: citazione
+  sources:
+  - ref: Diario del primo viaggio nell'estratto di Las Casas, in Olson e Bourne, The Northmen, Columbus and Cabot, 1906
+    type: primaria
+    temporal_proximity: contemporanea, attraverso l'estratto di Las Casas
+    independence: parole di Colombo in parte riassunte da Las Casas
+    locator: prologo e 2 novembre 1492 — https://www.gutenberg.org/ebooks/18571
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'secondo legame: Colombo cerca l''erede di Gengis Khan'
+  limitations: Il testo passa per Las Casas. In Cina la dinastia mongola era caduta da più di un secolo; Colombo non lo dice. Richiamo di 7 C13.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C57
+  claim: Nella stessa frase del prologo Colombo loda i sovrani come «enemies to the sect of Mahoma».
+  claim_type: citazione
+  sources:
+  - ref: Diario del primo viaggio nell'estratto di Las Casas, in Olson e Bourne, The Northmen, Columbus and Cabot, 1906
+    type: primaria
+    temporal_proximity: contemporanea, attraverso l'estratto di Las Casas
+    independence: parole di Colombo in parte riassunte da Las Casas
+    locator: prologo — https://www.gutenberg.org/ebooks/18571
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: nella stessa pagina stanno il Gran Can e Maometto; usare con cautela, perché è un insulto religioso
+  limitations: Formula di guerra del 1492, non un rapporto con il pensiero di Maometto.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C58
+  claim: 'Nel primo capitolo del Capitale Marx chiama Aristotele «the great thinker who was the first to analyse» la forma del valore, e poi spiega perché si fermò: viveva in una società di schiavi e non poteva vedere che i lavori umani si equivalgono.'
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Capital, vol. I, cap. 1, traduzione inglese
+    type: primaria
+    temporal_proximity: 1867 e edizioni successive
+    independence: parole di Marx
+    locator: sezione 3, sulla forma di equivalente — https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'terzo legame: Marx discute con Aristotele e gli rimprovera la sua epoca'
+  limitations: Traduzione inglese; per le virgolette serve il tedesco o un'edizione italiana.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C59
+  claim: 'Nel capitolo sulle macchine Marx scrive: «The greatness of Watt''s genius showed itself in the specification of the patent that he took out in April, 1784», perché vi descrive la macchina come motore per ogni industria.'
+  claim_type: citazione
+  sources:
+  - ref: Karl Marx, Capital, vol. I, cap. 15, traduzione inglese
+    type: primaria
+    temporal_proximity: 1867 e edizioni successive
+    independence: parole di Marx
+    locator: sezione 1 — https://www.marxists.org/archive/marx/works/1867-c1/ch15.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'quarto legame: Marx ammira un brevetto di Watt'
+  limitations: Nello stesso capitolo Marx ricorda che le invenzioni riuscirono perché c'erano già operai abili.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C60
+  claim: Sul quaderno da studente Newton scrisse «Amicus Plato amicus Aristoteles magis amica veritas», amico Platone, amico Aristotele, più amica la verità, e sotto cominciò a porsi domande di filosofia naturale.
+  claim_type: citazione
+  sources:
+  - ref: Isaac Newton, Quaestiones quaedam philosophiae, quaderno, Cambridge University Library MS Add. 3996, trascrizione del Newton Project
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: appunti privati dello studente
+    locator: f. 88r — https://www.newtonproject.ox.ac.uk/view/texts/normalized/THEM00092
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'quinto legame, ed è un gesto: uno studente apre un quaderno e saluta Aristotele'
+  limitations: La frase latina era un proverbio di scuola, non un'invenzione di Newton.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C61
+  claim: Nel terzo libro dei Principia Newton cita Aristotele per una cometa osservata nell'antichità.
+  claim_type: fatto
+  sources:
+  - ref: Isaac Newton, Principia, libro III, trad. Motte, ed. Chittenden, New York, 1846
+    type: primaria
+    temporal_proximity: contemporanea; traduzione
+    independence: parole di Newton
+    locator: 'libro III, sulle comete — passo letto solo come citazione nella risposta del notebook del libro: testo non aperto'
+    access: non_aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: rinforzo del legame precedente, solo dopo una verifica
+  limitations: 'Testo non aperto: il passo viene da una risposta del notebook.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C62
+  claim: 'Bourrienne riporta la lista dei libri che Bonaparte volle per la spedizione d''Egitto. Sotto «Politique» ci sono l''Antico e il Nuovo Testamento, il Corano, i Veda, una mitologia e Montesquieu; Bourrienne commenta: «On voit qu''il classe les livres religieux des peuples, dans la politique.»'
+  claim_type: fatto
+  sources:
+  - ref: Bourrienne, Mémoires, Paris, 1829, vol. II
+    type: primaria
+    temporal_proximity: 31 anni dopo la partenza per l'Egitto
+    independence: ex segretario, in rotta con Napoleone; dice di avere davanti il foglio autografo
+    locator: capitolo sui preparativi per l'Egitto, poco prima di p. 54 (numero di pagina guasto nella scansione) — https://archive.org/details/memoiresbourr02bour
+    access: aperta
+  - ref: Bourrienne, Memoirs of Napoleon Bonaparte, traduzione inglese
+    type: primaria
+    temporal_proximity: come l'originale
+    independence: stessa fonte di BOU in traduzione, non è una seconda prova
+    locator: elenco dei libri, sezione 6, «Politics and Morals» — https://www.gutenberg.org/ebooks/3567
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: 'sesto legame, e apertura di riserva: il Vangelo e il Corano nella stessa cassa'
+  limitations: Testimone unico, trentun anni dopo, che dice di avere il foglio di mano di Bonaparte. Un elenco di libri voluti non prova che li abbia letti. La traduzione inglese cambia il titolo della voce.
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C63
+  claim: 'Il Corano parla di Gesù più volte: nella sura 2, per esempio, «to Jesus, son of Mary, gave we clear proofs of his mission».'
+  claim_type: citazione
+  sources:
+  - ref: The Koran, trad. J. M. Rodwell, 1861 e 1909
+    type: primaria
+    temporal_proximity: traduzione moderna di un testo del VII secolo
+    independence: testo sacro in traduzione
+    locator: sura 2 — https://www.gutenberg.org/ebooks/2800
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'settimo legame, solo come fatto: Gesù è nel libro di Maometto'
+  limitations: 'Per i musulmani il Corano è parola di Dio e non di Maometto: «Maometto cita Gesù» sarebbe una frase sbagliata.'
+  supports_hypotheses:
+  - H3
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C64
+  claim: Tamerlano non poteva dirsi khan, perché il titolo spettava ai soli discendenti di Gengis Khan. Mise sul trono un khan di quella famiglia, sposò una principessa della stessa casa e si fece chiamare güregen, genero.
+  claim_type: fatto
+  sources:
+  - ref: Timothy May, «The Mongol Empire in World History», World History Connected, 5, 2, 2008
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: storico dei mongoli; è una fonte del capitolo 5
+    locator: 'eredità politica: «the Mongol khans were chosen only from the descendents of Chinggis Khan» — https://web.archive.org/web/2015/http://worldhistoryconnected.press.illinois.edu/5.2/may.html'
+    access: aperta
+  - ref: Wikipedia in inglese, voce «Timur»
+    type: terziaria
+    temporal_proximity: oggi
+    independence: enciclopedia collettiva; per il titolo cita Manz 1999, p. 14
+    locator: sezione sulla legittimità, con rinvio a Manz 1999, p. 14 — https://en.wikipedia.org/wiki/Timur
+    access: aperta
+  - ref: Beatrice Forbes Manz, The Rise and Rule of Tamerlane, Cambridge University Press
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: specialista; è la fonte del capitolo 5
+    locator: non raggiunto
+    access: non_aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il nome che resta chiuso a chi lo vuole: controesempio di H2'
+  limitations: Richiamo di 5 C41 e C42. May, riaperto, prova la regola; il caso di Tamerlano è letto solo in Wikipedia, che cita Manz. Prima della stesura conviene aprire Manz.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C65
+  claim: 'Il Codice poneva limiti che valevano anche per chi lo aveva voluto: il divorzio per consenso non era ammesso «lorsque la femme aura quarante-cinq ans» (art. 277).'
+  claim_type: citazione
+  sources:
+  - ref: Code civil des Français, 1804, trascrizione di Wikisource
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: testo di legge; è la fonte del capitolo 10
+    locator: libro I, titolo VI, art. 277 — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804/Texte_entier
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un nome dato a una legge non mette al riparo dalla legge
+  limitations: Richiamo di 10 C65. Che l'articolo riguardasse Giuseppina e che cosa ne seguì sta in 10 C66, C68 e C69, qui non riaperti.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C66
+  claim: 'Nel 1881 Vera Zasulich scrive a Marx che in Russia certi «Marksists», che si dicono suoi discepoli, condannano la comune contadina con l''argomento «Marx said so». Una nota al programma francese del 1880 riporta la sua battuta: «ce qu''il y a de certain c''est que moi, je ne suis pas Marxiste».'
+  claim_type: fatto
+  sources:
+  - ref: Vera Zasulich a Marx, 16 febbraio 1881
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: chi scrive è parte in causa
+    locator: testo della lettera — https://www.marxists.org/archive/marx/works/1881/zasulich/zasulich.htm
+    access: aperta
+  - ref: The Programme of the Parti Ouvrier, 1880, con nota redazionale
+    type: primaria
+    temporal_proximity: contemporanea; la nota è moderna
+    independence: la frase di Marx è riferita da altri, non scritta da lui
+    locator: nota redazionale — https://www.marxists.org/archive/marx/works/1880/05/parti-ouvrier.htm
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il nome sfugge anche a chi lo porta, da vivo
+  limitations: Richiamo di 11 C65 e C93. La battuta è riferita da Engels, non scritta da Marx.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C67
+  claim: Il divorzio del Codice fu abolito in Francia nel 1816 e tornò nel 1884.
+  claim_type: data
+  sources:
+  - ref: Assemblée nationale, Le Code civil, giornale dell'esposizione per il bicentenario, n. 3
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: istituzione
+    locator: 'cronologia: «1816 Suppression du divorce… 1884 Rétablissement du divorce» — https://www.assemblee-nationale.fr/evenements/code-civil/journal-3.pdf'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'una conseguenza che si lasciò disfare, e poi tornò: controesempio di H2'
+  limitations: Richiamo di 10 C86. Il testo della legge del 1816 non è stato riaperto.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C68
+  claim: Il Codice nacque nel 1804 come Code civil des Français; Napoleone gli mise il proprio nome nel 1807.
+  claim_type: data
+  sources:
+  - ref: Code civil des Français, 1804, trascrizione di Wikisource
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: testo di legge; è la fonte del capitolo 10
+    locator: titolo — https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804/Texte_entier
+    access: aperta
+  - ref: Assemblée nationale, Le Code civil, giornale dell'esposizione per il bicentenario, n. 2
+    type: terziaria
+    temporal_proximity: due secoli dopo
+    independence: istituzione
+    locator: «Napoléon impose son nom au Code en 1807» — https://www.assemblee-nationale.fr/evenements/code-civil/journal-2.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un nome che si attacca per decreto
+  limitations: 'Richiamo parziale di 10 C87: che il nome fu tolto e poi rimesso nel 1852 non è stato riaperto.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C69
+  claim: Il vaccino di Pasteur contro la rabbia fu modificato molte volte e usato all'Institut Pasteur di Parigi fino al 1953.
+  claim_type: fatto
+  sources:
+  - ref: Max F. Perutz, «The Pioneer Defended», The New York Review of Books, 21 dicembre 1995
+    type: secondaria
+    temporal_proximity: 110 anni dopo
+    independence: scienziato; cita Koprowski
+    locator: citazione di Koprowski — https://www.nybooks.com/articles/1995/12/21/the-pioneer-defended/
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: una conseguenza rifatta da altri
+  limitations: Richiamo di 12 C146. Notizia di seconda mano.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C70
+  claim: La più antica moneta datata con il nome di Maometto è una dracma d'argento di Bishapur, in Persia, del 685-686. La fece coniare un governatore del califfo della Mecca, in guerra con quello della Siria, con un busto persiano al dritto e l'altare del fuoco al rovescio.
+  claim_type: fatto
+  sources:
+  - ref: Islamic Awareness, scheda della dracma di Bishapur, 66 AH (British Museum; catalogo Walker 1941, p. 97)
+    type: secondaria
+    temporal_proximity: scheda moderna di una moneta del 685-686
+    independence: sito confessionale; la scheda trascrive la moneta e cita i cataloghi
+    locator: scheda con trascrizione delle scritte — https://www.islamic-awareness.org/history/islam/coins/drachm1
+    access: aperta
+  - ref: Jeremy Johns, «Archaeology and the History of Early Islam», JESHO 46, 2003, pp. 411-436
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: archeologo; è la fonte del capitolo 4
+    locator: non raggiunto in questa ricerca
+    access: non_aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la prima metà del richiamo delle due monete
+  limitations: Richiamo di 4 C06. Johns, fonte del capitolo 4, non è stato riaperto; la scheda descrive la stessa moneta e cita il catalogo Walker.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C71
+  claim: Vinta la guerra, il califfo della Siria Abd al-Malik mise la stessa formula sulle proprie monete d'oro senza figure, nel 696-697.
+  claim_type: fatto
+  sources:
+  - ref: Jeremy Johns, «Archaeology and the History of Early Islam», JESHO 46, 2003, pp. 411-436
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: archeologo; è la fonte del capitolo 4
+    locator: sezione sulle riforme di Abd al-Malik — non raggiunto in questa ricerca
+    access: non_aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'seconda metà del richiamo: due nemici, la stessa scritta. Non regge un beat finché una fonte non si riapre'
+  limitations: Richiamo di 4 C07. Né Johns né Shoemaker si sono aperti in questa ricerca.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C72
+  claim: 'Nel 1507 Waldseemüller e Ringmann proposero di chiamare la nuova terra «Amerige… sive America», da Amerigo Vespucci. Nella carta del 1513 il nome non c''è più: al suo posto si legge «Terra Incognita», con una nota che dà la scoperta a Colombo. Il nome era ormai partito.'
+  claim_type: fatto
+  sources:
+  - ref: Martin Waldseemüller e Matthias Ringmann, Cosmographiae introductio, ed. del 1509 (prima ed. 1507)
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: parole di chi propose il nome
+    locator: capitolo IX, ed. del 1509 — https://archive.org/details/cosmographiaeint00wald
+    access: aperta
+  - ref: Library of Congress, scheda della carta Universalis cosmographia, 1507
+    type: terziaria
+    temporal_proximity: oggi
+    independence: catalogo della biblioteca che possiede la carta
+    locator: «First document known to name America» — https://web.archive.org/web/2019/https://www.loc.gov/item/2003626426/
+    access: aperta
+  - ref: Wikipedia in inglese, voci «Martin Waldseemüller» e «Naming of the Americas»
+    type: terziaria
+    temporal_proximity: oggi
+    independence: enciclopedia collettiva
+    locator: sezioni sul 1513 — https://en.wikipedia.org/wiki/Martin_Waldseem%C3%BCller ; https://en.wikipedia.org/wiki/Naming_of_the_Americas
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un continente porta il nome scelto da un cartografo che poi ci ripensò
+  limitations: 'Richiamo di 7 C49. La carta del 1513 non è stata riaperta: la descrive Wikipedia. Perché cambiò idea non si sa.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C73
+  claim: Il watt lo propose Siemens nel 1882, «in honour of that master mind in mechanical science, James Watt», sessantatré anni dopo la sua morte.
+  claim_type: citazione
+  sources:
+  - ref: C. William Siemens, discorso alla British Association, Southampton, agosto 1882, in The Scientific Works, vol. III, 1889
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: parole di chi propose l'unità
+    locator: p. 322 — https://archive.org/details/scientificworksc03siemuoft
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un nome dato a un'unità di misura dai posteri
+  limitations: Richiamo di 9 C74. La data di morte di Watt, 1819, viene dal capitolo 9.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C74
+  claim: 'Le isole dove Colombo sbarcò nel 1492 furono vuotate da razzie spagnole cominciate dopo la sua morte. Las Casas racconta che un mercante, Pedro de Isla, mandò una nave a cercare chi fosse rimasto: in tre anni ne trovarono undici, «que yo con mis ojos corporales vide».'
+  claim_type: fatto
+  sources:
+  - ref: Bartolomé de las Casas, Historia de las Indias, libro II, ed. Madrid 1875
+    type: primaria
+    temporal_proximity: scritta qualche decennio dopo i fatti
+    independence: viveva a Hispaniola; accusatore dichiarato delle deportazioni
+    locator: libro II, cap. XLV; per le razzie, cap. XLIII — https://www.gutenberg.org/ebooks/53171
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'isola senza più nessuno, con un numero e un testimone che li ha visti sbarcare
+  limitations: Che le razzie cominciassero dopo la morte di Colombo (1506) viene da 7 C46. La responsabilità diretta è di chi le fece e di chi le permise. L'episodio di Pedro de Isla non è nel registro del capitolo 7 fra i claim consultati.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C75
+  claim: Circa quarantamila Lucayos furono deportati dalle Bahamas a partire dal 1509.
+  claim_type: numero
+  sources:
+  - ref: Massimo Livi Bacci, La catastrofe non era un destino, Accademia dei Lincei, 2006
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: demografo; è la fonte del capitolo 7
+    locator: non riaperto
+    access: non_aperta
+  - ref: Bartolomé de las Casas, Historia de las Indias, libro II, ed. Madrid 1875
+    type: primaria
+    temporal_proximity: scritta qualche decennio dopo i fatti
+    independence: viveva a Hispaniola; accusatore dichiarato delle deportazioni
+    locator: il numero non è stato trovato nel libro II riaperto — https://www.gutenberg.org/ebooks/53171
+    access: aperta
+  confidence: bassa
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: meglio non usare la cifra
+  limitations: Richiamo di 7 C46, che la attribuisce a Las Casas e a Pietro Martire. Nel libro II la ricerca di «cuarenta mil» non dà risultati; altri libri e altre grafie non sono stati controllati.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: da_verificare
+- claim_id: C76
+  claim: 'Nel luglio del 2025, vicino a Diksmuide, un agricoltore raccolse arando un proiettile della prima guerra mondiale. Era carico di iprite: gli ustionò il ventre, più di un secolo dopo.'
+  claim_type: fatto
+  sources:
+  - ref: 'VRT NWS, «Dovo roept op: "Raap nooit zelf obus op"», 16 luglio 2025'
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: radiotelevisione pubblica belga; cita l'agricoltore e lo sminatore
+    locator: testo dell'articolo — https://www.vrt.be/vrtnws/nl/2025/07/16/dovo-roept-op-raap-nooit-zelf-obus-op-nadat-landbouwer-uit-d/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'un proiettile brucia ancora: ciò che non obbedisce'
+  limitations: 'Richiamo di 13 C58. È iprite, non il cloro proposto da Haber nel 1915. Secondo Friedrich e James l''iprite Haber la sconsigliò nel 1917: il proiettile non è «suo» senza spiegazioni.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C77
+  claim: Il cloro lo propose Haber, dopo che Falkenhayn aveva scelto di passare a sostanze letali; sua fu anche l'idea di farlo uscire in nube dalle bombole. Quasi tutti i militari ne diffidavano, Falkenhayn compreso. Il 22 aprile 1915, presso Ypres, ne uscirono 150 tonnellate.
+  claim_type: fatto
+  sources:
+  - ref: Bretislav Friedrich e Jeremiah James, «From Berlin-Dahlem to the Fronts of World War I», in One Hundred Years of Chemical Warfare, Springer, 2017
+    type: secondaria
+    temporal_proximity: un secolo dopo
+    independence: studiosi dell'istituto fondato da Haber
+    locator: pp. 26-28 — https://web.archive.org/web/2018/https://link.springer.com/content/pdf/10.1007%2F978-3-319-51664-6_3.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'ammoniaca opera di molti, la nube proposta da uno
+  limitations: Richiamo di 13 C17 e C18. La decisione fu del comando, l'esecuzione di centinaia di uomini.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C78
+  claim: Senza cura, la maggior parte dei morsi da un cane rabbioso non si ammalava. La statistica più bassa citata allora, quella di Leblanc, dava 16 morti su cento; un avversario di Pasteur ricordò all'Accademia che su sei morsi, cinque «échappent à la rage, sans aucune espèce de traitement».
+  claim_type: numero
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Paris, Masson, 1933
+    type: primaria
+    temporal_proximity: contemporanea; edizione del nipote
+    independence: comunicazioni di Pasteur e interventi dei suoi avversari all'Accademia di medicina
+    locator: discussioni all'Accademia di medicina; statistica del 16 per cento — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  - ref: René Vallery-Radot, La vie de Pasteur, Paris, Hachette, 1900
+    type: secondaria
+    temporal_proximity: 51 anni dopo i fatti del 1849
+    independence: scritta dal genero di Pasteur
+    locator: capitolo sulla rabbia, statistica di Leblanc — https://archive.org/details/laviedepasteu00vall
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: quelli che non si ammalarono e non lo sanno
+  limitations: Richiamo di 12 C102. Le cifre dell'epoca variano. Vale per i morsi, non per chi ha già i sintomi.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses:
+  - H2
+  verification_status: verificato
+- claim_id: C79
+  claim: Tre mesi e tre settimane dopo i morsi, Pasteur scrive di Joseph Meister che la sua salute «ne laisse rien à désirer».
+  claim_type: citazione
+  sources:
+  - ref: Louis Pasteur, Œuvres, a cura di Pasteur Vallery-Radot, t. VI, Paris, Masson, 1933
+    type: primaria
+    temporal_proximity: contemporanea; edizione del nipote
+    independence: comunicazioni di Pasteur e interventi dei suoi avversari all'Accademia di medicina
+    locator: pp. 606-607 — https://archive.org/details/uvresdepasteur0006past
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: un bambino che sta bene
+  limitations: Visto C78, non si può dire che senza la cura si sarebbe ammalato.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C80
+  claim: Ad Antiochia Cefa mangiava con i non ebrei; arrivati certi uomini da parte di Giacomo, si tirò indietro, e Paolo gli si oppose in faccia.
+  claim_type: fatto
+  sources:
+  - ref: Paolo, Lettera ai Galati, 2, 11-13 (testo latino della Nova Vulgata)
+    type: primaria
+    temporal_proximity: anni 50 del I secolo; traduzione latina
+    independence: parole di Paolo, parte in causa
+    locator: 2, 11-13 — https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_nt_epist-galatas_lt.html
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: chi aprì la tavola, in una riga
+  limitations: Richiamo di 3 C63. La versione è di Paolo.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C81
+  claim: 'Aristotele riferisce che cosa i pescatori dicono del braccio del polpo maschio, e dà loro torto: non serve alla generazione, scrive.'
+  claim_type: fatto
+  sources:
+  - ref: Aristotele, On the Generation of Animals, I 15, trad. A. Platt
+    type: primaria
+    temporal_proximity: IV secolo a.C.; traduzione moderna
+    independence: parole di Aristotele su ciò che dicono i pescatori
+    locator: I 15 — https://en.wikisource.org/wiki/On_the_Generation_of_Animals/Book_I
+    access: aperta
+  - ref: Aristotele, History of Animals, V 6, trad. D. W. Thompson
+    type: primaria
+    temporal_proximity: IV secolo a.C.; traduzione moderna
+    independence: parole di Aristotele
+    locator: V 6 — http://classics.mit.edu/Aristotle/history_anim.5.v.html
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: i pescatori, in una riga
+  limitations: Richiamo di 2 C18. Che i pescatori avessero ragione è provato dalle fonti dell'Ottocento citate là, qui non riaperte.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C82
+  claim: 'Turing parte da un uomo che calcola: «We may compare a man in the process of computing a real number to a machine which is only capable of a finite number of conditions».'
+  claim_type: citazione
+  sources:
+  - ref: A. M. Turing, «On Computable Numbers, with an Application to the Entscheidungsproblem», 1936
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: parole di Turing
+    locator: § 1, p. 231 — https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: l'impiegato che non vede il foglio
+  limitations: 'L''originale dice «a man», non «impiegato»: la parola è del capitolo 15.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C83
+  claim: 'Lalande racconta che senza Nicole-Reine Lepaute non avrebbero osato i conti della cometa: più di sei mesi, dal mattino alla sera, «quelquefois même à table». Clairaut la citò nel suo libro e poi tolse il passo, scrive, «par complaisance pour une femme jalouse».'
+  claim_type: citazione
+  sources:
+  - ref: Jérôme Lalande, Bibliographie astronomique, Paris, 1803
+    type: primaria
+    temporal_proximity: circa 45 anni dopo i calcoli
+    independence: partecipò ai calcoli; sulla «femme jalouse» è testimone unico
+    locator: anno 1788, necrologio di Lepaute, pp. 676-678 — https://archive.org/details/bub_gb_ReqZ6xuKGeEC
+    access: aperta
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: tradizione
+  narrative_usage: un nome tolto da un vivo a una viva
+  limitations: Richiamo di 8 C44 e C45. La ragione della cancellazione è solo di Lalande.
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C84
+  claim: 'Nelle quindici analisi validate le eccezioni a H4 sono molte. Decisione molto sostituibile: il contenuto del Codice (10). Scoperte su cui «non si può dire»: gravitazione (8), condensatore (9), cura della rabbia (12), macchina universale (15). Fondatori con una risposta: il movimento operaio, molto sostituibile (11), e un primato sulla steppa, ipotesi ragionevole (5).'
+  claim_type: interpretazione
+  sources:
+  - ref: Strutture validate dei capitoli 1-15 di questo libro (chapter_N_struttura_validata.md)
+    type: terziaria
+    temporal_proximity: dicembre 2026
+    independence: 'analisi della stessa redazione, con lo stesso metodo: non sono quindici prove indipendenti'
+    locator: righe Sostituibilità dei capitoli 5, 8, 9, 10, 11, 12 e 15 — cartella del libro, righe Sopravvivenza, Sostituibilità, Specificità, Controfattuale
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: H4 non si scrive come regola
+  limitations: 'Le analisi sono della stessa redazione. Claim di riferimento: 10 C11, C13-C15; 8 C13, C47; 9 C64; 12 C33, C36, C61; 15 C27, C100; 11 C98, C102; 5 C53, C54.'
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C85
+  claim: 'I casi che vanno nel verso di H4 sono: il calcolo (8), il contatto con l''America (7), l''ammoniaca (13), il teorema del 1936 (15) fra le scoperte; la nube di Ypres (13), la guerra del 1939 (14), il tributo di Hispaniola (7) fra le decisioni, tutte con dei complici.'
+  claim_type: interpretazione
+  sources:
+  - ref: Strutture validate dei capitoli 1-15 di questo libro (chapter_N_struttura_validata.md)
+    type: terziaria
+    temporal_proximity: dicembre 2026
+    independence: 'analisi della stessa redazione, con lo stesso metodo: non sono quindici prove indipendenti'
+    locator: righe Sostituibilità e Specificità dei capitoli 7, 8, 13, 14 e 15 — cartella del libro, righe Sopravvivenza, Sostituibilità, Specificità, Controfattuale
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: due o tre casi veri, senza regola
+  limitations: 'Claim di riferimento: 8 C31, C33; 7 C52, C17, C23, C25, C44, C45; 13 C11, C12, C17; 15 C16; 14 C12, C18, C196. Una guerra nel 1939 è detta «molto meno» probabile senza di lui.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C86
+  claim: 'Per gli altri fondatori la risposta è «non si può né affermare né escludere»: Aristotele (2), Gesù (3), Maometto per l''unità durevole (4), Gengis Khan per l''arrivo a Samarcanda (5). I capitoli 1 e 6 non hanno le tre righe: hanno un''alternativa vera, Deng Xi e Waldvogel.'
+  claim_type: interpretazione
+  sources:
+  - ref: Strutture validate dei capitoli 1-15 di questo libro (chapter_N_struttura_validata.md)
+    type: terziaria
+    temporal_proximity: dicembre 2026
+    independence: 'analisi della stessa redazione, con lo stesso metodo: non sono quindici prove indipendenti'
+    locator: righe Sostituibilità dei capitoli 2-5; righe Controfattuale dei capitoli 1 e 6 — cartella del libro, righe Sopravvivenza, Sostituibilità, Specificità, Controfattuale
+    access: aperta
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: completa la tabella di H4
+  limitations: '«Non si può dire» compare anche dove nessuno ha cercato: non è una prova di unicità. Le due alternative dei capitoli 1 e 6 entrano nel testo con REG-61.'
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C87
+  claim: Turing scrive nel suo stesso articolo che Alonzo Church, per una via molto diversa, «reaches similar conclusions about the Entscheidungsproblem», con due lavori del 1936.
+  claim_type: citazione
+  sources:
+  - ref: A. M. Turing, «On Computable Numbers, with an Application to the Entscheidungsproblem», 1936
+    type: primaria
+    temporal_proximity: contemporanea
+    independence: parole di Turing
+    locator: p. 231 — https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il concorrente nominato dal protagonista
+  limitations: Richiamo di 15 C06 e C16.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C88
+  claim: 'Il calcolo infinitesimale ebbe due inventori indipendenti: Newton, e circa un decennio dopo Leibniz, «ultimately more influentially».'
+  claim_type: fatto
+  sources:
+  - ref: George E. Smith, «Isaac Newton», Stanford Encyclopedia of Philosophy, 2007
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: specialista
+    locator: introduzione — https://plato.stanford.edu/entries/newton/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: il caso più pulito di concorrente
+  limitations: Richiamo di 8 C31. Voce di enciclopedia specialistica.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C89
+  claim: Prima di Napoleone c'erano già stati tre progetti di codice civile, del 1793, 1794 e 1796, tutti di Cambacérès e tutti caduti.
+  claim_type: fatto
+  sources:
+  - ref: Alix Cador, «Cambacérès et les trois projets de Code civil de la Révolution», napoleon.org
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: Fondation Napoléon
+    locator: sezioni sui tre progetti — https://www.napoleon.org/histoire-des-2-empires/articles/cambaceres-et-les-trois-projets-de-code-civil-de-la-revolution/
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'una decisione con dei concorrenti: rompe H4'
+  limitations: Richiamo di 10 C11.
+  supports_hypotheses: []
+  challenges_hypotheses:
+  - H4
+  verification_status: verificato
+- claim_id: C90
+  claim: Nel 1500 Cabral toccò il Brasile. Se ci arrivò per caso o apposta si discute ancora.
+  claim_type: fatto
+  sources:
+  - ref: Wikipedia in inglese, voce «Pedro Álvares Cabral»
+    type: terziaria
+    temporal_proximity: oggi
+    independence: enciclopedia collettiva
+    locator: sezione sulla scoperta — https://en.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral
+    access: aperta
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: il contatto con l'America aveva dei concorrenti
+  limitations: Richiamo di 7 C52. La fonte del capitolo 7 non è stata riaperta; questa è una voce di enciclopedia.
+  supports_hypotheses:
+  - H4
+  challenges_hypotheses: []
+  verification_status: verificato
+
+- claim_id: C91
+  claim: Pedro de Isla viveva a Santo Domingo ed era stato mercante. Da tempo aveva lasciato il commercio, scrive Las Casas, per ritirarsi e vivere con meno pericolo per la coscienza, e si manteneva con quello che credeva guadagnato onestamente.
+  claim_type: fatto
+  sources:
+  - ref: Bartolomé de las Casas, Historia de las Indias, libro II, ed. Madrid 1875
+    type: primaria
+    temporal_proximity: scritta qualche decennio dopo i fatti
+    independence: viveva a Hispaniola; accusatore dichiarato delle deportazioni e ammiratore di Pedro de Isla. È l'unica voce sull'episodio fra quelle aperte
+    locator: 'libro II, cap. XLV: «un hombre honrado, temeroso de Dios, llamado Pedro de Isla, que habia sido mercader, y, por recogerse y vivir vida más sin peligro de la conciencia, dias habia que hobo aquellos tractos dejado» — https://www.gutenberg.org/cache/epub/53171/pg53171.txt'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'chi è l''uomo della scena, in una riga: il commercio lo aveva già lasciato, e non per questa spedizione'
+  limitations: 'Letto direttamente: il capitolo XLV intero, in spagnolo. Solo tramite altri: niente. Nessuno studio moderno sull''episodio è stato cercato: «consenso» vuol dire solo che qui non risulta una disputa. È il ritratto di un ammiratore, che lo chiama «varon virtuoso» e ne racconta poi l''ingresso fra i francescani; come sapesse i suoi motivi non lo dice. Che merci trattasse non è scritto, né che si sentisse in colpa per le razzie.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C92
+  claim: Pedro de Isla chiese con insistenza a chi governava Hispaniola il permesso di cercare a sue spese gli abitanti rimasti nelle isole. Voleva farne un villaggio, a Hispaniola o là, e istruirli nella fede; e arrivare prima di chi li avrebbe cercati per servirsene. Il permesso gli fu dato volentieri.
+  claim_type: fatto
+  sources:
+  - ref: Bartolomé de las Casas, Historia de las Indias, libro II, ed. Madrid 1875
+    type: primaria
+    temporal_proximity: scritta qualche decennio dopo i fatti
+    independence: viveva a Hispaniola; accusatore dichiarato delle deportazioni e ammiratore di Pedro de Isla. È l'unica voce sull'episodio fra quelle aperte
+    locator: 'libro II, cap. XLV: «para, en esta isla ó en aquellas, hacer dellos un pueblo, y allí en las cosas de la fe instruillos, y áun tambien por impedir á otros, que, con el fin contrario, y para se servir dellos, procurasen lo que él pretendia»; «con toda voluntad le concedieron lo que pedia» — https://www.gutenberg.org/cache/epub/53171/pg53171.txt'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il progetto dietro la nave: un villaggio, non dei servi'
+  limitations: 'Letto direttamente: il capitolo XLV intero, in spagnolo. Solo tramite altri: niente. Nessuno studio moderno sull''episodio è stato cercato: «consenso» vuol dire solo che qui non risulta una disputa. Il villaggio era anche un progetto di conversione, e il piano non lo dice. È un''intenzione: il capitolo non racconta che il villaggio sia nato, né che cosa accadde agli undici. Chi governasse e in che anno non è detto.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C93
+  claim: Pedro de Isla raccomandò ai suoi uomini di rassicurare chi trovavano. Nessuno avrebbe fatto loro del male, non li cercavano per catturarli, come era accaduto a parenti e vicini, e non sarebbero andati a cavare oro nelle miniere; sarebbero stati liberi.
+  claim_type: fatto
+  sources:
+  - ref: Bartolomé de las Casas, Historia de las Indias, libro II, ed. Madrid 1875
+    type: primaria
+    temporal_proximity: scritta qualche decennio dopo i fatti
+    independence: viveva a Hispaniola; accusatore dichiarato delle deportazioni e ammiratore di Pedro de Isla. È l'unica voce sull'episodio fra quelle aperte
+    locator: 'libro II, cap. XLV: «los asegurasen y consolasen cuanto les fuese posible, que no les sería hecho mal alguno, que no los iban á buscar para captivallos, como se habia hecho á sus parientes y vecinos, ni que habian de ir á sacar oro á las minas, sino que habian de estar en su libertad y á su placer» — https://www.gutenberg.org/cache/epub/53171/pg53171.txt'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la promessa delle miniere dice in una riga di che cosa si aveva paura
+  limitations: 'Letto direttamente: il capitolo XLV intero, in spagnolo. Solo tramite altri: niente. Nessuno studio moderno sull''episodio è stato cercato: «consenso» vuol dire solo che qui non risulta una disputa. È l''istruzione data agli uomini, in discorso indiretto: Las Casas aggiunge soltanto che fecero quanto era stato ordinato. Che cosa capissero o rispondessero gli undici non è scritto. All''inizio dello stesso capitolo i lucayos morivano ormai anche pescando perle a Cubagua, e di perle la promessa riportata non parla.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C94
+  claim: Allo sbarco degli undici Las Casas si fermava a guardarli apposta, soprattutto un vecchio di sessant'anni o più, alto, dal volto grande e venerabile. Gli pareva di vedere in lui Adamo, al tempo dell'innocenza.
+  claim_type: fatto
+  sources:
+  - ref: Bartolomé de las Casas, Historia de las Indias, libro II, ed. Madrid 1875
+    type: primaria
+    temporal_proximity: scritta qualche decennio dopo i fatti
+    independence: testimone oculare, viveva allora a Puerto de Plata; accusatore dichiarato delle deportazioni
+    locator: 'libro II, cap. XLV: «Parábamelos á mirar de propósito, en especial al viejo, que era de un aspecto muy venerable, bien alto de cuerpo, el rostro grande, autorizado y reverendo. Parecíame ver en él á nuestro padre Adan, cuando estuvo y gozó del estado de la inocencia» — https://www.gutenberg.org/cache/epub/53171/pg53171.txt'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: lo sguardo su cui finisce il culmine
+  limitations: 'Letto direttamente: il capitolo XLV intero, in spagnolo. Solo tramite altri: niente. Nessuno studio moderno sull''episodio è stato cercato: «consenso» vuol dire solo che qui non risulta una disputa. È un ricordo scritto molto dopo: di quanti fossero uomini, donne e ragazzi dice di non ricordarsi. Che non riuscisse a staccare gli occhi non è scritto: guardava di proposito. L''Adamo è quello innocente, prima della colpa, e il pensiero che segue è per tutti gli altri, distrutti «sin culpa alguna». L''immagine è sua e religiosa, non dice nulla di che cosa pensasse il vecchio.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C95
+  claim: 'Nel 1854 Comte scrive che i morti governano direttamente i pensieri e gli affetti dei vivi, e che la volontà è la principale differenza fra la «vie objective» e l''«existence subjective»: nel suo lessico, la vita dei vivi e quella che i morti continuano ad avere negli altri.'
+  claim_type: citazione
+  sources:
+  - ref: Auguste Comte, Système de politique positive, t. IV, 1854
+    type: primaria
+    temporal_proximity: contemporanea; è l'ultima versione data da Comte
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: 'p. 77: «L''ensemble des morts gouverne directement les pensées et les affections des vivants»; «Toujours relative à l''action directe, la volonté constitue la principale différence entre la vie objective et l''existence subjective». Per il lessico, pp. 36-37: «Directe et complète, la vie objective se caractérise surtout par la volonté; tandis que l''existence subjective rentre sous la fatalité. Les domaines respectifs des morts et des vivants déterminent l''immuable fondement et la modification secondaire de la destinée humaine» — https://archive.org/download/systmedepolitiqu04comt/systmedepolitiqu04comt_djvu.txt'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la legge dei morti con quello che le manca, detta da lui e poi valida per lui
+  limitations: 'Letto direttamente: le pp. 35-37 e 77-78, nella trascrizione automatica della scansione, con gli a capo ricomposti. Solo tramite altri: niente. Non è il seguito della frase di C25, che sta in un altro libro di due anni prima: «seconda metà della legge» è un modo di dire del piano. Non è nemmeno un elogio della libertà di tutti. A p. 77 serve a spiegare il compito dei capi dell''industria, presso i quali Comte colloca le sole volontà di solito efficaci; a p. 37 avverte che la volontà di chi non riconosce l''impero dei morti è «aussi stérile que perturbatrice».'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato

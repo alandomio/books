@@ -1,0 +1,95 @@
+- claim_id: C91
+  claim: Pedro de Isla viveva a Santo Domingo ed era stato mercante. Da tempo aveva lasciato il commercio, scrive Las Casas, per ritirarsi e vivere con meno pericolo per la coscienza, e si manteneva con quello che credeva guadagnato onestamente.
+  claim_type: fatto
+  sources:
+  - ref: Bartolomé de las Casas, Historia de las Indias, libro II, ed. Madrid 1875
+    type: primaria
+    temporal_proximity: scritta qualche decennio dopo i fatti
+    independence: viveva a Hispaniola; accusatore dichiarato delle deportazioni e ammiratore di Pedro de Isla. È l'unica voce sull'episodio fra quelle aperte
+    locator: 'libro II, cap. XLV: «un hombre honrado, temeroso de Dios, llamado Pedro de Isla, que habia sido mercader, y, por recogerse y vivir vida más sin peligro de la conciencia, dias habia que hobo aquellos tractos dejado» — https://www.gutenberg.org/cache/epub/53171/pg53171.txt'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'chi è l''uomo della scena, in una riga: il commercio lo aveva già lasciato, e non per questa spedizione'
+  limitations: 'Letto direttamente: il capitolo XLV intero, in spagnolo. Solo tramite altri: niente. Nessuno studio moderno sull''episodio è stato cercato: «consenso» vuol dire solo che qui non risulta una disputa. È il ritratto di un ammiratore, che lo chiama «varon virtuoso» e ne racconta poi l''ingresso fra i francescani; come sapesse i suoi motivi non lo dice. Che merci trattasse non è scritto, né che si sentisse in colpa per le razzie.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C92
+  claim: Pedro de Isla chiese con insistenza a chi governava Hispaniola il permesso di cercare a sue spese gli abitanti rimasti nelle isole. Voleva farne un villaggio, a Hispaniola o là, e istruirli nella fede; e arrivare prima di chi li avrebbe cercati per servirsene. Il permesso gli fu dato volentieri.
+  claim_type: fatto
+  sources:
+  - ref: Bartolomé de las Casas, Historia de las Indias, libro II, ed. Madrid 1875
+    type: primaria
+    temporal_proximity: scritta qualche decennio dopo i fatti
+    independence: viveva a Hispaniola; accusatore dichiarato delle deportazioni e ammiratore di Pedro de Isla. È l'unica voce sull'episodio fra quelle aperte
+    locator: 'libro II, cap. XLV: «para, en esta isla ó en aquellas, hacer dellos un pueblo, y allí en las cosas de la fe instruillos, y áun tambien por impedir á otros, que, con el fin contrario, y para se servir dellos, procurasen lo que él pretendia»; «con toda voluntad le concedieron lo que pedia» — https://www.gutenberg.org/cache/epub/53171/pg53171.txt'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'il progetto dietro la nave: un villaggio, non dei servi'
+  limitations: 'Letto direttamente: il capitolo XLV intero, in spagnolo. Solo tramite altri: niente. Nessuno studio moderno sull''episodio è stato cercato: «consenso» vuol dire solo che qui non risulta una disputa. Il villaggio era anche un progetto di conversione, e il piano non lo dice. È un''intenzione: il capitolo non racconta che il villaggio sia nato, né che cosa accadde agli undici. Chi governasse e in che anno non è detto.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C93
+  claim: Pedro de Isla raccomandò ai suoi uomini di rassicurare chi trovavano. Nessuno avrebbe fatto loro del male, non li cercavano per catturarli, come era accaduto a parenti e vicini, e non sarebbero andati a cavare oro nelle miniere; sarebbero stati liberi.
+  claim_type: fatto
+  sources:
+  - ref: Bartolomé de las Casas, Historia de las Indias, libro II, ed. Madrid 1875
+    type: primaria
+    temporal_proximity: scritta qualche decennio dopo i fatti
+    independence: viveva a Hispaniola; accusatore dichiarato delle deportazioni e ammiratore di Pedro de Isla. È l'unica voce sull'episodio fra quelle aperte
+    locator: 'libro II, cap. XLV: «los asegurasen y consolasen cuanto les fuese posible, que no les sería hecho mal alguno, que no los iban á buscar para captivallos, como se habia hecho á sus parientes y vecinos, ni que habian de ir á sacar oro á las minas, sino que habian de estar en su libertad y á su placer» — https://www.gutenberg.org/cache/epub/53171/pg53171.txt'
+    access: aperta
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la promessa delle miniere dice in una riga di che cosa si aveva paura
+  limitations: 'Letto direttamente: il capitolo XLV intero, in spagnolo. Solo tramite altri: niente. Nessuno studio moderno sull''episodio è stato cercato: «consenso» vuol dire solo che qui non risulta una disputa. È l''istruzione data agli uomini, in discorso indiretto: Las Casas aggiunge soltanto che fecero quanto era stato ordinato. Che cosa capissero o rispondessero gli undici non è scritto. All''inizio dello stesso capitolo i lucayos morivano ormai anche pescando perle a Cubagua, e di perle la promessa riportata non parla.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C94
+  claim: Allo sbarco degli undici Las Casas si fermava a guardarli apposta, soprattutto un vecchio di sessant'anni o più, alto, dal volto grande e venerabile. Gli pareva di vedere in lui Adamo, al tempo dell'innocenza.
+  claim_type: fatto
+  sources:
+  - ref: Bartolomé de las Casas, Historia de las Indias, libro II, ed. Madrid 1875
+    type: primaria
+    temporal_proximity: scritta qualche decennio dopo i fatti
+    independence: testimone oculare, viveva allora a Puerto de Plata; accusatore dichiarato delle deportazioni
+    locator: 'libro II, cap. XLV: «Parábamelos á mirar de propósito, en especial al viejo, que era de un aspecto muy venerable, bien alto de cuerpo, el rostro grande, autorizado y reverendo. Parecíame ver en él á nuestro padre Adan, cuando estuvo y gozó del estado de la inocencia» — https://www.gutenberg.org/cache/epub/53171/pg53171.txt'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: lo sguardo su cui finisce il culmine
+  limitations: 'Letto direttamente: il capitolo XLV intero, in spagnolo. Solo tramite altri: niente. Nessuno studio moderno sull''episodio è stato cercato: «consenso» vuol dire solo che qui non risulta una disputa. È un ricordo scritto molto dopo: di quanti fossero uomini, donne e ragazzi dice di non ricordarsi. Che non riuscisse a staccare gli occhi non è scritto: guardava di proposito. L''Adamo è quello innocente, prima della colpa, e il pensiero che segue è per tutti gli altri, distrutti «sin culpa alguna». L''immagine è sua e religiosa, non dice nulla di che cosa pensasse il vecchio.'
+  supports_hypotheses:
+  - H2
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C95
+  claim: 'Nel 1854 Comte scrive che i morti governano direttamente i pensieri e gli affetti dei vivi, e che la volontà è la principale differenza fra la «vie objective» e l''«existence subjective»: nel suo lessico, la vita dei vivi e quella che i morti continuano ad avere negli altri.'
+  claim_type: citazione
+  sources:
+  - ref: Auguste Comte, Système de politique positive, t. IV, 1854
+    type: primaria
+    temporal_proximity: contemporanea; è l'ultima versione data da Comte
+    independence: 'parole di Comte su sé stesso: testimone diretto delle proprie intenzioni, non degli effetti'
+    locator: 'p. 77: «L''ensemble des morts gouverne directement les pensées et les affections des vivants»; «Toujours relative à l''action directe, la volonté constitue la principale différence entre la vie objective et l''existence subjective». Per il lessico, pp. 36-37: «Directe et complète, la vie objective se caractérise surtout par la volonté; tandis que l''existence subjective rentre sous la fatalité. Les domaines respectifs des morts et des vivants déterminent l''immuable fondement et la modification secondaire de la destinée humaine» — https://archive.org/download/systmedepolitiqu04comt/systmedepolitiqu04comt_djvu.txt'
+    access: aperta
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la legge dei morti con quello che le manca, detta da lui e poi valida per lui
+  limitations: 'Letto direttamente: le pp. 35-37 e 77-78, nella trascrizione automatica della scansione, con gli a capo ricomposti. Solo tramite altri: niente. Non è il seguito della frase di C25, che sta in un altro libro di due anni prima: «seconda metà della legge» è un modo di dire del piano. Non è nemmeno un elogio della libertà di tutti. A p. 77 serve a spiegare il compito dei capi dell''industria, presso i quali Comte colloca le sole volontà di solito efficaci; a p. 37 avverte che la volontà di chi non riconosce l''impero dei morti è «aussi stérile que perturbatrice».'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
