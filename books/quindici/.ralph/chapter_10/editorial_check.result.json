@@ -2,27 +2,26 @@
   "schema_version": 1,
   "chapter": "10",
   "phase": "editorial_check",
-  "input_sha256": "7ce2712f63103d78979e49c6a9463e7225a616471c46b72c770b4610668145ee",
+  "input_sha256": "38e1712303e302b5e86cafd67459cfe750c97b9b27c03296e87b68c40566f689",
   "verdict": "PASS",
   "blocking": 0,
-  "advisory": 3,
+  "advisory": 1,
   "findings_by_class": {
     "manuscript_error": 0,
-    "dossier_misreading": 2,
+    "dossier_misreading": 0,
     "inadequate_source": 1,
     "inaccessible_source": 0,
     "contested_interpretation": 0
   },
   "sources_checked": [
-    "C100: Bainville, Le Dix-huit Brumaire (Project Gutenberg 65213), ch. I-II: Sieyès had chosen Joubert, killed at Novi; Bonaparte landed at Fréjus on 9 October 1799; French Wikipedia agrees; the restored sentence in P10 holds",
-    "C25, C103: Fenet, vol. IX, p. 312 (archive.org transcription): a tie, a second vote called by the First Consul, Boulay's project wins; the restored sentences in P17 hold",
-    "C53: Correspondance, vol. XII, no. 10314, 5 June 1806 (archive.org transcription): the quoted sentence and the provenance Archives de l'Empire; the restored quip in P39 adds no false fact",
-    "C75: Galicia, histoire-genealogie.com: seven weddings on 11 March 1814 before the same four named witnesses; the restored sentence in P62 is a declared guess that fits",
-    "C76: Galicia: the father threatens with a stick and strikes with fists and feet; the chapter is right, the ledger says bastonato (A-03)"
+    "C119, C120, C121: Catecismo civil, transcription on nodulo.org: every quotation and paraphrase in P44 is there; Perrupato (Studia Historica 40, 2022) gives the year 1808 and quotes the same lines",
+    "C120: Spanish Wikipedia, Manuel Godoy: fell at Aranjuez in March 1808; P44 is right, the ledger gives no source for it (A-01)",
+    "C124: napoleon.org, Murat: Emperor's lieutenant in Spain in 1808, put down the Dos de Mayo, king of Naples from 15 July 1808; the order of events in P44 holds",
+    "C125, C126: Kleist, Katechismus der Deutschen, ch. I, Köpke edition 1862 (Project Gutenberg 50979): the dialogue in P45 and the answer in P46 hold, in the same order",
+    "C127: Köpke's title page and introduction, with Kleist's letter to his sister: first printed 1862, meant for a weekly that the defeat destroyed, written in late April or early May 1809; the war had begun on 10 April (English Wikipedia, War of the Fifth Coalition); P46 holds",
+    "C146: only the ledger entry was read, its studies were not reopened; P47 asks an open question and asserts none of the three answers"
   ],
-  "inaccessible_sources": [
-    "C100: Encyclopædia Universalis, Dix-huit brumaire an VIII: the page loads without readable text"
-  ],
+  "inaccessible_sources": [],
   "invalidated_claims": [],
   "locked_findings": {},
   "findings": []

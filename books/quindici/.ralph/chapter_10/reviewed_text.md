@@ -20,17 +20,17 @@ Cinque anni dopo governava la Francia. C'era stato un gruppo di politici in cerc
 
 Del Paese che gli era toccato si diceva, da tempo, che chi viaggiava cambiava legge quasi quanto cambiava cavalli. La battuta è di Voltaire. Si ereditava in un modo di qua dal fiume e in un altro di là. La Rivoluzione aveva cominciato a rifare tutto: il matrimonio era diventato una faccenda civile, si poteva divorziare, i figli ereditavano in parti uguali. Mancava un libro solo che tenesse insieme il resto. A scriverlo ci aveva già provato tre volte Jean-Jacques Cambacérès, giurista paziente, e per tre volte il progetto era finito in un cassetto. Adesso Cambacérès era il secondo console. Quattro giuristi prepararono un progetto nuovo, e il Consiglio di Stato si mise a discuterlo articolo per articolo.
 
-La stanza era lunga, con i tavoli sui due lati e davanti a ogni consigliere un cartoncino con il nome. In fondo stava la poltrona di lui, e su un tavolino carta, penne e temperini. Con il temperino, si racconta, anni dopo scavava il bracciolo; il quale, immagino, aveva cominciato a preoccuparsi subito.
+La stanza era lunga, con i tavoli sui due lati e davanti a ogni consigliere un cartoncino con il nome. In fondo stava la poltrona di lui, e su un tavolino carta, penne e temperini. Con il temperino, si racconta, anni dopo scavava il bracciolo, che già allora, immagino, si preoccupava.
 
 Si parlava di famiglia. Presiedeva un marito che dalla moglie non aveva avuto figli, e lo sapevano tutti: un foglio clandestino scrisse che voleva divorziare per quello. Quando il ministro della polizia gliene mise in mano una copia, lui la lesse ad alta voce davanti a varie persone e parve divertirsi. Gli altri avranno riso con prudenza.
 
-«Non farete promettere obbedienza alla moglie?» domandò un giorno il Primo console.[^2] Le nozze in municipio gli parevano secche. Ci voleva una formula, qualcosa come la predica dei preti, e la sposa doveva dirla davanti a tutti. Che la moglie dovesse obbedienza al marito, nel progetto, c'era già scritto. Un consigliere chiese se una legge l'avesse mai imposta davvero. L'Angelo l'ha detto ad Adamo ed Eva, rispose lui. E quella parola andava bene soprattutto per Parigi, dove le donne si credono in diritto di fare quello che vogliono. Propose di aggiungere che la moglie non può vedere chi non piace al marito.
+«Non farete promettere obbedienza alla moglie?» domandò un giorno il Primo console.[^2] Le nozze in municipio gli parevano secche. Ci voleva una formula, qualcosa come la predica dei preti, e la sposa doveva promettere davanti a tutti. Che la moglie dovesse obbedienza al marito, nel progetto, c'era già scritto. Un consigliere chiese se una legge l'avesse mai imposta davvero. L'Angelo l'ha detto ad Adamo ed Eva, rispose lui. E quella parola andava bene soprattutto per Parigi, dove le donne si credono in diritto di fare quello che vogliono. Propose di aggiungere che la moglie non può vedere chi non piace al marito.
 
 Di tutto questo passò poco. Al matrimonio l'ufficiale avrebbe letto agli sposi gli articoli sui loro doveri, compreso quello: «Il marito deve protezione alla moglie, la moglie obbedienza al marito». La sposa ascoltava, diceva di sì al matrimonio e non prometteva altro.
 
 Sull'adulterio il Primo console aveva idee larghe. Non è un fenomeno, disse, «è una faccenda di canapè», comunissima. Nel verbale stampato il canapè non si trova.
 
-Sul divorzio, i progetti da cui partire erano due. Il consigliere Regnaud chiese di cominciare da quello che conteneva, disse, il sistema del Primo console. Si votò: parità. Il Primo console fece rivotare, e passò l'altro. Poi, nel gennaio del 1802, si arrivò a un articolo minuto. Due sposi potevano lasciarsi di comune accordo, ma non dopo vent'anni di matrimonio, e nemmeno quando la moglie ne aveva compiuti quarantacinque. Lui era contrario. Di limiti non ne voleva, né di durata né d'età. Il Consiglio tenne i vent'anni e gli concesse il resto: la regola dell'età fu cancellata. Dieci mesi dopo, nel testo finale, era di nuovo al suo posto. Il verbale non dice chi ce l'avesse rimessa.
+Sul divorzio, i progetti da cui partire erano due. Il consigliere Regnaud chiese di cominciare da quello che conteneva, disse, il sistema del Primo console. Si votò: parità. Il Primo console fece rivotare, e passò l'altro. Poi, nel gennaio del 1802, si arrivò a un articolo minuto. Due sposi potevano lasciarsi di comune accordo, ma non dopo vent'anni di matrimonio, e nemmeno quando la moglie ne aveva compiuti quarantacinque. Lui di limiti non ne voleva, né di durata né d'età. Il Consiglio tenne i vent'anni e gli concesse il resto: la regola dell'età fu cancellata. Dieci mesi dopo, nel testo finale, era di nuovo al suo posto. Il verbale non dice chi ce l'avesse rimessa.
 
 E a circa metà delle sedute la poltrona era vuota. Presiedeva Cambacérès, il bracciolo riposava, e gli articoli andavano avanti.
 
@@ -38,7 +38,7 @@ Per capire che cosa usciva da quella stanza bastano un campo e tre figli, invent
 
 ## Dopodomani
 
-Fra le assemblee del nuovo regime ce n'era una, il Tribunato, che aveva il compito di discutere le leggi. Lo prese sul serio. I primi titoli del Codice furono bocciati, e il Primo console, che a una discussione resisteva volentieri purché finisse, trovò il modo di farla finire: nel 1802 uscirono dal Tribunato venti membri, quelli che discutevano meglio. Dopo, il Codice passò a larga maggioranza.
+Dal Consiglio di Stato il Codice passava alle assemblee, e una, il Tribunato, aveva il compito di discutere le leggi. Lo prese sul serio. I primi titoli del Codice furono bocciati, e il Primo console, che a una discussione resisteva volentieri purché finisse, trovò il modo di farla finire: nel 1802 uscirono dal Tribunato venti membri, quelli che discutevano meglio. Senza di loro il Codice passò a larga maggioranza.
 
 Aveva preso gusto alla velocità. Alla fine di aprile scrisse a Cambacérès: gli mandava gli appunti per cinque progetti, e li voleva pronti dopodomani. Cambacérès, che in nove anni ne aveva visti affondare tre, adesso ne aveva cinque da consegnare in due giorni.
 
@@ -48,7 +48,7 @@ Sull'isola la schiavitù era finita nel 1794, per legge, con la Rivoluzione. Neg
 
 In una seduta sulle colonie qualcuno gli aveva fatto delle obiezioni. «Sono per i bianchi, perché sono bianco», aveva risposto. «Non ho altra ragione, e questa è quella buona.»
 
-L'esercito mandato a riprendere l'isola la riprese in poche settimane. Il 28 maggio Louis Delgrès, che gli aveva resistito, si fece saltare in aria con circa trecento compagni. A Basse-Terre, dai registri delle nascite e delle morti, sparì la parola «cittadino». A luglio, a Parigi, un decreto stabilì che la colonia sarebbe stata retta dalle stesse leggi che vi erano in vigore nel 1789. Di schiavitù il testo non parlava: bisognava ricordarsi come si viveva nel 1789. Non fu stampato nella raccolta delle leggi.
+L'esercito mandato a riprendere l'isola la riprese in poche settimane. Il 28 maggio Louis Delgrès, che gli aveva resistito, si fece saltare in aria con circa trecento compagni. A Basse-Terre, dai registri delle nascite e delle morti, sparì la parola «cittadino». A luglio, a Parigi, un decreto stabilì che la colonia sarebbe stata retta dalle stesse leggi che vi erano in vigore nel 1789. Nel 1789 c'era la schiavitù. Il testo non la nominava, e nella raccolta delle leggi non fu stampato.
 
 Il 13 dicembre, in un registro della colonia, fu descritta una donna. «Victoire, negra ibo, proveniente dalle prede, 25, statura quattro piedi e otto pollici, fronte ordinaria, occhi grandi e grossi.» Seguivano il naso, la bocca, le labbra, poi i segni del suo paese, sulla schiena, alle tempie e sul ventre. «Prede» erano le navi negriere catturate: chi veniva trovato a bordo era stato liberato. Il nome, forse, glielo avevano dato allora. Il venticinque doveva essere l'età. In fondo c'era il prezzo, 1.630 livres. La vendeva lo Stato francese.
 
@@ -74,17 +74,27 @@ Nel pomeriggio, a quanto pare, si preparò per il giornale una sentenza completa
 
 Con l'Impero venne il problema dei parenti. Napoleone conquistava, metteva sul trono un fratello o un cognato, e gli spediva il Codice insieme alle istruzioni.
 
-A Giuseppe, re di Napoli, nel giugno del 1806 spiegò a che cosa serviva. Introducilo, gli scrisse, e tutto quello che non ti è legato si distruggerà in pochi anni. I grandi patrimoni, a dividerli fra i figli, si sbriciolano da soli, e di grandi casate resteranno unicamente quelle che avrai creato tu, con beni che non si dividono. «È questo che mi ha fatto predicare un codice civile, e mi ha portato a istituirlo.»
+A Giuseppe, re di Napoli, nel giugno del 1806 spiegò a che cosa serviva. Introducilo, gli scrisse, e tutto quello che non ti è legato si distruggerà in pochi anni. I grandi patrimoni, a dividerli fra i figli, si sbriciolano da soli, e di grandi casate resteranno unicamente quelle che avrai creato tu, con beni che non si dividono. «È questo che mi ha fatto predicare un codice civile, e mi ha portato a istituirlo.» I fratelli di solito si scambiano confidenze peggiori, ma raramente le mettono in archivio.
 
-Il divorzio a Napoli dava fastidio? Poco male: si stampa una pagina diversa e si incolla al posto dell'altra.
+Il divorzio a Napoli dava fastidio? Lui lo riteneva utile, scrisse a Giuseppe, ma poco male: si stampa una pagina diversa e si incolla al posto dell'altra.
 
-Due anni dopo a Napoli il re era Murat, il cognato, che la pagina la tolse davvero. Napoleone si infuriò. Il divorzio era il fondamento di tutto! Preferirei, scrisse, che Napoli tornasse al vecchio re di Sicilia «piuttosto che lasciar castrare così il Codice Napoleone». Si chiamava così, ormai.
+Due anni dopo a Napoli il re era Murat, il cognato, che il divorzio lo tolse davvero. Napoleone si infuriò. Il divorzio era il fondamento di tutto! Preferirei, scrisse, che Napoli tornasse al vecchio re di Sicilia «piuttosto che lasciar castrare così il Codice Napoleone». Si chiamava così, ormai.
 
 Murat rimise il divorzio. Un giudice d'appello, Raffaele Tramaglia, si dimise per ragioni di coscienza, che fu un bel gesto e forse un eccesso di prudenza: a Napoli, in tutti quegli anni, pare che si divorziasse tre volte.
 
-In Friuli il Codice toccò al podestà di Udine, conte Rambaldo Antonini, che voleva sposarsi. Aveva trentasei anni, la ragazza diciannove, e il padre e la madre di lui erano contrari. Il Codice gli imponeva di chiedere il loro consenso. Lo chiese. Quelli dichiararono davanti a un notaio che non lo davano. Alla sua età, però, il Codice voleva che lo si chiedesse, non che lo si ottenesse, e il podestà, che le leggi doveva pur farle rispettare, si sposò.
+In Friuli il Codice toccò al podestà di Udine, che a trentasei anni voleva sposarsi e aveva contro il padre e la madre. Doveva chiedere il loro consenso. Lo chiese, e quelli dichiararono davanti a un notaio che non lo davano. Alla sua età, però, bisognava chiederlo, non ottenerlo, e il podestà, che le leggi doveva pur farle rispettare, si sposò.
 
-«Quale popolo vorrà tornare sotto il governo arbitrario prussiano», aveva scritto Napoleone nel 1807 a Girolamo, il fratello più giovane, re in Germania, «quando avrà gustato i benefici di un'amministrazione saggia e liberale?» In gran parte della Germania il Codice attecchì male, anche perché i nobili nuovi, quelli creati da lui, avevano terre che non si dovevano dividere. Sul Reno attecchì benissimo. Quando lui cadde e arrivarono i prussiani, la gente della Renania lasciò andare l'imperatore senza troppe lacrime e si tenne la legge. La difese contro quella di Berlino per generazioni, fino al 1900.
+Prima che a Napoli, Murat era stato a Madrid. Ci comandava per conto dell'imperatore quando la città si sollevò, il 2 maggio del 1808, e la rivolta la represse lui. Quell'anno, in Spagna, si stampò un catechismo contro i francesi, a domande e risposte come quello del parroco. Ditemi, bambino, come vi chiamate? «Spagnolo.» E quali sono i vostri obblighi? Essere cattolico, difendere «la sua Religione, la sua Patria e il suo Re», morire piuttosto che farsi vincere. Più avanti, fra le ragioni per battersi, c'è anche la gloria della Nazione. L'imperatore nemico è uno solo, in tre persone false: «Napoleone, Murat e Godoy», che era il ministro spagnolo appena caduto. Murat, spiega il bambino, procede da Napoleone. Su questo punto di dottrina il re di Napoli non avrebbe avuto niente da obiettare.
+
+L'anno dopo uno scrittore, Heinrich von Kleist, ne compose uno per i tedeschi, «secondo lo spagnolo». Qui a interrogare è un padre. Chi sei? Un tedesco, dice il figlio. Tu scherzi, dice il padre: sei nato a Meissen, e il paese di Meissen si chiama Sassonia. Dov'è questa Germania? «Sulla carta.» Ma la carta è del 1805, e da allora Napoleone la Germania l'ha fatta a pezzi. E ci sarebbe ancora? «Certo!» Da quando?
+
+Il bambino ha la risposta pronta: da quando l'imperatore Francesco si è rialzato per rimetterla in piedi. Gliel'aveva scritta Kleist, che voleva la guerra. La guerra c'era già, Francesco la perse, il settimanale a cui il catechismo era destinato non uscì mai, e quelle pagine furono stampate nel 1862. Se qualche bambino le recitò a suo padre, la cosa restò in famiglia.
+
+Da quando, allora? I nazionalismi che avrebbero riempito il secolo nacquero dalle guerre di Napoleone? O erano già in piedi quando passò lui? O il risveglio lo raccontarono altri, a cose fatte? Bisognerebbe sapere che cosa avrebbe risposto, nel 1809, un bambino di Meissen in carne e ossa. E che cosa avrebbe risposto, alla stessa età, suo padre.
+
+«Quale popolo vorrà tornare sotto il governo arbitrario prussiano», aveva scritto Napoleone nel 1807 a Girolamo, il fratello più giovane, re in Germania, «quando avrà gustato i benefici di un'amministrazione saggia e liberale?» In gran parte della Germania il Codice attecchì male, anche perché i nobili nuovi, quelli creati da lui, avevano terre che non si dovevano dividere.
+
+Sul Reno, invece, attecchì benissimo. Quando lui cadde e arrivarono i prussiani, la gente della Renania lasciò andare l'imperatore senza troppe lacrime e si tenne la legge. La difese contro quella di Berlino per generazioni, fino al 1900.
 
 E Haiti, che era nata sconfiggendo il suo esercito, nel 1825 si diede un codice civile. Lo modellò su quello francese, compresa l'obbedienza della moglie.
 
@@ -114,33 +124,33 @@ L'anno dopo nacque un maschio.
 
 ## Gli stessi quattro testimoni
 
-Dalla Russia, alla fine del 1812, l'esercito non tornò, o ne tornò poco. Bisognava farne un altro. In un anno il Senato mise a disposizione ottocentomila uomini, e nelle famiglie si cominciò a studiare la legge.
+Dalla Russia, alla fine del 1812, l'esercito non tornò, o ne tornò poco. Bisognava farne un altro. In un anno il Senato mise a disposizione più di un milione di uomini, e nelle famiglie si cominciò a studiare la legge.
 
 Gli sposati, se si erano sposati in tempo, non partivano. Le regole cambiavano da una leva all'altra, e non era detto che bastasse; ma nel 1813 in Francia si celebrarono quasi tre matrimoni in più ogni quattro. Gilbert Clain, coltivatore vicino a Parigi, aveva già speso una fortuna per pagare uno che andasse in guerra al posto suo. Gli spiegarono che non era sufficiente, e che per non essere soldato bisognava essere sposato. «Il 30 novembre 1813 fui sposato civilmente», scrisse poi nelle sue memorie, con il verbo al passivo.
 
-Ad Aulon, un villaggio dei Pirenei, l'ordine della leva in massa arrivò all'inizio di marzo del 1814. Pochi giorni dopo, l'11, in municipio si celebrarono sette matrimoni, uno dietro l'altro, e i testimoni erano sempre gli stessi quattro. Félix Ferras, ventinove anni, sposò Marie Souret, che ne aveva quaranta. Louis Ferras, ventisette anni, sposò Louise Contre, che ne aveva quarantacinque. Può darsi che ad Aulon, quella settimana, ci si fosse innamorati in molti.
+Ad Aulon, un villaggio dei Pirenei, della leva in massa si seppe all'inizio di marzo del 1814. Pochi giorni dopo, l'11, in municipio si celebrarono sette matrimoni, uno dietro l'altro, e i testimoni erano sempre gli stessi quattro. Avranno imparato la cerimonia a memoria. Félix Ferras, ventinove anni, sposò Marie Souret, che ne aveva quaranta. Louis Ferras, ventisette anni, sposò Louise Contre, che ne aveva quarantacinque. Può darsi che ad Aulon, quella settimana, ci si fosse innamorati in molti.
 
 Un mese dopo Napoleone aveva abdicato e la guerra era finita. I mariti no: quelli restavano.
 
-Tornarono i re, lessero il Codice e lo trovarono comodo. Gli tolsero il nome di Napoleone. Poi, nel 1816, gli tolsero il divorzio. Uno degli sposi di quell'11 marzo, Jean, raccontò ai giudici che in municipio ce l'aveva trascinato suo padre, a bastonate, e che con la moglie, quarant'anni contro i suoi ventisei, non aveva mai vissuto. Gli credettero nel 1830. Per sfuggire a una guerra che aveva ancora un mese di vita, era stato sposato sedici anni.
+Tornarono i re, lessero il Codice e lo trovarono comodo. Gli tolsero il nome di Napoleone. Poi, nel 1816, gli tolsero il divorzio. Uno degli sposi di quell'11 marzo, Jean, raccontò ai giudici che in municipio ce l'aveva trascinato suo padre, a botte, e che con la moglie, quarant'anni contro i suoi ventisei, non aveva mai vissuto. Gli credettero nel 1830. Per sfuggire a una guerra che aveva ancora un mese di vita, era stato sposato sedici anni.
 
-L'estate prima, in un altro paese, a Guchen, davanti all'ufficiale era stata portata una ragazza di circa diciotto anni. Si chiamava Dominiquette. Ce l'aveva condotta a forza il padre. Quando le fu chiesto se voleva quell'uomo, dichiarò, piangendo, che non lo voleva. L'atto fu fatto lo stesso. Per legge, durante la cerimonia, si leggeva agli sposi l'articolo sull'obbedienza e sulla protezione.
+Nell'estate del 1813, in un altro paese, a Guchen, davanti all'ufficiale era stata portata una ragazza di circa diciotto anni. Si chiamava Dominiquette. Ce l'aveva condotta a forza il padre. Quando le fu chiesto se voleva quell'uomo, dichiarò, piangendo, che non lo voleva. L'atto fu fatto lo stesso. Per legge, durante la cerimonia, si leggeva agli sposi l'articolo sull'obbedienza e sulla protezione.
 
 Il tribunale lo annullò dodici anni dopo.
 
-Altri erano partiti. I francesi morti nelle guerre di quegli anni furono, si stima, fra i novecentomila e un milione, e gli stranieri di più. Di settecentomila soldati i registri non dicono che fine fecero; una parte, forse poco meno della metà, era tornata a casa senza che nessuno lo segnasse. Per il Codice, chi non dà notizie non è morto. È assente. Dopo quattro anni i parenti possono chiedere a un giudice di dichiararlo; il giudice ordina un'inchiesta e aspetta un altro anno. Per dividersi i suoi beni una volta per tutte ne devono passare ancora trenta.
+Altri erano partiti. I francesi morti nelle guerre di quegli anni furono, si stima, quasi un milione, e gli stranieri di più. Di centinaia di migliaia di soldati i registri non dicono che fine fecero; una parte, forse, era tornata a casa senza che nessuno lo segnasse. Per il Codice, chi non dà notizie non è morto. È assente, e sua moglie non è vedova. Dopo quattro anni i parenti possono chiedere a un giudice di dichiararlo tale. Per dividersi i suoi beni una volta per tutte ne devono passare almeno altri trenta.
 
-Il matrimonio non si scioglie mai. La moglie di un assente non è vedova. Se si risposa, l'unico che possa contestare le nuove nozze è il marito, purché si presenti, o mandi qualcuno con la prova che è vivo.
+Il matrimonio non si scioglie mai. Se lei si risposa, l'unico che possa contestare le nuove nozze è il marito, purché si presenti, o mandi qualcuno con la prova che è vivo.
 
 ## Di sua mano
 
-Era tornato anche lui, nel 1815, per cento giorni, e dopo Waterloo gli inglesi l'avevano portato a Sant'Elena, uno scoglio in mezzo all'Atlantico da cui non si torna. Nell'aprile del 1821 era là da cinque anni e mezzo, malato, e doveva fare testamento.
+Napoleone era tornato, nel 1815, per cento giorni. Poi aveva perso a Waterloo, e gli inglesi l'avevano portato a Sant'Elena, uno scoglio in mezzo all'Atlantico da cui non si torna. Nell'aprile del 1821 era là da cinque anni e mezzo, malato, e doveva fare testamento.
 
 La regola, in mancanza di notai, era all'articolo 970: il testamento privato non vale, se non è «scritto per intero, datato e firmato» da chi lo fa. Per uno come lui era una seccatura. Aveva dettato per tutta la vita, nei giorni buoni a quattro segretari insieme, e quando scriveva da sé, lo ammetteva, nessuno riusciva a leggerlo.
 
 Il 13 aprile fece chiudere la porta e dettò per due ore al generale Montholon.[^4] Gli disse di ricopiare tutto in bella. Poi si sarebbero scambiati i posti: voi detterete, e io scriverò. La mattina del 15 la passò così, seduto con la penna in mano, a farsi dettare Napoleone da un altro. In testa al foglio mise la data, che era quella giusta.
 
-Una riga, però, non gliela dettò nessuno. Racconta Montholon che la aggiunse qualche giorno più tardi, a testamento già scritto: sentito leggere un giornale inglese, si fece riportare il foglio e scrisse fra le altre, senza dire una parola, che aveva fatto arrestare e giudicare il duca d'Enghien «perché era necessario alla sicurezza, all'interesse e all'onore del popolo francese». E che, in una circostanza simile, lo avrebbe rifatto.
+Una riga, però, non gliela dettò nessuno, e riguardava la notte di Vincennes. Racconta Montholon che la aggiunse qualche giorno più tardi, a testamento già scritto: sentito leggere un giornale inglese, si fece riportare il foglio e scrisse fra le altre, senza dire una parola, che aveva fatto arrestare e giudicare il duca d'Enghien «perché era necessario alla sicurezza, all'interesse e all'onore del popolo francese». E che, in una circostanza simile, lo avrebbe rifatto.
 
 Distribuì milioni fra generali, servitori e vecchi soldati. Al figlio, che aveva dieci anni e cresceva a Vienna dal nonno, lasciò le armi, le selle, gli speroni, i libri, la biancheria, e una sveglia che era stata di Federico II di Prussia e che lui si era preso a Potsdam. Di denaro, per il bambino, nel testamento non ce n'era. Firmò: Napoleone.
 

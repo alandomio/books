@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": "10",
   "phase": "book_light",
-  "input_sha256": "1abf697663ea913ed5764720d694ea371f5056760ef3b3f22f6025cbc5dfa616",
+  "input_sha256": "d42198a490a7f5d3afa5e09125fde11eb1be8daaf3ed26914c42698c5c8a3e07",
   "verdict": "PASS",
   "repetitions": [
     {
@@ -18,10 +18,22 @@
       "justification": "Una scena comica con la battuta già nella prima frase: il signor Wilson che non dorme, lo sposo in ritardo che ha fretta. Wilson è un personaggio minore, la sua frase fa paragrafo da sola e poi si torna indietro di una dozzina d'anni. Qui la prima parola è il nome del protagonista, la frase sta dentro il paragrafo e si va avanti. Sono le condizioni che il 9 aveva posto."
     },
     {
+      "kind": "opening",
+      "other_chapter": "14",
+      "justified": true,
+      "justification": "Il nome del protagonista come prima parola, la fretta, gente che aspetta una cerimonia, l'ora: «Dopo le dieci si sentirono finalmente dei passi»; «Erano già le undici, e il presidente non poteva aspettare oltre.» Qui il ritardo è suo, e fa il suo ritratto in una riga. Nel 14 si litiga, e l'orologio lo tiene in mano un segretario: era quello che la voce di questo capitolo gli chiedeva. Tre capitoli in mezzo."
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "La prima scena fa sorridere: dei bambini che cucinano su una sedia, un professore che teme di morire prima di un vibrione, una lettera persa. È la voce del libro, più che uno stampo. Qui il protagonista è già in movimento, e le carte della sera servono alla trama: le età aggiustate sul registro tornano nel 1809. (Anche con: 8, 12, 15.)"
+    },
+    {
       "kind": "structure",
       "other_chapter": "7",
       "justified": true,
-      "justification": "Il racconto va in avanti e prende il protagonista già adulto, senza ritorno alla nascita. Lo chiede la trama: la regola discussa nel 1802 torna nel 1809, e il lettore deve averla già vista. Di suo il capitolo ha le occhiate lunghe, fino al 1830, al 1900 e al 1938, seguite ogni volta da un ritorno a lui. (Anche con: 4.)"
+      "justification": "Il racconto va in avanti e prende il protagonista già adulto, senza ritorno alla nascita. Lo chiede la trama: la regola discussa nel 1802 torna nel 1809, e il lettore deve averla già vista. Di suo il capitolo ha le occhiate lunghe, fino al 1830, al 1862, al 1900 e al 1938, seguite ogni volta da un ritorno a lui. (Anche con: 4.)"
     },
     {
       "kind": "structure",
@@ -33,13 +45,13 @@
       "kind": "structure",
       "other_chapter": "4",
       "justified": true,
-      "justification": "Chi sta dentro un testo e chi ne resta fuori: il patto di Medina, la lettera di Costantino; in Aristotele, gli schiavi e le mogli nella stessa pagina. Nel 4 e nel 3 se ne discute ad alta voce, nel 2 è il ragionamento di un filosofo. Qui è una legge in vigore e si vede caso per caso: la figlia che eredita e per vendere chiede il permesso, Victoire, la moglie di un assente. La domanda nel testo non la fa nessuno. (Anche con: 3 e 2.)"
+      "justification": "Chi sta dentro un testo e chi ne resta fuori: il patto di Medina, la lettera di Costantino; in Aristotele, gli schiavi e le mogli nella stessa pagina. Nel 4 e nel 3 se ne discute ad alta voce, nel 2 è il ragionamento di un filosofo. Qui è una legge in vigore e si vede caso per caso: la figlia che eredita e per vendere chiede il permesso, Victoire, la moglie di un assente. La domanda nel testo non la fa nessuno. (Anche con: 3, 2.)"
     },
     {
       "kind": "structure",
       "other_chapter": "8",
       "justified": true,
-      "justification": "Un collegio guidato da chi lo presiede, e un verdetto già pronto: gli undici della Royal Society; il Consiglio di Stato e i militari di Vincennes. Al Consiglio chi presiede chiede, fa rivotare e spesso perde: il contrario di Newton. A Vincennes il verdetto è pronto, ma c'è di mezzo una vita, e la voce non scherza. Il registro segnalava il rischio, e il testo lo rovescia."
+      "justification": "Un collegio guidato da chi lo presiede, e un verdetto già pronto: gli undici della Royal Society; il Consiglio di Stato e i militari di Vincennes. Al Consiglio chi presiede chiede, fa rivotare e perde lo stesso: «Il Primo console fece rivotare, e passò l'altro.» È il contrario di Newton. A Vincennes il verdetto è pronto, ma c'è di mezzo una vita, e la voce non scherza. Il registro segnalava il rischio, e il testo lo rovescia."
     },
     {
       "kind": "structure",
@@ -51,25 +63,25 @@
       "kind": "structure",
       "other_chapter": "7",
       "justified": true,
-      "justification": "La sezione fredda a metà strada. Qui sono due di seguito: la Guadalupa e Vincennes. Sono due decisioni sue, del 1802 e del 1804, e il capitolo non può tacerle. Nuovo è il modo di arrivarci, da dentro una commedia sulla fretta: «Uno era per la Guadalupa.» Alla Guadalupa parlano i registri, a Vincennes una sentenza con i vuoti. È il settimo capitolo che lo fa: il prossimo cambi. (Anche con: 2, 4, 5, 8 e 13.)"
+      "justification": "La sezione fredda a metà strada. Qui sono due di seguito: la Guadalupa e Vincennes. Sono due decisioni sue, del 1802 e del 1804, e il capitolo non può tacerle. Nuovo è il modo di arrivarci, da dentro una commedia sulla fretta: «Uno era per la Guadalupa.» Alla Guadalupa parlano i registri, a Vincennes una sentenza con i vuoti. I capitoli che lo fanno ormai sono nove, contando i due venuti dopo: è una domanda per il passaggio globale, e non per questo testo. (Anche con: 2, 4, 5, 8, 11, 12, 13.)"
     },
     {
       "kind": "structure",
       "other_chapter": "9",
       "justified": true,
-      "justification": "La schiavitù decisa o servita da lontano, nei Caraibi, in un testo che evita di nominarla: «senza dire chi fossero»; «Di schiavitù il testo non parlava». In Watt è la lettera di chi vende macchine, in un paragrafo. Qui è un atto di governo del protagonista, con una donna che ha un nome, una statura e un prezzo. È materia di questo capitolo, e non rispiega niente. (Anche con: 7.)"
+      "justification": "La schiavitù decisa o servita da lontano, nei Caraibi, in un testo che evita di nominarla: «senza dire chi fossero»; «Il testo non la nominava, e nella raccolta delle leggi non fu stampato». In Watt è la lettera di chi vende macchine, in un paragrafo. Qui è un atto di governo del protagonista, con una donna che ha un nome, una statura e un prezzo. È materia di questo capitolo, e non rispiega niente. (Anche con: 7.)"
     },
     {
       "kind": "structure",
       "other_chapter": "9",
       "justified": true,
-      "justification": "Il controfattuale raccontato come un fatto della trama, per il quarto capitolo di fila. La forma è sua: una poltrona vuota e gli articoli che vanno avanti, senza rivali, senza numeri da spiegare e senza ipotesi. Sono poche righe (REG-87, delegata alla redazione). L'11 trovi un'altra strada. (Anche con: 7 e 8.)"
+      "justification": "Il controfattuale raccontato come un fatto della trama, per il quarto capitolo di fila. La forma è sua: una poltrona vuota e gli articoli che vanno avanti, senza rivali, senza numeri da spiegare e senza ipotesi. Sono poche righe (REG-87, delegata alla redazione). Dall'11 in poi la forma è cambiata. (Anche con: 7, 8.)"
     },
     {
       "kind": "structure",
       "other_chapter": "1",
       "justified": true,
-      "justification": "L'uomo perde o muore, e la sua opera se la tiene chi viene dopo: il codice di Deng Xi, le parole sulla moneta, «Il cognome tenne meglio.»; la Renania, Haiti, i re tornati. È la funzione che BOOK_ARCHITECTURE.md dà a questo capitolo, «Quello che resta quando finiscono le battaglie». Negli altri tre è una frase o un epilogo. Qui sono casi diversi fra loro, compreso quello in cui il Codice attecchisce male. (Anche con: 4 e 5.)"
+      "justification": "L'uomo perde o muore, e la sua opera se la tiene chi viene dopo: il codice di Deng Xi, le parole sulla moneta, «Il cognome tenne meglio.»; la Renania, Haiti, i re tornati. È la funzione che BOOK_ARCHITECTURE.md dà a questo capitolo, «Quello che resta quando finiscono le battaglie». Negli altri tre è una frase o un epilogo. Qui sono casi diversi fra loro, compreso quello in cui il Codice attecchisce male. (Anche con: 4, 5.)"
     },
     {
       "kind": "structure",
@@ -87,7 +99,7 @@
       "kind": "structure",
       "other_chapter": "2",
       "justified": true,
-      "justification": "Il testamento, con la riga su quello che manca: «Dei libri non parla.»; «Di denaro, per il bambino, nel testamento non ce n'era.» In Aristotele è una frase asciutta, e la storia dei libri riparte da un'altra parte. Qui la mancanza è la leva dell'ultima scena: la metà che il padre non ha lasciato è quella che il banchiere mette in conto. Il fatto serve; la frase si può allontanare (L6). (Anche con: 13.)"
+      "justification": "Il testamento, con la riga su quello che manca: «Dei libri non parla.»; «Di denaro, per il bambino, nel testamento non ce n'era.» Gli altri lasciti del libro parlano d'altro: Haber chiede una tomba accanto a Clara, Lenin un quaderno da salvare, Hitler dà la colpa agli ebrei. In Aristotele è una frase asciutta, e la storia dei libri riparte da un'altra parte. Qui la mancanza è la leva dell'ultima scena: la metà che il padre non ha lasciato è quella che il banchiere mette in conto. Il fatto serve; la frase si può allontanare (L6). (Anche con: 11, 13, 14.)"
     },
     {
       "kind": "structure",
@@ -105,7 +117,67 @@
       "kind": "structure",
       "other_chapter": "7",
       "justified": true,
-      "justification": "Un atto in piena regola che registra una volontà estorta: il giuramento su Cuba, con il notaio e la lingua da tagliare; il foglio di Giuseppina, il matrimonio di Dominiquette. In Colombo la minaccia fa giurare che un'isola è terraferma, e si ride: «Non risulta che la lingua sia mai stata tagliata». Qui una ragazza dice di no davanti all'ufficiale, e l'atto si fa lo stesso. È l'arrivo del motivo del sì, cominciato con la formula che lui voleva in bocca alle spose."
+      "justification": "Un atto in piena regola che registra una volontà estorta: il giuramento su Cuba, con il notaio e la lingua da tagliare; la busta che Rubin dichiara di avere consegnato; il foglio di Giuseppina, il matrimonio di Dominiquette. In Colombo la minaccia fa giurare che un'isola è terraferma, e si ride: «Non risulta che la lingua sia mai stata tagliata». In Marx la dichiarazione costa due morti. Qui una ragazza dice di no davanti all'ufficiale, e l'atto si fa lo stesso. È l'arrivo del motivo del sì, cominciato con la formula che lui voleva in bocca alle spose. (Anche con: 11.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "14",
+      "justified": true,
+      "justification": "Dei politici cercano un uomo da usare e si ritrovano un padrone: «il colpo riuscì così bene che i politici si ritrovarono un padrone»; «Lo incorniciamo». Qui è una battuta che salta cinque anni, allungata di una frase rientrata (REG-92, delegata). Nel 14 è la prima sezione intera, e la trappola in cui cadono è il tema. Il testo non mette un uomo accanto all'altro, e deve restare così."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "14",
+      "justified": true,
+      "justification": "Gente intorno a un foglio in quasi ogni sezione: contratti, verbali, la sentenza, il foglio di Giuseppina; il verbale, la lettera con l'aquila, gli ordini. Qui la carta è una regola, e torna addosso a chi l'ha voluta. Là più la cosa è grave e meno sta scritta. Sono due disegni opposti con lo stesso oggetto."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "14",
+      "justified": true,
+      "justification": "La sedia vuota di chi comanda, e il lavoro che va avanti: «il bracciolo riposava, e gli articoli andavano avanti»; «Hitler non era fra i presenti. Il suo nome sta nel verbale.» Qui è il controfattuale (REG-87, delegata alla redazione), e mostra un lavoro che continua, senza dire che la sua presenza non contasse. Nel 14 l'assenza non toglie niente alla responsabilità, e il nome serve ad autorizzare. (Anche con: 15.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "14",
+      "justified": true,
+      "justification": "La legge piegata alla volontà del capo, e un uomo di legge o di scienza che se ne va: la sentenza con i vuoti e il giudice Tramaglia; la lettera con l'aquila e il giudice Kreyssig; le dimissioni di Haber. Tramaglia si dimette per tre divorzi in tutto, ed è una battuta. Kreyssig denuncia un omicidio, ed è uno dei pochi che lo fanno. A Vincennes la legge manca proprio dal foglio, e la condanna c'è. (Anche con: 13.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "14",
+      "justified": true,
+      "justification": "Le ultime volontà dettate o copiate, senza un pentimento: la riga su Enghien; «Non è vero che io, o chiunque altro in Germania, abbia voluto la guerra nel 1939». Napoleone rivendica, e dice che lo avrebbe rifatto. Hitler nega. Qui la scena è lo scambio dei posti fra chi detta e chi scrive, e serve alla regola del testamento di propria mano."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "Una persona qualunque che si conosce solo da un documento, con il nome e l'età: Victoire, Dominiquette; Mary Anne Walkley; Julie-Antoinette Poughon; Anna Lehnkering. È il modo in cui il libro conta le vittime una per una. Ogni documento è diverso: qui un registro di vendita e un processo. Victoire è la prima, e i capitoli venuti dopo non hanno ripreso le misure del corpo. (Anche con: 12, 14.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "14",
+      "justified": true,
+      "justification": "Essere tedeschi come domanda: «Chi sei? Un tedesco, dice il figlio», e poi «Da quando?»; «Hitler era tedesco da undici mesi.» Qui risponde un bambino inventato da uno scrittore, nel 1809, e la domanda è se quel Paese esista. Là è una pratica d'ufficio. «Il secolo» di questo testo è l'Ottocento, e nessuna parola guarda al Novecento. Il legame non va scritto."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "1",
+      "justified": true,
+      "justification": "Una domanda lasciata aperta: «Se lui non fosse nato, qualcun altro ci avrebbe aperto sopra una scuola?» «I nazionalismi che avrebbero riempito il secolo nacquero dalle guerre di Napoleone?» Le altre sono su un uomo o su un mondo senza di lui. Questa è su una causa, con tre possibilità messe alla pari e nessuna scelta. L'ha voluta l'autore, come domanda aperta (REG-99). (Anche con: 6, 11, 14.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "Pagine che arrivano ai lettori troppo tardi: la lettera a Zasulich, il quaderno su Bakunin, l'archivio sotto la scuola, le cento pagine di Rejewski; il catechismo di Kleist, stampato nel 1862. Nell'11 è il filo, qui è mezza frase. Serve alla domanda: quelle risposte, nel 1809, non le lesse quasi nessuno, e non provano che cosa pensasse la gente. (Anche con: 14, 15.)"
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "Una legge preparata da altri e fatta propria dal capo: Cambacérès e i quattro giuristi; il decreto sulla terra, scritto dai socialisti rivoluzionari. Lenin lo ammette senza imbarazzo, in due righe. Qui è una distinzione che il capitolo deve al lettore, fra quello che è di Napoleone e quello che non lo è, e il nome sul Codice va e viene."
     },
     {
       "kind": "device",
@@ -121,9 +193,9 @@
     },
     {
       "kind": "device",
-      "other_chapter": "7",
+      "other_chapter": "6",
       "justified": true,
-      "justification": "Il paragrafo che finisce su una negazione o un'assenza: una dozzina su 67. Nel 7 sono tredici su 68, nell'8 e nel 9 circa dieci. Qui l'assenza è il tema: carte che tacciono, un figlio che non viene, regole evitate. Le più scoperte sono due, nella stessa sezione, «Nel verbale stampato il canapè non si trova.» e «Il verbale non dice chi ce l'avesse rimessa.», e fanno due lavori: la prima fa ridere, la seconda prepara il 1809. (Anche con: 6, 1, 8 e 9.)"
+      "justification": "Il paragrafo che finisce su una negazione o un'assenza: 19 su 72, circa uno su quattro. Con lo stesso conto il 6 e l'11 ne hanno uno su tre, il 9 e il 15 poco meno, l'8 e il 13 uno su sei. Il capitolo sta nella media del libro. Qui l'assenza è il tema: carte che tacciono, un figlio che non viene, regole evitate. Le più scoperte sono due, nella stessa sezione, «Nel verbale stampato il canapè non si trova.» e «Il verbale non dice chi ce l'avesse rimessa.», e fanno due lavori: la prima fa ridere, la seconda prepara il 1809. (Anche con: 9, 11, 15.)"
     },
     {
       "kind": "device",
@@ -153,13 +225,13 @@
       "kind": "device",
       "other_chapter": "8",
       "justified": true,
-      "justification": "«Immagino» in un inciso, con un oggetto che patisce: «Il tè, immagino, si raffreddò.»; il bracciolo, che «immagino, aveva cominciato a preoccuparsi subito». Il tè è una battuta che finisce lì. Il bracciolo torna mezza pagina dopo, «il bracciolo riposava», e porta il controfattuale. È l'unica volta che il narratore di questo capitolo dice io. Con il «Me lo immagino» del 2 i capitoli sono quattro: basta. (Anche con: 2 e 6.)"
+      "justification": "«Immagino» in un inciso, con un oggetto che patisce: «Il tè, immagino, si raffreddò.»; il bracciolo, «che già allora, immagino, si preoccupava». Il tè è una battuta che finisce lì. Il bracciolo torna mezza pagina dopo, «il bracciolo riposava», e porta il controfattuale. È l'unica volta che il narratore di questo capitolo dice io. Con il «Me lo immagino» del 2 i capitoli sono quattro: basta. (Anche con: 2, 6.)"
     },
     {
       "kind": "device",
       "other_chapter": "2",
       "justified": true,
-      "justification": "La congettura al futuro, con lo stesso verbo: «Qualcuno avrà riso.»; «Gli altri avranno riso con prudenza.» È uno dei modi con cui il contratto dichiara una ricostruzione, più leggero di «possiamo immaginare». Nel 2 ridono i pescatori, liberi di farlo. Qui ridono i sottoposti di chi comanda, e la battuta sta in «con prudenza». Li separano sette capitoli. (Anche con: 6 e 8.)"
+      "justification": "La congettura al futuro: «Qualcuno avrà riso.»; «Leske avrà controllato la posta.» Qui adesso sono due: «Gli altri avranno riso con prudenza.»; «Avranno imparato la cerimonia a memoria.» È uno dei modi con cui il contratto dichiara una ricostruzione. La prima fa ridere dei sottoposti di chi comanda, e la battuta sta in «con prudenza». La seconda è rientrata parola per parola con gli altri tagli (REG-92, delegata), con il motivo scritto in `restored_10.yaml`: dà al titolo della sezione il suo peso comico. La voce dell'11 mette questa formula fra quelle da non riprendere, ma la frase è del primo testo. Punto al limite, spiegato in book_note.md. (Anche con: 6, 8, 11.)"
     },
     {
       "kind": "device",
@@ -183,13 +255,13 @@
       "kind": "device",
       "other_chapter": "8",
       "justified": true,
-      "justification": "Il testimone che ha un interesse, detto al lettore: Halley, Paolo, la famiglia di Gengis Khan, Schöffer; Hulin e Montholon. È il modo in cui il contratto fa dire il dubbio. In tutti e due i casi di qui l'interesse è parte della scena: Hulin parla sotto i Borboni, Montholon è il primo beneficiario. (Anche con: 3, 5 e 6.)"
+      "justification": "Il testimone che ha un interesse, detto al lettore: Halley, Paolo, la famiglia di Gengis Khan, Schöffer; Hulin e Montholon. È il modo in cui il contratto fa dire il dubbio. In tutti e due i casi di qui l'interesse è parte della scena: Hulin parla sotto i Borboni, Montholon è il primo beneficiario. (Anche con: 3, 5, 6.)"
     },
     {
       "kind": "device",
       "other_chapter": "1",
       "justified": true,
-      "justification": "L'esempio inventato e dichiarato: Chen, che «Non è mai esistito»; la ventina di uova; un campo e tre figli, «inventati tutti e quattro». Chen è un personaggio e ha una sezione. Il campo è un conto di poche righe, e serve all'ultima pagina. (Anche con: 2.)"
+      "justification": "L'esempio inventato e dichiarato: Chen, che «Non è mai esistito»; la ventina di uova; il cappotto di Marx; l'impiegato di Turing; un campo e tre figli, «inventati tutti e quattro». Chen e l'impiegato sono personaggi, e il cappotto ha una sezione. Il campo è un conto di poche righe, e serve all'ultima pagina. (Anche con: 2, 11, 15.)"
     },
     {
       "kind": "device",
@@ -201,13 +273,13 @@
       "kind": "device",
       "other_chapter": "13",
       "justified": true,
-      "justification": "La frase ellittica con «sì» o «no»: «Le altre no.»; «Alle tasse, per i taoisti, sì.»; «I mariti no: quelli restavano.» Fa voltare la sezione dalla guerra finita ai matrimoni che non finiscono, ed è una battuta vera. Capita una volta sola. (Anche con: 5, 8 e 9.)"
+      "justification": "La frase ellittica con «sì» o «no»: «Le altre no.»; «Alle tasse, per i taoisti, sì.»; «I mariti no: quelli restavano.» Fa voltare la sezione dalla guerra finita ai matrimoni che non finiscono, ed è una battuta vera. Capita una volta sola. (Anche con: 5, 8, 9.)"
     },
     {
       "kind": "device",
       "other_chapter": "8",
       "justified": true,
-      "justification": "I titoli con un numero: qui quattro su otto, il massimo del libro. Dicono tutti qualcosa: un'attesa, un'età, dei testimoni, dei divorzi. Metà dell'indice però è troppa, dopo i tre dell'8 e i tre del 9: L3. (Anche con: 9, 4, 6, 7 e 13.)"
+      "justification": "I titoli con un numero: qui quattro su otto, il massimo del libro. Dicono tutti qualcosa: un'attesa, un'età, dei testimoni, dei divorzi. Metà dell'indice però è troppa, dopo i tre dell'8 e i tre del 9. L'11, il 12 e il 14 ne hanno fatto a meno. «Tre divorzi a Napoli», poi, adesso contiene anche Madrid e la Germania: L3. (Anche con: 9, 4, 6, 7, 13, 15.)"
     },
     {
       "kind": "device",
@@ -222,6 +294,48 @@
       "justification": "Due fatti dello stesso momento messi vicini, senza commento: il ragazzo che fonde lettere mentre si firma la ricevuta; la fucilazione e il voto sul Codice, lo stesso giorno. Nel 6 dice che il mestiere va avanti, ed è immaginato. Qui sono due atti dello Stato con la stessa data, attestati, e il testo non fa dipendere l'uno dall'altro. (Anche con: 9.)"
     },
     {
+      "kind": "device",
+      "other_chapter": "14",
+      "justified": true,
+      "justification": "Il documento ufficiale che evita la parola: il decreto sulla Guadalupa, con il 1789 al posto della schiavitù; «evacuazione» nel verbale di Wannsee. Nel 14 c'è una parola al posto di un'altra. Qui non c'è nessuna parola, solo una data, e il lettore fa il conto da sé: «Nel 1789 c'era la schiavitù.» Il fatto è attestato, e questo testo viene prima. (Anche con: 6, 9, 11.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "7",
+      "justified": true,
+      "justification": "Che cosa avrebbe risposto, sulla propria terra, una persona vera di cui non si sa niente: «da che parte indicò?»; «che cosa avrebbe risposto, nel 1809, un bambino di Meissen in carne e ossa». Nel 7 chiude il capitolo, ed è una scena. Qui sta in mezzo, in forma indiretta, e dice che prova manca per rispondere alla domanda (REG-99). La seconda frase, sul padre, la fa voltare: non un luogo, ma da quando. Punto al limite, spiegato in book_note.md."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Un personaggio di un dialogo scritto che dice quello che vuole l'autore, e il narratore che lo fa notare: Simplicio; il vecchio capo di Cuba, passato per un interprete, un umanista e un frate; il bambino di Meissen. Qui è necessario: «Gliel'aveva scritta Kleist, che voleva la guerra.» Senza questa frase si prenderebbe la propaganda per una testimonianza. (Anche con: 7, 5.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "12",
+      "justified": true,
+      "justification": "Una formula di chiesa rivolta contro il protagonista: «Soltanto il microbo è eternamente vero, e Pasteur è il suo profeta»; l'imperatore nemico «in tre persone false». Nel 12 è la battuta di un avversario. Qui è un catechismo vero, stampato, con il dogma alla rovescia. Il narratore resta nel tono con «punto di dottrina»."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "5",
+      "justified": true,
+      "justification": "Il re messo lì da un altro, che non avrebbe niente da ridire: «non risulta che il khan avesse obiezioni»; «Su questo punto di dottrina il re di Napoli non avrebbe avuto niente da obiettare.» Il khan è un fantoccio, e la battuta è sul silenzio. Murat re lo è davvero, e a dire che procede da Napoleone è un bambino nemico. Il fatto è diverso, lo stampo no. Quattro capitoli in mezzo: L7. Punto al limite, spiegato in book_note.md."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "5",
+      "justified": true,
+      "justification": "Gli altri fanno in un modo, questi no: «Di solito, quando una famiglia arriva al potere, un fratello ucciso per un pesce sparisce dai ricordi.»; «Altri, in quei casi, lasciano detto dove sono i soldi.»; «I fratelli di solito si scambiano confidenze peggiori, ma raramente le mettono in archivio.» La frase è rientrata parola per parola (REG-92, delegata). Qui dice perché di quella lettera sappiamo qualcosa, e prepara il tono delle altre due. Ormai la battuta è in quattro capitoli: basta. (Anche con: 11, 14.)"
+    },
+    {
+      "kind": "device",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "Una cosa detta che nell'edizione stampata non c'è più: «il canapè non si trova»; «il conto non si trova più». E «Dieci mesi dopo», in testa a una frase, per una riga che torna. Nell'11 il conto sparito cambia la storia di un partito. Qui sparisce una battuta da caserma, e la regola tornata prepara il 1809. Il 10 viene prima nel libro."
+    },
+    {
       "kind": "metaphor",
       "other_chapter": "4",
       "justified": true,
@@ -231,7 +345,13 @@
       "kind": "metaphor",
       "other_chapter": "7",
       "justified": true,
-      "justification": "Una cosa che torna e cambia senso: il sonaglio, il cappello, il polpo, il perno, i cavallucci; le età false e il limite dei quarantacinque anni. Qui a tornare è una regola, e non un oggetto. Il lettore la impara come un dettaglio di procedura e la ritrova quando decide di una moglie. Senza questo ritorno il culmine sarebbe solo un addio. (Anche con: 1, 2, 5 e 9.)"
+      "justification": "Una cosa che torna e cambia senso: il sonaglio, il cappello, il polpo, il perno, i cavallucci; le età false e il limite dei quarantacinque anni. Qui a tornare è una regola, e non un oggetto. Il lettore la impara come un dettaglio di procedura e la ritrova quando decide di una moglie. Senza questo ritorno il culmine sarebbe solo un addio. (Anche con: 1, 2, 5, 9.)"
+    },
+    {
+      "kind": "metaphor",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "La brutta calligrafia e la bella copia: «nessuno riusciva a leggerlo»; Marx, respinto dalle ferrovie. Nell'11 è un filo, con una moglie e due allievi che imparano a leggerla. Qui è mezza frase, e serve a spiegare perché un uomo che ha sempre dettato debba farsi dettare."
     },
     {
       "kind": "ending",
@@ -243,7 +363,19 @@
       "kind": "ending",
       "other_chapter": "8",
       "justified": true,
-      "justification": "L'ultima frase lunga, con un'azione in corso e qualcuno che fa i conti: Clairaut e Lepaute; il banchiere. È più corta delle altre due, una quarantina di parole. Non c'è niente in orbita, nessun «io me li vedo», e il tempo non torna indietro: erano le condizioni dell'8. Là si conta fino ad ammalarsi, con tenerezza; qui si conta per non pagare. La frase lunga in chiusa ora è in tre capitoli: basta. (Anche con: 5.)"
+      "justification": "L'ultima frase lunga, con un'azione in corso e qualcuno che fa i conti: Clairaut e Lepaute; il banchiere. È più corta delle altre due, una quarantina di parole. Non c'è niente in orbita, nessun «io me li vedo», e il tempo non torna indietro: erano le condizioni dell'8. Là si conta fino ad ammalarsi, con tenerezza; qui si conta per non pagare. Dopo di lui nessuno l'ha ripresa, tranne il 15, dove la frase lunga segue un foglio dentro una macchina. (Anche con: 5.)"
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "In fondo c'è chi ha fra le mani le carte di un morto: il banchiere con il Codice; i dirigenti di Amsterdam con i manoscritti di Marx. Sono due capitoli di seguito, e dicono il contrario. Il banchiere sulle carte lavora tutti i giorni, per non pagare. Ad Amsterdam decidono di non lavorarci. La voce dell'11 dà già il motivo per consumato. (Anche con: 6, 14.)"
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "12",
+      "justified": true,
+      "justification": "L'ultima frase con un gesto che si ripete all'imperfetto: il banchiere che fa i conti; Meister che apre la mattina, indica la strada e bada alle api. Il gesto del banchiere è interessato, quello di Meister è gentile. In mezzo c'è un capitolo, l'11, che finisce con una riunione e una decisione sola. (Anche con: 2.)"
     }
   ]
 }

@@ -2,47 +2,49 @@
 
 **Verdetto:** `PASS`
 **Regressioni bloccanti (P0):** 0
-**Note consultive (P1–P3):** 3 (`A-01`, `A-02` e `A-03`, tutte P2 e tutte sul registro delle prove)
+**Note consultive (P1–P3):** 1 (`A-01`, P2, solo sul registro delle prove)
 **Claim invalidati:** 0
 
 ## Oggetto del controllo
 
-Il confronto parola per parola fra `.ralph/chapter_10/approved_text.md` e `chapter_10.md` mostra quattro sole differenze, in `P10`, `P17`, `P39` e `P62`. Sono i quattro passaggi di `restored_10.yaml`; il resto, note comprese, è identico. Li ho controllati come affermazioni nuove, con la fonte aperta.
+Il confronto riga per riga fra `.ralph/chapter_10/approved_text.md` e `chapter_10.md` mostra una sola differenza: quattro paragrafi nuovi, da `P44` a `P47`, inseriti dopo il podestà di Udine. Tutto il resto, note comprese, è identico e non è stato ricontrollato. Niente è stato tagliato.
+
+I quattro paragrafi sono il passaggio di `author_insertions_10.yaml`. L'autore ha approvato la domanda aperta sui nazionalismi (REG-99), non le parole, che sono dello scrittore.
 
 ## Rilievi chiusi in precedenza
 
-`locked_findings.json` non contiene rilievi: non c'è nulla da dire mantenuto, tagliato o tornato indietro. Il file elenca C28 fra i claim corretti nel registro; il P13, che lo usa, è identico al testo approvato.
+`locked_findings.json` non contiene rilievi: non c'è nulla da dire mantenuto, tagliato o tornato indietro. Il file elenca C28 fra i claim corretti; il registro ha la versione corretta, e `P13`, che la usa, è identico al testo approvato.
 
-## I quattro passaggi tornati
+## I paragrafi nuovi
 
-### P10 · C100 · F · confermato
+### P44 · C119, C120, C121, C124 · F, con una battuta I in chiusura · confermato
 
-«C'era stato un gruppo di politici in cerca di un generale per un colpo di Stato; quello a cui avevano pensato era morto, Bonaparte era appena tornato dall'Egitto, e il colpo riuscì così bene che i politici si ritrovarono un padrone.»
+- **Murat a Madrid:** la scheda di napoleon.org lo dà luogotenente dell'imperatore in Spagna nel 1808, repressore del Dos de Mayo e re di Napoli dal 15 luglio 1808. «Prima che a Napoli» è nell'ordine giusto.
+- **Il catechismo:** riletto nella trascrizione di nodulo.org. Ci sono «Español», i tre obblighi, «su Religión, su Patria y su Rey», «morir antes que ser vencido», «la gloria inmortal de la Nación» alla domanda su che cosa deve portare in battaglia, «trino en tres personas falsas», «Napoleón, Murat y Godoy», e Murat che procede «De Napoleón». Le parole fra virgolette sono tradotte fedelmente.
+- **L'anno:** la trascrizione porta solo «1808-1814»; il 1808 lo dà Perrupato («Madrid. 1808. Anónimo»), che cita anche le stesse battute.
+- **Godoy «appena caduto»:** cadde con il motín di Aranjuez, nel marzo del 1808. Giusto (vedi `A-01`).
+- **La battuta sul re di Napoli** è un giudizio del narratore, si capisce che lo è, e colpisce Murat, non i morti di Madrid.
 
-- **Bainville, *Le Dix-huit Brumaire*, cap. I e II** (Project Gutenberg 65213): Sieyès «avait choisi Joubert», che a Novi trovò «la défaite et la mort»; Bonaparte sbarca a Fréjus il 9 ottobre 1799, un mese esatto prima del colpo.
-- **Wikipedia francese, «Coup d'État du 18 Brumaire»:** stessa successione, Joubert prima scelta, morto a Novi, poi Bonaparte.
-- **Riscontro:** persone, ordine e tempi sono esatti. Dopo Joubert, Sieyès pensò anche a Moreau: tacerlo è una semplificazione, non un errore. «C'era stato» rimette il colpo prima dei «cinque anni dopo» e chiude il rilievo `A-01` del controllo precedente.
+### P45 · C125, C126 · F · confermato
 
-### P17 · C25, C103 · F · confermato
+- Riletto il primo capitolo del catechismo nell'edizione Köpke del 1862 (Project Gutenberg 50979). Il padre che interroga, Meissen, la Sassonia, «Auf der Karte», la carta del 1805, «Gewiß!» e «Seit wann?» ci sono, in quest'ordine. «Secondo lo spagnolo» traduce «nach dem Spanischen», nel titolo.
+- Il testo abbrevia il dialogo senza cambiarne il senso. Il «Certo!» del bambino, che un taglio avrebbe potuto far sparire, c'è.
 
-«Si votò: parità. Il Primo console fece rivotare, e passò l'altro.»
+### P46 · C126, C127 · F, con una battuta I in chiusura · confermato
 
-- **Fenet, IX, p. 312** (trascrizione di archive.org): «La priorité est mise aux voix. Il y a partage. Le Premier Consul fait une seconde épreuve, et le projet de M. Boulay obtient la priorité.» Poche righe prima, Regnaud dice che il progetto di Berlier «organise le système proposé par le Premier Consul».
-- **Riscontro:** la frase segue il verbale passo per passo. Il testo non dice come votò lui, e non lo dice nemmeno il verbale. Chiude il rilievo `A-03` del controllo precedente.
+- **La risposta** è quella di Kleist: «Seit Franz der Zweite […] wieder aufgestanden ist, um es herzustellen».
+- **L'ordine dei fatti:** la guerra comincia il 10 aprile 1809; Köpke data il catechismo a fine aprile o ai primi di maggio. «La guerra c'era già» è esatto, e l'Austria la perse.
+- **Il settimanale:** nella lettera alla sorella Kleist dice che gli ultimi avvenimenti hanno distrutto l'impresa. Il frontespizio del 1862 dice «zum ersten Mal herausgegeben».
+- **«Se qualche bambino le recitò a suo padre»** è un'ipotesi e si legge come tale.
 
-### P39 · C53 · I, battuta del narratore · nessun problema
+### P47 · C146 · I, domanda aperta · nessun problema
 
-«I fratelli di solito si scambiano confidenze peggiori, ma raramente le mettono in archivio.»
+- Le tre possibilità stanno alla pari e il testo non ne sceglie nessuna, come chiede REG-99. Nessuna causa è suggerita come unica.
+- Il bambino di Meissen «in carne e ossa» separa il personaggio di Kleist da chi viveva allora: il lettore non prende la propaganda per una testimonianza.
 
-- **Correspondance, XII, n. 10314, 5 giugno 1806:** la lettera a Giuseppe c'è, con la frase citata subito prima, e in calce porta la provenienza «Archives de l'Empire».
-- **Riscontro:** la battuta non aggiunge fatti, e la parola «archivio» regge anche alla lettera.
+### Le giunture
 
-### P62 · C75 · R, congettura dichiarata dal futuro · nessun problema
-
-«Avranno imparato la cerimonia a memoria.»
-
-- **Galicia, histoire-genealogie.com:** sette matrimoni l'11 marzo 1814, tutti «en présence de Bernard Fouga, Benoît Carrère, Barthélémy Vidalon et Pascal Marsan».
-- **Riscontro:** «avranno» la presenta come supposizione. L'ironia tocca i quattro testimoni, non gli sposi costretti, che arrivano più avanti (P64 e P65).
+`P48` riprende con una lettera del 1807 e un trapassato («aveva scritto»): dopo il 1809 dei paragrafi nuovi, l'ordine dei tempi resta chiaro. Il ritorno a Madrid non contraddice `P41`, dove Murat è già re di Napoli nel 1808.
 
 ## Regressioni bloccanti
 
@@ -50,34 +52,20 @@ Nessuna.
 
 ## Note consultive
 
-Nessuna chiede di cambiare il capitolo.
+La nota non chiede di cambiare il capitolo.
 
-### A-01 · C100 · inadequate_source · ADVISORY
-- **Dove:** solo nel registro; nel capitolo riguarda P10, «quello a cui avevano pensato era morto».
+### A-01 · C120 · inadequate_source · ADVISORY
+- **Dove:** solo nel registro; nel capitolo riguarda `P44`, «che era il ministro spagnolo appena caduto».
 - **Tipo e gravità:** FACT, P2.
-- **Prova:** C100 poggia su una sola voce enciclopedica, Universalis, che si scarica senza testo leggibile. Il contenuto del claim è giusto: lo conferma Bainville. Certezza alta.
+- **Prova:** la caduta di Godoy nel marzo del 1808 è nei limiti di C120, senza una fonte. È vera: la dà Wikipedia spagnola, «Manuel Godoy» (caduta e prigione, 19 marzo, Aranjuez). Certezza alta.
 - **Il lettore crede** il vero.
-- **Intervento minimo:** nessuno nel testo. Aggiungere Bainville a C100 e aggiornare «da lasciare fuori, salvo una mezza frase», ora che la mezza frase è nel capitolo. **Costo:** nessuno.
+- **Intervento minimo:** nessuno nel testo. Aggiungere a C120 una fonte per la caduta di Godoy. **Costo:** nessuno.
 - **Esito:** aperto.
 
-### A-02 · C113 · dossier_misreading · ADVISORY
-- **Dove:** solo nel registro; nel capitolo riguarda P60, «più di un milione di uomini».
-- **Tipo e gravità:** FACT, P2. Riportata dal controllo precedente (lì `A-02`): il registro non è stato corretto.
-- **Prova:** C113 elenca tre leve, per 810.000 uomini, e gli manca quella di 300.000 del 15 novembre 1813, che sta nella stessa fonte, Pigeard. L'ha letta il controllo precedente; in questo non l'ho riaperta. Certezza alta.
-- **Il lettore crede** il vero: il capitolo è giusto.
-- **Intervento minimo:** nessuno nel testo. Aggiungere a C113 il senatoconsulto del 15 novembre. **Costo:** nessuno.
-- **Esito:** aperto.
-
-### A-03 · C76 · dossier_misreading · ADVISORY
-- **Dove:** solo nel registro; nel capitolo riguarda P64, «a botte».
-- **Tipo e gravità:** FACT, P2. Riportata dal controllo precedente (lì `A-05`): il registro non è stato corretto.
-- **Prova:** C76 dice «bastonato». In Galicia, riletto adesso, il padre minaccia con il bastone e colpisce «à coups de poings et à coups de pieds». Certezza alta.
-- **Il lettore crede** il vero: il capitolo è giusto.
-- **Intervento minimo:** nessuno nel testo. Correggere «bastonato» in C76. **Costo:** nessuno.
-- **Esito:** aperto.
+**Promemoria, non contato fra le note.** Tre note del controllo precedente sul registro non risultano applicate: C100 ha ancora una sola fonte, C113 non ha la leva del 15 novembre 1813, C76 dice ancora «bastonato». Riguardano frasi già approvate; il capitolo è giusto.
 
 ## Fonti: che cosa è stato aperto e che cosa no
 
-- **Aperte:** Fenet, IX, e Correspondance, XII (trascrizioni automatiche di archive.org); Galicia; Bainville; Wikipedia francese, voci su Joubert e sul 18 brumaio.
-- **Non leggibile:** Universalis, «Dix-huit brumaire an VIII», la fonte di C100: la pagina risponde ma arriva senza testo. Non conta come verifica.
-- Il resto del capitolo, identico al testo approvato, non è stato ricontrollato.
+- **Aperte:** catechismo spagnolo (nodulo.org); Kleist, «Politische Schriften», con l'introduzione di Köpke (Gutenberg 50979); Perrupato, solo i passi sul catechismo; scheda di Murat (napoleon.org); Wikipedia spagnola su Godoy e sul 2 maggio, e inglese sulla guerra del 1809, per i soli riscontri di date e ruoli.
+- **Non riaperte, e quindi non contate come verifica:** la traduzione tedesca del catechismo spagnolo, 1809 (C119–C121); Schneid (C126, C146), Planert e Álvarez Junco (C146). Il testo di `P47` è una domanda e non attribuisce niente a questi studiosi.
+- **Mai viste:** le stampe originali del 1808 e il manoscritto di Kleist; se ne leggono trascrizioni ed edizioni.

@@ -130,115 +130,127 @@ Murat rimise il divorzio. Un giudice d'appello, Raffaele Tramaglia, si dimise pe
 In Friuli il Codice toccò al podestà di Udine, che a trentasei anni voleva sposarsi e aveva contro il padre e la madre. Doveva chiedere il loro consenso. Lo chiese, e quelli dichiararono davanti a un notaio che non lo davano. Alla sua età, però, bisognava chiederlo, non ottenerlo, e il podestà, che le leggi doveva pur farle rispettare, si sposò.
 
 [P44]
-«Quale popolo vorrà tornare sotto il governo arbitrario prussiano», aveva scritto Napoleone nel 1807 a Girolamo, il fratello più giovane, re in Germania, «quando avrà gustato i benefici di un'amministrazione saggia e liberale?» In gran parte della Germania il Codice attecchì male, anche perché i nobili nuovi, quelli creati da lui, avevano terre che non si dovevano dividere.
+Prima che a Napoli, Murat era stato a Madrid. Ci comandava per conto dell'imperatore quando la città si sollevò, il 2 maggio del 1808, e la rivolta la represse lui. Quell'anno, in Spagna, si stampò un catechismo contro i francesi, a domande e risposte come quello del parroco. Ditemi, bambino, come vi chiamate? «Spagnolo.» E quali sono i vostri obblighi? Essere cattolico, difendere «la sua Religione, la sua Patria e il suo Re», morire piuttosto che farsi vincere. Più avanti, fra le ragioni per battersi, c'è anche la gloria della Nazione. L'imperatore nemico è uno solo, in tre persone false: «Napoleone, Murat e Godoy», che era il ministro spagnolo appena caduto. Murat, spiega il bambino, procede da Napoleone. Su questo punto di dottrina il re di Napoli non avrebbe avuto niente da obiettare.
 
 [P45]
-Sul Reno, invece, attecchì benissimo. Quando lui cadde e arrivarono i prussiani, la gente della Renania lasciò andare l'imperatore senza troppe lacrime e si tenne la legge. La difese contro quella di Berlino per generazioni, fino al 1900.
+L'anno dopo uno scrittore, Heinrich von Kleist, ne compose uno per i tedeschi, «secondo lo spagnolo». Qui a interrogare è un padre. Chi sei? Un tedesco, dice il figlio. Tu scherzi, dice il padre: sei nato a Meissen, e il paese di Meissen si chiama Sassonia. Dov'è questa Germania? «Sulla carta.» Ma la carta è del 1805, e da allora Napoleone la Germania l'ha fatta a pezzi. E ci sarebbe ancora? «Certo!» Da quando?
 
 [P46]
-E Haiti, che era nata sconfiggendo il suo esercito, nel 1825 si diede un codice civile. Lo modellò su quello francese, compresa l'obbedienza della moglie.
+Il bambino ha la risposta pronta: da quando l'imperatore Francesco si è rialzato per rimetterla in piedi. Gliel'aveva scritta Kleist, che voleva la guerra. La guerra c'era già, Francesco la perse, il settimanale a cui il catechismo era destinato non uscì mai, e quelle pagine furono stampate nel 1862. Se qualche bambino le recitò a suo padre, la cosa restò in famiglia.
 
 [P47]
-## Quarantasei anni
+Da quando, allora? I nazionalismi che avrebbero riempito il secolo nacquero dalle guerre di Napoleone? O erano già in piedi quando passò lui? O il risveglio lo raccontarono altri, a cose fatte? Bisognerebbe sapere che cosa avrebbe risposto, nel 1809, un bambino di Meissen in carne e ossa. E che cosa avrebbe risposto, alla stessa età, suo padre.
 
 [P48]
-Gli serviva un figlio. Un impero si eredita, e lui non aveva a chi lasciarlo.
+«Quale popolo vorrà tornare sotto il governo arbitrario prussiano», aveva scritto Napoleone nel 1807 a Girolamo, il fratello più giovane, re in Germania, «quando avrà gustato i benefici di un'amministrazione saggia e liberale?» In gran parte della Germania il Codice attecchì male, anche perché i nobili nuovi, quelli creati da lui, avevano terre che non si dovevano dividere.
 
 [P49]
-Fra Napoleone e un figlio c'erano tre regole. La prima stava nel Codice: niente divorzio di comune accordo, se la moglie ha compiuto quarantacinque anni. Giuseppina ne aveva quarantasei. La seconda pure: chi divorzia così aspetta tre anni prima di risposarsi. La terza l'aveva voluta lui per la propria famiglia, nel 1806, e vietava il divorzio ai suoi membri «di ogni sesso e di ogni età». A una di quelle regole si era opposto, nella stanza lunga. Se l'avesse spuntata per più di dieci mesi, adesso ne avrebbe avuta una di meno.
+Sul Reno, invece, attecchì benissimo. Quando lui cadde e arrivarono i prussiani, la gente della Renania lasciò andare l'imperatore senza troppe lacrime e si tenne la legge. La difese contro quella di Berlino per generazioni, fino al 1900.
 
 [P50]
-I giuristi si misero al lavoro, e fra le possibilità scelsero di non chiamarlo divorzio.
+E Haiti, che era nata sconfiggendo il suo esercito, nel 1825 si diede un codice civile. Lo modellò su quello francese, compresa l'obbedienza della moglie.
 
 [P51]
-La sera del 15 dicembre 1809, alle nove, la famiglia si riunì alle Tuileries, nel gabinetto dell'imperatore. C'erano i re e le regine, c'era Cambacérès per il verbale, c'era Regnaud. Napoleone parlò per primo. Poi toccò a lei.
+## Quarantasei anni
 
 [P52]
-Giuseppina aveva in mano un foglio. Il testo l'avevano preparato altri, e lei aveva dovuto copiarlo di suo pugno, perché fosse suo. Una frase l'aveva aggiunta: diceva che stava dando la più grande prova di attaccamento e di devozione. Cominciò a leggere. Alle prime parole si fermò.
+Gli serviva un figlio. Un impero si eredita, e lui non aveva a chi lasciarlo.
 
 [P53]
-Nella stanza nessuno parlava. Lei tese il foglio a Regnaud, e lui lesse il resto fino in fondo. Era scritto in prima persona: io non conservo più speranza di avere figli.
+Fra Napoleone e un figlio c'erano tre regole. La prima stava nel Codice: niente divorzio di comune accordo, se la moglie ha compiuto quarantacinque anni. Giuseppina ne aveva quarantasei. La seconda pure: chi divorzia così aspetta tre anni prima di risposarsi. La terza l'aveva voluta lui per la propria famiglia, nel 1806, e vietava il divorzio ai suoi membri «di ogni sesso e di ogni età». A una di quelle regole si era opposto, nella stanza lunga. Se l'avesse spuntata per più di dieci mesi, adesso ne avrebbe avuta una di meno.
 
 [P54]
-Cambacérès stese il verbale e porse la penna agli sposi.
+I giuristi si misero al lavoro, e fra le possibilità scelsero di non chiamarlo divorzio.
 
 [P55]
-Il giorno dopo il Senato dichiarò «sciolto» il matrimonio, con sette voti contrari. A credere al registro di quella sera di neve, poi, Giuseppina di anni ne avrebbe avuti quarantadue, e la prima regola non l'avrebbe riguardata; ma a nessuno, che si sappia, venne in mente di crederci.
+La sera del 15 dicembre 1809, alle nove, la famiglia si riunì alle Tuileries, nel gabinetto dell'imperatore. C'erano i re e le regine, c'era Cambacérès per il verbale, c'era Regnaud. Napoleone parlò per primo. Poi toccò a lei.
 
 [P56]
-C'era ancora la Chiesa. Nel 1804, alla vigilia dell'incoronazione, li aveva sposati anche il cardinale Fesch, zio dello sposo. Risultò che mancavano il parroco e i testimoni. Napoleone, da parte sua, sostenne di non avere mai acconsentito davvero. Aveva voluto una promessa solenne in bocca a ogni sposa di Francia, e adesso spiegava che il suo sì non contava. La causa si aprì il 6 gennaio; il 9 il matrimonio era nullo.
+Giuseppina aveva in mano un foglio. Il testo l'avevano preparato altri, e lei aveva dovuto copiarlo di suo pugno, perché fosse suo. Una frase l'aveva aggiunta: diceva che stava dando la più grande prova di attaccamento e di devozione. Cominciò a leggere. Alle prime parole si fermò.
 
 [P57]
-A marzo sposò per procura Maria Luisa, figlia dell'imperatore d'Austria, diciottenne. Per il loro incontro era pronto un cerimoniale. Lui non resistette, saltò in carrozza e le andò incontro sulla strada, in anticipo.
+Nella stanza nessuno parlava. Lei tese il foglio a Regnaud, e lui lesse il resto fino in fondo. Era scritto in prima persona: io non conservo più speranza di avere figli.
 
 [P58]
-L'anno dopo nacque un maschio.
+Cambacérès stese il verbale e porse la penna agli sposi.
 
 [P59]
-## Gli stessi quattro testimoni
+Il giorno dopo il Senato dichiarò «sciolto» il matrimonio, con sette voti contrari. A credere al registro di quella sera di neve, poi, Giuseppina di anni ne avrebbe avuti quarantadue, e la prima regola non l'avrebbe riguardata; ma a nessuno, che si sappia, venne in mente di crederci.
 
 [P60]
-Dalla Russia, alla fine del 1812, l'esercito non tornò, o ne tornò poco. Bisognava farne un altro. In un anno il Senato mise a disposizione più di un milione di uomini, e nelle famiglie si cominciò a studiare la legge.
+C'era ancora la Chiesa. Nel 1804, alla vigilia dell'incoronazione, li aveva sposati anche il cardinale Fesch, zio dello sposo. Risultò che mancavano il parroco e i testimoni. Napoleone, da parte sua, sostenne di non avere mai acconsentito davvero. Aveva voluto una promessa solenne in bocca a ogni sposa di Francia, e adesso spiegava che il suo sì non contava. La causa si aprì il 6 gennaio; il 9 il matrimonio era nullo.
 
 [P61]
-Gli sposati, se si erano sposati in tempo, non partivano. Le regole cambiavano da una leva all'altra, e non era detto che bastasse; ma nel 1813 in Francia si celebrarono quasi tre matrimoni in più ogni quattro. Gilbert Clain, coltivatore vicino a Parigi, aveva già speso una fortuna per pagare uno che andasse in guerra al posto suo. Gli spiegarono che non era sufficiente, e che per non essere soldato bisognava essere sposato. «Il 30 novembre 1813 fui sposato civilmente», scrisse poi nelle sue memorie, con il verbo al passivo.
+A marzo sposò per procura Maria Luisa, figlia dell'imperatore d'Austria, diciottenne. Per il loro incontro era pronto un cerimoniale. Lui non resistette, saltò in carrozza e le andò incontro sulla strada, in anticipo.
 
 [P62]
-Ad Aulon, un villaggio dei Pirenei, della leva in massa si seppe all'inizio di marzo del 1814. Pochi giorni dopo, l'11, in municipio si celebrarono sette matrimoni, uno dietro l'altro, e i testimoni erano sempre gli stessi quattro. Avranno imparato la cerimonia a memoria. Félix Ferras, ventinove anni, sposò Marie Souret, che ne aveva quaranta. Louis Ferras, ventisette anni, sposò Louise Contre, che ne aveva quarantacinque. Può darsi che ad Aulon, quella settimana, ci si fosse innamorati in molti.
+L'anno dopo nacque un maschio.
 
 [P63]
-Un mese dopo Napoleone aveva abdicato e la guerra era finita. I mariti no: quelli restavano.
+## Gli stessi quattro testimoni
 
 [P64]
-Tornarono i re, lessero il Codice e lo trovarono comodo. Gli tolsero il nome di Napoleone. Poi, nel 1816, gli tolsero il divorzio. Uno degli sposi di quell'11 marzo, Jean, raccontò ai giudici che in municipio ce l'aveva trascinato suo padre, a botte, e che con la moglie, quarant'anni contro i suoi ventisei, non aveva mai vissuto. Gli credettero nel 1830. Per sfuggire a una guerra che aveva ancora un mese di vita, era stato sposato sedici anni.
+Dalla Russia, alla fine del 1812, l'esercito non tornò, o ne tornò poco. Bisognava farne un altro. In un anno il Senato mise a disposizione più di un milione di uomini, e nelle famiglie si cominciò a studiare la legge.
 
 [P65]
-Nell'estate del 1813, in un altro paese, a Guchen, davanti all'ufficiale era stata portata una ragazza di circa diciotto anni. Si chiamava Dominiquette. Ce l'aveva condotta a forza il padre. Quando le fu chiesto se voleva quell'uomo, dichiarò, piangendo, che non lo voleva. L'atto fu fatto lo stesso. Per legge, durante la cerimonia, si leggeva agli sposi l'articolo sull'obbedienza e sulla protezione.
+Gli sposati, se si erano sposati in tempo, non partivano. Le regole cambiavano da una leva all'altra, e non era detto che bastasse; ma nel 1813 in Francia si celebrarono quasi tre matrimoni in più ogni quattro. Gilbert Clain, coltivatore vicino a Parigi, aveva già speso una fortuna per pagare uno che andasse in guerra al posto suo. Gli spiegarono che non era sufficiente, e che per non essere soldato bisognava essere sposato. «Il 30 novembre 1813 fui sposato civilmente», scrisse poi nelle sue memorie, con il verbo al passivo.
 
 [P66]
-Il tribunale lo annullò dodici anni dopo.
+Ad Aulon, un villaggio dei Pirenei, della leva in massa si seppe all'inizio di marzo del 1814. Pochi giorni dopo, l'11, in municipio si celebrarono sette matrimoni, uno dietro l'altro, e i testimoni erano sempre gli stessi quattro. Avranno imparato la cerimonia a memoria. Félix Ferras, ventinove anni, sposò Marie Souret, che ne aveva quaranta. Louis Ferras, ventisette anni, sposò Louise Contre, che ne aveva quarantacinque. Può darsi che ad Aulon, quella settimana, ci si fosse innamorati in molti.
 
 [P67]
-Altri erano partiti. I francesi morti nelle guerre di quegli anni furono, si stima, quasi un milione, e gli stranieri di più. Di centinaia di migliaia di soldati i registri non dicono che fine fecero; una parte, forse, era tornata a casa senza che nessuno lo segnasse. Per il Codice, chi non dà notizie non è morto. È assente, e sua moglie non è vedova. Dopo quattro anni i parenti possono chiedere a un giudice di dichiararlo tale. Per dividersi i suoi beni una volta per tutte ne devono passare almeno altri trenta.
+Un mese dopo Napoleone aveva abdicato e la guerra era finita. I mariti no: quelli restavano.
 
 [P68]
-Il matrimonio non si scioglie mai. Se lei si risposa, l'unico che possa contestare le nuove nozze è il marito, purché si presenti, o mandi qualcuno con la prova che è vivo.
+Tornarono i re, lessero il Codice e lo trovarono comodo. Gli tolsero il nome di Napoleone. Poi, nel 1816, gli tolsero il divorzio. Uno degli sposi di quell'11 marzo, Jean, raccontò ai giudici che in municipio ce l'aveva trascinato suo padre, a botte, e che con la moglie, quarant'anni contro i suoi ventisei, non aveva mai vissuto. Gli credettero nel 1830. Per sfuggire a una guerra che aveva ancora un mese di vita, era stato sposato sedici anni.
 
 [P69]
-## Di sua mano
+Nell'estate del 1813, in un altro paese, a Guchen, davanti all'ufficiale era stata portata una ragazza di circa diciotto anni. Si chiamava Dominiquette. Ce l'aveva condotta a forza il padre. Quando le fu chiesto se voleva quell'uomo, dichiarò, piangendo, che non lo voleva. L'atto fu fatto lo stesso. Per legge, durante la cerimonia, si leggeva agli sposi l'articolo sull'obbedienza e sulla protezione.
 
 [P70]
-Napoleone era tornato, nel 1815, per cento giorni. Poi aveva perso a Waterloo, e gli inglesi l'avevano portato a Sant'Elena, uno scoglio in mezzo all'Atlantico da cui non si torna. Nell'aprile del 1821 era là da cinque anni e mezzo, malato, e doveva fare testamento.
+Il tribunale lo annullò dodici anni dopo.
 
 [P71]
-La regola, in mancanza di notai, era all'articolo 970: il testamento privato non vale, se non è «scritto per intero, datato e firmato» da chi lo fa. Per uno come lui era una seccatura. Aveva dettato per tutta la vita, nei giorni buoni a quattro segretari insieme, e quando scriveva da sé, lo ammetteva, nessuno riusciva a leggerlo.
+Altri erano partiti. I francesi morti nelle guerre di quegli anni furono, si stima, quasi un milione, e gli stranieri di più. Di centinaia di migliaia di soldati i registri non dicono che fine fecero; una parte, forse, era tornata a casa senza che nessuno lo segnasse. Per il Codice, chi non dà notizie non è morto. È assente, e sua moglie non è vedova. Dopo quattro anni i parenti possono chiedere a un giudice di dichiararlo tale. Per dividersi i suoi beni una volta per tutte ne devono passare almeno altri trenta.
 
 [P72]
-Il 13 aprile fece chiudere la porta e dettò per due ore al generale Montholon.[^4] Gli disse di ricopiare tutto in bella. Poi si sarebbero scambiati i posti: voi detterete, e io scriverò. La mattina del 15 la passò così, seduto con la penna in mano, a farsi dettare Napoleone da un altro. In testa al foglio mise la data, che era quella giusta.
+Il matrimonio non si scioglie mai. Se lei si risposa, l'unico che possa contestare le nuove nozze è il marito, purché si presenti, o mandi qualcuno con la prova che è vivo.
 
 [P73]
-Una riga, però, non gliela dettò nessuno, e riguardava la notte di Vincennes. Racconta Montholon che la aggiunse qualche giorno più tardi, a testamento già scritto: sentito leggere un giornale inglese, si fece riportare il foglio e scrisse fra le altre, senza dire una parola, che aveva fatto arrestare e giudicare il duca d'Enghien «perché era necessario alla sicurezza, all'interesse e all'onore del popolo francese». E che, in una circostanza simile, lo avrebbe rifatto.
+## Di sua mano
 
 [P74]
-Distribuì milioni fra generali, servitori e vecchi soldati. Al figlio, che aveva dieci anni e cresceva a Vienna dal nonno, lasciò le armi, le selle, gli speroni, i libri, la biancheria, e una sveglia che era stata di Federico II di Prussia e che lui si era preso a Potsdam. Di denaro, per il bambino, nel testamento non ce n'era. Firmò: Napoleone.
+Napoleone era tornato, nel 1815, per cento giorni. Poi aveva perso a Waterloo, e gli inglesi l'avevano portato a Sant'Elena, uno scoglio in mezzo all'Atlantico da cui non si torna. Nell'aprile del 1821 era là da cinque anni e mezzo, malato, e doveva fare testamento.
 
 [P75]
-Morì tre settimane dopo, e gli esecutori andarono a riscuotere.
+La regola, in mancanza di notai, era all'articolo 970: il testamento privato non vale, se non è «scritto per intero, datato e firmato» da chi lo fa. Per uno come lui era una seccatura. Aveva dettato per tutta la vita, nei giorni buoni a quattro segretari insieme, e quando scriveva da sé, lo ammetteva, nessuno riusciva a leggerlo.
 
 [P76]
-I soldi erano a Parigi, dal banchiere Jacques Laffitte. Laffitte si dichiarava prontissimo a pagare. Voleva soltanto essere certo di farlo una volta sola, e a questo scopo gli vennero parecchi scrupoli. In tribunale il suo avvocato esaminò la firma: Napoleone è un nome di battesimo, fece notare, e in fondo a un testamento ci vuole quello di famiglia, che è Bonaparte. Gli risposero che da quando portava la corona quell'uomo non aveva firmato in nessun altro modo.
+Il 13 aprile fece chiudere la porta e dettò per due ore al generale Montholon.[^4] Gli disse di ricopiare tutto in bella. Poi si sarebbero scambiati i posti: voi detterete, e io scriverò. La mattina del 15 la passò così, seduto con la penna in mano, a farsi dettare Napoleone da un altro. In testa al foglio mise la data, che era quella giusta.
 
 [P77]
-Lo scrupolo più serio, però, era il primo che gli era venuto, e riguardava il bambino di Vienna. Un padre, con un figlio solo, può disporre della metà di quello che ha; l'altra metà è del figlio, qualunque cosa il padre abbia scritto e chiunque il padre sia stato. La lite andò avanti cinque anni, e per cinque anni, ogni volta che gli esecutori tornavano a chiedere i loro milioni, trovavano il banchiere con il Codice aperto alla pagina dei figli, che faceva i conti a nome del ragazzo.
+Una riga, però, non gliela dettò nessuno, e riguardava la notte di Vincennes. Racconta Montholon che la aggiunse qualche giorno più tardi, a testamento già scritto: sentito leggere un giornale inglese, si fece riportare il foglio e scrisse fra le altre, senza dire una parola, che aveva fatto arrestare e giudicare il duca d'Enghien «perché era necessario alla sicurezza, all'interesse e all'onore del popolo francese». E che, in una circostanza simile, lo avrebbe rifatto.
 
 [P78]
-[^1]: Il registro bruciò negli incendi del 1871. Dell'atto rimane un estratto, copiato nel 1829.
+Distribuì milioni fra generali, servitori e vecchi soldati. Al figlio, che aveva dieci anni e cresceva a Vienna dal nonno, lasciò le armi, le selle, gli speroni, i libri, la biancheria, e una sveglia che era stata di Federico II di Prussia e che lui si era preso a Potsdam. Di denaro, per il bambino, nel testamento non ce n'era. Firmò: Napoleone.
 
 [P79]
-[^2]: Lo scambio lo riferisce il consigliere Antoine Thibaudeau, che pubblicò i ricordi di quelle sedute un quarto di secolo dopo. Nei verbali le parole erano state messe in ordine.
+Morì tre settimane dopo, e gli esecutori andarono a riscuotere.
 
 [P80]
-[^3]: Le stesure sono due. Hulin sostenne che valesse la seconda, nella quale, diceva, non si ordinava di eseguire subito la condanna.
+I soldi erano a Parigi, dal banchiere Jacques Laffitte. Laffitte si dichiarava prontissimo a pagare. Voleva soltanto essere certo di farlo una volta sola, e a questo scopo gli vennero parecchi scrupoli. In tribunale il suo avvocato esaminò la firma: Napoleone è un nome di battesimo, fece notare, e in fondo a un testamento ci vuole quello di famiglia, che è Bonaparte. Gli risposero che da quando portava la corona quell'uomo non aveva firmato in nessun altro modo.
 
 [P81]
+Lo scrupolo più serio, però, era il primo che gli era venuto, e riguardava il bambino di Vienna. Un padre, con un figlio solo, può disporre della metà di quello che ha; l'altra metà è del figlio, qualunque cosa il padre abbia scritto e chiunque il padre sia stato. La lite andò avanti cinque anni, e per cinque anni, ogni volta che gli esecutori tornavano a chiedere i loro milioni, trovavano il banchiere con il Codice aperto alla pagina dei figli, che faceva i conti a nome del ragazzo.
+
+[P82]
+[^1]: Il registro bruciò negli incendi del 1871. Dell'atto rimane un estratto, copiato nel 1829.
+
+[P83]
+[^2]: Lo scambio lo riferisce il consigliere Antoine Thibaudeau, che pubblicò i ricordi di quelle sedute un quarto di secolo dopo. Nei verbali le parole erano state messe in ordine.
+
+[P84]
+[^3]: Le stesure sono due. Hulin sostenne che valesse la seconda, nella quale, diceva, non si ordinava di eseguire subito la condanna.
+
+[P85]
 [^4]: Lo racconta lui, che del testamento era il primo beneficiario.

@@ -1,97 +1,87 @@
 ## Giudizio d'insieme
 
-Il capitolo fa conoscere Napoleone attraverso i momenti in cui una legge gli serve, gli resiste o continua a produrre effetti dopo la sua caduta. Il matrimonio nella neve conquista subito il lettore e gli dà qualcosa da ricordare quando, molti anni dopo, torna in gioco l’età dichiarata da Giuseppina. Anche le norme più astratte diventano leggibili quando hanno per oggetto un campo, un matrimonio o l’eredità di un bambino. Il limite maggiore sta nei passaggi fra le scene: il testo cambia spesso anno, luogo e scala, e talvolta affida a un pronome, a una data relativa o a una battuta il compito di spiegare che cosa sia appena successo. Chi legge per piacere e parte da zero è così costretto a rileggere proprio dove avrebbe più voglia di andare avanti.
+Il capitolo fa conoscere Napoleone attraverso i momenti in cui una regola gli serve, gli resiste o continua ad agire dopo di lui. Il matrimonio nella neve dà subito una persona da seguire e mette in circolo dettagli che acquistano peso più avanti, dall’età dichiarata da Giuseppina alla domanda su chi possa disporre dei beni di famiglia. Il lettore può seguire il Codice attraverso un campo da dividere, un foglio che Giuseppina non riesce a leggere e un banchiere che fa i conti per il figlio dell’imperatore. La difficoltà maggiore arriva dopo Napoli, quando i catechismi spostano l’attenzione sulla nascita delle identità nazionali e il ritorno alla sorte del Codice richiede di ritrovare il filo. Anche alcuni passaggi giuridici chiedono di ricordare una distinzione proprio quando la scena dovrebbe mostrarne l’effetto.
 
 ## Punteggi qualitativi
 
-- **Incipit e domanda centrale — 9/10.** Il ritardo, la neve e le età accomodate agganciano subito. La domanda su quanto le regole vincolino chi le fa prende forma più avanti.
-- **Struttura e orientamento — 8/10.** I ritorni al matrimonio, all’eredità e alla firma tengono insieme il capitolo. Alcuni salti cronologici chiedono di ricostruire il percorso.
-- **Densità e selezione delle informazioni — 7/10.** Il campo e i tre figli rendono memorabile una norma. I progetti concorrenti, le cifre della leva e alcune tappe della diffusione del Codice si contendono l’attenzione.
-- **Ritmo — 8/10.** Le scene culminano spesso in una frase breve che fa avanzare la lettura. I passaggi più procedurali concentrano molte informazioni prima che se ne veda l’effetto.
-- **Chiarezza per il non specialista — 8/10.** Il diritto si capisce quasi sempre attraverso ciò che permette o impedisce a una persona. Restano opachi alcuni passaggi fra proposta, decisione ed esecuzione.
-- **Voce e prosa — 9/10.** L’ironia asciutta riesce a far sorridere anche di un registro o di un verbale. Funziona soprattutto quando basta un dettaglio a produrla.
-- **Presenza della persona — 8/10.** Restano impressi la fretta, il gusto per la dettatura e il modo di reagire a una legge sgradita. Nella parte sui territori conquistati Napoleone si riconosce soprattutto dalle lettere.
-- **Conclusione — 9/10.** La lite per l’eredità riporta al campo dei tre figli e lascia un’immagine precisa del Codice ancora in azione.
-- **Complessivo — 8/10.** Il capitolo si legge da solo e lascia in memoria persone e scene. La fluidità dipende ancora troppo dalla capacità di tenere a mente passaggi secondari.
+- **Incipit e domanda centrale · 9/10.** Il ritardo, gli stivali e le età dichiarate fanno entrare subito nella storia. Il legame fra quelle irregolarità e il potere di fare le regole si precisa nella sezione successiva.
+- **Struttura e orientamento · 7/10.** Nozze, scioglimento e testamento si richiamano con precisione. La sezione su Napoli cambia luogo e oggetto più volte senza segnalare il passaggio decisivo.
+- **Densità e selezione delle informazioni · 7/10.** Date e cifre funzionano quando cambiano la sorte di qualcuno. Il voto sui due progetti di divorzio richiede attenzione senza dare al lettore un elemento da portare con sé.
+- **Ritmo · 8/10.** Le svolte brevi, dalla Guadalupa alla fucilazione, danno impulso alla lettura. La sequenza dei catechismi sospende a lungo la vicenda aperta a Napoli.
+- **Chiarezza per il non specialista · 8/10.** Il campo e i tre figli rendono immediata la successione. Nelle pagine sui dispersi è più difficile distinguere lo stato del marito, la sorte dei beni e il vincolo della moglie.
+- **Voce e prosa · 9/10.** L’ironia nasce spesso da una parola d’archivio o da un gesto, come il passivo di Gilbert Clain e la penna tesa agli sposi.
+- **Presenza della persona · 8/10.** Napoleone si riconosce dalla fretta, dal modo di presiedere e dalle lettere ai parenti. Nella parentesi sui catechismi resta soprattutto il nome contro cui altri scrivono.
+- **Conclusione · 9/10.** La quota del figlio riprende la regola imparata con il campo e le dà un ultimo effetto concreto, nei conti del banchiere.
+- **Complessivo · 8/10.** Il capitolo si legge da solo e lascia scene e persone riconoscibili. I passaggi fra le vicende reggono meglio quando il lettore può seguire l’effetto di una regola precisa.
 
 ## Rilievi strutturati
 
-1. **Dove:** «Tre divorzi a Napoli», «Il divorzio a Napoli dava fastidio?»
-   - **Gravità:** alta
-   - **Problema per il lettore:** La pagina sostitutiva sembra una soluzione suggerita o approvata da Napoleone. Subito dopo, Murat «la tolse davvero» e Napoleone si infuria. Si può attribuire ai due la stessa decisione e perdere il senso dello scontro.
-   - **Azione proposta:** Rendere esplicito a chi appartiene l’idea della pagina e distinguere la modifica prospettata da quella compiuta da Murat.
-   - **Da preservare:** La concretezza della pagina incollata e la sproporzione fra la collera imperiale e i tre divorzi riferiti.
+1. **Dove** — «Tre divorzi a Napoli», da «Prima che a Napoli, Murat era stato a Madrid».  
+   **Gravità** — alta.  
+   **Problema per il lettore** — Dopo aver seguito il divorzio da Giuseppe a Murat e poi un matrimonio a Udine, il lettore deve orientarsi fra la repressione di Madrid, due catechismi e le origini dei nazionalismi. La serie di domande su Meissen fa pensare che il capitolo abbia aperto una nuova indagine. Quando ricompare il Codice, occorre recuperare la domanda lasciata a Napoli.  
+   **Azione proposta** — Segnalare il cambio di tema prima di Madrid. Accorciare il confronto fra i catechismi, togliere la serie di domande sulle origini dei nazionalismi e portare prima in primo piano la diversa sorte del Codice nei territori conquistati.  
+   **Da preservare** — La voce di chi resiste ai francesi e la scelta dei renani di tenersi la legge dopo la caduta dell’imperatore.
 
-2. **Dove:** «Gli stessi quattro testimoni», «L’estate prima» nel passaggio che comincia «L'estate prima, in un altro paese».
-   - **Gravità:** media
-   - **Problema per il lettore:** L’ultima data letta è il 1830, mentre il racconto ha appena ripercorso il matrimonio del marzo 1814. Il lettore può collocare Dominiquette vicino alla sentenza di Jean anziché alla stagione delle nozze di leva.
-   - **Azione proposta:** Ancorare l’episodio con un anno o con un riferimento inequivocabile alle nozze di Aulon.
-   - **Da preservare:** La vicinanza fra le due storie e il ritorno della formula sull’obbedienza proprio quando Dominiquette esprime il proprio rifiuto.
+2. **Dove** — «Gli stessi quattro testimoni», da «Altri erano partiti».  
+   **Gravità** — alta.  
+   **Problema per il lettore** — In «chiedere a un giudice di dichiararlo tale» ci si può chiedere se «tale» significhi assente o morto. La soglia successiva riguarda i beni, ma può essere letta come il termine dopo il quale la moglie diventa vedova. Si rischia così di capire al contrario il punto della sezione.  
+   **Azione proposta** — Nominare esplicitamente lo stato che il giudice può dichiarare e distinguere in due passaggi la sorte dei beni e quella del matrimonio.  
+   **Da preservare** — La condizione concreta della moglie, compresa la possibilità che il marito ricompaia e contesti le nuove nozze.
 
-3. **Dove:** apertura di «La stanza lunga», «Cinque anni dopo governava la Francia.»
-   - **Gravità:** media
-   - **Problema per il lettore:** Il passaggio dal generale in partenza al Primo console comprime in poche righe il colpo di Stato, il ritorno dall’Egitto e il nuovo governo. Chi incontra Napoleone qui per la prima volta deve orientarsi politicamente mentre cerca ancora di capire che rapporto ci sia fra le nozze e il Codice.
-   - **Azione proposta:** Conservare il salto di cinque anni, alleggerire il retroterra del colpo di Stato e portare prima in primo piano il problema delle leggi da riunire.
-   - **Da preservare:** La rapidità dell’ascesa e la battuta sui politici che si ritrovano un padrone.
+3. **Dove** — «La stanza lunga», apertura, «Cinque anni dopo governava la Francia».  
+   **Gravità** — media.  
+   **Problema per il lettore** — Il salto dal municipio al colpo di Stato imprime velocità, ma per qualche riga le carte del matrimonio sembrano appartenere a una storia già chiusa. Il motivo per cui valeva la pena guardarle da vicino emerge solo quando in Consiglio si discute dei doveri degli sposi.  
+   **Azione proposta** — Dare prima un appiglio al cambio di scena, avvicinando alla presentazione del Primo console il fatto che il nuovo Codice deve regolare anche il matrimonio.  
+   **Da preservare** — Lo stacco netto fra lo sposo in ritardo e l’uomo al governo, insieme alla rapidità del passaggio sul colpo di Stato.
 
-4. **Dove:** «La stanza lunga», «Sul divorzio, i progetti da cui partire erano due.»
-   - **Gravità:** media
-   - **Problema per il lettore:** «Il sistema del Primo console», la parità e «l’altro» obbligano a tenere il conto di due progetti il cui contenuto resta indistinto. La soglia dei quarantacinque anni arriva quando l’attenzione è ancora occupata dal voto precedente.
-   - **Azione proposta:** Comprimere il doppio voto. Dare risalto alla soglia d’età, all’opposizione di Napoleone e alla ricomparsa della regola nel testo finale.
-   - **Da preservare:** Il limite d’età che tornerà per Giuseppina e l’incertezza su chi lo rimise nel testo.
+4. **Dove** — «La stanza lunga», «Sul divorzio, i progetti da cui partire erano due».  
+   **Gravità** — media.  
+   **Problema per il lettore** — La parità, il secondo voto e il passaggio dell’«altro» progetto inducono a tornare indietro per capire quale fosse in gioco. La sezione chiede subito dopo di seguire due limiti distinti, durata del matrimonio ed età della moglie. È il secondo di questi a dover restare in memoria.  
+   **Azione proposta** — Togliere il passaggio sul voto fra i due progetti e aprire il paragrafo sulla discussione dei due limiti.  
+   **Da preservare** — L’opposizione di Napoleone al limite d’età e il fatto che quel limite ricompaia nel testo finale senza che il verbale dica chi l’abbia rimesso.
 
-5. **Dove:** apertura di «Dopodomani», «Fra le assemblee del nuovo regime».
-   - **Gravità:** media
-   - **Problema per il lettore:** Dopo il Consiglio di Stato arriva un’altra assemblea, presentata come incaricata di discutere le leggi. Quando si legge che i primi titoli «furono bocciati», resta da capire in quale passaggio si sia fermato il Codice e perché l’uscita di venti membri abbia cambiato il seguito.
-   - **Azione proposta:** Chiarire in poche parole quale ostacolo rappresentò il Tribunato e collegare direttamente l’allontanamento dei membri al successivo passaggio del Codice.
-   - **Da preservare:** L’ironia di «quelli che discutevano meglio» e il modo in cui l’episodio mostra la gestione del dissenso.
+5. **Dove** — «Dopodomani», da «Sull'isola la schiavitù era finita nel 1794» a «Il Codice civile arrivò in Guadalupa».  
+   **Gravità** — media.  
+   **Problema per il lettore** — Appunti, regolamenti, Codice nero, decreto e Codice civile si succedono rapidamente. La vendita di Victoire rende chiara la conseguenza del ritorno alla schiavitù, ma «Aspettarono il 1848», subito dopo «Per gli schiavi non valeva», lascia incerto che cosa finisca in quell’anno.  
+   **Azione proposta** — Rendere riconoscibili i due passaggi, il ripristino della schiavitù e la successiva applicazione selettiva del Codice civile. Precisare quale attesa si chiude nel 1848.  
+   **Da preservare** — Il ritardo con cui affiora la parola «schiavitù» nel racconto del decreto, e il registro di Victoire come prova concreta di ciò che accade a una persona.
 
-6. **Dove:** «Dopodomani», «Sull'isola la schiavitù era finita nel 1794».
-   - **Gravità:** media
-   - **Problema per il lettore:** Per capire che cosa accade a Victoire bisogna collegare gli appunti, il rinvio ai regolamenti del 1789, la riconquista e il decreto. Il testo fa sentire quanto la schiavitù potesse essere occultata nella lingua amministrativa, ma rischia di occultare al lettore anche il nesso fra quegli atti e la vendita.
-   - **Azione proposta:** Rendere esplicito l’effetto del ritorno alle leggi del 1789 subito dopo il decreto. Lasciare alla scheda di Victoire il tempo di mostrare che cosa quell’effetto significava per una persona.
-   - **Da preservare:** La parola «schiavitù» assente dal decreto, la scomparsa di «cittadino» dai registri e il prezzo della vendita.
+6. **Dove** — «Tre divorzi a Napoli», «A Giuseppe, re di Napoli, nel giugno del 1806 spiegò a che cosa serviva».  
+   **Gravità** — media.  
+   **Problema per il lettore** — La divisione dei patrimoni e i beni indivisibili delle nuove casate arrivano nella stessa battuta. Il lettore può cogliere il cinismo della lettera senza capire che le due regole favoriscono gruppi diversi. La difficoltà si ripresenta quando le terre dei nobili creati da Napoleone spiegano perché il Codice attecchisca male in Germania.  
+   **Azione proposta** — Rendere immediatamente distinguibili i patrimoni destinati a dividersi e quelli che Giuseppe potrà mantenere indivisi. Riprendere la stessa distinzione nel passaggio tedesco.  
+   **Da preservare** — La confidenza fra fratelli e l’uso della successione come strumento di governo.
 
-7. **Dove:** «L’articolo … della legge del …», «Presiedeva il generale Hulin.»
-   - **Gravità:** media
-   - **Problema per il lettore:** La scena passa da Hulin all’uomo che gli toglie la penna, poi alla sentenza. Si capisce che la richiesta del duca viene interrotta. È più facile perdere di vista che la responsabilità rivendicata da Napoleone riemergerà soltanto a Sant’Elena.
-   - **Azione proposta:** Tenere in primo piano la richiesta di parlare con Bonaparte e il fatto che Hulin, nel proprio racconto, non riesce a trasmetterla. Nell’ultima sezione, richiamare Vincennes in poche parole quando torna il nome del duca.
-   - **Da preservare:** L’interesse di Hulin nel racconto retrospettivo, l’identità lasciata in sospeso e la differenza fra ciò che la scena mostra e ciò che Napoleone rivendica nel testamento.
+7. **Dove** — «Quarantasei anni», «Fra Napoleone e un figlio c'erano tre regole».  
+   **Gravità** — media.  
+   **Problema per il lettore** — «A una di quelle regole si era opposto» e il richiamo ai dieci mesi chiedono di ricostruire a memoria quale limite fosse stato cancellato e in quale fase. Si può intendere che la regola sia stata in vigore in due forme successive, mentre il passaggio precedente raccontava una modifica durante la preparazione del Codice.  
+   **Azione proposta** — Nominare di nuovo il limite dei quarantacinque anni e agganciare i dieci mesi alla discussione del progetto.  
+   **Da preservare** — La progressione dei tre ostacoli e l’effetto della differenza di un solo anno fra il limite e l’età di Giuseppina.
 
-8. **Dove:** «Tre divorzi a Napoli», «In Friuli il Codice toccò al podestà di Udine».
-   - **Gravità:** media
-   - **Problema per il lettore:** Dopo Napoli si passa a Udine, alla Germania, alla Renania e a Haiti. Ogni caso ha un esito interessante, ma la successione rapida mette sullo stesso piano l’uso di una norma da parte di un singolo e la scelta di interi territori di tenere o adottare il Codice.
-   - **Azione proposta:** Accorciare il caso friulano ai dettagli necessari per capire la differenza fra chiedere e ottenere il consenso. Dare più spazio al passaggio dalla diffusione per conquista alla sopravvivenza del Codice dopo Napoleone.
-   - **Da preservare:** Il matrimonio del podestà, la tenuta del Codice in Renania e la scelta di Haiti, che ne riprende anche l’obbedienza coniugale.
+8. **Dove** — «Gli stessi quattro testimoni», «Gli sposati, se si erano sposati in tempo, non partivano».  
+   **Gravità** — media.  
+   **Problema per il lettore** — Dopo molte pagine sul Codice, si può attribuire al Codice stesso il vantaggio degli sposati. Anche «quasi tre matrimoni in più ogni quattro» costringe a fermarsi per ricostruire il termine di confronto prima di arrivare alla storia di Gilbert Clain.  
+   **Azione proposta** — Attribuire subito il vantaggio alle regole della leva e rendere esplicita la base del confronto sui matrimoni.  
+   **Da preservare** — L’incertezza delle famiglie davanti a regole che cambiano e il «fui sposato» di Clain.
 
-9. **Dove:** «Gli stessi quattro testimoni», «Altri erano partiti.»
-   - **Gravità:** media
-   - **Problema per il lettore:** Dalla storia di Dominiquette si passa alle stime dei morti, ai soldati senza esito nei registri e ai tempi di una procedura giudiziaria. L’effetto più facile da immaginare, quello sulla moglie che aspetta, arriva dopo lo sforzo di assimilare cifre e scadenze.
-   - **Azione proposta:** Ridurre le stime a un ordine di grandezza, anticipare la condizione della moglie e mantenere soltanto le scadenze che servono a far sentire quanto a lungo potesse durare l’attesa.
-   - **Da preservare:** La distinzione fra morto e assente e la possibilità che il marito ricompaia a contestare le nuove nozze.
-
-10. **Dove:** «Di sua mano», «Era tornato anche lui».
-    - **Gravità:** media
-    - **Problema per il lettore:** «Anche lui» riprende i ritorni soltanto ipotizzati dei soldati, mentre il soggetto più vicino è il marito assente. Nella stessa frase si attraversano i Cento Giorni, Waterloo e l’esilio prima di arrivare alla nuova scena.
-    - **Azione proposta:** Nominare Napoleone subito e scandire il passaggio dal breve ritorno all’esilio. Conservare il richiamo ai soldati attraverso il motivo del ritorno.
-    - **Da preservare:** Sant’Elena come luogo da cui non si torna e l’urgenza concreta di fare testamento.
-
-11. **Dove:** «La stanza lunga», «Con il temperino, si racconta».
-    - **Gravità:** bassa
-    - **Problema per il lettore:** Il bracciolo che comincia a preoccuparsi attira l’attenzione sulla battuta del narratore. La poltrona vuota, più avanti, fa già lavorare lo stesso dettaglio e dice qualcosa di più sulla presenza intermittente di Napoleone.
-    - **Azione proposta:** Accorciare la prima battuta e lasciare che il bracciolo torni al momento delle assenze.
-    - **Da preservare:** Il temperino, il prudente «si racconta» e il Consiglio che continua a lavorare quando la poltrona è vuota.
+9. **Dove** — «La stanza lunga», «Con il temperino, si racconta».  
+   **Gravità** — bassa.  
+   **Problema per il lettore** — Il bracciolo che si preoccupa anticipa la battuta più efficace, quella del bracciolo che riposa mentre Cambacérès manda avanti i lavori. La prima personificazione richiama l’attenzione sul narratore prima che il dettaglio abbia una funzione nella scena.  
+   **Azione proposta** — Togliere la personificazione anticipata e lasciare che il bracciolo torni al momento della poltrona vuota.  
+   **Da preservare** — Il temperino, la cautela dell’aneddoto e il legame fra la poltrona vuota e il lavoro che prosegue.
 
 ## Da non toccare
 
-- **«Napoleone Bonaparte arrivò al proprio matrimonio»** e **«Uscirono nella neve marito e moglie, più o meno.»** L’apertura fa entrare in una scena prima ancora di chiedere di ricordare una data. La chiusa fa delle carte difettose una promessa narrativa.
-- **«Per capire che cosa usciva da quella stanza bastano un campo e tre figli»**. Il campo dà una forma visibile all’uguaglianza ereditaria. Il permesso che la figlia deve chiedere da sposata mostra subito dove quell’uguaglianza si ferma.
-- **«Il 13 dicembre, in un registro della colonia, fu descritta una donna.»** L’ordine delle informazioni va conservato. Il prezzo in fondo alla scheda trasforma ciò che il lettore ha appena letto.
-- **«La sentenza era già scritta.»** e **«Quel giorno, a Parigi, si votò la legge»**. L’accostamento fra gli spazi vuoti della sentenza e i 2.281 articoli numerati dà al capitolo uno dei suoi passaggi più incisivi.
-- **«Giuseppina aveva in mano un foglio.»** e **«Nella stanza nessuno parlava.»** La frase aggiunta di suo pugno e la lettura affidata a Regnaud fanno sentire insieme il margine di iniziativa di Giuseppina e il peso della cerimonia.
-- **«Ad Aulon, un villaggio dei Pirenei»**. I quattro testimoni bastano a dare ai sette matrimoni il carattere di una corsa collettiva. Le età delle coppie rendono la scena memorabile.
-- **«Lo scrupolo più serio, però, era il primo che gli era venuto»**. Il banchiere con il Codice aperto completa il ritorno alla regola spiegata con il campo. L’ultima immagine merita di restare l’ultima.
+- **«Napoleone Bonaparte arrivò al proprio matrimonio»** e **«Si passò alle carte»**. Il ritardo, gli stivali e le età dichiarate presentano i due sposi e preparano il ritorno del registro senza chiamare l’attenzione sul richiamo.
+- **«Per capire che cosa usciva da quella stanza bastano un campo e tre figli»**. La figlia ottiene la stessa parte dei fratelli. Quando si sposa, il permesso necessario per venderla dà un significato concreto all’obbedienza appena discussa.
+- **«Il 13 dicembre, in un registro della colonia»**. La descrizione, il prezzo e l’identità del venditore bastano a far capire che cosa il ritorno alla schiavitù abbia significato per Victoire.
+- **«Si sentirono dei passi sulle scale, poi fuori»** e **«Quel giorno, a Parigi»**. La fucilazione e il voto sul Codice stanno uno accanto all’altra. Il contrasto fra i vuoti della sentenza e gli articoli numerati si forma nella lettura.
+- **«Giuseppina aveva in mano un foglio»**. La frase aggiunta, la lettura interrotta e il foglio teso a Regnaud danno a Giuseppina una presenza propria proprio mentre altri parlano per lei.
+- **«Nell'estate del 1813, in un altro paese, a Guchen»**. Il rifiuto di Dominiquette mette alla prova il valore del consenso. La frase isolata sull’annullamento fa sentire il peso dei dodici anni.
+- **«Lo scrupolo più serio, però, era il primo che gli era venuto»**. La regola della metà torna quando serve, e l’ultima immagine è quella di una persona che la applica.
 
-## Lunghezza
+## Tagli
 
-Il capitolo conta circa **3.600 parole**, note comprese. Un obiettivo di **3.350–3.450 parole** darebbe più agio alla lettura. I tagli possono concentrarsi sui passaggi procedurali del divorzio, sui dettagli delle tappe territoriali e sulle cifre dei dispersi. Una parte dello spazio recuperato serve a rendere più chiari i raccordi fra le scene.
+- **«Sul divorzio, i progetti da cui partire erano due»**, fino a «e passò l'altro». Il voto resta privo del contenuto dei due progetti. A tenerlo si spende attenzione per ricostruire l’esito di una procedura prima di arrivare alla soglia d’età che avrà conseguenze per Giuseppina.
+- **«Da quando, allora?»**, l’intero paragrafo. Le domande passano dalla funzione dei catechismi all’origine dei nazionalismi, e il testo torna subito dopo alla sorte del Codice. A tenerle si apre un’attesa che il seguito lascia in sospeso e si indebolisce il passaggio alla diversa reazione dei territori.
+- **«che già allora, immagino, si preoccupava»**. L’inciso consuma in anticipo il gioco sul bracciolo. A tenerlo si perde parte della sorpresa quando la poltrona è vuota e il Consiglio continua a lavorare.
