@@ -1,8 +1,55 @@
-# Capitolo 1: le due frasi che l'autore ha chiesto di correggere (REG-73), parola per parola. Il passaggio di REG-61 è già nel testo.
+# Capitolo 1: gli undici punti della revisione critica (REG-111).
+sources: .ralph/chapter_1/passages/claims.yaml
 edits:
-- decision: REG-73
-  find: In Europa, negli stessi anni, i posti si ereditavano o si compravano.
-  replace: In Europa, per secoli, i posti si erano ereditati o comprati.
-- decision: REG-73
-  find: Scavarono a lungo, e possiamo immaginare il momento in cui le pale rallentano e tutti si sporgono per vedere finalmente com'era fatto, l'uomo a cui davano la colpa di duemila anni.
-  replace: Scavarono per due giorni, poi usarono la dinamite; possiamo immaginare il momento in cui la polvere ricade e tutti si sporgono per vedere finalmente com'era fatto, l'uomo a cui davano la colpa di duemila anni.
+- decision: REG-111
+  find: "[^9]: Lo scavo è ricostruito "
+  replace: "[^11]: Lo scavo è ricostruito "
+- decision: REG-111
+  find: " quanto si racconta, non c'era niente. Terra.[^9]"
+  replace: " quanto si racconta, non c'era niente. Terra.[^11]"
+- decision: REG-111
+  find: "Uno dei bocciati, un maestro di campagna del Sud che si chiamava Hong Xiuquan, dopo il terzo fallimento si ammalò. Delirò per giorni e vide il cielo, e in cielo un vecchio dalla barba d'oro, e Confucio, trascinato davanti a lui e preso a frustate per aver insegnato male. Quando guarì ritentò l'esame. Bocciato di nuovo. Allora lesse un opuscolo di missionari, concluse di essere il fratello minore di Gesù e fece a pezzi le tavolette del maestro. La guerra che ne seguì durò quattordici anni e uccise almeno venti milioni di persone."
+  passage: .ralph/chapter_1/passages/inserite/altrove.md
+  where: after
+- decision: REG-111
+  find: "## La cella\nMettiamo che si chiami Chen. Non è mai esistito, ma ce ne furono milioni come lui."
+  passage: .ralph/chapter_1/passages/inserite/esami.md
+- decision: REG-111
+  find: "Uno dei bocciati, un maestro di campagna del Sud che si chiamava Hong Xiuquan, dopo il terzo fallimento si ammalò. Delirò per giorni e vide il cielo, e in cielo un vecchio dalla barba d'oro, e Confucio, trascinato davanti a lui e preso a frustate per aver insegnato male. Quando guarì ritentò l'esame. Bocciato di nuovo. Allora lesse un opuscolo di missionari, concluse di essere il fratello minore di Gesù e fece a pezzi le tavolette del maestro. La guerra che ne seguì durò quattordici anni e uccise almeno venti milioni di persone."
+  passage: .ralph/chapter_1/passages/inserite/hong.md
+- decision: REG-111
+  find: "Mettiamo che dei due maestri fosse mancato Confucio. Gli Stati in guerra avrebbero cercato lo stesso uomini capaci di tenere un registro e di riscuotere una tassa, e qualcuno glieli avrebbe preparati. Magari in una scuola come quella di Zheng. Forse sarebbe arrivato perfino un esame, su altri libri. Non è detto che avrebbe funzionato peggio."
+  passage: .ralph/chapter_1/passages/inserite/mettiamo.md
+- decision: REG-111
+  find: "[^8]: Anche il cappello, le spade nelle colonne e le prove nel campo vengono da Sima Qian, che scriveva un secolo dopo, sotto la dinastia fondata da Liu Bang."
+  passage: .ralph/chapter_1/passages/inserite/nota_deng.md
+  where: after
+- decision: REG-111
+  find: "[^5]: *Dialoghi* 18.6. È un capitolo messo per iscritto, probabilmente, un paio di secoli dopo."
+  passage: .ralph/chapter_1/passages/inserite/nota_dialoghi.md
+- decision: REG-111
+  find: "[^8]: Anche il cappello, le spade nelle colonne e le prove nel campo vengono da Sima Qian, che scriveva un secolo dopo, sotto la dinastia fondata da Liu Bang."
+  passage: .ralph/chapter_1/passages/inserite/nota_hong.md
+  where: after
+- decision: REG-111
+  find: "Un giorno Zilu gli chiese: quando sento una cosa giusta, devo farla subito? Aspetta, rispose il maestro, hai un padre e dei fratelli, chiedi prima a loro. Poco dopo entrò Ran You e fece la stessa domanda. Subito, disse il maestro. Un terzo allievo, che aveva sentito tutto, non ci capiva più niente. Confucio glielo spiegò come si spiega una cosa ovvia: quello si tira indietro, e io lo spingo; Zilu ha coraggio per due, e io lo tengo."
+  passage: .ralph/chapter_1/passages/inserite/parola.md
+  where: after
+- decision: REG-111
+  find: "Aveva passato i cinquantacinque, aveva perso il posto e cercava un principe disposto ad ascoltarlo. Ne avrebbe incontrati parecchi, e nessuno lo avrebbe assunto. Duemila anni dopo, dalla Corea al Vietnam, milioni di giovani avrebbero imparato a memoria le sue parole per ottenere un impiego statale. L'uomo che non trovava lavoro sarebbe diventato il più grande ufficio di collocamento della storia."
+  passage: .ralph/chapter_1/passages/inserite/quando.md
+- decision: REG-111
+  find: "Qui la vita finisce. Un uomo aveva cercato un impiego e non l'aveva trovato. Non lasciava un libro, né uno Stato, né una chiesa. Lasciava alcune decine di persone che, quando dovevano decidere qualcosa, si chiedevano che cosa avrebbe detto lui."
+  passage: .ralph/chapter_1/passages/inserite/vita.md
+- decision: REG-111
+  find: "chi lo volle morto."
+  replace: "chi lo volle morto.[^10]"
+- decision: REG-111
+  find: "Gli esami furono aboliti nel 1905"
+  replace: "In Cina gli esami furono aboliti nel 1905"
+- decision: REG-111
+  find: "Non accadde altro, ma quando uscì"
+  replace: "Non accadde altro, a quanto si racconta, ma quando uscì"
+- decision: REG-111
+  find: "Il primo imperatore della Cina non sapeva"
+  replace: "Il primo imperatore della Cina, Qin Shi Huang, non sapeva"

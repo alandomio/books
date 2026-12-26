@@ -1,57 +1,55 @@
 # Fatti dei passaggi
 
-I claim da C57 in poi sono in `claims.yaml`, gli altri in `evidence_chapter_1.yaml`.
+Le parole già nel capitolo e rimaste uguali non sono ripetute qui, salvo dove una fonte letta ora le tocca.
 
-## A. L'altro maestro (dopo P51)
+## quando.md (al posto di P04)
+- Cina, circa cinque secoli prima di Cristo: C01, C02 (nascita 552-551, morte 479). A cinquantacinque anni passati siamo poco dopo il 497.
+- «Duemila anni dopo» regge: C35, C40, C41, C55.
 
-- Deng Xi a Zheng, le cause, le tariffe in vestiti, gli allievi che «non si contavano»: C57.
-- La carne secca: C23; riprende P09.
-- Il ricco annegato e le due risposte: C58.
-- Racconto ostile, di più di due secoli dopo: C57, C62.
-- Ucciso, e le fonti non concordano su chi lo volle morto: C59.
-- Il governo di Zheng adottò il codice: C60.
-- «Fino a qualche anno prima»: Deng Xi muore nel 501 (C59); Confucio passa da Zheng dopo i cinquantacinque anni (P04), quindi dopo il 497. L'episodio di Zheng: C27; la porta orientale è in P01.
-- Gli Stati in guerra ebbero bisogno di registri, tasse e funzionari: C34.
-- Vincere sé stessi in un libro antico, detto da Confucio: C66. «Libro» è una resa libera; «a quanto pare» copre il dubbio (C71).
-- Confucio ebbe una scuola, cioè una cerchia di allievi: C25, C48.
+## parola.md (dopo P11)
+- Zigong commerciava: C25.
+- La parola sola, la reciprocità, la regola: C83.
+- L'altro allievo (Zhonggong), l'umanità, la stessa regola, il popolo e il grande sacrificio: C85.
+- Zigong dice di non voler fare agli altri quello che non vuole da loro; il maestro risponde che non ci è arrivato: C84. «Una volta» non dice quale scena venga prima.
+- Interpretazione del narratore: lo sconto, il peso del mercante, il signore che si immagina con la pala.
+- Ricostruzione: la «certa soddisfazione» di Zigong, il maestro che ascolta fino in fondo.
 
-Ipotesi, non fatti: una scuola come quella di Deng Xi che prepara i funzionari, un esame su altri libri (quelli veri nascono sotto i Sui: C35), che funzionasse o no, un altro maestro al posto di Confucio.
+## vita.md (al posto di P35)
+- Partì da Lu: C06. Cercò ascolto e la sua Via non si attuò: C27; riprende P04 e P16-P18.
 
-### Fuori registro
+## esami.md (al posto di P45, titolo compreso)
+- Esami circa sette secoli dopo le cattedre di Wu, sotto un'altra dinastia: C94, C35; le cattedre: C31.
+- Con i Song la via principale: C95, C35.
 
-Nulla.
+## hong.md (al posto di P50)
+- Terza bocciatura, malattia, quarta bocciatura: C100.
+- Il vecchio dalla barba d'oro: C101. Le frustate: C102.
+- Il fratello minore di Gesù: C104.
+- Guerra dei Taiping, quattordici anni: C106.
+- Bande armate e villaggi in lotta nella provincia: C107. Cause più grandi di lui: C108.
+- Almeno venti milioni di morti, fame e malattie comprese: C109.
 
-## A2. L'altro maestro, seconda stesura (dopo P51)
+## altrove.md (dopo P50)
+- Corea, 958-1894: C96, C97, C40.
+- Vietnam, 1075-1919: C98, C99, C41. La fine degli esami cinesi nel 1905: C37.
 
-Vale quanto detto per la A, tranne «A Zheng si imparava a vincere gli altri», che non c'è più. In più o di diverso:
+## mettiamo.md (al posto di P56)
+- Nessun fatto nuovo: cambia una parola.
 
-- «La più antica aggiunge che chi lo uccise adottò il codice»: C60. La fonte più antica è lo *Zuozhuan* (C59).
-- Confucio a Zheng in cerca di ascolto: C27; riprende P04.
-- «Può darsi che Deng Xi volesse davvero leggi migliori»: C61, come possibilità.
-- Confucio voleva che di cause non ce ne fossero: C65 (*Dialoghi* 12.13), in parafrasi.
-- «Contava su uomini migliori»: interpretazione, a partire da C65.
-- Vincere sé stessi in un libro antico, detto da Confucio: C66, C71. Riguarda soltanto quell'idea, non il progetto di fare a meno delle cause.
+## nota_hong.md (dopo P72)
+- Il sogno viene da Hong e dai suoi: C101. L'opuscolo di corte del 1862: C102. Il racconto del cugino, 1854: C103.
 
-Ipotesi, non fatti: quelle della A, e che a Zheng si giudicasse ancora con quel codice all'arrivo di Confucio («forse»: C60 non dice per quanto tempo restò in uso).
+## nota_deng.md (dopo P72, di seguito a nota_hong)
+- Tariffe: C57. Annegato: C58. Data della raccolta: C62.
+- Zichan o Si Chuan, il 501, Zichan già morto: C59.
 
-### Fuori registro
+## nota_dialoghi.md (al posto di P69)
+- 11.22, 15.24, 5.12, 6.28, 11.10 e la numerazione che varia: C92. 12.2: C85.
+- Ai Dialoghi è dato solo il giuramento per Nanzi: C89; la tenda e le giade sono di Sima Qian: C90.
+- Il lutto di Zigong in Mencio: C93.
 
-Nulla.
-
-## B. Chen senza il maestro (dopo P49)
-
-- Chen è immaginario, dichiarato in P45. Il campo venduto, le suole, la forma prescritta: P46 e P47.
-- Uno Stato grande ha bisogno di registri, tasse e funzionari: C34. Che debba anche sceglierli per prove è una deduzione dell'analisi.
-- Le cattedre dei letterati arrivano più tardi, sotto Wu: C31, C32; riprende P44.
-- *Junzi* come ideale morale, la bomba: C26 (uomo e allievi non si separano); riprende P49.
-
-Ipotesi, non fatti: Chen in cella comunque, la riga su granai o pene o di un altro maestro, l'assenza della bomba, un altro che mette insieme l'idea, la bocciatura «soltanto all'esame».
-
-### Fonti lette per i passaggi (`claims.yaml`)
-
-- I novemila caratteri chiesti ai futuri scribi all'inizio degli Han: *Hanshu* 30, che attribuisce la legge a Xiao He (太史試學童，能諷書九千字以上，乃得為史). C80; la legge ritrovata a Zhangjiashan dice cinquemila (C81). Il testo dice «a quanto si tramanda» perché la fonte è posteriore di oltre due secoli. Non era un concorso aperto: il testo parla di «allievi» (學童), e le leggi di Shuihudi e Zhangjiashan riservano di regola quella formazione ai figli degli scribi (C82).
-- I pezzi dell'idea che giravano prima di Confucio: *Zuozhuan*, Zhao 5 (537 a.C., il rito non è solo cerimonia: 是儀也，不可謂禮) e Zhao 12 (il testo antico sul vincere sé stessi). C68, C66. Si aggiungono Zichan, *Zuozhuan*, Xiang 31 (542 a.C., prima si studia e poi si governa), e Shen Shushi, *Guoyu* 17 (odi, riti e musica per educare un principe al bene) (C69, C70). Sono opere composte dopo Confucio: se i pezzi siano davvero anteriori è discusso (C71), da qui «pare».
-
-### Fuori registro
-
-Nulla. Restano aperti i rilievi R2-B1, R2-B2 e R2-B3 di `check.md`: la B non è stata toccata.
+## Fuori registro
+- parola.md: i contadini tolti dal raccolto per scavare un fossato sono un esempio del narratore. Nessuna voce lo sostiene.
+- hong.md, parole già nel capitolo e lasciate perché il foglio non le mette in discussione:
+  - «fece a pezzi le tavolette del maestro»: per C105 le fonti le dicono tolte dalla scuola, non spezzate. Correzione minima: «tolse dalla scuola le tavolette del maestro».
+  - «un opuscolo di missionari»: per C104 erano nove volumetti di un cinese convertito. Correzione minima: «gli opuscoli di un convertito cinese».

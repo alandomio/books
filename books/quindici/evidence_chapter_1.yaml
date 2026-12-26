@@ -3026,3 +3026,828 @@
   - H5
   challenges_hypotheses: []
   verification_status: verificato
+
+- claim_id: C83
+  claim: 'Nei Dialoghi Zigong chiede se c''è una parola sola che si possa mettere in pratica per tutta
+    la vita; Confucio risponde: la reciprocità (shu), quello che non vuoi per te non farlo agli altri.'
+  claim_type: citazione
+  sources:
+  - ref: Lunyu, libro 15 «Wei Ling gong»
+    type: primaria
+    temporal_proximity: testo composito, messo insieme fra gli Stati combattenti e gli Han
+    independence: tradizione della scuola; nessun testimone esterno del dialogo
+    locator: 'zh.wikisource.org/wiki/論語/衞靈公第十五 (testo letto), lì 15.23: 子貢問曰：「有一言而可以終身行之者乎？」子曰：「其恕乎！己所不欲，勿施於人。」'
+  - ref: 'Robert Eno, The Analects of Confucius: An Online Teaching Translation, versione 2.21, 2015'
+    type: secondaria
+    temporal_proximity: traduzione moderna di un testo composito, fissato in epoca Han
+    independence: traduce il testo ricevuto
+    locator: '15.24 (testo letto): «It there a single saying that one may put into practice all one''s
+      life?» «That would be ''reciprocity'': That which you do not desire, do not do to others.»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'la scena della parola sola: domanda di Zigong, risposta di una parola, poi la regola.
+    «Umanità» non compare in questo passo'
+  limitations: 'Letto direttamente: il passo in cinese e la traduzione di Eno. Solo tramite altri: nulla.
+    Il testo non dà luogo, momento né reazione di Zigong. 一言 è «una parola» o «un detto» (Eno: «a single
+    saying»); la risposta comincia con una parola sola, 恕. Il dialogo è tradizione di scuola, non verbale.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C84
+  claim: 'Nei Dialoghi Zigong dice: quello che non voglio che gli altri facciano a me, non voglio farlo
+    nemmeno io agli altri. Confucio gli risponde che non ci è ancora arrivato.'
+  claim_type: citazione
+  sources:
+  - ref: Lunyu, libro 5 «Gongye Chang»
+    type: primaria
+    temporal_proximity: testo composito, messo insieme fra gli Stati combattenti e gli Han
+    independence: tradizione della scuola; nessun testimone esterno del dialogo
+    locator: 'zh.wikisource.org/wiki/論語/公冶長第五 (testo letto), 5.12: 子貢曰：「我不欲人之加諸我也，吾亦欲無加諸人。」子曰：「賜也，非爾所及也！」'
+  - ref: 'Robert Eno, The Analects of Confucius: An Online Teaching Translation, versione 2.21, 2015'
+    type: secondaria
+    temporal_proximity: traduzione moderna di un testo composito, fissato in epoca Han
+    independence: traduce il testo ricevuto
+    locator: '5.12 (testo letto): «Si, this is a level you have not yet reached»; in nota la dice «a version
+      of the Golden Rule» e rimanda a 15.24'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: mostra il carattere di Zigong; si può accostare alla parola sola (C83) senza dire quale
+    scena venga prima
+  limitations: 'Letto direttamente: il passo in cinese, la traduzione e la nota di Eno. Solo tramite altri:
+    nulla. I Dialoghi non mettono in ordine le due scene: «prima se ne vantò, poi chiese» o il contrario
+    sarebbe nostro. Che Zigong si vanti è una lettura; il testo riporta solo le parole. Il dialogo è tradizione
+    di scuola, non verbale.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C85
+  claim: La stessa regola, quello che non vuoi per te non farlo agli altri, è nei Dialoghi anche nella
+    risposta a Zhonggong sull'umanità, subito dopo il consiglio di impiegare il popolo come se si celebrasse
+    un grande sacrificio.
+  claim_type: citazione
+  sources:
+  - ref: Lunyu, libro 12 «Yan Yuan»
+    type: primaria
+    temporal_proximity: testo composito, messo insieme fra gli Stati combattenti e gli Han
+    independence: tradizione della scuola; nessun testimone esterno del dialogo
+    locator: 'zh.wikisource.org/wiki/論語/顏淵第十二 (testo letto), 12.2: 仲弓問「仁」。子曰：「出門如見大賓，使民如承大祭，己所不欲，勿施於人。在邦無怨，在家無怨。」'
+  - ref: 'Robert Eno, The Analects of Confucius: An Online Teaching Translation, versione 2.21, 2015'
+    type: secondaria
+    temporal_proximity: traduzione moderna di un testo composito, fissato in epoca Han
+    independence: traduce il testo ricevuto
+    locator: '12.2 (testo letto): «When directing the actions of subordinates, do so as though officiating
+      at a great ritual sacrifice. Do not do to others what you would not wish done to you.»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'lega la regola a chi comanda: vale anche verso il popolo che si governa'
+  limitations: 'Letto direttamente: il passo in cinese, la traduzione e la nota di Eno. Solo tramite altri:
+    nulla. Qui l''allievo è Zhonggong (Ran Yong), non Zigong. Una frase vicina alla prima parte circolava
+    già nello Zuozhuan (C67). Eno ritiene il libro 12 probabilmente tardo (nota a 12.1). Il dialogo è
+    tradizione di scuola, non verbale.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C86
+  claim: 'Nei Dialoghi Fan Chi chiede che cos''è l''umanità e Confucio risponde: amare gli altri.'
+  claim_type: citazione
+  sources:
+  - ref: Lunyu, libro 12 «Yan Yuan»
+    type: primaria
+    temporal_proximity: testo composito, messo insieme fra gli Stati combattenti e gli Han
+    independence: tradizione della scuola; nessun testimone esterno del dialogo
+    locator: 'zh.wikisource.org/wiki/論語/顏淵第十二 (testo letto), 12.22: 樊遲問「仁」。子曰：「愛人。」'
+  - ref: 'Robert Eno, The Analects of Confucius: An Online Teaching Translation, versione 2.21, 2015'
+    type: secondaria
+    temporal_proximity: traduzione moderna di un testo composito, fissato in epoca Han
+    independence: traduce il testo ricevuto
+    locator: '12.22 (testo letto): «Fan Chi asked about ren. The Master said, ''Cherish people.''»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'la risposta più breve sull''umanità: due caratteri; l''allievo è Fan Chi'
+  limitations: 'Letto direttamente: il passo in cinese e la traduzione di Eno. Solo tramite altri: nulla.
+    Altrove, alla stessa domanda, Confucio risponde in altro modo (12.1, 12.2): non è una definizione
+    unica. Il dialogo è tradizione di scuola, non verbale.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C87
+  claim: 'Nello stesso passo Confucio dice che mettere i diritti sopra gli storti può raddrizzare gli
+    storti, e Zixia lo spiega con gli esempi antichi: Shun scelse Gaoyao fra la moltitudine e chi non
+    aveva umanità si allontanò.'
+  claim_type: citazione
+  sources:
+  - ref: Lunyu, libro 12 «Yan Yuan»
+    type: primaria
+    temporal_proximity: testo composito, messo insieme fra gli Stati combattenti e gli Han
+    independence: tradizione della scuola; nessun testimone esterno del dialogo
+    locator: 'zh.wikisource.org/wiki/論語/顏淵第十二 (testo letto), 12.22: 擧直錯諸枉，能使枉者直……舜有天下，選於眾，擧皋陶，不仁者遠矣。湯有天下，選於眾，擧伊尹，不仁者遠矣'
+  - ref: 'Robert Eno, The Analects of Confucius: An Online Teaching Translation, versione 2.21, 2015'
+    type: secondaria
+    temporal_proximity: traduzione moderna di un testo composito, fissato in epoca Han
+    independence: traduce il testo ricevuto
+    locator: '12.22 (testo letto): «If you raise up the straight and place them over the crooked, they
+      can make the crooked straight»; Shun «picked Gaoyao out from among the multitudes, and those who
+      were not ren kept far distant»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'è il passo che lega uomini migliori e governo migliore: basta raccontarlo, senza tesi'
+  limitations: 'Letto direttamente: il passo in cinese, la traduzione e la nota di Eno. Solo tramite altri:
+    nulla. La spiegazione con Shun e Tang è di Zixia, non di Confucio; Fan Chi, davanti al maestro, non
+    capisce. Shun e Gaoyao sono figure leggendarie. Il dialogo è tradizione di scuola, non verbale.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C88
+  claim: Nei Dialoghi Zigong chiede se si possa chiamare umano chi porta beneficio a tutto il popolo;
+    Confucio risponde che sarebbe un santo, e che chi ha umanità, volendo stare in piedi, aiuta gli altri
+    a stare in piedi.
+  claim_type: citazione
+  sources:
+  - ref: Lunyu, libro 6 «Yong ye»
+    type: primaria
+    temporal_proximity: testo composito, messo insieme fra gli Stati combattenti e gli Han
+    independence: tradizione della scuola; nessun testimone esterno del dialogo
+    locator: 'zh.wikisource.org/wiki/論語/雍也第六 (testo letto), ultimo passo, lì 6.28: 子貢曰：「如有博施於民，而能濟眾，何如？可謂仁乎？」子曰：「何事於仁，必也聖乎？堯舜其猶病諸！夫仁者，己欲立而立人，己欲達而達人。能近取譬，可謂仁之方也已。」'
+  - ref: 'Robert Eno, The Analects of Confucius: An Online Teaching Translation, versione 2.21, 2015'
+    type: secondaria
+    temporal_proximity: traduzione moderna di un testo composito, fissato in epoca Han
+    independence: traduce il testo ricevuto
+    locator: '6.30 (testo letto): «The ren person is one who, wishing himself to be settled in position,
+      sets up others»; «to proceed by analogy from what lies nearest by»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'alternativa con lo stesso allievo: Zigong pensa in grande, il maestro lo riporta a
+    chi ha vicino'
+  limitations: 'Letto direttamente: il passo in cinese, la traduzione e la nota di Eno. Solo tramite altri:
+    nulla. Attenzione ai numeri: 6.28 in Wikisource è questo passo, in Eno è Nanzi. Il dialogo è tradizione
+    di scuola, non verbale.'
+  supports_hypotheses:
+  - H1
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C89
+  claim: 'I Dialoghi dicono solo che il maestro vide Nanzi, che Zilu ne fu scontento e che Confucio giurò
+    due volte: se ho fatto qualcosa di male, il Cielo mi respinga.'
+  claim_type: citazione
+  sources:
+  - ref: Lunyu, libro 6 «Yong ye»
+    type: primaria
+    temporal_proximity: testo composito, messo insieme fra gli Stati combattenti e gli Han
+    independence: tradizione della scuola; nessun testimone esterno del dialogo
+    locator: 'zh.wikisource.org/wiki/論語/雍也第六 (testo letto), lì 6.26: 子見南子，子路不說。夫子矢之曰：「予所否者，天厭之！天厭之！」'
+  - ref: 'Robert Eno, The Analects of Confucius: An Online Teaching Translation, versione 2.21, 2015'
+    type: secondaria
+    temporal_proximity: traduzione moderna di un testo composito, fissato in epoca Han
+    independence: traduce il testo ricevuto
+    locator: '6.28 (testo letto): «The Master had an audience with Nanzi. Zilu was displeased. The Master
+      swore an oath: ''That which I deny, may Tian detest it! May Tian detest it!''»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'per la nota: l''incontro e il giuramento sono in Dialoghi 6.28'
+  limitations: 'Letto direttamente: il passo in cinese, la traduzione e la nota di Eno. Solo tramite altri:
+    nulla. Il senso di 予所否者 è discusso: Eno traduce «that which I deny», il capitolo «se ho fatto qualcosa
+    di male». Per Eno (nota a 6.28) Zilu sospettava un''intesa politica con i potenti di Wei, non una
+    galanteria. La tenda non è qui (C90). Il dialogo è tradizione di scuola, non verbale.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C90
+  claim: La tenda, gli inchini e il tintinnio delle giade nell'incontro con Nanzi vengono da Sima Qian,
+    non dai Dialoghi.
+  claim_type: attribuzione
+  sources:
+  - ref: Sima Qian, Shiji, cap. 47 (Kongzi shijia)
+    type: primaria
+    temporal_proximity: circa 400 anni dopo i fatti
+    independence: riprende il passo dei Dialoghi e vi aggiunge la scena
+    locator: 'zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷047 (testo letto): 夫人在絺帷中。孔子入門，北面稽首。夫人自帷中再拜，環珮玉聲璆然'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: nella nota non attribuire ai Dialoghi la tenda e le giade; le copre già la nota [^1]
+    su Sima Qian
+  limitations: 'Letto direttamente: Shiji 47 in cinese. Solo tramite altri: nulla. Da dove Sima Qian prenda
+    i particolari non è detto. Nello Shiji è Nanzi a farlo chiamare, e lui prima si scusa, poi va.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C91
+  claim: 'Nei Dialoghi, alla morte di Yan Hui, Confucio piange oltre misura; a chi glielo fa notare risponde:
+    davvero? e se non per quest''uomo, per chi?'
+  claim_type: citazione
+  sources:
+  - ref: Lunyu, libro 11 «Xian jin»
+    type: primaria
+    temporal_proximity: testo composito, messo insieme fra gli Stati combattenti e gli Han
+    independence: tradizione della scuola; nessun testimone esterno del dialogo
+    locator: 'zh.wikisource.org/wiki/論語/先進第十一 (testo letto), lì 11.9: 顏淵死，子哭之慟。從者曰：「子慟矣！」曰：「有慟乎？非夫人之爲慟而誰爲？」'
+  - ref: 'Robert Eno, The Analects of Confucius: An Online Teaching Translation, versione 2.21, 2015'
+    type: secondaria
+    temporal_proximity: traduzione moderna di un testo composito, fissato in epoca Han
+    independence: traduce il testo ricevuto
+    locator: '11.10 (testo letto): «You have wailed beyond the proper bounds, Master.» «Have I? If I do
+      not wail beyond proper bounds for this man, then for whom?»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'per la nota: il pianto è in Dialoghi 11.10'
+  limitations: 'Letto direttamente: il passo in cinese, la traduzione e la nota di Eno, che lo prende
+    per una licenza esplicita dalla regola. Solo tramite altri: nulla. Il dialogo è tradizione di scuola,
+    non verbale.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C92
+  claim: 'Nella traduzione di Eno (2015) le scene del capitolo hanno questi numeri: la risposta a Zilu
+    e a Ran You 11.22, Nanzi 6.28, il pianto per Yan Hui 11.10, la parola sola 15.24, Zigong che non ci
+    è arrivato 5.12, il guado 18.6. Altre edizioni contano in modo diverso.'
+  claim_type: fatto
+  sources:
+  - ref: 'Robert Eno, The Analects of Confucius: An Online Teaching Translation, versione 2.21, 2015'
+    type: secondaria
+    temporal_proximity: traduzione moderna di un testo composito, fissato in epoca Han
+    independence: traduce il testo ricevuto
+    locator: 'numeri letti accanto ai passi: 5.12, 6.28, 11.10, 11.22, 12.22, 15.24, 18.6'
+  - ref: Lunyu, edizione di Wikisource in cinese
+    type: terziaria
+    temporal_proximity: edizione digitale del testo ricevuto
+    independence: stesso testo, altra divisione dei passi
+    locator: 'zh.wikisource.org/wiki/論語 (testo letto): 5.12; Nanzi 6.26; pianto 11.9; Zilu e Ran You 11.21;
+      12.22; parola sola 15.23'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'i numeri del foglio sono giusti e vengono tutti dalla stessa edizione: usarli così,
+    senza mescolarne altre'
+  limitations: 'Letto direttamente: i passi nelle due edizioni, tranne 18.6, controllato solo in Eno.
+    Solo tramite altri: nulla. Il numero 5.11 per Zigong, che il foglio dà per altre edizioni, non è in
+    nessuna delle due.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C93
+  claim: Il lutto di Zigong, rimasto solo accanto alla tomba dopo i tre anni degli altri, viene da Mencio
+    e da Sima Qian; nei Dialoghi non c'è.
+  claim_type: attribuzione
+  sources:
+  - ref: Mengzi 3A4
+    type: primaria
+    temporal_proximity: circa 150-200 anni dopo
+    independence: fonte più antica trovata; tradizione di scuola
+    locator: 'zh.wikisource.org/wiki/孟子/滕文公上 (testo letto): 昔者孔子沒，三年之外，門人治任將歸，入揖於子貢，相向而哭，皆失聲，然後歸。子貢反，筑室於場，獨居三年，然後歸'
+  - ref: Sima Qian, Shiji, cap. 47 (Kongzi shijia)
+    type: primaria
+    temporal_proximity: circa 380 anni dopo
+    independence: probabilmente dipende da Mencio o da una tradizione comune
+    locator: 'zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷047 (testo letto): 弟子皆服三年。三年心喪畢，相訣而去，則哭，各復盡哀；或復留。唯子貢廬於冢上，凡六年，然後去'
+  - ref: 'Robert Eno, The Analects of Confucius: An Online Teaching Translation, versione 2.21, 2015'
+    type: secondaria
+    temporal_proximity: traduzione moderna di un testo composito, fissato in epoca Han
+    independence: traduce il testo ricevuto
+    locator: 'testo intero, cercato per «mourning»: nessun passo racconta il lutto per Confucio'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'nella nota basta: «Il lutto di Zigong è in Mencio»'
+  limitations: 'Letto direttamente: Mengzi 3A4 e Shiji 47 in cinese; Eno con una ricerca nel testo. Solo
+    tramite altri: nulla. Completa C10. In Mencio gli altri vanno a salutare Zigong e poi lui torna indietro;
+    che li accompagni «alla strada» è del capitolo.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C94
+  claim: 'Secondo il Tongdian e un memoriale del 763 riportato nel Vecchio libro dei Tang fu l''imperatore
+    Yang dei Sui (604-617) a istituire l''esame jinshi: circa sette secoli dopo le cattedre di Wu.'
+  claim_type: data
+  sources:
+  - ref: Du You, Tongdian, cap. 14 (Xuanju 2)
+    type: primaria
+    temporal_proximity: 801, circa due secoli dopo
+    independence: storia delle istituzioni scritta da un alto funzionario Tang
+    locator: 'zh.wikisource.org/wiki/通典_(維基文庫點校本)/卷014 (testo letto): 煬帝始建進士科'
+  - ref: Liu Xu et al., Jiu Tangshu, cap. 119, memoriale di Yang Wan
+    type: primaria
+    temporal_proximity: memoriale del 763, opera del 945
+    independence: 'ostile agli esami: Yang Wan ne chiede la riforma'
+    locator: 'zh.wikisource.org/wiki/舊唐書_(維基文庫點校本)/卷119 (testo letto): 近煬帝始置進士之科，當時猶試策而已'
+  - ref: Ulrich Theobald, voce sul sistema degli esami, ChinaKnowledge
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'www.chinaknowledge.de/History/Terms/examination.html (testo letto): «Emperor Yang (r. 604-617)
+      ... added to these two the examination of ''presented scholars''»; ma l''introduzione dice il sistema
+      «created during the Tang period»'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: '«circa sette secoli dopo le cattedre di Wu, sotto un''altra dinastia»: dal 136 a.C.
+    (C31) al 605 sono 740 anni; meglio non dare l''anno'
+  limitations: 'Letto direttamente: i due passi in cinese e la voce di Theobald. Solo tramite altri: l''anno
+    605, che nei due testi non c''è (C35). Alcuni fanno cominciare gli esami prima, sotto l''imperatore
+    Wen, altri con i Tang: «circa sette secoli» regge in tutti i casi. Le cattedre di Wu sono in C31,
+    ancora da_verificare. Rafforza C35.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C95
+  claim: Solo sotto i Song (960-1279) l'esame diventò la via normale per arrivare a una carica; sotto
+    Sui e Tang era una via possibile fra altre.
+  claim_type: interpretazione
+  sources:
+  - ref: Asia for Educators (Columbia University), «The Song Confucian Revival», nel modulo sulla Cina
+      dei Song
+    type: terziaria
+    temporal_proximity: testo didattico moderno
+    independence: sintesi universitaria
+    locator: 'afe.easia.columbia.edu/songdynasty-module/confucian-scholar.html (testo letto): «Since the
+      Sui Dynasty (581-617), it had been possible to become a government official by passing a series
+      of written examinations. It was only in the Song, however, that the examination system came to be
+      considered the normal ladder to success.»'
+  - ref: Ulrich Theobald, voce sul sistema degli esami, ChinaKnowledge
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'www.chinaknowledge.de/History/Terms/examination.html (testo letto): «became during the Song
+      period (960-1279) the prevalent form of choosing appointees»'
+  - ref: Tuotuo et al., Songshi, cap. 155 (Xuanju 1)
+    type: primaria
+    temporal_proximity: 1345, a dinastia Song finita
+    independence: storia ufficiale compilata sotto gli Yuan
+    locator: 'zh.wikisource.org/wiki/宋史_(維基文庫點校本)/卷155 (testo letto): 宋初承唐制，貢舉雖廣，而莫重於進士、制科……而進士得人爲盛; elenca
+      anche altre vie, fra cui 貴戚公卿任子親屬'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: '«solo con i Song diventano la via principale per fare carriera»: regge così; non dire
+    «l''unica»'
+  limitations: 'Letto direttamente: le due voci e il passo dello Songshi in cinese. Solo tramite altri:
+    Elman 2000 e Chaffee 1985, citati in C35 e non aperti. Anche sotto i Song molti entravano per nascita
+    o parentela, e lo dice lo stesso Songshi: principale per peso nella carriera; quanti entrassero per
+    ciascuna via non è stato verificato. Nessuna percentuale dei Tang è stata verificata.'
+  supports_hypotheses:
+  - H5
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C96
+  claim: La storia ufficiale di Goryeo registra i primi esami di Stato in Corea nel nono anno di re Gwangjong
+    (958), su proposta di Shuang Ji, con regole prese in gran parte dai Tang.
+  claim_type: data
+  sources:
+  - ref: Jeong Inji et al., Goryeosa, cap. 73 (Seongeo 1)
+    type: primaria
+    temporal_proximity: 1451, circa 490 anni dopo
+    independence: storia ufficiale compilata sotto la dinastia seguente
+    locator: 'zh.wikisource.org/wiki/高麗史/卷七十三 (testo letto): 光宗九年五月，雙冀獻議，始設科擧; 三國以前，未有科擧之法……大抵其法，頗用唐制'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la data d'inizio, 958, si può dare senza riserve
+  limitations: 'Letto direttamente: il capitolo in cinese. Solo tramite altri: nulla. Rafforza C40, che
+    dava il Goryeosa come non consultato.'
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C97
+  claim: In Corea gli esami confuciani finirono nel 1894 con le riforme Gabo, che diedero nuove regole
+    per scegliere i funzionari.
+  claim_type: data
+  sources:
+  - ref: Ministero coreano della Gestione del personale, pagina sulla storia degli esami di Stato
+    type: terziaria
+    temporal_proximity: testo istituzionale moderno
+    independence: 'istituzione erede: ha interesse a presentare una continuità'
+    locator: 'www.mpm.go.kr/historyofexam/ (testo letto): 1894년 갑오개혁으로 관료 임용에 대한 법령인 「전고국조례」, 「선거조례」가
+      제정되었으며'
+  - ref: Liu Haifeng, "Influence of China's imperial examinations on Japan, Korea and Vietnam", Frontiers
+      of History in China 2.4 (2007), pp. 493-512
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'sezione 3 (Corea): 958-1894; già in C40, non riaperto qui'
+  confidence: media
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: «dal 958 al 1894»
+  limitations: 'Letto direttamente: la pagina del ministero, che dice delle nuove regole del 1894 ma non
+    usa la parola abolizione. Solo tramite altri: Liu Haifeng, tramite C40. Una pagina della Monash University
+    sull''ultimo esame (maggio 1894) è stata vista solo come risultato di ricerca: non usarla.'
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C98
+  claim: 'La cronaca di Stato vietnamita registra nel 1075 la prima selezione per esame: si scelsero i
+    dotti nei classici e li si provò in tre sessioni.'
+  claim_type: data
+  sources:
+  - ref: Ngô Sĩ Liên et al., Đại Việt sử ký toàn thư, Bản kỷ 3 (Lý Nhân Tông)
+    type: primaria
+    temporal_proximity: 1479, circa 400 anni dopo
+    independence: cronaca di corte
+    locator: 'zh.wikisource.org/wiki/大越史記全書/本紀卷之三 (testo letto): 乙卯四年〔宋熙寕八年〕春二月，詔選明經博學及試儒學三場。黎文盛中選，進侍帝學'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: la data d'inizio, 1075, si può dare senza riserve
+  limitations: 'Letto direttamente: il passo in cinese. Solo tramite altri: nulla. La cronaca non usa
+    la parola «primo»: che sia l''inizio degli esami lo dicono gli studi (C41).'
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C99
+  claim: In Vietnam l'ultimo esame si tenne a Huế nel 1919, quattordici anni dopo l'abolizione cinese;
+    la corte aveva già ordinato la fine degli esami nel 1918, sotto la pressione del protettorato francese.
+  claim_type: data
+  sources:
+  - ref: Nguyễn Thị Oanh, "The Final Classical Chinese Examination and Its Influence on the Bắc Hà Literati",
+      Thang Long Journal of Science, Vanhien and Heritage B4.2 (2025), pp. 22-37
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; usa gli annali della corte Nguyễn
+    locator: 'PDF della rivista (letti il sommario e il passo sulla fine degli esami): «The final Classical
+      Chinese examination was held in 1919»; «in 1918, the Imperial Court was compelled to issue an order
+      abolishing the civil service examinations and establishing the regulations for the final Metropolitan
+      Examination»'
+  - ref: Articolo di Tuổi Trẻ, 8 luglio 2012, da Nguyễn Thị Chân Quỳnh, Khoa cử Việt Nam, 2007
+    type: terziaria
+    temporal_proximity: giornale moderno
+    independence: dipende dal libro e dagli annali di Khải Định
+    locator: 'tuoitre.vn/duong-khoa-cu-tu-day-dut-han-500717.htm (testo letto): «Kỳ thi năm nay là khoa
+      thi cuối cùng, đường khoa cử từ đây dứt hẳn»; ultimo esame di palazzo il 16 maggio 1919'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: '«dal 1075 al 1919, quattordici anni dopo la Cina»: 1905 (C37) più quattordici fa 1919'
+  limitations: 'Letto direttamente: le parti citate dello studio e l''articolo. Solo tramite altri: gli
+    annali della corte Nguyễn e le parole dell''imperatore Khải Định, citati dai due. Fu una fine a tappe:
+    nel nord gli esami regionali erano cessati nel 1915 (C41).'
+  supports_hypotheses:
+  - H8
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C100
+  claim: Hong Xiuquan, maestro di villaggio, fu bocciato quattro volte agli esami; si ammalò dopo la terza,
+    nel 1837, e la quarta fu nel 1843.
+  claim_type: fatto
+  sources:
+  - &id001
+    ref: Voce «Hong Xiuquan», Biographical Dictionary of Chinese Christianity, da A Dictionary of Asian
+      Christianity, Eerdmans, 2001
+    type: terziaria
+    temporal_proximity: studio moderno
+    independence: dichiara come fonti Jen Yu-wen 1973 e Spence 1997
+    locator: 'bdcconline.net/en/stories/hong-xiuquan (testo letto): «He failed the imperial examinations
+      four times»; «After his third unsuccessful attempt ... Hong fell seriously ill and was plagued by
+      visions»; «In 1843, frustrated with his fourth failure»'
+  - ref: Thomas Taylor Meadows, The Chinese and Their Rebellions, 1856, che cita e discute Hamberg 1854
+    type: primaria
+    temporal_proximity: coevo alla guerra; circa 19 anni dopo il sogno
+    independence: console britannico; per la vita di Hong dipende da Hamberg
+    locator: 'archive.org/details/chinesetheirrebe00mead (testo letto): pp. 75-79: visite a Canton per
+      l''esame; «In 1837 after another, and again unsuccessful, competition at Canton, he was seized with
+      illness»; guarito, «his again attending the public examinations»'
+  - ref: 'Augustus F. Lindley, Ti-ping Tien-Kwoh: The History of the Ti-ping Revolution, vol. 1, 1866,
+      che cita per esteso Theodore Hamberg, The Visions of Hung-Siu-tshuen, and Origin of the Kwang-si
+      Insurrection, Hong Kong, 1854'
+    type: primaria
+    temporal_proximity: Hamberg scrive nel 1854, 17 anni dopo il sogno
+    independence: 'di parte: Lindley combatté con i Taiping; Hamberg, missionario, scrive quello che gli
+      raccontò Hong Rengan, cugino di Hong'
+    locator: 'gutenberg.org/ebooks/39180 (testo letto): cap. II: «Once more, in the year 1837, Hung-sui-tshuen
+      attended the examinations ... he returned home very ill»'
+  confidence: media
+  historiographical_status: maggioritaria
+  narrative_label: documentato
+  narrative_usage: '«dopo il terzo fallimento si ammalò», «ritentò», «bocciato di nuovo»: reggono'
+  limitations: 'Letto direttamente: la voce del dizionario, Meadows e Lindley alle pagine citate. Solo
+    tramite altri: Hamberg 1854 (tramite Meadows e Lindley), Spence e Jen. Il conto, terza e quarta, è
+    solo nel dizionario; Meadows e Lindley dicono «più volte» e fissano il 1837. L''opuscolo ufficiale
+    dei Taiping non parla di esami né di bocciature. Era l''esame per il primo grado, a Canton, più basso
+    di quello provinciale descritto con Chen.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C101
+  claim: Nel sogno del 1837 Hong vide in cielo un vecchio venerando dalla barba d'oro, vestito di nero;
+    la malattia durò circa quaranta giorni.
+  claim_type: attribuzione
+  sources:
+  - ref: Taiping tianri, opuscolo ufficiale della corte Taiping
+    type: primaria
+    temporal_proximity: 'si dice proclamato nel 1848, stampato nel 1862: 11 e 25 anni dopo il sogno'
+    independence: 'testo di propaganda: è il sovrano stesso a farsi raccontare'
+    locator: 'zh.wikisource.org/wiki/太平天日 (testo letto): 主年二十五歳在天酉三月初一日……頭戴高邊帽身穿黑龍袍滿口金鬚拖在腹尙……約四十餘日'
+  - ref: 'Augustus F. Lindley, Ti-ping Tien-Kwoh: The History of the Ti-ping Revolution, vol. 1, 1866,
+      che cita per esteso Theodore Hamberg, The Visions of Hung-Siu-tshuen, and Origin of the Kwang-si
+      Insurrection, Hong Kong, 1854'
+    type: primaria
+    temporal_proximity: Hamberg scrive nel 1854, 17 anni dopo il sogno
+    independence: 'di parte: Lindley combatté con i Taiping; Hamberg, missionario, scrive quello che gli
+      raccontò Hong Rengan, cugino di Hong'
+    locator: 'gutenberg.org/ebooks/39180 (testo letto): Hamberg: «A man, venerable in years, with golden
+      beard, and dressed in a black robe»; «The sickness of Sui-tshuen continued about forty days»'
+  - ref: Thomas Taylor Meadows, The Chinese and Their Rebellions, 1856, che cita e discute Hamberg 1854
+    type: primaria
+    temporal_proximity: coevo alla guerra; circa 19 anni dopo il sogno
+    independence: console britannico; per la vita di Hong dipende da Hamberg
+    locator: 'archive.org/details/chinesetheirrebe00mead (testo letto): pp. 76-78, stesso passo di Hamberg'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'il vecchio dalla barba d''oro è nelle due tradizioni, quella del cugino e quella di
+    corte: si può raccontare senza riserve, come sogno'
+  limitations: 'Letto direttamente: l''opuscolo in cinese, Lindley e Meadows. Solo tramite altri: Hamberg
+    1854, citato per esteso da Lindley. Tutte e due le versioni vengono da Hong o dai suoi, a cose fatte.
+    «Delirò per giorni» è poco: furono circa quaranta.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C102
+  claim: 'Confucio preso a frustate è nell''opuscolo ufficiale dei Taiping: accusato dei suoi libri pieni
+    di errori, tenta di fuggire, è riportato legato davanti al Padre celeste e gli angeli lo frustano
+    finché implora; poi può restare in cielo, ma non tornare mai sulla terra.'
+  claim_type: attribuzione
+  sources:
+  - ref: Taiping tianri, opuscolo ufficiale della corte Taiping
+    type: primaria
+    temporal_proximity: 'si dice proclamato nel 1848, stampato nel 1862: 11 e 25 anni dopo il sogno'
+    independence: 'testo di propaganda: è il sovrano stesso a farsi raccontare'
+    locator: 'zh.wikisource.org/wiki/太平天日 (testo letto): 總追究孔丘敎人之書多錯……孔丘見高天人人歸咎他他便私逃下天……將孔丘捆綁解見……命天使鞭撻他孔丘跪在天兄基督前再三討饒鞭撻甚多……准他在天享福永不准他下凡'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'per la nota [^9]: le frustate vengono dal racconto stampato dalla corte di Hong nel
+    1862; nel capitolo restano, come sogno'
+  limitations: 'Letto direttamente: l''opuscolo in cinese. Solo tramite altri: nulla. L''intestazione
+    dice il testo proclamato nell''inverno 1848 e stampato nel dodicesimo anno dei Taiping, il 1862, un
+    quarto di secolo dopo il sogno e a guerra avanzata. Il racconto del cugino, stampato nel 1854, non
+    ha le frustate (C103).'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C103
+  claim: 'Nel racconto del cugino di Hong, raccolto dal missionario Hamberg e stampato nel 1854, Confucio
+    non viene frustato: il vecchio lo rimprovera e lui, pieno di vergogna, confessa la colpa.'
+  claim_type: attribuzione
+  sources:
+  - ref: 'Augustus F. Lindley, Ti-ping Tien-Kwoh: The History of the Ti-ping Revolution, vol. 1, 1866,
+      che cita per esteso Theodore Hamberg, The Visions of Hung-Siu-tshuen, and Origin of the Kwang-si
+      Insurrection, Hong Kong, 1854'
+    type: primaria
+    temporal_proximity: Hamberg scrive nel 1854, 17 anni dopo il sogno
+    independence: 'di parte: Lindley combatté con i Taiping; Hamberg, missionario, scrive quello che gli
+      raccontò Hong Rengan, cugino di Hong'
+    locator: 'gutenberg.org/ebooks/39180 (testo letto): Hamberg: «Sui-tshuen also heard the venerable
+      old man with the black robe reprove Confucius for having omitted in his books clearly to expound
+      the true doctrine. Confucius seemed much ashamed, and confessed his guilt.»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: tradizione
+  narrative_usage: 'materia per la nota [^9], in una frase: nel racconto del cugino Confucio è solo rimproverato,
+    le frustate arrivano con il testo di corte'
+  limitations: 'Letto direttamente: Lindley, che cita il passo fra virgolette. Solo tramite altri: Hamberg
+    1854, non trovato in accesso libero. Non è detto che le frustate siano un''aggiunta: il cugino, parlando
+    a un missionario, può averle taciute. È la versione a stampa più antica trovata qui, non per forza
+    la prima.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C104
+  claim: 'Nel 1843 Hong lesse davvero gli scritti cristiani ricevuti anni prima, Buone parole per esortare
+    il mondo, e vi riconobbe il suo sogno: il vecchio era Dio, l''uomo di mezza età che chiamava fratello
+    maggiore era Gesù.'
+  claim_type: fatto
+  sources:
+  - ref: 'Augustus F. Lindley, Ti-ping Tien-Kwoh: The History of the Ti-ping Revolution, vol. 1, 1866,
+      che cita per esteso Theodore Hamberg, The Visions of Hung-Siu-tshuen, and Origin of the Kwang-si
+      Insurrection, Hong Kong, 1854'
+    type: primaria
+    temporal_proximity: Hamberg scrive nel 1854, 17 anni dopo il sogno
+    independence: 'di parte: Lindley combatté con i Taiping; Hamberg, missionario, scrive quello che gli
+      raccontò Hong Rengan, cugino di Hong'
+    locator: 'gutenberg.org/ebooks/39180 (testo letto): «the venerable old one who sat upon the highest
+      place ... to be God the Heavenly Father; and the man of middle age ... to be Jesus the Saviour of
+      the world»; autore «Liang Afah, one of Dr. Milne''s Chinese converts»'
+  - ref: Thomas Taylor Meadows, The Chinese and Their Rebellions, 1856, che cita e discute Hamberg 1854
+    type: primaria
+    temporal_proximity: coevo alla guerra; circa 19 anni dopo il sogno
+    independence: console britannico; per la vita di Hong dipende da Hamberg
+    locator: 'archive.org/details/chinesetheirrebe00mead (testo letto): pp. 76 e 79-81: lettura attenta
+      solo nel 1843, quando un amico gli chiese i libri'
+  - ref: Taiping tianri, opuscolo ufficiale della corte Taiping
+    type: primaria
+    temporal_proximity: 'si dice proclamato nel 1848, stampato nel 1862: 11 e 25 anni dopo il sogno'
+    independence: 'testo di propaganda: è il sovrano stesso a farsi raccontare'
+    locator: 'zh.wikisource.org/wiki/太平天日 (testo letto): 年三十一歲……主適看勸世良言一書……與此書所說互相印証若合符節; nel sogno Gesù
+      chiama Hong 朕胞弟, «mio fratello minore»'
+  - ref: 'Yang Zhang, Insurgent Dynamics: The Coming of the Chinese Rebellions, 1850-1873, tesi di dottorato,
+      University of Chicago, 2016'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; usa archivi di corte e storie locali
+    locator: 'knowledge.uchicago.edu/records/4f6rs-91n22 (testo letto alle pagine citate): p. 83: «soon
+      claimed to be the Chinese Son of God, the younger brother of Jesus»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: «concluse di essere il fratello minore di Gesù» regge
+  limitations: 'Letto direttamente: Lindley, Meadows, l''opuscolo in cinese, Zhang. Solo tramite altri:
+    Hamberg 1854. «Un opuscolo di missionari» non è esatto: erano nove volumetti di un cinese convertito,
+    Liang Fa. Li aveva scorsi prima del sogno, e Meadows pensa che il sogno ne risenta.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C105
+  claim: Dopo la conversione Hong e i suoi tolsero dalla scuola la tavoletta di Confucio; le fonti dicono
+    tolta, non spezzata, e per questo persero gli allievi e il posto.
+  claim_type: fatto
+  sources:
+  - ref: 'Augustus F. Lindley, Ti-ping Tien-Kwoh: The History of the Ti-ping Revolution, vol. 1, 1866,
+      che cita per esteso Theodore Hamberg, The Visions of Hung-Siu-tshuen, and Origin of the Kwang-si
+      Insurrection, Hong Kong, 1854'
+    type: primaria
+    temporal_proximity: Hamberg scrive nel 1854, 17 anni dopo il sogno
+    independence: 'di parte: Lindley combatté con i Taiping; Hamberg, missionario, scrive quello che gli
+      raccontò Hong Rengan, cugino di Hong'
+    locator: 'gutenberg.org/ebooks/39180 (testo letto): «They thereupon cast away their idols and removed
+      the tablet of Confucius»'
+  - ref: Thomas Taylor Meadows, The Chinese and Their Rebellions, 1856, che cita e discute Hamberg 1854
+    type: primaria
+    temporal_proximity: coevo alla guerra; circa 19 anni dopo il sogno
+    independence: console britannico; per la vita di Hong dipende da Hamberg
+    locator: 'archive.org/details/chinesetheirrebe00mead (testo letto): p. 84: «having removed this tablet
+      from their schoolrooms, found themselves in a few months deserted by their pupils»'
+  - ref: 'Yang Zhang, Insurgent Dynamics: The Coming of the Chinese Rebellions, 1850-1873, tesi di dottorato,
+      University of Chicago, 2016'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; usa archivi di corte e storie locali
+    locator: 'knowledge.uchicago.edu/records/4f6rs-91n22 (testo letto alle pagine citate): p. 109, da
+      Spence 1996, pp. 68-70: «In 1844, they removed the tablets of Confucius and hundreds of other prominent
+      Confucian scholars ... finally, they lost their jobs»'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'nel capitolo «fece a pezzi le tavolette del maestro» non ha una fonte: «tolse dalla
+    scuola le tavolette del maestro» sì'
+  limitations: 'Letto direttamente: Lindley, Meadows e Zhang alle pagine citate. Solo tramite altri: Hamberg
+    e Spence. Il foglio dell''autore non chiede questo cambio: va deciso. Sull''anno, 1843 o 1844, le
+    fonti oscillano. Gli «idoli» furono gettati via; che la tavoletta fosse distrutta non lo dice nessuno
+    dei tre.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C106
+  claim: La guerra dei Taiping durò quattordici anni, dal 1850 al 1864; la rivolta partì dal Guangxi,
+    e all'inizio del 1851 fu proclamato il Regno celeste della Grande Pace, Taiping.
+  claim_type: data
+  sources:
+  - ref: 'Weizheng Lai, Lixin Colin Xu, Li Yang, "Property Rights, Fiscal Capacity, and Social Capacity:
+      The Lasting Impact of the Taiping Rebellion", manoscritto, poi Journal of Economic Growth, 2025'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'laiwz.github.io/assets/pdfs/taiping_draft.pdf (testo letto), p. 8: «lasting from 1850 to
+      1864»'
+  - ref: 'Yang Zhang, Insurgent Dynamics: The Coming of the Chinese Rebellions, 1850-1873, tesi di dottorato,
+      University of Chicago, 2016'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; usa archivi di corte e storie locali
+    locator: 'knowledge.uchicago.edu/records/4f6rs-91n22 (testo letto alle pagine citate): p. 83: diecimila
+      seguaci riuniti in un villaggio del Guangxi dalla metà del 1850, «overtly declaring an uprising
+      and the founding of the Taiping Heavenly Kingdom in early 1851»'
+  - *id001
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: '«quattordici anni», «la guerra dei Taiping»: reggono; Taiping vuol dire Grande Pace,
+    ma non serve dirlo'
+  limitations: 'Letto direttamente: Lai, Xu e Yang p. 8, Zhang p. 83, la voce del dizionario. Solo tramite
+    altri: nulla. Contando dalla proclamazione del 1851 gli anni sono tredici; quattordici è il conto
+    usuale. Fra la bocciatura del 1843 e la guerra ne passano sette.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C107
+  claim: 'Negli anni in cui il gruppo di Hong cresceva, il Guangxi si riempì di bande armate, pirati e
+    società segrete, e gli immigrati hakka vennero alle armi con i vecchi abitanti: nell''autunno del
+    1850 gli sconfitti si rifugiarono fra i suoi seguaci.'
+  claim_type: causalità
+  sources:
+  - ref: 'Yang Zhang, Insurgent Dynamics: The Coming of the Chinese Rebellions, 1850-1873, tesi di dottorato,
+      University of Chicago, 2016'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; usa archivi di corte e storie locali
+    locator: 'knowledge.uchicago.edu/records/4f6rs-91n22 (testo letto alle pagine citate): pp. 85 e 98-99:
+      dal 1846 «burgeoning militarized, contentious forces, including bandits, pirates, and rebels»; nel
+      1850 la corte temeva due bande della Triade, non i seguaci di Hong'
+  - ref: Thomas Taylor Meadows, The Chinese and Their Rebellions, 1856, che cita e discute Hamberg 1854
+    type: primaria
+    temporal_proximity: coevo alla guerra; circa 19 anni dopo il sogno
+    independence: console britannico; per la vita di Hong dipende da Hamberg
+    locator: 'archive.org/details/chinesetheirrebe00mead (testo letto): pp. 138-140, che cita Hamberg:
+      «a civil war commenced ... (3rd October, 1850)»; «In their distress they sought refuge among the
+      worshippers of God»; poi anche bande disperse dai soldati'
+  confidence: alta
+  historiographical_status: consenso
+  narrative_label: documentato
+  narrative_usage: 'la causa più concreta e meglio attestata, in poche parole: la provincia era in armi
+    per conto suo, e chi scappava da altre guerre andò con lui'
+  limitations: 'Letto direttamente: Zhang e Meadows alle pagine citate. Solo tramite altri: Hamberg 1854,
+    tramite Meadows. Meadows, console britannico, mette fra le cause anche la caccia della marina inglese
+    ai pirati, spinti nell''interno; Zhang concorda. Zhang conta le bande dal 1846; Hong era arrivato
+    nel Guangxi nel 1844. I primi seguaci li raccolse soprattutto Feng Yunshan, non Hong.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C108
+  claim: 'Gli studi letti non spiegano la guerra con la bocciatura di Hong: indicano popolazione cresciuta,
+    crisi economica, fame, uno Stato indebolito dalla guerra dell''oppio. Quanto pesasse ciascuna causa
+    è discusso, e per Zhang nessuna la rendeva inevitabile.'
+  claim_type: interpretazione
+  sources:
+  - ref: 'Yang Zhang, Insurgent Dynamics: The Coming of the Chinese Rebellions, 1850-1873, tesi di dottorato,
+      University of Chicago, 2016'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; usa archivi di corte e storie locali
+    locator: 'knowledge.uchicago.edu/records/4f6rs-91n22 (testo letto alle pagine citate): pp. 80-88:
+      rassegna delle cause proposte, «population pressure and resource competition», «economic recession»,
+      «militarily and fiscally weakened state»; per lui la chiave è l''interazione fra gruppi armati «under
+      inadequate Qing military force»'
+  - ref: 'Library of Congress, China: A Country Study, 1987, «The Taiping Rebellion, 1851-64»'
+    type: terziaria
+    temporal_proximity: sintesi moderna
+    independence: indipendente
+    locator: 'countrystudies.us/china/16.htm (testo letto): «droughts, famines, and floods»; «Economic
+      tensions, military defeats at Western hands, and anti-Manchu sentiments all combined to produce
+      widespread unrest, especially in the south»'
+  - ref: Lai, Xu e Yang, "Property Rights, Fiscal Capacity, and Social Capacity", manoscritto
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente
+    locator: 'p. 8 (testo letto): «broke out amid severe population pressures and profound economic shocks»'
+  confidence: media
+  historiographical_status: contesa
+  narrative_label: ricostruzione
+  narrative_usage: basta dire che la guerra aveva altre cause, più vecchie e più grandi di lui; se ne
+    serve una, il Guangxi già in armi (C107)
+  limitations: 'Letto direttamente: Zhang, la voce della Library of Congress, Lai, Xu e Yang alle pagine
+    citate. Solo tramite altri: Kuhn, Spence, Wakeman e Platt, citati da Zhang. Non dire che la carestia
+    o l''oppio «causarono» la guerra: Zhang lo contesta. La voce della Library of Congress sbaglia provincia
+    (Guizhou per Guangxi).'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato
+- claim_id: C109
+  claim: I morti della guerra dei Taiping sono stimati in almeno venti milioni, contando fame e malattie;
+    la cifra corrente è fra venti e trenta, e studi recenti arrivano a settanta.
+  claim_type: numero
+  sources:
+  - ref: Lai, Xu e Yang, "Property Rights, Fiscal Capacity, and Social Capacity", manoscritto
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: riassume Platt 2013, Ho 1959, Cao 2001, Li e Lin 2015
+    locator: 'p. 8 e nota 2 (testo letto): «including indirect deaths attributed to plague and famine,
+      it is estimated that at least 20 million people perished»; Li e Lin: 71 milioni'
+  - ref: 'Yang Zhang, Insurgent Dynamics: The Coming of the Chinese Rebellions, 1850-1873, tesi di dottorato,
+      University of Chicago, 2016'
+    type: secondaria
+    temporal_proximity: studio moderno
+    independence: indipendente; usa archivi di corte e storie locali
+    locator: 'knowledge.uchicago.edu/records/4f6rs-91n22 (testo letto alle pagine citate): p. 5, nota
+      2: «The Taiping Rebellion alone caused 20-30 million deaths»'
+  - ref: Matthew White, Necrometrics, che cita Ho Ping-ti, Studies in the Population of China, 1959, pp.
+      246-247
+    type: terziaria
+    temporal_proximity: raccolta moderna
+    independence: di seconda mano
+    locator: 'necrometrics.com/wars19c.htm (testo letto): «Their estimates, however intelligent, were
+      the guesswork of treaty port residents»'
+  confidence: alta
+  historiographical_status: contesa
+  narrative_label: documentato
+  narrative_usage: «almeno venti milioni di persone» regge così com'è; «uccise» va inteso con fame e malattie
+  limitations: 'Letto direttamente: Lai, Xu e Yang, Zhang, la pagina di White. Solo tramite altri: Ho,
+    Cao, Platt, Li e Lin. La cifra di 20-30 milioni nasce da stime di occidentali dei porti, che Ho giudicava
+    congetture. Le stime alte misurano il calo della popolazione, che comprende chi se ne andò.'
+  supports_hypotheses: []
+  challenges_hypotheses: []
+  verification_status: verificato

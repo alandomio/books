@@ -721,9 +721,58 @@
       "status": "ok",
       "summary": "READER BLOCKING (overall 8/10; 2 alta, 6 media, 2 bassa; read by GPT 6.2 Sol)",
       "verdict": "BLOCKING"
+    },
+    {
+      "at": "2026-12-26T13:10:31+0100",
+      "phase": "insert",
+      "status": "ok",
+      "summary": "INSERTION DONE (16 exact edits; 3172 -> 3431 words in the text)",
+      "verdict": "DONE"
+    },
+    {
+      "at": "2026-12-26T13:19:07+0100",
+      "phase": "adversarial",
+      "status": "ok",
+      "summary": "ADVERSARIAL PASS (0 blocking, 7 advisory, 0 claims invalidated, 5 sources inaccessible)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T13:25:40+0100",
+      "phase": "editorial_check",
+      "status": "ok",
+      "summary": "EDITORIAL CHECK PASS (0 blocking, 1 advisory, 0 claims invalidated, 7 sources inaccessible); closed findings kept 0, cut 0, regressed 0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T13:28:11+0100",
+      "phase": "editor",
+      "status": "ok",
+      "summary": "EDITOR PASS score=10.0/10 gates=0",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T13:35:07+0100",
+      "phase": "reviewer_verify",
+      "status": "ok",
+      "summary": "REVIEWER VERIFY PASS 9/11 criteria met; for the last pass: fatti, progresso",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T13:41:00+0100",
+      "phase": "book_light",
+      "status": "ok",
+      "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
+      "verdict": "PASS"
+    },
+    {
+      "at": "2026-12-26T13:43:31+0100",
+      "phase": "reader",
+      "status": "ok",
+      "summary": "READER BLOCKING (overall 8,5/10; 0 alta, 5 media, 4 bassa; read by GPT 6.2 Sol)",
+      "verdict": "BLOCKING"
     }
   ],
-  "inserted_spec": "15ba9089f7df640b314d2cffdadb98d30a845f2b82f93748152ebdab2f9d0204",
+  "inserted_spec": "7cb72d426c678c51e87766d33cf08cc9200cdb6b8e99e459c054c78109e996f9",
   "lineage": [
     {
       "at": "2026-12-09T19:33:07+0100",
@@ -784,40 +833,38 @@
       "at": "2026-12-24T08:24:49+0100",
       "by": "inserted",
       "sha": "752e7041a9f0de495d058cdcf12ed73fe4c1690dff516c3ff88d28d8aa7dcf53"
+    },
+    {
+      "at": "2026-12-26T13:10:31+0100",
+      "by": "inserted",
+      "sha": "6922e1f32cb548da5ffd79d32a52f5ef74a669b2ee970c33cba6d1b3b374e8b6"
     }
   ],
   "phases": {
     "adversarial": {
-      "at": "2026-12-24T08:35:40+0100",
+      "at": "2026-12-26T13:19:07+0100",
       "details": {
-        "advisory": 5,
+        "advisory": 7,
         "blocking": 0,
         "findings": [],
         "inaccessible_sources": [
-          "C11: Maddalena Poli e Yumeng Li (2024, Early China 47) non aperta in testo integrale in questa esecuzione (nel corpus NotebookLM del libro), quindi non verificata direttamente",
-          "C16: Michael Hunter (2017) non aperto in testo integrale in questa esecuzione (nel corpus NotebookLM del libro), quindi non verificato direttamente",
-          "C17: Maddalena Poli e Yumeng Li (2024) e Michael Hunter (2017) non aperti in testo integrale in questa esecuzione, quindi non verificati direttamente",
-          "C38: Benjamin A. Elman (2013) non aperto in testo integrale in questa esecuzione (nel corpus NotebookLM del libro), quindi non verificato direttamente",
-          "C40: Liu Haifeng (2007) non aperto in testo integrale in questa esecuzione (nel corpus NotebookLM del libro), quindi non verificato direttamente",
-          "C41: Liu Haifeng (2007) non aperto in testo integrale in questa esecuzione (nel corpus NotebookLM del libro), quindi non verificato direttamente",
-          "C72: Yuri Pines (2002, 2017) PDF non raggiungibile all'URL diretto (HTTP 404), quindi non verificato direttamente",
-          "C73: Yuri Pines (2017) PDF non raggiungibile all'URL diretto (HTTP 404), quindi non verificato direttamente",
-          "Fuori registro (P05/P66): Kongzi jiayu (本姓解第三十九) non scaricato integralmente da Wikisource (riscontrato solo via citazione secondaria)",
-          "Fuori registro (P46): Ichisada Miyazaki, China's Examination Hell non accessibile in testo integrale (riscontrato solo via sintesi secondarie)",
-          "Fuori registro (P50): Taiping Tianri, Hamberg (1854) e Spence (1996) non accessibili in testo integrale (riscontrati solo via enciclopedie e sintesi secondarie)",
-          "Fuori registro (P73): Sang Ye e Geremie Barmé, Commemorating Confucius in 1966-67 (China Heritage Quarterly 20, 2009) non aperto direttamente per errore certificato SSL del server (incrociato con Zhou 2011)"
+          "C72, C73: Pines 2002 e 2017 non raggiunti in testo intero, quindi non verificati",
+          "C38: Elman 2013 e Chen, Kung e Ma 2016 non aperti, quindi non verificati",
+          "C40, C97: Liu Haifeng 2007 non aperto",
+          "C99: Nguyen Thi Oanh 2025 non aperto",
+          "C100, C101, C103: Hamberg 1854 letto solo nelle citazioni di Lindley e Meadows"
         ],
         "invalidated": [],
-        "summary": "ADVERSARIAL PASS (0 blocking, 5 advisory, 0 claims invalidated, 12 sources inaccessible)"
+        "summary": "ADVERSARIAL PASS (0 blocking, 7 advisory, 0 claims invalidated, 5 sources inaccessible)"
       },
       "inputs": {
-        "chapter": "752e7041a9f0de495d058cdcf12ed73fe4c1690dff516c3ff88d28d8aa7dcf53",
+        "chapter": "6922e1f32cb548da5ffd79d32a52f5ef74a669b2ee970c33cba6d1b3b374e8b6",
         "dossier": "c5f56690dc9dea9e4d5a7ebd3d5cc7551bfb1a3338d4d7ff0cdb8aba70ff50f5",
-        "evidence": "0f24a5a17190f029029f93310f54df859c923b49d87a8326781277ff77330f1d",
+        "evidence": "a21682aca6cc7f96ac9e58af2ec313f374217f41e3004fbaec42c50e325c444f",
         "validata": "64dc8d01e58ed378b507e663db79fd2c6807a7470222d92d526b137cb783deaa"
       },
       "outputs": {
-        "adversarial": "feb045edf374074ad90b85041198eb84a5f1f60546c982e4b925c6c74389f2b3"
+        "adversarial": "5ebf1968641685b3d98b156d30a712c7c17f1146367026ce1511ed3865af8f60"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -840,23 +887,23 @@
       "verdict": "DONE"
     },
     "book_light": {
-      "at": "2026-12-24T08:55:34+0100",
+      "at": "2026-12-26T13:41:00+0100",
       "details": {
         "summary": "BOOK LIGHT PASS (0 unjustified repetitions)",
         "unjustified": []
       },
       "inputs": {
-        "chapter": "752e7041a9f0de495d058cdcf12ed73fe4c1690dff516c3ff88d28d8aa7dcf53"
+        "chapter": "6922e1f32cb548da5ffd79d32a52f5ef74a669b2ee970c33cba6d1b3b374e8b6"
       },
       "outputs": {
-        "book_note": "f95ff8657f7d0cb9d6e04169308bb3cbf2d2595841f1eb19451f5da6422de25c",
-        "ledger_entry": "70f731e3dd7d0aabb88a9939da7a9e4e79d9a5fed39545f89177753af6c08f7d"
+        "book_note": "19f3742d7da0bbf564eca0ada5bd39d2b4648dafab5cfa4fee26341a59b895ef",
+        "ledger_entry": "476be7404159a7e23a5040b30fe2c8d150c43e304b1daaf0c30ef77159ae37bc"
       },
       "status": "ok",
       "verdict": "PASS"
     },
     "editor": {
-      "at": "2026-12-24T08:44:12+0100",
+      "at": "2026-12-26T13:28:11+0100",
       "details": {
         "gates": {
           "fabricated_quotes": 0,
@@ -872,10 +919,10 @@
         "summary": "EDITOR PASS score=10.0/10 gates=0"
       },
       "inputs": {
-        "adversarial": "feb045edf374074ad90b85041198eb84a5f1f60546c982e4b925c6c74389f2b3",
-        "chapter": "752e7041a9f0de495d058cdcf12ed73fe4c1690dff516c3ff88d28d8aa7dcf53",
+        "adversarial": "5ebf1968641685b3d98b156d30a712c7c17f1146367026ce1511ed3865af8f60",
+        "chapter": "6922e1f32cb548da5ffd79d32a52f5ef74a669b2ee970c33cba6d1b3b374e8b6",
         "dossier": "c5f56690dc9dea9e4d5a7ebd3d5cc7551bfb1a3338d4d7ff0cdb8aba70ff50f5",
-        "evidence": "0f24a5a17190f029029f93310f54df859c923b49d87a8326781277ff77330f1d",
+        "evidence": "a21682aca6cc7f96ac9e58af2ec313f374217f41e3004fbaec42c50e325c444f",
         "validata": "64dc8d01e58ed378b507e663db79fd2c6807a7470222d92d526b137cb783deaa"
       },
       "outputs": {},
@@ -883,48 +930,54 @@
       "verdict": "PASS"
     },
     "editorial": {
-      "at": "2026-12-24T08:24:49+0100",
+      "at": "2026-12-26T13:10:31+0100",
       "details": {
         "mode": "insert",
-        "summary": "INSERTION DONE (2 exact edits; 3169 -> 3172 words in the text)",
-        "words_after": 3172,
-        "words_before": 3169
+        "summary": "INSERTION DONE (16 exact edits; 3172 -> 3431 words in the text)",
+        "words_after": 3431,
+        "words_before": 3172
       },
       "inputs": {
         "dossier": "c5f56690dc9dea9e4d5a7ebd3d5cc7551bfb1a3338d4d7ff0cdb8aba70ff50f5",
-        "evidence": "0f24a5a17190f029029f93310f54df859c923b49d87a8326781277ff77330f1d",
+        "evidence": "a21682aca6cc7f96ac9e58af2ec313f374217f41e3004fbaec42c50e325c444f",
         "reader_review": "d3a5d3277eb2fa97850067e831c1096688189118f7caab1fc1aa04bde4885364",
         "validata": "64dc8d01e58ed378b507e663db79fd2c6807a7470222d92d526b137cb783deaa"
       },
       "outputs": {
-        "chapter": "752e7041a9f0de495d058cdcf12ed73fe4c1690dff516c3ff88d28d8aa7dcf53"
+        "chapter": "6922e1f32cb548da5ffd79d32a52f5ef74a669b2ee970c33cba6d1b3b374e8b6"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "editorial_check": {
-      "at": "2026-12-24T08:41:39+0100",
+      "at": "2026-12-26T13:25:40+0100",
       "details": {
-        "advisory": 2,
+        "advisory": 1,
         "blocking": 0,
         "findings": [],
         "inaccessible_sources": [
-          "Zehao Zhou, The Anti-Confucian Campaign during the Cultural Revolution, August 1966-January 1967 (tesi di dottorato, University of Maryland, 2011): PDF integrale non accessibile direttamente in questa esecuzione; i fatti di P60 sono verificati indipendentemente su Sang Ye e Geremie R. Barmé (2009)"
+          "C92: Eno 2015 non aperto; i passi sono stati letti in cinese",
+          "Qufu 1966 (nota 11): Sang Ye e Barmé 2009, certificato del sito non valido; Zehao Zhou 2011, tesi non raggiunta",
+          "C103: Hamberg 1854 letto solo nelle citazioni di Lindley e Meadows",
+          "C107: Zhang 2016 non aperto",
+          "C73: Pines 2017 non aperto",
+          "C20: Jensen 1997 non aperto",
+          "C38: Elman 2013 non aperto; particolari della cella non verificati"
         ],
         "invalidated": [],
         "locked_findings": {},
-        "summary": "EDITORIAL CHECK PASS (0 blocking, 2 advisory, 0 claims invalidated, 1 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
+        "summary": "EDITORIAL CHECK PASS (0 blocking, 1 advisory, 0 claims invalidated, 7 sources inaccessible); closed findings kept 0, cut 0, regressed 0"
       },
       "inputs": {
-        "approved_text": "bf542e0d162d2a238316ab0e880e81d63b31131e860433a087a3e1cfd978cbcb",
-        "chapter": "752e7041a9f0de495d058cdcf12ed73fe4c1690dff516c3ff88d28d8aa7dcf53",
+        "approved_text": "752e7041a9f0de495d058cdcf12ed73fe4c1690dff516c3ff88d28d8aa7dcf53",
+        "chapter": "6922e1f32cb548da5ffd79d32a52f5ef74a669b2ee970c33cba6d1b3b374e8b6",
         "dossier": "c5f56690dc9dea9e4d5a7ebd3d5cc7551bfb1a3338d4d7ff0cdb8aba70ff50f5",
-        "evidence": "0f24a5a17190f029029f93310f54df859c923b49d87a8326781277ff77330f1d",
-        "locked_findings": "ab9835a80907a150dd2dfb0e1d4955b43cc33bbb36f02373eedaeb90c6126b89",
+        "evidence": "a21682aca6cc7f96ac9e58af2ec313f374217f41e3004fbaec42c50e325c444f",
+        "locked_findings": "c5d62c29a2296cfeb5f200b677e1cf492a7e29403564254aca11633e51db9631",
         "validata": "64dc8d01e58ed378b507e663db79fd2c6807a7470222d92d526b137cb783deaa"
       },
       "outputs": {
-        "editorial_check": "3915915e83167b9368d777eecdbf8473d0038c52630cf4fb3dd0af133321bad9"
+        "editorial_check": "5d98d58c72295d526ad0192bf4a5a7cdc2796df2ece418b9ae29a3e31926fa37"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -1014,33 +1067,33 @@
       "verdict": "DONE"
     },
     "reader": {
-      "at": "2026-12-24T08:57:39+0100",
+      "at": "2026-12-26T13:43:31+0100",
       "details": {
-        "blocking": 8,
+        "blocking": 5,
         "gravity": {
-          "alta": 2,
-          "bassa": 2,
-          "media": 6
+          "alta": 0,
+          "bassa": 4,
+          "media": 5
         },
         "invalidated": [],
         "scores": {
-          "chiarezza": 7.0,
-          "complessivo": 8.0,
+          "chiarezza": 8.0,
+          "complessivo": 8.5,
           "conclusione": 9.0,
-          "densita": 7.0,
+          "densita": 7.5,
           "incipit": 9.0,
           "persona": 9.0,
           "ritmo": 8.0,
-          "struttura": 7.0,
+          "struttura": 8.0,
           "voce": 9.0
         },
-        "summary": "READER BLOCKING (overall 8/10; 2 alta, 6 media, 2 bassa; read by GPT 6.2 Sol)"
+        "summary": "READER BLOCKING (overall 8,5/10; 0 alta, 5 media, 4 bassa; read by GPT 6.2 Sol)"
       },
       "inputs": {
-        "chapter": "752e7041a9f0de495d058cdcf12ed73fe4c1690dff516c3ff88d28d8aa7dcf53"
+        "chapter": "6922e1f32cb548da5ffd79d32a52f5ef74a669b2ee970c33cba6d1b3b374e8b6"
       },
       "outputs": {
-        "reader_check": "3d6f2f154e17ee24d19b61472c51c0234326227f0cf2162340fa519c1e1c3f31"
+        "reader_check": "fe16c8b8cf4cfce309e9c2358db0b6652c5f38c83e2b0ffeb08978edb9953d90"
       },
       "status": "ok",
       "verdict": "BLOCKING"
@@ -1098,37 +1151,37 @@
       },
       "outputs": {
         "dossier": "c5f56690dc9dea9e4d5a7ebd3d5cc7551bfb1a3338d4d7ff0cdb8aba70ff50f5",
-        "evidence": "0f24a5a17190f029029f93310f54df859c923b49d87a8326781277ff77330f1d"
+        "evidence": "a21682aca6cc7f96ac9e58af2ec313f374217f41e3004fbaec42c50e325c444f"
       },
       "status": "ok",
       "verdict": "DONE"
     },
     "reviewer_verify": {
-      "at": "2026-12-24T08:50:39+0100",
+      "at": "2026-12-26T13:35:07+0100",
       "details": {
         "changed": false,
         "criteria": {
           "apertura": "soddisfatto",
           "arco": "soddisfatto",
-          "concetti": "in_parte",
+          "concetti": "soddisfatto",
           "contratto": "soddisfatto",
           "controfattuale": "soddisfatto",
           "fatti": "in_parte",
           "identita": "soddisfatto",
           "ironia": "soddisfatto",
           "note": "soddisfatto",
-          "progresso": "soddisfatto",
+          "progresso": "in_parte",
           "protagonista": "soddisfatto"
         },
-        "summary": "REVIEWER VERIFY PASS 9/11 criteria met; for the last pass: fatti, concetti"
+        "summary": "REVIEWER VERIFY PASS 9/11 criteria met; for the last pass: fatti, progresso"
       },
       "inputs": {
-        "chapter": "752e7041a9f0de495d058cdcf12ed73fe4c1690dff516c3ff88d28d8aa7dcf53",
-        "evidence": "0f24a5a17190f029029f93310f54df859c923b49d87a8326781277ff77330f1d",
+        "chapter": "6922e1f32cb548da5ffd79d32a52f5ef74a669b2ee970c33cba6d1b3b374e8b6",
+        "evidence": "a21682aca6cc7f96ac9e58af2ec313f374217f41e3004fbaec42c50e325c444f",
         "validata": "64dc8d01e58ed378b507e663db79fd2c6807a7470222d92d526b137cb783deaa"
       },
       "outputs": {
-        "review_verify": "867fc474ce6fc8719a8ec1f2f33d2919cc0d0973c1311b7aaaaaba48ebc365c9"
+        "review_verify": "316d244dce0adf1212c63865f0870f61fdc3060df155073274c59758fb7c78a5"
       },
       "status": "ok",
       "verdict": "PASS"
@@ -1180,13 +1233,15 @@
       "f2a820b5f1fc68259dec5972a4e45af174f2d463541211e88f314a151be2c5f1",
       "d2f061846527f0efdcc1f6a0bd6ef49f6c7b7673cebd353c9f5e9f3e789ad659",
       "d790a864443dab900cf827ec3c5dda71ec62205659d3dd7f0c44ef55c43cb2d6",
-      "feb045edf374074ad90b85041198eb84a5f1f60546c982e4b925c6c74389f2b3"
+      "feb045edf374074ad90b85041198eb84a5f1f60546c982e4b925c6c74389f2b3",
+      "5ebf1968641685b3d98b156d30a712c7c17f1146367026ce1511ed3865af8f60"
     ],
     "book_note": [
       "47287d5ad6240904d9e8bc84158381d958ec29c500bf905284f595c5f1d332ed",
       "ee39d15a2695390882ccfe3e8622401549fc3ed94c7094ddc7ed215f65b7c7f6",
       "103a78e9ba7686d2c443c1c1c10d03d6ad581ca3615ec620c0e59d8a97ce5093",
-      "f95ff8657f7d0cb9d6e04169308bb3cbf2d2595841f1eb19451f5da6422de25c"
+      "f95ff8657f7d0cb9d6e04169308bb3cbf2d2595841f1eb19451f5da6422de25c",
+      "19f3742d7da0bbf564eca0ada5bd39d2b4648dafab5cfa4fee26341a59b895ef"
     ],
     "chapter": [
       "067db4022a0681ab52201e9f4a6e27b964f2a0573d877dab1ffc8fee6d6d8ead",
@@ -1205,7 +1260,8 @@
       "424477dad97cf60656709088cfde3e75ca79469ec266945bf786381ac39c43b7",
       "b27417be72c61e0cc54022a1da36d2e58c9ceb002d4c25b3db229aec72429e5e",
       "bf542e0d162d2a238316ab0e880e81d63b31131e860433a087a3e1cfd978cbcb",
-      "752e7041a9f0de495d058cdcf12ed73fe4c1690dff516c3ff88d28d8aa7dcf53"
+      "752e7041a9f0de495d058cdcf12ed73fe4c1690dff516c3ff88d28d8aa7dcf53",
+      "6922e1f32cb548da5ffd79d32a52f5ef74a669b2ee970c33cba6d1b3b374e8b6"
     ],
     "dossier": [
       "3f034d1d9966ac4a0c00fbee58e199b40382bbfbfd0e3c0e8a5b572736093ccd",
@@ -1236,7 +1292,8 @@
       "22c89329929aa17775d98a0ac5baaccf32fdfddfac0fad47e260f360e4953b37",
       "83622430b2c9284c21fe2e074413bae78c6c24382bdc54c2f400d97e457af3d3",
       "8b5db9c6883869b923612b2a5524386820f997ae0df5214bbba4eddbceae5b01",
-      "3915915e83167b9368d777eecdbf8473d0038c52630cf4fb3dd0af133321bad9"
+      "3915915e83167b9368d777eecdbf8473d0038c52630cf4fb3dd0af133321bad9",
+      "5d98d58c72295d526ad0192bf4a5a7cdc2796df2ece418b9ae29a3e31926fa37"
     ],
     "evidence": [
       "7e616d0668070d692c04b117ef1e92b2788990d3e98f17dbd3fce6c5284793be",
@@ -1248,7 +1305,8 @@
       "ecfe92a676c2888b70698be532868eb10233cbfab62554c0364de0a07ea5d888",
       "37aee75cd3724970733139466bc7fd103e7d3552205983c38208a34a5197d560",
       "cb122c75310c677f69c5f8f8378a958e7a71b4a1e80e9f66cc6506c48a7ef3a9",
-      "0f24a5a17190f029029f93310f54df859c923b49d87a8326781277ff77330f1d"
+      "0f24a5a17190f029029f93310f54df859c923b49d87a8326781277ff77330f1d",
+      "a21682aca6cc7f96ac9e58af2ec313f374217f41e3004fbaec42c50e325c444f"
     ],
     "findings": [
       "63caac566dfbb7933e3c7ed24084832e36a8a5f2962daab697d51c7eea7c6242",
@@ -1261,7 +1319,8 @@
       "b97aca4caeb452c279f048e2a425572f331e883cabb9fcca529c6a50aefdf832",
       "fac9aafe113aff8bb939077d020486fd21603aafbf26713c8dcd02e3ba72bbf1",
       "cde384a0f68a12ac76e4d80942e9bf8e103bd22aa8cd0f5cebdb0cecc605c9b0",
-      "70f731e3dd7d0aabb88a9939da7a9e4e79d9a5fed39545f89177753af6c08f7d"
+      "70f731e3dd7d0aabb88a9939da7a9e4e79d9a5fed39545f89177753af6c08f7d",
+      "476be7404159a7e23a5040b30fe2c8d150c43e304b1daaf0c30ef77159ae37bc"
     ],
     "patch": [
       "60873f862b4f4503e962ce4ee2eeecfe444e8dcf3bf60e788744b0facd283136",
@@ -1281,7 +1340,8 @@
       "d3a5d3277eb2fa97850067e831c1096688189118f7caab1fc1aa04bde4885364",
       "63960d31a7ba490a174fb85bf2f2dcf93eac9a206ed1d7b1351445db335b0513",
       "79349043446c96bff2eaf38cc060b72cb1aba6de136df6eed01b2570b7fecd65",
-      "3d6f2f154e17ee24d19b61472c51c0234326227f0cf2162340fa519c1e1c3f31"
+      "3d6f2f154e17ee24d19b61472c51c0234326227f0cf2162340fa519c1e1c3f31",
+      "fe16c8b8cf4cfce309e9c2358db0b6652c5f38c83e2b0ffeb08978edb9953d90"
     ],
     "reader_score": [
       "5ca2dfde61eaec3100adb508c4413d5f4acc29f3118e42a41f8086b008657555"
@@ -1291,7 +1351,8 @@
       "11c85a708eeb1bd52482aa924eae1c6e62c19e4364516c28721697b48e10007e",
       "e5461a2801b8702d9c156da63adbd1b081e874ea1485362276b22ff6d6124a5e",
       "66418d773568da62ea01971370874f01fce0a4bdf133b679de44b4673b4f61b2",
-      "867fc474ce6fc8719a8ec1f2f33d2919cc0d0973c1311b7aaaaaba48ebc365c9"
+      "867fc474ce6fc8719a8ec1f2f33d2919cc0d0973c1311b7aaaaaba48ebc365c9",
+      "316d244dce0adf1212c63865f0870f61fdc3060df155073274c59758fb7c78a5"
     ],
     "validata": [
       "c78dccbf3fb19c2bb6341cee31e4ed1d25b0a7ef4e77d3e27e49055a1dc5bd57",

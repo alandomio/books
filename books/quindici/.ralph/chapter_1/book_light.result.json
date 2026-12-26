@@ -2,182 +2,308 @@
   "schema_version": 1,
   "chapter": "1",
   "phase": "book_light",
-  "input_sha256": "fa184406eaf66d25ed46df761bfdeee21e2c0b3ff2a43aefdf1cff39b812a73e",
+  "input_sha256": "528f5c74f1443c1c7895b81a0b6f2ef6dbf64f9993a997f9026d7dc4e72be0f1",
   "verdict": "PASS",
   "repetitions": [
     {
+      "kind": "opening",
+      "other_chapter": "0",
+      "justified": true,
+      "justification": "Una scena con un uomo senza nome, poi il passo indietro alle origini: l'incendiario e il cantiere di due secoli prima; il vecchio alla porta e la nascita. Nello 0 il nome è vietato e non arriva mai, qui arriva una pagina dopo e l'attesa serve alla risata sul cane. I due testi si leggono di seguito: se un giorno uno cambia attacco, tocca allo 0."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "0",
+      "justified": true,
+      "justification": "Una chiusa breve, al presente, dopo una pietra rotta e dopo una tomba vuota. Là il narratore esprime un desiderio e afferma, qui un paradosso nega e chiude il motivo del cane."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "0",
+      "justified": true,
+      "justification": "«Possiamo immaginare»: mezza città davanti al fuoco; la madre sulla soglia, la polvere che ricade. È il modo di dichiarare una ricostruzione, e la madre sulla soglia è il campione della voce. La formula è anche nel 3, nel 7 e nel 9: se si sfoltisce, si comincia dal 9 e dal 3."
+    },
+    {
       "kind": "structure",
       "other_chapter": "2",
       "justified": true,
-      "justification": "La vita, poi gli altri, con la morte alla quarta sezione su otto. Nel capitolo 1 i due tempi sono dichiarati («Qui la vita finisce») e reggono il disegno. Il 2, già riscritto, non ha cerniera: una lite lasciata aperta attraversa la morte e tiene insieme le due metà."
+      "justification": "La vita, poi gli altri, con la morte alla quarta sezione su otto. Qui i due tempi sono dichiarati («Qui la vita finisce») e reggono il disegno. Il 2 non ha cerniera: una lite aperta attraversa la morte."
     },
     {
       "kind": "opening",
       "other_chapter": "2",
       "justified": true,
-      "justification": "Un uomo fuori posto, senza nome, guardato dalla gente del luogo: il vecchio alla porta di Zheng, lo straniero sulla spiaggia. Nel capitolo 1 l'insulto del passante fonda il motivo del cane, che chiude il testo; nel 2 la scena apre una lite e non annuncia il futuro."
+      "justification": "Un uomo fuori posto, senza nome, guardato dalla gente del luogo. Qui l'insulto del passante fonda il motivo del cane; nel 2 la scena apre una lite."
     },
     {
       "kind": "ending",
       "other_chapter": "2",
       "justified": true,
-      "justification": "Nell'ultima sezione un episodio di molti secoli dopo (1966; 1829), poi il ritorno all'immagine d'apertura. Nel capitolo 1 torna un'immagine, il cane, e completa il motivo della casa; nel 2 arriva la risposta a una domanda posta nella prima pagina."
+      "justification": "Un episodio di molti secoli dopo (1966; 1829), poi il ritorno all'immagine d'apertura. Qui torna un'immagine e resta una domanda, nel 2 arriva la risposta a una domanda della prima pagina."
     },
     {
       "kind": "device",
       "other_chapter": "2",
       "justified": true,
-      "justification": "La formula «L'uomo che non trovava lavoro sarebbe diventato [...]» e «L'uomo della palla di bronzo era diventato un calendario». Nel capitolo 1 porta il paradosso centrale. Se si cambia, cambia il 2: la proposta è già nella nota del suo passaggio leggero."
+      "justification": "«L'uomo che non trovava lavoro sarebbe diventato [...]»; «L'uomo della palla di bronzo era diventato un calendario». Qui è il paradosso centrale. Deve cambiare il 2: è una formula, il fatto non ne soffre."
     },
     {
       "kind": "device",
       "other_chapter": "2",
       "justified": true,
-      "justification": "Il pensatore proibito e poi obbligatorio nelle scuole: Zhu Xi; Aristotele a Parigi nel 1210 e nel 1255. Sono due fatti distinti. Nel capitolo 1 è una battuta sul potere; il 2 lo dà ormai come un fatto, in una riga, e non ne fa più titolo né chiusa."
+      "justification": "Il pensatore proibito e poi obbligatorio: Zhu Xi; Aristotele a Parigi. Due fatti distinti. Qui è una battuta sul potere, nel 2 un fatto detto in una riga."
     },
     {
       "kind": "device",
       "other_chapter": "2",
       "justified": true,
-      "justification": "Un sapiente e dei lavoratori in riva all'acqua che gli rispondono a tono: i contadini al guado; i pescatori di Lesbo. I contadini contestano lo scopo di Confucio, e la risposta è il centro del capitolo; i pescatori conoscono un fatto che Aristotele nega, ed è la trama del 2."
+      "justification": "Un sapiente e dei lavoratori in riva all'acqua: i contadini al guado; i pescatori di Lesbo. I contadini contestano lo scopo di Confucio, i pescatori sanno un fatto che Aristotele nega. Le due scene sono il centro dei due capitoli, e fanno cose diverse."
     },
     {
       "kind": "device",
       "other_chapter": "2",
       "justified": true,
-      "justification": "Un maestro dissotterrato dall'autorità: Confucio a Qufu, Amalrico a Parigi. Nel capitolo 1 è la scena finale; nel 2 sono due frasi su un altro uomo, che dicono quanto fosse serio il divieto."
+      "justification": "Un maestro dissotterrato: Confucio a Qufu, un eretico a Parigi. Qui è la scena finale, nel 2 sono due frasi su un altro uomo."
     },
     {
       "kind": "device",
       "other_chapter": "2",
       "justified": true,
-      "justification": "Un giovane davanti a un testo imparato a memoria: Chen; Avicenna. Chen è immaginario e dichiarato tale, obbligato e bocciato, e mostra l'istituzione dal basso; Avicenna è vero, studia per capire e capisce."
+      "justification": "Uno studente davanti al programma obbligatorio: Chen in cella; il ragazzo di quindici anni che misura l'inverno sulle settimane di Aristotele. Chen ha un nome, una famiglia che ha venduto un campo e una bocciatura; il ragazzo di Parigi sta in mezza frase."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "2",
+      "justified": true,
+      "justification": "Una voce salvata da chi la avversava: Deng Xi; i pescatori. Qui serve a dubitare del ritratto, nel 2 è la sorpresa finale."
     },
     {
       "kind": "explanation",
       "other_chapter": "2",
       "justified": true,
-      "justification": "Il libro del maestro lo hanno fatto altri: i Dialoghi; gli appunti messi in ordine. I fatti sono diversi: nel capitolo 1 gli allievi aggiungono anche parole non sue, ed è il tema del titolo; nel 2 le parole sono sue e altri decidono l'ordine."
-    },
-    {
-      "kind": "structure",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "L'uomo, poi quelli che adoperano la sua opera. Nel capitolo 1 gli altri vengono dopo la morte, con una cerniera; il 6, già riscritto, rovescia l'ordine e racconta la diffusione con Gutenberg ancora vivo."
-    },
-    {
-      "kind": "opening",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "Il protagonista entra attraverso altri, senza nome, e il primo quadro finisce su un suo paradosso. Nel capitolo 1 è un uomo che si fa conoscere ridendo di sé; nel 6 è uno che si nasconde, e il mistero è l'oggetto sparito."
-    },
-    {
-      "kind": "ending",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "L'ultima frase breve e negativa: «Nessuno gli ha chiesto se fosse quella giusta.»; «Non mancava niente.» Nel capitolo 1 è un paradosso al presente che chiude il motivo del cane; nel 6 è l'esito di un inventario nel 1468. Non torni in un terzo capitolo."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "Un gesto rifatto quasi con le stesse parole da chi non conosce il protagonista: l'inchino dei generali; lo strattone e il conto fino a due. Nel capitolo 1 il gesto cambia senso passando di mano, ed è il tema; nel 6 è il segreto stesso, che ormai è uscito."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "Il controfattuale con un rivale dello stesso mestiere e una domanda in fondo: Deng Xi; Waldvogel. Nel capitolo 1 il confronto è fra due idee di maestro, con un rivale che aveva più allievi; nel 6 misura quanto fosse vicina la stampa in altre mani. I due testi sono approvati parola per parola (REG-61). Un terzo rivale chiede un motivo in più (REG-56)."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "Lo stesso servizio reso alle due parti di una lite: Deng Xi a chi vuole il corpo e a chi lo vende; i manifesti stampati «Per tutti e due.» Nel capitolo 1 è la furbizia di un uomo e ne fa il ritratto; nel 6 è una proprietà della macchina."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "La formula «L'uomo che [...]»: l'ufficio di collocamento; «doveva mostrare i conti». Nel capitolo 1 dice che cosa diventò da morto ed è la frase su cui sta l'apertura. Se si cambia, cambia il 6: la proposta è già nella nota del suo passaggio leggero."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "L'elenco di ciò che manca, «non [...], né [...], né [...]», nei capitoli 1, 2 e 6. Nel capitolo 1 chiude la vita («Non lasciava un libro, né uno Stato, né una chiesa.») e prepara il passaggio agli allievi; nel 6 è una prova su Waldvogel. Tre capitoli bastano."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "6",
-      "justified": true,
-      "justification": "Il paragrafo che finisce su una negazione: circa una dozzina su 63 nel capitolo 1, circa quindici su 72 nel 6. Nel capitolo 1 cambia bersaglio e tono ogni volta. Se si sfoltisce, tocca al 6, come già proposto."
-    },
-    {
-      "kind": "structure",
-      "other_chapter": "3",
-      "justified": true,
-      "justification": "Prima lui, poi quelli che lo seguirono, nel 3 anche annunciato («Cominciamo da lui [...] Solo dopo»). Nel capitolo 1 è il disegno del testo adottato come capitolo 1 (REG-13). Deve cambiare il 3, che è da rifare (REG-14): l'annuncio esce, l'uomo e gli altri si intrecciano."
-    },
-    {
-      "kind": "opening",
-      "other_chapter": "3",
-      "justified": true,
-      "justification": "Il protagonista entra attraverso un estraneo che lo liquida in poche parole: il passante di Zheng; Tacito. Nel capitolo 1 l'insulto fonda il motivo del cane. Deve cambiare l'apertura del 3."
-    },
-    {
-      "kind": "device",
-      "other_chapter": "3",
-      "justified": true,
-      "justification": "In fondo all'apertura, il salto dall'uomo da poco alla moltitudine: «milioni di giovani»; «circa 2,27 miliardi di persone». Nel capitolo 1 porta il paradosso centrale. Deve cambiare il 3, spostando o togliendo la cifra."
+      "justification": "Il libro del maestro lo hanno fatto altri. Qui gli allievi aggiungono parole non sue, ed è il tema del titolo; nel 2 le parole sono sue e altri decidono l'ordine."
     },
     {
       "kind": "explanation",
       "other_chapter": "3",
       "justified": true,
-      "justification": "Il maestro che non lascia scritti e non fonda una chiesa: «Non lasciava un libro, né uno Stato, né una chiesa»; «Gesù non lasciò testi». Nel capitolo 1 è la frase che chiude la vita. Deve cambiare il 3: il fatto in mezza frase, senza bilancio."
+      "justification": "Le parole messe in bocca al maestro dopo la morte: «anche parecchie che da vivo non gli erano venute in mente»; «quello che lui aveva detto, o che doveva aver detto». Qui è una battuta e fa il titolo, nel 3 è mezza frase senza sorriso su credenti con le loro liti. Resta così in tutti e due."
     },
     {
       "kind": "device",
       "other_chapter": "3",
       "justified": true,
-      "justification": "Dalla condanna all'obbligo: Zhu Xi messo al bando e poi prescritto; i cristiani puniti sotto Traiano e la fede prescritta nel 380. Nel capitolo 1 sono tre frasi e una battuta. Nel 3 è materia del capitolo: deve cambiare il 3, che la racconti una volta e senza battuta."
+      "justification": "I seguaci di un maestro ricevuti da un imperatore dopo una persecuzione: il capodanno di Liu Bang; la cena di Nicea. Qui l'imperatore impara un cerimoniale e se ne rallegra, là detta una regola che esclude qualcuno. Il 3 non lo racconta come un rovesciamento, come gli era stato chiesto."
     },
     {
       "kind": "device",
       "other_chapter": "3",
       "justified": true,
-      "justification": "Chi mette a morte un maestro ne adotta l'opera: «chi lo uccise adottò il codice scritto da Deng Xi»; «che cosa ne fece l'impero che lo aveva messo a morte». Nel capitolo 1 è una frase su un altro uomo, in un testo approvato (REG-61); nel 3 è l'arco intero. Il fatto resta, ma il 3 lo racconti senza farne un rovesciamento a effetto."
+      "justification": "Il maestro accanto ad altri del suo tempo, per chiedersi che cosa sarebbe mancato: Deng Xi; Teuda e l'Egiziano. Qui è una sezione approvata (REG-61) che finisce su una domanda; il 3 tiene i rivali in poche frasi, dentro la vicenda, e afferma. Con il 5 e il 6 sono quattro capitoli: non cresca (REG-56)."
     },
     {
       "kind": "device",
       "other_chapter": "3",
       "justified": true,
-      "justification": "Il maestro accanto ad altri del suo tempo: Deng Xi; «Uomini con un seguito, in quel secolo, ce ne furono diversi». Nel capitolo 1 serve a chiedersi che cosa sarebbe mancato senza Confucio. Nel 3 sarebbe il terzo rivale del libro (REG-56): deve cambiare il 3, tenendo gli altri predicatori dentro la vicenda, senza sezione a parte né domanda in fondo."
+      "justification": "«Possiamo immaginare che a raccontare, per una volta, fosse l'altro»: due formule di questo capitolo nella stessa frase. Qui le due formule stanno lontane e fanno ciascuna un lavoro: la madre, le lance. Deve cambiare il 3, dove basta toglierne una."
     },
     {
-      "kind": "structure",
-      "other_chapter": "13",
+      "kind": "opening",
+      "other_chapter": "4",
       "justified": true,
-      "justification": "La fine dell'uomo dichiarata come cerniera: «Qui la vita finisce»; «Prima delle due eredità, la fine dell'uomo.» Nel capitolo 1 regge l'intero disegno. Deve cambiare il 13, che è da rifare (REG-14) e ha due fili da tenere insieme."
+      "justification": "Un uomo fuori da una città che cerca chi lo prenda: un principe che ascolti; un garante. Qui il cercatore è in scena e ride di sé, nel 4 è assente e parla un messaggero. Chiedono cose diverse, un posto e la vita."
     },
     {
       "kind": "device",
-      "other_chapter": "13",
+      "other_chapter": "4",
       "justified": true,
-      "justification": "In apertura, il salto dall'episodio alla moltitudine: «milioni di giovani»; «nutrire metà dell'umanità». Nel capitolo 1 è il paradosso centrale. Nel 13 la cifra è materia del capitolo, ma deve cambiare il punto in cui arriva."
+      "justification": "Un privilegio di nascita aperto a chiunque: junzi; «non serviva più il sangue giusto». Qui è una parola che cambia senso, là una riga di un patto."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "4",
+      "justified": true,
+      "justification": "Le stesse parole per due parti avverse: Deng Xi alle due famiglie; la scritta sulle monete dei due califfi. Qui è la furbizia di un uomo e fa sorridere, là è il finale e non sorride."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "5",
+      "justified": true,
+      "justification": "Un vecchio sapiente davanti a un sovrano: Confucio a Jiagu e poi a Lu; il monaco Qiu Chuji. Confucio cerca il sovrano e non è ascoltato; il monaco è mandato a chiamare, ascoltato e congedato con un favore. È quasi il rovescio."
     },
     {
       "kind": "ending",
-      "other_chapter": "13",
+      "other_chapter": "5",
       "justified": true,
-      "justification": "L'ultima sezione sulla sorte postuma nel luogo dell'uomo: tomba e statua a Qufu; istituto e commemorazione a Berlino. Nel capitolo 1 la tomba vuota porta alla domanda finale. Il 13 può tenere la commemorazione, ma non come ultima scena."
+      "justification": "Nell'ultima sezione, una stirpe antica che un governo comunista vuole cancellare: la famiglia Kong a Qufu; i nomi di clan in Mongolia. Qui è una distruzione, con la folla; nel 5 è una legge, e la gente poi si riprende il nome. Nel 5 apre la sezione e non la chiude."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "L'uomo, poi quelli che adoperano la sua opera. Qui gli altri vengono dopo la morte, con una cerniera; il 6 racconta la diffusione con Gutenberg ancora vivo."
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Il protagonista entra attraverso altri, senza nome, e il primo quadro finisce su un suo paradosso. Qui si fa conoscere ridendo di sé; nel 6 si nasconde, e il mistero è un oggetto."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "L'ultima frase breve e negativa: «Nessuno gli ha chiesto se fosse quella giusta.»; «Sulla carta non mancava niente.» Qui un paradosso al presente, nel 6 l'esito di un inventario, a doppio senso. Le due frasi rispondono ciascuna alla propria prima pagina."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Un gesto rifatto quasi con le stesse parole da chi non conosce il protagonista: l'inchino; lo strattone e il conto fino a due. Qui il gesto cambia senso passando di mano, ed è il tema; nel 6 è il segreto che è uscito."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Il controfattuale con un rivale che insegna a pagamento, e una domanda in fondo: Deng Xi; Waldvogel. Qui il confronto è fra due idee di maestro, nel 6 misura quanto fosse vicina la stampa. I due testi sono approvati parola per parola (REG-61)."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Lo stesso servizio alle due parti di una lite: l'annegato; i manifesti «Per tutti e due.» Qui è il ritratto di un uomo, nel 6 una proprietà della macchina."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "«L'uomo che [...]» in fondo a una scena: l'ufficio di collocamento; «doveva mostrare i conti». Qui regge l'apertura. Deve cambiare il 6: la proposta è già nelle note dei suoi passaggi, e la conclusione vi ha già rinunciato (REG-113)."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "L'elenco con i «né»: «Non lasciava un libro, né uno Stato, né una chiesa.»; «non c'è un libro, né un foglio, né una goccia d'inchiostro». Qui chiude una vita e prepara il passaggio agli allievi, nel 6 è una prova. Se uno dei due cambia, è quello del 6."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "«Per una volta le buone maniere avevano fermato le lance.»; «Per una volta la povertà dell'alfabeto era un affare.» Qui è un paragrafo da solo, e prepara la caduta. Deve cambiare il 6: bastano due parole."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "Il paragrafo che finisce su una negazione: 20 su 68 qui, 21 su 72 là, il 29% in tutti e due. Qui cambia bersaglio e tono ogni volta. Se si sfoltisce, tocca al 6, dove è la cadenza più riconoscibile."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "6",
+      "justified": true,
+      "justification": "«Forse le ossa si erano consumate, forse non erano mai state lì»; «forse non lo sapeva, forse contava di dirlo a voce». È anche nel 5. Sono due possibilità vere, e tutte e due le frasi dicono un limite delle fonti. Tre capitoli bastano."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "7",
+      "justified": true,
+      "justification": "Una domanda verso la fine e il ritorno alla scena d'apertura: la riva del fiume e il cane; le mani di Guanahaní. Qui la domanda riguarda chi legge e non è l'ultima frase; nel 7 riguarda un uomo solo, ed è l'ultima."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "7",
+      "justified": true,
+      "justification": "L'indicazione chiesta alla gente del posto: il guado; Cuba. I contadini capiscono benissimo e rifiutano di rispondere; gli isolani rispondono e non sono capiti."
+    },
+    {
+      "kind": "opening",
+      "other_chapter": "8",
+      "justified": true,
+      "justification": "Il protagonista descritto prima del nome. Qui lo descrivono gli altri, nell'8 un gesto fatto da solo. Il nome là arriva al quarto paragrafo."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "9",
+      "justified": true,
+      "justification": "Un sepolcro che si apre nell'ultima sezione: la tomba di Qufu; le bare sotto il monumento di Watt. Qui è una profanazione e porta alla domanda finale, nel 9 un incidente comico a metà sezione."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "9",
+      "justified": true,
+      "justification": "«Per una volta, il rumore lo aveva fatto lui.»; «Possiamo immaginare», due volte. Qui le formule sono della voce campione. Deve cambiare il 9, che le ha tutte e due e viene dopo."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "10",
+      "justified": true,
+      "justification": "«Un letterato paziente, Shusun Tong»; «Jean-Jacques Cambacérès, giurista paziente». Tutti e due preparano regole per un sovrano che ha fretta. Qui l'aggettivo prepara la battuta sul cerimoniale facile. Deve cambiare il 10, dove la pazienza è già nei tre progetti finiti in un cassetto."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "10",
+      "justified": true,
+      "justification": "Una regola tenuta da chi ha combattuto il suo autore: il codice di Deng Xi; quello di Napoleone ad Haiti. Qui è una frase su un personaggio minore, nel 10 è una delle prove di dove arrivò il Codice."
+    },
+    {
+      "kind": "structure",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "Gli eredi che parlano in nome del maestro morto: gli allievi, i letterati, l'esame; Engels, Lenin, Mao. Qui la cerniera è la morte e il maestro non aveva scritto niente; nell'11 il filo è un libro mai finito, e il maestro è interrogato anche da vivo. L'infedeltà là non è una battuta."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "L'ultima frase negativa: «Nessuno gli ha chiesto [...]»; «convennero che non sarebbero stati loro». Qui è breve e chiude un'immagine, nell'11 è il verbale di una riunione. Con il 6 sono tre: non cresca."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "11",
+      "justified": true,
+      "justification": "Un esempio inventato con «Mettiamo che»: Chen; la donna che cuce mezza giornata per sé. Chen è una persona con una giornata intera; la donna serve a un conto di quattro righe. Qui il «Mettiamo che» adesso è uno solo (REG-111)."
+    },
+    {
+      "kind": "metaphor",
+      "other_chapter": "12",
+      "justified": true,
+      "justification": "Un uomo alla porta che trova un posto: il cane di Zheng; Joseph Meister in portineria. Qui è una metafora con un dubbio in fondo, nel 12 è una biografia vera e un lieto fine."
     },
     {
       "kind": "device",
       "other_chapter": "13",
       "justified": true,
-      "justification": "Chi altro c'era: Deng Xi; Le Chatelier e Nernst, con il testo che si ferma a chiedersi che cosa sarebbe successo senza Haber. Nel capitolo 1 il rivale è una sezione breve e approvata (REG-61). Nel 13 i rivali sono parte dei fatti: deve cambiare il modo, facendoli agire nella storia senza una pausa per loro."
+      "justification": "Una formula breve del maestro messa alla prova: «Quello che non vuoi per te, non farlo agli altri.»; «In pace all'umanità, in guerra alla patria». Qui è una scena di tre paragrafi e la prova la fa un allievo che si vanta; nel 13 è il perno, e la prova la fanno i fatti."
+    },
+    {
+      "kind": "ending",
+      "other_chapter": "14",
+      "justified": true,
+      "justification": "Uno scavo nell'ultima sezione: «Terra.»; «finché una pala incontrò qualcosa di duro». Sono l'uno il contrario dell'altro: qui si profana e non c'è niente, là si cerca per ricordare e qualcosa c'è. Nessuna frase li collega, e deve restare così."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "14",
+      "justified": true,
+      "justification": "«Nessuno gli ha chiesto se fosse quella giusta.»; «Nessuno gli aveva chiesto niente.», di Elser. Qui è l'ultima parola del capitolo, su un cane. Là è a metà testo, e dice che un uomo decise da solo. Il 14 può tenerla: il motivo del chiedere è suo."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "15",
+      "justified": true,
+      "justification": "Un uomo inventato chiuso davanti a un foglio, che segue istruzioni e non deve capirle: Chen; l'impiegato di Turing. Chen soffre, e la regola gli vieta di dire che cosa pensa; l'impiegato è un'idea, può «piantare lì», e la sua ignoranza è una scoperta. L'eco è utile: due modi di lavorare senza vedere l'insieme."
+    },
+    {
+      "kind": "device",
+      "other_chapter": "16",
+      "justified": true,
+      "justification": "L'elenco degli usi di un morto: «un trono», «uno stipendio», «un nemico da frustare»; «un'autorità sul mare, un amico da salutare, uno scolaro brillante nato troppo presto». Segue in tutti e due una battuta su chi obbedisce a chi. Qui è il bilancio di un uomo solo. Nella conclusione è la stessa forma, applicata ad Aristotele, e può valere come eco voluta: il libro riprende il gesto del primo ritratto e lo gira in un dubbio. Se si vuole meno vicina, cambia il 16."
+    },
+    {
+      "kind": "metaphor",
+      "other_chapter": "16",
+      "justified": true,
+      "justification": "I cani nell'ultimo paragrafo. Qui il cane è il motivo del capitolo, là i cani abbaiano dai balconi in mezzo ai clacson. È un incontro casuale."
     }
   ]
 }

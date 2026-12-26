@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": "1",
   "phase": "reviewer_verify",
-  "input_sha256": "d10f55e354eed2adf097ba23d926f4ecf3657e6cc6f2f4e6b342c4d1b20433e9",
+  "input_sha256": "c1d6ce6c3e2c640762ab1741018ed03f66cb6016779dd3daef5f4a2238173bf1",
   "mode": "VERIFY",
   "verdict": "PASS",
   "criteria": {
@@ -13,9 +13,9 @@
     "ironia": "soddisfatto",
     "contratto": "soddisfatto",
     "fatti": "in_parte",
-    "concetti": "in_parte",
+    "concetti": "soddisfatto",
     "controfattuale": "soddisfatto",
-    "progresso": "soddisfatto",
+    "progresso": "in_parte",
     "note": "soddisfatto"
   }
 }

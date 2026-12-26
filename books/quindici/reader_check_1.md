@@ -1,90 +1,87 @@
 ## Giudizio d'insieme
 
-Il capitolo fa conoscere Confucio attraverso il modo in cui ride di sé, aspetta un segno dal duca e perde la misura quando muore un allievo. È una biografia che si legge per il piacere di seguire quelle persone e lascia una domanda che dura più della storia: che cosa resta di un maestro quando altri cominciano a parlare in suo nome? Il limite maggiore emerge proprio nel passaggio dalla vita alla fortuna postuma. Finché si viaggia con Confucio e i suoi allievi, i gesti rendono leggibili anche le idee. Dopo la sua morte, alcuni salti fra corte, esami e rivolte chiedono al lettore di ricostruire passaggi decisivi, mentre l’arrivo di Deng Xi apre una seconda pista quando la prima si avvia alla chiusa. La tomba ritrova la precisione dell’incipit e riporta il lettore al vecchio di Zheng.
+Il testo aggancia con un vecchio che sa ridere di sé e con un paradosso che regge il capitolo: come ha fatto un uomo che nessun principe voleva assumere a diventare la via d’accesso a un impiego pubblico? Il narratore dà corpo alla risposta attraverso scene che si ricordano senza prendere appunti, dalle ciotole del bambino al cappello di Zilu, fino alle due assi nella cella d’esame. Il testo fa sentire anche che cosa si perde quando un insegnamento passa di mano. Il limite maggiore emerge proprio in questa seconda parte: dopo aver mostrato con chiarezza a che cosa servì Confucio agli altri, il testo rende più faticoso capire che cosa dipendesse proprio da lui. La parentesi sulla guerra dei Taiping sposta per un momento il centro del racconto, mentre il confronto con Deng Xi arriva tardi e lascia implicito il passaggio decisivo. La chiusa ritrova il filo con il guado e il cane senza casa, e lascia una domanda che vale anche fuori dal capitolo.
 
 ## Punteggi qualitativi
 
-- **Incipit e domanda centrale — 9/10.** La risata alla porta di Zheng fa conoscere l’uomo e il paradosso dell’impiego dà un motivo per seguirlo oltre la sua morte.
-- **Struttura e orientamento — 7/10.** I ritorni del cappello, del rito e del cane tengono insieme il capitolo, ma nella seconda metà si fatica a collocare alcuni cambi di epoca.
-- **Densità e selezione delle informazioni — 7/10.** I dettagli concreti fanno molto lavoro narrativo, mentre alcune digressioni introducono più nomi e vicende di quanti il capitolo riesca a sviluppare.
-- **Ritmo — 8/10.** Dialoghi, attese e battute fanno avanzare la lettura; il viaggio si affolla all’inizio e la corsa da Chen alla caduta dell’impero accelera troppo.
-- **Chiarezza per il non specialista — 7/10.** La spiegazione di *junzi* è immediata, ma i nessi fra adozione a corte, insegnamento di Stato ed esami richiedono un passaggio in più.
-- **Voce e prosa — 9/10.** La voce sa essere ironica e affettuosa nella stessa scena, con qualche superlativo che anticipa l’effetto già affidato al racconto.
-- **Presenza della persona — 9/10.** Confucio resta riconoscibile nei rapporti con gli allievi, soprattutto quando il suo comportamento complica ciò che insegna.
-- **Conclusione — 9/10.** La tomba vuota rende visibili le appropriazioni e il ritorno del cane lascia aperta la domanda sull’eredità del maestro.
-- **Complessivo — 8/10.** La vita del protagonista si ricorda con facilità e il suo lascito diventerebbe altrettanto leggibile con pochi raccordi mirati.
+- **Incipit e domanda centrale — 9/10.** Il testo fa incontrare Confucio prima di presentarlo e trasforma la sua risata in una ragione per continuare.
+- **Struttura e orientamento — 8/10.** Il testo rende riconoscibile il passaggio dalla vita all’eredità, con due raccordi più bruschi all’arrivo del primo imperatore e al ritorno a Zheng.
+- **Densità e selezione delle informazioni — 7,5/10.** Il testo rende concreti i passaggi istituzionali più importanti, ma in «La cella» la cronologia e la parentesi militare si contendono l’attenzione con i candidati.
+- **Ritmo — 8/10.** Il narratore alterna bene dialogo, scena e racconto in poche righe. Il testo perde slancio quando torna indietro per introdurre Deng Xi.
+- **Chiarezza per il non specialista — 8/10.** Il testo rende subito leggibile *junzi*. In qualche passaggio chiede di intuire quale obbligo o quale idea del rito sostenga il gesto descritto.
+- **Voce e prosa — 9/10.** Il narratore usa l’ironia per far capire rapporti di potere e debolezze, e sa lasciar cadere una frase breve al momento giusto.
+- **Presenza della persona — 9/10.** Il testo rende Confucio riconoscibile da come risponde agli altri, soprattutto quando perde la compostezza o deve fare i conti con un allievo.
+- **Conclusione — 9/10.** Il testo fa convergere la tomba, il guado e il cane dell’incipit in una domanda su ciò che resta delle parole di una persona.
+- **Complessivo — 8,5/10.** Il testo funziona come capitolo autonomo e lascia in memoria sia una persona sia il problema della sua eredità.
 
 ## Rilievi strutturati
 
-1. **Dove:** «Il cappello di Zilu», bilancio dopo la morte, «Qui la vita finisce.»  
-   **Gravità:** alta  
-   **Problema per il lettore:** «Un uomo aveva cercato un impiego e non l'aveva trovato» sembra riassumere tutta la carriera. Chi ricorda che Confucio è stato ministro può scambiare il paradosso portante per una contraddizione.  
-   **Azione proposta:** circoscrivere il bilancio alla ricerca di un incarico dopo la partenza da Lu.  
-   **Da preservare:** il rovesciamento fra il posto che nessun principe gli offre durante il viaggio e gli impieghi che altri otterranno studiando le sue parole.
+1. **Dove** — «L’altro maestro», «Supponiamo che dei due maestri fosse mancato Confucio.»  
+   **Gravità** — media  
+   **Problema per il lettore** — Il testo passa dalla possibilità che altri formassero funzionari alla domanda su chi avrebbe aperto una scuola per insegnare a governare sé stessi. Il nesso resta implicito proprio dove si cerca di capire che cosa sarebbe cambiato senza Confucio.  
+   **Azione proposta** — Esplicitare, prima dell’ipotesi sull’esame, la differenza tra il bisogno degli Stati di formare funzionari e l’idea di formarne anche il carattere. Far convergere su questa distinzione il confronto con Deng Xi.  
+   **Da preservare** — Il dubbio che gli esami potessero nascere comunque e che un sistema fondato su altri libri potesse funzionare altrettanto bene.
 
-2. **Dove:** «La cella», dopo le bocciature di Chen, «Uno dei bocciati, un maestro di campagna del Sud».  
-   **Gravità:** alta  
-   **Problema per il lettore:** dalla bocciatura alla visione, dall’opuscolo alla guerra, ogni evento sembra provocare direttamente il successivo. «La guerra che ne seguì» lascia persino incerto a quale passaggio attribuire lo scoppio del conflitto. La cifra dei morti prende il sopravvento sulla funzione dell’episodio nel capitolo.  
-   **Azione proposta:** restringere l’episodio al modo in cui Hong trasforma Confucio in un bersaglio e ridurre a un cenno la vicenda della guerra.  
-   **Da preservare:** l’immagine di Confucio frustato per aver insegnato male, che acquista senso quando Hong ricompare nella chiusa.
+2. **Dove** — «La cella», «Uno dei bocciati, un maestro di campagna del Sud che si chiamava Hong Xiuquan».  
+   **Gravità** — media  
+   **Problema per il lettore** — Il testo parte da una bocciatura e approda, nello stesso paragrafo, a una guerra e a venti milioni di morti. La cifra prende il sopravvento sul passaggio tra fallimento all’esame e ostilità verso il maestro. Anche con il richiamo alle altre cause, la sequenza può far attribuire alla bocciatura più peso causale di quello che il testo le riconosce.  
+   **Azione proposta** — Comprimere il passaggio sulla guerra e tenere in primo piano il momento in cui Hong trasforma Confucio in un bersaglio. Collocare il richiamo alle cause più ampie accanto al primo cenno alla rivolta.  
+   **Da preservare** — Confucio frustato nella visione, che prepara il richiamo a Hong nella chiusa, e la distinzione tra vicenda individuale e cause della guerra.
 
-3. **Dove:** passaggio da «Il cappello dell’imperatore» a «La cella», «Mettiamo che si chiami Chen.»  
-   **Gravità:** media  
-   **Problema per il lettore:** l’ultima tappa prima di Chen sono le cattedre finanziate da Wu. Quando un esaminatore gli assegna una riga del maestro, occorre dedurre da soli come lo studio promosso dalla corte sia diventato una via agli incarichi. È il passaggio che realizza la promessa dell’incipit.  
-   **Azione proposta:** inserire un breve raccordo alla fine della sezione su Wu che distingua la promozione dei classici dal loro successivo impiego per selezionare i funzionari.  
-   **Da preservare:** l’ingresso immediato in scena di Chen e la dichiarazione esplicita che è un personaggio inventato.
+3. **Dove** — «Il cappello dell’imperatore», «Il primo imperatore della Cina, Qin Shi Huang, non sapeva che farsene.»  
+   **Gravità** — media  
+   **Problema per il lettore** — Il testo ha appena seguito le strisce di bambù fino alla formazione dei *Dialoghi*, poi apre con un imperatore e un «che farsene» senza un referente immediato. Si deve ricostruire se il nuovo episodio riguardi il libro, l’insegnamento o i letterati che si appellano agli antichi.  
+   **Azione proposta** — Dare all’ingresso di Qin un riferimento temporale rispetto alla morte del maestro e precisare subito che cosa del richiamo agli antichi disturba il nuovo potere.  
+   **Da preservare** — L’ingresso brusco della politica imperiale e la rapidità con cui cade la dinastia destinata a durare diecimila generazioni.
 
-4. **Dove:** «L’altro maestro», apertura, «Fino a qualche anno prima che Confucio si perdesse davanti alla porta orientale».  
-   **Gravità:** media  
-   **Problema per il lettore:** appena caduto l’impero, si torna alla Zheng dell’incipit e si incontra un secondo maestro. L’aneddoto del corpo è memorabile, ma il lettore deve aspettare diversi paragrafi per capire perché il capitolo cambi protagonista a quel punto.  
-   **Azione proposta:** rendere subito riconoscibile il ritorno alla città dell’incipit e anticipare la funzione del confronto. Comprimere il passaggio sulle fonti e sulla morte di Deng Xi.  
-   **Da preservare:** la doppia risposta sul riscatto del corpo, che fa capire in pochi scambi che tipo di intelligenza attirava gli allievi di Deng Xi.
+4. **Dove** — «Il figlio del gigante», «Un altro allievo gli domandò che cosa fosse l'umanità».  
+   **Gravità** — media  
+   **Problema per il lettore** — Il testo passa da un grande sacrificio a un signore che si immagina con la pala in mano. La seconda immagine è chiara, ma il passaggio richiede di capire da sé che cosa, nel modo di celebrare un rito, dovrebbe cambiare il modo di comandare.  
+   **Azione proposta** — Chiarire il nesso tra la cura richiesta dal rito e l’attenzione dovuta alle persone su cui ricade un ordine. Lasciare che gli esempi facciano il resto.  
+   **Da preservare** — Il mercante e la bilancia, il signore e la pala. La stessa regola acquista un peso diverso a seconda del potere di chi la applica.
 
-5. **Dove:** «L’altro maestro», ultimo paragrafo, «Può darsi che Deng Xi volesse davvero leggi migliori.»  
-   **Gravità:** media  
-   **Problema per il lettore:** il confronto passa dalle cause giudiziarie a «vincere sé stesso», poi al libro antico e alla scuola mai esistita. Si intuisce che qui si decide che cosa dipenda davvero da Confucio, ma il cambio di piano rende difficile capire che cosa abbia fatto di suo.  
-   **Azione proposta:** collegare la domanda controfattuale a una scena già letta in cui Confucio forma il giudizio di un allievo. Usare quel gesto per rendere concreto il suo contributo specifico.  
-   **Da preservare:** l’ipotesi che uno Stato avrebbe potuto trovare altri libri e altri modi per selezionare i propri funzionari.
+5. **Dove** — «La strada», «A Kuang lo scambiarono per un avventuriero che aveva devastato la città».  
+   **Gravità** — media  
+   **Problema per il lettore** — Il testo apre i quattordici anni di viaggio con assedio, albero abbattuto, visita a Nanzi e carestia, ciascuno in un luogo nuovo. Si ricordano le singole immagini, mentre la ricerca di un principe resta sullo sfondo fino alla sfida dei contadini al guado.  
+   **Azione proposta** — Richiamare all’inizio della sezione lo scopo del viaggio e dare meno risalto ai cambi di luogo che servono soltanto a introdurre un episodio.  
+   **Da preservare** — Lo scarto fra il maestro che prende il liuto mentre gli altri tremano e il maestro costretto a giustificarsi davanti a Zilu dopo la visita a Nanzi.
 
-6. **Dove:** «La strada», primo gruppo di episodi, «A Kuang lo scambiarono per un avventuriero».  
-   **Gravità:** media  
-   **Problema per il lettore:** Kuang, Song e Wei arrivano in rapida successione. Kuang e Song mostrano entrambi una minaccia che si chiude subito, prima che la compagnia o il luogo abbiano il tempo di acquistare rilievo.  
-   **Azione proposta:** comprimere l’episodio dell’albero di Song e dare più spazio, attraverso il montaggio, alle scene già presenti in cui la strada mette alla prova il rapporto fra Confucio e Zilu.  
-   **Da preservare:** il liuto mentre gli allievi tremano e il tintinnio delle giade dietro la tenda di Nanzi.
+6. **Dove** — «La cella», «Candidati come Chen non ce n'erano soltanto in Cina.»  
+   **Gravità** — bassa  
+   **Problema per il lettore** — L’elenco degli anni di apertura e chiusura in Corea e in Vietnam invita per un momento a memorizzare date. Il dato che conta per il racconto, la diffusione della stessa strada verso l’impiego pubblico, passa in secondo piano.  
+   **Azione proposta** — Conservare nel corpo la diffusione degli esami in Corea e in Vietnam e spostare gli intervalli cronologici in nota.  
+   **Da preservare** — La dimensione sovranazionale promessa nell’incipit e il 1905 come data che serve al passaggio dall’abolizione degli esami alla caduta dell’impero.
 
-7. **Dove:** «Il cappello di Zilu», dopo la morte dell’allievo, «Quando la notizia della rivolta arrivò a Lu».  
-   **Gravità:** media  
-   **Problema per il lettore:** «la lezione che l'altro aveva imparato meglio era quella» può riferirsi al trattenersi, al dovere di entrare o al rispetto della forma fino alla morte. Rimane sospeso proprio ciò che il gesto del cappello dovrebbe far capire del rapporto fra maestro e allievo.  
-   **Azione proposta:** dare un antecedente preciso a «quella», usando come richiamo la prima scena in cui Confucio frena Zilu.  
-   **Da preservare:** la tensione fra il temperamento che il maestro conosce da quarant’anni e la disciplina che Zilu ha fatto propria.
+7. **Dove** — «Il figlio del gigante», «Aveva nove figlie e un maschio zoppo, che per i riti degli antenati non bastava.»  
+   **Gravità** — bassa  
+   **Problema per il lettore** — Il testo fa dipendere da quel «non bastava» l’arrivo della futura madre di Confucio. Per chi ignora l’usanza evocata, resta opaco che cosa si aspettasse la famiglia da quel figlio.  
+   **Azione proposta** — Dare un minimo di contesto all’aspettativa rituale della famiglia nel momento in cui entra nel racconto.  
+   **Da preservare** — Il tono di racconto tramandato, già segnato da «dicono», e la rapidità della scena.
 
-8. **Dove:** «La tomba», apertura, «Nel novembre del 1966 arrivarono a Qufu».  
-   **Gravità:** media  
-   **Problema per il lettore:** dopo il ritorno alla Zheng antica, data e nome delle guardie rosse devono reggere da soli un altro salto. Chi associa poco al 1966 entra bene nella scena dello scavo, ma fatica a capire perché quegli studenti facciano del maestro il bersaglio di un’azione collettiva.  
-   **Azione proposta:** aggiungere all’arrivo un richiamo minimo alla campagna contro il passato in cui si colloca il gesto.  
-   **Da preservare:** il dettaglio della scuola che formava insegnanti, sufficiente da solo a far risuonare il tema della trasmissione.
+8. **Dove** — «Il cappello di Zilu», «Per quarant'anni aveva cercato di trattenerlo».  
+   **Gravità** — bassa  
+   **Problema per il lettore** — Il testo mette «la lezione» subito dopo il tentativo di trattenere Zilu. Per un istante quelle parole sembrano riferirsi alla prudenza, proprio mentre il gesto del cappello mostra quanto a fondo Zilu abbia assimilato il rito.  
+   **Azione proposta** — Rendere univoco a quale insegnamento si riferisca «quella», lasciando intatta l’ironia del richiamo ai quarant’anni.  
+   **Da preservare** — «Lo conosceva.» e il gesto del cappello, in cui si riconoscono insieme l’allievo e il maestro.
 
-9. **Dove:** «Il figlio del gigante», primo paragrafo, «Suo padre, dicono, era un soldato alto come una porta».  
-   **Gravità:** bassa  
-   **Problema per il lettore:** «per i riti degli antenati non bastava» contiene il motivo per cui il padre cerca un altro figlio, ma dà per conosciuto il ruolo che quel figlio avrebbe dovuto svolgere. Il «Così» chiede quindi un’inferenza proprio mentre arrivano il monte, la conca e i nomi del bambino.  
-   **Azione proposta:** spiegare in poche parole quale compito rituale la famiglia attribuiva al figlio e lasciare alla nota la provenienza del racconto.  
-   **Da preservare:** il «dicono» iniziale e l’immagine della saracinesca.
-
-10. **Dove:** «Il cappello dell’imperatore», fine della prova del cerimoniale, «Liu Bang guardò quella fila di tagliagole in ginocchio».  
-    **Gravità:** bassa  
-    **Problema per il lettore:** «la frase più sincera di tutta la storia del potere cinese» anticipa il giudizio che la battuta dell’imperatore permette già di formulare. Per un istante la voce si sovrappone alla scena.  
-    **Azione proposta:** tagliare il superlativo introduttivo e lasciare che la battuta arrivi a ridosso del silenzio dei generali.  
-    **Da preservare:** le spade piantate nelle colonne, le corde che disegnano le stanze e il piacere scoperto da Liu Bang.
+9. **Dove** — Nota del guado, «Sempre nei *Dialoghi*, con numeri che cambiano un poco da un'edizione all'altra».  
+   **Gravità** — bassa  
+   **Problema per il lettore** — L’elenco, per chi segue il richiamo dalla riva del fiume, porta a ritroso attraverso sei episodi e i rispettivi numeri. Il ritorno alla scena richiede di riprendere il filo dopo una pausa da apparato critico.  
+   **Azione proposta** — Limitare la nota al passo del guado e all’indicazione prudente sulla distanza tra la scena e la sua messa per iscritto.  
+   **Da preservare** — Il «probabilmente», che basta a calibrare la certezza senza interrompere il dialogo.
 
 ## Da non toccare
 
-- **«Alla porta orientale di Zheng c'era un vecchio fermo da solo.»** Lo smarrimento, il tatto di Zigong e la risata del maestro stabiliscono il tono prima che cominci la spiegazione storica.
-- **«Un giorno Zilu gli chiese: quando sento una cosa giusta, devo farla subito?»** Due risposte opposte fanno vedere come Confucio insegna. La perplessità del terzo allievo coincide con quella del lettore.
-- **«Zilu disse: maestro, è ora di andare.»** L’attesa della carne rende comprensibile il funzionamento del rito e fa sentire quanto costi a Confucio lasciare Lu. «Non lo richiamò nessuno» ha il tempo giusto.
-- **«Una sera arrivarono a un fiume e non trovavano il guado.»** Il buio, il lavoro dei contadini e il silenzio prima della risposta danno un luogo e un costo alla decisione di restare fra gli uomini.
-- **«Gli allievi portarono il lutto per tre anni, come per un padre.»** I tre anni in più di Zigong danno la misura del legame senza doverlo spiegare e completano il ritratto del mercante dell’incipit.
-- **«Oggi la statua è tornata al suo posto.»** Il ritorno del cane chiude il movimento iniziato a Zheng. L’ultima frase lascia in sospeso a chi appartenga la casa che gli è stata trovata.
+- **«Alla porta orientale di Zheng c'era un vecchio fermo da solo.»** Il testo tiene insieme smarrimento, prestigio e autoironia. La risata fa conoscere il maestro prima della spiegazione.
+- **«Un giorno Zilu gli chiese: quando sento una cosa giusta, devo farla subito?»** Il testo fa capire il metodo di Confucio con due risposte opposte alla stessa domanda. Anche chi non sa ancora nulla degli allievi capisce come li vede il maestro.
+- **«Aspettò quella carne come si aspetta una telefonata.»** Il narratore rende immediatamente riconoscibile l’attesa di un segnale e le dà il tempo giusto prima di «Non lo richiamò nessuno.»
+- **«Zilu tornò a riferire.»** Il testo lascia durare il silenzio, l’acqua e il buio prima della risposta. Sul guado il bisogno di restare fra gli uomini diventa una ragione per ricordare Confucio.
+- **«Gli allievi portarono il lutto per tre anni, come per un padre.»** Il testo fa misurare il legame con Zigong attraverso un ritorno, una capanna e tre anni da solo.
+- **«Un passo avanti, un inchino, un passo indietro.»** Il testo ripete gli stessi gesti nel gioco con le ciotole e nel cerimoniale dei generali. Il richiamo rende visibile il passaggio dall’infanzia al potere.
+- **«Mettiamo che si chiami Chen.»** Il narratore dichiara subito che il candidato è immaginario e rende l’esame tangibile attraverso il campo venduto, la perquisizione e le due assi.
+- **«Oggi la statua è tornata al suo posto.»** Il testo riporta a casa il cane dell’incipit e lascia aperta, nell’ultima frase, la domanda su quella casa.
 
-## Lunghezza
+## Tagli
 
-Circa **3.170 parole di testo**, **3.430 con le note**. Un obiettivo di **2.850–2.950 parole di testo**, con le note a parte, darebbe margine per i raccordi sugli esami e sul 1966. I tagli possono concentrarsi nella prima sequenza del viaggio, nella vicenda di Hong e nel passaggio sulle fonti di Deng Xi. Le scene del guado, dell’attesa della carne e del lutto di Zigong meritano il tempo che occupano.
+- **«Così la storia tornava a un cappello, e stavolta sembrava finita male.»** Il testo spiega il richiamo appena reso visibile dai titoli e dai due cappelli. Tenendo la frase, il lettore perde il piacere di accorgersene e aspetta una battuta in più prima di scoprire che cosa serve a Liu Bang.
+- **«In Europa, per secoli, i posti si erano ereditati o comprati.»** Il testo apre un confronto generico mentre il figlio del contadino e quello del ministro hanno già reso concreta la posta in gioco. Tenendo la frase, il lettore distoglie lo sguardo dalla cella proprio prima di ritrovare *junzi*.

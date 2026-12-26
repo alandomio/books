@@ -1,99 +1,131 @@
 BLOCKING: 0
 
-# Verifica storica dei passaggi, capitolo 1 (ultimo ritocco della A2)
+# Controllo dei passaggi del capitolo 1
 
-Nessun P0. La A2 non ha più rilievi: R3-A2-1 è chiuso. Resta un solo P1, già noto, nella B (R2-B1). Il resto è P2 o P3.
-In questo giro sono cambiati soltanto `A2.md`, `facts.md` e `note.md`. I rilievi ancora aperti tengono il loro id.
+Nessun P0. Un P1 (hong.md), due P2, un P3. In quando, vita, mettiamo, hong e nota_dialoghi le parole cambiate, confrontate una per una con il capitolo, sono solo quelle dei punti del foglio.
 
-## Analisi
+## quando.md
 
-Nessun rilievo. Il testo è quello già verificato; le fonti riaperte lo confermano.
+Nessun rilievo. L'indicazione «cinque secoli prima di Cristo» è giusta (partenza da Lu intorno al 497, morte nel 479) e «Duemila anni dopo» regge ancora.
 
-- **Le due domande restano separate.** La sopravvivenza poggia su documenti, la nascita su ipotesi, e ciascuna ha la sua certezza. L'esito («probabilmente un catalizzatore», certezza modesta) è sostenuto e non è deciso in partenza.
-- **Pines dice quello che l'analisi gli fa dire.** Di nuovo, nei *Dialoghi*, ci sono lo studio e il lavoro su di sé, e ogni *shi* può diventare *junzi*; che lo diventasse in massa il popolo era per Confucio «inconceivable». La disputa sullo *Zuozhuan* è dichiarata.
-- **Una forza collettiva cercata, che non cambia la risposta.** In *Zuozhuan*, Zhao 17, Confucio cita un detto: il Figlio del Cielo ha perso i suoi uffici, e il sapere sta fra i popoli di confine (天子失官，學在四夷). Fa pensare a un sapere già uscito dalle corti, quindi a condizioni favorevoli per altri maestri. Va nella direzione dei precedenti già citati e non dice chi lo avrebbe raccolto. Non serve aggiungerlo.
+## parola.md
 
-## Versione A2, «L'altro maestro», seconda stesura
+Nessun rilievo sul testo.
 
-Nessun rilievo.
+- La parola sola, la regola data all'altro allievo e la risposta «non ci sei ancora arrivato» corrispondono ai passi 15.24, 12.2 e 5.12. Il testo non dice quale scena venga prima, e fa bene: i *Dialoghi* non lo dicono.
+- L'altro allievo resta senza nome, e la regola a lui non è attribuita a Zigong: giusto.
+- Lo sconto, il peso e la pala si leggono come parole del narratore.
 
-- **R3-A2-1 è chiuso.** «Che un uomo debba vincere sé stesso [...] stava già in un libro antico» nomina soltanto l'idea che la fonte dà per antica (*Zuozhuan*, Zhao 12: 古也有志。克己復禮，仁也). Il progetto di avere meno cause grazie a uomini migliori resta a Confucio.
-- **«Contava su uomini migliori».** È un'interpretazione, e `facts.md` la dichiara. *Dialoghi* 12.13 e 2.3 la reggono: meglio che di cause non ce ne siano, e virtù e riti correggono meglio delle pene.
-- **I tagli non hanno tolto nulla che serva ai fatti.** Le due risposte sull'annegato restano fedeli a *Lüshi chunqiu* 18. Senza «con il tempo» l'esame resta un'ipotesi («Forse sarebbe arrivato perfino»). Senza «Era lì, per chi sapeva leggere» non cade nessuna cautela.
-- **Cronologia.** Deng Xi muore nel 501. Lo *Shiji* 47 mette Confucio a Zheng dopo Song e prima di Chen, quindi alcuni anni più tardi. «Fino a qualche anno prima» regge.
-- **La morte e il codice.** Le fonti discordano su chi lo uccise: Zichan per *Lüshi chunqiu* e *Liezi*, Si Chuan per lo *Zuozhuan*. Che chi lo uccise adottò il codice lo dice proprio la più antica, come scrive il testo.
-- **«Forse in città si giudicava ancora secondo quelle leggi».** Nessuna fonte dice per quanto tempo; passano pochi anni e «forse» lo dichiara.
-- **«Può darsi che Deng Xi volesse davvero leggi migliori».** È la lettura di Fraser, con la stessa cautela.
-- **L'ipotesi.** Nessun esito mai avvenuto è dato per certo, la fine è una domanda, e nulla contraddice il capitolo.
-- **Lunghezza.** 292 parole senza il titolo, come dice `note.md`.
+**Fuori registro: i contadini tolti dal raccolto.** L'esempio è del narratore, ma ha un appoggio: *Dialoghi* 1.5, 使民以時, in Eno «employ the people according to the proper season». Aperto in cinese e in Eno. Si può aggiungere al registro; il testo non cambia.
 
-## Versione A, «L'altro maestro», prima stesura
+## vita.md
 
-Testo invariato.
+Nessun rilievo. La contraddizione con il ministro di Lu è tolta.
 
-### R3-A-1. Il ritratto dei nemici nel contrasto finale
-- **Dove:** paragrafo 5, «A Zheng si imparava a vincere gli altri»; lo prepara il paragrafo 4, «dove si studiava per avere ragione».
-- **Tipo e gravità:** FACT, P2.
-- **Prova:** che cosa si imparasse da Deng Xi lo dice soltanto *Lüshi chunqiu* 18, che approva la sua uccisione. Lo *Zuozhuan* ricorda il codice, e Fraser ne ricava un possibile riformatore in buona fede. Certezza alta sulle fonti.
-- **Effetto sul lettore:** è stato avvertito due paragrafi prima, quindi non è ingannato; ma il contrasto finale poggia sull'accusa come se fosse un fatto.
-- **Modifica minima:** se si sceglie la A, «A Zheng si imparava a vincere le cause». Costo: l'antitesi con «vincere sé stesso» è meno secca. La A2 ha già risolto il punto.
-- **Esito:**
+## esami.md
 
-Per il resto vale quanto controllato per la A2. «Una aggiunge che il governo di Zheng adottò il codice» è esatto.
+Nessun rilievo. Dal 136 a.C. al regno di Yang dei Sui (604-617) sono circa 740 anni; dai Sui ai Song più di tre secoli. «La via principale» è sostenuto da due sintesi moderne.
 
-## Versione B, Chen senza il maestro
+## hong.md
 
-Testo invariato: i tre rilievi restano aperti.
+### HONG-1
+- **Dove:** P50, «che i suoi seguaci mossero all'impero»
+- **Tipo e gravità:** CAUSALITY, P1
+- **Prove:** Hong non fu solo l'ispiratore. La Library of Congress scrive «The Taiping rebels were led by Hong Xiuquan» e lo dice proclamato re del Regno celeste nel 1851; il Biographical Dictionary of Chinese Christianity lo chiama capo rivoluzionario e «Heavenly King» della rivolta. Sicurezza alta.
+- **Che cosa crede il lettore:** che la guerra l'abbiano fatta altri in suo nome. «Cause più grandi di lui», subito dopo, rafforza l'impressione. Le altre cause sono vere, ma la sua parte sparisce. Non è P0: la frase non nega che la guidasse.
+- **Correzione minima:** «La guerra dei Taiping, che lui e i suoi seguaci mossero all'impero, ebbe cause più grandi di lui: nella provincia dove scoppiò giravano già bande armate e i villaggi si combattevano fra loro.» La seconda modifica serve perché «loro», con Hong dentro, indicherebbe la provincia sbagliata: lui era del Guangdong, la guerra cominciò nel Guangxi.
+- **Costo:** due parole in più; cade l'inciso «quando scoppiò».
+- **Esito:** aperto
 
-### R2-B1. La prova degli scribi non era aperta a uno come Chen
-- **Dove:** paragrafo 1, «chiedeva già ai futuri scribi di recitare novemila caratteri» e «Chen potrebbe dunque essere seduto lì lo stesso».
-- **Tipo e gravità:** CAUSALITY, P1.
-- **Prova:** la legge di Zhangjiashan fa cominciare a diciassette anni i figli degli scribi (史，卜子年十七歲學, listello 474). Quella Qin di Shuihudi vieta la scuola a chi non è figlio di scriba (非史子殹（也），毋敢學學室, listello 191). Certezza alta sulla regola; quanto fosse rispettata sotto gli Han è meno sicuro. L'analisi lo dice, il passaggio no.
-- **Effetto sul lettore:** crede che esistesse già una prova aperta a tutti, e che da lì discenda un esame per il figlio di una famiglia che ha venduto un campo.
-- **Modifica minima:** «ai futuri scribi» diventa «ai figli degli scribi», e cade «dunque»: «Chen potrebbe essere seduto lì lo stesso». Costo: nessuna cautela in più.
-- **Esito:**
+### HONG-2
+- **Dove:** P50, «fece a pezzi le tavolette del maestro» (parole già nel capitolo)
+- **Tipo e gravità:** FACT, P2
+- **Prove:** Lindley («removed the tablet of Confucius»), Meadows («having removed this tablet from their schoolrooms») e Zhang, p. 109 («removed the tablets of Confucius»), dicono tolte. Una voce enciclopedica, la New World Encyclopedia, dice «destroyed». Sicurezza buona su «tolte»; che non siano state anche distrutte non si può escludere.
+- **Che cosa crede il lettore:** un gesto più violento di quello che le fonti vicine raccontano. Il senso dell'episodio, il ripudio di Confucio, non cambia.
+- **Correzione minima:** «tolse dalla scuola le tavolette del maestro»
+- **Costo:** si perde un'immagine forte. Il foglio non chiede questo cambio: decide l'autore.
+- **Esito:** aperto
 
-### R2-B2. La cifra
-- **Dove:** paragrafo 1, «a quanto si tramanda, chiedeva già [...] novemila caratteri».
-- **Tipo e gravità:** FACT, P2.
-- **Prova:** novemila è la cifra di *Hanshu* 30, cinquemila quella della legge ritrovata a Zhangjiashan (listelli 475-476). «A quanto si tramanda» rende la frase corretta così com'è. Certezza alta.
-- **Effetto sul lettore:** nessun inganno. C'è una fonte migliore, che permette di togliere una cautela.
-- **Modifica minima, facoltativa:** «Una delle prime leggi degli Han chiedeva già ai figli degli scribi di recitare cinquemila caratteri». Costo: una cifra meno imponente.
-- **Esito:**
+### HONG-3
+- **Dove:** P50, «un opuscolo di missionari» (parole già nel capitolo)
+- **Tipo e gravità:** FACT, P3
+- **Prove:** l'opera, *Buone parole per esortare il mondo*, è di Liang Fa, convertito e predicatore cinese, in nove volumetti con capitoli della Bibbia (Lindley, Meadows, Biographical Dictionary of Chinese Christianity). Circolava per mano della missione. Sicurezza alta.
+- **Che cosa crede il lettore:** che l'autore fosse un missionario straniero. Conta poco.
+- **Correzione minima:** «un opuscolo cristiano»
+- **Costo:** nessuno.
+- **Esito:** aperto
 
-### R2-B3. La bomba cambia contenuto
-- **Dove:** paragrafo 3, «Che a forza di studiare si debba diventare uomini migliori».
-- **Tipo e gravità:** COUNTERFACTUAL, P2.
-- **Prova:** nel capitolo la bomba è che nobile si diventa «chiunque fosse suo padre» (P10; la riprende P49). Qui resta solo il miglioramento morale, mentre l'analisi lascia aperta proprio la parte sulla nascita. Certezza buona: è un confronto fra i testi del progetto.
-- **Effetto sul lettore:** ritrova la parola «bomba» con metà della carica, e può pensare che l'altra metà sarebbe arrivata comunque.
-- **Modifica minima:** «Che a forza di studiare si debba diventare uomini migliori, chiunque sia il padre, nessuno era obbligato a metterlo nel programma». Costo: quattro parole.
-- **Esito:**
+Il resto regge: terza bocciatura e malattia, barba d'oro, frustate, quarta bocciatura, fratello minore di Gesù, bande armate e villaggi in lotta, quattordici anni, almeno venti milioni di morti.
 
-## Registro dei passaggi (`claims.yaml`) e `facts.md`
+## altrove.md
 
-Le voci su cui poggiano A2 e i punti decisivi dell'analisi dicono quello che dicono le fonti riaperte. Ciò che è stato letto solo tramite altri è dichiarato. `facts.md` segue il testo nuovo della A2.
+Nessun rilievo. 958 e 1894 per la Corea, 1075 e 1919 per il Vietnam reggono, e così i quattordici anni dal 1905. La giuntura con P51 è giusta.
 
-### R3-C-1. Due racconti classificati come fatti
-- **Dove:** C57 e C58, `claim_type: fatto`.
-- **Tipo e gravità:** COPY, P3. Resta aperto perché in questo giro il file non si toccava.
-- **Prova:** le due voci riferiscono che cosa racconta il *Lüshi chunqiu* e hanno già `narrative_label: tradizione`. Voci dello stesso genere (C68, C75, C79) sono `attribuzione`. Certezza alta.
-- **Effetto sul lettore:** nessuno. Chi userà il registro potrebbe prendere le tariffe per un dato.
-- **Modifica minima:** `claim_type: attribuzione` in entrambe, quando le voci entrano nel registro. Costo: nessuno.
-- **Esito:**
+## mettiamo.md
+
+Nessun rilievo. Cambia una parola e l'ipotesi resta dichiarata.
+
+## nota_hong.md
+
+Nessun rilievo. L'intestazione dell'opuscolo di corte porta la stampa nel dodicesimo anno dei Taiping, il 1862, e il testo ha le frustate; nel racconto del cugino Confucio è rimproverato e confessa.
+
+## nota_deng.md
+
+### DENG-1
+- **Dove:** nota [^10], «dà la colpa al ministro Zichan»
+- **Tipo e gravità:** FACT, P2
+- **Prove:** il *Lüshi chunqiu* 18.4 attribuisce l'uccisione a Zichan e la approva: dopo, il popolo si sottomise e giusto e sbagliato furono fissati (民心乃服，是非乃定); chi oggi non punisce i Deng Xi, aggiunge, governa peggio. Sicurezza alta.
+- **Che cosa crede il lettore:** che la raccolta rimproveri Zichan. È il contrario. Chi volle la morte resta detto bene, e il capitolo avverte già che la fonte era ostile a Deng Xi.
+- **Correzione minima:** «che la morte di Deng Xi la attribuisce al ministro Zichan»
+- **Costo:** nessuno.
+- **Esito:** aperto
+
+Il resto regge: nello *Zuozhuan* Si Chuan uccide Deng Xi nel nono anno del duca Ding (501), e Zichan era morto nel 522.
+
+## nota_dialoghi.md
+
+Nessun rilievo. I numeri 5.12, 6.28, 11.10, 11.22, 12.2, 15.24 e 18.6 sono tutti quelli di Eno. La nota dà ai *Dialoghi* solo il giuramento per Nanzi, non la tenda e le giade. Il lutto di Zigong è in Mencio 3A4.
+
+## claims.yaml
+
+Le fonti riaperte dicono quello che le voci affermano, e ciò che è stato letto tramite altri è dichiarato. Due ritocchi, nessuno dei quali tocca il testo:
+
+- **C105:** «non ha una fonte» è troppo. La New World Encyclopedia scrive che Hong «destroyed the tablets». Meglio: «le fonti vicine ai fatti dicono tolte; una voce enciclopedica dice distrutte».
+- **C109:** Ho chiama congetture le stime di 20-30 milioni, ma secondo la stessa pagina di White sembra ritenerle troppo basse. Conviene aggiungerlo: rafforza «almeno».
 
 ## Fonti aperte
 
-Testi, su zh.wikisource.org:
-- *Lüshi chunqiu* 12 (la data dell'opera) e 18 (tariffe, allievi, annegato, morte per mano di Zichan).
-- *Zuozhuan*: Xi 33, Xiang 31, Zhao 2, 5, 12, 17, 20 e 29, Ding 9.
-- *Liezi* 6: Deng Xi autore del codice, ucciso da Zichan.
-- *Dialoghi* 2.3, 12.1, 12.13, 13.13; *Guoyu* 17; *Mozi* 8 e 48; *Xunzi* 6 e 28; *Han Feizi* 50; *Huainanzi* 21; *Lunheng* 50.
-- *Shiji* 47 (Confucio a Zheng) e 121 (gli allievi dopo la morte); *Hanshu* 30 (i novemila caratteri).
-- Leggi Qin di Shuihudi, listello 191.
+**In cinese (Wikisource):**
+- *Dialoghi*, libri 1, 5, 6, 11, 12, 15
+- Mencio 3A4
+- *Shiji* 47 e 129
+- *Lüshi chunqiu* 18
+- *Zuozhuan*, duchi Zhao e Ding
+- *Liezi* 6
+- *Hanshu* 6 e 88 (置五經博士, le cattedre di Wu; gli allievi a spese dello Stato)
+- *Tongdian* 14
+- *Jiu Tangshu* 119
+- *Songshi* 155
+- *Goryeosa* 73
+- *Đại Việt sử ký toàn thư*, Bản kỷ 3
+- *Taiping tianri*
 
-Studi, nei passi citati dal registro:
-- Chris Fraser, Stanford Encyclopedia of Philosophy: il supplemento «Deng Xi's Exploits» e «Mohism».
-- Yuri Pines, dal suo sito: «Confucius' Elitism» (2017) e *Foundations of Confucian Thought* (2002).
-- Armin Selbitschka, «I Write Therefore I Am», testo accettato: listelli 474-476 di Zhangjiashan.
+**In altre lingue:**
+- Eno, *The Analects of Confucius*, 2015
+- Fraser, «Deng Xi's Exploits», Stanford Encyclopedia of Philosophy
+- Theobald, ChinaKnowledge, voce sugli esami
+- Asia for Educators, Columbia University
+- Lindley 1866, che cita Hamberg
+- Meadows 1856
+- Zhang, tesi, University of Chicago, 2016
+- Lai, Xu e Yang, manoscritto
+- Library of Congress, «The Taiping Rebellion» (copia archiviata)
+- Biographical Dictionary of Chinese Christianity, voce «Hong Xiuquan»
+- New World Encyclopedia, voce «Hong Xiuquan»
+- White, Necrometrics
+- Nguyễn Thị Oanh 2025
+- Tuổi Trẻ, 8 luglio 2012
+- pagina del ministero coreano sulla storia degli esami
+- Wikipedia in inglese, voci sugli esami in Corea e in Vietnam, lette tramite un agente. Quella coreana fa cominciare gli esami nel 788, sotto Silla; il *Goryeosa* li fa nascere nel 958, che resta la data d'uso.
 
-Non riaperti in questo giro: il commento di Du Yu a Ding 9; *Zuozhuan*, Zhao 6 e 25; *Dialoghi* 12.2; Pines 2020; la voce principale «School of Names». Le voci C02-C51 sono state lette nel registro del capitolo, già verificato, senza riaprirne le fonti.
+**Non aperte:** Hamberg 1854, Liu Haifeng 2007, Elman, Chaffee, Spence. Non ho ricontato i numeri dei passi nell'edizione di Wikisource (C92): il testo scaricato non li porta.
